@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T12:05:03.717Z",
+  "generatedAt": "2026-12-24T12:10:28.425Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5276,
-    "needsRegen": 555,
+    "done": 5316,
+    "needsRegen": 515,
     "needsByReason": {
-      "missing": 552,
+      "missing": 512,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -74350,30 +74350,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:22 GMT",
+      "updatedAt": "2026-12-24T12:01:04.023Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-male-age-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:08:22 GMT",
+      "updatedAt": "2026-12-24T12:01:06.259Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:22 GMT",
+      "updatedAt": "2026-12-24T12:01:03.656Z"
     },
     {
       "rankingKey": "secondary-activity-avg-time-unemployed-male",
@@ -74406,210 +74418,301 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:22 GMT",
+      "updatedAt": "2026-12-24T12:01:04.682Z"
     },
     {
       "rankingKey": "secondary-education-school-lower-classes-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:22 GMT",
+      "updatedAt": "2026-12-24T12:01:04.214Z"
     },
     {
       "rankingKey": "secondary-education-school-lower-students",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:22 GMT",
+      "updatedAt": "2026-12-24T12:01:41.910Z"
     },
     {
       "rankingKey": "secondary-education-school-teachers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:22 GMT",
+      "updatedAt": "2026-12-24T12:02:19.667Z"
     },
     {
       "rankingKey": "secondary-education-school-upper-classes-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:22 GMT",
+      "updatedAt": "2026-12-24T12:02:02.857Z"
     },
     {
       "rankingKey": "secondary-education-school-upper-graduates-advancing-to-junior-college",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:23 GMT",
+      "updatedAt": "2026-12-24T12:02:04.388Z"
     },
     {
       "rankingKey": "secondary-education-school-upper-graduates-advancing-to-university",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:08:23 GMT",
+      "updatedAt": "2026-12-24T12:02:03.666Z"
     },
     {
       "rankingKey": "secondary-education-school-upper-students",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:23 GMT",
+      "updatedAt": "2026-12-24T12:02:03.435Z"
     },
     {
       "rankingKey": "secondary-emergency-pediatric-hospital-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:23 GMT",
+      "updatedAt": "2026-12-24T12:02:02.730Z"
     },
     {
       "rankingKey": "secondary-industry-employees-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:23 GMT",
+      "updatedAt": "2026-12-24T12:02:40.458Z"
     },
     {
       "rankingKey": "secondary-industry-employees-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:23 GMT",
+      "updatedAt": "2026-12-24T12:02:42.126Z"
     },
     {
       "rankingKey": "secondary-industry-establishments-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:23 GMT",
+      "updatedAt": "2026-12-24T12:02:42.242Z"
     },
     {
       "rankingKey": "secondary-industry-establishments-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:23 GMT",
+      "updatedAt": "2026-12-24T12:02:41.299Z"
     },
     {
       "rankingKey": "secondary-job-business-income-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:02:42.537Z"
     },
     {
       "rankingKey": "securities-multi-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:02:53.334Z"
     },
     {
       "rankingKey": "securities-worker-households-national-household-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:03:12.472Z"
     },
     {
       "rankingKey": "security-workers-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:03:26.154Z"
     },
     {
       "rankingKey": "security-workers-upto2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:03:26.211Z"
     },
     {
       "rankingKey": "seismic-retrofit-owner-houses-since-2014",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:03:13.847Z"
     },
     {
       "rankingKey": "self-employed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:03:25.528Z"
     },
     {
       "rankingKey": "self-employed-without-employees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:03:12.518Z"
     },
     {
       "rankingKey": "self-financing-ratio",
@@ -74640,100 +74743,135 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:03:47.104Z"
     },
     {
       "rankingKey": "self-study-annual-participation-rate-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:03:48.629Z"
     },
     {
       "rankingKey": "self-study-annual-participation-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:02.012Z"
     },
     {
       "rankingKey": "self-study-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:24 GMT",
+      "updatedAt": "2026-12-24T12:03:47.621Z"
     },
     {
       "rankingKey": "self-study-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:03:47.979Z"
     },
     {
       "rankingKey": "self-study-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:03:48.691Z"
     },
     {
       "rankingKey": "self-study-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:23.635Z"
     },
     {
       "rankingKey": "self-study-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:25.344Z"
     },
     {
       "rankingKey": "senior-club-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:24.099Z"
     },
     {
       "rankingKey": "senior-club-members",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:39.093Z"
     },
     {
       "rankingKey": "senior-recreation-home-count-per-100k-65plus",
@@ -74766,60 +74904,87 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:22.125Z"
     },
     {
       "rankingKey": "serious-crime-clearance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:26 GMT",
+      "updatedAt": "2026-12-24T12:04:24.553Z"
     },
     {
       "rankingKey": "service-industry-sales-accommodation-food",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:59.918Z"
     },
     {
       "rankingKey": "service-industry-sales-education-learning-support",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:05:00.783Z"
     },
     {
       "rankingKey": "service-industry-sales-living-related-entertainment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:59.142Z"
     },
     {
       "rankingKey": "service-industry-sales-medical-welfare",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:08:25 GMT",
+      "updatedAt": "2026-12-24T12:04:59.732Z"
     },
     {
       "rankingKey": "service-industry-sales-other-services",
