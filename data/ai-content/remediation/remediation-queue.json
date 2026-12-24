@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T08:08:23.840Z",
+  "generatedAt": "2026-12-24T08:13:50.070Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3769,
-    "needsRegen": 2024,
+    "done": 3808,
+    "needsRegen": 1985,
     "needsByReason": {
-      "missing": 2018,
+      "missing": 1979,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -48373,110 +48373,155 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:04:16.297Z"
     },
     {
       "rankingKey": "employer-housing-floor-area-starts",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:28 GMT",
+      "updatedAt": "2026-12-24T08:04:30.848Z"
     },
     {
       "rankingKey": "employers-with-employees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:28 GMT",
+      "updatedAt": "2026-12-24T08:04:16.362Z"
     },
     {
       "rankingKey": "employment-income-annual-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:04:16.096Z"
     },
     {
       "rankingKey": "employment-income-worker-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:04:31.041Z"
     },
     {
       "rankingKey": "employment-income-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:28 GMT",
+      "updatedAt": "2026-12-24T08:04:17.738Z"
     },
     {
       "rankingKey": "employment-income-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:28 GMT",
+      "updatedAt": "2026-12-24T08:04:50.511Z"
     },
     {
       "rankingKey": "employment-insurance-basic-allowance-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:05:08.645Z"
     },
     {
       "rankingKey": "employment-insurance-basic-allowance-eligibility-decisions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:04:50.126Z"
     },
     {
       "rankingKey": "employment-insurance-basic-allowance-first-time-recipients",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:05:04.106Z"
     },
     {
       "rankingKey": "employment-insurance-basic-allowance-recipients",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:04:50.458Z"
     },
     {
       "rankingKey": "employment-insurance-basic-benefit-average",
@@ -48495,10 +48540,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:04:50.562Z"
     },
     {
       "rankingKey": "employment-insurance-daily-basic-benefit-average",
@@ -48546,40 +48593,56 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:05:31.146Z"
     },
     {
       "rankingKey": "employment-insurance-daily-worker-recipients",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:05:31.279Z"
     },
     {
       "rankingKey": "employment-insurance-insured-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:05:42.808Z"
     },
     {
       "rankingKey": "employment-insurance-job-seeker-benefit-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:29 GMT",
+      "updatedAt": "2026-12-24T08:05:31.575Z"
     },
     {
       "rankingKey": "employment-insurance-receipt-rate",
@@ -48622,40 +48685,54 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:30 GMT",
+      "updatedAt": "2026-12-24T08:05:31.172Z"
     },
     {
       "rankingKey": "enrolled-students-high-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:30 GMT",
+      "updatedAt": "2026-12-24T08:06:30.096Z"
     },
     {
       "rankingKey": "enrolled-students-junior-college-technical-college",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:31 GMT",
+      "updatedAt": "2026-12-24T08:06:30.220Z"
     },
     {
       "rankingKey": "enrolled-students-university-graduate-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:30 GMT",
+      "updatedAt": "2026-12-24T08:06:29.595Z"
     },
     {
       "rankingKey": "entertainment-rental-consumption-expenditure",
@@ -48677,10 +48754,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:30 GMT",
+      "updatedAt": "2026-12-24T08:06:29.593Z"
     },
     {
       "rankingKey": "establishment-ratio-10-29-employees-private",
@@ -48701,180 +48783,255 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:30 GMT",
+      "updatedAt": "2026-12-24T08:06:44.355Z"
     },
     {
       "rankingKey": "establishments-compound-services",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:30 GMT",
+      "updatedAt": "2026-12-24T08:06:46.984Z"
     },
     {
       "rankingKey": "establishments-electricity-gas-heat-water",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:30 GMT",
+      "updatedAt": "2026-12-24T08:07:06.695Z"
     },
     {
       "rankingKey": "establishments-excl-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:32 GMT",
+      "updatedAt": "2026-12-24T08:07:21.255Z"
     },
     {
       "rankingKey": "establishments-local-government-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:31 GMT",
+      "updatedAt": "2026-12-24T08:07:05.601Z"
     },
     {
       "rankingKey": "establishments-municipal-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:31 GMT",
+      "updatedAt": "2026-12-24T08:07:05.661Z"
     },
     {
       "rankingKey": "establishments-municipal-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:31 GMT",
+      "updatedAt": "2026-12-24T08:07:19.247Z"
     },
     {
       "rankingKey": "establishments-national-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:32 GMT",
+      "updatedAt": "2026-12-24T08:07:05.959Z"
     },
     {
       "rankingKey": "establishments-national-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:31 GMT",
+      "updatedAt": "2026-12-24T08:07:43.113Z"
     },
     {
       "rankingKey": "establishments-national-local-government-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:32 GMT",
+      "updatedAt": "2026-12-24T08:07:43.033Z"
     },
     {
       "rankingKey": "establishments-national-local-government-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:31 GMT",
+      "updatedAt": "2026-12-24T08:07:45.371Z"
     },
     {
       "rankingKey": "establishments-non-agriculture-excl-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:33 GMT",
+      "updatedAt": "2026-12-24T08:07:45.307Z"
     },
     {
       "rankingKey": "establishments-non-agriculture",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:33 GMT",
+      "updatedAt": "2026-12-24T08:08:04.542Z"
     },
     {
       "rankingKey": "establishments-other-services",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:33 GMT",
+      "updatedAt": "2026-12-24T08:07:43.061Z"
     },
     {
       "rankingKey": "establishments-personal-services-entertainment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:11:33 GMT",
+      "updatedAt": "2026-12-24T08:08:48.386Z"
     },
     {
       "rankingKey": "establishments-prefecture-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:33 GMT",
+      "updatedAt": "2026-12-24T08:08:24.885Z"
     },
     {
       "rankingKey": "establishments-prefecture-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:33 GMT",
+      "updatedAt": "2026-12-24T08:08:24.980Z"
     },
     {
       "rankingKey": "establishments-private-company-establishments-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:11:33 GMT",
+      "updatedAt": "2026-12-24T08:08:24.905Z"
     },
     {
       "rankingKey": "establishments-private-corporate-establishments-establishment-enterprise-census",

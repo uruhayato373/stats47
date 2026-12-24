@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T08:08:23.840Z
+- 生成: 2026-12-24T08:13:50.070Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3769 件 (64.6% / impressions 計 198505)
-- ⏳ needs-regen: 2024 件 (impressions 計 44)
-  - 内訳: missing 2018 / stale-year 6
+- ✅ done: 3808 件 (65.3% / impressions 計 198505)
+- ⏳ needs-regen: 1985 件 (impressions 計 44)
+  - 内訳: missing 1979 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **24.3 件/日** (2026-07-30 からの平均)
-- 残り 2024 件 → **完了見込み 約 84 日**
+- 消化ペース: **24.6 件/日** (2026-07-30 からの平均)
+- 残り 1985 件 → **完了見込み 約 81 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 08:06:09 GMT | employees-private-size-300plus | 0 |
-| Thu, 24 Dec 2026 08:06:09 GMT | employees-professional-scientific-technical | 0 |
-| Thu, 24 Dec 2026 08:06:09 GMT | employees-public-administration-other | 0 |
-| Thu, 24 Dec 2026 08:06:09 GMT | employees-real-estate-leasing | 0 |
-| Thu, 24 Dec 2026 08:06:09 GMT | employees-retail | 0 |
-| Thu, 24 Dec 2026 08:06:09 GMT | employees-temporary-employment | 0 |
-| Thu, 24 Dec 2026 08:06:09 GMT | employees-transport-postal | 0 |
-| Thu, 24 Dec 2026 08:06:09 GMT | employees-wholesale-retail | 0 |
-| Thu, 24 Dec 2026 08:06:08 GMT | employees-prefecture-economic-census-basic | 0 |
-| Thu, 24 Dec 2026 08:06:08 GMT | employees-prefecture-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-company-establishments-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-corporate-establishments-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-independent-agencies-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-individual-establishments-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:11:33 GMT | establishments-non-agriculture-excl-public | 0 |
+| Thu, 24 Dec 2026 08:11:33 GMT | establishments-non-agriculture | 0 |
+| Thu, 24 Dec 2026 08:11:33 GMT | establishments-other-services | 0 |
+| Thu, 24 Dec 2026 08:11:33 GMT | establishments-personal-services-entertainment | 0 |
+| Thu, 24 Dec 2026 08:11:33 GMT | establishments-prefecture-economic-census-basic | 0 |
+| Thu, 24 Dec 2026 08:11:33 GMT | establishments-prefecture-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:11:33 GMT | establishments-private-company-establishments-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:11:32 GMT | establishments-excl-public | 0 |
+| Thu, 24 Dec 2026 08:11:32 GMT | establishments-national-economic-census-basic | 0 |
+| Thu, 24 Dec 2026 08:11:32 GMT | establishments-national-local-government-economic-census-basic | 0 |
+| Thu, 24 Dec 2026 08:11:31 GMT | enrolled-students-junior-college-technical-college | 0 |
+| Thu, 24 Dec 2026 08:11:31 GMT | establishments-local-government-economic-census-basic | 0 |
+| Thu, 24 Dec 2026 08:11:31 GMT | establishments-municipal-economic-census-basic | 0 |
+| Thu, 24 Dec 2026 08:11:31 GMT | establishments-municipal-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:11:31 GMT | establishments-national-establishment-enterprise-census | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
