@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T10:52:17.952Z",
+  "generatedAt": "2026-12-24T10:58:27.044Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4879,
-    "needsRegen": 952,
+    "done": 4919,
+    "needsRegen": 912,
     "needsByReason": {
-      "missing": 949,
+      "missing": 909,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -67780,80 +67780,114 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:48:40.008Z"
     },
     {
       "rankingKey": "physically-disabled-job-placement-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:48:54.569Z"
     },
     {
       "rankingKey": "physically-disabled-rehabilitation-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:48:40.167Z"
     },
     {
       "rankingKey": "physically-disabled-rehabilitation-facility-staff-count-dedicated",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:48:39.882Z"
     },
     {
       "rankingKey": "physically-disabled-rehabilitation-facility-staff-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:48:39.502Z"
     },
     {
       "rankingKey": "piano-ownership-two-or-more-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:48:39.925Z"
     },
     {
       "rankingKey": "pig-slaughter-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:49:15.256Z"
     },
     {
       "rankingKey": "pine-wilt-damage-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:49:13.808Z"
     },
     {
       "rankingKey": "plum-harvest-volume",
@@ -67909,160 +67943,232 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:49:14.110Z"
     },
     {
       "rankingKey": "pollution-complaint-handling-other-staff-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:49:28.895Z"
     },
     {
       "rankingKey": "pollution-complaint-handling-staff-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:26 GMT",
+      "updatedAt": "2026-12-24T10:49:12.797Z"
     },
     {
       "rankingKey": "pollution-complaint-received-typical-7-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:49:13.744Z"
     },
     {
       "rankingKey": "pollution-complaint-resolved-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:49:48.169Z"
     },
     {
       "rankingKey": "pollution-complaints-carried-forward-handling-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:50:02.602Z"
     },
     {
       "rankingKey": "pollution-complaints-carried-over-received-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:49:47.440Z"
     },
     {
       "rankingKey": "pollution-complaints-count-air",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:49:47.507Z"
     },
     {
       "rankingKey": "pollution-complaints-count-ground-subsidence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:50:02.954Z"
     },
     {
       "rankingKey": "pollution-complaints-count-noise",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:50:10.773Z"
     },
     {
       "rankingKey": "pollution-complaints-count-odor",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:51:03.228Z"
     },
     {
       "rankingKey": "pollution-complaints-count-soil",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:50:46.011Z"
     },
     {
       "rankingKey": "pollution-complaints-count-vibration",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:50:31.171Z"
     },
     {
       "rankingKey": "pollution-complaints-count-water",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:50:31.984Z"
     },
     {
       "rankingKey": "pollution-complaints-directly-handled-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:50:32.083Z"
     },
     {
       "rankingKey": "pollution-complaints-new-received-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:27 GMT",
+      "updatedAt": "2026-12-24T10:50:29.794Z"
     },
     {
       "rankingKey": "pollution-complaints-received-per-100k",
@@ -68081,160 +68187,227 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:28 GMT",
+      "updatedAt": "2026-12-24T10:51:22.567Z"
     },
     {
       "rankingKey": "population-15plus-employment-structure-survey-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:28 GMT",
+      "updatedAt": "2026-12-24T10:51:23.233Z"
     },
     {
       "rankingKey": "population-15plus-employment-structure-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:28 GMT",
+      "updatedAt": "2026-12-24T10:51:22.185Z"
     },
     {
       "rankingKey": "population-age-0-4",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:28 GMT",
+      "updatedAt": "2026-12-24T10:51:37.628Z"
     },
     {
       "rankingKey": "population-age-0-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:28 GMT",
+      "updatedAt": "2026-12-24T10:51:23.072Z"
     },
     {
       "rankingKey": "population-age-0-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:28 GMT",
+      "updatedAt": "2026-12-24T10:51:22.873Z"
     },
     {
       "rankingKey": "population-age-0",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:28 GMT",
+      "updatedAt": "2026-12-24T10:51:57.265Z"
     },
     {
       "rankingKey": "population-age-1-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:29 GMT",
+      "updatedAt": "2026-12-24T10:51:57.073Z"
     },
     {
       "rankingKey": "population-age-1-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:29 GMT",
+      "updatedAt": "2026-12-24T10:51:56.841Z"
     },
     {
       "rankingKey": "population-age-1",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:28 GMT",
+      "updatedAt": "2026-12-24T10:51:57.342Z"
     },
     {
       "rankingKey": "population-age-10-14",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:29 GMT",
+      "updatedAt": "2026-12-24T10:51:57.301Z"
     },
     {
       "rankingKey": "population-age-10-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:29 GMT",
+      "updatedAt": "2026-12-24T10:51:56.546Z"
     },
     {
       "rankingKey": "population-age-10-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:29 GMT",
+      "updatedAt": "2026-12-24T10:52:19.177Z"
     },
     {
       "rankingKey": "population-age-10",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:56:29 GMT",
+      "updatedAt": "2026-12-24T10:52:20.875Z"
     },
     {
       "rankingKey": "population-age-100plus-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:29 GMT",
+      "updatedAt": "2026-12-24T10:53:19.828Z"
     },
     {
       "rankingKey": "population-age-100plus-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:56:29 GMT",
+      "updatedAt": "2026-12-24T10:52:20.301Z"
     },
     {
       "rankingKey": "population-age-100plus",
