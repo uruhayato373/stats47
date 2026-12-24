@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T08:03:19.282Z
+- 生成: 2026-12-24T08:08:23.840Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3729 件 (64.0% / impressions 計 198505)
-- ⏳ needs-regen: 2064 件 (impressions 計 44)
-  - 内訳: missing 2058 / stale-year 6
+- ✅ done: 3769 件 (64.6% / impressions 計 198505)
+- ⏳ needs-regen: 2024 件 (impressions 計 44)
+  - 内訳: missing 2018 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **24.0 件/日** (2026-07-30 からの平均)
-- 残り 2064 件 → **完了見込み 約 86 日**
+- 消化ペース: **24.3 件/日** (2026-07-30 からの平均)
+- 残り 2024 件 → **完了見込み 約 84 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 08:01:04 GMT | employees-finance-insurance | 0 |
-| Thu, 24 Dec 2026 08:01:04 GMT | employees-fisheries | 0 |
-| Thu, 24 Dec 2026 08:01:03 GMT | employees-continuous-employment | 0 |
-| Thu, 24 Dec 2026 08:01:03 GMT | employees-economic-census-basic | 0 |
-| Thu, 24 Dec 2026 08:01:03 GMT | employees-education-learning-support | 0 |
-| Thu, 24 Dec 2026 08:01:03 GMT | employees-electricity-gas-heat-water | 0 |
-| Thu, 24 Dec 2026 08:01:03 GMT | employees-employment-structure-survey-female | 0 |
-| Thu, 24 Dec 2026 08:01:03 GMT | employees-employment-structure-survey | 0 |
-| Thu, 24 Dec 2026 08:01:03 GMT | employees-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:01:03 GMT | employees-excl-public | 0 |
-| Thu, 24 Dec 2026 08:01:02 GMT | employee-head-households-commute-60-90min | 0 |
-| Thu, 24 Dec 2026 08:01:02 GMT | employee-head-households-commute-90min-plus | 0 |
-| Thu, 24 Dec 2026 08:01:02 GMT | employee-head-households-commute-under-30min | 0 |
-| Thu, 24 Dec 2026 08:01:02 GMT | employee-head-households | 0 |
-| Thu, 24 Dec 2026 08:01:02 GMT | employees-accommodation-food-services | 0 |
+| Thu, 24 Dec 2026 08:06:09 GMT | employees-private-size-300plus | 0 |
+| Thu, 24 Dec 2026 08:06:09 GMT | employees-professional-scientific-technical | 0 |
+| Thu, 24 Dec 2026 08:06:09 GMT | employees-public-administration-other | 0 |
+| Thu, 24 Dec 2026 08:06:09 GMT | employees-real-estate-leasing | 0 |
+| Thu, 24 Dec 2026 08:06:09 GMT | employees-retail | 0 |
+| Thu, 24 Dec 2026 08:06:09 GMT | employees-temporary-employment | 0 |
+| Thu, 24 Dec 2026 08:06:09 GMT | employees-transport-postal | 0 |
+| Thu, 24 Dec 2026 08:06:09 GMT | employees-wholesale-retail | 0 |
+| Thu, 24 Dec 2026 08:06:08 GMT | employees-prefecture-economic-census-basic | 0 |
+| Thu, 24 Dec 2026 08:06:08 GMT | employees-prefecture-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-company-establishments-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-corporate-establishments-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-independent-agencies-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:06:08 GMT | employees-private-individual-establishments-establishment-enterprise-census | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
