@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T11:47:14.952Z",
+  "generatedAt": "2026-12-24T11:52:59.862Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5157,
-    "needsRegen": 674,
+    "done": 5197,
+    "needsRegen": 634,
     "needsByReason": {
-      "missing": 671,
+      "missing": 631,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -72428,140 +72428,196 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:46 GMT",
+      "updatedAt": "2026-12-24T11:43:58.758Z"
     },
     {
       "rankingKey": "regional-park-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:46 GMT",
+      "updatedAt": "2026-12-24T11:44:03.440Z"
     },
     {
       "rankingKey": "registered-foreign-population-asia",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:50:46 GMT",
+      "updatedAt": "2026-12-24T11:43:47.711Z"
     },
     {
       "rankingKey": "registered-foreign-population-brazil",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:46 GMT",
+      "updatedAt": "2026-12-24T11:44:00.618Z"
     },
     {
       "rankingKey": "registered-foreign-population-china",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:46 GMT",
+      "updatedAt": "2026-12-24T11:43:45.979Z"
     },
     {
       "rankingKey": "registered-foreign-population-europe",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:46 GMT",
+      "updatedAt": "2026-12-24T11:43:46.343Z"
     },
     {
       "rankingKey": "registered-foreign-population-korea",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:46 GMT",
+      "updatedAt": "2026-12-24T11:44:21.809Z"
     },
     {
       "rankingKey": "registered-foreign-population-north-america",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:46 GMT",
+      "updatedAt": "2026-12-24T11:44:34.463Z"
     },
     {
       "rankingKey": "registered-foreign-population-peru",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:44:22.953Z"
     },
     {
       "rankingKey": "registered-foreign-population-philippines",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:44:22.024Z"
     },
     {
       "rankingKey": "registered-foreign-population-south-america",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:44:22.545Z"
     },
     {
       "rankingKey": "registered-foreign-population-thailand",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:44:35.371Z"
     },
     {
       "rankingKey": "registered-foreign-population-uk",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:45:11.664Z"
     },
     {
       "rankingKey": "registered-foreign-population-usa",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:44:53.927Z"
     },
     {
       "rankingKey": "registered-tangible-cultural-property-building-count",
@@ -72618,240 +72674,335 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:44:54.423Z"
     },
     {
       "rankingKey": "regular-income-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:48 GMT",
+      "updatedAt": "2026-12-24T11:44:54.798Z"
     },
     {
       "rankingKey": "regular-income-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:44:54.925Z"
     },
     {
       "rankingKey": "relatives-only-household-members-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:48 GMT",
+      "updatedAt": "2026-12-24T11:45:08.813Z"
     },
     {
       "rankingKey": "relatives-only-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:50:47 GMT",
+      "updatedAt": "2026-12-24T11:45:30.091Z"
     },
     {
       "rankingKey": "relaxation-avg-time-female-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:48 GMT",
+      "updatedAt": "2026-12-24T11:45:28.919Z"
     },
     {
       "rankingKey": "relaxation-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:50:48 GMT",
+      "updatedAt": "2026-12-24T11:45:30.050Z"
     },
     {
       "rankingKey": "relaxation-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:48 GMT",
+      "updatedAt": "2026-12-24T11:45:29.910Z"
     },
     {
       "rankingKey": "relaxation-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:48 GMT",
+      "updatedAt": "2026-12-24T11:45:30.460Z"
     },
     {
       "rankingKey": "religious-believers-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:48 GMT",
+      "updatedAt": "2026-12-24T11:45:28.891Z"
     },
     {
       "rankingKey": "religious-organization-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:49 GMT",
+      "updatedAt": "2026-12-24T11:45:53.108Z"
     },
     {
       "rankingKey": "remote-area-nursery-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:49 GMT",
+      "updatedAt": "2026-12-24T11:45:52.379Z"
     },
     {
       "rankingKey": "remote-area-nursery-enrolled-children",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:49 GMT",
+      "updatedAt": "2026-12-24T11:45:52.222Z"
     },
     {
       "rankingKey": "rent-and-fees-per-tatami-private-rented-non-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:49 GMT",
+      "updatedAt": "2026-12-24T11:46:08.053Z"
     },
     {
       "rankingKey": "rent-and-fees-per-tatami-private-rented-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:50:49 GMT",
+      "updatedAt": "2026-12-24T11:46:09.118Z"
     },
     {
       "rankingKey": "rent-and-fees-per-tatami-public-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:50 GMT",
+      "updatedAt": "2026-12-24T11:45:54.007Z"
     },
     {
       "rankingKey": "rent-and-fees-per-tatami",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:49 GMT",
+      "updatedAt": "2026-12-24T11:46:30.963Z"
     },
     {
       "rankingKey": "rent-per-3-3m2-private-rental",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:49 GMT",
+      "updatedAt": "2026-12-24T11:46:31.634Z"
     },
     {
       "rankingKey": "rent-per-3-3m2-public-rental",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:50 GMT",
+      "updatedAt": "2026-12-24T11:46:31.169Z"
     },
     {
       "rankingKey": "rent-per-tatami-company-housing",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:51 GMT",
+      "updatedAt": "2026-12-24T11:46:30.488Z"
     },
     {
       "rankingKey": "rent-per-tatami-private-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:51 GMT",
+      "updatedAt": "2026-12-24T11:46:30.554Z"
     },
     {
       "rankingKey": "rent-per-tatami-public-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:50:51 GMT",
+      "updatedAt": "2026-12-24T11:46:46.656Z"
     },
     {
       "rankingKey": "rent-per-tatami-ur-public-corporation-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:50:50 GMT",
+      "updatedAt": "2026-12-24T11:47:09.073Z"
     },
     {
       "rankingKey": "rental-housing-floor-area-starts",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:51 GMT",
+      "updatedAt": "2026-12-24T11:47:06.392Z"
     },
     {
       "rankingKey": "rented-housing-ratio",
@@ -72912,20 +73063,30 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:50 GMT",
+      "updatedAt": "2026-12-24T11:47:06.380Z"
     },
     {
       "rankingKey": "resident-foreigners-north-korea",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:50:50 GMT",
+      "updatedAt": "2026-12-24T11:47:06.657Z"
     },
     {
       "rankingKey": "residential-and-mixed-area-ratio",
