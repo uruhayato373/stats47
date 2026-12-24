@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T11:37:12.271Z",
+  "generatedAt": "2026-12-24T11:42:26.099Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5078,
-    "needsRegen": 753,
+    "done": 5118,
+    "needsRegen": 713,
     "needsByReason": {
-      "missing": 750,
+      "missing": 710,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -70941,80 +70941,111 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:14 GMT",
+      "updatedAt": "2026-12-24T11:32:38.356Z"
     },
     {
       "rankingKey": "protective-facility-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:14 GMT",
+      "updatedAt": "2026-12-24T11:32:39.198Z"
     },
     {
       "rankingKey": "protective-facility-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:14 GMT",
+      "updatedAt": "2026-12-24T11:32:39.964Z"
     },
     {
       "rankingKey": "protective-facility-staff",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:14 GMT",
+      "updatedAt": "2026-12-24T11:32:37.733Z"
     },
     {
       "rankingKey": "psychiatric-hospital-assistant-nurse-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:14 GMT",
+      "updatedAt": "2026-12-24T11:32:39.545Z"
     },
     {
       "rankingKey": "psychiatric-hospital-assistant-nurses-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:14 GMT",
+      "updatedAt": "2026-12-24T11:32:39.944Z"
     },
     {
       "rankingKey": "psychiatric-hospital-bed-count-public-medical-institutions",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:14 GMT",
+      "updatedAt": "2026-12-24T11:33:18.703Z"
     },
     {
       "rankingKey": "psychiatric-hospital-bed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:15 GMT",
+      "updatedAt": "2026-12-24T11:33:01.582Z"
     },
     {
       "rankingKey": "psychiatric-hospital-count-per-100k",
@@ -71033,80 +71064,108 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:16 GMT",
+      "updatedAt": "2026-12-24T11:32:59.993Z"
     },
     {
       "rankingKey": "psychiatric-hospital-inpatients-per-doctor-per-day",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:16 GMT",
+      "updatedAt": "2026-12-24T11:33:02.350Z"
     },
     {
       "rankingKey": "psychiatric-hospital-inpatients-per-nurse-per-day",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:16 GMT",
+      "updatedAt": "2026-12-24T11:33:01.350Z"
     },
     {
       "rankingKey": "psychiatric-hospital-nurse-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:16 GMT",
+      "updatedAt": "2026-12-24T11:33:02.045Z"
     },
     {
       "rankingKey": "psychiatric-hospital-nurses-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:16 GMT",
+      "updatedAt": "2026-12-24T11:33:38.896Z"
     },
     {
       "rankingKey": "psychiatric-hospital-outpatients-per-doctor-per-day",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:16 GMT",
+      "updatedAt": "2026-12-24T11:33:38.946Z"
     },
     {
       "rankingKey": "psychiatric-hospital-physician-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:16 GMT",
+      "updatedAt": "2026-12-24T11:33:53.661Z"
     },
     {
       "rankingKey": "psychiatric-hospital-physicians-full-time-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:16 GMT",
+      "updatedAt": "2026-12-24T11:33:40.581Z"
     },
     {
       "rankingKey": "psychiatric-inpatients-per-fulltime-physician-per-day",
@@ -71149,210 +71208,294 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:17 GMT",
+      "updatedAt": "2026-12-24T11:33:38.269Z"
     },
     {
       "rankingKey": "public-assistance-actual-households-receiving",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:17 GMT",
+      "updatedAt": "2026-12-24T11:33:38.818Z"
     },
     {
       "rankingKey": "public-assistance-actual-households-sick-disabled",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:17 GMT",
+      "updatedAt": "2026-12-24T11:34:12.466Z"
     },
     {
       "rankingKey": "public-assistance-aided-households-education",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:17 GMT",
+      "updatedAt": "2026-12-24T11:34:13.657Z"
     },
     {
       "rankingKey": "public-assistance-aided-households-funeral",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:17 GMT",
+      "updatedAt": "2026-12-24T11:34:11.418Z"
     },
     {
       "rankingKey": "public-assistance-aided-households-housing",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:17 GMT",
+      "updatedAt": "2026-12-24T11:34:13.243Z"
     },
     {
       "rankingKey": "public-assistance-aided-households-livelihood-support",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:17 GMT",
+      "updatedAt": "2026-12-24T11:34:31.338Z"
     },
     {
       "rankingKey": "public-assistance-aided-households-living",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:18 GMT",
+      "updatedAt": "2026-12-24T11:34:12.845Z"
     },
     {
       "rankingKey": "public-assistance-aided-households-maternity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:18 GMT",
+      "updatedAt": "2026-12-24T11:34:49.204Z"
     },
     {
       "rankingKey": "public-assistance-aided-households-medical",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:34:49.517Z"
     },
     {
       "rankingKey": "public-assistance-aided-households-nursing-care",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:18 GMT",
+      "updatedAt": "2026-12-24T11:34:50.620Z"
     },
     {
       "rankingKey": "public-assistance-aided-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:17 GMT",
+      "updatedAt": "2026-12-24T11:34:49.712Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons-education",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:18 GMT",
+      "updatedAt": "2026-12-24T11:34:50.244Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons-funeral",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:18 GMT",
+      "updatedAt": "2026-12-24T11:34:50.175Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons-housing",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:18 GMT",
+      "updatedAt": "2026-12-24T11:35:26.308Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons-livelihood-support",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:35:13.060Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons-living",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:35:29.784Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons-maternity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:35:26.233Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons-medical",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:35:12.343Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons-nursing-care",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:35:13.300Z"
     },
     {
       "rankingKey": "public-assistance-aided-persons",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:18 GMT",
+      "updatedAt": "2026-12-24T11:35:52.715Z"
     },
     {
       "rankingKey": "public-assistance-education-beneficiaries-per-1000",
@@ -71395,10 +71538,16 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:35:52.280Z"
     },
     {
       "rankingKey": "public-assistance-medical-beneficiaries-per-1000",
@@ -71429,20 +71578,27 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:35:52.609Z"
     },
     {
       "rankingKey": "public-assistance-started-households-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:40:19 GMT",
+      "updatedAt": "2026-12-24T11:35:53.496Z"
     },
     {
       "rankingKey": "public-assistance-started-households-single-mother",
