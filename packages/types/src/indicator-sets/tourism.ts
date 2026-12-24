@@ -144,6 +144,16 @@ export const TOURISM_SET: IndicatorSet = {
       "rankingKey": "travel-annual-participation-rate",
       "shortLabel": "旅行の行動者率",
       "role": "context"
+    },
+    {
+      "rankingKey": "domestic-travel-spending-per-visitor-by-destination",
+      "shortLabel": "日本人1人の消費額",
+      "role": "context"
+    },
+    {
+      "rankingKey": "inbound-travel-spending-per-visitor-by-destination",
+      "shortLabel": "訪日外国人1人の消費額",
+      "role": "context"
     }
   ],
   "keywords": [

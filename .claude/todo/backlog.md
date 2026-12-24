@@ -1536,6 +1536,7 @@ updated: 2026-12-15
 - **観測 (2026-12-24)** 12/24 本体の node_modules/node_modules が自分自身を指すリンクになっている (12/21 から)。node_modules を複製した worktree では React が二重に読まれ、web のテストが 90 件落ちた。リンクを外すと通る
 - **観測 (2026-12-24)** 12/24 指標の追加作業で2件観測。(1) npm run metrics:regen-derived が最後の段 products:analysis:build で e-Stat の認証失敗 (STATUS=100) になり終了コード1で止まる (前の段は実行済み。worktree city-profile で観測、原因は未確認)。(2) build:estat-availability -- --table で一部の表だけ更新しても data/estat/availability/LATEST.md の集計が全体で変わる (対象2402件から5447件、台帳なし・取得失敗などが66件から3136件)。LATEST.md と diff.json は元に戻した
 - **観測 (2026-12-24)** 12/24 metrics:regen-derived は content:sync がテーマの型の生成より先に走るため、テーマの定義を変えた回は content:check が古いと言って落ちる。metrics:build-index と content:sync をやり直すと解消する
+- **観測 (2026-12-24)** 12/24 デプロイ後の自動取り込み (plan-metric-ingest.mjs) が、単引用符で書いた external の指標 73 件を除外できていなかったのを直した (run 51484233888 の失敗)。定義を別ファイルから読む 3 件 (agricultural-output・healthy-life-expectancy-male/female) は文字の照合では判定できず残る。また、手動の dispatch は r2-write で待っている run を取り消す (r2-isr-gc の 51484243366 を取り消したので手で流し直した)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]

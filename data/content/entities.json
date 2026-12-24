@@ -2004,6 +2004,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:domestic-travel-spending-per-visitor-by-destination",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:domestic-violence-consultations-per-100k",
       "to": "theme:safety",
       "relation": "contains"
@@ -3675,6 +3680,11 @@
     },
     {
       "from": "ranking:inbound-travel-consumption-by-destination",
+      "to": "theme:tourism",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:inbound-travel-spending-per-visitor-by-destination",
       "to": "theme:tourism",
       "relation": "contains"
     },

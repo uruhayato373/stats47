@@ -455,7 +455,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "tourism",
     "categoryName": "運輸・観光",
-    "count": 49,
+    "count": 51,
     "representatives": [
       {
         "rankingKey": "room-utilization-rate",
