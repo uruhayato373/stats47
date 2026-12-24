@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "average-height-primary-school-fifth-grade-male",
+  "pair": "avg-height-high-school-2nd-male",
+  "xKey": "average-height-primary-school-fifth-grade-male",
+  "yKey": "avg-height-high-school-2nd-male",
+  "pearsonR": 0.6116104597419023,
+  "partialRPopulation": null,
+  "unit": "cm × cm",
+  "label": "平均身長 と 平均身長 の関係",
+  "source": "r2:app/ranking/average-height-primary-school-fifth-grade-male/values.json (2023) × r2:app/ranking/avg-height-high-school-2nd-male/values.json (2023)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug average-height-primary-school-fifth-grade-male-vs-avg --base average-height-primary-school-fifth-grade-male --pair avg-height-high-school-2nd-male --data-name average-height-primary-school-fifth-grade-male--avg-height-high-school-2nd-male",
+  "axes": {
+    "x": {
+      "metricKey": "average-height-primary-school-fifth-grade-male",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "avg-height-high-school-2nd-male",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

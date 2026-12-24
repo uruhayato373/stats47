@@ -1,0 +1,32 @@
+{
+  "kind": "correlation",
+  "base": "police-officer-count",
+  "pair": "police-officer-count-per-population",
+  "xKey": "police-officer-count",
+  "yKey": "police-officer-count-per-population",
+  "pearsonR": 0.3786522326029192,
+  "partialRPopulation": null,
+  "unit": "人 × 人",
+  "label": "警察官数 と 警察官数 の関係",
+  "source": "r2:app/ranking/police-officer-count/values.json (2024) × r2:app/ranking/police-officer-count-per-population/values.json (2024)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug police-officer-count-vs-police-officer-count-per-population --base police-officer-count --pair police-officer-count-per-population --data-name police-officer-count--police-officer-count-per-population",
+  "axes": {
+    "x": {
+      "metricKey": "police-officer-count",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "police-officer-count-per-population",
+      "year": "2024年",
+      "proof": "values"
+    }
+  },
+  "pearsonRExcluding": {
+    "areas": [
+      "東京都"
+    ],
+    "value": -0.06475453431011237,
+    "formula": "同じ散布図の点から areas を除いて計算したピアソンの相関係数"
+  }
+}

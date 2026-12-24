@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "local-allocation-tax-ratio-pref-finance",
+  "pair": "population-growth-rate",
+  "xKey": "local-allocation-tax-ratio-pref-finance",
+  "yKey": "population-growth-rate",
+  "pearsonR": -0.7847408726688738,
+  "partialRPopulation": null,
+  "unit": "％ × ‰",
+  "label": "地方交付税割合 と 人口増減率 の関係",
+  "source": "r2:app/ranking/local-allocation-tax-ratio-pref-finance/values.json (2022) × r2:app/ranking/population-growth-rate/values.json (2024)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug local-allocation-tax-ratio-pref-finance-vs-population --base local-allocation-tax-ratio-pref-finance --pair population-growth-rate --data-name local-allocation-tax-ratio-pref-finance--population-growth-rate",
+  "axes": {
+    "x": {
+      "metricKey": "local-allocation-tax-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-growth-rate",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

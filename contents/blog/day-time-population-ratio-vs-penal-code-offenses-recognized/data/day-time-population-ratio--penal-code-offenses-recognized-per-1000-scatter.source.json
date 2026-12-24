@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "day-time-population-ratio",
+  "pair": "penal-code-offenses-recognized-per-1000",
+  "xKey": "day-time-population-ratio",
+  "yKey": "penal-code-offenses-recognized-per-1000",
+  "pearsonR": -0.005551811829315451,
+  "partialRPopulation": null,
+  "unit": "％ × 件",
+  "label": "昼夜間人口比率 と 刑法犯認知件数 の関係",
+  "source": "r2:app/ranking/day-time-population-ratio/values.json (2020) × r2:app/ranking/penal-code-offenses-recognized-per-1000/values.json (2023)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug day-time-population-ratio-vs-penal-code-offenses-recognized --base day-time-population-ratio --pair penal-code-offenses-recognized-per-1000 --data-name day-time-population-ratio--penal-code-offenses-recognized-per-1000",
+  "axes": {
+    "x": {
+      "metricKey": "day-time-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "penal-code-offenses-recognized-per-1000",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

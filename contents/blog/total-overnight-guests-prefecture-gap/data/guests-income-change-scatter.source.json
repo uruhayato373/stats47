@@ -1,0 +1,47 @@
+{
+  "kind": "derived",
+  "upstream": "metric config → R2 app/ranking",
+  "fetchedAt": "2026-12-24T21:42:30.740Z",
+  "generatedBy": "restoreScript",
+  "restore": "記事ディレクトリ (data/ の親) で実行: node --input-type=module -e \"$(node -p \"require('./data/guests-income-change-scatter.source.json').restoreScript.join('\\\\n')\")\" data",
+  "rankingKeys": [
+    "total-overnight-guests",
+    "per-taxpayer-taxable-income"
+  ],
+  "source": "r2:app/ranking/total-overnight-guests/values.json × r2:app/ranking/per-taxpayer-taxable-income/values.json",
+  "label": "延べ宿泊者数と課税所得の増減率 (2015年から2024年)",
+  "unit": "％",
+  "year": "2015-2024",
+  "formula": "(2024年の値 ÷ 2015年の値 − 1) × 100 を都道府県ごとに計算し小数第1位に丸める",
+  "pearsonR": 0.3992383500320361,
+  "pearsonRExcludingTokyoOsakaKyoto": 0.029161879259545727,
+  "dataFile": "guests-income-change-scatter.json",
+  "restoreScript": [
+    "import fs from \"node:fs\";",
+    "import path from \"node:path\";",
+    "const OUT = process.argv.at(-1);",
+    "const get = async (key) => {",
+    "  const res = await fetch(\"https://storage.stats47.jp/app/ranking/\" + key + \"/values.json\");",
+    "  if (!res.ok) throw new Error(\"HTTP \" + res.status + \" \" + key);",
+    "  const p = (await res.json()).partitions;",
+    "  const at = (y) => p.find((q) => q.yearCode.startsWith(y)).values.filter((v) => v.areaCode !== \"00000\");",
+    "  const a = new Map(at(\"2015\").map((v) => [v.areaCode, v.value]));",
+    "  return new Map(at(\"2024\").map((v) => [v.areaCode, { name: v.areaName, change: Math.round((v.value / a.get(v.areaCode) - 1) * 1000) / 10 }]));",
+    "};",
+    "const x = await get(\"total-overnight-guests\");",
+    "const y = await get(\"per-taxpayer-taxable-income\");",
+    "const points = [...x].map(([code, v]) => ({ x: v.change, y: y.get(code).change, label: v.name })).sort((p, q) => q.x - p.x);",
+    "fs.writeFileSync(path.join(OUT, \"guests-income-change-scatter.json\"), JSON.stringify({ chartType: \"scatter\", title: \"延べ宿泊者数の増減率 と 納税者1人あたり課税所得の増減率\", xLabel: \"延べ宿泊者数の増減率\", xUnit: \"％\", yLabel: \"課税所得の増減率\", yUnit: \"％\", points }, null, 2) + \"\\n\");",
+    ""
+  ],
+  "axes": {
+    "x": {
+      "year": "2015〜2024年平均",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2015〜2024年平均",
+      "proof": "manifest"
+    }
+  }
+}

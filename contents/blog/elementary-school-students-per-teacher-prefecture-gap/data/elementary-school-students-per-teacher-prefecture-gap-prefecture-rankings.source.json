@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary-school-students-per-teacher",
+  "year": "2024",
+  "unit": "人",
+  "label": "小学校児童数",
+  "readerLabel": "小学校児童数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/elementary-school-students-per-teacher/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary-school-students-per-teacher-prefecture-gap --keys elementary-school-students-per-teacher --data-name elementary-school-students-per-teacher-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-24T21:41:04.450Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

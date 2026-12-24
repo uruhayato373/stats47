@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-overnight-guests",
+  "year": "2024",
+  "unit": "人泊",
+  "label": "延べ宿泊者数",
+  "readerLabel": "延べ宿泊者数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/total-overnight-guests/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-overnight-guests-prefecture-gap --keys total-overnight-guests --data-name total-overnight-guests-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-24T21:41:51.808Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

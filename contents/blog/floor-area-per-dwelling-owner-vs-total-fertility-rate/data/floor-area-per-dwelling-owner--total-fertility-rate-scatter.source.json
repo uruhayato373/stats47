@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "floor-area-per-dwelling-owner",
+  "pair": "total-fertility-rate",
+  "xKey": "floor-area-per-dwelling-owner",
+  "yKey": "total-fertility-rate",
+  "pearsonR": 0.2036787687386383,
+  "partialRPopulation": null,
+  "unit": "ｍ2 × ",
+  "label": "持ち家住宅の延べ面積 と 合計特殊出生率 の関係",
+  "source": "r2:app/ranking/floor-area-per-dwelling-owner/values.json (2023) × r2:app/ranking/total-fertility-rate/values.json (2024)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug floor-area-per-dwelling-owner-vs-total-fertility-rate --base floor-area-per-dwelling-owner --pair total-fertility-rate --data-name floor-area-per-dwelling-owner--total-fertility-rate",
+  "axes": {
+    "x": {
+      "metricKey": "floor-area-per-dwelling-owner",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-fertility-rate",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

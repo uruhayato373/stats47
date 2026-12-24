@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "penal-code-offenses-recognized-per-1000",
+  "year": "2023",
+  "unit": "件",
+  "label": "刑法犯認知件数",
+  "readerLabel": "刑法犯認知件数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/penal-code-offenses-recognized-per-1000/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug penal-code-offenses-recognized-per-1000-prefecture-gap --keys penal-code-offenses-recognized-per-1000 --with-map",
+  "fetchedAt": "2026-12-24T21:41:01.834Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

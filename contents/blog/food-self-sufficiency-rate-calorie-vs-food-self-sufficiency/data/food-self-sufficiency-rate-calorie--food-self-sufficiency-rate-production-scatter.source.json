@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "food-self-sufficiency-rate-calorie",
+  "pair": "food-self-sufficiency-rate-production",
+  "xKey": "food-self-sufficiency-rate-calorie",
+  "yKey": "food-self-sufficiency-rate-production",
+  "pearsonR": 0.7134399314638047,
+  "partialRPopulation": null,
+  "unit": "％ × ％",
+  "label": "食料自給率（カロリーベース） と 生産額ベースの食料自給率 の関係",
+  "source": "r2:app/ranking/food-self-sufficiency-rate-calorie/values.json (2024) × r2:app/ranking/food-self-sufficiency-rate-production/values.json (2024)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug food-self-sufficiency-rate-calorie-vs-food-self-sufficiency --base food-self-sufficiency-rate-calorie --pair food-self-sufficiency-rate-production --data-name food-self-sufficiency-rate-calorie--food-self-sufficiency-rate-production",
+  "axes": {
+    "x": {
+      "metricKey": "food-self-sufficiency-rate-calorie",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "food-self-sufficiency-rate-production",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

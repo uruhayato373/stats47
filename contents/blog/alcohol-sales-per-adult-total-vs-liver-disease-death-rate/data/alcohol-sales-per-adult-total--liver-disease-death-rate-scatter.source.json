@@ -1,0 +1,30 @@
+{
+  "kind": "correlation",
+  "base": "alcohol-sales-per-adult-total",
+  "pair": "liver-disease-death-rate",
+  "xKey": "alcohol-sales-per-adult-total",
+  "yKey": "liver-disease-death-rate",
+  "pearsonR": 0.3558621187737719,
+  "partialRPopulation": null,
+  "unit": "l × 人",
+  "label": "成人1人あたり酒類販売(消費)数量 と 肝疾患による死亡者数 の関係",
+  "source": "r2:app/ranking/alcohol-sales-per-adult-total/values.json (2023) × r2:app/ranking/liver-disease-death-rate/values.json (2024)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug alcohol-sales-per-adult-total-vs-liver-disease-death-rate --base alcohol-sales-per-adult-total --pair liver-disease-death-rate --data-name alcohol-sales-per-adult-total--liver-disease-death-rate --exclusion-reason \"沖縄県は、国税庁の都道府県別の酒類販売数量の表に含まれないため\"",
+  "excludedAreas": [
+    "沖縄県"
+  ],
+  "exclusionReason": "沖縄県は、国税庁の都道府県別の酒類販売数量の表に含まれないため",
+  "expectedPointCount": 46,
+  "axes": {
+    "x": {
+      "metricKey": "alcohol-sales-per-adult-total",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "liver-disease-death-rate",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "extremely-hot-days-normal",
+  "year": "2020",
+  "unit": "日",
+  "label": "猛暑日の日数（平年値）",
+  "readerLabel": "猛暑日の日数（平年値）",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/extremely-hot-days-normal/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug extremely-hot-days-normal-vs-heatstroke-emergency --keys extremely-hot-days-normal --data-name extremely-hot-days-normal-vs-heatstroke-emergency-prefecture-rankings",
+  "fetchedAt": "2026-12-24T21:27:44.305Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

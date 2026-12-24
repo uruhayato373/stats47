@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "daily-steps-male-20to64-age-adjusted",
+  "year": "2024",
+  "unit": "歩/日",
+  "label": "男性の歩数（20〜64歳・年齢調整値）",
+  "readerLabel": "男性の歩数（20〜64歳・年齢調整値）",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/daily-steps-male-20to64-age-adjusted/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug daily-steps-male-20to64-age-adjusted-vs-healthy-life --keys daily-steps-male-20to64-age-adjusted --data-name daily-steps-male-20to64-age-adjusted-vs-healthy-life-prefecture-rankings",
+  "fetchedAt": "2026-12-24T21:27:28.793Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

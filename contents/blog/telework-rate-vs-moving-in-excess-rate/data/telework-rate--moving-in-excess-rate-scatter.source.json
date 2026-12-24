@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "telework-rate",
+  "pair": "moving-in-excess-rate",
+  "xKey": "telework-rate",
+  "yKey": "moving-in-excess-rate",
+  "pearsonR": 0.7151008268011905,
+  "partialRPopulation": null,
+  "unit": "％ × ％",
+  "label": "テレワーク実施率 と 転入超過率 の関係",
+  "source": "r2:app/ranking/telework-rate/values.json (2022) × r2:app/ranking/moving-in-excess-rate/values.json (2022)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug telework-rate-vs-moving-in-excess-rate --base telework-rate --pair moving-in-excess-rate --data-name telework-rate--moving-in-excess-rate",
+  "axes": {
+    "x": {
+      "metricKey": "telework-rate",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "moving-in-excess-rate",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

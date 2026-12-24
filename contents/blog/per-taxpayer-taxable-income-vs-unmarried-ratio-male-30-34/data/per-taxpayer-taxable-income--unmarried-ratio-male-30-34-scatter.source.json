@@ -1,0 +1,32 @@
+{
+  "kind": "correlation",
+  "base": "per-taxpayer-taxable-income",
+  "pair": "unmarried-ratio-male-30-34",
+  "xKey": "per-taxpayer-taxable-income",
+  "yKey": "unmarried-ratio-male-30-34",
+  "pearsonR": 0.25718561005529034,
+  "partialRPopulation": null,
+  "unit": "千円 × ％",
+  "label": "課税対象所得 と 未婚者割合 の関係",
+  "source": "r2:app/ranking/per-taxpayer-taxable-income/values.json (2024) × r2:app/ranking/unmarried-ratio-male-30-34/values.json (2025)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug per-taxpayer-taxable-income-vs-unmarried-ratio-male-30-34 --base per-taxpayer-taxable-income --pair unmarried-ratio-male-30-34 --data-name per-taxpayer-taxable-income--unmarried-ratio-male-30-34",
+  "axes": {
+    "x": {
+      "metricKey": "per-taxpayer-taxable-income",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "unmarried-ratio-male-30-34",
+      "year": "2025年",
+      "proof": "values"
+    }
+  },
+  "pearsonRExcluding": {
+    "areas": [
+      "東京都"
+    ],
+    "value": -0.03287698876190352,
+    "formula": "同じ散布図の点から areas を除いて計算したピアソンの相関係数"
+  }
+}

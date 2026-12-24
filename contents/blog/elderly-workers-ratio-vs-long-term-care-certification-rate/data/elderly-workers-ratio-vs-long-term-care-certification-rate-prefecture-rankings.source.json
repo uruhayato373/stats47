@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-workers-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "高齢就業者割合",
+  "readerLabel": "高齢就業者割合",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/elderly-workers-ratio/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-workers-ratio-vs-long-term-care-certification-rate --keys elderly-workers-ratio --data-name elderly-workers-ratio-vs-long-term-care-certification-rate-prefecture-rankings",
+  "fetchedAt": "2026-12-24T21:27:28.907Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

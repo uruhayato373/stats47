@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "nursing-home-capacity-per-1000-65plus",
+  "pair": "long-term-care-certification-rate",
+  "xKey": "nursing-home-capacity-per-1000-65plus",
+  "yKey": "long-term-care-certification-rate",
+  "pearsonR": -0.003450015449716416,
+  "partialRPopulation": null,
+  "unit": "人 × ％",
+  "label": "老人ホーム定員数 と 要介護・要支援の認定率 の関係",
+  "source": "r2:app/ranking/nursing-home-capacity-per-1000-65plus/values.json (2023) × r2:app/ranking/long-term-care-certification-rate/values.json (2023)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug nursing-home-capacity-per-1000-65plus-vs-long-term-care --base nursing-home-capacity-per-1000-65plus --pair long-term-care-certification-rate --data-name nursing-home-capacity-per-1000-65plus--long-term-care-certification-rate",
+  "axes": {
+    "x": {
+      "metricKey": "nursing-home-capacity-per-1000-65plus",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "long-term-care-certification-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

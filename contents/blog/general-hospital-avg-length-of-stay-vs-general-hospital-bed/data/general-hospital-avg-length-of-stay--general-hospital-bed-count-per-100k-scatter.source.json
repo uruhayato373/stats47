@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "general-hospital-avg-length-of-stay",
+  "pair": "general-hospital-bed-count-per-100k",
+  "xKey": "general-hospital-avg-length-of-stay",
+  "yKey": "general-hospital-bed-count-per-100k",
+  "pearsonR": 0.866835680075423,
+  "partialRPopulation": null,
+  "unit": "日 × 床",
+  "label": "一般病院平均在院日数 と 一般病院病床数 の関係",
+  "source": "r2:app/ranking/general-hospital-avg-length-of-stay/values.json (2023) × r2:app/ranking/general-hospital-bed-count-per-100k/values.json (2023)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug general-hospital-avg-length-of-stay-vs-general-hospital-bed --base general-hospital-avg-length-of-stay --pair general-hospital-bed-count-per-100k --data-name general-hospital-avg-length-of-stay--general-hospital-bed-count-per-100k",
+  "axes": {
+    "x": {
+      "metricKey": "general-hospital-avg-length-of-stay",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-hospital-bed-count-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
