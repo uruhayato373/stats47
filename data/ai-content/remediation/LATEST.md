@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T14:22:03.345Z
+- 生成: 2026-12-24T14:27:05.420Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 14:19:53 GMT | treatment-rate-musculoskeletal-inpatient | 11 |
-| Thu, 24 Dec 2026 14:19:53 GMT | treatment-rate-neurosis-inpatient | 10 |
-| Thu, 24 Dec 2026 14:19:53 GMT | treatment-rate-diabetes-inpatient | 9 |
-| Thu, 24 Dec 2026 14:19:53 GMT | urban-planning-expenses-prefecture | 8 |
-| Thu, 24 Dec 2026 14:19:52 GMT | regular-cash-salary-male | 10 |
-| Thu, 24 Dec 2026 14:19:52 GMT | tertiary-industry-employees-per-establishment | 10 |
-| Thu, 24 Dec 2026 14:19:52 GMT | physicians-in-medical-facilities-per-100k | 9 |
-| Thu, 24 Dec 2026 14:19:52 GMT | public-hall-count-per-million | 9 |
-| Thu, 24 Dec 2026 14:19:52 GMT | shared-burden-fees-prefecture | 9 |
-| Thu, 24 Dec 2026 14:19:52 GMT | psychiatric-bed-count-per-100k | 8 |
-| Thu, 24 Dec 2026 14:19:52 GMT | public-general-hospital-bed-ratio | 8 |
-| Thu, 24 Dec 2026 14:19:52 GMT | row-house-ratio | 8 |
-| Thu, 24 Dec 2026 14:19:51 GMT | national-assessment-elementary-friendship-satisfaction-rate | 11 |
-| Thu, 24 Dec 2026 14:19:51 GMT | per-student-public-high-school-expenditure-pref-municipal | 11 |
-| Thu, 24 Dec 2026 14:19:51 GMT | maintenance-repair-expenses-prefecture | 10 |
+| Thu, 24 Dec 2026 14:24:57 GMT | stillbirth-rate | 8 |
+| Thu, 24 Dec 2026 14:24:57 GMT | traffic-accident-casualties-per-population | 8 |
+| Thu, 24 Dec 2026 14:24:57 GMT | side-job-rate | 7 |
+| Thu, 24 Dec 2026 14:24:57 GMT | subcontractor-completed-construction | 7 |
+| Thu, 24 Dec 2026 14:24:57 GMT | residential-building-construction-cost | 6 |
+| Thu, 24 Dec 2026 14:24:57 GMT | room-aircon-ownership-multi-person-households-per-1000 | 6 |
+| Thu, 24 Dec 2026 14:24:57 GMT | tableware-consumption-quantity | 6 |
+| Thu, 24 Dec 2026 14:24:57 GMT | planned-construction-cost-per-m2 | 5 |
+| Thu, 24 Dec 2026 14:24:56 GMT | new-graduate-scheduled-salary-highschool-female | 7 |
+| Thu, 24 Dec 2026 14:24:56 GMT | night-soil-treatment-population-ratio | 7 |
+| Thu, 24 Dec 2026 14:24:56 GMT | per-capita-education-expenditure-pref-municipal | 7 |
+| Thu, 24 Dec 2026 14:24:56 GMT | necktie-consumption-quantity | 6 |
+| Thu, 24 Dec 2026 14:24:56 GMT | number-of-establishments-agriculture-forestry | 6 |
+| Thu, 24 Dec 2026 14:24:56 GMT | passenger-ship-transport | 6 |
+| Thu, 24 Dec 2026 14:24:56 GMT | perinatal-mortality-rate-per-1000-births | 6 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
