@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T14:48:54.680Z
+- 生成: 2026-12-24T14:55:03.112Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 14:47:01 GMT | overseas-travel-annual-participation-rate-15plus | 1 |
-| Thu, 24 Dec 2026 14:47:01 GMT | public-health-expenses-prefecture | 1 |
-| Thu, 24 Dec 2026 14:47:01 GMT | public-junior-high-school-consumption-expenditure | 1 |
-| Thu, 24 Dec 2026 14:47:01 GMT | residential-land-price-change-rate | 1 |
-| Thu, 24 Dec 2026 14:47:01 GMT | smartphone-usage-time-by-age | 1 |
-| Thu, 24 Dec 2026 14:47:01 GMT | social-education-expenses-prefecture | 1 |
-| Thu, 24 Dec 2026 14:47:01 GMT | standard-price-change-rate-residential | 1 |
-| Thu, 24 Dec 2026 14:47:01 GMT | tatami-per-dwelling-rented | 1 |
-| Thu, 24 Dec 2026 14:47:01 GMT | total-public-enterprise-investment | 1 |
-| Thu, 24 Dec 2026 14:47:00 GMT | new-graduate-scheduled-salary-university-female | 1 |
-| Thu, 24 Dec 2026 14:47:00 GMT | number-of-establishments-agriculture-forestry-fisheries | 1 |
-| Thu, 24 Dec 2026 14:47:00 GMT | number-of-establishments-fisheries | 1 |
-| Thu, 24 Dec 2026 14:47:00 GMT | number-of-establishments-real-estate-leasing | 1 |
-| Thu, 24 Dec 2026 14:47:00 GMT | other-allowance-consumption-expenditure | 1 |
-| Thu, 24 Dec 2026 14:47:00 GMT | other-misc-expense-consumption-expenditure | 1 |
+| Thu, 24 Dec 2026 14:52:33 GMT | rooms-per-dwelling | 1 |
+| Thu, 24 Dec 2026 14:52:33 GMT | senior-welfare-center-count-per-100k-65plus | 1 |
+| Thu, 24 Dec 2026 14:52:33 GMT | senior-welfare-center-staff-per-100k-65plus | 1 |
+| Thu, 24 Dec 2026 14:52:33 GMT | tatami-per-dwelling-owner | 1 |
+| Thu, 24 Dec 2026 14:52:33 GMT | general-dust-emission-facility-count | 0 |
+| Thu, 24 Dec 2026 14:52:33 GMT | important-cultural-property-count | 0 |
+| Thu, 24 Dec 2026 14:52:33 GMT | inbound-travel-spending-per-visitor-by-destination | 0 |
+| Thu, 24 Dec 2026 14:52:33 GMT | prime-contractor-completed-construction | 0 |
+| Thu, 24 Dec 2026 14:52:33 GMT | private-elementary-school-consumption-expenditure | 0 |
+| Thu, 24 Dec 2026 14:52:33 GMT | public-rent-consumption-expenditure | 0 |
+| Thu, 24 Dec 2026 14:52:33 GMT | registered-tangible-cultural-property-building-count | 0 |
+| Thu, 24 Dec 2026 14:52:33 GMT | traditional-building-preservation-district-count | 0 |
+| Thu, 24 Dec 2026 14:52:32 GMT | divorces-per-total-population | 0 |
+| Thu, 24 Dec 2026 14:52:32 GMT | domestic-bank-deposit-balance | 0 |
+| Thu, 24 Dec 2026 14:52:32 GMT | education-expenditure-ratio-pref-finance | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
