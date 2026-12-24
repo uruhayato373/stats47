@@ -1,14 +1,14 @@
 # Ranking AI content / latest run
 
 - 更新日: 2026-12-24
-- run: local-20261224-165332 (GitHub Actions run id、またはローカル batch の local-<date>-<time>)
+- run: local-20261224-165850 (GitHub Actions run id、またはローカル batch の local-<date>-<time>)
 - モデル: claude-sonnet-5-5
-- 対象: 40 / PASS: 34 / REJECT: 6 / FAIL: 0 / SKIP: 0
-- 通過率: 85.0%
-- APIリクエスト: author 66 / critic 44
+- 対象: 40 / PASS: 40 / REJECT: 0 / FAIL: 0 / SKIP: 0
+- 通過率: 100.0%
+- APIリクエスト: author 48 / critic 48
 - Preflight: not-recorded / requests 0
-- トークン: input 821455 / output 152462 / thinking 0 / total 973917
+- トークン: input 711202 / output 119432 / thinking 0 / total 830634
 - quota/billing 停止: 0
-- 費用 (API 換算。OAuth 実行では実請求ではない): $4.2488
+- 費用 (API 換算。OAuth 実行では実請求ではない): $3.9062
 
 > 生成本文と prompt は記録しません。詳細履歴は [history.csv](./history.csv) を参照してください。
