@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T10:26:10.219Z",
+  "generatedAt": "2026-12-24T10:31:17.082Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4681,
-    "needsRegen": 1150,
+    "done": 4721,
+    "needsRegen": 1110,
     "needsByReason": {
-      "missing": 1146,
+      "missing": 1106,
       "stale-year": 4
     },
     "notEligible": 0,
@@ -63865,110 +63865,161 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:58 GMT",
+      "updatedAt": "2026-12-24T10:22:26.988Z"
     },
     {
       "rankingKey": "never-married-population-male-age-45-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:58 GMT",
+      "updatedAt": "2026-12-24T10:22:27.365Z"
     },
     {
       "rankingKey": "never-married-population-male-age-50-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:58 GMT",
+      "updatedAt": "2026-12-24T10:22:27.226Z"
     },
     {
       "rankingKey": "never-married-population-male-age-55-59",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:58 GMT",
+      "updatedAt": "2026-12-24T10:22:28.425Z"
     },
     {
       "rankingKey": "never-married-population-male-age-60-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:58 GMT",
+      "updatedAt": "2026-12-24T10:22:27.538Z"
     },
     {
       "rankingKey": "never-married-population-male-age-65-69",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:59 GMT",
+      "updatedAt": "2026-12-24T10:22:27.939Z"
     },
     {
       "rankingKey": "never-married-population-male-age-70-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:58 GMT",
+      "updatedAt": "2026-12-24T10:22:49.162Z"
     },
     {
       "rankingKey": "never-married-population-male-age-75-79",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:59 GMT",
+      "updatedAt": "2026-12-24T10:23:04.323Z"
     },
     {
       "rankingKey": "never-married-population-male-age-80-84",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:59 GMT",
+      "updatedAt": "2026-12-24T10:22:49.893Z"
     },
     {
       "rankingKey": "never-married-population-male-age-85plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:59 GMT",
+      "updatedAt": "2026-12-24T10:22:50.008Z"
     },
     {
       "rankingKey": "never-married-population-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:58 GMT",
+      "updatedAt": "2026-12-24T10:22:49.889Z"
     },
     {
       "rankingKey": "new-employment-rate",
@@ -64047,30 +64098,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:22:49.849Z"
     },
     {
       "rankingKey": "new-inpatients-psychiatric-hospital",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:59 GMT",
+      "updatedAt": "2026-12-24T10:23:23.233Z"
     },
     {
       "rankingKey": "new-job-applications-general",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:23:25.932Z"
     },
     {
       "rankingKey": "new-owner-occupied-housing-ratio",
@@ -64089,30 +64152,46 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:28:59 GMT",
+      "updatedAt": "2026-12-24T10:23:24.361Z"
     },
     {
       "rankingKey": "new-rental-housing-starts-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:23:24.971Z"
     },
     {
       "rankingKey": "new-rental-housing-starts-urban-renaissance-agency",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:23:23.438Z"
     },
     {
       "rankingKey": "new-rented-housing-ratio",
@@ -64131,30 +64210,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:23:24.000Z"
     },
     {
       "rankingKey": "nicu-bed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:23:46.474Z"
     },
     {
       "rankingKey": "night-soil-treatment-population-ratio-until-2011",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:24:03.586Z"
     },
     {
       "rankingKey": "night-traffic-accident-share",
@@ -64171,40 +64262,54 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:23:47.152Z"
     },
     {
       "rankingKey": "non-agri-worker-households-nonagri-employee",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:23:46.884Z"
     },
     {
       "rankingKey": "non-agri-worker-households-nonagri-owner-employee",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:23:59.752Z"
     },
     {
       "rankingKey": "non-agri-worker-households-nonagri-owner",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:00 GMT",
+      "updatedAt": "2026-12-24T10:24:03.261Z"
     },
     {
       "rankingKey": "non-agricultural-income-ratio",
@@ -64223,30 +64328,38 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:01 GMT",
+      "updatedAt": "2026-12-24T10:24:38.048Z"
     },
     {
       "rankingKey": "non-agriculture-excl-public-private-employees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:29:01 GMT",
+      "updatedAt": "2026-12-24T10:24:24.922Z"
     },
     {
       "rankingKey": "non-agriculture-excl-public-private-establishments",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:29:01 GMT",
+      "updatedAt": "2026-12-24T10:24:25.944Z"
     },
     {
       "rankingKey": "non-car-vehicle-insurance-consumption-expenditure",
@@ -64300,130 +64413,184 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:24:25.577Z"
     },
     {
       "rankingKey": "non-consumption-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:29:01 GMT",
+      "updatedAt": "2026-12-24T10:24:25.752Z"
     },
     {
       "rankingKey": "non-consumption-expenditure-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:01 GMT",
+      "updatedAt": "2026-12-24T10:24:23.872Z"
     },
     {
       "rankingKey": "non-enrolled-children-kindergarten",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:01 GMT",
+      "updatedAt": "2026-12-24T10:24:57.073Z"
     },
     {
       "rankingKey": "non-enrolled-children-nursery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:01 GMT",
+      "updatedAt": "2026-12-24T10:24:57.688Z"
     },
     {
       "rankingKey": "non-enrolled-children-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:24:57.216Z"
     },
     {
       "rankingKey": "non-labor-force-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:24:57.786Z"
     },
     {
       "rankingKey": "non-labor-force-population-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:24:57.638Z"
     },
     {
       "rankingKey": "non-labor-force-population-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:24:56.645Z"
     },
     {
       "rankingKey": "non-nuclear-family-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:25:19.977Z"
     },
     {
       "rankingKey": "non-relative-household-members-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:25:20.927Z"
     },
     {
       "rankingKey": "non-relative-households-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:25:21.109Z"
     },
     {
       "rankingKey": "non-workers-attending-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:29:02 GMT",
+      "updatedAt": "2026-12-24T10:25:20.745Z"
     },
     {
       "rankingKey": "non-workers-count-female",

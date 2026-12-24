@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T10:26:10.219Z
+- 生成: 2026-12-24T10:31:17.082Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4681 件 (80.3% / impressions 計 198505)
-- ⏳ needs-regen: 1150 件 (impressions 計 44)
-  - 内訳: missing 1146 / stale-year 4
+- ✅ done: 4721 件 (81.0% / impressions 計 198505)
+- ⏳ needs-regen: 1110 件 (impressions 計 44)
+  - 内訳: missing 1106 / stale-year 4
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **30.5 件/日** (2026-07-30 からの平均)
-- 残り 1150 件 → **完了見込み 約 38 日**
+- 消化ペース: **30.8 件/日** (2026-07-30 からの平均)
+- 残り 1110 件 → **完了見込み 約 37 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 10:24:30 GMT | never-married-population-female-age-70-74 | 0 |
-| Thu, 24 Dec 2026 10:24:30 GMT | never-married-population-male-age-30-34 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-30-34 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-35-39 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-45-49 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-50-54 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-60-64 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-75-79 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-80-84 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-female-age-85plus | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-male-age-20-24 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-male-age-25-29 | 0 |
-| Thu, 24 Dec 2026 10:24:29 GMT | never-married-population-male-age-35-39 | 0 |
-| Thu, 24 Dec 2026 10:24:28 GMT | net-migration-aged-65-plus | 0 |
-| Thu, 24 Dec 2026 10:24:28 GMT | net-value-added-private-non-agriculture-excl-public | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-consumption-expenditure-worker-households-kakei | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-enrolled-children-other | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-labor-force-other | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-labor-force-population-female | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-labor-force-population-male | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-nuclear-family-households | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-relative-household-members-with-65plus | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-relative-households-with-65plus | 0 |
+| Thu, 24 Dec 2026 10:29:02 GMT | non-workers-attending-school | 0 |
+| Thu, 24 Dec 2026 10:29:01 GMT | non-agricultural-income | 0 |
+| Thu, 24 Dec 2026 10:29:01 GMT | non-agriculture-excl-public-private-employees | 0 |
+| Thu, 24 Dec 2026 10:29:01 GMT | non-agriculture-excl-public-private-establishments | 0 |
+| Thu, 24 Dec 2026 10:29:01 GMT | non-consumption-expenditure-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 10:29:01 GMT | non-consumption-expenditure-worker-households | 0 |
+| Thu, 24 Dec 2026 10:29:01 GMT | non-enrolled-children-kindergarten | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
