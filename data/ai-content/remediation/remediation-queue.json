@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-24T05:57:07.477Z",
+  "generatedAt": "2026-12-24T06:02:25.050Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 2991,
-    "needsRegen": 2802,
+    "done": 3029,
+    "needsRegen": 2764,
     "needsByReason": {
-      "missing": 2791,
-      "stale-year": 11
+      "missing": 2756,
+      "stale-year": 8
     },
     "notEligible": 38,
     "notEligibleByCode": {
       "no-values": 38
     },
     "doneButUnhealthy": 0,
-    "doneImpressions": 198375,
-    "needsImpressions": 174,
+    "doneImpressions": 198451,
+    "needsImpressions": 98,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -31289,10 +31289,15 @@
       "impressions": 2,
       "clicks": 0,
       "position": 16.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:57 GMT",
+      "updatedAt": "2026-12-24T05:52:26.946Z"
     },
     {
       "rankingKey": "cleaning-expenses-prefecture",
@@ -31329,10 +31334,14 @@
       "impressions": 2,
       "clicks": 0,
       "position": 1,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:57 GMT",
+      "updatedAt": "2026-12-24T05:52:28.269Z"
     },
     {
       "rankingKey": "clothing-services-group-consumption-expenditure",
@@ -31370,20 +31379,29 @@
       "impressions": 2,
       "clicks": 0,
       "position": 9,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:57 GMT",
+      "updatedAt": "2026-12-24T05:52:27.902Z"
     },
     {
       "rankingKey": "compound-services-private-sales",
       "impressions": 2,
       "clicks": 0,
       "position": 22,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:57 GMT",
+      "updatedAt": "2026-12-24T05:52:27.299Z"
     },
     {
       "rankingKey": "convenience-store-count-per-100k",
@@ -31501,20 +31519,30 @@
       "impressions": 2,
       "clicks": 0,
       "position": 10.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:57 GMT",
+      "updatedAt": "2026-12-24T05:52:27.896Z"
     },
     {
       "rankingKey": "detached-houses-non-wooden",
       "impressions": 2,
       "clicks": 0,
       "position": 5.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:57 GMT",
+      "updatedAt": "2026-12-24T05:52:28.650Z"
     },
     {
       "rankingKey": "disaster-recovery-expenses-prefecture",
@@ -31535,20 +31563,27 @@
       "impressions": 2,
       "clicks": 0,
       "position": 1,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:59:57 GMT",
+      "updatedAt": "2026-12-24T05:52:51.875Z"
     },
     {
       "rankingKey": "dwellings-tatami-36-48",
       "impressions": 2,
       "clicks": 0,
       "position": 8.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:57 GMT",
+      "updatedAt": "2026-12-24T05:52:49.813Z"
     },
     {
       "rankingKey": "earmarked-tax-local",
@@ -31597,30 +31632,44 @@
       "impressions": 2,
       "clicks": 0,
       "position": 3.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:52:49.516Z"
     },
     {
       "rankingKey": "elementary-school-expense-municipal",
       "impressions": 2,
       "clicks": 0,
       "position": 1,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:52:50.416Z"
     },
     {
       "rankingKey": "employed-persons-while-studying",
       "impressions": 2,
       "clicks": 0,
       "position": 9,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:52:49.681Z"
     },
     {
       "rankingKey": "entertainment-durables-repair-consumption-expenditure",
@@ -31698,10 +31747,14 @@
       "impressions": 2,
       "clicks": 0,
       "position": 4.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:02.791Z"
     },
     {
       "rankingKey": "food-business-facility-penalties",
@@ -31748,20 +31801,30 @@
       "impressions": 2,
       "clicks": 0,
       "position": 10,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:24.822Z"
     },
     {
       "rankingKey": "geriatric-health-facility-capacity",
       "impressions": 2,
       "clicks": 0,
       "position": 7,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:24.079Z"
     },
     {
       "rankingKey": "gift-money-group-consumption-expenditure",
@@ -31813,10 +31876,14 @@
       "impressions": 2,
       "clicks": 0,
       "position": 6,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:25.287Z"
     },
     {
       "rankingKey": "hobby-participation-rate-chorus",
@@ -31925,30 +31992,40 @@
       "impressions": 2,
       "clicks": 0,
       "position": 14,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:24.842Z"
     },
     {
       "rankingKey": "institutional-households",
       "impressions": 2,
       "clicks": 0,
       "position": 3.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:25.350Z"
     },
     {
       "rankingKey": "integrated-ece-center-enrolled-children",
       "impressions": 2,
       "clicks": 0,
       "position": 5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:24.299Z"
     },
     {
       "rankingKey": "jr-passenger-transport",
@@ -31967,10 +32044,15 @@
       "impressions": 2,
       "clicks": 0,
       "position": 7,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:53:46.331Z"
     },
     {
       "rankingKey": "laundry-beauty-bath-industry-employees",
@@ -32068,10 +32150,14 @@
       "impressions": 2,
       "clicks": 0,
       "position": 6.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:48.479Z"
     },
     {
       "rankingKey": "mobile-phone-ownership-multi-person-households-per-1000",
@@ -32156,10 +32242,16 @@
       "impressions": 2,
       "clicks": 0,
       "position": 3.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:46.679Z"
     },
     {
       "rankingKey": "number-of-establishments-transport-post",
@@ -32218,20 +32310,26 @@
       "impressions": 2,
       "clicks": 0,
       "position": 7.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:47.650Z"
     },
     {
       "rankingKey": "occupation-security-workers",
       "impressions": 2,
       "clicks": 0,
       "position": 4.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:53:46.886Z"
     },
     {
       "rankingKey": "other-bags-consumption-expenditure",
@@ -32547,10 +32645,14 @@
       "impressions": 2,
       "clicks": 0,
       "position": 6,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:58 GMT",
+      "updatedAt": "2026-12-24T05:54:03.464Z"
     },
     {
       "rankingKey": "per-child-kindergarten-expenditure-pref-municipal",
@@ -32585,60 +32687,82 @@
       "impressions": 2,
       "clicks": 0,
       "position": 6,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:54:23.887Z"
     },
     {
       "rankingKey": "population-aged-12-14-female",
       "impressions": 2,
       "clicks": 0,
       "position": 4.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:54:52.298Z"
     },
     {
       "rankingKey": "population-aged-15-64-male",
       "impressions": 2,
       "clicks": 0,
       "position": 43,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:54:23.760Z"
     },
     {
       "rankingKey": "population-aged-3-5",
       "impressions": 2,
       "clicks": 0,
       "position": 76.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:54:39.750Z"
     },
     {
       "rankingKey": "population-aged-5-male",
       "impressions": 2,
       "clicks": 0,
       "position": 26.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:54:25.398Z"
     },
     {
       "rankingKey": "population-aged-6-11-female",
       "impressions": 2,
       "clicks": 0,
       "position": 7.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:54:30.210Z"
     },
     {
       "rankingKey": "prefectural-auto-environment-tax-online-application-rate",
@@ -32704,10 +32828,14 @@
       "impressions": 2,
       "clicks": 0,
       "position": 5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:55:14.257Z"
     },
     {
       "rankingKey": "propane-gas-consumption-expenditure",
@@ -32729,30 +32857,40 @@
       "impressions": 2,
       "clicks": 0,
       "position": 16.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:59:59 GMT",
+      "updatedAt": "2026-12-24T05:55:14.842Z"
     },
     {
       "rankingKey": "quasi-household-members",
       "impressions": 2,
       "clicks": 0,
       "position": 8,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "updatedAt": "2026-12-24T05:55:14.123Z"
     },
     {
       "rankingKey": "real-estate-leasing-private-establishments",
       "impressions": 2,
       "clicks": 0,
       "position": 4.5,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "updatedAt": "2026-12-24T05:55:14.094Z"
     },
     {
       "rankingKey": "recorded-media-consumption-expenditure",
@@ -32936,7 +33074,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "skin-milk-consumption-expenditure",
@@ -33046,7 +33184,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "total-area-including-northern-territories-and-takeshima",
@@ -33127,59 +33265,56 @@
       "impressions": 2,
       "clicks": 0,
       "position": 11,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "updatedAt": "2026-12-24T05:56:24.439Z"
     },
     {
       "rankingKey": "unmarried-ratio-female-45-49",
       "impressions": 2,
       "clicks": 0,
       "position": 5,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [
         "length-short",
-        "length-short",
-        "pref-len"
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.277Z",
-      "contentYear": "2020",
-      "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "lastModified": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "updatedAt": "2026-12-24T05:56:08.387Z"
     },
     {
       "rankingKey": "unmarried-ratio-male-30-34",
       "impressions": 2,
       "clicks": 0,
       "position": 6.5,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.277Z",
-      "contentYear": "2020",
-      "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "lastModified": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "updatedAt": "2026-12-24T05:56:10.310Z"
     },
     {
       "rankingKey": "unmarried-ratio-male-45-49",
       "impressions": 2,
       "clicks": 0,
       "position": 8,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.278Z",
-      "contentYear": "2020",
-      "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:00:00 GMT",
+      "updatedAt": "2026-12-24T05:56:10.648Z"
     },
     {
       "rankingKey": "usage-fees-prefecture",
@@ -33410,7 +33545,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "youth-class-lecture-count-per-million",
@@ -33448,7 +33583,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "adult-class-lecture-count-per-million",
@@ -33524,7 +33659,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "autolock-apartment-ordinary-households",
@@ -33534,7 +33669,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "barbershop-consumption-quantity",
@@ -33722,7 +33857,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "cpi-change-rate-excl-fresh-food",
@@ -33812,7 +33947,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dwellings-built-2016-2018-sep",
@@ -33822,7 +33957,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dwellings-under-construction",
@@ -33832,7 +33967,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "education-learning-support-private-establishments",
@@ -33842,7 +33977,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "elderly-couple-households",
@@ -33852,7 +33987,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "elementary-school-education-cost-per-student",
@@ -33889,7 +34024,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "employee-head-households-commute-30-60min",
@@ -33899,7 +34034,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "employee-ratio-1-4-employee-establishments-private",
@@ -33947,7 +34082,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "entertainment-goods-repair-consumption-expenditure",
@@ -34015,7 +34150,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "female-class-lecture-count-per-million-female",
@@ -34057,7 +34192,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "five-year-residence-other-prefecture",
@@ -34136,7 +34271,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "gross-prefectural-income-growth-rate-real-h17",
@@ -34229,7 +34364,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "healthcare-cost-all-households",
@@ -34291,7 +34426,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "housing-repair-services-group-consumption-expenditure",
@@ -34315,7 +34450,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "information-communication-expenditure",
@@ -34406,7 +34541,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "land-rent-consumption-expenditure",
@@ -34463,7 +34598,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "lighting-consumption-expenditure",
@@ -34488,7 +34623,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "main-household-members-housing-survey",
@@ -34498,7 +34633,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "meal-kit-consumption-expenditure",
@@ -34540,7 +34675,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "membership-fees-consumption-expenditure",
