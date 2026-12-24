@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T15:40:23.286Z
+- 生成: 2026-12-24T15:46:02.990Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 15:38:19 GMT | tertiary-activity-avg-time-unemployed-female | 0 |
-| Thu, 24 Dec 2026 15:38:19 GMT | traffic-accident-count-per-1000-km | 0 |
-| Thu, 24 Dec 2026 15:38:19 GMT | traffic-accident-deaths-per-100k | 0 |
-| Thu, 24 Dec 2026 15:38:19 GMT | traffic-accident-injuries-per-100k | 0 |
-| Thu, 24 Dec 2026 15:38:19 GMT | treatment-rate-arthrosis-outpatient | 0 |
-| Thu, 24 Dec 2026 15:38:19 GMT | urban-park-count-per-100km2 | 0 |
-| Thu, 24 Dec 2026 15:38:19 GMT | welfare-commissioner-count-per-100k | 0 |
-| Thu, 24 Dec 2026 15:38:19 GMT | welfare-facility-staff-per-1000-on-assistance | 0 |
-| Thu, 24 Dec 2026 15:38:18 GMT | specialized-school-count-per-100k | 0 |
-| Thu, 24 Dec 2026 15:38:18 GMT | sports-park-count-per-100km2 | 0 |
-| Thu, 24 Dec 2026 15:38:18 GMT | tatami-per-person-owner | 0 |
-| Thu, 24 Dec 2026 15:38:18 GMT | telephone-subscription-count-per-1000 | 0 |
-| Thu, 24 Dec 2026 15:38:18 GMT | temple-count | 0 |
-| Thu, 24 Dec 2026 15:38:18 GMT | tertiary-activity-avg-time-employed-female | 0 |
-| Thu, 24 Dec 2026 15:38:17 GMT | residential-telephone-subscription-count-per-1000 | 0 |
+| Thu, 24 Dec 2026 15:43:39 GMT | wind-power-turbine-count | 252 |
+| Thu, 24 Dec 2026 15:43:38 GMT | taxpayer-count-income | 135 |
+| Thu, 24 Dec 2026 15:43:38 GMT | voter-turnout-council-district | 9 |
+| Thu, 24 Dec 2026 15:43:38 GMT | welfare-office-public-assistance-applications-per-1000-households | 0 |
+| Thu, 24 Dec 2026 15:43:38 GMT | work-avg-time-employed-male | 0 |
+| Thu, 24 Dec 2026 15:43:37 GMT | voluntary-car-insurance-rate-vehicle | 179 |
+| Thu, 24 Dec 2026 15:43:37 GMT | taxpayer-count-equal | 62 |
+| Thu, 24 Dec 2026 15:43:37 GMT | sex-ratio-total | 24 |
+| Thu, 24 Dec 2026 15:43:37 GMT | rooms-per-dwelling-owner | 11 |
+| Thu, 24 Dec 2026 15:43:37 GMT | sushi-takeout-consumption-expenditure | 10 |
+| Thu, 24 Dec 2026 15:43:37 GMT | sex-production-age-population-ratio | 9 |
+| Thu, 24 Dec 2026 15:43:37 GMT | resident-foreigner-south-america | 8 |
+| Thu, 24 Dec 2026 15:43:37 GMT | sex-young-population-ratio | 2 |
+| Thu, 24 Dec 2026 15:43:37 GMT | standard-price-change-rate-commercial | 2 |
+| Thu, 24 Dec 2026 15:43:37 GMT | sex-old-population-ratio | 1 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
