@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T14:00:49.340Z
+- 生成: 2026-12-24T14:06:15.921Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 13:58:28 GMT | sports-participation-rate-hiking | 29 |
-| Thu, 24 Dec 2026 13:58:28 GMT | standard-fiscal-revenue-municipality | 28 |
-| Thu, 24 Dec 2026 13:58:28 GMT | vacant-housing-excluding-rental-sale-secondary | 25 |
-| Thu, 24 Dec 2026 13:58:27 GMT | standard-fiscal-expenditure | 31 |
-| Thu, 24 Dec 2026 13:58:27 GMT | travel-leisure-annual-participation-rate-10plus | 28 |
-| Thu, 24 Dec 2026 13:58:27 GMT | public-assistance-facility-residents-per-1000 | 27 |
-| Thu, 24 Dec 2026 13:58:27 GMT | treatment-rate-cancer-inpatient | 27 |
-| Thu, 24 Dec 2026 13:58:27 GMT | vacant-housing-for-sale | 24 |
-| Thu, 24 Dec 2026 13:58:25 GMT | public-assistance-facility-capacity-per-1000 | 28 |
-| Thu, 24 Dec 2026 13:58:25 GMT | sanitation-expenses-prefecture | 28 |
-| Thu, 24 Dec 2026 13:58:25 GMT | solar-panel-housing-rate | 28 |
-| Thu, 24 Dec 2026 13:58:25 GMT | sports-participation-rate-ground-golf | 28 |
-| Thu, 24 Dec 2026 13:58:25 GMT | rice-yield-per-10a | 26 |
-| Thu, 24 Dec 2026 13:58:25 GMT | school-lunch-consumption-expenditure | 25 |
-| Thu, 24 Dec 2026 13:58:25 GMT | renovation-rate | 24 |
+| Thu, 24 Dec 2026 14:04:03 GMT | vacant-housing-for-rent | 22 |
+| Thu, 24 Dec 2026 14:04:03 GMT | treatment-rate-hypertension-inpatient | 21 |
+| Thu, 24 Dec 2026 14:04:03 GMT | treatment-rate-osteoporosis-inpatient | 21 |
+| Thu, 24 Dec 2026 14:04:03 GMT | welfare-facilities-count-per-100k-on-assistance | 20 |
+| Thu, 24 Dec 2026 14:04:03 GMT | use-district-area | 19 |
+| Thu, 24 Dec 2026 14:04:02 GMT | sole-proprietor-operating-profit | 21 |
+| Thu, 24 Dec 2026 14:04:02 GMT | standard-fiscal-revenue | 20 |
+| Thu, 24 Dec 2026 14:04:02 GMT | rice-harvest-volume | 17 |
+| Thu, 24 Dec 2026 14:04:01 GMT | total-production-in-the-prefecture | 24 |
+| Thu, 24 Dec 2026 14:04:01 GMT | treatment-rate-asthma-inpatient | 23 |
+| Thu, 24 Dec 2026 14:04:01 GMT | reserve-fund-expense-municipal | 22 |
+| Thu, 24 Dec 2026 14:04:01 GMT | travel-participation-rate-day-trip | 22 |
+| Thu, 24 Dec 2026 14:04:01 GMT | smartphone-ownership-multi-person-households-per-1000 | 20 |
+| Thu, 24 Dec 2026 14:04:01 GMT | starting-salary-university | 18 |
+| Thu, 24 Dec 2026 14:04:00 GMT | number-of-establishments-finance-insurance | 24 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
