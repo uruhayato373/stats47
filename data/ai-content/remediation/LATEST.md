@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T08:34:14.177Z
+- 生成: 2026-12-24T08:39:22.658Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3966 件 (68.0% / impressions 計 198505)
-- ⏳ needs-regen: 1827 件 (impressions 計 44)
-  - 内訳: missing 1822 / stale-year 5
+- ✅ done: 4005 件 (68.7% / impressions 計 198505)
+- ⏳ needs-regen: 1788 件 (impressions 計 44)
+  - 内訳: missing 1783 / stale-year 5
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **25.6 件/日** (2026-07-30 からの平均)
-- 残り 1827 件 → **完了見込み 約 72 日**
+- 消化ペース: **25.9 件/日** (2026-07-30 からの平均)
+- 残り 1788 件 → **完了見込み 約 70 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 08:32:21 GMT | general-clinic-count-ophthalmology | 0 |
-| Thu, 24 Dec 2026 08:32:21 GMT | general-clinic-count-orthopedics | 0 |
-| Thu, 24 Dec 2026 08:32:21 GMT | general-clinic-count-otolaryngology | 0 |
-| Thu, 24 Dec 2026 08:32:21 GMT | general-clinic-count-pathology | 0 |
-| Thu, 24 Dec 2026 08:32:21 GMT | general-clinic-count-pediatric-surgery | 0 |
-| Thu, 24 Dec 2026 08:32:21 GMT | general-clinic-count-pediatrics | 0 |
-| Thu, 24 Dec 2026 08:32:21 GMT | general-clinic-count-plastic-surgery | 0 |
-| Thu, 24 Dec 2026 08:32:20 GMT | general-clinic-count-hematology | 0 |
-| Thu, 24 Dec 2026 08:32:20 GMT | general-clinic-count-infectious-disease-medicine | 0 |
-| Thu, 24 Dec 2026 08:32:20 GMT | general-clinic-count-internal-medicine | 0 |
-| Thu, 24 Dec 2026 08:32:20 GMT | general-clinic-count-nephrology | 0 |
-| Thu, 24 Dec 2026 08:32:20 GMT | general-clinic-count-neurology | 0 |
-| Thu, 24 Dec 2026 08:32:20 GMT | general-clinic-count-neurosurgery | 0 |
-| Thu, 24 Dec 2026 08:32:20 GMT | general-clinic-count-obstetrics-gynecology | 0 |
-| Thu, 24 Dec 2026 08:32:20 GMT | general-clinic-count-obstetrics | 0 |
+| Thu, 24 Dec 2026 08:37:11 GMT | general-hospital-count-dermatology | 0 |
+| Thu, 24 Dec 2026 08:37:11 GMT | general-hospital-count-diabetes-metabolic-medicine | 0 |
+| Thu, 24 Dec 2026 08:37:11 GMT | general-hospital-count-emergency-medicine | 0 |
+| Thu, 24 Dec 2026 08:37:11 GMT | general-hospital-count-gastroenterological-medicine | 0 |
+| Thu, 24 Dec 2026 08:37:11 GMT | general-hospital-count-gastroenterological-surgery | 0 |
+| Thu, 24 Dec 2026 08:37:11 GMT | general-hospital-count-gastroenterology | 0 |
+| Thu, 24 Dec 2026 08:37:11 GMT | general-hospital-count-gynecology | 0 |
+| Thu, 24 Dec 2026 08:37:10 GMT | general-hospital-count-100-199-beds | 0 |
+| Thu, 24 Dec 2026 08:37:10 GMT | general-hospital-count-bronchoesophageal-surgery | 0 |
+| Thu, 24 Dec 2026 08:37:10 GMT | general-hospital-count-bronchoesophagology | 0 |
+| Thu, 24 Dec 2026 08:37:10 GMT | general-hospital-count-cardiology | 0 |
+| Thu, 24 Dec 2026 08:37:10 GMT | general-hospital-count-cardiovascular-medicine | 0 |
+| Thu, 24 Dec 2026 08:37:10 GMT | general-hospital-count-cardiovascular-surgery | 0 |
+| Thu, 24 Dec 2026 08:37:10 GMT | general-hospital-count-clinical-laboratory | 0 |
+| Thu, 24 Dec 2026 08:37:10 GMT | general-hospital-count-cosmetic-surgery | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
