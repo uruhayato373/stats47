@@ -14,11 +14,11 @@ export const RANKING_LINK_CARD_COPY: Readonly<Record<string, { sourceTitle: stri
   },
   'main-households-nearest-elderly-day-service-1000-2000m': {
     sourceTitle: '最寄りの老人デイサービスセンターまでの距離が1,000～2,000m未満の住宅に住んでいる主世帯数',
-    title: '老人デイサービスセンターまで1,000～2,000m未満の主世帯数',
+    title: '老人デイサービスセンターまで1～2km未満の主世帯数',
   },
   'main-households-nearest-elderly-day-service-2000m-plus': {
     sourceTitle: '最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅に住んでいる主世帯数',
-    title: '老人デイサービスセンターまで2,000m以上の主世帯数',
+    title: '老人デイサービスセンターまで2km以上の主世帯数',
   },
   'ordinary-households-nearest-elderly-day-service-250-500m': {
     sourceTitle: '最寄りの老人デイサービスセンターまでの距離が250～500m未満の住宅に住んでいる普通世帯数',
@@ -30,11 +30,11 @@ export const RANKING_LINK_CARD_COPY: Readonly<Record<string, { sourceTitle: stri
   },
   'ordinary-households-nearest-elderly-day-service-1000-2000m': {
     sourceTitle: '最寄りの老人デイサービスセンターまでの距離が1,000～2,000m未満の住宅に住んでいる普通世帯数',
-    title: '老人デイサービスセンターまで1,000～2,000m未満の普通世帯数',
+    title: '老人デイサービスセンターまで1～2km未満の普通世帯数',
   },
   'ordinary-households-nearest-elderly-day-service-2000m-plus': {
     sourceTitle: '最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅に住んでいる普通世帯数',
-    title: '老人デイサービスセンターまで2,000m以上の普通世帯数',
+    title: '老人デイサービスセンターまで2km以上の普通世帯数',
   },
   'ordinary-households-nearest-elderly-day-service-under-250m': {
     sourceTitle: '最寄りの老人デイサービスセンターまでの距離が250m未満の住宅に住んでいる普通世帯数',
