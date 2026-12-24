@@ -1825,6 +1825,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:agriculture-production",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:rice-cultivated-area",
           "kind": "ranking"
         }
@@ -2326,6 +2330,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:agriculture-production",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:rice-harvest-volume",
           "kind": "ranking"
         },
@@ -2664,6 +2672,10 @@
         {
           "pageId": "municipality-ranking:rice-yield-per-10a",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:agriculture-production",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:rice-yield-per-10a",

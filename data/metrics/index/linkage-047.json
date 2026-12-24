@@ -4325,6 +4325,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:residence-20-years-plus-ratio",
           "kind": "ranking"
         }
@@ -4391,6 +4395,10 @@
         {
           "pageId": "municipality-ranking:residence-since-birth-ratio",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:residence-since-birth-ratio",
@@ -4460,6 +4468,10 @@
         {
           "pageId": "municipality-ranking:residence-under-5-years-ratio",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:residence-under-5-years-ratio",

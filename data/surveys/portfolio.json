@@ -835,7 +835,7 @@
       ],
       "lastReviewedAt": "2026-07-11",
       "nextReviewAt": "2026-08-09",
-      "liveItemCount": 521
+      "liveItemCount": 525
     },
     {
       "surveyId": "childcare-related-status-report",
@@ -1159,7 +1159,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 23
+      "liveItemCount": 27
     },
     {
       "surveyId": "construction-orders-statistics",
@@ -1373,7 +1373,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 12
+      "liveItemCount": 55
     },
     {
       "surveyId": "cultural-property-designation-counts",
@@ -3196,7 +3196,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 279
+      "liveItemCount": 280
     },
     {
       "surveyId": "housing-starts-statistics",
@@ -3869,11 +3869,11 @@
       "name": "後期高齢者医療制度被保険者実態調査",
       "organization": "厚生労働省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "implemented",
       "itemCount": 1,
       "activeItemCount": 1,
-      "liveItemCount": null,
+      "liveItemCount": 1,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7475,7 +7475,7 @@
       "editorialStatus": "implemented",
       "itemCount": 5,
       "activeItemCount": 5,
-      "liveItemCount": 4,
+      "liveItemCount": 5,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7742,7 +7742,7 @@
       "editorialStatus": "implemented",
       "itemCount": 5,
       "activeItemCount": 5,
-      "liveItemCount": 2,
+      "liveItemCount": 5,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,

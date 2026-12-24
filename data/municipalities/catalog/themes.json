@@ -60,7 +60,11 @@
         "moving-in-rate-japanese",
         "moving-out-rate",
         "moving-out-rate-japanese",
-        "outflow-commuter-student-population"
+        "outflow-commuter-student-population",
+        "moved-in-from-other-municipality-5y-ratio",
+        "residence-since-birth-ratio",
+        "residence-20-years-plus-ratio",
+        "residence-under-5-years-ratio"
       ],
       "defaultMetricKey": "moving-in-excess-rate",
       "entityPolicyKey": "standard-municipality-v1",
@@ -122,7 +126,10 @@
         "education-expense-municipal",
         "public-assistance-expense-municipal",
         "sanitation-expense-municipal",
-        "welfare-expense-municipal"
+        "welfare-expense-municipal",
+        "standard-financial-scale-municipal",
+        "furusato-donation-amount-city",
+        "furusato-tax-deduction-city"
       ],
       "defaultMetricKey": "fiscal-strength-index",
       "entityPolicyKey": "standard-municipality-v1",
@@ -178,6 +185,7 @@
       "title": "市区町村の製造業",
       "metricKeys": [
         "manufacturing-shipment-amount",
+        "manufacturing-shipment-amount-per-establishment-city",
         "manufacturing-establishments",
         "manufacturing-employees",
         "manufacturing-sales-private",
@@ -243,6 +251,7 @@
         "housing-floor-area",
         "new-housing-starts",
         "new-housing-floor-area",
+        "started-building-floor-area-city",
         "new-owner-occupied-starts",
         "new-rental-starts",
         "new-condo-starts",
@@ -265,7 +274,8 @@
         "commute-on-foot",
         "kei-car-count",
         "motorcycle-count",
-        "moped-count"
+        "moped-count",
+        "commute-60min-plus-main-household-ratio"
       ],
       "defaultMetricKey": "commuters-total",
       "entityPolicyKey": "standard-municipality-v1",
@@ -309,6 +319,10 @@
         "agricultural-output",
         "cultivated-area",
         "abandoned-cultivated-land-area",
+        "rice-harvest-volume",
+        "rice-cultivated-area",
+        "rice-yield-per-10a",
+        "cultivated-land-area-paddy",
         "woodland-area",
         "forest-area",
         "workers-agriculture-forestry-fishery"
@@ -344,11 +358,15 @@
     },
     "agriculture-production": {
       "title": "農業と農地",
-      "description": "農業産出額や耕地面積、農家の数から地域の農業の規模を比べます。",
+      "description": "農業産出額や耕地面積、米の収穫量、農家の数から地域の農業の規模を比べます。",
       "metricKeys": [
         "agricultural-output",
         "cultivated-area",
         "abandoned-cultivated-land-area",
+        "rice-harvest-volume",
+        "rice-cultivated-area",
+        "rice-yield-per-10a",
+        "cultivated-land-area-paddy",
         "workers-agriculture-forestry-fishery",
         "grassland-area-non-forest",
         "commercial-farm-households",
@@ -516,6 +534,7 @@
         "employee-head-households-commute-30-60min",
         "employee-head-households-commute-60-90min",
         "employee-head-households-commute-90min-plus",
+        "commute-60min-plus-main-household-ratio",
         "moped-count-50cc-or-less",
         "moped-count-50-90cc",
         "moped-count-over-90cc",
