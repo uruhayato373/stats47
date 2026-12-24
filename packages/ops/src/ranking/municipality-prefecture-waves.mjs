@@ -8,12 +8,12 @@
  * 判定の約束:
  *   - 予定の段階 (planned) は、commentaryKeys の全指標に市区町村の解説があれば「出す準備ができた」。本番反映はオーナー承認。
  *   - 出した段階 (released) は、写しの 28 日の窓が丸ごと releasedAt 以降に入った週で判定する。それより前は「待ち」。
- *   - 1 ページあたりの表示 = 段階の県内ページの表示の合計 ÷ (指標数 × 47)。表示 0 のページも分母に入れる。
+ *   - 1 ページあたりの表示 = 段階の県内ページの表示の合計 ÷ ページ数 (指標数 × 47 から、値の少ない県の分を引いた数)。表示 0 のページも分母に入れる。
  *   - 比べる相手 = 全国版の市区町村ランキングで表示のあったページの平均 (表示 0 のページは数えない)。
  *     段階の側に厳しい比べ方にしてあり、これを上回れば次の段階へ進める。下回れば止めて、sitemap から外すかを決める。
  */
 
-import { PREFECTURE_COUNT } from "../../../area/mirror/prefectures.cjs";
+import { PREFECTURE_COUNT, to2DigitPrefCode } from "../../../area/mirror/prefectures.cjs";
 
 /** 出してから判定するまでの日数。GSC の写しは 28 日の集計なので、その窓が丸ごと出した後に入るまで待つ */
 export const JUDGE_AFTER_DAYS = 28;
@@ -62,14 +62,15 @@ export function aggregateImpressions(rows) {
 }
 
 /**
- * @param {{ waves: Array<{ id: string, status: "planned"|"released", decidedAt: string, releasedAt?: string, commentaryKeys?: string[], keys: string[] }>, queue: string[] }} ledger
+ * @param {{ waves: Array<{ id: string, status: "planned"|"released", decidedAt: string, releasedAt?: string, commentaryKeys?: string[], keys: string[] }>, queue: string[], missingPrefectures?: Array<{ prefectures: string[], keys: string[] }> }} ledger
  * @param {{ today: string, week: string|null, rows: Array<{ page: string, impressions: string|number }>, commentaryDone: Set<string> }} input
  */
 export function summarizeWaves(ledger, { today, week, rows, commentaryDone }) {
   const { prefByKey, nationalPerPage } = aggregateImpressions(rows);
   const weekEnd = week ? isoWeekEnd(week) : null;
+  const missingCount = new Map((ledger.missingPrefectures ?? []).flatMap((group) => group.keys.map((key) => [key, group.prefectures.length])));
   const waves = ledger.waves.map((wave) => {
-    const pages = wave.keys.length * PREFECTURE_COUNT;
+    const pages = wave.keys.reduce((sum, key) => sum + PREFECTURE_COUNT - (missingCount.get(key) ?? 0), 0);
     const impressions = wave.keys.reduce((sum, key) => sum + (prefByKey.get(key) ?? 0), 0);
     const base = { id: wave.id, status: wave.status, metrics: wave.keys.length, pages };
     if (wave.status === "planned") {
@@ -111,6 +112,25 @@ export function summarizeWaves(ledger, { today, week, rows, commentaryDone }) {
     queue: ledger.queue.length,
     nextWave: proposeNext ? ledger.queue.slice(0, WAVE_SIZE) : [],
   };
+}
+
+/**
+ * 配信値から、県別ページを作らない県 (値のある自治体が下限未満) を指標ごとに求め、同じ県の組をまとめる。
+ * @param {Map<string, Array<{ prefectureCode: string }>>} valuesByKey 指標 → 最新年の行
+ * @param {{ prefCodes: string[], min: number }} options prefCodes は 5 桁の県コード
+ */
+export function groupMissingPrefectures(valuesByKey, { prefCodes, min }) {
+  const groups = new Map();
+  for (const [key, rows] of [...valuesByKey].sort(([a], [b]) => (a < b ? -1 : 1))) {
+    const counts = new Map();
+    for (const row of rows) counts.set(row.prefectureCode, (counts.get(row.prefectureCode) ?? 0) + 1);
+    const missing = prefCodes.filter((code) => (counts.get(code) ?? 0) < min).map((code) => to2DigitPrefCode(code));
+    if (missing.length === 0) continue;
+    const id = missing.join(",");
+    if (!groups.has(id)) groups.set(id, { prefectures: missing, keys: [] });
+    groups.get(id).keys.push(key);
+  }
+  return [...groups.values()].sort((a, b) => a.prefectures.length - b.prefectures.length || (a.keys[0] < b.keys[0] ? -1 : 1));
 }
 
 /** 毎週の監査に出す文面 */

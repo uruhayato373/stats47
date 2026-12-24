@@ -13,6 +13,8 @@ export interface GeoQuestionEntry {
   readonly analysisType: string;
   readonly unitOfArea: "municipality" | "prefecture";
   readonly publication: { readonly status: "prototype" | "first"; readonly reason: string };
+  /** 公開を判断できない理由になっている不足入力と解除条件 (試作の問い) */
+  readonly blockers?: readonly { readonly missingInput: string; readonly unlock: string; readonly checkedAt: string }[];
   /** ページの題 (問いそのもの) */
   readonly question: string;
   readonly lead: string;

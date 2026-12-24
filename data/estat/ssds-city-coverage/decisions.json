@@ -965,81 +965,81 @@
    "title": "最寄りの保育所までの距離が100m未満の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "nursery-within-500m-young-child-household-ratio",
+   "reason": "子育て世帯のうち保育所まで500m未満に住む割合の指標がある。全世帯の区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2921": {
    "title": "最寄りの保育所までの距離が100～200m未満の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "nursery-within-500m-young-child-household-ratio",
+   "reason": "子育て世帯のうち保育所まで500m未満に住む割合の指標がある。全世帯の区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2922": {
    "title": "最寄りの保育所までの距離が200～500m未満の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "nursery-within-500m-young-child-household-ratio",
+   "reason": "子育て世帯のうち保育所まで500m未満に住む割合の指標がある。全世帯の区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2923": {
    "title": "最寄りの保育所までの距離が500～1000m未満の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "nursery-within-500m-young-child-household-ratio",
+   "reason": "子育て世帯のうち保育所まで500m未満に住む割合の指標がある。全世帯の区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2924": {
    "title": "最寄りの保育所までの距離が1000m以上の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "nursery-within-500m-young-child-household-ratio",
+   "reason": "子育て世帯のうち保育所まで500m未満に住む割合の指標がある。全世帯の区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2930": {
    "title": "最寄りの老人デイサービスセンターまでの距離が250m未満の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "elderly-day-service-within-500m-household-ratio",
+   "reason": "老人デイサービスセンターまで500m未満に住む世帯の割合の指標がある。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2931": {
    "title": "最寄りの老人デイサービスセンターまでの距離が250～500m未満の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "elderly-day-service-within-500m-household-ratio",
+   "reason": "老人デイサービスセンターまで500m未満に住む世帯の割合の指標がある。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2932": {
    "title": "最寄りの老人デイサービスセンターまでの距離が500～1000m未満の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "elderly-day-service-within-500m-household-ratio",
+   "reason": "老人デイサービスセンターまで500m未満に住む世帯の割合の指標がある。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2933": {
    "title": "最寄りの老人デイサービスセンターまでの距離が1000～2000m未満の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "elderly-day-service-within-500m-household-ratio",
+   "reason": "老人デイサービスセンターまで500m未満に住む世帯の割合の指標がある。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H2934": {
    "title": "最寄りの老人デイサービスセンターまでの距離が2000m以上の住宅に住んでいる主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "距離の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "世帯数で割った割合の指標として定義するとき (子育て世帯の保育所までの距離は公開済み)"
+   "decision": "merge",
+   "mergeInto": "elderly-day-service-within-500m-household-ratio",
+   "reason": "老人デイサービスセンターまで500m未満に住む世帯の割合の指標がある。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H3111": {
    "title": "主世帯数（住宅・土地統計調査結果）",
@@ -1117,41 +1117,41 @@
    "title": "家計を主に支える者が雇用者である主世帯数",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "通勤1時間以上の世帯の割合として定義するとき"
+   "decision": "merge",
+   "mergeInto": "commute-60min-plus-main-household-ratio",
+   "reason": "通勤1時間以上の世帯の割合の分子と分母として使った。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H740501": {
    "title": "家計を主に支える者が雇用者である主世帯数（通勤時間30分未満）",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "通勤1時間以上の世帯の割合として定義するとき"
+   "decision": "merge",
+   "mergeInto": "commute-60min-plus-main-household-ratio",
+   "reason": "通勤1時間以上の世帯の割合の分子と分母として使った。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H740502": {
    "title": "家計を主に支える者が雇用者である主世帯数（通勤時間30分～1時間未満）",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "通勤1時間以上の世帯の割合として定義するとき"
+   "decision": "merge",
+   "mergeInto": "commute-60min-plus-main-household-ratio",
+   "reason": "通勤1時間以上の世帯の割合の分子と分母として使った。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H740503": {
    "title": "家計を主に支える者が雇用者である主世帯数（通勤時間1時間～1時間30分未満）",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "通勤1時間以上の世帯の割合として定義するとき"
+   "decision": "merge",
+   "mergeInto": "commute-60min-plus-main-household-ratio",
+   "reason": "通勤1時間以上の世帯の割合の分子と分母として使った。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020208|H740504": {
    "title": "家計を主に支える者が雇用者である主世帯数（通勤時間1時間30分以上）",
    "latestYear": 2023,
    "municipalities": 1059,
-   "decision": "hold",
-   "reason": "通勤時間の区分ごとの世帯数で、世帯の多い町ほど大きい。割合の分子にしかならない",
-   "recheck": "通勤1時間以上の世帯の割合として定義するとき"
+   "decision": "merge",
+   "mergeInto": "commute-60min-plus-main-household-ratio",
+   "reason": "通勤1時間以上の世帯の割合の分子と分母として使った。区分ごとの世帯数は、世帯の多い町ほど大きいので単独の指標にしない"
   },
   "0000020209|I5501": {
    "title": "介護老人保健施設数（詳細票）",

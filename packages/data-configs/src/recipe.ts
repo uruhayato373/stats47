@@ -102,6 +102,7 @@ export interface RecipeOps {
   /** 地域が area 軸ではなく cat 軸に入っている表の写像 */
   areaAxis?:
     | { axis: EstatAxis; scheme: "seq-pref" | "name"; coverage?: "coastal" }
+    | { axis: EstatAxis; scheme: "seq-municipality" }
     | { axis: EstatAxis; scheme: "compound-name"; separator: string; fields: readonly CompoundNameField[]; classCode: string };
   /** 家計調査の県庁所在市 → 都道府県 写像 */
   areaRemap?: "kakei-capital-city";
@@ -268,6 +269,7 @@ function buildAreaAxisOp(areaAxis: NonNullable<EstatSource["areaAxis"]>): AreaAx
       classCode: areaAxis.classCode,
     };
   }
+  if (areaAxis.scheme === "seq-municipality") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
   return areaAxis.coverage
     ? { axis: areaAxis.axis, scheme: areaAxis.scheme, coverage: areaAxis.coverage }
     : { axis: areaAxis.axis, scheme: areaAxis.scheme };
@@ -296,6 +298,7 @@ function parseAreaAxisOp(value: Record<string, unknown>): AreaAxisOp | undefined
       classCode: value.classCode,
     });
   }
+  if (scheme === "seq-municipality") return buildAreaAxisOp({ axis, scheme });
   if (scheme !== "seq-pref" && scheme !== "name") return undefined;
   return buildAreaAxisOp({ axis, scheme, coverage: value.coverage === "coastal" ? "coastal" : undefined });
 }

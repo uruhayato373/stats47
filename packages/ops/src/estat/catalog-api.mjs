@@ -17,9 +17,10 @@ function request(appId) {
     globalThis.fetch(url, { ...options, ...(proxyUrl ? { dispatcher: proxyAgent } : {}) }) });
 }
 
-export async function fetchStatsListPage(collectArea, startPosition, appId = getAppId()) {
+export async function fetchStatsListPage(collectArea, startPosition, appId = getAppId(), searchKind = null) {
   const json = await request(appId)("GET_STATS_LIST", { lang: "J", limit: LIST_BATCH_SIZE,
-    startPosition, ...(collectArea == null ? {} : { collectArea: String(collectArea) }) });
+    startPosition, ...(collectArea == null ? {} : { collectArea: String(collectArea) }),
+    ...(searchKind == null ? {} : { searchKind: String(searchKind) }) });
   const root = json?.GET_STATS_LIST;
   if (Number(root?.RESULT?.STATUS) === 1) return { tables: [], total: 0, nextKey: null };
   const datalist = root?.DATALIST_INF;
@@ -32,15 +33,15 @@ export async function fetchStatsListPage(collectArea, startPosition, appId = get
 /**
  * getStatsList を全ページ収集する。1 ページごとに onPage を呼ぶ (呼び出し側で delay を挟める)。
  * @param {string|number|null} collectArea null なら全表
- * @param {{ delayMs?: number, onPage?: (info: any) => unknown }} [options]
+ * @param {{ delayMs?: number, onPage?: (info: any) => unknown, searchKind?: string | null }} [options]
  * @returns {Promise<{ rows: object[], total: number | null }>} 生の TABLE_INF 行 (未正規化) と、最初のページが示した総件数 (NUMBER)
  */
-export async function listAllTables(collectArea, { delayMs = 300, onPage } = {}) {
+export async function listAllTables(collectArea, { delayMs = 300, onPage, searchKind = null } = {}) {
   const rows = [];
   let total = null;
   let startPosition = 1;
   while (true) {
-    const page = await fetchStatsListPage(collectArea, startPosition);
+    const page = await fetchStatsListPage(collectArea, startPosition, undefined, searchKind);
     const { tables, nextKey } = page;
     if (total === null && page.total != null) total = Number(page.total);
     rows.push(...tables);

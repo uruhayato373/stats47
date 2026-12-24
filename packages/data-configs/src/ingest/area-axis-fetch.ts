@@ -4,6 +4,7 @@ import {
   hasExpectedCoverage,
   resolveAreaAxis,
   resolveCompoundAreaAxis,
+  resolveSequentialMunicipalityAxis,
   surveyYearFromDate,
   type AreaAxisMember,
 } from "../area-axis.js";
@@ -91,7 +92,9 @@ export async function fetchEstatAreaAxis(
   if (areaAxis.scheme === "compound-name") {
     return applyCompoundAreaAxis(config.statsDataId, areaAxis, members, fetched);
   }
-  const mapping = resolveAreaAxis(members, areaAxis.scheme);
+  const mapping = areaAxis.scheme === "seq-municipality"
+    ? { byCode: resolveSequentialMunicipalityAxis(members, fetchCities()), unresolved: [], missingPrefectures: [] }
+    : resolveAreaAxis(members, areaAxis.scheme);
 
   // time 軸が無い表は値に @time が付かないので、調査年をメタから補う。
   // 推測はしない — 取り出せなければ fail する (年が違えば別の統計になってしまう)。
@@ -101,7 +104,7 @@ export async function fetchEstatAreaAxis(
     );
   }
 
-  if (!hasExpectedCoverage(mapping.missingPrefectures, areaAxis.coverage)) {
+  if (areaAxis.scheme !== "seq-municipality" && !hasExpectedCoverage(mapping.missingPrefectures, areaAxis.coverage)) {
     throw new Error(
       `areaAxis (${areaAxis.axis}/${areaAxis.scheme}) が ${mapping.byCode.size} 県しか解決できません。` +
         `未解決: ${mapping.missingPrefectures.slice(0, 5).join(",")}${mapping.missingPrefectures.length > 5 ? "…" : ""}` +

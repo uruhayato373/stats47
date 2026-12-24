@@ -2,6 +2,4680 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "future-population-change-rate-2050",
+      "pageId": "ranking:future-population-change-rate-2050",
+      "title": "将来人口増減率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "fetcherKey": "ssds",
+        "configHash": "7d8701e78840a214"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:population-dynamics",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area:01000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:02000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:03000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:04000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:05000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:06000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:07000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:08000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:09000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:10000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:11000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:12000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:13000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:14000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:15000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:16000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:17000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:18000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:19000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:20000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:21000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:22000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:23000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:24000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:25000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:26000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:27000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:28000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:29000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:30000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:31000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:32000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:33000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:34000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:35000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:36000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:37000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:38000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:39000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:40000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:41000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:42000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:43000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:44000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:45000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:46000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:47000",
+          "kind": "area"
+        },
+        {
+          "pageId": "blog:2050-population-map-reading",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:future-population-change-rate-2050-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:future-population-disappearing-prefectures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:future-population-tokyo-paradox",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:future-population-change-rate-2050",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:population-dynamics",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "population-dynamics"
+      ]
+    },
+    {
+      "metricKey": "game-console-consumption-expenditure",
+      "pageId": "ranking:game-console-consumption-expenditure",
+      "title": "ゲーム機消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090203010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090203010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "8db3d1e71833c700"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:game-console-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:game-console-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "game-console-consumption-quantity",
+      "pageId": "ranking:game-console-consumption-quantity",
+      "title": "ゲーム機購入数量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "090203010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "090203010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "71a7991ad0171e09"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:game-console-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "game-meat-utilization",
+      "pageId": "ranking:game-meat-utilization",
+      "title": "ジビエの利用量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046286",
+          "filters": {
+            "cdCat02": "1008"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046286",
+          "cdCat02": "1008"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "e556b314507be867"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:agriculture-production",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:game-meat-utilization",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:agriculture-production",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "agriculture-production"
+      ]
+    },
+    {
+      "metricKey": "game-software-consumption-expenditure",
+      "pageId": "ranking:game-software-consumption-expenditure",
+      "title": "ゲームソフト等消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090203150",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090203150",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "39193f4c7f267d9f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:game-software-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:game-software-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garbage-collection-population",
+      "pageId": "ranking:garbage-collection-population",
+      "title": "ごみ計画収集人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H5608"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H5608"
+        },
+        "derived": false,
+        "configHash": "d80f903207c9a9b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "blog:garbage-collection-population-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:garbage-collection-population",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:waste-recycling",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "product:data-p-10",
+          "kind": "product-analysis"
+        },
+        {
+          "pageId": "ranking:garbage-collection-population",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garbage-final-disposal",
+      "pageId": "ranking:garbage-final-disposal",
+      "title": "ごみ最終処分量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H5615"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H5615"
+        },
+        "derived": false,
+        "configHash": "5510c97c87308d77"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:garbage-final-disposal-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:recycling-rate-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:garbage-final-disposal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:waste-recycling",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:garbage-final-disposal",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:waste-recycling",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "waste-recycling"
+      ]
+    },
+    {
+      "metricKey": "garbage-landfill-rate",
+      "pageId": "ranking:garbage-landfill-rate",
+      "title": "ごみ埋立率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H055041"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H055041"
+        },
+        "derived": false,
+        "configHash": "70d08880898ceba3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:waste-management-recycling-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:garbage-landfill-rate",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:waste-recycling",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "waste-recycling"
+      ]
+    },
+    {
+      "metricKey": "garbage-total-output",
+      "pageId": "ranking:garbage-total-output",
+      "title": "ごみ総排出量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H5609"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H5609"
+        },
+        "derived": false,
+        "configHash": "7049ce0733c616cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:waste-recycling",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:garbage-total-output",
+          "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:garbage-total-output",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:waste-recycling",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:garbage-total-output",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:waste-recycling",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "waste-recycling"
+      ]
+    },
+    {
+      "metricKey": "garden-maintenance-consumption-expenditure",
+      "pageId": "ranking:garden-maintenance-consumption-expenditure",
+      "title": "植木・庭手入れ代消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "020220040",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "020220040",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "4e869e008f21f55b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:garden-maintenance-consumption-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-food-spending",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-food-spending"
+      ]
+    },
+    {
+      "metricKey": "garden-plants-consumption-expenditure",
+      "pageId": "ranking:garden-plants-consumption-expenditure",
+      "title": "園芸用植物消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090204050",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090204050",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "02e9ffa46ba45c6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:garden-plants-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:garden-plants-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gardening-supplies-consumption-expenditure",
+      "pageId": "ranking:gardening-supplies-consumption-expenditure",
+      "title": "園芸用品消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "090204060",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "090204060",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "ffec63cf54d0f028"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gardening-supplies-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garlic-harvest-volume",
+      "pageId": "ranking:garlic-harvest-volume",
+      "title": "にんにくの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002116351",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002116351",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "9a0587f01b570663"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:garlic-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gas-consumption-expenditure",
+      "pageId": "ranking:gas-consumption-expenditure",
+      "title": "ガス代消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "030200000",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "030200000",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "44b5aef7b52bed70"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:gas-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:gas-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gas-cooking-appliance-consumption-expenditure",
+      "pageId": "ranking:gas-cooking-appliance-consumption-expenditure",
+      "title": "炊事用ガス器具消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "040110030",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "040110030",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "a892b75b790f3a0c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gas-cooking-appliance-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gas-station-count",
+      "pageId": "ranking:gas-station-count",
+      "title": "給油所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H6120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H6120"
+        },
+        "derived": false,
+        "configHash": "29a54cf2d248d0c5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:geographic-access",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:gas-station-count",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:geographic-access",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "geographic-access"
+      ]
+    },
+    {
+      "metricKey": "gas-station-count-per-100km",
+      "pageId": "ranking:gas-station-count-per-100km",
+      "title": "給油所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H06126"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H06126"
+        },
+        "derived": false,
+        "configHash": "77fbba8a12d83671"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area:01000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:02000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:03000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:04000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:05000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:06000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:07000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:08000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:09000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:10000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:11000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:12000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:13000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:14000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:15000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:16000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:17000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:18000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:19000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:20000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:21000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:22000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:23000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:24000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:25000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:26000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:27000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:28000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:29000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:30000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:31000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:32000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:33000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:34000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:35000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:36000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:37000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:38000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:39000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:40000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:41000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:42000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:43000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:44000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:45000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:46000",
+          "kind": "area"
+        },
+        {
+          "pageId": "area:47000",
+          "kind": "area"
+        },
+        {
+          "pageId": "blog:gasoline-car-society-map",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:road-infrastructure-density",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:gas-station-count-per-100km",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gasoline-consumption-expenditure",
+      "pageId": "ranking:gasoline-consumption-expenditure",
+      "title": "ガソリン消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "070230010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "070230010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "f78cca7b65964870"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:gasoline-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:gasoline-consumption-expenditure",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-food-spending",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-food-spending"
+      ]
+    },
+    {
+      "metricKey": "gasoline-consumption-quantity",
+      "pageId": "ranking:gasoline-consumption-quantity",
+      "title": "ガソリン消費量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "070230010",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "070230010",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "2e1db59eddde2011"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:household-food-spending",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:regional-transport",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:gasoline-consumption-quantity-vs-densely-inhabited-district",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gasoline-consumption-quantity-vs-public-assistance",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gasoline-consumption-quantity-vs-single-mother-employment",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gasoline-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:gasoline-consumption-quantity",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:household-food-spending",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:regional-energy",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:regional-transport",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "household-food-spending",
+        "regional-energy",
+        "regional-transport"
+      ]
+    },
+    {
+      "metricKey": "gasoline-sales-volume",
+      "pageId": "ranking:gasoline-sales-volume",
+      "title": "ガソリン販売量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010208",
+          "filters": {
+            "cdCat01": "#H05105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010208",
+          "cdCat01": "#H05105"
+        },
+        "derived": false,
+        "configHash": "b71152fecebd5309"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:car-ownership-household-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:energy-infrastructure-gas-electricity",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gasoline-car-society-map",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:gasoline-sales-volume",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:regional-energy",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "regional-energy"
+      ]
+    },
+    {
+      "metricKey": "gateball-croquet-court-count-private",
+      "pageId": "ranking:gateball-croquet-court-count-private",
+      "title": "ゲートボール・クロッケー場数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G320114"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G320114"
+        },
+        "derived": false,
+        "configHash": "90212d98b8310e63"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:gateball-croquet-court-count-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gateball-croquet-court-count-public",
+      "pageId": "ranking:gateball-croquet-court-count-public",
+      "title": "ゲートボール・クロッケー場数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G310214"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G310214"
+        },
+        "derived": false,
+        "configHash": "f466aa1005f1af2b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:gateball-croquet-court-count-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gdp-growth-rate-pref-h17",
+      "pageId": "ranking:gdp-growth-rate-pref-h17",
+      "title": "県内総生産額対前年増加率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C01101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C01101"
+        },
+        "derived": false,
+        "configHash": "637b20b2bc1232a5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gdp-growth-rate-pref-h17",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gdp-growth-rate-pref-h23",
+      "pageId": "ranking:gdp-growth-rate-pref-h23",
+      "title": "県内総生産額対前年増加率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C01111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C01111"
+        },
+        "derived": false,
+        "configHash": "b24e9bb92d5bf99e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gdp-growth-rate-pref-h23",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gdp-growth-rate-pref-h27",
+      "pageId": null,
+      "title": "県内総生産額対前年増加率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010203",
+          "filters": {
+            "cdCat01": "#C01121"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010203",
+          "cdCat01": "#C01121"
+        },
+        "derived": false,
+        "configHash": "27c6fce8dd30fe83"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gdp-growth-rate-pref-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gender-wage-gap",
+      "pageId": "ranking:gender-wage-gap",
+      "title": "男女間賃金格差（女性/男性）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003426933",
+          "filters": {
+            "cdTab": "10,42",
+            "cdCat02": "01",
+            "cdCat03": "01",
+            "cdCat04": "01"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003426933",
+          "cdCat02": "01",
+          "cdCat03": "01",
+          "cdCat04": "01",
+          "cdTab": "10,42"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "03"
+            ],
+            "denominatorCodes": [
+              "02"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "1fd6071a64f7c1d5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:01000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:gender-participation",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:labor-wages",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:gender-wage-gap",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:gender-participation",
+          "kind": "theme"
+        },
+        {
+          "pageId": "theme:labor-wages",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "gender-participation",
+        "labor-wages"
+      ]
+    },
+    {
+      "metricKey": "general-affairs-expense-municipal",
+      "pageId": "ranking:general-affairs-expense-municipal",
+      "title": "総務費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D320302"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020204",
+          "filters": {
+            "cdCat01": "D320302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D320302"
+        },
+        "derived": false,
+        "configHash": "ec39f161df7d74e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:general-affairs-expense-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:general-affairs-expense-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-affairs-expenses-prefecture",
+      "pageId": "ranking:general-affairs-expenses-prefecture",
+      "title": "総務費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010104",
+          "filters": {
+            "cdCat01": "D310302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010104",
+          "cdCat01": "D310302"
+        },
+        "derived": false,
+        "configHash": "d19fddf26bbe8bf1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-affairs-expenses-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-assistant-nurse-count",
+      "pageId": "ranking:general-clinic-assistant-nurse-count",
+      "title": "一般診療所准看護師数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I650120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I650120"
+        },
+        "derived": false,
+        "configHash": "1af62da5cd0c3bee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-assistant-nurse-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-bed-count-public-interest-medical-institutions",
+      "pageId": "ranking:general-clinic-bed-count-public-interest-medical-institutions",
+      "title": "一般診療所病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521202"
+        },
+        "derived": false,
+        "configHash": "7c9006070a791544"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-bed-count-public-interest-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-bed-count-public-medical-institutions",
+      "pageId": "ranking:general-clinic-bed-count-public-medical-institutions",
+      "title": "一般診療所病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I521201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I521201"
+        },
+        "derived": false,
+        "configHash": "98fdb5d438653207"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-bed-count-public-medical-institutions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count",
+      "pageId": "ranking:general-clinic-count",
+      "title": "一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I5102"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004048420",
+          "filters": {
+            "cdCat01": "1",
+            "cdCat03": "1"
+          },
+          "years": [
+            2024
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I5102"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004048420",
+                "cdCat01": "1",
+                "cdCat03": "1"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ab0013ccbe25ecaf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "general-clinic-count-per-100km2",
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:general-clinic-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:healthcare",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "product:data-p-05",
+          "kind": "product-analysis"
+        },
+        {
+          "pageId": "ranking:general-clinic-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-allergy",
+      "pageId": "ranking:general-clinic-count-allergy",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530210"
+        },
+        "derived": false,
+        "configHash": "d4c3ac7ca3b8df6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-allergy",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-anal-surgery",
+      "pageId": "ranking:general-clinic-count-anal-surgery",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530245"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530245"
+        },
+        "derived": false,
+        "configHash": "85cff83e5e0b4f41"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-anal-surgery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-anesthesiology",
+      "pageId": "ranking:general-clinic-count-anesthesiology",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530228"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530228"
+        },
+        "derived": false,
+        "configHash": "a85fa5f515be40b6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-anesthesiology",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-breast-surgery",
+      "pageId": "ranking:general-clinic-count-breast-surgery",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530244"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530244"
+        },
+        "derived": false,
+        "configHash": "3be098677f5e735c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-breast-surgery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-bronchoesophageal-surgery",
+      "pageId": "ranking:general-clinic-count-bronchoesophageal-surgery",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530235"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530235"
+        },
+        "derived": false,
+        "configHash": "cd0c5ec79d561aa0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-bronchoesophageal-surgery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-bronchoesophagology",
+      "pageId": "ranking:general-clinic-count-bronchoesophagology",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530221"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530221"
+        },
+        "derived": false,
+        "configHash": "57577884c733561f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-bronchoesophagology",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-cardiology",
+      "pageId": "ranking:general-clinic-count-cardiology",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530204"
+        },
+        "derived": false,
+        "configHash": "4176ea7bd5d1a5f0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-cardiology",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "general-clinic-count-cardiovascular-medicine",
+      "pageId": "ranking:general-clinic-count-cardiovascular-medicine",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530234"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530234"
+        },
+        "derived": false,
+        "configHash": "a8f9759e3c6a7d35"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-cardiovascular-medicine",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-clinic-count-cardiovascular-surgery",
       "pageId": "ranking:general-clinic-count-cardiovascular-surgery",
       "title": "診療科目別一般診療所数",
@@ -1864,6 +6538,30 @@
       "themes": []
     },
     {
+      "metricKey": "general-clinic-sunday-hours-registered-per-100k",
+      "pageId": null,
+      "title": "日曜の診療時間を登録した一般診療所数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mhlw.go.jp/content/11121000/02-2_clinic_speciality_hours_20260601.csv.zip"
+        },
+        "fetcherKey": "manual",
+        "configHash": "c3f8e6045a0f564f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-sunday-hours-registered-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-dining-out-group-consumption-expenditure",
       "pageId": "ranking:general-dining-out-group-consumption-expenditure",
       "title": "一般外食消費支出額",
@@ -3317,1837 +8015,6 @@
       "consumers": [
         {
           "pageId": "ranking:general-hospital-count-allergy",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-anal-surgery",
-      "pageId": "ranking:general-hospital-count-anal-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530147"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530147"
-        },
-        "derived": false,
-        "configHash": "b7472c7f0c613854"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-anal-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-anesthesiology",
-      "pageId": "ranking:general-hospital-count-anesthesiology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530132"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530132"
-        },
-        "derived": false,
-        "configHash": "7257bf7fcc73c9b0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-anesthesiology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-breast-surgery",
-      "pageId": "ranking:general-hospital-count-breast-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530146"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530146"
-        },
-        "derived": false,
-        "configHash": "7bc03456a1540e51"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-breast-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-bronchoesophageal-surgery",
-      "pageId": "ranking:general-hospital-count-bronchoesophageal-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530139"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530139"
-        },
-        "derived": false,
-        "configHash": "d8d20b7426496637"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-bronchoesophageal-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-bronchoesophagology",
-      "pageId": "ranking:general-hospital-count-bronchoesophagology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530125"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530125"
-        },
-        "derived": false,
-        "configHash": "87023b4f5079f710"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-bronchoesophagology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-cardiology",
-      "pageId": "ranking:general-hospital-count-cardiology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530104"
-        },
-        "derived": false,
-        "configHash": "7a42d1a088fa2c3b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-cardiology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-cardiovascular-medicine",
-      "pageId": "ranking:general-hospital-count-cardiovascular-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530138"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530138"
-        },
-        "derived": false,
-        "configHash": "9d7c180de82c5f4a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-cardiovascular-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-cardiovascular-surgery",
-      "pageId": "ranking:general-hospital-count-cardiovascular-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530118"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530118"
-        },
-        "derived": false,
-        "configHash": "7a1ebddf0aa8c8ac"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-cardiovascular-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-clinical-laboratory",
-      "pageId": "ranking:general-hospital-count-clinical-laboratory",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530149"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530149"
-        },
-        "derived": false,
-        "configHash": "76fd5c69365fbc2e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-clinical-laboratory",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-cosmetic-surgery",
-      "pageId": "ranking:general-hospital-count-cosmetic-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530115"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530115"
-        },
-        "derived": false,
-        "configHash": "dcd2f19aae5f6da1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-cosmetic-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-dentistry",
-      "pageId": "ranking:general-hospital-count-dentistry",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530133"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530133"
-        },
-        "derived": false,
-        "configHash": "36d0c75646ba1f2d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-dentistry",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-dermatology",
-      "pageId": "ranking:general-hospital-count-dermatology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530126"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530126"
-        },
-        "derived": false,
-        "configHash": "043a05fc475bf647"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-dermatology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-diabetes-metabolic-medicine",
-      "pageId": "ranking:general-hospital-count-diabetes-metabolic-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530143"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530143"
-        },
-        "derived": false,
-        "configHash": "b5dcb0fb4c3fed60"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-diabetes-metabolic-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-emergency-medicine",
-      "pageId": "ranking:general-hospital-count-emergency-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530150"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530150"
-        },
-        "derived": false,
-        "configHash": "266af36b8f6316d8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-emergency-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-gastroenterological-medicine",
-      "pageId": "ranking:general-hospital-count-gastroenterological-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530140"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530140"
-        },
-        "derived": false,
-        "configHash": "5e49e088fcee6213"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-gastroenterological-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-gastroenterological-surgery",
-      "pageId": "ranking:general-hospital-count-gastroenterological-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530141"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530141"
-        },
-        "derived": false,
-        "configHash": "2fcbf3c1217da9a6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-gastroenterological-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-gastroenterology",
-      "pageId": "ranking:general-hospital-count-gastroenterology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530103"
-        },
-        "derived": false,
-        "configHash": "647b5417ef88d58c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-gastroenterology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-gynecology",
-      "pageId": "ranking:general-hospital-count-gynecology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530122"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530122"
-        },
-        "derived": false,
-        "configHash": "a1c252d8a0dcee0b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-gynecology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-hematology",
-      "pageId": "ranking:general-hospital-count-hematology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530144"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530144"
-        },
-        "derived": false,
-        "configHash": "284bbd6c13ff42e7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-hematology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-infectious-disease-medicine",
-      "pageId": "ranking:general-hospital-count-infectious-disease-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530145"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530145"
-        },
-        "derived": false,
-        "configHash": "cf961ba54865bc5a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-infectious-disease-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-internal-medicine",
-      "pageId": "ranking:general-hospital-count-internal-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530101"
-        },
-        "derived": false,
-        "configHash": "c994ec7dea6796b2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-internal-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-nephrology",
-      "pageId": "ranking:general-hospital-count-nephrology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530142"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530142"
-        },
-        "derived": false,
-        "configHash": "b72e321233a37e3d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-nephrology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-neurological-medicine",
-      "pageId": "ranking:general-hospital-count-neurological-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530108"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530108"
-        },
-        "derived": false,
-        "configHash": "3050d3dca3260e07"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-neurological-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-neurology",
-      "pageId": "ranking:general-hospital-count-neurology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530107"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530107"
-        },
-        "derived": false,
-        "configHash": "4f8c5e13c9705528"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-neurology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-neurosurgery",
-      "pageId": "ranking:general-hospital-count-neurosurgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530116"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530116"
-        },
-        "derived": false,
-        "configHash": "1dd617c96054918a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-neurosurgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-obstetrics",
-      "pageId": "ranking:general-hospital-count-obstetrics",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530121"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530121"
-        },
-        "derived": false,
-        "configHash": "4eac0dcb003ff634"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-obstetrics",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-obstetrics-gynecology",
-      "pageId": "ranking:general-hospital-count-obstetrics-gynecology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530120"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530120"
-        },
-        "derived": false,
-        "configHash": "48a8f7a2fe30eca5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-obstetrics-gynecology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-ophthalmology",
-      "pageId": "ranking:general-hospital-count-ophthalmology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530123"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530123"
-        },
-        "derived": false,
-        "configHash": "9eb342116130e02a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-ophthalmology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-oral-surgery",
-      "pageId": "ranking:general-hospital-count-oral-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530136"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530136"
-        },
-        "derived": false,
-        "configHash": "70ed43fbd39ab9ec"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-oral-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-orthodontics",
-      "pageId": "ranking:general-hospital-count-orthodontics",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530134"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530134"
-        },
-        "derived": false,
-        "configHash": "eadc86c113b1fa9e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-orthodontics",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-orthopedics",
-      "pageId": "ranking:general-hospital-count-orthopedics",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530113"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530113"
-        },
-        "derived": false,
-        "configHash": "d3e4af548aa353e7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-orthopedics",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-otolaryngology",
-      "pageId": "ranking:general-hospital-count-otolaryngology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530124"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530124"
-        },
-        "derived": false,
-        "configHash": "2654d0667e0562f1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-otolaryngology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-pathology",
-      "pageId": "ranking:general-hospital-count-pathology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530148"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530148"
-        },
-        "derived": false,
-        "configHash": "f39cb0f088a4b35b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-pathology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-pediatric-dentistry",
-      "pageId": "ranking:general-hospital-count-pediatric-dentistry",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530135"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530135"
-        },
-        "derived": false,
-        "configHash": "195a7388a6b3f56b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-pediatric-dentistry",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-pediatric-surgery",
-      "pageId": "ranking:general-hospital-count-pediatric-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530119"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530119"
-        },
-        "derived": false,
-        "configHash": "c9c0ef36aa478f3d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-pediatric-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-pediatrics",
-      "pageId": "ranking:general-hospital-count-pediatrics",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530105"
-        },
-        "derived": false,
-        "configHash": "0de5a51996eb330e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-pediatrics",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-per-100k",
-      "pageId": null,
-      "title": "一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I0910103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I0910103"
-        },
-        "derived": false,
-        "configHash": "d7f892596eeb8a82"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:healthcare",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area:01000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:02000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:03000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:04000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:05000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:06000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:07000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:08000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:09000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:10000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:11000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:12000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:13000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:14000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:15000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:16000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:17000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:18000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:19000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:20000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:21000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:22000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:23000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:24000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:25000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:26000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:27000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:28000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:29000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:30000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:31000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:32000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:33000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:34000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:35000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:36000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:37000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:38000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:39000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:40000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:41000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:42000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:43000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:44000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:45000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:46000",
-          "kind": "area"
-        },
-        {
-          "pageId": "area:47000",
-          "kind": "area"
-        },
-        {
-          "pageId": "blog:fewest-hospitals-prefecture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:livable-prefecture-composite-ranking",
-          "kind": "blog"
-        },
-        {
-          "pageId": "municipality-ranking:general-hospital-count-per-100k",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:general-hospital-count-per-100k",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:healthcare",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "healthcare"
-      ]
-    },
-    {
-      "metricKey": "general-hospital-count-per-100km2",
-      "pageId": null,
-      "title": "一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I0950102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I0950102"
-        },
-        "derived": false,
-        "configHash": "ad2759b4d615474f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:general-hospital-count-per-100km2",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:healthcare",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:general-hospital-count-per-100km2",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-plastic-surgery",
-      "pageId": "ranking:general-hospital-count-plastic-surgery",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530114"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530114"
-        },
-        "derived": false,
-        "configHash": "5a212203d59bdc60"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-plastic-surgery",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-proctology",
-      "pageId": "ranking:general-hospital-count-proctology",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530129"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530129"
-        },
-        "derived": false,
-        "configHash": "1c24f4b30f23fe1c"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-proctology",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-psychiatry",
-      "pageId": "ranking:general-hospital-count-psychiatry",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530106"
-        },
-        "derived": false,
-        "configHash": "2db8abaa3d5c258d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-psychiatry",
           "kind": "ranking"
         }
       ],

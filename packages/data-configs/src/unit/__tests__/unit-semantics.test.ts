@@ -42,6 +42,10 @@ describe("parseUnit — 金額族", () => {
     expect(parseUnit("兆円")).toMatchObject({ dimension: "currency", scaleExponent: 12 });
   });
 
+  it("e-Stat の「100万円」は百万円と同じ大きさで読む (万円 = 10^4 にも、解釈不能にもならない)", () => {
+    expect(parseUnit("100万円")).toMatchObject({ dimension: "currency", scaleExponent: 6 });
+  });
+
   it("長い接頭辞を先に見る (百万円 が 万円 にならない)", () => {
     expect(parseUnit("百万円").scaleExponent).toBe(6);
     expect(parseUnit("十万円").scaleExponent).toBe(5);

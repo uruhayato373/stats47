@@ -67,7 +67,7 @@ done
 # ---- guards ------------------------------------------------------------------
 [[ "$LIMIT" =~ ^[0-9]+$ ]] && [ "$LIMIT" -ge 1 ] && [ "$LIMIT" -le 35 ] \
   || die "--limit は 1〜35 (publish の MAX_PUBLISH=40 未満で 1 push = 1 commit に収める)"
-[[ "$CONCURRENCY" =~ ^[1-3]$ ]] || die "--concurrency は 1〜3 (claude CLI プロセスを並列 spawn するため上限を置く)"
+[[ "$CONCURRENCY" =~ ^[1-8]$ ]] || die "--concurrency は 1〜8 (claude CLI プロセスを並列 spawn するため上限を置く)"
 [[ "$RETRIES" =~ ^[0-3]$ ]] || die "--retries は 0〜3"
 case "$MODEL" in claude-haiku|claude-sonnet|claude-opus) ;; *) die "--model は claude-haiku|claude-sonnet|claude-opus" ;; esac
 case "$CRITIC" in claude-haiku|claude-sonnet|claude-opus|none) ;; *) die "--critic は claude-haiku|claude-sonnet|claude-opus|none" ;; esac

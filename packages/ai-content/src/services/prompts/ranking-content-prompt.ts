@@ -4,7 +4,7 @@ import { REGIONS, fetchPrefectures } from "@stats47/area";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import { formatRankingValue, type RankingValueDisplay } from "@stats47/ranking";
 
-import { buildRegionRankText } from "./region-rank-text";
+import { buildRegionAverageText, buildRegionRankText } from "./region-rank-text";
 
 export interface RankingContentInput {
   rankingName: string;
@@ -53,7 +53,26 @@ export function buildIndicatorFacts(input: RankingContentInput): string {
   }
   // 割合どうしの差は「%」でなく「ポイント」で書く
   lines.push(`- 1位と最下位の差: ${shown(input.max - input.min).replace(/[%％]$/, "ポイント")}`);
+  // 構成比は計算を禁じているので渡す。渡さないと「割合は本データだけでは示せません」と断りを書いた (2026-12-24)
+  const values = input.allPrefectures.map((r) => r.value);
+  const total = values.reduce((sum, v) => sum + v, 0);
+  if (values.length > 5 && input.min >= 0 && total > 0 && !/[%％]|当たり|あたり|平均|指数/.test(`${input.unit}${input.rankingName}${input.scope ?? ""}`)) {
+    const top5 = [...values].sort((a, b) => b - a).slice(0, 5).reduce((sum, v) => sum + v, 0);
+    lines.push(`- 値の大きい5都道府県の合計が全体に占める割合: 約${((top5 / total) * 100).toFixed(1)}%（件数・人数・総額のように、足して意味がある指標でだけ使う）`);
+  }
+  const regions = buildRegionAverageText(input.allPrefectures, input.average);
+  if (regions) {
+    const label = input.averageLabel ?? `${input.totalCount}都道府県の単純平均`;
+    lines.push(`- 地方ごとの「${label}」との上下（県名の後の数は件数）:\n${regions}`);
+  }
   return lines.join("\n");
+}
+
+/** 比較の基準値の書き方。件数・人数のように観測値がすべて整数の指標は、平均も整数に丸めて「約」を付ける */
+export function formatAverage(input: RankingContentInput): string {
+  const counts = !input.display && input.average >= 10 && input.allPrefectures.every((r) => Number.isInteger(r.value));
+  if (!counts || Number.isInteger(input.average)) return formatInputValue(input.average, input.unit, input.display);
+  return `約${formatInputValue(Math.round(input.average), input.unit)}`;
 }
 
 /** 値に単位を付けて書く。表示単位がある指標は、画面の表と同じ単位と小数桁で書く */
@@ -157,7 +176,7 @@ ${options.extraContext}
 ${buildIndicatorFacts(input)}
 - 単位: ${unit}
 - 年: ${input.yearName}
-- ${averageLabel}: ${shown(input.average)}（この値を「全国平均」と呼ばない。必ず「${averageLabel}」と書く）
+- ${averageLabel}: ${formatAverage(input)}（この値を「全国平均」と呼ばない。必ず「${averageLabel}」と書く）
 - 最大値: ${shown(input.max)}
 - 最小値: ${shown(input.min)}
 - 平均を上回る数: ${aboveAverage}${aboveCounter} / 平均を下回る数: ${belowAverage}${belowCounter}（平均と同値は含めない。上回る数と下回る数の合計が ${input.allPrefectures.length} に満たないときだけ同値の県がある。満ちているなら、丸めた平均と見た目が同じ県も上回るか下回るかのどちらかなので「平均と同じ」と書かない。FAQ ではこの数と数え方をそのまま「${aboveAverage}${aboveCounter}」「${belowAverage}${belowCounter}」と書き、自分で数え直さない）
@@ -213,6 +232,11 @@ ${regionMapText}${regionRankSection}
 - 7地方区分ごとに \`## 北海道・東北\`, \`## 関東\`, \`## 中部\`, \`## 近畿\`, \`## 中国\`, \`## 四国\`, \`## 九州・沖縄\` の見出しで始める
 - **個別の都道府県名・数値・順位を網羅的に列挙しない**。数値はチャートやテーブルで確認できるため、テキストでは地方ごとの「傾向」「パターン」「特徴」を述べる
 - 具体的な数値を引用するのは、傾向を裏付ける代表例として1地方あたり最大1県に留める。2県以上の数値を並べない
+- 地方の中の県を平均と比べるときは、上の「地方ごとの平均との上下」の表のとおりに書く。全部が下回る地方を「下回る県が多い」と書かず「すべて下回ります」と書く。上回る県と下回る県が同数か、少ない側なのに「多い」「目立つ」と書かない。1県だけのときは「○○県だけ」と書く
+- 「他地方より高い」「7地方で最も多い」のように地方どうしを比べる文を書かない（比べる値を渡していない）。「20位台から30位台に集まる」のように順位の範囲で県をまとめる文も書かない。全国の順位は1県ずつ書く
+- 上回る県と下回る県の数を数えるだけの文を、すべての地方の書き出しにしない。どの県が離れているか、上と下がどう分かれているかを読み解く
+- 「上半分」「下半分」「真ん中」は地方の中の位置を表す言葉なので、必ず「地方内で」を付ける。全国での位置は順位で書く
+- 県を太平洋側・日本海側・瀬戸内海側・内陸に分けて差を述べるのは、該当する県のすべてで成り立つときだけにする
 - 地方内での上位・下位の偏り、${averageLabel}との乖離、隣接地方との対比など「分析的な視点」を提供する
 - 都道府県を列挙する箇条書き風の文体にしない。地方全体の傾向→代表例1県という流れで書く
 - 各地方100〜150字。全体で700〜1000字程度
@@ -233,6 +257,7 @@ ${regionMapText}${regionRankSection}
 - 最初の項目で、この指標が何を数えた値かを1文で書く（限定と定義から書き、データに無い説明は足さない）
 - 数が大きいことを良い・悪いと読ませない。比率の指標は、高いことが何を表すかを定義の範囲で書く
 - 「提供データ」「計算済みの値」「指標の限定」など、この指示の中の言葉を本文に書かない
+- 「本データだけでは示せません」「割合は分かりません」のような、書けないことの断りを書かない
 - 上位5都道府県の割合は、値を示せるときだけ書く。「大きな割合を占める」とだけ書かない
 - 一度読んで意味が通る文だけを書く。同じ文の中で主語と述語が食い違う文や、「平均には届いていないが最下位」のように前後がつながらない対比は書かない
 

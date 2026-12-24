@@ -2,6 +2,1123 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employed-persons-male-age-50-54",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F210801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F210801"
+        },
+        "derived": false,
+        "configHash": "abff29b531b40a32"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-50-54",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-55-59",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F210901"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F210901"
+        },
+        "derived": false,
+        "configHash": "9bdda8f4a5dd28df"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-55-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-60-64",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211001"
+        },
+        "derived": false,
+        "configHash": "9842c78e1765972d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-60-64",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-65-69",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211101"
+        },
+        "derived": false,
+        "configHash": "3d26813f8a3ffe24"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-65-69",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-65plus",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211601"
+        },
+        "derived": false,
+        "configHash": "e76325cc82dbd6ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-70-74",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211201"
+        },
+        "derived": false,
+        "configHash": "8b7922e050949d33"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-70-74",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-75-79",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211301"
+        },
+        "derived": false,
+        "configHash": "4b26ce413acf19a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-75-79",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-80-84",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211401"
+        },
+        "derived": false,
+        "configHash": "2fa1aaea0415e119"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-80-84",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-male-age-85plus",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F211501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F211501"
+        },
+        "derived": false,
+        "configHash": "6a97743b35355b10"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-male-age-85plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-manufacturing-from2010",
+      "pageId": "ranking:employed-persons-manufacturing-from2010",
+      "title": "就業者数（製造業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2338"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2338"
+        },
+        "derived": false,
+        "configHash": "d336a9e735fa0b58"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-manufacturing-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-manufacturing-upto2005",
+      "pageId": "ranking:employed-persons-manufacturing-upto2005",
+      "title": "就業者数（製造業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2320"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2320"
+        },
+        "derived": false,
+        "configHash": "77549ad4c137e6ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-manufacturing-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-medical-welfare-from2010",
+      "pageId": "ranking:employed-persons-medical-welfare-from2010",
+      "title": "就業者数（医療、福祉）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2349"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2349"
+        },
+        "derived": false,
+        "configHash": "3c33e507f660e5cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-medical-welfare-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-medical-welfare-upto2005",
+      "pageId": "ranking:employed-persons-medical-welfare-upto2005",
+      "title": "就業者数（医療、福祉）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2328"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2328"
+        },
+        "derived": false,
+        "configHash": "cc4ef61c268f19c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-medical-welfare-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-mining-quarrying-from2010",
+      "pageId": "ranking:employed-persons-mining-quarrying-from2010",
+      "title": "就業者数（鉱業、採石業、砂利採取業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2336"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2336"
+        },
+        "derived": false,
+        "configHash": "137f9a1dfe13c0a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-mining-quarrying-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-mining-upto2005",
+      "pageId": "ranking:employed-persons-mining-upto2005",
+      "title": "就業者数（鉱業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2318"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2318"
+        },
+        "derived": false,
+        "configHash": "344cf58d98e0a206"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-mining-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-on-leave",
+      "pageId": "ranking:employed-persons-on-leave",
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1106"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1106"
+        },
+        "derived": false,
+        "configHash": "0bbd1447d1445808"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:employed-persons-on-leave",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-wages",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:employed-persons-on-leave",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-public-administration-from2010",
+      "pageId": "ranking:employed-persons-public-administration-from2010",
+      "title": "就業者数（公務（他に分類されるものを除く））",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2352"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2352"
+        },
+        "derived": false,
+        "configHash": "ca551d4f9ad6707c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-public-administration-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-public-administration-upto2005",
+      "pageId": "ranking:employed-persons-public-administration-upto2005",
+      "title": "就業者数（公務（他に分類されない））",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2332"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2332"
+        },
+        "derived": false,
+        "configHash": "b3985031fccffec6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-public-administration-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-real-estate-leasing-from2010",
+      "pageId": "ranking:employed-persons-real-estate-leasing-from2010",
+      "title": "就業者数（不動産業、物品賃貸業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2344"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2344"
+        },
+        "derived": false,
+        "configHash": "fd99a932b4ae5a2d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-real-estate-leasing-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-real-estate-upto2005",
+      "pageId": "ranking:employed-persons-real-estate-upto2005",
+      "title": "就業者数（不動産業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2326"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2326"
+        },
+        "derived": false,
+        "configHash": "178d4406905b5f09"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-real-estate-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-scientific-research-professional-from2010",
+      "pageId": "ranking:employed-persons-scientific-research-professional-from2010",
+      "title": "就業者数（学術研究、専門・技術サービス業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2345"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2345"
+        },
+        "derived": false,
+        "configHash": "d5d5339b047de818"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-scientific-research-professional-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-services-nec-from2010",
+      "pageId": "ranking:employed-persons-services-nec-from2010",
+      "title": "就業者数（サービス業（他に分類されないもの））",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2351"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2351"
+        },
+        "derived": false,
+        "configHash": "b0f26128f3f67993"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-services-nec-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-services-nec-upto2005",
+      "pageId": "ranking:employed-persons-services-nec-upto2005",
+      "title": "就業者数（サービス業（他に分類されない））",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2331"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2331"
+        },
+        "derived": false,
+        "configHash": "016cc55690b6eb45"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-services-nec-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-services-upto2005",
+      "pageId": "ranking:employed-persons-services-upto2005",
+      "title": "就業者数（サービス事業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2330"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2330"
+        },
+        "derived": false,
+        "configHash": "9882f09f975605f0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-services-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-transport-postal-from2010",
+      "pageId": "ranking:employed-persons-transport-postal-from2010",
+      "title": "就業者数（運輸業、郵便業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2341"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2341"
+        },
+        "derived": false,
+        "configHash": "8a96853f804d7464"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-transport-postal-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-transport-upto2005",
+      "pageId": "ranking:employed-persons-transport-upto2005",
+      "title": "就業者数（運輸業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2323"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2323"
+        },
+        "derived": false,
+        "configHash": "7ab1c96bac0afa8c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-transport-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-unclassifiable-from2010",
+      "pageId": "ranking:employed-persons-unclassifiable-from2010",
+      "title": "就業者数（分類不能の産業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2353"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2353"
+        },
+        "derived": false,
+        "configHash": "5c7cb106d356a14d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-unclassifiable-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-unclassifiable-upto2005",
+      "pageId": "ranking:employed-persons-unclassifiable-upto2005",
+      "title": "就業者数（分類不能の産業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2333"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2333"
+        },
+        "derived": false,
+        "configHash": "116f16f850d0245b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-unclassifiable-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-utilities-from2010",
+      "pageId": "ranking:employed-persons-utilities-from2010",
+      "title": "就業者数（電気・ガス・熱供給・水道業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2339"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2339"
+        },
+        "derived": false,
+        "configHash": "73ed30be23a3618d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-utilities-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-utilities-upto2005",
+      "pageId": "ranking:employed-persons-utilities-upto2005",
+      "title": "就業者数（電気・ガス・熱供給・水道業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2321"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2321"
+        },
+        "derived": false,
+        "configHash": "7b55a34d5afd540e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-utilities-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-while-studying",
+      "pageId": "ranking:employed-persons-while-studying",
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F1105"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020206",
+          "filters": {
+            "cdCat01": "F1105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F1105"
+        },
+        "derived": false,
+        "configHash": "2f0b3360a1f6c24b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:employed-persons-while-studying",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:labor-wages",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:employed-persons-while-studying",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-wholesale-retail-from2010",
+      "pageId": "ranking:employed-persons-wholesale-retail-from2010",
+      "title": "就業者数（卸売業、小売業）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2342"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2342"
+        },
+        "derived": false,
+        "configHash": "6407ea18ae8f230b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-wholesale-retail-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-wholesale-retail-upto2005",
       "pageId": "ranking:employed-persons-wholesale-retail-upto2005",
       "title": "就業者数（卸売・小売業）",
@@ -2378,6 +3495,30 @@
       "themes": []
     },
     {
+      "metricKey": "employees-pension-average-monthly-amount",
+      "pageId": null,
+      "title": "厚生年金の平均受給月額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040530202"
+        },
+        "fetcherKey": "manual",
+        "configHash": "f3354cb4a046470f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-pension-average-monthly-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employees-pension-beneficiary-count",
       "pageId": "ranking:employees-pension-beneficiary-count",
       "title": "厚生年金保険受給権者数",
@@ -3087,2411 +4228,6 @@
         }
       ],
       "themes": []
-    },
-    {
-      "metricKey": "employees-public-administration-other",
-      "pageId": "ranking:employees-public-administration-other",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220725"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220725"
-        },
-        "derived": false,
-        "configHash": "8be031b53d30a79a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-public-administration-other",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-public-administration-other",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-real-estate-leasing",
-      "pageId": "ranking:employees-real-estate-leasing",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220717"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220717"
-        },
-        "derived": false,
-        "configHash": "3215a60e97f51f41"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-real-estate-leasing",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-real-estate-leasing",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-retail",
-      "pageId": "ranking:employees-retail",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220715"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220715"
-        },
-        "derived": false,
-        "configHash": "47e65904f39b6a2f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-retail",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-retail",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-temporary-employment",
-      "pageId": "ranking:employees-temporary-employment",
-      "title": "雇用者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2408"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2408"
-        },
-        "derived": false,
-        "configHash": "b440a6a91d366076"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employees-temporary-employment",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-transport-postal",
-      "pageId": "ranking:employees-transport-postal",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220712"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220712"
-        },
-        "derived": false,
-        "configHash": "557f65b773aba7ec"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-transport-postal",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-transport-postal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-weekly-hours-60plus-count",
-      "pageId": "ranking:employees-weekly-hours-60plus-count",
-      "title": "週60時間以上就業する雇用者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004008493",
-          "filters": {
-            "cdTab": "001-2022",
-            "cdCat01": "0",
-            "cdCat03": "0",
-            "cdCat04": "22"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004008493",
-          "cdCat01": "0",
-          "cdCat03": "0",
-          "cdCat04": "22",
-          "cdTab": "001-2022"
-        },
-        "ops": {
-          "axisSum": {
-            "axis": "cat02",
-            "codes": [
-              "211",
-              "212",
-              "213",
-              "214",
-              "311",
-              "312",
-              "313",
-              "314",
-              "411",
-              "412",
-              "413",
-              "414"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "16616ed067e8a8fb"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:employees-weekly-hours-60plus-count",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:labor-mobility",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "labor-mobility"
-      ]
-    },
-    {
-      "metricKey": "employees-weekly-hours-60plus-rate",
-      "pageId": "ranking:employees-weekly-hours-60plus-rate",
-      "title": "週60時間以上就業する雇用者割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004008493",
-          "filters": {
-            "cdTab": "001-2022",
-            "cdCat01": "0",
-            "cdCat03": "0",
-            "cdCat04": "22"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0004008493",
-          "cdCat01": "0",
-          "cdCat03": "0",
-          "cdCat04": "22",
-          "cdTab": "001-2022"
-        },
-        "ops": {
-          "axisRatio": {
-            "axis": "cat02",
-            "numeratorCodes": [
-              "211",
-              "212",
-              "213",
-              "214",
-              "311",
-              "312",
-              "313",
-              "314",
-              "411",
-              "412",
-              "413",
-              "414"
-            ],
-            "denominatorCodes": [
-              "2",
-              "3",
-              "4"
-            ]
-          }
-        },
-        "derived": true,
-        "configHash": "582e2de0426da4a3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:01000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:daily-time-use",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:labor-mobility",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:employees-weekly-hours-60plus-rate",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:daily-time-use",
-          "kind": "theme"
-        },
-        {
-          "pageId": "theme:labor-mobility",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "daily-time-use",
-        "labor-mobility"
-      ]
-    },
-    {
-      "metricKey": "employees-wholesale",
-      "pageId": "ranking:employees-wholesale",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220714"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220714"
-        },
-        "derived": false,
-        "configHash": "e0a3a9b937929b0e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-wholesale",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-wholesale",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employees-wholesale-retail",
-      "pageId": "ranking:employees-wholesale-retail",
-      "title": "従業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010103",
-          "filters": {
-            "cdCat01": "C220713"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010103",
-          "cdCat01": "C220713"
-        },
-        "derived": false,
-        "configHash": "9da164aa69385cb5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employees-wholesale-retail",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employees-wholesale-retail",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employer-housing-floor-area-starts",
-      "pageId": "ranking:employer-housing-floor-area-starts",
-      "title": "着工新設給与住宅床面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H2604"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H2604"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H2604"
-        },
-        "derived": false,
-        "configHash": "0a35a0935f8f3e14"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employer-housing-floor-area-starts",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:employer-housing-floor-area-starts",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employer-housing-starts",
-      "pageId": "ranking:employer-housing-starts",
-      "title": "着工新設給与住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1804"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1804"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1804"
-        },
-        "derived": false,
-        "configHash": "4e32fcc840d9db73"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employer-housing-starts",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:employer-housing-starts",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employer-provided-dwellings",
-      "pageId": "ranking:employer-provided-dwellings",
-      "title": "給与住宅数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1323"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020208",
-          "filters": {
-            "cdCat01": "H1323"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1323"
-        },
-        "derived": false,
-        "configHash": "fa3cc99edb8f3e25"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employer-provided-dwellings",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:employer-provided-dwellings",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employers-with-employees",
-      "pageId": "ranking:employers-with-employees",
-      "title": "雇人のある業主数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2403"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020206",
-          "filters": {
-            "cdCat01": "F2403"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2403"
-        },
-        "derived": false,
-        "configHash": "e16548064a0b34d9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employers-with-employees",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-wages",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:employers-with-employees",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-income-annual-income",
-      "pageId": "ranking:employment-income-annual-income",
-      "title": "勤め先収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L7611"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L7611"
-        },
-        "derived": false,
-        "configHash": "38b80c696359408e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-income-annual-income",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employment-income-annual-income",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-income-worker-households",
-      "pageId": "ranking:employment-income-worker-households",
-      "title": "勤め先収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L711101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L711101"
-        },
-        "derived": false,
-        "configHash": "648e040314b9a010"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-income-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employment-income-worker-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-income-worker-households-kakei",
-      "pageId": "ranking:employment-income-worker-households-kakei",
-      "title": "勤め先収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L311101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L311101"
-        },
-        "derived": false,
-        "configHash": "4dc7f867b6dbcca4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-income-worker-households-kakei",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employment-income-worker-households-kakei",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-income-worker-households-national-survey",
-      "pageId": "ranking:employment-income-worker-households-national-survey",
-      "title": "勤め先収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L411101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L411101"
-        },
-        "derived": false,
-        "configHash": "950560c6fd37d015"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employment-income-worker-households-national-survey",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:employment-income-worker-households-national-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-basic-allowance-amount",
-      "pageId": "ranking:employment-insurance-basic-allowance-amount",
-      "title": "雇用保険基本手当支給額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6104"
-        },
-        "derived": false,
-        "configHash": "1ebeffd78c5a9ea8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-basic-allowance-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-basic-allowance-eligibility-decisions",
-      "pageId": "ranking:employment-insurance-basic-allowance-eligibility-decisions",
-      "title": "雇用保険基本手当受給資格決定件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6106"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6106"
-        },
-        "derived": false,
-        "configHash": "9eacf6d96ecb1ee2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-basic-allowance-eligibility-decisions",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-basic-allowance-first-time-recipients",
-      "pageId": "ranking:employment-insurance-basic-allowance-first-time-recipients",
-      "title": "雇用保険基本手当初回受給者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6107"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6107"
-        },
-        "derived": false,
-        "configHash": "109ece8ce6c669c7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-basic-allowance-first-time-recipients",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-basic-allowance-recipients",
-      "pageId": "ranking:employment-insurance-basic-allowance-recipients",
-      "title": "雇用保険基本手当受給者実人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6105"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6105"
-        },
-        "derived": false,
-        "configHash": "978eeeea84020e5d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-basic-allowance-recipients",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-basic-benefit-average",
-      "pageId": "ranking:employment-insurance-basic-benefit-average",
-      "title": "雇用保険基本手当平均支給額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F07102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F07102"
-        },
-        "derived": false,
-        "configHash": "1d8b89f3b8df52f0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-basic-benefit-average",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-covered-establishment-count",
-      "pageId": "ranking:employment-insurance-covered-establishment-count",
-      "title": "雇用保険適用事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6101"
-        },
-        "derived": false,
-        "configHash": "1a730d4ed01108e9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-covered-establishment-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-daily-basic-benefit-average",
-      "pageId": "ranking:employment-insurance-daily-basic-benefit-average",
-      "title": "雇用保険（日雇）基本手当平均支給額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F07202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F07202"
-        },
-        "derived": false,
-        "configHash": "6fca5208761d720b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-daily-basic-benefit-average",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-daily-receipt-rate",
-      "pageId": "ranking:employment-insurance-daily-receipt-rate",
-      "title": "雇用保険（日雇）受給率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F07201"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F07201"
-        },
-        "derived": false,
-        "configHash": "a0e5e81b5baa85b8"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-daily-receipt-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-daily-worker-benefit-amount",
-      "pageId": "ranking:employment-insurance-daily-worker-benefit-amount",
-      "title": "雇用保険（日雇）給付支給額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6111"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6111"
-        },
-        "derived": false,
-        "configHash": "321d7929d7cb90a6"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-daily-worker-benefit-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-daily-worker-insured-count",
-      "pageId": "ranking:employment-insurance-daily-worker-insured-count",
-      "title": "雇用保険（日雇）労働被保険者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6109"
-        },
-        "derived": false,
-        "configHash": "6f1c9116902baef1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-daily-worker-insured-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-daily-worker-recipients",
-      "pageId": "ranking:employment-insurance-daily-worker-recipients",
-      "title": "雇用保険（日雇）受給者実人員",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6110"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6110"
-        },
-        "derived": false,
-        "configHash": "92d49f9ccc60261f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-daily-worker-recipients",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-insured-count",
-      "pageId": "ranking:employment-insurance-insured-count",
-      "title": "雇用保険被保険者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6102"
-        },
-        "derived": false,
-        "configHash": "66d84e1da15ccebe"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-insured-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-job-seeker-benefit-amount",
-      "pageId": "ranking:employment-insurance-job-seeker-benefit-amount",
-      "title": "雇用保険求職者給付支給額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J6103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J6103"
-        },
-        "derived": false,
-        "configHash": "6603ca40645a9133"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-job-seeker-benefit-amount",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-insurance-receipt-rate",
-      "pageId": "ranking:employment-insurance-receipt-rate",
-      "title": "雇用保険受給率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F07101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F07101"
-        },
-        "derived": false,
-        "configHash": "2d39a08039572eb3"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employment-insurance-receipt-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employment-location-quotient-health-welfare",
-      "pageId": "ranking:employment-location-quotient-health-welfare",
-      "title": "医療・福祉の従業者特化係数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004005665"
-        },
-        "fetcherKey": "manual",
-        "configHash": "8a4c2b8d85759b74"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:employment-location-quotient-health-welfare",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:local-economy",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "local-economy"
-      ]
-    },
-    {
-      "metricKey": "employment-location-quotient-information-communication",
-      "pageId": "ranking:employment-location-quotient-information-communication",
-      "title": "情報通信業の従業者特化係数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/dbview?sid=0004005665"
-        },
-        "fetcherKey": "manual",
-        "configHash": "8a4c2b8d85759b74"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:01000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:information-industry",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:local-economy",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:employment-location-quotient-information-communication",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:information-industry",
-          "kind": "theme"
-        },
-        {
-          "pageId": "theme:local-economy",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "information-industry",
-        "local-economy"
-      ]
     }
   ]
 }

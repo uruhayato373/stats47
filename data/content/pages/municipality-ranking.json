@@ -634,6 +634,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:commute-60min-plus-main-household-ratio",
+      "kind": "municipality-ranking",
+      "key": "commute-60min-plus-main-household-ratio",
+      "title": "通勤時間が1時間以上の世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/commute-60min-plus-main-household-ratio",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:commute-by-bicycle",
       "kind": "municipality-ranking",
       "key": "commute-by-bicycle",
@@ -976,6 +984,14 @@
       "title": "耕地面積の市区町村ランキング",
       "href": "/municipalities/ranking/cultivated-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:cultivated-land-area-paddy",
+      "kind": "municipality-ranking",
+      "key": "cultivated-land-area-paddy",
+      "title": "耕地面積の市区町村ランキング",
+      "href": "/municipalities/ranking/cultivated-land-area-paddy",
+      "published": false
     },
     {
       "id": "municipality-ranking:culture-recreation-cost-all-households",
@@ -2986,6 +3002,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:furusato-donation-amount-city",
+      "kind": "municipality-ranking",
+      "key": "furusato-donation-amount-city",
+      "title": "ふるさと納税受入額の市区町村ランキング",
+      "href": "/municipalities/ranking/furusato-donation-amount-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furusato-tax-deduction-city",
+      "kind": "municipality-ranking",
+      "key": "furusato-tax-deduction-city",
+      "title": "ふるさと納税の住民税控除額の市区町村ランキング",
+      "href": "/municipalities/ranking/furusato-tax-deduction-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:future-burden-ratio-city",
       "kind": "municipality-ranking",
       "key": "future-burden-ratio-city",
@@ -4223,7 +4255,7 @@
       "key": "manufacturing-gross-value-added",
       "title": "製造業の粗付加価値額の市区町村ランキング",
       "href": "/municipalities/ranking/manufacturing-gross-value-added",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:manufacturing-net-value-added-private",
@@ -4287,7 +4319,7 @@
       "key": "manufacturing-value-added-ratio",
       "title": "製造業の付加価値率の市区町村ランキング",
       "href": "/municipalities/ranking/manufacturing-value-added-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:marriages",
@@ -4455,6 +4487,14 @@
       "key": "motorcycle-scooter-ownership-multi-person-households",
       "title": "オートバイ・スクーター所有数量の市区町村ランキング",
       "href": "/municipalities/ranking/motorcycle-scooter-ownership-multi-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:moved-in-from-other-municipality-5y-ratio",
+      "kind": "municipality-ranking",
+      "key": "moved-in-from-other-municipality-5y-ratio",
+      "title": "5年前に別の市区町村に住んでいた人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/moved-in-from-other-municipality-5y-ratio",
       "published": false
     },
     {
@@ -7122,6 +7162,30 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:residence-20-years-plus-ratio",
+      "kind": "municipality-ranking",
+      "key": "residence-20-years-plus-ratio",
+      "title": "同じ場所に20年以上住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/residence-20-years-plus-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:residence-since-birth-ratio",
+      "kind": "municipality-ranking",
+      "key": "residence-since-birth-ratio",
+      "title": "生まれたときから同じ場所に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/residence-since-birth-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:residence-under-5-years-ratio",
+      "kind": "municipality-ranking",
+      "key": "residence-under-5-years-ratio",
+      "title": "今の場所に住んで5年未満の人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/residence-under-5-years-ratio",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:resident-registry-households-japanese",
       "kind": "municipality-ranking",
       "key": "resident-registry-households-japanese",
@@ -7231,7 +7295,7 @@
       "key": "retail-employees",
       "title": "小売業従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/retail-employees",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:retail-floor-space",
@@ -7303,6 +7367,30 @@
       "key": "retail-stores-per",
       "title": "小売店数の市区町村ランキング",
       "href": "/municipalities/ranking/retail-stores-per",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-cultivated-area",
+      "kind": "municipality-ranking",
+      "key": "rice-cultivated-area",
+      "title": "水稲作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "rice-harvest-volume",
+      "title": "水稲収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rice-yield-per-10a",
+      "kind": "municipality-ranking",
+      "key": "rice-yield-per-10a",
+      "title": "水稲10a当たり収量の市区町村ランキング",
+      "href": "/municipalities/ranking/rice-yield-per-10a",
       "published": false
     },
     {
@@ -7893,7 +7981,7 @@
       "id": "municipality-ranking:standard-financial-scale-municipal",
       "kind": "municipality-ranking",
       "key": "standard-financial-scale-municipal",
-      "title": "標準財政規模（市町村財政）の市区町村ランキング",
+      "title": "標準財政規模の市区町村ランキング",
       "href": "/municipalities/ranking/standard-financial-scale-municipal",
       "published": false
     },
@@ -7927,6 +8015,14 @@
       "key": "standard-land-price-residential",
       "title": "標準価格の市区町村ランキング",
       "href": "/municipalities/ranking/standard-land-price-residential",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:started-building-floor-area-city",
+      "kind": "municipality-ranking",
+      "key": "started-building-floor-area-city",
+      "title": "着工建築物の床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/started-building-floor-area-city",
       "published": false
     },
     {
@@ -8671,7 +8767,7 @@
       "key": "wholesale-establishments",
       "title": "卸売業事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:wholesale-private-employees",

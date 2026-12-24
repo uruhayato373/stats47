@@ -3,17 +3,17 @@
   "gscWeek": "2026-W50",
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
-    "total": 289,
-    "pending": 98,
+    "total": 360,
+    "pending": 155,
     "inProgress": 1,
-    "done": 190,
+    "done": 204,
     "mustWritePending": 1,
     "byArchetype": {
-      "A": 40,
-      "G": 15,
+      "A": 54,
+      "G": 16,
       "F": 15,
       "D2": 4,
-      "B": 24
+      "B": 66
     }
   },
   "correlationExclusions": {
@@ -8843,6 +8843,1393 @@
       "priority": 90,
       "done_at": "2026-12-22",
       "published_slug": "library-count-per-million-vs-hobby-participation-rate"
+    },
+    {
+      "topicKey": "issue-a01",
+      "archetype": "B",
+      "metricKeys": [
+        "per-taxpayer-taxable-income",
+        "unmarried-ratio-male-30-34",
+        "unmarried-ratio-female-30-34"
+      ],
+      "label": "所得が高い地域ほど、結婚している人は多いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:A01 に答える記事が無い (2026-12-24 に公開記事を照合)。所得と未婚率を突き合わせた記事がない。男女別・年齢を絞り、市町村の未婚率は指標の粒度を確認する"
+      },
+      "suggestedTitle": "所得が高い地域ほど、結婚している人は多いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-a05",
+      "archetype": "B",
+      "metricKeys": [
+        "nursery-waiting-children-count",
+        "total-fertility-rate",
+        "nursery-education-diffusion-rate"
+      ],
+      "label": "保育所に入りやすい市ほど、出生率は高いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:A05 に答える記事が無い (2026-12-24 に公開記事を照合)。子育て県ランキング記事は県の保育所等利用率と出生率の相関0.05を示すのみで、市の入りやすさには答えていない"
+      },
+      "suggestedTitle": "保育所に入りやすい市ほど、出生率は高いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-a06",
+      "archetype": "B",
+      "metricKeys": [
+        "floor-area-per-dwelling-owner",
+        "total-fertility-rate",
+        "rent-per-3-3m2-private-rental"
+      ],
+      "label": "家が広い・安い地域ほど、子どもは多いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:A06 に答える記事が無い (2026-12-24 に公開記事を照合)。住宅の広さ・費用と出生率を突き合わせた本文がない。都市化で層に分ける"
+      },
+      "suggestedTitle": "家が広い・安い地域ほど、子どもは多いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-a07",
+      "archetype": "B",
+      "metricKeys": [
+        "interprefecture-net-migration-age15to24",
+        "total-fertility-rate",
+        "net-migration-aged-20s-female"
+      ],
+      "label": "若い女性が出ていく町ほど、出生率は下がるか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:A07 に答える記事が無い (2026-12-24 に公開記事を照合)。既存記事は若年女性流出に言及するだけで、流出と出生率の推移を突き合わせていない"
+      },
+      "suggestedTitle": "若い女性が出ていく町ほど、出生率は下がるか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-a08",
+      "archetype": "B",
+      "metricKeys": [
+        "three-generation-household-members",
+        "total-fertility-rate"
+      ],
+      "label": "三世代同居が多い地域ほど、子どもは多いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:A08 に答える記事が無い (2026-12-24 に公開記事を照合)。三世代同居と出生率の比較がない(本文は定性的な言及のみ)"
+      },
+      "suggestedTitle": "三世代同居が多い地域ほど、子どもは多いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-a11",
+      "archetype": "B",
+      "metricKeys": [
+        "sex-ratio-age-20-39",
+        "unmarried-ratio-male-30-34"
+      ],
+      "label": "男女の人数の偏りは、結婚の少なさと関係するか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:A11 に答える記事が無い (2026-12-24 に公開記事を照合)。未婚率40年の記事は男女比の偏りを理由に挙げるが、男女比のデータを使っていない"
+      },
+      "suggestedTitle": "男女の人数の偏りは、結婚の少なさと関係するか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-b06",
+      "archetype": "G",
+      "metricKeys": [
+        "interprefecture-net-migration-age15to24",
+        "net-migration-aged-20s"
+      ],
+      "label": "東京へ出ていく若者が多いのはどの県で、なぜか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:B06 に答える記事が無い (2026-12-24 に公開記事を照合)。若年の転出超過を県別に比べて理由を扱う記事がない 先に要るもの: 「東京へ」を答えるには移動先別・年齢別の転出(住民基本台帳のOD表)。理由は進学・就職の調査"
+      },
+      "suggestedTitle": "東京へ出ていく若者が多いのはどの県で、なぜか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-b06-1",
+      "archetype": "B",
+      "metricKeys": [
+        "net-migration-aged-20s-female",
+        "active-job-opening-ratio",
+        "interprefecture-net-migration-age15to24"
+      ],
+      "label": "若い女性が大都市へ出ていくのは地元に仕事が少ないからか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:B06-1 に答える記事が無い (2026-12-24 に公開記事を照合)。女性の転出超過と雇用指標を突き合わせた記事がない。因果にしない"
+      },
+      "suggestedTitle": "若い女性が大都市へ出ていくのは地元に仕事が少ないからか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-b07",
+      "archetype": "B",
+      "metricKeys": [
+        "moving-in-excess-rate",
+        "population-migration-inter-prefecture"
+      ],
+      "label": "地方へ移住する人は増えたのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:B07 に答える記事が無い (2026-12-24 に公開記事を照合)。東京集中の記事はあるが、地方への移住が増えたかの推移に答えていない"
+      },
+      "suggestedTitle": "地方へ移住する人は増えたのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-b07-1",
+      "archetype": "B",
+      "metricKeys": [
+        "moving-in-excess-rate",
+        "telework-rate"
+      ],
+      "label": "テレワークが広がると地方へ移る人は増えるのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:B07-1 に答える記事が無い (2026-12-24 に公開記事を照合)。テレワーク率の記事は移住に触れていない。導入前後の推移を並べる"
+      },
+      "suggestedTitle": "テレワークが広がると地方へ移る人は増えるのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-b11",
+      "archetype": "B",
+      "metricKeys": [
+        "future-population-change-rate-2050",
+        "net-migration-aged-20s"
+      ],
+      "label": "20代が地元に残る町は将来も人口が減りにくいのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:B11 に答える記事が無い (2026-12-24 に公開記事を照合)。20代の残留と将来推計を組み合わせた記事がない。推計は移動率を仮定に含むため独立の裏づけにしない"
+      },
+      "suggestedTitle": "20代が地元に残る町は将来も人口が減りにくいのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-c01",
+      "archetype": "A",
+      "metricKeys": [
+        "criminal-recognition-count"
+      ],
+      "label": "犯罪は本当に増えているのか（体感と統計のずれ）",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:C01 に答える記事が無い (2026-12-24 に公開記事を照合)。窃盗犯の記事に長期減少と反転の節はあるが、体感とのずれに答えていない 先に要るもの: 体感の側は内閣府の治安に関する世論調査(全国)"
+      },
+      "suggestedTitle": "犯罪は本当に増えているのか（体感と統計のずれ）",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-c02",
+      "archetype": "B",
+      "metricKeys": [
+        "day-time-population-ratio",
+        "criminal-recognition-count"
+      ],
+      "label": "人口あたりの犯罪が多い町はどこか、分母を変えると順位はどう動くか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:C02 に答える記事が無い (2026-12-24 に公開記事を照合)。警察官密度の記事は昼間人口の影響を警察官数で説明するだけで、町の犯罪率の順位の入れ替わりがない"
+      },
+      "suggestedTitle": "人口あたりの犯罪が多い町はどこか、分母を変えると順位はどう動くか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-c06",
+      "archetype": "B",
+      "metricKeys": [
+        "traffic-accident-casualties-elderly-65plus",
+        "traffic-accidents-party-a-age-75-plus-per-100k"
+      ],
+      "label": "高齢ドライバーの事故は本当に増えているのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:C06 に答える記事が無い (2026-12-24 に公開記事を照合)。高齢ドライバーの事故の推移を扱う記事がない(安全運転の記事は高齢化率と致死率の相関のみ)"
+      },
+      "suggestedTitle": "高齢ドライバーの事故は本当に増えているのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-d02",
+      "archetype": "B",
+      "metricKeys": [
+        "minimum-wage-by-region",
+        "employed-people-ratio",
+        "active-job-opening-ratio"
+      ],
+      "label": "最低賃金を上げた県で、雇用は減ったか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:D02 に答える記事が無い (2026-12-24 に公開記事を照合)。最低賃金の記事は水準と格差を扱い、雇用が減ったかを調べていない 先に要るもの: 因果を言うには引き上げ前後の推移と景気の統制"
+      },
+      "suggestedTitle": "最低賃金を上げた県で、雇用は減ったか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-d03",
+      "archetype": "A",
+      "metricKeys": [
+        "gender-wage-gap"
+      ],
+      "label": "男女の賃金差が大きいのはどの県で、何が効いているか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:D03 に答える記事が無い (2026-12-24 に公開記事を照合)。賃金の記事に大都市ほど男女差の絶対額が大きいという短い節はあるが、県の順位と要因の検証がない"
+      },
+      "suggestedTitle": "男女の賃金差が大きいのはどの県で、何が効いているか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-d05",
+      "archetype": "B",
+      "metricKeys": [
+        "dual-income-household-ratio",
+        "annual-income-per-household"
+      ],
+      "label": "共働きが多い県ほど、世帯の所得は高いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:D05 に答える記事が無い (2026-12-24 に公開記事を照合)。実収入の記事は共働き率を直接プロットしていないと明記している"
+      },
+      "suggestedTitle": "共働きが多い県ほど、世帯の所得は高いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-d13-1",
+      "archetype": "B",
+      "metricKeys": [
+        "financial-assets-balance-multi-person-households",
+        "financial-debt-balance",
+        "financial-assets-balance-savings-balance-multi-person-households"
+      ],
+      "label": "年収が高い世帯ほど、貯金も借金も多いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:D13-1 に答える記事が無い (2026-12-24 に公開記事を照合)。年収階級ごとの貯蓄と負債を並べた記事がない 先に要るもの: 家計調査の貯蓄・負債編の年収階級別表の取り込み確認(全国値)"
+      },
+      "suggestedTitle": "年収が高い世帯ほど、貯金も借金も多いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-e01",
+      "archetype": "B",
+      "metricKeys": [
+        "per-capita-prefectural-income-h27",
+        "academic-achievement-test-average-rate"
+      ],
+      "label": "所得が高い県ほど、学力テストの点は高いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:E01 に答える記事が無い (2026-12-24 に公開記事を照合)。補習教育費との相関を扱う記事はあるが、県民所得との比較がない"
+      },
+      "suggestedTitle": "所得が高い県ほど、学力テストの点は高いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-e03",
+      "archetype": "B",
+      "metricKeys": [
+        "education-expenditure-ratio-pref-finance",
+        "academic-achievement-test-average-rate",
+        "school-education-cost-per-pupil-elementary"
+      ],
+      "label": "教育にお金をかける自治体ほど、学力は高いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:E03 に答える記事が無い (2026-12-24 に公開記事を照合)。学校費の記事は学力と突き合わせていない。家計の教育支出は自治体の支出とは別"
+      },
+      "suggestedTitle": "教育にお金をかける自治体ほど、学力は高いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-e08",
+      "archetype": "A",
+      "metricKeys": [
+        "public-assistance-education-beneficiaries-per-1000",
+        "single-mother-households",
+        "education-aid-recipients-elementary-junior-high"
+      ],
+      "label": "子どもの貧困が多い地域はどこか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:E08 に答える記事が無い (2026-12-24 に公開記事を照合)。子どもの貧困の地域差を扱う記事がない 先に要るもの: 就学援助の定義(指標の中身と分母)の確認が必要。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない"
+      },
+      "suggestedTitle": "子どもの貧困が多い地域はどこか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-e11",
+      "archetype": "B",
+      "metricKeys": [
+        "school-teacher-annual-income",
+        "academic-achievement-test-average-rate"
+      ],
+      "label": "教員の給料が高い県は学力も高いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:E11 に答える記事が無い (2026-12-24 に公開記事を照合)。教員給与の記事は学力と比べていない"
+      },
+      "suggestedTitle": "教員の給料が高い県は学力も高いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-e13",
+      "archetype": "A",
+      "metricKeys": [
+        "elementary-school-students-per-teacher",
+        "elementary-school-children-count",
+        "elementary-school-teachers"
+      ],
+      "label": "子どもが減っても学校の先生は減らないのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:E13 に答える記事が無い (2026-12-24 に公開記事を照合)。教員数と児童数の県別順位の記事はあるが、推移を比べていない。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない"
+      },
+      "suggestedTitle": "子どもが減っても学校の先生は減らないのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-f05",
+      "archetype": "B",
+      "metricKeys": [
+        "daily-steps-male-20to64-age-adjusted",
+        "healthy-life-expectancy-male"
+      ],
+      "label": "歩く人が多い県ほど、健康か",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:F05 に答える記事が無い (2026-12-24 に公開記事を照合)。歩数と健康の指標を扱う記事がない"
+      },
+      "suggestedTitle": "歩く人が多い県ほど、健康か",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-f08",
+      "archetype": "B",
+      "metricKeys": [
+        "car-ownership-multi-person-households-per-1000",
+        "bmi-male-20to69-age-adjusted"
+      ],
+      "label": "肥満が多い県はどこで、車社会と関係するか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:F08 に答える記事が無い (2026-12-24 に公開記事を照合)。メタボ該当率の記事は車社会を仮説として述べるだけで、肥満度と保有台数を比べていない"
+      },
+      "suggestedTitle": "肥満が多い県はどこで、車社会と関係するか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-f09",
+      "archetype": "B",
+      "metricKeys": [
+        "alcohol-sales-per-adult-total",
+        "liver-disease-death-rate"
+      ],
+      "label": "お酒の消費が多い県ほど、肝臓の病気で亡くなる人は多いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:F09 に答える記事が無い (2026-12-24 に公開記事を照合)。酒の消費と肝疾患死亡を扱う記事がない。販売量は消費量の代理"
+      },
+      "suggestedTitle": "お酒の消費が多い県ほど、肝臓の病気で亡くなる人は多いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-f11",
+      "archetype": "A",
+      "metricKeys": [
+        "delivery-hospital-count",
+        "births"
+      ],
+      "label": "産婦人科が減った地域で、出産はどうなったか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:F11 に答える記事が無い (2026-12-24 に公開記事を照合)。分娩取扱病院の記事は1時点の数で、出生の変化を扱わない。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない。施設数と出生数はそれぞれの推移で比べる"
+      },
+      "suggestedTitle": "産婦人科が減った地域で、出産はどうなったか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-f16",
+      "archetype": "B",
+      "metricKeys": [
+        "outpatient-rate-per-1000",
+        "treatment-rate-hypertension-outpatient"
+      ],
+      "label": "通院している人が多い県は本当に病気が多いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:F16 に答える記事が無い (2026-12-24 に公開記事を照合)。通院者率の記事は病気の多さと切り分けられないと述べるだけで、受療率・有訴者率との照合がない"
+      },
+      "suggestedTitle": "通院している人が多い県は本当に病気が多いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-g01",
+      "archetype": "A",
+      "metricKeys": [
+        "long-term-care-certified-persons"
+      ],
+      "label": "高齢者が働く地域ほど、介護が必要な人は少ないか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:G01 に答える記事が無い (2026-12-24 に公開記事を照合)。高齢者の就業と要介護を突き合わせた記事がない 先に要るもの: 65歳以上の就業率と要介護認定率の指標化(分母の確認)"
+      },
+      "suggestedTitle": "高齢者が働く地域ほど、介護が必要な人は少ないか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-g10",
+      "archetype": "B",
+      "metricKeys": [
+        "young-population-ratio",
+        "ratio-65-plus"
+      ],
+      "label": "65歳以上が多い県と子どもが多い県は何が違うのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:G10 に答える記事が無い (2026-12-24 に公開記事を照合)。老年化指数の記事は若年層の流入が決めると述べるが、移動と出生のデータで分けていない"
+      },
+      "suggestedTitle": "65歳以上が多い県と子どもが多い県は何が違うのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-g11",
+      "archetype": "B",
+      "metricKeys": [
+        "nursing-home-capacity-per-1000-65plus",
+        "long-term-care-certified-persons"
+      ],
+      "label": "介護施設を増やすと要介護の人も増えるのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:G11 に答える記事が無い (2026-12-24 に公開記事を照合)。施設不足の記事は認定率との関係を扱わない。逆の因果に注意"
+      },
+      "suggestedTitle": "介護施設を増やすと要介護の人も増えるのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-h02",
+      "archetype": "B",
+      "metricKeys": [
+        "rent-per-tatami-exclusive-dwellings",
+        "commute-avg-time-male-employed"
+      ],
+      "label": "家賃が高い町ほど、通勤時間は短いか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:H02 に答える記事が無い (2026-12-24 に公開記事を照合)。家賃と通勤時間を突き合わせた記事がない。市町村の通勤時間は粒度を確認"
+      },
+      "suggestedTitle": "家賃が高い町ほど、通勤時間は短いか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-h06-1",
+      "archetype": "B",
+      "metricKeys": [
+        "owner-occupied-housing-ratio",
+        "rent-per-3-3m2-private-rental"
+      ],
+      "label": "沖縄はなぜ持ち家率が低いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:H06-1 に答える記事が無い (2026-12-24 に公開記事を照合)。既存記事の理由(米軍用地・単身・建築費)はデータで検証されていない 先に要るもの: 住宅・土地統計の世帯主年齢別・単身の持ち家率"
+      },
+      "suggestedTitle": "沖縄はなぜ持ち家率が低いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-h06-2",
+      "archetype": "A",
+      "metricKeys": [
+        "owner-occupied-housing-ratio"
+      ],
+      "label": "北海道の持ち家率はなぜ低いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:H06-2 に答える記事が無い (2026-12-24 に公開記事を照合)。持ち家の記事は北海道の低さの理由を検証していない 先に要るもの: 世帯主年齢別・単身世帯比を加味した比較"
+      },
+      "suggestedTitle": "北海道の持ち家率はなぜ低いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-h21",
+      "archetype": "B",
+      "metricKeys": [
+        "information-communication-expenditure",
+        "telework-rate",
+        "study-participation-rate-academic"
+      ],
+      "label": "通信にお金を使う県は仕事や学びも変わるのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:H21 に答える記事が無い (2026-12-24 に公開記事を照合)。通信費の記事はあるが、仕事や学びでの利用と突き合わせていない。学びは利用目的そのものではない"
+      },
+      "suggestedTitle": "通信にお金を使う県は仕事や学びも変わるのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-i06",
+      "archetype": "B",
+      "metricKeys": [
+        "prefectural-assembly-female-share",
+        "child-welfare-expense-municipal"
+      ],
+      "label": "女性議員が多い議会は、何が違うのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:I06 に答える記事が無い (2026-12-24 に公開記事を照合)。女性議員と保育の歳出を扱う記事がない。因果にしない"
+      },
+      "suggestedTitle": "女性議員が多い議会は、何が違うのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-i09",
+      "archetype": "A",
+      "metricKeys": [
+        "local-allocation-tax-ratio-pref-finance",
+        "national-treasury-disbursement-prefecture",
+        "population-growth-rate"
+      ],
+      "label": "国からの補助金に頼る県ほど、人口減少は止まっていないか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:I09 に答える記事が無い (2026-12-24 に公開記事を照合)。国庫支出金や交付税の記事は人口増減と突き合わせていない。逆の因果を明記"
+      },
+      "suggestedTitle": "国からの補助金に頼る県ほど、人口減少は止まっていないか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-i15",
+      "archetype": "B",
+      "metricKeys": [
+        "census-population-change-rate-5y",
+        "road-bridge-expense-municipal",
+        "maintenance-repair-expense-municipal"
+      ],
+      "label": "人口が減る町は道路や橋の維持費を払い続けられるのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:I15 に答える記事が無い (2026-12-24 に公開記事を照合)。道路・上下水道の記事は維持費の支払い能力を財政の値で検証していない"
+      },
+      "suggestedTitle": "人口が減る町は道路や橋の維持費を払い続けられるのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-j01",
+      "archetype": "B",
+      "metricKeys": [
+        "heatstroke-emergency-transports",
+        "maximum-temperature"
+      ],
+      "label": "猛暑日が増えた地域で、熱中症の救急搬送は増えたか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:J01 に答える記事が無い (2026-12-24 に公開記事を照合)。猛暑日と搬送の推移を突き合わせた記事がない 先に要るもの: 猛暑日の日数の年次データ(気象庁)の取り込み"
+      },
+      "suggestedTitle": "猛暑日が増えた地域で、熱中症の救急搬送は増えたか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-j03",
+      "archetype": "B",
+      "metricKeys": [
+        "disaster-damage-amount-per-person",
+        "moving-out-rate"
+      ],
+      "label": "災害が多い地域から、人は出ていくか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:J03 に答える記事が無い (2026-12-24 に公開記事を照合)。災害被害の記事は転出を扱わない。被災前の人口減と分ける"
+      },
+      "suggestedTitle": "災害が多い地域から、人は出ていくか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-m02",
+      "archetype": "B",
+      "metricKeys": [
+        "agricultural-output",
+        "average-temperature",
+        "cultivated-land-area-paddy",
+        "cultivated-land-area-field"
+      ],
+      "label": "農業・漁業の産地は、気候と土地のどちらで決まるのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:M02 に答える記事が無い (2026-12-24 に公開記事を照合)。産地を気候と土地の両面から比べた記事がない。言えるのは今の分布まで"
+      },
+      "suggestedTitle": "農業・漁業の産地は、気候と土地のどちらで決まるのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-m03",
+      "archetype": "A",
+      "metricKeys": [
+        "construction-employed-residents",
+        "public-construction-contract-amount"
+      ],
+      "label": "建設業で働く人が多い県は公共工事も多いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:M03 に答える記事が無い (2026-12-24 に公開記事を照合)。建設業就業者と公共工事を比べた記事がない。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない。就業者に占める割合と人口1人当たりの額に直して比べる"
+      },
+      "suggestedTitle": "建設業で働く人が多い県は公共工事も多いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-m04",
+      "archetype": "B",
+      "metricKeys": [
+        "port-cargo-total",
+        "manufacturing-shipment-amount"
+      ],
+      "label": "港が大きい県は製造業も強いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:M04 に答える記事が無い (2026-12-24 に公開記事を照合)。製造品出荷額の記事は臨海かどうかに触れるだけで、港の取扱量と比べていない"
+      },
+      "suggestedTitle": "港が大きい県は製造業も強いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-m05",
+      "archetype": "B",
+      "metricKeys": [
+        "total-overnight-guests",
+        "per-taxpayer-taxable-income",
+        "domestic-travel-consumption-by-destination"
+      ],
+      "label": "観光客が増えると地元の収入も増えるのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:M05 に答える記事が無い (2026-12-24 に公開記事を照合)。観光の記事は地元の収入の変化を扱わない"
+      },
+      "suggestedTitle": "観光客が増えると地元の収入も増えるのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-m08",
+      "archetype": "B",
+      "metricKeys": [
+        "national-park-area",
+        "domestic-travel-consumption-by-destination"
+      ],
+      "label": "国立公園が多い県は観光の稼ぎも多いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:M08 に答える記事が無い (2026-12-24 に公開記事を照合)。国立公園面積と旅行消費を比べた記事がない"
+      },
+      "suggestedTitle": "国立公園が多い県は観光の稼ぎも多いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-m10",
+      "archetype": "B",
+      "metricKeys": [
+        "food-self-sufficiency-rate-calorie",
+        "agricultural-output",
+        "rice-harvest-volume"
+      ],
+      "label": "食料自給率の高い県は何を作っているのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:M10 に答える記事が無い (2026-12-24 に公開記事を照合)。自給率の記事は海外渡航や塾との相関が主題で、何を作っているかを示していない"
+      },
+      "suggestedTitle": "食料自給率の高い県は何を作っているのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-f13-2",
+      "archetype": "B",
+      "metricKeys": [
+        "average-height-middle-school-second-grade-female",
+        "average-height-middle-school-second-grade-male",
+        "average-height-primary-school-fifth-grade-female",
+        "average-height-primary-school-fifth-grade-male",
+        "avg-height-high-school-2nd-male",
+        "average-height-high-school-second-grade-female"
+      ],
+      "label": "沖縄の人はなぜ身長が低いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:F13-2 に答える記事が無い (2026-12-24 に公開記事を照合)。身長の記事の食文化などの理由は未検証の仮説。原因は統計で切り分けられないと書く回答が必要"
+      },
+      "suggestedTitle": "沖縄の人はなぜ身長が低いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-m02-2",
+      "archetype": "A",
+      "metricKeys": [
+        "food-self-sufficiency-rate-calorie"
+      ],
+      "label": "日本の食料自給率はなぜ低いのか、県で見るとどこが支えているのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:M02-2 に答える記事が無い (2026-12-24 に公開記事を照合)。全国が低い理由に答える本文がない 先に要るもの: 全国の品目別自給率(食料需給表)"
+      },
+      "suggestedTitle": "日本の食料自給率はなぜ低いのか、県で見るとどこが支えているのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-j06-1",
+      "archetype": "B",
+      "metricKeys": [
+        "annual-sunshine-duration",
+        "detached-house-ratio",
+        "owner-occupied-housing-ratio",
+        "solar-panel-housing-rate",
+        "wind-power-capacity",
+        "wind-power-turbine-count"
+      ],
+      "label": "青森・秋田に風力発電が多いのはなぜか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:J06-1 に答える記事が無い (2026-12-24 に公開記事を照合)。風力の記事は偏在を風資源で述べるが、青森・秋田の理由を検証していない 先に要るもの: 風況と送電網の資料"
+      },
+      "suggestedTitle": "青森・秋田に風力発電が多いのはなぜか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-f01-1",
+      "archetype": "B",
+      "metricKeys": [
+        "life-expectancy-0-male",
+        "life-expectancy-0-female"
+      ],
+      "label": "女性の方が長生きなのはなぜか、県で差はあるか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:F01-1 に答える記事が無い (2026-12-24 に公開記事を照合)。健康寿命の記事はあるが平均寿命の男女差に答えていない。理由は医学の資料が要る"
+      },
+      "suggestedTitle": "女性の方が長生きなのはなぜか、県で差はあるか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-h09-1",
+      "archetype": "A",
+      "metricKeys": [
+        "annual-sales-amount"
+      ],
+      "label": "商業の年間販売額が大きい市はどこか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:H09-1 に答える記事が無い (2026-12-24 に公開記事を照合)。既存記事は県の値のみで、市の順位に答えていない(市町村の値はある)"
+      },
+      "suggestedTitle": "商業の年間販売額が大きい市はどこか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-k11",
+      "archetype": "A",
+      "metricKeys": [
+        "food-expenditure-total"
+      ],
+      "label": "この 19 年で、47 の県庁所在市の食卓は似てきたのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:K11 に答える記事が無い (2026-12-24 に公開記事を照合)。食卓の組分けの記事は似てきたかの推移を示していない 先に要るもの: 家計調査の47市・品目別の年次から市間の違いの大きさの推移を計算"
+      },
+      "suggestedTitle": "この 19 年で、47 の県庁所在市の食卓は似てきたのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-f03-1",
+      "archetype": "B",
+      "metricKeys": [
+        "average-length-of-stay",
+        "general-hospital-avg-length-of-stay",
+        "hospital-bed-count"
+      ],
+      "label": "平均在院日数が長い県はどこで、病床の多さで説明できるか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:F03-1 に答える記事が無い (2026-12-24 に公開記事を照合)。在院日数の記事は病床数との関係を扱わない。病床の種類で分ける"
+      },
+      "suggestedTitle": "平均在院日数が長い県はどこで、病床の多さで説明できるか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-b10-1",
+      "archetype": "A",
+      "metricKeys": [
+        "total-overnight-guests",
+        "total-overnight-guests-foreign",
+        "net-migration-aged-20s"
+      ],
+      "label": "宿泊客が増えた地域で、若い人は残るようになったか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:B10-1 に答える記事が無い (2026-12-24 に公開記事を照合)。宿泊の記事は若年の移動を扱わない。総数どうしの散布図は人口の大きさで見かけの相関が出るので描かない。宿泊者数の増え方と20代の転入超過を人口当たりに直して比べる"
+      },
+      "suggestedTitle": "宿泊客が増えた地域で、若い人は残るようになったか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-c05-1",
+      "archetype": "B",
+      "metricKeys": [
+        "police-officer-count",
+        "police-officer-count-per-population"
+      ],
+      "label": "警察官が多い県は、人口あたりでも多いのか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:C05-1 に答える記事が無い (2026-12-24 に公開記事を照合)。警察官の記事は人口当たりだけで、人数の順位との対比がない"
+      },
+      "suggestedTitle": "警察官が多い県は、人口あたりでも多いのか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-j13-2",
+      "archetype": "B",
+      "metricKeys": [
+        "kerosene-consumption-quantity",
+        "kerosene-consumption-expenditure"
+      ],
+      "label": "灯油をたくさん使う県はどこか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:J13-2 に答える記事が無い (2026-12-24 に公開記事を照合)。暖房費の記事は灯油の支出額の順位で、購入数量の順位がない"
+      },
+      "suggestedTitle": "灯油をたくさん使う県はどこか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
+    },
+    {
+      "topicKey": "issue-e07-1",
+      "archetype": "A",
+      "metricKeys": [
+        "elementary-school-children-count"
+      ],
+      "label": "小学校の児童数が多い県・市はどこか",
+      "source": "manual",
+      "scores": {
+        "queryGap": 0,
+        "seasonality": 0,
+        "surprise": 0,
+        "competitionGap": 0
+      },
+      "evidence": {
+        "manualReason": "問いの台帳 issue:E07-1 に答える記事が無い (2026-12-24 に公開記事を照合)。既存記事は県の値のみで、市の順位に答えていない(市町村の値はある)"
+      },
+      "suggestedTitle": "小学校の児童数が多い県・市はどこか",
+      "combinedScore": 0,
+      "lane": "opportunity",
+      "status": "pending",
+      "priority": null
     }
   ]
 }

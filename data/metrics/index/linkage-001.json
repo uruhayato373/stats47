@@ -5421,6 +5421,44 @@
       ]
     },
     {
+      "metricKey": "apple-harvest-volume",
+      "pageId": "ranking:apple-harvest-volume",
+      "title": "りんごの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001931831",
+          "filters": {
+            "cdCat02": "003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001931831",
+          "cdCat02": "003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "dca3cdb84252d0ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:apple-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "aquaculture-harvest",
       "pageId": "ranking:aquaculture-harvest",
       "title": "養殖収獲量",
@@ -7310,6 +7348,44 @@
         "forestry-timber",
         "natural-environment"
       ]
+    },
+    {
+      "metricKey": "asparagus-harvest-volume",
+      "pageId": "ranking:asparagus-harvest-volume",
+      "title": "アスパラガスの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002116344",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002116344",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "8aee8eea4686adf1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:asparagus-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "assembly-expense-municipal",
@@ -10656,82 +10732,6 @@
         },
         {
           "pageId": "ranking:average-height-middle-school-second-grade-male",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "average-height-primary-school-fifth-grade-female",
-      "pageId": "ranking:average-height-primary-school-fifth-grade-female",
-      "title": "平均身長",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I0210102"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I0210102"
-        },
-        "derived": false,
-        "configHash": "19086d05be0d31be"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:prefectural-height-male-female-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:average-height-primary-school-fifth-grade-female",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "average-height-primary-school-fifth-grade-male",
-      "pageId": "ranking:average-height-primary-school-fifth-grade-male",
-      "title": "平均身長",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I0210101"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I0210101"
-        },
-        "derived": false,
-        "configHash": "48cb4cdace5e4561"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:average-height-primary-school-fifth-grade-male-vs-other",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:prefectural-height-male-female-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:average-height-primary-school-fifth-grade-male",
           "kind": "ranking"
         }
       ],

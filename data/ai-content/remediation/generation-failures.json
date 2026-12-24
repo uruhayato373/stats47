@@ -49,35 +49,47 @@
       "lastFailedAt": "2026-11-15",
       "firstFailedAt": "2026-11-12"
     },
-    "part-time-workers": {
-      "failCount": 2,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
-    },
-    "minicar-count": {
+    "deaf-children-facility-count": {
       "failCount": 1,
       "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     },
-    "avg-savings-rate-worker-households": {
+    "population-aged-14-19": {
       "failCount": 1,
       "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     },
-    "gender-wage-gap": {
+    "population-not-working-or-studying": {
       "failCount": 1,
       "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     },
-    "urbanization-control-area-city": {
+    "population-aged-14-19-male": {
       "failCount": 1,
       "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-22",
-      "firstFailedAt": "2026-12-22"
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "food-expenditure-ratio-multi-person-households": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "three-wheeled-light-vehicle-count": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "single-father-households-2-children": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     }
   }
 }

@@ -365,6 +365,13 @@ describe('市区町村URLのknown集合と旧query移行', () => {
     );
   });
 
+  test('値のある自治体が少ない県だけページが無い指標は、ある県は通し、無い県の絞り込みは全国版へ301する', () => {
+    expect(middleware(request('/municipalities/ranking/care-home-yogo-count/01000')).status).toBe(200);
+    const response = middleware(request('/municipalities/ranking/care-home-yogo-count?pref=02000'));
+    expect(response.status).toBe(301);
+    expect(response.headers.get('location')).toBe('https://stats47.jp/municipalities/ranking/care-home-yogo-count');
+  });
+
   test('県名×市区町村ランキングのページ自体は通す (410 にしない)', () => {
     const response = middleware(
       request('/municipalities/ranking/manufacturing-shipment-amount/23000')
@@ -374,7 +381,8 @@ describe('市区町村URLのknown集合と旧query移行', () => {
   });
 
   test.each([
-    '/municipalities/ranking/future-burden-ratio-city/23000', // 県別ページを作らない指標
+    '/municipalities/ranking/crime-rate-per-1k/23000', // 県別ページを作らない指標
+    '/municipalities/ranking/care-home-yogo-count/02000', // 同じ指標でも、値のある自治体が少ない県
     '/municipalities/ranking/manufacturing-shipment-amount/99000', // 不正な県コード
     '/municipalities/ranking/manufacturing-shipment-amount/23000/extra',
   ])('%s は 410 (soft-404 にしない)', (pathname) => {
@@ -410,10 +418,10 @@ describe('市区町村URLのknown集合と旧query移行', () => {
 
   describe('旧クエリ (pref / q / page) は必ず 301 で畳む (2026-11-13 URL 原則)', () => {
     const base = 'https://stats47.jp/municipalities/ranking';
-    // 県別ページあり: manufacturing-shipment-amount / 県別ページなし: future-burden-ratio-city
+    // 県別ページあり: manufacturing-shipment-amount / 県別ページなし: crime-rate-per-1k
     test.each([
       ['県別ページあり + pref → 県別パス', '/manufacturing-shipment-amount?pref=23000', '/manufacturing-shipment-amount/23000'],
-      ['県別ページなし + pref → 全国版', '/future-burden-ratio-city?pref=23000', '/future-burden-ratio-city'],
+      ['県別ページなし + pref → 全国版', '/crime-rate-per-1k?pref=23000', '/crime-rate-per-1k'],
       ['page だけ → 全国版', '/manufacturing-shipment-amount?page=2', '/manufacturing-shipment-amount'],
       ['q だけ → 全国版', '/manufacturing-shipment-amount?q=%E8%B1%8A%E7%94%B0', '/manufacturing-shipment-amount'],
       ['pref + q → 県別パス (q は落とす)', '/manufacturing-shipment-amount?pref=23000&q=%E8%B1%8A%E7%94%B0', '/manufacturing-shipment-amount/23000'],
@@ -432,7 +440,7 @@ describe('市区町村URLのknown集合と旧query移行', () => {
     test('転送先を再度投げても転送しない (ループしない)', () => {
       const sources = [
         '/manufacturing-shipment-amount?pref=23000&page=2&utm_source=x',
-        '/future-burden-ratio-city?pref=23000&q=a',
+        '/crime-rate-per-1k?pref=23000&q=a',
         '/manufacturing-shipment-amount/23000?q=a&page=2&pref=1',
         '/manufacturing-shipment-amount?pref=99000&page=9',
       ];
@@ -456,7 +464,7 @@ describe('市区町村URLのknown集合と旧query移行', () => {
 
     test('未登録の指標・県別ページの無い指標の県別パスは、クエリが付いても 301 でなく 410', () => {
       expect(middleware(request('/municipalities/ranking/not-real?page=2')).status).toBe(410);
-      expect(middleware(request('/municipalities/ranking/future-burden-ratio-city/23000?page=2')).status).toBe(410);
+      expect(middleware(request('/municipalities/ranking/crime-rate-per-1k/23000?page=2')).status).toBe(410);
       expect(middleware(request('/municipalities/ranking/manufacturing-shipment-amount/99000?page=2')).status).toBe(410);
     });
   });

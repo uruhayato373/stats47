@@ -46,7 +46,7 @@ describe('市区町村の台帳と結合', () => {
   it('公開判断は手書きの後ろに社会・人口統計体系、住宅・土地統計調査の順で並び、重ならない', () => {
     const recorded = Object.keys(availability.metrics);
     const ssdsKeys = Object.values(ssds.themeMetrics).flat();
-    expect(recorded).toHaveLength(188);
+    expect(recorded).toHaveLength(544);
     expect(new Set([...recorded, ...ssdsKeys, ...housing.keys]).size).toBe(recorded.length + ssdsKeys.length + housing.keys.length);
     expect(Object.keys(MUNICIPALITY_METRIC_AVAILABILITY)).toEqual([...recorded, ...ssdsKeys, ...housing.keys]);
   });

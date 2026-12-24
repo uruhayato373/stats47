@@ -263,6 +263,9 @@ export function parseUnit(raw: string | null | undefined): UnitSemantics {
     if (single.dimension !== null) return { ...single, normalized };
   }
 
+  // e-Stat の一部の表は百万円を「100万円」と書く (6次産業化総合調査 0004038816)。同じ大きさの単位として読む。
+  if (normalized === "100万円") return { ...parseUnit("百万円"), normalized };
+
   const denominator = parseDenominator(normalized);
   const hasDenominator = denominator !== null;
 

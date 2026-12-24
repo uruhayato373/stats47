@@ -53,7 +53,7 @@
           "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/newpage_43373.html",
           "https://www.mhlw.go.jp/content/11121000/001306376.xlsx"
         ],
-        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認"
+        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認。 2026-12-24 外部資料の判定: 収録済み。件数・人口比は医療施設調査の指標と同じ。登録件数版は見送り済み。収録している指標: general-hospital-count, general-hospital-count-per-100k。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/public_data_license_v1.0、確認日 2026-08-30、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -90,6 +90,7 @@
         "termsUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
       },
       "stats47Uses": [
+        "ranking",
         "map",
         "area",
         "research-only"
@@ -99,7 +100,8 @@
       ],
       "existingMetricKeys": [
         "general-clinic-count",
-        "general-clinic-count-per-100k"
+        "general-clinic-count-per-100k",
+        "general-clinic-sunday-hours-registered-per-100k"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
@@ -114,14 +116,14 @@
       ],
       "verification": {
         "status": "partially-verified",
-        "verifiedAt": "2026-11-13",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/newpage_43373.html",
           "https://www.mhlw.go.jp/content/11121000/001306376.xlsx",
           "https://www.mhlw.go.jp/content/11121000/02-2_clinic_speciality_hours_20260601.csv.zip + https://www.mhlw.go.jp/content/11121000/01-2_hospital_speciality_hours_20260601.csv.zip",
           "https://www.mhlw.go.jp/content/11121000/02-2_clinic_speciality_hours_20260601.csv.zip"
         ],
-        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認 2026-11-13 実ファイル確認: 指標候補 8 件について統計ファイルを開き、47 都道府県の行を数えて確認した (02-2_clinic_speciality_hours_20260601.csv.zip sha256=9b873f66f9450cf2…)。"
+        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認 2026-11-13 実ファイル確認: 指標候補 8 件について統計ファイルを開き、47 都道府県の行を数えて確認した (02-2_clinic_speciality_hours_20260601.csv.zip sha256=9b873f66f9450cf2…)。 2026-12-24 外部資料の判定: 採用。診療時間票から日曜診療を数える指標は未収録。休診フラグ版は見送り済みで別定義。収録している指標: general-clinic-count-per-100k。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/public_data_license_v1.0、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。実装 (2026-12-24・非公開): general-clinic-sunday-hours-registered-per-100k (packages/ops/src/open-data/ingest-source-files.mjs)。"
       }
     },
     {
@@ -158,6 +160,7 @@
         "termsUrl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
       },
       "stats47Uses": [
+        "ranking",
         "map",
         "area",
         "research-only"
@@ -167,18 +170,20 @@
       ],
       "existingMetricKeys": [
         "dental-clinic-count",
-        "dental-clinic-count-per-100k"
+        "dental-clinic-count-per-100k",
+        "dental-clinic-sunday-hours-registered-per-100k"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [],
       "verification": {
         "status": "partially-verified",
-        "verifiedAt": "2026-08-30",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/newpage_43373.html",
-          "https://www.mhlw.go.jp/content/11121000/001306376.xlsx"
+          "https://www.mhlw.go.jp/content/11121000/001306376.xlsx",
+          "https://www.mhlw.go.jp/content/11121000/03-2_dental_speciality_hours_20260601.csv.zip"
         ],
-        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認"
+        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認。 2026-12-24 外部資料の判定: 既存への追加。件数は見送り済み。日曜診療の登録は薬局・診療所の系列に追加（歯科の時間票は未確認）収録している指標: pharmacy-sunday-opening-registered-per-100k, dental-clinic-count-per-100k。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/public_data_license_v1.0、確認日 2026-08-30、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。実装 (2026-12-24・非公開): dental-clinic-sunday-hours-registered-per-100k (packages/ops/src/open-data/ingest-source-files.mjs)。"
       }
     },
     {
@@ -234,7 +239,7 @@
           "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/newpage_43373.html",
           "https://www.mhlw.go.jp/content/11121000/001306376.xlsx"
         ],
-        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認"
+        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認。 2026-12-24 外部資料の判定: 対象外。45県のみで47県比較不可の見送り決定を維持。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/public_data_license_v1.0、確認日 2026-08-30、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -294,7 +299,7 @@
           "https://www.mhlw.go.jp/content/11121000/001306376.xlsx",
           "https://www.mhlw.go.jp/content/11121000/05_pharmacy_20260601.csv.zip"
         ],
-        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認 2026-11-13 実ファイル確認: 指標候補 1 件について統計ファイルを開き、47 都道府県の行を数えて確認した (05_pharmacy_20260601.csv.zip sha256=e53eacdbd9b4a115…)。"
+        "notes": "2026-08-30に厚生労働省ページの2026年6月1日時点リンクとZIP到達を確認 2026-11-13 実ファイル確認: 指標候補 1 件について統計ファイルを開き、47 都道府県の行を数えて確認した (05_pharmacy_20260601.csv.zip sha256=e53eacdbd9b4a115…)。 2026-12-24 外部資料の判定: 収録済み。日曜開店の登録薬局（人口比）を公開用に登録済み。件数は見送り済み。収録している指標: pharmacy-sunday-opening-registered-per-100k, pharmacy-count-per-100k。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/public_data_license_v1.0、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -350,7 +355,7 @@
           "https://www.reinfolib.mlit.go.jp/help/apiManual/xit001/",
           "https://www.reinfolib.mlit.go.jp/help/termsOfUse/"
         ],
-        "notes": "endpoint https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001。API キー要・実データ未取得"
+        "notes": "endpoint https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001。API キー要・実データ未取得。 2026-12-24 外部資料の判定: 既存への追加。住宅地の県別指標は公開済み。市区町村と中古住宅の中央値・件数を追加できる。収録している指標: residential-land-transaction-median-price, residential-land-transaction-sample-count。利用条件: 商用利用可 (https://www.reinfolib.mlit.go.jp/help/termsOfUse/、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。追加は保留。解除条件はAPIキー(OPEN_DATA_REINFOLIB_API_KEY。申請先 https://www.reinfolib.mlit.go.jp/api/request/ )の用意か、画面からのCSV取得。"
       }
     },
     {
@@ -392,7 +397,7 @@
         "verifiedFromUrls": [
           "https://www.reinfolib.mlit.go.jp/help/apiManual/xit002/"
         ],
-        "notes": "補助 API。行政コードマスタは既存 prefectures/cities JSON が SSOT のため research-only"
+        "notes": "補助 API。行政コードマスタは既存 prefectures/cities JSON が SSOT のため research-only。 2026-12-24 外部資料の判定: 対象外。行政コードの補助API。市区町村マスタはリポジトリにある。利用条件: 商用利用可 (https://www.reinfolib.mlit.go.jp/help/termsOfUse/、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -441,7 +446,7 @@
         "verifiedFromUrls": [
           "https://www.reinfolib.mlit.go.jp/help/apiManual/xct001/"
         ],
-        "notes": "year+area+division 必須。gzip JSON。API キー要"
+        "notes": "year+area+division 必須。gzip JSON。API キー要。 2026-12-24 外部資料の判定: 収録済み。地価の水準と地点は地価公示・調査の指標とGISにある。収録している指標: L01, L02, residential-official-land-median-price。利用条件: 商用利用可 (https://www.reinfolib.mlit.go.jp/help/termsOfUse/、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -492,7 +497,7 @@
         "verifiedFromUrls": [
           "https://www.reinfolib.mlit.go.jp/help/apiManual/xpt001/"
         ],
-        "notes": "47 県一括 DL ではなく XYZ タイル走査が必要。API キー要"
+        "notes": "47 県一括 DL ではなく XYZ タイル走査が必要。API キー要。 2026-12-24 外部資料の判定: 収録済み。同じ取引データは取引価格APIの系列で利用中。タイルは取得しない決定。収録している指標: residential-land-transaction-median-price。利用条件: 商用利用可 (https://www.reinfolib.mlit.go.jp/help/termsOfUse/、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -555,7 +560,7 @@
           "https://www.reinfolib.mlit.go.jp/help/apiManual/xpt002/",
           "https://www.reinfolib.mlit.go.jp/help/termsOfUse/"
         ],
-        "notes": "県別の地価水準・変動率は e-Stat 由来の既存 metric と KSJ L01/L02 が SSOT。本 API は地点粒度の補完"
+        "notes": "県別の地価水準・変動率は e-Stat 由来の既存 metric と KSJ L01/L02 が SSOT。本 API は地点粒度の補完。 2026-12-24 外部資料の判定: 収録済み。地価はKSJと県指標にある。タイルは取得しない決定。収録している指標: L01, L02。利用条件: 商用利用可 (https://www.reinfolib.mlit.go.jp/help/termsOfUse/、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -608,7 +613,7 @@
         "verifiedFromUrls": [
           "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt001/"
         ],
-        "notes": "都道府県名/市区町村コード/区域区分/決定日を属性に含む"
+        "notes": "都道府県名/市区町村コード/区域区分/決定日を属性に含む。 2026-12-24 外部資料の判定: 収録済み。区域区分はKSJにある。タイルは取得しない決定。収録している指標: A09, A55。利用条件: 商用利用可 (https://www.reinfolib.mlit.go.jp/help/termsOfUse/、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -656,7 +661,8 @@
         "verifiedAt": "2026-11-24",
         "verifiedFromUrls": [
           "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt014/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 対象外。タイルは取得しない決定。指定区域の有無で地域比較に向かない。利用条件: 商用利用可 (https://www.reinfolib.mlit.go.jp/help/termsOfUse/、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -683,8 +689,8 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "unknown (国土数値情報等の別ルール適用の可能性・個別未確認)",
-        "commercialUse": "unknown",
+        "name": "利用規約（原典KSJ将来推計人口（台帳CC BY 4.0））",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": true,
         "termsUrl": "https://www.reinfolib.mlit.go.jp/help/termsOfUse/"
@@ -704,9 +710,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-24",
         "verifiedFromUrls": [
-          "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt013/"
+          "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt013/",
+          "https://www.reinfolib.mlit.go.jp/help/termsOfUse/"
         ],
-        "notes": "国土数値情報由来。KSJ 側の将来推計人口メッシュ (mesh1000r6) が GIS SSOT"
+        "notes": "国土数値情報由来。KSJ 側の将来推計人口メッシュ (mesh1000r6) が GIS SSOT。 2026-12-24 外部資料の判定: 収録済み。同じ将来推計人口はKSJ 250m・1kmメッシュにある。収録している指標: m250r6, mesh1000r6。利用条件: 商用利用可 (https://www.reinfolib.mlit.go.jp/help/termsOfUse/、確認日 2026-12-24、2026-12-24に確認を試行。原典KSJ将来推計人口（台帳CC BY 4.0）)。"
       }
     },
     {
@@ -755,7 +762,7 @@
         "verifiedFromUrls": [
           "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt016/"
         ],
-        "notes": "administrativeAreaCode (5桁) で市区町村絞込み可。国土数値情報由来の別ルール要確認"
+        "notes": "administrativeAreaCode (5桁) で市区町村絞込み可。国土数値情報由来の別ルール要確認。 2026-12-24 外部資料の判定: 保留。原典KSJ A48はCC BY一部制限で、自治体ごとの条件を未確認。利用条件: 未確認 (https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A48-2021.html、確認日 2026-12-24、2026-12-24に確認を試行。CC BY 4.0一部制限。自治体別条件は未確認)。解除条件: KSJ A48の自治体別使用条件の一覧で商用可の範囲を確定。"
       }
     },
     {
@@ -783,11 +790,11 @@
       "coverage": "partial",
       "updateFrequency": "unknown",
       "license": {
-        "name": "unknown (国土数値情報等の別ルール適用の可能性・個別未確認)",
-        "commercialUse": "unknown",
+        "name": "利用規約（CC BY 4.0）",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": true,
-        "termsUrl": "https://www.reinfolib.mlit.go.jp/help/termsOfUse/"
+        "termsUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A54-2023.html"
       },
       "stats47Uses": [
         "research-only"
@@ -802,9 +809,10 @@
         "status": "verified",
         "verifiedAt": "2026-11-24",
         "verifiedFromUrls": [
-          "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt020/"
+          "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt020/",
+          "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A54-2023.html"
         ],
-        "notes": "全国網羅ではない (整備済み自治体のみ) ため 47 県比較不可"
+        "notes": "全国網羅ではない (整備済み自治体のみ) ため 47 県比較不可。 2026-12-24 外部資料の判定: 収録済み。同じ大規模盛土造成地はKSJ A54にある（全国網羅ではない）収録している指標: A54。利用条件: 商用利用可 (https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A54-2023.html、確認日 2026-12-24、2026-12-24に確認を試行。CC BY 4.0)。"
       }
     },
     {
@@ -832,11 +840,11 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "unknown (国土数値情報等の別ルール適用の可能性・個別未確認)",
-        "commercialUse": "unknown",
+        "name": "利用規約（1995年以降は商用可）",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": true,
-        "termsUrl": "https://www.reinfolib.mlit.go.jp/help/termsOfUse/"
+        "termsUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A16-2020.html"
       },
       "stats47Uses": [
         "research-only"
@@ -853,9 +861,10 @@
         "status": "verified",
         "verifiedAt": "2026-11-24",
         "verifiedFromUrls": [
-          "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt031/"
+          "https://www.reinfolib.mlit.go.jp/help/apiManual/xkt031/",
+          "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A16-2020.html"
         ],
-        "notes": "KSJ A16 (DID 人口集中地区) が GIS SSOT。本 API は同データのタイル配信"
+        "notes": "KSJ A16 (DID 人口集中地区) が GIS SSOT。本 API は同データのタイル配信。 2026-12-24 外部資料の判定: 収録済み。人口集中地区はKSJ A16にある。収録している指標: A16。利用条件: 商用利用可 (https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A16-2020.html、確認日 2026-12-24、2026-12-24に確認を試行。1995年以降は商用可)。"
       }
     },
     {
@@ -906,7 +915,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "重複除外対象: KSJ (packages/gis mlit-ksj) が SSOT"
+        "notes": "重複除外対象: KSJ (packages/gis mlit-ksj) が SSOT。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。同じ原典はKSJから直接使う。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -949,7 +958,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "重複除外対象: e-Stat が SSOT"
+        "notes": "重複除外対象: e-Stat が SSOT。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。同じ統計はe-Statから使う。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -997,7 +1006,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "重複除外対象: KSJ N03 が SSOT"
+        "notes": "重複除外対象: KSJ N03 が SSOT。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。同じ境界はKSJにある。収録している指標: N03。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1043,7 +1052,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1089,7 +1099,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1137,7 +1148,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "ダム点データは KSJ W01 と重複領域あり"
+        "notes": "ダム点データは KSJ W01 と重複領域あり。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。ダムはKSJにある。収録している指標: W01。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1183,7 +1194,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1229,7 +1241,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "OD 流動。buzz-map カバレッジ表の「OD/流動矢印 未実装」素材"
+        "notes": "OD 流動。buzz-map カバレッジ表の「OD/流動矢印 未実装」素材。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1276,7 +1288,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "県別指標だが指標定義・ライセンス未確認"
+        "notes": "県別指標だが指標定義・ライセンス未確認。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1323,7 +1335,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1366,7 +1379,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "OD 流動素材"
+        "notes": "OD 流動素材。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1412,7 +1425,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "老朽化インフラの県別集計候補 (ライセンス確認後)"
+        "notes": "老朽化インフラの県別集計候補 (ライセンス確認後) 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1459,7 +1472,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "対象都市限定 = 47 県比較不可。別途 PLATEAU 規約 (source mlit-plateau 参照)"
+        "notes": "対象都市限定 = 47 県比較不可。別途 PLATEAU 規約 (source mlit-plateau 参照) 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。3Dは取得しない決定もある。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1507,7 +1520,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1550,7 +1564,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1596,7 +1611,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1641,7 +1657,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "DL 不可のため分析用途に使えない"
+        "notes": "DL 不可のため分析用途に使えない。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。タイルは取得しない決定もある。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1689,7 +1705,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1734,7 +1751,7 @@
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
         ],
-        "notes": "OD 流動素材"
+        "notes": "OD 流動素材。 2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1777,7 +1794,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1822,7 +1840,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1866,7 +1885,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1909,7 +1929,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1952,7 +1973,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -1992,7 +2014,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2037,7 +2060,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2082,7 +2106,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2127,7 +2152,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2170,7 +2196,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2214,7 +2241,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2258,7 +2286,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2303,7 +2332,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2347,7 +2377,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2391,7 +2422,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2435,7 +2467,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2475,7 +2508,8 @@
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
           "https://www.mlit-data.jp/"
-        ]
+        ],
+        "notes": "2026-12-24 外部資料の判定: 保留。DPFの利用規約とサイトが403で読めず商用可否を確認できない。利用条件: 未確認 (https://data-platform.mlit.go.jp/assets/policy/国土交通データプラットフォーム利用規約.pdf、確認日 2026-12-24、2026-12-24に確認を試行。規約PDFと mlit-data.jp が403)。解除条件: 原典の提供者の規約を確認し原典から取る、またはDPF規約を人が確認（鍵MLIT_API_KEYも未登録）"
       }
     },
     {
@@ -2524,7 +2558,7 @@
         "verifiedFromUrls": [
           "https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html"
         ],
-        "notes": "tile: disaportaldata.gsi.go.jp/raster/01_flood_l2_shinsuishin_data/{z}/{x}/{y}.png。ベクタは KSJ A31b が SSOT"
+        "notes": "tile: disaportaldata.gsi.go.jp/raster/01_flood_l2_shinsuishin_data/{z}/{x}/{y}.png。ベクタは KSJ A31b が SSOT。 2026-12-24 外部資料の判定: 収録済み。洪水浸水想定はKSJ A31bで利用。タイルは取得しない決定。収録している指標: A31b。利用条件: 商用利用可 (https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。ハザードマップポータルサイト利用規約 (出典明記で利用可))。"
       }
     },
     {
@@ -2573,7 +2607,7 @@
         "verifiedFromUrls": [
           "https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html"
         ],
-        "notes": "tile: raster/05_dosekiryukeikaikuiki・05_kyukeishakeikaikuiki・05_jisuberikeikaikuiki。出典=令和6年度 KSJ A33 (原データそのもの)"
+        "notes": "tile: raster/05_dosekiryukeikaikuiki・05_kyukeishakeikaikuiki・05_jisuberikeikaikuiki。出典=令和6年度 KSJ A33 (原データそのもの) 2026-12-24 外部資料の判定: 収録済み。土砂災害警戒区域はKSJ A33で利用。タイルは取得しない決定。収録している指標: A33。利用条件: 商用利用可 (https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。ハザードマップポータルサイト利用規約 (出典明記で利用可))。"
       }
     },
     {
@@ -2622,7 +2656,7 @@
         "verifiedFromUrls": [
           "https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html"
         ],
-        "notes": "tile: raster/04_tsunami_newlegend_data。指定済み沿岸県のみ = 47 県比較不可"
+        "notes": "tile: raster/04_tsunami_newlegend_data。指定済み沿岸県のみ = 47 県比較不可。 2026-12-24 外部資料の判定: 収録済み。津波浸水想定はKSJ A40で利用。指定県のみ。収録している指標: A40。利用条件: 商用利用可 (https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。ハザードマップポータルサイト利用規約 (出典明記で利用可))。"
       }
     },
     {
@@ -2671,7 +2705,7 @@
         "verifiedFromUrls": [
           "https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html"
         ],
-        "notes": "tile: raster/03_hightide_l2_shinsuishin_data。指定済み沿岸県のみ = 47 県比較不可"
+        "notes": "tile: raster/03_hightide_l2_shinsuishin_data。指定済み沿岸県のみ = 47 県比較不可。 2026-12-24 外部資料の判定: 収録済み。高潮浸水想定はKSJ A32で利用。指定県のみ。収録している指標: A32。利用条件: 商用利用可 (https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。ハザードマップポータルサイト利用規約 (出典明記で利用可))。"
       }
     },
     {
@@ -2699,11 +2733,11 @@
       "coverage": "partial",
       "updateFrequency": "irregular",
       "license": {
-        "name": "国土地理院コンテンツ利用規約 + 個別確認事項",
-        "commercialUse": "unknown",
+        "name": "利用規約（PDL1.0＋避難場所データの利用上の注意）",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": true,
-        "termsUrl": "https://www.gsi.go.jp/bousaichiri/hinanbasho.html"
+        "termsUrl": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html"
       },
       "stats47Uses": [
         "research-only"
@@ -2718,9 +2752,10 @@
         "status": "verified",
         "verifiedAt": "2026-11-24",
         "verifiedFromUrls": [
-          "https://www.gsi.go.jp/bousaichiri/hinanbasho.html"
+          "https://www.gsi.go.jp/bousaichiri/hinanbasho.html",
+          "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html"
         ],
-        "notes": "公開同意した市区町村分のみ (partial) = 47 県比較不可。KSJ P20 (避難施設) は 2012 年度版で更新停止のため実質非重複。個別確認事項があり commercialUse は未確定"
+        "notes": "公開同意した市区町村分のみ (partial) = 47 県比較不可。KSJ P20 (避難施設) は 2012 年度版で更新停止のため実質非重複。個別確認事項があり commercialUse は未確定。 2026-12-24 外部資料の判定: 収録済み。安全テーマの避難場所の適用災害データとして利用中。収録している指標: theme:data/themes/sources/shelter-applicability.json。利用条件: 商用利用可 (https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html、確認日 2026-12-24、2026-12-24に確認を試行。PDL1.0＋避難場所データの利用上の注意)。"
       }
     },
     {
@@ -2767,7 +2802,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -2816,7 +2851,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。文化財の県別件数は国の指定件数にある。全国横断の実データは無い。収録している指標: important-cultural-property-count, registered-tangible-cultural-property-building-count。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -2865,7 +2900,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "国土地理院の指定緊急避難場所データ (gsi-evacuation-sites) と同種・集約は地理院側。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "国土地理院の指定緊急避難場所データ (gsi-evacuation-sites) と同種・集約は地理院側。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -2911,7 +2946,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "県別集計は国勢調査 (e-Stat) が SSOT のため research-only。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "県別集計は国勢調査 (e-Stat) が SSOT のため research-only。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。県・市区町村の人口は国勢調査系の指標にある。収録している指標: total-population。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -2960,7 +2995,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。施設数は国の統計の指標にある。収録している指標: certified-child-center-count-total。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3003,7 +3038,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。公開自治体の割合を公開済み。収録している指標: opendata-adoption-rate-municipalities。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3052,7 +3087,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3101,7 +3136,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3150,7 +3185,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。事業所・施設数は国の統計の指標にある。収録している指標: home-visit-care-office-count, nursing-welfare-facility-count-per-100k-65plus。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3199,7 +3234,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "全国網羅の医療機関 CSV は医療情報ネット (mhlw-medical-*) が優位。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "全国網羅の医療機関 CSV は医療情報ネット (mhlw-medical-*) が優位。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。医療施設数は医療施設調査の指標にある。収録している指標: general-hospital-count, general-clinic-count-per-100k。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3248,7 +3283,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3297,7 +3332,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3344,7 +3379,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3393,7 +3428,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。消火栓数は指標にある。収録している指標: fire-hydrant-count。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3442,7 +3477,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。営業施設数は指標にある。収録している指標: food-business-facility-count。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3487,7 +3522,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3537,7 +3572,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/0d6cbe5f/20250501_resources_open_data_municipal-standard-open-dataset_table_a.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 収録済み。通学区域はKSJ A27で利用。収録している指標: A27。利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-07-18、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3582,7 +3617,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/c08bd12b/20231206_resources_open_data_municipal-standard-open-dataset_table_b.xlsx"
         ],
-        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3629,7 +3664,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/37cd38b5/20250501_resources_open_data_municipal-standard-open-dataset_table_c.xlsx"
         ],
-        "notes": "シート内未精読。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "シート内未精読。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3673,7 +3708,7 @@
           "https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test",
           "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/5345f63e-62aa-4ef5-b979-287b6f343e2a/4652c2fc/20250501_resources_open_data_municipal-standard-open-dataset_table_d.xlsx"
         ],
-        "notes": "詳細シート未精読。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない"
+        "notes": "詳細シート未精読。自治体分散公開 (partial) のため 47 県比較不可。downloadUrl は定義書 (仕様) であり実データではない。 2026-12-24 外部資料の判定: 対象外。定義書のみで全国網羅の実データが無い（特定自治体のみは対象外の決定）利用条件: 商用利用可 (https://www.digital.go.jp/resources/open_data/municipal-standard-data-set-test、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。自治体ごとに選択 (CC0 / CC BY / CC BY 4.0 等・標準仕様の推奨はいずれも商用可))。"
       }
     },
     {
@@ -3703,25 +3738,29 @@
         "termsUrl": "https://www.maff.go.jp/j/use/link.html"
       },
       "stats47Uses": [
+        "ranking",
         "area",
         "research-only"
       ],
       "suggestedCategories": [
         "agriculture"
       ],
-      "existingMetricKeys": [],
+      "existingMetricKeys": [
+        "rural-settlement-hospital-transit-30min-share"
+      ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
         "農業集落指標の県別集計 (集落数・農家率等)"
       ],
       "verification": {
         "status": "partially-verified",
-        "verifiedAt": "2026-11-24",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.maff.go.jp/j/tokei/census/shuraku_data/2025/sa/index.html",
-          "https://www.maff.go.jp/j/tokei/census/shuraku_data/"
+          "https://www.maff.go.jp/j/tokei/census/shuraku_data/",
+          "https://www.maff.go.jp/j/tokei/census/shuraku_data/2025/ia/IA0005_2025_2025_01.xlsx"
         ],
-        "notes": "47 県網羅は推定 (ページに明記なし)。個別 xlsx の直 URL は年次別ページ内で列挙されず未登録"
+        "notes": "47 県網羅は推定 (ページに明記なし)。個別 xlsx の直 URL は年次別ページ内で列挙されず未登録。 2026-12-24 外部資料の判定: 採用。2026-10-09公開の生活関連施設までの所要時間。集落単位の指標は未収録。利用条件: 商用利用可 (https://www.maff.go.jp/j/use/link.html、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。政府標準利用規約 (PDL 1.0))。実装 (2026-12-24・非公開): rural-settlement-hospital-transit-30min-share (packages/ops/src/open-data/ingest-source-files.mjs)。30分以上の県別の公表集計は確認できず、分母だけをSA7012の県計と照合した。"
       }
     },
     {
@@ -3768,7 +3807,7 @@
         "verifiedFromUrls": [
           "https://www.maff.go.jp/j/tokei/census/shuraku_data/2025/mb/index.html"
         ],
-        "notes": "zip URL は MB0001_2026_2025_[都道府県コード].zip.[001-] のプレースホルダ付きテンプレートのため未登録。FlatGeobuf は DataFormat 列挙外 = other"
+        "notes": "zip URL は MB0001_2026_2025_[都道府県コード].zip.[001-] のプレースホルダ付きテンプレートのため未登録。FlatGeobuf は DataFormat 列挙外 = other。 2026-12-24 外部資料の判定: 保留。筆ポリゴンの利用規約PDFが403で未確認。容量が大きい取得停止もある。利用条件: 未確認 (https://www.maff.go.jp/j/tokei/porigon/index.html、確認日 2026-12-24、2026-12-24に確認を試行。利用規約PDFが403)。解除条件: 利用規約を人が確認し、集計対象を県単位に絞れること。"
       }
     },
     {
@@ -3795,11 +3834,11 @@
       "timeCoverage": "2015 / 2020",
       "updateFrequency": "irregular",
       "license": {
-        "name": "unknown",
-        "commercialUse": "unknown",
+        "name": "利用規約（地域の農業DBは自由利用・出典明示（境界DLはDB内 2025/ma））",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": true,
-        "termsUrl": "https://www.maff.go.jp/j/use/link.html"
+        "termsUrl": "https://www.maff.go.jp/j/tokei/census/shuraku_data/index.html"
       },
       "stats47Uses": [
         "research-only"
@@ -3814,9 +3853,10 @@
         "status": "unverified",
         "verifiedAt": "2026-07-18",
         "verifiedFromUrls": [
-          "https://www.machimura.maff.go.jp/shurakudata/rcom_map/rcom_map.html"
+          "https://www.machimura.maff.go.jp/shurakudata/rcom_map/rcom_map.html",
+          "https://www.maff.go.jp/j/tokei/census/shuraku_data/index.html"
         ],
-        "notes": "別サブドメイン (machimura.maff.go.jp)。地図閲覧は確認済みだが境界データの DL 提供有無・規約は未確認"
+        "notes": "別サブドメイン (machimura.maff.go.jp)。地図閲覧は確認済みだが境界データの DL 提供有無・規約は未確認。 2026-12-24 外部資料の判定: 対象外。集落の境界で単独の指標にならない。集落指標の地図の入力に使う。利用条件: 商用利用可 (https://www.maff.go.jp/j/tokei/census/shuraku_data/index.html、確認日 2026-12-24、2026-12-24に確認を試行。地域の農業DBは自由利用・出典明示（境界DLはDB内 2025/ma）)。"
       }
     },
     {
@@ -3882,7 +3922,7 @@
           "https://j-flec.go.jp/wpimages/uploads/25lite_toukei.xlsx",
           "https://www.j-flec.go.jp/guidelines/"
         ],
-        "notes": "xlsx を実ダウンロードしシート構造・セル値を直接解析し47都道府県シート・比較表・一覧表の実在と正答率/トラブル有無/借入/行動バイアス設問の都道府県別数値を確認済み。老後資金計画の設問が同ファイル内にあるかは列範囲を全て読み切っておらず未確認 (partially-verified の理由)。e-Stat には未掲載 (検索で不在確認、2026-07-19)。非e-Stat統計のため取得は data-ingester がxlsx 解析の専用パイプラインを新設する必要がある (既存 e-Stat クライアントは使えない)。 2026-11-13 実ファイル確認: 指標候補 14 件について統計ファイルを開き、47 都道府県の行を数えて確認した (25lite_toukei.xlsx sha256=101fbb425a23a6a6…)。メインが統計表のシート「86 都道府県比較表 (2)」を開き、金融トラブル経験の 47 県の値と順位を確認 (岩手県 10.1%〜佐賀県 4.3%)。"
+        "notes": "xlsx を実ダウンロードしシート構造・セル値を直接解析し47都道府県シート・比較表・一覧表の実在と正答率/トラブル有無/借入/行動バイアス設問の都道府県別数値を確認済み。老後資金計画の設問が同ファイル内にあるかは列範囲を全て読み切っておらず未確認 (partially-verified の理由)。e-Stat には未掲載 (検索で不在確認、2026-07-19)。非e-Stat統計のため取得は data-ingester がxlsx 解析の専用パイプラインを新設する必要がある (既存 e-Stat クライアントは使えない)。 2026-11-13 実ファイル確認: 指標候補 14 件について統計ファイルを開き、47 都道府県の行を数えて確認した (25lite_toukei.xlsx sha256=101fbb425a23a6a6…)。メインが統計表のシート「86 都道府県比較表 (2)」を開き、金融トラブル経験の 47 県の値と順位を確認 (岩手県 10.1%〜佐賀県 4.3%)。 2026-12-24 外部資料の判定: 収録済み。正答率（2022年）は公開済み。2025年版の取得は12/13の決定で停止。収録している指標: financial-literacy-correct-rate。利用条件: 商用利用可 (https://www.j-flec.go.jp/guidelines/、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。J-FLEC ウェブサイト運営方針 (著作権法準拠・出所明示で引用転載可))。解除条件: 2025年版の更新は、オーナーが取得停止を見直す場合のみ。"
       }
     },
     {
@@ -3939,7 +3979,7 @@
           "https://www.nier.go.jp/11_copyright/",
           "https://www.mext.go.jp/b_menu/1351168.htm"
         ],
-        "notes": "都道府県別ページの URL パターン (/25chousakekkahoukoku/factsheet/{2桁コード}_{ローマ字}/index.html) を北海道(01)・東京都(13)・沖縄県(47)の実ページ取得で確認。北海道ページで教科別正答率を含む「問題別調査結果」xlsx (01p_25q.xlsx 等) のファイル名を実在確認。コード+ローマ字の県別 URL はテンプレートのため downloadUrl は未登録 (landingPageUrl の一覧ページから各県ページへ遷移する)。令和2年度(2020)は NIER 公式ページで「報告書・調査結果資料―該当なし」を確認し中止と判定。最新の令和8年度(2026)は全国平均のみ2026-07-16公表で都道府県別 factsheet は未公開のため、都道府県別全量が揃う最新年は令和7年度(2025)。e-Stat には未掲載 (検索で不在確認、2026-07-20)。47都道府県全件の正答率セル値自体はダウンロードして開いておらず未確認のため partially-verified。非e-Stat統計のため取得は data-ingester が xlsx 解析の専用パイプラインを新設する必要がある。"
+        "notes": "都道府県別ページの URL パターン (/25chousakekkahoukoku/factsheet/{2桁コード}_{ローマ字}/index.html) を北海道(01)・東京都(13)・沖縄県(47)の実ページ取得で確認。北海道ページで教科別正答率を含む「問題別調査結果」xlsx (01p_25q.xlsx 等) のファイル名を実在確認。コード+ローマ字の県別 URL はテンプレートのため downloadUrl は未登録 (landingPageUrl の一覧ページから各県ページへ遷移する)。令和2年度(2020)は NIER 公式ページで「報告書・調査結果資料―該当なし」を確認し中止と判定。最新の令和8年度(2026)は全国平均のみ2026-07-16公表で都道府県別 factsheet は未公開のため、都道府県別全量が揃う最新年は令和7年度(2025)。e-Stat には未掲載 (検索で不在確認、2026-07-20)。47都道府県全件の正答率セル値自体はダウンロードして開いておらず未確認のため partially-verified。非e-Stat統計のため取得は data-ingester が xlsx 解析の専用パイプラインを新設する必要がある。 2026-12-24 外部資料の判定: 収録済み。教科別正答率と平均を公開済み。収録している指標: academic-achievement-test-average-rate, national-assessment-elementary-mathematics-correct-rate, national-assessment-junior-high-mathematics-correct-rate。利用条件: 商用利用可 (https://www.mext.go.jp/b_menu/1351168.htm、確認日 2026-07-20、台帳の確認を引用（今回は再確認していない）。文部科学省ウェブサイト利用規約 (政府標準利用規約2.0・CC BY 4.0 互換。NIER著作権ページが同規約に従う旨明記))。"
       }
     },
     {
@@ -3979,7 +4019,11 @@
         "national-assessment-elementary-breakfast-rate",
         "national-assessment-elementary-reading-like-rate",
         "national-assessment-elementary-study-1h-plus-rate",
-        "national-assessment-elementary-tutoring-rate"
+        "national-assessment-elementary-tutoring-rate",
+        "elementary-school-pupils-bullying-disapproval-rate",
+        "junior-high-school-students-bullying-disapproval-rate",
+        "elementary-school-pupils-consult-adults-rate",
+        "junior-high-school-students-consult-adults-rate"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
@@ -4000,7 +4044,7 @@
       ],
       "verification": {
         "status": "partially-verified",
-        "verifiedAt": "2026-11-13",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.nier.go.jp/kaihatsu/zenkokugakuryoku.html",
           "https://www.nier.go.jp/25chousakekkahoukoku/index.html",
@@ -4008,9 +4052,10 @@
           "https://www.nier.go.jp/25chousakekkahoukoku/factsheet/01_hokkaido/index.html",
           "https://www.nier.go.jp/11_copyright/",
           "https://www.mext.go.jp/b_menu/1351168.htm",
-          "https://www.nier.go.jp/25chousakekkahoukoku/factsheet/{NN}_{romaji}/{NN}p_25a.xlsx (小) / {NN}m_25a.xlsx (中)"
+          "https://www.nier.go.jp/25chousakekkahoukoku/factsheet/{NN}_{romaji}/{NN}p_25a.xlsx (小) / {NN}m_25a.xlsx (中)",
+          "https://www.nier.go.jp/25chousakekkahoukoku/factsheet/01_hokkaido/01p_25a.xlsx"
         ],
-        "notes": "北海道ページで「児童質問調査回答結果集計表」xlsx (01p_25a.xlsx) のファイル名を実在確認。朝食・読書・宿題・地域行事参加・ネット利用・通塾・学校外学習・通学時間の8設問が同ファイル内のどのシート・列に収録されるかは実ファイルをダウンロードして開いておらず未確認のためpartially-verified。取得は data-ingester が xlsx 解析の専用パイプラインを新設する必要がある(既存 e-Stat クライアントは使えない、jflec-financial-literacy-survey-prefecture と同様の構成)。 2026-11-13 実ファイル確認: 指標候補 14 件について統計ファイルを開き、47 都道府県の行を数えて確認した。"
+        "notes": "北海道ページで「児童質問調査回答結果集計表」xlsx (01p_25a.xlsx) のファイル名を実在確認。朝食・読書・宿題・地域行事参加・ネット利用・通塾・学校外学習・通学時間の8設問が同ファイル内のどのシート・列に収録されるかは実ファイルをダウンロードして開いておらず未確認のためpartially-verified。取得は data-ingester が xlsx 解析の専用パイプラインを新設する必要がある(既存 e-Stat クライアントは使えない、jflec-financial-literacy-survey-prefecture と同様の構成)。 2026-11-13 実ファイル確認: 指標候補 14 件について統計ファイルを開き、47 都道府県の行を数えて確認した。 2026-12-24 外部資料の判定: 既存への追加。一部の設問は公開済み。いじめ・相談・蔵書などの設問が未収録。収録している指標: national-assessment-elementary-self-esteem-rate, national-assessment-elementary-breakfast-rate。利用条件: 商用利用可 (https://www.mext.go.jp/b_menu/1351168.htm、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。文部科学省ウェブサイト利用規約 (政府標準利用規約2.0・CC BY 4.0 互換。NIER著作権ページが同規約に従う旨明記))。実装 (2026-12-24・非公開): elementary-school-pupils-bullying-disapproval-rate, junior-high-school-students-bullying-disapproval-rate, elementary-school-pupils-consult-adults-rate, junior-high-school-students-consult-adults-rate (packages/ops/src/open-data/ingest-source-files.mjs)。蔵書の設問は児童生徒の県別資料に無いので保留。解除条件は学校質問調査の県別集計の取得。"
       }
     },
     {
@@ -4064,7 +4109,7 @@
           "https://www.fdma.go.jp/pressrelease/houdou/items/kyuuki_20251027_2.pdf",
           "https://www.fdma.go.jp/about/others/post3.html"
         ],
-        "notes": "採用定義は、分子=消防庁2025年確定値（5月1日-9月30日）の都道府県別搬送人員、分母=total-populationの2024年値、倍率=100,000、表示年=2025年。分母は対象期間直前の最新年次であることを注記する。公式集計が都道府県単位のため代表観測地点の選定は不要。maximum-temperatureは日最高気温の月平均という曝露指標、本候補は健康被害の結果指標であり重複しない。"
+        "notes": "採用定義は、分子=消防庁2025年確定値（5月1日-9月30日）の都道府県別搬送人員、分母=total-populationの2024年値、倍率=100,000、表示年=2025年。分母は対象期間直前の最新年次であることを注記する。公式集計が都道府県単位のため代表観測地点の選定は不要。maximum-temperatureは日最高気温の月平均という曝露指標、本候補は健康被害の結果指標であり重複しない。 2026-12-24 外部資料の判定: 収録済み。搬送人員と人口比を公開済み。日次版は見送り済み。収録している指標: heatstroke-emergency-transports, heatstroke-emergency-transports-per-100k。利用条件: 商用利用可 (https://www.fdma.go.jp/about/others/post3.html、確認日 2026-08-28、台帳の確認を引用（今回は再確認していない）。公共データ利用規約（第1.0版）)。"
       }
     },
     {
@@ -4119,7 +4164,7 @@
           "https://www.data.jma.go.jp/risk/obsdl/index.php",
           "https://www.jma.go.jp/jma/kishou/info/coment.html"
         ],
-        "notes": "ページ本文(形式・期間)は取得できずタイトルのみ確認。csvは未確認の推定ではなく既知の仕様だが本回では未検証。 既存との重なり: 社会・人口統計体系の気象指標は気象庁の観測値が元。同じ観測の別経路。"
+        "notes": "ページ本文(形式・期間)は取得できずタイトルのみ確認。csvは未確認の推定ではなく既知の仕様だが本回では未検証。 既存との重なり: 社会・人口統計体系の気象指標は気象庁の観測値が元。同じ観測の別経路。 2026-12-24 外部資料の判定: 収録済み。同じ観測値は社会・人口統計体系の気象指標にある。画面取得は対象外。収録している指標: average-temperature, annual-precipitation, maximum-snow-depth。利用条件: 商用利用可 (https://www.jma.go.jp/jma/kishou/info/coment.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版))。"
       }
     },
     {
@@ -4162,7 +4207,9 @@
         "lowest-temperature",
         "annual-precipitation",
         "annual-sunshine-duration",
-        "maximum-snow-depth"
+        "maximum-snow-depth",
+        "extremely-hot-days-normal",
+        "tropical-night-days-normal"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
@@ -4173,12 +4220,13 @@
       ],
       "verification": {
         "status": "partially-verified",
-        "verifiedAt": "2026-11-13",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.data.jma.go.jp/stats/etrn/index.php",
-          "https://www.jma.go.jp/jma/kishou/info/coment.html"
+          "https://www.jma.go.jp/jma/kishou/info/coment.html",
+          "https://www.data.jma.go.jp/stats/data/mdrr/normal/2020/data/normal_surface.zip"
         ],
-        "notes": "地点単位で平年値ダウンロードページが存在することを確認。ファイル形式と代表地点の定義は未確認。 既存との重なり: 平年値は上と同じ観測地点の長期平均。既存の気象指標と同じ現象。"
+        "notes": "地点単位で平年値ダウンロードページが存在することを確認。ファイル形式と代表地点の定義は未確認。 既存との重なり: 平年値は上と同じ観測地点の長期平均。既存の気象指標と同じ現象。 2026-12-24 外部資料の判定: 既存への追加。気温・降水は公開済み。猛暑日などの平年日数は未収録（原本の要素は未確認）収録している指標: maximum-temperature, average-temperature。利用条件: 商用利用可 (https://www.jma.go.jp/jma/kishou/info/coment.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版))。実装 (2026-12-24・非公開): extremely-hot-days-normal, tropical-night-days-normal (packages/ops/src/open-data/ingest-source-files.mjs)。"
       }
     },
     {
@@ -4224,7 +4272,7 @@
         "verifiedFromUrls": [
           "https://xml.kishou.go.jp/"
         ],
-        "notes": "提供方式(PULL型のみ)は確認。XMLデータへの規約適用は未確認。"
+        "notes": "提供方式(PULL型のみ)は確認。XMLデータへの規約適用は未確認。 2026-12-24 外部資料の判定: 保留。XML配信への利用規約の適用が明記されていない。即時配信で比較指標でもない。利用条件: 未確認 (https://www.jma.go.jp/jma/kishou/info/coment.html、確認日 2026-12-24、2026-12-24に確認を試行。XML配信への適用が明記なし)。解除条件: 配信ページの利用条件の確認と、蓄積して比較する用途の決定。"
       }
     },
     {
@@ -4275,7 +4323,7 @@
           "https://www.j-shis.bosai.go.jp/",
           "https://www.j-shis.bosai.go.jp/agreement"
         ],
-        "notes": "規約の要旨を確認。データ形式・メッシュサイズ・座標系は未確認。商用販売は事前連絡が必要とされるため地図表示以外の再配布は不可。"
+        "notes": "規約の要旨を確認。データ形式・メッシュサイズ・座標系は未確認。商用販売は事前連絡が必要とされるため地図表示以外の再配布は不可。 2026-12-24 外部資料の判定: 収録済み。地震テーマの曝露人口の入力として利用中。生データの再配布はしない。収録している指標: theme:data/themes/sources/earthquake-exposure.json。利用条件: 制限あり (https://www.j-shis.bosai.go.jp/agreement、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。J-SHIS利用規約 (加工・成果物の頒布は可、販売は事前連絡、生データの複製頒布は禁止))。"
       }
     },
     {
@@ -4319,7 +4367,7 @@
         "verifiedFromUrls": [
           "https://www.kyoshin.bosai.go.jp/"
         ],
-        "notes": "登録制・再配布禁止・DOI引用を確認。規約の独立ページURLは未確認でtermsUrlはトップ。"
+        "notes": "登録制・再配布禁止・DOI引用を確認。規約の独立ページURLは未確認でtermsUrlはトップ。 2026-12-24 外部資料の判定: 対象外。再配布・販売が禁止。取得しない決定。利用条件: 制限あり (https://www.kyoshin.bosai.go.jp/、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。防災科研 強震観測網 利用条件 (再配布・販売・改ざん禁止、DOI引用))。"
       }
     },
     {
@@ -4345,11 +4393,11 @@
       "timeCoverage": "2008年運用開始〜",
       "updateFrequency": "irregular",
       "license": {
-        "name": "未確認 (利用規約本文を確認できていない)",
-        "commercialUse": "unknown",
+        "name": "利用規約（複製・販売を許諾。情報源の表示が条件）",
+        "commercialUse": "allowed",
         "attributionRequired": false,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://www.kunijiban.pwri.go.jp/"
+        "termsUrl": "https://www.kunijiban.pwri.go.jp/jp/terms.html"
       },
       "stats47Uses": [
         "research-only"
@@ -4365,9 +4413,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://www.kunijiban.pwri.go.jp/"
+          "https://www.kunijiban.pwri.go.jp/",
+          "https://www.kunijiban.pwri.go.jp/jp/terms.html"
         ],
-        "notes": "内容・件数を確認。ダウンロード可否・形式・規約本文は未確認。 2巡目: 規約ページの現行URLを特定できず(推測URLは404)、商用可否は未確認のまま。"
+        "notes": "内容・件数を確認。ダウンロード可否・形式・規約本文は未確認。 2巡目: 規約ページの現行URLを特定できず(推測URLは404)、商用可否は未確認のまま。 2026-12-24 外部資料の判定: 対象外。点の地盤情報。5GB超で取得しない決定。利用条件: 商用利用可 (https://www.kunijiban.pwri.go.jp/jp/terms.html、確認日 2026-12-24、2026-12-24に確認を試行。複製・販売を許諾。情報源の表示が条件)。"
       }
     },
     {
@@ -4412,7 +4461,7 @@
         "status": "unavailable",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [],
-        "notes": "2026-11-13時点でメンテナンス中。内容は未確認。termsUrlはシームレス地質図の規約で、本DBに適用されるかは未確認。"
+        "notes": "2026-11-13時点でメンテナンス中。内容は未確認。termsUrlはシームレス地質図の規約で、本DBに適用されるかは未確認。 2026-12-24 外部資料の判定: 保留。GSJの政府標準利用規約が活断層DBに及ぶか明記がない。利用条件: 未確認 (https://www.gsj.jp/license/index.html、確認日 2026-12-24、2026-12-24に確認を試行。当該DBへの適用が明記なし)。解除条件: 産総研の当該DBの利用条件を確認。"
       }
     },
     {
@@ -4462,7 +4511,7 @@
           "https://gbank.gsj.jp/seamless/",
           "https://gbank.gsj.jp/seamless/agreement.html"
         ],
-        "notes": "ダウンロード形式と規約(申請不要・出典表示・加工可)を確認。座標系は未確認。標高値は国土地理院タイルの規約に従う。シームレス地質図は登録商標。トップに All Rights Reserved 表記があり、規約ページとの関係は未確認。"
+        "notes": "ダウンロード形式と規約(申請不要・出典表示・加工可)を確認。座標系は未確認。標高値は国土地理院タイルの規約に従う。シームレス地質図は登録商標。トップに All Rights Reserved 表記があり、規約ページとの関係は未確認。 2026-12-24 外部資料の判定: 対象外。地質の背景図で県比較の指標にならない。利用条件: 商用利用可 (https://gbank.gsj.jp/seamless/agreement.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。政府標準利用規約 (第2.0版) 互換、出典表示必須)。"
       }
     },
     {
@@ -4507,7 +4556,7 @@
         "verifiedFromUrls": [
           "https://www1.river.go.jp/"
         ],
-        "notes": "トップで規約適用を確認。出典表示・加工表示の義務はPDL1.0の一般的条件としての記載で、サイト個別の規約ページは未確認。ファイル形式は未確認。"
+        "notes": "トップで規約適用を確認。出典表示・加工表示の義務はPDL1.0の一般的条件としての記載で、サイト個別の規約ページは未確認。ファイル形式は未確認。 2026-12-24 外部資料の判定: 対象外。観測所単位の全履歴は5GB超。取得しない決定。利用条件: 商用利用可 (https://www1.river.go.jp/、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版))。"
       }
     },
     {
@@ -4554,7 +4603,7 @@
           "https://www.biodic.go.jp/",
           "https://www.biodic.go.jp/copyright/terms_of_service.html"
         ],
-        "notes": "現行の紹介ページとExperience Builder版を確認。規約を確認(PDL1.0準拠、出典・加工表示が必要。いきものログ投稿等と国土地理院地図は対象外または別承認)。提供データ種別・メッシュ粒度は未確認のためresearch-onlyのまま。"
+        "notes": "現行の紹介ページとExperience Builder版を確認。規約を確認(PDL1.0準拠、出典・加工表示が必要。いきものログ投稿等と国土地理院地図は対象外または別承認)。提供データ種別・メッシュ粒度は未確認のためresearch-onlyのまま。 2026-12-24 外部資料の判定: 保留。商用可だが提供データの種別と47県で集計できるかが未確認。利用条件: 商用利用可 (https://www.biodic.go.jp/copyright/terms_of_service.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。生物多様性センター利用規約 (権利表記なしは公共データ利用規約 第1.0版に準拠))。解除条件: 配布shapeの属性と全国網羅を1件開いて確認。"
       }
     },
     {
@@ -4579,11 +4628,11 @@
       "timeCoverage": "〜2024年度(2026-09-08に追加)",
       "updateFrequency": "annual",
       "license": {
-        "name": "国立環境研究所 サイトポリシー (商用可否は未確認)",
-        "commercialUse": "unknown",
+        "name": "利用規約（許可なく転載・複製不可）",
+        "commercialUse": "restricted",
         "attributionRequired": false,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://tenbou.nies.go.jp/copyright/"
+        "termsUrl": "https://www.nies.go.jp/site-policy/index.html"
       },
       "stats47Uses": [
         "research-only"
@@ -4604,9 +4653,10 @@
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
           "https://tenbou.nies.go.jp/gis/",
-          "https://tenbou.nies.go.jp/copyright/"
+          "https://tenbou.nies.go.jp/copyright/",
+          "https://www.nies.go.jp/site-policy/index.html"
         ],
-        "notes": "対象物質と年度を確認。著作権ページは国立環境研究所に帰属とのみ記載。サイトポリシーとダウンロードのファイル形式は未確認。県別ranking化は規約確認後に再判定。 2巡目: 国立環境研究所サイトポリシー本文に到達できず、unknownのまま。 既存との重なり: 既存の PM2.5 指標は環境省「大気汚染状況」が出典で、同じ常時監視データ。"
+        "notes": "対象物質と年度を確認。著作権ページは国立環境研究所に帰属とのみ記載。サイトポリシーとダウンロードのファイル形式は未確認。県別ranking化は規約確認後に再判定。 2巡目: 国立環境研究所サイトポリシー本文に到達できず、unknownのまま。 既存との重なり: 既存の PM2.5 指標は環境省「大気汚染状況」が出典で、同じ常時監視データ。 2026-12-24 外部資料の判定: 収録済み。同じ常時監視は環境省出典のPM2.5指標にある。NIESからは取らない。収録している指標: pm25-general-station-count, pm25-general-station-compliance-rate。利用条件: 制限あり (https://www.nies.go.jp/site-policy/index.html、確認日 2026-12-24、2026-12-24に確認を試行。許可なく転載・複製不可)。"
       }
     },
     {
@@ -4647,7 +4697,7 @@
         "status": "unverified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [],
-        "notes": "旧URLからassess.env.go.jpへの301移転のみ確認。ページ本文は取得できず、データ内容・規約は未確認。"
+        "notes": "旧URLからassess.env.go.jpへの301移転のみ確認。ページ本文は取得できず、データ内容・規約は未確認。 2026-12-24 外部資料の判定: 保留。assess.env.go.jpの利用条件が確認できない。利用条件: 未確認 (https://assess.env.go.jp/index.html、確認日 2026-12-24、2026-12-24に確認を試行。規約リンクなし)。解除条件: 当該システムの利用規約とデータ本体の所在を確認。"
       }
     },
     {
@@ -4688,7 +4738,7 @@
         "status": "unverified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [],
-        "notes": "not-suitableと判断。着地ページの実在のみ確認。引用は文部科学省の成分表から行うよう案内されている。"
+        "notes": "not-suitableと判断。着地ページの実在のみ確認。引用は文部科学省の成分表から行うよう案内されている。 2026-12-24 外部資料の判定: 保留。データベースの利用条件ページが無い。地域比較の値もない。利用条件: 未確認 (https://fooddb.mext.go.jp/、確認日 2026-12-24、2026-12-24に確認を試行。利用条件ページなし)。解除条件: 利用条件の確認（確認後も対象外の見込み）"
       }
     },
     {
@@ -4736,7 +4786,7 @@
           "https://www.data.jma.go.jp/developer/index.html",
           "https://www.jma.go.jp/jma/kishou/info/coment.html"
         ],
-        "notes": "提供データ一覧を確認。個別ファイルの仕様と、サイト固有の利用上の留意事項PDF(ryuui.pdf)は未確認。"
+        "notes": "提供データ一覧を確認。個別ファイルの仕様と、サイト固有の利用上の留意事項PDF(ryuui.pdf)は未確認。 2026-12-24 外部資料の判定: 対象外。配布の案内ページで、値は平年値・過去観測の系列にある。収録している指標: average-temperature。利用条件: 商用利用可 (https://www.jma.go.jp/jma/kishou/info/coment.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版))。"
       }
     },
     {
@@ -4784,7 +4834,7 @@
           "https://www.data.jma.go.jp/typhoon/position_table/table2026.html",
           "https://www.jma.go.jp/jma/kishou/info/coment.html"
         ],
-        "notes": "2026年版ページでPDF/CSV提供と速報値・確定値の区別を確認。過去年の範囲とCSV列は未確認。"
+        "notes": "2026年版ページでPDF/CSV提供と速報値・確定値の区別を確認。過去年の範囲とCSV列は未確認。 2026-12-24 外部資料の判定: 対象外。台風の経路で地域別の値がない。利用条件: 商用利用可 (https://www.jma.go.jp/jma/kishou/info/coment.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版))。"
       }
     },
     {
@@ -4810,8 +4860,8 @@
       "updateFrequency": "monthly",
       "timeCoverage": "概要ページ: 2008年1月〜2016年8月",
       "license": {
-        "name": "気象庁ホームページ利用規約 (公共データ利用規約 第1.0版。火山月報ページ自体に条件の記載なし)",
-        "commercialUse": "unknown",
+        "name": "利用規約（PDL1.0準拠）",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": true,
         "termsUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html"
@@ -4827,9 +4877,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://ds.data.jma.go.jp/svd/vois/data/filing/bulletin/summary.html"
+          "https://ds.data.jma.go.jp/svd/vois/data/filing/bulletin/summary.html",
+          "https://www.jma.go.jp/jma/kishou/info/coment.html"
         ],
-        "notes": "概要ページのみ確認。震動・傾斜等の各ページと現行の火山観測データ一覧ページは未確認。"
+        "notes": "概要ページのみ確認。震動・傾斜等の各ページと現行の火山観測データ一覧ページは未確認。 2026-12-24 外部資料の判定: 対象外。火山ごとの観測値で47県比較にならない。利用条件: 商用利用可 (https://www.jma.go.jp/jma/kishou/info/coment.html、確認日 2026-12-24、2026-12-24に確認を試行。PDL1.0準拠)。"
       }
     },
     {
@@ -4874,7 +4925,7 @@
           "https://data.e-gov.go.jp/info/ja/terms",
           "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
         ],
-        "notes": "トップと利用規約を確認。規約は特記なき限り PDL1.0 としているが商用可否の条項は本文で読めず unknown とした。データセット数・API は未確認。 [2巡目] 規約は特記なき限り PDL1.0 と確認、PDL1.0 本文で商用利用可を確認。データセットごとに別条件がありうるため全体は research-only のまま。"
+        "notes": "トップと利用規約を確認。規約は特記なき限り PDL1.0 としているが商用可否の条項は本文で読めず unknown とした。データセット数・API は未確認。 [2巡目] 規約は特記なき限り PDL1.0 と確認、PDL1.0 本文で商用利用可を確認。データセットごとに別条件がありうるため全体は research-only のまま。 2026-12-24 外部資料の判定: 対象外。データの目録で統計値ではない。利用条件: 商用利用可 (https://data.e-gov.go.jp/info/ja/terms、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL1.0))。"
       }
     },
     {
@@ -4920,7 +4971,7 @@
           "https://www.houjin-bangou.nta.go.jp/riyokiyaku/",
           "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0"
         ],
-        "notes": "アプリケーションID必須(無料、発行に約2週間〜1か月)。出典表示義務あり(利用サービスに明記)。期間指定は最大50日。更新頻度・応答形式の詳細・規約本文は未確認。 [2巡目] サイト利用規約(コンテンツは PDL1.0、出典表示と加工の明示が必要)と PDL1.0 本文(商用利用可)を確認。Web-API機能利用規約の本文は未確認。都道府県別法人数の ranking は API でなく全件ダウンロード(基本3情報)を所在地で集計する前提で、全件ファイルの形式・規模は未確認。"
+        "notes": "アプリケーションID必須(無料、発行に約2週間〜1か月)。出典表示義務あり(利用サービスに明記)。期間指定は最大50日。更新頻度・応答形式の詳細・規約本文は未確認。 [2巡目] サイト利用規約(コンテンツは PDL1.0、出典表示と加工の明示が必要)と PDL1.0 本文(商用利用可)を確認。Web-API機能利用規約の本文は未確認。都道府県別法人数の ranking は API でなく全件ダウンロード(基本3情報)を所在地で集計する前提で、全件ファイルの形式・規模は未確認。 2026-12-24 外部資料の判定: 採用。法人番号の全件ファイルは鍵なしで県別に取れる。登記法人の人口比は未収録。利用条件: 商用利用可 (https://www.houjin-bangou.nta.go.jp/riyokiyaku/、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL1.0))。原本未取得。全件ファイルの配布はトークン付きのPOSTフォームで、作業環境の安全フックが送信を止めた。解除条件はオーナーかCIが全国CSV(Unicode、2026-11-30更新、約242MB、https://www.houjin-bangou.nta.go.jp/download/zenken/ )を取得して置くこと。県別の公表件数は別の公式資料で確認できていない。"
       }
     },
     {
@@ -4942,11 +4993,11 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "国税庁 Web-API機能利用規約 (インボイス)",
-        "commercialUse": "unknown",
+        "name": "利用規約（公表目的以外の第三者提供を禁止）",
+        "commercialUse": "restricted",
         "attributionRequired": true,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://www.invoice-kohyo.nta.go.jp/web-api/index.html"
+        "termsUrl": "https://www.invoice-kohyo.nta.go.jp/web-api/riyou_kiyaku.html"
       },
       "stats47Uses": [
         "research-only"
@@ -4961,9 +5012,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://www.invoice-kohyo.nta.go.jp/web-api/index.html"
+          "https://www.invoice-kohyo.nta.go.jp/web-api/index.html",
+          "https://www.invoice-kohyo.nta.go.jp/web-api/riyou_kiyaku.html"
         ],
-        "notes": "ID は利用目的の書類審査あり。出典表示の掲載が必要。更新頻度・規約本文は未確認。"
+        "notes": "ID は利用目的の書類審査あり。出典表示の掲載が必要。更新頻度・規約本文は未確認。 2026-12-24 外部資料の判定: 対象外。公表目的以外の第三者提供が禁止（API利用規約）利用条件: 制限あり (https://www.invoice-kohyo.nta.go.jp/web-api/riyou_kiyaku.html、確認日 2026-12-24、2026-12-24に確認を試行。公表目的以外の第三者提供を禁止)。"
       }
     },
     {
@@ -5010,7 +5062,7 @@
         "verifiedFromUrls": [
           "https://info.gbiz.go.jp/"
         ],
-        "notes": "トップのみ確認。規約・トークン申請・ライセンスは未確認。"
+        "notes": "トップのみ確認。規約・トークン申請・ライセンスは未確認。 2026-12-24 外部資料の判定: 保留。利用規約ページが403で未確認。利用条件: 未確認 (https://help.info.gbiz.go.jp/hc/ja/articles/4795140981406、確認日 2026-12-24、2026-12-24に確認を試行。403)。解除条件: 規約を人が確認し、APIトークンを取得。"
       }
     },
     {
@@ -5033,11 +5085,11 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "EDINET 利用規約",
-        "commercialUse": "unknown",
+        "name": "利用規約（PDL1.0）",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WZEK0110.html"
+        "termsUrl": "https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WZEK0030.html"
       },
       "stats47Uses": [
         "not-suitable"
@@ -5052,9 +5104,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WZEK0110.html"
+          "https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WZEK0110.html",
+          "https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WZEK0030.html"
         ],
-        "notes": "API仕様書 Version 2 (2026-06-03 更新)の存在のみ確認。更新頻度はページ上で未確認。規約・API キー条件も未確認。"
+        "notes": "API仕様書 Version 2 (2026-06-03 更新)の存在のみ確認。更新頻度はページ上で未確認。規約・API キー条件も未確認。 2026-12-24 外部資料の判定: 対象外。企業の開示書類で地域の統計ではない。利用条件: 商用利用可 (https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WZEK0030.html、確認日 2026-12-24、2026-12-24に確認を試行。PDL1.0)。"
       }
     },
     {
@@ -5079,11 +5132,11 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "統計ダッシュボード サイトポリシー",
-        "commercialUse": "unknown",
+        "name": "利用規約（PDL1.0）",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://dashboard.e-stat.go.jp/"
+        "termsUrl": "https://dashboard.e-stat.go.jp/static/terms"
       },
       "stats47Uses": [
         "research-only"
@@ -5099,9 +5152,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://dashboard.e-stat.go.jp/"
+          "https://dashboard.e-stat.go.jp/",
+          "https://dashboard.e-stat.go.jp/static/terms"
         ],
-        "notes": "トップのみ確認。RESAS 後継との記載は確認できず。API 利用条件・サイトポリシー本文は未確認。"
+        "notes": "トップのみ確認。RESAS 後継との記載は確認できず。API 利用条件・サイトポリシー本文は未確認。 2026-12-24 外部資料の判定: 対象外。e-Stat収録統計の再配信。原表をe-Statから取る。利用条件: 商用利用可 (https://dashboard.e-stat.go.jp/static/terms、確認日 2026-12-24、2026-12-24に確認を試行。PDL1.0)。"
       }
     },
     {
@@ -5144,7 +5198,7 @@
         "verifiedFromUrls": [
           "https://www.p-portal.go.jp/pps-web-biz/UZA01/OZA0101"
         ],
-        "notes": "落札実績情報の存在のみ確認。形式・更新頻度・規約は未確認。"
+        "notes": "落札実績情報の存在のみ確認。形式・更新頻度・規約は未確認。 2026-12-24 外部資料の判定: 保留。システム利用規約にデータの二次利用条件がない。利用条件: 未確認 (https://www.p-portal.go.jp/pps-web-biz/resources/app/pdf/riyoukiyaku.pdf、確認日 2026-12-24、2026-12-24に確認を試行。データの利用条件の定めなし)。解除条件: 落札実績データの利用条件を確認し、配布ファイルの所在を特定。"
       }
     },
     {
@@ -5191,7 +5245,7 @@
           "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
           "https://www5.cao.go.jp/keizai3/watcher_index.html"
         ],
-        "notes": "メニューのみ確認。更新頻度(公表予定ページあり)・地域粒度・形式は本文で未確認。 [2巡目] 内閣府の利用ルールで PDL1.0 適用を確認。月別の公表一覧(最新は令和8年10月)から monthly とした。統計表は Excel。地域区分が都道府県か地域ブロックかは未確認のため research-only のまま。"
+        "notes": "メニューのみ確認。更新頻度(公表予定ページあり)・地域粒度・形式は本文で未確認。 [2巡目] 内閣府の利用ルールで PDL1.0 適用を確認。月別の公表一覧(最新は令和8年10月)から monthly とした。統計表は Excel。地域区分が都道府県か地域ブロックかは未確認のため research-only のまま。 2026-12-24 外部資料の判定: 対象外。対象は12地域ブロックで47県比較不可（調査の説明を確認）利用条件: 商用利用可 (https://www.cao.go.jp/notice/rule.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL1.0))。"
       }
     },
     {
@@ -5217,11 +5271,11 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "日本銀行 時系列統計データ検索サイト 利用上の注意",
-        "commercialUse": "unknown",
+        "name": "利用規約（商用目的の転載・複製は事前相談）",
+        "commercialUse": "restricted",
         "attributionRequired": true,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://www.stat-search.boj.or.jp/index.html"
+        "termsUrl": "https://www.stat-search.boj.or.jp/info/notice.html"
       },
       "stats47Uses": [
         "research-only"
@@ -5237,9 +5291,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://www.stat-search.boj.or.jp/index.html"
+          "https://www.stat-search.boj.or.jp/index.html",
+          "https://www.stat-search.boj.or.jp/info/notice.html"
         ],
-        "notes": "トップのみ確認(文字化けあり)。都道府県別預金・貸出の網羅範囲、利用条件、更新頻度は未確認。"
+        "notes": "トップのみ確認(文字化けあり)。都道府県別預金・貸出の網羅範囲、利用条件、更新頻度は未確認。 2026-12-24 外部資料の判定: 収録済み。預金・貸出の県別は公開中の指標にある。日銀サイトは商用転載に事前相談。収録している指標: domestic-bank-deposit-balance, bank-loan-balance。利用条件: 制限あり (https://www.stat-search.boj.or.jp/info/notice.html、確認日 2026-12-24、2026-12-24に確認を試行。商用目的の転載・複製は事前相談)。"
       }
     },
     {
@@ -5249,41 +5304,48 @@
       "description": "感染症法に基づく届出感染症の発生動向を週次で集計した速報。2012〜2026 年の年別一覧と速報データ検索が存在する。都道府県別の数値の有無は検索ページで未確認。",
       "landingPageUrl": "https://id-info.jihs.go.jp/surveillance/idwr/index.html",
       "accessMethods": [
+        "file-download",
         "web-only"
       ],
       "formats": [
-        "other"
+        "csv"
       ],
       "geographicLevels": [
+        "prefecture",
         "national"
       ],
       "hasGeometry": false,
       "coverage": "all-japan",
-      "updateFrequency": "unknown",
+      "updateFrequency": "irregular",
       "license": {
-        "name": "JIHS 利用規約 (未取得)",
-        "commercialUse": "unknown",
+        "name": "JIHS 感染症情報提供サイト利用規約（翻案と商用利用を認める節と、無断改変を禁じる節が併存）",
+        "commercialUse": "allowed",
         "attributionRequired": true,
-        "modificationNoticeRequired": false,
-        "termsUrl": "https://id-info.jihs.go.jp/surveillance/idwr/index.html"
+        "modificationNoticeRequired": true,
+        "termsUrl": "https://id-info.jihs.go.jp/usage-contract.html"
       },
       "stats47Uses": [
+        "ranking",
         "research-only"
       ],
       "suggestedCategories": [
         "socialsecurity"
       ],
-      "existingMetricKeys": [],
+      "existingMetricKeys": [
+        "influenza-cumulative-reports-per-sentinel"
+      ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [],
       "verification": {
         "status": "partially-verified",
-        "verifiedAt": "2026-11-13",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://id-info.jihs.go.jp/surveillance/idwr/index.html",
-          "https://id-info.jihs.go.jp/surveillance/idwr/provisional/sokuhou.html"
+          "https://id-info.jihs.go.jp/surveillance/idwr/provisional/sokuhou.html",
+          "https://id-info.jihs.go.jp/surveillance/idwr/provisional/2025/52/2025-52-teiten-ruiseki.csv",
+          "https://id-info.jihs.go.jp/usage-contract.html"
         ],
-        "notes": "トップと速報一覧のみ確認。2026年第44週分の掲載を確認。形式・更新頻度・都道府県別・規約は未確認。"
+        "notes": "トップと速報一覧のみ確認。2026年第44週分の掲載を確認。形式・更新頻度・都道府県別・規約は未確認。 2026-12-24 外部資料の判定: 採用。都道府県別の定点当たり累積報告数のCSVを確認。県順位の指標は未収録。利用条件: 商用利用可 (https://id-info.jihs.go.jp/usage-contract.html、確認日 2026-12-24、2026-12-24に確認を試行。商用利用可と明記。改変制限の節が併存)。実装 (2026-12-24・非公開): influenza-cumulative-reports-per-sentinel (packages/ops/src/open-data/ingest-source-files.mjs)。利用規約は冒頭で翻案と商用利用を認め、7)ウは無断の改変を禁じる。併存が解けないので公表値のまま非公開で持つ。"
       }
     },
     {
@@ -5332,7 +5394,7 @@
           "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
           "https://covid19.mhlw.go.jp/public/opendata/newly_confirmed_cases_daily.csv"
         ],
-        "notes": "CSV一覧のみ確認。最終更新日・更新停止の有無・都道府県別・規約は未確認。 [2巡目] 厚労省の利用規約で PDL1.0 適用を確認。新規陽性者数日別 CSV のヘッダーが ALL と 47 都道府県の列を持つことを確認。取得時の出力が途中で切れており最終日付(2022-01-24 を表示)は確定できないため、データ終了時期と更新停止の有無は未確認。ranking は過去期間の累計・期間集計に限る。"
+        "notes": "CSV一覧のみ確認。最終更新日・更新停止の有無・都道府県別・規約は未確認。 [2巡目] 厚労省の利用規約で PDL1.0 適用を確認。新規陽性者数日別 CSV のヘッダーが ALL と 47 都道府県の列を持つことを確認。取得時の出力が途中で切れており最終日付(2022-01-24 を表示)は確定できないため、データ終了時期と更新停止の有無は未確認。ranking は過去期間の累計・期間集計に限る。 2026-12-24 外部資料の判定: 対象外。2023年5月で終了した系列。見送り決定を維持。利用条件: 商用利用可 (https://www.mhlw.go.jp/chosakuken/index.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL1.0))。"
       },
       "downloadUrl": "https://covid19.mhlw.go.jp/public/opendata/newly_confirmed_cases_daily.csv"
     },
@@ -5356,11 +5418,11 @@
       "coverage": "all-japan",
       "updateFrequency": "annual",
       "license": {
-        "name": "学校コードの取り扱いについて (未取得)",
-        "commercialUse": "unknown",
+        "name": "利用規約（文科省ウェブサイト利用規約（CC BY互換））",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://www.mext.go.jp/b_menu/toukei/mext_01087.html"
+        "termsUrl": "https://www.mext.go.jp/b_menu/1351168.htm"
       },
       "stats47Uses": [
         "research-only"
@@ -5375,9 +5437,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://www.mext.go.jp/b_menu/toukei/mext_01087.html"
+          "https://www.mext.go.jp/b_menu/toukei/mext_01087.html",
+          "https://www.mext.go.jp/b_menu/1351168.htm"
         ],
-        "notes": "暫定版 2026-05-29、確定版 2025-12-26 公開を確認。ファイル形式・規約本文は未確認。学校数は学校基本調査(e-Stat)で取れるため重複の可能性が高い。"
+        "notes": "暫定版 2026-05-29、確定版 2025-12-26 公開を確認。ファイル形式・規約本文は未確認。学校数は学校基本調査(e-Stat)で取れるため重複の可能性が高い。 2026-12-24 外部資料の判定: 対象外。学校の識別コード表で、学校数は学校基本調査にある。利用条件: 商用利用可 (https://www.mext.go.jp/b_menu/1351168.htm、確認日 2026-12-24、2026-12-24に確認を試行。文科省ウェブサイト利用規約（CC BY互換）)。"
       },
       "latestPublishedAt": "2026-05-29"
     },
@@ -5424,7 +5487,7 @@
           "https://www.city.yokohama.lg.jp/city-info/seisaku/torikumi/data/opendata/opendata.html",
           "https://data.city.yokohama.lg.jp/"
         ],
-        "notes": "公式ページを開けておらず、検索結果の記述のみ。ライセンスは区ページ単位の記載で全体は未確認。 [2巡目] 市の案内ページとポータルのトップを開いた。市はオープンデータを商用利用可と定義しているが、ポータルの利用規約ページ(data.city.yokohama.lg.jp/terms)は 404 で、個別ライセンスを読めず unknown のまま。"
+        "notes": "公式ページを開けておらず、検索結果の記述のみ。ライセンスは区ページ単位の記載で全体は未確認。 [2巡目] 市の案内ページとポータルのトップを開いた。市はオープンデータを商用利用可と定義しているが、ポータルの利用規約ページ(data.city.yokohama.lg.jp/terms)は 404 で、個別ライセンスを読めず unknown のまま。 2026-12-24 外部資料の判定: 保留。ポータル全体の条件を確認できない。市限定は対象外の決定もある。利用条件: 未確認 (https://www.city.yokohama.lg.jp/aboutweb/sitepolicy.html、確認日 2026-12-24、2026-12-24に確認を試行。CC表示のあるデータのみ二次利用可)。解除条件: 対象外の決定を見直す場合のみ、個別ライセンスを確認。"
       }
     },
     {
@@ -5470,7 +5533,7 @@
           "https://odcs.bodik.jp/270008/",
           "https://odcs.bodik.jp/270008/tos/"
         ],
-        "notes": "公式ページを開けておらず、検索結果の記述のみ(ページ更新 2026-03-17、ODPO は独自利用規約あり)。 [2巡目] カタログ(BODIK ホスト、81 データセット)と利用規約を開き、第1条で CC BY 4.0 を確認(リソース個別のライセンスが優先)。CC BY は商用可として allowed とした。API は未確認。府内限定のため research-only。"
+        "notes": "公式ページを開けておらず、検索結果の記述のみ(ページ更新 2026-03-17、ODPO は独自利用規約あり)。 [2巡目] カタログ(BODIK ホスト、81 データセット)と利用規約を開き、第1条で CC BY 4.0 を確認(リソース個別のライセンスが優先)。CC BY は商用可として allowed とした。API は未確認。府内限定のため research-only。 2026-12-24 外部資料の判定: 対象外。特定の府だけのデータは対象外の決定（11/15）利用条件: 商用利用可 (https://odcs.bodik.jp/270008/tos/、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。クリエイティブ・コモンズ 表示 4.0 国際 (CC BY 4.0))。"
       }
     },
     {
@@ -5492,11 +5555,11 @@
       "coverage": "prefecture-specific",
       "updateFrequency": "unknown",
       "license": {
-        "name": "東京都オープンデータ 利用規約 (未取得)",
-        "commercialUse": "unknown",
+        "name": "利用規約（CC BY 4.0（別ルールのコンテンツを除く））",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://portal.data.metro.tokyo.lg.jp/"
+        "termsUrl": "https://portal.data.metro.tokyo.lg.jp/terms/"
       },
       "stats47Uses": [
         "research-only"
@@ -5511,9 +5574,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://portal.data.metro.tokyo.lg.jp/"
+          "https://portal.data.metro.tokyo.lg.jp/",
+          "https://portal.data.metro.tokyo.lg.jp/terms/"
         ],
-        "notes": "トップのみ確認(「APIを探す」と利用規約リンクの存在)。API仕様・規約本文は未確認。"
+        "notes": "トップのみ確認(「APIを探す」と利用規約リンクの存在)。API仕様・規約本文は未確認。 2026-12-24 外部資料の判定: 対象外。特定の都だけのデータは対象外の決定（11/15）利用条件: 商用利用可 (https://portal.data.metro.tokyo.lg.jp/terms/、確認日 2026-12-24、2026-12-24に確認を試行。CC BY 4.0（別ルールのコンテンツを除く）)。"
       }
     },
     {
@@ -5536,11 +5600,11 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "e-Gov 法令検索 利用規約 (未取得)",
-        "commercialUse": "unknown",
+        "name": "利用規約（PDL1.0（サブドメインを含む））",
+        "commercialUse": "allowed",
         "attributionRequired": true,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://laws.e-gov.go.jp/apidoc/"
+        "termsUrl": "https://www.e-gov.go.jp/terms"
       },
       "stats47Uses": [
         "not-suitable"
@@ -5554,8 +5618,10 @@
       "verification": {
         "status": "unverified",
         "verifiedAt": "2026-11-13",
-        "verifiedFromUrls": [],
-        "notes": "着地ページの実在のみ確認。判断理由: 法令であり統計データではない。"
+        "verifiedFromUrls": [
+          "https://www.e-gov.go.jp/terms"
+        ],
+        "notes": "着地ページの実在のみ確認。判断理由: 法令であり統計データではない。 2026-12-24 外部資料の判定: 対象外。法令の本文で統計ではない。利用条件: 商用利用可 (https://www.e-gov.go.jp/terms、確認日 2026-12-24、2026-12-24に確認を試行。PDL1.0（サブドメインを含む）)。"
       }
     },
     {
@@ -5577,8 +5643,8 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "NDLサーチ API 利用条件 (未取得)",
-        "commercialUse": "unknown",
+        "name": "利用規約（営利利用は申請と提供元の条件）",
+        "commercialUse": "restricted",
         "attributionRequired": true,
         "modificationNoticeRequired": false,
         "termsUrl": "https://ndlsearch.ndl.go.jp/help/api"
@@ -5595,8 +5661,10 @@
       "verification": {
         "status": "unverified",
         "verifiedAt": "2026-11-13",
-        "verifiedFromUrls": [],
-        "notes": "着地ページの実在のみ確認。判断理由: 書誌検索で統計ではない。"
+        "verifiedFromUrls": [
+          "https://ndlsearch.ndl.go.jp/help/api"
+        ],
+        "notes": "着地ページの実在のみ確認。判断理由: 書誌検索で統計ではない。 2026-12-24 外部資料の判定: 対象外。書誌検索で統計ではない。営利利用は申請が必要。利用条件: 制限あり (https://ndlsearch.ndl.go.jp/help/api、確認日 2026-12-24、2026-12-24に確認を試行。営利利用は申請と提供元の条件)。"
       }
     },
     {
@@ -5637,7 +5705,7 @@
         "status": "unverified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [],
-        "notes": "着地ページの実在のみ確認。判断理由: 文化資料アーカイブで統計ではない。"
+        "notes": "着地ページの実在のみ確認。判断理由: 文化資料アーカイブで統計ではない。 2026-12-24 外部資料の判定: 保留。提供元ごとに二次利用条件が違う。統計でもない。利用条件: 未確認 (https://jpsearch.go.jp/policy、確認日 2026-12-24、2026-12-24に確認を試行。提供元ごとに条件が違う)。解除条件: 提供元別の条件確認（確認後も対象外の見込み）"
       }
     },
     {
@@ -5687,7 +5755,10 @@
         "health-checkup-fast-eating-rate",
         "health-checkup-daily-snacking-rate",
         "health-checkup-daily-drinking-rate",
-        "health-checkup-sufficient-sleep-rate"
+        "health-checkup-sufficient-sleep-rate",
+        "health-checkup-stroke-history-rate",
+        "health-checkup-heart-disease-history-rate",
+        "health-checkup-kidney-disease-history-rate"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
@@ -5718,7 +5789,7 @@
       ],
       "verification": {
         "status": "partially-verified",
-        "verifiedAt": "2026-11-13",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html",
           "https://www.mhlw.go.jp/ndb/opendatasite/",
@@ -5730,7 +5801,7 @@
           "https://www.mhlw.go.jp/content/12400000/001711916.zip",
           "https://www.mhlw.go.jp/content/12400000/001711927.zip"
         ],
-        "notes": "最新回(第12回)と都道府県別の存在(分析サイト、第1〜10回分の記述)を確認し、厚労省の規約が PDL1.0 であることも確認した。ファイル形式、第11・12回の都道府県別の有無、収録開始年度は未確認。 2026-11-13 実ファイル確認: 指標候補 34 件について統計ファイルを開き、47 都道府県の行を数えて確認した (001711941.zip sha256=95efcf4dc8500954…、001711940.zip sha256=1b25ff94d1682297…、001711925.zip sha256=7ed380e045086f21…、001711916.zip sha256=a391bb69f7d5430f…、001711927.zip sha256=e147167850cab938…)。メインが質問項目8 (喫煙) を原典 xlsx から再計算し、probe の値と一致 (奈良県 18.41%〜北海道 27.84%)。 2026-11-13 指標化: 質問票の10設問 (質問1・8・9・10・11・12・14・16・18・20) を指標定義にし、.claude/scripts/themes/ingest-ndb-questionnaire.mjs で手元に取り込んだ。R2 へ上げるまで isActive: false。"
+        "notes": "最新回(第12回)と都道府県別の存在(分析サイト、第1〜10回分の記述)を確認し、厚労省の規約が PDL1.0 であることも確認した。ファイル形式、第11・12回の都道府県別の有無、収録開始年度は未確認。 2026-11-13 実ファイル確認: 指標候補 34 件について統計ファイルを開き、47 都道府県の行を数えて確認した (001711941.zip sha256=95efcf4dc8500954…、001711940.zip sha256=1b25ff94d1682297…、001711925.zip sha256=7ed380e045086f21…、001711916.zip sha256=a391bb69f7d5430f…、001711927.zip sha256=e147167850cab938…)。メインが質問項目8 (喫煙) を原典 xlsx から再計算し、probe の値と一致 (奈良県 18.41%〜北海道 27.84%)。 2026-11-13 指標化: 質問票の10設問 (質問1・8・9・10・11・12・14・16・18・20) を指標定義にし、.claude/scripts/themes/ingest-ndb-questionnaire.mjs で手元に取り込んだ。R2 へ上げるまで isActive: false。 2026-12-24 外部資料の判定: 既存への追加。健診の生活習慣と一部の検査値は公開済み。既往歴・他の検査値・歯科などが未収録。収録している指標: health-checkup-bmi-25-plus-rate, health-checkup-hba1c-65-plus-rate, health-checkup-smoking-rate。利用条件: 商用利用可 (https://www.mhlw.go.jp/chosakuken/index.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL1.0))。実装 (2026-12-24・非公開): health-checkup-stroke-history-rate, health-checkup-heart-disease-history-rate, health-checkup-kidney-disease-history-rate (packages/ops/src/open-data/ingest-source-files.mjs)。他の検査値と歯科は未実装。"
       }
     },
     {
@@ -5775,7 +5846,7 @@
           "https://api-portal.portraits.niad.ac.jp/",
           "https://api-portal.portraits.niad.ac.jp/agreement.html"
         ],
-        "notes": "API 規約は、登録利用者のみ・アクセスキー付与・クレジット表示・短時間の大量リクエスト禁止を定める。商用利用はサイトポリシー(第6条)に委ねられ本文は未確認。データ項目一覧も未確認。"
+        "notes": "API 規約は、登録利用者のみ・アクセスキー付与・クレジット表示・短時間の大量リクエスト禁止を定める。商用利用はサイトポリシー(第6条)に委ねられ本文は未確認。データ項目一覧も未確認。 2026-12-24 外部資料の判定: 保留。サイトポリシーに商用利用の定めがない。利用条件: 未確認 (https://portraits.niad.ac.jp/sitepolicy/index.html、確認日 2026-12-24、2026-12-24に確認を試行。商用利用の定めなし)。解除条件: 大学改革支援機構に商用利用を確認し、利用登録。"
       }
     },
     {
@@ -5802,11 +5873,11 @@
       "timeCoverage": "2003年度〜 (街区レベル)",
       "updateFrequency": "annual",
       "license": {
-        "name": "位置参照情報利用約款",
-        "commercialUse": "unknown",
+        "name": "利用規約（PDL1.0（位置参照情報を含む））",
+        "commercialUse": "allowed",
         "attributionRequired": false,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://nlftp.mlit.go.jp/isj/index.html"
+        "termsUrl": "https://nlftp.mlit.go.jp/ksj/other/agreement.html"
       },
       "stats47Uses": [
         "research-only"
@@ -5822,9 +5893,10 @@
         "status": "partially-verified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [
-          "https://nlftp.mlit.go.jp/isj/index.html"
+          "https://nlftp.mlit.go.jp/isj/index.html",
+          "https://nlftp.mlit.go.jp/ksj/other/agreement.html"
         ],
-        "notes": "提供ページを確認。位置参照情報利用約款の本文は開いておらず商用可否は unknown。ファイル形式と最新年度も未確認。"
+        "notes": "提供ページを確認。位置参照情報利用約款の本文は開いておらず商用可否は unknown。ファイル形式と最新年度も未確認。 2026-12-24 外部資料の判定: 対象外。住所と座標の対応表で比較する値がない。利用条件: 商用利用可 (https://nlftp.mlit.go.jp/ksj/other/agreement.html、確認日 2026-12-24、2026-12-24に確認を試行。PDL1.0（位置参照情報を含む）)。"
       }
     },
     {
@@ -5877,7 +5949,7 @@
           "https://www.gsi.go.jp/kiban/index.html",
           "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html"
         ],
-        "notes": "規約ページでは基本測量成果の複製・使用に測量法の申請が必要とある。基盤地図情報がこれに当たるかを個別に述べたページは未確認のため unknown のまま。形式と更新頻度も未確認。"
+        "notes": "規約ページでは基本測量成果の複製・使用に測量法の申請が必要とある。基盤地図情報がこれに当たるかを個別に述べたページは未確認のため unknown のまま。形式と更新頻度も未確認。 2026-12-24 外部資料の判定: 保留。基本測量成果の申請要否が未確認。容量が大きい取得停止もある。利用条件: 未確認 (https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html、確認日 2026-12-24、2026-12-24に確認を試行。測量成果の申請要否が未確認)。解除条件: 測量法の申請要否を国土地理院の手引きで確認。"
       }
     },
     {
@@ -5922,7 +5994,7 @@
           "https://maps.gsi.go.jp/development/ichiran.html",
           "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html"
         ],
-        "notes": "規約ページを確認: PDL1.0、出典表示と加工した旨の表示が必要。規約ページに商用利用の明示はないが、国土交通省の規約ページに「CC BY 4.0と互換」とあるPDL1.0が適用される。基本測量成果に当たるタイルは測量法の申請が要る場合があるが、サイト・アプリへのリアルタイム読込は出典表示のみで可(一覧ページの記載)。住居表示の記載は一覧の前半では見つからず、後半は未読。"
+        "notes": "規約ページを確認: PDL1.0、出典表示と加工した旨の表示が必要。規約ページに商用利用の明示はないが、国土交通省の規約ページに「CC BY 4.0と互換」とあるPDL1.0が適用される。基本測量成果に当たるタイルは測量法の申請が要る場合があるが、サイト・アプリへのリアルタイム読込は出典表示のみで可(一覧ページの記載)。住居表示の記載は一覧の前半では見つからず、後半は未読。 2026-12-24 外部資料の判定: 対象外。背景地図で統計ではない。タイルは取得しない決定。利用条件: 商用利用可 (https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。国土地理院コンテンツ利用規約 (PDL1.0))。"
       }
     },
     {
@@ -5970,7 +6042,7 @@
           "https://www.digital.go.jp/policies/base_registry_address",
           "https://www.digital.go.jp/policies/base_registry_address_tos"
         ],
-        "notes": "規約ページを確認: PDL1.0、出典表示と加工の明記が必要。商用利用の明示はない。地番マスター系は登記所備付地図データ利用規約にも同意したものとみなされるため、その部分は別条件。ダウンロードサイトは未確認。"
+        "notes": "規約ページを確認: PDL1.0、出典表示と加工の明記が必要。商用利用の明示はない。地番マスター系は登記所備付地図データ利用規約にも同意したものとみなされるため、その部分は別条件。ダウンロードサイトは未確認。 2026-12-24 外部資料の判定: 対象外。住所のマスタで比較する値がない。利用条件: 商用利用可 (https://www.digital.go.jp/policies/base_registry_address_tos、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (PDL1.0) (デジタル庁サイト))。"
       }
     },
     {
@@ -6027,7 +6099,7 @@
           "https://www.mlit.go.jp/toshi/tosiko/toshi_tosiko_tk_000087.html",
           "https://www.mlit.go.jp/links/terms-of-use.html"
         ],
-        "notes": "国土交通省の規約ページ(PDL1.0、CC BY 4.0互換、出典表示と加工の明記が必要)を確認。ただし配布案内ページ自体は権利表記も商用利用の記載もなく、自治体データの再利用条件は個別に異なりうる。配布サイト本体と掲載自治体一覧は未確認。 既存との重なり: KSJ の都市地域・都市計画決定情報と同じ都市計画の区域データ。"
+        "notes": "国土交通省の規約ページ(PDL1.0、CC BY 4.0互換、出典表示と加工の明記が必要)を確認。ただし配布案内ページ自体は権利表記も商用利用の記載もなく、自治体データの再利用条件は個別に異なりうる。配布サイト本体と掲載自治体一覧は未確認。 既存との重なり: KSJ の都市地域・都市計画決定情報と同じ都市計画の区域データ。 2026-12-24 外部資料の判定: 収録済み。都市計画の区域はKSJ A09・A55で利用。収録している指標: A09, A55。利用条件: 商用利用可 (https://www.mlit.go.jp/links/terms-of-use.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (PDL1.0) (国土交通省サイト))。"
       }
     },
     {
@@ -6077,7 +6149,7 @@
         "verifiedFromUrls": [
           "https://www.jartic-open-traffic.org/"
         ],
-        "notes": "ガイダンスサイトを確認。交通量API利用規約(v3 PDF)は開いていないため商用可否は unknown のまま。"
+        "notes": "ガイダンスサイトを確認。交通量API利用規約(v3 PDF)は開いていないため商用可否は unknown のまま。 2026-12-24 外部資料の判定: 保留。内容の利用条件が協定と媒介サイト規約への準用で確定できない。利用条件: 未確認 (https://www.jartic-open-traffic.org/、確認日 2026-12-24、2026-12-24に確認を試行。利用規約v3第4条が他規約に準用)。解除条件: JARTICに二次利用と商用の可否を確認し、APIの取得先を特定。"
       }
     },
     {
@@ -6119,7 +6191,10 @@
       "existingMetricKeys": [
         "traffic-accident-count",
         "traffic-accident-count-per-population",
-        "traffic-accident-casualties-per-population"
+        "traffic-accident-casualties-per-population",
+        "night-traffic-accident-share",
+        "pedestrian-vehicle-traffic-accident-share",
+        "bicycle-involved-traffic-accident-share"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
@@ -6133,14 +6208,14 @@
       ],
       "verification": {
         "status": "verified",
-        "verifiedAt": "2026-11-13",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/index_opendata.html",
           "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/opendata_2025.html",
           "https://www.npa.go.jp/rules/index.html",
           "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2025/honhyo_2025.csv"
         ],
-        "notes": "規約ページを確認: PDL1.0、出典表示と加工の明記が必要、商用利用の明示はない。2025年分のCSV3種とファイル定義書・コード表の存在を確認。本票に都道府県コードと緯度経度の列があるかは未確認(ファイル定義書は未読)。ranking 化はこの確認が前提。 既存との重なり: 社会・人口統計体系の交通事故指標は警察庁の統計が元。 2026-11-13 実ファイル確認: 指標候補 7 件について統計ファイルを開き、47 都道府県の行を数えて確認した (honhyo_2025.csv sha256=aad9afb4e6f9dac6…)。メインが本票 287,023 行から自転車関与の割合を再計算し、probe の値と一致 (全国 23.51%・東京 45.9%)。都道府県コードは 51 種で、北海道は方面別の 10〜14 を合算する。"
+        "notes": "規約ページを確認: PDL1.0、出典表示と加工の明記が必要、商用利用の明示はない。2025年分のCSV3種とファイル定義書・コード表の存在を確認。本票に都道府県コードと緯度経度の列があるかは未確認(ファイル定義書は未読)。ranking 化はこの確認が前提。 既存との重なり: 社会・人口統計体系の交通事故指標は警察庁の統計が元。 2026-11-13 実ファイル確認: 指標候補 7 件について統計ファイルを開き、47 都道府県の行を数えて確認した (honhyo_2025.csv sha256=aad9afb4e6f9dac6…)。メインが本票 287,023 行から自転車関与の割合を再計算し、probe の値と一致 (全国 23.51%・東京 45.9%)。都道府県コードは 51 種で、北海道は方面別の 10〜14 を合算する。 2026-12-24 外部資料の判定: 既存への追加。総数の差し替えは保留の決定を維持。夜間・自転車・歩行者などの割合を追加できる。収録している指標: traffic-accidents-party-a-age-75-plus-per-100k, snow-weather-traffic-accidents-per-100k。利用条件: 商用利用可 (https://www.npa.go.jp/rules/index.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (PDL1.0) (警察庁サイト))。実装 (2026-12-24・非公開): night-traffic-accident-share, pedestrian-vehicle-traffic-accident-share, bicycle-involved-traffic-accident-share (packages/ops/src/open-data/ingest-source-files.mjs)。総数の差し替えは保留のまま。"
       }
     },
     {
@@ -6197,7 +6272,7 @@
           "https://www.mlit.go.jp/road/census/r3/data/csv/syuukei04.csv",
           "https://www.mlit.go.jp/road/census/r3/data/csv/syuukei05.csv"
         ],
-        "notes": "令和3年度ページで都道府県別の集計表と47県別の表の存在を確認。規約は国土交通省サイトの規約(PDL1.0、商用利用の明示なし)。latestPublishedAt は検索結果の報道発表日(2023-06-30)で、ページ自体では未確認。表の項目の定義は説明PDFを読んでいない。 既存との重なり: 社会・人口統計体系の道路平均交通量は道路交通センサスが元。 2026-11-13 実ファイル確認: 指標候補 3 件について統計ファイルを開き、47 都道府県の行を数えて確認した (syuukei04.csv sha256=7758cdbed18e630c…、syuukei05.csv sha256=1c65294bf84febd0…)。"
+        "notes": "令和3年度ページで都道府県別の集計表と47県別の表の存在を確認。規約は国土交通省サイトの規約(PDL1.0、商用利用の明示なし)。latestPublishedAt は検索結果の報道発表日(2023-06-30)で、ページ自体では未確認。表の項目の定義は説明PDFを読んでいない。 既存との重なり: 社会・人口統計体系の道路平均交通量は道路交通センサスが元。 2026-11-13 実ファイル確認: 指標候補 3 件について統計ファイルを開き、47 都道府県の行を数えて確認した (syuukei04.csv sha256=7758cdbed18e630c…、syuukei05.csv sha256=1c65294bf84febd0…)。 2026-12-24 外部資料の判定: 収録済み。混雑度・大型車混入率・旅行速度を登録済み。収録している指標: road-traffic-congestion, road-heavy-vehicle-share, road-peak-travel-speed, average-road-traffic-volume。利用条件: 商用利用可 (https://www.mlit.go.jp/links/terms-of-use.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (PDL1.0) (国土交通省サイト))。"
       }
     },
     {
@@ -6246,7 +6321,7 @@
         "verifiedFromUrls": [
           "https://www.mlit.go.jp/plateau/faq/"
         ],
-        "notes": "FAQページで商用利用可、手続き不要、各ライセンスの併記、CityGMLが標準形式であることを確認。出典表示の詳細は PLATEAU サイトポリシーにあるとされ未確認(CC BY系のため表示義務ありとした)。ダウンロード先URLは未確認。"
+        "notes": "FAQページで商用利用可、手続き不要、各ライセンスの併記、CityGMLが標準形式であることを確認。出典表示の詳細は PLATEAU サイトポリシーにあるとされ未確認(CC BY系のため表示義務ありとした)。ダウンロード先URLは未確認。 2026-12-24 外部資料の判定: 対象外。対象都市が限られる3Dモデル。取得しない決定。利用条件: 商用利用可 (https://www.mlit.go.jp/plateau/faq/、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。PDL1.0 / CC BY 4.0 / ODC BY / ODbL のいずれか (データごと))。"
       }
     },
     {
@@ -6294,7 +6369,7 @@
         "verifiedFromUrls": [
           "https://data.earth.jaxa.jp/en"
         ],
-        "notes": "トップページで登録・APIキー不要、データごとのライセンスはSTAC記載、出典の例示文があることを確認。商用可否はデータごとに異なるため unknown。更新頻度は記載なし。coverage は全球データを含むため all-japan とした(全球のうち日本を含む意)。"
+        "notes": "トップページで登録・APIキー不要、データごとのライセンスはSTAC記載、出典の例示文があることを確認。商用可否はデータごとに異なるため unknown。更新頻度は記載なし。coverage は全球データを含むため all-japan とした(全球のうち日本を含む意)。 2026-12-24 外部資料の判定: 保留。商用はデータごとの指定と事前連絡が条件。ラスタは取得停止。利用条件: 未確認 (https://earth.jaxa.jp/ja/data/policy/、確認日 2026-12-24、2026-12-24に確認を試行。商用は事前連絡。データ別ライセンス)。解除条件: 対象データのSTACのライセンス確認とJAXAへの連絡。"
       }
     },
     {
@@ -6336,7 +6411,7 @@
         "status": "unverified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [],
-        "notes": "not-suitable: 書誌検索。サポートサイトのAPI案内(OpenURL・OpenSearch・RDF・JSON-LD、appid登録が必要)と cir.nii.ac.jp の実在のみ確認。規約・商用可否は未確認。"
+        "notes": "not-suitable: 書誌検索。サポートサイトのAPI案内(OpenURL・OpenSearch・RDF・JSON-LD、appid登録が必要)と cir.nii.ac.jp の実在のみ確認。規約・商用可否は未確認。 2026-12-24 外部資料の判定: 保留。API利用条件が確認できない。書誌で統計ではない。利用条件: 未確認 (https://support.nii.ac.jp/en/cinii/terms、確認日 2026-12-24、2026-12-24に確認を試行。本文を確認できず)。解除条件: 利用条件の確認（確認後も対象外の見込み）"
       }
     },
     {
@@ -6359,11 +6434,11 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "未確認",
-        "commercialUse": "unknown",
+        "name": "利用規約（政府標準利用規約2.0）",
+        "commercialUse": "allowed",
         "attributionRequired": false,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://mediag.bunka.go.jp/madb_lab/"
+        "termsUrl": "https://mediag.bunka.go.jp/madb_lab/user_terms/"
       },
       "stats47Uses": [
         "not-suitable"
@@ -6377,8 +6452,10 @@
       "verification": {
         "status": "unverified",
         "verifiedAt": "2026-11-13",
-        "verifiedFromUrls": [],
-        "notes": "not-suitable: 作品書誌。文化庁のページ経由で URL を得て、301で現行パスへ移るのを確認した。内容と規約は未確認。"
+        "verifiedFromUrls": [
+          "https://mediag.bunka.go.jp/madb_lab/user_terms/"
+        ],
+        "notes": "not-suitable: 作品書誌。文化庁のページ経由で URL を得て、301で現行パスへ移るのを確認した。内容と規約は未確認。 2026-12-24 外部資料の判定: 対象外。作品の書誌で地域の統計ではない。利用条件: 商用利用可 (https://mediag.bunka.go.jp/madb_lab/user_terms/、確認日 2026-12-24、2026-12-24に確認を試行。政府標準利用規約2.0)。"
       }
     },
     {
@@ -6401,8 +6478,8 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "未確認",
-        "commercialUse": "unknown",
+        "name": "利用規約（無断転用・引用・改変を禁止）",
+        "commercialUse": "restricted",
         "attributionRequired": false,
         "modificationNoticeRequired": false,
         "termsUrl": "https://online.bunka.go.jp/about"
@@ -6419,8 +6496,10 @@
       "verification": {
         "status": "unverified",
         "verifiedAt": "2026-11-13",
-        "verifiedFromUrls": [],
-        "notes": "not-suitable: 文化財アーカイブ。サイト概要ページの実在のみ確認。API仕様ページは開いていない。"
+        "verifiedFromUrls": [
+          "https://online.bunka.go.jp/about"
+        ],
+        "notes": "not-suitable: 文化財アーカイブ。サイト概要ページの実在のみ確認。API仕様ページは開いていない。 2026-12-24 外部資料の判定: 対象外。文化財の画像目録で、無断転用が禁止。利用条件: 制限あり (https://online.bunka.go.jp/about、確認日 2026-12-24、2026-12-24に確認を試行。無断転用・引用・改変を禁止)。"
       }
     },
     {
@@ -6442,11 +6521,11 @@
       "coverage": "all-japan",
       "updateFrequency": "unknown",
       "license": {
-        "name": "未確認",
-        "commercialUse": "unknown",
+        "name": "利用規約（営利・非営利を問わず自由）",
+        "commercialUse": "allowed",
         "attributionRequired": false,
         "modificationNoticeRequired": false,
-        "termsUrl": "https://www.digital.archives.go.jp/"
+        "termsUrl": "https://www.digital.archives.go.jp/secondary-use"
       },
       "stats47Uses": [
         "not-suitable"
@@ -6460,8 +6539,10 @@
       "verification": {
         "status": "unverified",
         "verifiedAt": "2026-11-13",
-        "verifiedFromUrls": [],
-        "notes": "not-suitable: 公文書アーカイブ。トップページの実在のみ確認(データの二次利用の案内あり)。規約は未確認。"
+        "verifiedFromUrls": [
+          "https://www.digital.archives.go.jp/secondary-use"
+        ],
+        "notes": "not-suitable: 公文書アーカイブ。トップページの実在のみ確認(データの二次利用の案内あり)。規約は未確認。 2026-12-24 外部資料の判定: 対象外。公文書の目録で地域の統計ではない。利用条件: 商用利用可 (https://www.digital.archives.go.jp/secondary-use、確認日 2026-12-24、2026-12-24に確認を試行。営利・非営利を問わず自由)。"
       }
     },
     {
@@ -6502,7 +6583,7 @@
         "status": "unverified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [],
-        "notes": "not-suitable: 美術作品目録。トップページの実在のみ確認(掲載の文章と画像の権利は国立美術館等に帰属)。"
+        "notes": "not-suitable: 美術作品目録。トップページの実在のみ確認(掲載の文章と画像の権利は国立美術館等に帰属)。 2026-12-24 外部資料の判定: 保留。目録データの商用利用の定めがない（画像の条件のみ）利用条件: 未確認 (https://search.artmuseums.go.jp/terms.html、確認日 2026-12-24、2026-12-24に確認を試行。画像の条件のみ。第三者権利あり)。解除条件: 目録の利用条件の確認（確認後も対象外の見込み）"
       }
     },
     {
@@ -6544,7 +6625,7 @@
         "status": "unverified",
         "verifiedAt": "2026-11-13",
         "verifiedFromUrls": [],
-        "notes": "not-suitable: 書誌・画像アーカイブ。dl.ndl.go.jp の実在のみ確認。IIIFの仕様は公式文書を開いておらず未確認。"
+        "notes": "not-suitable: 書誌・画像アーカイブ。dl.ndl.go.jp の実在のみ確認。IIIFの仕様は公式文書を開いておらず未確認。 2026-12-24 外部資料の判定: 保留。資料ごとに権利が違い一括の商用可を確認できない。利用条件: 未確認 (https://www.ndl.go.jp/use/reproduction、確認日 2026-12-24、2026-12-24に確認を試行。資料ごとに権利が違う)。解除条件: 対象資料の権利区分の確認（確認後も対象外の見込み）"
       }
     },
     {
@@ -6581,7 +6662,8 @@
         "agriculture"
       ],
       "existingMetricKeys": [
-        "food-self-sufficiency-rate-calorie"
+        "food-self-sufficiency-rate-calorie",
+        "food-self-sufficiency-rate-production"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
@@ -6590,14 +6672,14 @@
       ],
       "verification": {
         "status": "verified",
-        "verifiedAt": "2026-11-24",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/zikyu_10.html",
           "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/attach/xls/zikyu_10-7.xlsx",
           "https://www.maff.go.jp/j/zyukyu/zikyu_ritu/attach/pdf/zikyu_10-20.pdf",
           "https://www.maff.go.jp/j/use/link.html"
         ],
-        "notes": "2026-11-24 に xlsx (SHA-256 354cc84ed26267de1067c06318e4e24f91786408c70f2bfe05bd6a03646b4890、38,202 bytes) を取得して開いた。カロリーベースの 2008〜2021 年度の 47 県 658 値は、公開中の指標 food-self-sufficiency-rate-calorie (社会・人口統計体系 I3301) の R2 の値とすべて一致 (差 0 件)。2022〜2024 年度は 47 県すべてに値がある。生産額ベースのシートにだけ「令和2・3・4年度の数値は算出に不備があったため修正 (令和7年10月)」の注記があり、カロリーベースのシートには注記が無い。同じページの PDF は令和6年度 (概算値)・令和5年度 (確定値) の公表資料。"
+        "notes": "2026-11-24 に xlsx (SHA-256 354cc84ed26267de1067c06318e4e24f91786408c70f2bfe05bd6a03646b4890、38,202 bytes) を取得して開いた。カロリーベースの 2008〜2021 年度の 47 県 658 値は、公開中の指標 food-self-sufficiency-rate-calorie (社会・人口統計体系 I3301) の R2 の値とすべて一致 (差 0 件)。2022〜2024 年度は 47 県すべてに値がある。生産額ベースのシートにだけ「令和2・3・4年度の数値は算出に不備があったため修正 (令和7年10月)」の注記があり、カロリーベースのシートには注記が無い。同じページの PDF は令和6年度 (概算値)・令和5年度 (確定値) の公表資料。 2026-12-24 外部資料の判定: 既存への追加。カロリーベースは公開済み。生産額ベースが未収録。収録している指標: food-self-sufficiency-rate-calorie。利用条件: 商用利用可 (https://www.maff.go.jp/j/use/link.html、確認日 2026-11-24、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (PDL1.0。農林水産省ウェブサイトの利用ルール))。実装 (2026-12-24・非公開): food-self-sufficiency-rate-production (packages/ops/src/open-data/ingest-source-files.mjs)。"
       }
     },
     {
@@ -6665,7 +6747,7 @@
           "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_05.xlsx",
           "https://www.mext.go.jp/b_menu/1351168.htm"
         ],
-        "notes": "2026-12-12 に 5 本すべて取得して開いた (SHA-256 先頭 16 桁 01=d9b38313f124461f 02=59d4681c39d8e2dc 03=08ee214d701881cb 04=a0c181c63630a701 05=895de2c3a3605ed5。01 は 22,360 bytes、Last-Modified 2026-12-01)。どの表も 47 都道府県の行がそろう。表の日付は 2026-12-01 現在 (ページ見出しは令和8年12月1日現在)。国宝の県計の合計は 1,151 で公表合計 1,150 より 1 多く、重要文化財の県計 13,550＋補遺 16 は公表合計 13,564 より 2 多い。表の注にある、複数県にまたがる建造物 (琵琶湖疏水・旧筑後川橋梁) を両県に計上する扱いと一致する。美術工芸品の県別件数は平成29年9月時点の把握件数が基準 (注⑤)。国宝・重要文化財は県別の 1 時点のみで、過去版の URL は見つけていない。史跡名勝天然記念物は県計の合計 3,141 と表の延べ件数 3,398 が一致しないため、列の定義 (複数種別の重複計上) を取り込み前に確認する。都道府県指定分は別ページ (todofuken.html) で、既存指標 prefecture-designated-cultural-property-count が採用済み。 2026-12-12 追記: 史跡名勝天然記念物の列の定義を確認した。県の行の計 (U 列) は 9 列 (史跡・史名・史天・名勝・名史・名天・天然・天史・天名。特別を含む) の和で 1 件を 1 回だけ数え、県計の和 3,141＋二都府県以上 46＋定めず 96＝小計 3,283。延べ件数 3,398 は 2 種以上に指定されたものを種別ごとに重ねた値 (3,283＋115) で、指標には使わない。登録有形文化財 (建造物) は県計 14,875 が合計 14,873 より 2 多く、注③④ (笠松トンネル・唐沢堰堤) の 2 県計上と一致。重要伝統的建造物群保存地区の地区数は県計 130＝合計 130。"
+        "notes": "2026-12-12 に 5 本すべて取得して開いた (SHA-256 先頭 16 桁 01=d9b38313f124461f 02=59d4681c39d8e2dc 03=08ee214d701881cb 04=a0c181c63630a701 05=895de2c3a3605ed5。01 は 22,360 bytes、Last-Modified 2026-12-01)。どの表も 47 都道府県の行がそろう。表の日付は 2026-12-01 現在 (ページ見出しは令和8年12月1日現在)。国宝の県計の合計は 1,151 で公表合計 1,150 より 1 多く、重要文化財の県計 13,550＋補遺 16 は公表合計 13,564 より 2 多い。表の注にある、複数県にまたがる建造物 (琵琶湖疏水・旧筑後川橋梁) を両県に計上する扱いと一致する。美術工芸品の県別件数は平成29年9月時点の把握件数が基準 (注⑤)。国宝・重要文化財は県別の 1 時点のみで、過去版の URL は見つけていない。史跡名勝天然記念物は県計の合計 3,141 と表の延べ件数 3,398 が一致しないため、列の定義 (複数種別の重複計上) を取り込み前に確認する。都道府県指定分は別ページ (todofuken.html) で、既存指標 prefecture-designated-cultural-property-count が採用済み。 2026-12-12 追記: 史跡名勝天然記念物の列の定義を確認した。県の行の計 (U 列) は 9 列 (史跡・史名・史天・名勝・名史・名天・天然・天史・天名。特別を含む) の和で 1 件を 1 回だけ数え、県計の和 3,141＋二都府県以上 46＋定めず 96＝小計 3,283。延べ件数 3,398 は 2 種以上に指定されたものを種別ごとに重ねた値 (3,283＋115) で、指標には使わない。登録有形文化財 (建造物) は県計 14,875 が合計 14,873 より 2 多く、注③④ (笠松トンネル・唐沢堰堤) の 2 県計上と一致。重要伝統的建造物群保存地区の地区数は県計 130＝合計 130。 2026-12-24 外部資料の判定: 収録済み。主要5指標を公開済み。収録している指標: national-treasure-count, important-cultural-property-count, registered-tangible-cultural-property-building-count, traditional-building-preservation-district-count, historic-site-scenic-natural-monument-count。利用条件: 商用利用可 (https://www.mext.go.jp/b_menu/1351168.htm、確認日 2026-12-12、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) 準拠 (文部科学省ウェブサイト利用規約。bunka.go.jp を含む))。"
       }
     },
     {
@@ -6729,7 +6811,7 @@
           "https://www.env.go.jp/nature/onsen/pdf/6-7_p_2.pdf",
           "https://www.env.go.jp/mail.html"
         ],
-        "notes": "2026-12-12 に令和6年度 PDF (94,569 bytes、SHA-256 先頭 16 桁 54f4099f2ac828bd、Last-Modified 2026-03-19) と平成10〜令和5年度 PDF (910,638 bytes、08f19c851a2a5153) を取得して開いた。令和6年度の表は 47 都道府県の行がそろい、20 列の 47 県合計が表末の令和6年度計と全列で一致する (温泉地数 2,839、源泉総数 27,899、宿泊施設数 13,425、年度延宿泊利用人員 125,414,300 など)。PDF は文字層があり pdftotext -layout で行を取れる。注記: 温泉地数は宿泊施設のある場所を計上し、宿泊利用人員は参考数値 (ページ脚注)。過年度 PDF の 47 県の行の有無は平成10年度のページだけ確認した。令和7年度分は 2026-12-12 時点でページに無い。既存指標との重複は無い (public-bath-consumption-expenditure は家計の入浴料支出、number-of-hotel-facilities は旅館業の施設数で別の量)。 2026-12-12 追記: 平成10〜令和5年度の 26 ページも開いた。令和6〜平成12年度は表の形が同じ (20 列または 19 列) で県の和が年度計と一致するが、平成11・10年度は空のセルが多く列を確定できず外した。平成14年度は宿泊の列が平成15年度のページと同じ値で、平成15年度のページの前年度欄とも合わないため外した。平成25年度の温泉地数と平成24年度の源泉総数は翌年度のページの前年度欄と値が違い (後の改訂)、その項目だけ外した。"
+        "notes": "2026-12-12 に令和6年度 PDF (94,569 bytes、SHA-256 先頭 16 桁 54f4099f2ac828bd、Last-Modified 2026-03-19) と平成10〜令和5年度 PDF (910,638 bytes、08f19c851a2a5153) を取得して開いた。令和6年度の表は 47 都道府県の行がそろい、20 列の 47 県合計が表末の令和6年度計と全列で一致する (温泉地数 2,839、源泉総数 27,899、宿泊施設数 13,425、年度延宿泊利用人員 125,414,300 など)。PDF は文字層があり pdftotext -layout で行を取れる。注記: 温泉地数は宿泊施設のある場所を計上し、宿泊利用人員は参考数値 (ページ脚注)。過年度 PDF の 47 県の行の有無は平成10年度のページだけ確認した。令和7年度分は 2026-12-12 時点でページに無い。既存指標との重複は無い (public-bath-consumption-expenditure は家計の入浴料支出、number-of-hotel-facilities は旅館業の施設数で別の量)。 2026-12-12 追記: 平成10〜令和5年度の 26 ページも開いた。令和6〜平成12年度は表の形が同じ (20 列または 19 列) で県の和が年度計と一致するが、平成11・10年度は空のセルが多く列を確定できず外した。平成14年度は宿泊の列が平成15年度のページと同じ値で、平成15年度のページの前年度欄とも合わないため外した。平成25年度の温泉地数と平成24年度の源泉総数は翌年度のページの前年度欄と値が違い (後の改訂)、その項目だけ外した。 2026-12-24 外部資料の判定: 収録済み。主要4指標を公開済み。収録している指標: onsen-spring-area-count, onsen-source-count, onsen-flow-rate, onsen-annual-overnight-guest-count。利用条件: 商用利用可 (https://www.env.go.jp/mail.html、確認日 2026-12-12、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (PDL1.0。環境省ウェブサイトの利用ルール))。"
       }
     },
     {
@@ -6791,7 +6873,7 @@
           "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/shukyo_nenkan/pdf/r07nenkan_gaiyo.pdf",
           "https://www.mext.go.jp/b_menu/1351168.htm"
         ],
-        "notes": "2026-12-12 に令和7年版 PDF (222 ページ、3,532,674 bytes、SHA-256 先頭 16 桁 6018d32aba61cd18、Last-Modified 2026-03-27) と概要 PDF を取得して開いた。県別の表は PDF の 50〜51 ページ (冊子の 36〜37 ページ)。文字層は 1 文字ずつ二重になっており pdftotext -layout では読めず、-raw で県ごとの行が取れる。宗教団体と宗教法人の神社・寺院・教会 (9 列) の 47 県合計は総数行 (80,570 / 76,390 / 27,965 / 17,441 / 7,641 / 210,007 / 80,486 / 75,165 / 20,549) と全列で一致する。宗教団体 (宗教法人でないものを含む) と宗教法人は別の列なので、採用時はどちらかを選んで注記する。信者数は教団ごとに数え方が違い (氏子・檀徒・会員など)、複数教団の重複も含むため県間比較に向かない (概要 PDF の注記)。令和7年版より古い年版の県別表は未確認。 2026-12-12 追記: 令和7年版の 50 ページ (文字層は 2 回並ぶ。1 回目だけ読み 2 回目との一致も確認) から宗教法人の神社・寺院・教会を取り込み、47 県の和が総数 (80,486 / 75,165 / 20,549) と一致。令和6年12月31日現在の 1 年だけ (古い年版は未確認のまま)。"
+        "notes": "2026-12-12 に令和7年版 PDF (222 ページ、3,532,674 bytes、SHA-256 先頭 16 桁 6018d32aba61cd18、Last-Modified 2026-03-27) と概要 PDF を取得して開いた。県別の表は PDF の 50〜51 ページ (冊子の 36〜37 ページ)。文字層は 1 文字ずつ二重になっており pdftotext -layout では読めず、-raw で県ごとの行が取れる。宗教団体と宗教法人の神社・寺院・教会 (9 列) の 47 県合計は総数行 (80,570 / 76,390 / 27,965 / 17,441 / 7,641 / 210,007 / 80,486 / 75,165 / 20,549) と全列で一致する。宗教団体 (宗教法人でないものを含む) と宗教法人は別の列なので、採用時はどちらかを選んで注記する。信者数は教団ごとに数え方が違い (氏子・檀徒・会員など)、複数教団の重複も含むため県間比較に向かない (概要 PDF の注記)。令和7年版より古い年版の県別表は未確認。 2026-12-12 追記: 令和7年版の 50 ページ (文字層は 2 回並ぶ。1 回目だけ読み 2 回目との一致も確認) から宗教法人の神社・寺院・教会を取り込み、47 県の和が総数 (80,486 / 75,165 / 20,549) と一致。令和6年12月31日現在の 1 年だけ (古い年版は未確認のまま)。 2026-12-24 外部資料の判定: 収録済み。神社・寺院・教会を公開済み。信者数は比較に不向き。収録している指標: shrine-count, temple-count, church-count。利用条件: 商用利用可 (https://www.mext.go.jp/b_menu/1351168.htm、確認日 2026-12-12、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) 準拠 (文部科学省ウェブサイト利用規約。bunka.go.jp を含む))。"
       }
     },
     {
@@ -6838,7 +6920,7 @@
         "verifiedFromUrls": [
           "https://www.meti.go.jp/policy/mono_info_service/mono/nichiyo-densan/"
         ],
-        "notes": "一覧 xlsx は HEAD で 200 (44,119 bytes・Last-Modified 2026-06-25)。旧 URL densan-hinmoku.html は 403。利用規約の本文を確かめるまで research-only。CULTURE-RANKINGS-01"
+        "notes": "一覧 xlsx は HEAD で 200 (44,119 bytes・Last-Modified 2026-06-25)。旧 URL densan-hinmoku.html は 403。利用規約の本文を確かめるまで research-only。CULTURE-RANKINGS-01。 2026-12-24 外部資料の判定: 保留。経産省の規約ページが403で未確認。利用条件: 未確認 (https://www.meti.go.jp/main/rules.html、確認日 2026-12-24、2026-12-24に確認を試行。403)。解除条件: 規約を人が確認し一覧xlsxを取得。県別の指定品目数を集計。"
       }
     },
     {
@@ -6891,7 +6973,7 @@
           "https://www.gender.go.jp/notice/",
           "https://www.cao.go.jp/notice/rule.html"
         ],
-        "notes": "県の行は県設置と市町村設置の全センターの合計: 全国の施設数 317 に福祉事務所 116・児童相談所 11・保健所 14 を含み、47県の施設数・件数の和が全国と一致 (2022〜2024年度)。北海道21・埼玉25か所は県設置の平均 (171÷47) を大きく超える。表に設置主体の列は無い。相談件数は窓口の数と周知に左右され、被害の多さを示さない。利用条件は、男女共同参画局のサイトが内閣府ホームページ利用規約に準拠し、権利表記が無い限り公共データ利用規約 (第1.0版) が適用されると両ページに明記されている (2026-12-17 確認)。"
+        "notes": "県の行は県設置と市町村設置の全センターの合計: 全国の施設数 317 に福祉事務所 116・児童相談所 11・保健所 14 を含み、47県の施設数・件数の和が全国と一致 (2022〜2024年度)。北海道21・埼玉25か所は県設置の平均 (171÷47) を大きく超える。表に設置主体の列は無い。相談件数は窓口の数と周知に左右され、被害の多さを示さない。利用条件は、男女共同参画局のサイトが内閣府ホームページ利用規約に準拠し、権利表記が無い限り公共データ利用規約 (第1.0版) が適用されると両ページに明記されている (2026-12-17 確認)。 2026-12-24 外部資料の判定: 収録済み。専用の取り込みで公開済み。収録している指標: domestic-violence-consultations, domestic-violence-consultations-per-100k。利用条件: 商用利用可 (https://www.cao.go.jp/notice/rule.html、確認日 2026-12-17、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -6943,7 +7025,7 @@
           "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/69799c33-85cb-44f6-8c70-08ed3a292ab5/c253a682/20251222_policies_kosodateshien_houkago-jidou_80.pdf",
           "https://www.cfa.go.jp/copyright-policy"
         ],
-        "notes": "表の県の行は指定都市・中核市を含まないため、市の値を県へ足した。足した値は、同じ報告書の待機児童マップ (都道府県別・市を含む) と47県すべてで一致する。"
+        "notes": "表の県の行は指定都市・中核市を含まないため、市の値を県へ足した。足した値は、同じ報告書の待機児童マップ (都道府県別・市を含む) と47県すべてで一致する。 2026-12-24 外部資料の判定: 収録済み。専用の取り込みで公開済み。収録している指標: after-school-club-registered-children, after-school-club-waiting-children, after-school-club-waiting-children-per-100-registered。利用条件: 商用利用可 (https://www.cfa.go.jp/copyright-policy、確認日 2026-12-17、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (PDL 1.0))。"
       }
     },
     {
@@ -6983,7 +7065,9 @@
       "existingMetricKeys": [
         "rice-cultivated-area",
         "rice-yield-per-10a",
-        "rice-harvest-volume"
+        "rice-harvest-volume",
+        "rice-staple-food-planted-area",
+        "rice-crop-yield-index"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
@@ -6992,14 +7076,15 @@
       ],
       "verification": {
         "status": "verified",
-        "verifiedAt": "2026-12-17",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
           "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/",
           "https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&toukei=00500215&tstat=000001013427&cycle=0&tclass1=000001032288&tclass2=000001034728&tclass3val=0",
           "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433903&fileKind=0",
-          "https://www.maff.go.jp/j/use/link.html"
+          "https://www.maff.go.jp/j/use/link.html",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433904&fileKind=0"
         ],
-        "notes": "2026-12-17 に全国 1 本・47 県 47 本の .xls を取得して開いた (SHA-256 は packages/ops/src/open-data/ingest-rice-crop.mjs の MANIFEST に固定。全国 400cec506493)。2019 年産の 3 項目 × 47 県は差し替え前の公開値 (e-Stat 0003418934) と全件一致。各年の 47 県の合計は全国の行と丸めの範囲で一致。表の注記は令和2年産からの変更を平年収量・作況指数・平均収量 (生産者が使用するふるい目幅ベース) に限って記し、作付面積 (子実用)・10a 当たり収量・収穫量 (子実用) の 1.70mm の列に変更の注記は無い。"
+        "notes": "2026-12-17 に全国 1 本・47 県 47 本の .xls を取得して開いた (SHA-256 は packages/ops/src/open-data/ingest-rice-crop.mjs の MANIFEST に固定。全国 400cec506493)。2019 年産の 3 項目 × 47 県は差し替え前の公開値 (e-Stat 0003418934) と全件一致。各年の 47 県の合計は全国の行と丸めの範囲で一致。表の注記は令和2年産からの変更を平年収量・作況指数・平均収量 (生産者が使用するふるい目幅ベース) に限って記し、作付面積 (子実用)・10a 当たり収量・収穫量 (子実用) の 1.70mm の列に変更の注記は無い。 2026-12-24 外部資料の判定: 既存への追加。3項目は公開済み。作況と主食用作付面積が未収録（定義の確認が必要）収録している指標: rice-cultivated-area, rice-harvest-volume, rice-yield-per-10a。利用条件: 商用利用可 (https://www.maff.go.jp/j/use/link.html、確認日 2026-12-17、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (PDL1.0。農林水産省ウェブサイトの利用ルール)。e-Stat 掲載分は政府標準利用規約 (第2.0版) 準拠・CC BY 互換)。実装 (2026-12-24・非公開): rice-staple-food-planted-area, rice-crop-yield-index (packages/ops/src/open-data/ingest-source-files.mjs)。作況単収指数は定義がそろう2020年産以降だけ。"
       }
     },
     {
@@ -7055,7 +7140,7 @@
         "verifiedFromUrls": [
           "https://www.soumu.go.jp/iken/zaisei/card-25.html"
         ],
-        "notes": "2026-12-18 に 96 ファイル (PDF 48・xlsx 48、198MB) を取得。xlsx の 1,741 団体すべてで見出しの番地が一致。実質公債費比率・将来負担比率・標準財政規模は同年度の健全化判断比率の基礎数値と 5,222/5,223 件一致 (残る 1 件は標準財政規模の端数の丸め)。抜き取り 20 団体は PDF の値とも一致。"
+        "notes": "2026-12-18 に 96 ファイル (PDF 48・xlsx 48、198MB) を取得。xlsx の 1,741 団体すべてで見出しの番地が一致。実質公債費比率・将来負担比率・標準財政規模は同年度の健全化判断比率の基礎数値と 5,222/5,223 件一致 (残る 1 件は標準財政規模の端数の丸め)。抜き取り 20 団体は PDF の値とも一致。 2026-12-24 外部資料の判定: 収録済み。市区町村の財政指標は2024年度まで反映済み。収録している指標: fiscal-strength-index, current-balance-ratio-city, real-public-debt-service-ratio-city, future-burden-ratio-city, real-balance-ratio-city。利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。"
       }
     },
     {
@@ -7111,7 +7196,7 @@
         "verifiedFromUrls": [
           "https://www.soumu.go.jp/iken/zaisei/card-24.html"
         ],
-        "notes": "2026-12-18 に 96 ファイル (185MB) を取得。1,741 団体。基礎数値・官報告示と違う 3 件 (鴨川市・水上村・座間味村の実質公債費比率) は翌年度のカードで訂正されている。"
+        "notes": "2026-12-18 に 96 ファイル (185MB) を取得。1,741 団体。基礎数値・官報告示と違う 3 件 (鴨川市・水上村・座間味村の実質公債費比率) は翌年度のカードで訂正されている。 2026-12-24 外部資料の判定: 収録済み。市区町村の財政指標は2024年度まで反映済み。収録している指標: fiscal-strength-index, current-balance-ratio-city, real-public-debt-service-ratio-city, future-burden-ratio-city, real-balance-ratio-city。利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。"
       }
     },
     {
@@ -7167,7 +7252,7 @@
         "verifiedFromUrls": [
           "https://www.soumu.go.jp/iken/zaisei/card-23.html"
         ],
-        "notes": "2026-12-18 に 96 ファイル (432MB) を取得。1,741 団体。財政力指数・経常収支比率・実質公債費比率・将来負担比率・実質収支比率は公開中の社会・人口統計体系の値と、値の有る団体ですべて一致 (特別区 23 区は公開側に財政力指数・実質収支比率が無い)。"
+        "notes": "2026-12-18 に 96 ファイル (432MB) を取得。1,741 団体。財政力指数・経常収支比率・実質公債費比率・将来負担比率・実質収支比率は公開中の社会・人口統計体系の値と、値の有る団体ですべて一致 (特別区 23 区は公開側に財政力指数・実質収支比率が無い)。 2026-12-24 外部資料の判定: 収録済み。市区町村の財政指標は2024年度まで反映済み。収録している指標: fiscal-strength-index, current-balance-ratio-city, real-public-debt-service-ratio-city, future-burden-ratio-city, real-balance-ratio-city。利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。"
       }
     },
     {
@@ -7223,7 +7308,7 @@
           "https://www.soumu.go.jp/main_content/001106523.xlsm",
           "https://www.soumu.go.jp/main_content/001106524.xlsm"
         ],
-        "notes": "2026-12-18 に市区町村版を取得・開いた。1,741 団体。決算カードはまだ令和6年度までで、令和7年度の比率はこのファイルが最新。"
+        "notes": "2026-12-18 に市区町村版を取得・開いた。1,741 団体。決算カードはまだ令和6年度までで、令和7年度の比率はこのファイルが最新。 2026-12-24 外部資料の判定: 既存への追加。公開中の比率は2024年度まで。2025年度の確報を足せる。収録している指標: real-public-debt-service-ratio-city, future-burden-ratio-city, real-public-debt-service-ratio, future-burden-ratio。利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。取り込みは保留。財政指標の年の追加は決算カードとの照合を条件にする既存の仕組みに合わせる。解除条件は2025年度の都道府県・市町村決算カードの公表後の照合。原本の47県の行は確認した。"
       }
     },
     {
@@ -7279,7 +7364,7 @@
           "https://www.soumu.go.jp/main_content/001056372.xlsm",
           "https://www.soumu.go.jp/main_content/001047934.xlsm"
         ],
-        "notes": "市区町村版は令和6年度決算カードと実質公債費比率・将来負担比率・標準財政規模が 5,222/5,223 件一致 (この対応で「令和6年度」が決算年度を指すと確かめた)。"
+        "notes": "市区町村版は令和6年度決算カードと実質公債費比率・将来負担比率・標準財政規模が 5,222/5,223 件一致 (この対応で「令和6年度」が決算年度を指すと確かめた)。 2026-12-24 外部資料の判定: 収録済み。同じ年度の比率は反映済み。収録している指標: real-public-debt-service-ratio-city, future-burden-ratio-city, real-public-debt-service-ratio, future-burden-ratio。利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。"
       }
     },
     {
@@ -7335,7 +7420,7 @@
           "https://www.soumu.go.jp/main_content/000984543.xlsm",
           "https://www.soumu.go.jp/main_content/000984544.xlsm"
         ],
-        "notes": "市区町村版は団体コードの一部が数値で入っていて先頭の 0 が落ちている (読むときに 6 桁へ戻す)。"
+        "notes": "市区町村版は団体コードの一部が数値で入っていて先頭の 0 が落ちている (読むときに 6 桁へ戻す)。 2026-12-24 外部資料の判定: 収録済み。同じ年度の比率は反映済み。収録している指標: real-public-debt-service-ratio-city, future-burden-ratio-city, real-public-debt-service-ratio, future-burden-ratio。利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。"
       }
     },
     {
@@ -7390,7 +7475,7 @@
         "verifiedFromUrls": [
           "https://www.soumu.go.jp/iken/zaisei/kenzenka/kenzen_shikin.html"
         ],
-        "notes": "令和4年度分の都道府県の実質公債費比率・将来負担比率は公開中の値と 47/47 一致。市区町村は同じ年度の決算カードと令和4・6年度で 3,482/3,482 一致、令和5年度は 3 件違う (カードが後で訂正)。"
+        "notes": "令和4年度分の都道府県の実質公債費比率・将来負担比率は公開中の値と 47/47 一致。市区町村は同じ年度の決算カードと令和4・6年度で 3,482/3,482 一致、令和5年度は 3 件違う (カードが後で訂正)。 2026-12-24 外部資料の判定: 収録済み。主な比率は公開済み。資金不足比率は会計別で地域比較に向かない。収録している指標: real-public-debt-service-ratio, future-burden-ratio。利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。"
       }
     },
     {
@@ -7428,7 +7513,9 @@
       "suggestedCategories": [
         "administrativefinancial"
       ],
-      "existingMetricKeys": [],
+      "existingMetricKeys": [
+        "prefecture-tangible-fixed-asset-depreciation-ratio"
+      ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [
         "類似団体内での順位",
@@ -7436,11 +7523,12 @@
       ],
       "verification": {
         "status": "verified",
-        "verifiedAt": "2026-12-18",
+        "verifiedAt": "2026-12-24",
         "verifiedFromUrls": [
-          "https://www.soumu.go.jp/iken/zaisei/jyoukyou_shiryou/r06/index.html"
+          "https://www.soumu.go.jp/iken/zaisei/jyoukyou_shiryou/r06/index.html",
+          "https://www.soumu.go.jp/main_content/001063376.xlsx"
         ],
-        "notes": "2026-12-18 に一覧ページで都道府県 47・政令市 20 の xlsx へのリンクを確かめた。中身の値は未照合。栃木・福井・広島の概要版は県のサイトへのリンク。"
+        "notes": "2026-12-18 に一覧ページで都道府県 47・政令市 20 の xlsx へのリンクを確かめた。中身の値は未照合。栃木・福井・広島の概要版は県のサイトへのリンク。 2026-12-24 外部資料の判定: 採用。有形固定資産減価償却率の指標は未収録。利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。実装 (2026-12-24・非公開): prefecture-tangible-fixed-asset-depreciation-ratio (packages/ops/src/open-data/ingest-source-files.mjs)。実装は47都道府県のみで、政令市と市区町村は未実装。"
       }
     },
     {
@@ -7488,7 +7576,7 @@
         "verifiedFromUrls": [
           "https://www.soumu.go.jp/menu_seisaku/hakusyo/index.html"
         ],
-        "notes": "2026-12-18 に一覧ページでリンクを確かめた。中身の値は未照合。"
+        "notes": "2026-12-18 に一覧ページでリンクを確かめた。中身の値は未照合。 2026-12-24 外部資料の判定: 対象外。全国値のみ（基準値の参照用）利用条件: 商用利用可 (https://www.soumu.go.jp/menu_kyotsuu/policy/tyosaku.html、確認日 2026-12-18、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版) (総務省ホームページの利用規約))。"
       }
     }
   ]

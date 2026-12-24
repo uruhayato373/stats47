@@ -51,3 +51,27 @@ export function buildRegionRankText(rows: readonly RegionRankRow[]): string {
   if (rows.length === 0 || matched < rows.length * 0.9) return "";
   return lines.join("\n");
 }
+
+/**
+ * 地方ごとに、比較の基準値を上回る県と下回る県を並べた表 (生成と意味レビューの両方に渡す)。
+ * 2026-12-24 の 6 件の突き合わせで、東北 6 県のうち 3 県が平均を上回るのに「下回る県が目立つ」、5 県すべてが
+ * 下回るのに「下回る県が多い」と書いた解説が審査を通っていた。数えさせず、審査にも同じ表で照合させる。
+ */
+export function buildRegionAverageText(
+  rows: readonly { areaName: string; value: number }[],
+  average: number,
+): string {
+  const codeToName = new Map(fetchPrefectures().map((p) => [p.prefCode, p.prefName]));
+  const byName = new Map(rows.map((r) => [r.areaName, r]));
+  return REGIONS.flatMap((region) => {
+    const members = region.prefectures
+      .map((code) => byName.get(codeToName.get(code) ?? ""))
+      .filter((r): r is NonNullable<typeof r> => Boolean(r));
+    if (members.length === 0) return [];
+    const list = (hit: typeof members) =>
+      hit.length === 0 ? "なし" : `${hit.map((r) => r.areaName).join("・")}の${hit.length}`;
+    const above = members.filter((r) => r.value > average);
+    const below = members.filter((r) => r.value < average);
+    return [`  - ${region.regionName} 全${members.length}: 上回る=${list(above)} / 下回る=${list(below)}`];
+  }).join("\n");
+}

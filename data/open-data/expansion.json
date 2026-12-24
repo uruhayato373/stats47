@@ -596,7 +596,7 @@
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。 2026-12-24 に診療時間票から数える general-clinic-sunday-hours-registered-per-100k を実装した (packages/ops/src/open-data/ingest-source-files.mjs)。",
       "decidedAt": "2026-12-22",
       "decidedBy": "claude / 公式の項目定義と原本80,155件の照合",
       "denominator": "total-population",
@@ -651,7 +651,7 @@
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。 2026-12-24 に診療時間票から数える general-clinic-sunday-hours-registered-per-100k を実装した (packages/ops/src/open-data/ingest-source-files.mjs)。",
       "decidedAt": "2026-12-22",
       "decidedBy": "claude / 公式の項目定義と原本80,155件の照合",
       "denominator": "total-population",
@@ -707,7 +707,7 @@
         "type": "per-100k",
         "denominatorTime": "2025"
       },
-      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。",
+      "reason": "公式の定義（https://www.mhlw.go.jp/content/11121000/001306376.xlsx）で日曜の6項目は0が休診・1が診療なので、すべて0の件数は日曜に診療しない診療所を数えていて、題名と逆になる。同じ欄の空欄が県により最大37％ある。日曜に診療する診療所を数えるなら診療時間票から数え直す別の候補にする。 2026-12-24 に診療時間票から数える general-clinic-sunday-hours-registered-per-100k を実装した (packages/ops/src/open-data/ingest-source-files.mjs)。",
       "decidedAt": "2026-12-22",
       "decidedBy": "claude / 公式の項目定義と原本80,155件の照合",
       "denominator": "total-population",

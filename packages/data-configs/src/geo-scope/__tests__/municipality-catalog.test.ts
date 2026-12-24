@@ -103,7 +103,22 @@ describe('municipality geo scope and catalog', () => {
     // 2026-11-01: 住宅・土地統計調査の 13 指標と待機児童率を R2 に取り込んで公開 (716 → 730)。家計の費目 4 件は
     // 市区町村の表が無いと確かめて unknown → unsupported。
     // 2026-11-16: 値が全行一致した重複 3 件 (manufacturing-shipment・per-taxpayer-income・retail-stores-per) を外して寄せた (730 → 727)。
-    expect(KNOWN_MUNICIPALITY_RANKING_KEYS.size).toBe(727);
+    // 2026-12-24: R2 に値があり原表と全件一致した産業の 4 件を公開 (727 → 731)。残りの city 指標もすべて判定を記録した。
+    expect(KNOWN_MUNICIPALITY_RANKING_KEYS.size).toBe(731);
+    for (const key of [
+      'manufacturing-gross-value-added',
+      'manufacturing-value-added-ratio',
+      'wholesale-establishments',
+      'retail-employees',
+    ]) {
+      expect(KNOWN_MUNICIPALITY_RANKING_KEYS.has(key)).toBe(true);
+    }
+    // 判定の無い指標は unknown として残る。残っていないことを確かめる (新しい city 指標を足したら台帳に判定を書く)
+    expect(
+      listMunicipalityMetricAvailability()
+        .filter(({ availability }) => availability.status === 'unknown')
+        .map(({ metricKey }) => metricKey)
+    ).toEqual([]);
     for (const key of [
       'total-population',
       'fiscal-strength-index',

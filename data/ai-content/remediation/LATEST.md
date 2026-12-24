@@ -1,66 +1,112 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-22T22:02:59.529Z
+- 生成: 2026-12-24T06:08:09.537Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
-- スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 727 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
+- スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
-## サマリ (active ranking 全件 5725 件)
+## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 2812 件 (49.1% / impressions 計 196336)
-- ⏳ needs-regen: 2913 件 (impressions 計 2213)
-  - 内訳: blocker 7 / stale-year 13 / missing 2893
-- 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
+- ✅ done: 3069 件 (52.6% / impressions 計 198492)
+- ⏳ needs-regen: 2724 件 (impressions 計 57)
+  - 内訳: missing 2716 / stale-year 8
+- 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
+  - 内訳: no-values 38
+
+## 生成しない (接地データが不成立)
+
+`--next` から除外している。metric 側の是正 (軸の絞り込み) か isActive の見直しが要る。
+
+| key | year | 理由 |
+|---|---|---|
+| bicycle-involved-traffic-accident-share | - | values.json が R2 に無い |
+| child-asthma-rate-age-11 | - | values.json が R2 に無い |
+| child-atopic-dermatitis-rate-age-11 | - | values.json が R2 に無い |
+| child-decayed-teeth-count-age-12 | - | values.json が R2 に無い |
+| child-dental-caries-rate-age-11 | - | values.json が R2 に無い |
+| child-dental-caries-rate-age-14 | - | values.json が R2 に無い |
+| child-obesity-rate-age-11 | - | values.json が R2 に無い |
+| child-obesity-rate-age-14 | - | values.json が R2 に無い |
+| child-poor-eyesight-rate-age-11 | - | values.json が R2 に無い |
+| child-underweight-rate-age-14 | - | values.json が R2 に無い |
+| dental-clinic-sunday-hours-registered-per-100k | - | values.json が R2 に無い |
+| doctorless-district-count | - | values.json が R2 に無い |
+| elementary-school-pupils-bullying-disapproval-rate | - | values.json が R2 に無い |
+| elementary-school-pupils-consult-adults-rate | - | values.json が R2 に無い |
+| employees-pension-average-monthly-amount | - | values.json が R2 に無い |
+| extremely-hot-days-normal | - | values.json が R2 に無い |
+| food-self-sufficiency-rate-production | - | values.json が R2 に無い |
+| general-clinic-sunday-hours-registered-per-100k | - | values.json が R2 に無い |
+| generic-drug-dispensing-share | - | values.json が R2 に無い |
+| health-checkup-heart-disease-history-rate | - | values.json が R2 に無い |
+| health-checkup-kidney-disease-history-rate | - | values.json が R2 に無い |
+| health-checkup-stroke-history-rate | - | values.json が R2 に無い |
+| high-school-graduate-job-placement-rate | - | values.json が R2 に無い |
+| junior-high-school-students-bullying-disapproval-rate | - | values.json が R2 に無い |
+| junior-high-school-students-consult-adults-rate | - | values.json が R2 に無い |
+| long-term-care-certification-rate | - | values.json が R2 に無い |
+| national-pension-average-monthly-amount | - | values.json が R2 に無い |
+| night-traffic-accident-share | - | values.json が R2 に無い |
+| pedestrian-vehicle-traffic-accident-share | - | values.json が R2 に無い |
+| prefecture-tangible-fixed-asset-depreciation-ratio | - | values.json が R2 に無い |
+| rice-crop-yield-index | - | values.json が R2 に無い |
+| rice-staple-food-planted-area | - | values.json が R2 に無い |
+| school-counselor-regular-placement-rate-elementary | - | values.json が R2 に無い |
+| school-counselor-regular-placement-rate-junior-high | - | values.json が R2 に無い |
+| students-requiring-japanese-instruction | - | values.json が R2 に無い |
+| tropical-night-days-normal | - | values.json が R2 に無い |
+| us-forces-exclusive-facility-area | - | values.json が R2 に無い |
+| worker-health-checkup-findings-rate | - | values.json が R2 に無い |
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **18.0 件/日** (2026-07-30 からの平均)
-- 残り 2913 件 → **完了見込み 約 162 日**
+- 消化ペース: **19.5 件/日** (2026-07-30 からの平均)
+- 残り 2724 件 → **完了見込み 約 140 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Tue, 22 Dec 2026 21:59:54 GMT | waste-treated-total | 239 |
-| Tue, 22 Dec 2026 21:59:54 GMT | workers-in-other-prefecture | 38 |
-| Tue, 22 Dec 2026 21:59:54 GMT | workers-in-own-municipality-male | 18 |
-| Tue, 22 Dec 2026 21:59:54 GMT | workers-living-in-other-prefecture | 15 |
-| Tue, 22 Dec 2026 21:59:54 GMT | workers-in-other-prefecture-male | 12 |
-| Tue, 22 Dec 2026 21:59:54 GMT | wholesale-retail-private-net-value-added | 10 |
-| Tue, 22 Dec 2026 21:59:54 GMT | waste-recycled-after-processing | 9 |
-| Tue, 22 Dec 2026 21:59:53 GMT | urbanization-area | 100 |
-| Tue, 22 Dec 2026 21:59:53 GMT | waste-generated-planned-collection | 50 |
-| Tue, 22 Dec 2026 21:59:53 GMT | unemployed-persons | 42 |
-| Tue, 22 Dec 2026 21:59:53 GMT | waste-direct-recycling | 39 |
-| Tue, 22 Dec 2026 21:59:53 GMT | waste-generated-group-collection | 30 |
-| Tue, 22 Dec 2026 21:59:53 GMT | waste-generated-direct-delivery | 26 |
-| Tue, 22 Dec 2026 21:59:53 GMT | use-district-area | 19 |
-| Tue, 22 Dec 2026 21:59:53 GMT | unemployed-persons-male | 12 |
+| Thu, 24 Dec 2026 06:05:30 GMT | workers-in-other-municipality-same-prefecture | 2 |
+| Thu, 24 Dec 2026 06:05:30 GMT | population-aged-0-5-female | 1 |
+| Thu, 24 Dec 2026 06:05:30 GMT | population-aged-0-5-male | 1 |
+| Thu, 24 Dec 2026 06:05:30 GMT | population-aged-10-13-female | 1 |
+| Thu, 24 Dec 2026 06:05:30 GMT | population-aged-15-17-male | 1 |
+| Thu, 24 Dec 2026 06:05:30 GMT | population-aged-3 | 1 |
+| Thu, 24 Dec 2026 06:05:30 GMT | population-aged-60-plus-female | 1 |
+| Thu, 24 Dec 2026 06:05:30 GMT | population-aged-under-15-male | 1 |
+| Thu, 24 Dec 2026 06:05:29 GMT | non-wooden-dwellings | 1 |
+| Thu, 24 Dec 2026 06:05:29 GMT | nuclear-family-households-with-65plus | 1 |
+| Thu, 24 Dec 2026 06:05:29 GMT | occupation-agriculture-forestry-fishery-employee-workers | 1 |
+| Thu, 24 Dec 2026 06:05:29 GMT | ordinary-household-members | 1 |
+| Thu, 24 Dec 2026 06:05:29 GMT | other-structure-dwellings | 1 |
+| Thu, 24 Dec 2026 06:05:29 GMT | population-aged-0-15-male | 1 |
+| Thu, 24 Dec 2026 06:05:29 GMT | population-aged-0-17-female | 1 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
 | impressions | key | reason | review | blockers |
 |---|---|---|---|---|
-| 469 | fishery-species-catch-snow-crab | blocker | 🟠手動是正候補 | internal-wording |
-| 144 | voter-turnout-mayor | blocker | 🟠手動是正候補 | internal-wording |
-| 128 | fishery-species-catch-pollock | blocker | 🟠手動是正候補 | internal-wording |
-| 94 | factory-industrial-park-rate | blocker | 🟠手動是正候補 | internal-wording |
-| 68 | avg-savings-rate-worker-households | stale-year | 🟠手動是正候補 | - |
-| 60 | japanese-population-female | missing | 🟠手動是正候補 | - |
-| 54 | fishery-species-catch-kelp | blocker | 🟠手動是正候補 | internal-wording |
-| 43 | gender-wage-gap | stale-year | 🟠手動是正候補 | - |
-| 37 | population-aged-80-plus | missing | 🟠手動是正候補 | - |
-| 32 | elderly-single-households | missing | 🟠手動是正候補 | - |
-| 30 | population-aged-70-plus | missing | 🟠手動是正候補 | - |
-| 30 | urbanization-control-area-city | missing | 🟠手動是正候補 | - |
-| 28 | japanese-population-male | missing | 🟠手動是正候補 | - |
-| 24 | cook-licensees-by-prefecture | blocker | 🟠手動是正候補 | internal-wording |
-| 24 | median-age | missing | 🟠手動是正候補 | - |
-| 19 | minicar-count | missing | 🟠手動是正候補 | - |
-| 19 | part-time-workers | missing | 🟠手動是正候補 | - |
 | 18 | population-aged-14-19 | missing | 🟠手動是正候補 | - |
-| 18 | population-aged-40-plus | missing | 🟠手動是正候補 | - |
-| 18 | population-aged-60-plus | missing | 🟠手動是正候補 | - |
+| 8 | population-aged-14-19-male | missing | 🟠手動是正候補 | - |
+| 8 | population-not-working-or-studying | missing | 🟠手動是正候補 | - |
+| 6 | food-expenditure-ratio-multi-person-households | stale-year | 🟠手動是正候補 | - |
+| 2 | single-father-households-2-children | missing | 🟠手動是正候補 | - |
+| 2 | three-wheeled-light-vehicle-count | missing | 🟠手動是正候補 | - |
+| 1 | private-employees-corporate | missing | 🟠手動是正候補 | - |
+| 1 | private-establishments-non-company-corporation | missing | 🟠手動是正候補 | - |
+| 1 | private-establishments-size-10-29 | missing | 🟠手動是正候補 | - |
+| 1 | quasi-households | missing | 🟠手動是正候補 | - |
+| 1 | row-houses-non-wooden | missing | 🟠手動是正候補 | - |
+| 1 | seismic-retrofit-owner-houses-since-2019 | missing | 🟠手動是正候補 | - |
+| 1 | tatami-per-ordinary-household | missing | 🟠手動是正候補 | - |
+| 1 | temporary-occupant-dwellings | missing | 🟠手動是正候補 | - |
+| 1 | transport-postal-private-net-value-added | missing | 🟠手動是正候補 | - |
+| 1 | unmarried-ratio-male-25-29 | stale-year | 🟠手動是正候補 | - |
+| 1 | usage-fees-municipal | missing | 🟠手動是正候補 | - |
+| 1 | wholesale-private-establishments | missing | 🟠手動是正候補 | - |
+| 1 | workers-in-other-prefecture-female | missing | 🟠手動是正候補 | - |
+| 0 | accommodation-capacity-utilization-rate | missing | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、

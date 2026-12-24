@@ -318,3 +318,58 @@ export function resolveCompoundAreaAxis(
   const missingPrefectures = PREFECTURES.filter((p) => !mapped.has(p.code)).map((p) => p.name);
   return { byCode, missingPrefectures, cityCount };
 }
+
+// ---------------------------------------------------------------------------
+// seq-municipality: 名称だけの市町村を地域コード順に並べた分類軸
+// ---------------------------------------------------------------------------
+
+/** 市区町村マスタのうち写像に要る部分。`cityName` は「東京都 府中市」のように県名から始まる */
+export interface MunicipalityMaster {
+  cityCode: string;
+  cityName: string;
+  level: string;
+}
+
+const MUNICIPALITY_LEVEL = "2";
+/** 23 区を 1 行にまとめた名称と、マスタ側の「特別区部」。市町村ではないので両方から外す */
+const TOKYO_SPECIAL_WARDS = { rowName: "特別区", cityCode: "13100" } as const;
+
+/** 表とマスタで字体が違う市町村名 (檮原町 / 梼原町) をそろえる */
+function normalizeMunicipalityName(name: string): string {
+  return name.replace(/[\s_]/g, "").replace(/檮/g, "梼");
+}
+
+/**
+ * 市町村名だけの分類軸 → 市区町村コード写像 (純関数)。
+ *
+ * 作物統計の市町村別データ (0004039028 など) は、名称が「府中市」のような市町村名だけで、県名もコードも持たない。
+ * 同名の市町村 (府中市・伊達市・川崎町など) は名前だけでは決まらないが、行は**全国地方公共団体コードの順**に並ぶので、
+ * 並び順でマスタの市町村と 1 対 1 に対応させ、名前でも検証する。年によっては `新潟県_新潟市` のように県名が付く。
+ *
+ * 表がマスタの市町村を過不足なく順番どおりに持つときだけ写像を返す。1 件でも余る・欠ける・順番が違うなら
+ * throw する (ずれたまま進むと、別の市町村の値として配信されるため)。
+ */
+export function resolveSequentialMunicipalityAxis(
+  members: readonly AreaAxisMember[],
+  cities: readonly MunicipalityMaster[],
+): Map<string, string> {
+  const master = cities
+    .filter((c) => c.level === MUNICIPALITY_LEVEL && c.cityCode !== TOKYO_SPECIAL_WARDS.cityCode)
+    .sort((a, b) => a.cityCode.localeCompare(b.cityCode));
+  const rows = members.filter((m) => !m.name.endsWith(TOKYO_SPECIAL_WARDS.rowName));
+  if (rows.length !== master.length) {
+    throw new Error(`seq-municipality: 表の市町村 ${rows.length} 件がマスタの ${master.length} 件と違う`);
+  }
+  const byCode = new Map<string, string>();
+  rows.forEach((row, i) => {
+    const { cityCode, cityName } = master[i];
+    const withPrefecture = normalizeMunicipalityName(cityName);
+    const withoutPrefecture = normalizeMunicipalityName(cityName.slice(cityName.indexOf(" ") + 1));
+    const rowName = normalizeMunicipalityName(row.name);
+    if (rowName !== withoutPrefecture && rowName !== withPrefecture) {
+      throw new Error(`seq-municipality: ${i + 1} 行目の ${row.name} が ${cityName} (${cityCode}) と違う`);
+    }
+    byCode.set(row.code, cityCode);
+  });
+  return byCode;
+}

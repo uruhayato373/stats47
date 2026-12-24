@@ -59,5 +59,5 @@ export const manufacturingShipmentAmountPerEstablishmentCity: MetricConfig = {
     "description": "製造品出荷額等 (百万円) を、同じ年の製造業事業所数で割る。年が合わない行は作らない。",
   },
   "groupKey": "manufacturing-shipment-amount",
-  "isActive": false,
+  "isActive": true,
 };

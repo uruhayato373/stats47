@@ -143,7 +143,9 @@
         "department-store-count-per-100k",
         "large-retail-store-count-per-100k",
         "number-of-commercial-employees-wholesale-retail",
-        "restaurant-count-per-1000"
+        "restaurant-count-per-1000",
+        "wholesale-establishments",
+        "retail-employees"
       ],
       "defaultMetricKey": "annual-sales-amount",
       "entityPolicyKey": "standard-municipality-v1",
@@ -179,7 +181,9 @@
         "manufacturing-establishments",
         "manufacturing-employees",
         "manufacturing-sales-private",
-        "manufacturing-net-value-added-private"
+        "manufacturing-net-value-added-private",
+        "manufacturing-gross-value-added",
+        "manufacturing-value-added-ratio"
       ],
       "defaultMetricKey": "manufacturing-shipment-amount",
       "entityPolicyKey": "standard-municipality-v1",

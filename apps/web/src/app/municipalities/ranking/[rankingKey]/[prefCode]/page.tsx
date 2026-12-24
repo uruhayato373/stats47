@@ -7,7 +7,7 @@ import { getMetricConfig } from '@stats47/data-configs';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   MIN_MUNICIPALITIES_PER_PREFECTURE_RANKING,
-  isMunicipalityPrefectureRankingKey,
+  isMunicipalityPrefectureRankingPage,
   scopeHrefsForMunicipalityRanking,
 } from '@stats47/data-configs/geo-scope';
 import {
@@ -29,6 +29,7 @@ import { StatisticsScopeNav } from '@/components/navigation';
 import { SectionHeader } from '@/components/section';
 import { ValueTable } from '@/components/surface';
 
+import { NeighborMunicipalityRankings } from '@/features/content-navigation/NeighborMunicipalityRankings';
 import {
   MunicipalityPrefectureLinks,
   MunicipalityRankingViewTracker,
@@ -70,7 +71,7 @@ function findPrefecture(prefCode: string) {
 }
 
 async function loadPrefectureRanking({ rankingKey, prefCode }: Params) {
-  if (!isMunicipalityPrefectureRankingKey(rankingKey)) return null;
+  if (!isMunicipalityPrefectureRankingPage(rankingKey, prefCode)) return null;
   const prefecture = findPrefecture(prefCode);
   if (!prefecture) return null;
   const { item, values } = await readMunicipalityRanking(rankingKey);
@@ -246,6 +247,8 @@ export default async function MunicipalityPrefectureRankingPage({
           </div>
         </section>
       )}
+
+      <NeighborMunicipalityRankings rankingKey={item.rankingKey} prefCode={prefecture.prefCode} />
 
       <MunicipalityPrefectureLinks
         rankingKey={item.rankingKey}

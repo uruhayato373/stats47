@@ -320,7 +320,7 @@ function checkContentTypePolicy(
     // 公開をやめた重複の key は、同じ値の公開中の key へ 301 (県別ページは転送先に県別があり県コードが正しいときだけ県別へ)
     const redirectTo = key ? MUNICIPALITY_RANKING_SLUG_REDIRECTS[key] : undefined;
     if (redirectTo && rest.length === 0) {
-      const toPref = prefCode && UrlPolicy.municipality.hasPrefectureRanking(redirectTo) && UrlPolicy.area.isValidPrefCode(prefCode);
+      const toPref = prefCode && UrlPolicy.municipality.hasPrefectureRanking(redirectTo, prefCode);
       if (prefCode && !toPref) return gone();
       const target = toPref
         ? hrefFor('municipality-pref-ranking', { rankingKey: redirectTo, prefCode })
@@ -328,12 +328,11 @@ function checkContentTypePolicy(
       return NextResponse.redirect(new URL(target, baseUrl), 301);
     }
     if (key && !UrlPolicy.municipality.isKnownRanking(key)) return gone();
-    // 県別ページは対象の指標 × 正しい県コードだけ。それ以外を page の notFound() に渡すと 200 の soft-404 になりうる
+    // 県別ページは台帳にある指標と県の組だけ。それ以外を page の notFound() に渡すと 200 の soft-404 になりうる
     if (
       prefCode &&
       (rest.length > 0 ||
-        !UrlPolicy.municipality.hasPrefectureRanking(key) ||
-        !UrlPolicy.area.isValidPrefCode(prefCode))
+        !UrlPolicy.municipality.hasPrefectureRanking(key, prefCode))
     ) {
       return gone();
     }
@@ -548,13 +547,13 @@ export default function middleware(req: NextRequest) {
       let target: string | null = null;
       if (pathPrefCode) {
         // 県別パス: 指標と県コードが正しいときだけクエリを落とす
-        if (UrlPolicy.municipality.hasPrefectureRanking(rankingKey) && UrlPolicy.area.isValidPrefCode(pathPrefCode)) {
+        if (UrlPolicy.municipality.hasPrefectureRanking(rankingKey, pathPrefCode)) {
           target = hrefFor('municipality-pref-ranking', { rankingKey, prefCode: pathPrefCode });
         }
       } else {
         const prefCode = params.get('pref') ?? '';
         target =
-          UrlPolicy.municipality.hasPrefectureRanking(rankingKey) && UrlPolicy.area.isValidPrefCode(prefCode)
+          UrlPolicy.municipality.hasPrefectureRanking(rankingKey, prefCode)
             ? hrefFor('municipality-pref-ranking', { rankingKey, prefCode })
             : `/municipalities/ranking/${rankingKey}`;
       }
