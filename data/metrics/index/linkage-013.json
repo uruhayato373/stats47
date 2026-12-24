@@ -2,6 +2,70 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employed-persons-age-60-64",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2110"
+        },
+        "derived": false,
+        "configHash": "99774687f81267a4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-age-60-64",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-age-65-69",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2111"
+        },
+        "derived": false,
+        "configHash": "dec832de853800ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-age-65-69",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-age-70-74",
       "pageId": null,
       "title": "就業者数",
@@ -3378,90 +3442,6 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-wholesale-retail-upto2005",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-with-housework",
-      "pageId": "ranking:employed-persons-with-housework",
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F1104"
-          }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0000020206",
-          "filters": {
-            "cdCat01": "F1104"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F1104"
-        },
-        "derived": false,
-        "configHash": "7761a9d934af48fe"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:employed-persons-with-housework",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:labor-wages",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:employed-persons-with-housework",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-within-prefecture",
-      "pageId": "ranking:employed-persons-within-prefecture",
-      "title": "県内就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2704"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2704"
-        },
-        "derived": false,
-        "configHash": "f50d8dfa7b3b4eb5"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "employed-persons-within-prefecture-female",
-        "employed-persons-within-prefecture-male",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-within-prefecture",
           "kind": "ranking"
         }
       ],

@@ -6,8 +6,8 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-23
- * 件数: blog 1010 / tag 77 / survey 171
+ * 最終生成日: 2026-12-24
+ * 件数: blog 1011 / tag 78 / survey 171
  */
 
 export interface SitemapBlogEntry {
@@ -618,6 +618,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "municipalities-without-general-hospitals", lastModified: "2026-07-16" },
   { slug: "municipalities-without-schools", lastModified: "2026-07-16" },
   { slug: "municipality-count-prefecture-gap", lastModified: "2026-08-29" },
+  { slug: "municipality-industry-concentration", lastModified: "2026-12-24" },
   { slug: "municipality-population-change-census-2025", lastModified: "2026-11-30" },
   { slug: "municipality-population-decline-tiers", lastModified: "2026-09-30" },
   { slug: "musical-instrument-expenditure-prefecture-gap", lastModified: "2026-11-09" },
@@ -1068,7 +1069,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "家計調査", lastModified: "2026-12-17" },
   { tagKey: "将来推計人口", lastModified: "2026-12-22" },
   { tagKey: "少子化", lastModified: "2026-12-22" },
-  { tagKey: "市区町村", lastModified: "2026-12-22" },
+  { tagKey: "市区町村", lastModified: "2026-12-23" },
   { tagKey: "年収", lastModified: "2026-11-09" },
   { tagKey: "年収五分位", lastModified: "2026-11-09" },
   { tagKey: "所得", lastModified: "2026-10-23" },
@@ -1089,13 +1090,13 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "環境", lastModified: "2026-06-21" },
   { tagKey: "生活コスト", lastModified: "2026-09-05" },
   { tagKey: "生活費", lastModified: "2026-11-09" },
-  { tagKey: "産業構造", lastModified: "2026-06-02" },
+  { tagKey: "産業構造", lastModified: "2026-12-23" },
   { tagKey: "相関", lastModified: "2026-11-17" },
   { tagKey: "社会保障", lastModified: "2026-11-23" },
   { tagKey: "福祉", lastModified: "2026-11-23" },
   { tagKey: "空き家率", lastModified: "2026-11-23" },
   { tagKey: "経済", lastModified: "2026-11-25" },
-  { tagKey: "製造業", lastModified: "2026-11-25" },
+  { tagKey: "製造業", lastModified: "2026-12-23" },
   { tagKey: "観光", lastModified: "2026-12-13" },
   { tagKey: "財政", lastModified: "2026-08-28" },
   { tagKey: "賃金", lastModified: "2026-06-15" },
@@ -1109,6 +1110,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "都道府県別", lastModified: "2026-08-30" },
   { tagKey: "都道府県格差", lastModified: "2026-11-23" },
   { tagKey: "都道府県比較", lastModified: "2026-12-13" },
+  { tagKey: "雇用", lastModified: "2026-12-23" },
   { tagKey: "食文化", lastModified: "2026-09-05" },
   { tagKey: "食生活", lastModified: "2026-11-09" },
   { tagKey: "食費", lastModified: "2026-12-17" },

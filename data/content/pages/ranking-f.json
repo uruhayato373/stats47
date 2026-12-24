@@ -8154,6 +8154,14 @@
       "published": true
     },
     {
+      "id": "ranking:inland-fishery-management-entity-count",
+      "kind": "ranking",
+      "key": "inland-fishery-management-entity-count",
+      "title": "内水面漁業の経営体数",
+      "href": "/ranking/inland-fishery-management-entity-count",
+      "published": true
+    },
+    {
       "id": "ranking:inn-hotel-rooms",
       "kind": "ranking",
       "key": "inn-hotel-rooms",
@@ -11991,6 +11999,14 @@
       "key": "marine-fishery-catch",
       "title": "海面漁業漁獲量",
       "href": "/ranking/marine-fishery-catch",
+      "published": true
+    },
+    {
+      "id": "ranking:marine-fishery-management-entity-count",
+      "kind": "ranking",
+      "key": "marine-fishery-management-entity-count",
+      "title": "海面漁業の経営体数",
+      "href": "/ranking/marine-fishery-management-entity-count",
       "published": true
     },
     {

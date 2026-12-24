@@ -2,6 +2,501 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "intellectual-disability-support-facility-capacity-per-100k",
+      "pageId": null,
+      "title": "知的障害者援護施設定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J04401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J04401"
+        },
+        "derived": false,
+        "configHash": "a8c52b5774bf3c74"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:intellectual-disability-support-facility-capacity-per-100k",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:disability-support",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "disability-support"
+      ]
+    },
+    {
+      "metricKey": "intellectual-disability-support-facility-count-per-1m",
+      "pageId": "ranking:intellectual-disability-support-facility-count-per-1m",
+      "title": "知的障害者援護施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J02401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J02401"
+        },
+        "derived": false,
+        "configHash": "6f2f9589bbe34266"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:disability-support",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:intellectual-disability-support-facility-count-per-1m",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:disability-support",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "disability-support"
+      ]
+    },
+    {
+      "metricKey": "intellectual-disability-support-facility-residents",
+      "pageId": "ranking:intellectual-disability-support-facility-residents",
+      "title": "知的障害者援護施設在所者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2703"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2703"
+        },
+        "derived": false,
+        "configHash": "6c20af76b06099e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:intellectual-disability-support-facility-residents",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:disability-support",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:intellectual-disability-support-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "intellectual-disability-support-facility-residents-per-100k",
       "pageId": null,
       "title": "知的障害者援護施設在所者数",
@@ -6515,110 +7010,6 @@
       "consumers": [
         {
           "pageId": "ranking:junior-college-graduates-employed",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-college-graduates-homemaker-or-undecided",
-      "pageId": "ranking:junior-college-graduates-homemaker-or-undecided",
-      "title": "短期大学卒業者のうち家事手伝い・進路未定者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E650130"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E650130"
-        },
-        "derived": false,
-        "configHash": "42b9737a71fbfadd"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-college-graduates-homemaker-or-undecided",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-college-new-graduates-unemployment-rate",
-      "pageId": "ranking:junior-college-new-graduates-unemployment-rate",
-      "title": "短大新規卒業者の無業者率",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010206",
-          "filters": {
-            "cdCat01": "#F03401"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010206",
-          "cdCat01": "#F03401"
-        },
-        "derived": false,
-        "configHash": "43ebe3211f37f67e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-college-new-graduates-unemployment-rate",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "junior-college-students",
-      "pageId": "ranking:junior-college-students",
-      "title": "短期大学学生数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010105",
-          "filters": {
-            "cdCat01": "E6301"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010105",
-          "cdCat01": "E6301"
-        },
-        "derived": false,
-        "configHash": "ca375aa9604fc20e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "junior-college-students-female",
-        "junior-college-students-male",
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:junior-college-students",
           "kind": "ranking"
         }
       ],

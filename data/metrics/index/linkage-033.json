@@ -2,6 +2,153 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "national-health-insurance-medical-cost-count-treatment",
+      "pageId": "ranking:national-health-insurance-medical-cost-count-treatment",
+      "title": "国民健康保険医療費件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J4104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J4104"
+        },
+        "derived": false,
+        "configHash": "8f29e1b5600284ca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:national-health-insurance-medical-cost-count-treatment",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:national-health-insurance-medical-cost-count-treatment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-health-insurance-medical-cost-treatment",
+      "pageId": "ranking:national-health-insurance-medical-cost-treatment",
+      "title": "国民健康保険医療費金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J4109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J4109"
+        },
+        "derived": false,
+        "configHash": "5ef0fd3c32863987"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:national-health-insurance-medical-cost-treatment",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:national-health-insurance-medical-cost-treatment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-health-insurance-medical-expense-per-person",
+      "pageId": "ranking:national-health-insurance-medical-expense-per-person",
+      "title": "国民健康保険診療費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I15103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I15103"
+        },
+        "derived": false,
+        "configHash": "84a6f049fd7410b2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:tuna-consumption-medical-expense-correlation",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:national-health-insurance-medical-expense-per-person",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-health-insurance-medical-treatment-cost-benefits",
+      "pageId": "ranking:national-health-insurance-medical-treatment-cost-benefits",
+      "title": "国民健康保険診療費の給付金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J4105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J4105"
+        },
+        "derived": false,
+        "configHash": "0cc05b7876528cb3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:national-health-insurance-medical-treatment-cost-benefits",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-health-insurance-treatment-cost-per-insured",
       "pageId": "ranking:national-health-insurance-treatment-cost-per-insured",
       "title": "国民健康保険被保険者1人当たり診療費",
@@ -8058,361 +8205,6 @@
       "consumers": [
         {
           "pageId": "ranking:never-married-population-female-age-80-84",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "never-married-population-female-age-85plus",
-      "pageId": null,
-      "title": "未婚人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1601152"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1601152"
-        },
-        "derived": false,
-        "configHash": "b3b3b5570bb042a2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:never-married-population-female-age-85plus",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "never-married-population-male",
-      "pageId": "ranking:never-married-population-male",
-      "title": "未婚人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1601001"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1601001"
-        },
-        "derived": false,
-        "configHash": "b6098cd6616942a1"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "never-married-population-female",
-        "never-married-population-female-age-15-19",
-        "never-married-population-female-age-20-24",
-        "never-married-population-female-age-25-29",
-        "never-married-population-female-age-30-34",
-        "never-married-population-female-age-35-39",
-        "never-married-population-female-age-40-44",
-        "never-married-population-female-age-45-49",
-        "never-married-population-female-age-50-54",
-        "never-married-population-female-age-55-59",
-        "never-married-population-female-age-60-64",
-        "never-married-population-female-age-65-69",
-        "never-married-population-female-age-70-74",
-        "never-married-population-female-age-75-79",
-        "never-married-population-female-age-80-84",
-        "never-married-population-female-age-85plus",
-        "never-married-population-male-age-15-19",
-        "never-married-population-male-age-20-24",
-        "never-married-population-male-age-25-29",
-        "never-married-population-male-age-30-34",
-        "never-married-population-male-age-35-39",
-        "never-married-population-male-age-40-44",
-        "never-married-population-male-age-45-49",
-        "never-married-population-male-age-50-54",
-        "never-married-population-male-age-55-59",
-        "never-married-population-male-age-60-64",
-        "never-married-population-male-age-65-69",
-        "never-married-population-male-age-70-74",
-        "never-married-population-male-age-75-79",
-        "never-married-population-male-age-80-84",
-        "never-married-population-male-age-85plus",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:population-dynamics",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:never-married-population-male",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:population-dynamics",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "population-dynamics"
-      ]
-    },
-    {
-      "metricKey": "never-married-population-male-age-15-19",
-      "pageId": null,
-      "title": "未婚人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1601011"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1601011"
-        },
-        "derived": false,
-        "configHash": "5561fbf5b67096ac"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:never-married-population-male-age-15-19",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "never-married-population-male-age-20-24",
-      "pageId": null,
-      "title": "未婚人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1601021"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1601021"
-        },
-        "derived": false,
-        "configHash": "c1e2d184295f7187"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:never-married-population-male-age-20-24",
           "kind": "ranking"
         }
       ],

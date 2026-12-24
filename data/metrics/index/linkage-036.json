@@ -2,6 +2,378 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "opendata-adoption-rate-municipalities",
+      "pageId": "ranking:opendata-adoption-rate-municipalities",
+      "title": "オープンデータ取組済み市区町村の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2b1128e2-c699-4aa0-9206-37169a6697c8/3d2142af/20260630_resources_opendata_lg_list_02.csv"
+        },
+        "fetcherKey": "manual",
+        "configHash": "50c4e40a8139d895"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:local-government-digital",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:opendata-adoption-rate-municipalities",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:local-government-digital",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "local-government-digital"
+      ]
+    },
+    {
+      "metricKey": "orange-consumption-expenditure",
+      "pageId": "ranking:orange-consumption-expenditure",
+      "title": "オレンジ消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010610040",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010610040",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "94578b02179431b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:aichi-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mandarin-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:orange-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "orange-consumption-quantity",
+      "pageId": "ranking:orange-consumption-quantity",
+      "title": "オレンジ消費量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023606",
+          "filters": {
+            "cdCat01": "010610040",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023606",
+          "cdCat01": "010610040",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "a7618c4faf86369c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:aichi-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:orange-consumption-quantity-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:orange-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ordinary-construction-expenditure-ratio-pref-finance",
+      "pageId": "ranking:ordinary-construction-expenditure-ratio-pref-finance",
+      "title": "普通建設事業費割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010204",
+          "filters": {
+            "cdCat01": "#D0320301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010204",
+          "cdCat01": "#D0320301"
+        },
+        "derived": false,
+        "configHash": "618b05904b69525b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ordinary-construction-expenditure-ratio-pref-finance",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ordinary-construction-expense-municipal",
       "pageId": "ranking:ordinary-construction-expense-municipal",
       "title": "普通建設事業費",
@@ -4981,152 +5353,6 @@
       "consumers": [
         {
           "pageId": "ranking:other-household-goods-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-household-members-income-worker-households-household-survey",
-      "pageId": "ranking:other-household-members-income-worker-households-household-survey",
-      "title": "他の世帯員収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L3111013"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L3111013"
-        },
-        "derived": false,
-        "configHash": "b8a5e03e83c8a631"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-household-members-income-worker-households-household-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-household-members-income-worker-households-national-household-survey",
-      "pageId": "ranking:other-household-members-income-worker-households-national-household-survey",
-      "title": "他の世帯員収入",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L7111013"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L7111013"
-        },
-        "derived": false,
-        "configHash": "db9a8eb2b06a293d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-household-members-income-worker-households-national-household-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-indoor-furnishing-consumption-expenditure",
-      "pageId": "ranking:other-indoor-furnishing-consumption-expenditure",
-      "title": "他の室内装備品消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "040200060",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "040200060",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "0655aa0e5b9c11c9"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:other-indoor-furnishing-consumption-expenditure",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "other-japanese-sweets-consumption-expenditure",
-      "pageId": "ranking:other-japanese-sweets-consumption-expenditure",
-      "title": "他の和生菓子消費支出額",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0004023605",
-          "filters": {
-            "cdCat01": "010800030",
-            "cdCat02": "03"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "kakei-chousa",
-        "estatParams": {
-          "statsDataId": "0004023605",
-          "cdCat01": "010800030",
-          "cdCat02": "03"
-        },
-        "ops": {
-          "areaRemap": "kakei-capital-city"
-        },
-        "derived": true,
-        "configHash": "7a39cd445b70d00f"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "blog:ishikawa-food-culture",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:other-japanese-sweets-consumption-expenditure-prefecture-gap",
-          "kind": "blog"
-        },
-        {
-          "pageId": "ranking:other-japanese-sweets-consumption-expenditure",
           "kind": "ranking"
         }
       ],

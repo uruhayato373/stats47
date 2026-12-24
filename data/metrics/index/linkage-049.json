@@ -2,6 +2,146 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "secondary-education-school-lower-students",
+      "pageId": "ranking:secondary-education-school-lower-students",
+      "title": "中等教育学校前期課程生徒数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E4805"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E4805"
+        },
+        "derived": false,
+        "configHash": "f8ba0bb41bb24cd7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-education-school-lower-students",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "secondary-education-school-teachers",
+      "pageId": "ranking:secondary-education-school-teachers",
+      "title": "中等教育学校教員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E4804"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E4804"
+        },
+        "derived": false,
+        "configHash": "5ea8ee35fd58ffc6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-education-school-teachers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "secondary-education-school-upper-classes-public",
+      "pageId": "ranking:secondary-education-school-upper-classes-public",
+      "title": "中等教育学校後期課程学級数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E4803"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E4803"
+        },
+        "derived": false,
+        "configHash": "7ef1794a98ada1b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-education-school-upper-classes-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "secondary-education-school-upper-graduates-advancing-to-junior-college",
+      "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-junior-college",
+      "title": "中等教育学校後期課程卒業者のうち短期大学進学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E4902"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E4902"
+        },
+        "derived": false,
+        "configHash": "1579fd8277fb22a9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-junior-college",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "secondary-education-school-upper-graduates-advancing-to-university",
       "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-university",
       "title": "中等教育学校後期課程卒業者のうち大学進学者数",
@@ -7338,340 +7478,6 @@
       "themes": [
         "daily-time-use"
       ]
-    },
-    {
-      "metricKey": "short-stay-care-capacity",
-      "pageId": "ranking:short-stay-care-capacity",
-      "title": "短期入所生活介護定員数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230172"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230172"
-        },
-        "derived": false,
-        "configHash": "0731ccafb15f27fc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:long-term-care",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:short-stay-care-capacity",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:long-term-care",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "long-term-care"
-      ]
-    },
-    {
-      "metricKey": "short-stay-care-office-count",
-      "pageId": "ranking:short-stay-care-office-count",
-      "title": "短期入所生活介護事業所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230171"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230171"
-        },
-        "derived": false,
-        "configHash": "2ce31c24d4aa87d7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:short-stay-care-office-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "short-stay-care-staff-count",
-      "pageId": "ranking:short-stay-care-staff-count",
-      "title": "短期入所生活介護従事者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230173"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230173"
-        },
-        "derived": false,
-        "configHash": "ed18bf62bd8d5761"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:short-stay-care-staff-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "short-stay-care-users",
-      "pageId": "ranking:short-stay-care-users",
-      "title": "短期入所生活介護利用者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J230174"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J230174"
-        },
-        "derived": false,
-        "configHash": "ef9228b5414bb90e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:short-stay-care-users",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

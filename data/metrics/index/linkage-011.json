@@ -2,6 +2,100 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "dwellings-tatami-18-24",
+      "pageId": "ranking:dwellings-tatami-18-24",
+      "title": "居住室の畳数別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2104"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2104"
+        },
+        "derived": false,
+        "configHash": "cf7ebbdca1c28087"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-tatami-18-24",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-tatami-18-24",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dwellings-tatami-24-30",
+      "pageId": "ranking:dwellings-tatami-24-30",
+      "title": "居住室の畳数別住宅数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H2105"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020208",
+          "filters": {
+            "cdCat01": "H2105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H2105"
+        },
+        "derived": false,
+        "configHash": "19fec891b75d0e5a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:dwellings-tatami-24-30",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:living-housing",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:dwellings-tatami-24-30",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-tatami-30-36",
       "pageId": "ranking:dwellings-tatami-30-36",
       "title": "居住室の畳数別住宅数",
@@ -6819,307 +6913,6 @@
         },
         {
           "pageId": "ranking:elderly-on-public-assistance-per-1000-65plus",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:public-assistance",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "public-assistance"
-      ]
-    },
-    {
-      "metricKey": "elderly-population-ratio",
-      "pageId": null,
-      "title": "65歳以上人口割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020301",
-          "filters": {
-            "cdCat01": "#A03506"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004065933",
-          "filters": {
-            "cdTab": "2025_42",
-            "cdCat01": "0",
-            "cdCat02": "0",
-            "cdCat03": "3"
-          },
-          "years": [
-            2025
-          ]
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020301",
-          "cdCat01": "#A03506"
-        },
-        "ops": {
-          "supplements": [
-            {
-              "years": [
-                2025
-              ],
-              "estatParams": {
-                "statsDataId": "0004065933",
-                "cdCat01": "0",
-                "cdCat02": "0",
-                "cdCat03": "3",
-                "cdTab": "2025_42"
-              }
-            }
-          ]
-        },
-        "derived": true,
-        "configHash": "c7823f64ab26f6b7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:elderly-population-ratio",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:aging-society",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "municipality-theme:population-dynamics",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:elderly-population-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "elderly-public-assistance-recipients-age-65plus",
-      "pageId": "ranking:elderly-public-assistance-recipients-age-65plus",
-      "title": "生活保護被保護高齢者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010110",
-          "filters": {
-            "cdCat01": "J110702"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010110",
-          "cdCat01": "J110702"
-        },
-        "derived": false,
-        "configHash": "4fed675b2ba493a0"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:public-assistance",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:elderly-public-assistance-recipients-age-65plus",
           "kind": "ranking"
         },
         {

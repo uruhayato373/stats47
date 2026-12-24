@@ -13,6 +13,12 @@ on:
         description: "true: 次元検出ログのみ (R2 反映しない)"
         required: false
         default: "true"
+      target:
+        description: "prefecture: 県間の通勤 (app/commute-flow) / city: 市区町村の通勤・引っ越し (app/city-flow) と農業・漁業の経営体 (app/city-producers)"
+        required: false
+        type: choice
+        options: [prefecture, city]
+        default: prefecture
 
 permissions:
   contents: read
@@ -46,7 +52,20 @@ jobs:
       - name: 📦 Install dependencies
         run: npm ci
 
+      - name: 📥 Ingest city flows and producers (通勤・引っ越し・農業と漁業の経営体)
+        if: inputs.target == 'city'
+        run: |
+          npx tsx packages/ranking/src/scripts/ingest-city-producers.ts
+          npx tsx packages/ranking/src/scripts/ingest-city-flows.ts
+
+      - name: ☁️ Push to R2 (app/city-flow, app/city-producers)
+        if: inputs.target == 'city' && inputs.dry_run != 'true'
+        run: |
+          npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/city-flow
+          npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/city-producers
+
       - name: 📥 Ingest commute O-D
+        if: inputs.target != 'city'
         env:
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
         run: |
@@ -59,7 +78,7 @@ jobs:
           fi
 
       - name: ☁️ Push to R2 (app/commute-flow)
-        if: inputs.dry_run != 'true'
+        if: inputs.target != 'city' && inputs.dry_run != 'true'
         run: |
           # app/commute-flow は区分表で正本扱い (文書に作り直せるとの記載なし)。取り込み直した値で更新するのが目的なので上書きを許す
           npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix app/commute-flow

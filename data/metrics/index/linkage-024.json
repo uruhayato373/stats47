@@ -2,6 +2,76 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "home-visit-bathing-office-count",
+      "pageId": "ranking:home-visit-bathing-office-count",
+      "title": "訪問入浴介護事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230162"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230162"
+        },
+        "derived": false,
+        "configHash": "aacf16743ef31dcf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:home-visit-bathing-office-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "home-visit-bathing-users",
+      "pageId": "ranking:home-visit-bathing-users",
+      "title": "訪問入浴介護利用者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230163"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J230163"
+        },
+        "derived": false,
+        "configHash": "9c0fe4a1e3665fee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:home-visit-bathing-users",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "home-visit-care-office-count",
       "pageId": "ranking:home-visit-care-office-count",
       "title": "訪問介護事業所数",
@@ -11120,81 +11190,6 @@
         },
         {
           "pageId": "ranking:housing-expense-municipal",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-expenses-prefecture",
-      "pageId": "ranking:housing-expenses-prefecture",
-      "title": "住宅費",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010104",
-          "filters": {
-            "cdCat01": "D3103086"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010104",
-          "cdCat01": "D3103086"
-        },
-        "derived": false,
-        "configHash": "3f609e086fea6193"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:housing-expenses-prefecture",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "housing-floor-area",
-      "pageId": null,
-      "title": "1住宅当たり延べ面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000020308",
-          "filters": {
-            "cdCat01": "#H02103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000020308",
-          "cdCat01": "#H02103"
-        },
-        "derived": false,
-        "configHash": "59235eff7bcae118"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:housing-floor-area",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:living-housing",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:housing-floor-area",
           "kind": "ranking"
         }
       ],

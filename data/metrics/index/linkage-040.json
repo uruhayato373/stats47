@@ -2,6 +2,150 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "physically-disabled-job-placement-count",
+      "pageId": "ranking:physically-disabled-job-placement-count",
+      "title": "身体障害者就職件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F350210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F350210"
+        },
+        "derived": false,
+        "configHash": "9636baf6d5024aa9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physically-disabled-job-placement-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physically-disabled-rehabilitation-facility-count",
+      "pageId": "ranking:physically-disabled-rehabilitation-facility-count",
+      "title": "身体障害者更生援護施設数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2401"
+        },
+        "derived": false,
+        "configHash": "4701f06b3bc97c34"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:physically-disabled-rehabilitation-facility-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:physically-disabled-rehabilitation-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physically-disabled-rehabilitation-facility-staff-count-dedicated",
+      "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-dedicated",
+      "title": "身体障害者更生援護施設従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2404"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2404"
+        },
+        "derived": false,
+        "configHash": "4442e4bac02df705"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-dedicated",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physically-disabled-rehabilitation-facility-staff-count-fulltime",
+      "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-fulltime",
+      "title": "身体障害者更生援護施設従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2405"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2405"
+        },
+        "derived": false,
+        "configHash": "c8f79fe71f162198"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:physically-disabled-rehabilitation-facility-staff-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "physicians-in-medical-facilities",
       "pageId": "ranking:physicians-in-medical-facilities",
       "title": "医師数",
@@ -6536,146 +6680,6 @@
       "consumers": [
         {
           "pageId": "ranking:population-age-35-39",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-age-40-44",
-      "pageId": "ranking:population-age-40-44",
-      "title": "40～44歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1209"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1209"
-        },
-        "derived": false,
-        "configHash": "0715b1997f4fac0e"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:population-age-40-44",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-age-45-49",
-      "pageId": "ranking:population-age-45-49",
-      "title": "45～49歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1210"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1210"
-        },
-        "derived": false,
-        "configHash": "3c9c300b789f7698"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:population-age-45-49",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-age-5-9",
-      "pageId": "ranking:population-age-5-9",
-      "title": "5～9歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1202"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1202"
-        },
-        "derived": false,
-        "configHash": "91b14d920786b92d"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:population-age-5-9",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "population-age-50-54",
-      "pageId": "ranking:population-age-50-54",
-      "title": "50～54歳人口",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010101",
-          "filters": {
-            "cdCat01": "A1211"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010101",
-          "cdCat01": "A1211"
-        },
-        "derived": false,
-        "configHash": "61ffd302300d6f89"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:population-age-50-54",
           "kind": "ranking"
         }
       ],

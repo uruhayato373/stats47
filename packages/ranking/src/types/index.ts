@@ -7,6 +7,8 @@ export * from './municipality-snapshot';
 export * from './city-databook';
 export * from './city-finance-trend';
 export * from './city-profile';
+export * from './city-flow';
+export * from './city-producers';
 export {
   rankingDownloadKeyPath,
   rankingNationalTrendPath,

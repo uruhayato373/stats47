@@ -39,6 +39,11 @@ export interface PolarityEntry {
 
 /** 明示的に極性が確定した metric のみ。未収載 = 未割当 (推測しない)。 */
 export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
+  // 2026-12-24 農林業・漁業センサスの経営体数と施設数 4 指標。
+  "agricultural-management-entity-count": { polarity: "neutral", evidence: "経営体や施設の数は漁業や農業の規模と組織の形で決まる件数で、多いことの良し悪しは決まらない" },
+  "marine-fishery-management-entity-count": { polarity: "neutral", evidence: "経営体や施設の数は漁業や農業の規模と組織の形で決まる件数で、多いことの良し悪しは決まらない" },
+  "inland-fishery-management-entity-count": { polarity: "neutral", evidence: "経営体や施設の数は漁業や農業の規模と組織の形で決まる件数で、多いことの良し悪しは決まらない" },
+  "cold-storage-plant-count": { polarity: "neutral", evidence: "経営体や施設の数は漁業や農業の規模と組織の形で決まる件数で、多いことの良し悪しは決まらない" },
   // 2026-12-20 SSDS の拡充 43 指標。量・件数・金額・分布の位置で、どれも高低で良し悪しが決まらないため neutral にした。
   "annual-income-decile-1-2-all-households": { polarity: "neutral", evidence: "十分位の階級値は所得分布の位置を示す量で、高いことの良し悪しは決まらない" },
   "annual-income-decile-1-2-worker-households": { polarity: "neutral", evidence: "十分位の階級値は所得分布の位置を示す量で、高いことの良し悪しは決まらない" },

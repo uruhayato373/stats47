@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 175,
   "ranking": {
-    "metrics": 5875,
-    "activeMetrics": 5730,
-    "applicableMetrics": 5641,
-    "activeApplicableMetrics": 5498,
+    "metrics": 5879,
+    "activeMetrics": 5734,
+    "applicableMetrics": 5645,
+    "activeApplicableMetrics": 5502,
     "notApplicable": 234,
     "activeNotApplicable": 232,
-    "resolved": 5641,
+    "resolved": 5645,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 5498,
+    "activeResolved": 5502,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -257,7 +257,7 @@
       "after-school-club-status-report": 3,
       "age-adjusted-mortality-statistics": 1,
       "agricultural-income-statistics": 3,
-      "agriculture-forestry-census": 29,
+      "agriculture-forestry-census": 30,
       "agriculture-management-survey": 10,
       "air-pollution-control-law-status": 2,
       "area-survey": 6,
@@ -291,7 +291,7 @@
       "financial-literacy-survey": 1,
       "fire-annual-report": 25,
       "fishery-aquaculture-production": 21,
-      "fishery-census": 12,
+      "fishery-census": 15,
       "fixed-asset-tax-land-statistics": 12,
       "flood-statistics": 9,
       "food-poisoning-statistics": 1,
@@ -2677,7 +2677,7 @@
     },
     {
       "surveyId": "agriculture-forestry-census",
-      "rankingCount": 29,
+      "rankingCount": 30,
       "themeKeys": [
         "agriculture-production",
         "forestry-timber",
@@ -3265,7 +3265,7 @@
     },
     {
       "surveyId": "fishery-census",
-      "rankingCount": 12,
+      "rankingCount": 15,
       "themeKeys": [
         "fishery-marine"
       ],

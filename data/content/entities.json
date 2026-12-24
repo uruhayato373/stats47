@@ -244,7 +244,7 @@
     {
       "key": "blog",
       "kind": "blog",
-      "count": 1020
+      "count": 1021
     },
     {
       "key": "category",
@@ -289,12 +289,12 @@
     {
       "key": "ranking-a",
       "kind": "ranking",
-      "count": 1553
+      "count": 1555
     },
     {
       "key": "ranking-f",
       "kind": "ranking",
-      "count": 2007
+      "count": 2009
     },
     {
       "key": "ranking-o",
@@ -465,6 +465,11 @@
     },
     {
       "from": "ranking:agricultural-land-conversion-area",
+      "to": "theme:agriculture-production",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:agricultural-management-entity-count",
       "to": "theme:agriculture-production",
       "relation": "contains"
     },
@@ -1306,6 +1311,11 @@
     {
       "from": "ranking:cold-medicine-consumption-expenditure",
       "to": "theme:household-food-spending",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:cold-storage-plant-count",
+      "to": "theme:fishery-marine",
       "relation": "contains"
     },
     {
@@ -3764,6 +3774,11 @@
       "relation": "contains"
     },
     {
+      "from": "ranking:inland-fishery-management-entity-count",
+      "to": "theme:fishery-marine",
+      "relation": "contains"
+    },
+    {
       "from": "ranking:inpatient-rate-per-100k",
       "to": "theme:healthcare",
       "relation": "contains"
@@ -4375,6 +4390,11 @@
     },
     {
       "from": "ranking:marine-fishery-catch",
+      "to": "theme:fishery-marine",
+      "relation": "contains"
+    },
+    {
+      "from": "ranking:marine-fishery-management-entity-count",
       "to": "theme:fishery-marine",
       "relation": "contains"
     },

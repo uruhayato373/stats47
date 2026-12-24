@@ -1,0 +1,19 @@
+{
+  "statsDataId": "0002146077",
+  "statName": "漁業センサス",
+  "title": "地域別統計表 内水面漁業経営体に関する統計（総括） 内水面漁業経営体総数 全国・都道府県",
+  "updatedDate": "2026-02-05",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-23T23:07:08.920Z",
+      "error": "ENOENT: no such file or directory, open 'data/estat/table-snapshots.json'"
+    }
+  ]
+}
