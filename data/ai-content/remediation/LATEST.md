@@ -1,26 +1,31 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T13:13:35.656Z
+- 生成: 2026-12-24T13:18:05.022Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5729 件 (98.3% / impressions 計 198549)
-- ⏳ needs-regen: 102 件 (impressions 計 0)
-  - 内訳: missing 102
+- ✅ done: 5733 件 (98.3% / impressions 計 198549)
+- ⏳ needs-regen: 98 件 (impressions 計 0)
+  - 内訳: missing 98
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **37.6 件/日** (2026-07-30 からの平均)
-- 残り 102 件 → **完了見込み 約 3 日**
+- 消化ペース: **37.7 件/日** (2026-07-30 からの平均)
+- 残り 98 件 → **完了見込み 約 3 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
+| Thu, 24 Dec 2026 13:15:55 GMT | junior-high-school-graduates-advancing-male | 0 |
+| Thu, 24 Dec 2026 13:15:55 GMT | traffic-accident-casualties-infants-0-6 | 0 |
+| Thu, 24 Dec 2026 13:15:55 GMT | widowed-population-female-age-55-59 | 0 |
+| Thu, 24 Dec 2026 13:15:55 GMT | widowed-population-male-age-25-29 | 0 |
+| Thu, 24 Dec 2026 13:15:55 GMT | workers-general-upto2019 | 0 |
 | Thu, 24 Dec 2026 13:11:18 GMT | single-father-households-2-children | 2 |
 | Thu, 24 Dec 2026 13:11:18 GMT | three-wheeled-light-vehicle-count | 2 |
 | Thu, 24 Dec 2026 13:11:18 GMT | primary-activity-avg-time-female-nonworking | 0 |
@@ -31,11 +36,6 @@
 | Thu, 24 Dec 2026 13:11:17 GMT | population-aged-14-19-male | 8 |
 | Thu, 24 Dec 2026 13:11:17 GMT | population-not-working-or-studying | 8 |
 | Thu, 24 Dec 2026 13:11:17 GMT | golf-driving-range-count-public | 0 |
-| Thu, 24 Dec 2026 13:11:17 GMT | insurance-premiums-worker-households | 0 |
-| Thu, 24 Dec 2026 13:11:17 GMT | main-households-with-employee-head-commute-90min-plus | 0 |
-| Thu, 24 Dec 2026 13:11:17 GMT | nurse-count-medical-facilities | 0 |
-| Thu, 24 Dec 2026 13:11:17 GMT | patient-survey-outpatients-heart-disease-patient-residence | 0 |
-| Thu, 24 Dec 2026 13:11:16 GMT | food-expenditure-ratio-multi-person-households | 6 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

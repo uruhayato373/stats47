@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T13:13:35.656Z",
+  "generatedAt": "2026-12-24T13:18:05.022Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5729,
-    "needsRegen": 102,
+    "done": 5733,
+    "needsRegen": 98,
     "needsByReason": {
-      "missing": 102
+      "missing": 98
     },
     "notEligible": 0,
     "notEligibleByCode": {},
@@ -58959,8 +58959,8 @@
         "causal-insights",
         "length-short"
       ],
-      "lastModified": "Thu, 24 Dec 2026 09:45:14 GMT",
-      "updatedAt": "2026-12-24T09:39:44.219Z"
+      "lastModified": "Thu, 24 Dec 2026 13:15:55 GMT",
+      "updatedAt": "2026-12-24T13:09:21.820Z"
     },
     {
       "rankingKey": "junior-high-school-graduates-advancing",
@@ -78536,10 +78536,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 13:15:55 GMT",
+      "updatedAt": "2026-12-24T13:09:45.142Z"
     },
     {
       "rankingKey": "traffic-accident-count-per-1000-km",
@@ -80935,10 +80940,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 13:15:55 GMT",
+      "updatedAt": "2026-12-24T13:09:39.703Z"
     },
     {
       "rankingKey": "widowed-population-female-age-60-64",
@@ -81064,10 +81073,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 13:15:55 GMT",
+      "updatedAt": "2026-12-24T13:09:37.697Z"
     },
     {
       "rankingKey": "widowed-population-male-age-30-34",
@@ -81584,10 +81598,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 13:15:55 GMT",
+      "updatedAt": "2026-12-24T13:09:25.806Z"
     },
     {
       "rankingKey": "worry-consult-family-rate-12plus",
