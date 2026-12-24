@@ -4835,7 +4835,7 @@
     },
     {
       "metricKey": "strawberry-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:strawberry-harvest-volume",
       "title": "いちごの収穫量",
       "sources": [
         {
@@ -8911,7 +8911,7 @@
     },
     {
       "metricKey": "sweet-corn-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:sweet-corn-harvest-volume",
       "title": "とうもろこし（スイートコーン）の収穫量",
       "sources": [
         {
@@ -9083,7 +9083,7 @@
     },
     {
       "metricKey": "sweet-potato-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:sweet-potato-harvest-volume",
       "title": "さつまいもの収穫量",
       "sources": [
         {

@@ -2830,7 +2830,7 @@
     },
     {
       "metricKey": "grape-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:grape-harvest-volume",
       "title": "ぶどうの収穫量",
       "sources": [
         {
@@ -3417,7 +3417,7 @@
     },
     {
       "metricKey": "green-onion-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:green-onion-harvest-volume",
       "title": "ねぎの収穫量",
       "sources": [
         {

@@ -4035,7 +4035,7 @@
     },
     {
       "metricKey": "broccoli-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:broccoli-harvest-volume",
       "title": "ブロッコリーの収穫量",
       "sources": [
         {
@@ -4929,7 +4929,7 @@
     },
     {
       "metricKey": "burdock-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:burdock-harvest-volume",
       "title": "ごぼうの収穫量",
       "sources": [
         {
@@ -8660,7 +8660,7 @@
     },
     {
       "metricKey": "cabbage-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:cabbage-harvest-volume",
       "title": "キャベツの収穫量",
       "sources": [
         {

@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 321,
+    "count": 325,
     "representatives": [
       {
         "rankingKey": "births",
@@ -182,7 +182,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 90,
+    "count": 131,
     "representatives": [
       {
         "rankingKey": "fishery-species-catch-bonito",
@@ -644,7 +644,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 912,
+    "count": 916,
     "representatives": [
       {
         "rankingKey": "households-on-public-assistance",
@@ -706,7 +706,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 335,
+    "count": 336,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",

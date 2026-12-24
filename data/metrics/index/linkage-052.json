@@ -2478,7 +2478,7 @@
     },
     {
       "metricKey": "soybean-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:soybean-harvest-volume",
       "title": "大豆の収穫量",
       "sources": [
         {
@@ -5230,7 +5230,7 @@
     },
     {
       "metricKey": "spinach-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:spinach-harvest-volume",
       "title": "ほうれんそうの収穫量",
       "sources": [
         {

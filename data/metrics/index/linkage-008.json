@@ -2947,7 +2947,7 @@
     },
     {
       "metricKey": "daikon-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:daikon-harvest-volume",
       "title": "だいこんの収穫量",
       "sources": [
         {
@@ -2985,7 +2985,7 @@
     },
     {
       "metricKey": "daily-life-affected-rate-per-1000-6plus",
-      "pageId": null,
+      "pageId": "ranking:daily-life-affected-rate-per-1000-6plus",
       "title": "健康上の問題で日常生活に影響がある人の割合",
       "sources": [
         {

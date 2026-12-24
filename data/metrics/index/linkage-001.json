@@ -5422,7 +5422,7 @@
     },
     {
       "metricKey": "apple-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:apple-harvest-volume",
       "title": "りんごの収穫量",
       "sources": [
         {
@@ -7351,7 +7351,7 @@
     },
     {
       "metricKey": "asparagus-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:asparagus-harvest-volume",
       "title": "アスパラガスの収穫量",
       "sources": [
         {

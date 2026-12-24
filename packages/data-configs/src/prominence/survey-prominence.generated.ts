@@ -1399,6 +1399,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "late-elderly-medical-insured-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "late-elderly-insurance-premium-per-person",
+        "title": "後期高齢者医療の1人当たり保険料",
+        "readerLabel": "後期高齢者医療の1人当たり保険料",
+        "subtitle": "年額"
+      }
+    ]
+  },
   "life-insurance-business-statistics": {
     "categoryKey": "safetyenvironment",
     "representatives": [
@@ -2864,6 +2875,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "charcoal-production",
         "title": "木炭生産量",
         "readerLabel": "木炭生産量"
+      },
+      {
+        "rankingKey": "bamboo-shoot-production",
+        "title": "たけのこの生産量",
+        "readerLabel": "たけのこの生産量",
+        "subtitle": "2024年"
       }
     ]
   },

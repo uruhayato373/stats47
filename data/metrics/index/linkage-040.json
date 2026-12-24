@@ -477,7 +477,7 @@
     },
     {
       "metricKey": "persimmon-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:persimmon-harvest-volume",
       "title": "柿の収穫量",
       "sources": [
         {
@@ -7451,7 +7451,7 @@
     },
     {
       "metricKey": "plum-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:plum-harvest-volume",
       "title": "すもも（プラム）の収穫量",
       "sources": [
         {

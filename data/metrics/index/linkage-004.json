@@ -318,7 +318,7 @@
     },
     {
       "metricKey": "carrot-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:carrot-harvest-volume",
       "title": "にんじんの収穫量",
       "sources": [
         {
@@ -487,7 +487,7 @@
     },
     {
       "metricKey": "cauliflower-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:cauliflower-harvest-volume",
       "title": "カリフラワーの収穫量",
       "sources": [
         {
@@ -2272,7 +2272,7 @@
     },
     {
       "metricKey": "chestnut-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:chestnut-harvest-volume",
       "title": "栗の収穫量",
       "sources": [
         {

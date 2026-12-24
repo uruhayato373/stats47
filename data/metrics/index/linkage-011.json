@@ -3110,7 +3110,7 @@
     },
     {
       "metricKey": "edamame-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:edamame-harvest-volume",
       "title": "えだまめの収穫量",
       "sources": [
         {
@@ -5080,7 +5080,7 @@
     },
     {
       "metricKey": "eggplant-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:eggplant-harvest-volume",
       "title": "なすの収穫量",
       "sources": [
         {

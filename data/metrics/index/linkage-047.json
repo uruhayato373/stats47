@@ -1191,7 +1191,7 @@
     },
     {
       "metricKey": "regular-exercise-rate-20plus",
-      "pageId": null,
+      "pageId": "ranking:regular-exercise-rate-20plus",
       "title": "適度に運動をしている人の割合",
       "sources": [
         {
@@ -4265,7 +4265,7 @@
     },
     {
       "metricKey": "residence-20-years-plus-ratio",
-      "pageId": null,
+      "pageId": "ranking:residence-20-years-plus-ratio",
       "title": "同じ場所に20年以上住む人の割合",
       "sources": [
         {
@@ -4333,7 +4333,7 @@
     },
     {
       "metricKey": "residence-since-birth-ratio",
-      "pageId": null,
+      "pageId": "ranking:residence-since-birth-ratio",
       "title": "生まれたときから同じ場所に住む人の割合",
       "sources": [
         {
@@ -4401,7 +4401,7 @@
     },
     {
       "metricKey": "residence-under-5-years-ratio",
-      "pageId": null,
+      "pageId": "ranking:residence-under-5-years-ratio",
       "title": "今の場所に住んで5年未満の人の割合",
       "sources": [
         {
