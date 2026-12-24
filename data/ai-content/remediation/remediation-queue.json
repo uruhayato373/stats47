@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:00:32.496Z",
+  "generatedAt": "2026-12-24T15:06:05.895Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
@@ -58137,9 +58137,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:11 GMT",
-      "updatedAt": "2026-11-22T23:59:56.957Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:33 GMT",
+      "updatedAt": "2026-12-24T14:56:25.025Z"
     },
     {
       "rankingKey": "investment-expenses-prefecture",
@@ -58622,8 +58624,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:14 GMT",
-      "updatedAt": "2026-11-22T23:59:56.962Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:33 GMT",
+      "updatedAt": "2026-12-24T14:56:52.828Z"
     },
     {
       "rankingKey": "junior-college-count-private",
@@ -59551,9 +59553,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:16 GMT",
-      "updatedAt": "2026-11-22T23:59:56.970Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:33 GMT",
+      "updatedAt": "2026-12-24T14:56:46.578Z"
     },
     {
       "rankingKey": "juvenile-violent-crime-arrestees",
@@ -59943,9 +59947,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:19 GMT",
-      "updatedAt": "2026-11-22T23:59:56.977Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:34 GMT",
+      "updatedAt": "2026-12-24T14:56:27.486Z"
     },
     {
       "rankingKey": "labor-union-count",
@@ -59996,9 +60002,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:19 GMT",
-      "updatedAt": "2026-11-22T23:59:56.979Z"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:33 GMT",
+      "updatedAt": "2026-12-24T14:56:32.625Z"
     },
     {
       "rankingKey": "landfill-disposal-site-capacity",
@@ -60711,9 +60720,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:23 GMT",
-      "updatedAt": "2026-11-22T23:59:56.992Z"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:33 GMT",
+      "updatedAt": "2026-12-24T14:56:26.578Z"
     },
     {
       "rankingKey": "main-household-members-census",
@@ -61185,9 +61197,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:23 GMT",
-      "updatedAt": "2026-11-22T23:59:56.993Z"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:33 GMT",
+      "updatedAt": "2026-12-24T14:57:15.841Z"
     },
     {
       "rankingKey": "main-road-length",
@@ -61353,9 +61368,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:25 GMT",
-      "updatedAt": "2026-11-22T23:59:56.997Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:33 GMT",
+      "updatedAt": "2026-12-24T14:57:15.485Z"
     },
     {
       "rankingKey": "manufacturing-value-added-ratio",
@@ -61395,10 +61413,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "pref-count"
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:13:26 GMT",
-      "updatedAt": "2026-11-22T23:59:56.999Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:57:27.132Z"
     },
     {
       "rankingKey": "marriage-rate-per-1000",
@@ -61854,8 +61872,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:27 GMT",
-      "updatedAt": "2026-11-22T23:59:57.001Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:57:16.200Z"
     },
     {
       "rankingKey": "maternal-child-health-guidance",
@@ -62371,9 +62389,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:31 GMT",
-      "updatedAt": "2026-11-22T23:59:57.012Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:57:10.666Z"
     },
     {
       "rankingKey": "mentally-disabled-rehabilitation-facility-count",
@@ -62412,9 +62432,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:31 GMT",
-      "updatedAt": "2026-11-22T23:59:57.013Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:57:09.917Z"
     },
     {
       "rankingKey": "middle-aged-job-ratio-45plus",
@@ -62424,9 +62446,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:31 GMT",
-      "updatedAt": "2026-11-22T23:59:57.013Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:57:44.923Z"
     },
     {
       "rankingKey": "migrant-worker-ratio-sales-farm",
@@ -62436,9 +62460,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Mon, 23 Nov 2026 00:09:04 GMT",
-      "updatedAt": "2026-11-22T23:59:57.015Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:57:47.634Z"
     },
     {
       "rankingKey": "mining-private-net-value-added",
@@ -62906,8 +62932,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:35 GMT",
-      "updatedAt": "2026-11-22T23:59:57.022Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:57:53.127Z"
     },
     {
       "rankingKey": "multipurpose-sports-ground-count-private",
@@ -62942,8 +62968,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Mon, 23 Nov 2026 01:52:32 GMT",
-      "updatedAt": "2026-11-22T23:59:57.025Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:58:11.394Z"
     },
     {
       "rankingKey": "museum-facility-count",
@@ -63567,8 +63593,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:40 GMT",
-      "updatedAt": "2026-11-22T23:59:57.030Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:36 GMT",
+      "updatedAt": "2026-12-24T14:58:24.702Z"
     },
     {
       "rankingKey": "national-university-student-ratio",
@@ -63579,8 +63605,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:39 GMT",
-      "updatedAt": "2026-11-22T23:59:57.031Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:36 GMT",
+      "updatedAt": "2026-12-24T14:57:44.995Z"
     },
     {
       "rankingKey": "natural-environment-conservation-area",
@@ -63626,9 +63652,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:40 GMT",
-      "updatedAt": "2026-11-22T23:59:57.032Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:57:45.728Z"
     },
     {
       "rankingKey": "neighborhood-commercial-area-ratio",
@@ -64319,9 +64347,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:41 GMT",
-      "updatedAt": "2026-11-22T23:59:57.036Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:36 GMT",
+      "updatedAt": "2026-12-24T14:58:41.781Z"
     },
     {
       "rankingKey": "new-graduate-scheduled-salary-college-male",
@@ -64331,9 +64361,13 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:42 GMT",
-      "updatedAt": "2026-11-22T23:59:57.037Z"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:36 GMT",
+      "updatedAt": "2026-12-24T14:58:30.417Z"
     },
     {
       "rankingKey": "new-graduate-starting-salary-college-female",
@@ -64344,8 +64378,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:42 GMT",
-      "updatedAt": "2026-11-22T23:59:57.038Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:36 GMT",
+      "updatedAt": "2026-12-24T14:58:31.897Z"
     },
     {
       "rankingKey": "new-graduate-starting-salary-highschool-female",
@@ -64355,9 +64389,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:42 GMT",
-      "updatedAt": "2026-11-22T23:59:57.038Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:36 GMT",
+      "updatedAt": "2026-12-24T14:59:05.114Z"
     },
     {
       "rankingKey": "new-graduate-starting-salary-highschool-male",
@@ -64367,9 +64403,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:44 GMT",
-      "updatedAt": "2026-11-22T23:59:57.039Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:35 GMT",
+      "updatedAt": "2026-12-24T14:58:32.394Z"
     },
     {
       "rankingKey": "new-graduate-starting-salary-university-male",
@@ -64379,9 +64417,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:43 GMT",
-      "updatedAt": "2026-11-22T23:59:57.039Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:37 GMT",
+      "updatedAt": "2026-12-24T14:58:30.754Z"
     },
     {
       "rankingKey": "new-inpatients-general-hospital",
@@ -64433,9 +64474,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:43 GMT",
-      "updatedAt": "2026-11-22T23:59:57.041Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:37 GMT",
+      "updatedAt": "2026-12-24T14:58:56.166Z"
     },
     {
       "rankingKey": "new-owner-occupied-sale-housing-starts-floor-area",
@@ -64492,8 +64535,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:45 GMT",
-      "updatedAt": "2026-11-22T23:59:57.042Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:37 GMT",
+      "updatedAt": "2026-12-24T14:58:56.143Z"
     },
     {
       "rankingKey": "new-workers",
@@ -64609,9 +64652,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:45 GMT",
-      "updatedAt": "2026-11-22T23:59:57.043Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:37 GMT",
+      "updatedAt": "2026-12-24T14:58:56.030Z"
     },
     {
       "rankingKey": "non-agricultural-income",
@@ -65313,8 +65358,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:13:52 GMT",
-      "updatedAt": "2026-11-22T23:59:57.059Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:37 GMT",
+      "updatedAt": "2026-12-24T14:58:57.124Z"
     },
     {
       "rankingKey": "ordinary-household-members-outside-dwellings",
@@ -66748,9 +66793,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:06 GMT",
-      "updatedAt": "2026-11-22T23:59:57.095Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:37 GMT",
+      "updatedAt": "2026-12-24T14:59:02.589Z"
     },
     {
       "rankingKey": "part-time-farms-commercial-farms",
@@ -67384,9 +67432,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:08 GMT",
-      "updatedAt": "2026-11-22T23:59:57.099Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:37 GMT",
+      "updatedAt": "2026-12-24T14:59:26.601Z"
     },
     {
       "rankingKey": "per-capita-disaster-recovery-expenditure-pref-municipal",
@@ -67396,9 +67446,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:08 GMT",
-      "updatedAt": "2026-11-22T23:59:57.099Z"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:37 GMT",
+      "updatedAt": "2026-12-24T14:59:26.444Z"
     },
     {
       "rankingKey": "per-capita-elderly-welfare-expenditure-65plus-pref-municipal",
@@ -67420,9 +67473,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:09 GMT",
-      "updatedAt": "2026-11-22T23:59:57.101Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:38 GMT",
+      "updatedAt": "2026-12-24T14:59:26.158Z"
     },
     {
       "rankingKey": "per-capita-sanitation-expenditure-pref-municipal",
@@ -67433,8 +67489,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:10 GMT",
-      "updatedAt": "2026-11-22T23:59:57.103Z"
+      "lastModified": "Thu, 24 Dec 2026 15:03:38 GMT",
+      "updatedAt": "2026-12-24T14:59:41.206Z"
     },
     {
       "rankingKey": "per-capita-social-education-expenditure-pref-municipal",
@@ -67444,9 +67500,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:10 GMT",
-      "updatedAt": "2026-11-22T23:59:57.103Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:38 GMT",
+      "updatedAt": "2026-12-24T14:59:27.139Z"
     },
     {
       "rankingKey": "per-capita-social-welfare-expenditure-pref-municipal",
@@ -67456,9 +67515,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:10 GMT",
-      "updatedAt": "2026-11-22T23:59:57.104Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:38 GMT",
+      "updatedAt": "2026-12-24T14:59:26.469Z"
     },
     {
       "rankingKey": "per-capita-total-expenditure-pref-municipal",
@@ -67468,9 +67529,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:10 GMT",
-      "updatedAt": "2026-11-22T23:59:57.104Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:38 GMT",
+      "updatedAt": "2026-12-24T15:00:02.085Z"
     },
     {
       "rankingKey": "per-capita-welfare-expenditure-pref-municipal",
@@ -67480,9 +67543,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:11 GMT",
-      "updatedAt": "2026-11-22T23:59:57.104Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:38 GMT",
+      "updatedAt": "2026-12-24T15:00:00.238Z"
     },
     {
       "rankingKey": "per-child-student-special-support-school-expenditure-pref-municipal",
@@ -67492,9 +67558,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:10 GMT",
-      "updatedAt": "2026-11-22T23:59:57.105Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:38 GMT",
+      "updatedAt": "2026-12-24T15:00:01.074Z"
     },
     {
       "rankingKey": "per-student-school-education-cost-miscellaneous-schools",
@@ -67688,9 +67756,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:14:12 GMT",
-      "updatedAt": "2026-11-22T23:59:57.108Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:03:38 GMT",
+      "updatedAt": "2026-12-24T15:00:10.333Z"
     },
     {
       "rankingKey": "persons-on-public-assistance-per-1000",
