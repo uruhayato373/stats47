@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T05:32:21.247Z
+- 生成: 2026-12-24T05:38:24.311Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 2835 件 (48.6% / impressions 計 196269)
-- ⏳ needs-regen: 2951 件 (impressions 計 2280)
-  - 内訳: blocker 7 / stale-year 23 / missing 2921
+- ✅ done: 2872 件 (49.3% / impressions 計 197812)
+- ⏳ needs-regen: 2914 件 (impressions 計 737)
+  - 内訳: missing 2896 / stale-year 18
 - 🚫 not-eligible: 45 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 45
 
@@ -67,53 +67,53 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **18.0 件/日** (2026-07-30 からの平均)
-- 残り 2951 件 → **完了見込み 約 165 日**
+- 消化ペース: **18.2 件/日** (2026-07-30 からの平均)
+- 残り 2914 件 → **完了見込み 約 161 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 05:27:05 GMT | standard-land-price-residential | 0 |
-| Thu, 24 Dec 2026 05:27:05 GMT | unclassifiable-occupation-workers-upto2005 | 0 |
-| Thu, 24 Dec 2026 05:27:05 GMT | volunteer-participation-rate-sports-culture | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | local-transfer-tax-municipal | 7 |
-| Thu, 24 Dec 2026 05:27:04 GMT | private-establishments-size-1-4 | 1 |
-| Thu, 24 Dec 2026 05:27:04 GMT | general-hospital-count-nephrology | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | gross-prefectural-product-forestry-h23 | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | high-school-teachers-male | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | infant-home-visit-count-municipality | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | main-household-members-census | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | microwave-ownership-two-or-more-person-households | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | never-married-population-male-age-15-19 | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | other-consumption-expenditure-multi-person-households-national-survey | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | pharmacy-pharmacist-count | 0 |
-| Thu, 24 Dec 2026 05:27:04 GMT | population-age-7-male | 0 |
+| Thu, 24 Dec 2026 05:35:56 GMT | unmarried-ratio-female-25-29 | 27 |
+| Thu, 24 Dec 2026 05:35:56 GMT | unmarried-ratio-female-40-44 | 20 |
+| Thu, 24 Dec 2026 05:35:55 GMT | voter-turnout-mayor | 144 |
+| Thu, 24 Dec 2026 05:35:55 GMT | population-aged-80-plus | 37 |
+| Thu, 24 Dec 2026 05:35:55 GMT | population-aged-70-plus | 30 |
+| Thu, 24 Dec 2026 05:35:55 GMT | urbanization-control-area-city | 30 |
+| Thu, 24 Dec 2026 05:35:55 GMT | population-aged-60-plus | 18 |
+| Thu, 24 Dec 2026 05:35:55 GMT | single-mother-households-2-children | 18 |
+| Thu, 24 Dec 2026 05:35:55 GMT | population-aged-6-11 | 10 |
+| Thu, 24 Dec 2026 05:35:55 GMT | unmarried-ratio-female-30-34 | 10 |
+| Thu, 24 Dec 2026 05:35:55 GMT | population-aged-40-plus-female | 9 |
+| Thu, 24 Dec 2026 05:35:55 GMT | population-aged-75-plus | 9 |
+| Thu, 24 Dec 2026 05:35:55 GMT | private-employees | 8 |
+| Thu, 24 Dec 2026 05:35:54 GMT | japanese-population-female | 60 |
+| Thu, 24 Dec 2026 05:35:54 GMT | gender-wage-gap | 43 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
 | impressions | key | reason | review | blockers |
 |---|---|---|---|---|
-| 469 | fishery-species-catch-snow-crab | blocker | 🟠手動是正候補 | internal-wording |
-| 144 | voter-turnout-mayor | blocker | 🟠手動是正候補 | internal-wording |
-| 128 | fishery-species-catch-pollock | blocker | 🟠手動是正候補 | internal-wording |
-| 94 | factory-industrial-park-rate | blocker | 🟠手動是正候補 | internal-wording |
-| 68 | avg-savings-rate-worker-households | stale-year | 🟠手動是正候補 | - |
-| 60 | japanese-population-female | missing | 🟠手動是正候補 | - |
-| 54 | fishery-species-catch-kelp | blocker | 🟠手動是正候補 | internal-wording |
-| 43 | gender-wage-gap | stale-year | 🟠手動是正候補 | - |
-| 37 | population-aged-80-plus | missing | 🟠手動是正候補 | - |
-| 32 | elderly-single-households | missing | 🟠手動是正候補 | - |
-| 30 | population-aged-70-plus | missing | 🟠手動是正候補 | - |
-| 30 | urbanization-control-area-city | missing | 🟠手動是正候補 | - |
-| 28 | japanese-population-male | missing | 🟠手動是正候補 | - |
-| 27 | unmarried-ratio-female-25-29 | stale-year | 🟠手動是正候補 | - |
-| 24 | cook-licensees-by-prefecture | blocker | 🟠手動是正候補 | internal-wording |
-| 24 | median-age | missing | 🟠手動是正候補 | - |
-| 20 | unmarried-ratio-female-40-44 | stale-year | 🟠手動是正候補 | - |
-| 19 | minicar-count | missing | 🟠手動是正候補 | - |
-| 19 | part-time-workers | missing | 🟠手動是正候補 | - |
 | 18 | population-aged-14-19 | missing | 🟠手動是正候補 | - |
+| 8 | population-aged-14-19-male | missing | 🟠手動是正候補 | - |
+| 8 | population-not-working-or-studying | missing | 🟠手動是正候補 | - |
+| 8 | shop-combined-dwellings | missing | 🟠手動是正候補 | - |
+| 8 | single-father-households-1-child | missing | 🟠手動是正候補 | - |
+| 8 | workers-in-own-municipality-female | missing | 🟠手動是正候補 | - |
+| 7 | agriculture-forestry-fisheries-expense-municipal | missing | 🟠手動是正候補 | - |
+| 7 | commerce-industry-expense-municipal | missing | 🟠手動是正候補 | - |
+| 7 | disaster-relief-expense-municipal | missing | 🟠手動是正候補 | - |
+| 7 | education-attainment-elementary-junior-high | missing | 🟠手動是正候補 | - |
+| 7 | exclusive-residential-dwellings | missing | 🟠手動是正候補 | - |
+| 7 | kindergarten-expense-municipal | missing | 🟠手動是正候補 | - |
+| 7 | low-cost-care-home-capacity | missing | 🟠手動是正候補 | - |
+| 7 | maintenance-repair-expense-municipal | missing | 🟠手動是正候補 | - |
+| 7 | moped-count-50cc-or-less | missing | 🟠手動是正候補 | - |
+| 7 | non-labor-force-population | missing | 🟠手動是正候補 | - |
+| 7 | occupation-service-business-owner-workers | missing | 🟠手動是正候補 | - |
+| 7 | population-aged-0-3 | missing | 🟠手動是正候補 | - |
+| 7 | population-aged-under-15-female | missing | 🟠手動是正候補 | - |
+| 7 | population-working-studying-in-own-municipality | missing | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、
