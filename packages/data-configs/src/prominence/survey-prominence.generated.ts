@@ -2984,6 +2984,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "日本人旅行者の県内消費額",
         "readerLabel": "日本人旅行者の県内消費額",
         "subtitle": "全目的・宿泊と日帰り"
+      },
+      {
+        "rankingKey": "domestic-travel-spending-per-visitor-by-destination",
+        "title": "日本人旅行者1人の県内消費額",
+        "readerLabel": "日本人旅行者1人の県内消費額",
+        "subtitle": "1人1回当たり・全目的"
       }
     ]
   },

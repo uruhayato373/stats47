@@ -2608,7 +2608,7 @@
     },
     {
       "metricKey": "inbound-travel-spending-per-visitor-by-destination",
-      "pageId": null,
+      "pageId": "ranking:inbound-travel-spending-per-visitor-by-destination",
       "title": "訪日外国人1人の県内消費額",
       "sources": [],
       "recipe": {

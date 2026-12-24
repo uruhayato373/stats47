@@ -16,7 +16,7 @@
  *                 必ず git commit してからデプロイ。
  *
  * 最終生成日: 2026-12-24
- * 件数: 5156
+ * 件数: 5158
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -932,6 +932,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "domestic-services-group-consumption-expenditure",
   "domestic-student-remittance-consumption-expenditure",
   "domestic-travel-consumption-by-destination",
+  "domestic-travel-spending-per-visitor-by-destination",
   "domestic-violence-consultations",
   "domestic-violence-consultations-per-100k",
   "donations-consumption-expenditure",
@@ -2287,6 +2288,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "in-prefecture-graduates-entering-other-prefecture-junior-college",
   "in-prefecture-graduates-entering-other-prefecture-university",
   "inbound-travel-consumption-by-destination",
+  "inbound-travel-spending-per-visitor-by-destination",
   "inbound-visit-sample-by-destination",
   "inbound-visitors-by-destination",
   "income-from-outside-prefecture-nominal-h17",
