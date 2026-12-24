@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T08:24:54.134Z
+- 生成: 2026-12-24T08:29:37.842Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3888 件 (66.7% / impressions 計 198505)
-- ⏳ needs-regen: 1905 件 (impressions 計 44)
-  - 内訳: missing 1899 / stale-year 6
+- ✅ done: 3927 件 (67.3% / impressions 計 198505)
+- ⏳ needs-regen: 1866 件 (impressions 計 44)
+  - 内訳: missing 1861 / stale-year 5
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **25.1 件/日** (2026-07-30 からの平均)
-- 残り 1905 件 → **完了見込み 約 76 日**
+- 消化ペース: **25.4 件/日** (2026-07-30 からの平均)
+- 残り 1866 件 → **完了見込み 約 74 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-household-public-rented | 0 |
-| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-owner-occupied-dwelling | 0 |
-| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-corporation-rented | 0 |
-| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-elderly-couple-households | 0 |
-| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-elderly-single-households | 0 |
-| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-general-households-in-dwellings | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | fixed-asset-tax-prefectural | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | flood-damage-buildings-below-floor-level-count | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-company-housing | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-corporation-rented | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-general-households-in-dwellings | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-main-households | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-mother-child-households | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-owner-occupied | 0 |
-| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-private-rented | 0 |
+| Thu, 24 Dec 2026 08:27:57 GMT | furniture-household-expenditure-multi-person-households-national-survey | 0 |
+| Thu, 24 Dec 2026 08:27:57 GMT | furniture-household-expenditure-worker-households-kakei | 0 |
+| Thu, 24 Dec 2026 08:27:57 GMT | furniture-household-expenditure-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 08:27:57 GMT | furniture-household-retail-floor-area | 0 |
+| Thu, 24 Dec 2026 08:27:57 GMT | furniture-household-worker-households | 0 |
+| Thu, 24 Dec 2026 08:27:57 GMT | future-burden-ratio | 0 |
+| Thu, 24 Dec 2026 08:27:57 GMT | game-meat-utilization | 0 |
+| Thu, 24 Dec 2026 08:27:56 GMT | food-sanitation-inspection-count | 0 |
+| Thu, 24 Dec 2026 08:27:56 GMT | food-worker-households | 0 |
+| Thu, 24 Dec 2026 08:27:56 GMT | for-sale-housing-floor-area-starts | 0 |
+| Thu, 24 Dec 2026 08:27:56 GMT | foreign-actual-overnight-guests | 0 |
+| Thu, 24 Dec 2026 08:27:56 GMT | foreign-guest-nights-china | 0 |
+| Thu, 24 Dec 2026 08:27:56 GMT | foreign-guest-nights-south-korea | 0 |
+| Thu, 24 Dec 2026 08:27:56 GMT | foreign-guest-nights-taiwan | 0 |
+| Thu, 24 Dec 2026 08:27:56 GMT | foreign-guest-nights-usa | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

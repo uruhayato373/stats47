@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T08:24:54.134Z",
+  "generatedAt": "2026-12-24T08:29:37.842Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3888,
-    "needsRegen": 1905,
+    "done": 3927,
+    "needsRegen": 1866,
     "needsByReason": {
-      "missing": 1899,
-      "stale-year": 6
+      "missing": 1861,
+      "stale-year": 5
     },
     "notEligible": 38,
     "notEligibleByCode": {
@@ -50524,60 +50524,86 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:54 GMT",
+      "updatedAt": "2026-12-24T08:20:42.370Z"
     },
     {
       "rankingKey": "floor-area-per-person-mother-child-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:54 GMT",
+      "updatedAt": "2026-12-24T08:20:43.039Z"
     },
     {
       "rankingKey": "floor-area-per-person-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:54 GMT",
+      "updatedAt": "2026-12-24T08:21:01.358Z"
     },
     {
       "rankingKey": "floor-area-per-person-private-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:54 GMT",
+      "updatedAt": "2026-12-24T08:21:01.612Z"
     },
     {
       "rankingKey": "floor-area-per-person-public-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:54 GMT",
+      "updatedAt": "2026-12-24T08:20:55.517Z"
     },
     {
       "rankingKey": "floor-area-per-rented-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:54 GMT",
+      "updatedAt": "2026-12-24T08:20:43.063Z"
     },
     {
       "rankingKey": "floor-covering-consumption-expenditure",
@@ -50599,10 +50625,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:54 GMT",
+      "updatedAt": "2026-12-24T08:21:22.576Z"
     },
     {
       "rankingKey": "flush-toilet-housing-ratio",
@@ -50621,10 +50652,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:54 GMT",
+      "updatedAt": "2026-12-24T08:21:23.264Z"
     },
     {
       "rankingKey": "food-business-facility-penalties-per-1000",
@@ -50643,90 +50676,121 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:55 GMT",
+      "updatedAt": "2026-12-24T08:21:22.992Z"
     },
     {
       "rankingKey": "food-expenditure-multi-person-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:55 GMT",
+      "updatedAt": "2026-12-24T08:21:23.583Z"
     },
     {
       "rankingKey": "food-expenditure-two-or-more-person-households-kakei-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:55 GMT",
+      "updatedAt": "2026-12-24T08:21:23.251Z"
     },
     {
       "rankingKey": "food-expenditure-worker-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:55 GMT",
+      "updatedAt": "2026-12-24T08:21:23.266Z"
     },
     {
       "rankingKey": "food-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:55 GMT",
+      "updatedAt": "2026-12-24T08:21:43.194Z"
     },
     {
       "rankingKey": "food-poisoning-patients-annual",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:55 GMT",
+      "updatedAt": "2026-12-24T08:22:04.665Z"
     },
     {
       "rankingKey": "food-retail-floor-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:55 GMT",
+      "updatedAt": "2026-12-24T08:21:45.122Z"
     },
     {
       "rankingKey": "food-retail-stores-establishment-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:55 GMT",
+      "updatedAt": "2026-12-24T08:21:44.933Z"
     },
     {
       "rankingKey": "food-sanitation-inspection-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:21:44.649Z"
     },
     {
       "rankingKey": "food-self-sufficiency-rate-production",
@@ -50747,90 +50811,124 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:21:44.704Z"
     },
     {
       "rankingKey": "for-sale-housing-floor-area-starts",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:22:24.144Z"
     },
     {
       "rankingKey": "foreign-actual-overnight-guests",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:22:24.208Z"
     },
     {
       "rankingKey": "foreign-guest-nights-china",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:22:42.949Z"
     },
     {
       "rankingKey": "foreign-guest-nights-south-korea",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:22:25.730Z"
     },
     {
       "rankingKey": "foreign-guest-nights-taiwan",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:22:24.804Z"
     },
     {
       "rankingKey": "foreign-guest-nights-usa",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:22:23.665Z"
     },
     {
       "rankingKey": "foreign-population-brazil",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:23:19.076Z"
     },
     {
       "rankingKey": "foreign-population-philippines",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:23:04.307Z"
     },
     {
       "rankingKey": "foreign-resident-count-per-100k",
@@ -50849,10 +50947,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:23:04.616Z"
     },
     {
       "rankingKey": "foreign-suspect-cases-pending-count",
@@ -50907,20 +51009,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:23:03.803Z"
     },
     {
       "rankingKey": "fraud-crime-clearance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:23:05.013Z"
     },
     {
       "rankingKey": "frequency-of-occupational-accidents",
@@ -50976,10 +51086,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:23:55.434Z"
     },
     {
       "rankingKey": "fulltime-physicians-general-hospital-per-100beds",
@@ -50998,60 +51112,72 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:23:57.758Z"
     },
     {
       "rankingKey": "furniture-household-expenditure-multi-person-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:56 GMT",
+      "updatedAt": "2026-12-24T08:23:57.089Z"
     },
     {
       "rankingKey": "furniture-household-expenditure-multi-person-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:57 GMT",
+      "updatedAt": "2026-12-24T08:23:56.886Z"
     },
     {
       "rankingKey": "furniture-household-expenditure-worker-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:57 GMT",
+      "updatedAt": "2026-12-24T08:23:58.058Z"
     },
     {
       "rankingKey": "furniture-household-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:57 GMT",
+      "updatedAt": "2026-12-24T08:24:37.145Z"
     },
     {
       "rankingKey": "furniture-household-retail-floor-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:57 GMT",
+      "updatedAt": "2026-12-24T08:25:16.669Z"
     },
     {
       "rankingKey": "furniture-household-service-consumption-expenditure",
@@ -51072,10 +51198,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:57 GMT",
+      "updatedAt": "2026-12-24T08:25:00.148Z"
     },
     {
       "rankingKey": "furusato-return-gift-procurement-cost-prefecture",
@@ -51097,28 +51227,27 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [
-        "length-short",
-        "pref-len"
-      ],
-      "lastModified": "Mon, 23 Nov 2026 00:40:08 GMT",
-      "updatedAt": "2026-11-22T23:59:56.892Z",
-      "contentYear": "2022",
-      "dataYear": "2024",
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:27:57 GMT",
+      "updatedAt": "2026-12-24T08:25:02.159Z"
     },
     {
       "rankingKey": "game-meat-utilization",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:27:57 GMT",
+      "updatedAt": "2026-12-24T08:24:58.772Z"
     },
     {
       "rankingKey": "garbage-landfill-rate",
