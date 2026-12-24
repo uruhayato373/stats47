@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T14:16:48.721Z
+- 生成: 2026-12-24T14:22:03.345Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 14:14:56 GMT | occupation-home-based-piecework-workers | 13 |
-| Thu, 24 Dec 2026 14:14:56 GMT | sports-participation-rate-cycling | 13 |
-| Thu, 24 Dec 2026 14:14:56 GMT | treatment-rate-cancer-outpatient | 13 |
-| Thu, 24 Dec 2026 14:14:56 GMT | other-bedding-consumption-expenditure | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | public-water-renewed-pipe-length | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | relaxation-avg-time-female | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | secondary-industry-establishment-ratio-census | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | single-person-household-old-population-ratio | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | travel-participation-rate-domestic-tourism | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | treatment-rate-circulatory-inpatient | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | tuition-consumption-expenditure | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | workers-in-other-prefecture-male | 12 |
-| Thu, 24 Dec 2026 14:14:56 GMT | public-kindergarten-student-ratio | 11 |
-| Thu, 24 Dec 2026 14:14:55 GMT | interest-tax-grant-municipal | 12 |
-| Thu, 24 Dec 2026 14:14:55 GMT | life-expectancy-0-male | 12 |
+| Thu, 24 Dec 2026 14:19:53 GMT | treatment-rate-musculoskeletal-inpatient | 11 |
+| Thu, 24 Dec 2026 14:19:53 GMT | treatment-rate-neurosis-inpatient | 10 |
+| Thu, 24 Dec 2026 14:19:53 GMT | treatment-rate-diabetes-inpatient | 9 |
+| Thu, 24 Dec 2026 14:19:53 GMT | urban-planning-expenses-prefecture | 8 |
+| Thu, 24 Dec 2026 14:19:52 GMT | regular-cash-salary-male | 10 |
+| Thu, 24 Dec 2026 14:19:52 GMT | tertiary-industry-employees-per-establishment | 10 |
+| Thu, 24 Dec 2026 14:19:52 GMT | physicians-in-medical-facilities-per-100k | 9 |
+| Thu, 24 Dec 2026 14:19:52 GMT | public-hall-count-per-million | 9 |
+| Thu, 24 Dec 2026 14:19:52 GMT | shared-burden-fees-prefecture | 9 |
+| Thu, 24 Dec 2026 14:19:52 GMT | psychiatric-bed-count-per-100k | 8 |
+| Thu, 24 Dec 2026 14:19:52 GMT | public-general-hospital-bed-ratio | 8 |
+| Thu, 24 Dec 2026 14:19:52 GMT | row-house-ratio | 8 |
+| Thu, 24 Dec 2026 14:19:51 GMT | national-assessment-elementary-friendship-satisfaction-rate | 11 |
+| Thu, 24 Dec 2026 14:19:51 GMT | per-student-public-high-school-expenditure-pref-municipal | 11 |
+| Thu, 24 Dec 2026 14:19:51 GMT | maintenance-repair-expenses-prefecture | 10 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
