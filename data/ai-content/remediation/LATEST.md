@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T10:41:57.323Z
+- 生成: 2026-12-24T10:47:26.709Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4800 件 (82.3% / impressions 計 198505)
-- ⏳ needs-regen: 1031 件 (impressions 計 44)
-  - 内訳: missing 1028 / stale-year 3
+- ✅ done: 4840 件 (83.0% / impressions 計 198505)
+- ⏳ needs-regen: 991 件 (impressions 計 44)
+  - 内訳: missing 988 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **31.3 件/日** (2026-07-30 からの平均)
-- 残り 1031 件 → **完了見込み 約 33 日**
+- 消化ペース: **31.6 件/日** (2026-07-30 からの平均)
+- 残り 991 件 → **完了見込み 約 32 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 10:40:15 GMT | other-religion-believers-count | 0 |
-| Thu, 24 Dec 2026 10:40:15 GMT | other-residential-land-holdings-main-households-owner-occupied | 0 |
-| Thu, 24 Dec 2026 10:40:15 GMT | other-residential-land-holdings-main-households-rented | 0 |
-| Thu, 24 Dec 2026 10:40:15 GMT | other-residential-land-holdings-owner-occupied | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-owned-dwellings-main-households-second-home-villa-vacant | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-owned-dwellings-second-home-villa-vacant | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-prefecture-job-placements-general | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-regular-income-worker-households-kakei | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-regular-income-worker-households-national-survey | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-regular-income-worker-households | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-relative-household-members-with-65plus | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-relative-households-with-65plus | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-residential-land-holdings-main-households | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-residential-land-holdings-non-owner-occupied | 0 |
-| Thu, 24 Dec 2026 10:40:14 GMT | other-retail-floor-area | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-inpatients-hypertensive-disease-facility-location | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-inpatients-malignant-neoplasm-patient-residence | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-inpatients-total-facility-location | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-inpatients-total-patient-residence | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-outpatients-cerebrovascular-disease-facility-location | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-outpatients-cerebrovascular-disease-patient-residence | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-outpatients-diabetes-facility-location | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-outpatients-diabetes-patient-residence | 0 |
+| Thu, 24 Dec 2026 10:45:13 GMT | patient-survey-outpatients-heart-disease-facility-location | 0 |
+| Thu, 24 Dec 2026 10:45:12 GMT | patient-survey-inpatients-diabetes-patient-residence | 0 |
+| Thu, 24 Dec 2026 10:45:12 GMT | patient-survey-inpatients-heart-disease-facility-location | 0 |
+| Thu, 24 Dec 2026 10:45:12 GMT | patient-survey-inpatients-heart-disease-patient-residence | 0 |
+| Thu, 24 Dec 2026 10:45:12 GMT | patient-survey-inpatients-hypertensive-disease-patient-residence | 0 |
+| Thu, 24 Dec 2026 10:45:12 GMT | patient-survey-inpatients-lifestyle-disease-facility-location | 0 |
+| Thu, 24 Dec 2026 10:45:12 GMT | patient-survey-inpatients-lifestyle-disease-patient-residence | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

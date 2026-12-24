@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T10:41:57.323Z",
+  "generatedAt": "2026-12-24T10:47:26.709Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4800,
-    "needsRegen": 1031,
+    "done": 4840,
+    "needsRegen": 991,
     "needsByReason": {
-      "missing": 1028,
+      "missing": 988,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -66197,20 +66197,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:45:09 GMT",
+      "updatedAt": "2026-12-24T10:37:59.952Z"
     },
     {
       "rankingKey": "other-supermarkets",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:09 GMT",
+      "updatedAt": "2026-12-24T10:37:58.421Z"
     },
     {
       "rankingKey": "other-toys-consumption-expenditure",
@@ -66263,30 +66271,43 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:09 GMT",
+      "updatedAt": "2026-12-24T10:38:28.848Z"
     },
     {
       "rankingKey": "outpatient-patient-days-psychiatric-hospital",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:09 GMT",
+      "updatedAt": "2026-12-24T10:37:58.789Z"
     },
     {
       "rankingKey": "outpatient-visitors",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:09 GMT",
+      "updatedAt": "2026-12-24T10:37:58.441Z"
     },
     {
       "rankingKey": "outpatients-per-fulltime-physician-per-day",
@@ -66305,10 +66326,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:09 GMT",
+      "updatedAt": "2026-12-24T10:37:58.818Z"
     },
     {
       "rankingKey": "overseas-package-tour-consumption-expenditure",
@@ -66330,30 +66356,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:09 GMT",
+      "updatedAt": "2026-12-24T10:38:49.431Z"
     },
     {
       "rankingKey": "owned-housing-other-than-current-residence-for-rent",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:09 GMT",
+      "updatedAt": "2026-12-24T10:39:06.653Z"
     },
     {
       "rankingKey": "owner-occupied-dwellings-seismic-retrofit-since-2009",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:10 GMT",
+      "updatedAt": "2026-12-24T10:38:48.918Z"
     },
     {
       "rankingKey": "paid-nursing-home-count-per-100k-65plus",
@@ -66372,30 +66410,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:45:10 GMT",
+      "updatedAt": "2026-12-24T10:38:48.982Z"
     },
     {
       "rankingKey": "painless-delivery-hospital-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:10 GMT",
+      "updatedAt": "2026-12-24T10:38:48.659Z"
     },
     {
       "rankingKey": "palliative-care-ward-bed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:10 GMT",
+      "updatedAt": "2026-12-24T10:39:02.188Z"
     },
     {
       "rankingKey": "part-time-employment-rate-regular",
@@ -66414,280 +66464,397 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:10 GMT",
+      "updatedAt": "2026-12-24T10:39:28.091Z"
     },
     {
       "rankingKey": "parttime-job-placements-regular",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:10 GMT",
+      "updatedAt": "2026-12-24T10:39:28.302Z"
     },
     {
       "rankingKey": "parttime-job-placements-temporary",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:10 GMT",
+      "updatedAt": "2026-12-24T10:39:27.260Z"
     },
     {
       "rankingKey": "parttime-monthly-active-job-seekers-regular-annual-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:10 GMT",
+      "updatedAt": "2026-12-24T10:39:26.630Z"
     },
     {
       "rankingKey": "parttime-monthly-active-job-seekers-temporary-annual-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:11 GMT",
+      "updatedAt": "2026-12-24T10:39:27.640Z"
     },
     {
       "rankingKey": "parttime-new-job-applications-regular",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:11 GMT",
+      "updatedAt": "2026-12-24T10:39:28.057Z"
     },
     {
       "rankingKey": "parttime-new-job-applications-temporary",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:11 GMT",
+      "updatedAt": "2026-12-24T10:39:49.959Z"
     },
     {
       "rankingKey": "passenger-car-transport-persons-commercial",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:11 GMT",
+      "updatedAt": "2026-12-24T10:39:48.351Z"
     },
     {
       "rankingKey": "patent-attorney-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:11 GMT",
+      "updatedAt": "2026-12-24T10:40:05.645Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-cerebrovascular-disease-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:11 GMT",
+      "updatedAt": "2026-12-24T10:39:50.352Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-cerebrovascular-disease-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:11 GMT",
+      "updatedAt": "2026-12-24T10:39:50.026Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-diabetes-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:45:11 GMT",
+      "updatedAt": "2026-12-24T10:40:10.874Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-diabetes-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:45:12 GMT",
+      "updatedAt": "2026-12-24T10:40:30.948Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-heart-disease-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:12 GMT",
+      "updatedAt": "2026-12-24T10:40:30.658Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-heart-disease-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:12 GMT",
+      "updatedAt": "2026-12-24T10:40:33.738Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-hypertensive-disease-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:41:06.659Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-hypertensive-disease-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:12 GMT",
+      "updatedAt": "2026-12-24T10:40:31.378Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-lifestyle-disease-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:12 GMT",
+      "updatedAt": "2026-12-24T10:40:48.416Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-lifestyle-disease-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:12 GMT",
+      "updatedAt": "2026-12-24T10:41:28.326Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-malignant-neoplasm-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:12 GMT",
+      "updatedAt": "2026-12-24T10:41:26.923Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-malignant-neoplasm-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:41:40.603Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-total-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:41:27.907Z"
     },
     {
       "rankingKey": "patient-survey-inpatients-total-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:41:33.764Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-cerebrovascular-disease-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:42:01.066Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-cerebrovascular-disease-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:42:40.507Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-diabetes-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:42:23.425Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-diabetes-patient-residence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:42:24.034Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-heart-disease-facility-location",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:45:13 GMT",
+      "updatedAt": "2026-12-24T10:42:23.698Z"
     },
     {
       "rankingKey": "patient-survey-outpatients-heart-disease-patient-residence",
