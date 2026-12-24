@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T13:39:48.715Z
+- 生成: 2026-12-24T13:44:25.213Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 13:37:29 GMT | total-expenditure-municipal | 150 |
-| Thu, 24 Dec 2026 13:37:29 GMT | treatment-rate-schizophrenia-outpatient | 135 |
-| Thu, 24 Dec 2026 13:37:29 GMT | treatment-rate-mood-disorder-inpatient | 97 |
-| Thu, 24 Dec 2026 13:37:28 GMT | starting-salary-highschool | 144 |
-| Thu, 24 Dec 2026 13:37:28 GMT | road-traffic-law-violation-arrest-count-per-population | 130 |
-| Thu, 24 Dec 2026 13:37:28 GMT | sales-amount-private | 127 |
-| Thu, 24 Dec 2026 13:37:28 GMT | road-general-prefectural-length | 122 |
-| Thu, 24 Dec 2026 13:37:28 GMT | standard-fiscal-demand-municipality | 116 |
-| Thu, 24 Dec 2026 13:37:28 GMT | public-water-pipe-aging-rate | 112 |
-| Thu, 24 Dec 2026 13:37:28 GMT | registered-museum-visitors | 108 |
-| Thu, 24 Dec 2026 13:37:28 GMT | sole-proprietor-sales | 103 |
-| Thu, 24 Dec 2026 13:37:27 GMT | police-officer-count-per-population | 144 |
-| Thu, 24 Dec 2026 13:37:27 GMT | new-owner-occupied-starts | 124 |
-| Thu, 24 Dec 2026 13:37:27 GMT | new-condo-starts | 115 |
-| Thu, 24 Dec 2026 13:37:27 GMT | konbu-consumption-quantity | 110 |
+| Thu, 24 Dec 2026 13:42:24 GMT | vacant-housing-ratio | 87 |
+| Thu, 24 Dec 2026 13:42:23 GMT | vacant-housing-rate | 93 |
+| Thu, 24 Dec 2026 13:42:23 GMT | volunteer-activity-annual-participation-rate-15plus | 88 |
+| Thu, 24 Dec 2026 13:42:23 GMT | public-school-closures-cumulative | 85 |
+| Thu, 24 Dec 2026 13:42:23 GMT | university-count-per-100k | 83 |
+| Thu, 24 Dec 2026 13:42:23 GMT | treatment-rate-asthma-outpatient | 81 |
+| Thu, 24 Dec 2026 13:42:23 GMT | tertiary-industry-establishment-ratio-census | 72 |
+| Thu, 24 Dec 2026 13:42:23 GMT | telework-rate | 69 |
+| Thu, 24 Dec 2026 13:42:23 GMT | sleep-avg-time-female | 68 |
+| Thu, 24 Dec 2026 13:42:23 GMT | water-supply-annual-volume | 66 |
+| Thu, 24 Dec 2026 13:42:23 GMT | total-fertility-rate | 65 |
+| Thu, 24 Dec 2026 13:42:23 GMT | wooden-housing-ratio | 65 |
+| Thu, 24 Dec 2026 13:42:22 GMT | per-capita-public-assistance-expenditure-protected-pref-municipal | 93 |
+| Thu, 24 Dec 2026 13:42:22 GMT | per-capita-national-tax-collected | 92 |
+| Thu, 24 Dec 2026 13:42:22 GMT | junior-high-school-count-per-100km2-habitable | 91 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
