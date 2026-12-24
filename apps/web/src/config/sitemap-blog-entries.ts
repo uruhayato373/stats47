@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-24
- * 件数: blog 1036 / tag 78 / survey 175
+ * 件数: blog 1044 / tag 78 / survey 175
  */
 
 export interface SitemapBlogEntry {
@@ -66,6 +66,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "automobile-related-group-consumption-expenditure-prefecture", lastModified: "2026-11-04" },
   { slug: "automotive-industry-transformation-map", lastModified: "2026-12-16" },
   { slug: "average-age-of-first-marriage-wife-prefecture-gap", lastModified: "2026-10-28" },
+  { slug: "average-height-primary-school-fifth-grade-male-vs-avg", lastModified: "2026-12-25" },
   { slug: "average-height-primary-school-fifth-grade-male-vs-other", lastModified: "2026-12-22" },
   { slug: "average-length-of-stay-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "avg-height-high-school-2nd-male", lastModified: "2026-06-21" },
@@ -331,6 +332,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "flood-damage-public-infrastructure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "flood-damage-total-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "floor-area-per-dwelling-owner-prefecture-gap", lastModified: "2026-10-28" },
+  { slug: "floor-area-per-dwelling-owner-vs-total-fertility-rate", lastModified: "2026-12-25" },
   { slug: "food-consumption-prefecture-battle", lastModified: "2026-09-05" },
   { slug: "food-manufacturing-establishments-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "food-manufacturing-establishments-vs-regional-transport-co2", lastModified: "2026-10-28" },
@@ -386,6 +388,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "gasoline-consumption-quantity-vs-single-mother-employment", lastModified: "2026-11-04" },
   { slug: "gasoline-expenditure-ranking", lastModified: "2026-07-10" },
   { slug: "general-bed-utilization-pressure-map", lastModified: "2026-03-29" },
+  { slug: "general-hospital-avg-length-of-stay-vs-general-hospital-bed", lastModified: "2026-12-25" },
   { slug: "general-hospital-bed-count-per-100k-vs-national-medical", lastModified: "2026-12-22" },
   { slug: "general-households-prefecture-gap", lastModified: "2026-08-29" },
   { slug: "general-perinatal-center-count-prefecture-gap", lastModified: "2026-10-28" },
@@ -524,6 +527,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "katsuobushi-expenditure-ranking", lastModified: "2026-11-09" },
   { slug: "kawa-gawa-river-place-name-map", lastModified: "2026-07-17" },
   { slug: "kei-car-density-prefecture-gap", lastModified: "2026-06-21" },
+  { slug: "kerosene-consumption-quantity-prefecture-gap", lastModified: "2026-12-25" },
   { slug: "ketchup-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "ketchup-consumption-quantity-prefecture-gap", lastModified: "2026-12-22" },
   { slug: "kiwi-consumption-quantity-prefecture-gap", lastModified: "2026-11-04" },
@@ -551,6 +555,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "library-count-per-million-vs-hobby-participation-rate", lastModified: "2026-12-22" },
   { slug: "library-lending-books-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "library-museum-cultural-capital", lastModified: "2026-05-28T11:39:53.464Z" },
+  { slug: "life-expectancy-0-male-vs-life-expectancy-0-female", lastModified: "2026-12-25" },
   { slug: "lipstick-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "livable-prefecture-composite-ranking", lastModified: "2026-12-16" },
   { slug: "local-allocation-tax-prefecture-vs-agriculture-forestry", lastModified: "2026-08-30" },
@@ -649,6 +654,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "natto-production-vs-consumption", lastModified: "2026-11-09" },
   { slug: "natural-increase-rate-prefecture-gap", lastModified: "2026-08-29" },
   { slug: "necktie-stockings-market-shrink", lastModified: "2026-09-05" },
+  { slug: "net-migration-aged-20s-prefecture-gap", lastModified: "2026-12-25" },
   { slug: "new-condo-starts-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "new-graduate-scheduled-salary-university-male-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "new-hire-count-prefecture-gap", lastModified: "2026-09-01" },
@@ -753,6 +759,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "pm25-general-station-compliance-rate-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "pneumonia-death-rate-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "pocket-money-group-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
+  { slug: "police-officer-count-vs-police-officer-count-per-population", lastModified: "2026-12-25" },
   { slug: "police-officer-density-vs-crime-gap", lastModified: "2026-05-30" },
   { slug: "pollution-complaints-regional-map", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "population-decline-land-price-divergence", lastModified: "2026-09-05" },
@@ -782,6 +789,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "psychiatric-hospital-avg-length-of-stay-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "psychiatric-hospital-bed-occupancy-rate-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "psychiatric-hospital-count-prefecture-gap", lastModified: "2026-10-28" },
+  { slug: "public-assistance-education-beneficiaries-prefecture-gap", lastModified: "2026-12-25" },
   { slug: "public-bath-consumption-expenditure-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "public-bath-count-per-100k-prefecture-gap", lastModified: "2026-11-29" },
   { slug: "public-construction-contract-count-prefecture-gap", lastModified: "2026-10-28" },

@@ -291,6 +291,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:police-officer-count-vs-police-officer-count-per-population",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:police-officer-count",
           "kind": "ranking"
         }
@@ -697,6 +701,10 @@
         {
           "pageId": "area:47000",
           "kind": "area"
+        },
+        {
+          "pageId": "blog:police-officer-count-vs-police-officer-count-per-population",
+          "kind": "blog"
         },
         {
           "pageId": "blog:police-officer-density-vs-crime-gap",

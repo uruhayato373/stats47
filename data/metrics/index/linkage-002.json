@@ -63,6 +63,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:average-height-primary-school-fifth-grade-male-vs-avg",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:average-height-primary-school-fifth-grade-male-vs-other",
           "kind": "blog"
         },
@@ -3231,6 +3235,10 @@
         {
           "pageId": "area:47000",
           "kind": "area"
+        },
+        {
+          "pageId": "blog:average-height-primary-school-fifth-grade-male-vs-avg",
+          "kind": "blog"
         },
         {
           "pageId": "blog:avg-height-high-school-2nd-male",

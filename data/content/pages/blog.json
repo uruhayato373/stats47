@@ -730,6 +730,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:average-height-primary-school-fifth-grade-male-vs-avg",
+      "kind": "blog",
+      "key": "average-height-primary-school-fifth-grade-male-vs-avg",
+      "title": "沖縄の身長の差は、小5と高2で変わるか？",
+      "href": "/blog/average-height-primary-school-fifth-grade-male-vs-avg",
+      "published": true,
+      "rankingKeys": [
+        "average-height-primary-school-fifth-grade-male",
+        "avg-height-high-school-2nd-male"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:average-height-primary-school-fifth-grade-male-vs-other",
       "kind": "blog",
       "key": "average-height-primary-school-fifth-grade-male-vs-other",
@@ -4894,6 +4907,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:floor-area-per-dwelling-owner-vs-total-fertility-rate",
+      "kind": "blog",
+      "key": "floor-area-per-dwelling-owner-vs-total-fertility-rate",
+      "title": "家が広い県ほど、子どもは多いか？",
+      "href": "/blog/floor-area-per-dwelling-owner-vs-total-fertility-rate",
+      "published": true,
+      "rankingKeys": [
+        "floor-area-per-dwelling-owner",
+        "total-fertility-rate"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:food-consumption-prefecture-battle",
       "kind": "blog",
       "key": "food-consumption-prefecture-battle",
@@ -5879,6 +5905,19 @@
         "tag:t-db83c3b2e6e6",
         "tag:t-3f3d2137a155"
       ]
+    },
+    {
+      "id": "blog:general-hospital-avg-length-of-stay-vs-general-hospital-bed",
+      "kind": "blog",
+      "key": "general-hospital-avg-length-of-stay-vs-general-hospital-bed",
+      "title": "病床が多い県ほど、入院は長いか？",
+      "href": "/blog/general-hospital-avg-length-of-stay-vs-general-hospital-bed",
+      "published": true,
+      "rankingKeys": [
+        "general-hospital-avg-length-of-stay",
+        "general-hospital-bed-count-per-100k"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:general-hospital-bed-count-per-100k-vs-national-medical",
@@ -8366,6 +8405,18 @@
       ]
     },
     {
+      "id": "blog:kerosene-consumption-quantity-prefecture-gap",
+      "kind": "blog",
+      "key": "kerosene-consumption-quantity-prefecture-gap",
+      "title": "灯油をたくさん使う県はどこか",
+      "href": "/blog/kerosene-consumption-quantity-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "kerosene-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ketchup-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "ketchup-consumption-expenditure-prefecture-gap",
@@ -8834,6 +8885,19 @@
         "tag:social-education",
         "tag:cultural-capital"
       ]
+    },
+    {
+      "id": "blog:life-expectancy-0-male-vs-life-expectancy-0-female",
+      "kind": "blog",
+      "key": "life-expectancy-0-male-vs-life-expectancy-0-female",
+      "title": "男性が長生きの県は、女性も長生きか？",
+      "href": "/blog/life-expectancy-0-male-vs-life-expectancy-0-female",
+      "published": true,
+      "rankingKeys": [
+        "life-expectancy-0-female",
+        "life-expectancy-0-male"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:lipstick-consumption-expenditure-prefecture-gap",
@@ -10526,6 +10590,18 @@
       ]
     },
     {
+      "id": "blog:net-migration-aged-20s-prefecture-gap",
+      "kind": "blog",
+      "key": "net-migration-aged-20s-prefecture-gap",
+      "title": "20代の転出超過が多いのはどの県か",
+      "href": "/blog/net-migration-aged-20s-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "net-migration-aged-20s"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:new-condo-starts-prefecture-gap",
       "kind": "blog",
       "key": "new-condo-starts-prefecture-gap",
@@ -12105,6 +12181,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:police-officer-count-vs-police-officer-count-per-population",
+      "kind": "blog",
+      "key": "police-officer-count-vs-police-officer-count-per-population",
+      "title": "警察官が多い県は、人口あたりでも多いか？",
+      "href": "/blog/police-officer-count-vs-police-officer-count-per-population",
+      "published": true,
+      "rankingKeys": [
+        "police-officer-count",
+        "police-officer-count-per-population"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:police-officer-density-vs-crime-gap",
       "kind": "blog",
       "key": "police-officer-density-vs-crime-gap",
@@ -12588,6 +12677,18 @@
       "published": true,
       "rankingKeys": [
         "psychiatric-hospital-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-assistance-education-beneficiaries-prefecture-gap",
+      "kind": "blog",
+      "key": "public-assistance-education-beneficiaries-prefecture-gap",
+      "title": "教育扶助を受ける子どもが多い県はどこか",
+      "href": "/blog/public-assistance-education-beneficiaries-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-education-beneficiaries-per-1000"
       ],
       "tagIds": []
     },
