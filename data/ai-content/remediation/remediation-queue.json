@@ -1,21 +1,19 @@
 {
-  "generatedAt": "2026-12-24T09:47:07.357Z",
+  "generatedAt": "2026-12-24T09:52:12.165Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4402,
-    "needsRegen": 1391,
+    "done": 4442,
+    "needsRegen": 1389,
     "needsByReason": {
-      "missing": 1386,
+      "missing": 1384,
       "stale-year": 5
     },
-    "notEligible": 38,
-    "notEligibleByCode": {
-      "no-values": 38
-    },
+    "notEligible": 0,
+    "notEligibleByCode": {},
     "doneButUnhealthy": 0,
     "doneImpressions": 198505,
     "needsImpressions": 44,
@@ -38012,14 +38010,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "bidet-toilet-seat-ownership-multi-person-households",
@@ -38952,28 +38946,20 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-atopic-dermatitis-rate-age-11",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-care-home-capacity",
@@ -39032,98 +39018,70 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-dental-caries-rate-age-11",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-dental-caries-rate-age-14",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-obesity-rate-age-11",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-obesity-rate-age-14",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-poor-eyesight-rate-age-11",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-underweight-rate-age-14",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-welfare-facility-count-basic-excl-nursery",
@@ -41368,7 +41326,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "cultivated-land-area-field",
@@ -41623,7 +41581,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "daily-life-affected-rate-per-1000-6plus",
@@ -41633,7 +41591,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "dance-hall-count-private",
@@ -42325,14 +42283,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "dental-ct-clinic-rate",
@@ -43140,7 +43094,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "divorced-population-female-age-55-59",
@@ -43225,7 +43179,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "divorced-population-female-age-85plus",
@@ -43593,14 +43547,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "domestic-bank-deposit-balance",
@@ -43664,7 +43614,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "drinking-3plus-days-rate-20plus",
@@ -43755,7 +43705,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "driver-license-holders-class1-medium",
@@ -43793,7 +43743,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "driver-license-holders-class1-ordinary-under-3-5t",
@@ -43902,7 +43852,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "dual-income-households",
@@ -44707,7 +44657,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "education-aid-recipients-elementary-junior-high",
@@ -45722,28 +45672,20 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "elementary-school-pupils-consult-adults-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "elementary-school-pupils-multi-grade-public",
@@ -47998,14 +47940,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "employees-pension-beneficiary-count",
@@ -49195,14 +49133,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "fabric-consumption-expenditure",
@@ -50797,14 +50731,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "food-worker-households",
@@ -52047,14 +51977,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "general-dust-emission-facility-count",
@@ -53333,14 +53259,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "geriatric-health-facility-assistant-nurse-count",
@@ -54664,28 +54586,20 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "health-checkup-kidney-disease-history-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "health-checkup-lipid-medication-rate",
@@ -54852,14 +54766,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "health-impairment-teachers-public",
@@ -55186,14 +55096,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "high-school-graduates-advancing-female",
@@ -59066,28 +58972,20 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "junior-high-school-students-consult-adults-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "junior-high-school-students-count-female",
@@ -59159,60 +59057,87 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:48 GMT",
+      "updatedAt": "2026-12-24T09:42:50.493Z"
     },
     {
       "rankingKey": "junior-high-school-students-special-needs-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:48 GMT",
+      "updatedAt": "2026-12-24T09:43:05.134Z"
     },
     {
       "rankingKey": "junior-high-school-teachers-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:48 GMT",
+      "updatedAt": "2026-12-24T09:42:51.595Z"
     },
     {
       "rankingKey": "junior-high-school-teachers-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:48 GMT",
+      "updatedAt": "2026-12-24T09:42:51.383Z"
     },
     {
       "rankingKey": "junior-high-school-teachers-school-nurse-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:48 GMT",
+      "updatedAt": "2026-12-24T09:42:52.338Z"
     },
     {
       "rankingKey": "junior-high-school-teachers-school-nurse",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:48 GMT",
+      "updatedAt": "2026-12-24T09:42:51.866Z"
     },
     {
       "rankingKey": "junior-high-tutoring-consumption-expenditure",
@@ -59258,60 +59183,80 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:48 GMT",
+      "updatedAt": "2026-12-24T09:43:25.737Z"
     },
     {
       "rankingKey": "juvenile-law-violators-guided",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:48 GMT",
+      "updatedAt": "2026-12-24T09:43:40.187Z"
     },
     {
       "rankingKey": "juvenile-protection-case-new-received-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:49 GMT",
+      "updatedAt": "2026-12-24T09:43:24.115Z"
     },
     {
       "rankingKey": "juvenile-serious-crime-arrestees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:49 GMT",
+      "updatedAt": "2026-12-24T09:43:24.782Z"
     },
     {
       "rankingKey": "juvenile-sex-crime-arrestees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:49 GMT",
+      "updatedAt": "2026-12-24T09:44:07.183Z"
     },
     {
       "rankingKey": "juvenile-theft-arrestees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:49 GMT",
+      "updatedAt": "2026-12-24T09:43:23.006Z"
     },
     {
       "rankingKey": "juvenile-theft-offender-arrests-per-1000-14-19",
@@ -59330,220 +59275,304 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:49 GMT",
+      "updatedAt": "2026-12-24T09:44:26.865Z"
     },
     {
       "rankingKey": "kindergarten-capacity-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:49 GMT",
+      "updatedAt": "2026-12-24T09:44:50.009Z"
     },
     {
       "rankingKey": "kindergarten-capacity-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:49 GMT",
+      "updatedAt": "2026-12-24T09:44:27.378Z"
     },
     {
       "rankingKey": "kindergarten-capacity-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:44:27.400Z"
     },
     {
       "rankingKey": "kindergarten-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:49 GMT",
+      "updatedAt": "2026-12-24T09:44:26.337Z"
     },
     {
       "rankingKey": "kindergarten-classes-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:45:02.267Z"
     },
     {
       "rankingKey": "kindergarten-classes-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:45:32.210Z"
     },
     {
       "rankingKey": "kindergarten-classes-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:45:21.683Z"
     },
     {
       "rankingKey": "kindergarten-classes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:45:22.110Z"
     },
     {
       "rankingKey": "kindergarten-completers-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:45:20.814Z"
     },
     {
       "rankingKey": "kindergarten-completers-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:45:22.346Z"
     },
     {
       "rankingKey": "kindergarten-completers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:45:22.158Z"
     },
     {
       "rankingKey": "kindergarten-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:50 GMT",
+      "updatedAt": "2026-12-24T09:46:05.225Z"
     },
     {
       "rankingKey": "kindergarten-enrolled-children-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:51 GMT",
+      "updatedAt": "2026-12-24T09:45:50.924Z"
     },
     {
       "rankingKey": "kindergarten-enrollment-city-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:51 GMT",
+      "updatedAt": "2026-12-24T09:45:51.197Z"
     },
     {
       "rankingKey": "kindergarten-enrollment-city-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:51 GMT",
+      "updatedAt": "2026-12-24T09:46:08.951Z"
     },
     {
       "rankingKey": "kindergarten-teachers-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:51 GMT",
+      "updatedAt": "2026-12-24T09:45:50.390Z"
     },
     {
       "rankingKey": "kindergarten-teachers-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:51 GMT",
+      "updatedAt": "2026-12-24T09:45:51.127Z"
     },
     {
       "rankingKey": "kindergarten-teachers-school-nurse-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:51 GMT",
+      "updatedAt": "2026-12-24T09:46:43.235Z"
     },
     {
       "rankingKey": "kindergarten-teachers-school-nurse",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:51 GMT",
+      "updatedAt": "2026-12-24T09:46:43.221Z"
     },
     {
       "rankingKey": "kindergarten-teachers-teaching-assistant-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:52 GMT",
+      "updatedAt": "2026-12-24T09:46:28.921Z"
     },
     {
       "rankingKey": "kindergarten-teachers-teaching-assistant",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:52 GMT",
+      "updatedAt": "2026-12-24T09:46:28.223Z"
     },
     {
       "rankingKey": "kiwifruit-harvest-volume",
@@ -59570,40 +59599,56 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:49:52 GMT",
+      "updatedAt": "2026-12-24T09:46:27.988Z"
     },
     {
       "rankingKey": "labor-dispute-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:52 GMT",
+      "updatedAt": "2026-12-24T09:46:27.145Z"
     },
     {
       "rankingKey": "labor-dispute-lost-working-days",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:52 GMT",
+      "updatedAt": "2026-12-24T09:47:14.961Z"
     },
     {
       "rankingKey": "labor-dispute-participants-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:52 GMT",
+      "updatedAt": "2026-12-24T09:47:05.187Z"
     },
     {
       "rankingKey": "labor-expenditure-ratio-pref-finance",
@@ -59622,20 +59667,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:52 GMT",
+      "updatedAt": "2026-12-24T09:47:04.766Z"
     },
     {
       "rankingKey": "labor-union-member-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:49:52 GMT",
+      "updatedAt": "2026-12-24T09:47:04.991Z"
     },
     {
       "rankingKey": "land-house-debt-repayment-worker-households",
@@ -60040,14 +60094,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "long-term-care-insurance-benefit-amount",
@@ -62138,14 +62188,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "national-pension-beneficiary-count",
@@ -63162,14 +63208,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "non-agri-worker-households-head-mainly-employee",
@@ -65361,14 +65403,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "penal-code-offense-arrestees",
@@ -67437,14 +67475,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "pregnancy-notification-count",
@@ -70204,28 +70238,20 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "rice-staple-food-planted-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "road-bridge-expenses-prefecture",
@@ -70496,28 +70522,20 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "school-counselor-regular-placement-rate-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "school-education-cost-per-pupil-elementary",
@@ -73129,14 +73147,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "study-materials-consumption-expenditure",
@@ -74463,14 +74477,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "truck-driver-annual-income",
@@ -75067,14 +75077,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "usual-workers-count-female",
@@ -76362,14 +76368,10 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "not-eligible",
-      "reason": "data:no-values",
+      "status": "needs-regen",
+      "reason": "missing",
       "blockers": [],
-      "dataBlockers": [
-        "no-values"
-      ],
-      "dataReason": "values.json が R2 に無い",
-      "dataYear": null
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "workers-compensation-insurance-benefit-amount",

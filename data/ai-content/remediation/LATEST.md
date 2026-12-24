@@ -1,87 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T09:47:07.357Z
+- 生成: 2026-12-24T09:52:12.165Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4402 件 (75.5% / impressions 計 198505)
-- ⏳ needs-regen: 1391 件 (impressions 計 44)
-  - 内訳: missing 1386 / stale-year 5
-- 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
-  - 内訳: no-values 38
-
-## 生成しない (接地データが不成立)
-
-`--next` から除外している。metric 側の是正 (軸の絞り込み) か isActive の見直しが要る。
-
-| key | year | 理由 |
-|---|---|---|
-| bicycle-involved-traffic-accident-share | - | values.json が R2 に無い |
-| child-asthma-rate-age-11 | - | values.json が R2 に無い |
-| child-atopic-dermatitis-rate-age-11 | - | values.json が R2 に無い |
-| child-decayed-teeth-count-age-12 | - | values.json が R2 に無い |
-| child-dental-caries-rate-age-11 | - | values.json が R2 に無い |
-| child-dental-caries-rate-age-14 | - | values.json が R2 に無い |
-| child-obesity-rate-age-11 | - | values.json が R2 に無い |
-| child-obesity-rate-age-14 | - | values.json が R2 に無い |
-| child-poor-eyesight-rate-age-11 | - | values.json が R2 に無い |
-| child-underweight-rate-age-14 | - | values.json が R2 に無い |
-| dental-clinic-sunday-hours-registered-per-100k | - | values.json が R2 に無い |
-| doctorless-district-count | - | values.json が R2 に無い |
-| elementary-school-pupils-bullying-disapproval-rate | - | values.json が R2 に無い |
-| elementary-school-pupils-consult-adults-rate | - | values.json が R2 に無い |
-| employees-pension-average-monthly-amount | - | values.json が R2 に無い |
-| extremely-hot-days-normal | - | values.json が R2 に無い |
-| food-self-sufficiency-rate-production | - | values.json が R2 に無い |
-| general-clinic-sunday-hours-registered-per-100k | - | values.json が R2 に無い |
-| generic-drug-dispensing-share | - | values.json が R2 に無い |
-| health-checkup-heart-disease-history-rate | - | values.json が R2 に無い |
-| health-checkup-kidney-disease-history-rate | - | values.json が R2 に無い |
-| health-checkup-stroke-history-rate | - | values.json が R2 に無い |
-| high-school-graduate-job-placement-rate | - | values.json が R2 に無い |
-| junior-high-school-students-bullying-disapproval-rate | - | values.json が R2 に無い |
-| junior-high-school-students-consult-adults-rate | - | values.json が R2 に無い |
-| long-term-care-certification-rate | - | values.json が R2 に無い |
-| national-pension-average-monthly-amount | - | values.json が R2 に無い |
-| night-traffic-accident-share | - | values.json が R2 に無い |
-| pedestrian-vehicle-traffic-accident-share | - | values.json が R2 に無い |
-| prefecture-tangible-fixed-asset-depreciation-ratio | - | values.json が R2 に無い |
-| rice-crop-yield-index | - | values.json が R2 に無い |
-| rice-staple-food-planted-area | - | values.json が R2 に無い |
-| school-counselor-regular-placement-rate-elementary | - | values.json が R2 に無い |
-| school-counselor-regular-placement-rate-junior-high | - | values.json が R2 に無い |
-| students-requiring-japanese-instruction | - | values.json が R2 に無い |
-| tropical-night-days-normal | - | values.json が R2 に無い |
-| us-forces-exclusive-facility-area | - | values.json が R2 に無い |
-| worker-health-checkup-findings-rate | - | values.json が R2 に無い |
+- ✅ done: 4442 件 (76.2% / impressions 計 198505)
+- ⏳ needs-regen: 1389 件 (impressions 計 44)
+  - 内訳: missing 1384 / stale-year 5
+- 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **28.6 件/日** (2026-07-30 からの平均)
-- 残り 1391 件 → **完了見込み 約 49 日**
+- 消化ペース: **28.9 件/日** (2026-07-30 からの平均)
+- 残り 1389 件 → **完了見込み 約 49 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 09:45:15 GMT | junior-high-school-long-term-absent-students-illness-30-days-plus | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-graduate-count-male | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-graduates-advancing-male | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-graduates-wishing-to-advance | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-long-term-absence-school-refusal | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-long-term-absence | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-returnee-students | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-students-count-female | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-students-count-male | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-students-multi-grade-public | 0 |
-| Thu, 24 Dec 2026 09:45:14 GMT | junior-high-school-students-public | 0 |
-| Thu, 24 Dec 2026 09:45:13 GMT | junior-high-school-classes-single-grade-public | 0 |
-| Thu, 24 Dec 2026 09:45:13 GMT | junior-high-school-classes-special-needs-public | 0 |
-| Thu, 24 Dec 2026 09:45:13 GMT | junior-high-school-exempted-from-schooling | 0 |
-| Thu, 24 Dec 2026 09:45:13 GMT | junior-high-school-graduate-count-female | 0 |
+| Thu, 24 Dec 2026 09:49:52 GMT | kindergarten-teachers-teaching-assistant-female | 0 |
+| Thu, 24 Dec 2026 09:49:52 GMT | kindergarten-teachers-teaching-assistant | 0 |
+| Thu, 24 Dec 2026 09:49:52 GMT | labor-accident-severity-rate | 0 |
+| Thu, 24 Dec 2026 09:49:52 GMT | labor-dispute-count | 0 |
+| Thu, 24 Dec 2026 09:49:52 GMT | labor-dispute-lost-working-days | 0 |
+| Thu, 24 Dec 2026 09:49:52 GMT | labor-dispute-participants-count | 0 |
+| Thu, 24 Dec 2026 09:49:52 GMT | labor-union-count | 0 |
+| Thu, 24 Dec 2026 09:49:52 GMT | labor-union-member-count | 0 |
+| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-enrolled-children-public | 0 |
+| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-enrollment-city-female | 0 |
+| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-enrollment-city-male | 0 |
+| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-teachers-female | 0 |
+| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-teachers-male | 0 |
+| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-teachers-school-nurse-female | 0 |
+| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-teachers-school-nurse | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
@@ -98,15 +52,15 @@
 | 0 | balanced-diet-rate-20plus | missing | 🟠手動是正候補 | - |
 | 0 | bamboo-shoot-production | missing | 🟠手動是正候補 | - |
 | 0 | bell-pepper-harvest-volume | missing | 🟠手動是正候補 | - |
+| 0 | bicycle-involved-traffic-accident-share | missing | 🟠手動是正候補 | - |
 | 0 | broccoli-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | burdock-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | cabbage-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | carrot-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | cauliflower-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | chestnut-harvest-volume | missing | 🟠手動是正候補 | - |
-| 0 | commute-60min-plus-main-household-ratio | missing | 🟠手動是正候補 | - |
-| 0 | consumer-price-regional-difference-index-food-51-cities-avg-100 | missing | 🟠手動是正候補 | - |
-| 0 | consumer-price-regional-difference-index-total-51-cities-avg-100 | missing | 🟠手動是正候補 | - |
+| 0 | child-asthma-rate-age-11 | missing | 🟠手動是正候補 | - |
+| 0 | child-atopic-dermatitis-rate-age-11 | missing | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、
