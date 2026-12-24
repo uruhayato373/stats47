@@ -1,15 +1,16 @@
 {
-  "generatedAt": "2026-12-24T15:51:00.399Z",
+  "generatedAt": "2026-12-24T16:02:17.577Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5733,
-    "needsRegen": 98,
+    "done": 5734,
+    "needsRegen": 97,
     "needsByReason": {
-      "missing": 98
+      "missing": 95,
+      "blocker": 2
     },
     "notEligible": 0,
     "notEligibleByCode": {},
@@ -52422,10 +52423,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:59:57 GMT",
+      "updatedAt": "2026-12-24T15:57:43.291Z"
     },
     {
       "rankingKey": "general-hospital-count-anal-surgery",
@@ -54895,8 +54900,10 @@
       "clicks": 0,
       "position": 0,
       "status": "needs-regen",
-      "reason": "missing",
-      "blockers": [],
+      "reason": "blocker",
+      "blockers": [
+        "paren-number"
+      ],
       "reviewTier": "gemini-auto"
     },
     {
@@ -79008,8 +79015,10 @@
       "clicks": 0,
       "position": 0,
       "status": "needs-regen",
-      "reason": "missing",
-      "blockers": [],
+      "reason": "blocker",
+      "blockers": [
+        "paren-number"
+      ],
       "reviewTier": "gemini-auto"
     },
     {
