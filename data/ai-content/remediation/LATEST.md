@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T08:13:50.070Z
+- 生成: 2026-12-24T08:24:54.134Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3808 件 (65.3% / impressions 計 198505)
-- ⏳ needs-regen: 1985 件 (impressions 計 44)
-  - 内訳: missing 1979 / stale-year 6
+- ✅ done: 3888 件 (66.7% / impressions 計 198505)
+- ⏳ needs-regen: 1905 件 (impressions 計 44)
+  - 内訳: missing 1899 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **24.6 件/日** (2026-07-30 からの平均)
-- 残り 1985 件 → **完了見込み 約 81 日**
+- 消化ペース: **25.1 件/日** (2026-07-30 からの平均)
+- 残り 1905 件 → **完了見込み 約 76 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 08:11:33 GMT | establishments-non-agriculture-excl-public | 0 |
-| Thu, 24 Dec 2026 08:11:33 GMT | establishments-non-agriculture | 0 |
-| Thu, 24 Dec 2026 08:11:33 GMT | establishments-other-services | 0 |
-| Thu, 24 Dec 2026 08:11:33 GMT | establishments-personal-services-entertainment | 0 |
-| Thu, 24 Dec 2026 08:11:33 GMT | establishments-prefecture-economic-census-basic | 0 |
-| Thu, 24 Dec 2026 08:11:33 GMT | establishments-prefecture-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:11:33 GMT | establishments-private-company-establishments-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:11:32 GMT | establishments-excl-public | 0 |
-| Thu, 24 Dec 2026 08:11:32 GMT | establishments-national-economic-census-basic | 0 |
-| Thu, 24 Dec 2026 08:11:32 GMT | establishments-national-local-government-economic-census-basic | 0 |
-| Thu, 24 Dec 2026 08:11:31 GMT | enrolled-students-junior-college-technical-college | 0 |
-| Thu, 24 Dec 2026 08:11:31 GMT | establishments-local-government-economic-census-basic | 0 |
-| Thu, 24 Dec 2026 08:11:31 GMT | establishments-municipal-economic-census-basic | 0 |
-| Thu, 24 Dec 2026 08:11:31 GMT | establishments-municipal-establishment-enterprise-census | 0 |
-| Thu, 24 Dec 2026 08:11:31 GMT | establishments-national-establishment-enterprise-census | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-household-public-rented | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-owner-occupied-dwelling | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-corporation-rented | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-elderly-couple-households | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-elderly-single-households | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-general-households-in-dwellings | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | fixed-asset-tax-prefectural | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | flood-damage-buildings-below-floor-level-count | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-company-housing | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-corporation-rented | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-general-households-in-dwellings | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-main-households | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-mother-child-households | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-owner-occupied | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-private-rented | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
