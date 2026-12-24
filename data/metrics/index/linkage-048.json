@@ -1684,7 +1684,7 @@
     },
     {
       "metricKey": "rice-crop-yield-index",
-      "pageId": null,
+      "pageId": "ranking:rice-crop-yield-index",
       "title": "水稲の作況単収指数",
       "sources": [],
       "recipe": {
@@ -2348,7 +2348,7 @@
     },
     {
       "metricKey": "rice-staple-food-planted-area",
-      "pageId": null,
+      "pageId": "ranking:rice-staple-food-planted-area",
       "title": "主食用米の作付面積",
       "sources": [],
       "recipe": {
