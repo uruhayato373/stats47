@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T12:51:09.194Z
+- 生成: 2026-12-24T12:57:11.723Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5633 件 (96.6% / impressions 計 198505)
-- ⏳ needs-regen: 198 件 (impressions 計 44)
-  - 内訳: missing 196 / stale-year 2
+- ✅ done: 5671 件 (97.3% / impressions 計 198505)
+- ⏳ needs-regen: 160 件 (impressions 計 44)
+  - 内訳: missing 158 / stale-year 2
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **37.0 件/日** (2026-07-30 からの平均)
-- 残り 198 件 → **完了見込み 約 6 日**
+- 消化ペース: **37.2 件/日** (2026-07-30 からの平均)
+- 残り 160 件 → **完了見込み 約 5 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 12:49:14 GMT | volunteer-participation-rate-health | 0 |
-| Thu, 24 Dec 2026 12:49:14 GMT | volunteer-participation-rate-international | 0 |
-| Thu, 24 Dec 2026 12:49:14 GMT | volunteer-participation-rate-other | 0 |
-| Thu, 24 Dec 2026 12:49:14 GMT | volunteer-participation-rate-safety | 0 |
-| Thu, 24 Dec 2026 12:49:14 GMT | waste-related-test-count | 0 |
-| Thu, 24 Dec 2026 12:49:14 GMT | water-heater-ownership-all-households | 0 |
-| Thu, 24 Dec 2026 12:49:14 GMT | water-quality-test-count | 0 |
-| Thu, 24 Dec 2026 12:49:14 GMT | welfare-commissioner-consultation-count | 0 |
-| Thu, 24 Dec 2026 12:49:13 GMT | voluntary-auto-insurance-claims-paid-amount | 0 |
-| Thu, 24 Dec 2026 12:49:13 GMT | voluntary-auto-insurance-contract-vehicles | 0 |
-| Thu, 24 Dec 2026 12:49:13 GMT | voluntary-auto-insurance-penetration-passenger-injury | 0 |
-| Thu, 24 Dec 2026 12:49:13 GMT | voluntary-auto-insurance-premiums | 0 |
-| Thu, 24 Dec 2026 12:49:13 GMT | volunteer-activity-annual-participation-rate-10plus-male | 0 |
-| Thu, 24 Dec 2026 12:49:13 GMT | volunteer-fire-corps-branch-count | 0 |
-| Thu, 24 Dec 2026 12:49:13 GMT | volunteer-fire-corps-count | 0 |
+| Thu, 24 Dec 2026 12:54:54 GMT | widowed-population-male-age-70-74 | 0 |
+| Thu, 24 Dec 2026 12:54:54 GMT | widowed-population-male-age-75-79 | 0 |
+| Thu, 24 Dec 2026 12:54:54 GMT | widowed-population-male-age-80-84 | 0 |
+| Thu, 24 Dec 2026 12:54:54 GMT | widowed-population-male-age-85plus | 0 |
+| Thu, 24 Dec 2026 12:54:54 GMT | within-prefecture-job-placements-general-annual-total | 0 |
+| Thu, 24 Dec 2026 12:54:54 GMT | women-class-lecture-count | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-60plus | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-65-69 | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-70-74 | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-75-79 | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-80-84 | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-85plus | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-male-age-30-34 | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-male-age-35-39 | 0 |
+| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-male-age-40-44 | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

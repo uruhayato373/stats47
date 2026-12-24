@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T12:51:09.194Z",
+  "generatedAt": "2026-12-24T12:57:11.723Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5633,
-    "needsRegen": 198,
+    "done": 5671,
+    "needsRegen": 160,
     "needsByReason": {
-      "missing": 196,
+      "missing": 158,
       "stale-year": 2
     },
     "notEligible": 0,
@@ -80546,10 +80546,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:51 GMT",
+      "updatedAt": "2026-12-24T12:47:16.765Z"
     },
     {
       "rankingKey": "welfare-expenditure-ratio-pref-finance",
@@ -80580,10 +80584,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:51 GMT",
+      "updatedAt": "2026-12-24T12:47:30.882Z"
     },
     {
       "rankingKey": "welfare-office-public-assistance-applications-per-1000-households",
@@ -80602,20 +80608,31 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:51 GMT",
+      "updatedAt": "2026-12-24T12:47:16.169Z"
     },
     {
       "rankingKey": "welfare-pension-recipient-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:51 GMT",
+      "updatedAt": "2026-12-24T12:47:14.727Z"
     },
     {
       "rankingKey": "wheat-harvest-volume",
@@ -80632,100 +80649,136 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:51 GMT",
+      "updatedAt": "2026-12-24T12:47:16.241Z"
     },
     {
       "rankingKey": "wholesale-inventory-value",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:51 GMT",
+      "updatedAt": "2026-12-24T12:47:16.760Z"
     },
     {
       "rankingKey": "wholesale-private-employees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:51 GMT",
+      "updatedAt": "2026-12-24T12:47:51.358Z"
     },
     {
       "rankingKey": "wholesale-retail-private-employees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:51 GMT",
+      "updatedAt": "2026-12-24T12:47:51.765Z"
     },
     {
       "rankingKey": "widowed-population-female-age-25-29",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:52 GMT",
+      "updatedAt": "2026-12-24T12:47:51.818Z"
     },
     {
       "rankingKey": "widowed-population-female-age-30-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:52 GMT",
+      "updatedAt": "2026-12-24T12:47:50.951Z"
     },
     {
       "rankingKey": "widowed-population-female-age-35-39",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:52 GMT",
+      "updatedAt": "2026-12-24T12:47:50.475Z"
     },
     {
       "rankingKey": "widowed-population-female-age-40-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:52 GMT",
+      "updatedAt": "2026-12-24T12:47:50.948Z"
     },
     {
       "rankingKey": "widowed-population-female-age-45-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:52 GMT",
+      "updatedAt": "2026-12-24T12:48:13.768Z"
     },
     {
       "rankingKey": "widowed-population-female-age-50-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:52 GMT",
+      "updatedAt": "2026-12-24T12:48:12.488Z"
     },
     {
       "rankingKey": "widowed-population-female-age-55-59",
@@ -80742,80 +80795,119 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:52 GMT",
+      "updatedAt": "2026-12-24T12:48:13.196Z"
     },
     {
       "rankingKey": "widowed-population-female-age-60plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:48:11.035Z"
     },
     {
       "rankingKey": "widowed-population-female-age-65-69",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:48:13.309Z"
     },
     {
       "rankingKey": "widowed-population-female-age-70-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:49:10.601Z"
     },
     {
       "rankingKey": "widowed-population-female-age-75-79",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:49:09.731Z"
     },
     {
       "rankingKey": "widowed-population-female-age-80-84",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:49:10.723Z"
     },
     {
       "rankingKey": "widowed-population-female-age-85plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:49:09.962Z"
     },
     {
       "rankingKey": "widowed-population-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:52 GMT",
+      "updatedAt": "2026-12-24T12:49:09.465Z"
     },
     {
       "rankingKey": "widowed-population-male-age-25-29",
@@ -80832,160 +80924,229 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:10.546Z"
     },
     {
       "rankingKey": "widowed-population-male-age-35-39",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:10.322Z"
     },
     {
       "rankingKey": "widowed-population-male-age-40-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:10.044Z"
     },
     {
       "rankingKey": "widowed-population-male-age-45-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:08.558Z"
     },
     {
       "rankingKey": "widowed-population-male-age-50-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:12.765Z"
     },
     {
       "rankingKey": "widowed-population-male-age-55-59",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:10.534Z"
     },
     {
       "rankingKey": "widowed-population-male-age-60-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:48.885Z"
     },
     {
       "rankingKey": "widowed-population-male-age-60plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:34.055Z"
     },
     {
       "rankingKey": "widowed-population-male-age-65-69",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:50:35.377Z"
     },
     {
       "rankingKey": "widowed-population-male-age-70-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:54 GMT",
+      "updatedAt": "2026-12-24T12:50:35.462Z"
     },
     {
       "rankingKey": "widowed-population-male-age-75-79",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:54 GMT",
+      "updatedAt": "2026-12-24T12:50:34.476Z"
     },
     {
       "rankingKey": "widowed-population-male-age-80-84",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:54 GMT",
+      "updatedAt": "2026-12-24T12:50:34.716Z"
     },
     {
       "rankingKey": "widowed-population-male-age-85plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:54 GMT",
+      "updatedAt": "2026-12-24T12:51:07.665Z"
     },
     {
       "rankingKey": "widowed-population-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:54:53 GMT",
+      "updatedAt": "2026-12-24T12:51:07.815Z"
     },
     {
       "rankingKey": "within-prefecture-job-placements-general-annual-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:54 GMT",
+      "updatedAt": "2026-12-24T12:51:09.101Z"
     },
     {
       "rankingKey": "women-class-lecture-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:54:54 GMT",
+      "updatedAt": "2026-12-24T12:51:08.841Z"
     },
     {
       "rankingKey": "women-education-facility-count",
