@@ -1,52 +1,46 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T13:02:06.682Z
+- 生成: 2026-12-24T13:13:35.656Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5691 件 (97.6% / impressions 計 198505)
-- ⏳ needs-regen: 140 件 (impressions 計 44)
-  - 内訳: missing 139 / stale-year 1
+- ✅ done: 5729 件 (98.3% / impressions 計 198549)
+- ⏳ needs-regen: 102 件 (impressions 計 0)
+  - 内訳: missing 102
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **37.4 件/日** (2026-07-30 からの平均)
-- 残り 140 件 → **完了見込み 約 4 日**
+- 消化ペース: **37.6 件/日** (2026-07-30 からの平均)
+- 残り 102 件 → **完了見込み 約 3 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 13:00:00 GMT | young-population-ratio-male | 0 |
-| Thu, 24 Dec 2026 12:59:59 GMT | youth-class-lecture-count | 0 |
-| Thu, 24 Dec 2026 12:59:59 GMT | youth-education-facility-count | 0 |
-| Thu, 24 Dec 2026 12:59:59 GMT | zoo-botanical-park-count | 0 |
-| Thu, 24 Dec 2026 12:59:58 GMT | work-suspension-seekers | 0 |
-| Thu, 24 Dec 2026 12:59:58 GMT | workers-compensation-insurance-benefit-amount | 0 |
-| Thu, 24 Dec 2026 12:59:58 GMT | workers-compensation-insurance-benefit-case-count | 0 |
-| Thu, 24 Dec 2026 12:59:58 GMT | workers-compensation-insurance-covered-workers | 0 |
-| Thu, 24 Dec 2026 12:59:58 GMT | workers-compensation-insurance-covered-workplace-count | 0 |
-| Thu, 24 Dec 2026 12:59:58 GMT | workers-general-per-10-persons | 0 |
-| Thu, 24 Dec 2026 12:59:58 GMT | young-population-index | 0 |
-| Thu, 24 Dec 2026 12:59:58 GMT | young-population-ratio-female | 0 |
-| Thu, 24 Dec 2026 12:59:57 GMT | work-avg-time-male | 0 |
-| Thu, 24 Dec 2026 12:59:56 GMT | women-education-facility-count | 0 |
-| Thu, 24 Dec 2026 12:59:56 GMT | women-protection-facility-count-basic | 0 |
+| Thu, 24 Dec 2026 13:11:18 GMT | single-father-households-2-children | 2 |
+| Thu, 24 Dec 2026 13:11:18 GMT | three-wheeled-light-vehicle-count | 2 |
+| Thu, 24 Dec 2026 13:11:18 GMT | primary-activity-avg-time-female-nonworking | 0 |
+| Thu, 24 Dec 2026 13:11:18 GMT | public-elementary-school-gymnasium-count | 0 |
+| Thu, 24 Dec 2026 13:11:18 GMT | seamen-insurance-sickness-benefit-case-count-treatment-insured | 0 |
+| Thu, 24 Dec 2026 13:11:18 GMT | specialty-supermarkets | 0 |
+| Thu, 24 Dec 2026 13:11:17 GMT | population-aged-14-19 | 18 |
+| Thu, 24 Dec 2026 13:11:17 GMT | population-aged-14-19-male | 8 |
+| Thu, 24 Dec 2026 13:11:17 GMT | population-not-working-or-studying | 8 |
+| Thu, 24 Dec 2026 13:11:17 GMT | golf-driving-range-count-public | 0 |
+| Thu, 24 Dec 2026 13:11:17 GMT | insurance-premiums-worker-households | 0 |
+| Thu, 24 Dec 2026 13:11:17 GMT | main-households-with-employee-head-commute-90min-plus | 0 |
+| Thu, 24 Dec 2026 13:11:17 GMT | nurse-count-medical-facilities | 0 |
+| Thu, 24 Dec 2026 13:11:17 GMT | patient-survey-outpatients-heart-disease-patient-residence | 0 |
+| Thu, 24 Dec 2026 13:11:16 GMT | food-expenditure-ratio-multi-person-households | 6 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
 | impressions | key | reason | review | blockers |
 |---|---|---|---|---|
-| 18 | population-aged-14-19 | missing | 🟠手動是正候補 | - |
-| 8 | population-aged-14-19-male | missing | 🟠手動是正候補 | - |
-| 8 | population-not-working-or-studying | missing | 🟠手動是正候補 | - |
-| 6 | food-expenditure-ratio-multi-person-households | stale-year | 🟠手動是正候補 | - |
-| 2 | single-father-households-2-children | missing | 🟠手動是正候補 | - |
-| 2 | three-wheeled-light-vehicle-count | missing | 🟠手動是正候補 | - |
 | 0 | apple-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | asparagus-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | balanced-diet-rate-20plus | missing | 🟠手動是正候補 | - |
@@ -61,6 +55,12 @@
 | 0 | chestnut-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | child-asthma-rate-age-11 | missing | 🟠手動是正候補 | - |
 | 0 | child-atopic-dermatitis-rate-age-11 | missing | 🟠手動是正候補 | - |
+| 0 | child-decayed-teeth-count-age-12 | missing | 🟠手動是正候補 | - |
+| 0 | child-dental-caries-rate-age-11 | missing | 🟠手動是正候補 | - |
+| 0 | child-dental-caries-rate-age-14 | missing | 🟠手動是正候補 | - |
+| 0 | child-obesity-rate-age-11 | missing | 🟠手動是正候補 | - |
+| 0 | child-obesity-rate-age-14 | missing | 🟠手動是正候補 | - |
+| 0 | child-poor-eyesight-rate-age-11 | missing | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、
