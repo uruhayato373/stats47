@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T14:43:14.514Z
+- 生成: 2026-12-24T14:48:54.680Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 14:41:14 GMT | securities-balance | 2 |
-| Thu, 24 Dec 2026 14:41:14 GMT | specialized-school-students-per-1000 | 2 |
-| Thu, 24 Dec 2026 14:41:14 GMT | tertiary-activity-avg-time-unemployed-male | 2 |
-| Thu, 24 Dec 2026 14:41:14 GMT | travel-leisure-annual-participation-rate-15plus | 2 |
-| Thu, 24 Dec 2026 14:41:14 GMT | vocational-training-expenses-prefecture | 2 |
-| Thu, 24 Dec 2026 14:41:14 GMT | voter-turnout-house-single | 2 |
-| Thu, 24 Dec 2026 14:41:14 GMT | work-avg-time-employed-female | 2 |
-| Thu, 24 Dec 2026 14:41:14 GMT | youth-class-lecture-count-per-million | 2 |
-| Thu, 24 Dec 2026 14:41:13 GMT | foreign-resident-count-china-per-100k | 2 |
-| Thu, 24 Dec 2026 14:41:13 GMT | health-checkup-exercise-habit-rate | 2 |
-| Thu, 24 Dec 2026 14:41:13 GMT | household-survey-education-expenditure | 2 |
-| Thu, 24 Dec 2026 14:41:13 GMT | household-survey-healthcare-expenditure | 2 |
-| Thu, 24 Dec 2026 14:41:13 GMT | housing-expenses-prefecture | 2 |
-| Thu, 24 Dec 2026 14:41:13 GMT | municipal-road-paving-rate | 2 |
-| Thu, 24 Dec 2026 14:41:13 GMT | new-housing-construction-ratio | 2 |
+| Thu, 24 Dec 2026 14:47:01 GMT | overseas-travel-annual-participation-rate-15plus | 1 |
+| Thu, 24 Dec 2026 14:47:01 GMT | public-health-expenses-prefecture | 1 |
+| Thu, 24 Dec 2026 14:47:01 GMT | public-junior-high-school-consumption-expenditure | 1 |
+| Thu, 24 Dec 2026 14:47:01 GMT | residential-land-price-change-rate | 1 |
+| Thu, 24 Dec 2026 14:47:01 GMT | smartphone-usage-time-by-age | 1 |
+| Thu, 24 Dec 2026 14:47:01 GMT | social-education-expenses-prefecture | 1 |
+| Thu, 24 Dec 2026 14:47:01 GMT | standard-price-change-rate-residential | 1 |
+| Thu, 24 Dec 2026 14:47:01 GMT | tatami-per-dwelling-rented | 1 |
+| Thu, 24 Dec 2026 14:47:01 GMT | total-public-enterprise-investment | 1 |
+| Thu, 24 Dec 2026 14:47:00 GMT | new-graduate-scheduled-salary-university-female | 1 |
+| Thu, 24 Dec 2026 14:47:00 GMT | number-of-establishments-agriculture-forestry-fisheries | 1 |
+| Thu, 24 Dec 2026 14:47:00 GMT | number-of-establishments-fisheries | 1 |
+| Thu, 24 Dec 2026 14:47:00 GMT | number-of-establishments-real-estate-leasing | 1 |
+| Thu, 24 Dec 2026 14:47:00 GMT | other-allowance-consumption-expenditure | 1 |
+| Thu, 24 Dec 2026 14:47:00 GMT | other-misc-expense-consumption-expenditure | 1 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
