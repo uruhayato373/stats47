@@ -53,6 +53,13 @@ export function buildIndicatorFacts(input: RankingContentInput): string {
   }
   // 割合どうしの差は「%」でなく「ポイント」で書く
   lines.push(`- 1位と最下位の差: ${shown(input.max - input.min).replace(/[%％]$/, "ポイント")}`);
+  // 構成比は計算を禁じているので渡す。渡さないと「割合は本データだけでは示せません」と断りを書いた (2026-12-24)
+  const values = input.allPrefectures.map((r) => r.value);
+  const total = values.reduce((sum, v) => sum + v, 0);
+  if (values.length > 5 && input.min >= 0 && total > 0 && !/[%％]|当たり|あたり|平均|指数/.test(`${input.unit}${input.rankingName}${input.scope ?? ""}`)) {
+    const top5 = [...values].sort((a, b) => b - a).slice(0, 5).reduce((sum, v) => sum + v, 0);
+    lines.push(`- 値の大きい5都道府県の合計が全体に占める割合: 約${((top5 / total) * 100).toFixed(1)}%（件数・人数・総額のように、足して意味がある指標でだけ使う）`);
+  }
   const regions = buildRegionAverageText(input.allPrefectures, input.average);
   if (regions) {
     const label = input.averageLabel ?? `${input.totalCount}都道府県の単純平均`;
@@ -250,6 +257,7 @@ ${regionMapText}${regionRankSection}
 - 最初の項目で、この指標が何を数えた値かを1文で書く（限定と定義から書き、データに無い説明は足さない）
 - 数が大きいことを良い・悪いと読ませない。比率の指標は、高いことが何を表すかを定義の範囲で書く
 - 「提供データ」「計算済みの値」「指標の限定」など、この指示の中の言葉を本文に書かない
+- 「本データだけでは示せません」「割合は分かりません」のような、書けないことの断りを書かない
 - 上位5都道府県の割合は、値を示せるときだけ書く。「大きな割合を占める」とだけ書かない
 - 一度読んで意味が通る文だけを書く。同じ文の中で主語と述語が食い違う文や、「平均には届いていないが最下位」のように前後がつながらない対比は書かない
 

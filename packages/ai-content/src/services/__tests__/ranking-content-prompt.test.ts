@@ -167,6 +167,14 @@ describe("限定・定義・計算済みの値を渡す", () => {
     expect(buildIndicatorFacts({ ...input, min: 0 })).not.toContain("倍");
   });
 
+  it("上位5都道府県の割合は総数の指標だけに計算して渡し、割合や1人当たりの指標には渡さない", () => {
+    const allPrefectures = [40, 20, 10, 10, 10, 10].map((value, i) => ({ rank: i + 1, areaName: `県${i}`, value }));
+    const count = { ...input, rankingName: "病院数", unit: "施設", allPrefectures, min: 10, max: 40 };
+    expect(buildIndicatorFacts(count)).toContain("全体に占める割合: 約90.0%");
+    expect(buildIndicatorFacts({ ...count, unit: "％" })).not.toContain("全体に占める割合");
+    expect(buildIndicatorFacts({ ...count, rankingName: "1人当たり医療費" })).not.toContain("全体に占める割合");
+  });
+
   it("割合の差はポイントで書く", () => {
     expect(buildIndicatorFacts({ ...input, unit: "％", max: 75.2, min: 0.4 })).toContain("差: 74.8ポイント");
   });
