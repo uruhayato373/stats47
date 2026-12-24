@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T06:47:26.200Z
+- 生成: 2026-12-24T06:52:27.728Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3189 件 (54.7% / impressions 計 198505)
-- ⏳ needs-regen: 2604 件 (impressions 計 44)
-  - 内訳: missing 2597 / stale-year 7
+- ✅ done: 3229 件 (55.4% / impressions 計 198505)
+- ⏳ needs-regen: 2564 件 (impressions 計 44)
+  - 内訳: missing 2557 / stale-year 7
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **20.4 件/日** (2026-07-30 からの平均)
-- 残り 2604 件 → **完了見込み 約 128 日**
+- 消化ペース: **20.6 件/日** (2026-07-30 からの平均)
+- 残り 2564 件 → **完了見込み 約 125 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 06:45:07 GMT | cable-television-subscribing-households | 0 |
-| Thu, 24 Dec 2026 06:45:06 GMT | campground-count-private | 0 |
-| Thu, 24 Dec 2026 06:45:06 GMT | car-ownership-multi-person-households | 0 |
-| Thu, 24 Dec 2026 06:45:06 GMT | care-home-yogo-residents | 0 |
-| Thu, 24 Dec 2026 06:45:06 GMT | care-home-yogo-staff | 0 |
-| Thu, 24 Dec 2026 06:45:06 GMT | carryover-municipal | 0 |
-| Thu, 24 Dec 2026 06:45:06 GMT | cemetery-park-count | 0 |
-| Thu, 24 Dec 2026 06:45:06 GMT | certified-child-center-count-integrated | 0 |
-| Thu, 24 Dec 2026 06:45:05 GMT | building-fire-damage-amount | 0 |
-| Thu, 24 Dec 2026 06:45:05 GMT | bullying-recognized-cases | 0 |
-| Thu, 24 Dec 2026 06:45:05 GMT | bullying-resolved-cases | 0 |
-| Thu, 24 Dec 2026 06:45:05 GMT | bus-passenger-transport-persons-commercial | 0 |
-| Thu, 24 Dec 2026 06:45:05 GMT | business-sideline-income-annual-income | 0 |
-| Thu, 24 Dec 2026 06:45:05 GMT | business-sideline-income-excl-agri-worker-households | 0 |
-| Thu, 24 Dec 2026 06:45:05 GMT | business-sideline-income-incl-agri-worker-households | 0 |
+| Thu, 24 Dec 2026 06:50:31 GMT | clerical-workers-upto2005 | 0 |
+| Thu, 24 Dec 2026 06:50:31 GMT | clinical-laboratory-test-count | 0 |
+| Thu, 24 Dec 2026 06:50:31 GMT | clothing-footwear-expenditure-all-households | 0 |
+| Thu, 24 Dec 2026 06:50:31 GMT | clothing-footwear-expenditure-multi-person-households-national-survey | 0 |
+| Thu, 24 Dec 2026 06:50:31 GMT | clothing-footwear-expenditure-worker-households-kakei | 0 |
+| Thu, 24 Dec 2026 06:50:31 GMT | clothing-footwear-expenditure-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | childrens-hall-count | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | childrens-playground-count | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | christian-believers-count | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | city-and-ward-count | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | city-gas-meters | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | civil-case-count | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | clerical-worker-rate | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | clerical-workers-from2010 | 0 |
+| Thu, 24 Dec 2026 06:50:30 GMT | clothing-footwear-expenditure-multi-person-households-kakei | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
@@ -103,10 +103,10 @@
 | 0 | cabbage-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | carrot-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | cauliflower-harvest-volume | missing | 🟠手動是正候補 | - |
-| 0 | certified-child-center-count-kindergarten-type | missing | 🟠手動是正候補 | - |
-| 0 | certified-child-center-count-local-discretion-type | missing | 🟠手動是正候補 | - |
-| 0 | certified-child-center-count-nursery-type | missing | 🟠手動是正候補 | - |
-| 0 | certified-child-center-count-total | missing | 🟠手動是正候補 | - |
+| 0 | chestnut-harvest-volume | missing | 🟠手動是正候補 | - |
+| 0 | cohabiting-household-members | missing | 🟠手動是正候補 | - |
+| 0 | collected-amount | missing | 🟠手動是正候補 | - |
+| 0 | colorectal-cancer-screening-rate-40plus | missing | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、
