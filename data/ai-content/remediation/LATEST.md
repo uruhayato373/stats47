@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T12:20:36.562Z
+- 生成: 2026-12-24T12:25:50.820Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5396 件 (92.5% / impressions 計 198505)
-- ⏳ needs-regen: 435 件 (impressions 計 44)
-  - 内訳: missing 432 / stale-year 3
+- ✅ done: 5435 件 (93.2% / impressions 計 198505)
+- ⏳ needs-regen: 396 件 (impressions 計 44)
+  - 内訳: missing 393 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **35.4 件/日** (2026-07-30 からの平均)
-- 残り 435 件 → **完了見込み 約 13 日**
+- 消化ペース: **35.6 件/日** (2026-07-30 からの平均)
+- 残り 396 件 → **完了見込み 約 12 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 12:18:39 GMT | sleep-avg-time-female-employed | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | sleep-under-6hours-rate-12plus | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | small-scale-nursery-count | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | smartphone-ownership-two-or-more-person-households | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | smoking-cessation-outpatient-hospital-count | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | smoking-rate-20plus | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | social-education-staff-full-time | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | social-education-staff | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | social-education-supervisors-full-time | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | social-education-supervisors | 0 |
-| Thu, 24 Dec 2026 12:18:39 GMT | social-sports-staff-full-time | 0 |
-| Thu, 24 Dec 2026 12:18:38 GMT | single-mother-households-not-in-labor-force | 0 |
-| Thu, 24 Dec 2026 12:18:38 GMT | single-mother-households-unemployed | 0 |
-| Thu, 24 Dec 2026 12:18:38 GMT | site-area-per-dwelling-detached-owner-occupied | 0 |
-| Thu, 24 Dec 2026 12:18:38 GMT | site-area-per-dwelling-detached | 0 |
+| Thu, 24 Dec 2026 12:23:42 GMT | sports-annual-participation-rate-10plus-female | 0 |
+| Thu, 24 Dec 2026 12:23:42 GMT | sports-annual-participation-rate-10plus-male | 0 |
+| Thu, 24 Dec 2026 12:23:42 GMT | sports-avg-time-female-nonworking | 0 |
+| Thu, 24 Dec 2026 12:23:42 GMT | sports-avg-time-male-employed | 0 |
+| Thu, 24 Dec 2026 12:23:42 GMT | sports-avg-time-male-nonworking | 0 |
+| Thu, 24 Dec 2026 12:23:42 GMT | sports-avg-time-male | 0 |
+| Thu, 24 Dec 2026 12:23:42 GMT | sports-park-area | 0 |
+| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-education-cost-per-student | 0 |
+| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-students-high-school-division-public | 0 |
+| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-students-junior-high-division-public | 0 |
+| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-students-kindergarten-division-public | 0 |
+| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-students-public | 0 |
+| Thu, 24 Dec 2026 12:23:41 GMT | special-needs-school-teachers-public | 0 |
+| Thu, 24 Dec 2026 12:23:41 GMT | special-nursing-home-residents | 0 |
+| Thu, 24 Dec 2026 12:23:41 GMT | special-nursing-home-staff | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

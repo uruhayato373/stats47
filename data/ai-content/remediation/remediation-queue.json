@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T12:20:36.562Z",
+  "generatedAt": "2026-12-24T12:25:50.820Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5396,
-    "needsRegen": 435,
+    "done": 5435,
+    "needsRegen": 396,
     "needsByReason": {
-      "missing": 432,
+      "missing": 393,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -76278,10 +76278,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:38 GMT",
+      "updatedAt": "2026-12-24T12:16:50.451Z"
     },
     {
       "rankingKey": "social-welfare-expenses-prefecture",
@@ -76300,90 +76304,131 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:39 GMT",
+      "updatedAt": "2026-12-24T12:17:04.380Z"
     },
     {
       "rankingKey": "social-welfare-facility-staff-count-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:38 GMT",
+      "updatedAt": "2026-12-24T12:16:50.550Z"
     },
     {
       "rankingKey": "socializing-avg-time-female-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:38 GMT",
+      "updatedAt": "2026-12-24T12:16:50.403Z"
     },
     {
       "rankingKey": "socializing-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:23:38 GMT",
+      "updatedAt": "2026-12-24T12:17:06.013Z"
     },
     {
       "rankingKey": "socializing-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:38 GMT",
+      "updatedAt": "2026-12-24T12:16:50.925Z"
     },
     {
       "rankingKey": "socializing-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:38 GMT",
+      "updatedAt": "2026-12-24T12:17:28.247Z"
     },
     {
       "rankingKey": "socializing-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:17:29.003Z"
     },
     {
       "rankingKey": "socializing-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:38 GMT",
+      "updatedAt": "2026-12-24T12:17:27.848Z"
     },
     {
       "rankingKey": "solar-power-system-ownership-multi-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:39 GMT",
+      "updatedAt": "2026-12-24T12:17:27.881Z"
     },
     {
       "rankingKey": "soybean-harvest-volume",
@@ -76400,10 +76445,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:39 GMT",
+      "updatedAt": "2026-12-24T12:17:28.707Z"
     },
     {
       "rankingKey": "special-law-criminal-arrest-count-per-population",
@@ -76434,210 +76484,301 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:39 GMT",
+      "updatedAt": "2026-12-24T12:17:59.548Z"
     },
     {
       "rankingKey": "special-needs-school-classes-elementary-division-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:23:39 GMT",
+      "updatedAt": "2026-12-24T12:18:20.167Z"
     },
     {
       "rankingKey": "special-needs-school-classes-high-school-division-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:18:18.961Z"
     },
     {
       "rankingKey": "special-needs-school-classes-junior-high-division-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:39 GMT",
+      "updatedAt": "2026-12-24T12:18:20.589Z"
     },
     {
       "rankingKey": "special-needs-school-classes-kindergarten-division-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:39 GMT",
+      "updatedAt": "2026-12-24T12:18:18.206Z"
     },
     {
       "rankingKey": "special-needs-school-classes-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:18:17.804Z"
     },
     {
       "rankingKey": "special-needs-school-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:18:31.029Z"
     },
     {
       "rankingKey": "special-needs-school-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:19:06.248Z"
     },
     {
       "rankingKey": "special-needs-school-education-cost-per-student",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:18:51.852Z"
     },
     {
       "rankingKey": "special-needs-school-expense-municipal",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:18:50.055Z"
     },
     {
       "rankingKey": "special-needs-school-high-school-division-graduates-advancing-to-junior-college",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:18:50.895Z"
     },
     {
       "rankingKey": "special-needs-school-high-school-division-graduates-advancing-to-university",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:18:51.871Z"
     },
     {
       "rankingKey": "special-needs-school-students-elementary-division-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:23:40 GMT",
+      "updatedAt": "2026-12-24T12:18:51.532Z"
     },
     {
       "rankingKey": "special-needs-school-students-high-school-division-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:19:28.086Z"
     },
     {
       "rankingKey": "special-needs-school-students-junior-high-division-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:19:27.480Z"
     },
     {
       "rankingKey": "special-needs-school-students-kindergarten-division-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:19:26.593Z"
     },
     {
       "rankingKey": "special-needs-school-students-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:19:27.088Z"
     },
     {
       "rankingKey": "special-needs-school-teachers-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:19:26.730Z"
     },
     {
       "rankingKey": "special-nursing-home-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:19:37.324Z"
     },
     {
       "rankingKey": "special-nursing-home-staff",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:20:09.101Z"
     },
     {
       "rankingKey": "special-park-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:41 GMT",
+      "updatedAt": "2026-12-24T12:19:55.225Z"
     },
     {
       "rankingKey": "special-support-school-expenses-prefecture",
@@ -76688,70 +76829,99 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:42 GMT",
+      "updatedAt": "2026-12-24T12:19:56.027Z"
     },
     {
       "rankingKey": "sports-annual-participation-rate-10plus-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:23:42 GMT",
+      "updatedAt": "2026-12-24T12:20:08.926Z"
     },
     {
       "rankingKey": "sports-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:42 GMT",
+      "updatedAt": "2026-12-24T12:19:57.510Z"
     },
     {
       "rankingKey": "sports-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:42 GMT",
+      "updatedAt": "2026-12-24T12:20:48.382Z"
     },
     {
       "rankingKey": "sports-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:42 GMT",
+      "updatedAt": "2026-12-24T12:20:47.853Z"
     },
     {
       "rankingKey": "sports-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:42 GMT",
+      "updatedAt": "2026-12-24T12:21:04.472Z"
     },
     {
       "rankingKey": "sports-park-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:23:42 GMT",
+      "updatedAt": "2026-12-24T12:20:47.639Z"
     },
     {
       "rankingKey": "sports-park-count-per-100km2",
