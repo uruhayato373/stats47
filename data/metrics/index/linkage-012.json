@@ -2,6 +2,236 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "elderly-on-public-assistance-per-1000-65plus",
+      "pageId": "ranking:elderly-on-public-assistance-per-1000-65plus",
+      "title": "生活保護被保護高齢者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010210",
+          "filters": {
+            "cdCat01": "#J0110902"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010210",
+          "cdCat01": "#J0110902"
+        },
+        "derived": false,
+        "configHash": "59b80693900ec8f0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:public-assistance",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:dual-income-household-ratio-vs-elderly-on-public-assistance",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:elderly-on-public-assistance-per-1000-65plus",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:public-assistance",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "public-assistance"
+      ]
+    },
+    {
       "metricKey": "elderly-population-ratio",
       "pageId": null,
       "title": "65歳以上人口割合",
@@ -8691,38 +8921,6 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-age-50-54",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-age-55-59",
-      "pageId": null,
-      "title": "就業者数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2109"
-        },
-        "derived": false,
-        "configHash": "03eec5ed9f8673b2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-age-55-59",
           "kind": "ranking"
         }
       ],

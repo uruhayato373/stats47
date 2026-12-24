@@ -2,6 +2,224 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "fit-fip-new-approved-installed-capacity",
+      "pageId": "ranking:fit-fip-new-approved-installed-capacity",
+      "title": "FIT・FIP再エネ導入設備容量（新規認定分）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://policies.env.go.jp/policy/roadmap/local_keikaku/kuiki/files/tool/karte/pdf/00.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "40c0277a5c1741d5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:regional-energy",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:fit-fip-new-approved-installed-capacity",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:regional-energy",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "regional-energy"
+      ]
+    },
+    {
       "metricKey": "fit-transition-installed-capacity",
       "pageId": "ranking:fit-transition-installed-capacity",
       "title": "再エネ導入設備容量（旧制度移行認定分）",
@@ -11705,224 +11923,6 @@
         },
         {
           "pageId": "ranking:forestry-hired-workers",
-          "kind": "ranking"
-        },
-        {
-          "pageId": "theme:forestry-timber",
-          "kind": "theme"
-        }
-      ],
-      "themes": [
-        "forestry-timber"
-      ]
-    },
-    {
-      "metricKey": "forestry-internal-workers",
-      "pageId": "ranking:forestry-internal-workers",
-      "title": "林業経営体の内部労働者数",
-      "sources": [],
-      "recipe": {
-        "kind": "external",
-        "derived": false,
-        "refetch": {
-          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040483808"
-        },
-        "fetcherKey": "manual",
-        "configHash": "d2766681d8315440"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "area-theme:01000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:02000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:03000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:04000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:05000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:06000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:07000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:08000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:09000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:10000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:11000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:12000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:13000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:14000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:15000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:16000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:17000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:18000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:19000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:20000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:21000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:22000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:23000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:24000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:25000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:26000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:27000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:28000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:29000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:30000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:31000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:32000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:33000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:34000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:35000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:36000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:37000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:38000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:39000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:40000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:41000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:42000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:43000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:44000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:45000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:46000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "area-theme:47000:forestry-timber",
-          "kind": "area-theme"
-        },
-        {
-          "pageId": "ranking:forestry-internal-workers",
           "kind": "ranking"
         },
         {

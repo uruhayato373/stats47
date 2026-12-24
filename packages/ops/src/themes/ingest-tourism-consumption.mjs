@@ -14,18 +14,19 @@ const { METRICS_REGISTRY } = require('../../../data-configs/src/registry.ts');
 const { buildRecipe } = require('../../../data-configs/src/recipe.ts');
 const { parseStatsValuesPayload } = require('../../../stats-r2/src/schemas.ts');
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../../..');
+// 2026-12-24: 観光庁がファイル番号を付け替えて旧 URL が 404 になった。新 URL の中身は SHA-256 が一致する。
 export const SOURCES = {
-  domestic: { filename: '002009172.xlsx', url: 'https://www.mlit.go.jp/kankocho/content/002009172.xlsx', sha256: 'ed66bb0902fd76b0fe96987a50a7d317f16e6d98a7447eb32e682dbfe733fdad' },
-  inbound: { filename: '001992606.xlsx', url: 'https://www.mlit.go.jp/kankocho/content/001992606.xlsx', sha256: '30fd4a32fad1eeeaaded068bfaa649fb82b0a27459c37b763fd7c555428e5260' },
-  domesticOverview: { filename: '001981854.pdf', url: 'https://www.mlit.go.jp/kankocho/content/001981854.pdf', sha256: '1f392526509d5c9595a79411663c3110ba411a0ecf1dce3dabdf82d6af69ec9a' },
-  inboundOverview: { filename: '001992584.pdf', url: 'https://www.mlit.go.jp/kankocho/content/001992584.pdf', sha256: '8175fa67d51abef77809ebfbed2685c93c6fa7820be7316a188d34a8a58f06ba' },
+  domestic: { filename: '002027511.xlsx', url: 'https://www.mlit.go.jp/kankocho/content/002027511.xlsx', sha256: 'ed66bb0902fd76b0fe96987a50a7d317f16e6d98a7447eb32e682dbfe733fdad' },
+  inbound: { filename: '002020056.xlsx', url: 'https://www.mlit.go.jp/kankocho/content/002020056.xlsx', sha256: '30fd4a32fad1eeeaaded068bfaa649fb82b0a27459c37b763fd7c555428e5260' },
+  domesticOverview: { filename: '002027458.pdf', url: 'https://www.mlit.go.jp/kankocho/content/002027458.pdf', sha256: '1f392526509d5c9595a79411663c3110ba411a0ecf1dce3dabdf82d6af69ec9a' },
+  inboundOverview: { filename: '002020046.pdf', url: 'https://www.mlit.go.jp/kankocho/content/002020046.pdf', sha256: '8175fa67d51abef77809ebfbed2685c93c6fa7820be7316a188d34a8a58f06ba' },
   domesticMethods: { filename: '001982651.pdf', url: 'https://www.mlit.go.jp/kankocho/content/001982651.pdf', sha256: 'e4310acaa176130d08a9900f9ea03b0df4c4d98178b45865545de8ee8b0253a4' },
-  inboundMethods: { filename: '001977799.pdf', url: 'https://www.mlit.go.jp/kankocho/content/001977799.pdf', sha256: '6d606bc40c1329be63004ab61f8efe2f10fe2b9b33a201b977e31f9d7377c3b9' },
-  inboundReport: { filename: '002003329.pdf', url: 'https://www.mlit.go.jp/kankocho/content/002003329.pdf', sha256: '874da709321209d440e91b88fafa0b7f8b1942bfb048eb9993ab8d2624071de0' },
+  inboundMethods: { filename: '002018884.pdf', url: 'https://www.mlit.go.jp/kankocho/content/002018884.pdf', sha256: '6d606bc40c1329be63004ab61f8efe2f10fe2b9b33a201b977e31f9d7377c3b9' },
+  inboundReport: { filename: '002020010.pdf', url: 'https://www.mlit.go.jp/kankocho/content/002020010.pdf', sha256: '874da709321209d440e91b88fafa0b7f8b1942bfb048eb9993ab8d2624071de0' },
 };
 export const FIELDS = [
-  { key: 'domestic-travel-consumption-by-destination', source: 'domestic', population: '日本人', nationalOverview: 267845, regionalSum: 195502.128, amountDecimals: 3, unitDecimals: 3, visitorDecimals: 3, priceColumn: 'F' },
-  { key: 'inbound-travel-consumption-by-destination', source: 'inbound', population: '訪日外国人', nationalOverview: 94549, nationalGeneralVisitors: 94110, regionalSum: 86419.07845932, amountDecimals: 8, unitDecimals: 4, visitorDecimals: 4, priceColumn: 'G' },
+  { key: 'domestic-travel-consumption-by-destination', source: 'domestic', population: '日本人', nationalOverview: 267845, regionalSum: 195502.128, amountDecimals: 3, unitDecimals: 3, visitorDecimals: 3, priceColumn: 'F', priceKey: 'domestic-travel-spending-per-visitor-by-destination' },
+  { key: 'inbound-travel-consumption-by-destination', source: 'inbound', population: '訪日外国人', nationalOverview: 94549, nationalGeneralVisitors: 94110, regionalSum: 86419.07845932, amountDecimals: 8, unitDecimals: 4, visitorDecimals: 4, priceColumn: 'G', priceKey: 'inbound-travel-spending-per-visitor-by-destination' },
 ];
 const sha = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const compact = (text) => String(text).normalize('NFKC').replace(/\s+/g, '');
@@ -72,6 +73,8 @@ export function extractTourismConsumption(workbooks, texts) {
     }
     assert.equal(compact(amounts.getCell('J5').value), '(単位:億円)');
     assert.equal(compact(normalizeCell(amounts.getCell('C6').value)), '旅行消費額注1');
+    assert.equal(compact(prices.getCell('J5').value), '(単位:万円/人)');
+    assert.equal(compact(visits.getCell(`${field.priceColumn}5`).value), '(単位:万円/人)');
     assert.ok(sheetText(amounts).includes('都道府県間交通費は含まれない'));
     assert.ok(sheetText(amounts).includes('訪問地収入分が含まれる'));
     if (field.source === 'domestic') assert.ok(sheetText(visits).includes('宿泊客および日帰り客が含まれる'));
@@ -116,7 +119,13 @@ export function extractTourismConsumption(workbooks, texts) {
     }
     return { metricKey: field.key, unit: '億円', rows, nationalComparison: { regionalSum, interprefectureTransport, publishedNational: field.nationalOverview, publishedNationalGeneralVisitors: field.nationalGeneralVisitors, nationalMinusRegionalSum: field.nationalOverview - regionalSum, equalityExpected: false, rationale: field.source === 'domestic' ? '県間交通費、旅行前後支出、旅行会社マージン等を県別に加算しないため全国総額と異なる。残差を特定費目として再配分しない。' : '県間交通費と訪問地不明支出等を県別に加算しない。県別は一般客、全国総額はクルーズ客も含む。残差を県へ再配分しない。' }, checks: { prefectures: 47, missing: 0, duplicates: 0, comparedFeeCells: 329, maxSubtotalError, visitorTimesPriceWithinRounding: true, maxMultiplicationError, officialPdfMatchedRows: field.source === 'inbound' ? 47 : 0 } };
   });
-  return { year: '2025', yearName: '2025年（暦年）', outputs };
+  // 単価は 表1-2 の C 列。上の行の検査で 表1-1 の単価との一致と「訪問者数×単価=消費額」を確かめている。
+  const unitPriceOutputs = FIELDS.map((field, index) => ({
+    metricKey: field.priceKey,
+    unit: '万円',
+    rows: outputs[index].rows.map((row) => ({ ...row, value: row.unitPrice })),
+  }));
+  return { year: '2025', yearName: '2025年（暦年）', outputs: [...outputs, ...unitPriceOutputs] };
 }
 
 /** Visit samples are C, not the separate expenditure sample in F. Weighted visits are E. */
@@ -194,7 +203,7 @@ async function main() {
     return { key: statsR2Key(config.key, "prefecture"), metricKey: config.key, sha256: sha(content), sourceMatchedRows: 47, content };
   });
   if (options['write-local']) for (const file of files) { const destination = resolve(root, '.local/r2', file.key); await mkdir(dirname(destination), { recursive: true }); await writeFile(destination, file.content); }
-  const report = { generatedAt, status: options['write-local'] ? 'source-verified-staged' : 'source-verified', sources: SOURCES, inboundVisits: { nationalUnweightedSample: inboundVisits.nationalUnweightedSample, rows: inboundVisits.rows, comparison: 'Weighted visits differ from unweighted samples. Cross-prefecture duplicates retained.' }, year: extracted.year, metrics: extracted.outputs.map(({ rows, ...rest }) => rest), files: files.map(({ content, ...file }) => file), limitation: '日本人と訪日外国人は異なる標本調査の訪問地推計。全目的・宿泊日帰り込み、県間交通費を除外。訪日外国人はクルーズ客を除く。県内所得・地域への還元率・経済波及効果ではない。全国総額との一致は要求しない。' };
+  const report = { generatedAt, status: 'PASS', localStaged: options['write-local'], metrics: files.length, sources: SOURCES, inboundVisits: { nationalUnweightedSample: inboundVisits.nationalUnweightedSample, rows: inboundVisits.rows, comparison: 'Weighted visits differ from unweighted samples. Cross-prefecture duplicates retained.' }, year: extracted.year, metricDetails: extracted.outputs.map(({ rows, ...rest }) => rest), files: files.map(({ content, ...file }) => file), limitation: '日本人と訪日外国人は異なる標本調査の訪問地推計。全目的・宿泊日帰り込み、県間交通費を除外。訪日外国人はクルーズ客を除く。県内所得・地域への還元率・経済波及効果ではない。全国総額との一致は要求しない。' };
   const path = resolve(root, options.out); await mkdir(dirname(path), { recursive: true }); await writeFile(path, JSON.stringify(report, null, 2) + '\n');
   console.log(JSON.stringify({ metrics: files.length, values: files.length * 47, output: path }));
 }

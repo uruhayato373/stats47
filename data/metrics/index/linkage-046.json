@@ -2,6 +2,78 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "recreation-services-multi-person-households",
+      "pageId": "ranking:recreation-services-multi-person-households",
+      "title": "教養娯楽サービス",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L7201091"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L7201091"
+        },
+        "derived": false,
+        "configHash": "3441889c0af05ba7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:recreation-services-multi-person-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:recreation-services-multi-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "recreation-services-worker-households",
+      "pageId": "ranking:recreation-services-worker-households",
+      "title": "教養娯楽サービス",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010112",
+          "filters": {
+            "cdCat01": "L7211091"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010112",
+          "cdCat01": "L7211091"
+        },
+        "derived": false,
+        "configHash": "311dbfd592539830"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:recreation-services-worker-households",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:recreation-services-worker-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "recreational-durables-group-consumption-expenditure",
       "pageId": "ranking:recreational-durables-group-consumption-expenditure",
       "title": "教養娯楽用耐久財消費支出額",
@@ -9131,76 +9203,6 @@
       "consumers": [
         {
           "pageId": "ranking:residential-building-starts-rc",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "residential-building-starts-src",
-      "pageId": "ranking:residential-building-starts-src",
-      "title": "鉄骨鉄筋コンクリート造の着工居住用建築物数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1702"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1702"
-        },
-        "derived": false,
-        "configHash": "83a6738da3cb30be"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:residential-building-starts-src",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "residential-building-starts-steel",
-      "pageId": "ranking:residential-building-starts-steel",
-      "title": "鉄骨造の着工居住用建築物数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010108",
-          "filters": {
-            "cdCat01": "H1704"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010108",
-          "cdCat01": "H1704"
-        },
-        "derived": false,
-        "configHash": "2e463fcf33009ba4"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:residential-building-starts-steel",
           "kind": "ranking"
         }
       ],

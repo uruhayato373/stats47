@@ -2,6 +2,82 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "projected-population-2035-city",
+      "pageId": null,
+      "title": "将来推計人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000020201",
+          "filters": {
+            "cdCat01": "A191004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000020201",
+          "cdCat01": "A191004"
+        },
+        "derived": false,
+        "configHash": "c4050974eded9fc7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:projected-population-2035-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
+          "pageId": "ranking:projected-population-2035-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "projected-population-2040",
+      "pageId": null,
+      "title": "将来推計人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010201",
+          "filters": {
+            "cdCat01": "#A0191005"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010201",
+          "cdCat01": "#A0191005"
+        },
+        "derived": false,
+        "configHash": "fa1b8d1121bfed16"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:projected-population-2040",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:projected-population-2040",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "projected-population-2040-city",
       "pageId": null,
       "title": "将来推計人口",
@@ -7042,70 +7118,6 @@
       "consumers": [
         {
           "pageId": "ranking:public-enterprise-accounting-staff",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-general-hospital-bed-ratio",
-      "pageId": "ranking:public-general-hospital-bed-ratio",
-      "title": "公立一般病院病床数の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I09402"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I09402"
-        },
-        "derived": false,
-        "configHash": "b91ea7a453d2d7ff"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:public-general-hospital-bed-ratio",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "public-general-hospital-ratio",
-      "pageId": "ranking:public-general-hospital-ratio",
-      "title": "公立一般病院数の割合",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010209",
-          "filters": {
-            "cdCat01": "#I09401"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010209",
-          "cdCat01": "#I09401"
-        },
-        "derived": false,
-        "configHash": "f1bd2e43463921dc"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:public-general-hospital-ratio",
           "kind": "ranking"
         }
       ],

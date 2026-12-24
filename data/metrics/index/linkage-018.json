@@ -2,6 +2,224 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "forestry-internal-workers",
+      "pageId": "ranking:forestry-internal-workers",
+      "title": "林業経営体の内部労働者数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040483808"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d2766681d8315440"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "area-theme:01000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:02000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:03000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:04000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:05000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:06000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:07000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:08000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:09000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:10000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:11000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:12000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:13000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:14000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:15000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:16000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:17000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:18000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:19000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:20000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:21000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:22000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:23000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:24000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:25000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:26000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:27000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:28000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:29000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:30000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:31000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:32000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:33000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:34000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:35000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:36000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:37000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:38000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:39000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:40000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:41000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:42000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:43000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:44000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:45000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:46000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "area-theme:47000:forestry-timber",
+          "kind": "area-theme"
+        },
+        {
+          "pageId": "ranking:forestry-internal-workers",
+          "kind": "ranking"
+        },
+        {
+          "pageId": "theme:forestry-timber",
+          "kind": "theme"
+        }
+      ],
+      "themes": [
+        "forestry-timber"
+      ]
+    },
+    {
       "metricKey": "forestry-management-entities",
       "pageId": "ranking:forestry-management-entities",
       "title": "林業経営体数",
@@ -11459,41 +11677,6 @@
       "consumers": [
         {
           "pageId": "ranking:general-clinic-count-cardiovascular-medicine",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-clinic-count-cardiovascular-surgery",
-      "pageId": "ranking:general-clinic-count-cardiovascular-surgery",
-      "title": "診療科目別一般診療所数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530243"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530243"
-        },
-        "derived": false,
-        "configHash": "beeb6a30d9b46f2b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-clinic-count-cardiovascular-surgery",
           "kind": "ranking"
         }
       ],

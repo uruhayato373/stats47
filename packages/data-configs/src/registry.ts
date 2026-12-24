@@ -1025,6 +1025,7 @@ import { domesticPackageTourConsumptionExpenditure } from "../../../data/metrics
 import { domesticServicesGroupConsumptionExpenditure } from "../../../data/metrics/domestic-services-group-consumption-expenditure";
 import { domesticStudentRemittanceConsumptionExpenditure } from "../../../data/metrics/domestic-student-remittance-consumption-expenditure";
 import { domesticTravelConsumptionByDestination } from "../../../data/metrics/domestic-travel-consumption-by-destination";
+import { domesticTravelSpendingPerVisitorByDestination } from "../../../data/metrics/domestic-travel-spending-per-visitor-by-destination";
 import { domesticViolenceConsultationsPer100k } from "../../../data/metrics/domestic-violence-consultations-per-100k";
 import { domesticViolenceConsultations } from "../../../data/metrics/domestic-violence-consultations";
 import { donationsConsumptionExpenditure } from "../../../data/metrics/donations-consumption-expenditure";
@@ -2533,6 +2534,7 @@ import { inPrefectureGraduatesEnteringInPrefectureUniversity } from "../../../da
 import { inPrefectureGraduatesEnteringOtherPrefectureJuniorCollege } from "../../../data/metrics/in-prefecture-graduates-entering-other-prefecture-junior-college";
 import { inPrefectureGraduatesEnteringOtherPrefectureUniversity } from "../../../data/metrics/in-prefecture-graduates-entering-other-prefecture-university";
 import { inboundTravelConsumptionByDestination } from "../../../data/metrics/inbound-travel-consumption-by-destination";
+import { inboundTravelSpendingPerVisitorByDestination } from "../../../data/metrics/inbound-travel-spending-per-visitor-by-destination";
 import { inboundVisitSampleByDestination } from "../../../data/metrics/inbound-visit-sample-by-destination";
 import { inboundVisitorsByDestination } from "../../../data/metrics/inbound-visitors-by-destination";
 import { incomeFromOutsidePrefectureNominalH17 } from "../../../data/metrics/income-from-outside-prefecture-nominal-h17";
@@ -6979,6 +6981,7 @@ const METRICS: readonly MetricConfig[] = [
   domesticServicesGroupConsumptionExpenditure,
   domesticStudentRemittanceConsumptionExpenditure,
   domesticTravelConsumptionByDestination,
+  domesticTravelSpendingPerVisitorByDestination,
   domesticViolenceConsultationsPer100k,
   domesticViolenceConsultations,
   donationsConsumptionExpenditure,
@@ -8487,6 +8490,7 @@ const METRICS: readonly MetricConfig[] = [
   inPrefectureGraduatesEnteringOtherPrefectureJuniorCollege,
   inPrefectureGraduatesEnteringOtherPrefectureUniversity,
   inboundTravelConsumptionByDestination,
+  inboundTravelSpendingPerVisitorByDestination,
   inboundVisitSampleByDestination,
   inboundVisitorsByDestination,
   incomeFromOutsidePrefectureNominalH17,

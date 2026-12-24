@@ -2,6 +2,70 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "public-general-hospital-bed-ratio",
+      "pageId": "ranking:public-general-hospital-bed-ratio",
+      "title": "公立一般病院病床数の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I09402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I09402"
+        },
+        "derived": false,
+        "configHash": "b91ea7a453d2d7ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-general-hospital-bed-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-general-hospital-ratio",
+      "pageId": "ranking:public-general-hospital-ratio",
+      "title": "公立一般病院数の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010209",
+          "filters": {
+            "cdCat01": "#I09401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010209",
+          "cdCat01": "#I09401"
+        },
+        "derived": false,
+        "configHash": "f1bd2e43463921dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-general-hospital-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-gymnasium-count-per-million",
       "pageId": "ranking:public-gymnasium-count-per-million",
       "title": "体育館数",
@@ -9104,78 +9168,6 @@
         },
         {
           "pageId": "ranking:recreation-services-expenditure-worker-households-national-survey",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreation-services-multi-person-households",
-      "pageId": "ranking:recreation-services-multi-person-households",
-      "title": "教養娯楽サービス",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L7201091"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L7201091"
-        },
-        "derived": false,
-        "configHash": "3441889c0af05ba7"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:recreation-services-multi-person-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:recreation-services-multi-person-households",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "recreation-services-worker-households",
-      "pageId": "ranking:recreation-services-worker-households",
-      "title": "教養娯楽サービス",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010112",
-          "filters": {
-            "cdCat01": "L7211091"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010112",
-          "cdCat01": "L7211091"
-        },
-        "derived": false,
-        "configHash": "311dbfd592539830"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:recreation-services-worker-households",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "ranking:recreation-services-worker-households",
           "kind": "ranking"
         }
       ],

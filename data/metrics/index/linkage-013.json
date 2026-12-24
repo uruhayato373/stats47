@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "employed-persons-age-55-59",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F2109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F2109"
+        },
+        "derived": false,
+        "configHash": "03eec5ed9f8673b2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-age-55-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-age-60-64",
       "pageId": null,
       "title": "就業者数",
@@ -3407,41 +3439,6 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-wholesale-retail-from2010",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "employed-persons-wholesale-retail-upto2005",
-      "pageId": "ranking:employed-persons-wholesale-retail-upto2005",
-      "title": "就業者数（卸売・小売業）",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010106",
-          "filters": {
-            "cdCat01": "F2324"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010106",
-          "cdCat01": "F2324"
-        },
-        "derived": false,
-        "configHash": "6c02f428d494793b"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:employed-persons-wholesale-retail-upto2005",
           "kind": "ranking"
         }
       ],

@@ -14,16 +14,16 @@ export const inboundVisitorsByDestination: MetricConfig = {
     kind: 'external',
     fetcherKey: 'manual',
     displayName: '観光庁「インバウンド消費動向調査」都道府県別集計',
-    url: 'https://www.mlit.go.jp/kankocho/content/001992606.xlsx',
+    url: 'https://www.mlit.go.jp/kankocho/content/002020056.xlsx',
     config: {
       source: {
         name: '観光庁「インバウンド消費動向調査」都道府県別集計',
-        url: 'https://www.mlit.go.jp/kankocho/content/001992606.xlsx',
+        url: 'https://www.mlit.go.jp/kankocho/content/002020056.xlsx',
       },
       provenance: {
         publicationIndexUrl:
           'https://www.mlit.go.jp/kankocho/tokei_hakusyo/gaikokujinshohidoko.html',
-        url: 'https://www.mlit.go.jp/kankocho/content/001992606.xlsx',
+        url: 'https://www.mlit.go.jp/kankocho/content/002020056.xlsx',
         table: '表1-1「都道府県（47区分）別 訪問者数および消費単価【全目的】」',
         valueColumn: 'E9:E55（訪問地B列、県番号A列）',
         dataYear: '2025年（暦年）',

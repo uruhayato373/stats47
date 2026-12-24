@@ -2,6 +2,51 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "green-pepper-consumption-expenditure",
+      "pageId": "ranking:green-pepper-consumption-expenditure",
+      "title": "ピーマン消費支出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004023605",
+          "filters": {
+            "cdCat01": "010513060",
+            "cdCat02": "03"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "kakei-chousa",
+        "estatParams": {
+          "statsDataId": "0004023605",
+          "cdCat01": "010513060",
+          "cdCat02": "03"
+        },
+        "ops": {
+          "areaRemap": "kakei-capital-city"
+        },
+        "derived": true,
+        "configHash": "a86c48086f83a813"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "blog:saitama-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "ranking:green-pepper-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "green-pepper-consumption-quantity",
       "pageId": "ranking:green-pepper-consumption-quantity",
       "title": "ピーマン消費量",
@@ -4850,48 +4895,6 @@
       "themes": [
         "household-food-spending"
       ]
-    },
-    {
-      "metricKey": "habitable-area",
-      "pageId": "ranking:habitable-area",
-      "title": "可住地面積",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010102",
-          "filters": {
-            "cdCat01": "B1103"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010102",
-          "cdCat01": "B1103"
-        },
-        "derived": false,
-        "configHash": "e13ceec21f497971"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "municipality-ranking:habitable-area",
-          "kind": "municipality-ranking"
-        },
-        {
-          "pageId": "municipality-theme:land-property-market",
-          "kind": "municipality-theme"
-        },
-        {
-          "pageId": "ranking:habitable-area",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
     }
   ]
 }

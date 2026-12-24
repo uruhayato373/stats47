@@ -2,6 +2,41 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "general-clinic-count-cardiovascular-surgery",
+      "pageId": "ranking:general-clinic-count-cardiovascular-surgery",
+      "title": "診療科目別一般診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I530243"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I530243"
+        },
+        "derived": false,
+        "configHash": "beeb6a30d9b46f2b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:general-clinic-count-cardiovascular-surgery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-clinic-count-clinical-laboratory",
       "pageId": "ranking:general-clinic-count-clinical-laboratory",
       "title": "診療科目別一般診療所数",
@@ -5113,41 +5148,6 @@
       "consumers": [
         {
           "pageId": "ranking:general-hospital-count-psychiatry",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
-      "metricKey": "general-hospital-count-psychosomatic-medicine",
-      "pageId": "ranking:general-hospital-count-psychosomatic-medicine",
-      "title": "診療科目別一般病院数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0000010109",
-          "filters": {
-            "cdCat01": "I530109"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0000010109",
-          "cdCat01": "I530109"
-        },
-        "derived": false,
-        "configHash": "b0e5d4959d879e7a"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [
-        "total-area-including-northern-territories-and-takeshima",
-        "total-population"
-      ],
-      "consumers": [
-        {
-          "pageId": "ranking:general-hospital-count-psychosomatic-medicine",
           "kind": "ranking"
         }
       ],
