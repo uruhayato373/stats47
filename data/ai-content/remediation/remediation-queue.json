@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T11:52:59.862Z",
+  "generatedAt": "2026-12-24T12:00:05.481Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5197,
-    "needsRegen": 634,
+    "done": 5237,
+    "needsRegen": 594,
     "needsByReason": {
-      "missing": 631,
+      "missing": 591,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -73117,110 +73117,155 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:45 GMT",
+      "updatedAt": "2026-12-24T11:49:02.176Z"
     },
     {
       "rankingKey": "residential-building-starts-rc",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:45 GMT",
+      "updatedAt": "2026-12-24T11:48:42.167Z"
     },
     {
       "rankingKey": "residential-building-starts-src",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:45 GMT",
+      "updatedAt": "2026-12-24T11:48:41.695Z"
     },
     {
       "rankingKey": "residential-building-starts-steel",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:45 GMT",
+      "updatedAt": "2026-12-24T11:48:41.848Z"
     },
     {
       "rankingKey": "residential-building-starts-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:45 GMT",
+      "updatedAt": "2026-12-24T11:48:41.608Z"
     },
     {
       "rankingKey": "residential-floor-area-starts-concrete-block",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:45 GMT",
+      "updatedAt": "2026-12-24T11:48:41.648Z"
     },
     {
       "rankingKey": "residential-floor-area-starts-rc",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:45 GMT",
+      "updatedAt": "2026-12-24T11:49:25.006Z"
     },
     {
       "rankingKey": "residential-floor-area-starts-src",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:46 GMT",
+      "updatedAt": "2026-12-24T11:49:24.277Z"
     },
     {
       "rankingKey": "residential-floor-area-starts-steel",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:46 GMT",
+      "updatedAt": "2026-12-24T11:49:23.860Z"
     },
     {
       "rankingKey": "residential-floor-area-starts-wooden",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:46 GMT",
+      "updatedAt": "2026-12-24T11:49:25.244Z"
     },
     {
       "rankingKey": "residential-floor-area-starts",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:45 GMT",
+      "updatedAt": "2026-12-24T11:49:24.325Z"
     },
     {
       "rankingKey": "residential-land-transaction-median-price",
@@ -73253,30 +73298,39 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:46 GMT",
+      "updatedAt": "2026-12-24T11:49:25.579Z"
     },
     {
       "rankingKey": "restaurants-establishment-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:46 GMT",
+      "updatedAt": "2026-12-24T11:49:46.262Z"
     },
     {
       "rankingKey": "retail-stores-establishment-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:46 GMT",
+      "updatedAt": "2026-12-24T11:49:58.745Z"
     },
     {
       "rankingKey": "rice-crop-yield-index",
@@ -73315,20 +73369,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:46 GMT",
+      "updatedAt": "2026-12-24T11:49:45.147Z"
     },
     {
       "rankingKey": "room-air-conditioner-ownership-two-or-more-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:46 GMT",
+      "updatedAt": "2026-12-24T11:50:02.806Z"
     },
     {
       "rankingKey": "rooms-per-dwelling-rented",
@@ -73347,220 +73407,308 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:47 GMT",
+      "updatedAt": "2026-12-24T11:50:01.609Z"
     },
     {
       "rankingKey": "rooms-per-household-ordinary-households-sharing-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:47 GMT",
+      "updatedAt": "2026-12-24T11:49:46.953Z"
     },
     {
       "rankingKey": "rooms-per-household-sharing-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:47 GMT",
+      "updatedAt": "2026-12-24T11:50:22.690Z"
     },
     {
       "rankingKey": "rooms-per-main-household-owner",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:47 GMT",
+      "updatedAt": "2026-12-24T11:50:22.322Z"
     },
     {
       "rankingKey": "rooms-per-main-household-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:47 GMT",
+      "updatedAt": "2026-12-24T11:50:23.123Z"
     },
     {
       "rankingKey": "rooms-per-main-household",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:47 GMT",
+      "updatedAt": "2026-12-24T11:50:23.014Z"
     },
     {
       "rankingKey": "rooms-per-ordinary-household",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:47 GMT",
+      "updatedAt": "2026-12-24T11:50:21.259Z"
     },
     {
       "rankingKey": "rooms-per-owner-occupied-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:47 GMT",
+      "updatedAt": "2026-12-24T11:50:36.189Z"
     },
     {
       "rankingKey": "rooms-per-rented-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:48 GMT",
+      "updatedAt": "2026-12-24T11:50:56.190Z"
     },
     {
       "rankingKey": "sales-private-electricity-gas-heat-water",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:48 GMT",
+      "updatedAt": "2026-12-24T11:50:56.304Z"
     },
     {
       "rankingKey": "sales-private-retail",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:48 GMT",
+      "updatedAt": "2026-12-24T11:50:57.111Z"
     },
     {
       "rankingKey": "sales-private-wholesale",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:48 GMT",
+      "updatedAt": "2026-12-24T11:50:55.869Z"
     },
     {
       "rankingKey": "sales-workers-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:55:48 GMT",
+      "updatedAt": "2026-12-24T11:50:57.141Z"
     },
     {
       "rankingKey": "sales-workers-upto2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:48 GMT",
+      "updatedAt": "2026-12-24T11:50:56.531Z"
     },
     {
       "rankingKey": "savings-balance-gini-coefficient-multi-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:48 GMT",
+      "updatedAt": "2026-12-24T11:51:20.243Z"
     },
     {
       "rankingKey": "savings-balance-gini-coefficient-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:48 GMT",
+      "updatedAt": "2026-12-24T11:51:19.306Z"
     },
     {
       "rankingKey": "savings-balance-multi-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:49 GMT",
+      "updatedAt": "2026-12-24T11:51:18.954Z"
     },
     {
       "rankingKey": "savings-balance-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:49 GMT",
+      "updatedAt": "2026-12-24T11:51:18.957Z"
     },
     {
       "rankingKey": "scenic-park-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:49 GMT",
+      "updatedAt": "2026-12-24T11:51:18.524Z"
     },
     {
       "rankingKey": "scheduled-salary-male-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:49 GMT",
+      "updatedAt": "2026-12-24T11:51:18.476Z"
     },
     {
       "rankingKey": "scheduled-working-hours-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:49 GMT",
+      "updatedAt": "2026-12-24T11:51:39.428Z"
     },
     {
       "rankingKey": "scheduled-working-hours-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:49 GMT",
+      "updatedAt": "2026-12-24T11:51:39.757Z"
     },
     {
       "rankingKey": "school-counselor-regular-placement-rate-elementary",
@@ -73587,20 +73735,30 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:49 GMT",
+      "updatedAt": "2026-12-24T11:52:14.740Z"
     },
     {
       "rankingKey": "school-education-cost-per-pupil-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:55:49 GMT",
+      "updatedAt": "2026-12-24T11:51:41.051Z"
     },
     {
       "rankingKey": "school-education-cost-per-pupil-kindergarten",
