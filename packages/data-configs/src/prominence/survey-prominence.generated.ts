@@ -2877,9 +2877,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "木炭生産量"
       },
       {
-        "rankingKey": "bamboo-shoot-production",
-        "title": "たけのこの生産量",
-        "readerLabel": "たけのこの生産量",
+        "rankingKey": "dried-shiitake-production",
+        "title": "乾しいたけの生産量",
+        "readerLabel": "乾しいたけの生産量",
         "subtitle": "2024年"
       }
     ]
