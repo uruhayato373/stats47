@@ -13,12 +13,6 @@
       "lastFailedAt": "2026-09-05",
       "firstFailedAt": "2026-09-05"
     },
-    "treatment-rate-diabetes-inpatient": {
-      "failCount": 2,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
     "convenience-store-count-commercial": {
       "failCount": 3,
       "lastReason": "gemini-daily",
@@ -164,6 +158,30 @@
       "firstFailedAt": "2026-12-24"
     },
     "low-birthweight-rate-per-1000-births": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "treatment-rate-neurosis-outpatient": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "national-assessment-junior-high-future-goal-rate": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "employment-location-quotient-information-communication": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "employment-location-quotient-health-welfare": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
