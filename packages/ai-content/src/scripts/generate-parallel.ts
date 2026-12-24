@@ -68,6 +68,7 @@ import { fetchFromR2AsJson } from "@stats47/r2-storage/server";
 import { isOk } from "@stats47/types";
 import type { AreaType } from "@stats47/types";
 import { aiContentKeyPath, type AiContentSnapshotRow } from "../types/snapshot";
+import { findRegionClaimErrors } from "../audit/region-claim-audit";
 import { buildRankingContentInput } from "./build-input";
 import { buildIndicatorFacts, buildRankingContentPrompt } from "../services/prompts/ranking-content-prompt";
 import { decideOutcome } from "../services/generation-outcome";
@@ -700,6 +701,23 @@ async function processOne(
           process.stdout.write(
             `[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: audit blocker (${gate.detail})\n`,
           );
+        }
+        continue;
+      }
+
+      // 地域別の節の数え間違い。審査モデルが見落とすので、観測値と機械で照合してから審査へ回す
+      const claimErrors = findRegionClaimErrors(row.regionalAnalysis, meta.input.allPrefectures, meta.input.average);
+      if (claimErrors.length > 0) {
+        lastIssues = claimErrors.map((e) => ({
+          section: "regionalAnalysis",
+          severity: "MAJOR",
+          message: `${e.region}の「${e.raw}」は観測値と合わない。正しくは ${e.fact}`,
+        }));
+        lastFailure = { kind: "gate", detail: `region-claim: ${claimErrors[0].raw}` };
+        if (attempt < maxAttempts) {
+          process.stdout.write(`[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: 地域別の数え間違い (${claimErrors[0].raw}) → regionalAnalysis だけ書き直す\n`);
+          authorPrompt = buildSectionRevisionPrompt(prompt, lastIssues as Parameters<typeof buildSectionRevisionPrompt>[1], ["regionalAnalysis"], parsed);
+          revision = { sections: ["regionalAnalysis"], previous: parsed };
         }
         continue;
       }
