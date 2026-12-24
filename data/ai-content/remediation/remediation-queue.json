@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T07:52:42.471Z",
+  "generatedAt": "2026-12-24T07:57:40.388Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3659,
-    "needsRegen": 2134,
+    "done": 3695,
+    "needsRegen": 2098,
     "needsByReason": {
-      "missing": 2128,
+      "missing": 2092,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -46681,130 +46681,178 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:26 GMT",
+      "updatedAt": "2026-12-24T07:47:58.109Z"
     },
     {
       "rankingKey": "employed-persons-female-age-45-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:26 GMT",
+      "updatedAt": "2026-12-24T07:47:56.814Z"
     },
     {
       "rankingKey": "employed-persons-female-age-50-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:26 GMT",
+      "updatedAt": "2026-12-24T07:48:17.087Z"
     },
     {
       "rankingKey": "employed-persons-female-age-55-59",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:26 GMT",
+      "updatedAt": "2026-12-24T07:48:12.979Z"
     },
     {
       "rankingKey": "employed-persons-female-age-60-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:26 GMT",
+      "updatedAt": "2026-12-24T07:48:13.025Z"
     },
     {
       "rankingKey": "employed-persons-female-age-65-69",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:26 GMT",
+      "updatedAt": "2026-12-24T07:47:57.115Z"
     },
     {
       "rankingKey": "employed-persons-female-age-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:26 GMT",
+      "updatedAt": "2026-12-24T07:48:40.727Z"
     },
     {
       "rankingKey": "employed-persons-female-age-70-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:26 GMT",
+      "updatedAt": "2026-12-24T07:48:40.109Z"
     },
     {
       "rankingKey": "employed-persons-female-age-75-79",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:48:55.994Z"
     },
     {
       "rankingKey": "employed-persons-female-age-80-84",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:48:38.928Z"
     },
     {
       "rankingKey": "employed-persons-female-age-85plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:48:40.965Z"
     },
     {
       "rankingKey": "employed-persons-finance-insurance-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:49:06.834Z"
     },
     {
       "rankingKey": "employed-persons-finance-insurance-upto2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:49:29.195Z"
     },
     {
       "rankingKey": "employed-persons-fishery-from2010",
@@ -46821,20 +46869,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:49:59.198Z"
     },
     {
       "rankingKey": "employed-persons-forestry-upto2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:49:28.617Z"
     },
     {
       "rankingKey": "employed-persons-information-communication-from2010",
@@ -46851,10 +46905,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:50:00.678Z"
     },
     {
       "rankingKey": "employed-persons-living-related-entertainment-from2010",
@@ -46871,160 +46929,224 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:50:21.334Z"
     },
     {
       "rankingKey": "employed-persons-male-age-20-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:50:20.535Z"
     },
     {
       "rankingKey": "employed-persons-male-age-25-29",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:50:19.783Z"
     },
     {
       "rankingKey": "employed-persons-male-age-30-34",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:50:21.517Z"
     },
     {
       "rankingKey": "employed-persons-male-age-35-39",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:50:21.484Z"
     },
     {
       "rankingKey": "employed-persons-male-age-40-44",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:51:15.714Z"
     },
     {
       "rankingKey": "employed-persons-male-age-45-49",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:51:17.785Z"
     },
     {
       "rankingKey": "employed-persons-male-age-50-54",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:27 GMT",
+      "updatedAt": "2026-12-24T07:51:01.325Z"
     },
     {
       "rankingKey": "employed-persons-male-age-55-59",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:28 GMT",
+      "updatedAt": "2026-12-24T07:50:59.376Z"
     },
     {
       "rankingKey": "employed-persons-male-age-60-64",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:28 GMT",
+      "updatedAt": "2026-12-24T07:51:19.083Z"
     },
     {
       "rankingKey": "employed-persons-male-age-65-69",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:28 GMT",
+      "updatedAt": "2026-12-24T07:51:00.703Z"
     },
     {
       "rankingKey": "employed-persons-male-age-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:28 GMT",
+      "updatedAt": "2026-12-24T07:51:40.905Z"
     },
     {
       "rankingKey": "employed-persons-male-age-70-74",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:28 GMT",
+      "updatedAt": "2026-12-24T07:51:38.997Z"
     },
     {
       "rankingKey": "employed-persons-male-age-75-79",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:28 GMT",
+      "updatedAt": "2026-12-24T07:51:39.549Z"
     },
     {
       "rankingKey": "employed-persons-male-age-80-84",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:55:28 GMT",
+      "updatedAt": "2026-12-24T07:51:40.713Z"
     },
     {
       "rankingKey": "employed-persons-male-age-85plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:28 GMT",
+      "updatedAt": "2026-12-24T07:51:40.563Z"
     },
     {
       "rankingKey": "employed-persons-manufacturing-from2010",
@@ -47041,40 +47163,59 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:29 GMT",
+      "updatedAt": "2026-12-24T07:52:17.309Z"
     },
     {
       "rankingKey": "employed-persons-medical-welfare-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:29 GMT",
+      "updatedAt": "2026-12-24T07:52:18.472Z"
     },
     {
       "rankingKey": "employed-persons-medical-welfare-upto2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:29 GMT",
+      "updatedAt": "2026-12-24T07:52:17.525Z"
     },
     {
       "rankingKey": "employed-persons-mining-quarrying-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:55:29 GMT",
+      "updatedAt": "2026-12-24T07:52:17.474Z"
     },
     {
       "rankingKey": "employed-persons-mining-upto2005",
