@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T07:46:41.214Z
+- 生成: 2026-12-24T07:52:42.471Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3621 件 (62.1% / impressions 計 198505)
-- ⏳ needs-regen: 2172 件 (impressions 計 44)
-  - 内訳: missing 2166 / stale-year 6
+- ✅ done: 3659 件 (62.8% / impressions 計 198505)
+- ⏳ needs-regen: 2134 件 (impressions 計 44)
+  - 内訳: missing 2128 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **23.3 件/日** (2026-07-30 からの平均)
-- 残り 2172 件 → **完了見込み 約 94 日**
+- 消化ペース: **23.6 件/日** (2026-07-30 からの平均)
+- 残り 2134 件 → **完了見込み 約 91 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 07:44:58 GMT | emotionally-disturbed-children-short-term-treatment-facility-count | 0 |
-| Thu, 24 Dec 2026 07:44:58 GMT | employed-persons-accommodation-food-services-from2010 | 0 |
-| Thu, 24 Dec 2026 07:44:58 GMT | employed-persons-age-15-19 | 0 |
-| Thu, 24 Dec 2026 07:44:58 GMT | employed-persons-age-20-24 | 0 |
-| Thu, 24 Dec 2026 07:44:58 GMT | employed-persons-age-25-29 | 0 |
-| Thu, 24 Dec 2026 07:44:58 GMT | employed-persons-age-30-34 | 0 |
-| Thu, 24 Dec 2026 07:44:58 GMT | employed-persons-age-35-39 | 0 |
-| Thu, 24 Dec 2026 07:44:58 GMT | employed-persons-age-40-44 | 0 |
-| Thu, 24 Dec 2026 07:44:57 GMT | elementary-school-teachers-female | 0 |
-| Thu, 24 Dec 2026 07:44:57 GMT | elementary-school-teachers-male | 0 |
-| Thu, 24 Dec 2026 07:44:57 GMT | elementary-school-teachers-school-nurse-female | 0 |
-| Thu, 24 Dec 2026 07:44:57 GMT | elementary-school-teachers-school-nurse | 0 |
-| Thu, 24 Dec 2026 07:44:57 GMT | emergency-medical-system-hospital-count | 0 |
-| Thu, 24 Dec 2026 07:44:57 GMT | emigrants-japanese-female | 0 |
-| Thu, 24 Dec 2026 07:44:57 GMT | emigrants-japanese-male | 0 |
+| Thu, 24 Dec 2026 07:50:01 GMT | employed-persons-education-learning-support-upto2005 | 0 |
+| Thu, 24 Dec 2026 07:50:01 GMT | employed-persons-female-age-15-19 | 0 |
+| Thu, 24 Dec 2026 07:50:01 GMT | employed-persons-female-age-20-24 | 0 |
+| Thu, 24 Dec 2026 07:50:01 GMT | employed-persons-female-age-25-29 | 0 |
+| Thu, 24 Dec 2026 07:50:01 GMT | employed-persons-female-age-30-34 | 0 |
+| Thu, 24 Dec 2026 07:50:01 GMT | employed-persons-female-age-35-39 | 0 |
+| Thu, 24 Dec 2026 07:50:00 GMT | employed-persons-by-workplace-services-nec-upto2005 | 0 |
+| Thu, 24 Dec 2026 07:50:00 GMT | employed-persons-by-workplace-transport-upto2005 | 0 |
+| Thu, 24 Dec 2026 07:50:00 GMT | employed-persons-by-workplace-unclassifiable-upto2005 | 0 |
+| Thu, 24 Dec 2026 07:50:00 GMT | employed-persons-by-workplace-utilities-upto2005 | 0 |
+| Thu, 24 Dec 2026 07:50:00 GMT | employed-persons-by-workplace-wholesale-retail-upto2005 | 0 |
+| Thu, 24 Dec 2026 07:50:00 GMT | employed-persons-compound-services-from2010 | 0 |
+| Thu, 24 Dec 2026 07:50:00 GMT | employed-persons-construction-upto2005 | 0 |
+| Thu, 24 Dec 2026 07:50:00 GMT | employed-persons-eating-lodging-upto2005 | 0 |
+| Thu, 24 Dec 2026 07:49:59 GMT | employed-persons-by-workplace-education-learning-support-upto2005 | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
