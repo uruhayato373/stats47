@@ -182,7 +182,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 131,
+    "count": 137,
     "representatives": [
       {
         "rankingKey": "fishery-species-catch-bonito",
@@ -644,7 +644,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 916,
+    "count": 917,
     "representatives": [
       {
         "rankingKey": "households-on-public-assistance",

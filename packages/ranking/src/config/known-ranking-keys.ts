@@ -16,7 +16,7 @@
  *                 必ず git commit してからデプロイ。
  *
  * 最終生成日: 2026-12-24
- * 件数: 5208
+ * 件数: 5215
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -4805,6 +4805,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "toll-road-fee-consumption-expenditure",
   "tomato-consumption-expenditure",
   "tomato-consumption-quantity",
+  "tomato-harvest-volume",
   "toothbrush-consumption-expenditure",
   "toothpaste-consumption-expenditure",
   "total-administrative-investment",
@@ -4930,10 +4931,12 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "tuition-consumption-expenditure",
   "tuna-consumption-expenditure",
   "tuna-consumption-quantity",
+  "turnip-harvest-volume",
   "turnover-rate",
   "two-wheeled-light-vehicle-count",
   "umbrella-consumption-expenditure",
   "umbrella-consumption-quantity",
+  "ume-harvest-volume",
   "unclassifiable-occupation-workers-from2010",
   "unclassifiable-occupation-workers-upto2005",
   "underwear-group-consumption-expenditure",
@@ -5113,6 +5116,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "water-supply-population-ratio-pre2011",
   "watermelon-consumption-expenditure",
   "watermelon-consumption-quantity",
+  "watermelon-harvest-volume",
   "wedding-expense-consumption-expenditure",
   "welfare-commissioner-consultation-count",
   "welfare-commissioner-consultations-per-person",
@@ -5133,6 +5137,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "western-food-dining-consumption-expenditure",
   "wheat-flour-consumption-expenditure",
   "wheat-flour-consumption-quantity",
+  "wheat-harvest-volume",
   "whisky-consumption-expenditure",
   "whisky-consumption-quantity",
   "white-bread-consumption-expenditure",
@@ -5211,10 +5216,12 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "workers-in-own-municipality-female",
   "workers-in-own-municipality-male",
   "workers-living-in-other-prefecture",
+  "worry-consult-family-rate-12plus",
   "wristwatch-consumption-expenditure",
   "writing-drawing-tools-consumption-expenditure",
   "yakiniku-consumption-expenditure",
   "yakitori-consumption-expenditure",
+  "yam-harvest-volume",
   "yellowtail-consumption-expenditure",
   "yellowtail-consumption-quantity",
   "yogurt-consumption-expenditure",

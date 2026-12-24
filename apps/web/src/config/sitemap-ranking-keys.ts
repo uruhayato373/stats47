@@ -10,7 +10,7 @@
  *
  * 集計週: 2026-W17, 2026-W18, 2026-W19, 2026-W20, 2026-W21, 2026-W22, 2026-W23, 2026-W24, 2026-W25, 2026-W26, 2026-W27, 2026-W28, 2026-W29, 2026-W30, 2026-W31, 2026-W32, 2026-W33, 2026-W34, 2026-W35, 2026-W36, 2026-W37, 2026-W38, 2026-W39, 2026-W40, 2026-W41, 2026-W42, 2026-W43, 2026-W44, 2026-W45, 2026-W46, 2026-W47, 2026-W48, 2026-W49, 2026-W50
  *   週別 impressions>=1 キー数: 2026-W17: 339 / 2026-W18: 621 / 2026-W19: 681 / 2026-W20: 798 / 2026-W21: 822 / 2026-W22: 842 / 2026-W23: 835 / 2026-W24: 924 / 2026-W25: 961 / 2026-W26: 1015 / 2026-W27: 1057 / 2026-W28: 1124 / 2026-W29: 1136 / 2026-W30: 1167 / 2026-W31: 1168 / 2026-W32: 1165 / 2026-W33: 1181 / 2026-W34: 1294 / 2026-W35: 1293 / 2026-W36: 1288 / 2026-W37: 1293 / 2026-W38: 1308 / 2026-W39: 1391 / 2026-W40: 1463 / 2026-W41: 1547 / 2026-W42: 1614 / 2026-W43: 1678 / 2026-W44: 1732 / 2026-W45: 1827 / 2026-W46: 1978 / 2026-W47: 2051 / 2026-W48: 2081 / 2026-W49: 2099 / 2026-W50: 2089
- * 和集合: 5208 キー (INDEXABLE +0 / KNOWN +3033 / INDEXABLE 総数 330 / KNOWN 総数 5208)
+ * 和集合: 5215 キー (INDEXABLE +0 / KNOWN +3040 / INDEXABLE 総数 330 / KNOWN 総数 5215)
  * 生成日: 2026-12-24
  *
  * 安全弁: url-policy.ts shouldIncludeInSitemap は本セットが空の場合 KNOWN 全件に
@@ -4803,6 +4803,7 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "toll-road-fee-consumption-expenditure",
   "tomato-consumption-expenditure",
   "tomato-consumption-quantity",
+  "tomato-harvest-volume",
   "toothbrush-consumption-expenditure",
   "toothpaste-consumption-expenditure",
   "total-administrative-investment",
@@ -4928,10 +4929,12 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "tuition-consumption-expenditure",
   "tuna-consumption-expenditure",
   "tuna-consumption-quantity",
+  "turnip-harvest-volume",
   "turnover-rate",
   "two-wheeled-light-vehicle-count",
   "umbrella-consumption-expenditure",
   "umbrella-consumption-quantity",
+  "ume-harvest-volume",
   "unclassifiable-occupation-workers-from2010",
   "unclassifiable-occupation-workers-upto2005",
   "underwear-group-consumption-expenditure",
@@ -5111,6 +5114,7 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "water-supply-population-ratio-pre2011",
   "watermelon-consumption-expenditure",
   "watermelon-consumption-quantity",
+  "watermelon-harvest-volume",
   "wedding-expense-consumption-expenditure",
   "welfare-commissioner-consultation-count",
   "welfare-commissioner-consultations-per-person",
@@ -5131,6 +5135,7 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "western-food-dining-consumption-expenditure",
   "wheat-flour-consumption-expenditure",
   "wheat-flour-consumption-quantity",
+  "wheat-harvest-volume",
   "whisky-consumption-expenditure",
   "whisky-consumption-quantity",
   "white-bread-consumption-expenditure",
@@ -5209,10 +5214,12 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "workers-in-own-municipality-female",
   "workers-in-own-municipality-male",
   "workers-living-in-other-prefecture",
+  "worry-consult-family-rate-12plus",
   "wristwatch-consumption-expenditure",
   "writing-drawing-tools-consumption-expenditure",
   "yakiniku-consumption-expenditure",
   "yakitori-consumption-expenditure",
+  "yam-harvest-volume",
   "yellowtail-consumption-expenditure",
   "yellowtail-consumption-quantity",
   "yogurt-consumption-expenditure",
