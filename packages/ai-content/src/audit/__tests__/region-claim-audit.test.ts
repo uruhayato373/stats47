@@ -32,6 +32,7 @@ describe("findRegionClaimErrors", () => {
 
   it("全国の順位と、地方内の最上位・最下位を確かめる", () => {
     expect(inChugoku("山口県は全国23位で、鳥取県は地方内の最下位です。")).toHaveLength(0);
+    expect(inChugoku("山口県は全国で20位台にとどまります。")).toHaveLength(0);
     expect(inChugoku("山口県は全国20位で、岡山県は地方内の最下位です。")).toHaveLength(2);
   });
 

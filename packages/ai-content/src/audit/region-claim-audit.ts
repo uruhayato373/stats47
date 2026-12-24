@@ -70,7 +70,7 @@ export function findRegionClaimErrors(
         if (names(actual) !== names(pick(m[2]))) add(m[0], side(m[1]));
       }
       // 「A県は全国 N 位」
-      for (const m of sentence.matchAll(new RegExp(`(${NAME})(?:は|が)、?全国(?:で|の)?(\\d+)位`, "g"))) {
+      for (const m of sentence.matchAll(new RegExp(`(${NAME})(?:は|が)、?全国(?:で|の)?(\\d+)位(?!台|以|前後|から|と\\d)`, "g"))) {
         const rank = byName.get(m[1])?.rank;
         if (rank !== Number(m[2])) add(m[0], `${m[1]}は全国${rank}位`);
       }
