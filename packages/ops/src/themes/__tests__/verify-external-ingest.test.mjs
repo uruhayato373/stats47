@@ -84,6 +84,18 @@ test('47 県そろわない・同じ県が 2 行ある値は通さない', () =>
   assert.throws(() => verifyIngestReport(duplicated.report, duplicated.read), /duplicate area in a year/);
 });
 
+test('値を公表しない県がある年は、報告が県の数を宣言し、手元の数と一致したときだけ通す', () => {
+  const full = payload();
+  const short = { ...full, rows: full.rows.slice(0, 46), meta: { ...full.meta, rowCount: 46 } };
+  const declare = (counts) => ({ files: [{ key: KEY, sha256: sha(JSON.stringify(short)), prefectureCountsByYear: counts }] });
+  const run = (counts) => { const { report, read } = staged(short, declare(counts)); return verifyIngestReport(report, read); };
+
+  assert.deepEqual(run({ 2023: 46 }), [KEY]);
+  assert.throws(() => run({ 2023: 45 }), /45 prefectures declared, 46 staged/);
+  assert.throws(() => run({ 2022: 46 }), /46 prefectures declared, 0 staged/);
+  assert.throws(() => run({ 2023: 47 }), /must be 1-46/);
+});
+
 test('数値でない値・県でない地域コード・4 桁でない年は通さない', () => {
   const full = payload();
   const withRow = (row) => staged({ ...full, rows: [{ ...full.rows[0], ...row }, ...full.rows.slice(1)] });

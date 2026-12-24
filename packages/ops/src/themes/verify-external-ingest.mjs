@@ -82,7 +82,14 @@ export function verifyIngestReport(report, read) {
         assert.equal(byYear.get(year)?.size ?? 0, count, `${file.key} ${year}: ${count} areas declared, ${byYear.get(year)?.size ?? 0} staged`);
       }
     } else {
+      // 原典で値を公表していない県がある年は、報告がその年の県の数を宣言し、手元の数と一致したときに限って 47 未満を認める
+      const declared = file.prefectureCountsByYear ?? {};
+      for (const [year, count] of Object.entries(declared)) {
+        assert.ok(Number.isInteger(count) && count > 0 && count < PREFECTURE_COUNT, `prefectureCountsByYear must be 1-46: ${file.key} ${year}`);
+        assert.equal(byYear.get(year)?.size ?? 0, count, `${file.key} ${year}: ${count} prefectures declared, ${byYear.get(year)?.size ?? 0} staged`);
+      }
       for (const [year, areas] of byYear) {
+        if (year in declared) continue;
         assert.equal(areas.size, PREFECTURE_COUNT, `${PREFECTURE_COUNT} prefectures required: ${file.key} ${year} has ${areas.size}`);
       }
     }
