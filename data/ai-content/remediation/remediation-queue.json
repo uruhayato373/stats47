@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-24T12:57:11.723Z",
+  "generatedAt": "2026-12-24T13:02:06.682Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5671,
-    "needsRegen": 160,
+    "done": 5691,
+    "needsRegen": 140,
     "needsByReason": {
-      "missing": 158,
-      "stale-year": 2
+      "missing": 139,
+      "stale-year": 1
     },
     "notEligible": 0,
     "notEligibleByCode": {},
@@ -81153,20 +81153,30 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:56 GMT",
+      "updatedAt": "2026-12-24T12:52:41.522Z"
     },
     {
       "rankingKey": "women-protection-facility-count-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:56 GMT",
+      "updatedAt": "2026-12-24T12:53:16.931Z"
     },
     {
       "rankingKey": "womens-coat-consumption-expenditure",
@@ -81203,10 +81213,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:56 GMT",
+      "updatedAt": "2026-12-24T12:52:57.615Z"
     },
     {
       "rankingKey": "work-accident-severity",
@@ -81237,60 +81251,88 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:56 GMT",
+      "updatedAt": "2026-12-24T12:52:42.791Z"
     },
     {
       "rankingKey": "work-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:56 GMT",
+      "updatedAt": "2026-12-24T12:52:42.158Z"
     },
     {
       "rankingKey": "work-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:56 GMT",
+      "updatedAt": "2026-12-24T12:52:44.162Z"
     },
     {
       "rankingKey": "work-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:57 GMT",
+      "updatedAt": "2026-12-24T12:53:36.928Z"
     },
     {
       "rankingKey": "work-seekers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:56 GMT",
+      "updatedAt": "2026-12-24T12:53:36.362Z"
     },
     {
       "rankingKey": "work-suspension-seekers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:58 GMT",
+      "updatedAt": "2026-12-24T12:53:36.571Z"
     },
     {
       "rankingKey": "worker-health-checkup-findings-rate",
@@ -81307,20 +81349,27 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:58 GMT",
+      "updatedAt": "2026-12-24T12:53:36.721Z"
     },
     {
       "rankingKey": "workers-compensation-insurance-benefit-case-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:59:58 GMT",
+      "updatedAt": "2026-12-24T12:53:37.747Z"
     },
     {
       "rankingKey": "workers-compensation-insurance-benefits-rate",
@@ -81339,30 +81388,46 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:58 GMT",
+      "updatedAt": "2026-12-24T12:53:36.369Z"
     },
     {
       "rankingKey": "workers-compensation-insurance-covered-workplace-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:58 GMT",
+      "updatedAt": "2026-12-24T12:54:02.001Z"
     },
     {
       "rankingKey": "workers-general-per-10-persons",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:58 GMT",
+      "updatedAt": "2026-12-24T12:54:22.908Z"
     },
     {
       "rankingKey": "workers-general-upto2019",
@@ -81399,45 +81464,48 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:44 GMT",
-      "updatedAt": "2026-11-22T23:59:57.312Z",
-      "contentYear": "2022",
-      "dataYear": "2025",
-      "reviewTier": "gemini-auto"
+      "lastModified": "Thu, 24 Dec 2026 12:59:58 GMT",
+      "updatedAt": "2026-12-24T12:54:02.890Z"
     },
     {
       "rankingKey": "young-population-ratio-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:59:58 GMT",
+      "updatedAt": "2026-12-24T12:54:02.903Z"
     },
     {
       "rankingKey": "young-population-ratio-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 13:00:00 GMT",
+      "updatedAt": "2026-12-24T12:54:03.267Z"
     },
     {
       "rankingKey": "youth-class-lecture-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:59:59 GMT",
+      "updatedAt": "2026-12-24T12:54:44.898Z"
     },
     {
       "rankingKey": "youth-education-facility-count-per-million",
@@ -81456,20 +81524,31 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:59 GMT",
+      "updatedAt": "2026-12-24T12:54:42.475Z"
     },
     {
       "rankingKey": "zoo-botanical-park-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:59:59 GMT",
+      "updatedAt": "2026-12-24T12:54:42.326Z"
     }
   ]
 }

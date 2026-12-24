@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T12:57:11.723Z
+- 生成: 2026-12-24T13:02:06.682Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5671 件 (97.3% / impressions 計 198505)
-- ⏳ needs-regen: 160 件 (impressions 計 44)
-  - 内訳: missing 158 / stale-year 2
+- ✅ done: 5691 件 (97.6% / impressions 計 198505)
+- ⏳ needs-regen: 140 件 (impressions 計 44)
+  - 内訳: missing 139 / stale-year 1
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **37.2 件/日** (2026-07-30 からの平均)
-- 残り 160 件 → **完了見込み 約 5 日**
+- 消化ペース: **37.4 件/日** (2026-07-30 からの平均)
+- 残り 140 件 → **完了見込み 約 4 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 12:54:54 GMT | widowed-population-male-age-70-74 | 0 |
-| Thu, 24 Dec 2026 12:54:54 GMT | widowed-population-male-age-75-79 | 0 |
-| Thu, 24 Dec 2026 12:54:54 GMT | widowed-population-male-age-80-84 | 0 |
-| Thu, 24 Dec 2026 12:54:54 GMT | widowed-population-male-age-85plus | 0 |
-| Thu, 24 Dec 2026 12:54:54 GMT | within-prefecture-job-placements-general-annual-total | 0 |
-| Thu, 24 Dec 2026 12:54:54 GMT | women-class-lecture-count | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-60plus | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-65-69 | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-70-74 | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-75-79 | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-80-84 | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-female-age-85plus | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-male-age-30-34 | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-male-age-35-39 | 0 |
-| Thu, 24 Dec 2026 12:54:53 GMT | widowed-population-male-age-40-44 | 0 |
+| Thu, 24 Dec 2026 13:00:00 GMT | young-population-ratio-male | 0 |
+| Thu, 24 Dec 2026 12:59:59 GMT | youth-class-lecture-count | 0 |
+| Thu, 24 Dec 2026 12:59:59 GMT | youth-education-facility-count | 0 |
+| Thu, 24 Dec 2026 12:59:59 GMT | zoo-botanical-park-count | 0 |
+| Thu, 24 Dec 2026 12:59:58 GMT | work-suspension-seekers | 0 |
+| Thu, 24 Dec 2026 12:59:58 GMT | workers-compensation-insurance-benefit-amount | 0 |
+| Thu, 24 Dec 2026 12:59:58 GMT | workers-compensation-insurance-benefit-case-count | 0 |
+| Thu, 24 Dec 2026 12:59:58 GMT | workers-compensation-insurance-covered-workers | 0 |
+| Thu, 24 Dec 2026 12:59:58 GMT | workers-compensation-insurance-covered-workplace-count | 0 |
+| Thu, 24 Dec 2026 12:59:58 GMT | workers-general-per-10-persons | 0 |
+| Thu, 24 Dec 2026 12:59:58 GMT | young-population-index | 0 |
+| Thu, 24 Dec 2026 12:59:58 GMT | young-population-ratio-female | 0 |
+| Thu, 24 Dec 2026 12:59:57 GMT | work-avg-time-male | 0 |
+| Thu, 24 Dec 2026 12:59:56 GMT | women-education-facility-count | 0 |
+| Thu, 24 Dec 2026 12:59:56 GMT | women-protection-facility-count-basic | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
