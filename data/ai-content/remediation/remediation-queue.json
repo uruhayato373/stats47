@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T07:26:53.119Z",
+  "generatedAt": "2026-12-24T07:31:48.809Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3465,
-    "needsRegen": 2328,
+    "done": 3502,
+    "needsRegen": 2291,
     "needsByReason": {
-      "missing": 2322,
+      "missing": 2285,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -43634,20 +43634,27 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:22:51.618Z"
     },
     {
       "rankingKey": "domestic-violence-consultations",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:22:49.507Z"
     },
     {
       "rankingKey": "dried-shiitake-production",
@@ -43664,60 +43671,81 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:22:52.494Z"
     },
     {
       "rankingKey": "drinking-water-quality-test-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:22:49.470Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-large-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:23:04.624Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-large",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:23:06.490Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-medium-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:23:26.188Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-medium-under-11t-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:23:39.351Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-medium-under-11t",
@@ -43727,27 +43755,35 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "driver-license-holders-class1-medium",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:23:26.742Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-ordinary-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:23:27.167Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-ordinary-under-3-5t-75plus",
@@ -43757,47 +43793,67 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "driver-license-holders-class1-ordinary-under-3-5t",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:24:05.823Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-ordinary",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:24:06.303Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-semi-medium-under-7-5t-75plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:24:06.783Z"
     },
     {
       "rankingKey": "driver-license-holders-class1-semi-medium-under-7-5t",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:24:25.745Z"
     },
     {
       "rankingKey": "driving-school-consumption-expenditure",
@@ -43831,10 +43887,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:24:24.342Z"
     },
     {
       "rankingKey": "dual-income-households-without-children",
@@ -43844,227 +43902,308 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dual-income-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:45 GMT",
+      "updatedAt": "2026-12-24T07:25:01.395Z"
     },
     {
       "rankingKey": "dwellings-built-1951-1960",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:24:44.721Z"
     },
     {
       "rankingKey": "dwellings-built-1960-or-earlier",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:47 GMT",
+      "updatedAt": "2026-12-24T07:24:46.288Z"
     },
     {
       "rankingKey": "dwellings-built-1961-1970",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:24:45.112Z"
     },
     {
       "rankingKey": "dwellings-built-1971-1980",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:25:02.936Z"
     },
     {
       "rankingKey": "dwellings-built-1981-1990",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:24:46.255Z"
     },
     {
       "rankingKey": "dwellings-built-1991-1995",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:25:42.080Z"
     },
     {
       "rankingKey": "dwellings-built-1996-2000",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:25:26.843Z"
     },
     {
       "rankingKey": "dwellings-built-2001-2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:46 GMT",
+      "updatedAt": "2026-12-24T07:25:25.618Z"
     },
     {
       "rankingKey": "dwellings-built-2006-2008-sep",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:47 GMT",
+      "updatedAt": "2026-12-24T07:25:24.217Z"
     },
     {
       "rankingKey": "dwellings-built-2011-2013-sep",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:47 GMT",
+      "updatedAt": "2026-12-24T07:25:25.327Z"
     },
     {
       "rankingKey": "dwellings-by-repair-needed-ratio-ratio-10-20-under",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:47 GMT",
+      "updatedAt": "2026-12-24T07:25:25.396Z"
     },
     {
       "rankingKey": "dwellings-facing-road-10m-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:48 GMT",
+      "updatedAt": "2026-12-24T07:26:03.038Z"
     },
     {
       "rankingKey": "dwellings-facing-road-2-4m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:47 GMT",
+      "updatedAt": "2026-12-24T07:26:03.233Z"
     },
     {
       "rankingKey": "dwellings-facing-road-4-6m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:47 GMT",
+      "updatedAt": "2026-12-24T07:26:01.896Z"
     },
     {
       "rankingKey": "dwellings-facing-road-6-10m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:47 GMT",
+      "updatedAt": "2026-12-24T07:26:02.203Z"
     },
     {
       "rankingKey": "dwellings-facing-road-under-2m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:47 GMT",
+      "updatedAt": "2026-12-24T07:26:03.516Z"
     },
     {
       "rankingKey": "dwellings-nearest-elderly-day-service-1000-2000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:48 GMT",
+      "updatedAt": "2026-12-24T07:26:01.866Z"
     },
     {
       "rankingKey": "dwellings-nearest-elderly-day-service-2000m-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:48 GMT",
+      "updatedAt": "2026-12-24T07:26:23.619Z"
     },
     {
       "rankingKey": "dwellings-nearest-elderly-day-service-250-500m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:29:48 GMT",
+      "updatedAt": "2026-12-24T07:26:25.400Z"
     },
     {
       "rankingKey": "dwellings-nearest-elderly-day-service-500-1000m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:48 GMT",
+      "updatedAt": "2026-12-24T07:26:24.736Z"
     },
     {
       "rankingKey": "dwellings-nearest-elderly-day-service-under-250m",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:29:48 GMT",
+      "updatedAt": "2026-12-24T07:26:25.872Z"
     },
     {
       "rankingKey": "dwellings-nearest-nursery-100-200m",
@@ -44074,7 +44213,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dwellings-nearest-nursery-1000m-plus",
