@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:25:37.680Z",
+  "generatedAt": "2026-12-24T09:30:55.673Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4243,
-    "needsRegen": 1550,
+    "done": 4283,
+    "needsRegen": 1510,
     "needsByReason": {
-      "missing": 1545,
+      "missing": 1505,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -56372,50 +56372,71 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:46 GMT",
+      "updatedAt": "2026-12-24T09:19:44.533Z"
     },
     {
       "rankingKey": "hospital-physicians-full-time-hospital-report",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:28:46 GMT",
+      "updatedAt": "2026-12-24T09:19:45.090Z"
     },
     {
       "rankingKey": "hospital-sick-child-daycare-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:47 GMT",
+      "updatedAt": "2026-12-24T09:19:44.380Z"
     },
     {
       "rankingKey": "household-head-income-annual-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:46 GMT",
+      "updatedAt": "2026-12-24T09:19:44.700Z"
     },
     {
       "rankingKey": "household-head-income-worker-households-national-household-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:46 GMT",
+      "updatedAt": "2026-12-24T09:19:43.957Z"
     },
     {
       "rankingKey": "household-housing-debt-balance",
@@ -56438,20 +56459,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:46 GMT",
+      "updatedAt": "2026-12-24T09:19:44.250Z"
     },
     {
       "rankingKey": "household-members-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:46 GMT",
+      "updatedAt": "2026-12-24T09:20:38.765Z"
     },
     {
       "rankingKey": "household-ratio-with-65plus",
@@ -56499,80 +56528,125 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:46 GMT",
+      "updatedAt": "2026-12-24T09:20:05.859Z"
     },
     {
       "rankingKey": "households-mainly-agricultural-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:47 GMT",
+      "updatedAt": "2026-12-24T09:20:22.361Z"
     },
     {
       "rankingKey": "households-mainly-non-agricultural-business-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:47 GMT",
+      "updatedAt": "2026-12-24T09:20:05.297Z"
     },
     {
       "rankingKey": "households-mainly-other-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:47 GMT",
+      "updatedAt": "2026-12-24T09:20:17.422Z"
     },
     {
       "rankingKey": "households-mainly-pension",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:48 GMT",
+      "updatedAt": "2026-12-24T09:20:06.960Z"
     },
     {
       "rankingKey": "households-mainly-remittances",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:48 GMT",
+      "updatedAt": "2026-12-24T09:21:16.738Z"
     },
     {
       "rankingKey": "households-mainly-sideline-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:48 GMT",
+      "updatedAt": "2026-12-24T09:20:57.697Z"
     },
     {
       "rankingKey": "households-mainly-wages",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:48 GMT",
+      "updatedAt": "2026-12-24T09:21:15.092Z"
     },
     {
       "rankingKey": "households-on-public-assistance-per-1000",
@@ -56591,50 +56665,70 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:48 GMT",
+      "updatedAt": "2026-12-24T09:21:00.831Z"
     },
     {
       "rankingKey": "housework-avg-time-female-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:28:49 GMT",
+      "updatedAt": "2026-12-24T09:21:00.434Z"
     },
     {
       "rankingKey": "housework-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:49 GMT",
+      "updatedAt": "2026-12-24T09:21:00.089Z"
     },
     {
       "rankingKey": "housework-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:49 GMT",
+      "updatedAt": "2026-12-24T09:21:53.134Z"
     },
     {
       "rankingKey": "housework-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:49 GMT",
+      "updatedAt": "2026-12-24T09:21:53.573Z"
     },
     {
       "rankingKey": "housework-durables-group-consumption-expenditure",
@@ -56670,60 +56764,86 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:49 GMT",
+      "updatedAt": "2026-12-24T09:21:51.176Z"
     },
     {
       "rankingKey": "housing-expenditure-multi-person-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:49 GMT",
+      "updatedAt": "2026-12-24T09:21:36.072Z"
     },
     {
       "rankingKey": "housing-expenditure-multi-person-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:49 GMT",
+      "updatedAt": "2026-12-24T09:21:35.659Z"
     },
     {
       "rankingKey": "housing-expenditure-worker-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:49 GMT",
+      "updatedAt": "2026-12-24T09:21:36.452Z"
     },
     {
       "rankingKey": "housing-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:50 GMT",
+      "updatedAt": "2026-12-24T09:22:16.422Z"
     },
     {
       "rankingKey": "housing-land-borrowing-worker-households-two-or-more-person",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:51 GMT",
+      "updatedAt": "2026-12-24T09:22:16.022Z"
     },
     {
       "rankingKey": "housing-land-debt-per-household",
@@ -56756,30 +56876,44 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:50 GMT",
+      "updatedAt": "2026-12-24T09:22:29.165Z"
     },
     {
       "rankingKey": "housing-land-liabilities-worker-households-national-household-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:50 GMT",
+      "updatedAt": "2026-12-24T09:22:18.095Z"
     },
     {
       "rankingKey": "housing-loss-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:50 GMT",
+      "updatedAt": "2026-12-24T09:22:15.806Z"
     },
     {
       "rankingKey": "housing-materials-group-consumption-expenditure",
@@ -56817,50 +56951,66 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:51 GMT",
+      "updatedAt": "2026-12-24T09:22:16.098Z"
     },
     {
       "rankingKey": "hybrid-electric-car-ownership-multi-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:28:50 GMT",
+      "updatedAt": "2026-12-24T09:23:30.977Z"
     },
     {
       "rankingKey": "icu-bed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:28:50 GMT",
+      "updatedAt": "2026-12-24T09:22:52.525Z"
     },
     {
       "rankingKey": "immigration-control-act-referral-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:52 GMT",
+      "updatedAt": "2026-12-24T09:22:51.444Z"
     },
     {
       "rankingKey": "immigration-control-act-referral-persons",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:28:52 GMT",
+      "updatedAt": "2026-12-24T09:22:52.301Z"
     },
     {
       "rankingKey": "important-cultural-property-count",
@@ -56893,40 +57043,55 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:52 GMT",
+      "updatedAt": "2026-12-24T09:22:52.964Z"
     },
     {
       "rankingKey": "in-prefecture-graduates-entering-in-prefecture-university",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:52 GMT",
+      "updatedAt": "2026-12-24T09:22:51.728Z"
     },
     {
       "rankingKey": "in-prefecture-graduates-entering-other-prefecture-junior-college",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:28:52 GMT",
+      "updatedAt": "2026-12-24T09:23:53.615Z"
     },
     {
       "rankingKey": "in-prefecture-graduates-entering-other-prefecture-university",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:52 GMT",
+      "updatedAt": "2026-12-24T09:24:07.141Z"
     },
     {
       "rankingKey": "inbound-travel-spending-per-visitor-by-destination",
@@ -56947,20 +57112,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:52 GMT",
+      "updatedAt": "2026-12-24T09:23:52.859Z"
     },
     {
       "rankingKey": "income-from-outside-prefecture-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:28:52 GMT",
+      "updatedAt": "2026-12-24T09:23:54.096Z"
     },
     {
       "rankingKey": "income-from-outside-prefecture-real",
