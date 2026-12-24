@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T12:36:17.209Z
+- 生成: 2026-12-24T12:41:20.881Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5513 件 (94.5% / impressions 計 198505)
-- ⏳ needs-regen: 318 件 (impressions 計 44)
-  - 内訳: missing 315 / stale-year 3
+- ✅ done: 5553 件 (95.2% / impressions 計 198505)
+- ⏳ needs-regen: 278 件 (impressions 計 44)
+  - 内訳: missing 275 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **36.2 件/日** (2026-07-30 からの平均)
-- 残り 318 件 → **完了見込み 約 9 日**
+- 消化ペース: **36.4 件/日** (2026-07-30 からの平均)
+- 残り 278 件 → **完了見込み 約 8 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 12:33:56 GMT | total-guest-nights-ryokan | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | total-waste-self-treated | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | town-and-village-count | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | traffic-accident-case-count-juvenile | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | traffic-accident-deaths | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | training-gym-count-private | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | transport-cleaning-packing-workers-from2010 | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | transport-communication-expenditure-all-households | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | transport-communication-expenditure-multi-person-households-kakei | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | transport-communication-expenditure-multi-person-households-national-survey | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | transport-communication-expenditure-worker-households-kakei | 0 |
-| Thu, 24 Dec 2026 12:33:56 GMT | transport-communication-expenditure-worker-households-national-survey | 0 |
-| Thu, 24 Dec 2026 12:33:55 GMT | testing-and-inspection-count | 0 |
-| Thu, 24 Dec 2026 12:33:55 GMT | theft-arrestees | 0 |
-| Thu, 24 Dec 2026 12:33:55 GMT | theft-clearance-count | 0 |
+| Thu, 24 Dec 2026 12:39:11 GMT | union-health-insurance-benefit-case-count-treatment-dependents | 0 |
+| Thu, 24 Dec 2026 12:39:11 GMT | union-health-insurance-benefit-case-count-treatment-insured | 0 |
+| Thu, 24 Dec 2026 12:39:11 GMT | union-health-insurance-benefit-case-count-treatment | 0 |
+| Thu, 24 Dec 2026 12:39:11 GMT | union-health-insurance-dependents-count | 0 |
+| Thu, 24 Dec 2026 12:39:11 GMT | union-health-insurance-insured-count | 0 |
+| Thu, 24 Dec 2026 12:39:11 GMT | union-health-insurance-visit-amount-per-insured | 0 |
+| Thu, 24 Dec 2026 12:39:11 GMT | union-health-insurance-visit-rate-dependents | 0 |
+| Thu, 24 Dec 2026 12:39:11 GMT | union-health-insurance-visit-rate-insured | 0 |
+| Thu, 24 Dec 2026 12:39:10 GMT | union-health-insurance-benefit-amount-dependents | 0 |
+| Thu, 24 Dec 2026 12:39:10 GMT | union-health-insurance-benefit-amount-insured | 0 |
+| Thu, 24 Dec 2026 12:39:10 GMT | union-health-insurance-benefit-amount-treatment-dependents | 0 |
+| Thu, 24 Dec 2026 12:39:10 GMT | union-health-insurance-benefit-amount-treatment-insured | 0 |
+| Thu, 24 Dec 2026 12:39:10 GMT | union-health-insurance-benefit-amount-treatment | 0 |
+| Thu, 24 Dec 2026 12:39:10 GMT | union-health-insurance-benefit-case-count-dependents | 0 |
+| Thu, 24 Dec 2026 12:39:10 GMT | union-health-insurance-benefit-case-count-insured | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

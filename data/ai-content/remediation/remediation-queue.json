@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T12:36:17.209Z",
+  "generatedAt": "2026-12-24T12:41:20.881Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5513,
-    "needsRegen": 318,
+    "done": 5553,
+    "needsRegen": 278,
     "needsByReason": {
-      "missing": 315,
+      "missing": 275,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -78567,190 +78567,270 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:08 GMT",
+      "updatedAt": "2026-12-24T12:31:48.559Z"
     },
     {
       "rankingKey": "transport-communication-workers-upto2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:08 GMT",
+      "updatedAt": "2026-12-24T12:31:46.883Z"
     },
     {
       "rankingKey": "transport-machine-operation-workers-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:08 GMT",
+      "updatedAt": "2026-12-24T12:31:48.335Z"
     },
     {
       "rankingKey": "transport-postal-private-establishments",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:08 GMT",
+      "updatedAt": "2026-12-24T12:31:47.244Z"
     },
     {
       "rankingKey": "travel-annual-participation-rate-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:08 GMT",
+      "updatedAt": "2026-12-24T12:31:47.778Z"
     },
     {
       "rankingKey": "travel-annual-participation-rate-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:08 GMT",
+      "updatedAt": "2026-12-24T12:32:11.242Z"
     },
     {
       "rankingKey": "travel-annual-participation-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:08 GMT",
+      "updatedAt": "2026-12-24T12:32:30.703Z"
     },
     {
       "rankingKey": "travel-excluding-commute-avg-time-female-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:32:44.906Z"
     },
     {
       "rankingKey": "travel-excluding-commute-avg-time-female-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:32:44.370Z"
     },
     {
       "rankingKey": "travel-excluding-commute-avg-time-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:08 GMT",
+      "updatedAt": "2026-12-24T12:32:30.466Z"
     },
     {
       "rankingKey": "travel-excluding-commute-avg-time-male-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:32:30.280Z"
     },
     {
       "rankingKey": "travel-excluding-commute-avg-time-male-nonworking",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:32:30.740Z"
     },
     {
       "rankingKey": "travel-excluding-commute-avg-time-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:08.297Z"
     },
     {
       "rankingKey": "travel-leisure-annual-participation-rate-10plus-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:06.743Z"
     },
     {
       "rankingKey": "travel-leisure-annual-participation-rate-10plus-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:05.915Z"
     },
     {
       "rankingKey": "travel-participation-rate-day-trip-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:06.232Z"
     },
     {
       "rankingKey": "travel-participation-rate-day-trip-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:06.789Z"
     },
     {
       "rankingKey": "travel-participation-rate-domestic-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:06.839Z"
     },
     {
       "rankingKey": "travel-participation-rate-domestic-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:28.667Z"
     },
     {
       "rankingKey": "travel-participation-rate-overseas",
@@ -78827,10 +78907,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:30.554Z"
     },
     {
       "rankingKey": "unclassifiable-occupation-workers-upto2005",
@@ -78852,10 +78934,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:29.670Z"
     },
     {
       "rankingKey": "unemployment-measures-expenses-prefecture",
@@ -78874,190 +78958,264 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:29.503Z"
     },
     {
       "rankingKey": "union-health-insurance-association-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:29.542Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-amount-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:10 GMT",
+      "updatedAt": "2026-12-24T12:33:28.292Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-amount-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:10 GMT",
+      "updatedAt": "2026-12-24T12:33:50.372Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-amount-treatment-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:10 GMT",
+      "updatedAt": "2026-12-24T12:33:50.755Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-amount-treatment-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:10 GMT",
+      "updatedAt": "2026-12-24T12:33:49.252Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-amount-treatment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:10 GMT",
+      "updatedAt": "2026-12-24T12:33:49.686Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:09 GMT",
+      "updatedAt": "2026-12-24T12:33:50.114Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-case-count-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:10 GMT",
+      "updatedAt": "2026-12-24T12:33:51.233Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-case-count-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:10 GMT",
+      "updatedAt": "2026-12-24T12:34:10.289Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-case-count-treatment-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:11 GMT",
+      "updatedAt": "2026-12-24T12:34:11.204Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-case-count-treatment-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:11 GMT",
+      "updatedAt": "2026-12-24T12:34:12.398Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-case-count-treatment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:11 GMT",
+      "updatedAt": "2026-12-24T12:34:12.549Z"
     },
     {
       "rankingKey": "union-health-insurance-benefit-case-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:10 GMT",
+      "updatedAt": "2026-12-24T12:34:12.552Z"
     },
     {
       "rankingKey": "union-health-insurance-dependents-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:11 GMT",
+      "updatedAt": "2026-12-24T12:34:11.779Z"
     },
     {
       "rankingKey": "union-health-insurance-insured-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:11 GMT",
+      "updatedAt": "2026-12-24T12:34:34.110Z"
     },
     {
       "rankingKey": "union-health-insurance-visit-amount-per-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:11 GMT",
+      "updatedAt": "2026-12-24T12:34:35.245Z"
     },
     {
       "rankingKey": "union-health-insurance-visit-rate-dependents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 12:39:11 GMT",
+      "updatedAt": "2026-12-24T12:34:35.217Z"
     },
     {
       "rankingKey": "union-health-insurance-visit-rate-insured",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 12:39:11 GMT",
+      "updatedAt": "2026-12-24T12:34:34.039Z"
     },
     {
       "rankingKey": "university-capacity-index",
