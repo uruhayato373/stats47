@@ -92,7 +92,8 @@ export function unitMultiplier(unit) {
   if (!/^[百千万億兆]/.test(unit.trim())) return 1;
   // 解釈は正典へ委譲。解釈できない単位は 1 とみなす (ここは「倍率を掛けない」が正しい既定で、
   // 換算の可否を問う conversionFactor とは役割が違う)。
-  return unitScaleMultiplier(unit) ?? 1;
+  // 「千台･km/12h」のように全体は解釈できない単位も、本文の「61,603千台」は抽出器が千倍して読むので、頭の位だけは揃える。
+  return unitScaleMultiplier(unit) ?? scalePrefixMultiplier(unit.trim().match(/^[百千万億兆]+/)[0]) ?? 1;
 }
 
 /**

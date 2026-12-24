@@ -293,3 +293,9 @@ test("計算方法の「10万倍した」は通し、観測値としての10万�
   assert.deepEqual(findOutOfRangeNumbers("死亡者数を日本人人口で除して10万倍した値です", ctx), []);
   assert.equal(findOutOfRangeNumbers("秋田県は10万人です", ctx).length, 1);
 });
+
+test("全体を解釈できない単位でも、頭の位をそろえて照合する", () => {
+  const ctx = buildValueContext({ values: [{ areaName: "北海道", value: 61603, rank: 1 }, { areaName: "鳥取県", value: 8903, rank: 2 }], unit: "千台･km/12h" });
+  assert.deepEqual(findOutOfRangeNumbers("1位は北海道で、61,603千台・km/12hです", ctx), []);
+  assert.equal(findOutOfRangeNumbers("1位は北海道で、616,030千台・km/12hです", ctx).length, 1);
+});
