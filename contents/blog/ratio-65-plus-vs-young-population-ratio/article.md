@@ -3,8 +3,8 @@ title: 高齢者が多い県は、子どもが少ない県なのか？
 seoTitle: "65歳以上人口割合と15歳未満人口割合の関係を都道府県別に比較（2025年）"
 description: 高齢者が4割の県がある一方、子どもが1割に届かない県もあります。2025年の都道府県別データから、2つの割合の関係と相関の弱さを読み解きます。
 slug: ratio-65-plus-vs-young-population-ratio
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

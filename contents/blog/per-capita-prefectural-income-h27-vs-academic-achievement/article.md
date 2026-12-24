@@ -3,8 +3,8 @@ title: 所得が高い県ほど、学力テストの点は高いか？
 seoTitle: "1人当たり県民所得と全国学力テスト平均正答率の関係【47都道府県】"
 description: 所得の高い県が学力でも上位とは限りません。1人当たり県民所得と全国学力テスト平均正答率の相関係数や、順位が大きくずれる県を見て、両者の関係の強さと限界を明らかにします。
 slug: per-capita-prefectural-income-h27-vs-academic-achievement
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

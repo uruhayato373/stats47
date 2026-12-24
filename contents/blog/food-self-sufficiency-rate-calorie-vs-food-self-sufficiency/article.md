@@ -3,8 +3,8 @@ title: 食料自給率は、金額で測ると順位がどう変わるか？
 seoTitle: "食料自給率（カロリーベース）と生産額ベースの食料自給率の関係【2024年・都道府県別】"
 description: 北海道は227％、東京都は0％と、食料自給率は県によって極端に違います。カロリーベースと生産額ベースの2指標を並べ、相関係数0.71の関係と、順位がずれる県から見える作物の違いの可能性を読み解きます。
 slug: food-self-sufficiency-rate-calorie-vs-food-self-sufficiency
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

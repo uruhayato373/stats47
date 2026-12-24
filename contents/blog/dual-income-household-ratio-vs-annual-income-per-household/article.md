@@ -3,8 +3,8 @@ title: 共働きが多い県ほど、世帯の年収は高いか？
 seoTitle: "共働き世帯割合と年間収入の関係を都道府県別に比較【社会・人口統計体系】"
 description: 共働きが多い県は豊かなのか、それとも逆なのか。共働き世帯割合と年間収入を47都道府県で並べ、相関係数0.36の意味と、東京都や神奈川県のように順位が大きくずれる県を読み解きます。
 slug: dual-income-household-ratio-vs-annual-income-per-household
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

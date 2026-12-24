@@ -3,8 +3,8 @@ title: 介護施設が多い県は、要介護の人も多いか？
 seoTitle: "老人ホーム定員数と要介護・要支援の認定率の関係【2023年・都道府県比較】"
 description: 施設が多い県ほど要介護の人も多いのでしょうか。老人ホーム定員数と要介護・要支援の認定率を47都道府県で並べ、2つの指標の関係がどこまで見えるのかを確かめます。
 slug: nursing-home-capacity-per-1000-65plus-vs-long-term-care
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

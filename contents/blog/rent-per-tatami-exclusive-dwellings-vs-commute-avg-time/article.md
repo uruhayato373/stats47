@@ -3,8 +3,8 @@ title: 家賃が高い県ほど、通勤時間は短いか？
 seoTitle: "専用住宅の1畳当たり家賃と通勤・通学の平均時間の関係【都道府県ランキング】"
 description: 家賃が高い県ほど通勤は短いのか。専用住宅の1畳当たり家賃と通勤・通学の平均時間を47都道府県で比べると、県単位では家賃が高い県ほど通勤が長い傾向が出ます。首都圏と関西圏を中心に、見かけの相関とずれる県を整理します。
 slug: rent-per-tatami-exclusive-dwellings-vs-commute-avg-time
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

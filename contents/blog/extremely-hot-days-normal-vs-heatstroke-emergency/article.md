@@ -3,8 +3,8 @@ title: 猛暑日が多い県ほど、熱中症の搬送は多いか？
 seoTitle: "猛暑日の日数（平年値）と熱中症救急搬送人員の関係を都道府県で比較"
 description: 猛暑日の多い県が熱中症の搬送でも上位とは限りません。猛暑日の日数（平年値）と人口10万人当たりの熱中症救急搬送人員を47都道府県で比べ、関係の弱さと順位のずれを読み解きます。
 slug: extremely-hot-days-normal-vs-heatstroke-emergency
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

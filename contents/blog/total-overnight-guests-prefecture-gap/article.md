@@ -3,8 +3,8 @@ title: 観光客が増えた県ほど、収入も増えたか？
 seoTitle: "延べ宿泊者数と課税対象所得の変化を都道府県別に比較【2015年→2024年】"
 description: 宿泊客が増えても所得が伸びるとは限りません。延べ宿泊者数と所得の増減率を2015年から2024年で比べ、3都府を除くと関係が見えなくなることを示します。
 slug: total-overnight-guests-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

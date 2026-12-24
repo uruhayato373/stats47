@@ -3,8 +3,8 @@ title: 犯罪は増えているのか？
 seoTitle: "刑法犯認知件数の推移と都道府県ランキング【2023年】"
 description: 刑法犯認知件数は2021年を底に増えに転じています。長い目での減少と最近の増加、そして2023年に大阪府が岩手県の3.72倍となる県ごとの差を、人口千人あたりの値で読み解きます。
 slug: penal-code-offenses-recognized-per-1000-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

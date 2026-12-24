@@ -3,8 +3,8 @@ title: 通院する人が多い県は、本当に病気が多いのか？
 seoTitle: "通院者率と高血圧性疾患の受療率（外来）の関係を47都道府県で比較"
 description: 通院している人が多い県は、本当に病気が多いのでしょうか。通院者率と高血圧性疾患の外来受療率を都道府県で並べ、相関係数 0.53 の中身と、見かけの関係を読み違えないための注意点を整理します。
 slug: outpatient-rate-per-1000-vs-treatment-rate-hypertension
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

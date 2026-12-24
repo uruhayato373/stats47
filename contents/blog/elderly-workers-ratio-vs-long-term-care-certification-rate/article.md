@@ -3,8 +3,8 @@ title: 高齢者が働く県ほど、介護が必要な人は少ないか？
 seoTitle: "高齢就業者割合と要介護・要支援の認定率の関係を都道府県別に比較"
 description: 働く高齢者が多い県ほど、介護が必要な人は本当に少ないのでしょうか。高齢就業者割合と要介護・要支援の認定率を47都道府県で並べ、相関の強さと、数字の裏にある読み違いの落とし穴を整理します。
 slug: elderly-workers-ratio-vs-long-term-care-certification-rate
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

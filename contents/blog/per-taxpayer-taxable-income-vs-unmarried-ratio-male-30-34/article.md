@@ -3,8 +3,8 @@ title: 所得が高い県ほど、30代前半の男性は結婚しているか�
 seoTitle: "課税対象所得と未婚者割合(男性30〜34歳)の関係を都道府県で比較"
 description: 所得の高い県ほど結婚している人は多いはずだと考えがちです。課税対象所得と男性30〜34歳の未婚者割合を47都道府県で並べ、関係の強さと読み違えやすい点を確かめます。
 slug: per-taxpayer-taxable-income-vs-unmarried-ratio-male-30-34
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

@@ -3,8 +3,8 @@ title: 女性議員が多い県は、子どもへの支出も多いか？
 seoTitle: "都道府県議会議員に占める女性の割合と児童福祉費の関係【2024年】"
 description: 女性議員が多い県ほど子ども向けの支出も手厚いのでしょうか。都道府県議会の女性割合と児童福祉費を並べると弱い関係が見えますが、東京都を除くとほぼ消えます。
 slug: prefectural-assembly-female-share-vs-per-capita-child
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

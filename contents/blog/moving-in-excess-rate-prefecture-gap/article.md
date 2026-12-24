@@ -3,8 +3,8 @@ title: 地方へ移る人は増えたのか？
 seoTitle: "転入超過率の推移と都道府県の差：2014〜2024年の変化と2024年の地域差"
 description: コロナ禍で転入が転出を上回る県は広がったのでしょうか。転入超過率の2014年から2024年までの推移と2024年の都道府県の差から、変化の中身を読み解きます。
 slug: moving-in-excess-rate-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

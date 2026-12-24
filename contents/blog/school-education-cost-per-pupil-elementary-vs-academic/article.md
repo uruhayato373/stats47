@@ -3,8 +3,8 @@ title: 学校にお金をかける県ほど、学力は高いか？
 seoTitle: "在学者1人当たり学校教育費と全国学力テスト平均正答率の関係【2022年度・都道府県比較】"
 description: 学校にお金をかける県ほど学力は高いのか。在学者1人当たり学校教育費と全国学力テスト平均正答率を47都道府県で突き合わせ、相関係数と順位の食い違いから、両者の関係を読み解きます。
 slug: school-education-cost-per-pupil-elementary-vs-academic
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

@@ -3,8 +3,8 @@ title: 交付税に頼る県ほど、人口は減っているか？
 seoTitle: "地方交付税割合と人口増減率の関係【都道府県ランキング】"
 description: 歳入の3割超を地方交付税が占める県と、ほとんど頼らない東京都。両者の人口増減率を並べ、地方交付税割合と人口の動きにどんな関係があるのかを47都道府県のデータで読み解きます。
 slug: local-allocation-tax-ratio-pref-finance-vs-population
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

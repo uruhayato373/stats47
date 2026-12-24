@@ -3,8 +3,8 @@ title: テレワークが多い県に、人は移っているか？
 seoTitle: "テレワーク実施率と転入超過率の関係を都道府県で比較【2022年】"
 description: テレワークが広がれば人は地方へ移るのか、という期待は数字で裏づけられるのでしょうか。2022年の都道府県データで、テレワーク実施率と転入超過率の関係を読み解きます。
 slug: telework-rate-vs-moving-in-excess-rate
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

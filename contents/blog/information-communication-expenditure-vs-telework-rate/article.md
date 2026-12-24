@@ -3,8 +3,8 @@ title: 通信にお金を使う県は、テレワークも多いか？
 seoTitle: "情報通信関係費とテレワーク実施率の関係を47都道府県で比較"
 description: 通信にお金をかける県ほど在宅で働いているとは限りません。情報通信関係費とテレワーク実施率の関係を都道府県別に比べ、相関の向きと読み違えやすい点を整理します。
 slug: information-communication-expenditure-vs-telework-rate
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

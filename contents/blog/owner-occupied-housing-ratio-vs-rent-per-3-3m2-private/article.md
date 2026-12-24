@@ -3,8 +3,8 @@ title: 沖縄の持ち家率の低さは、家賃と関係するか？
 seoTitle: "持ち家比率と3.3m2当たり家賃の関係を都道府県別に比較（社会・人口統計体系）"
 description: 持ち家比率が最も低いのは沖縄県で42.6％、最も高い秋田県との差は34.5ポイントです。家賃が高い県ほど持ち家が少ない傾向を確かめ、家賃だけでは説明しきれない県を探します。
 slug: owner-occupied-housing-ratio-vs-rent-per-3-3m2-private
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

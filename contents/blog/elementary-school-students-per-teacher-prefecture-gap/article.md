@@ -3,8 +3,8 @@ title: 子どもが減っても、先生は減らないのか？
 seoTitle: "小学校児童数(教員1人当たり)の都道府県ランキングと推移【2024年】"
 description: 子どもは半分になったのに、先生はほとんど減っていません。小学校の教員1人あたりの児童数が1980年からどう変わり、2024年に県でどれだけ差があるかを明らかにします。
 slug: elementary-school-students-per-teacher-prefecture-gap
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

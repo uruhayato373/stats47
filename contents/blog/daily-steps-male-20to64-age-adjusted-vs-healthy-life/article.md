@@ -3,8 +3,8 @@ title: 歩く人が多い県ほど、健康な期間は長いか？
 seoTitle: "男性の歩数（20〜64歳・年齢調整値）と健康寿命（男性）の関係を都道府県別に比較"
 description: 歩数が多い県ほど健康に長く生きられるのでしょうか。都道府県別の男性の歩数と健康寿命を並べ、相関係数0.11という弱い関係と、見かけの相関で読み違えやすい点を整理します。
 slug: daily-steps-male-20to64-age-adjusted-vs-healthy-life
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 

@@ -3,8 +3,8 @@ title: お酒が多く売れる県ほど、肝臓の病気の死亡は多いか�
 seoTitle: "成人1人あたり酒類販売(消費)数量と肝疾患による死亡者数の関係【都道府県比較】"
 description: 酒をよく売る県ほど肝臓の病気で亡くなる人は多いのでしょうか。成人1人あたり酒類販売(消費)数量と肝疾患による死亡者数を都道府県で比べ、相関の強さと、数字の読み違えやすい点を整理します。
 slug: alcohol-sales-per-adult-total-vs-liver-disease-death-rate
-publishedAt: 未定
-published: false
+publishedAt: 2026-12-25
+published: true
 tags: []
 ---
 
