@@ -3910,6 +3910,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:outpatient-rate-per-1000-vs-treatment-rate-hypertension",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:treatment-rate-hypertension-outpatient-prefecture-gap",
           "kind": "blog"
         },

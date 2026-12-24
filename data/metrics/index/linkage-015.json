@@ -6235,6 +6235,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:extremely-hot-days-normal-vs-heatstroke-emergency",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:extremely-hot-days-normal",
           "kind": "ranking"
         }

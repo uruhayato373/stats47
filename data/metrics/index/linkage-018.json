@@ -529,6 +529,10 @@
           "kind": "area"
         },
         {
+          "pageId": "blog:food-self-sufficiency-rate-calorie-vs-food-self-sufficiency",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:food-self-sufficiency-rate-calorie-vs-national-assessment",
           "kind": "blog"
         },
@@ -566,6 +570,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:food-self-sufficiency-rate-calorie-vs-food-self-sufficiency",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:food-self-sufficiency-rate-production",
           "kind": "ranking"

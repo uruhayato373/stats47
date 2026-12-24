@@ -1840,6 +1840,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:school-education-cost-per-pupil-elementary-vs-academic",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:school-education-cost-per-pupil-elementary",
           "kind": "ranking"
         }

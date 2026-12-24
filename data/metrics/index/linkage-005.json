@@ -6747,6 +6747,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:rent-per-tatami-exclusive-dwellings-vs-commute-avg-time",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:commute-avg-time-male-employed",
           "kind": "ranking"
         }

@@ -497,6 +497,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:elderly-workers-ratio-vs-long-term-care-certification-rate",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nursing-home-capacity-per-1000-65plus-vs-long-term-care",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:long-term-care-certification-rate",
           "kind": "ranking"
         }

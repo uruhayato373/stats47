@@ -10074,6 +10074,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:alcohol-sales-per-adult-total-vs-liver-disease-death-rate",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:liver-disease-death-rate",
           "kind": "ranking"
         }
@@ -10491,6 +10495,10 @@
         },
         {
           "pageId": "blog:fiscal-self-reliance-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-allocation-tax-ratio-pref-finance-vs-population",
           "kind": "blog"
         },
         {
