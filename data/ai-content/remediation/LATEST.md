@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T05:45:53.420Z
+- 生成: 2026-12-24T05:51:26.542Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 2911 件 (49.9% / impressions 計 198066)
-- ⏳ needs-regen: 2882 件 (impressions 計 483)
-  - 内訳: missing 2866 / stale-year 16
+- ✅ done: 2951 件 (50.6% / impressions 計 198251)
+- ⏳ needs-regen: 2842 件 (impressions 計 298)
+  - 内訳: missing 2827 / stale-year 15
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **18.5 件/日** (2026-07-30 からの平均)
-- 残り 2882 件 → **完了見込み 約 157 日**
+- 消化ペース: **18.7 件/日** (2026-07-30 からの平均)
+- 残り 2842 件 → **完了見込み 約 152 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 05:43:19 GMT | shop-combined-dwellings | 8 |
-| Thu, 24 Dec 2026 05:43:19 GMT | single-father-households-1-child | 8 |
-| Thu, 24 Dec 2026 05:43:19 GMT | workers-in-own-municipality-female | 8 |
-| Thu, 24 Dec 2026 05:43:19 GMT | unmarried-ratio-female-35-39 | 7 |
-| Thu, 24 Dec 2026 05:43:19 GMT | utilities-private-establishments | 7 |
-| Thu, 24 Dec 2026 05:43:19 GMT | real-estate-leasing-private-net-value-added | 6 |
-| Thu, 24 Dec 2026 05:43:19 GMT | total-household-members-housing-survey | 6 |
-| Thu, 24 Dec 2026 05:43:18 GMT | professional-services-private-employees | 7 |
-| Thu, 24 Dec 2026 05:43:18 GMT | population-aged-70-plus-male | 6 |
-| Thu, 24 Dec 2026 05:43:17 GMT | non-labor-force-population | 7 |
-| Thu, 24 Dec 2026 05:43:17 GMT | population-aged-0-3 | 7 |
-| Thu, 24 Dec 2026 05:43:17 GMT | population-aged-under-15-female | 7 |
-| Thu, 24 Dec 2026 05:43:17 GMT | population-working-studying-in-own-municipality | 7 |
-| Thu, 24 Dec 2026 05:43:17 GMT | private-rented-dwellings | 7 |
-| Thu, 24 Dec 2026 05:43:17 GMT | other-services-private-net-value-added | 6 |
+| Thu, 24 Dec 2026 05:49:07 GMT | population-aged-60-plus-male | 5 |
+| Thu, 24 Dec 2026 05:49:07 GMT | population-aged-85-plus-male | 5 |
+| Thu, 24 Dec 2026 05:49:07 GMT | private-employees-size-1-4 | 5 |
+| Thu, 24 Dec 2026 05:49:07 GMT | rented-dwellings | 5 |
+| Thu, 24 Dec 2026 05:49:07 GMT | row-houses | 5 |
+| Thu, 24 Dec 2026 05:49:07 GMT | sanitation-total-population | 5 |
+| Thu, 24 Dec 2026 05:49:07 GMT | solar-water-heater-dwellings | 5 |
+| Thu, 24 Dec 2026 05:49:07 GMT | wholesale-retail-private-establishments | 5 |
+| Thu, 24 Dec 2026 05:49:06 GMT | occupation-writer-artist-entertainer-workers | 5 |
+| Thu, 24 Dec 2026 05:49:06 GMT | other-retail-store-count | 5 |
+| Thu, 24 Dec 2026 05:49:06 GMT | population-aged-15-17 | 5 |
+| Thu, 24 Dec 2026 05:49:06 GMT | population-aged-4 | 5 |
+| Thu, 24 Dec 2026 05:49:06 GMT | population-aged-40-plus-male | 5 |
+| Thu, 24 Dec 2026 05:49:06 GMT | population-aged-5 | 5 |
+| Thu, 24 Dec 2026 05:49:06 GMT | other-building-type-dwellings | 4 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
@@ -91,22 +91,22 @@
 | 8 | population-aged-14-19-male | missing | 🟠手動是正候補 | - |
 | 8 | population-not-working-or-studying | missing | 🟠手動是正候補 | - |
 | 6 | food-expenditure-ratio-multi-person-households | stale-year | 🟠手動是正候補 | - |
-| 5 | employees-census | missing | 🟠手動是正候補 | - |
-| 5 | general-household-members-in-dwellings | missing | 🟠手動是正候補 | - |
-| 5 | household-head-income-worker-households-per-month | stale-year | 🟠手動是正候補 | - |
-| 5 | investment-expenditure-municipal | missing | 🟠手動是正候補 | - |
-| 5 | investments-and-capital-municipal | missing | 🟠手動是正候補 | - |
-| 5 | manufacturing-private-employees | missing | 🟠手動是正候補 | - |
-| 5 | medical-welfare-private-employees | missing | 🟠手動是正候補 | - |
-| 5 | mining-private-employees | missing | 🟠手動是正候補 | - |
-| 5 | neighborhood-commercial-district-area | missing | 🟠手動是正候補 | - |
-| 5 | nursery-type-ece-center-enrolled-children | missing | 🟠手動是正候補 | - |
-| 5 | occupation-teacher-clergy-workers | missing | 🟠手動是正候補 | - |
-| 5 | occupation-writer-artist-entertainer-workers | missing | 🟠手動是正候補 | - |
-| 5 | other-retail-store-count | missing | 🟠手動是正候補 | - |
-| 5 | population-aged-15-17 | missing | 🟠手動是正候補 | - |
-| 5 | population-aged-4 | missing | 🟠手動是正候補 | - |
-| 5 | population-aged-40-plus-male | missing | 🟠手動是正候補 | - |
+| 4 | population-aged-15-17-female | missing | 🟠手動是正候補 | - |
+| 4 | population-aged-15-64-female | missing | 🟠手動是正候補 | - |
+| 4 | private-employees-size-50-99 | missing | 🟠手動是正候補 | - |
+| 4 | public-nursery-enrolled-children | missing | 🟠手動是正候補 | - |
+| 4 | resident-registry-population-japanese-female | missing | 🟠手動是正候補 | - |
+| 4 | retail-private-employees | missing | 🟠手動是正候補 | - |
+| 4 | steel-frame-dwellings | missing | 🟠手動是正候補 | - |
+| 4 | unmarried-ratio-male-40-44 | stale-year | 🟠手動是正候補 | - |
+| 4 | workers-in-other-municipality-same-prefecture-male | missing | 🟠手動是正候補 | - |
+| 3 | care-home-yogo-capacity | missing | 🟠手動是正候補 | - |
+| 3 | commuters-by-company-school-bus | missing | 🟠手動是正候補 | - |
+| 3 | commuters-to-other-municipality-same-prefecture | missing | 🟠手動是正候補 | - |
+| 3 | cpi-change-rate-total | stale-year | 🟠手動是正候補 | - |
+| 3 | dwellings-built-2006-2010 | missing | 🟠手動是正候補 | - |
+| 3 | dwellings-built-2021-2023-sep | missing | 🟠手動是正候補 | - |
+| 3 | dwellings-tatami-12-18 | missing | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、
