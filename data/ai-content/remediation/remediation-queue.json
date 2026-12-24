@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T06:37:40.744Z",
+  "generatedAt": "2026-12-24T06:42:36.292Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3109,
-    "needsRegen": 2684,
+    "done": 3149,
+    "needsRegen": 2644,
     "needsByReason": {
-      "missing": 2677,
+      "missing": 2637,
       "stale-year": 7
     },
     "notEligible": 38,
@@ -37026,30 +37026,38 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:18 GMT",
+      "updatedAt": "2026-12-24T06:33:10.310Z"
     },
     {
       "rankingKey": "ambulance-response-count-inter-hospital-transfer",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:18 GMT",
+      "updatedAt": "2026-12-24T06:33:10.264Z"
     },
     {
       "rankingKey": "ambulance-vehicle-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:18 GMT",
+      "updatedAt": "2026-12-24T06:33:28.678Z"
     },
     {
       "rankingKey": "annual-emergency-dispatches-per-1000",
@@ -37068,230 +37076,312 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:18 GMT",
+      "updatedAt": "2026-12-24T06:33:10.230Z"
     },
     {
       "rankingKey": "annual-income-average-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:18 GMT",
+      "updatedAt": "2026-12-24T06:33:10.857Z"
     },
     {
       "rankingKey": "annual-income-decile-1-2-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:18 GMT",
+      "updatedAt": "2026-12-24T06:33:11.094Z"
     },
     {
       "rankingKey": "annual-income-decile-1-2-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:18 GMT",
+      "updatedAt": "2026-12-24T06:33:51.302Z"
     },
     {
       "rankingKey": "annual-income-decile-2-3-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:19 GMT",
+      "updatedAt": "2026-12-24T06:33:50.793Z"
     },
     {
       "rankingKey": "annual-income-decile-2-3-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:19 GMT",
+      "updatedAt": "2026-12-24T06:33:51.928Z"
     },
     {
       "rankingKey": "annual-income-decile-3-4-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:33:51.911Z"
     },
     {
       "rankingKey": "annual-income-decile-3-4-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:19 GMT",
+      "updatedAt": "2026-12-24T06:33:51.157Z"
     },
     {
       "rankingKey": "annual-income-decile-4-5-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:19 GMT",
+      "updatedAt": "2026-12-24T06:33:52.195Z"
     },
     {
       "rankingKey": "annual-income-decile-4-5-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:19 GMT",
+      "updatedAt": "2026-12-24T06:34:13.152Z"
     },
     {
       "rankingKey": "annual-income-decile-5-6-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:19 GMT",
+      "updatedAt": "2026-12-24T06:34:31.143Z"
     },
     {
       "rankingKey": "annual-income-decile-5-6-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:19 GMT",
+      "updatedAt": "2026-12-24T06:34:11.247Z"
     },
     {
       "rankingKey": "annual-income-decile-6-7-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:34:11.229Z"
     },
     {
       "rankingKey": "annual-income-decile-6-7-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:34:10.386Z"
     },
     {
       "rankingKey": "annual-income-decile-7-8-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:34:28.998Z"
     },
     {
       "rankingKey": "annual-income-decile-7-8-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:34:52.411Z"
     },
     {
       "rankingKey": "annual-income-decile-8-9-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:34:51.640Z"
     },
     {
       "rankingKey": "annual-income-decile-8-9-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:34:52.437Z"
     },
     {
       "rankingKey": "annual-income-decile-9-10-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:34:52.241Z"
     },
     {
       "rankingKey": "annual-income-decile-9-10-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:20 GMT",
+      "updatedAt": "2026-12-24T06:34:53.137Z"
     },
     {
       "rankingKey": "annual-income-gini-coefficient-two-or-more-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:21 GMT",
+      "updatedAt": "2026-12-24T06:34:52.897Z"
     },
     {
       "rankingKey": "annual-income-gini-coefficient-worker-households-two-or-more-person",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:21 GMT",
+      "updatedAt": "2026-12-24T06:35:16.276Z"
     },
     {
       "rankingKey": "annual-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:18 GMT",
+      "updatedAt": "2026-12-24T06:35:15.593Z"
     },
     {
       "rankingKey": "annual-new-inpatients-general-hospital-per-100k",
@@ -37324,30 +37414,39 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:21 GMT",
+      "updatedAt": "2026-12-24T06:35:15.709Z"
     },
     {
       "rankingKey": "apparel-retail-floor-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:21 GMT",
+      "updatedAt": "2026-12-24T06:35:50.698Z"
     },
     {
       "rankingKey": "apparel-retail-stores-establishment-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:21 GMT",
+      "updatedAt": "2026-12-24T06:35:14.887Z"
     },
     {
       "rankingKey": "apple-harvest-volume",
@@ -37357,27 +37456,34 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "arrivals-from-abroad-foreign",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:21 GMT",
+      "updatedAt": "2026-12-24T06:35:15.057Z"
     },
     {
       "rankingKey": "arrivals-from-abroad",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:21 GMT",
+      "updatedAt": "2026-12-24T06:36:14.672Z"
     },
     {
       "rankingKey": "artificial-forest-area",
@@ -37401,67 +37507,95 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "assessed-total-land-area-field",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:21 GMT",
+      "updatedAt": "2026-12-24T06:36:14.123Z"
     },
     {
       "rankingKey": "assessed-total-land-area-forest",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:22 GMT",
+      "updatedAt": "2026-12-24T06:36:13.363Z"
     },
     {
       "rankingKey": "assessed-total-land-area-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:22 GMT",
+      "updatedAt": "2026-12-24T06:36:13.478Z"
     },
     {
       "rankingKey": "assessed-total-land-area-paddy",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:22 GMT",
+      "updatedAt": "2026-12-24T06:36:12.783Z"
     },
     {
       "rankingKey": "assessed-total-land-area-ranch",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:22 GMT",
+      "updatedAt": "2026-12-24T06:36:14.376Z"
     },
     {
       "rankingKey": "assessed-total-land-area-wasteland",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:22 GMT",
+      "updatedAt": "2026-12-24T06:36:34.417Z"
     },
     {
       "rankingKey": "assistance-expenditure-ratio-pref-finance",
@@ -37494,30 +37628,42 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:40:22 GMT",
+      "updatedAt": "2026-12-24T06:36:34.878Z"
     },
     {
       "rankingKey": "assistant-nurse-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:22 GMT",
+      "updatedAt": "2026-12-24T06:36:34.152Z"
     },
     {
       "rankingKey": "athletics-stadium-count-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:40:22 GMT",
+      "updatedAt": "2026-12-24T06:36:47.943Z"
     },
     {
       "rankingKey": "autistic-children-facility-count",
@@ -37527,7 +37673,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "auto-bicycle-retail-floor-area",
@@ -37537,7 +37683,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "automobile-maintenance-group-consumption-expenditure",
@@ -37592,7 +37738,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "average-life-expectancy-female-20",
@@ -37757,7 +37903,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "bacteriological-test-count",
@@ -37767,7 +37913,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "balanced-diet-rate-20plus",
@@ -37777,7 +37923,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "bamboo-shoot-production",
@@ -37787,7 +37933,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "baseball-softball-field-count-private",
@@ -37797,7 +37943,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "beauty-products-group-consumption-expenditure",
@@ -37837,7 +37983,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "bicycle-involved-traffic-accident-share",
@@ -37861,7 +38007,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "births-female",
@@ -37871,7 +38017,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "births-male",
@@ -37881,7 +38027,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "blank-media-consumption-expenditure",
@@ -37908,7 +38054,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "blind-children-facility-residents",
@@ -37918,7 +38064,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "block-park-area",
@@ -37928,7 +38074,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "block-park-count-per-100km2",
@@ -37952,7 +38098,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "blouse-consumption-expenditure",
@@ -37989,7 +38135,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "books-printed-matter-expenditure-all-households",
@@ -37999,7 +38145,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "books-printed-matter-expenditure-worker-households-kakei",
@@ -38009,7 +38155,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "books-printed-matter-multi-person-households-kakei",
@@ -38019,7 +38165,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "bookstore-stationery-retail-annual-sales",
@@ -38029,7 +38175,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "bookstore-stationery-retail-establishments",
@@ -38053,7 +38199,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "breast-cancer-screening-rate-40plus-female",
