@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:03:41.497Z",
+  "generatedAt": "2026-12-24T09:08:46.907Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4084,
-    "needsRegen": 1709,
+    "done": 4124,
+    "needsRegen": 1669,
     "needsByReason": {
-      "missing": 1704,
+      "missing": 1664,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -53818,60 +53818,84 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:06:36 GMT",
+      "updatedAt": "2026-12-24T08:59:51.859Z"
     },
     {
       "rankingKey": "gross-prefectural-expenditure-nominal-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:36 GMT",
+      "updatedAt": "2026-12-24T08:59:51.059Z"
     },
     {
       "rankingKey": "gross-prefectural-expenditure-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:36 GMT",
+      "updatedAt": "2026-12-24T08:59:51.844Z"
     },
     {
       "rankingKey": "gross-prefectural-expenditure-real-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:36 GMT",
+      "updatedAt": "2026-12-24T08:59:51.009Z"
     },
     {
       "rankingKey": "gross-prefectural-expenditure-real-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:36 GMT",
+      "updatedAt": "2026-12-24T08:59:50.992Z"
     },
     {
       "rankingKey": "gross-prefectural-expenditure-real-h27",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:36 GMT",
+      "updatedAt": "2026-12-24T08:59:52.155Z"
     },
     {
       "rankingKey": "gross-prefectural-income-growth-rate-nominal-h17",
@@ -53902,130 +53926,191 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:36 GMT",
+      "updatedAt": "2026-12-24T09:00:27.911Z"
     },
     {
       "rankingKey": "gross-prefectural-income-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:36 GMT",
+      "updatedAt": "2026-12-24T09:00:11.939Z"
     },
     {
       "rankingKey": "gross-prefectural-product-accommodation-food-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:00:13.636Z"
     },
     {
       "rankingKey": "gross-prefectural-product-agriculture-forestry-fisheries-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:00:25.122Z"
     },
     {
       "rankingKey": "gross-prefectural-product-agriculture-forestry-fisheries-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:00:25.445Z"
     },
     {
       "rankingKey": "gross-prefectural-product-agriculture-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:00:25.740Z"
     },
     {
       "rankingKey": "gross-prefectural-product-construction-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:01:23.863Z"
     },
     {
       "rankingKey": "gross-prefectural-product-construction-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:01:00.342Z"
     },
     {
       "rankingKey": "gross-prefectural-product-electricity-gas-water",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:01:17.961Z"
     },
     {
       "rankingKey": "gross-prefectural-product-finance-insurance-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:01:00.676Z"
     },
     {
       "rankingKey": "gross-prefectural-product-finance-insurance-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:01:03.673Z"
     },
     {
       "rankingKey": "gross-prefectural-product-fisheries-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:00:48.810Z"
     },
     {
       "rankingKey": "gross-prefectural-product-fisheries-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:01:54.214Z"
     },
     {
       "rankingKey": "gross-prefectural-product-forestry-h23",
@@ -54046,210 +54131,296 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:01:58.223Z"
     },
     {
       "rankingKey": "gross-prefectural-product-government-service-producers-public-administration",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:01:58.192Z"
     },
     {
       "rankingKey": "gross-prefectural-product-government-service-producers-services",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:01:43.054Z"
     },
     {
       "rankingKey": "gross-prefectural-product-government-service-producers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:02:09.695Z"
     },
     {
       "rankingKey": "gross-prefectural-product-health-social-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:06:37 GMT",
+      "updatedAt": "2026-12-24T09:02:00.362Z"
     },
     {
       "rankingKey": "gross-prefectural-product-industry",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:02:28.512Z"
     },
     {
       "rankingKey": "gross-prefectural-product-information-communication-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:02:42.452Z"
     },
     {
       "rankingKey": "gross-prefectural-product-information-communication-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:02:39.791Z"
     },
     {
       "rankingKey": "gross-prefectural-product-manufacturing-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:02:52.934Z"
     },
     {
       "rankingKey": "gross-prefectural-product-mining-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:02:52.567Z"
     },
     {
       "rankingKey": "gross-prefectural-product-mining-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:02:52.515Z"
     },
     {
       "rankingKey": "gross-prefectural-product-other-services-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:03:12.034Z"
     },
     {
       "rankingKey": "gross-prefectural-product-other-services-h27",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:38 GMT",
+      "updatedAt": "2026-12-24T09:03:28.451Z"
     },
     {
       "rankingKey": "gross-prefectural-product-primary-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:03:14.557Z"
     },
     {
       "rankingKey": "gross-prefectural-product-primary-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:03:22.149Z"
     },
     {
       "rankingKey": "gross-prefectural-product-private-nonprofit-service-producers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:03:14.357Z"
     },
     {
       "rankingKey": "gross-prefectural-product-professional-scientific-support",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:03:29.754Z"
     },
     {
       "rankingKey": "gross-prefectural-product-real-estate-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:03:59.945Z"
     },
     {
       "rankingKey": "gross-prefectural-product-real-estate-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:04:01.763Z"
     },
     {
       "rankingKey": "gross-prefectural-product-secondary-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:03:59.865Z"
     },
     {
       "rankingKey": "gross-prefectural-product-secondary-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:06:39 GMT",
+      "updatedAt": "2026-12-24T09:04:02.024Z"
     },
     {
       "rankingKey": "gross-prefectural-product-services",

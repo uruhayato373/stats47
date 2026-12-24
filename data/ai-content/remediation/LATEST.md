@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T09:03:41.497Z
+- 生成: 2026-12-24T09:08:46.907Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4084 件 (70.0% / impressions 計 198505)
-- ⏳ needs-regen: 1709 件 (impressions 計 44)
-  - 内訳: missing 1704 / stale-year 5
+- ✅ done: 4124 件 (70.7% / impressions 計 198505)
+- ⏳ needs-regen: 1669 件 (impressions 計 44)
+  - 内訳: missing 1664 / stale-year 5
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **26.4 件/日** (2026-07-30 からの平均)
-- 残り 1709 件 → **完了見込み 約 65 日**
+- 消化ペース: **26.7 件/日** (2026-07-30 からの平均)
+- 残り 1669 件 → **完了見込み 約 63 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 09:01:45 GMT | gross-capital-formation-nominal-h17 | 0 |
-| Thu, 24 Dec 2026 09:01:45 GMT | gross-capital-formation-nominal-h23 | 0 |
-| Thu, 24 Dec 2026 09:01:45 GMT | gross-capital-formation-real-h17 | 0 |
-| Thu, 24 Dec 2026 09:01:45 GMT | gross-capital-formation-real-h23 | 0 |
-| Thu, 24 Dec 2026 09:01:45 GMT | gross-fixed-capital-formation-nominal-h17 | 0 |
-| Thu, 24 Dec 2026 09:01:45 GMT | gross-fixed-capital-formation-nominal-h23 | 0 |
-| Thu, 24 Dec 2026 09:01:45 GMT | gross-fixed-capital-formation-real-h17 | 0 |
-| Thu, 24 Dec 2026 09:01:44 GMT | government-final-consumption-expenditure-real-h17 | 0 |
-| Thu, 24 Dec 2026 09:01:44 GMT | government-managed-health-insurance-benefit-amount-dependents | 0 |
-| Thu, 24 Dec 2026 09:01:44 GMT | government-managed-health-insurance-benefit-amount-insured | 0 |
-| Thu, 24 Dec 2026 09:01:44 GMT | government-managed-health-insurance-benefit-case-count-dependents | 0 |
-| Thu, 24 Dec 2026 09:01:44 GMT | government-managed-health-insurance-benefit-case-count-insured | 0 |
-| Thu, 24 Dec 2026 09:01:44 GMT | grade-separated-crossing-count | 0 |
-| Thu, 24 Dec 2026 09:01:44 GMT | greenhouse-gas-calculated-emissions-share | 0 |
-| Thu, 24 Dec 2026 09:01:44 GMT | greenhouse-gas-calculated-emissions | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-industry | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-primary-h17 | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-primary-h23 | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-private-nonprofit-service-producers | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-professional-scientific-support | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-real-estate-h17 | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-real-estate-h23 | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-secondary-h17 | 0 |
+| Thu, 24 Dec 2026 09:06:39 GMT | gross-prefectural-product-secondary-h23 | 0 |
+| Thu, 24 Dec 2026 09:06:38 GMT | gross-prefectural-product-government-service-producers-electricity-gas-water | 0 |
+| Thu, 24 Dec 2026 09:06:38 GMT | gross-prefectural-product-government-service-producers | 0 |
+| Thu, 24 Dec 2026 09:06:38 GMT | gross-prefectural-product-information-communication-h17 | 0 |
+| Thu, 24 Dec 2026 09:06:38 GMT | gross-prefectural-product-information-communication-h23 | 0 |
+| Thu, 24 Dec 2026 09:06:38 GMT | gross-prefectural-product-manufacturing-h23 | 0 |
+| Thu, 24 Dec 2026 09:06:38 GMT | gross-prefectural-product-mining-h17 | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
