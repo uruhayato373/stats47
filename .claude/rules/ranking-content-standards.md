@@ -126,6 +126,8 @@ GSC 表示のあるランキングは全キーの ~40% で、imp の大半は He
 | values.json に同名の県が複数行 | どの行が正か決定できず照合不能 | warn `values-duplicate-areas` |
 | 都・道・府を含む全国の集合 (上位 N・下位 N・単純平均の上下) を「N県」と数える | 件数が全国の集合と一致し、文に地方の語が無いときだけ (2026-12-06) | **blocker** `pref-count-unit` |
 | 解説の年が values.json の最新年より古い | 古い年の解説は既定の年の表示に出ないので公開せず最新年で作り直す (2026-12-06) | **blocker** `stale-year` |
+| 地域別の節の、地方ごとの県数・平均との上下 (`region-claim-audit.ts`) | 観測値から数え直して照合 (2026-12-24) | 生成時に書き直し |
+| 考察・FAQ の順位・県の値・平均・平均の上下の県数・1位と最下位の差・上位の割合、率を県どうしで足した合計、差の単位抜け (`national-claim-audit.ts`) | 決まった形で書かれた文だけを照合。読み取れない文は指摘しない (2026-12-24) | 生成時に書き直し |
 
 **テキスト側を「厳密一致」にできない理由** (公開済み 153 件で 2 度実測して失敗した):
 
@@ -331,6 +333,8 @@ headless `claude -p` を子プロセスで呼ぶ。prompt は約 5,000 字 (dry-
 | quarantine | `failed` に載せるのは `status=rejected` (ゲート / critic 落ち) のみ。skip や CLI 障害・429 を数えると 3 run で大量 quarantine になる |
 | 分業 | author / critic = **Sonnet 5** (`--effort low`)。Haiku 4.5 は pilot 1 で **0/10** (括弧数値 4・数値範囲外 3・JSON 崩れ 1・京都府を中部に置く等の事実誤り) で author 不適。**Opus は manual-escalation 30 件 + quarantine のみ** Agent tool 経由。量産に Opus を使わない |
 | 運転設定 | `--model claude-sonnet --critic claude-sonnet --retries 1 --concurrency 2 --limit 35` (= `run-claude-batch.sh` 既定)。verify1 実測: 6/6 通過 (1 回目 4・2 回目 2)、**$0.51/件・43K トークン/件・6 件 8 分** |
+| 公開中の誤りの直し | `--revise-published --keys …`。公開中の版を読み、観測値と合わない節だけを書き直す。監査に落ちる・年が古い・節が欠けた版は全体を作り直し、誤りが無ければ SKIP (2026-12-24) |
+| 並列 | `--concurrency` は既定 2・上限 8。2026-12-24 の量産は 6 並列・40 件約 5 分・約 $0.10/件 |
 | 不変 | Claude を CI cron で無人実行しない。量と時期は人が決める (月次 / 週次計画) |
 
 **pilot 0 実測 (2026-09-05・`library-count-per-million`・Sonnet 5 author+critic・1 回目 PASS)**:
