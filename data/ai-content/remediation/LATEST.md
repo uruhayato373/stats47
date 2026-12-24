@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T13:33:42.794Z
+- 生成: 2026-12-24T13:39:48.715Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 13:31:21 GMT | treatment-rate-mental-disorder-outpatient | 247 |
-| Thu, 24 Dec 2026 13:31:21 GMT | waste-per-capita-per-day | 240 |
-| Thu, 24 Dec 2026 13:31:21 GMT | unemployment-rate | 224 |
-| Thu, 24 Dec 2026 13:31:21 GMT | wholesale-retail-private-sales | 177 |
-| Thu, 24 Dec 2026 13:31:21 GMT | treatment-rate-diabetes-outpatient | 176 |
-| Thu, 24 Dec 2026 13:31:20 GMT | public-bath-count-per-100k | 243 |
-| Thu, 24 Dec 2026 13:31:20 GMT | retail-annual-sales | 216 |
-| Thu, 24 Dec 2026 13:31:20 GMT | resident-registry-population-japanese | 203 |
-| Thu, 24 Dec 2026 13:31:20 GMT | sugar-consumption-quantity | 203 |
-| Thu, 24 Dec 2026 13:31:20 GMT | museum-count-per-million | 173 |
-| Thu, 24 Dec 2026 13:31:20 GMT | noodles-group-consumption-quantity | 164 |
-| Thu, 24 Dec 2026 13:31:20 GMT | real-public-debt-service-ratio | 163 |
-| Thu, 24 Dec 2026 13:31:20 GMT | regional-industry-co2-emissions-estimate | 158 |
-| Thu, 24 Dec 2026 13:31:19 GMT | metabolic-syndrome-prevalence-among-checkup-recipients | 260 |
-| Thu, 24 Dec 2026 13:31:19 GMT | local-tax-revenue-municipal | 244 |
+| Thu, 24 Dec 2026 13:37:29 GMT | total-expenditure-municipal | 150 |
+| Thu, 24 Dec 2026 13:37:29 GMT | treatment-rate-schizophrenia-outpatient | 135 |
+| Thu, 24 Dec 2026 13:37:29 GMT | treatment-rate-mood-disorder-inpatient | 97 |
+| Thu, 24 Dec 2026 13:37:28 GMT | starting-salary-highschool | 144 |
+| Thu, 24 Dec 2026 13:37:28 GMT | road-traffic-law-violation-arrest-count-per-population | 130 |
+| Thu, 24 Dec 2026 13:37:28 GMT | sales-amount-private | 127 |
+| Thu, 24 Dec 2026 13:37:28 GMT | road-general-prefectural-length | 122 |
+| Thu, 24 Dec 2026 13:37:28 GMT | standard-fiscal-demand-municipality | 116 |
+| Thu, 24 Dec 2026 13:37:28 GMT | public-water-pipe-aging-rate | 112 |
+| Thu, 24 Dec 2026 13:37:28 GMT | registered-museum-visitors | 108 |
+| Thu, 24 Dec 2026 13:37:28 GMT | sole-proprietor-sales | 103 |
+| Thu, 24 Dec 2026 13:37:27 GMT | police-officer-count-per-population | 144 |
+| Thu, 24 Dec 2026 13:37:27 GMT | new-owner-occupied-starts | 124 |
+| Thu, 24 Dec 2026 13:37:27 GMT | new-condo-starts | 115 |
+| Thu, 24 Dec 2026 13:37:27 GMT | konbu-consumption-quantity | 110 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
