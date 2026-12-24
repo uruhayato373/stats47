@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T07:16:12.308Z
+- 生成: 2026-12-24T07:21:53.763Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3387 件 (58.1% / impressions 計 198505)
-- ⏳ needs-regen: 2406 件 (impressions 計 44)
-  - 内訳: missing 2400 / stale-year 6
+- ✅ done: 3427 件 (58.8% / impressions 計 198505)
+- ⏳ needs-regen: 2366 件 (impressions 計 44)
+  - 内訳: missing 2360 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **21.7 件/日** (2026-07-30 からの平均)
-- 残り 2406 件 → **完了見込み 約 111 日**
+- 消化ペース: **22.0 件/日** (2026-07-30 からの平均)
+- 残り 2366 件 → **完了見込み 約 108 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 07:14:25 GMT | dental-checkup-person-days-pregnant | 0 |
-| Thu, 24 Dec 2026 07:14:24 GMT | dental-checkup-person-days-other | 0 |
-| Thu, 24 Dec 2026 07:14:24 GMT | dental-clinic-assistant-nurse-count | 0 |
-| Thu, 24 Dec 2026 07:14:24 GMT | dental-clinic-bed-count | 0 |
-| Thu, 24 Dec 2026 07:14:24 GMT | dental-clinic-count-dentistry | 0 |
-| Thu, 24 Dec 2026 07:14:24 GMT | dental-clinic-count-oral-surgery | 0 |
-| Thu, 24 Dec 2026 07:14:24 GMT | dental-clinic-count-orthodontics | 0 |
-| Thu, 24 Dec 2026 07:14:24 GMT | dental-clinic-count-pediatric-dentistry | 0 |
-| Thu, 24 Dec 2026 07:14:23 GMT | deer-processed-count | 0 |
-| Thu, 24 Dec 2026 07:14:23 GMT | densely-inhabited-district-population-female | 0 |
-| Thu, 24 Dec 2026 07:14:23 GMT | densely-inhabited-district-population-male | 0 |
-| Thu, 24 Dec 2026 07:14:23 GMT | dental-checkup-guidance-person-days-infants | 0 |
-| Thu, 24 Dec 2026 07:14:23 GMT | dental-checkup-guidance-person-days-municipality-infants | 0 |
-| Thu, 24 Dec 2026 07:14:23 GMT | dental-checkup-guidance-person-days-other | 0 |
-| Thu, 24 Dec 2026 07:14:23 GMT | dental-checkup-guidance-person-days-pregnant | 0 |
+| Thu, 24 Dec 2026 07:19:45 GMT | disabled-children-facility-staff-count-fulltime | 0 |
+| Thu, 24 Dec 2026 07:19:45 GMT | disabled-job-placement-count | 0 |
+| Thu, 24 Dec 2026 07:19:45 GMT | disaster-housing-loss-count | 0 |
+| Thu, 24 Dec 2026 07:19:45 GMT | discharged-patients-general-hospital | 0 |
+| Thu, 24 Dec 2026 07:19:45 GMT | discharged-patients-psychiatric-hospital | 0 |
+| Thu, 24 Dec 2026 07:19:45 GMT | disposable-income-worker-households-national-household-survey | 0 |
+| Thu, 24 Dec 2026 07:19:45 GMT | disposable-income-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 07:19:45 GMT | district-park-count | 0 |
+| Thu, 24 Dec 2026 07:19:44 GMT | departures-abroad-foreign | 0 |
+| Thu, 24 Dec 2026 07:19:44 GMT | departures-abroad | 0 |
+| Thu, 24 Dec 2026 07:19:44 GMT | deposit-withdrawals-worker-households | 0 |
+| Thu, 24 Dec 2026 07:19:44 GMT | deposits-liquid-time-worker-households | 0 |
+| Thu, 24 Dec 2026 07:19:44 GMT | deposits-multi-person-households | 0 |
+| Thu, 24 Dec 2026 07:19:44 GMT | deposits-worker-households-household-survey | 0 |
+| Thu, 24 Dec 2026 07:19:44 GMT | deposits-worker-households-national-household-survey | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
