@@ -551,7 +551,7 @@
     },
     {
       "metricKey": "food-self-sufficiency-rate-production",
-      "pageId": null,
+      "pageId": "ranking:food-self-sufficiency-rate-production",
       "title": "生産額ベースの食料自給率",
       "sources": [],
       "recipe": {
@@ -10942,6 +10942,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:furusato-donation-amount-city",
           "kind": "ranking"
         }
@@ -12062,6 +12066,10 @@
         {
           "pageId": "municipality-ranking:furusato-tax-deduction-city",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:furusato-tax-deduction-city",

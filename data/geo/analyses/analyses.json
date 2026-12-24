@@ -5,7 +5,7 @@
     ],
     "population-district-change": [
       "Site Geo analysis only. Do not add this to the M1 publication campaign or create SNS products.",
-      "backlog GEO-UNUSED-DATA-CONTENT-01 の②。500mメッシュ別将来推計人口(m500r6-24)を区画ごとに5区分へ分け、1kmメッシュ(mesh1000r6-24)へ足し上げて照合する。250m(m250r6)は県別artifactが5MBの上限を超える見込みのため採らない。生成物の検証は packages/gis の district-change.ts。status は R2 反映と本番確認まで in-progress。"
+      "backlog GEO-UNUSED-DATA-CONTENT-01 の②。500mメッシュ別将来推計人口(m500r6-24)を区画ごとに5区分へ分け、1kmメッシュ(mesh1000r6-24)へ足し上げて照合する。250m(m250r6)は県別artifactが5MBの上限を超える見込みのため採らない。生成物の検証は packages/gis の district-change.ts。2026-12-24 に県別47件と一覧・manifest を R2 へ反映して公開。"
     ],
     "population-snow-designation": [
       "Site Geo analysis only. Do not add this to the M1 publication campaign or create SNS products."
@@ -428,7 +428,7 @@
       "r2Key": "app/geo/population-district-change/item.json",
       "evidenceManifestKey": "app/geo/population-district-change/manifest.json",
       "detailR2KeyPattern": "app/geo/population-district-change/pref/{NN}.json",
-      "status": "in-progress",
+      "status": "ready",
       "geography": "prefecture",
       "comparisonLimit": 3,
       "expectedObservationCount": 47,

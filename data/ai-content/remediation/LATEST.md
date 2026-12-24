@@ -1,87 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T08:44:50.480Z
+- 生成: 2026-12-24T11:17:44.264Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
-- スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
+- スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4045 件 (69.4% / impressions 計 198505)
-- ⏳ needs-regen: 1748 件 (impressions 計 44)
-  - 内訳: missing 1743 / stale-year 5
-- 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
-  - 内訳: no-values 38
-
-## 生成しない (接地データが不成立)
-
-`--next` から除外している。metric 側の是正 (軸の絞り込み) か isActive の見直しが要る。
-
-| key | year | 理由 |
-|---|---|---|
-| bicycle-involved-traffic-accident-share | - | values.json が R2 に無い |
-| child-asthma-rate-age-11 | - | values.json が R2 に無い |
-| child-atopic-dermatitis-rate-age-11 | - | values.json が R2 に無い |
-| child-decayed-teeth-count-age-12 | - | values.json が R2 に無い |
-| child-dental-caries-rate-age-11 | - | values.json が R2 に無い |
-| child-dental-caries-rate-age-14 | - | values.json が R2 に無い |
-| child-obesity-rate-age-11 | - | values.json が R2 に無い |
-| child-obesity-rate-age-14 | - | values.json が R2 に無い |
-| child-poor-eyesight-rate-age-11 | - | values.json が R2 に無い |
-| child-underweight-rate-age-14 | - | values.json が R2 に無い |
-| dental-clinic-sunday-hours-registered-per-100k | - | values.json が R2 に無い |
-| doctorless-district-count | - | values.json が R2 に無い |
-| elementary-school-pupils-bullying-disapproval-rate | - | values.json が R2 に無い |
-| elementary-school-pupils-consult-adults-rate | - | values.json が R2 に無い |
-| employees-pension-average-monthly-amount | - | values.json が R2 に無い |
-| extremely-hot-days-normal | - | values.json が R2 に無い |
-| food-self-sufficiency-rate-production | - | values.json が R2 に無い |
-| general-clinic-sunday-hours-registered-per-100k | - | values.json が R2 に無い |
-| generic-drug-dispensing-share | - | values.json が R2 に無い |
-| health-checkup-heart-disease-history-rate | - | values.json が R2 に無い |
-| health-checkup-kidney-disease-history-rate | - | values.json が R2 に無い |
-| health-checkup-stroke-history-rate | - | values.json が R2 に無い |
-| high-school-graduate-job-placement-rate | - | values.json が R2 に無い |
-| junior-high-school-students-bullying-disapproval-rate | - | values.json が R2 に無い |
-| junior-high-school-students-consult-adults-rate | - | values.json が R2 に無い |
-| long-term-care-certification-rate | - | values.json が R2 に無い |
-| national-pension-average-monthly-amount | - | values.json が R2 に無い |
-| night-traffic-accident-share | - | values.json が R2 に無い |
-| pedestrian-vehicle-traffic-accident-share | - | values.json が R2 に無い |
-| prefecture-tangible-fixed-asset-depreciation-ratio | - | values.json が R2 に無い |
-| rice-crop-yield-index | - | values.json が R2 に無い |
-| rice-staple-food-planted-area | - | values.json が R2 に無い |
-| school-counselor-regular-placement-rate-elementary | - | values.json が R2 に無い |
-| school-counselor-regular-placement-rate-junior-high | - | values.json が R2 に無い |
-| students-requiring-japanese-instruction | - | values.json が R2 に無い |
-| tropical-night-days-normal | - | values.json が R2 に無い |
-| us-forces-exclusive-facility-area | - | values.json が R2 に無い |
-| worker-health-checkup-findings-rate | - | values.json が R2 に無い |
+- ✅ done: 5038 件 (86.4% / impressions 計 198505)
+- ⏳ needs-regen: 793 件 (impressions 計 44)
+  - 内訳: missing 790 / stale-year 3
+- 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **26.2 件/日** (2026-07-30 からの平均)
-- 残り 1748 件 → **完了見込み 約 67 日**
+- 消化ペース: **32.9 件/日** (2026-07-30 からの平均)
+- 残り 793 件 → **完了見込み 約 25 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 08:42:38 GMT | general-hospital-dentist-count-fulltime | 0 |
-| Thu, 24 Dec 2026 08:42:38 GMT | general-hospital-full-time-doctors-per-100-beds | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-rehabilitation | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-respiratory | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-rheumatology | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-surgery | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-count-venereology | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-dentists-full-time-hospital-report | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-inpatients-per-doctor-per-day | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-inpatients-per-nurse-per-day | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-nurse-count | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-nurses-hospital-report | 0 |
-| Thu, 24 Dec 2026 08:42:37 GMT | general-hospital-nurses-per-100-beds | 0 |
-| Thu, 24 Dec 2026 08:42:36 GMT | general-hospital-count-pediatrics | 0 |
-| Thu, 24 Dec 2026 08:42:36 GMT | general-hospital-count-plastic-surgery | 0 |
+| Thu, 24 Dec 2026 11:15:07 GMT | primary-activity-avg-time-male-age-55-64 | 0 |
+| Thu, 24 Dec 2026 11:15:07 GMT | primary-activity-avg-time-male-age-65-74 | 0 |
+| Thu, 24 Dec 2026 11:15:07 GMT | primary-activity-avg-time-male-age-75plus | 0 |
+| Thu, 24 Dec 2026 11:15:07 GMT | primary-activity-avg-time-male-employed | 0 |
+| Thu, 24 Dec 2026 11:15:07 GMT | primary-activity-avg-time-male-nonworking | 0 |
+| Thu, 24 Dec 2026 11:15:07 GMT | primary-emergency-pediatric-hospital-count | 0 |
+| Thu, 24 Dec 2026 11:15:07 GMT | primary-industry-employees-economic-census-basic | 0 |
+| Thu, 24 Dec 2026 11:15:06 GMT | primary-activity-avg-time-female-age-55-64 | 0 |
+| Thu, 24 Dec 2026 11:15:06 GMT | primary-activity-avg-time-male-age-45-54 | 0 |
+| Thu, 24 Dec 2026 11:15:05 GMT | prenatal-postnatal-health-guidance-count-municipality | 0 |
+| Thu, 24 Dec 2026 11:15:05 GMT | prenatal-postnatal-home-visit-count-health-center | 0 |
+| Thu, 24 Dec 2026 11:15:05 GMT | prenatal-postnatal-home-visit-count-municipality | 0 |
+| Thu, 24 Dec 2026 11:15:05 GMT | prenatal-postnatal-home-visit-count | 0 |
+| Thu, 24 Dec 2026 11:15:05 GMT | primary-activity-avg-time-female-age-15-24 | 0 |
+| Thu, 24 Dec 2026 11:15:05 GMT | primary-activity-avg-time-female-age-25-34 | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
@@ -98,15 +52,15 @@
 | 0 | balanced-diet-rate-20plus | missing | 🟠手動是正候補 | - |
 | 0 | bamboo-shoot-production | missing | 🟠手動是正候補 | - |
 | 0 | bell-pepper-harvest-volume | missing | 🟠手動是正候補 | - |
+| 0 | bicycle-involved-traffic-accident-share | missing | 🟠手動是正候補 | - |
 | 0 | broccoli-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | burdock-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | cabbage-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | carrot-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | cauliflower-harvest-volume | missing | 🟠手動是正候補 | - |
 | 0 | chestnut-harvest-volume | missing | 🟠手動是正候補 | - |
-| 0 | commute-60min-plus-main-household-ratio | missing | 🟠手動是正候補 | - |
-| 0 | consumer-price-regional-difference-index-food-51-cities-avg-100 | missing | 🟠手動是正候補 | - |
-| 0 | consumer-price-regional-difference-index-total-51-cities-avg-100 | missing | 🟠手動是正候補 | - |
+| 0 | child-asthma-rate-age-11 | missing | 🟠手動是正候補 | - |
+| 0 | child-atopic-dermatitis-rate-age-11 | missing | 🟠手動是正候補 | - |
 
 > 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、
 > 既定 3件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、

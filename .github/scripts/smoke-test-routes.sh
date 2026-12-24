@@ -97,6 +97,7 @@ STRICT_URLS=(
   "${BASE_URL}/geo/population-station-access"
   "${BASE_URL}/geo/population-public-facility-access"
   "${BASE_URL}/geo/population-low-elevation"
+  "${BASE_URL}/geo/population-district-change"
   "${BASE_URL}/geo/ic-population"                          # 問いのページ (R2 の計算結果を読む)
   "${BASE_URL}/geo/layers"                                  # GIS 一覧 (R2 の索引と県 bundle を読む。取得失敗の焼き込みを検出)
   "${BASE_URL}/geo/map"

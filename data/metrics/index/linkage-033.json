@@ -548,6 +548,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:moved-in-from-other-municipality-5y-ratio",
           "kind": "ranking"
         }
@@ -7825,7 +7829,7 @@
     },
     {
       "metricKey": "national-pension-average-monthly-amount",
-      "pageId": null,
+      "pageId": "ranking:national-pension-average-monthly-amount",
       "title": "国民年金の平均受給月額",
       "sources": [],
       "recipe": {

@@ -3030,60 +3030,130 @@
       "reason": "e-Stat の社会・人口統計体系の市区町村の表 (A〜K) に家計の分野が無い。県側の表の地域は全国と47都道府県だけ (2026-12-24 に表の一覧とメタ情報で確認)。都道府県の指標"
     },
     "commute-60min-plus-main-household-ratio": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2023年・1,059市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "residence-since-birth-ratio": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "residence-20-years-plus-ratio": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "residence-under-5-years-ratio": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "moved-in-from-other-municipality-5y-ratio": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の割合を計算できると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "rice-harvest-volume": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2021〜2024年産・1,718市町村の行を取り込めると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "rice-yield-per-10a": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2021〜2024年産・1,718市町村の行を取り込めると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "rice-cultivated-area": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2021〜2024年産・1,718市町村の行を取り込めると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "cultivated-land-area-paddy": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2021〜2024年・1,718市町村の行を取り込めると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "started-building-floor-area-city": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2020〜2024年・全市区町村の行を取り込めると確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "furusato-donation-amount-city": {
-      "status": "candidate",
-      "reason": "総務省の原表から1,741市区町村の値を作り、合計を原表と照合済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "furusato-tax-deduction-city": {
-      "status": "candidate",
-      "reason": "総務省の原表から1,741市区町村の値を作り、合計を原表と照合済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "manufacturing-shipment-amount-per-establishment-city": {
-      "status": "candidate",
-      "reason": "同じ年の出荷額÷事業所数で2021〜2023年を計算できると確認済み (2023年 1,839市区町村)。R2 の cities.json が未生成のため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "standard-financial-scale-municipal": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2016〜2023年度の1,741市区町村に数値があると確認済み (2026-12-24)。R2 の cities.json が2022年度だけのため、取り込み直すまで公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     }
   },
   "batches": [

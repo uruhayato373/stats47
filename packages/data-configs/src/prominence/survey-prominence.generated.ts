@@ -541,6 +541,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "doctorless-district-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "doctorless-district-count",
+        "title": "無医地区の数",
+        "readerLabel": "無医地区の数",
+        "subtitle": "2025年10月"
+      }
+    ]
+  },
   "dv-consultation-report": {
     "categoryKey": "safetyenvironment",
     "representatives": [
@@ -1080,6 +1091,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "high-school-graduate-employment-survey": {
+    "categoryKey": "educationsports",
+    "representatives": [
+      {
+        "rankingKey": "high-school-graduate-job-placement-rate",
+        "title": "高校卒業者の就職率",
+        "readerLabel": "高校卒業者の就職率",
+        "subtitle": "就職を希望した人のうち"
+      }
+    ]
+  },
   "hilly-area-direct-payment-report": {
     "categoryKey": "agriculture",
     "representatives": [
@@ -1256,6 +1278,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "郵便貯金残高",
         "readerLabel": "郵便貯金残高",
         "subtitle": "総額"
+      }
+    ]
+  },
+  "japanese-language-instruction-survey": {
+    "categoryKey": "educationsports",
+    "representatives": [
+      {
+        "rankingKey": "students-requiring-japanese-instruction",
+        "title": "日本語指導が必要な児童生徒数",
+        "readerLabel": "日本語指導が必要な児童生徒数",
+        "subtitle": "外国籍・日本国籍の合計（公立学校）"
       }
     ]
   },
@@ -2403,6 +2436,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "food-self-sufficiency-rate-calorie",
         "title": "食料自給率（カロリーベース）",
         "readerLabel": "食料自給率（カロリーベース）"
+      },
+      {
+        "rankingKey": "food-self-sufficiency-rate-production",
+        "title": "生産額ベースの食料自給率",
+        "readerLabel": "生産額ベースの食料自給率"
       }
     ]
   },

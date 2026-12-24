@@ -43,7 +43,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "landweather",
     "categoryName": "国土・気象",
-    "count": 63,
+    "count": 65,
     "representatives": [
       {
         "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
@@ -182,7 +182,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 137,
+    "count": 140,
     "representatives": [
       {
         "rankingKey": "fishery-species-catch-bonito",
@@ -500,7 +500,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 605,
+    "count": 613,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -549,7 +549,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "administrativefinancial",
     "categoryName": "行財政",
-    "count": 218,
+    "count": 220,
     "representatives": [
       {
         "rankingKey": "local-allocation-tax-prefecture",
@@ -597,7 +597,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 274,
+    "count": 277,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -644,7 +644,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 917,
+    "count": 937,
     "representatives": [
       {
         "rankingKey": "households-on-public-assistance",

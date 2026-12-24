@@ -5371,6 +5371,17 @@
       ]
     },
     {
+      "id": "sns:1215",
+      "kind": "sns",
+      "key": "1215",
+      "title": "ケーキにいちばんお金を使う街。金沢市を抜いて3年連続1位はどこ？",
+      "href": "https://www.instagram.com/reel/DhU80GqFbF4/",
+      "published": true,
+      "rankingKeys": [
+        "cake-consumption-expenditure"
+      ]
+    },
+    {
       "id": "sns:122",
       "kind": "sns",
       "key": "122",
@@ -14658,6 +14669,11 @@
     {
       "from": "sns:1204",
       "to": "ranking:onsen-source-count",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1215",
+      "to": "ranking:cake-consumption-expenditure",
       "relation": "uses"
     },
     {

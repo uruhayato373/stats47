@@ -38,8 +38,6 @@ describe('Geo canonical route projection', () => {
       expect(GEO_INDEXABLE_ROUTES.includes(`/geo/${analysis.slug}`)).toBe(published);
       expect(resolveGeoStageRoute(`/geo/${analysis.slug}/28/overlap`)).not.toBeNull();
     }
-    // 500mメッシュの分析は R2 反映と本番確認まで公開前。ready にした時点でこの行を外す。
-    expect(GEO_PUBLISHED_ANALYSES.map((a) => a.slug)).not.toContain('population-district-change');
     expect(GEO_ANALYSIS_SLUGS).toContain('population-district-change');
   });
   it('索引に載せる途中段階の着地はすべて landing に解決され、重複しない', () => {
