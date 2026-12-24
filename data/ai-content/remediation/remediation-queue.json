@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T11:17:44.264Z",
+  "generatedAt": "2026-12-24T11:37:12.271Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5038,
-    "needsRegen": 793,
+    "done": 5078,
+    "needsRegen": 753,
     "needsByReason": {
-      "missing": 790,
+      "missing": 750,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -70198,30 +70198,44 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:19.493Z"
     },
     {
       "rankingKey": "primary-industry-establishments-economic-census-basic",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:19.110Z"
     },
     {
       "rankingKey": "primary-industry-establishments-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:33.938Z"
     },
     {
       "rankingKey": "prime-contractor-completed-construction",
@@ -70240,100 +70254,140 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:19.881Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-civil-engineering",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:18.382Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-machinery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:19.221Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-private-sector-building",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:54.960Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-private-sector-civil-engineering",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:54 GMT",
+      "updatedAt": "2026-12-24T11:13:54.207Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-private-sector-machinery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:55.439Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-private-sector",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:14:16.883Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-public-sector-building",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:55.727Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-public-sector-civil-engineering",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:13:56.570Z"
     },
     {
       "rankingKey": "prime-contractor-completed-work-public-sector-machinery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:14:34.663Z"
     },
     {
       "rankingKey": "private-auto-insurance-penetration-rate-object",
@@ -70392,60 +70446,88 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:14:52.268Z"
     },
     {
       "rankingKey": "private-establishments-size-5-9",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:14:34.453Z"
     },
     {
       "rankingKey": "private-final-consumption-expenditure-nominal-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:53 GMT",
+      "updatedAt": "2026-12-24T11:14:34.758Z"
     },
     {
       "rankingKey": "private-final-consumption-expenditure-nominal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:55 GMT",
+      "updatedAt": "2026-12-24T11:14:35.414Z"
     },
     {
       "rankingKey": "private-final-consumption-expenditure-real-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:55 GMT",
+      "updatedAt": "2026-12-24T11:14:34.206Z"
     },
     {
       "rankingKey": "private-final-consumption-expenditure-real-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:55 GMT",
+      "updatedAt": "2026-12-24T11:15:12.073Z"
     },
     {
       "rankingKey": "private-junior-high-school-consumption-expenditure",
@@ -70502,10 +70584,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:55 GMT",
+      "updatedAt": "2026-12-24T11:15:12.947Z"
     },
     {
       "rankingKey": "private-life-insurance-in-force-amount",
@@ -70527,30 +70611,39 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:56 GMT",
+      "updatedAt": "2026-12-24T11:15:13.422Z"
     },
     {
       "rankingKey": "private-life-insurance-new-contract-amount-individual",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:55 GMT",
+      "updatedAt": "2026-12-24T11:15:12.717Z"
     },
     {
       "rankingKey": "private-life-insurance-new-contract-count-individual",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:55 GMT",
+      "updatedAt": "2026-12-24T11:15:11.491Z"
     },
     {
       "rankingKey": "private-railway-passenger-transport",
@@ -70611,170 +70704,237 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:55 GMT",
+      "updatedAt": "2026-12-24T11:15:23.653Z"
     },
     {
       "rankingKey": "production-age-population-ratio-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:15:41.577Z"
     },
     {
       "rankingKey": "production-age-population-ratio-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:15:42.916Z"
     },
     {
       "rankingKey": "production-process-laborers-upto2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:15:54.597Z"
     },
     {
       "rankingKey": "production-process-worker-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:15:42.378Z"
     },
     {
       "rankingKey": "production-process-workers-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:15:42.416Z"
     },
     {
       "rankingKey": "professional-technical-worker-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:15:59.069Z"
     },
     {
       "rankingKey": "professional-technical-workers-from2010",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:16:23.373Z"
     },
     {
       "rankingKey": "professional-technical-workers-upto2005",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:16:22.799Z"
     },
     {
       "rankingKey": "prosthesis-issuance-decision-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:16:37.486Z"
     },
     {
       "rankingKey": "prosthesis-repair-burden-amount-public-funded",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:58 GMT",
+      "updatedAt": "2026-12-24T11:16:23.680Z"
     },
     {
       "rankingKey": "prosthesis-repair-burden-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:16:23.469Z"
     },
     {
       "rankingKey": "prosthesis-repair-decision-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:58 GMT",
+      "updatedAt": "2026-12-24T11:16:21.539Z"
     },
     {
       "rankingKey": "prostitution-offense-arrestees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:16:57.787Z"
     },
     {
       "rankingKey": "prostitution-offense-clearance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:16:57.147Z"
     },
     {
       "rankingKey": "protection-facility-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:17:01.228Z"
     },
     {
       "rankingKey": "protection-facility-residents",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:34:57 GMT",
+      "updatedAt": "2026-12-24T11:16:57.881Z"
     },
     {
       "rankingKey": "protection-facility-staff-count-dedicated",
