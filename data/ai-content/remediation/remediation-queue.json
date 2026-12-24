@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T08:13:50.070Z",
+  "generatedAt": "2026-12-24T08:19:17.663Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3808,
-    "needsRegen": 1985,
+    "done": 3848,
+    "needsRegen": 1945,
     "needsByReason": {
-      "missing": 1979,
+      "missing": 1939,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -49038,110 +49038,157 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:09:19.029Z"
     },
     {
       "rankingKey": "establishments-private-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:09:19.436Z"
     },
     {
       "rankingKey": "establishments-private-independent-agencies-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:09:19.472Z"
     },
     {
       "rankingKey": "establishments-private-individual-establishments-establishment-enterprise-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:09:18.624Z"
     },
     {
       "rankingKey": "establishments-private-size-100-299",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:09:50.353Z"
     },
     {
       "rankingKey": "establishments-private-size-300plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:09:18.384Z"
     },
     {
       "rankingKey": "establishments-professional-scientific-technical",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:10:09.491Z"
     },
     {
       "rankingKey": "establishments-public-administration-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:10:07.930Z"
     },
     {
       "rankingKey": "establishments-retail",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:00 GMT",
+      "updatedAt": "2026-12-24T08:10:20.614Z"
     },
     {
       "rankingKey": "establishments-wholesale",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:00 GMT",
+      "updatedAt": "2026-12-24T08:10:07.270Z"
     },
     {
       "rankingKey": "expenditure-other-than-actual-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:10:10.057Z"
     },
     {
       "rankingKey": "extremely-hot-days-normal",
@@ -49206,70 +49253,91 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:17:00 GMT",
+      "updatedAt": "2026-12-24T08:10:09.300Z"
     },
     {
       "rankingKey": "facility-care-service-benefit-payment",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:16:59 GMT",
+      "updatedAt": "2026-12-24T08:10:40.042Z"
     },
     {
       "rankingKey": "family-case-count-mediation",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:00 GMT",
+      "updatedAt": "2026-12-24T08:10:40.513Z"
     },
     {
       "rankingKey": "family-case-count-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:00 GMT",
+      "updatedAt": "2026-12-24T08:10:40.366Z"
     },
     {
       "rankingKey": "family-workers-employment-status-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:17:00 GMT",
+      "updatedAt": "2026-12-24T08:10:40.918Z"
     },
     {
       "rankingKey": "farm-expenditure-avg-propensity-to-consume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:17:01 GMT",
+      "updatedAt": "2026-12-24T08:10:40.742Z"
     },
     {
       "rankingKey": "farm-expenditure-household-expenses",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:01 GMT",
+      "updatedAt": "2026-12-24T08:10:40.585Z"
     },
     {
       "rankingKey": "farm-household-expenditure-per-month",
@@ -49288,10 +49356,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:01 GMT",
+      "updatedAt": "2026-12-24T08:11:02.034Z"
     },
     {
       "rankingKey": "farmers-market-sales-amount",
@@ -49308,90 +49381,128 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:17:01 GMT",
+      "updatedAt": "2026-12-24T08:11:04.307Z"
     },
     {
       "rankingKey": "farms-by-cultivated-area-commercial-farms-area-0-5-to-1-0ha",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:01 GMT",
+      "updatedAt": "2026-12-24T08:11:16.980Z"
     },
     {
       "rankingKey": "farms-by-cultivated-area-commercial-farms-area-1-0-to-1-5ha",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:01 GMT",
+      "updatedAt": "2026-12-24T08:11:02.141Z"
     },
     {
       "rankingKey": "farms-by-cultivated-area-commercial-farms-area-1-5-to-2-0ha",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:01 GMT",
+      "updatedAt": "2026-12-24T08:11:03.672Z"
     },
     {
       "rankingKey": "farms-by-cultivated-area-commercial-farms-area-2-0-to-3-0ha",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:01 GMT",
+      "updatedAt": "2026-12-24T08:11:26.278Z"
     },
     {
       "rankingKey": "farms-by-cultivated-area-commercial-farms-area-3-0-to-5-0ha",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:02 GMT",
+      "updatedAt": "2026-12-24T08:11:58.565Z"
     },
     {
       "rankingKey": "farms-by-cultivated-area-commercial-farms-area-5-0-to-10-0ha",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:17:02 GMT",
+      "updatedAt": "2026-12-24T08:12:01.672Z"
     },
     {
       "rankingKey": "fax-ownership",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:02 GMT",
+      "updatedAt": "2026-12-24T08:11:45.412Z"
     },
     {
       "rankingKey": "feature-phone-ownership-two-or-more-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:02 GMT",
+      "updatedAt": "2026-12-24T08:11:46.564Z"
     },
     {
       "rankingKey": "female-part-time-hourly-wage",
@@ -49414,20 +49525,30 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:02 GMT",
+      "updatedAt": "2026-12-24T08:11:46.506Z"
     },
     {
       "rankingKey": "female-parttime-workers-count-upto2019",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:02 GMT",
+      "updatedAt": "2026-12-24T08:11:53.422Z"
     },
     {
       "rankingKey": "final-education-elementary-junior-high-ratio",
@@ -49494,60 +49615,84 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:02 GMT",
+      "updatedAt": "2026-12-24T08:12:21.911Z"
     },
     {
       "rankingKey": "financial-assets-balance-savings-balance-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:17:02 GMT",
+      "updatedAt": "2026-12-24T08:12:40.950Z"
     },
     {
       "rankingKey": "financial-liabilities-balance-worker-households-two-or-more-person",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:03 GMT",
+      "updatedAt": "2026-12-24T08:12:39.978Z"
     },
     {
       "rankingKey": "fire-affected-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:03 GMT",
+      "updatedAt": "2026-12-24T08:12:46.932Z"
     },
     {
       "rankingKey": "fire-casualties",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:03 GMT",
+      "updatedAt": "2026-12-24T08:12:22.132Z"
     },
     {
       "rankingKey": "fire-cistern-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:03 GMT",
+      "updatedAt": "2026-12-24T08:12:45.779Z"
     },
     {
       "rankingKey": "fire-department-branch-count-per-100-km2",
@@ -49602,40 +49747,56 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:03 GMT",
+      "updatedAt": "2026-12-24T08:13:21.247Z"
     },
     {
       "rankingKey": "fire-dispatch-count-storm-flood",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:03 GMT",
+      "updatedAt": "2026-12-24T08:13:08.890Z"
     },
     {
       "rankingKey": "fire-dispatch-count-total",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:17:03 GMT",
+      "updatedAt": "2026-12-24T08:13:08.040Z"
     },
     {
       "rankingKey": "fire-dispatch-personnel-fire",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:17:03 GMT",
+      "updatedAt": "2026-12-24T08:13:07.214Z"
     },
     {
       "rankingKey": "fire-dispatch-personnel-total",
