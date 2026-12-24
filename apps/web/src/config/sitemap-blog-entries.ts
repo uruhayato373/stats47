@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-24
- * 件数: blog 1011 / tag 78 / survey 171
+ * 件数: blog 1011 / tag 78 / survey 172
  */
 
 export interface SitemapBlogEntry {
@@ -1195,6 +1195,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "labor-market-annual",
   "labor-union-basic-survey",
   "late-elderly-medical-annual-report",
+  "late-elderly-medical-insured-survey",
   "life-insurance-business-statistics",
   "life-tables",
   "livestock-distribution-survey",

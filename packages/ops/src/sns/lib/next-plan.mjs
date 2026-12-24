@@ -58,7 +58,7 @@ export function assessWeek(rows, now) {
       !w.collect &&
       !w.adsFailed &&
       ((w.traffic && (w.ads || (!w.traffic.sessions && !w.traffic.views))) ||
-        today >= dayPlus(w.due, 3) && jstDateOf(w.at) >= dayPlus(w.due, 3))
+        (today >= dayPlus(w.due, 3) && jstDateOf(w.at) >= dayPlus(w.due, 3)))
   );
   const valid = done.filter(
     (r) => r.exposure > 0 && Number.isFinite(r.shares) && r.shares >= 0
@@ -157,7 +157,23 @@ export function choose(valid, candidates, posts, start) {
       }
     }
   }
-  return queue.sort((a, b) => a.scheduled_at.localeCompare(b.scheduled_at));
+  return assignOpenings(
+    queue.sort((a, b) => a.scheduled_at.localeCompare(b.scheduled_at))
+  );
+}
+// 日付順に予想と結末先出しを交互に置く。首位が最初の年に戻る題材は結末を先に出せないので予想にする。
+export function assignOpenings(queue) {
+  let n = 0;
+  return queue.map((item) => {
+    if (!item.ig) return item;
+    const opening =
+      n++ % 2 === 1 && item.openings.spoiler ? 'spoiler' : 'predict';
+    return {
+      ...item,
+      opening,
+      props: { ...item.props, hook: item.openings[opening] },
+    };
+  });
 }
 export function draft(t, id, asset, start, now) {
   const stamp = new Date(now).toISOString();
@@ -188,7 +204,11 @@ export function draft(t, id, asset, start, now) {
       preview_only: false,
       note: t.reason,
     },
-    next_week: { start, input: t.input },
+    next_week: {
+      start,
+      input: t.input,
+      ...(t.ig ? { opening: t.opening } : {}),
+    },
   };
   p.next_week.review = seal(p);
   checked(p);

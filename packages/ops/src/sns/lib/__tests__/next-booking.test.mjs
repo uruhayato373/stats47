@@ -95,6 +95,7 @@ test(
           reason: '試験用',
           parent: ig ? 1213 : 1201,
           caption: ig ? '「食費」' + id : utm_url,
+          ...(ig ? { opening: 'predict' } : {}),
         },
         id,
         asset,

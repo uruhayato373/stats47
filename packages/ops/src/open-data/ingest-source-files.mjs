@@ -540,6 +540,13 @@ export function assertSources(srcDir, groups, root = ROOT) {
   }
 }
 
+/** 47 県そろわない年の県の数。反映前の検査 (verify-external-ingest) は、ここで宣言した年だけ 47 未満を認める。 */
+export function shortPrefectureCounts(rows) {
+  const byYear = Map.groupBy(rows, (row) => row.yearCode);
+  return Object.fromEntries([...byYear].map(([year, list]) => [year, new Set(list.map((row) => row.areaName)).size])
+    .filter(([, count]) => count < PREFECTURE_COUNT));
+}
+
 /** 指標定義と組み立てた行が合うこと (年の範囲・県の数・公開前の指標であること以外は問わない)。 */
 export function assertRows(config, rows, minPrefectures = PREFECTURE_COUNT) {
   const years = [...new Set(rows.map((r) => r.yearCode))].sort();
@@ -575,7 +582,9 @@ export async function ingest({ metrics, srcDir, root = ROOT, writeLocal = false,
     const { outPath } = writeStatsValues({ metricKey: key, unit: config.unit, rows, yearFormat: config.yearFormat, recipe: buildRecipe(config), outDir });
     const content = fs.readFileSync(outPath);
     parseStatsValuesPayload(JSON.parse(String(content)));
-    return { key: statsR2Key(key, 'prefecture'), sha256: sha256(content), path: outPath, rows: rows.length };
+    const short = shortPrefectureCounts(rows);
+    return { key: statsR2Key(key, 'prefecture'), sha256: sha256(content), path: outPath, rows: rows.length,
+      ...(Object.keys(short).length > 0 && { prefectureCountsByYear: short }) };
   });
   const report = { status: 'PASS', generatedAt: new Date().toISOString(), localStaged: Boolean(writeLocal), metrics: built.length,
     rows: files.reduce((s, f) => s + f.rows, 0), checks, files };

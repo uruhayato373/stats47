@@ -48,6 +48,8 @@ import "dotenv/config";
  *   --outbox  : staging ではなく git 公開 outbox (contents/ai-content/<key>.json) へ書く。
  *               R2 creds を持たない環境 (クラウドセッション / Routine) はこちらを使い、
  *               develop へ push すると publish-ai-content.yml が gate → R2 → CDN purge まで実行する
+ *   --revise-published : 公開中の解説のうち、観測値と合わない節を書き直す。今の監査に落ちるものは全体を作り直す。
+ *               監査と意味レビューは全体に通す。誤りが無ければ SKIP
  *   --out     : staging dir (default .local/r2 = push ツールの固定ルート)。配下に app/ranking/<key>/ai-content.json
  *               → push は `push-r2-wrangler.ts app/ranking --apply` または `diff-push-r2.ts --prefix app/ranking`
  *                 (両者とも .local/r2 を読む。ai-content だけを surgical に push したいなら .local/r2/app/ranking に
@@ -68,9 +70,14 @@ import { fetchFromR2AsJson } from "@stats47/r2-storage/server";
 import { isOk } from "@stats47/types";
 import type { AreaType } from "@stats47/types";
 import { aiContentKeyPath, type AiContentSnapshotRow } from "../types/snapshot";
+import { findNationalClaimErrors } from "../audit/national-claim-audit";
 import { findRegionClaimErrors } from "../audit/region-claim-audit";
 import { buildRankingContentInput } from "./build-input";
-import { buildIndicatorFacts, buildRankingContentPrompt } from "../services/prompts/ranking-content-prompt";
+import {
+  buildIndicatorFacts,
+  buildRankingContentPrompt,
+  type RankingContentInput,
+} from "../services/prompts/ranking-content-prompt";
 import { decideOutcome } from "../services/generation-outcome";
 import {
   GEMINI_CRITIC_RESPONSE_SCHEMA,
@@ -91,6 +98,7 @@ import {
 } from "../services/claude-cli-output";
 import { NotebookLmError, askNotebookLm } from "../services/notebooklm-text-client";
 import { fixNationalAverageWording } from "../services/national-average-fix";
+import { fixRowPrefCountUnit } from "@stats47/ops/ai-content/lib/pref-count-unit.mjs";
 import {
   buildFullRevisionPrompt,
   buildSectionRevisionPrompt,
@@ -147,6 +155,8 @@ interface Options {
   cliMaxThinking: number;
   /** claude CLI の --effort (null = 渡さない) */
   cliEffort: string | null;
+  /** 公開中の解説の誤りだけを直す */
+  revisePublished: boolean;
 }
 
 function parseArgs(): Options {
@@ -184,6 +194,7 @@ function parseArgs(): Options {
       const v = get("--cli-effort") ?? "low";
       return v === "none" ? null : v;
     })(),
+    revisePublished: a.includes("--revise-published"),
   };
   if (!Number.isInteger(options.cliMaxThinking) || options.cliMaxThinking < 0) {
     throw new Error("--cli-max-thinking は 0 以上の整数です");
@@ -442,7 +453,7 @@ function stripCodeFence(text: string): string {
 // blocker 0 → true / 1 件でもあれば false
 // ============================================================
 
-function runAuditGate(row: AiContentSnapshotRow): Promise<{ ok: boolean; detail: string }> {
+function runAuditGate(row: AiContentSnapshotRow): Promise<{ ok: boolean; detail: string; messages: string[] }> {
   return new Promise((resolve) => {
     const dir = mkdtempSync(path.join(tmpdir(), "ai-content-audit-"));
     const file = path.join(dir, `${row.rankingKey}.json`);
@@ -459,17 +470,19 @@ function runAuditGate(row: AiContentSnapshotRow): Promise<{ ok: boolean; detail:
       rmSync(dir, { recursive: true, force: true });
       // exit 0 = blocker なし / exit 1 = blocker あり / exit 2 = audit 自体のエラー
       let detail = "";
+      let messages: string[] = [];
       try {
         const j = JSON.parse(out);
+        messages = (j.blockers ?? []).map((b: { msg: string }) => b.msg);
         detail = (j.blockers ?? []).map((b: { code: string }) => b.code).join(",");
       } catch {
         detail = out.slice(0, 120);
       }
-      resolve({ ok: code === 0, detail });
+      resolve({ ok: code === 0, detail, messages });
     });
     proc.on("error", (e) => {
       rmSync(dir, { recursive: true, force: true });
-      resolve({ ok: false, detail: `audit spawn error: ${e.message}` });
+      resolve({ ok: false, detail: `audit spawn error: ${e.message}`, messages: [] });
     });
   });
 }
@@ -590,6 +603,25 @@ function dumpDiagnostic(
   process.stdout.write(`        → 候補と critic 指摘を保存 (公開しない): ${file}\n`);
 }
 
+/** 本文の主張と観測値の食い違い。地域別の節・考察・FAQ のすべてを見る */
+function claimIssuesOf(row: AiContentSnapshotRow, input: RankingContentInput) {
+  const issue = (section: RevisableSection, raw: string, fact: string) => ({
+    section,
+    severity: "MAJOR",
+    message: `「${raw}」は観測値と合わない。正しくは ${fact}`,
+  });
+  // FAQ の JSON 文字列は、文の切れ目を保つため回答だけを取り出して見る
+  const answers = row.faq
+    ? ((JSON.parse(row.faq) as { items?: { answer?: string }[] }).items ?? []).map((item) => item.answer ?? "").join("\n")
+    : null;
+  return [
+    ...findRegionClaimErrors(row.regionalAnalysis, input.allPrefectures, input.average).map((e) =>
+      issue("regionalAnalysis", `${e.region}: ${e.raw}`, e.fact)),
+    ...findNationalClaimErrors(row.insights, input).map((e) => issue("insights", e.raw, e.fact)),
+    ...findNationalClaimErrors(answers, input).map((e) => issue("faq", e.raw, e.fact)),
+  ];
+}
+
 async function processOne(
   rankingKey: string,
   opts: Options,
@@ -633,6 +665,31 @@ async function processOne(
     let authorPrompt = prompt;
     // critic の指摘が一部の節だけなら、その節だけを書き直させて前回の候補に重ねる (services/critic-revision.ts)
     let revision: { sections: RevisableSection[]; previous: Record<string, unknown> } | null = null;
+
+    if (opts.revisePublished) {
+      const published = await fetchFromR2AsJson<AiContentSnapshotRow>(aiContentKeyPath(rankingKey));
+      // 県別解説は生成しないので、検査にもかけない
+      const base = published && { ...published, prefectureCommentary: null };
+      const issues = base ? claimIssuesOf(base, meta.input) : [];
+      const gate = base ? await runAuditGate(base) : { ok: true };
+      if (!base || (gate.ok && issues.length === 0)) {
+        process.stdout.write(`[SKIP] ${rankingKey}: 公開中の解説に誤りなし\n`);
+        counters.skip++;
+        pushResult(results, rankingKey, "skip", "no-claim-error", 0, 0, usage);
+        return;
+      }
+      // 監査に落ちる・年が古い・節が欠けた版は、残す節も使えないので全体を作り直す
+      const sections = planCriticRevision(issues);
+      if (gate.ok && sections && base.yearCode === meta.yearCode && base.faq && base.insights && base.regionalAnalysis) {
+        const previous = {
+          faq: JSON.parse(base.faq),
+          regionalAnalysis: base.regionalAnalysis,
+          insights: base.insights,
+        };
+        authorPrompt = buildSectionRevisionPrompt(prompt, issues, sections, previous);
+        revision = { sections, previous };
+      }
+    }
 
     for (let attempt = 1; attempt <= maxAttempts; attempt++) {
       const fullSchema = buildAiContentResponseSchema();
@@ -681,7 +738,8 @@ async function processOne(
       }
       parsed = fixed.parsed;
       const now = new Date().toISOString();
-      const row: AiContentSnapshotRow = {
+      // 東京都を含む集合を「33県」と数えた表記は、数を変えずに数え方の字だけを直す
+      const { row }: { row: AiContentSnapshotRow } = fixRowPrefCountUnit({
         rankingKey,
         yearCode: meta.yearCode,
         faq: parsed.faq ? JSON.stringify(parsed.faq) : null,
@@ -691,7 +749,10 @@ async function processOne(
         prefectureCommentary: null,
         createdAt: now,
         updatedAt: now,
-      };
+      }, meta.input.allPrefectures);
+      if (row.faq) parsed.faq = JSON.parse(row.faq);
+      if (row.insights) parsed.insights = row.insights;
+      if (row.regionalAnalysis) parsed.regionalAnalysis = row.regionalAnalysis;
       lastRow = row;
 
       const gate = await runAuditGate(row);
@@ -702,22 +763,27 @@ async function processOne(
             `[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: audit blocker (${gate.detail})\n`,
           );
         }
+        // 落ちた理由を渡して全体を作り直す (残した節が原因のこともあるので、節だけの書き直しにはしない)
+        revision = null;
+        authorPrompt = buildFullRevisionPrompt(
+          prompt,
+          gate.messages.map((message) => ({ section: "overall", severity: "BLOCK", message })),
+        );
         continue;
       }
 
-      // 地域別の節の数え間違い。審査モデルが見落とすので、観測値と機械で照合してから審査へ回す
-      const claimErrors = findRegionClaimErrors(row.regionalAnalysis, meta.input.allPrefectures, meta.input.average);
-      if (claimErrors.length > 0) {
-        lastIssues = claimErrors.map((e) => ({
-          section: "regionalAnalysis",
-          severity: "MAJOR",
-          message: `${e.region}の「${e.raw}」は観測値と合わない。正しくは ${e.fact}`,
-        }));
-        lastFailure = { kind: "gate", detail: `region-claim: ${claimErrors[0].raw}` };
+      // 順位・県数・平均などの書き間違い。審査モデルが見落とすので、観測値と機械で照合してから審査へ回す
+      const claimIssues = claimIssuesOf(row, meta.input);
+      if (claimIssues.length > 0) {
+        lastIssues = claimIssues;
+        lastFailure = { kind: "gate", detail: `claim: ${claimIssues[0].section} ${claimIssues[0].message}` };
         if (attempt < maxAttempts) {
-          process.stdout.write(`[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: 地域別の数え間違い (${claimErrors[0].raw}) → regionalAnalysis だけ書き直す\n`);
-          authorPrompt = buildSectionRevisionPrompt(prompt, lastIssues as Parameters<typeof buildSectionRevisionPrompt>[1], ["regionalAnalysis"], parsed);
-          revision = { sections: ["regionalAnalysis"], previous: parsed };
+          const sections = planCriticRevision(claimIssues);
+          process.stdout.write(`[RETRY ${attempt}/${maxAttempts}] ${rankingKey}: 観測値と合わない (${claimIssues[0].message}) → ${sections ? `${sections.join("・")} だけ書き直す` : "全体を作り直す"}\n`);
+          authorPrompt = sections
+            ? buildSectionRevisionPrompt(prompt, claimIssues, sections, parsed)
+            : buildFullRevisionPrompt(prompt, claimIssues);
+          revision = sections ? { sections, previous: parsed } : null;
         }
         continue;
       }

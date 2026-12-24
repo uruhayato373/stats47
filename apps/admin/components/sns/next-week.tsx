@@ -22,6 +22,7 @@ export type WeekCard = {
   url: string;
   asset: string;
   status: string;
+  opening?: string;
 };
 function Proposal({
   item,
@@ -69,7 +70,10 @@ function Proposal({
           />
         )}
         <div className="min-w-0 space-y-3">
-          <p className="text-xs text-muted-foreground">{item.note}</p>
+          <p className="text-xs text-muted-foreground">
+            {item.opening && `冒頭の比較：${item.opening}　`}
+            {item.note}
+          </p>
           <p className="whitespace-pre-line break-words [overflow-wrap:anywhere]">
             {caption}
           </p>
