@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T15:11:47.324Z
+- 生成: 2026-12-24T15:17:17.551Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 15:09:23 GMT | rented-housing-ratio | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | reserve-funds-prefecture | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | residential-and-mixed-area-ratio | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | residential-area-ratio | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | road-bridge-expenses-prefecture | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | self-financing-ratio | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | senior-recreation-home-count-per-100k-65plus | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | sewerage-penetration-rate-2012on | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | sewerage-penetration-rate-pre2011 | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | simple-life-insurance-contract-amount-per-contract | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | site-area-per-dwelling | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | social-welfare-expenses-prefecture | 0 |
-| Thu, 24 Dec 2026 15:09:23 GMT | special-support-school-expenses-prefecture | 0 |
-| Thu, 24 Dec 2026 15:09:22 GMT | public-high-school-student-ratio | 0 |
-| Thu, 24 Dec 2026 15:09:22 GMT | public-junior-high-school-gym-installation-rate | 0 |
+| Thu, 24 Dec 2026 15:14:58 GMT | urbanization-control-area-ratio | 0 |
+| Thu, 24 Dec 2026 15:14:58 GMT | voter-turnout-city-assembly | 0 |
+| Thu, 24 Dec 2026 15:14:58 GMT | welfare-expenditure-ratio-pref-finance | 0 |
+| Thu, 24 Dec 2026 15:14:58 GMT | work-accident-severity | 0 |
+| Thu, 24 Dec 2026 15:14:58 GMT | workers-compensation-insurance-benefits-rate | 0 |
+| Thu, 24 Dec 2026 15:14:57 GMT | total-revenue-prefecture | 0 |
+| Thu, 24 Dec 2026 15:14:56 GMT | total-expenditure-prefecture | 0 |
+| Thu, 24 Dec 2026 15:14:56 GMT | total-farm-household-income | 0 |
+| Thu, 24 Dec 2026 15:14:56 GMT | total-general-project-investment | 0 |
+| Thu, 24 Dec 2026 15:14:56 GMT | traffic-accident-deaths-per-100-accidents | 0 |
+| Thu, 24 Dec 2026 15:14:56 GMT | travel-participation-rate-overseas | 0 |
+| Thu, 24 Dec 2026 15:14:56 GMT | unemployment-measures-expenses-prefecture | 0 |
+| Thu, 24 Dec 2026 15:14:56 GMT | urban-park-area-per-person | 0 |
+| Thu, 24 Dec 2026 15:14:55 GMT | study-participation-rate-business-skills | 0 |
+| Thu, 24 Dec 2026 15:14:55 GMT | tatami-per-person-rented | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

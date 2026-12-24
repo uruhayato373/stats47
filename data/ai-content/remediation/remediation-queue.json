@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:11:47.324Z",
+  "generatedAt": "2026-12-24T15:17:17.551Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
@@ -36922,8 +36922,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:24 GMT",
-      "updatedAt": "2026-11-22T23:59:56.708Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:52 GMT",
+      "updatedAt": "2026-12-24T15:10:20.980Z"
     },
     {
       "rankingKey": "agri-forestry-fishery-worker-households-agri-employee-mixed",
@@ -37158,9 +37158,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:25 GMT",
-      "updatedAt": "2026-11-22T23:59:56.714Z"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:52 GMT",
+      "updatedAt": "2026-12-24T15:10:21.490Z"
     },
     {
       "rankingKey": "annual-income-average-all-households",
@@ -37497,9 +37500,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:26 GMT",
-      "updatedAt": "2026-11-22T23:59:56.715Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:53 GMT",
+      "updatedAt": "2026-12-24T15:10:21.382Z"
     },
     {
       "rankingKey": "apartment-with-elevator-non-wooden",
@@ -37826,10 +37831,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights"
+        "length-short"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:11:29 GMT",
-      "updatedAt": "2026-11-22T23:59:56.724Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:52 GMT",
+      "updatedAt": "2026-12-24T15:11:23.445Z"
     },
     {
       "rankingKey": "average-job-tenure",
@@ -37853,11 +37858,9 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [
-        "causal-insights"
-      ],
-      "lastModified": "Sun, 06 Dec 2026 03:11:30 GMT",
-      "updatedAt": "2026-11-22T23:59:56.726Z"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 15:14:53 GMT",
+      "updatedAt": "2026-12-24T15:11:24.603Z"
     },
     {
       "rankingKey": "average-life-expectancy-female-65",
@@ -37867,9 +37870,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:30 GMT",
-      "updatedAt": "2026-11-22T23:59:56.726Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:52 GMT",
+      "updatedAt": "2026-12-24T15:11:23.329Z"
     },
     {
       "rankingKey": "average-life-expectancy-male",
@@ -37879,9 +37884,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:31 GMT",
-      "updatedAt": "2026-11-22T23:59:56.727Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:52 GMT",
+      "updatedAt": "2026-12-24T15:11:51.784Z"
     },
     {
       "rankingKey": "average-payment-amount-of-workers-compensation-insurance-benefits",
@@ -37934,9 +37941,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:31 GMT",
-      "updatedAt": "2026-11-22T23:59:56.729Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:52 GMT",
+      "updatedAt": "2026-12-24T15:11:24.217Z"
     },
     {
       "rankingKey": "average-weight-primary-school-fifth-grade-male",
@@ -37962,10 +37971,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "length-short"
+        "causal-insights"
       ],
-      "lastModified": "Sun, 06 Dec 2026 03:11:32 GMT",
-      "updatedAt": "2026-11-22T23:59:56.730Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:54 GMT",
+      "updatedAt": "2026-12-24T15:12:13.975Z"
     },
     {
       "rankingKey": "avg-daily-inpatients-psychiatric-hospital-per-100k",
@@ -37975,9 +37984,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:32 GMT",
-      "updatedAt": "2026-11-22T23:59:56.730Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:54 GMT",
+      "updatedAt": "2026-12-24T15:12:12.774Z"
     },
     {
       "rankingKey": "avg-daily-outpatients-general-hospital-per-100k",
@@ -37987,11 +37998,9 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [
-        "causal-insights"
-      ],
-      "lastModified": "Sun, 06 Dec 2026 03:11:32 GMT",
-      "updatedAt": "2026-11-22T23:59:56.731Z"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 15:14:54 GMT",
+      "updatedAt": "2026-12-24T15:11:23.298Z"
     },
     {
       "rankingKey": "avg-daily-outpatients-psychiatric-hospital-per-100k",
@@ -38226,11 +38235,9 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [
-        "causal-insights"
-      ],
-      "lastModified": "Sun, 06 Dec 2026 03:11:37 GMT",
-      "updatedAt": "2026-11-22T23:59:56.744Z"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 15:14:54 GMT",
+      "updatedAt": "2026-12-24T15:12:27.692Z"
     },
     {
       "rankingKey": "blood-donation-donors-count",
@@ -38267,9 +38274,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:11:38 GMT",
-      "updatedAt": "2026-11-22T23:59:56.746Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:54 GMT",
+      "updatedAt": "2026-12-24T15:12:13.287Z"
     },
     {
       "rankingKey": "book-magazine-retail-establishments",
@@ -62103,11 +62112,10 @@
       "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights",
-        "pref-len"
+        "causal-insights"
       ],
-      "lastModified": "Tue, 08 Dec 2026 02:50:09 GMT",
-      "updatedAt": "2026-12-08T02:46:22.283Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:54 GMT",
+      "updatedAt": "2026-12-24T15:10:21.308Z"
     },
     {
       "rankingKey": "medical-care-avg-time-female-nonworking",
@@ -77453,8 +77461,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:05 GMT",
-      "updatedAt": "2026-11-22T23:59:57.225Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:54 GMT",
+      "updatedAt": "2026-12-24T15:07:16.945Z"
     },
     {
       "rankingKey": "started-building-construction-cost",
@@ -77697,9 +77705,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:07 GMT",
-      "updatedAt": "2026-11-22T23:59:57.230Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:55 GMT",
+      "updatedAt": "2026-12-24T15:07:32.964Z"
     },
     {
       "rankingKey": "study-participation-rate-business",
@@ -77709,9 +77719,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:07 GMT",
-      "updatedAt": "2026-11-22T23:59:57.230Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:54 GMT",
+      "updatedAt": "2026-12-24T15:07:31.476Z"
     },
     {
       "rankingKey": "study-participation-rate-nursing-care",
@@ -78084,9 +78096,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:12 GMT",
-      "updatedAt": "2026-11-22T23:59:57.239Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:55 GMT",
+      "updatedAt": "2026-12-24T15:07:37.060Z"
     },
     {
       "rankingKey": "tatami-per-rented-dwelling",
@@ -78111,8 +78125,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:13 GMT",
-      "updatedAt": "2026-11-22T23:59:57.240Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:55 GMT",
+      "updatedAt": "2026-12-24T15:07:15.648Z"
     },
     {
       "rankingKey": "telephone-subscription-count-per-1000",
@@ -78517,8 +78531,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:14 GMT",
-      "updatedAt": "2026-11-22T23:59:57.246Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:55 GMT",
+      "updatedAt": "2026-12-24T15:07:57.381Z"
     },
     {
       "rankingKey": "theft-offenses-recognized-per-1000",
@@ -78529,8 +78543,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:14 GMT",
-      "updatedAt": "2026-11-22T23:59:57.246Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:55 GMT",
+      "updatedAt": "2026-12-24T15:08:04.936Z"
     },
     {
       "rankingKey": "tomato-harvest-volume",
@@ -78550,9 +78564,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:18 GMT",
-      "updatedAt": "2026-11-22T23:59:57.250Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:55 GMT",
+      "updatedAt": "2026-12-24T15:08:01.961Z"
     },
     {
       "rankingKey": "total-assessed-land-area-ratio-paddy",
@@ -78562,9 +78579,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:18 GMT",
-      "updatedAt": "2026-11-22T23:59:57.250Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:55 GMT",
+      "updatedAt": "2026-12-24T15:08:02.572Z"
     },
     {
       "rankingKey": "total-assessed-land-area-ratio-residential",
@@ -78574,9 +78593,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:18 GMT",
-      "updatedAt": "2026-11-22T23:59:57.251Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:55 GMT",
+      "updatedAt": "2026-12-24T15:08:02.764Z"
     },
     {
       "rankingKey": "total-expenditure-prefecture",
@@ -78587,8 +78608,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:18 GMT",
-      "updatedAt": "2026-11-22T23:59:57.252Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:56 GMT",
+      "updatedAt": "2026-12-24T15:09:07.798Z"
     },
     {
       "rankingKey": "total-farm-household-income",
@@ -78598,9 +78619,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:20 GMT",
-      "updatedAt": "2026-11-22T23:59:57.252Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:56 GMT",
+      "updatedAt": "2026-12-24T15:08:48.683Z"
     },
     {
       "rankingKey": "total-general-project-investment",
@@ -78610,9 +78634,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:20 GMT",
-      "updatedAt": "2026-11-22T23:59:57.252Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:56 GMT",
+      "updatedAt": "2026-12-24T15:08:28.399Z"
     },
     {
       "rankingKey": "total-guest-nights-business-hotel",
@@ -78719,9 +78746,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:21 GMT",
-      "updatedAt": "2026-11-22T23:59:57.256Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:57 GMT",
+      "updatedAt": "2026-12-24T15:08:59.562Z"
     },
     {
       "rankingKey": "total-waste-self-treated",
@@ -78854,9 +78883,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Mon, 23 Nov 2026 02:08:31 GMT",
-      "updatedAt": "2026-11-22T23:59:57.258Z"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:56 GMT",
+      "updatedAt": "2026-12-24T15:09:02.816Z"
     },
     {
       "rankingKey": "traffic-accident-deaths-per-100k",
@@ -79283,9 +79314,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:24 GMT",
-      "updatedAt": "2026-11-22T23:59:57.263Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:56 GMT",
+      "updatedAt": "2026-12-24T15:08:41.314Z"
     },
     {
       "rankingKey": "treatment-rate-arthrosis-outpatient",
@@ -79392,9 +79425,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:28 GMT",
-      "updatedAt": "2026-11-22T23:59:57.274Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:56 GMT",
+      "updatedAt": "2026-12-24T15:09:01.607Z"
     },
     {
       "rankingKey": "unemployment-relief-expenditure-municipal-finance",
@@ -80015,9 +80050,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:30 GMT",
-      "updatedAt": "2026-11-22T23:59:57.278Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:56 GMT",
+      "updatedAt": "2026-12-24T15:09:28.405Z"
     },
     {
       "rankingKey": "urban-park-count-per-100km2",
@@ -80063,9 +80101,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:31 GMT",
-      "updatedAt": "2026-11-22T23:59:57.280Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:58 GMT",
+      "updatedAt": "2026-12-24T15:09:21.527Z"
     },
     {
       "rankingKey": "us-forces-exclusive-facility-area",
@@ -80884,11 +80924,9 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [
-        "pref-count"
-      ],
-      "lastModified": "Sun, 06 Dec 2026 03:15:33 GMT",
-      "updatedAt": "2026-11-22T23:59:57.287Z"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 15:14:58 GMT",
+      "updatedAt": "2026-12-24T15:09:21.091Z"
     },
     {
       "rankingKey": "waste-related-test-count",
@@ -81006,9 +81044,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:36 GMT",
-      "updatedAt": "2026-11-22T23:59:57.296Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:58 GMT",
+      "updatedAt": "2026-12-24T15:09:54.202Z"
     },
     {
       "rankingKey": "welfare-facility-staff-per-1000-on-assistance",
@@ -81683,8 +81723,8 @@
       "reason": "ok",
       "blockers": [],
       "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:42 GMT",
-      "updatedAt": "2026-11-22T23:59:57.309Z"
+      "lastModified": "Thu, 24 Dec 2026 15:14:58 GMT",
+      "updatedAt": "2026-12-24T15:10:34.006Z"
     },
     {
       "rankingKey": "work-avg-time-employed-male",
@@ -81831,9 +81871,11 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:43 GMT",
-      "updatedAt": "2026-11-22T23:59:57.310Z"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 15:14:58 GMT",
+      "updatedAt": "2026-12-24T15:09:21.537Z"
     },
     {
       "rankingKey": "workers-compensation-insurance-covered-workers",
