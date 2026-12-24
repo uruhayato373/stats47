@@ -8,6 +8,7 @@ import { execFileSync } from "node:child_process";
 import process from "node:process";
 import { pathToFileURL } from "node:url";
 
+import { datasetDir } from "../../../config/datasets.mjs";
 import { findCommentaryGap } from "../../../packages/ops/src/ai-content/lib/commentary-gap.mjs";
 import { changedPaths, SITE_INDEPENDENT } from "../../../packages/ops/src/ci/plan-deploy-scope.mjs";
 
@@ -37,7 +38,7 @@ function main() {
   // どの枝にいても同じ結果になるよう、develop の公開中の一覧と是正キューを読む
   const show = (path) => execFileSync("git", ["show", `origin/develop:${path}`], { encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
   const published = [...show("packages/ranking/src/config/known-ranking-keys.ts").matchAll(/^\s*"([a-z0-9-]+)",?$/gm)].map((m) => m[1]);
-  const gap = findCommentaryGap(published, JSON.parse(show("data/ai-content/remediation/remediation-queue.json")).entries);
+  const gap = findCommentaryGap(published, JSON.parse(show(`${datasetDir("ai-content.remediation")}/remediation-queue.json`)).entries);
   console.log(`解説の無い・古いランキング: ${gap.length} 件${gap.length ? ` (例: ${gap.slice(0, 3).join("・")}。作り方は ranking-publisher の手順 3.5)` : ""}`);
   console.log(`案: ${action} — ${reason}`);
 }
