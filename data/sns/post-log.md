@@ -3,10 +3,12 @@
 投稿済み全件。`posted_at` 降順。
 スクリプトで自動生成 — 手編集しない (`sns-posts-store.cjs` が `insert()`/`updateById()` のたびに再生成)。
 
-**766 件** (最終更新: 2026-12-22)
+**768 件** (最終更新: 2026-12-23)
 
 | 日付 | 媒体 | コンテンツ | キャプション | URL |
 |---|---|---|---|---|
+| 2026-12-23 | 𝕏 X | buzz-map/dec26-national-treasure-count | 国宝の指定件数、東京293件、京都242件、奈良208件。 では、4位はどこでしょう？ 大阪の63件です。 美術工芸品と… | [🔗](https://x.com/stats47jp373/status/2135691919921418364) |
+| 2026-12-23 | 𝕏 X | buzz-map/dec26-traditional-building-preservation-district-count | 古い町並みを歩くなら、どの県へ？ 重要伝統的建造物群保存地区が最も多いのは石川と長野。両県とも8地区で、京都は7地区です… | [🔗](https://x.com/stats47jp373/status/2135574870327173601) |
 | 2026-12-22 | 𝕏 X | buzz-map/dec26-onsen-source-count | 大分県の温泉の源泉は5,094か所。2位の鹿児島と3位の北海道を足しても届きません。 未利用分も含めて1,000か所以上… | [🔗](https://x.com/stats47jp373/status/2135329518529208541) |
 | 2026-12-22 | 𝕏 X | buzz-map/dec26-detached-house-ratio | 住宅の4軒に3軒以上が一戸建て。該当する3県はすべて東北です。 秋田79.4%、山形76.1%、青森75.3%。4位の福… | [🔗](https://x.com/stats47jp373/status/2135212480070840431) |
 | 2026-12-21 | 𝕏 X | buzz-map/dec26-floor-area-per-dwelling-rented | 借家の広さ、1位と2位はわずか0.1㎡差。 1戸当たりの平均は佐賀県53.7㎡、奈良県53.6㎡。東京は39.8㎡でした… | [🔗](https://x.com/stats47jp373/status/2134967139043786918) |
