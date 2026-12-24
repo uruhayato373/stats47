@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T10:36:43.392Z",
+  "generatedAt": "2026-12-24T10:41:57.323Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4760,
-    "needsRegen": 1071,
+    "done": 4800,
+    "needsRegen": 1031,
     "needsByReason": {
-      "missing": 1068,
+      "missing": 1028,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -65327,100 +65327,141 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:11 GMT",
+      "updatedAt": "2026-12-24T10:32:16.460Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-non-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:11 GMT",
+      "updatedAt": "2026-12-24T10:32:30.758Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-owner-occupied-commute-30-59min",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:11 GMT",
+      "updatedAt": "2026-12-24T10:32:35.904Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-owner-occupied-commute-60-89min",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:11 GMT",
+      "updatedAt": "2026-12-24T10:32:33.203Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-owner-occupied-commute-90min-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:11 GMT",
+      "updatedAt": "2026-12-24T10:32:17.482Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:11 GMT",
+      "updatedAt": "2026-12-24T10:32:30.812Z"
     },
     {
       "rankingKey": "ordinary-households-with-employee-head-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:11 GMT",
+      "updatedAt": "2026-12-24T10:32:59.208Z"
     },
     {
       "rankingKey": "ordinary-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:11 GMT",
+      "updatedAt": "2026-12-24T10:32:56.848Z"
     },
     {
       "rankingKey": "ordinary-tax-municipal-tax",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:32:57.177Z"
     },
     {
       "rankingKey": "ordinary-tax-prefectural-tax",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:32:58.659Z"
     },
     {
       "rankingKey": "other-broadcast-fee-consumption-expenditure",
@@ -65488,20 +65529,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:32:57.467Z"
     },
     {
       "rankingKey": "other-consumption-expenditure-multi-person-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:32:56.859Z"
     },
     {
       "rankingKey": "other-consumption-expenditure-multi-person-households-national-survey",
@@ -65524,30 +65574,40 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:19.974Z"
     },
     {
       "rankingKey": "other-consumption-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:20.812Z"
     },
     {
       "rankingKey": "other-consumption-expenditure-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:19.950Z"
     },
     {
       "rankingKey": "other-culture-lesson-consumption-expenditure",
@@ -65585,10 +65645,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:18.659Z"
     },
     {
       "rankingKey": "other-entertainment-durables-consumption-expenditure",
@@ -65672,20 +65737,24 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:13 GMT",
+      "updatedAt": "2026-12-24T10:33:19.824Z"
     },
     {
       "rankingKey": "other-household-members-income-worker-households-national-household-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:22.439Z"
     },
     {
       "rankingKey": "other-indoor-furnishing-consumption-expenditure",
@@ -65722,20 +65791,27 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:43.974Z"
     },
     {
       "rankingKey": "other-member-income-annual-income",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:42.558Z"
     },
     {
       "rankingKey": "other-mens-clothing-consumption-expenditure",
@@ -65772,60 +65848,82 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:43.214Z"
     },
     {
       "rankingKey": "other-owned-dwellings-main-households-for-relatives",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:43.716Z"
     },
     {
       "rankingKey": "other-owned-dwellings-main-households-for-rent",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:33:44.340Z"
     },
     {
       "rankingKey": "other-owned-dwellings-main-households-second-home-villa-vacant",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:33:43.926Z"
     },
     {
       "rankingKey": "other-owned-dwellings-second-home-villa-vacant",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:34:07.772Z"
     },
     {
       "rankingKey": "other-owned-dwellings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:12 GMT",
+      "updatedAt": "2026-12-24T10:34:07.146Z"
     },
     {
       "rankingKey": "other-parking-fee-consumption-expenditure",
@@ -65847,10 +65945,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:34:08.794Z"
     },
     {
       "rankingKey": "other-prepared-food-consumption-expenditure",
@@ -65902,60 +66002,82 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:34:07.898Z"
     },
     {
       "rankingKey": "other-regular-income-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:34:09.299Z"
     },
     {
       "rankingKey": "other-regular-income-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:34:07.754Z"
     },
     {
       "rankingKey": "other-relative-household-members-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:34:30.881Z"
     },
     {
       "rankingKey": "other-relative-households-with-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:34:45.606Z"
     },
     {
       "rankingKey": "other-religion-believers-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:15 GMT",
+      "updatedAt": "2026-12-24T10:34:30.229Z"
     },
     {
       "rankingKey": "other-remittance-consumption-expenditure",
@@ -65977,70 +66099,98 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:15 GMT",
+      "updatedAt": "2026-12-24T10:34:44.576Z"
     },
     {
       "rankingKey": "other-residential-land-holdings-main-households-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:15 GMT",
+      "updatedAt": "2026-12-24T10:34:30.488Z"
     },
     {
       "rankingKey": "other-residential-land-holdings-main-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:34:46.629Z"
     },
     {
       "rankingKey": "other-residential-land-holdings-non-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:35:08.428Z"
     },
     {
       "rankingKey": "other-residential-land-holdings-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:15 GMT",
+      "updatedAt": "2026-12-24T10:35:08.502Z"
     },
     {
       "rankingKey": "other-retail-floor-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:35:07.877Z"
     },
     {
       "rankingKey": "other-services-private-employees",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 10:40:14 GMT",
+      "updatedAt": "2026-12-24T10:35:22.641Z"
     },
     {
       "rankingKey": "other-services-private-establishments",
