@@ -40,7 +40,7 @@
  * `packages/data-configs/src/shape-gate.ts` の `constant-value` / `zero-heavy` /
  * `negative-count` (2026-08-04 追加) が取り込み・週次監査・全件走査の 3 層で同じことを見る。
  * **判定を変えるときは両方を合わせる** (mjs から TS を import できないための重複実装。
- * `build-ai-content-queue.mjs` の `fetchActiveRankingKeys` と同じ既存パターン)。
+ * `build-ai-content-queue.mjs` の `fetchActiveRankingItems` と同じ既存パターン)。
  * 本ファイルは配信 (`app/ranking`) 側を見ており、正典側が直る前でも生成を止められる。
  *
  * ## 呼び出し元
