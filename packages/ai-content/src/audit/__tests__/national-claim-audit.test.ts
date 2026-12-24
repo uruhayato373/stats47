@@ -70,4 +70,13 @@ describe("findNationalClaimErrors", () => {
     expect(findNationalClaimErrors(null, input)).toEqual([]);
     expect(kinds("2位は岩手県です。", { allPrefectures: [] })).toEqual([]);
   });
+
+  it("単位が年・倍の指標で、西暦と県どうしの比を値と読まない", () => {
+    const years = { unit: "年", display: null };
+    expect(kinds("1位は北海道で、2022年は4,700年です。", years)).toEqual([]);
+    expect(kinds("1位は北海道で、4,800年です。", years)).toEqual(["value"]);
+    const times = { unit: "倍", display: null };
+    expect(kinds("1位の北海道が最下位の沖縄県の47倍です。", times)).toEqual([]);
+    expect(kinds("1位の北海道が最下位の沖縄県の30倍です。", times)).toEqual(["value"]);
+  });
 });

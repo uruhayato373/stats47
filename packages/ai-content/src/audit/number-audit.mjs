@@ -136,6 +136,8 @@ export function extractNumericClaims(text) {
     const after = s.slice(m.index + m[0].length);
     // 年表記 (2021年 / 2021年度) は数値主張ではない
     if (!suffix && /^\s*年/.test(after)) continue;
+    // 「人口で除して10万倍した値」は計算方法の説明で、観測値の主張ではない
+    if (/^\s*倍し(?:た|て)/.test(after) && /^10*$/.test(digits)) continue;
     raw.push({
       start: m.index,
       end: m.index + m[0].length,

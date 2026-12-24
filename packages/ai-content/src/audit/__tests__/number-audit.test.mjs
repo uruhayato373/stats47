@@ -287,3 +287,9 @@ test("マイナスを含む指標: 最小値の大きさと最大最小の差は
   assert.deepEqual(findOutOfRangeNumbers("1位と47位の差は40万人を超えます", ctx), []);
   assert.equal(findOutOfRangeNumbers("北海道は900,000人減りました", ctx).length, 1);
 });
+
+test("計算方法の「10万倍した」は通し、観測値としての10万は止める", () => {
+  const ctx = buildValueContext({ values: [{ areaName: "秋田県", value: 881.7, rank: 1 }, { areaName: "沖縄県", value: 466.2, rank: 2 }], unit: "人" });
+  assert.deepEqual(findOutOfRangeNumbers("死亡者数を日本人人口で除して10万倍した値です", ctx), []);
+  assert.equal(findOutOfRangeNumbers("秋田県は10万人です", ctx).length, 1);
+});

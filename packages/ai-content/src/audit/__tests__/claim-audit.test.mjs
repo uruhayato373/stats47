@@ -41,3 +41,11 @@ test("平均との上下: 観測値と逆の主張を止め、否定と別の県
   assert.equal(findAverageSideErrors("北海道は高い一方、青森県は単純平均を下回ります。", ctx).length, 0);
   assert.equal(findAverageSideErrors("北海道が地方内で最上位ですが、全体としては単純平均を下回ります。", ctx).length, 0);
 });
+
+test("倍率: 単位が「倍」の指標では値・差を倍率と読まず、誤った倍率は止める", () => {
+  const ctx = { max: 13.63, min: 2.06, average: 3.673, unit: "倍" };
+  assert.equal(findRatioMismatches("1位の東京都が13.63倍、最下位の沖縄県が2.06倍で、差は11.57倍です。", ctx).length, 0);
+  assert.equal(findRatioMismatches("1位の東京都は最下位の沖縄県の6.62倍で、差は11.57倍です。", ctx).length, 0);
+  assert.equal(findRatioMismatches("1位の東京都は最下位の沖縄県の7.9倍です。", ctx).length, 1);
+  assert.equal(findRatioMismatches("1位と最下位の差は11.57倍です。", { ...ctx, unit: "人" }).length, 1);
+});

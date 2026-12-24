@@ -50,9 +50,11 @@ const BOTTOM_RE = /最下位|(?<!\d)47位|最も(?:少な|低|小さ|短)|最小
 const sentences = (text) => half(text).split(/[。\n]/).filter(Boolean);
 
 /** 1 位と最下位の倍率が観測値と合わない箇所。書いた桁までの丸めは許す */
-export function findRatioMismatches(text, { max, min }) {
+export function findRatioMismatches(text, { max, min, average, unit }) {
   if (!(max > 0) || !(min > 0)) return [];
   const ratio = max / min;
+  // 単位が「倍」の指標 (求人倍率・特化係数) は、県の値・差・平均も「N倍」と書く。その値と一致する数は倍率の主張ではない
+  const observed = /^倍/.test(half(unit)) ? [max, min, max - min, average].filter(Number.isFinite) : [];
   return sentences(text).flatMap((s) => {
     if (REGION_RE.test(s) || !TOP_RE.test(s) || !BOTTOM_RE.test(s)) return [];
     return [...s.matchAll(/(\d[\d,]*)(\.\d+)?\s*倍(?!以上|超|を超|を上回|未満|を下回)/g)].flatMap((m) => {
@@ -60,6 +62,7 @@ export function findRatioMismatches(text, { max, min }) {
       const digits = m[1].replace(/,/g, "");
       const value = Number(digits + (m[2] ?? ""));
       const step = m[2] ? 10 ** -(m[2].length - 1) : 10 ** (digits.match(/0*$/)[0].length);
+      if (observed.some((v) => Math.abs(value - v) <= step / 2 + 1e-9)) return [];
       return Math.abs(value - ratio) <= step / 2 + 1e-9 * ratio ? [] : [{ raw: m[0], expected: ratio }];
     });
   });
