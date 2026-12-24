@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:08:46.907Z",
+  "generatedAt": "2026-12-24T09:13:27.247Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4124,
-    "needsRegen": 1669,
+    "done": 4163,
+    "needsRegen": 1630,
     "needsByReason": {
-      "missing": 1664,
+      "missing": 1625,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -54427,100 +54427,139 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:04:33.660Z"
     },
     {
       "rankingKey": "gross-prefectural-product-tertiary-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:04:47.170Z"
     },
     {
       "rankingKey": "gross-prefectural-product-tertiary-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:04:44.734Z"
     },
     {
       "rankingKey": "gross-prefectural-product-transport-postal-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:04:34.503Z"
     },
     {
       "rankingKey": "gross-prefectural-product-transport",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:04:50.214Z"
     },
     {
       "rankingKey": "gross-prefectural-product-utilities-waste-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:04:34.412Z"
     },
     {
       "rankingKey": "gross-prefectural-product-wholesale-retail-h17",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:05:24.010Z"
     },
     {
       "rankingKey": "gross-prefectural-product-wholesale-retail-h23",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:05:41.417Z"
     },
     {
       "rankingKey": "gymnasium-count-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:05:12.690Z"
     },
     {
       "rankingKey": "gymnasium-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:05:12.475Z"
     },
     {
       "rankingKey": "hair-conditioner-consumption-expenditure",
@@ -54558,40 +54597,57 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:33 GMT",
+      "updatedAt": "2026-12-24T09:05:28.164Z"
     },
     {
       "rankingKey": "health-center-environmental-inspection-guidance-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:05:12.241Z"
     },
     {
       "rankingKey": "health-checkup-bmi-25-plus-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:06:13.367Z"
     },
     {
       "rankingKey": "health-checkup-glucose-medication-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:06:13.443Z"
     },
     {
       "rankingKey": "health-checkup-hba1c-65-plus-rate",
@@ -54636,120 +54692,160 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:06:17.206Z"
     },
     {
       "rankingKey": "health-checkup-rate-20plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:32 GMT",
+      "updatedAt": "2026-12-24T09:06:36.862Z"
     },
     {
       "rankingKey": "health-checkup-recipients-health-center-general",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:33 GMT",
+      "updatedAt": "2026-12-24T09:06:00.986Z"
     },
     {
       "rankingKey": "health-checkup-recipients-health-center-infant",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:33 GMT",
+      "updatedAt": "2026-12-24T09:06:59.073Z"
     },
     {
       "rankingKey": "health-checkup-recipients-health-center-lifestyle-diseases",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:33 GMT",
+      "updatedAt": "2026-12-24T09:06:57.002Z"
     },
     {
       "rankingKey": "health-checkup-recipients-health-center-mental",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:33 GMT",
+      "updatedAt": "2026-12-24T09:06:57.924Z"
     },
     {
       "rankingKey": "health-checkup-recipients-health-center-pregnant-postnatal",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:33 GMT",
+      "updatedAt": "2026-12-24T09:07:11.620Z"
     },
     {
       "rankingKey": "health-checkup-recipients-health-center",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:33 GMT",
+      "updatedAt": "2026-12-24T09:06:57.169Z"
     },
     {
       "rankingKey": "health-checkup-recipients-lifestyle-diseases",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:34 GMT",
+      "updatedAt": "2026-12-24T09:06:57.749Z"
     },
     {
       "rankingKey": "health-checkup-recipients-municipality-tuberculosis",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:34 GMT",
+      "updatedAt": "2026-12-24T09:07:31.413Z"
     },
     {
       "rankingKey": "health-checkup-recipients-municipality",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:33 GMT",
+      "updatedAt": "2026-12-24T09:07:32.158Z"
     },
     {
       "rankingKey": "health-checkup-recipients-tuberculosis",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:34 GMT",
+      "updatedAt": "2026-12-24T09:07:31.112Z"
     },
     {
       "rankingKey": "health-checkup-stroke-history-rate",
@@ -54770,80 +54866,114 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:34 GMT",
+      "updatedAt": "2026-12-24T09:07:31.699Z"
     },
     {
       "rankingKey": "healthcare-expenditure-multi-person-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:34 GMT",
+      "updatedAt": "2026-12-24T09:07:30.217Z"
     },
     {
       "rankingKey": "healthcare-expenditure-multi-person-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:35 GMT",
+      "updatedAt": "2026-12-24T09:07:30.890Z"
     },
     {
       "rankingKey": "healthcare-expenditure-worker-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:34 GMT",
+      "updatedAt": "2026-12-24T09:07:52.879Z"
     },
     {
       "rankingKey": "healthcare-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:34 GMT",
+      "updatedAt": "2026-12-24T09:07:52.926Z"
     },
     {
       "rankingKey": "healthcare-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:34 GMT",
+      "updatedAt": "2026-12-24T09:07:53.736Z"
     },
     {
       "rankingKey": "hearing-impaired-infant-day-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:35 GMT",
+      "updatedAt": "2026-12-24T09:08:17.384Z"
     },
     {
       "rankingKey": "hearing-impairment-teachers-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:35 GMT",
+      "updatedAt": "2026-12-24T09:08:29.345Z"
     },
     {
       "rankingKey": "heatstroke-deaths-per-100k",
@@ -54880,50 +55010,65 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:35 GMT",
+      "updatedAt": "2026-12-24T09:08:11.683Z"
     },
     {
       "rankingKey": "high-school-advancement-rate-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:11:35 GMT",
+      "updatedAt": "2026-12-24T09:08:49.445Z"
     },
     {
       "rankingKey": "high-school-advancement-rate-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:35 GMT",
+      "updatedAt": "2026-12-24T09:09:04.713Z"
     },
     {
       "rankingKey": "high-school-classes-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:35 GMT",
+      "updatedAt": "2026-12-24T09:08:56.283Z"
     },
     {
       "rankingKey": "high-school-correspondence-education-cost-per-student",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:11:35 GMT",
+      "updatedAt": "2026-12-24T09:08:49.814Z"
     },
     {
       "rankingKey": "high-school-count-combined",
