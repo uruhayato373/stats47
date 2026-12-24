@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T09:52:12.165Z
+- 生成: 2026-12-24T09:57:06.743Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4442 件 (76.2% / impressions 計 198505)
-- ⏳ needs-regen: 1389 件 (impressions 計 44)
-  - 内訳: missing 1384 / stale-year 5
+- ✅ done: 4482 件 (76.9% / impressions 計 198505)
+- ⏳ needs-regen: 1349 件 (impressions 計 44)
+  - 内訳: missing 1344 / stale-year 5
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **28.9 件/日** (2026-07-30 からの平均)
-- 残り 1389 件 → **完了見込み 約 49 日**
+- 消化ペース: **29.2 件/日** (2026-07-30 からの平均)
+- 残り 1349 件 → **完了見込み 約 47 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 09:49:52 GMT | kindergarten-teachers-teaching-assistant-female | 0 |
-| Thu, 24 Dec 2026 09:49:52 GMT | kindergarten-teachers-teaching-assistant | 0 |
-| Thu, 24 Dec 2026 09:49:52 GMT | labor-accident-severity-rate | 0 |
-| Thu, 24 Dec 2026 09:49:52 GMT | labor-dispute-count | 0 |
-| Thu, 24 Dec 2026 09:49:52 GMT | labor-dispute-lost-working-days | 0 |
-| Thu, 24 Dec 2026 09:49:52 GMT | labor-dispute-participants-count | 0 |
-| Thu, 24 Dec 2026 09:49:52 GMT | labor-union-count | 0 |
-| Thu, 24 Dec 2026 09:49:52 GMT | labor-union-member-count | 0 |
-| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-enrolled-children-public | 0 |
-| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-enrollment-city-female | 0 |
-| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-enrollment-city-male | 0 |
-| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-teachers-female | 0 |
-| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-teachers-male | 0 |
-| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-teachers-school-nurse-female | 0 |
-| Thu, 24 Dec 2026 09:49:51 GMT | kindergarten-teachers-school-nurse | 0 |
+| Thu, 24 Dec 2026 09:54:56 GMT | long-term-care-insurance-benefit-count | 0 |
+| Thu, 24 Dec 2026 09:54:56 GMT | long-term-care-medical-facility-capacity | 0 |
+| Thu, 24 Dec 2026 09:54:56 GMT | long-term-care-medical-facility-count | 0 |
+| Thu, 24 Dec 2026 09:54:56 GMT | long-term-care-medical-facility-inpatients | 0 |
+| Thu, 24 Dec 2026 09:54:56 GMT | long-term-care-medical-facility-staff-fulltime | 0 |
+| Thu, 24 Dec 2026 09:54:56 GMT | long-term-ill-children-care-guidance-count-health-center | 0 |
+| Thu, 24 Dec 2026 09:54:56 GMT | low-birth-weight-births-under-2500g | 0 |
+| Thu, 24 Dec 2026 09:54:56 GMT | low-cost-care-home-staff | 0 |
+| Thu, 24 Dec 2026 09:54:55 GMT | life-expectancy-0-male-age-40 | 0 |
+| Thu, 24 Dec 2026 09:54:55 GMT | life-expectancy-0-male-age-60 | 0 |
+| Thu, 24 Dec 2026 09:54:55 GMT | life-insurance-two-or-more-person-households-national-household-survey | 0 |
+| Thu, 24 Dec 2026 09:54:55 GMT | life-insurance-worker-households-national-household-survey | 0 |
+| Thu, 24 Dec 2026 09:54:55 GMT | lifelong-learning-corporation-count | 0 |
+| Thu, 24 Dec 2026 09:54:55 GMT | light-oil-delivery-tax-grant-municipal | 0 |
+| Thu, 24 Dec 2026 09:54:55 GMT | lighting-electricity-consumption | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

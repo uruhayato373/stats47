@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:52:12.165Z",
+  "generatedAt": "2026-12-24T09:57:06.743Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4442,
-    "needsRegen": 1389,
+    "done": 4482,
+    "needsRegen": 1349,
     "needsByReason": {
-      "missing": 1384,
+      "missing": 1344,
       "stale-year": 5
     },
     "notEligible": 0,
@@ -59696,10 +59696,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:51 GMT",
+      "updatedAt": "2026-12-24T09:48:07.289Z"
     },
     {
       "rankingKey": "land-productivity-per-ha",
@@ -59718,10 +59720,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:52 GMT",
+      "updatedAt": "2026-12-24T09:47:48.906Z"
     },
     {
       "rankingKey": "landline-bill-consumption-expenditure",
@@ -59772,60 +59778,84 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:51 GMT",
+      "updatedAt": "2026-12-24T09:47:49.675Z"
     },
     {
       "rankingKey": "large-display-classroom-rate-elementary",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:51 GMT",
+      "updatedAt": "2026-12-24T09:47:51.010Z"
     },
     {
       "rankingKey": "large-display-classroom-rate-high-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:51 GMT",
+      "updatedAt": "2026-12-24T09:47:50.515Z"
     },
     {
       "rankingKey": "large-display-classroom-rate-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:52 GMT",
+      "updatedAt": "2026-12-24T09:47:49.584Z"
     },
     {
       "rankingKey": "large-retail-stores-establishment-census",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:51 GMT",
+      "updatedAt": "2026-12-24T09:48:26.648Z"
     },
     {
       "rankingKey": "large-scale-park-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:51 GMT",
+      "updatedAt": "2026-12-24T09:48:26.495Z"
     },
     {
       "rankingKey": "late-elderly-insurance-premium-per-person",
@@ -59842,90 +59872,125 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:53 GMT",
+      "updatedAt": "2026-12-24T09:48:26.838Z"
     },
     {
       "rankingKey": "late-stage-elderly-medical-expenses-per-person",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:52 GMT",
+      "updatedAt": "2026-12-24T09:48:27.876Z"
     },
     {
       "rankingKey": "late-stage-elderly-medical-expenses",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:52 GMT",
+      "updatedAt": "2026-12-24T09:48:25.435Z"
     },
     {
       "rankingKey": "laundry-business-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:53 GMT",
+      "updatedAt": "2026-12-24T09:48:26.589Z"
     },
     {
       "rankingKey": "learning-pc-per-student-elementary",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:52 GMT",
+      "updatedAt": "2026-12-24T09:48:50.493Z"
     },
     {
       "rankingKey": "learning-pc-per-student-high-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:52 GMT",
+      "updatedAt": "2026-12-24T09:49:15.713Z"
     },
     {
       "rankingKey": "learning-pc-per-student-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:53 GMT",
+      "updatedAt": "2026-12-24T09:48:51.726Z"
     },
     {
       "rankingKey": "leisure-pool-count-private",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:52 GMT",
+      "updatedAt": "2026-12-24T09:48:51.800Z"
     },
     {
       "rankingKey": "leisure-pool-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:54 GMT",
+      "updatedAt": "2026-12-24T09:49:08.549Z"
     },
     {
       "rankingKey": "lettuce-harvest-volume",
@@ -59942,40 +60007,56 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:54 GMT",
+      "updatedAt": "2026-12-24T09:48:50.294Z"
     },
     {
       "rankingKey": "liabilities-balance-multi-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:54 GMT",
+      "updatedAt": "2026-12-24T09:49:35.805Z"
     },
     {
       "rankingKey": "liabilities-balance-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:54 GMT",
+      "updatedAt": "2026-12-24T09:49:35.603Z"
     },
     {
       "rankingKey": "library-borrowers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:54 GMT",
+      "updatedAt": "2026-12-24T09:49:35.592Z"
     },
     {
       "rankingKey": "library-main-count",
@@ -59994,100 +60075,134 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:54 GMT",
+      "updatedAt": "2026-12-24T09:49:48.010Z"
     },
     {
       "rankingKey": "life-expectancy-0-female-age-40",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:54 GMT",
+      "updatedAt": "2026-12-24T09:49:37.494Z"
     },
     {
       "rankingKey": "life-expectancy-0-female-age-60",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:54 GMT",
+      "updatedAt": "2026-12-24T09:49:36.938Z"
     },
     {
       "rankingKey": "life-expectancy-0-male-age-40",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:55 GMT",
+      "updatedAt": "2026-12-24T09:50:09.425Z"
     },
     {
       "rankingKey": "life-expectancy-0-male-age-60",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:55 GMT",
+      "updatedAt": "2026-12-24T09:50:09.351Z"
     },
     {
       "rankingKey": "life-insurance-two-or-more-person-households-national-household-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:55 GMT",
+      "updatedAt": "2026-12-24T09:50:08.516Z"
     },
     {
       "rankingKey": "life-insurance-worker-households-national-household-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:55 GMT",
+      "updatedAt": "2026-12-24T09:50:07.963Z"
     },
     {
       "rankingKey": "lifelong-learning-corporation-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:55 GMT",
+      "updatedAt": "2026-12-24T09:50:08.057Z"
     },
     {
       "rankingKey": "light-oil-delivery-tax-grant-municipal",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:55 GMT",
+      "updatedAt": "2026-12-24T09:50:07.057Z"
     },
     {
       "rankingKey": "lighting-electricity-consumption",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:55 GMT",
+      "updatedAt": "2026-12-24T09:50:29.800Z"
     },
     {
       "rankingKey": "long-term-care-certification-rate",
@@ -60104,30 +60219,41 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:55 GMT",
+      "updatedAt": "2026-12-24T09:50:30.601Z"
     },
     {
       "rankingKey": "long-term-care-insurance-benefit-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:56 GMT",
+      "updatedAt": "2026-12-24T09:50:31.710Z"
     },
     {
       "rankingKey": "long-term-care-medical-facility-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:56 GMT",
+      "updatedAt": "2026-12-24T09:50:29.355Z"
     },
     {
       "rankingKey": "long-term-care-medical-facility-count-per-100k-65plus",
@@ -60146,60 +60272,83 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:56 GMT",
+      "updatedAt": "2026-12-24T09:50:46.891Z"
     },
     {
       "rankingKey": "long-term-care-medical-facility-inpatients",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:56 GMT",
+      "updatedAt": "2026-12-24T09:50:30.591Z"
     },
     {
       "rankingKey": "long-term-care-medical-facility-staff-fulltime",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:56 GMT",
+      "updatedAt": "2026-12-24T09:51:08.522Z"
     },
     {
       "rankingKey": "long-term-ill-children-care-guidance-count-health-center",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:56 GMT",
+      "updatedAt": "2026-12-24T09:51:07.239Z"
     },
     {
       "rankingKey": "low-birth-weight-births-under-2500g",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:54:56 GMT",
+      "updatedAt": "2026-12-24T09:51:08.688Z"
     },
     {
       "rankingKey": "low-cost-care-home-staff",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:54:56 GMT",
+      "updatedAt": "2026-12-24T09:51:21.652Z"
     },
     {
       "rankingKey": "lowest-monthly-mean-daily-min-temperature",
