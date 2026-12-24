@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T16:37:57.813Z
+- 生成: 2026-12-24T16:44:01.520Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,6 +21,7 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
+| Thu, 24 Dec 2026 16:42:08 GMT | vehicle-kilometers-traveled | 0 |
 | Thu, 24 Dec 2026 16:35:45 GMT | junior-high-school-expenses-prefecture | 3 |
 | Thu, 24 Dec 2026 16:35:45 GMT | monthly-average-actual-working-hours-female-pre2019 | 0 |
 | Thu, 24 Dec 2026 16:29:28 GMT | strawberry-harvest-volume | 0 |
@@ -35,7 +36,6 @@
 | Thu, 24 Dec 2026 16:29:28 GMT | watermelon-harvest-volume | 0 |
 | Thu, 24 Dec 2026 16:29:28 GMT | wheat-harvest-volume | 0 |
 | Thu, 24 Dec 2026 16:29:28 GMT | worker-health-checkup-findings-rate | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | worry-consult-family-rate-12plus | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
