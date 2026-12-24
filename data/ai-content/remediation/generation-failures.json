@@ -102,6 +102,30 @@
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
+    },
+    "health-checkup-smoking-rate": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "primary-school-commute-time-weekday": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "per-student-public-junior-high-school-expenditure-pref-municipal": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "healthy-life-expectancy-male": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     }
   }
 }
