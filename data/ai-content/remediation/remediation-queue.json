@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T06:56:57.773Z",
+  "generatedAt": "2026-12-24T07:06:17.848Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3269,
-    "needsRegen": 2524,
+    "done": 3309,
+    "needsRegen": 2484,
     "needsByReason": {
-      "missing": 2517,
+      "missing": 2477,
       "stale-year": 7
     },
     "notEligible": 38,
@@ -40224,150 +40224,215 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:29 GMT",
+      "updatedAt": "2026-12-24T06:53:31.260Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-bus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:29 GMT",
+      "updatedAt": "2026-12-24T06:53:30.673Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-company-school-bus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:29 GMT",
+      "updatedAt": "2026-12-24T06:53:31.486Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-motorcycle",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:59:29 GMT",
+      "updatedAt": "2026-12-24T06:53:33.240Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:29 GMT",
+      "updatedAt": "2026-12-24T06:53:29.972Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-taxi",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:29 GMT",
+      "updatedAt": "2026-12-24T06:53:48.145Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-three-plus-modes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:29 GMT",
+      "updatedAt": "2026-12-24T06:54:07.823Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-train",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:29 GMT",
+      "updatedAt": "2026-12-24T06:54:07.975Z"
     },
     {
       "rankingKey": "commuters-to-other-prefecture-two-modes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:59:30 GMT",
+      "updatedAt": "2026-12-24T06:54:08.570Z"
     },
     {
       "rankingKey": "commuters-within-own-municipality-bicycle",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:30 GMT",
+      "updatedAt": "2026-12-24T06:54:30.329Z"
     },
     {
       "rankingKey": "commuters-within-own-municipality-motorcycle",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:30 GMT",
+      "updatedAt": "2026-12-24T06:54:08.121Z"
     },
     {
       "rankingKey": "commuters-within-own-municipality-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:30 GMT",
+      "updatedAt": "2026-12-24T06:54:24.415Z"
     },
     {
       "rankingKey": "commuters-within-own-municipality-taxi",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:30 GMT",
+      "updatedAt": "2026-12-24T06:54:50.790Z"
     },
     {
       "rankingKey": "commuters-within-own-municipality-three-plus-modes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:30 GMT",
+      "updatedAt": "2026-12-24T06:54:51.177Z"
     },
     {
       "rankingKey": "commuters-within-own-municipality-two-modes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:30 GMT",
+      "updatedAt": "2026-12-24T06:54:51.527Z"
     },
     {
       "rankingKey": "company-housing-rent-consumption-quantity",
@@ -40402,110 +40467,157 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:30 GMT",
+      "updatedAt": "2026-12-24T06:54:50.533Z"
     },
     {
       "rankingKey": "compound-services-private-net-value-added",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:31 GMT",
+      "updatedAt": "2026-12-24T06:54:51.087Z"
     },
     {
       "rankingKey": "comprehensive-park-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:31 GMT",
+      "updatedAt": "2026-12-24T06:54:49.915Z"
     },
     {
       "rankingKey": "compulsory-auto-insurance-claims-paid-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:59:31 GMT",
+      "updatedAt": "2026-12-24T06:55:27.783Z"
     },
     {
       "rankingKey": "compulsory-auto-insurance-claims-paid-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:31 GMT",
+      "updatedAt": "2026-12-24T06:55:41.356Z"
     },
     {
       "rankingKey": "compulsory-auto-insurance-new-contract-premiums",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:31 GMT",
+      "updatedAt": "2026-12-24T06:55:12.439Z"
     },
     {
       "rankingKey": "compulsory-auto-insurance-new-contract-vehicles",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:31 GMT",
+      "updatedAt": "2026-12-24T06:55:11.299Z"
     },
     {
       "rankingKey": "compulsory-auto-insurance-private-car-claims-paid-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:31 GMT",
+      "updatedAt": "2026-12-24T06:55:12.858Z"
     },
     {
       "rankingKey": "compulsory-auto-insurance-private-car-claims-paid-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:31 GMT",
+      "updatedAt": "2026-12-24T06:55:26.016Z"
     },
     {
       "rankingKey": "compulsory-auto-insurance-private-car-new-contract-premiums",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:32 GMT",
+      "updatedAt": "2026-12-24T06:56:02.241Z"
     },
     {
       "rankingKey": "compulsory-auto-insurance-private-car-new-contract-vehicles",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:59:32 GMT",
+      "updatedAt": "2026-12-24T06:56:03.608Z"
     },
     {
       "rankingKey": "compulsory-education-school-count-per-100k-6-14",
@@ -40526,60 +40638,84 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:32 GMT",
+      "updatedAt": "2026-12-24T06:56:01.104Z"
     },
     {
       "rankingKey": "compulsory-education-school-teachers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:32 GMT",
+      "updatedAt": "2026-12-24T06:56:01.572Z"
     },
     {
       "rankingKey": "compulsory-school-first-stage-classes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:32 GMT",
+      "updatedAt": "2026-12-24T06:56:14.830Z"
     },
     {
       "rankingKey": "compulsory-school-first-stage-pupils",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:59:32 GMT",
+      "updatedAt": "2026-12-24T06:56:02.298Z"
     },
     {
       "rankingKey": "compulsory-school-second-stage-classes",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:32 GMT",
+      "updatedAt": "2026-12-24T06:56:33.541Z"
     },
     {
       "rankingKey": "compulsory-school-second-stage-students",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:32 GMT",
+      "updatedAt": "2026-12-24T06:56:34.905Z"
     },
     {
       "rankingKey": "construction-industry-count",
@@ -40598,20 +40734,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:33 GMT",
+      "updatedAt": "2026-12-24T06:56:33.998Z"
     },
     {
       "rankingKey": "construction-private-net-value-added",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:33 GMT",
+      "updatedAt": "2026-12-24T06:56:34.153Z"
     },
     {
       "rankingKey": "consumer-price-difference-index-culture-recreation",
@@ -40664,60 +40808,81 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:59:33 GMT",
+      "updatedAt": "2026-12-24T06:56:36.546Z"
     },
     {
       "rankingKey": "consumer-price-index-culture-recreation",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:33 GMT",
+      "updatedAt": "2026-12-24T06:56:34.285Z"
     },
     {
       "rankingKey": "consumer-price-index-education",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:33 GMT",
+      "updatedAt": "2026-12-24T06:57:00.286Z"
     },
     {
       "rankingKey": "consumer-price-index-food",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:33 GMT",
+      "updatedAt": "2026-12-24T06:57:01.265Z"
     },
     {
       "rankingKey": "consumer-price-index-furniture-household",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 06:59:33 GMT",
+      "updatedAt": "2026-12-24T06:57:01.569Z"
     },
     {
       "rankingKey": "consumer-price-index-healthcare",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 06:59:33 GMT",
+      "updatedAt": "2026-12-24T06:57:01.126Z"
     },
     {
       "rankingKey": "consumer-price-index-housing-incl-owner-rent",
@@ -40727,7 +40892,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-index-miscellaneous",
@@ -40737,7 +40902,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-index-total-excl-fresh-food-incl-owner-rent",
@@ -40747,7 +40912,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-index-total-excl-owner-rent",
@@ -40757,7 +40922,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-index-total-incl-owner-rent",
@@ -40767,7 +40932,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-index-transport-communication",
@@ -40777,7 +40942,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-index-utilities",
@@ -40787,7 +40952,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-regional-difference-index-food-51-cities-avg-100",
@@ -40797,7 +40962,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-regional-difference-index-total-51-cities-avg-100",
@@ -40807,7 +40972,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-regional-difference-index-total-excl-rent-51-cities-avg-100",
@@ -40817,7 +40982,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumer-price-regional-difference-index-total-excl-rent",
@@ -40827,7 +40992,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumption-expenditure-all-households",
@@ -40837,7 +41002,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "consumption-expenditure-multi-person-households-kakei",
