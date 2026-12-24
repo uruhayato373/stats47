@@ -1,22 +1,20 @@
 {
-  "generatedAt": "2026-12-24T16:27:05.528Z",
+  "generatedAt": "2026-12-24T16:31:32.347Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5816,
-    "needsRegen": 15,
-    "needsByReason": {
-      "missing": 15
-    },
+    "done": 5831,
+    "needsRegen": 0,
+    "needsByReason": {},
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
     "doneImpressions": 198549,
     "needsImpressions": 0,
-    "manualEscalationTier": 15,
+    "manualEscalationTier": 0,
     "geminiDailyLimit": 3
   },
   "entries": [
@@ -78063,10 +78061,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:22:42.483Z"
     },
     {
       "rankingKey": "stress-or-worry-rate-12plus",
@@ -78130,10 +78132,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:22:42.348Z"
     },
     {
       "rankingKey": "study-materials-consumption-expenditure",
@@ -78318,20 +78324,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:22:41.472Z"
     },
     {
       "rankingKey": "sweet-potato-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:22:42.002Z"
     },
     {
       "rankingKey": "swimming-pool-count-private",
@@ -78382,10 +78397,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:22:41.441Z"
     },
     {
       "rankingKey": "tatami-per-dwelling",
@@ -79031,10 +79051,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:22:42.864Z"
     },
     {
       "rankingKey": "total-assessed-land-area-ratio-field",
@@ -79831,10 +79855,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:23:03.026Z"
     },
     {
       "rankingKey": "truck-driver-annual-income",
@@ -79857,20 +79883,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 16:29:27 GMT",
+      "updatedAt": "2026-12-24T16:23:02.035Z"
     },
     {
       "rankingKey": "ume-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:23:01.208Z"
     },
     {
       "rankingKey": "unclassifiable-occupation-workers-from2010",
@@ -80610,10 +80642,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:23:00.536Z"
     },
     {
       "rankingKey": "usual-workers-count-female",
@@ -81488,10 +81525,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:23:02.239Z"
     },
     {
       "rankingKey": "welfare-commissioner-consultation-count",
@@ -81623,10 +81665,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:23:02.146Z"
     },
     {
       "rankingKey": "wholesale-establishments",
@@ -82332,10 +82378,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:23:23.102Z"
     },
     {
       "rankingKey": "workers-compensation-insurance-benefit-amount",
@@ -82444,20 +82495,27 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:23:24.616Z"
     },
     {
       "rankingKey": "yam-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 16:29:28 GMT",
+      "updatedAt": "2026-12-24T16:23:23.336Z"
     },
     {
       "rankingKey": "young-population-index",
