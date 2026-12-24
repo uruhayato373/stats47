@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T09:13:27.247Z
+- 生成: 2026-12-24T09:18:25.953Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 4163 件 (71.4% / impressions 計 198505)
-- ⏳ needs-regen: 1630 件 (impressions 計 44)
-  - 内訳: missing 1625 / stale-year 5
+- ✅ done: 4203 件 (72.1% / impressions 計 198505)
+- ⏳ needs-regen: 1590 件 (impressions 計 44)
+  - 内訳: missing 1585 / stale-year 5
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **27.0 件/日** (2026-07-30 からの平均)
-- 残り 1630 件 → **完了見込み 約 61 日**
+- 消化ペース: **27.3 件/日** (2026-07-30 からの平均)
+- 残り 1590 件 → **完了見込み 約 59 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 09:11:35 GMT | healthcare-expenditure-multi-person-households-national-survey | 0 |
-| Thu, 24 Dec 2026 09:11:35 GMT | hearing-impaired-infant-day-facility-count | 0 |
-| Thu, 24 Dec 2026 09:11:35 GMT | hearing-impairment-teachers-public | 0 |
-| Thu, 24 Dec 2026 09:11:35 GMT | hen-egg-production | 0 |
-| Thu, 24 Dec 2026 09:11:35 GMT | high-school-advancement-rate-female | 0 |
-| Thu, 24 Dec 2026 09:11:35 GMT | high-school-advancement-rate-male | 0 |
-| Thu, 24 Dec 2026 09:11:35 GMT | high-school-classes-public | 0 |
-| Thu, 24 Dec 2026 09:11:35 GMT | high-school-correspondence-education-cost-per-student | 0 |
-| Thu, 24 Dec 2026 09:11:34 GMT | health-checkup-recipients-lifestyle-diseases | 0 |
-| Thu, 24 Dec 2026 09:11:34 GMT | health-checkup-recipients-municipality-tuberculosis | 0 |
-| Thu, 24 Dec 2026 09:11:34 GMT | health-checkup-recipients-tuberculosis | 0 |
-| Thu, 24 Dec 2026 09:11:34 GMT | health-impairment-teachers-public | 0 |
-| Thu, 24 Dec 2026 09:11:34 GMT | healthcare-expenditure-multi-person-households-kakei | 0 |
-| Thu, 24 Dec 2026 09:11:34 GMT | healthcare-expenditure-worker-households-kakei | 0 |
-| Thu, 24 Dec 2026 09:11:34 GMT | healthcare-expenditure-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 09:16:08 GMT | high-school-students-private | 0 |
+| Thu, 24 Dec 2026 09:16:08 GMT | high-school-students-public | 0 |
+| Thu, 24 Dec 2026 09:16:08 GMT | high-school-teachers-female | 0 |
+| Thu, 24 Dec 2026 09:16:08 GMT | high-school-teachers-school-nurse-female | 0 |
+| Thu, 24 Dec 2026 09:16:08 GMT | high-school-teachers-school-nurse | 0 |
+| Thu, 24 Dec 2026 09:16:08 GMT | high-school-teachers | 0 |
+| Thu, 24 Dec 2026 09:16:08 GMT | high-school-tuition-aid-recipients | 0 |
+| Thu, 24 Dec 2026 09:16:08 GMT | highest-monthly-mean-daily-max-temperature | 0 |
+| Thu, 24 Dec 2026 09:16:07 GMT | high-school-graduates-entering-vocational-school | 0 |
+| Thu, 24 Dec 2026 09:16:07 GMT | high-school-new-graduates-job-seekers | 0 |
+| Thu, 24 Dec 2026 09:16:07 GMT | high-school-part-time-course-education-cost-per-student | 0 |
+| Thu, 24 Dec 2026 09:16:07 GMT | high-school-students-correspondence | 0 |
+| Thu, 24 Dec 2026 09:16:07 GMT | high-school-students-daytime-course | 0 |
+| Thu, 24 Dec 2026 09:16:07 GMT | high-school-students-female | 0 |
+| Thu, 24 Dec 2026 09:16:07 GMT | high-school-students-male | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

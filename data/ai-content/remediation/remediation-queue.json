@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T09:13:27.247Z",
+  "generatedAt": "2026-12-24T09:18:25.953Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 4163,
-    "needsRegen": 1630,
+    "done": 4203,
+    "needsRegen": 1590,
     "needsByReason": {
-      "missing": 1625,
+      "missing": 1585,
       "stale-year": 5
     },
     "notEligible": 38,
@@ -55075,40 +55075,58 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:04 GMT",
+      "updatedAt": "2026-12-24T09:09:55.412Z"
     },
     {
       "rankingKey": "high-school-count-daytime-course",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:04 GMT",
+      "updatedAt": "2026-12-24T09:09:48.326Z"
     },
     {
       "rankingKey": "high-school-count-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:04 GMT",
+      "updatedAt": "2026-12-24T09:09:46.592Z"
     },
     {
       "rankingKey": "high-school-count-part-time-course",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:16:04 GMT",
+      "updatedAt": "2026-12-24T09:09:37.953Z"
     },
     {
       "rankingKey": "high-school-count-per-100k-15-17",
@@ -55127,30 +55145,41 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:09:37.248Z"
     },
     {
       "rankingKey": "high-school-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-long"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:04 GMT",
+      "updatedAt": "2026-12-24T09:09:49.707Z"
     },
     {
       "rankingKey": "high-school-daytime-course-education-cost-per-student",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:04 GMT",
+      "updatedAt": "2026-12-24T09:10:17.171Z"
     },
     {
       "rankingKey": "high-school-graduate-job-placement-rate",
@@ -55171,120 +55200,179 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:10:39.582Z"
     },
     {
       "rankingKey": "high-school-graduates-advancing-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:10:17.174Z"
     },
     {
       "rankingKey": "high-school-graduates-advancing-to-junior-college",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:10:16.655Z"
     },
     {
       "rankingKey": "high-school-graduates-advancing-to-university",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:10:30.537Z"
     },
     {
       "rankingKey": "high-school-graduates-advancing",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:10:30.859Z"
     },
     {
       "rankingKey": "high-school-graduates-employed-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:10:58.826Z"
     },
     {
       "rankingKey": "high-school-graduates-employed-in-prefecture",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:10:59.184Z"
     },
     {
       "rankingKey": "high-school-graduates-employed-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:06 GMT",
+      "updatedAt": "2026-12-24T09:11:13.709Z"
     },
     {
       "rankingKey": "high-school-graduates-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:05 GMT",
+      "updatedAt": "2026-12-24T09:10:59.348Z"
     },
     {
       "rankingKey": "high-school-graduates-entering-vocational-school",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:10:59.351Z"
     },
     {
       "rankingKey": "high-school-graduates-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:06 GMT",
+      "updatedAt": "2026-12-24T09:10:58.892Z"
     },
     {
       "rankingKey": "high-school-graduates-homemaker-overseas-or-undecided",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:06 GMT",
+      "updatedAt": "2026-12-24T09:11:33.940Z"
     },
     {
       "rankingKey": "high-school-graduates-job-ratio",
@@ -55303,40 +55391,58 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:06 GMT",
+      "updatedAt": "2026-12-24T09:11:32.028Z"
     },
     {
       "rankingKey": "high-school-graduates-wishing-to-advance-new-graduates",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:06 GMT",
+      "updatedAt": "2026-12-24T09:11:33.016Z"
     },
     {
       "rankingKey": "high-school-graduates",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:16:04 GMT",
+      "updatedAt": "2026-12-24T09:11:48.041Z"
     },
     {
       "rankingKey": "high-school-new-graduates-employed",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:06 GMT",
+      "updatedAt": "2026-12-24T09:11:41.567Z"
     },
     {
       "rankingKey": "high-school-new-graduates-job-opening-ratio",
@@ -55355,90 +55461,125 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:06 GMT",
+      "updatedAt": "2026-12-24T09:11:33.227Z"
     },
     {
       "rankingKey": "high-school-new-graduates-job-seekers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:12:25.338Z"
     },
     {
       "rankingKey": "high-school-part-time-course-education-cost-per-student",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:12:10.083Z"
     },
     {
       "rankingKey": "high-school-students-correspondence",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:12:16.370Z"
     },
     {
       "rankingKey": "high-school-students-daytime-course",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:12:10.037Z"
     },
     {
       "rankingKey": "high-school-students-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:12:08.405Z"
     },
     {
       "rankingKey": "high-school-students-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:12:09.896Z"
     },
     {
       "rankingKey": "high-school-students-national",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:12:44.192Z"
     },
     {
       "rankingKey": "high-school-students-part-time-course",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:07 GMT",
+      "updatedAt": "2026-12-24T09:12:44.716Z"
     },
     {
       "rankingKey": "high-school-students-per-teacher",
@@ -55457,30 +55598,43 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:08 GMT",
+      "updatedAt": "2026-12-24T09:12:43.443Z"
     },
     {
       "rankingKey": "high-school-students-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:08 GMT",
+      "updatedAt": "2026-12-24T09:12:45.273Z"
     },
     {
       "rankingKey": "high-school-teachers-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:08 GMT",
+      "updatedAt": "2026-12-24T09:13:02.069Z"
     },
     {
       "rankingKey": "high-school-teachers-male",
@@ -55501,50 +55655,70 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:08 GMT",
+      "updatedAt": "2026-12-24T09:12:44.479Z"
     },
     {
       "rankingKey": "high-school-teachers-school-nurse",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:08 GMT",
+      "updatedAt": "2026-12-24T09:13:36.276Z"
     },
     {
       "rankingKey": "high-school-teachers",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 09:16:08 GMT",
+      "updatedAt": "2026-12-24T09:13:23.781Z"
     },
     {
       "rankingKey": "high-school-tuition-aid-recipients",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:08 GMT",
+      "updatedAt": "2026-12-24T09:13:22.775Z"
     },
     {
       "rankingKey": "highest-monthly-mean-daily-max-temperature",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 09:16:08 GMT",
+      "updatedAt": "2026-12-24T09:13:22.194Z"
     },
     {
       "rankingKey": "hilly-area-direct-payment-area",
