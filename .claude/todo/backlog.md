@@ -23,15 +23,16 @@ updated: 2026-12-15
 ## 🔴 高 — 今月中に着手したい
 
 ### [CONTENT-WEEK-RELEASE-01] コンテンツ拡充の成果 (指標100件・県内ランキング6,420ページ) を R2 と本番へ反映する
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-24] [期日:2026-12-30] [領域:データ] [待ち:承認]
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-24] [期日:2026-12-30] [領域:データ]
 
-- **対象** 枝 `feat/content-week-1224` (手元だけ・未 push)。指標の定義は新規 100 (公開 98・公開待ち 2)・変更 8、県内ランキング 6,420 ページ、地区人口変化 49 ファイル、調査の説明、市区町村の導線、調査ページの 404 修正。対象キーは `git diff --name-status origin/develop...feat/content-week-1224 -- data/metrics` で出る。
+- **対象** 枝 `feat/content-week-1224` (手元だけ・未 push)。指標の定義は新規 99 (公開 97・公開待ち 2)・変更 8、県内ランキング 6,420 ページ、地区人口変化 49 ファイル、調査の説明、市区町村の導線、調査ページの 404 修正。対象キーは `git diff --name-status origin/develop...feat/content-week-1224 -- data/metrics` で出る。
 - **前提** PR #1482 が開いている間は develop へ push しない (`npm run release:status`)。develop へ指標を push すると `ingest-new-metrics.yml` が R2 への取り込みを始めるので、push の承認は R2 書き込みの承認を兼ねる。
-- **順番** ① PR #1482 の処理 ② 最新の develop を取り込み `npm run preflight:pr` ③ develop へ push (e-Stat の指標が自動で入る) ④ `external-metric-ingest` を `source-files`・`furusato-municipalities` で実行 ⑤ `data-refresh` と `sync-snapshots` で既存の市の値 (卸売・米 3 指標・水田・標準財政規模・1事業所当たり出荷額) と一覧を作る ⑥ R2 の値を確かめ、市区町村の台帳を published へ、公開キーの一覧を作り直す ⑦ main へ反映 ⑧ 県内ランキング wave-3 に `releasedAt` を書く。
+- **順番** ① PR #1482 の処理 (2026-12-24 マージ済み) ② 最新の develop を取り込み検査 ③ develop へ push し、`ingest-new-metrics.yml` が e-Stat の新しい都道府県の指標を取り込むのを待つ ④ 1 回目のリリース (定義・取り込みの台本・画面) ⑤ `external-metric-ingest` を `source-files`・`furusato-municipalities` で実行 (この workflow は main のコードで動くので、1 回目のリリースより前には動かない) ⑥ `data-refresh` の municipality で市区町村の値を入れ、`sync-snapshots` で一覧を作る ⑦ R2 の値を確かめ、市区町村の台帳を published へ、公開キーの一覧を作り直す ⑧ 2 回目のリリース ⑨ 県内ランキング wave-3 に `releasedAt` を書く。
 - **停止条件** 取り込み後の検証 (`verify-external-ingest.mjs`・47 県の行数) が落ちた指標は公開キーに入れない。入る前のページは 410 のままで、空のページは出ない。
 - **戻し方** main の反映は該当コミットの revert。R2 は追加したキーだけなので、公開キーの一覧から外せば画面に出ない。
 - **公開待ち 2 指標** `influenza-cumulative-reports-per-sentinel` は速報の原本の取得手順が第 44 週の URL に固定、`rural-settlement-hospital-transit-30min-share` は手順書に所要時間の指標が無い。どちらも直すまで isActive: false。
 - **完了条件** 公開した全キーが本番で 200 を返し、サイトマップに載り、代表ページの値が原表と一致する。反映から 4 週後に、新しい県内ページの登録数と表示を記録する。
+- **変更 (2026-12-24)** オーナーが R2 と本番への反映を承認した。`farm-business-entity-count` は、先に公開された `agricultural-management-entity-count` と同じ表・同じ項目なので取り下げた。
 
 ### [AICONTENT-SCOPE-REGEN-01] 公開中のランキング解説のうち、指標の限定を書いていないものを作り直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
