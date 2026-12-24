@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T08:19:17.663Z",
+  "generatedAt": "2026-12-24T08:24:54.134Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3848,
-    "needsRegen": 1945,
+    "done": 3888,
+    "needsRegen": 1905,
     "needsByReason": {
-      "missing": 1939,
+      "missing": 1899,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -49803,10 +49803,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:22:37 GMT",
+      "updatedAt": "2026-12-24T08:14:52.493Z"
     },
     {
       "rankingKey": "fire-earthquake-insurance-consumption-expenditure",
@@ -49827,190 +49829,268 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:37 GMT",
+      "updatedAt": "2026-12-24T08:14:50.771Z"
     },
     {
       "rankingKey": "fire-incident-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:37 GMT",
+      "updatedAt": "2026-12-24T08:14:51.589Z"
     },
     {
       "rankingKey": "fire-insurance-claims-paid-amount-1-year",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:37 GMT",
+      "updatedAt": "2026-12-24T08:14:51.807Z"
     },
     {
       "rankingKey": "fire-insurance-claims-paid-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:37 GMT",
+      "updatedAt": "2026-12-24T08:14:51.797Z"
     },
     {
       "rankingKey": "fire-insurance-claims-paid-count-1-year",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:37 GMT",
+      "updatedAt": "2026-12-24T08:15:03.497Z"
     },
     {
       "rankingKey": "fire-insurance-claims-paid-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:37 GMT",
+      "updatedAt": "2026-12-24T08:15:23.150Z"
     },
     {
       "rankingKey": "fire-insurance-housing-general-claims-paid-amount-1-year",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:38 GMT",
+      "updatedAt": "2026-12-24T08:15:24.247Z"
     },
     {
       "rankingKey": "fire-insurance-housing-general-claims-paid-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:22:37 GMT",
+      "updatedAt": "2026-12-24T08:15:23.795Z"
     },
     {
       "rankingKey": "fire-insurance-housing-general-claims-paid-count-1-year",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:38 GMT",
+      "updatedAt": "2026-12-24T08:15:21.620Z"
     },
     {
       "rankingKey": "fire-insurance-housing-general-claims-paid-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:38 GMT",
+      "updatedAt": "2026-12-24T08:15:37.428Z"
     },
     {
       "rankingKey": "fire-insurance-housing-general-new-contract-count-1-year",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:38 GMT",
+      "updatedAt": "2026-12-24T08:15:23.047Z"
     },
     {
       "rankingKey": "fire-insurance-housing-general-new-contract-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:22:38 GMT",
+      "updatedAt": "2026-12-24T08:15:58.808Z"
     },
     {
       "rankingKey": "fire-insurance-housing-general-new-contract-insured-amount-1-year",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:38 GMT",
+      "updatedAt": "2026-12-24T08:15:58.537Z"
     },
     {
       "rankingKey": "fire-insurance-housing-general-new-contract-insured-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:38 GMT",
+      "updatedAt": "2026-12-24T08:15:58.480Z"
     },
     {
       "rankingKey": "fire-insurance-new-contract-count-1-year",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:38 GMT",
+      "updatedAt": "2026-12-24T08:15:58.352Z"
     },
     {
       "rankingKey": "fire-insurance-new-contract-insured-amount-1-year",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:22:39 GMT",
+      "updatedAt": "2026-12-24T08:15:58.994Z"
     },
     {
       "rankingKey": "fire-insurance-new-contract-insured-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:39 GMT",
+      "updatedAt": "2026-12-24T08:15:58.213Z"
     },
     {
       "rankingKey": "fire-insurance-new-contracts",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:39 GMT",
+      "updatedAt": "2026-12-24T08:16:44.251Z"
     },
     {
       "rankingKey": "fire-pump-vehicle-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:39 GMT",
+      "updatedAt": "2026-12-24T08:16:19.958Z"
     },
     {
       "rankingKey": "fire-related-personnel-count-per-100k",
@@ -50029,30 +50109,40 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:39 GMT",
+      "updatedAt": "2026-12-24T08:16:32.850Z"
     },
     {
       "rankingKey": "fire-station-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:22:39 GMT",
+      "updatedAt": "2026-12-24T08:16:53.371Z"
     },
     {
       "rankingKey": "fire-water-source-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:39 GMT",
+      "updatedAt": "2026-12-24T08:16:19.283Z"
     },
     {
       "rankingKey": "firefighting-expenditure-ratio-pref-municipal",
@@ -50071,10 +50161,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:22:39 GMT",
+      "updatedAt": "2026-12-24T08:16:46.859Z"
     },
     {
       "rankingKey": "fish-catch",
@@ -50127,10 +50219,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:13.731Z"
     },
     {
       "rankingKey": "flood-casualties-total",
@@ -50168,10 +50264,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:13.349Z"
     },
     {
       "rankingKey": "flood-damage-general-assets",
@@ -50223,140 +50324,200 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:13.842Z"
     },
     {
       "rankingKey": "floor-area-per-household-corporation-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:14.883Z"
     },
     {
       "rankingKey": "floor-area-per-household-general-households-in-dwellings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:27.406Z"
     },
     {
       "rankingKey": "floor-area-per-household-main-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:13.697Z"
     },
     {
       "rankingKey": "floor-area-per-household-mother-child-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:47.165Z"
     },
     {
       "rankingKey": "floor-area-per-household-owner-occupied",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:46.940Z"
     },
     {
       "rankingKey": "floor-area-per-household-private-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:46.774Z"
     },
     {
       "rankingKey": "floor-area-per-household-public-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:41 GMT",
+      "updatedAt": "2026-12-24T08:17:46.652Z"
     },
     {
       "rankingKey": "floor-area-per-owner-occupied-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:41 GMT",
+      "updatedAt": "2026-12-24T08:17:46.343Z"
     },
     {
       "rankingKey": "floor-area-per-person-company-housing",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:40 GMT",
+      "updatedAt": "2026-12-24T08:17:46.321Z"
     },
     {
       "rankingKey": "floor-area-per-person-corporation-rented",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:41 GMT",
+      "updatedAt": "2026-12-24T08:18:10.348Z"
     },
     {
       "rankingKey": "floor-area-per-person-elderly-couple-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:41 GMT",
+      "updatedAt": "2026-12-24T08:18:10.675Z"
     },
     {
       "rankingKey": "floor-area-per-person-elderly-single-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:41 GMT",
+      "updatedAt": "2026-12-24T08:18:09.582Z"
     },
     {
       "rankingKey": "floor-area-per-person-general-households-in-dwellings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 08:22:41 GMT",
+      "updatedAt": "2026-12-24T08:18:10.092Z"
     },
     {
       "rankingKey": "floor-area-per-person-main-households",

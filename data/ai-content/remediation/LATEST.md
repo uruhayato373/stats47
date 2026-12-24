@@ -1,15 +1,15 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T08:19:17.663Z
+- 生成: 2026-12-24T08:24:54.134Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 731 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 3848 件 (66.0% / impressions 計 198505)
-- ⏳ needs-regen: 1945 件 (impressions 計 44)
-  - 内訳: missing 1939 / stale-year 6
+- ✅ done: 3888 件 (66.7% / impressions 計 198505)
+- ⏳ needs-regen: 1905 件 (impressions 計 44)
+  - 内訳: missing 1899 / stale-year 6
 - 🚫 not-eligible: 38 件 — 観測値が順位として成立しないので生成しない
   - 内訳: no-values 38
 
@@ -60,28 +60,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **24.8 件/日** (2026-07-30 からの平均)
-- 残り 1945 件 → **完了見込み 約 79 日**
+- 消化ペース: **25.1 件/日** (2026-07-30 からの平均)
+- 残り 1905 件 → **完了見込み 約 76 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 08:17:03 GMT | financial-liabilities-balance-worker-households-two-or-more-person | 0 |
-| Thu, 24 Dec 2026 08:17:03 GMT | fire-affected-households | 0 |
-| Thu, 24 Dec 2026 08:17:03 GMT | fire-casualties | 0 |
-| Thu, 24 Dec 2026 08:17:03 GMT | fire-cistern-count | 0 |
-| Thu, 24 Dec 2026 08:17:03 GMT | fire-dispatch-count-fire | 0 |
-| Thu, 24 Dec 2026 08:17:03 GMT | fire-dispatch-count-storm-flood | 0 |
-| Thu, 24 Dec 2026 08:17:03 GMT | fire-dispatch-count-total | 0 |
-| Thu, 24 Dec 2026 08:17:03 GMT | fire-dispatch-personnel-fire | 0 |
-| Thu, 24 Dec 2026 08:17:02 GMT | farms-by-cultivated-area-commercial-farms-area-3-0-to-5-0ha | 0 |
-| Thu, 24 Dec 2026 08:17:02 GMT | farms-by-cultivated-area-commercial-farms-area-5-0-to-10-0ha | 0 |
-| Thu, 24 Dec 2026 08:17:02 GMT | fax-ownership | 0 |
-| Thu, 24 Dec 2026 08:17:02 GMT | feature-phone-ownership-two-or-more-person-households | 0 |
-| Thu, 24 Dec 2026 08:17:02 GMT | female-parttime-wage-upto2019 | 0 |
-| Thu, 24 Dec 2026 08:17:02 GMT | female-parttime-workers-count-upto2019 | 0 |
-| Thu, 24 Dec 2026 08:17:02 GMT | financial-assets-balance-savings-balance-multi-person-households | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-household-public-rented | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-owner-occupied-dwelling | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-corporation-rented | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-elderly-couple-households | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-elderly-single-households | 0 |
+| Thu, 24 Dec 2026 08:22:41 GMT | floor-area-per-person-general-households-in-dwellings | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | fixed-asset-tax-prefectural | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | flood-damage-buildings-below-floor-level-count | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-company-housing | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-corporation-rented | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-general-households-in-dwellings | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-main-households | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-mother-child-households | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-owner-occupied | 0 |
+| Thu, 24 Dec 2026 08:22:40 GMT | floor-area-per-household-private-rented | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
