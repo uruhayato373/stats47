@@ -1,23 +1,25 @@
 {
-  "generatedAt": "2026-12-24T05:05:16.309Z",
+  "generatedAt": "2026-12-24T05:32:21.247Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
-    "total": 5736,
-    "done": 2808,
-    "needsRegen": 2928,
+    "total": 5831,
+    "done": 2835,
+    "needsRegen": 2951,
     "needsByReason": {
       "blocker": 7,
       "stale-year": 23,
-      "missing": 2898
+      "missing": 2921
     },
-    "notEligible": 0,
-    "notEligibleByCode": {},
+    "notEligible": 45,
+    "notEligibleByCode": {
+      "no-values": 45
+    },
     "doneButUnhealthy": 0,
-    "doneImpressions": 196261,
-    "needsImpressions": 2288,
+    "doneImpressions": 196269,
+    "needsImpressions": 2280,
     "manualEscalationTier": 30,
     "geminiDailyLimit": 3
   },
@@ -24371,10 +24373,15 @@
       "impressions": 7,
       "clicks": 0,
       "position": 8.33,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:18:05.156Z"
     },
     {
       "rankingKey": "low-cost-care-home-capacity",
@@ -35047,10 +35054,15 @@
       "impressions": 1,
       "clicks": 0,
       "position": 6,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:18:07.058Z"
     },
     {
       "rankingKey": "private-establishments-size-10-29",
@@ -36403,6 +36415,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "apple-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "arrivals-from-abroad-foreign",
       "impressions": 0,
       "clicks": 0,
@@ -36435,6 +36457,16 @@
       ],
       "lastModified": "Sun, 06 Dec 2026 03:11:29 GMT",
       "updatedAt": "2026-11-22T23:59:56.721Z"
+    },
+    {
+      "rankingKey": "asparagus-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "assessed-total-land-area-field",
@@ -36803,6 +36835,26 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "balanced-diet-rate-20plus",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "bamboo-shoot-production",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "baseball-softball-field-count-private",
       "impressions": 0,
       "clicks": 0,
@@ -36841,6 +36893,30 @@
       ],
       "lastModified": "Tue, 08 Dec 2026 03:16:59 GMT",
       "updatedAt": "2026-12-08T03:03:40.415Z"
+    },
+    {
+      "rankingKey": "bell-pepper-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "bicycle-involved-traffic-accident-share",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "bidet-toilet-seat-ownership-multi-person-households",
@@ -37025,10 +37101,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:03 GMT",
+      "updatedAt": "2026-12-24T05:19:12.697Z"
     },
     {
       "rankingKey": "bowling-alley-count-private",
@@ -37075,6 +37155,16 @@
       ],
       "lastModified": "Tue, 08 Dec 2026 03:17:01 GMT",
       "updatedAt": "2026-12-08T03:04:34.284Z"
+    },
+    {
+      "rankingKey": "broccoli-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "buddhist-believers-count",
@@ -37166,6 +37256,16 @@
     },
     {
       "rankingKey": "bullying-resolved-cases",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "burdock-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -37301,6 +37401,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "cabbage-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "cable-television-subscribing-households",
       "impressions": 0,
       "clicks": 0,
@@ -37367,7 +37477,27 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "carrot-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "carryover-municipal",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "cauliflower-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -37472,6 +37602,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "chestnut-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "child-abuse-consultation-cases-age-0-2",
       "impressions": 0,
       "clicks": 0,
@@ -37522,6 +37662,34 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "child-asthma-rate-age-11",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "child-atopic-dermatitis-rate-age-11",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "child-care-home-capacity",
       "impressions": 0,
       "clicks": 0,
@@ -37560,6 +37728,104 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "child-decayed-teeth-count-age-12",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "child-dental-caries-rate-age-11",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "child-dental-caries-rate-age-14",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "child-obesity-rate-age-11",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "child-obesity-rate-age-14",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "child-poor-eyesight-rate-age-11",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "child-underweight-rate-age-14",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "child-welfare-facility-count-basic-excl-nursery",
@@ -38227,6 +38493,16 @@
       "updatedAt": "2026-11-22T23:59:56.780Z"
     },
     {
+      "rankingKey": "commute-60min-plus-main-household-ratio",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "commute-avg-time-female-employed",
       "impressions": 0,
       "clicks": 0,
@@ -38323,10 +38599,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:03 GMT",
+      "updatedAt": "2026-12-24T05:19:42.063Z"
     },
     {
       "rankingKey": "commuters-to-other-municipality-same-prefecture-other",
@@ -39285,6 +39565,16 @@
       "updatedAt": "2026-11-22T23:59:56.800Z"
     },
     {
+      "rankingKey": "cucumber-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "cultivated-land-area-field",
       "impressions": 0,
       "clicks": 0,
@@ -39467,6 +39757,26 @@
       "dataWarns": [
         "thin-coverage"
       ],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "daikon-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "daily-life-affected-rate-per-1000-6plus",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
       "reviewTier": "gemini-auto"
     },
     {
@@ -39971,6 +40281,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "dental-clinic-sunday-hours-registered-per-100k",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "dental-ct-clinic-rate",
@@ -40737,10 +41061,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:03 GMT",
+      "updatedAt": "2026-12-24T05:20:00.855Z"
     },
     {
       "rankingKey": "divorced-population-male-age-50-59",
@@ -40885,6 +41214,20 @@
       "updatedAt": "2026-11-22T23:59:56.828Z"
     },
     {
+      "rankingKey": "doctorless-district-count",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "domestic-bank-deposit-balance",
       "impressions": 0,
       "clicks": 0,
@@ -40923,6 +41266,16 @@
     },
     {
       "rankingKey": "domestic-violence-consultations",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "dried-shiitake-production",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -41691,6 +42044,16 @@
       "updatedAt": "2026-11-22T23:59:56.836Z"
     },
     {
+      "rankingKey": "edamame-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "education-aid-recipients-elementary-junior-high",
       "impressions": 0,
       "clicks": 0,
@@ -41812,10 +42175,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:27:03 GMT",
+      "updatedAt": "2026-12-24T05:20:02.284Z"
     },
     {
       "rankingKey": "education-related-expenditure-worker-households-national-survey",
@@ -41829,6 +42194,16 @@
     },
     {
       "rankingKey": "education-worker-households",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "eggplant-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -42433,6 +42808,34 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "elementary-school-pupils-bullying-disapproval-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "elementary-school-pupils-consult-adults-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "elementary-school-pupils-multi-grade-public",
       "impressions": 0,
       "clicks": 0,
@@ -42905,10 +43308,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:27:03 GMT",
+      "updatedAt": "2026-12-24T05:20:00.914Z"
     },
     {
       "rankingKey": "employed-persons-by-workplace-manufacturing-upto2005",
@@ -43899,10 +44304,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:03 GMT",
+      "updatedAt": "2026-12-24T05:20:37.685Z"
     },
     {
       "rankingKey": "employees-employment-structure-survey",
@@ -44093,6 +44503,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "employees-pension-average-monthly-amount",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "employees-pension-beneficiary-count",
@@ -44973,6 +45397,20 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "extremely-hot-days-normal",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "fabric-consumption-expenditure",
       "impressions": 0,
       "clicks": 0,
@@ -45006,10 +45444,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:03 GMT",
+      "updatedAt": "2026-12-24T05:20:51.930Z"
     },
     {
       "rankingKey": "facility-care-service-benefit-count",
@@ -45095,6 +45538,16 @@
     },
     {
       "rankingKey": "farm-income-disposable-income",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "farmers-market-sales-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -46207,6 +46660,20 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "food-self-sufficiency-rate-production",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "food-worker-households",
       "impressions": 0,
       "clicks": 0,
@@ -46323,10 +46790,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:03 GMT",
+      "updatedAt": "2026-12-24T05:20:23.401Z"
     },
     {
       "rankingKey": "foreign-suspect-cases-received-count",
@@ -46393,6 +46864,16 @@
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:12:39 GMT",
       "updatedAt": "2026-11-22T23:59:56.887Z"
+    },
+    {
+      "rankingKey": "fresh-shiitake-production",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "fresh-vegetables-consumption-expenditure",
@@ -46581,6 +47062,16 @@
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:12:43 GMT",
       "updatedAt": "2026-11-22T23:59:56.894Z"
+    },
+    {
+      "rankingKey": "garlic-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "gas-station-count",
@@ -47135,6 +47626,20 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "general-clinic-sunday-hours-registered-per-100k",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "general-dust-emission-facility-count",
       "impressions": 0,
       "clicks": 0,
@@ -47479,10 +47984,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:21:10.823Z"
     },
     {
       "rankingKey": "general-hospital-count-neurological-medicine",
@@ -48102,6 +48612,20 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "generic-drug-dispensing-share",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "geriatric-health-facility-assistant-nurse-count",
       "impressions": 0,
       "clicks": 0,
@@ -48341,6 +48865,26 @@
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:12:49 GMT",
       "updatedAt": "2026-11-22T23:59:56.909Z"
+    },
+    {
+      "rankingKey": "grape-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "green-onion-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "greenhouse-gas-calculated-emissions-share",
@@ -48661,10 +49205,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:21:27.797Z"
     },
     {
       "rankingKey": "gross-prefectural-product-government-service-producers-electricity-gas-water",
@@ -49058,6 +49606,34 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "health-checkup-heart-disease-history-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "health-checkup-kidney-disease-history-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "health-checkup-lipid-medication-rate",
       "impressions": 0,
       "clicks": 0,
@@ -49176,6 +49752,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "health-checkup-stroke-history-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "health-impairment-teachers-public",
@@ -49418,6 +50008,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "high-school-graduate-job-placement-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "high-school-graduates-advancing-female",
@@ -49740,10 +50344,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:21:10.220Z"
     },
     {
       "rankingKey": "high-school-teachers-school-nurse-female",
@@ -51039,10 +51647,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:21:59.659Z"
     },
     {
       "rankingKey": "infant-home-visit-count",
@@ -51727,6 +52339,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "japanese-pear-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "job-change-seekers-job-hunting",
       "impressions": 0,
       "clicks": 0,
@@ -52329,6 +52951,34 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "junior-high-school-students-bullying-disapproval-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "junior-high-school-students-consult-adults-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "junior-high-school-students-count-female",
       "impressions": 0,
       "clicks": 0,
@@ -52772,6 +53422,26 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "kiwifruit-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "komatsuna-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "labor-accident-severity-rate",
       "impressions": 0,
       "clicks": 0,
@@ -52980,6 +53650,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "late-elderly-insurance-premium-per-person",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "late-stage-elderly-insured-count",
       "impressions": 0,
       "clicks": 0,
@@ -53061,6 +53741,16 @@
     },
     {
       "rankingKey": "leisure-pool-count-public",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "lettuce-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -53220,6 +53910,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "long-term-care-certification-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "long-term-care-insurance-benefit-amount",
@@ -53395,10 +54099,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:21:47.240Z"
     },
     {
       "rankingKey": "main-household-ratio-main-earner-employee-commute-90min",
@@ -53831,6 +54537,19 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "mandarin-orange-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "dataWarns": [
+        "thin-coverage"
+      ],
       "reviewTier": "gemini-auto"
     },
     {
@@ -54524,6 +55243,16 @@
       "updatedAt": "2026-12-08T02:26:57.132Z"
     },
     {
+      "rankingKey": "melon-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "mens-shoes-consumption-expenditure",
       "impressions": 0,
       "clicks": 0,
@@ -54647,10 +55376,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:22:38.901Z"
     },
     {
       "rankingKey": "middle-aged-employment-rate-45plus",
@@ -54979,6 +55712,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "moved-in-from-other-municipality-5y-ratio",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "movers-in-female",
       "impressions": 0,
       "clicks": 0,
@@ -55094,6 +55837,16 @@
     },
     {
       "rankingKey": "museum-staff",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "napa-cabbage-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -55255,6 +56008,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "national-pension-average-monthly-amount",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "national-pension-beneficiary-count",
@@ -55920,10 +56687,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:22:54.853Z"
     },
     {
       "rankingKey": "never-married-population-male-age-20-24",
@@ -56260,6 +57032,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "night-traffic-accident-share",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "non-agri-worker-households-head-mainly-employee",
@@ -56820,6 +57606,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "onion-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "onsen-annual-overnight-guest-count",
       "impressions": 0,
       "clicks": 0,
@@ -57275,10 +58071,16 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:22:39.924Z"
     },
     {
       "rankingKey": "other-consumption-expenditure-worker-households-kakei",
@@ -58421,6 +59223,30 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "peach-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "pedestrian-vehicle-traffic-accident-share",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "penal-code-offense-arrestees",
       "impressions": 0,
       "clicks": 0,
@@ -58572,6 +59398,16 @@
     },
     {
       "rankingKey": "per-student-school-education-cost-technical-colleges",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "persimmon-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -58803,10 +59639,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:23:18.913Z"
     },
     {
       "rankingKey": "pharmacy-sunday-opening-registered-per-100k",
@@ -59086,6 +59926,16 @@
     },
     {
       "rankingKey": "pine-wilt-damage-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "plum-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -59910,10 +60760,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:23:17.359Z"
     },
     {
       "rankingKey": "population-age-7",
@@ -60382,6 +61237,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "potato-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "precipitation-annual",
       "impressions": 0,
       "clicks": 0,
@@ -60442,6 +61307,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "prefecture-tangible-fixed-asset-depreciation-ratio",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "pregnancy-notification-count",
@@ -61054,10 +61933,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:23:18.154Z"
     },
     {
       "rankingKey": "private-life-insurance-in-force-count-individual",
@@ -62237,6 +63121,16 @@
       "updatedAt": "2026-11-22T23:59:57.153Z"
     },
     {
+      "rankingKey": "pumpkin-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "quasi-household-members-in-non-dwelling-building",
       "impressions": 0,
       "clicks": 0,
@@ -62438,10 +63332,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:23:39.026Z"
     },
     {
       "rankingKey": "recreation-services-expenditure-worker-households-kakei",
@@ -62662,6 +63560,16 @@
       ],
       "lastModified": "Mon, 07 Dec 2026 23:07:23 GMT",
       "updatedAt": "2026-12-07T23:03:05.539Z"
+    },
+    {
+      "rankingKey": "regular-exercise-rate-20plus",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
     },
     {
       "rankingKey": "regular-income-worker-households-kakei",
@@ -62928,6 +63836,36 @@
       "updatedAt": "2026-11-22T23:59:57.163Z"
     },
     {
+      "rankingKey": "residence-20-years-plus-ratio",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "residence-since-birth-ratio",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "residence-under-5-years-ratio",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "resident-foreigners-korea",
       "impressions": 0,
       "clicks": 0,
@@ -63136,6 +64074,34 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "rice-crop-yield-index",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "rice-staple-food-planted-area",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "road-bridge-expenses-prefecture",
@@ -63402,6 +64368,34 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "school-counselor-regular-placement-rate-elementary",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "school-counselor-regular-placement-rate-junior-high",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "school-education-cost-per-pupil-elementary",
       "impressions": 0,
       "clicks": 0,
@@ -63546,10 +64540,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:23:38.594Z"
     },
     {
       "rankingKey": "seamen-insurance-sickness-benefit-amount-treatment",
@@ -64684,10 +65683,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:04 GMT",
+      "updatedAt": "2026-12-24T05:23:55.706Z"
     },
     {
       "rankingKey": "side-job-workers-mainly-seasonal-work-commercial-farms",
@@ -65227,6 +66230,26 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "snow-pea-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "soba-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "social-education-staff-full-time",
       "impressions": 0,
       "clicks": 0,
@@ -65380,6 +66403,16 @@
     },
     {
       "rankingKey": "solar-power-system-ownership-multi-person-households",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "soybean-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -65667,6 +66700,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "spinach-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "sports-annual-participation-rate-10plus-female",
       "impressions": 0,
       "clicks": 0,
@@ -65793,10 +66836,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:05 GMT",
+      "updatedAt": "2026-12-24T05:24:33.272Z"
     },
     {
       "rankingKey": "standard-price-change-rate-industrial",
@@ -65903,6 +66951,16 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "strawberry-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "stress-or-worry-rate-12plus",
       "impressions": 0,
       "clicks": 0,
@@ -65941,6 +66999,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "students-requiring-japanese-instruction",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "study-materials-consumption-expenditure",
@@ -66099,6 +67171,26 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "sweet-corn-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "sweet-potato-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
       "rankingKey": "swimming-pool-count-private",
       "impressions": 0,
       "clicks": 0,
@@ -66125,6 +67217,16 @@
     },
     {
       "rankingKey": "tablet-ownership-two-or-more-person-households",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "needs-regen",
+      "reason": "missing",
+      "blockers": [],
+      "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "taro-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
@@ -66622,6 +67724,20 @@
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:15:14 GMT",
       "updatedAt": "2026-11-22T23:59:57.246Z"
+    },
+    {
+      "rankingKey": "tomato-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "total-assessed-land-area-ratio-field",
@@ -67223,6 +68339,20 @@
       "updatedAt": "2026-11-22T23:59:57.264Z"
     },
     {
+      "rankingKey": "tropical-night-days-normal",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "truck-driver-annual-income",
       "impressions": 0,
       "clicks": 0,
@@ -67239,6 +68369,34 @@
       "updatedAt": "2026-12-07T23:06:42.035Z"
     },
     {
+      "rankingKey": "turnip-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "ume-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "unclassifiable-occupation-workers-from2010",
       "impressions": 0,
       "clicks": 0,
@@ -67253,10 +68411,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:05 GMT",
+      "updatedAt": "2026-12-24T05:24:30.650Z"
     },
     {
       "rankingKey": "unemployment-measures-expense-municipal",
@@ -67786,6 +68949,20 @@
       "warns": [],
       "lastModified": "Sun, 06 Dec 2026 03:15:31 GMT",
       "updatedAt": "2026-11-22T23:59:57.280Z"
+    },
+    {
+      "rankingKey": "us-forces-exclusive-facility-area",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "usual-workers-count-female",
@@ -68366,10 +69543,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 05:27:05 GMT",
+      "updatedAt": "2026-12-24T05:24:17.276Z"
     },
     {
       "rankingKey": "voter-list-registrants",
@@ -68441,6 +69622,20 @@
       ],
       "lastModified": "Mon, 07 Dec 2026 23:37:30 GMT",
       "updatedAt": "2026-12-07T23:09:18.880Z"
+    },
+    {
+      "rankingKey": "watermelon-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "welfare-commissioner-consultation-count",
@@ -68539,6 +69734,20 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "wheat-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "wholesale-establishments",
@@ -69045,6 +70254,20 @@
       "reviewTier": "gemini-auto"
     },
     {
+      "rankingKey": "worker-health-checkup-findings-rate",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
       "rankingKey": "workers-compensation-insurance-benefit-amount",
       "impressions": 0,
       "clicks": 0,
@@ -69115,6 +70338,34 @@
       "reason": "missing",
       "blockers": [],
       "reviewTier": "gemini-auto"
+    },
+    {
+      "rankingKey": "worry-consult-family-rate-12plus",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
+    },
+    {
+      "rankingKey": "yam-harvest-volume",
+      "impressions": 0,
+      "clicks": 0,
+      "position": 0,
+      "status": "not-eligible",
+      "reason": "data:no-values",
+      "blockers": [],
+      "dataBlockers": [
+        "no-values"
+      ],
+      "dataReason": "values.json が R2 に無い",
+      "dataYear": null
     },
     {
       "rankingKey": "young-population-index",
