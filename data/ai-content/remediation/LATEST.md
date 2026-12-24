@@ -1,41 +1,41 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T11:42:26.099Z
+- 生成: 2026-12-24T11:47:14.952Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
 
 ## サマリ (active ranking 全件 5831 件)
 
-- ✅ done: 5118 件 (87.8% / impressions 計 198505)
-- ⏳ needs-regen: 713 件 (impressions 計 44)
-  - 内訳: missing 710 / stale-year 3
+- ✅ done: 5157 件 (88.4% / impressions 計 198505)
+- ⏳ needs-regen: 674 件 (impressions 計 44)
+  - 内訳: missing 671 / stale-year 3
 - 🚫 not-eligible: 0 件 — 観測値が順位として成立しないので生成しない
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **33.5 件/日** (2026-07-30 からの平均)
-- 残り 713 件 → **完了見込み 約 22 日**
+- 消化ペース: **33.7 件/日** (2026-07-30 からの平均)
+- 残り 674 件 → **完了見込み 約 20 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-aided-households-medical | 0 |
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-aided-persons-livelihood-support | 0 |
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-aided-persons-living | 0 |
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-aided-persons-maternity | 0 |
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-aided-persons-medical | 0 |
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-aided-persons-nursing-care | 0 |
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-medical-aid-only-households | 0 |
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-started-households-elderly | 0 |
-| Thu, 24 Dec 2026 11:40:19 GMT | public-assistance-started-households-other | 0 |
-| Thu, 24 Dec 2026 11:40:18 GMT | public-assistance-aided-households-living | 0 |
-| Thu, 24 Dec 2026 11:40:18 GMT | public-assistance-aided-households-maternity | 0 |
-| Thu, 24 Dec 2026 11:40:18 GMT | public-assistance-aided-households-nursing-care | 0 |
-| Thu, 24 Dec 2026 11:40:18 GMT | public-assistance-aided-persons-education | 0 |
-| Thu, 24 Dec 2026 11:40:18 GMT | public-assistance-aided-persons-funeral | 0 |
-| Thu, 24 Dec 2026 11:40:18 GMT | public-assistance-aided-persons-housing | 0 |
+| Thu, 24 Dec 2026 11:45:31 GMT | recreation-goods-multi-person-households-kakei | 0 |
+| Thu, 24 Dec 2026 11:45:31 GMT | recreation-services-expenditure-all-households | 0 |
+| Thu, 24 Dec 2026 11:45:31 GMT | recreation-services-expenditure-multi-person-households-kakei | 0 |
+| Thu, 24 Dec 2026 11:45:31 GMT | recreation-services-expenditure-worker-households-kakei | 0 |
+| Thu, 24 Dec 2026 11:45:31 GMT | recreation-services-expenditure-worker-households-national-survey | 0 |
+| Thu, 24 Dec 2026 11:45:31 GMT | recreation-services-multi-person-households | 0 |
+| Thu, 24 Dec 2026 11:45:31 GMT | recreation-services-worker-households | 0 |
+| Thu, 24 Dec 2026 11:45:30 GMT | quasi-households-sharing-dwelling | 0 |
+| Thu, 24 Dec 2026 11:45:30 GMT | ratio-65-plus-female | 0 |
+| Thu, 24 Dec 2026 11:45:30 GMT | ratio-65-plus-male | 0 |
+| Thu, 24 Dec 2026 11:45:30 GMT | ratio-never-married-15-plus-female-age-20-24 | 0 |
+| Thu, 24 Dec 2026 11:45:30 GMT | ratio-never-married-15-plus-male-age-20-24 | 0 |
+| Thu, 24 Dec 2026 11:45:30 GMT | real-gross-prefectural-income-h17 | 0 |
+| Thu, 24 Dec 2026 11:45:30 GMT | receipts-other-than-actual-income-worker-households | 0 |
+| Thu, 24 Dec 2026 11:45:30 GMT | reception-set-ownership | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T11:42:26.099Z",
+  "generatedAt": "2026-12-24T11:47:14.952Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 5118,
-    "needsRegen": 713,
+    "done": 5157,
+    "needsRegen": 674,
     "needsByReason": {
-      "missing": 710,
+      "missing": 671,
       "stale-year": 3
     },
     "notEligible": 0,
@@ -71605,40 +71605,54 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:28 GMT",
+      "updatedAt": "2026-12-24T11:38:26.784Z"
     },
     {
       "rankingKey": "public-assistance-started-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:28 GMT",
+      "updatedAt": "2026-12-24T11:38:26.767Z"
     },
     {
       "rankingKey": "public-athletics-stadium-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:27 GMT",
+      "updatedAt": "2026-12-24T11:38:26.354Z"
     },
     {
       "rankingKey": "public-elementary-school-building-floor-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:27 GMT",
+      "updatedAt": "2026-12-24T11:38:56.350Z"
     },
     {
       "rankingKey": "public-elementary-school-gym-installation-rate",
@@ -71667,20 +71681,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:27 GMT",
+      "updatedAt": "2026-12-24T11:38:25.475Z"
     },
     {
       "rankingKey": "public-elementary-school-pool-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:27 GMT",
+      "updatedAt": "2026-12-24T11:39:19.369Z"
     },
     {
       "rankingKey": "public-elementary-school-pool-installation-rate",
@@ -71699,10 +71721,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:27 GMT",
+      "updatedAt": "2026-12-24T11:39:18.383Z"
     },
     {
       "rankingKey": "public-general-hospital-ratio",
@@ -71733,20 +71759,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:27 GMT",
+      "updatedAt": "2026-12-24T11:39:18.719Z"
     },
     {
       "rankingKey": "public-health-expense-municipal",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:18.590Z"
     },
     {
       "rankingKey": "public-health-nurse-count-per-100k",
@@ -71765,20 +71799,30 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:17.662Z"
     },
     {
       "rankingKey": "public-high-school-pool-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:18.012Z"
     },
     {
       "rankingKey": "public-high-school-pool-installation-rate",
@@ -71821,10 +71865,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:40.944Z"
     },
     {
       "rankingKey": "public-junior-high-school-gym-installation-rate",
@@ -71843,30 +71891,41 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:41.955Z"
     },
     {
       "rankingKey": "public-junior-high-school-gymnasium-floor-area",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:41.256Z"
     },
     {
       "rankingKey": "public-junior-high-school-pool-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:41.429Z"
     },
     {
       "rankingKey": "public-junior-high-school-pool-installation-rate",
@@ -71885,10 +71944,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:42.924Z"
     },
     {
       "rankingKey": "public-multipurpose-sports-ground-count-per-million",
@@ -71907,10 +71968,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:39:42.323Z"
     },
     {
       "rankingKey": "public-nursery-ratio",
@@ -71998,10 +72063,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:40:03.225Z"
     },
     {
       "rankingKey": "public-works-expenditure-ratio-pref-finance",
@@ -72030,70 +72099,94 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:40:03.607Z"
     },
     {
       "rankingKey": "quasi-household-members-sharing-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:40:19.227Z"
     },
     {
       "rankingKey": "quasi-households-in-non-dwelling-building",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:40:03.962Z"
     },
     {
       "rankingKey": "quasi-households-sharing-dwelling",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:40:04.195Z"
     },
     {
       "rankingKey": "radiation-therapy-hospital-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:29 GMT",
+      "updatedAt": "2026-12-24T11:40:03.314Z"
     },
     {
       "rankingKey": "ratio-65-plus-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:40:52.526Z"
     },
     {
       "rankingKey": "ratio-65-plus-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:40:56.775Z"
     },
     {
       "rankingKey": "ratio-65-plus",
@@ -72115,20 +72208,30 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:40:41.120Z"
     },
     {
       "rankingKey": "ratio-never-married-15-plus-male-age-20-24",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:40:40.753Z"
     },
     {
       "rankingKey": "ratio-of-general-households-to-national",
@@ -72147,80 +72250,109 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:40:41.469Z"
     },
     {
       "rankingKey": "receipts-other-than-actual-income-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:40:42.118Z"
     },
     {
       "rankingKey": "reception-set-ownership",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:41:34.835Z"
     },
     {
       "rankingKey": "recreation-goods-expenditure-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:41:34.115Z"
     },
     {
       "rankingKey": "recreation-goods-expenditure-worker-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:30 GMT",
+      "updatedAt": "2026-12-24T11:41:28.364Z"
     },
     {
       "rankingKey": "recreation-goods-multi-person-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:31 GMT",
+      "updatedAt": "2026-12-24T11:41:16.856Z"
     },
     {
       "rankingKey": "recreation-services-expenditure-all-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:31 GMT",
+      "updatedAt": "2026-12-24T11:41:31.054Z"
     },
     {
       "rankingKey": "recreation-services-expenditure-multi-person-households-kakei",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:31 GMT",
+      "updatedAt": "2026-12-24T11:41:15.812Z"
     },
     {
       "rankingKey": "recreation-services-expenditure-multi-person-households-national-survey",
@@ -72241,40 +72373,55 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:31 GMT",
+      "updatedAt": "2026-12-24T11:42:00.570Z"
     },
     {
       "rankingKey": "recreation-services-expenditure-worker-households-national-survey",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:31 GMT",
+      "updatedAt": "2026-12-24T11:42:13.494Z"
     },
     {
       "rankingKey": "recreation-services-multi-person-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 11:45:31 GMT",
+      "updatedAt": "2026-12-24T11:41:58.523Z"
     },
     {
       "rankingKey": "recreation-services-worker-households",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 11:45:31 GMT",
+      "updatedAt": "2026-12-24T11:41:59.053Z"
     },
     {
       "rankingKey": "regional-park-area",
