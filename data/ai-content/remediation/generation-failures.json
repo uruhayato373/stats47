@@ -1,12 +1,6 @@
 {
   "version": 1,
   "keys": {
-    "average-height-primary-school-fifth-grade-male": {
-      "failCount": 1,
-      "lastReason": "agent-record-missing:ranking-content-author",
-      "lastFailedAt": "2026-08-20",
-      "firstFailedAt": "2026-08-20"
-    },
     "miscellaneous-school-count": {
       "failCount": 1,
       "lastReason": "agent-record-missing:ranking-content-author",
@@ -14,12 +8,6 @@
       "firstFailedAt": "2026-08-20"
     },
     "number-of-hotel-rooms": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
-    "public-bath-count-per-100k": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-09-05",
@@ -33,12 +21,6 @@
     },
     "treatment-rate-diabetes-inpatient": {
       "failCount": 2,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
-    "education-expense-municipal": {
-      "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-09-05",
       "firstFailedAt": "2026-09-05"
@@ -74,6 +56,12 @@
       "firstFailedAt": "2026-12-24"
     },
     "annual-sunshine-duration": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "ordinary-construction-expenses-prefecture": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
