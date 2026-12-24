@@ -78,6 +78,18 @@
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-22",
       "firstFailedAt": "2026-12-22"
+    },
+    "population-aged-85-plus": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
+    },
+    "deaf-children-facility-count": {
+      "failCount": 1,
+      "lastReason": "claude-local",
+      "lastFailedAt": "2026-12-24",
+      "firstFailedAt": "2026-12-24"
     }
   }
 }
