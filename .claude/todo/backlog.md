@@ -268,19 +268,6 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 GSC の通知を読んだ (全 162 件・読む前の未読 3 件)。①12-14 404 の修正の検証が不合格 (一部のページが残る) → 意図的廃止が中心 (W47 仕分け)、内部の壊れリンクは BLOG-LINK-410-REMAP-01 ②12-02 11 月の検索実績 → 対応不要 ③11-26 Google が別の正規 URL を選んだ → GSC-CANONICAL-REDIRECT-01。残り: 分類の手順と保存先を週次の GSC 運用に書く
 - **変更 (2026-12-22)** 2026-12-22 通知の読み取りは済み。残りは分類手順を週次運用に書くことで、待ちは無い
 
-### [RANKING-AI-CONTENT-NEW-KEYS-01] 12-18 以降に公開したランキング 2,403 件に AI 解説が無く、公開のたびの生成も回っていない
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node .claude/scripts/ai-content/build-ai-content-queue.mjs --scope all] [起票:2026-12-21] [領域:サイト] [待ち:判断]
-
-- **担当工程** [S] `ranking-content-author` 是正キューの missing 2,403 件を公開日ごとに分け、`run-claude-batch.sh` で作る最初の 10 件を選ぶ。
-- **再現** 2026-12-21 に `build-ai-content-queue.mjs --scope all` を作り直すと、active 5,070 件のうち done 2,624・needs-regen 2,446 (missing 2,403・stale-year 43)。12-15 の前回は 2,667 件すべて done だった。12-20 公開の 188 件と 12-21 公開の 184 件は、R2 の `app/ranking/<key>/ai-content.json` が全件 404 (比較の total-population は 200)。
-- **原因** 毎朝の生成段は 2026-12-07 に外し (daily-task.test.mjs が再混入を止める)、Gemini の CI も 12-03 から schedule なし。公開のたびの手順 (ranking-publisher の 3.5) は手動で、12-18 の 1,994 件以降の公開で回っていない。キューは派生ビューで、作り直さないと台帳の数字が 12-15 のまま止まる。
-- **次** ① 公開の手順 3.5 を実行の対象と費用の上限つきで回す (12-15 の実績は 1 件あたり約 0.12 ドル。2,403 件なら約 290 ドル)。範囲と予算はオーナーが決める。② 公開のたびにキューを作り直し、missing の件数を release の報告に出す仕組みを足すかを決める。
-- **停止条件** 予算の決定前に一括生成しない。audit-ai-content.mjs の blocker が出たものは公開しない。R2 へは publish-ai-content.yml 経由だけで書く。
-- **完了条件** キューの missing が 0、または残す件数と理由が決まり、新しい公開で missing が増えたら気づける形になっている。
-- **起票元** session-2026-12-21
-- **観測 (2026-12-21)** 是正キュー data/ai-content/remediation/remediation-queue.json が 1.58MB で repo hygiene の上限 1MB を超え、PR #1470 で止まった。公開サイトは読まないので .claude/config/repo-hygiene-baseline.json に理由付きで例外を足した (2026-12-21 オーナー判断)。build-ai-content-queue.mjs を状態ごとなど数ファイルに分けて書く形に直し、読み手 (管理画面・sync/compose 系) を追従させたら例外の行を消す。1 ランキング 1 ファイルにはしない (5,070 ファイルになる)
-- **観測 (2026-12-24)** 12/24 公開した6指標も解説なし: agricultural-management-entity-count・marine-fishery-management-entity-count・inland-fishery-management-entity-count・cold-storage-plant-count・domestic-travel-spending-per-visitor-by-destination・inbound-travel-spending-per-visitor-by-destination
-
 ### [DATA-PACK-ROLLOUT-01] 既存データ商品全件の販売準備と開発候補の採否を管理画面で検収する
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:商品]
 
@@ -710,6 +697,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16 幅1280pxで表の右端「偏差値」が12px切れる(表の枠348pxに対し列の合計360px)。県の指標でも同じ。RankingDataTable の列幅か MapTableSplit の表の幅を直す。
 - **観測 (2026-12-17)** ①②④と偏差値の列の切れは済み (develop)。所属漏れは全 active キーと 17 カテゴリの突合で 0 件。残り: ③ 転送済み 128 キーの R2 の ai-content.json・ogp 画像 (計 384 件) の削除の承認。item.json と values.json はテーマが使うので残す
 - **変更 (2026-12-17)** ①②④と偏差値の列の切れは develop で済み。残る③は、転送済み 128 キーの R2 の ai-content.json と OGP 画像 384 件の削除で、元に戻せないのでオーナーの承認が要る
+- **観測 (2026-12-25)** 2026-12-25 解説の照合中に見つけた分: ① monthly-average-actual-working-hours-female-pre2019 は副題が「女性（〜2018年）」なのに 2019 年の値まで持つ (years.to 2019)。副題か年の範囲のどちらかを直す ② 公開中の解説のうち 178 件は、指標名に付く限定 (酒類計・理容所の施設数など) が考察か FAQ に書かれていない。数字の誤りではないので直していない
 
 ### [DATA-PACK-BUNDLE-01] 作り直したデータ集のパック 13 本を note の有料記事へ差し替える (数日に分ける)
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-05] [領域:商品] [待ち:ログイン]
