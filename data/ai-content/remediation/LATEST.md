@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T13:50:38.856Z
+- 生成: 2026-12-24T13:54:54.721Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 13:48:15 GMT | tablet-ownership-multi-person-households-per-1000 | 64 |
-| Thu, 24 Dec 2026 13:48:15 GMT | sports-participation-rate-skiing | 54 |
-| Thu, 24 Dec 2026 13:48:15 GMT | study-participation-rate-arts-culture | 53 |
-| Thu, 24 Dec 2026 13:48:15 GMT | traffic-accident-casualties-elderly-65plus | 52 |
-| Thu, 24 Dec 2026 13:48:15 GMT | treatment-rate-cerebrovascular-outpatient | 52 |
-| Thu, 24 Dec 2026 13:48:14 GMT | public-water-pipe-length | 61 |
-| Thu, 24 Dec 2026 13:48:14 GMT | public-phone-count-per-1000 | 59 |
-| Thu, 24 Dec 2026 13:48:14 GMT | single-mother-households-3plus-children | 57 |
-| Thu, 24 Dec 2026 13:48:14 GMT | specific-health-guidance-completion-rate | 57 |
-| Thu, 24 Dec 2026 13:48:14 GMT | self-employed-and-family-workers | 55 |
-| Thu, 24 Dec 2026 13:48:14 GMT | public-water-pipe-renewal-rate | 48 |
-| Thu, 24 Dec 2026 13:48:14 GMT | ratio-never-married-15-plus | 46 |
-| Thu, 24 Dec 2026 13:48:14 GMT | sports-participation-rate-fishing | 46 |
-| Thu, 24 Dec 2026 13:48:13 GMT | patent-application-count | 63 |
-| Thu, 24 Dec 2026 13:48:13 GMT | moving-out-rate | 56 |
+| Thu, 24 Dec 2026 13:53:11 GMT | voluntary-car-insurance-rate-property | 43 |
+| Thu, 24 Dec 2026 13:53:11 GMT | welfare-expenditure | 40 |
+| Thu, 24 Dec 2026 13:53:11 GMT | workers-in-other-prefecture | 38 |
+| Thu, 24 Dec 2026 13:53:11 GMT | volunteer-activity-annual-participation-rate-10plus | 34 |
+| Thu, 24 Dec 2026 13:53:10 GMT | treatment-rate-hypertension-outpatient | 727 |
+| Thu, 24 Dec 2026 13:53:10 GMT | retail-store-count-per-1000 | 46 |
+| Thu, 24 Dec 2026 13:53:10 GMT | number-of-establishments-wholesale-retail | 45 |
+| Thu, 24 Dec 2026 13:53:10 GMT | tertiary-industry-establishment-ratio | 44 |
+| Thu, 24 Dec 2026 13:53:10 GMT | treatment-rate-osteoporosis-outpatient | 43 |
+| Thu, 24 Dec 2026 13:53:10 GMT | number-of-establishments-establishment-corporate-statistics | 35 |
+| Thu, 24 Dec 2026 13:53:10 GMT | public-bath-consumption-expenditure | 34 |
+| Thu, 24 Dec 2026 13:53:10 GMT | penal-code-offenses-recognized-per-1000 | 33 |
+| Thu, 24 Dec 2026 13:53:09 GMT | nuclear-family-households-ratio | 45 |
+| Thu, 24 Dec 2026 13:53:09 GMT | flush-toilet-population-ratio | 42 |
+| Thu, 24 Dec 2026 13:53:09 GMT | general-hospital-count-per-100km2 | 39 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
