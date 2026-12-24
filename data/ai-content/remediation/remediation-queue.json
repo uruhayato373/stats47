@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T07:11:39.218Z",
+  "generatedAt": "2026-12-24T07:16:12.308Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 5831,
-    "done": 3347,
-    "needsRegen": 2446,
+    "done": 3387,
+    "needsRegen": 2406,
     "needsByReason": {
-      "missing": 2440,
+      "missing": 2400,
       "stale-year": 6
     },
     "notEligible": 38,
@@ -41640,170 +41640,240 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:19 GMT",
+      "updatedAt": "2026-12-24T07:07:20.711Z"
     },
     {
       "rankingKey": "dance-hall-count-public",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:19 GMT",
+      "updatedAt": "2026-12-24T07:07:20.180Z"
     },
     {
       "rankingKey": "day-rehabilitation-office-count-geriatric-health-facility",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:19 GMT",
+      "updatedAt": "2026-12-24T07:07:20.572Z"
     },
     {
       "rankingKey": "day-rehabilitation-office-count-medical-facility",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:19 GMT",
+      "updatedAt": "2026-12-24T07:07:20.738Z"
     },
     {
       "rankingKey": "day-rehabilitation-users-geriatric-health-facility",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:19 GMT",
+      "updatedAt": "2026-12-24T07:07:19.663Z"
     },
     {
       "rankingKey": "day-rehabilitation-users-medical-facility",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:14:19 GMT",
+      "updatedAt": "2026-12-24T07:07:21.015Z"
     },
     {
       "rankingKey": "day-service-capacity",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:19 GMT",
+      "updatedAt": "2026-12-24T07:07:45.161Z"
     },
     {
       "rankingKey": "day-service-office-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:19 GMT",
+      "updatedAt": "2026-12-24T07:07:44.669Z"
     },
     {
       "rankingKey": "day-service-staff-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:20 GMT",
+      "updatedAt": "2026-12-24T07:07:43.739Z"
     },
     {
       "rankingKey": "day-service-users",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:20 GMT",
+      "updatedAt": "2026-12-24T07:07:59.854Z"
     },
     {
       "rankingKey": "deaf-children-facility-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:20 GMT",
+      "updatedAt": "2026-12-24T07:07:47.885Z"
     },
     {
       "rankingKey": "death-count-age-0-4",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:20 GMT",
+      "updatedAt": "2026-12-24T07:08:09.805Z"
     },
     {
       "rankingKey": "death-count-age-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:20 GMT",
+      "updatedAt": "2026-12-24T07:08:33.601Z"
     },
     {
       "rankingKey": "death-count-female-age-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:20 GMT",
+      "updatedAt": "2026-12-24T07:08:32.051Z"
     },
     {
       "rankingKey": "death-count-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:14:21 GMT",
+      "updatedAt": "2026-12-24T07:08:32.779Z"
     },
     {
       "rankingKey": "death-count-male-age-65plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:22 GMT",
+      "updatedAt": "2026-12-24T07:08:32.384Z"
     },
     {
       "rankingKey": "death-count-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:20 GMT",
+      "updatedAt": "2026-12-24T07:08:32.166Z"
     },
     {
       "rankingKey": "deaths-cerebrovascular-disease-per-100k",
@@ -41822,10 +41892,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:22 GMT",
+      "updatedAt": "2026-12-24T07:08:32.129Z"
     },
     {
       "rankingKey": "deaths-heart-disease-excl-hypertensive-per-100k",
@@ -41844,93 +41919,130 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:22 GMT",
+      "updatedAt": "2026-12-24T07:09:26.701Z"
     },
     {
       "rankingKey": "deaths-infectious-parasitic-diseases",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:22 GMT",
+      "updatedAt": "2026-12-24T07:08:55.474Z"
     },
     {
       "rankingKey": "deaths-malignant-neoplasms",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:22 GMT",
+      "updatedAt": "2026-12-24T07:08:55.003Z"
     },
     {
       "rankingKey": "deaths-pregnancy-childbirth-puerperium",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:22 GMT",
+      "updatedAt": "2026-12-24T07:09:11.297Z"
     },
     {
       "rankingKey": "deaths-respiratory-diseases",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:22 GMT",
+      "updatedAt": "2026-12-24T07:08:56.033Z"
     },
     {
       "rankingKey": "deaths-tuberculosis",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:22 GMT",
+      "updatedAt": "2026-12-24T07:08:54.964Z"
     },
     {
       "rankingKey": "deer-processed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:23 GMT",
+      "updatedAt": "2026-12-24T07:09:45.606Z",
       "dataWarns": [
         "thin-coverage"
-      ],
-      "reviewTier": "gemini-auto"
+      ]
     },
     {
       "rankingKey": "densely-inhabited-district-population-female",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [],
+      "lastModified": "Thu, 24 Dec 2026 07:14:23 GMT",
+      "updatedAt": "2026-12-24T07:09:45.852Z"
     },
     {
       "rankingKey": "densely-inhabited-district-population-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:23 GMT",
+      "updatedAt": "2026-12-24T07:09:57.499Z"
     },
     {
       "rankingKey": "densely-populated-area-ratio",
@@ -41949,40 +42061,59 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:23 GMT",
+      "updatedAt": "2026-12-24T07:09:46.703Z"
     },
     {
       "rankingKey": "dental-checkup-guidance-person-days-municipality-infants",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:23 GMT",
+      "updatedAt": "2026-12-24T07:09:45.459Z"
     },
     {
       "rankingKey": "dental-checkup-guidance-person-days-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:23 GMT",
+      "updatedAt": "2026-12-24T07:09:45.901Z"
     },
     {
       "rankingKey": "dental-checkup-guidance-person-days-pregnant",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:23 GMT",
+      "updatedAt": "2026-12-24T07:10:16.652Z"
     },
     {
       "rankingKey": "dental-checkup-guidance-persons-per-1000",
@@ -42018,90 +42149,131 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:23 GMT",
+      "updatedAt": "2026-12-24T07:10:16.810Z"
     },
     {
       "rankingKey": "dental-checkup-person-days-other",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:24 GMT",
+      "updatedAt": "2026-12-24T07:10:16.098Z"
     },
     {
       "rankingKey": "dental-checkup-person-days-pregnant",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:25 GMT",
+      "updatedAt": "2026-12-24T07:10:18.166Z"
     },
     {
       "rankingKey": "dental-clinic-assistant-nurse-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:24 GMT",
+      "updatedAt": "2026-12-24T07:10:16.520Z"
     },
     {
       "rankingKey": "dental-clinic-bed-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:24 GMT",
+      "updatedAt": "2026-12-24T07:10:16.273Z"
     },
     {
       "rankingKey": "dental-clinic-count-dentistry",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:24 GMT",
+      "updatedAt": "2026-12-24T07:10:50.861Z"
     },
     {
       "rankingKey": "dental-clinic-count-oral-surgery",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:24 GMT",
+      "updatedAt": "2026-12-24T07:10:37.360Z"
     },
     {
       "rankingKey": "dental-clinic-count-orthodontics",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:24 GMT",
+      "updatedAt": "2026-12-24T07:10:37.949Z"
     },
     {
       "rankingKey": "dental-clinic-count-pediatric-dentistry",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Thu, 24 Dec 2026 07:14:24 GMT",
+      "updatedAt": "2026-12-24T07:10:39.093Z"
     },
     {
       "rankingKey": "dental-clinic-count-per-100km2",
@@ -42126,7 +42298,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dental-clinic-nurse-count",
@@ -42136,7 +42308,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dental-clinic-sunday-hours-registered-per-100k",
@@ -42160,7 +42332,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dental-fee-consumption-expenditure",
@@ -42186,7 +42358,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dental-guidance-person-days-other",
@@ -42196,7 +42368,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dental-guidance-person-days-pregnant",
@@ -42206,7 +42378,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dental-guidance-persons-per-1000",
@@ -42230,7 +42402,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "gemini-auto"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "dental-implant-clinic-rate",
