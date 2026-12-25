@@ -1,0 +1,51 @@
+{
+  "kind": "scatter",
+  "xKey": "consumer-price-difference-index-food",
+  "yKey": "food-expenditure-ratio-multi-person-households",
+  "year": "x:2024/y:2024",
+  "xSource": "r2:app/ranking/consumer-price-difference-index-food/values.json",
+  "ySource": "r2:app/ranking/food-expenditure-ratio-multi-person-households/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        96,
+        106
+      ],
+      "ssotRange": [
+        95.8,
+        106.7
+      ],
+      "scale": 1,
+      "cov": 0.917
+    },
+    "y": {
+      "svgRange": [
+        25,
+        31
+      ],
+      "ssotRange": [
+        25.2,
+        31.8
+      ],
+      "scale": 1,
+      "cov": 0.909
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base food-price-regional-2026/food-quadrant-scatter --apply",
+  "fetchedAt": "2026-06-20T22:22:18.911Z",
+  "axes": {
+    "x": {
+      "metricKey": "consumer-price-difference-index-food",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "food-expenditure-ratio-multi-person-households",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

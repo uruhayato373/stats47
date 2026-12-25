@@ -1,13 +1,15 @@
 {
-  "kind": "ranking",
-  "rankingKey": "young-population-index",
+  "kind": "calculated",
   "year": "2022",
-  "unit": "指数",
-  "label": "年少人口指数",
-  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
-  "source": "r2:app/ranking/young-population-index/values.json",
-  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug aging-rate-akita-vs-okinawa --keys young-population-index --data-name aging-index-ranking",
-  "fetchedAt": "2026-06-23T05:15:18.918Z",
-  "generatedBy": "fetch-ranking-data-r2.mjs"
+  "unit": "",
+  "label": "老年化指数",
+  "formula": "aging-index",
+  "inputs": [
+    {
+      "rankingKey": "aging-index",
+      "year": "2022"
+    }
+  ],
+  "source": "社会・人口統計体系",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
 }
