@@ -1,3 +1,5 @@
+import { load } from "cheerio";
+
 /** ページ種別ごとに 1 件の代表。全件の判定は静的な検査が持ち、ここは規則が実物と合うかを確かめるだけ。 */
 export const LIVE_REPRESENTATIVES = Object.freeze([
   "/",
@@ -41,8 +43,6 @@ export const LIVE_REPRESENTATIVES = Object.freeze([
 
 const NOT_FOUND_TITLE = /(見つかりません|ページが存在しません|not found)/i;
 
-const unescape = (s) => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;/g, "'");
-
 const flatten = (node) => (Array.isArray(node) ? node.flatMap(flatten) : node?.["@graph"] ? flatten(node["@graph"]) : node ? [node] : []);
 
 /** 構造化データの、ページの中身と食い違っている点。必須項目の全検査ではなく、参照先が壊れると困る項目だけを見る。 */
@@ -76,30 +76,31 @@ function structuredDataProblems(blocks, { canonical, text }) {
 
 /** HTML 1 枚から、リンク・正規 URL・robots・構造化データを読む (実行後の DOM ではなく、配信された HTML を見る)。 */
 export function inspectPageHtml(html, origin) {
-  const body = html.replace(/<script\b[\s\S]*?<\/script>/g, "");
-  const links = new Set();
-  for (const m of body.matchAll(/<a\b[^>]*?\shref="([^"]+)"/g)) {
-    const href = unescape(m[1]).replace(origin, "").split("#")[0];
-    if (href === "" && m[1].startsWith(origin)) links.add("/");
-    if (href.startsWith("/") && !href.startsWith("//") && !href.startsWith("/api/")) links.add(href);
-  }
-  const tag = (re) => html.match(re)?.[0].match(/(?:content|href)="([^"]*)"/)?.[1] ?? null;
-  const canonical = tag(/<link[^>]*rel="canonical"[^>]*>/);
-  const robots = tag(/<meta[^>]*name="robots"[^>]*>/) ?? "";
-  const blocks = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => {
+  const $ = load(html);
+  const blocks = $('script[type="application/ld+json"]').toArray().map((el) => {
     try {
-      return JSON.parse(m[1]);
+      return JSON.parse($(el).text());
     } catch {
       return null;
     }
   });
-  const text = body.replace(/<[^>]+>/g, "");
+  const canonical = $('link[rel="canonical"]').attr("href") ?? null;
+  const robots = $('meta[name="robots"]').attr("content") ?? "";
+  const title = $("title").first().text();
+  $("script").remove();
+  const links = new Set();
+  $("a[href]").each((_, el) => {
+    const raw = $(el).attr("href");
+    const href = raw.replace(origin, "").split("#")[0];
+    if (href === "" && raw.startsWith(origin)) links.add("/");
+    if (href.startsWith("/") && !href.startsWith("//") && !href.startsWith("/api/")) links.add(href);
+  });
   return {
     links: [...links],
-    canonical: canonical === null ? null : unescape(canonical),
+    canonical,
     noindex: /noindex/.test(robots),
-    notFound: NOT_FOUND_TITLE.test(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? ""),
+    notFound: NOT_FOUND_TITLE.test(title),
     structuredDataTypes: [...new Set(blocks.flatMap(flatten).map((n) => [n["@type"]].flat()[0]))].sort(),
-    structuredDataProblems: structuredDataProblems(blocks, { canonical, text: unescape(text) }),
+    structuredDataProblems: structuredDataProblems(blocks, { canonical, text: $.root().text() }),
   };
 }
