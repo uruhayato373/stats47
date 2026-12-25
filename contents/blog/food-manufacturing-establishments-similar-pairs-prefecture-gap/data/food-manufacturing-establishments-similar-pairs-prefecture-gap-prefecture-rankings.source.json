@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "food-manufacturing-establishments",
+  "year": "2024",
+  "unit": "事業所",
+  "label": "食料品製造業の事業所数",
+  "source": "r2:app/ranking/food-manufacturing-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug food-manufacturing-establishments-similar-pairs-prefecture-gap --keys food-manufacturing-establishments --year 2024"
+}
