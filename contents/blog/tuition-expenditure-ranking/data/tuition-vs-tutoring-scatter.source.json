@@ -1,0 +1,103 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.8497545181525815,
+  "n": 47,
+  "year": "x:2021-2025/y:2021-2025",
+  "label": "授業料等と塾などの支出額（2021〜2025年の平均）",
+  "formula": "x=tuition-consumption-expenditure, y=elementary-tutoring-consumption-expenditure+junior-high-tutoring-consumption-expenditure+high-school-tutoring-consumption-expenditure (各5年平均)",
+  "inputs": [
+    {
+      "rankingKey": "tuition-consumption-expenditure",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "tuition-consumption-expenditure",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "tuition-consumption-expenditure",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "tuition-consumption-expenditure",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "tuition-consumption-expenditure",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "elementary-tutoring-consumption-expenditure",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "elementary-tutoring-consumption-expenditure",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "elementary-tutoring-consumption-expenditure",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "elementary-tutoring-consumption-expenditure",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "elementary-tutoring-consumption-expenditure",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "junior-high-tutoring-consumption-expenditure",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "junior-high-tutoring-consumption-expenditure",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "junior-high-tutoring-consumption-expenditure",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "junior-high-tutoring-consumption-expenditure",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "junior-high-tutoring-consumption-expenditure",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "high-school-tutoring-consumption-expenditure",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "high-school-tutoring-consumption-expenditure",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "high-school-tutoring-consumption-expenditure",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "high-school-tutoring-consumption-expenditure",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "high-school-tutoring-consumption-expenditure",
+      "year": "2025"
+    }
+  ],
+  "source": "総務省統計局「家計調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "year": "2021〜2025年平均",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2021〜2025年平均",
+      "proof": "manifest"
+    }
+  }
+}

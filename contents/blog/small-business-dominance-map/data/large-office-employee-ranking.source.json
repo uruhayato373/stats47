@@ -1,8 +1,8 @@
 {
   "kind": "calculated",
   "year": "2021",
-  "unit": "％",
-  "label": "300人以上の事業所で働く人の割合",
+  "unit": "%",
+  "label": "300人以上の事業所で働く人の割合（民営）",
   "formula": "employee-ratio-300plus-employee-establishments-private",
   "inputs": [
     {
@@ -10,6 +10,6 @@
       "year": "2021"
     }
   ],
-  "source": "社会・人口統計体系",
+  "source": "総務省統計局「経済センサス」（社会・人口統計体系）",
   "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
 }

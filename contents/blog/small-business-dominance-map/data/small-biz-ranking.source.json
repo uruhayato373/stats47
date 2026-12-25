@@ -1,13 +1,15 @@
 {
-  "kind": "ranking",
-  "rankingKey": "establishment-ratio-1-4-employees-private",
+  "kind": "calculated",
   "year": "2021",
-  "unit": "％",
-  "label": "従業者1～4人の事業所割合",
-  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
-  "source": "r2:app/ranking/establishment-ratio-1-4-employees-private/values.json",
-  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug small-business-dominance-map --keys establishment-ratio-1-4-employees-private --data-name small-biz-ranking",
-  "fetchedAt": "2026-06-23T05:18:59.173Z",
-  "generatedBy": "fetch-ranking-data-r2.mjs"
+  "unit": "%",
+  "label": "従業者1〜4人の事業所の割合（民営）",
+  "formula": "establishment-ratio-1-4-employees-private",
+  "inputs": [
+    {
+      "rankingKey": "establishment-ratio-1-4-employees-private",
+      "year": "2021"
+    }
+  ],
+  "source": "総務省統計局「経済センサス」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
 }

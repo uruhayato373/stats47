@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "tuition-consumption-expenditure"
+  ],
+  "year": "2000-2025",
+  "unit": "円",
+  "label": "授業料等の年間支出額の推移",
+  "source": "r2:app/ranking/tuition-consumption-expenditure/values.json",
+  "transform": "各年の値",
+  "upstream": "metric config (data/metrics) → e-Stat → R2 app/ranking"
+}
