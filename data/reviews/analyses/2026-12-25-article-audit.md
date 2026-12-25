@@ -57,7 +57,7 @@ tasks: [TRAFFIC-3D-01, BLOG-GROWTH-2026-01, TRAFFIC-SCHOOL-01]
 |`prefectural-debt-future-burden`|将来負担スコアの図が借金の割合だった。上位10の北海道・東北を「半数」と書いた|スコアを計算し直した。北海道・東北は3道県|
 |`food-price-regional-2026`|圧迫指数の図が物価指数だった|指数を計算し直した|
 |`aging-rate-akita-vs-okinawa`|老年化指数の図が年少人口指数だった。高齢者が子どもを上回った年も違った|図を替え、1995年を1996年に直した|
-|`engineer-vs-professions-income`|職種別の図が、ソフトウェア作成者の県別の図だった。職種の選び方の説明もなかった|47都道府県に値がある28職種で比べ直した。順位は10番目|
+|`engineer-vs-professions-income`|職種別の図が、ソフトウェア作成者の県別の図だった。職種の選び方の説明もなかった|47都道府県に値がある29職種で比べ直した。順位は11番目|
 |`small-business-dominance-map`|大企業と零細を比べる図と書いたが、大企業だけの図だった|説明を実際の内容に直した|
 |`beef-unmarried-ratio`|相関係数を−0.68と書いていた|−0.47に直した。東日本だけでは−0.14、西日本だけでは−0.05|
 |`foreign-residents-diversity-map`|題は2024年、値は2020年だった。韓国籍の説明も誤り|年をそろえ、説明を直した|
