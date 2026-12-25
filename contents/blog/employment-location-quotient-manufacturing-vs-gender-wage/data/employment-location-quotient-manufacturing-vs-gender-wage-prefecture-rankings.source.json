@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-location-quotient-manufacturing",
+  "year": "2021",
+  "unit": "倍",
+  "label": "製造業の従業者特化係数",
+  "readerLabel": "製造業の従業者特化係数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/employment-location-quotient-manufacturing/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-location-quotient-manufacturing-vs-gender-wage --keys employment-location-quotient-manufacturing --data-name employment-location-quotient-manufacturing-vs-gender-wage-prefecture-rankings",
+  "fetchedAt": "2026-12-25T00:56:36.922Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

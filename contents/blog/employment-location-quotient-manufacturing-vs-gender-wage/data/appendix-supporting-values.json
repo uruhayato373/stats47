@@ -1,0 +1,530 @@
+{
+  "title": "本文で使う補助値",
+  "correlations": {
+    "製造業×賃金差 2023年": -0.37,
+    "製造業×賃金差 2023年 東京都を除く": -0.48,
+    "製造業×賃金差 4年平均": -0.46,
+    "製造業×賃金差 4年平均 東京都を除く": -0.54,
+    "男性の給与×賃金差 2023年": -0.62,
+    "男性の給与×賃金差 2023年 東京都を除く": -0.59,
+    "女性の給与×賃金差 2023年": -0.34,
+    "製造業×男性の給与": 0.05,
+    "製造業×賃金差 4年平均 男性の給与の影響を除いた偏相関": -0.53
+  },
+  "fourYearAverage": [
+    {
+      "areaName": "鳥取県",
+      "value": 80.3
+    },
+    {
+      "areaName": "沖縄県",
+      "value": 79.9
+    },
+    {
+      "areaName": "高知県",
+      "value": 79.7
+    },
+    {
+      "areaName": "奈良県",
+      "value": 79.1
+    },
+    {
+      "areaName": "青森県",
+      "value": 79.1
+    },
+    {
+      "areaName": "岩手県",
+      "value": 79
+    },
+    {
+      "areaName": "島根県",
+      "value": 78.8
+    },
+    {
+      "areaName": "徳島県",
+      "value": 78.5
+    },
+    {
+      "areaName": "新潟県",
+      "value": 78.3
+    },
+    {
+      "areaName": "秋田県",
+      "value": 78.1
+    },
+    {
+      "areaName": "長崎県",
+      "value": 78
+    },
+    {
+      "areaName": "佐賀県",
+      "value": 77.7
+    },
+    {
+      "areaName": "富山県",
+      "value": 77.6
+    },
+    {
+      "areaName": "山口県",
+      "value": 77.3
+    },
+    {
+      "areaName": "宮崎県",
+      "value": 77.2
+    },
+    {
+      "areaName": "埼玉県",
+      "value": 77.2
+    },
+    {
+      "areaName": "千葉県",
+      "value": 76.9
+    },
+    {
+      "areaName": "京都府",
+      "value": 76.8
+    },
+    {
+      "areaName": "岡山県",
+      "value": 76.7
+    },
+    {
+      "areaName": "山形県",
+      "value": 76.6
+    },
+    {
+      "areaName": "大分県",
+      "value": 76.5
+    },
+    {
+      "areaName": "和歌山県",
+      "value": 76.4
+    },
+    {
+      "areaName": "愛媛県",
+      "value": 76.4
+    },
+    {
+      "areaName": "広島県",
+      "value": 76.2
+    },
+    {
+      "areaName": "福井県",
+      "value": 76.1
+    },
+    {
+      "areaName": "鹿児島県",
+      "value": 76
+    },
+    {
+      "areaName": "群馬県",
+      "value": 75.8
+    },
+    {
+      "areaName": "福岡県",
+      "value": 75.8
+    },
+    {
+      "areaName": "神奈川県",
+      "value": 75.8
+    },
+    {
+      "areaName": "熊本県",
+      "value": 75.8
+    },
+    {
+      "areaName": "兵庫県",
+      "value": 75.6
+    },
+    {
+      "areaName": "宮城県",
+      "value": 75.5
+    },
+    {
+      "areaName": "北海道",
+      "value": 75.4
+    },
+    {
+      "areaName": "石川県",
+      "value": 75.3
+    },
+    {
+      "areaName": "福島県",
+      "value": 75.3
+    },
+    {
+      "areaName": "大阪府",
+      "value": 75.1
+    },
+    {
+      "areaName": "静岡県",
+      "value": 75
+    },
+    {
+      "areaName": "香川県",
+      "value": 74.6
+    },
+    {
+      "areaName": "東京都",
+      "value": 74.6
+    },
+    {
+      "areaName": "栃木県",
+      "value": 74.4
+    },
+    {
+      "areaName": "滋賀県",
+      "value": 74.3
+    },
+    {
+      "areaName": "岐阜県",
+      "value": 74.2
+    },
+    {
+      "areaName": "山梨県",
+      "value": 74.2
+    },
+    {
+      "areaName": "長野県",
+      "value": 74.1
+    },
+    {
+      "areaName": "愛知県",
+      "value": 73.4
+    },
+    {
+      "areaName": "茨城県",
+      "value": 73.4
+    },
+    {
+      "areaName": "三重県",
+      "value": 72.5
+    }
+  ],
+  "yearly": {
+    "2020": {
+      "largestRatio": [
+        "新潟県",
+        79.3
+      ],
+      "smallestRatio": [
+        "三重県",
+        70.7
+      ]
+    },
+    "2021": {
+      "largestRatio": [
+        "鳥取県",
+        83.4
+      ],
+      "smallestRatio": [
+        "三重県",
+        71.1
+      ]
+    },
+    "2022": {
+      "largestRatio": [
+        "青森県",
+        81.9
+      ],
+      "smallestRatio": [
+        "香川県",
+        73.2
+      ]
+    },
+    "2023": {
+      "largestRatio": [
+        "高知県",
+        80.4
+      ],
+      "smallestRatio": [
+        "栃木県",
+        71
+      ]
+    }
+  },
+  "earnings2023": [
+    {
+      "areaName": "高知県",
+      "male": 299.2,
+      "female": 240.6,
+      "difference": 58.6
+    },
+    {
+      "areaName": "岩手県",
+      "male": 281,
+      "female": 225.7,
+      "difference": 55.3
+    },
+    {
+      "areaName": "長崎県",
+      "male": 284.4,
+      "female": 228.1,
+      "difference": 56.3
+    },
+    {
+      "areaName": "秋田県",
+      "male": 285.7,
+      "female": 228.2,
+      "difference": 57.5
+    },
+    {
+      "areaName": "奈良県",
+      "male": 329,
+      "female": 262.5,
+      "difference": 66.5
+    },
+    {
+      "areaName": "宮崎県",
+      "male": 280.9,
+      "female": 222.4,
+      "difference": 58.5
+    },
+    {
+      "areaName": "鳥取県",
+      "male": 282,
+      "female": 222.7,
+      "difference": 59.3
+    },
+    {
+      "areaName": "和歌山県",
+      "male": 325.1,
+      "female": 256,
+      "difference": 69.1
+    },
+    {
+      "areaName": "岡山県",
+      "male": 316.4,
+      "female": 249.1,
+      "difference": 67.3
+    },
+    {
+      "areaName": "山形県",
+      "male": 281.4,
+      "female": 220.9,
+      "difference": 60.5
+    },
+    {
+      "areaName": "島根県",
+      "male": 294.6,
+      "female": 230.9,
+      "difference": 63.7
+    },
+    {
+      "areaName": "佐賀県",
+      "male": 295.1,
+      "female": 231.4,
+      "difference": 63.7
+    },
+    {
+      "areaName": "沖縄県",
+      "male": 293.8,
+      "female": 229.5,
+      "difference": 64.3
+    },
+    {
+      "areaName": "埼玉県",
+      "male": 343.5,
+      "female": 267,
+      "difference": 76.5
+    },
+    {
+      "areaName": "山口県",
+      "male": 317.1,
+      "female": 245.7,
+      "difference": 71.4
+    },
+    {
+      "areaName": "青森県",
+      "male": 275.2,
+      "female": 212.9,
+      "difference": 62.3
+    },
+    {
+      "areaName": "広島県",
+      "male": 321.4,
+      "female": 248.6,
+      "difference": 72.8
+    },
+    {
+      "areaName": "京都府",
+      "male": 346.7,
+      "female": 267.8,
+      "difference": 78.9
+    },
+    {
+      "areaName": "新潟県",
+      "male": 296.8,
+      "female": 228.8,
+      "difference": 68
+    },
+    {
+      "areaName": "大分県",
+      "male": 301.5,
+      "female": 231.9,
+      "difference": 69.6
+    },
+    {
+      "areaName": "富山県",
+      "male": 320.1,
+      "female": 245.8,
+      "difference": 74.3
+    },
+    {
+      "areaName": "群馬県",
+      "male": 322.9,
+      "female": 247.6,
+      "difference": 75.3
+    },
+    {
+      "areaName": "徳島県",
+      "male": 303,
+      "female": 232,
+      "difference": 71
+    },
+    {
+      "areaName": "鹿児島県",
+      "male": 298.1,
+      "female": 228.4,
+      "difference": 69.7
+    },
+    {
+      "areaName": "石川県",
+      "male": 317.9,
+      "female": 243.2,
+      "difference": 74.7
+    },
+    {
+      "areaName": "兵庫県",
+      "male": 347.1,
+      "female": 265,
+      "difference": 82.1
+    },
+    {
+      "areaName": "香川県",
+      "male": 306.1,
+      "female": 233.3,
+      "difference": 72.8
+    },
+    {
+      "areaName": "福岡県",
+      "male": 326.8,
+      "female": 249.1,
+      "difference": 77.7
+    },
+    {
+      "areaName": "宮城県",
+      "male": 317.3,
+      "female": 241.6,
+      "difference": 75.7
+    },
+    {
+      "areaName": "千葉県",
+      "male": 340.1,
+      "female": 258.6,
+      "difference": 81.5
+    },
+    {
+      "areaName": "愛媛県",
+      "male": 308.9,
+      "female": 234.4,
+      "difference": 74.5
+    },
+    {
+      "areaName": "神奈川県",
+      "male": 380.3,
+      "female": 287.8,
+      "difference": 92.5
+    },
+    {
+      "areaName": "福井県",
+      "male": 315.4,
+      "female": 238.8,
+      "difference": 76.6
+    },
+    {
+      "areaName": "熊本県",
+      "male": 300.4,
+      "female": 227.4,
+      "difference": 73
+    },
+    {
+      "areaName": "静岡県",
+      "male": 332.5,
+      "female": 251.4,
+      "difference": 81.1
+    },
+    {
+      "areaName": "大阪府",
+      "male": 374.2,
+      "female": 282.5,
+      "difference": 91.7
+    },
+    {
+      "areaName": "北海道",
+      "male": 318,
+      "female": 239.6,
+      "difference": 78.4
+    },
+    {
+      "areaName": "福島県",
+      "male": 307.7,
+      "female": 231.6,
+      "difference": 76.1
+    },
+    {
+      "areaName": "三重県",
+      "male": 333.3,
+      "female": 249.1,
+      "difference": 84.2
+    },
+    {
+      "areaName": "滋賀県",
+      "male": 331.8,
+      "female": 246.4,
+      "difference": 85.4
+    },
+    {
+      "areaName": "岐阜県",
+      "male": 322,
+      "female": 237,
+      "difference": 85
+    },
+    {
+      "areaName": "山梨県",
+      "male": 322,
+      "female": 236.7,
+      "difference": 85.3
+    },
+    {
+      "areaName": "愛知県",
+      "male": 353.5,
+      "female": 258.9,
+      "difference": 94.6
+    },
+    {
+      "areaName": "東京都",
+      "male": 409.6,
+      "female": 299.2,
+      "difference": 110.4
+    },
+    {
+      "areaName": "長野県",
+      "male": 320,
+      "female": 232.9,
+      "difference": 87.1
+    },
+    {
+      "areaName": "茨城県",
+      "male": 347,
+      "female": 250.1,
+      "difference": 96.9
+    },
+    {
+      "areaName": "栃木県",
+      "male": 356.1,
+      "female": 252.9,
+      "difference": 103.2
+    }
+  ]
+}
