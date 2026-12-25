@@ -2064,6 +2064,11 @@
       "id": "blog:geo-flood-zone-hospitals-schools",
       "type": "type:reference",
       "reason": "洪水浸水想定区域にある病院と学校の割合を県別に示す。問いの台帳に結びつかない"
+    },
+    {
+      "id": "blog:junior-high-students-per-school-cities",
+      "type": "type:paper",
+      "reason": "中学生の減少と1校当たり生徒数の増加が同じ市で起きるかを790市で検証する。問い E07 は小学校の統廃合と子育て世帯の転出入を問うもので、本記事では答えにならない"
     }
   ]
 }
