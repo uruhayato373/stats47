@@ -12,7 +12,7 @@ category: population
 archetype: B
 publishedAt: 2026-03-05
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 ひとり暮らしの世帯は、2025年の国勢調査で一般世帯の約41%になりました。5つの世帯があれば、そのうち2つはひとり暮らしです。東京都では53.0%と、半分を超えています。

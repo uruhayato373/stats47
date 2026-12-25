@@ -6,7 +6,7 @@ description: "2023年度の市町村道の舗装率は、佐賀96.6%が最も高
 category: infrastructure
 archetype: A
 tags: [道路, 舗装率, 道路密度, 交通量, インフラ]
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-25
 ---

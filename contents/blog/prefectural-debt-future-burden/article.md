@@ -6,7 +6,7 @@ description: "2022年度の都道府県の地方債現在高を15〜64歳の人�
 category: administrativefinancial
 publishedAt: 2026-04-27
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 都道府県の借金を、働く世代の人数で割るといくらになるでしょうか。2022年度の地方債現在高を15〜64歳の人口で割ると、秋田県が255万円で最も多く、東京都が41万円で最も少なくなりました。約6.2倍の差です。

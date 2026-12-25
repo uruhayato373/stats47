@@ -14,7 +14,7 @@ tags:
   - 事業所
 publishedAt: 2026-06-02
 updatedAt: 2026-12-25
-published: false
+published: true
 ogImage: /blog/it-establishments-prefecture/og.png
 ---
 

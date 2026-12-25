@@ -12,7 +12,7 @@ category: population
 archetype: B
 publishedAt: 2026-03-09
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 共働き世帯の割合が最も高いのは福井県の34.7%、最も低いのは東京都の17.4%です。2020年の国勢調査では、ちょうど2倍の差がありました。この数字だけを見ると、東京都の夫婦は福井県の夫婦の半分しか共働きをしていないように読めます。
