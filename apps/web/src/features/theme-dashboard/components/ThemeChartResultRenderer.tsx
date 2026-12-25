@@ -39,7 +39,7 @@ const MixedChartClient = dynamic(
     import('@/components/stat-charts/components/charts/MixedChart/MixedChartClient').then(
       (mod) => mod.MixedChartClient
     ),
-  { ssr: false, loading: () => <ChartLoading height={200} /> }
+  { ssr: false, loading: () => <ChartLoading viewBox={[800, 310]} /> }
 );
 
 const HorizontalDivergingBarChartClient = dynamic(
@@ -63,7 +63,7 @@ const LineChartClient = dynamic(
     import('@/components/stat-charts/components/charts/LineChart/LineChartClient').then(
       (mod) => mod.LineChartClient
     ),
-  { ssr: false, loading: () => <ChartLoading height={250} /> }
+  { ssr: false, loading: () => <ChartLoading viewBox={[800, 280]} /> }
 );
 
 const CompositionChartClient = dynamic(
@@ -79,7 +79,7 @@ const PyramidChartClient = dynamic(
     import('@/components/stat-charts/components/charts/PyramidChart/PyramidChartClient').then(
       (mod) => mod.PyramidChartClient
     ),
-  { ssr: false, loading: () => <ChartLoading height={400} /> }
+  { ssr: false, loading: () => <ChartLoading viewBox={[928, 400]} /> }
 );
 
 interface ThemeChartResultRendererProps {

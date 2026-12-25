@@ -218,9 +218,9 @@ export function MunicipalityRankingExplorer({
     <section
       aria-label="順位の一覧"
       {...navSurfaceProps('ranking_table')}
-      // 市区町村のページへ進む直前の位置を覚える (戻ったときに同じ行から続けて読めるようにする)
+      // 市区町村のページへ進む直前の位置を覚える (戻ったときに同じ行から続けて読めるようにする)。履歴から戻した条件のまま進むときも覚え直す
       onClickCapture={(event) => {
-        if (touched.current && (event.target as Element).closest('a')) remember(window.scrollY);
+        if ((touched.current || active) && (event.target as Element).closest('a')) remember(window.scrollY);
       }}
     >
       {/* 絞り込みは 1 行 (2026-11-26 オーナー判断)。ラベルと入力欄の 2 段・上下の線と余白で 147px を使い、表を下へ押していた。

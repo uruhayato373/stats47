@@ -242,6 +242,13 @@ describe('MunicipalityRankingExplorer', () => {
     await waitFor(() => expect(scrollTo).toHaveBeenCalledWith({ top: 900, behavior: 'instant' }));
     // 復元は利用者の操作ではないので数えない
     expect(trackUiInteraction).not.toHaveBeenCalled();
+
+    // 復元した後、条件を触らずに別の行へ進んでも、前回ではなく今の位置を覚える
+    vi.stubGlobal('scrollY', 1500);
+    const next = screen.getAllByRole('link')[5];
+    next.addEventListener('click', (event) => event.preventDefault());
+    fireEvent.click(next);
+    expect(window.history.state).toMatchObject({ municipalityExplorer: { pageIndex: 1, showAll: true, scrollY: 1500 } });
   });
 
   it('別の指標の条件や、形の違う履歴の値は使わない', () => {
