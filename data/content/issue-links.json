@@ -2,16 +2,6 @@
   "version": 1,
   "links": [
     {
-      "issue": "issue:A01",
-      "page": "ranking:unmarried-ratio-male-30-34",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:A01",
-      "page": "ranking:per-taxpayer-taxable-income",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:A02",
       "page": "blog:fertility-fiscal-nexus",
       "role": "answers"
@@ -67,11 +57,6 @@
       "role": "answers"
     },
     {
-      "issue": "issue:A11",
-      "page": "ranking:sex-ratio-age-20-39",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:A12",
       "page": "ranking:elderly-living-alone-rate",
       "role": "evidence"
@@ -107,11 +92,6 @@
       "role": "evidence"
     },
     {
-      "issue": "issue:B07",
-      "page": "ranking:moving-in-excess-rate",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:B08",
       "page": "ranking:moving-in-excess-rate",
       "role": "evidence"
@@ -124,11 +104,6 @@
     {
       "issue": "issue:B10",
       "page": "ranking:total-overnight-guests-foreign",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:C01",
-      "page": "ranking:criminal-recognition-count",
       "role": "evidence"
     },
     {
@@ -175,16 +150,6 @@
       "issue": "issue:D01",
       "page": "blog:low-cost-low-income-prefectures",
       "role": "answers"
-    },
-    {
-      "issue": "issue:D03",
-      "page": "ranking:gender-wage-gap",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:D05",
-      "page": "ranking:dual-income-household-ratio",
-      "role": "evidence"
     },
     {
       "issue": "issue:D06",
@@ -249,11 +214,6 @@
     {
       "issue": "issue:F04",
       "page": "ranking:deaths-cerebrovascular-disease",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:F05",
-      "page": "ranking:daily-steps-male-20to64-age-adjusted",
       "role": "evidence"
     },
     {
@@ -360,11 +320,6 @@
       "issue": "issue:I08",
       "page": "blog:water-infrastructure-crisis",
       "role": "answers"
-    },
-    {
-      "issue": "issue:I09",
-      "page": "ranking:local-allocation-tax-ratio-pref-finance",
-      "role": "evidence"
     },
     {
       "issue": "issue:J01",
@@ -729,11 +684,6 @@
     {
       "issue": "issue:F03-1",
       "page": "ranking:average-length-of-stay",
-      "role": "evidence"
-    },
-    {
-      "issue": "issue:F03-1",
-      "page": "ranking:general-hospital-avg-length-of-stay",
       "role": "evidence"
     },
     {
@@ -1392,11 +1342,6 @@
       "role": "evidence"
     },
     {
-      "issue": "issue:C05-1",
-      "page": "ranking:police-officer-count",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:E07-1",
       "page": "ranking:elementary-school-children-count",
       "role": "evidence"
@@ -1410,11 +1355,6 @@
       "issue": "issue:F16-1",
       "page": "blog:treatment-rate-hypertension-outpatient-prefecture-gap",
       "role": "answers"
-    },
-    {
-      "issue": "issue:J13-2",
-      "page": "ranking:kerosene-consumption-quantity",
-      "role": "evidence"
     },
     {
       "issue": "issue:F01-2",
@@ -1514,6 +1454,106 @@
     {
       "issue": "issue:M12",
       "page": "blog:forest-coverage-woodland-economy",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:A01",
+      "page": "blog:per-taxpayer-taxable-income-vs-unmarried-ratio-male-30-34",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:A11",
+      "page": "blog:sex-ratio-age-20-39-vs-unmarried-ratio-male-30-34",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:B07",
+      "page": "blog:moving-in-excess-rate-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:C01",
+      "page": "blog:penal-code-offenses-recognized-per-1000-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D05",
+      "page": "blog:dual-income-household-ratio-vs-annual-income-per-household",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:E01",
+      "page": "blog:per-capita-prefectural-income-h27-vs-academic-achievement",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:E03",
+      "page": "blog:school-education-cost-per-pupil-elementary-vs-academic",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:E13",
+      "page": "blog:elementary-school-students-per-teacher-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F05",
+      "page": "blog:daily-steps-male-20to64-age-adjusted-vs-healthy-life",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F09",
+      "page": "blog:alcohol-sales-per-adult-total-vs-liver-disease-death-rate",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F16",
+      "page": "blog:outpatient-rate-per-1000-vs-treatment-rate-hypertension",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:G01",
+      "page": "blog:elderly-workers-ratio-vs-long-term-care-certification-rate",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:G10",
+      "page": "blog:ratio-65-plus-vs-young-population-ratio",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:I09",
+      "page": "blog:local-allocation-tax-ratio-pref-finance-vs-population",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:M05",
+      "page": "blog:total-overnight-guests-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:M08",
+      "page": "blog:national-park-area-vs-domestic-travel-consumption-by",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:C05-1",
+      "page": "blog:police-officer-count-vs-police-officer-count-per-population",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:F03-1",
+      "page": "blog:general-hospital-avg-length-of-stay-vs-general-hospital-bed",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:J13-2",
+      "page": "blog:kerosene-consumption-quantity-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D03",
+      "page": "blog:employment-location-quotient-manufacturing-vs-gender-wage",
       "role": "answers"
     }
   ]

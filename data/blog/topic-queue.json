@@ -9223,10 +9223,8 @@
     },
     {
       "topicKey": "issue-d03",
-      "archetype": "A",
-      "metricKeys": [
-        "gender-wage-gap"
-      ],
+      "archetype": "B",
+      "metricKeys": ["employment-location-quotient-manufacturing", "gender-wage-gap"],
       "label": "男女の賃金差が大きいのはどの県で、何が効いているか",
       "source": "manual",
       "scores": {
@@ -9236,13 +9234,15 @@
         "competitionGap": 0
       },
       "evidence": {
-        "manualReason": "問いの台帳 issue:D03 に答える記事が無い (2026-12-24 に公開記事を照合)。賃金の記事に大都市ほど男女差の絶対額が大きいという短い節はあるが、県の順位と要因の検証がない"
+        "manualReason": "問いの台帳 issue:D03 に答える記事が無い (2026-12-24 に公開記事を照合)。賃金の記事に大都市ほど男女差の絶対額が大きいという短い節はあるが、県の順位と要因の検証がない。既存の gender-wage-gap-ranking は非公開"
       },
       "suggestedTitle": "男女の賃金差が大きいのはどの県で、何が効いているか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": null
+      "status": "done",
+      "priority": null,
+      "done_at": "2026-12-25",
+      "published_slug": "employment-location-quotient-manufacturing-vs-gender-wage"
     },
     {
       "topicKey": "issue-d05",
