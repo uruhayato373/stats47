@@ -9,10 +9,8 @@ import { useEffect } from "react";
  */
 export default function GlobalError({
   error,
-  reset,
 }: {
   error: Error & { digest?: string };
-  reset: () => void;
 }) {
   useEffect(() => {
     // Error is already captured by Next.js error boundary
@@ -44,7 +42,7 @@ export default function GlobalError({
             </p>
             <button
               type="button"
-              onClick={() => reset()}
+              onClick={() => window.location.reload()}
               style={{
                 padding: "0.75rem 1.5rem",
                 borderRadius: "0.375rem",
