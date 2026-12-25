@@ -203,6 +203,81 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [UI-FIX-CAUSE-TITLE-CHANGED-20261226] UI 是正: `title_changed` (blog-article・geo-analysis・other・prefecture-detail・ranking) の週次 UI 検査の指摘 5 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CAUSE-TITLE-CHANGED-20261226.txt] [起票:2026-12-26] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-CAUSE-TITLE-CHANGED-20261226.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [blog-article mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-mobile-390.png) / [blog-article desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-desktop-1440.png) / [geo-analysis mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/geo-analysis-mobile-390.png) / [geo-analysis desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/geo-analysis-desktop-1440.png) / [other mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/other-mobile-390.png) / [other desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/other-desktop-1440.png) / [prefecture-detail mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-mobile-390.png) / [prefecture-detail desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-desktop-1440.png) / [ranking mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/ranking-mobile-390.png) / [ranking desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/ranking-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `machine|blog-article|title_changed` — title_changed: 87 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/blog/aging-rate-akita-vs-okinawa / https://stats47.jp/blog/aging-solo-living-crisis / https://stats47.jp/blog/agriculture-output-employment-productivity-gap
+    - 経緯: 再発 (2026-12-26 の週次で再検出)
+  - `machine|geo-analysis|title_changed` — title_changed: 1 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/geo/method
+    - 経緯: 再発 (2026-12-26 の週次で再検出)
+  - `machine|other|title_changed` — title_changed: 226 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/municipalities/ranking/assessed-residential-land-area / https://stats47.jp/municipalities/ranking/cultivated-area / https://stats47.jp/municipalities/ranking/cultivated-area/01000
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|prefecture-detail|title_changed` — title_changed: 8 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/areas/08000 / https://stats47.jp/areas/10000 / https://stats47.jp/areas/11000
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|ranking|title_changed` — title_changed: 318 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/ranking/accountant-annual-income / https://stats47.jp/ranking/actual-overnight-guests / https://stats47.jp/ranking/adult-class-lecture-count-per-million
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+- **まとめ方**: 同じ検査項目の指摘を 1 枚にした。まず共通の原因 (部品・テンプレート・生成元) を探し、原因が分かれるときは原因ごとに直して、key ごとに記録する。
+- **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-CAUSE-TITLE-CHANGED-20261226.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+
+### [UI-FIX-CAUSE-DEGRADED-IMAGES-20261226] UI 是正: `degraded_images` (blog-article) の週次 UI 検査の指摘 8 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CAUSE-DEGRADED-IMAGES-20261226.txt] [起票:2026-12-26] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-CAUSE-DEGRADED-IMAGES-20261226.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [blog-article mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-mobile-390.png) / [blog-article desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `machine|https://stats47.jp/blog/depopulation-area-medical-facilities|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/household-spending-before-after-inflation|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/population-migration-tokyo-concentration|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/precipitation-snow-regional-gap|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/prefecture-salary-gap-career|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/prefecture-salary-remote-gap|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/public-phone-count-gap|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/purchasing-power-adjusted|degraded_images` — degraded_images = 2 (閾値 <= 0)
+- **まとめ方**: 同じ検査項目の指摘を 1 枚にした。まず共通の原因 (部品・テンプレート・生成元) を探し、原因が分かれるときは原因ごとに直して、key ごとに記録する。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-CAUSE-DEGRADED-IMAGES-20261226.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+
+### [UI-FIX-CAUSE-LINE-GRID-ISSUES-20261226] UI 是正: `line_grid_issues` (municipality・prefecture-detail・other) の週次 UI 検査の指摘 10 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CAUSE-LINE-GRID-ISSUES-20261226.txt] [起票:2026-12-26] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-CAUSE-LINE-GRID-ISSUES-20261226.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [municipality mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/municipality-mobile-390.png) / [municipality desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/municipality-desktop-1440.png) / [prefecture-detail mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-mobile-390.png) / [prefecture-detail desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-desktop-1440.png) / [other mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/other-mobile-390.png) / [other desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/other-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `machine|https://stats47.jp/areas/01000/cities/01100|line_grid_issues` — line_grid_issues = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/areas/01000|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|https://stats47.jp/areas/02000/landslide-exposure|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+  - `machine|https://stats47.jp/areas/13000/cities/13101|line_grid_issues` — line_grid_issues = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/areas/13000/population-dynamics|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|https://stats47.jp/areas/13000|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-26 の週次で再検出)
+  - `machine|https://stats47.jp/areas/29000/cities/29363|line_grid_issues` — line_grid_issues = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/areas/47000/long-term-care|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|https://stats47.jp/areas/47000|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|https://stats47.jp/municipalities/ranking/junior-high-school-count|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+  - (同じ検査項目の指摘は全部で 11 件。残りは queue にあり、原因を直せば次の週次で一緒に消える)
+- **まとめ方**: 同じ検査項目の指摘を 1 枚にした。まず共通の原因 (部品・テンプレート・生成元) を探し、原因が分かれるときは原因ごとに直して、key ごとに記録する。
+- **線の格子 (パネルの並べ方を直す)**: 指摘の `outside-grid` はパネルが格子の外にある (`gap-*`・`space-y-*` で空けて並べている等)、`mixed-cell` はパネルを含むセルが文章・見出しも直に持つ。パネルを並べる所は `PanelGrid` / `PageSections` (`@/components/layout`) にし、文章・見出しはパネルと別のセルにする。右レールは格子の外で対象外。`edge-double` は外枠の線 (ヘッダー下線・フッター上線・SidebarInset の outline) と本文の格子・右レールのカードの線が 1px ずれて 2 重に見える。`ShellColumn` の外枠 (p-0) と、Shell の右レールの外枠 (`SHELL_RAIL_FRAME_CLASS`) を確かめる。`rail-gap` は右レールと本文の間・右レールのカードや広告のセルの間に隙間が残っている (右レールは線だけで区切る)。規約は `.claude/rules/ui-components.md` の「本文の列は 1 本の線の格子」。直したあと `npm run ui-theme:line-grid -- <baseUrl>` で描いた結果を確かめる。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-CAUSE-LINE-GRID-ISSUES-20261226.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+
 ### [TRAFFIC-REUSE-01] 教材・地域向け引用例と更新案内を用意し、検索外の流入を比較できるようにする
 タグ: [SNS・マーケ] [種類:制作] [実行:対話] [起票:2026-12-25] [期日:2026-12-27] [領域:チャネル] [待ち:承認]
 
