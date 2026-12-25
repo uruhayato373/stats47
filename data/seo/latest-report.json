@@ -1,57 +1,21 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "period": {
-    "periodStart": "2026-12-15",
-    "periodEnd": "2026-12-21",
+    "periodStart": "2026-12-16",
+    "periodEnd": "2026-12-22",
     "windowDays": 7
   },
-  "inputHash": "8fffccfd374a184797fb3dacb3a984c91a4a94a8bd9fb1ec3811cb5c6ca0bf06",
+  "inputHash": "4f1d2e5d5568f98b17648fb04bfc4317a1e66db50caa60b32332194e84377172",
   "movements": [
     {
-      "keyword": "藤沢市 人口",
-      "targetPath": "/municipalities/ranking/japanese-population/14000",
-      "before": 155,
-      "after": 43,
-      "beforeImpressions": 2,
-      "impressions": 2,
-      "change": 112
-    },
-    {
-      "keyword": "ゴミが多い県ランキング",
-      "targetPath": "/ranking/garbage-total-output",
-      "before": 91,
-      "after": 9,
+      "keyword": "看護師 給料ランキング 都道府県",
+      "targetPath": "/ranking/nurse-salary",
+      "before": 5,
+      "after": 87,
       "beforeImpressions": 1,
-      "impressions": 2,
-      "change": 82
-    },
-    {
-      "keyword": "藤沢市 人口",
-      "targetPath": "/municipalities/ranking/projected-population-2030-city/14000",
-      "before": 86,
-      "after": 168,
-      "beforeImpressions": 2,
       "impressions": 1,
       "change": -82
-    },
-    {
-      "keyword": "空き家率",
-      "targetPath": "/themes/living-housing",
-      "before": 17.142857142857142,
-      "after": 98,
-      "beforeImpressions": 7,
-      "impressions": 1,
-      "change": -80.85714285714286
-    },
-    {
-      "keyword": "藤沢市 人口",
-      "targetPath": "/municipalities/ranking/census-population-change-rate-5y/14000",
-      "before": 273,
-      "after": 195,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 78
     },
     {
       "keyword": "インバウンド 県 別 ランキング",
@@ -63,15 +27,6 @@
       "change": 77
     },
     {
-      "keyword": "藤沢市 人口",
-      "targetPath": "/municipalities/ranking/census-population-change-5y/14000",
-      "before": 103,
-      "after": 28.5,
-      "beforeImpressions": 2,
-      "impressions": 2,
-      "change": 74.5
-    },
-    {
       "keyword": "薬局数",
       "targetPath": "/blog/pharmacy-count-prefecture-ranking",
       "before": 9,
@@ -79,6 +34,15 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -73
+    },
+    {
+      "keyword": "藤沢市 人口",
+      "targetPath": "/municipalities/ranking/japanese-population/14000",
+      "before": 117,
+      "after": 45,
+      "beforeImpressions": 3,
+      "impressions": 1,
+      "change": 72
     },
     {
       "keyword": "沖縄 最低賃金",
@@ -97,18 +61,54 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": -71
+    },
+    {
+      "keyword": "空き家率",
+      "targetPath": "/themes/living-housing",
+      "before": 28.666666666666668,
+      "after": 98,
+      "beforeImpressions": 3,
+      "impressions": 1,
+      "change": -69.33333333333333
+    },
+    {
+      "keyword": "静岡県最低賃金",
+      "targetPath": "/areas/22000/labor-wages",
+      "before": 68,
+      "after": 4,
+      "beforeImpressions": 1,
+      "impressions": 1,
+      "change": 64
+    },
+    {
+      "keyword": "青森市 人口",
+      "targetPath": "/areas/02000/cities/02201",
+      "before": 10,
+      "after": 73,
+      "beforeImpressions": 1,
+      "impressions": 3,
+      "change": -63
+    },
+    {
+      "keyword": "大阪人口",
+      "targetPath": "/areas/27000/cities/27100",
+      "before": 68.5,
+      "after": 8,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": 60.5
     }
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "国宝が10以上ある県",
-    "targetPath": "/blog/national-treasure-important-cultural-property-prefecture",
-    "rank": 7.808080808080808,
-    "impressions": 99,
-    "clicks": 0,
+    "keyword": "うつ病が多い都道府県",
+    "targetPath": "/ranking/treatment-rate-mood-disorder-outpatient",
+    "rank": 3.344,
+    "impressions": 125,
+    "clicks": 5,
     "group": 5,
     "previousMethod": null,
-    "editableFile": null
+    "editableFile": "data/metrics/treatment-rate-mood-disorder-outpatient.ts"
   },
   "observing": [],
   "pendingPublication": [
