@@ -63,6 +63,10 @@ export const FULLBLEED_SUBJECT_OVERRIDES: Readonly<Record<string, string>> = {
   'geo-car-free-elderly': 'Subject: exactly one plain folding walking cane resting beside a small simple unpainted wooden toy bus. No crosses, medical symbols, model hospitals, or model buildings.',
   'laspeyres-index-prefecture-vs-male-scheduled-earnings': 'Subject: exactly two plain leather wallets of slightly different size lying closed side by side, one navy and one brown, suggesting two pay packets being compared. No mugs, cups, money, coins, cards, or documents.',
   'dementia-death-rate-prefecture-gap': 'Subject: exactly one pair of plain reading glasses resting on a folded knitted blanket beside a cup of green tea. No heads, profiles, faces, brains, puzzle pieces, or human silhouettes.',
+  // 2026-12-25: 指定なしでは、学校や財政の題なのにパン・おにぎり・じゃがいも・メロン・菓子・硬貨と電卓が出た
+  'junior-high-students-per-school-cities': 'Subject: exactly one plain navy canvas shoulder bag used by junior high school students, closed, beside a small bundle of sharpened wooden pencils. No elementary school randoseru backpacks, food, emblems, name tags, lettering, or people.',
+  'local-allocation-tax-total-per-capita-ratio': 'Subject: exactly one large plain ceramic pitcher of water beside a row of three small clear glasses filled to clearly different levels, suggesting differences being evened out from one source. No food, teapots, coins, or money.',
+  'same-size-cities-expenditure-mix': 'Subject: exactly three plain linen drawstring pouches of the same shape standing in one row, stuffed to clearly different fullness, suggesting one budget split in different proportions. No food, coins, money, calculators, jars, or printed marks.',
   // 2026-12-07: 共通の指示文のままでは生の魚 (海鮮丼) が出た
   'marine-fishery-catch-prefecture-gap': 'Subject: exactly one whole salt-grilled mackerel, fully cooked with browned crisp skin, on a long plain ceramic plate beside a small mound of grated daikon radish. No sashimi, sushi, raw fish, raw seafood, fish roe, or seafood rice bowls.',
   // 2026-12-07: 以下 3 本は同じ日に作った別の記事 (日本人の人口・第 1 子の母の年齢・公務員のボーナス) と同じ構図になった
