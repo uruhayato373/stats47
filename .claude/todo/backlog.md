@@ -1458,6 +1458,7 @@ updated: 2026-12-15
 - **完了条件**: 2 記事で上の点が解消し、`quality-gate.mjs` が blocker 0・critic PASS。
 - **観測 (2026-12-16)** 2026-12-16: 自動車の記事を、題名どおり自動車の中身で書き直した (題「愛知の自動車、差がつくのは完成車より部品」・2024 年・図 5 枚)。送り箱 contents/blog/automotive-industry-transformation-map (published: false)、審査 PASS・blocker 0。再公開はオーナーの承認待ち。
 - **変更 (2026-12-16)** 差し替え稿ができた。公開してよいかをオーナーが決める
+- **観測 (2026-12-25)** 2026-12-25 出生と死亡の記事を、出生率 2024 年 (東京 0.96・沖縄 1.54) と母の年齢 2024 年へ更新した差し替え稿を feat/traffic-3d-1225 の contents/blog/birth-death-gap-decline に置いた (published: false・審査 PASS)。残りは公開の承認
 
 ### [NOTE-INS-IMG-HEADING-PLACEMENT-01] ins_img が見出し直前の段落をアンカーにすると画像が見出し直後へずれる
 タグ: [種類:不具合] [実行:対話] [起票:2026-09-16] [領域:チャネル] [待ち:ログイン]
@@ -1615,6 +1616,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 共有用画像の行頭の読点を直した (LinkCardOgp の折り返しを break-word に。テストは link-card-preview.test.ts)。公開中の題で測ると、行頭の崩れはブログ 117 本・ランキング 124 件、数字の途中の改行など折り返しが変わるのはブログ 67 本・ランキング 77 件。残りは画像の作り直し。main へ出してから generate-ogp-images (blog・external_only) を流す。先に作り直すと、main の古い描画で動く土曜の週次修復が元へ戻す。部品の変更で全種類が作り直しの対象になるが、折り返しの変わらない画像は同じバイトになる (灯油の記事で確認)。
 - **観測 (2026-12-25)** TRAFFIC-3D-01 A2: 図の題と描いた指標が食い違う公開記事が8本あり、差し替え稿を用意した (7ab9514993)。公開前の検査はこの食い違いを止めない。図の設定の指標キーと題・本文の指標名を照合する検査を quality-gate に足す。県の単純平均を「全国平均」と書く誤りも検査に掛からず、occupation-income-gap-pilot-vs-careworker・truck-driver-2024-crisis・working-hours-overtime-gap に残る。truck-driver-2024-crisis は図の元データが無く値を確かめられない。証拠 data/reviews/analyses/2026-12-25-article-audit.md
 - **観測 (2026-12-25)** 公開中の junior-high-school-students-count-prefecture-gap は、中学生の出生年の説明が誤っている (12〜15 年ほど前に生まれた 3 学年分が正しい)。直した稿を contents/blog に非公開で用意した。公開の上書きはオーナーの承認待ち
+- **観測 (2026-12-25)** 2026-12-25 差し替え稿の審査で見つけた検査の不足: (1) quality-gate の VALUE_MISMATCH が、県内の構成比や人口千人当たりの値を別の指標と突き合わせて誤検知する (foreign-residents 3件・junior-high-school-students-count 6件) (2) 法令の URL の末尾を統計表 ID と読んで blocker にする (3) 図の代わりの文と実物の食い違い、全病床と一般病床の取り違えは機械で見ていない (4) blog-critic.md は前回の指摘が未解消なら REVISE、critic-review-protocol.md は BLOCK がなければ PASS で、MAJOR の扱いが違う
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
