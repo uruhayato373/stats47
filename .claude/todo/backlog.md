@@ -32,6 +32,7 @@ updated: 2026-12-15
 - **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
 - **変更 (2026-12-25)** 親が統合を担当。A=SEARCH-EXISTING-PAGES-01、B=TRAFFIC-CITY-01、C=TRAFFIC-URL-AUDIT-01 から worktree traffic-3d-{a,b,c} で着手
 - **観測 (2026-12-25)** P0: 共有版 63837a6874 を取り込み起点 249b095728 に統一。先行33本と D03 の1本は PR #1498・#1499 で本番反映済みのため「未公開33本」の前提は失効。24企画の重複照合は公開済み記事として行う
+- **観測 (2026-12-25)** P0: RELATED-ARTICLES-EFFECT-01 と KAKEI-REFLECT-EFFECT-01 は期日超過だが、記録済みの計測は W50 (〜12/12) まで。W51 は 12/26 土曜の収集で入るので、その記録を読んで improvement-triage へ渡す。12/25 時点の release:status は main との差分0件
 
 ### [TRAFFIC-CITY-01] 製造品出荷額の全国表で条件変更と実際の移動を分けて比較導線を直す
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-12-25] [期日:2026-12-26] [領域:サイト]
