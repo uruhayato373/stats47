@@ -122,8 +122,10 @@ if (has('generate-city-databooks.ts')) {
 if (has('diff-push-r2.ts') && fixture.pushFails) process.exit(1);
 if (has('ingest-new-metrics.mjs') && fixture.notNew) process.exit(1);
 `, { mode: 0o755 });
+  // 本文を -c の引数で渡すと、Windows の Git bash には約 8,000 文字までしか届かず構文エラーになる。GitHub Actions と同じくファイルで渡す。
+  fs.writeFileSync(path.join(dir, 'step.sh'), scripts);
   try {
-    const result = spawnSync('bash', ['-e', '-o', 'pipefail', '-c', scripts], {
+    const result = spawnSync('bash', ['-e', '-o', 'pipefail', 'step.sh'], {
       cwd: dir,
       encoding: 'utf8',
       env: {

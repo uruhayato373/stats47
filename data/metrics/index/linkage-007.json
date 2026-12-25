@@ -2561,6 +2561,30 @@
       "themes": []
     },
     {
+      "metricKey": "farm-successor-secured-rate",
+      "pageId": null,
+      "title": "後継者を確保している農業経営体の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040483790"
+        },
+        "fetcherKey": "manual",
+        "configHash": "ca2d4481e49873cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farm-successor-secured-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishery-species-catch-sardine",
       "pageId": "ranking:fishery-species-catch-sardine",
       "title": "イワシ類漁獲量",

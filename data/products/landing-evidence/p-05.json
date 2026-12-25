@@ -114,7 +114,7 @@
         "years": [
           2020
         ],
-        "retrievedAt": "2026-12-15T22:48:55.913Z",
+        "retrievedAt": "2026-12-23T21:42:25.616Z",
         "tableTitle": "Ｉ　健康・医療 / Ａ　人口・世帯",
         "rows": 5223,
         "areas": 1741,
@@ -132,7 +132,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "e58f20a7d5a98271cf782434fecaae11766943eead879677bd2bea2dca38bef7"
+        "inputSha256": "2bfcb0d9177cefcf7ce9a6f93ae84897b0cbee7e6a085dee7c9bfd49150626dc"
       }
     ],
     "results": 1799,
@@ -149,12 +149,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "53f8071e51e687720095c18f7a07271998d6d40aeba5f78402d41706ca67f093",
-        "bytes": 275051
+        "sha256": "161cad7e3ca87a2751e6761183c7d4f68f7123fc858512de3198119c03b955b0",
+        "bytes": 275052
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "a8f363746dae0bae854192053866cfdcc0e37788405d2cac3757c83e4a4e6878",
+        "sha256": "9a81677ccaba9daa6217caab312126a06d821a328fe63022eae3b4f1e496851c",
         "bytes": 2051
       },
       {
@@ -209,7 +209,7 @@
       },
       {
         "file": "inputs/municipal-health.json",
-        "sha256": "e58f20a7d5a98271cf782434fecaae11766943eead879677bd2bea2dca38bef7",
+        "sha256": "2bfcb0d9177cefcf7ce9a6f93ae84897b0cbee7e6a085dee7c9bfd49150626dc",
         "bytes": 35613332
       },
       {
@@ -219,8 +219,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "7fc0d836389e2ead3a3cf12412f3ad64a96de4ba62586ed67c8a7d3c15850c09",
-        "bytes": 1925027
+        "sha256": "e5def0e5713d256c48b97a61cc78ce3201155901fccc214e364da1acfb744e25",
+        "bytes": 1925026
       }
     ]
   },

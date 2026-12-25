@@ -25,7 +25,10 @@ import { R2_PUBLIC_ORIGIN, statsR2Key } from '../../../r2-storage/mirror/r2-keys
 import { writeStatsValues } from '../data/lib/stats-values-writer.mjs';
 import { archiveMemberOf, extractQuestion } from '../themes/ingest-ndb-questionnaire.mjs';
 import { ROOT, sha256, writeJson } from './lib/contracts.mjs';
-import { parseUsForcesArea, readCareInsuranceColumn, readGenericDrugShares, readPrefectureRows } from './lib/parse-estat-files.mjs';
+import { readXls } from '../data/lib/read-xls.mjs';
+import {
+  assertNationalSum, parseUsForcesArea, readCareInsuranceColumn, readGenericDrugShares, readPrefectureRows, readPrefectureRun, sheetReader,
+} from './lib/parse-estat-files.mjs';
 import { readSchoolHealthTable } from './lib/parse-school-health.mjs';
 import { countSundayRegistered, pearson } from './lib/parse-sunday-hours.mjs';
 import { countTrafficShares } from './lib/parse-traffic-shares.mjs';
@@ -81,6 +84,21 @@ export const FILES = {
     { name: '2025-7.xlsx', url: `${ESTAT_FILE}000040409513`, sha256: 'b2532b5cdbd4e06bc5af5bb5096724644a5b730283f863fa354ae11067157221' },
     { name: '2025-8.xlsx', url: `${ESTAT_FILE}000040409514`, sha256: 'fed82b76a04a197fa8b4aa730c5a4580b463e60756fc2ae6f6a8bd91f1a77c1b' },
     { name: '2025-9.xlsx', url: `${ESTAT_FILE}000040409515`, sha256: 'd4fe601250f0a6c687031fa667274c9e5847f35c60e03a21335f32b34a463fe5' },
+  ],
+  // 学校給食実施状況等調査。<年度>-fee = 給食費の第2表 (2021 年度までは保護者の負担額で、食材費相当額と定義が違うので使わない)、<年度>-junior = 公立中学校の生徒数の第6表
+  schoolLunch: [
+    { name: '2018-junior.xlsx', url: `${ESTAT_FILE}000031800121`, sha256: '652461a4fe965c2c176107cb61e615ce09fdbea1690b603347ddc19818340548' },
+    { name: '2021-junior.xls', url: `${ESTAT_FILE}000040008795`, sha256: '20570030b35fe66ca9be8dab7206e973b147f7a6301bb30cb85631b701d28132' },
+    { name: '2023-fee.xlsx', url: `${ESTAT_FILE}000040187227`, sha256: 'ed03b066eb84dc6847047ae743a8235952bce5f27d463e958ff6256f6e0b1084' },
+    { name: '2023-junior.xlsx', url: `${ESTAT_FILE}000040187218`, sha256: '050dceb9ae50f5eef9ff90a5c5e1daa7f603bb1ec9fb450ae6337b0d9734c29a' },
+    { name: '2025-fee.xlsx', url: `${ESTAT_FILE}000040482721`, sha256: '74db7083bf2c88131717f12fa1402014e2b2a49f62c6410fabacc543b68dc4ac' },
+    { name: '2025-junior.xlsx', url: `${ESTAT_FILE}000040482712`, sha256: '3f29ba9d6386a4497d11d22e2541e42779f9392727b3da8c262fe46ae0cefd8a' },
+  ],
+  returnMigration: [{ name: 'return.xlsx', url: `${ESTAT_FILE}000040267794`, sha256: 'd1ccc158d7968446d4cd3e7a938ad95d3ad37705dd46a791aa2ba9c697b4410e' }],
+  farmCensus: [
+    { name: 'entities.xlsx', url: `${ESTAT_FILE}000040483737`, sha256: '58fef273769acae60c90727571abeb9498818634f2a85b4baee008452db44422' },
+    { name: 'successors.xlsx', url: `${ESTAT_FILE}000040483790`, sha256: '95f4f045ffb76b36e8f861d688e55325ba455a32fce4460946c0fb4310bdc344' },
+    { name: 'workers.xlsx', url: `${ESTAT_FILE}000040483794`, sha256: 'a7c91ac2a6ea97bc78dea2ec63ede5ae206ab8a26e20be3da996bd5f2c738e09' },
   ],
   careInsurance: [
     { name: 'insured.xlsx', url: `${ESTAT_FILE}000040309016`, sha256: 'f0460f169ffc5e2cbc0efdafeedd157ee2bbdbc28ed8ba18c881b23b040fde6c' },
@@ -141,6 +159,16 @@ const NDB_HISTORY = {
 
 /** 後発医薬品の割合を読む月 (2025 年度の最後の月) */
 const GENERIC_DRUG_MONTH = '202603';
+/** 給食費の公表の平均は 2023 年度が 47 県の単純平均、2025 年度が学校数の加重平均。列の取り違えだけを見つける幅 */
+const FEE_AVERAGE_TOLERANCE = 0.02;
+const SCHOOL_LUNCH_FEE_YEARS = ['2023', '2025'];
+/** 学校給食の調査がある年度 → 見出しの和暦 */
+const SCHOOL_LUNCH_YEARS = { 2018: '平成30', 2021: '令和3', 2023: '令和5', 2025: '令和7' };
+/** 基幹的農業従事者の年齢の表で、2025 年と 2020 年の「計」の列。65 歳以上の 5 階層は計の 11〜15 列右 */
+const FARM_WORKER_COLUMNS = { 2025: 4, 2020: 52 };
+const FARM_WORKER_65_PLUS_OFFSETS = [11, 12, 13, 14, 15];
+const CENSUS_NATIONAL_ROWS = { entities: 10, successors: 11, workers: 10 };
+
 const readBook = async (file) => {
   const workbook = new ExcelJS.Workbook();
   await workbook.xlsx.readFile(file);
@@ -224,6 +252,13 @@ export const DATASETS = {
   'high-school-graduate-job-placement-rate': { group: 'graduateJobs' },
   'doctorless-district-count': { group: 'doctorless' },
   'students-requiring-japanese-instruction': { group: 'japaneseInstruction' },
+  'school-lunch-monthly-fee-elementary': { group: 'schoolLunch' },
+  'school-lunch-monthly-fee-junior-high': { group: 'schoolLunch' },
+  'junior-high-full-school-lunch-rate': { group: 'schoolLunch' },
+  'u-turn-rate-by-birth-prefecture': { group: 'returnMigration' },
+  'agricultural-management-entity-count': { group: 'farmCensus' },
+  'farm-successor-secured-rate': { group: 'farmCensus' },
+  'core-farm-worker-aged-65-plus-rate': { group: 'farmCensus' },
   ...Object.fromEntries(Object.entries(SCHOOL_HEALTH).map(([key, { minPrefectures }]) => [key, { group: 'schoolHealth', minPrefectures }])),
 };
 
@@ -441,6 +476,79 @@ const BUILDERS = {
     const [foreign, japanese] = [await read('foreign.xlsx'), await read('japanese.xlsx')];
     return { series: { 'students-requiring-japanese-instruction': byPrefecture('2025', (_, i) => foreign.prefectures[i][0] + japanese.prefectures[i][0]) },
       checks: { foreign: foreign.national[0], japanese: japanese.national[0] } };
+  },
+
+  async schoolLunch({ srcDir }) {
+    const open = async (year, kind) => {
+      const stem = path.join(srcDir, 'schoolLunch', `${year}-${kind}`);
+      return sheetReader(fs.existsSync(`${stem}.xls`) ? readXls(fs.readFileSync(`${stem}.xls`))[0] : (await readBook(`${stem}.xlsx`)).worksheets[0]);
+    };
+    const series = { 'school-lunch-monthly-fee-elementary': [], 'school-lunch-monthly-fee-junior-high': [], 'junior-high-full-school-lunch-rate': [] };
+    const checks = { averageFee: {}, nationalFullLunchRate: {} };
+    for (const year of SCHOOL_LUNCH_FEE_YEARS) {
+      const era = SCHOOL_LUNCH_YEARS[year];
+      const fee = await open(year, 'fee');
+      const fees = readPrefectureRun(fee, { nameColumn: 2, columns: [3, 5],
+        headers: [[4, 8, `${era}年5月1日現在`], [5, 3, '小学校'], [5, 5, '中学校'], [7, 3, '平均月額'], [7, 5, '平均月額'], [8, 3, '(円)'], [8, 5, '(円)']] });
+      assert.equal(fee(fees.after, 1), '平均', `${year}: 平均の行`);
+      checks.averageFee[year] = [3, 5].map((c) => fees.number(fees.after, c));
+      checks.averageFee[year].forEach((expected, i) => assert.ok(Math.abs(fees.rows.reduce((s, row) => s + row[i], 0) / PREFECTURE_COUNT - expected) / expected < FEE_AVERAGE_TOLERANCE, `${year}: 47 県の平均が公表の平均 ${expected} と違う`));
+      series['school-lunch-monthly-fee-elementary'].push(...byPrefecture(year, (_, i) => fees.rows[i][0]));
+      series['school-lunch-monthly-fee-junior-high'].push(...byPrefecture(year, (_, i) => fees.rows[i][1]));
+    }
+    for (const [year, era] of Object.entries(SCHOOL_LUNCH_YEARS)) {
+      const junior = await open(year, 'junior');
+      const pupils = readPrefectureRun(junior, { nameColumn: 2, columns: [3, 4, 5],
+        headers: [[4, 11, `${era}年5月1日現在`], [5, 3, '総数'], [5, 4, '完全給食'], [6, 4, '生徒数'], [6, 5, '百分比']] });
+      assert.equal(junior(pupils.after, 1), '計', `${year}: 計の行`);
+      const national = [3, 4].map((c) => pupils.number(pupils.after, c));
+      assertNationalSum(pupils.rows, national, `${year} 中学校の生徒数`);
+      const rates = pupils.rows.map(([total, full, published], i) => {
+        const rate = (full / total) * 100;
+        assert.ok(Math.abs(rate - published) < 0.01, `${year} ${PREFECTURES[i].prefName}: 百分比 ${published} と違う`);
+        return round(rate, 2);
+      });
+      series['junior-high-full-school-lunch-rate'].push(...byPrefecture(year, (_, i) => rates[i]));
+      checks.nationalFullLunchRate[year] = round((national[1] / national[0]) * 100, 2);
+    }
+    return { series, checks };
+  },
+
+  /** 公表の割合 (再掲) が、同じ行の Uターン ÷ (Uターン + 非Uターン) と丸めの範囲で合うこと */
+  async returnMigration({ srcDir }) {
+    const sheet = (await readBook(path.join(srcDir, 'returnMigration', 'return.xlsx'))).getWorksheet('表79-1');
+    const { rows } = readPrefectureRun(sheetReader(sheet), { nameColumn: 4, columns: [7, 8, 10],
+      headers: [[2, 1, '表79-1'], [5, 7, '県外移動→Uターン'], [5, 8, '県外移動→非Uターン'], [5, 10, '(再掲)県外移動経験者に占めるUターン者の割合']] });
+    rows.forEach(([returned, stayed, published], i) => assert.ok(Math.abs((returned / (returned + stayed)) * 100 - published) <= 0.2, `Uターン率 ${PREFECTURES[i].prefName}: ${published}`));
+    return { series: { 'u-turn-rate-by-birth-prefecture': byPrefecture('2023', (_, i) => rows[i][2]) }, checks: { matchesComponents: rows.length } };
+  },
+
+  async farmCensus({ srcDir }) {
+    const read = async (name, spec) => {
+      const at = sheetReader((await readBook(path.join(srcDir, 'farmCensus', `${name}.xlsx`))).worksheets[0]);
+      const run = readPrefectureRun(at, { nameColumn: 1, ...spec });
+      assert.equal(at(CENSUS_NATIONAL_ROWS[name], 1), '全国', `${name}: 全国の行`);
+      const national = spec.columns.map((c) => run.number(CENSUS_NATIONAL_ROWS[name], c));
+      assertNationalSum(run.rows, national, name);
+      return { rows: run.rows, national };
+    };
+    const entities = await read('entities', { columns: [4, 8], headers: [[2, 1, '1農業経営体数'], [3, 4, '令和7年'], [3, 8, '令和2年'], [5, 4, '計'], [5, 8, '計']] });
+    const successors = await read('successors', { columns: [4, 5], headers: [[2, 1, '50後継者の確保状況別経営体数'], [3, 4, '令和7年'], [4, 4, '合計'], [5, 4, '計'], [5, 5, '後継者を確保している'], [6, 5, '小計']] });
+    const rate = (part, total) => round((part / total) * 100, 2);
+    const older = [];
+    const checks = { entities: entities.national, successorRate: rate(successors.national[1], successors.national[0]) };
+    for (const [year, first] of Object.entries(FARM_WORKER_COLUMNS)) {
+      const columns = [first, ...FARM_WORKER_65_PLUS_OFFSETS.map((offset) => first + offset)];
+      const workers = await read('workers', { columns, headers: [[3, first, year === '2025' ? '令和7年' : '令和2年'], [4, first, '男女計'], [5, first, '計'], [5, first + 11, '65~69'], [5, first + 15, '85歳以上']] });
+      const share = ([total, ...ages]) => rate(ages.reduce((a, b) => a + b, 0), total);
+      older.push(...byPrefecture(year, (_, i) => share(workers.rows[i])));
+      checks[`aged65Plus${year}`] = share(workers.national);
+    }
+    return { series: {
+      'agricultural-management-entity-count': [...byPrefecture('2025', (_, i) => entities.rows[i][0]), ...byPrefecture('2020', (_, i) => entities.rows[i][1])],
+      'farm-successor-secured-rate': byPrefecture('2025', (_, i) => rate(successors.rows[i][1], successors.rows[i][0])),
+      'core-farm-worker-aged-65-plus-rate': older,
+    }, checks };
   },
 
   rice({ srcDir }) {

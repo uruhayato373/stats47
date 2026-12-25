@@ -162,6 +162,14 @@
       "published": true
     },
     {
+      "id": "ranking:farm-successor-secured-rate",
+      "kind": "ranking",
+      "key": "farm-successor-secured-rate",
+      "title": "後継者を確保している農業経営体の割合",
+      "href": "/ranking/farm-successor-secured-rate",
+      "published": false
+    },
+    {
       "id": "ranking:farmers-market-sales-amount",
       "kind": "ranking",
       "key": "farmers-market-sales-amount",
@@ -416,6 +424,14 @@
       "title": "金融資産残高",
       "href": "/ranking/financial-assets-balance-savings-balance-worker-households",
       "published": true
+    },
+    {
+      "id": "ranking:financial-assets-per-household",
+      "kind": "ranking",
+      "key": "financial-assets-per-household",
+      "title": "金融資産残高",
+      "href": "/ranking/financial-assets-per-household",
+      "published": false
     },
     {
       "id": "ranking:financial-debt-balance",
@@ -9458,6 +9474,14 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-full-school-lunch-rate",
+      "kind": "ranking",
+      "key": "junior-high-full-school-lunch-rate",
+      "title": "完全給食を受けている中学生の割合",
+      "href": "/ranking/junior-high-full-school-lunch-rate",
+      "published": false
+    },
+    {
       "id": "ranking:junior-high-school-advancement-rate",
       "kind": "ranking",
       "key": "junior-high-school-advancement-rate",
@@ -14768,6 +14792,14 @@
       "title": "新生児死亡率",
       "href": "/ranking/neonatal-mortality-rate-per-1000-births",
       "published": true
+    },
+    {
+      "id": "ranking:net-assets-per-household",
+      "kind": "ranking",
+      "key": "net-assets-per-household",
+      "title": "純資産額",
+      "href": "/ranking/net-assets-per-household",
+      "published": false
     },
     {
       "id": "ranking:net-decrease-rate-land-house-loans-worker-households",

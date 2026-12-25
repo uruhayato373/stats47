@@ -114,7 +114,7 @@
         "years": [
           2024
         ],
-        "retrievedAt": "2026-12-15T22:49:27.080Z",
+        "retrievedAt": "2026-12-23T21:43:05.007Z",
         "tableTitle": "Ｅ　教育",
         "rows": 5223,
         "areas": 1741,
@@ -132,7 +132,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "143a360e821a0f0f86d6c3d69ca4c5dd8e3fc8c8769aa04fa2bad6accab16ba1"
+        "inputSha256": "a822775f0597fc55b2bd259b5542b28020c14af5b68507e0f6cf93b5b6b079c5"
       }
     ],
     "results": 1799,
@@ -149,12 +149,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "6fd9b050201b3ae1d65be32d9be897a32ca15bbff165db3604263eb477f3d341",
-        "bytes": 264158
+        "sha256": "53d9523246cdc4d8e761cb1c3b6d9dc5bc21dd1bae9aef56465039e1ca2426c5",
+        "bytes": 264159
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "26ea73e990c0c9ae19e7555ad3743e6d51fd7d6cfe8433224caa906c4a872657",
+        "sha256": "31cd655aad517ad7685b70f5f8ed09a9391ec1addbc73cd3deca190e0ef8d5c5",
         "bytes": 1908
       },
       {
@@ -209,7 +209,7 @@
       },
       {
         "file": "inputs/municipal-schools.json",
-        "sha256": "143a360e821a0f0f86d6c3d69ca4c5dd8e3fc8c8769aa04fa2bad6accab16ba1",
+        "sha256": "a822775f0597fc55b2bd259b5542b28020c14af5b68507e0f6cf93b5b6b079c5",
         "bytes": 74038861
       },
       {
@@ -219,8 +219,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "6f5ae62563323194c17ad75bb51012736c8db19c998113b4b7e0925664dc620f",
-        "bytes": 2769005
+        "sha256": "06ef56bf287553a2e168106573f9ddbbe37559b06d70437553e247489f747192",
+        "bytes": 2769004
       }
     ]
   },

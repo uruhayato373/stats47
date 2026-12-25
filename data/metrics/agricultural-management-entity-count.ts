@@ -6,37 +6,54 @@ export const agriculturalManagementEntityCount: MetricConfig = {
   "title": "農業経営体数",
   "subtitle": "個人経営体と団体経営体の合計",
   "description": "農産物の生産や農作業の受託を一定の規模以上で行う経営体の数。経営耕地が30a以上の世帯や法人などを数える。",
-  "note": "2020年2月1日現在（農林業センサス）。",
+  "note": "2020年と2025年の2月1日現在。",
   "unit": "経営体",
   "category": "agriculture",
   "source": {
-    "kind": "estat",
-    "statsDataId": "0001926004",
-    "cdCat02": "001",
-    "areaAxis": {
-      "axis": "cat01",
-      "scheme": "name"
+    "kind": "external",
+    "fetcherKey": "manual",
+    "config": {
+      "source": {
+        "name": "農林水産省「2025年農林業センサス」",
+        "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500209",
+        "license": "政府統計の総合窓口(e-Stat)利用規約 (https://www.e-stat.go.jp/terms-of-use)。出典を明記しstats47が抽出。"
+      },
+      "description": "農業経営体の計を、2025年と2020年の列から読む。",
+      "provenance": {
+        "publicationIndexUrl": "https://www.e-stat.go.jp/stat-search/files?toukei=00500209",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040483737",
+        "table": "確報 第2 総括編 Ⅱ-1 農業経営体数",
+        "valueColumn": "農業経営体 計（令和7年・令和2年）",
+        "dataYear": "2020年・2025年",
+        "accessedAt": "2026-12-25",
+        "extraction": "ファイルをSHA-256で照合し、見出しと県名の並びを確かめて読む（packages/ops/src/open-data/ingest-source-files.mjs）。",
+        "verification": "47都道府県の合計が、2025年836,054・2020年1,075,705の全国値と一致することを確認。",
+        "restore": "node --import tsx packages/ops/src/open-data/ingest-source-files.mjs --metric agricultural-management-entity-count --download /tmp/stats47-source-files && node --import tsx packages/ops/src/open-data/ingest-source-files.mjs --metric agricultural-management-entity-count --src-dir /tmp/stats47-source-files --write-local --out /tmp/agricultural-management-entity-count.json"
+      }
     },
-    "displayName": "農林業センサス",
-    "url": "https://www.e-stat.go.jp/dbview?sid=0001926004"
+    "displayName": "農林水産省「2025年農林業センサス」",
+    "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500209"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
     "from": 2020,
-    "to": 2020
+    "to": 2025
   },
-  "yearFormat": "calendar",
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateGreens",
     "colorSchemeType": "sequential",
   },
-  "display": { "conversionFactor": 1, "decimalPlaces": 0 },
+  "yearFormat": "calendar",
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
   "calculation": {
     "isCalculated": false
   },
   "surveyId": "agriculture-forestry-census",
-  "isActive": true,
+  "isActive": true
 };
