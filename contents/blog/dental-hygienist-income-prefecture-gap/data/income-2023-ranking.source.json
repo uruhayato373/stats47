@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2023",
+  "unit": "万円",
+  "label": "歯科衛生士の平均年収",
+  "formula": "dental-hygienist-annual-income",
+  "inputs": [
+    {
+      "rankingKey": "dental-hygienist-annual-income",
+      "year": "2023"
+    }
+  ],
+  "source": "厚生労働省「賃金構造基本統計調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}
