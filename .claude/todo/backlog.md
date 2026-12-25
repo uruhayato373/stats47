@@ -75,21 +75,6 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 残っていた保留を 0 にした。e-Stat のファイル提供 751 調査・一般の表・小地域、市区町村の候補 138 件のうち 128 件、国土数値情報 51 件に、理由つきの採否を書いた (`data/estat/table-decisions/decisions.json`・`data/municipalities/catalog/metric-availability.json`・`data/geo/ksj/license-policy.json`)。県別の新しい指標 9 件 (給食費の小・中、中学校の完全給食、Uターン率、70 歳以上の事業主、金融資産、純資産、農業の後継者、農業従事者の 65 歳以上) を定義し、4 件 (ジニ係数 2・住宅負債・農業経営体数) に 2024・2025 年を足した。給食費は 2021 年度まで保護者負担額で定義が違うため 2023・2025 年度だけ。市区町村の平均寿命は `life-expectancy-at-birth-*` で公開済みなので作らない。手元の枝 `content/issue-articles-publish` だけにあり、未 push・R2 未取り込み・本番未反映。
 - **次の手 (R2 と本番の承認が要る)** ① develop へ push (`ingest-new-metrics.yml` が e-Stat の 3 件を取り込む。年を足した e-Stat の 3 件は `data-refresh` で更新) ② main へ出した後に `external-metric-ingest` の `source-files` で 6 件を取り込む ③ 市区町村 10 件 (海外からの転入・転出 4、年齢別の転入超過 6) を `data-refresh` の municipality・範囲 all で取り込み、台帳を published にする ④ 本番で 200・首位の値・サイトマップを確かめる。
 
-### [AICONTENT-SCOPE-REGEN-01] 公開中のランキング解説のうち、指標の限定を書いていないものを作り直す
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
-
-公開中のランキング解説のうち、指標の限定 (副題) を書かずに全体の値のように読ませるものを作り直す。
-
-- 証拠: 2026-12-22 に公開中の解説を無作為に 211 件調べ、81 件で限定語が抜けていた (例: 女性だけの値を「就業者数が最も多いのは東京都」と書く)。原因は、生成の入力に副題を渡していなかったこと。
-- 直したもの: `packages/ai-content/src/scripts/build-input.ts` が副題と定義を渡し、`packages/ai-content/src/audit/claim-audit.mjs` が限定語の抜け・倍率の誤り・平均との上下の誤りを公開前に止める。新しく作る解説にはもう出ない。
-- 残り: 公開中の解説は `build-ai-content-queue.mjs` が観測値の照合なしで合格と数えるため、作り直しの列に入らない。
-- 手順: (1) 公開中の全件を `node .claude/scripts/ai-content/audit-ai-content.mjs <key>` と同じ判定で調べ、scope-missing / ratio-mismatch / average-side の一覧を作る。(2) GSC の表示が多い順に `run-claude-batch.sh --keys … --retries 2` で 35 件ずつ作り直して公開する。
-- 完了条件: 公開中の全件で 3 つの判定が 0 件。
-- 停止条件: 作り直しの合格率が 80% を下回ったら、指示文を直してから続ける。
-- **起票元** 2026-12-22 の抜き取り審査
-- **観測 (2026-12-25)** TRAFFIC-3D-01 A2: 公開中の解説5,253件を観測値と全件照合し、合格5,051・不合格202。対象は data/ai-content/remediation/published-audit.json。共働き世帯割合の解説の誤り3か所は訂正文を記録済み
-- **観測 (2026-12-25)** 2026-12-25 不合格 202 件のうち 201 件を作り直し、機械の検査と意味の審査に合格 (枝 feat/traffic-3d-ai-content・公開待ち)。残る 1 件 total-area-including-northern-territories-and-takeshima は、表示単位を 100km² から km² に直した定義が本番に出て、配信の項目が作り直された後に回す。公開は contents/ai-content を develop に push すると始まり、1 回 40 件まで。残りは workflow を keys 空で起動すると続きから出る (計 6 回)。途中で見つけた検査側の誤り 2 件も直した: 表示単位 (MW など) の数を元の単位と比べていた / 指数の基準「全国平均を100」を単純平均へ言い換えていた (公開中 5,253 件では 0 件)
-
 ### [BLOG-SAFE-DRIVING-REWRITE-01] 交通事故の記事 (5つの特徴) の、データと合わない主張を直して書き直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
 
