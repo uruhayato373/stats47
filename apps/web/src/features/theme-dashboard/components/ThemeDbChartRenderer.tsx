@@ -6,6 +6,7 @@ import { isNationalAreaCode } from '@stats47/area/area-code';
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import { ChartLegendLeadProvider } from '@stats47/visualization/d3/chart-legend-lead';
 
+import { ChartErrorBoundary } from '@/components/charts/ChartErrorBoundary';
 import { ChartEmptyState, ChartErrorState, ChartLoading } from '@/components/charts/ChartState';
 import type { PageComponent } from '@/components/stat-charts';
 import { STAT_META_CLASS, STAT_UNIT_CLASS, STAT_VALUE_CLASS } from '@/components/surface';
@@ -188,7 +189,9 @@ export function ThemeDbChartRenderer({ chart, prefCode, prefName, headingLevel }
         </p>
       ) : null}
       <ChartLegendLeadProvider lead={observationLabel}>
-        <ThemeChartResultRenderer chartResult={result} />
+        <ChartErrorBoundary bordered={false} height={200} resetKey={`${chart.componentKey}:${prefCode}`}>
+          <ThemeChartResultRenderer chartResult={result} />
+        </ChartErrorBoundary>
       </ChartLegendLeadProvider>
     </div>
   );
