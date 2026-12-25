@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import test from 'node:test';
-import { extractTourismConsumption, FIELDS } from '../ingest-tourism-consumption.mjs';
+import { DOMESTIC_HISTORY_SOURCES, extractDomesticHistory, extractTourismConsumption, FIELDS } from '../ingest-tourism-consumption.mjs';
 
 const require = createRequire(import.meta.url);
 const ExcelJS = require('exceljs');
@@ -86,5 +86,35 @@ for (const [name, source, sheet, cell, value] of [
     const { workbooks, texts } = fixture();
     workbooks[source].getWorksheet(sheet).getCell(cell).value = value;
     assert.throws(() => extractTourismConsumption(workbooks, texts));
+  });
+}
+
+/** 1 年分の日本人の表。年の見出しだけを差し替える。 */
+function historyWorkbooks() {
+  const eras = { 2018: '平成30', 2019: '令和元', 2020: '令和2', 2021: '令和3', 2022: '令和4', 2023: '令和5', 2024: '令和6' };
+  return Object.fromEntries(Object.keys(DOMESTIC_HISTORY_SOURCES).map((year) => {
+    const { book } = workbook(FIELDS[0]);
+    for (const sheet of book.worksheets) sheet.getCell('A5').value = `${year}年（${eras[year]}年）暦年`;
+    return [year, book];
+  }));
+}
+
+test('reads every pinned year of domestic destination expenditure', () => {
+  const years = extractDomesticHistory(historyWorkbooks());
+  assert.deepEqual(years.map((y) => y.year), ['2018', '2019', '2020', '2021', '2022', '2023', '2024']);
+  for (const year of years) assert.equal(year.rows.length, 47);
+});
+
+for (const [name, sheet, cell, value] of [
+  ['a table of another year', '表1-3', 'A5', '2025年（令和7年）暦年'],
+  ['a missing amount instead of treating it as zero', '表1-3', 'C9', null],
+  ['fee items that do not add up to the total', '表1-3', 'D9', 1],
+  ['visitors times price far from the amount', '表1-1', 'E9', 1],
+  ['a different amount unit', '表1-3', 'J5', '（単位：百万円）'],
+]) {
+  test(`history rejects ${name}`, () => {
+    const workbooks = historyWorkbooks();
+    workbooks[2021].getWorksheet(sheet).getCell(cell).value = value;
+    assert.throws(() => extractDomesticHistory(workbooks));
   });
 }
