@@ -77,6 +77,8 @@ const has = (name: string) => argv.includes(name);
 const value = (name: string) => (argv.includes(name) ? argv[argv.indexOf(name) + 1] : undefined);
 const OFFLINE = has("--offline");
 const R2 = process.env.R2_PUBLIC_FETCH_URL ?? R2_PUBLIC_BASE_URL;
+// 公開アプリの読み取り関数は、この値が無いと公開データを読まずに空を返す。空を「どこからもリンクが無い」と数えないため、ここで必ず決める
+process.env.R2_PUBLIC_FETCH_URL ||= R2;
 const UA = "Mozilla/5.0 (compatible; stats47-url-audit/1.0)";
 /** 配信元は短い時間に取りすぎると 403 を返す (2026-12-25 に同時 24〜32 本で約 25 件)。一度に取る数を抑え、断られたら長めに待つ */
 const CONCURRENCY = 8;
@@ -224,6 +226,8 @@ async function main() {
   const activeResult = await readActiveKeysForSitemapFromR2();
   const activeRankings = isOk(activeResult) && activeResult.data.length ? new Set(activeResult.data.map((r) => r.rankingKey)) : null;
 
+  if (!OFFLINE && !activeRankings) throw new Error("ランキングの一覧を読めない (リンクの有無を判定できないので止める)");
+
   type MunicipalityData = { year: string; total: number; prefCounts: Map<string, number>; cities: Set<string> } | null;
   const municipalityData = new Map<string, MunicipalityData>();
   const wards = getSpecialWardCodes();
@@ -266,14 +270,15 @@ async function main() {
   };
 
   // ---------------------------------------------------------------- 登録 (GSC の記録。表示があれば登録済みの証拠、無ければ記録の有無だけ)
-  const snapshots = readdirSync(resolve(ROOT, "data/gsc/snapshots")).filter((w) => existsSync(resolve(ROOT, `data/gsc/snapshots/${w}/pages.csv`))).sort();
+  const gscDir = datasetDir("gsc.snapshots");
+  const snapshots = readdirSync(resolve(ROOT, gscDir)).filter((w) => existsSync(resolve(ROOT, gscDir, w, "pages.csv"))).sort();
   const gscWeek = snapshots.at(-1)!;
   const search = new Map<string, { impressions: number; clicks: number }>();
-  for (const row of parseCsv(readFileSync(resolve(ROOT, `data/gsc/snapshots/${gscWeek}/pages.csv`), "utf8")).rows) {
+  for (const row of parseCsv(readFileSync(resolve(ROOT, gscDir, gscWeek, "pages.csv"), "utf8")).rows) {
     search.set(toPath(row.page.split(/[?#]/)[0]), { impressions: Number(row.impressions), clicks: Number(row.clicks) });
   }
-  const gscWindow = readJson(`data/gsc/snapshots/${gscWeek}/summary.json`).rolling28d;
-  const queue = readJson("data/gsc/coverage-remediation/coverage-remediation-queue.json");
+  const gscWindow = readJson(`${gscDir}/${gscWeek}/summary.json`).rolling28d;
+  const queue = readJson(datasetPath("gsc.coverage-queue"));
   const notIndexed = new Map<string, string>(queue.queue.map((q: { url: string; gsc_category: string }) => [toPath(q.url), q.gsc_category]));
   const registrationOf = (url: string) =>
     search.has(url) ? "検索で表示あり" : notIndexed.has(url) ? `未登録 (${notIndexed.get(url)})` : "記録なし";
@@ -289,6 +294,7 @@ async function main() {
   const surveyItems = new Map<string, string[]>();
   await pool([...new Set(surveyIds.flatMap((id) => surveyHubSourceIds(id)))], 12, async (id) => {
     const r = await readRankingItemsBySurveyFromR2(id);
+    if (!isOk(r) && !OFFLINE) throw r.error;
     surveyItems.set(id, isOk(r) ? r.data.map((i) => i.rankingKey) : []);
   });
   const surveysRead = await readSurveysFromR2();
