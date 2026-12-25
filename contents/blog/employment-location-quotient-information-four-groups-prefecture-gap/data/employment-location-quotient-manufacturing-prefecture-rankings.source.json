@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-location-quotient-manufacturing",
+  "year": "2021",
+  "unit": "倍",
+  "label": "製造業の従業者特化係数",
+  "source": "r2:app/ranking/employment-location-quotient-manufacturing/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-location-quotient-information-four-groups-prefecture-gap --keys employment-location-quotient-manufacturing --year 2021"
+}

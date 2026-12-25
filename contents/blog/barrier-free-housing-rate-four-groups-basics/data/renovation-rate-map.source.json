@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "renovation-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "リフォーム工事実施率",
+  "source": "r2:app/ranking/renovation-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug barrier-free-housing-rate-four-groups-basics --keys renovation-rate --year 2023"
+}

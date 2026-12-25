@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "vacant-housing-for-sale",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "vacant-housing-for-rent",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "戸"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "売却用の空き家と賃貸用の空き家",
+  "unit": "戸",
+  "year": "2023"
+}

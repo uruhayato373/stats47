@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "barrier-free-housing-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "バリアフリー化住宅率",
+  "source": "r2:app/ranking/barrier-free-housing-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug barrier-free-housing-rate-four-groups-basics --keys barrier-free-housing-rate --year 2023"
+}

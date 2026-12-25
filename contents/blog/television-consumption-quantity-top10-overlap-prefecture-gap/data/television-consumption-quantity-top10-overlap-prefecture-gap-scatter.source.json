@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "television-consumption-quantity",
+  "yKey": "television-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "台 × 円",
+  "source": "r2:app/ranking/television-consumption-quantity/values.json × r2:app/ranking/television-consumption-expenditure/values.json",
+  "label": "テレビ購入数量とテレビへの支出",
+  "pearsonR": 0.6392163513442322,
+  "axes": {
+    "x": {
+      "metricKey": "television-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "television-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
