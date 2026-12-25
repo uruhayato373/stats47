@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cleaning-expenses-prefecture",
+  "yKey": "environmental-sanitation-expenses-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/cleaning-expenses-prefecture/values.json × r2:app/ranking/environmental-sanitation-expenses-prefecture/values.json",
+  "label": "清掃費と環境衛生費",
+  "pearsonR": 0.983744789777156,
+  "axes": {
+    "x": {
+      "metricKey": "cleaning-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "environmental-sanitation-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

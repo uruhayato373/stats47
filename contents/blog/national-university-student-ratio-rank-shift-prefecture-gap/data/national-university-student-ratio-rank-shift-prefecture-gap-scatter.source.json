@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-university-student-ratio",
+  "yKey": "private-university-student-ratio",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/national-university-student-ratio/values.json × r2:app/ranking/private-university-student-ratio/values.json",
+  "label": "国立大学学生数割合と私立大学学生数割合",
+  "pearsonR": -0.9212463269092807,
+  "axes": {
+    "x": {
+      "metricKey": "national-university-student-ratio",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-university-student-ratio",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

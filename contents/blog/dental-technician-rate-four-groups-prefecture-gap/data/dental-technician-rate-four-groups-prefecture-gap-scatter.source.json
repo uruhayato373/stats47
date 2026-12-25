@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-technician-rate",
+  "yKey": "dental-hygienist-rate",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dental-technician-rate/values.json × r2:app/ranking/dental-hygienist-rate/values.json",
+  "label": "歯科技工士率（人口10万対）と歯科衛生士率（人口10万対）",
+  "pearsonR": 0.4601911298660638,
+  "axes": {
+    "x": {
+      "metricKey": "dental-technician-rate",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dental-hygienist-rate",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

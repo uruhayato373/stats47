@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-hospital-avg-length-of-stay",
+  "year": "2023",
+  "unit": "日",
+  "label": "一般病院平均在院日数",
+  "source": "r2:app/ranking/general-hospital-avg-length-of-stay/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-hospital-avg-length-of-stay-similar-pairs-prefecture-gap --keys general-hospital-avg-length-of-stay --year 2023"
+}
