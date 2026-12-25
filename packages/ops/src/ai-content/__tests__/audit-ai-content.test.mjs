@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
+import { buildValueContext } from "../../../../ai-content/src/audit/number-audit.mjs";
 import { PREFECTURE_COUNT } from "../../../../area/mirror/prefectures.cjs";
 import { auditRow } from "../audit-ai-content.mjs";
 
@@ -148,4 +149,16 @@ test("観測値を渡さない監査 (是正キュー) でも、渡した指標�
   const has = (options) => auditRow(row, options).blockers.some((f) => f.code === "paren-number");
   assert.equal(has({ names: { title: "交通事故死傷者数", subtitle: "小学生：7～12歳" } }), false);
   assert.equal(has({}), true);
+});
+
+test("表示で値を大きくする指標は、文章が表示単位で書いてあるときだけ表示の値で照らす", () => {
+  const raw = [834.22, 18.77].map((value, i) => ({ areaName: ["北海道", "香川県"][i], value, rank: i + 1 }));
+  const valueContext = {
+    ...buildValueContext({ values: raw, unit: "100km2", yearCode: "2024" }),
+    display: { unit: "km²", context: buildValueContext({ values: raw.map((v) => ({ ...v, value: v.value * 100 })), unit: "km²", yearCode: "2024" }) },
+  };
+  const codes = (insights) => auditRow({ rankingKey: "area", insights }, { valueContext }).blockers.map((b) => b.code);
+  assert.ok(!codes("1位は83,422km²です。").includes("out-of-range-number"));
+  assert.ok(codes("1位は93,422km²です。").includes("out-of-range-number"));
+  assert.ok(codes("1位は83,422です。").includes("out-of-range-number"));
 });
