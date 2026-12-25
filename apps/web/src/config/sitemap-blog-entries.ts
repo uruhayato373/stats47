@@ -6,8 +6,8 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-24
- * 件数: blog 1044 / tag 78 / survey 175
+ * 最終生成日: 2026-12-25
+ * 件数: blog 1045 / tag 78 / survey 175
  */
 
 export interface SitemapBlogEntry {
@@ -292,6 +292,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "employed-people-ratio-primary-prefecture-gap", lastModified: "2026-10-28" },
   { slug: "employed-people-ratio-primary-vs-per-taxpayer-taxable-income", lastModified: "2026-12-06" },
   { slug: "employed-people-ratio-tertiary-prefecture-gap", lastModified: "2026-12-07" },
+  { slug: "employment-location-quotient-manufacturing-vs-gender-wage", lastModified: "2026-12-25" },
   { slug: "energy-consumption-structure-shift", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "energy-infrastructure-gas-electricity", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "engel-coefficient-living-standard-myth", lastModified: "2026-11-09" },
