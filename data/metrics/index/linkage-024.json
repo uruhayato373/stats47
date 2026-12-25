@@ -4348,6 +4348,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:alcohol-sales-per-adult-total-vs-liver-disease-death-rate",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:liver-disease-death-count",
           "kind": "ranking"
         }

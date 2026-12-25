@@ -1475,6 +1475,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-hospital-avg-length-of-stay-vs-general-hospital-bed",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-hospital-bed-count",
           "kind": "ranking"
         }

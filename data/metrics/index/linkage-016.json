@@ -1047,6 +1047,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:barber-beauty-salon-regional-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:barber-beauty-salon-count",
           "kind": "ranking"
         },
@@ -6351,7 +6355,15 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:childcare-friendly-prefecture-ranking",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:health-life-expectancy-structure",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hospital-bed-utilization-map",
           "kind": "blog"
         },
         {
@@ -7535,6 +7547,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:convenience-store-density-map",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:retail-store-count-vs-nurses-per-100k-population",
           "kind": "blog"

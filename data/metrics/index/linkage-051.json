@@ -2253,6 +2253,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:aging-solo-living-crisis",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:elderly-single-households",
           "kind": "municipality-ranking"
         },

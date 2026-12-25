@@ -528,6 +528,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:urban-parks-green-infrastructure",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:block-park-count",
           "kind": "ranking"
         }
