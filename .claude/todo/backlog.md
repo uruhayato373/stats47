@@ -101,6 +101,9 @@ updated: 2026-12-15
 - **観測 (2026-12-23)** 2026-12-23 問いから書いた14本を issue-links.json に answers で足した (導出できる根拠9件は外した)。問い L03 の答えを blog:geo-car-free-elderly へ替えるかは未決
 - **観測 (2026-12-25)** 問い57件のうち33件の原稿を書き、審査 PASS・背景画像・公開直前の検査まで合格 (published: false の下書き)。24件は値が足りないなどの理由で書いていない (12-22 の分析に理由と書ける条件)。公開はオーナーの承認後で、1束25本の上限に合わせて2束に分ける。公開後に issue-links.json へ answers を足す。D03 の既存記事 gender-wage-gap-ranking は非公開だったので未回答のまま残し、新しく書く。
 - **観測 (2026-12-25)** 33本を25本と8本に分けて R2 へ公開し、一覧への掲載と記事本文・図の配信 200 を確認 (公開の run 51678442703・51682588180)。問い19件を answers で結んだ。残る14本は県の比較で問いの一部にしか答えないので結ばない。記事ページは次の main デプロイで開く。28日後の観測は 2027-01-22。D03 は未着手。
+- **観測 (2026-12-25)** PR #1498 をマージし本番へ反映 (デプロイ run 51692410235 成功)。33本とも本番で 200・図あり・正規URL一致・noindex なし・サイトマップ掲載・OGP画像 200 を確認。
+- **観測 (2026-12-25)** D03 (男女の賃金差) の下書きを作成: employment-location-quotient-manufacturing-vs-gender-wage。審査 PASS・背景画像・公開直前の検査まで合格 (published: false)。公開はオーナーの承認待ち。公開後に issue:D03 へ answers を足す。
+- **観測 (2026-12-25)** D03 の記事を R2 へ公開 (run 51702803142)。本文・図4枚・画像の配信 200 を確認し、issue:D03 へ answers を結んだ。記事ページは次の main デプロイで開く。
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -183,6 +186,20 @@ updated: 2026-12-15
 - **観測 (2026-12-21)** 限定記事 第1回 (membership-estat-01-sokuhouchi) を note に下書きで保存した。note の記事番号は n4b3504c5e7c7 (編集: https://editor.note.com/notes/n4b3504c5e7c7/edit/)。タイトル・本文・採用カバー (NCI-00520) 入り。公開範囲 (メンバー限定) は公開手続きで設定する。台帳の note キーは公開時に記録する
 
 ## 🟡 中 — 2〜3ヶ月以内
+
+### [METRICS-INDEX-SHARD-01] 指標が1件増えるだけで逆引き索引の全ファイルが書き換わるのを直す
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run metrics:check] [起票:2026-12-25] [領域:管理]
+
+- **担当工程** [M] `devops-runner` 区切り方を変えた索引を手元で作り、`c48659c293` と同じ追加で変わるファイル数を比べる。
+- **現状 (2026-12-25 実測)**: `data/metrics/index/linkage-*.json` (61 ファイル・14MB) は、キーの順に並べて 100 件ずつ区切る (`packages/data-configs/scripts/check-metric-contract.ts` の `offset += 100`)。指標が 1 件増えると、それより後ろの項目が次のファイルへずれる。
+- **証拠**: 11-25 以降の 94 コミットで計 475 万行 (追加 + 削除) が変わり、上位 6 コミットが 57% を占める。`c48659c293` は追加 90 件・内容の変更 5 件に対し、ファイルを移っただけの項目が 2,922 件で、差分は 60 ファイル・約 51 万行。`24ad572261` は追加 43 件・変更 0 件で約 43 万行。
+- **困ること**: 差分が読めない。CI の書き戻しと手元の変更が同じファイルで競合しやすくなり、git の容量も増える。
+- **次 / 順序**: ① 区切りを、件数ではなくキーから決まる固定の割り当て (キーのハッシュで 64 個など) に変える。1 ファイル 1 MiB の上限の検査は残す。② 「100 件以下」「キーの順に並ぶ」を前提にした `metric-linkage.test.ts` を、全指標が 1 回ずつ載ることと割り当てが正しいことの検査に直す。③ `npm run metrics:build-index` で作り直し、1 回だけ大きな差分としてコミットする。④ 指標を 1 件足して、変わるファイルがその指標と、つながりのある指標の分だけかを確かめる。
+- **影響する所**: 書き手は `sync-ranking-keys.yml`・`publish-blog.yml`・`blog-auto-publish.yml`・`regen-derived.sh`・`issue-answer-publish.mjs`。中身を読むのはテスト 2 本 (`metric-linkage.test.ts`・`product-metric-keys.test.ts`) と、鮮度を見る `metrics:check`。ほかはエージェントが逆引きに使う (`metric-config-standards.md`)。ファイル名を変えるなら `workflow-commit-back.test.cjs` の fixture も直す。
+- **停止条件**: 定期実行は main の workflow で動く。リリースの PR が開いている間は develop へ入れない。直したあとも月の差分が大きければ、索引を git に置くのをやめる案を別に判断する (この段階では消さない)。
+- **完了条件**: 指標を 1 件足したときに変わる索引が、内容の変わった項目を持つファイルだけになる。`npm run metrics:check` と data-configs のテストが通り、CI の書き戻しが 1 回成功する。
+- 判断の経緯: `data/reviews/analyses/2026-12-25-repo-maintainability.md`
+- **起票元** リポジトリの整理の調査
 
 ### [GEO-KML-SCOPE-01] 地域・路線・メッシュ単位のKMLを配布可能なものから順番に追加する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト]
@@ -902,6 +919,7 @@ updated: 2026-12-15
 - **進捗 (2026-11-25・630386cf4)**: `.gitattributes` に `*.mjs *.cjs *.mts *.cts` の `eol=lf` を足し、`apps/web/postcss.config.mjs` を LF にし、tsx の起動を `node --import tsx` に、agent-models のパス比較を `/` にそろえた。残り: Windows 実機での確認 (全件未実施)、`gone-blog-publication.test.ts` と `blog-image-render` の EBUSY、`apps/web/src` のテスト。
 - **統合 (2026-11-30・WINDOWS-LOCAL-TEST-FAILURES-01)**: Windows の手元でだけ落ちるテスト 4 種 (時間切れ・一時パス長・空の snapshot・agent-models のパス区切り) も、このカードで CI と同じく通す。完了条件は「Windows で当該のテストと検査がすべて通る」
 - **変更 (2026-12-17)** 残りは Windows の実機でしか再現しない (EBUSY・改行・起動)。Mac では region-page-no-comparison.test.ts が通り、gone-blog-publication.test.ts は無くなっている
+- **観測 (2026-12-25)** 12/25 preflight:pr で 73 中 7 件が落ちた。r2-keys と year-code の鏡 4 件は作業ツリーだけ CRLF (取り直すと合格)。Sitemap / Tag Keys と seo-meta-facts は証明書とプロキシを渡すと合格。残り 1 件は main の先行 (取り込みで解消)。push 前のテスト measurement.test.mjs は python3 が Store の空コマンドで落ちたので、その場で直した
 
 ### [PRODUCT-LP-SHOWCASE-01] 商品の LP (サイトの商品ページと note の記事) を、1 つの画像指定から全商品へ作れる仕組みとゲートにする
 タグ: [収益化] [種類:改善] [実行:対話] [検証:npx tsx apps/web/scripts/generate-product-storefront.ts --check] [起票:2026-11-10] [領域:商品] [待ち:ログイン]
@@ -1491,6 +1509,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22: 浸水の記事 geo-flood-zone-hospitals-schools の順位図が、県ごとに年度の違う浸水想定区域データをまとめて「2025年」と示す。本文では断り済み。図の年の表示を複数年度に対応させる。
 - **観測 (2026-12-23)** 2026-12-23 地域の比較ページの残りのエラー表示を直した (本番反映済み: PR #1487・main 0bc920498・sync-snapshots only=page-components の run 51351961724)。古い番号の図は登録済みの指標へ付け替え、県内総生産と1人当たり県民所得は平成23年基準 (2006〜2018年度) と題に書いた。上下水道は軸の上限100を東京都の値が超えていた。財政の2枚は年を足した指標 (ops.retained) を引き当てから外していた。平均年収の数値カード4枚は指標キーを読めなかった。外した図は6枚: cmp-ict-internet・cmp-mining-sales・cmp-mining-net-value・cmp-mining-land-price・kpi-mining-land-price (指標が410か、いまの値が無い) と cmp-mining-industry-mix (生の表を読む経路が無い)。手元で17分野ともエラー表示0。番号が引けない図はテスト (fetch-estat-data-r2-compat.test.ts) で止まる。本番の確認 (12-23 23:12): 17分野とも200で、図のエラー表示は反映前の19件 (雇用10・経済4・鉱工業2・社会保障2・エネルギー1) から0件。HbA1cのページの注記 (78.5%・青森県56.4%・石川県88.1%) も表示を確認
 - **観測 (2026-12-24)** 2026-12-24。記事 avg-height-high-school-2nd-male・home-ownership-rate-ranking・treatment-rate-hypertension-outpatient-prefecture-gap に根拠の無い原因の説明がある。次の指標候補は個人企業の後継者・中学校の完全給食率・農地集積率。問い 118 件のうち新しい記事 57 件は topic-queue に登録しただけで未執筆
+- **観測 (2026-12-25)** ブログの共有用画像 (ogp.png) で、題の折り返しの行頭に「、」が来る。day-time-population-ratio-vs-penal-code-offenses-recognized と general-hospital-avg-length-of-stay-vs-general-hospital-bed の2枚で確認。折り返しに行頭禁則が無い。
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -2067,6 +2086,19 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **変更 (2026-12-17)** 道具と検査の残りは片付いた。残りは、家計と食の支出のテーマ (17 章) を分けるかの決定と、NotebookLM の入れ直しとログイン。推奨は、食料・外食・飲料と酒・光熱と通信に分けること
 
 ## 🟢 低 — 再開条件を満たしたら着手する
+
+### [CODE-HELPERS-FOLLOWUP-01] 各ファイルで重複して定義している小さい関数を1か所にまとめ、増えるのを止める
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-12-25] [領域:管理]
+
+- **担当工程** [S] `code-reviewer` `sha256`・`readJson` の定義を読み、同じ動きのものと、違いに意味があるもの (無いときの既定値・BOM・エラー文) に分ける。
+- **現状 (2026-12-25 実測・テストを除く)**: 同じ名前の小さい関数を各ファイルで定義している。`parseArgs` 101・`readJson` 47・`sha256` 39 か所。CSV を読む自作の関数 (`parseCsv`・`parseCsvLine` など) は 18 か所あり、依存に入っている `csv-parse` を使わないものがある。`packages/ops/src` の中だけでも `sha256` を 7 ファイルが別々に export している。
+- **困ること**: 直しが 1 か所で済まない。CSV は引用符・改行・BOM の扱いがファイルごとに違い、同じ入力で結果が変わりうる (実害の有無は未確認)。
+- **次 / 順序**: ① 置き場を 1 つ決める (`packages/ops/src/` の下。素の node からも読める `.mjs`)。引数は Node 標準の `util.parseArgs`、CSV は `csv-parse/sync` を使い、自作を増やさない。② 新しい重複を止める検査を足す。既存の数を基準にした縮小専用で、`maintenance-debt` の検査に相乗りできるかを先に見る。③ 既存は、別の用で触ったファイルから置き換える。CSV は入力の実物で前後の結果を比べてから替える。
+- **一緒に片付ける小さいもの**: `apps/web` と `apps/remotion` の `better-sqlite3` の依存は、ソースに import が無い (`apps/web/next.config.ts` の外部化の設定だけが名前を持つ)。消す前に、`packages/gis` と `.claude/scripts/lib/local-resources.mjs` (root に入った実体を読む) が動くこと、Workers のビルドが通ることを確かめる。
+- **禁止**: 一括の置き換えをしない。依存を入れない CI の job で動くスクリプトに `csv-parse` などの外部の依存を足さない。
+- **完了条件**: 共通の置き場と縮小専用の検査が PR CI で動き、新しい重複を足すと落ちる。`better-sqlite3` の 2 か所は、消したか、残す理由が書かれている。残りの置き換えはこのカードで追わず、検査の基準の縮小に任せる。
+- 判断の経緯: `data/reviews/analyses/2026-12-25-repo-maintainability.md`
+- **起票元** リポジトリの整理の調査
 
 ### [AGRI-CENSUS-2025-01] 農業経営体数を 2025 年農林業センサスの値へ差し替える (県のランキングと市区町村ページ)
 タグ: [コンテンツ品質] [種類:改善] [実行:機械] [起票:2026-12-24] [領域:サイト]

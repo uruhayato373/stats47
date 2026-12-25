@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "siteUrl": "sc-domain:stats47.jp",
+  "asOf": "2026-12-25",
+  "generatedAt": "2026-12-25T00:37:26.152Z",
+  "limitations": [
+    "GSC reports average position, not a universal SERP rank.",
+    "Anonymous and omitted query rows are unknown, never rank zero."
+  ],
+  "current": {
+    "period": {
+      "periodStart": "2026-12-16",
+      "periodEnd": "2026-12-22",
+      "windowDays": 7
+    },
+    "dataState": "final",
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 7,
+      "expectedCount": 7
+    },
+    "excludedNonCanonicalRows": 1404,
+    "rows": [
+      {
+        "keyword": "うつ病が多い都道府県",
+        "targetPath": "/ranking/treatment-rate-mood-disorder-outpatient",
+        "rank": 3.344,
+        "impressions": 125,
+        "clicks": 5
+      },
+      {
+        "keyword": "住みやすい県ランキング",
+        "targetPath": "/blog/livable-prefecture-composite-ranking",
+        "rank": 6.570093457943925,
+        "impressions": 214,
+        "clicks": 2
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/ranking/local-allocation-tax-prefecture",
+        "rank": 7.734177215189874,
+        "impressions": 158,
+        "clicks": 2
+      },
+      {
+        "keyword": "うつ病が多い都道府県",
+        "targetPath": "/blog/treatment-rate-mood-disorder-outpatient-prefecture-gap",
+        "rank": 20,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "うつ病が多い都道府県",
+        "targetPath": "/ranking/treatment-rate-mood-disorder-inpatient",
+        "rank": 17,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "中2男子 平均身長",
+        "targetPath": "/blog/middle-school-height-east-west-puzzle",
+        "rank": 25,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "全国の公衆電話の数",
+        "targetPath": "/ranking/public-phone-count",
+        "rank": 9.5,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/blog/local-tax-revenue-gap",
+        "rank": 7,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/municipalities/ranking/local-allocation-tax-municipal/01000",
+        "rank": 5,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/municipalities/ranking/local-consumption-tax-grant-municipal",
+        "rank": 8,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/ranking/local-allocation-tax-ratio-pref-finance",
+        "rank": 15,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/ranking/local-tax-revenue-municipal",
+        "rank": 3.5,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "keyword": "漁港が多い県",
+        "targetPath": "/ranking/fishing-port-count-by-type",
+        "rank": 9,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "阿波市 人口",
+        "targetPath": "/areas/36000/cities/36206",
+        "rank": 24,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校2年生 平均身長",
+        "targetPath": "/ranking/avg-height-high-school-2nd-male",
+        "rank": 10.416666666666666,
+        "impressions": 12,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校教師 年収",
+        "targetPath": "/blog/high-school-teacher-salary-prefecture-gap",
+        "rank": 28,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校教師 年収",
+        "targetPath": "/ranking/high-school-teacher-annual-income",
+        "rank": 28.333333333333332,
+        "impressions": 3,
+        "clicks": 0
+      }
+    ]
+  },
+  "previous": {
+    "period": {
+      "periodStart": "2026-12-09",
+      "periodEnd": "2026-12-15",
+      "windowDays": 7
+    },
+    "dataState": "final",
+    "coverage": {
+      "status": "complete",
+      "missingDates": [],
+      "presentCount": 7,
+      "expectedCount": 7
+    },
+    "excludedNonCanonicalRows": 1101,
+    "rows": [
+      {
+        "keyword": "住みやすい県ランキング",
+        "targetPath": "/blog/livable-prefecture-composite-ranking",
+        "rank": 7.516129032258065,
+        "impressions": 217,
+        "clicks": 1
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/ranking/local-allocation-tax-prefecture",
+        "rank": 9.588414634146341,
+        "impressions": 1312,
+        "clicks": 1
+      },
+      {
+        "keyword": "中2男子 平均身長",
+        "targetPath": "/blog/middle-school-height-east-west-puzzle",
+        "rank": 6,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "全国の公衆電話の数",
+        "targetPath": "/blog/public-phone-count",
+        "rank": 10,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "全国の公衆電話の数",
+        "targetPath": "/ranking/public-phone-count",
+        "rank": 1,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/blog/allocation-tax-area",
+        "rank": 46,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/blog/local-allocation-tax-prefecture-vs-total-area-excluding",
+        "rank": 76,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/blog/local-tax-revenue-gap",
+        "rank": 7.375,
+        "impressions": 48,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/municipalities/ranking/local-allocation-tax-municipal",
+        "rank": 30,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/municipalities/ranking/local-allocation-tax-municipal/01000",
+        "rank": 6,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/municipalities/ranking/local-allocation-tax-municipal/13000",
+        "rank": 79,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/municipalities/ranking/local-allocation-tax-municipal/34000",
+        "rank": 90,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/municipalities/ranking/local-special-grant-municipal",
+        "rank": 33.333333333333336,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/ranking/local-allocation-tax-ratio-pref-finance",
+        "rank": 66,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/ranking/local-special-grant-prefecture",
+        "rank": 37.5,
+        "impressions": 2,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/ranking/local-tax-prefecture",
+        "rank": 86,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/ranking/ordinary-tax-local",
+        "rank": 93,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "地方交付税交付金 ランキング",
+        "targetPath": "/survey/local-tax",
+        "rank": 92,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "外国人",
+        "targetPath": "/blog/foreign-residents-diversity-map",
+        "rank": 3.066666666666667,
+        "impressions": 30,
+        "clicks": 0
+      },
+      {
+        "keyword": "村より大きいのは",
+        "targetPath": "/blog/towns-villages-larger-than-cities",
+        "rank": 9.5,
+        "impressions": 4,
+        "clicks": 0
+      },
+      {
+        "keyword": "道の駅多い県",
+        "targetPath": "/blog/roadside-station-count-prefecture-gap",
+        "rank": 8.666666666666668,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "keyword": "阿波市 人口",
+        "targetPath": "/areas/36000/cities/36206",
+        "rank": 10,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校2年生 平均身長",
+        "targetPath": "/blog/avg-height-high-school-2nd-male",
+        "rank": 9,
+        "impressions": 5,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校2年生 平均身長",
+        "targetPath": "/ranking/avg-height-high-school-2nd-male",
+        "rank": 10.571428571428571,
+        "impressions": 7,
+        "clicks": 0
+      },
+      {
+        "keyword": "高校教師 年収",
+        "targetPath": "/blog/high-school-teacher-salary-prefecture-gap",
+        "rank": 26.5,
+        "impressions": 4,
+        "clicks": 0
+      },
+      {
+        "keyword": "鳥取市 人口",
+        "targetPath": "/areas/31000/cities/31201",
+        "rank": 25,
+        "impressions": 1,
+        "clicks": 0
+      }
+    ]
+  }
+}

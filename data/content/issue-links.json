@@ -152,11 +152,6 @@
       "role": "answers"
     },
     {
-      "issue": "issue:D03",
-      "page": "ranking:gender-wage-gap",
-      "role": "evidence"
-    },
-    {
       "issue": "issue:D06",
       "page": "ranking:gini-coefficient-disposable-income",
       "role": "evidence"
@@ -1554,6 +1549,11 @@
     {
       "issue": "issue:J13-2",
       "page": "blog:kerosene-consumption-quantity-prefecture-gap",
+      "role": "answers"
+    },
+    {
+      "issue": "issue:D03",
+      "page": "blog:employment-location-quotient-manufacturing-vs-gender-wage",
       "role": "answers"
     }
   ]
