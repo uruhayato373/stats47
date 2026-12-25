@@ -5,7 +5,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { SidebarProvider } from "@stats47/components";
 
-import { MediaWorkspace, type WorkspaceData } from "@/components/content/media-workspace";
+import { MediaWorkspace } from "@/components/content/media-workspace";
+import type { WorkspaceData } from "@/components/content/media-workspace-shared";
 
 vi.mock("next/navigation", () => ({ useSearchParams: () => new URLSearchParams() }));
 

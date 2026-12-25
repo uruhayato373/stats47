@@ -87,7 +87,7 @@ describe("過去の判断と原票の逆引き", () => {
   });
 
   it("記録の行を、印を外した 1 行で読む", () => {
-    expect(plainText("**維持**。[提案](docs/a.md)の`key`")).toBe("維持。提案のkey");
+    expect(plainText("**維持**。[提案](https://example.com)の`key`")).toBe("維持。提案のkey");
     expect(plainText("あいうえお", 3)).toBe("あいう…");
   });
 
