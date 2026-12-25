@@ -80,8 +80,8 @@ npx tsc --noEmit --skipLibCheck
 # ローカルでLintを実行
 npm run lint
 
-# 自動修正可能なエラーを修正
-npm run lint:fix
+# 自動修正可能なエラーを修正 (直したいワークスペースで)
+npm run lint --workspace apps/web -- --fix
 ```
 
 **よくある原因**:
