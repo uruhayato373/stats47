@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vacuum-cleaner-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "電気掃除機消費支出額",
+  "source": "r2:app/ranking/vacuum-cleaner-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug vacuum-cleaner-consumption-quantity-change-direction-prefecture-gap --keys vacuum-cleaner-consumption-expenditure --year 2025"
+}

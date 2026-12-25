@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "barber-shop-count",
+  "yKey": "beauty-salon-count",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/barber-shop-count/values.json × r2:app/ranking/beauty-salon-count/values.json",
+  "label": "理容所数と美容所数",
+  "pearsonR": 0.9509173715481545,
+  "axes": {
+    "x": {
+      "metricKey": "barber-shop-count",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "beauty-salon-count",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "cleaning-worker-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "security-guard-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "清掃・廃棄物処理従事者の平均年収と警備員の平均年収",
+  "unit": "万円",
+  "year": "2023"
+}

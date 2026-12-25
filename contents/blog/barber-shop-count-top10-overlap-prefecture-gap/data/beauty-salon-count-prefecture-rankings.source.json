@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "beauty-salon-count",
+  "year": "2020",
+  "unit": "施設",
+  "label": "美容所数",
+  "source": "r2:app/ranking/beauty-salon-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug barber-shop-count-top10-overlap-prefecture-gap --keys beauty-salon-count --year 2020"
+}

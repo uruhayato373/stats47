@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "kindergarten-teachers",
+  "year": "2024",
+  "unit": "人",
+  "label": "幼稚園教員数",
+  "source": "r2:app/ranking/kindergarten-teachers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kindergarten-students-per-teacher-four-groups-basics --keys kindergarten-teachers --year 2024"
+}
