@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-19",
+  "observedAt": "2026-12-26",
   "status": "fail",
   "themeCount": 56,
   "runtime": {
@@ -15,28 +15,12 @@
     "household-food-spending/1440:invalid-heading",
     "household-food-spending/1440:network:503",
     "household-food-spending/1440:prefecture-selector",
-    "household-food-spending/390:horizontal-overflow",
+    "household-food-spending/390:TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('h1').first() to be visible\n",
     "household-food-spending/390:http:503",
     "household-food-spending/390:incomplete-html",
+    "household-food-spending/390:invalid-heading",
     "household-food-spending/390:network:503",
     "household-food-spending/390:prefecture-selector",
-    "household-food-spending/390:section:household-food-spending-appliances:0",
-    "household-food-spending/390:section:household-food-spending-beyond-food:0",
-    "household-food-spending/390:section:household-food-spending-budget-shares:0",
-    "household-food-spending/390:section:household-food-spending-clothing:0",
-    "household-food-spending/390:section:household-food-spending-dining-out:0",
-    "household-food-spending/390:section:household-food-spending-drinks:0",
-    "household-food-spending/390:section:household-food-spending-education-leisure:0",
-    "household-food-spending/390:section:household-food-spending-grains:0",
-    "household-food-spending/390:section:household-food-spending-health-spending:0",
-    "household-food-spending/390:section:household-food-spending-meat-dairy:0",
-    "household-food-spending/390:section:household-food-spending-other-purchases:0",
-    "household-food-spending/390:section:household-food-spending-pantry:0",
-    "household-food-spending/390:section:household-food-spending-seafood:0",
-    "household-food-spending/390:section:household-food-spending-totals:0",
-    "household-food-spending/390:section:household-food-spending-transport-spending:0",
-    "household-food-spending/390:section:household-food-spending-vegetables-fruit:0",
-    "quality-process:1",
     "runtime-process:1"
   ],
   "checkpoints": [
@@ -6383,42 +6367,40 @@
       "themeKey": "manufacturing",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "provisional",
+      "reasons": [],
       "values": {
         "gsc.clicks": {
-          "value": 48,
+          "value": 46,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 2660,
+          "value": 2668,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 8.15,
+          "value": 8.74,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         }
       },
@@ -6439,42 +6421,40 @@
       "themeKey": "population-dynamics",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "provisional",
+      "reasons": [],
       "values": {
         "gsc.clicks": {
-          "value": 29,
+          "value": 13,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 2076,
+          "value": 1307,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 14.97,
+          "value": 18.46,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         }
       },
@@ -6495,42 +6475,40 @@
       "themeKey": "aging-society",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "provisional",
+      "reasons": [],
       "values": {
         "gsc.clicks": {
-          "value": 34,
+          "value": 28,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 2246,
+          "value": 1808,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 7.75,
+          "value": 8.13,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         }
       },
@@ -6551,98 +6529,94 @@
       "themeKey": "agriculture-production",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
-      "values": {
-        "gsc.clicks": {
-          "value": 20,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        },
-        "gsc.impressions": {
-          "value": 1247,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        },
-        "gsc.avgPosition": {
-          "value": 9.64,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        }
-      },
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-COPY-20261112-consumer-prices",
-      "themeKey": "consumer-prices",
-      "checkpoint": "d7",
-      "due": "2026-11-19",
-      "status": "quality-only",
+      "status": "provisional",
       "reasons": [],
-      "values": {},
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-COPY-20261112-consumer-prices",
-      "themeKey": "consumer-prices",
-      "checkpoint": "d28",
-      "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
       "values": {
         "gsc.clicks": {
           "value": 17,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 1516,
+          "value": 1231,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 9.39,
+          "value": 10.19,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-consumer-prices",
+      "themeKey": "consumer-prices",
+      "checkpoint": "d7",
+      "due": "2026-11-19",
+      "status": "quality-only",
+      "reasons": [],
+      "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-consumer-prices",
+      "themeKey": "consumer-prices",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "provisional",
+      "reasons": [],
+      "values": {
+        "gsc.clicks": {
+          "value": 8,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1457,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 10.4,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
           ]
         }
       },
@@ -6663,42 +6637,40 @@
       "themeKey": "foreign-residents",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "provisional",
+      "reasons": [],
       "values": {
         "gsc.clicks": {
           "value": 1,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 778,
+          "value": 505,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 13.34,
+          "value": 14.71,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         }
       },
@@ -6719,42 +6691,40 @@
       "themeKey": "local-economy",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "provisional",
+      "reasons": [],
       "values": {
         "gsc.clicks": {
           "value": 14,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 1424,
+          "value": 1386,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 8.85,
+          "value": 9.38,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         }
       },
@@ -6775,42 +6745,40 @@
       "themeKey": "climate",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "provisional",
+      "reasons": [],
       "values": {
         "gsc.clicks": {
-          "value": 20,
+          "value": 18,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 1708,
+          "value": 1681,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 13.1,
+          "value": 14.09,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         }
       },
@@ -6831,210 +6799,202 @@
       "themeKey": "natural-environment",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "provisional",
+      "reasons": [],
+      "values": {
+        "gsc.clicks": {
+          "value": 15,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 1181,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 7.35,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-tourism",
+      "themeKey": "tourism",
+      "checkpoint": "d7",
+      "due": "2026-11-19",
+      "status": "quality-only",
+      "reasons": [],
+      "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-tourism",
+      "themeKey": "tourism",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "provisional",
+      "reasons": [],
+      "values": {
+        "gsc.clicks": {
+          "value": 14,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 736,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 11.17,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-local-finance",
+      "themeKey": "local-finance",
+      "checkpoint": "d7",
+      "due": "2026-11-19",
+      "status": "quality-only",
+      "reasons": [],
+      "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-local-finance",
+      "themeKey": "local-finance",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "provisional",
+      "reasons": [],
+      "values": {
+        "gsc.clicks": {
+          "value": 6,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        },
+        "gsc.impressions": {
+          "value": 847,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        },
+        "gsc.avgPosition": {
+          "value": 10.95,
+          "status": "measured",
+          "scope": "search-console",
+          "windowDays": 28,
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
+          "weeks": [
+            "2026-W50"
+          ]
+        }
+      },
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-labor-wages",
+      "themeKey": "labor-wages",
+      "checkpoint": "d7",
+      "due": "2026-11-19",
+      "status": "quality-only",
+      "reasons": [],
+      "values": {},
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-COPY-20261112-labor-wages",
+      "themeKey": "labor-wages",
+      "checkpoint": "d28",
+      "due": "2026-12-10",
+      "status": "provisional",
+      "reasons": [],
       "values": {
         "gsc.clicks": {
           "value": 17,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 1203,
+          "value": 2466,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 7.15,
+          "value": 20.8,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
-          ]
-        }
-      },
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-COPY-20261112-tourism",
-      "themeKey": "tourism",
-      "checkpoint": "d7",
-      "due": "2026-11-19",
-      "status": "quality-only",
-      "reasons": [],
-      "values": {},
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-COPY-20261112-tourism",
-      "themeKey": "tourism",
-      "checkpoint": "d28",
-      "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
-      "values": {
-        "gsc.clicks": {
-          "value": 31,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        },
-        "gsc.impressions": {
-          "value": 1193,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        },
-        "gsc.avgPosition": {
-          "value": 9.48,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        }
-      },
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-COPY-20261112-local-finance",
-      "themeKey": "local-finance",
-      "checkpoint": "d7",
-      "due": "2026-11-19",
-      "status": "quality-only",
-      "reasons": [],
-      "values": {},
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-COPY-20261112-local-finance",
-      "themeKey": "local-finance",
-      "checkpoint": "d28",
-      "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
-      "values": {
-        "gsc.clicks": {
-          "value": 12,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        },
-        "gsc.impressions": {
-          "value": 776,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        },
-        "gsc.avgPosition": {
-          "value": 9.78,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        }
-      },
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-COPY-20261112-labor-wages",
-      "themeKey": "labor-wages",
-      "checkpoint": "d7",
-      "due": "2026-11-19",
-      "status": "quality-only",
-      "reasons": [],
-      "values": {},
-      "verdict": "pending"
-    },
-    {
-      "experimentId": "THEME-COPY-20261112-labor-wages",
-      "themeKey": "labor-wages",
-      "checkpoint": "d28",
-      "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
-      "values": {
-        "gsc.clicks": {
-          "value": 20,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        },
-        "gsc.impressions": {
-          "value": 1898,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
-          ]
-        },
-        "gsc.avgPosition": {
-          "value": 18.71,
-          "status": "measured",
-          "scope": "search-console",
-          "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
-          "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         }
       },
@@ -7055,50 +7015,58 @@
       "themeKey": "landslide-exposure",
       "checkpoint": "d28",
       "due": "2026-12-10",
-      "status": "insufficient-data",
-      "reasons": [
-        "window-includes-pre-publication"
-      ],
+      "status": "provisional",
+      "reasons": [],
       "values": {
         "gsc.clicks": {
-          "value": 16,
+          "value": 17,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.impressions": {
-          "value": 914,
+          "value": 947,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         },
         "gsc.avgPosition": {
-          "value": 10.68,
+          "value": 11.08,
           "status": "measured",
           "scope": "search-console",
           "windowDays": 28,
-          "periodStart": "2026-11-06",
-          "periodEnd": "2026-12-03",
+          "periodStart": "2026-11-13",
+          "periodEnd": "2026-12-10",
           "weeks": [
-            "2026-W49"
+            "2026-W50"
           ]
         }
       },
+      "verdict": "pending"
+    },
+    {
+      "experimentId": "THEME-STRUCTURE-20261217-fishery-marine",
+      "themeKey": "fishery-marine",
+      "checkpoint": "d7",
+      "due": "2026-12-24",
+      "status": "quality-only",
+      "reasons": [],
+      "values": {},
       "verdict": "pending"
     }
   ],
-  "alertBody": "# テーマ継続確認\n- household-food-spending/1440:TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('h1').first() to be visible\n\n- household-food-spending/1440:http:503\n- household-food-spending/1440:incomplete-html\n- household-food-spending/1440:invalid-heading\n- household-food-spending/1440:network:503\n- household-food-spending/1440:prefecture-selector\n- household-food-spending/390:horizontal-overflow\n- household-food-spending/390:http:503\n- household-food-spending/390:incomplete-html\n- household-food-spending/390:network:503\n- household-food-spending/390:prefecture-selector\n- household-food-spending/390:section:household-food-spending-appliances:0\n- household-food-spending/390:section:household-food-spending-beyond-food:0\n- household-food-spending/390:section:household-food-spending-budget-shares:0\n- household-food-spending/390:section:household-food-spending-clothing:0\n- household-food-spending/390:section:household-food-spending-dining-out:0\n- household-food-spending/390:section:household-food-spending-drinks:0\n- household-food-spending/390:section:household-food-spending-education-leisure:0\n- household-food-spending/390:section:household-food-spending-grains:0\n- household-food-spending/390:section:household-food-spending-health-spending:0\n- household-food-spending/390:section:household-food-spending-meat-dairy:0\n- household-food-spending/390:section:household-food-spending-other-purchases:0\n- household-food-spending/390:section:household-food-spending-pantry:0\n- household-food-spending/390:section:household-food-spending-seafood:0\n- household-food-spending/390:section:household-food-spending-totals:0\n- household-food-spending/390:section:household-food-spending-transport-spending:0\n- household-food-spending/390:section:household-food-spending-vegetables-fruit:0\n- quality-process:1\n- runtime-process:1\n\n結果: `data/themes/ci-followup.json`。HTML・応答・cf-ray・スクリーンショットは実行runのtheme-followup-evidence artifactを参照。\n再現: `node --import tsx .claude/scripts/themes/audit-theme-runtime.ts` と `npm run theme:portfolio:audit`。\n",
-  "reviewInputSha256": "90cc21c2f649e5f1178cbd12ee26f090eee58eafb26b9c796ff53f65d9d63e52",
+  "alertBody": "# テーマ継続確認\n- household-food-spending/1440:TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('h1').first() to be visible\n\n- household-food-spending/1440:http:503\n- household-food-spending/1440:incomplete-html\n- household-food-spending/1440:invalid-heading\n- household-food-spending/1440:network:503\n- household-food-spending/1440:prefecture-selector\n- household-food-spending/390:TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator('h1').first() to be visible\n\n- household-food-spending/390:http:503\n- household-food-spending/390:incomplete-html\n- household-food-spending/390:invalid-heading\n- household-food-spending/390:network:503\n- household-food-spending/390:prefecture-selector\n- runtime-process:1\n\n結果: `data/themes/ci-followup.json`。HTML・応答・cf-ray・スクリーンショットは実行runのtheme-followup-evidence artifactを参照。\n再現: `node --import tsx .claude/scripts/themes/audit-theme-runtime.ts` と `npm run theme:portfolio:audit`。\n",
+  "reviewInputSha256": "5836533d4cfd866a9e4e1e52a115b6a61d6df48173500ee27b1051c4677c5bd6",
   "reviewRequired": true,
-  "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/50380268595"
+  "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/51847982371"
 }
