@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-treasury-disbursement-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "国庫支出金割合",
+  "source": "r2:app/ranking/national-treasury-disbursement-ratio-pref-finance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-treasury-disbursement-prefecture-rank-shift-basics --keys national-treasury-disbursement-ratio-pref-finance --year 2022"
+}
