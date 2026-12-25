@@ -511,6 +511,8 @@
   /* 並べ替えの見出しと、県の詳細を開く順位はボタンなので、文字だけ残す */
   main :is(th, td) button {
     display: inline !important;
+    min-height: 0 !important;
+    padding-block: 0 !important;
   }
 
   main :is(th, td) button svg {
