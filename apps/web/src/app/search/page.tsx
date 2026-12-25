@@ -20,8 +20,10 @@ import type { Metadata } from "next";
 function buildResultsSummary(
   query: string | undefined,
   resultsCount: number,
+  hasAreas: boolean,
 ): string {
   if (!query) return "キーワードを入力して 1,800 以上のランキング・記事を横断検索できます。";
+  if (resultsCount === 0 && hasAreas) return `「${query}」の地域のページがあります。`;
   if (resultsCount === 0) return `「${query}」に一致する結果は見つかりませんでした。`;
   return `「${query}」の検索結果 ${resultsCount} 件`;
 }
@@ -69,7 +71,9 @@ export default async function SearchPage({ searchParams }: PageProps) {
     month: isBlog && year ? month : undefined,
   };
 
-  const results = q ? searchDocumentsServer(q, { ...filters, type: parsedType }).results : [];
+  const response = q ? searchDocumentsServer(q, { ...filters, type: parsedType }) : undefined;
+  const results = response?.results ?? [];
+  const areas = response?.areas ?? [];
 
   const filterMeta = getSearchIndexMeta();
 
@@ -77,11 +81,14 @@ export default async function SearchPage({ searchParams }: PageProps) {
     <PageShell>
       <PageHeader
         title={q ? `「${q}」の検索結果` : "サイト内検索"}
-        description={buildResultsSummary(q, results.length)}
+        description={buildResultsSummary(q, results.length, areas.length > 0)}
       />
 
       <SearchPageClient
         results={results}
+        areas={areas}
+        ignoredYear={response?.ignoredYear}
+        nearby={response?.nearby}
         query={q ?? ""}
         filters={filters}
         filterMeta={filterMeta}

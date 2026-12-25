@@ -21,10 +21,17 @@ MiniSearch + `Intl.Segmenter` によるサーバー側の全文検索。
 | `municipality-ranking` | 市区町村ランキング |
 | `blog` | ブログ記事 |
 
+検索語は `lib/search-intent.ts` が「統計の語・地名・地域の単位・年」に分ける。ランキングは全地域の値を持つので、地名は題に無くても満たすとみなす。
+言い換え (`SPELLINGS`・`STATISTICAL_NAMES`) を足すときは、`lib/__tests__/search-fixed-queries.test.ts` に検索語を足して上位 3 件を固定する。
+年は絞り込みに使わない (年は各ランキングのページで選ぶ)。
+
 ## 主要ファイル
 
 | ファイル | 役割 |
 |---|---|
+| `lib/search-intent.ts` | 検索語の分解と言い換え |
+| `lib/search-core.ts` | 重み・足切り・並べ順・0 件のときの近い結果 |
+| `lib/search-areas.ts` | 地名から県・市区町村のページを引く (サーバーだけ) |
 | `lib/search-server.ts` | MiniSearch のロードと `searchDocumentsServer()` 関数 |
 | `lib/search-url.ts` | 絞り込みの型と、検索語・絞り込みから URL を作る関数 |
 | `lib/tokenize.ts` | `Intl.Segmenter` による日本語分かち書き |

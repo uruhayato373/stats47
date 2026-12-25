@@ -3,9 +3,12 @@
 import { Fragment } from "react";
 
 import { Badge } from "@stats47/components/atoms/ui/badge";
+import { Button } from "@stats47/components/atoms/ui/button";
+import { hrefFor } from "@stats47/data-configs/content/href";
 import { normalizeUnitsInText } from "@stats47/data-configs/unit";
 import { BarChart3, FileText } from "lucide-react";
 
+import Link from "@/components/atoms/SiteLink";
 import { SurfaceLinkCard } from "@/components/surface";
 
 import { AdRow, composeAdRows, InFeedAdSlot } from "@/features/ads";
@@ -13,7 +16,7 @@ import { AdRow, composeAdRows, InFeedAdSlot } from "@/features/ads";
 import { trackSearchResultClick } from "@/lib/analytics/events";
 import { SEARCH_INFEED, SEARCH_ROW_1, SEARCH_ROW_2, SEARCH_ROW_3 } from "@/lib/google-adsense";
 
-
+import type { SearchArea } from "../lib/search-intent";
 import type { ContentType, SearchResult } from "../types";
 
 /**
@@ -36,7 +39,14 @@ const isSearchInfeedPosition = (position: number) =>
 
 interface SearchResultsProps {
     results: SearchResult[];
+    /** 検索語の地名から直接開ける地域 */
+    areas?: SearchArea[];
+    /** 検索の条件に使わなかった年 */
+    ignoredYear?: string;
+    /** 絞り込みで 0 件のとき、絞り込みを外すと見つかる結果 */
+    nearby?: SearchResult[];
     query: string;
+    onClearFilters?: () => void;
 }
 
 const typeIcons: Record<ContentType, React.ReactNode> = {
@@ -51,13 +61,20 @@ const typeBadgeVariants: Record<ContentType, "default" | "secondary" | "outline"
     "municipality-ranking": "outline",
 };
 
+const BROWSE_LINKS = [
+    { href: "/ranking", label: "都道府県ランキング" },
+    { href: "/municipalities", label: "市区町村の統計" },
+    { href: "/areas", label: "都道府県から探す" },
+    { href: "/themes", label: "テーマから探す" },
+] as const;
+
 const typeLabels: Record<ContentType, string> = {
     blog: "ブログ",
     ranking: "ランキング",
     "municipality-ranking": "市区町村ランキング",
 };
 
-export function SearchResults({ results, query }: SearchResultsProps) {
+export function SearchResults({ results, areas = [], ignoredYear, nearby = [], query, onClearFilters }: SearchResultsProps) {
     if (!query) {
         return (
             <div className="text-center py-12 text-muted-foreground">
@@ -68,14 +85,10 @@ export function SearchResults({ results, query }: SearchResultsProps) {
 
     if (results.length === 0) {
         return (
-            <div className="text-center py-12">
-                <p className="text-lg font-medium mb-2">
-                    「{query}」に一致する結果が見つかりませんでした
-                </p>
-                <p className="text-muted-foreground">
-                    別のキーワードで検索してみてください
-                </p>
-            </div>
+            <>
+                <AreaLinks areas={areas} />
+                {areas.length === 0 && <EmptyResults query={query} nearby={nearby} onClearFilters={onClearFilters} />}
+            </>
         );
     }
 
@@ -85,6 +98,12 @@ export function SearchResults({ results, query }: SearchResultsProps) {
             {/* 件数は見出しの説明が持つ (ここで 2 度目を出さない)。空白で区切った 2 語以上の検索で一部の語だけに一致した結果があるときだけ、
                 全部の語を含む結果と分けて数を出す (SITE-SEARCH-PRECISION-01・2026-12-21) */}
             <MatchBreakdown results={results} query={query} />
+            {ignoredYear && (
+                <p className="text-sm text-muted-foreground">
+                    {ignoredYear}では絞り込んでいません。ほかの年の値は、各ランキングのページで年を選ぶと見られます
+                </p>
+            )}
+            <AreaLinks areas={areas} />
 
             {results.map((result, index) => {
                 const rowIndex = SEARCH_AD_ROW_AFTER.indexOf(index + 1 as (typeof SEARCH_AD_ROW_AFTER)[number]);
@@ -114,6 +133,67 @@ export function SearchResults({ results, query }: SearchResultsProps) {
                 );
             })}
         </>
+    );
+}
+
+/** 検索語の地名のページ。同じ名前の自治体は県名を添えて並べる */
+function AreaLinks({ areas }: { areas: SearchArea[] }) {
+    if (areas.length === 0) return null;
+    return (
+        <nav aria-label="地域のページ" className="flex flex-wrap items-baseline gap-x-4 gap-y-2 text-sm">
+            <span className="text-muted-foreground">地域のページ</span>
+            {areas.map((area) => (
+                <Link
+                    key={area.code}
+                    href={
+                        area.level === "prefecture"
+                            ? hrefFor("area", { areaCode: area.code })
+                            : hrefFor("city", { areaCode: area.prefectureCode, cityCode: area.code })
+                    }
+                    className="font-medium text-primary hover:underline"
+                >
+                    {area.level === "prefecture" ? area.name : `${area.name}（${area.prefectureName}）`}
+                </Link>
+            ))}
+        </nav>
+    );
+}
+
+/** 0 件のときの次の一手。絞り込みが原因なら外す、語が原因なら一覧から探す */
+function EmptyResults({ query, nearby, onClearFilters }: { query: string; nearby: SearchResult[]; onClearFilters?: () => void }) {
+    if (nearby.length > 0) {
+        return (
+            <>
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                    <p className="text-sm">今の絞り込みでは「{query}」に一致する結果がありません。絞り込みを外すと次の結果があります</p>
+                    <Button variant="outline" size="sm" onClick={onClearFilters}>
+                        絞り込みを外す
+                    </Button>
+                </div>
+                {nearby.map((result) =>
+                    result.type !== "blog" ? (
+                        <RankingResultCard key={result.id} result={result} query={query} />
+                    ) : (
+                        <BlogResultCard key={result.id} result={result} query={query} />
+                    )
+                )}
+            </>
+        );
+    }
+    return (
+        <div className="py-12 text-center">
+            <p className="mb-2 text-lg font-medium">「{query}」に一致する結果が見つかりませんでした</p>
+            <p className="text-muted-foreground">短い語に分けるか、別の言い方で検索してください。一覧からも探せます</p>
+            <ul className="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-2 text-sm">
+                {BROWSE_LINKS.map(({ href, label }) => (
+                    <li key={href}>
+                        <Link href={href} className="text-primary hover:underline">
+                            {label}
+                        </Link>
+                    </li>
+                ))}
+            </ul>
+        </div>
     );
 }
 
@@ -150,6 +230,9 @@ function RankingResultCard({ result, query }: { result: SearchResult; query: str
                 </div>
                 <div className="pb-3 px-4 pt-3">
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground ml-6">
+                        {result.regionName && (
+                            <span className="font-medium text-foreground">{result.regionName}内の順位</span>
+                        )}
                         {result.latestYear && (
                             <span className="font-medium text-foreground">{result.latestYear}</span>
                         )}
