@@ -7232,6 +7232,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:foreign-residents-diversity-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:resident-foreigner-korea",
           "kind": "ranking"
         }
@@ -8002,6 +8006,10 @@
         },
         {
           "pageId": "blog:total-overnight-guests-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:travel-visitors-nights-spending-difference",
           "kind": "blog"
         },
         {

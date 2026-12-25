@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "linkage": {
-    "auditedAt": "2026-12-24",
-    "metrics": 5977,
-    "resolved": 5733,
+    "auditedAt": "2026-12-25",
+    "metrics": 5986,
+    "resolved": 5742,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -22,7 +22,7 @@
       "editorialStatus": "implemented",
       "itemCount": 21,
       "activeItemCount": 21,
-      "liveItemCount": 17,
+      "liveItemCount": 21,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -325,8 +325,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 31,
-      "activeItemCount": 30,
+      "itemCount": 33,
+      "activeItemCount": 32,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -1373,7 +1373,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 55
+      "liveItemCount": 57
     },
     {
       "surveyId": "cultural-property-designation-counts",
@@ -1414,11 +1414,11 @@
       "name": "無医地区等調査",
       "organization": "厚生労働省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "implemented",
       "itemCount": 1,
       "activeItemCount": 1,
-      "liveItemCount": null,
+      "liveItemCount": 1,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -2921,11 +2921,11 @@
       "name": "高等学校卒業（予定）者の就職（内定）状況に関する調査",
       "organization": "文部科学省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "implemented",
       "itemCount": 1,
       "activeItemCount": 1,
-      "liveItemCount": null,
+      "liveItemCount": 1,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -3470,11 +3470,11 @@
       "name": "日本語指導が必要な児童生徒の受入状況等に関する調査",
       "organization": "文部科学省",
       "lifecycleStatus": "observe",
-      "linkageStatus": "r2-drift",
+      "linkageStatus": "ok",
       "editorialStatus": "implemented",
       "itemCount": 1,
       "activeItemCount": 1,
-      "liveItemCount": null,
+      "liveItemCount": 1,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -4727,7 +4727,7 @@
       "editorialStatus": "implemented",
       "itemCount": 11,
       "activeItemCount": 11,
-      "liveItemCount": 10,
+      "liveItemCount": 11,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5439,8 +5439,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 168,
-      "activeItemCount": 167,
+      "itemCount": 170,
+      "activeItemCount": 169,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5531,6 +5531,40 @@
             "2026-W48"
           ],
           "rankingOutboundClicks": 3
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "national-migration-survey",
+      "name": "社会保障・人口問題基本調査（人口移動調査）",
+      "organization": "国立社会保障・人口問題研究所",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 1,
+      "activeItemCount": 1,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
         }
       },
       "currentHypothesis": null,
@@ -6043,7 +6077,7 @@
       "editorialStatus": "implemented",
       "itemCount": 18,
       "activeItemCount": 18,
-      "liveItemCount": 16,
+      "liveItemCount": 18,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -6642,7 +6676,7 @@
       "editorialStatus": "implemented",
       "itemCount": 2,
       "activeItemCount": 2,
-      "liveItemCount": 1,
+      "liveItemCount": 2,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7343,7 +7377,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 12
+      "liveItemCount": 23
     },
     {
       "surveyId": "school-ict-environment-survey",
@@ -7360,6 +7394,40 @@
       "orphanStatus": false,
       "editorialContentExists": true,
       "readerQuestionCount": 3,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "school-lunch-survey",
+      "name": "学校給食実施状況等調査",
+      "organization": "文部科学省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 3,
+      "activeItemCount": 3,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
       "relatedArticleCount": null,
       "gscSnapshotRef": null,
       "ga4SnapshotRef": null,
@@ -7687,8 +7755,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 3,
-      "activeItemCount": 3,
+      "itemCount": 4,
+      "activeItemCount": 4,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -8053,7 +8121,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 11
+      "liveItemCount": 14
     },
     {
       "surveyId": "travel-tourism-consumption-survey",
@@ -8757,7 +8825,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 17
+      "liveItemCount": 19
     },
     {
       "surveyId": "welfare-admin-report",

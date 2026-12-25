@@ -364,6 +364,8 @@ Geo証拠階段の`stage-population` / `stage-overlap` / `stage-audit`、公共�
 > 多い部品に次の値を付けた: `area_cities` = 県・市区町村ページの「◯◯の市区町村」一覧 (`CitiesNavCard`)、`ranking_same_survey` = ランキングの右レール
 > 「同じ調査のランキング」(`SurveyCard`)、`scope_nav` = 地域単位の切り替え (`StatisticsScopeNav`)、`category_featured` = カテゴリの注目ランキングの
 > カルーセル (`HorizontalCardCarousel` の `navSurface`)。サイドバーのロゴは `sidebar`、県ページの Geo のカードは `geo_analysis_list` / `geo_evidence` にした。
+> (`ranking_same_survey` は 2026-12-25 に一覧ごと外し、以後は送らない。右レールの分野の入口は `ranking_category` で数える。
+> 分野の一覧の `rail_click` × `related-rankings` も同日で止まる)
 > 登録済み `nav_surface` の**値追加**で新しい custom dimension は無い。残る `unlabeled` は、カードの見出しの「すべて見る」(`card-action`)・
 > `/municipalities` のテーマのカード・ブログの体験記と運営者のカードなど、1 ページに 1〜6 本のもの。
 >

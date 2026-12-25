@@ -1821,6 +1821,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:foreign-residents",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:departures-abroad-foreign",
           "kind": "ranking"
         }
@@ -2252,6 +2256,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:aging-solo-living-crisis",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:household-structure-transformation",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:elderly-single-households",
           "kind": "municipality-ranking"
@@ -5052,6 +5064,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:junior-high-students-per-school-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:students-per-school-vs-per-class",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:junior-high-school-students-count",
           "kind": "municipality-ranking"
         },
@@ -6920,6 +6940,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:prefectural-debt-future-burden",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:population-aged-15-64-male",
           "kind": "municipality-ranking"

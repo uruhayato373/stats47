@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 
+import { to2DigitPrefCode } from "@stats47/area/area-code";
 import {
     CAPITAL_CITY_SCOPE,
     type RankingAreaScope,
@@ -12,6 +13,7 @@ import {
     metricNameQualifier,
     resolveRankingValueDisplay,
 } from "@stats47/ranking";
+import { normalizationOptionId } from "@stats47/types";
 
 import { ArticleShell, PanelGrid } from "@/components/layout";
 import { ShareButtons } from "@/components/molecules/ShareButtons";
@@ -31,6 +33,7 @@ import {
     RankingHeaderStats,
 } from "../RankingHeader";
 import { RankingYearSelector } from "../RankingPageHeader/RankingYearSelector";
+import { RecentRankings } from "../RecentRankings/RecentRankings";
 
 
 
@@ -103,6 +106,9 @@ export function RankingKeyPageClient({
     // NOTE: useBreakpoint removed for layout-gating usages — replaced with CSS-only
     // responsive classes to eliminate post-hydration CLS (desktop 0.264).
     // The hook file is kept because other non-layout consumers may still use it.
+
+    // 最後に詳細を開いた県。端末内の「最近見たランキング」に条件として残す
+    const [viewedAreaCode, setViewedAreaCode] = useState<string | null>(null);
 
     const presentedItem = useMemo(() => resolveRankingPresentation(activeRankingItem, normalizationType ?? null), [activeRankingItem, normalizationType]);
     const displayInfo = buildRankingDisplayInfo(presentedItem);
@@ -256,6 +262,7 @@ export function RankingKeyPageClient({
                         cardFooter={sampleCountNote}
                         isPending={isPending}
                         valueDisplay={valueDisplay}
+                        onAreaViewed={setViewedAreaCode}
                     />
                     <RankingHeaderStats
                         metricTitle={displayInfo.title}
@@ -286,6 +293,24 @@ export function RankingKeyPageClient({
                         areaScope={areaScope}
                         sections={sections}
                     />
+                    {currentAreaType === "prefecture" && (
+                        <RecentRankings
+                            current={{
+                                rankingKey,
+                                title: displayInfo.title,
+                                yearCode: currentYear,
+                                yearName: latestYearName ?? "",
+                                latestYearName: rankingItem.latestYear?.yearName ?? "",
+                                norm: normalizationType ?? null,
+                                normLabel: rankingItem.calculation?.normalizationOptions?.find(
+                                    (option) => normalizationOptionId(option) === normalizationType,
+                                )?.label ?? null,
+                                prefCode: viewedAreaCode ? to2DigitPrefCode(viewedAreaCode) : null,
+                                prefName: rankingValues.find((v) => v.areaCode === viewedAreaCode)?.areaName ?? null,
+                            }}
+                            isPending={isPending}
+                        />
+                    )}
                 </PanelGrid>
             </PanelGrid>
         </ArticleShell>

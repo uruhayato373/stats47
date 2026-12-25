@@ -30,7 +30,8 @@ test('prepare-proposal.py は出典の提案を、台帳へそのまま置ける
       join(dir, 'property-prices.json'),
       JSON.stringify({ definition: ledger.definition, notes: ledger.notes, sourceFiles: [{ file: '13.csv', sha256: '0'.repeat(64) }], areas: [area] })
     );
-    const run = spawnSync('python3', [resolve(HERE, '../property-prices/prepare-proposal.py')], {
+    // Windows の python3 は Store の案内だけの空コマンドなので python を使う
+    const run = spawnSync(process.platform === 'win32' ? 'python' : 'python3', [resolve(HERE, '../property-prices/prepare-proposal.py')], {
       env: { ...process.env, STATS47_PROPERTY_SOURCE_DIR: dir },
       encoding: 'utf8',
     });

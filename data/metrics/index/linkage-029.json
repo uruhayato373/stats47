@@ -2238,7 +2238,15 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:dental-hygienist-income-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:dentist-income-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:doctor-income-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -3875,6 +3883,17 @@
             "cdTab": "25-2019",
             "cdCat01": "2"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004056201",
+          "filters": {
+            "cdTab": "25-2024",
+            "cdCat01": "2"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -3884,8 +3903,22 @@
           "cdCat01": "2",
           "cdTab": "25-2019"
         },
-        "derived": false,
-        "configHash": "053d6a3525eca232"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004056201",
+                "cdCat01": "2",
+                "cdTab": "25-2024"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "48521f391d2ac148"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8214,10 +8247,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "blog:small-business-dominance-map",
-          "kind": "blog"
-        },
         {
           "pageId": "ranking:secondary-industry-establishment-ratio",
           "kind": "ranking"

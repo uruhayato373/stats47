@@ -2573,6 +2573,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:prefectural-debt-future-burden",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:self-financing-ratio-prefecture-gap",
           "kind": "blog"
         },
@@ -2894,6 +2898,10 @@
         {
           "pageId": "municipality-ranking:net-migration-aged-0-14",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:net-migration-aged-0-14",
@@ -3486,6 +3494,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:private-establishments-individual",
           "kind": "municipality-ranking"
         },
@@ -3601,6 +3613,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:same-size-cities-expenditure-mix",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:public-assistance-expense-municipal",
           "kind": "municipality-ranking"

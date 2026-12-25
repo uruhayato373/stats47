@@ -8732,10 +8732,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "blog:small-business-dominance-map",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:tertiary-industry-establishment-ratio",
           "kind": "ranking"
         }

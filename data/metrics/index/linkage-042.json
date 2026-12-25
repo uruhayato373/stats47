@@ -8749,6 +8749,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:renewable-energy-regional-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:solar-panel-housing-prefecture-gap",
           "kind": "blog"
         },
@@ -9179,6 +9183,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:same-size-cities-expenditure-mix",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:total-expenditure-municipal",
           "kind": "municipality-ranking"

@@ -190,15 +190,15 @@
     },
     {
       "slug": "aging-rate-akita-vs-okinawa",
-      "title": "高齢化が進む県ほど子どもがいない｜秋田は沖縄の約2.9倍、なぜ東京も「危うい」のか",
+      "title": "老年化指数は秋田が沖縄の約2.9倍｜東京は高齢者の割合も、働く世代当たりの子どもも最少",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "crude-death-rate",
-        "dependent-population-index",
+        "aging-index",
         "ratio-65-plus",
-        "young-population-index"
+        "young-population-index",
+        "young-population-ratio"
       ],
       "tagIds": [
         "tag:aging-population",
@@ -210,11 +210,13 @@
     },
     {
       "slug": "aging-solo-living-crisis",
-      "title": "高齢者の5人に1人がひとり暮らし",
+      "title": "高齢者の一人暮らしが多いのは高知？東京？｜「世帯に占める割合」と「高齢者に占める割合」で順位が変わる",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
+        "elderly-living-alone-rate",
+        "elderly-single-households",
         "nursing-welfare-facility-count-per-100k-65plus",
         "single-person-household-old-population-ratio"
       ],
@@ -465,6 +467,7 @@
       "updatedAt": null,
       "rankingKeys": [
         "alcohol-sales-per-adult-total",
+        "liver-disease-death-count",
         "liver-disease-death-rate"
       ],
       "tagIds": [],
@@ -538,19 +541,19 @@
     },
     {
       "slug": "annual-precipitation-rainy-season-gap",
-      "title": "降水量トップは静岡だが雨の日数トップは富山｜梅雨で分かれる47都道府県の雨タイプ (2024)",
+      "title": "雨の「量」と「日数」は1位の県が違う｜2024年は静岡3,753.5mm、富山182日",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-06-06",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "annual-precipitation",
-        "annual-precipitation-days"
+        "annual-precipitation-days",
+        "average-temperature"
       ],
       "tagIds": [
         "tag:landweather",
         "tag:annual-precipitation",
         "tag:precipitation",
-        "tag:t-fcb32e0e8d4d",
         "tag:climate"
       ],
       "r2Path": "blog/annual-precipitation-rainy-season-gap/article.md"
@@ -799,20 +802,18 @@
     },
     {
       "slug": "avg-height-high-school-2nd-male",
-      "title": "高校2年男子の身長、新潟・福井171cmが沖縄より3.4cm高い理由とは",
+      "title": "高校2年男子の身長、新潟・福井が171cm",
       "status": "published",
       "publishedAt": "2026-06-21",
-      "updatedAt": "2026-06-21",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "average-height-middle-school-second-grade-male",
         "avg-height-high-school-2nd-male"
       ],
       "tagIds": [
         "tag:height",
         "tag:t-17ece02134ec",
         "tag:t-735120cb7ebb",
-        "tag:t-3fad53d47b9c",
-        "tag:t-eaf79e41621e"
+        "tag:t-3fad53d47b9c"
       ],
       "r2Path": "blog/avg-height-high-school-2nd-male/article.md"
     },
@@ -965,8 +966,10 @@
       "publishedAt": "2026-03-09",
       "updatedAt": "2026-05-28",
       "rankingKeys": [
+        "barber-beauty-salon-count",
         "barber-beauty-salon-count-per-100k",
         "cleaning-shop-count-per-100k",
+        "public-bath-count",
         "public-bath-count-per-100k"
       ],
       "tagIds": [
@@ -1101,9 +1104,10 @@
       "title": "牛肉を食べる県は未婚が少ない?",
       "status": "published",
       "publishedAt": "2026-08-28",
-      "updatedAt": "2026-08-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "beef-consumption-quantity",
+        "pork-consumption-quantity",
         "unmarried-ratio-male-45-49"
       ],
       "tagIds": [
@@ -1199,7 +1203,7 @@
       "title": "東京は婚姻率1位なのに出生率は最下位",
       "status": "published",
       "publishedAt": "2026-03-04",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "births",
         "dependent-population-index",
@@ -1690,17 +1694,16 @@
     },
     {
       "slug": "care-worker-income-prefecture-gap",
-      "title": "介護職の年収は県で102万円違う｜広島411万vs大分309万、ケアマネで逆転する謎",
+      "title": "介護職員の年収は県でどれだけ違う？｜4年平均は愛知404万円、沖縄298万円",
       "status": "published",
       "publishedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "care-manager-annual-income",
         "care-worker-annual-income"
       ],
       "tagIds": [
         "tag:t-cd8cb9c94bb4",
-        "tag:t-582a899f5773",
         "tag:t-14fd9d310d3f",
         "tag:t-9d01c70f1116",
         "tag:t-3dfcbdc38d3e"
@@ -1912,6 +1915,7 @@
       "publishedAt": "2026-05-17",
       "updatedAt": "2026-10-08",
       "rankingKeys": [
+        "criminal-recognition-count",
         "household-survey-education-expenditure",
         "national-medical-expense-per-person",
         "penal-code-offenses-recognized-per-1000",
@@ -2325,13 +2329,16 @@
       "publishedAt": "2026-03-27",
       "updatedAt": "2026-12-17",
       "rankingKeys": [
+        "child-welfare-expenses-prefecture",
         "childcare-employment-rate",
         "infant-mortality-rate-per-1000-births",
         "nursery-utilization-rate",
         "per-capita-child-welfare-expenditure-under17-pref-municipal",
+        "physicians-in-medical-facilities",
         "physicians-in-medical-facilities-per-100k",
         "total-fertility-rate",
-        "urban-park-area-per-person"
+        "urban-park-area-per-person",
+        "urban-parks-area"
       ],
       "tagIds": [
         "tag:t-c5df6550e8af",
@@ -2400,10 +2407,10 @@
     },
     {
       "slug": "chinese-noodles-expenditure-ranking",
-      "title": "中華めん上位の東北、即席麺では中位以下?",
+      "title": "中華めんの支出が多い市は即席麺が少なめ｜2025年の1位は秋田市の6,940円",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "chinese-noodles-consumption-expenditure",
         "cup-noodles-consumption-expenditure",
@@ -2585,6 +2592,7 @@
       "publishedAt": "2026-03-09",
       "updatedAt": "2026-05-28",
       "rankingKeys": [
+        "annual-sales-amount",
         "annual-sales-amount-per-employee",
         "annual-sales-amount-per-establishment",
         "food-retail-store-count-per-1000"
@@ -2775,7 +2783,8 @@
       "updatedAt": null,
       "rankingKeys": [
         "consumption-expenditure-multi-person-households-per-month",
-        "per-capita-social-welfare-expenditure-pref-municipal"
+        "per-capita-social-welfare-expenditure-pref-municipal",
+        "social-welfare-expenses-prefecture"
       ],
       "tagIds": [],
       "r2Path": "blog/consumption-expenditure-multi-person-households-per-month/article.md"
@@ -2825,8 +2834,9 @@
       "updatedAt": "2026-05-28",
       "rankingKeys": [
         "convenience-store-count-per-100k",
-        "department-supermarket-count-per-100k",
+        "department-supermarket-count",
         "large-retail-store-count-per-100k",
+        "retail-store-count",
         "retail-store-count-per-1000"
       ],
       "tagIds": [
@@ -3012,6 +3022,7 @@
       "updatedAt": null,
       "rankingKeys": [
         "cup-noodles-consumption-expenditure",
+        "fire-damage-casualties-per-accident",
         "fire-damage-casualties-per-population"
       ],
       "tagIds": [],
@@ -3240,6 +3251,7 @@
       "publishedAt": "2026-12-25",
       "updatedAt": null,
       "rankingKeys": [
+        "criminal-recognition-count",
         "day-time-population-ratio",
         "penal-code-offenses-recognized-per-1000"
       ],
@@ -3380,12 +3392,13 @@
     },
     {
       "slug": "dental-hygienist-income-prefecture-gap",
-      "title": "歯科衛生士の年収は県で2.5倍違う｜なぜ岐阜が突出?",
+      "title": "歯科衛生士の年収は県の順位が毎年入れ替わる｜4年平均の上位は神奈川・岐阜・東京",
       "status": "published",
       "publishedAt": "2026-06-13",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "dental-hygienist-annual-income"
+        "dental-hygienist-annual-income",
+        "dentist-annual-income"
       ],
       "tagIds": [
         "tag:t-d84d72f7c459",
@@ -3600,12 +3613,14 @@
     },
     {
       "slug": "doctor-income-prefecture-gap",
-      "title": "医師の年収は沖縄1853万円｜なぜ石川は935万円で最下位? 2023",
+      "title": "医師の年収は石川が2位から47位へ｜1年だけの県別ランキングでは決められない",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-06-07",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "doctor-annual-income"
+        "dentist-annual-income",
+        "doctor-annual-income",
+        "nurse-annual-income"
       ],
       "tagIds": [
         "tag:t-e69128cff20d",
@@ -3723,7 +3738,7 @@
       "title": "育児中の就業率は鳥取93%・愛知82%",
       "status": "published",
       "publishedAt": "2026-03-29",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "childcare-employment-rate",
         "husband-childcare-rate",
@@ -3802,6 +3817,7 @@
       "updatedAt": null,
       "rankingKeys": [
         "dual-income-household-ratio",
+        "persons-on-public-assistance",
         "persons-on-public-assistance-per-1000"
       ],
       "tagIds": [],
@@ -3915,11 +3931,12 @@
     },
     {
       "slug": "earthquake-insurance-prefecture-gap",
-      "title": "宮城の地震保険料は本当に低いのか",
+      "title": "仙台市の火災・地震保険料は本当に低いのか｜26年分の推移で確かめる",
       "status": "published",
       "publishedAt": "2026-05-16",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
+        "disaster-damage-amount",
         "disaster-damage-amount-per-person",
         "fire-earthquake-insurance-consumption-expenditure"
       ],
@@ -4333,21 +4350,22 @@
     },
     {
       "slug": "energy-infrastructure-gas-electricity",
-      "title": "都市ガス世帯率107%の県と23%の県",
+      "title": "電気をつくる県と使う県はどれだけ違う？｜埼玉の発電量は需要の1.5%、福井は7倍",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
+        "city-gas-sales-volume",
         "city-gas-supply-area-household-ratio",
         "electricity-demand",
+        "electricity-generation-capacity",
         "gasoline-sales-volume"
       ],
       "tagIds": [
         "tag:city-gas",
         "tag:electricity",
         "tag:energy",
-        "tag:decarbonization",
-        "tag:lpg"
+        "tag:gasoline"
       ],
       "r2Path": "blog/energy-infrastructure-gas-electricity/article.md"
     },
@@ -4455,12 +4473,12 @@
     },
     {
       "slug": "engineer-vs-professions-income",
-      "title": "ソフトウェアエンジニアの年収は専門職で中位｜医師1443万 vs ソフト508万、年収を左右する「職種の壁」 (2023)",
+      "title": "ITエンジニア（ソフトウェア作成者）の年収は29職種の11番目",
       "status": "published",
       "publishedAt": "2026-06-02",
-      "updatedAt": "2026-06-02",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "software-engineer-annual-income",
+        "nurse-annual-income",
         "system-consultant-annual-income"
       ],
       "tagIds": [
@@ -5124,10 +5142,10 @@
     },
     {
       "slug": "food-price-regional-2026",
-      "title": "食品インフレで家計が割れる県、割れない県はなぜ分かれる",
+      "title": "食料の値段が高い県と、食費の割合が高い県は違う｜2025年は沖縄と大阪",
       "status": "published",
       "publishedAt": "2026-05-16",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "consumer-price-difference-index-food",
         "food-expenditure-ratio-multi-person-households"
@@ -5135,8 +5153,7 @@
       "tagIds": [
         "tag:t-50010f05b4d4",
         "tag:consumer-price-index",
-        "tag:engel-coefficient",
-        "tag:t-e142f2bc0d0b",
+        "tag:food-expenditure",
         "tag:household-finance"
       ],
       "r2Path": "blog/food-price-regional-2026/article.md"
@@ -5327,13 +5344,15 @@
       "title": "外国人が最も多い県、少ない県",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "foreign-resident-count-china",
-        "foreign-resident-count-korea",
-        "foreign-resident-count-per-100k",
-        "foreign-resident-count-usa",
+        "foreign-resident-count",
         "manufacturing-shipment-amount",
+        "resident-foreigner-asia",
+        "resident-foreigner-china",
+        "resident-foreigner-korea",
+        "resident-foreigner-population",
+        "resident-foreigner-south-america",
         "total-population"
       ],
       "tagIds": [
@@ -6016,12 +6035,15 @@
     },
     {
       "slug": "general-bed-utilization-pressure-map",
-      "title": "病床利用率はなぜ西日本で高い?｜佐賀82.4%・福島66.4%、唯一60%台の意外 (2024)",
+      "title": "病床利用率の県差は高齢化や病床数だけでは説明できない｜佐賀82.4%・福島66.4%",
       "status": "published",
       "publishedAt": "2026-03-29",
-      "updatedAt": "2026-03-29",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "bed-utilization-rate"
+        "average-length-of-stay",
+        "bed-utilization-rate",
+        "general-hospital-bed-occupancy-rate",
+        "ratio-65-plus"
       ],
       "tagIds": [
         "tag:t-640f62209d37",
@@ -6039,6 +6061,7 @@
       "updatedAt": null,
       "rankingKeys": [
         "general-hospital-avg-length-of-stay",
+        "general-hospital-bed-count",
         "general-hospital-bed-count-per-100k"
       ],
       "tagIds": [],
@@ -6566,15 +6589,16 @@
     },
     {
       "slug": "heating-cost-vs-disposable-income",
-      "title": "秋田の手取りはなぜ目減りする？",
+      "title": "電気・ガス・灯油代は手取りと比べてどれだけ？｜青森市5.95%・東京都区部2.75%",
       "status": "published",
       "publishedAt": "2026-07-26",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "city-gas-consumption-expenditure",
+        "disposable-income-worker-households",
         "electricity-consumption-expenditure",
         "kerosene-consumption-expenditure",
-        "real-disposable-income"
+        "propane-gas-consumption-expenditure"
       ],
       "tagIds": [
         "tag:t-e9d26aac7191",
@@ -6948,7 +6972,7 @@
         "avg-daily-inpatients-general-hospital-per-100k",
         "general-hospital-bed-occupancy-rate",
         "inpatient-rate-per-100k",
-        "physicians-in-medical-facilities-per-100k"
+        "physicians-in-medical-facilities"
       ],
       "tagIds": [],
       "r2Path": "blog/hospital-bed-utilization-map/article.md"
@@ -7058,18 +7082,15 @@
       "title": "都市は独居、地方は共働き",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "average-persons-per-general-household",
         "dual-income-household-ratio",
-        "nuclear-family-households-ratio",
         "single-person-household-ratio"
       ],
       "tagIds": [
-        "tag:household-structure",
-        "tag:single-person-households",
         "tag:dual-income-households",
-        "tag:nuclear-families",
+        "tag:single-person-households",
+        "tag:household-structure",
         "tag:t-b27b459fa39a"
       ],
       "r2Path": "blog/household-solo-vs-dualincome/article.md"
@@ -7171,21 +7192,40 @@
       "title": "日本の世帯は「小さく」なった",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "average-persons-per-general-household",
-        "dual-income-household-ratio",
+        "elderly-single-households",
+        "general-households",
         "nuclear-family-households-ratio",
         "single-person-household-ratio"
       ],
       "tagIds": [
         "tag:household-structure",
         "tag:single-person-households",
-        "tag:nuclear-families",
-        "tag:single-parent-households",
-        "tag:dual-income-households"
+        "tag:t-b27b459fa39a",
+        "tag:t-5e631b14cc84"
       ],
       "r2Path": "blog/household-structure-transformation/article.md"
+    },
+    {
+      "slug": "household-survey-capital-city-vs-prefecture",
+      "title": "家計調査の「県」は、県庁所在市のこと",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "consumption-expenditure-multi-person-households-kakei",
+        "consumption-expenditure-multi-person-households-national-survey",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:consumption-expenditure",
+        "tag:t-0a0d805c8717",
+        "tag:t-3dfcbdc38d3e"
+      ],
+      "r2Path": "blog/household-survey-capital-city-vs-prefecture/article.md"
     },
     {
       "slug": "household-survey-clothing-footwear-expenditure-prefecture",
@@ -8108,13 +8148,17 @@
     },
     {
       "slug": "it-establishments-prefecture",
-      "title": "IT企業の数も東京に103倍集中｜情報通信業の事業所が少ない県で、エンジニアはどう戦うか (2014)",
+      "title": "情報通信業の事業所はどれだけ東京に集まる？｜2021年は37%、人口当たりでは福岡が3位",
       "status": "published",
       "publishedAt": "2026-06-02",
-      "updatedAt": "2026-06-21",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "number-of-establishments-information-communication",
-        "telework-rate"
+        "employed-persons-information-communication-from2010",
+        "information-private-employees",
+        "information-private-establishments",
+        "software-engineer-annual-income",
+        "telework-rate",
+        "total-population"
       ],
       "tagIds": [
         "tag:economy",
@@ -8347,12 +8391,35 @@
       "title": "中学校生徒数、1位と47位は約22倍の差？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
+        "elementary-school-children-count",
         "junior-high-school-students-count"
       ],
-      "tagIds": [],
+      "tagIds": [
+        "tag:middle-schools",
+        "tag:education",
+        "tag:t-3dfcbdc38d3e"
+      ],
       "r2Path": "blog/junior-high-school-students-count-prefecture-gap/article.md"
+    },
+    {
+      "slug": "junior-high-students-per-school-cities",
+      "title": "生徒は減ったのに中学校は大きくなった市",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "junior-high-school-count",
+        "junior-high-school-students-count"
+      ],
+      "tagIds": [
+        "tag:middle-schools",
+        "tag:education",
+        "tag:t-0f04bb93e80e",
+        "tag:population-decline"
+      ],
+      "r2Path": "blog/junior-high-students-per-school-cities/article.md"
     },
     {
       "slug": "kagawa-food-culture",
@@ -9088,6 +9155,7 @@
       "publishedAt": "2026-10-23",
       "updatedAt": "2026-12-16",
       "rankingKeys": [
+        "general-hospital-count",
         "general-hospital-count-per-100k",
         "maximum-temperature",
         "owner-occupied-housing-ratio",
@@ -9168,6 +9236,25 @@
       "rankingKeys": [],
       "tagIds": [],
       "r2Path": null
+    },
+    {
+      "slug": "local-allocation-tax-total-per-capita-ratio",
+      "title": "交付税が多い県は、北海道か島根か",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "local-allocation-tax-prefecture",
+        "local-allocation-tax-ratio-pref-finance",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:local-allocation-tax",
+        "tag:local-government-finance",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/local-allocation-tax-total-per-capita-ratio/article.md"
     },
     {
       "slug": "local-debt-current-ratio-prefecture-gap",
@@ -9258,16 +9345,18 @@
     },
     {
       "slug": "local-tax-regional-gap",
-      "title": "埼玉に733万人いても地方税が薄い真因──法人税収が東京に流れるベッドタウン構造",
+      "title": "埼玉の1人当たり都道府県税はなぜ37位？｜事業税は39位、その他の税の合計は44位",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
+        "business-tax",
+        "day-time-population-ratio",
         "fiscal-strength-index-prefecture",
+        "local-allocation-tax-prefecture",
+        "local-allocation-tax-ratio-pref-finance",
         "local-tax-prefecture",
-        "per-capita-inhabitant-tax-pref-municipal",
-        "per-taxpayer-taxable-income",
-        "population-growth-rate",
+        "prefectural-inhabitant-tax",
         "total-population"
       ],
       "tagIds": [
@@ -9616,8 +9705,7 @@
       "publishedAt": "2026-06-07",
       "updatedAt": "2026-11-14",
       "rankingKeys": [
-        "manufacturing-shipment-amount",
-        "manufacturing-shipment-amount-per-employee"
+        "manufacturing-shipment-amount"
       ],
       "tagIds": [
         "tag:manufacturing",
@@ -9625,6 +9713,24 @@
         "tag:t-7055152b9ab6"
       ],
       "r2Path": "blog/manufacturing-shipment-prefecture-ranking/article.md"
+    },
+    {
+      "slug": "manufacturing-shipment-vs-per-establishment-cities",
+      "title": "出荷額1位は豊田市、1事業所当たりでは田原市",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "manufacturing-establishments",
+        "manufacturing-shipment-amount"
+      ],
+      "tagIds": [
+        "tag:manufacturing",
+        "tag:t-7055152b9ab6",
+        "tag:t-0f04bb93e80e",
+        "tag:value-added"
+      ],
+      "r2Path": "blog/manufacturing-shipment-vs-per-establishment-cities/article.md"
     },
     {
       "slug": "manufacturing-strength-factory-size",
@@ -11086,15 +11192,16 @@
     },
     {
       "slug": "nursing-care-shortage-2040",
-      "title": "2040年に介護人材69万人不足",
+      "title": "特養は島根、老人ホームの定員は宮崎が1位｜介護の施設と人手を高齢者の人口当たりで比べる",
       "status": "published",
       "publishedAt": "2026-03-04",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
-        "elderly-welfare-expenditure-ratio-pref-finance",
+        "care-worker-annual-income",
         "nursing-home-capacity-per-1000-65plus",
         "nursing-home-staff-per-100k-65plus",
         "nursing-welfare-facility-count-per-100k-65plus",
+        "paid-nursing-home-count-per-100k-65plus",
         "ratio-65-plus"
       ],
       "tagIds": [
@@ -12660,6 +12767,7 @@
       "publishedAt": "2026-12-25",
       "updatedAt": null,
       "rankingKeys": [
+        "child-welfare-expenses-prefecture",
         "per-capita-child-welfare-expenditure-under17-pref-municipal",
         "prefectural-assembly-female-share"
       ],
@@ -12668,13 +12776,16 @@
     },
     {
       "slug": "prefectural-debt-future-burden",
-      "title": "県債は誰が返す? 47都道府県",
+      "title": "県の借金は働く世代1人当たりいくら？｜秋田255万円・東京41万円、返す負担の順位は別",
       "status": "published",
       "publishedAt": "2026-04-27",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
+        "future-burden-ratio",
+        "local-debt-current",
         "local-debt-current-ratio",
-        "production-age-population-ratio",
+        "population-aged-15-64-female",
+        "population-aged-15-64-male",
         "ratio-65-plus"
       ],
       "tagIds": [],
@@ -13214,7 +13325,8 @@
       "updatedAt": null,
       "rankingKeys": [
         "per-capita-social-welfare-expenditure-pref-municipal",
-        "real-disposable-income"
+        "real-disposable-income",
+        "social-welfare-expenses-prefecture"
       ],
       "tagIds": [],
       "r2Path": "blog/real-disposable-income-vs-per-capita-social-welfare/article.md"
@@ -13362,12 +13474,15 @@
     },
     {
       "slug": "renewable-energy-regional-gap",
-      "title": "再エネが届く県、届かない県",
+      "title": "太陽光パネルのある家が多い県は？｜数は愛知20.8万戸、割合は佐賀11.2%が1位",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
+        "annual-sunshine-duration",
+        "detached-house-ratio",
         "electricity-generation-capacity",
+        "solar-panel-housing-rate",
         "solar-power-housing",
         "wind-power-capacity"
       ],
@@ -13399,6 +13514,7 @@
       "publishedAt": "2026-12-25",
       "updatedAt": null,
       "rankingKeys": [
+        "commute-avg-time-male",
         "commute-avg-time-male-employed",
         "rent-per-tatami-exclusive-dwellings"
       ],
@@ -13469,6 +13585,29 @@
         "tag:t-0a0d805c8717"
       ],
       "r2Path": "blog/retail-store-count-vs-nurses-per-100k-population/article.md"
+    },
+    {
+      "slug": "rice-bread-noodle-price-or-quantity",
+      "title": "米・パン・麺の支出増は、量か値段か",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "bread-consumption-quantity",
+        "noodles-group-consumption-expenditure",
+        "noodles-group-consumption-quantity",
+        "rice-consumption-expenditure",
+        "rice-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:prices",
+        "tag:t-1aac8b956f80",
+        "tag:t-433c68371a3d",
+        "tag:t-7b96c26b45e8"
+      ],
+      "r2Path": "blog/rice-bread-noodle-price-or-quantity/article.md"
     },
     {
       "slug": "rice-consumption-quantity-ranking",
@@ -13542,14 +13681,17 @@
     },
     {
       "slug": "road-infrastructure-density",
-      "title": "道路網の「密度」で見る県力",
+      "title": "市町村道の舗装率が低い県は？｜岩手59.8%・佐賀96.6%、下位は雪国だけではない",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "average-road-traffic-volume",
-        "gas-station-count-per-100km",
-        "road-length-per-km2"
+        "average-temperature",
+        "main-road-paving-rate",
+        "municipal-road-paving-rate",
+        "road-length-per-km2",
+        "road-municipal-length"
       ],
       "tagIds": [
         "tag:roads",
@@ -13734,6 +13876,7 @@
         "ratio-65-plus",
         "road-length-per-km2",
         "road-traffic-law-violation-arrest-count-per-population",
+        "traffic-accident-count",
         "traffic-accident-count-per-population",
         "traffic-accident-deaths-per-100-accidents"
       ],
@@ -13844,11 +13987,33 @@
       "publishedAt": "2026-12-22",
       "updatedAt": null,
       "rankingKeys": [
+        "deaths-cerebrovascular-disease",
         "deaths-cerebrovascular-disease-per-100k",
         "salt-intake-male-age-adjusted"
       ],
       "tagIds": [],
       "r2Path": "blog/salt-intake-male-age-adjusted-vs-deaths-cerebrovascular/article.md"
+    },
+    {
+      "slug": "same-size-cities-expenditure-mix",
+      "title": "人口10万人の市で、義務的経費はどう違うか",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "debt-service-by-nature-municipal",
+        "personnel-expense-municipal",
+        "public-assistance-expense-municipal",
+        "total-expenditure-municipal",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:government-expenditure",
+        "tag:public-finance",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/same-size-cities-expenditure-mix/article.md"
     },
     {
       "slug": "sashimi-platter-consumption-quantity-prefecture-gap",
@@ -13895,13 +14060,14 @@
     },
     {
       "slug": "savings-rate-gap",
-      "title": "貯蓄率トップの埼玉が預金残高では中位──フローとストックはなぜ一致しないか",
+      "title": "貯蓄率が高い市は貯金も多い？｜5年平均は福井市42.9%、貯蓄額の1位は東京都区部2,702万円",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "avg-savings-rate-worker-households",
-        "bank-deposit-balance-per-person"
+        "disposable-income-worker-households",
+        "household-savings-balance"
       ],
       "tagIds": [
         "tag:savings-rate",
@@ -14578,17 +14744,18 @@
     },
     {
       "slug": "small-business-dominance-map",
-      "title": "事業所の6割が従業者4人以下の県",
+      "title": "4人以下の事業所が多い県は？｜和歌山62.8%・千葉53.4%、働く人の割合では1割前後",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "employee-ratio-1-4-employee-establishments-private",
         "employee-ratio-300plus-employee-establishments-private",
         "establishment-ratio-1-4-employees-private",
-        "establishment-ratio-300plus-employees-private",
-        "secondary-industry-establishment-ratio",
-        "tertiary-industry-establishment-ratio"
+        "manufacturing-private-employees",
+        "manufacturing-private-establishments",
+        "private-establishments",
+        "private-establishments-individual"
       ],
       "tagIds": [
         "tag:smes",
@@ -14833,6 +15000,7 @@
       "publishedAt": "2026-12-06",
       "updatedAt": null,
       "rankingKeys": [
+        "private-life-insurance-amount-per-contract",
         "private-life-insurance-contract-amount-per-household",
         "specific-health-checkup-participation-rate"
       ],
@@ -15113,6 +15281,25 @@
       "r2Path": "blog/strawberry-consumption-prefecture-gap/article.md"
     },
     {
+      "slug": "students-per-school-vs-per-class",
+      "title": "大きな学校の県は、学級も大人数か",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "junior-high-school-classes",
+        "junior-high-school-count",
+        "junior-high-school-students-count"
+      ],
+      "tagIds": [
+        "tag:middle-schools",
+        "tag:education",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/students-per-school-vs-per-class/article.md"
+    },
+    {
       "slug": "students-per-teacher-class-size-gap",
       "title": "教員1人当たり児童は都会ほど多い",
       "status": "published",
@@ -15359,10 +15546,10 @@
     },
     {
       "slug": "system-consultant-income-ranking",
-      "title": "システムコンサルタントの年収トップは秋田、東京は伸び悩む？なぜ高年収IT職は大都市に偏らないのか (2023)",
+      "title": "システムコンサルタントの年収、秋田1位は本当？｜推計の労働者数は20人、4年平均では神奈川876万円",
       "status": "published",
       "publishedAt": "2026-06-02",
-      "updatedAt": "2026-06-02",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "software-engineer-annual-income",
         "system-consultant-annual-income"
@@ -15970,7 +16157,7 @@
       "title": "市より人口が多い町があるのはなぜか",
       "status": "published",
       "publishedAt": "2026-07-16",
-      "updatedAt": null,
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "total-population"
       ],
@@ -16143,6 +16330,27 @@
       "r2Path": "blog/travel-participation-rate-homecoming-prefecture-gap/article.md"
     },
     {
+      "slug": "travel-visitors-nights-spending-difference",
+      "title": "観光の順位は、人数・泊数・金額で変わる",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "actual-overnight-guests",
+        "domestic-travel-consumption-by-destination",
+        "domestic-travel-spending-per-visitor-by-destination",
+        "total-overnight-guests"
+      ],
+      "tagIds": [
+        "tag:tourism",
+        "tag:accommodation",
+        "tag:travel",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/travel-visitors-nights-spending-difference/article.md"
+    },
+    {
       "slug": "treatment-rate-asthma-outpatient-prefecture-gap",
       "title": "喘息の外来受療率は東京と青森で4.69倍",
       "status": "published",
@@ -16278,14 +16486,16 @@
     },
     {
       "slug": "tuition-expenditure-ranking",
-      "title": "授業料の県差9.6倍｜東京・秋田で何が違う",
+      "title": "授業料の支出が多い市は？｜5年平均は東京都区部18.9万円・秋田市4.1万円、差の6割は私立大学",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-07-10",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
+        "disposable-income-worker-households",
         "elementary-tutoring-consumption-expenditure",
         "high-school-tutoring-consumption-expenditure",
         "junior-high-tutoring-consumption-expenditure",
+        "private-university-consumption-expenditure",
         "tuition-consumption-expenditure"
       ],
       "tagIds": [
@@ -16606,14 +16816,16 @@
     },
     {
       "slug": "unmarried-rate-40years-crisis",
-      "title": "未婚率40年の推移",
+      "title": "30代前半の男性、39都道府県で過半数が未婚",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-25",
       "rankingKeys": [
         "marriages-per-total-population",
         "total-fertility-rate",
-        "unmarried-ratio-male-30-34"
+        "unmarried-ratio-female-30-34",
+        "unmarried-ratio-male-30-34",
+        "unmarried-ratio-male-45-49"
       ],
       "tagIds": [
         "tag:population",
@@ -16630,7 +16842,7 @@
       "publishedAt": "2026-03-06",
       "updatedAt": "2026-05-28",
       "rankingKeys": [
-        "block-park-count-per-100km2",
+        "block-park-count",
         "urban-park-area-per-person",
         "urban-park-count-per-100km2"
       ],
@@ -16765,6 +16977,7 @@
       "publishedAt": "2026-12-22",
       "updatedAt": null,
       "rankingKeys": [
+        "criminal-recognition-count",
         "penal-code-offenses-recognized-per-1000",
         "vacant-housing-ratio"
       ],

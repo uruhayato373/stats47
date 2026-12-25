@@ -4348,6 +4348,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:alcohol-sales-per-adult-total-vs-liver-disease-death-rate",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:liver-disease-death-count",
           "kind": "ranking"
         }
@@ -6795,10 +6799,6 @@
         },
         {
           "pageId": "blog:local-allocation-tax-ratio-pref-finance-vs-population",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:local-tax-regional-gap",
           "kind": "blog"
         },
         {

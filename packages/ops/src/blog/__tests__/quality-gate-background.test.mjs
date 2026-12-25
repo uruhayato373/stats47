@@ -50,7 +50,8 @@ async function backgroundBlockers(publicUrl) {
     // blocker があると exit 1 になる。JSON は stdout に出ている
     execFile(
       process.execPath,
-      [join(PROJECT_ROOT, 'packages/ops/src/blog/quality-gate.mjs'), articlePath],
+      // ゲートは .ts を読む。型を外せない Node (22.14 など) でも動くよう tsx を通す
+      ['--import', 'tsx', join(PROJECT_ROOT, 'packages/ops/src/blog/quality-gate.mjs'), articlePath],
       { cwd: PROJECT_ROOT, env: { ...process.env, R2_PUBLIC_FETCH_URL: publicUrl }, encoding: 'utf8' },
       (_error, out) => done(out)
     );

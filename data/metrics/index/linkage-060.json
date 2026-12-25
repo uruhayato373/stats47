@@ -2524,10 +2524,6 @@
           "kind": "area-theme"
         },
         {
-          "pageId": "blog:foreign-residents-diversity-map",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:foreign-resident-count-china",
           "kind": "ranking"
         },
@@ -2762,6 +2758,17 @@
             "cdTab": "25-2019",
             "cdCat01": "1"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004056256",
+          "filters": {
+            "cdTab": "25-2024",
+            "cdCat01": "1"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -2771,8 +2778,22 @@
           "cdCat01": "1",
           "cdTab": "25-2019"
         },
-        "derived": false,
-        "configHash": "9463a83309069138"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004056256",
+                "cdCat01": "1",
+                "cdTab": "25-2024"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "457c6a2a10a9df85"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3725,9 +3746,9 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0003426532",
+          "statsDataId": "0004062105",
           "filters": {
-            "cdTab": "04-2019",
+            "cdTab": "04-2024",
             "cdCat01": "0",
             "cdCat02": "0",
             "cdCat03": "0",
@@ -3738,15 +3759,15 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0003426532",
+          "statsDataId": "0004062105",
           "cdCat01": "0",
           "cdCat02": "0",
           "cdCat03": "0",
           "cdCat04": "221",
-          "cdTab": "04-2019"
+          "cdTab": "04-2024"
         },
         "derived": false,
-        "configHash": "61ce2264189b2bc7"
+        "configHash": "961ef38bc0913380"
       },
       "dependencies": [],
       "normalizationDependencies": [],

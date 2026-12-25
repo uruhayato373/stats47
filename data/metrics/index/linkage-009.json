@@ -307,6 +307,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:foreign-residents",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:arrivals-from-abroad-foreign",
           "kind": "ranking"
         }
@@ -7498,6 +7502,30 @@
       "consumers": [
         {
           "pageId": "ranking:school-bag-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "school-lunch-monthly-fee-elementary",
+      "pageId": null,
+      "title": "学校給食費（食材費相当額）の平均月額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040482708"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9cdfbe99cd45b5c4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:school-lunch-monthly-fee-elementary",
           "kind": "ranking"
         }
       ],

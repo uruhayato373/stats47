@@ -1,15 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createHash } from 'node:crypto';
 import Ajv from 'ajv';
 import { datasetPath } from '../../../../../config/datasets.mjs';
+import { readJson, sha256 } from '../../shared/node-io.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../..');
 export const DEFAULT_MAX_BYTES = 5 * 1024 ** 3;
 export const REPORT_DIR = '.local/verification/open-data';
-export const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
-export const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
+export { readJson, sha256 };
 export function writeJson(file, value) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(`${file}.tmp`, `${JSON.stringify(value, null, 2)}\n`);

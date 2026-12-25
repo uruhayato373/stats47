@@ -142,12 +142,14 @@ jobs:
         # ai-content.json は R2 が正本。監査ゲートを通した作り直しの解説で置き換えるのが目的なので上書きを許す
         run: npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix app/ranking
 
-      - name: 🧹 Purge CDN (公開した ranking ページのみピンポイント)
+      - name: 🧹 Purge ISR + CDN (公開した ranking ページのみピンポイント)
         if: ${{ env.PUBLISHED != '' }}
         run: |
           # URLS は配列で組む ("$URLS" 単一引数渡しは purge-cache の URL filter が 0 件になる — ARG_VECTOR_QUOTED)
-          URLS=()
-          for KEY in $PUBLISHED; do URLS+=("https://stats47.jp/ranking/$KEY"); done
+          # ISR の保存版は revalidate (1 日) まで旧い解説を返すので、CDN より先に消す (2026-12-25 に 201 件の公開で残った)
+          URLS=(); ROUTES=()
+          for KEY in $PUBLISHED; do URLS+=("https://stats47.jp/ranking/$KEY"); ROUTES+=("/ranking/$KEY"); done
+          npx tsx packages/r2-storage/src/scripts/purge-isr-routes.ts --routes "${ROUTES[@]}" --apply
           echo "purge: ${URLS[*]}"
           npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}" || true
           npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
@@ -246,10 +248,11 @@ jobs:
         # ai-content.json は R2 が正本。オーナーの承認を得た置き換えで上書きするため許す
         run: npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix app/ranking
 
-      - name: 🧹 Purge CDN (書き換えた ranking ページ)
+      - name: 🧹 Purge ISR + CDN (書き換えた ranking ページ)
         run: |
-          URLS=()
-          while read -r KEY; do [ -n "$KEY" ] && URLS+=("https://stats47.jp/ranking/$KEY"); done < "$RUNNER_TEMP/count-unit-keys.txt"
+          URLS=(); ROUTES=()
+          while read -r KEY; do [ -n "$KEY" ] && URLS+=("https://stats47.jp/ranking/$KEY") && ROUTES+=("/ranking/$KEY"); done < "$RUNNER_TEMP/count-unit-keys.txt"
+          npx tsx packages/r2-storage/src/scripts/purge-isr-routes.ts --routes "${ROUTES[@]}" --apply
           npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}" || true
           npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
 

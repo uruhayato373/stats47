@@ -2161,6 +2161,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:livable-prefecture-composite-ranking",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:municipalities-without-general-hospitals",
           "kind": "blog"
         },
@@ -4242,6 +4246,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:rice-bread-noodle-price-or-quantity",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:noodles-group-consumption-expenditure",
           "kind": "ranking"

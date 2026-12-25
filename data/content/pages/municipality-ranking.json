@@ -277,17 +277,17 @@
       "id": "municipality-ranking:arrivals-from-abroad",
       "kind": "municipality-ranking",
       "key": "arrivals-from-abroad",
-      "title": "国外からの転入者数の市区町村ランキング",
+      "title": "国外からの転入者数（日本人と外国人の合計）の市区町村ランキング",
       "href": "/municipalities/ranking/arrivals-from-abroad",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:arrivals-from-abroad-foreign",
       "kind": "municipality-ranking",
       "key": "arrivals-from-abroad-foreign",
-      "title": "国外からの転入者数の市区町村ランキング",
+      "title": "国外からの転入者数（外国人）の市区町村ランキング",
       "href": "/municipalities/ranking/arrivals-from-abroad-foreign",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:assembly-expense-municipal",
@@ -1221,17 +1221,17 @@
       "id": "municipality-ranking:departures-abroad",
       "kind": "municipality-ranking",
       "key": "departures-abroad",
-      "title": "国外への転出者数の市区町村ランキング",
+      "title": "国外への転出者数（日本人と外国人の合計）の市区町村ランキング",
       "href": "/municipalities/ranking/departures-abroad",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:departures-abroad-foreign",
       "kind": "municipality-ranking",
       "key": "departures-abroad-foreign",
-      "title": "国外への転出者数の市区町村ランキング",
+      "title": "国外への転出者数（外国人）の市区町村ランキング",
       "href": "/municipalities/ranking/departures-abroad-foreign",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:deposit-withdrawals-worker-households",
@@ -4677,49 +4677,49 @@
       "id": "municipality-ranking:net-migration-aged-0-14",
       "kind": "municipality-ranking",
       "key": "net-migration-aged-0-14",
-      "title": "転入超過数の市区町村ランキング",
+      "title": "転入超過数（0〜14歳）の市区町村ランキング",
       "href": "/municipalities/ranking/net-migration-aged-0-14",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:net-migration-aged-20s",
       "kind": "municipality-ranking",
       "key": "net-migration-aged-20s",
-      "title": "転入超過数の市区町村ランキング",
+      "title": "転入超過数（20〜29歳）の市区町村ランキング",
       "href": "/municipalities/ranking/net-migration-aged-20s",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:net-migration-aged-20s-female",
       "kind": "municipality-ranking",
       "key": "net-migration-aged-20s-female",
-      "title": "転入超過数の市区町村ランキング",
+      "title": "転入超過数（20〜29歳・女性）の市区町村ランキング",
       "href": "/municipalities/ranking/net-migration-aged-20s-female",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:net-migration-aged-20s-male",
       "kind": "municipality-ranking",
       "key": "net-migration-aged-20s-male",
-      "title": "転入超過数の市区町村ランキング",
+      "title": "転入超過数（20〜29歳・男性）の市区町村ランキング",
       "href": "/municipalities/ranking/net-migration-aged-20s-male",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:net-migration-aged-30s",
       "kind": "municipality-ranking",
       "key": "net-migration-aged-30s",
-      "title": "転入超過数の市区町村ランキング",
+      "title": "転入超過数（30〜39歳）の市区町村ランキング",
       "href": "/municipalities/ranking/net-migration-aged-30s",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:net-migration-aged-65-plus",
       "kind": "municipality-ranking",
       "key": "net-migration-aged-65-plus",
-      "title": "転入超過数の市区町村ランキング",
+      "title": "転入超過数（65歳以上）の市区町村ランキング",
       "href": "/municipalities/ranking/net-migration-aged-65-plus",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:new-condo-starts",

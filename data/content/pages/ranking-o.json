@@ -10378,6 +10378,22 @@
       "published": true
     },
     {
+      "id": "ranking:school-lunch-monthly-fee-elementary",
+      "kind": "ranking",
+      "key": "school-lunch-monthly-fee-elementary",
+      "title": "学校給食費（食材費相当額）の平均月額",
+      "href": "/ranking/school-lunch-monthly-fee-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:school-lunch-monthly-fee-junior-high",
+      "kind": "ranking",
+      "key": "school-lunch-monthly-fee-junior-high",
+      "title": "学校給食費（食材費相当額）の平均月額",
+      "href": "/ranking/school-lunch-monthly-fee-junior-high",
+      "published": false
+    },
+    {
       "id": "ranking:school-teacher-annual-income",
       "kind": "ranking",
       "key": "school-teacher-annual-income",
@@ -12735,6 +12751,14 @@
       "key": "solar-water-heater-dwellings",
       "title": "太陽熱温水機器等のある住宅数",
       "href": "/ranking/solar-water-heater-dwellings",
+      "published": true
+    },
+    {
+      "id": "ranking:sole-proprietor-aged-70-plus-rate",
+      "kind": "ranking",
+      "key": "sole-proprietor-aged-70-plus-rate",
+      "title": "70歳以上の事業主の割合",
+      "href": "/ranking/sole-proprietor-aged-70-plus-rate",
       "published": true
     },
     {
@@ -16448,6 +16472,14 @@
       "title": "軽自動車台数",
       "href": "/ranking/two-wheeled-light-vehicle-count",
       "published": true
+    },
+    {
+      "id": "ranking:u-turn-rate-by-birth-prefecture",
+      "kind": "ranking",
+      "key": "u-turn-rate-by-birth-prefecture",
+      "title": "Uターン率",
+      "href": "/ranking/u-turn-rate-by-birth-prefecture",
+      "published": false
     },
     {
       "id": "ranking:umbrella-consumption-expenditure",

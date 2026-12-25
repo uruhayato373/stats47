@@ -568,6 +568,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:energy-infrastructure-gas-electricity",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:gasoline-car-society-map",
           "kind": "blog"
         },
@@ -1593,6 +1597,46 @@
       "consumers": [
         {
           "pageId": "ranking:farmers-market-sales-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "financial-assets-per-household",
+      "pageId": "ranking:financial-assets-per-household",
+      "title": "金融資産残高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004062105",
+          "filters": {
+            "cdTab": "04-2024",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "21"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004062105",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "21",
+          "cdTab": "04-2024"
+        },
+        "derived": false,
+        "configHash": "d0af90519cbd9cd0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:financial-assets-per-household",
           "kind": "ranking"
         }
       ],

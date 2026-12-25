@@ -325,23 +325,6 @@ updated: 2026-11-25
 - **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): 19 枚は 0 件 (削除済み、8a44b25ec)。git ls-files apps/web/public は 284 本。check-datasets は『台帳 441 行 / error 0』で通過。使用・不使用の一覧はカードに無く (11-25 の棚卸しで参照あり 94・名前だけ一致 144・接頭辞だけ一致 42・参照なし 4 の分類のみ)。 / 残り: 144+42 本の組み立て元を読んだ使用・不使用の一覧をカードに載せること (本番アクセスログは今日は取れず未確認) / 次に見る日: 2026-12-19 (棚卸しは実装作業で日付に縛られない。週次で着手判断)
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。public の追跡は 284 本のままで使用・不使用の一覧が無い。一覧を作る。
 
-### [BLOG-LINK-410-REMAP-01] ブログ本文の 410 になったランキングへのリンク 5 件を置き換える
-タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [検証:node .claude/scripts/blog/fix-broken-internal-links.mjs] [起票:2026-10-10] [領域:サイト] [待ち:観測] [期日:2026-12-26]
-
-- **2026-11-30 の棚卸しで annual へ移した**: internal-link-audit.json (11-27) で broken 0。残りは coverage と回遊の判定
-
-- **状態**: 残っていた 3 記事の 410 リンク (`elderly-population-ratio`・`foreign-population-per-100k`・`population-density-habitable`) は、2026-10-28 にオーナー承認で article.md を R2 へ上げて置き換えた (置換表 `.claude/scripts/blog/data/broken-link-remap.json`)。`fix-broken-internal-links.mjs` は毎回 R2 を読むように直した (`.local/blog-linkfix/out` には 7 月の修正版が約 50 本残っているので、丸ごと `--src` に渡さない)。`data/blog/internal-link-audit.json` (2026-10-30) は `broken: 0`。
-- **残り**: 410 の置き換えとリンク監査 #752 の close は済み (2026-11-24 に `gh issue view 752` で CLOSED、`internal-link-audit.json` は broken 0)。残るのは統合した BLOG-LINKROT-01 の判定だけ。
-- **完了条件**: 週次監査の internal-links で 410 が 0 件 (2026-10-26 から Issue は作らないので #752 は手で閉じる)。
-- **統合 (2026-10-26 オーナー判断): `BLOG-LINKROT-01`** 内部リンク是正後の coverage とブログ→ranking 回遊を判定する (SITE-LINKROT-01 統合済み)
-  - 再開条件: 是正デプロイ後に `internal-link-audit-weekly.yml` 最新 run で壊れ 0 を確認できた時。手順: soft 404 タイトル込みで壊れ 0 を検証 → STRICT smoke 200 → GSC coverage を前後比較 → 壊れは本文・生成設定・live 描画の三層に分類 (`[kpi: search-clicks, site-circulation-rate]`)。
-- **観測 (2026-11-25)**: `data/blog/internal-link-audit.json` は 11-07 生成で broken 0 (847 本・4,510 リンク)。週次の監査の最新 run は 10-24 で、取り直しが要る。BLOG-LINKROT-01 の判定に使う coverage と回遊の値はこの記録に無い。
-- **期日の引き直し (2026-12-06)**: サイト内リンクの監査の取り直し待ち。12-12 の weekly:audits の結果で壊れ 0 を確かめる
-- **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): internal-link-audit.json は generatedAt 2026-12-11T22:42Z・974 記事・5,092 リンク・broken 0 (byType 全種 0)。完了条件の『410 が 0 件』は満たす。ただし gh の internal-link-audit-weekly.yml の最新 run は 2026-10-24 (success) で、10-31 以降の定期 run は無い。 / 残り: 統合した BLOG-LINKROT-01 の判定 (是正前後の GSC coverage 比較と、ブログ→ranking 回遊の判定) が未記録。weekly workflow が 10-24 以降走っていない理由 (weekly:audits をローカルで取っている)。 / 次に見る日: 2026-12-19 (12-19 の週次で weekly:audits を取り直し broken 0 と回遊の値を読む)
-- **変更 (2026-12-22)** 2026-12-22 照合で未達。/correlation (10 記事) と /blog/medical-access-regional-gap (1 記事) が 410。置換表に足して R2 本文を直す (承認が要る)。
-- **観測 (2026-12-25)** TRAFFIC-3D-01 A2: food-spending-pattern に 410 を返す /correlation へのリンクが残る。壊れ0の記録 (12/11) は /ranking 系が対象だったかを確かめる
-- **観測 (2026-12-25)** 記事内リンクの全件検査で、転送を経由する 50 種 79 か所と、廃止した /correlation への 10 か所 (9 記事) を置換表に入れた。dry-run は 1,045 記事中 70 記事・89 か所。R2 には反映していない。表示時の単位の変換がリンク先の km2 を km² に書き換え、公開中の 9 記事・15 か所が 410 や図の欠けになる不具合も見つけて直した (7aa509c63e)。反映の順は、この修正を本番に出してから fix-broken-internal-links.mjs の --apply。data/blog/internal-link-audit.json の「broken 0」は /correlation を拾えていないので、週次監査の対象も確かめる
-
 ### [METRIC-HOUSEHOLD-ASSET-SUBTITLE-01] 家計の金融資産と農家総所得の指標に「1世帯当たり」の印が無く、総額と判定される
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:データ] [期日:2026-12-31] [待ち:時期]
 
@@ -683,6 +666,52 @@ updated: 2026-11-25
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。品質キューは 12-11 のまま、ranking-integrity は失敗、週次の件数推移が無い。
 
 ## 2027-01
+
+### [BLOG-LINK-410-REMAP-01] ブログ本文の 410 になったランキングへのリンク 5 件を置き換える
+タグ: [コンテンツ品質] [種類:不具合] [実行:sweep] [検証:node .claude/scripts/blog/fix-broken-internal-links.mjs] [起票:2026-10-10] [領域:サイト] [期日:2027-01-22] [待ち:観測]
+
+- **2026-11-30 の棚卸しで annual へ移した**: internal-link-audit.json (11-27) で broken 0。残りは coverage と回遊の判定
+
+- **状態**: 残っていた 3 記事の 410 リンク (`elderly-population-ratio`・`foreign-population-per-100k`・`population-density-habitable`) は、2026-10-28 にオーナー承認で article.md を R2 へ上げて置き換えた (置換表 `.claude/scripts/blog/data/broken-link-remap.json`)。`fix-broken-internal-links.mjs` は毎回 R2 を読むように直した (`.local/blog-linkfix/out` には 7 月の修正版が約 50 本残っているので、丸ごと `--src` に渡さない)。`data/blog/internal-link-audit.json` (2026-10-30) は `broken: 0`。
+- **残り**: 410 の置き換えとリンク監査 #752 の close は済み (2026-11-24 に `gh issue view 752` で CLOSED、`internal-link-audit.json` は broken 0)。残るのは統合した BLOG-LINKROT-01 の判定だけ。
+- **完了条件**: 週次監査の internal-links で 410 が 0 件 (2026-10-26 から Issue は作らないので #752 は手で閉じる)。
+- **統合 (2026-10-26 オーナー判断): `BLOG-LINKROT-01`** 内部リンク是正後の coverage とブログ→ranking 回遊を判定する (SITE-LINKROT-01 統合済み)
+  - 再開条件: 是正デプロイ後に `internal-link-audit-weekly.yml` 最新 run で壊れ 0 を確認できた時。手順: soft 404 タイトル込みで壊れ 0 を検証 → STRICT smoke 200 → GSC coverage を前後比較 → 壊れは本文・生成設定・live 描画の三層に分類 (`[kpi: search-clicks, site-circulation-rate]`)。
+- **観測 (2026-11-25)**: `data/blog/internal-link-audit.json` は 11-07 生成で broken 0 (847 本・4,510 リンク)。週次の監査の最新 run は 10-24 で、取り直しが要る。BLOG-LINKROT-01 の判定に使う coverage と回遊の値はこの記録に無い。
+- **期日の引き直し (2026-12-06)**: サイト内リンクの監査の取り直し待ち。12-12 の weekly:audits の結果で壊れ 0 を確かめる
+- **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): internal-link-audit.json は generatedAt 2026-12-11T22:42Z・974 記事・5,092 リンク・broken 0 (byType 全種 0)。完了条件の『410 が 0 件』は満たす。ただし gh の internal-link-audit-weekly.yml の最新 run は 2026-10-24 (success) で、10-31 以降の定期 run は無い。 / 残り: 統合した BLOG-LINKROT-01 の判定 (是正前後の GSC coverage 比較と、ブログ→ranking 回遊の判定) が未記録。weekly workflow が 10-24 以降走っていない理由 (weekly:audits をローカルで取っている)。 / 次に見る日: 2026-12-19 (12-19 の週次で weekly:audits を取り直し broken 0 と回遊の値を読む)
+- **変更 (2026-12-22)** 2026-12-22 照合で未達。/correlation (10 記事) と /blog/medical-access-regional-gap (1 記事) が 410。置換表に足して R2 本文を直す (承認が要る)。
+- **観測 (2026-12-25)** TRAFFIC-3D-01 A2: food-spending-pattern に 410 を返す /correlation へのリンクが残る。壊れ0の記録 (12/11) は /ranking 系が対象だったかを確かめる
+- **観測 (2026-12-25)** 記事内リンクの全件検査で、転送を経由する 50 種 79 か所と、廃止した /correlation への 10 か所 (9 記事) を置換表に入れた。dry-run は 1,045 記事中 70 記事・89 か所。R2 には反映していない。表示時の単位の変換がリンク先の km2 を km² に書き換え、公開中の 9 記事・15 か所が 410 や図の欠けになる不具合も見つけて直した (7aa509c63e)。反映の順は、この修正を本番に出してから fix-broken-internal-links.mjs の --apply。data/blog/internal-link-audit.json の「broken 0」は /correlation を拾えていないので、週次監査の対象も確かめる
+- **変更 (2026-12-25)** 2026-12-25 公開中の 200 記事を R2 で直した (run 51743177845)。本番の記事内リンク 1,476 種を検査し壊れ 0、/correlation へのリンクも 0。残りは統合した BLOG-LINKROT-01 の coverage と回遊の比較だけ
+
+### [TRAFFIC-WEB-PERF-01] 描画とデータ取得を実測し、画面外の図や重複リクエストを減らす
+タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-25] [領域:サイト] [期日:2027-01-08] [待ち:観測]
+
+- **引継ぎ** [M] `performance-auditor` 日照時間と県詳細で表示要素と遅い処理を実測する。
+- **手順** 変更前から日照時間・東京・大阪・県一覧を同条件で測る。提案§5、GSC-MOBILE-PERF-PLAN-01 の測定と THEME-R2-FETCH-FANOUT-01 を参照。テーマの切替・ブログ描画・図・地図・配信の各段で原因を分離。
+- **停止条件** ラボ値を実利用者の値に置換しない。主表・アンカー・印刷・広告枠が退行した変更は戻す。
+- **完了条件** 前後のLCP要素、長い処理、初期JS、通信回数と失敗時の表示を記録し、改善を再現できた差分と回帰テストだけを統合。CIの重複検査は BUILD-PERF-PHASE34 へ。
+- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+- **観測 (2026-12-25)** 実装済み・公開待ち。ローカルの本番ビルド・スマホ相当で各 3 回を前後交互に測り、読込 JS は県 656→569KB、/municipalities 542→341KB、テーマ 647→606KB、ブログ 459→359KB。ランキングは約 7KB、全国版は約 8KB、/areas は約 5KB 増えた。LCP の差は揺れの範囲で、改善したとは言えない。本番の PSI は公開後に測る
+- **観測 (2026-12-25)** 2026-12-25 図の表示で下が動くずれを直した (db6d0d2f6d。幅 390 でテーマ 0.182→0.005・県×テーマ 0.177→0.002・比較 0.483→0.019)。幅 1280 はランキング 0.080・比較 0.076 が残る。公開待ち
+- **変更 (2026-12-25)** 県 656→569KB・市区町村一覧 542→341KB・テーマ 647→606KB・ブログ 459→359KB (手元)。LCP の差は揺れの範囲。承認待ち。本番の PSI は反映後 14 日で見る
+- **変更 (2026-12-25)** 2026-12-25 PR #1502 で本番反映。14日後の 2027-01-08 に本番の PSI を公開前の同じページと比べる
+
+### [TRAFFIC-CITY-01] 製造品出荷額の全国表で条件変更と実際の移動を分けて比較導線を直す
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-12-25] [領域:サイト] [期日:2027-01-22] [待ち:観測]
+
+- **引継ぎ** [M] `ga4-analyst` 製造品出荷額の全国表で操作別のPV発火を再現する。
+- **手順** GA4-FULL-MEASUREMENT-01 の権限作業とは別に既存 pv_trigger をローカルで再現。全国版の検索440→406に対し国内PV1,835→695。初回・条件変更・県内版・別指標・戻る・再読込をPCとスマホで記録。REGIONAL-AD-YIELD-01 の区分で比較。
+- **停止条件** 本番計測・広告設定に触れず、端末構成と期間の差から因果を決めない。
+- **完了条件** 二重発火・参照元・表の取得失敗をテストし、再現した不具合を修正。同じ県を保ち比較でき、未計測と0を区別。挙動差がなければ未確定の要因と次の測定を残す。
+- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+- **変更 (2026-12-25)** B1 全国版の計測再現と変更前の性能測定に着手
+- **変更 (2026-12-25)** 進行中の印は上限3枚のうち2枚が既存作業。TRAFFIC-3D-01 の1枚に集約し、担当は agent:session に登録
+- **観測 (2026-12-25)** 実装済み・公開待ち (6544eac684)。市ページから戻ると条件・ページ・縦位置が消えていた不具合を直し、絞り込みと展開を ui_interaction で数える。2026-11-14 の本番反映 (6a24a11e6a) で条件が URL から外れ、条件変更が page_view を送らなくなったことを再現した。国内 PV の減 1,140 のうち 1 人当たり PV の低下が約 983 を占めるが、計測の消失と操作の減少の内訳は分けられない。公開後 28 日の ranking_table の遷移と ui_interaction で判定し、公開前の PV とは比べない
+- **観測 (2026-12-25)** 2026-12-25 続きの修正 d6ad13dcb0 (戻った後に別の行へ進んで戻ると前回の位置になる)・afaa200cb5 (県内版で地図が届くと順位表が動く 0.323→0.004)。手元の作業は終わり、公開待ち
+- **変更 (2026-12-25)** 実装と検証を終えた (6544eac684・d6ad13dcb0・afaa200cb5)。develop への統合と本番反映の承認待ち。反映後 28 日で利用者当たりの閲覧と操作のイベントを見る
+- **変更 (2026-12-25)** 2026-12-25 PR #1502 で本番反映。28日後の 2027-01-22 に利用者当たりの閲覧と ui_interaction を見る。絞り込みを別のイベントに移したので PV は前後でそのまま比べない
 
 ### [GEO-DATASET-CRAWL-01] GIS個別ページの検索用データと地図を本番反映後に全件巡回する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト] [期日:2027-01-19] [待ち:観測]

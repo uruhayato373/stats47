@@ -1,9 +1,10 @@
 import { Suspense } from "react";
 
+import { hrefFor } from "@stats47/data-configs/content/href";
 import { LayoutGrid } from "lucide-react";
 
 
-import { RailRowKindIcon } from "@/components/rail";
+import { RailLinksCard, RailRowKindIcon } from "@/components/rail";
 
 import { RailAdSlot } from "@/features/ads";
 import type { AreaType } from "@/features/area";
@@ -14,12 +15,10 @@ import {
   RANKING_SIDEBAR_TOP,
 } from "@/lib/google-adsense";
 
-import { RankingItemsSidebar } from "../RankingSidebar";
 import { PortStatisticsMapCard } from "../RankingSidebar/PortStatisticsMapCard";
 import { RelatedArticlesCard } from "../RankingSidebar/RelatedArticlesCard";
-import { SameSurveyRankings, SurveyCard } from "../RankingSidebar/SurveyCard";
+import { SurveyCard } from "../RankingSidebar/SurveyCard";
 
-import type { SurveyRelatedItem } from "../../services/load-ranking-page-model";
 import type { RankingItem } from "@stats47/ranking";
 
 /** テーマの行の左端に、種類 (テーマ) の色付きの四角を置く (調査・ランキングの行と見分ける) */
@@ -31,11 +30,11 @@ function themeRowIcon() {
 interface RankingPageSidebarSectionProps {
   rankingKey: string;
   areaType: AreaType;
-  rankingItem: Pick<RankingItem, "categoryKey" | "groupKey">;
+  rankingItem: Pick<RankingItem, "groupKey">;
   /** この統計の出典調査 (originalSurveys 焼き込み、1-2 件) */
   surveys: { id: string; name: string }[];
-  /** 同じ調査の関連ランキング (上位 5 件) */
-  surveyRelatedItems?: SurveyRelatedItem[];
+  /** このランキングの分野 */
+  category: { key: string; name: string } | null;
 }
 
 function RankingPageSidebarSkeleton() {
@@ -52,7 +51,7 @@ export function RankingPageSidebarSection({
   areaType,
   rankingItem,
   surveys,
-  surveyRelatedItems,
+  category,
 }: RankingPageSidebarSectionProps) {
   return (
     <Suspense fallback={<RankingPageSidebarSkeleton />}>
@@ -85,22 +84,29 @@ export function RankingPageSidebarSection({
       {/* 上段と中段の AdSense の間に調査のカードを置き、広告の枠を隣り合わせにしない (広告の枠の台帳 ads.placements) */}
       <SurveyCard
         surveys={surveys.map((survey) => ({ id: survey.id, name: survey.name }))}
-        relatedItems={surveyRelatedItems}
         title="データの出どころ"
       />
       {/* 中段の AdSense (2026-11-12 オーナー決定: アフィリエイトを止め、PR の枠 (労働系の固定のバナーと文脈のバナー) から替えた) */}
       <RailAdSlot slot={RANKING_RAIL_MIDDLE} />
-      {/* 分野のランキング一覧を中段と右レールの最後の AdSense の間に置き、広告の枠を隣り合わせにしない
-          (2026-10-29 オーナー判断。AdSense 上段が上に上がり、デスクトップでは最初の画面に入ることがある) */}
-      <RankingItemsSidebar
-        rankingKey={rankingKey}
-        areaType={areaType}
-        categoryKey={rankingItem.categoryKey}
-      />
+      {/* 分野の入口を中段と右レールの最後の AdSense の間に置き、広告の枠を隣り合わせにしない。分野のランキングの一覧は
+          本文の「同カテゴリの関連ランキング」と重なっていたので、入口の 1 行だけにした (2026-12-25 オーナー決定) */}
+      {category && (
+        <RailLinksCard
+          title="分野から探す"
+          icon={<LayoutGrid />}
+          layout="list"
+          trackingSurface="ranking_category"
+          items={[
+            {
+              id: category.key,
+              trackingLabel: category.key,
+              href: hrefFor("category", { categoryKey: category.key }),
+              label: `${category.name}のランキング一覧`,
+            },
+          ]}
+        />
+      )}
       <PortStatisticsMapCard rankingKey={rankingKey} groupKey={rankingItem.groupKey} />
-      {/* 右レールの最後 = 追従する広告 (RankingKeyPageClient の RailAdSlot sticky) の直上。PC だけ
-          (RANKING-RAIL-CIRCULATION-01・2026-11-30 オーナー決定)。調査のカードの中の同じ一覧は広い画面では隠す */}
-      <SameSurveyRankings surveyName={surveys[0]?.name} items={surveyRelatedItems ?? []} />
     </Suspense>
   );
 }

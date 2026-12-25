@@ -73,29 +73,15 @@
       "metricKey": "agricultural-management-entity-count",
       "pageId": "ranking:agricultural-management-entity-count",
       "title": "農業経営体数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0001926004",
-          "filters": {
-            "cdCat02": "001"
-          }
-        }
-      ],
+      "sources": [],
       "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0001926004",
-          "cdCat02": "001"
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040483737"
         },
-        "ops": {
-          "areaAxis": {
-            "axis": "cat01",
-            "scheme": "name"
-          }
-        },
-        "derived": true,
-        "configHash": "30fe757eca53bc69"
+        "fetcherKey": "manual",
+        "configHash": "b924ff8cbf5c87af"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5986,10 +5972,6 @@
           "kind": "blog"
         },
         {
-          "pageId": "blog:manufacturing-shipment-prefecture-ranking",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:manufacturing-shipment-amount-per-employee",
           "kind": "ranking"
         },
@@ -8361,6 +8343,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:private-establishments",
           "kind": "municipality-ranking"
         },
@@ -8599,6 +8585,10 @@
         },
         {
           "pageId": "blog:gas-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:heating-cost-vs-disposable-income",
           "kind": "blog"
         },
         {

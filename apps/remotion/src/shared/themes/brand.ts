@@ -6,7 +6,7 @@
  * Tailwind ではなくこの定数を参照する。
  */
 
-import { CHART_THEMES } from "@stats47/types";
+import { BRAND_PRIMARY, CHART_THEMES } from "@stats47/types";
 
 // ---------------------------------------------------------------------------
 // カラースキーム
@@ -42,7 +42,7 @@ export type ColorScheme = (typeof COLOR_SCHEMES)[ThemeName];
 // ---------------------------------------------------------------------------
 
 export const BRAND = {
-  primary: "#1E40AF",
+  primary: BRAND_PRIMARY,
   primaryLight: "#3B82F6",
   secondary: "#F59E0B",
   success: "#10B981",

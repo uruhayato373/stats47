@@ -1367,6 +1367,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:household-survey-capital-city-vs-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:consumption-expenditure-multi-person-households-kakei",
           "kind": "municipality-ranking"
         },
@@ -2084,10 +2088,6 @@
           "kind": "area-theme"
         },
         {
-          "pageId": "blog:small-business-dominance-map",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:establishment-ratio-300plus-employees-private",
           "kind": "ranking"
         },
@@ -2386,10 +2386,6 @@
         },
         {
           "pageId": "blog:gasoline-car-society-map",
-          "kind": "blog"
-        },
-        {
-          "pageId": "blog:road-infrastructure-density",
           "kind": "blog"
         },
         {

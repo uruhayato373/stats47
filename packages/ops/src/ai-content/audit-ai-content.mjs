@@ -109,7 +109,10 @@ export function auditRow(row, options = {}) {
   const hasPublishedNational = options.hasPublishedNational ?? valueContext?.hasPublishedNational ?? false;
   const checkNumbers = (label, text) => {
     if (!text || !valueContext) return;
-    const bad = findOutOfRangeNumbers(text, valueContext).filter((b) => !ownName.match(/\d[\d,.]*/g)?.includes(b.raw));
+    // 表示で値を大きくする指標 (100km² → km² など) は、文章が表示単位で書いてあるときだけ、表示の値で照らす
+    const shown = valueContext.display;
+    const context = shown && text.includes(shown.unit) ? shown.context : valueContext;
+    const bad = findOutOfRangeNumbers(text, context).filter((b) => !ownName.match(/\d[\d,.]*/g)?.includes(b.raw));
     if (bad.length) {
       add(
         numbersLevel,
@@ -408,8 +411,17 @@ export async function loadValueContext({ key, yearCode }) {
   const item = await fetch(`${R2_PUBLIC}/${RANKING_R2_PREFIX}/${encodeURIComponent(key)}/item.json`)
     .then((r) => (r.ok ? r.json() : null))
     .catch(() => null);
+  const { conversionFactor: factor, displayUnit } = item?.item?.valueDisplay ?? {};
   return {
     ...ctx,
+    display: factor > 1 && displayUnit ? {
+      unit: displayUnit,
+      context: buildValueContext({
+        values: values.map((v) => (typeof v.value === "number" ? { ...v, value: v.value * factor } : v)),
+        unit: displayUnit,
+        yearCode: target?.yearCode ?? yearCode,
+      }),
+    } : null,
     claims: ctx.hasDuplicateAreas || !nums.length ? null : {
       title: item?.item?.title ?? "",
       subtitle: item?.item?.subtitle ?? "",

@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "year": "2023",
-  "unit": "兆円",
-  "derived": "製造品出荷額等（百万円）を兆円に換算した上位10市区町村",
-  "source": "r2: app/stats/manufacturing-shipment-amount/cities.json",
-  "restore": "元のファイルの値を derived の式で計算し直す"
-}

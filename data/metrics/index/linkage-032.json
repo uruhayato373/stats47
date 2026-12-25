@@ -735,6 +735,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:earthquake-insurance-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:disaster-damage-amount",
           "kind": "ranking"
         }
@@ -4497,6 +4501,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:road-infrastructure-density",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:main-road-paving-rate",
           "kind": "ranking"
         },
@@ -6053,6 +6061,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:rice-bread-noodle-price-or-quantity",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:noodles-group-consumption-quantity",
           "kind": "ranking"
         },
@@ -6436,6 +6448,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:local-tax-regional-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:prefectural-inhabitant-tax",
           "kind": "ranking"

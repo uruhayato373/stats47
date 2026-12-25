@@ -5485,6 +5485,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:manufacturing-private-employees",
           "kind": "municipality-ranking"
         },
@@ -8363,6 +8367,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:foreign-residents-diversity-map",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:resident-foreigner-china",
           "kind": "ranking"

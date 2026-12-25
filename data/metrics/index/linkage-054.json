@@ -234,6 +234,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:arrivals-from-abroad",
           "kind": "ranking"
         },
@@ -1260,6 +1264,10 @@
         {
           "pageId": "area-theme:47000:tourism",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:travel-visitors-nights-spending-difference",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:domestic-travel-spending-per-visitor-by-destination",

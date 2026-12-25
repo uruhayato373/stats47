@@ -221,6 +221,20 @@ export const MEASUREMENT_REPORTS = Object.freeze({
     dims: ['sessionSource', 'sessionMedium', 'sessionDefaultChannelGroup'],
     metrics: ['sessions', 'engagedSessions', 'screenPageViews'],
   },
+  // TRAFFIC-3D-01 (2026-12-25): 検索エンジン別と AI サービス別の流入。channels.csv は合計しか持たない。
+  'search-sources': {
+    columns: ['sessionSource', 'sessionMedium', 'sessionDefaultChannelGroup', 'sessions', 'engagedSessions', 'screenPageViews'],
+    request: (period) => ({
+      dateRanges: range(period),
+      dimensions: ['sessionSource', 'sessionMedium', 'sessionDefaultChannelGroup'].map((name) => ({ name })),
+      metrics: ['sessions', 'engagedSessions', 'screenPageViews'].map((name) => ({ name })),
+      dimensionFilter: japanAnd({
+        filter: { fieldName: 'sessionDefaultChannelGroup', inListFilter: { values: ['Organic Search', 'AI Assistant'] } },
+      }),
+    }),
+    dims: ['sessionSource', 'sessionMedium', 'sessionDefaultChannelGroup'],
+    metrics: ['sessions', 'engagedSessions', 'screenPageViews'],
+  },
   // PRODUCT-REFERRAL-MEASURE-01 (2026-11-03): 商品案内の表示と販売先クリックを、販売先・販売先の商品 ID・置き場所別に。
   // cta_id は商品詳細内の上部・末尾、link_position は詳細へ来る前の流入元。既存の登録済み dimension を使う。
   'product-referrals': {

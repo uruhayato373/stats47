@@ -3894,6 +3894,15 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   "divorced-ratio-female-age-40-49": { polarity: "neutral", evidence: "離別者割合 (女性・40〜49歳)は、人口の構成を示す割合で、高さの良否を決めない。" },
   "divorced-ratio-male-age-50-59": { polarity: "neutral", evidence: "離別者割合 (男性・50〜59歳)は、人口の構成を示す割合で、高さの良否を決めない。" },
   "divorced-ratio-female-age-50-59": { polarity: "neutral", evidence: "離別者割合 (女性・50〜59歳)は、人口の構成を示す割合で、高さの良否を決めない。" },
+  "school-lunch-monthly-fee-elementary": { polarity: "neutral", evidence: "食材費に当たる額で、高さは食材の値段と献立の両方で決まり、保護者の負担とも一致しない" },
+  "school-lunch-monthly-fee-junior-high": { polarity: "neutral", evidence: "食材費に当たる額で、高さは食材の値段と献立の両方で決まり、保護者の負担とも一致しない" },
+  "junior-high-full-school-lunch-rate": { polarity: "higher-is-better", evidence: "学校給食法が中学校の設置者に給食の実施の努力を求めており、受けている生徒が多いほど普及している" },
+  "u-turn-rate-by-birth-prefecture": { polarity: "neutral", evidence: "生まれた県に戻るかは本人の選択と進学・就職の事情で決まり、高いことの良し悪しは決まらない" },
+  "sole-proprietor-aged-70-plus-rate": { polarity: "neutral", evidence: "長く働けることとも、引き継ぎが進まないこととも読める" },
+  "financial-assets-per-household": { polarity: "neutral", evidence: "世帯の年齢構成と一部の資産の多い世帯で平均が動き、暮らし向きの良し悪しをそのまま表さない" },
+  "net-assets-per-household": { polarity: "neutral", evidence: "住宅と土地の評価額を含むため地価で動き、暮らし向きの良し悪しをそのまま表さない" },
+  "farm-successor-secured-rate": { polarity: "higher-is-better", evidence: "経営を引き継ぐ人が決まっている経営体の割合で、高いほど農業が続きやすい" },
+  "core-farm-worker-aged-65-plus-rate": { polarity: "higher-is-worse", evidence: "農業の担い手が高齢の人に偏っている度合いで、高いほど今後の担い手が減りやすい" },
 };
 
 /**

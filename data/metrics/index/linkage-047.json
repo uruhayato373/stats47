@@ -5138,6 +5138,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:road-infrastructure-density",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:safe-driving-5-features",
           "kind": "blog"
         },
@@ -5184,6 +5188,46 @@
       "consumers": [
         {
           "pageId": "ranking:national-pension-disability-beneficiary-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "net-assets-per-household",
+      "pageId": "ranking:net-assets-per-household",
+      "title": "純資産額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004062105",
+          "filters": {
+            "cdTab": "04-2024",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "4"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004062105",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "4",
+          "cdTab": "04-2024"
+        },
+        "derived": false,
+        "configHash": "aeca4e7eb991d909"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:net-assets-per-household",
           "kind": "ranking"
         }
       ],
@@ -7114,6 +7158,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:road-infrastructure-density",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:road-municipal-length",
           "kind": "ranking"

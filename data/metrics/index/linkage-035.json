@@ -690,6 +690,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:household-survey-capital-city-vs-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:consumption-expenditure-multi-person-households-national-survey",
           "kind": "municipality-ranking"
         },
@@ -3220,10 +3224,6 @@
           "kind": "area-theme"
         },
         {
-          "pageId": "blog:foreign-residents-diversity-map",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:foreign-resident-count-korea",
           "kind": "ranking"
         },
@@ -3718,6 +3718,10 @@
         {
           "pageId": "area-theme:47000:healthcare",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:general-bed-utilization-pressure-map",
+          "kind": "blog"
         },
         {
           "pageId": "blog:hospital-bed-utilization-map",
@@ -6798,6 +6802,10 @@
         {
           "pageId": "municipality-ranking:net-migration-aged-20s-female",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:net-migration-aged-20s-female",

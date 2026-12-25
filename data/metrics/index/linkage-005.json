@@ -218,6 +218,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:travel-visitors-nights-spending-difference",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:actual-overnight-guests",
           "kind": "ranking"
         },
@@ -867,6 +871,10 @@
         },
         {
           "pageId": "blog:annual-sunshine-duration-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:renewable-energy-regional-gap",
           "kind": "blog"
         },
         {
@@ -6471,10 +6479,6 @@
         "production-age-population-ratio-male"
       ],
       "consumers": [
-        {
-          "pageId": "blog:prefectural-debt-future-burden",
-          "kind": "blog"
-        },
         {
           "pageId": "municipality-ranking:production-age-population-ratio",
           "kind": "municipality-ranking"

@@ -144,7 +144,7 @@ const nextConfig: NextConfig = {
   // Cloudflare Workersビルド時は空配列（Workers runtime用ビルドのため）
   serverExternalPackages: isCloudflareWorkers
     ? [] // Workers環境では外部化しない
-    : ["better-sqlite3", "jsdom", "canvas"],
+    : ["jsdom", "canvas"],
 
   // 本番ビルドではモックデータを除外
   webpack: (config, { dev, isServer }) => {
@@ -208,20 +208,6 @@ const nextConfig: NextConfig = {
     // Cloudflare Workersビルド時はexternals設定をスキップ（Workers runtime用ビルドのため）
     // commonjs形式の外部化がNode.js runtime前提のビルドを生成するため
     if (!isCloudflareWorkers) {
-      // Edge Runtimeではbetter-sqlite3を使用できないため、外部化
-      // better-sqlite3はNode.js環境でのみ使用される
-      // serverExternalPackagesで設定済みのため、webpackのexternalsへの手動追加は不要
-      // ただし、明示的に除外が必要な場合のためにコメントを残しておく
-      /*
-      config.externals = config.externals || [];
-      if (Array.isArray(config.externals)) {
-        config.externals.push({
-          "better-sqlite3": "commonjs better-sqlite3",
-          bindings: "commonjs bindings",
-        });
-      }
-      */
-
       // サーバーサイドでAWS SDKを外部化（Cloudflare Workersでは使用しない）
       if (isServer) {
         if (Array.isArray(config.externals)) {

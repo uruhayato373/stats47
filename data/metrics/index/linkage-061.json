@@ -987,6 +987,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:cup-noodles-consumption-expenditure-vs-fire-damage",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:fire-damage-casualties-per-accident",
           "kind": "ranking"
         }
@@ -4950,6 +4954,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:same-size-cities-expenditure-mix",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:personnel-expense-municipal",
           "kind": "municipality-ranking"

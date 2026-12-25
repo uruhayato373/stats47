@@ -742,6 +742,7 @@ import { cookingOilConsumptionExpenditure } from "../../../data/metrics/cooking-
 import { cookingOilConsumptionQuantity } from "../../../data/metrics/cooking-oil-consumption-quantity";
 import { coreAgriculturalWorkersIndividualFarms } from "../../../data/metrics/core-agricultural-workers-individual-farms";
 import { coreAgriculturalWorkers } from "../../../data/metrics/core-agricultural-workers";
+import { coreFarmWorkerAged65PlusRate } from "../../../data/metrics/core-farm-worker-aged-65-plus-rate";
 import { corporateIncomeH27 } from "../../../data/metrics/corporate-income-h27";
 import { cosmeticCreamConsumptionExpenditure } from "../../../data/metrics/cosmetic-cream-consumption-expenditure";
 import { cpiChangeRateClothing } from "../../../data/metrics/cpi-change-rate-clothing";
@@ -1615,6 +1616,7 @@ import { farmExpenditureAvgPropensityToConsume } from "../../../data/metrics/far
 import { farmExpenditureHouseholdExpenses } from "../../../data/metrics/farm-expenditure-household-expenses";
 import { farmHouseholdExpenditurePerMonth } from "../../../data/metrics/farm-household-expenditure-per-month";
 import { farmIncomeDisposableIncome } from "../../../data/metrics/farm-income-disposable-income";
+import { farmSuccessorSecuredRate } from "../../../data/metrics/farm-successor-secured-rate";
 import { farmersMarketSalesAmount } from "../../../data/metrics/farmers-market-sales-amount";
 import { farmsByCultivatedAreaCommercialFarmsArea03To05ha } from "../../../data/metrics/farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha";
 import { farmsByCultivatedAreaCommercialFarmsArea05To10ha } from "../../../data/metrics/farms-by-cultivated-area-commercial-farms-area-0-5-to-1-0ha";
@@ -1647,6 +1649,7 @@ import { financeInsurancePrivateSales } from "../../../data/metrics/finance-insu
 import { financialAssetsBalanceMultiPersonHouseholds } from "../../../data/metrics/financial-assets-balance-multi-person-households";
 import { financialAssetsBalanceSavingsBalanceMultiPersonHouseholds } from "../../../data/metrics/financial-assets-balance-savings-balance-multi-person-households";
 import { financialAssetsBalanceSavingsBalanceWorkerHouseholds } from "../../../data/metrics/financial-assets-balance-savings-balance-worker-households";
+import { financialAssetsPerHousehold } from "../../../data/metrics/financial-assets-per-household";
 import { financialDebtBalance } from "../../../data/metrics/financial-debt-balance";
 import { financialLiabilitiesBalanceWorkerHouseholdsTwoOrMorePerson } from "../../../data/metrics/financial-liabilities-balance-worker-households-two-or-more-person";
 import { financialLiteracyCorrectRate } from "../../../data/metrics/financial-literacy-correct-rate";
@@ -2777,6 +2780,7 @@ import { juniorHighClubPer100Swimming } from "../../../data/metrics/junior-high-
 import { juniorHighClubPer100TableTennis } from "../../../data/metrics/junior-high-club-per100-table-tennis";
 import { juniorHighClubPer100TrackAndField } from "../../../data/metrics/junior-high-club-per100-track-and-field";
 import { juniorHighClubPer100Volleyball } from "../../../data/metrics/junior-high-club-per100-volleyball";
+import { juniorHighFullSchoolLunchRate } from "../../../data/metrics/junior-high-full-school-lunch-rate";
 import { juniorHighSchoolAdvancementRateFemale } from "../../../data/metrics/junior-high-school-advancement-rate-female";
 import { juniorHighSchoolAdvancementRateMale } from "../../../data/metrics/junior-high-school-advancement-rate-male";
 import { juniorHighSchoolAdvancementRate } from "../../../data/metrics/junior-high-school-advancement-rate";
@@ -3441,6 +3445,7 @@ import { neighborhoodParkCountPer100km2 } from "../../../data/metrics/neighborho
 import { neighborhoodParkCount } from "../../../data/metrics/neighborhood-park-count";
 import { neonatalDeaths } from "../../../data/metrics/neonatal-deaths";
 import { neonatalMortalityRatePer1000Births } from "../../../data/metrics/neonatal-mortality-rate-per-1000-births";
+import { netAssetsPerHousehold } from "../../../data/metrics/net-assets-per-household";
 import { netDecreaseRateLandHouseLoansWorkerHouseholds } from "../../../data/metrics/net-decrease-rate-land-house-loans-worker-households";
 import { netExportsImportsDiscrepancyRealH23 } from "../../../data/metrics/net-exports-imports-discrepancy-real-h23";
 import { netExportsImportsDiscrepancyRealH27 } from "../../../data/metrics/net-exports-imports-discrepancy-real-h27";
@@ -4931,6 +4936,8 @@ import { schoolEducationCostPerPupilElementary } from "../../../data/metrics/sch
 import { schoolEducationCostPerPupilJuniorHigh } from "../../../data/metrics/school-education-cost-per-pupil-junior-high";
 import { schoolEducationCostPerPupilKindergarten } from "../../../data/metrics/school-education-cost-per-pupil-kindergarten";
 import { schoolLunchConsumptionExpenditure } from "../../../data/metrics/school-lunch-consumption-expenditure";
+import { schoolLunchMonthlyFeeElementary } from "../../../data/metrics/school-lunch-monthly-fee-elementary";
+import { schoolLunchMonthlyFeeJuniorHigh } from "../../../data/metrics/school-lunch-monthly-fee-junior-high";
 import { schoolTeacherAnnualIncome } from "../../../data/metrics/school-teacher-annual-income";
 import { schoolworkAvgTimeFemaleEmployed } from "../../../data/metrics/schoolwork-avg-time-female-employed";
 import { schoolworkAvgTimeFemaleNonworking } from "../../../data/metrics/schoolwork-avg-time-female-nonworking";
@@ -5226,6 +5233,7 @@ import { solarPanelHousingRate } from "../../../data/metrics/solar-panel-housing
 import { solarPowerHousing } from "../../../data/metrics/solar-power-housing";
 import { solarPowerSystemOwnershipMultiPersonHouseholds } from "../../../data/metrics/solar-power-system-ownership-multi-person-households";
 import { solarWaterHeaterDwellings } from "../../../data/metrics/solar-water-heater-dwellings";
+import { soleProprietorAged70PlusRate } from "../../../data/metrics/sole-proprietor-aged-70-plus-rate";
 import { soleProprietorOperatingProfit } from "../../../data/metrics/sole-proprietor-operating-profit";
 import { soleProprietorSalesPerWorker } from "../../../data/metrics/sole-proprietor-sales-per-worker";
 import { soleProprietorSales } from "../../../data/metrics/sole-proprietor-sales";
@@ -5690,6 +5698,7 @@ import { tunaConsumptionQuantity } from "../../../data/metrics/tuna-consumption-
 import { turnipHarvestVolume } from "../../../data/metrics/turnip-harvest-volume";
 import { turnoverRate } from "../../../data/metrics/turnover-rate";
 import { twoWheeledLightVehicleCount } from "../../../data/metrics/two-wheeled-light-vehicle-count";
+import { uTurnRateByBirthPrefecture } from "../../../data/metrics/u-turn-rate-by-birth-prefecture";
 import { umbrellaConsumptionExpenditure } from "../../../data/metrics/umbrella-consumption-expenditure";
 import { umbrellaConsumptionQuantity } from "../../../data/metrics/umbrella-consumption-quantity";
 import { umeHarvestVolume } from "../../../data/metrics/ume-harvest-volume";
@@ -6797,6 +6806,7 @@ const METRICS: readonly MetricConfig[] = [
   cookingOilConsumptionQuantity,
   coreAgriculturalWorkersIndividualFarms,
   coreAgriculturalWorkers,
+  coreFarmWorkerAged65PlusRate,
   corporateIncomeH27,
   cosmeticCreamConsumptionExpenditure,
   cpiChangeRateClothing,
@@ -7670,6 +7680,7 @@ const METRICS: readonly MetricConfig[] = [
   farmExpenditureHouseholdExpenses,
   farmHouseholdExpenditurePerMonth,
   farmIncomeDisposableIncome,
+  farmSuccessorSecuredRate,
   farmersMarketSalesAmount,
   farmsByCultivatedAreaCommercialFarmsArea03To05ha,
   farmsByCultivatedAreaCommercialFarmsArea05To10ha,
@@ -7702,6 +7713,7 @@ const METRICS: readonly MetricConfig[] = [
   financialAssetsBalanceMultiPersonHouseholds,
   financialAssetsBalanceSavingsBalanceMultiPersonHouseholds,
   financialAssetsBalanceSavingsBalanceWorkerHouseholds,
+  financialAssetsPerHousehold,
   financialDebtBalance,
   financialLiabilitiesBalanceWorkerHouseholdsTwoOrMorePerson,
   financialLiteracyCorrectRate,
@@ -8832,6 +8844,7 @@ const METRICS: readonly MetricConfig[] = [
   juniorHighClubPer100TableTennis,
   juniorHighClubPer100TrackAndField,
   juniorHighClubPer100Volleyball,
+  juniorHighFullSchoolLunchRate,
   juniorHighSchoolAdvancementRateFemale,
   juniorHighSchoolAdvancementRateMale,
   juniorHighSchoolAdvancementRate,
@@ -9496,6 +9509,7 @@ const METRICS: readonly MetricConfig[] = [
   neighborhoodParkCount,
   neonatalDeaths,
   neonatalMortalityRatePer1000Births,
+  netAssetsPerHousehold,
   netDecreaseRateLandHouseLoansWorkerHouseholds,
   netExportsImportsDiscrepancyRealH23,
   netExportsImportsDiscrepancyRealH27,
@@ -10986,6 +11000,8 @@ const METRICS: readonly MetricConfig[] = [
   schoolEducationCostPerPupilJuniorHigh,
   schoolEducationCostPerPupilKindergarten,
   schoolLunchConsumptionExpenditure,
+  schoolLunchMonthlyFeeElementary,
+  schoolLunchMonthlyFeeJuniorHigh,
   schoolTeacherAnnualIncome,
   schoolworkAvgTimeFemaleEmployed,
   schoolworkAvgTimeFemaleNonworking,
@@ -11281,6 +11297,7 @@ const METRICS: readonly MetricConfig[] = [
   solarPowerHousing,
   solarPowerSystemOwnershipMultiPersonHouseholds,
   solarWaterHeaterDwellings,
+  soleProprietorAged70PlusRate,
   soleProprietorOperatingProfit,
   soleProprietorSalesPerWorker,
   soleProprietorSales,
@@ -11745,6 +11762,7 @@ const METRICS: readonly MetricConfig[] = [
   turnipHarvestVolume,
   turnoverRate,
   twoWheeledLightVehicleCount,
+  uTurnRateByBirthPrefecture,
   umbrellaConsumptionExpenditure,
   umbrellaConsumptionQuantity,
   umeHarvestVolume,

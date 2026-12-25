@@ -64,7 +64,15 @@
         "moved-in-from-other-municipality-5y-ratio",
         "residence-since-birth-ratio",
         "residence-20-years-plus-ratio",
-        "residence-under-5-years-ratio"
+        "residence-under-5-years-ratio",
+        "net-migration-aged-0-14",
+        "net-migration-aged-20s",
+        "net-migration-aged-20s-male",
+        "net-migration-aged-20s-female",
+        "net-migration-aged-30s",
+        "net-migration-aged-65-plus",
+        "arrivals-from-abroad",
+        "departures-abroad"
       ],
       "defaultMetricKey": "moving-in-excess-rate",
       "entityPolicyKey": "standard-municipality-v1",
@@ -87,7 +95,9 @@
       "metricKeys": [
         "foreign-resident-count",
         "foreign-resident-population",
-        "foreign-population-per-100k"
+        "foreign-population-per-100k",
+        "arrivals-from-abroad-foreign",
+        "departures-abroad-foreign"
       ],
       "defaultMetricKey": "foreign-resident-count",
       "entityPolicyKey": "standard-municipality-v1",

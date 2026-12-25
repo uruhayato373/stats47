@@ -1793,6 +1793,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:local-tax-regional-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:manufacturing-strength-factory-size",
           "kind": "blog"
         },
@@ -1994,10 +1998,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "blog:nursing-care-shortage-2040",
-          "kind": "blog"
-        },
         {
           "pageId": "ranking:elderly-welfare-expenditure-ratio-pref-finance",
           "kind": "ranking"
@@ -7019,6 +7019,10 @@
         "private-life-insurance-contract-amount-per-household"
       ],
       "consumers": [
+        {
+          "pageId": "blog:specific-health-checkup-participation-rate-vs-private-life",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:private-life-insurance-amount-per-contract",
           "kind": "ranking"

@@ -530,10 +530,9 @@ export type NavSurface =
   | 'geo_layer_list'
   | 'geo_map_control'
   // 本番の合成クリックで unlabeled と確かめた部品 (2026-11-23 値追加・NAV-CLICK-COVERAGE-01。登録済み dimension の値追加):
-  // 県・市区町村ページの「◯◯県の市区町村」一覧 / ランキングの右レール「同じ調査のランキング」 /
+  // 県・市区町村ページの「◯◯県の市区町村」一覧 /
   // 地域単位の切り替え (都道府県・市区町村・日本) / カテゴリの注目ランキングのカルーセル
   | 'area_cities'
-  | 'ranking_same_survey'
   | 'scope_nav'
   | 'category_featured'
   // 合成クリックで残った unlabeled (2026-11-24 値追加・NAV-CLICK-COVERAGE-01 ①。登録済み dimension の値追加なので GA4 側の作業は不要):

@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "year": "2019/2024",
-  "unit": "市",
-  "derived": "R2 app/stats/junior-high-school-students-count/cities.json と junior-high-school-count/cities.json の2019・2024年度。市792のうち両年度とも校数1以上の790市で 生徒数÷校数 を計算 (政令指定都市は1市、行政区は除く)。生徒数と1校当たり生徒数の増減で5つに分けた市の数",
-  "source": "r2:app/stats/{junior-high-school-students-count,junior-high-school-count}/cities.json",
-  "restore": "2つのファイルを市ごとに割り直す"
-}

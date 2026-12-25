@@ -519,6 +519,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:rice-bread-noodle-price-or-quantity",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:bread-consumption-quantity",
           "kind": "ranking"
         },
@@ -4864,6 +4868,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:manufacturing-private-establishments",
           "kind": "municipality-ranking"

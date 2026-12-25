@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "year": "2014",
-  "unit": "県",
-  "derived": "2つの調査の支出額の順位の差が10以上の都道府県の数",
-  "source": "r2: app/ranking/*-national-survey/values.json, app/ranking/*-kakei/values.json",
-  "restore": "元のファイルの値を derived の式で計算し直す"
-}

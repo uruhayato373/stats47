@@ -6245,10 +6245,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "blog:it-establishments-prefecture",
-          "kind": "blog"
-        },
-        {
           "pageId": "blog:software-engineer-salary-prefecture-gap",
           "kind": "blog"
         },
@@ -6861,10 +6857,6 @@
         {
           "pageId": "area-theme:47000:local-finance",
           "kind": "area-theme"
-        },
-        {
-          "pageId": "blog:local-tax-regional-gap",
-          "kind": "blog"
         },
         {
           "pageId": "ranking:per-capita-inhabitant-tax-pref-municipal",
@@ -8657,6 +8649,10 @@
         {
           "pageId": "area:47000",
           "kind": "area"
+        },
+        {
+          "pageId": "blog:safe-driving-5-features",
+          "kind": "blog"
         },
         {
           "pageId": "municipality-ranking:traffic-accident-count",
