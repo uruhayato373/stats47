@@ -1,0 +1,20 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "total-expenditure-prefecture",
+      "year": "2022",
+      "role": "numerator"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2022",
+      "role": "denominator"
+    }
+  ],
+  "formula": "歳出決算総額(千円)×1000÷総人口(人)を万円へ換算(小数1桁)",
+  "year": "2022",
+  "unit": "万円",
+  "chartType": "bar",
+  "dataFile": "expenditure-per-capita-ranking.json"
+}

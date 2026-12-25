@@ -1,0 +1,22 @@
+{
+  "kind": "scatter",
+  "xKey": "population-density-per-km2-inhabitable-area",
+  "yKey": "day-time-population-ratio",
+  "year": "x:2020/y:2020",
+  "xSource": "r2:app/ranking/population-density-per-km2-inhabitable-area/values.json",
+  "ySource": "r2:app/ranking/day-time-population-ratio/values.json",
+  "pearsonR": 0.336,
+  "yearPinnedReason": "2020年の国勢調査の指標と同じ年にそろえて相関を示す",
+  "axes": {
+    "x": {
+      "metricKey": "population-density-per-km2-inhabitable-area",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "day-time-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

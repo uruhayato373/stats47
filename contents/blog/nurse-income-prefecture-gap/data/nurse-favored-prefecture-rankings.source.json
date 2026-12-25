@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "avg-salary-all-prefecture",
+      "year": "2023",
+      "role": "都道府県職員の平均給与月額の降順順位"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "year": "2023",
+      "role": "看護師平均年収の降順順位"
+    }
+  ],
+  "formula": "給与月額の順位(2023年) - 看護師平均年収の順位(2023年)",
+  "year": "2023",
+  "chartType": "ranking",
+  "dataFile": "nurse-favored-prefecture-rankings.json",
+  "unit": "順位差",
+  "label": "職員給与と看護師年収の順位差"
+}

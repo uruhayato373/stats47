@@ -1,0 +1,32 @@
+{
+  "kind": "calculated",
+  "expectedPointCount": 47,
+  "inputs": [
+    {
+      "rankingKey": "avg-salary-all-prefecture",
+      "year": "2023",
+      "source": "r2:app/ranking/avg-salary-all-prefecture/values.json"
+    },
+    {
+      "rankingKey": "nurse-annual-income",
+      "year": "2023",
+      "source": "r2:app/ranking/nurse-annual-income/values.json"
+    }
+  ],
+  "formula": "x=都道府県職員の平均給与月額(円)/10,000を小数1桁丸め; y=看護師の平均年収(万円); areaCodeで結合",
+  "pearsonR": 0.355,
+  "year": "x:2023/y:2023",
+  "axes": {
+    "x": {
+      "metricKey": "avg-salary-all-prefecture",
+      "year": "2023年",
+      "scale": 10000,
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nurse-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

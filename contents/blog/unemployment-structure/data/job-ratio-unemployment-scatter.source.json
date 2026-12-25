@@ -1,0 +1,22 @@
+{
+  "kind": "scatter",
+  "xKey": "active-job-opening-ratio",
+  "yKey": "unemployment-rate",
+  "year": "x:2020/y:2020",
+  "xSource": "r2:app/ranking/active-job-opening-ratio/values.json",
+  "ySource": "r2:app/ranking/unemployment-rate/values.json",
+  "pearsonR": -0.521,
+  "yearPinnedReason": "失業率が2020年の国勢調査の値なので、同じ年どうしで相関を示す",
+  "axes": {
+    "x": {
+      "metricKey": "active-job-opening-ratio",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "unemployment-rate",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

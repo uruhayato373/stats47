@@ -1,0 +1,24 @@
+{
+  "kind": "derived",
+  "inputs": [
+    {
+      "statsDataId": "0003448099",
+      "params": {
+        "cdCat01": "28",
+        "cdCat02": "01020"
+      },
+      "year": "2019",
+      "label": "電子部品・デバイス・電子回路の品目別出荷額（2020年工業統計調査・品目編）"
+    }
+  ],
+  "source": "公開中の semiconductor-dependency-scatter.json の x と y から出荷額（百万円）を復元",
+  "formula": "出荷額（百万円）=round(y/100×x×1,000,000)。億円=百万円/100",
+  "year": "2019",
+  "unit": "億円",
+  "label": "電子部品の出荷額",
+  "excludedAreas": [
+    "高知県",
+    "沖縄県"
+  ],
+  "exclusionReason": "e-Stat原表の出荷額が秘匿値(X)のため"
+}

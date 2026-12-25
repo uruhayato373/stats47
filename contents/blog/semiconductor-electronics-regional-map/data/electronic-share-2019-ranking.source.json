@@ -1,0 +1,29 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "source": "r2:app/ranking/manufacturing-shipment-amount/values.json",
+      "year": "2019",
+      "label": "製造品出荷額等"
+    },
+    {
+      "statsDataId": "0003448099",
+      "params": {
+        "cdCat01": "28",
+        "cdCat02": "01020"
+      },
+      "year": "2019",
+      "label": "電子部品・デバイス・電子回路の品目別出荷額"
+    }
+  ],
+  "formula": "割合(％)=電子部品出荷額(百万円)/製造品出荷額等(百万円)*100 (小数1桁)",
+  "year": "2019",
+  "unit": "％",
+  "label": "電子部品の出荷額の割合",
+  "excludedAreas": [
+    "高知県",
+    "沖縄県"
+  ],
+  "exclusionReason": "e-Stat原表の電子部品出荷額が秘匿値(X)のため"
+}

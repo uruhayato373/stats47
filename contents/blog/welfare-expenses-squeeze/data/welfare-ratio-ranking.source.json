@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-expenditure-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/welfare-expenditure-ratio-pref-finance/values.json",
+  "upstream": "metric config → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug welfare-expenses-squeeze --keys welfare-expenditure-ratio-pref-finance --data-name welfare-ratio-ranking",
+  "verifiedMatchRate": 100,
+  "generatedBy": "backfill-source.mjs",
+  "note": "source-backfill: 既存jsonの値をSSOTと照合しrankingKey+年を確定(SVGから逆復元しない)"
+}
