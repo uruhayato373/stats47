@@ -147,6 +147,8 @@ tasks: [TRAFFIC-3D-01, BLOG-GROWTH-2026-01, TRAFFIC-SCHOOL-01]
 |観光・分析（県別の消費額）|観光庁「旅行・観光消費動向調査」の県別集計表。2018〜2025年|2018〜2024年の取り込みが先|
 |観光・手順（県別の月別の宿泊）|観光庁「宿泊旅行統計調査」の推移表。2011年〜2026年10月|取り込みが先。2026年1月に層の分け方が変わり、前年比には注意が要る|
 
+4件とも同日に記事を書き、審査に合格した。スラッグは `commute-destination-urayasu-vs-machida`・`tokyo-commuter-share-vs-long-commute-cities`・`travel-spending-recovery-prefecture-gap`・`accommodation-peak-month-by-prefecture`。
+
 財政の分析は、経常経費の内訳の市区町村値がないため、性質別の歳出で比べる形に縮めた。
 
 ## ほかの票との照合
