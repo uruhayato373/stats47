@@ -60,7 +60,7 @@ tasks: [BLOG-GROWTH-2026-01, SEARCH-EXISTING-PAGES-01, GEO-UNUSED-DATA-CONTENT-0
 
 |書かなかった問い|理由|書ける条件|
 |---|---|---|
-|D03 男女の賃金差|既存記事 `gender-wage-gap-ranking` があると見て外したが、この記事は非公開だった (2026-12-25 に確認)。問いは未回答|2026-12-25 に下書き `employment-location-quotient-manufacturing-vs-gender-wage` を作成 (公開の承認待ち)|
+|D03 男女の賃金差|既存記事 `gender-wage-gap-ranking` があると見て外したが、この記事は非公開だった (2026-12-25 に確認)。問いは未回答|2026-12-25 に下書き `employment-location-quotient-manufacturing-vs-gender-wage` を作成し、同日に公開|
 |M02-2 自給率が低い理由|M10 の原稿と同じ指標になる|品目別の生産と消費の値|
 |A05 保育所と出生率|待機児童の値が R2 に無い|待機児童率の投入|
 |E11 教員の給料と学力|教員年収の指標は公立教員の給与水準を表さない|教育職の給料の指標|
