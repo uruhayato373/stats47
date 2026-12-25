@@ -24,6 +24,12 @@ const SAFE_NEXT = /^(?:$|[値水準はがをにのもでとやへよらま、。
 /** 文が公表の全国値を指していると自分で言っている語 */
 const OFFICIAL_CUE = /公表|公式|政府統計|統計局|総務省|厚生労働省|文部科学省|全国値|全国計/;
 
+/**
+ * 指数の基準 (「全国平均の物価水準を100として」「全国平均=100」)。基準は公表元が決めた全国の値で、都道府県の単純平均ではない。
+ * 消費者物価地域差指数 (総合) は基準 100・単純平均 98.991 で、言い換えると誤りになる。
+ */
+const INDEX_BASE_NEXT = /^(?:の[^。、\n]{1,12})?\s*(?:を|＝|=)\s*100(?=と|の|。|、|）|\)|\s|$)/;
+
 /** 単純平均と書いた文に「全国平均」が同居していると、言い換えで二重になる */
 const ALREADY_SIMPLE = /単純平均/;
 
@@ -47,6 +53,7 @@ export function classifyOccurrence(text, index, context = {}) {
   if (context.hasPublishedNational) return "official";
   const sentence = sentenceAround(text, index);
   if (OFFICIAL_CUE.test(sentence)) return "official";
+  if (INDEX_BASE_NEXT.test(text.slice(index + TARGET.length, index + TARGET.length + 24))) return "official";
   if (ALREADY_SIMPLE.test(sentence)) return "regenerate";
   const next = text.slice(index + TARGET.length, index + TARGET.length + 2);
   if (!SAFE_NEXT.test(next)) return "regenerate";
