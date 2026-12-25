@@ -2,6 +2,7 @@ import { to2DigitPrefCode } from '@stats47/area/area-code';
 import {
   GEO_CONTENT_LIFECYCLE,
   GEO_LIFECYCLE_ANALYSES,
+  geoPrefectureHref,
 } from '@stats47/data-configs/geo';
 
 import Link from '@/components/atoms/SiteLink';
@@ -44,7 +45,7 @@ export function ThemeGeoInsightsSection({ themeKey, areaCode, areaName }: Props)
           <Link
             key={item.contentId}
             className={linkRowItemClass()}
-            href={prefCode2 ? `${item.free.canonicalPath}/${prefCode2}/overlap` : item.free.canonicalPath}
+            href={prefCode2 ? geoPrefectureHref(item.analysisSlug, prefCode2) : item.free.canonicalPath}
           >
             {isGeoCrossAnalysisSlug(item.analysisSlug)
               ? GEO_CROSS_ANALYSIS_CONFIGS[item.analysisSlug].shortTitle

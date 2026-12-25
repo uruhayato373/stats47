@@ -86,6 +86,12 @@ describe('buildGeoDecisionRows', () => {
       floodExposureShare: 0.5,
       stationAccessPopulation: 20_001,
       stationAccessShare: 1,
+      // 県別の着地がある分析は着地を、無い分析は転送を経由しない ?pref= を指す
+      hrefs: {
+        landPrice: '/geo/population-land-price?pref=01',
+        floodRisk: '/geo/population-flood-risk/01/overlap',
+        stationAccess: '/geo/population-station-access/01/overlap',
+      },
     });
   });
 
