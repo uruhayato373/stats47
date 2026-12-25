@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 326,
+    "count": 328,
     "representatives": [
       {
         "rankingKey": "births",
@@ -135,7 +135,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 353,
+    "count": 356,
     "representatives": [
       {
         "rankingKey": "turnover-rate",
@@ -500,7 +500,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 616,
+    "count": 624,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -597,7 +597,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 277,
+    "count": 279,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -644,7 +644,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 937,
+    "count": 943,
     "representatives": [
       {
         "rankingKey": "households-on-public-assistance",
@@ -751,7 +751,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "ict",
     "categoryName": "情報通信・科学技術",
-    "count": 21,
+    "count": 23,
     "representatives": [
       {
         "rankingKey": "public-phone-count",
@@ -768,6 +768,18 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "郵便局数が最も多い県は？"
       },
       {
+        "rankingKey": "broadcast-reception-contracts",
+        "title": "テレビ放送受信契約数",
+        "readerLabel": "テレビ放送受信契約数",
+        "hook": "テレビ放送受信契約数が最も多い県は？"
+      },
+      {
+        "rankingKey": "satellite-broadcast-reception-contracts",
+        "title": "衛星放送受信契約数",
+        "readerLabel": "衛星放送受信契約数",
+        "hook": "衛星放送受信契約数が最も多い県は？"
+      },
+      {
         "rankingKey": "telephone-subscription-count",
         "title": "電話加入数",
         "readerLabel": "電話加入数",
@@ -779,19 +791,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "title": "交通・通信費割合",
         "readerLabel": "交通・通信費割合",
         "hook": "交通・通信費割合が最も高い都市は？"
-      },
-      {
-        "rankingKey": "information-private-establishments",
-        "title": "情報通信業事業所数（民営）",
-        "readerLabel": "情報通信業事業所数（民営）",
-        "hook": "情報通信業事業所数（民営）が最も多い県は？"
-      },
-      {
-        "rankingKey": "information-communication-expenditure",
-        "title": "情報通信関係費",
-        "readerLabel": "情報通信関係費",
-        "subtitle": "固定電話通信料・移動電話通信料・NHK放送受信料・ケーブルテレビ受信料・他の受信料の合計",
-        "hook": "情報通信関係費が最も多い都市は？"
       }
     ]
   }
@@ -974,10 +973,10 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "water-supply-annual-volume",
   "public-phone-count",
   "post-office-count",
+  "broadcast-reception-contracts",
+  "satellite-broadcast-reception-contracts",
   "telephone-subscription-count",
-  "transport-communication-expenditure-ratio-multi-person-households",
-  "information-private-establishments",
-  "information-communication-expenditure"
+  "transport-communication-expenditure-ratio-multi-person-households"
 ];
 
 /**

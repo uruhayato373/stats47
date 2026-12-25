@@ -5540,7 +5540,7 @@
     },
     {
       "metricKey": "nursery-capacity",
-      "pageId": null,
+      "pageId": "ranking:nursery-capacity",
       "title": "保育所等の定員数",
       "sources": [
         {
@@ -8004,7 +8004,7 @@
     },
     {
       "metricKey": "softball-throw-elementary5-male",
-      "pageId": null,
+      "pageId": "ranking:softball-throw-elementary5-male",
       "title": "ソフトボール投げの平均記録",
       "sources": [
         {
