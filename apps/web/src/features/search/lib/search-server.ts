@@ -10,7 +10,7 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 import { isMunicipalityPrefectureRankingPage } from "@stats47/data-configs/geo-scope";
 import MiniSearch from "minisearch";
 
-import { lookupSearchAreas } from "./search-areas";
+import { lookupMunicipalitiesByStem, lookupSearchAreas } from "./search-areas";
 import { MINISEARCH_OPTIONS, searchIndex, STORE_FIELDS } from "./search-core";
 import { tokenize } from "./tokenize";
 
@@ -73,6 +73,9 @@ export function searchDocumentsServer(
   }
 
   const response = searchIndex(getServerSearchInstance(), query, options, lookupSearchAreas);
+  if (response.results.length === 0 && !response.nearby?.length && !response.areas?.length) {
+    return { ...response, areas: lookupMunicipalitiesByStem(query.trim()) };
+  }
   return { ...response, results: response.results.map((result) => toRegionalResult(result, response.areas)) };
 }
 

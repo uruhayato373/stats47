@@ -2,7 +2,7 @@
 import MiniSearch from "minisearch";
 import { describe, expect, it, vi } from "vitest";
 
-import { lookupSearchAreas } from "../search-areas";
+import { lookupMunicipalitiesByStem, lookupSearchAreas } from "../search-areas";
 import { MINISEARCH_OPTIONS, searchIndex, STORE_FIELDS } from "../search-core";
 import { parseSearchIntent } from "../search-intent";
 import { tokenize } from "../tokenize";
@@ -87,6 +87,11 @@ describe("検索語の分解と 0 件からの復帰", () => {
     expect(search("府中市").areas?.map((a) => a.prefectureName).sort()).toEqual(["広島県", "東京都"]);
     // 「市」だけに当たる無関係の記事を並べない
     expect(search("豊田市").results).toEqual([]);
+  });
+
+  it("「豊田」のように「市」を省いた 1 語でも、自治体を引ける", () => {
+    expect(lookupMunicipalitiesByStem("豊田").map((a) => a.name)).toContain("豊田市");
+    expect(lookupMunicipalitiesByStem("xyz")).toEqual([]);
   });
 
   it("「豊田市 製造品出荷額」は市の値を持つ市区町村ランキングを先に出す", () => {

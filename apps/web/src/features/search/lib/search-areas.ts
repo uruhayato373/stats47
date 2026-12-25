@@ -36,6 +36,13 @@ function buildIndex(): Map<string, SearchArea[]> {
   return byName;
 }
 
+/** 「豊田」「府中」のように「市」「町」を省いた 1 語から市区町村を引く。ほかに結果が無いときだけ使う */
+export function lookupMunicipalitiesByStem(word: string): SearchArea[] {
+  index ??= buildIndex();
+  const found = ["市", "区", "町", "村"].flatMap((suffix) => index?.get(word + suffix) ?? []);
+  return found.filter((area) => area.level === "municipality").slice(0, MAX_AREAS);
+}
+
 /** 地名 1 語 (「熊本」「熊本県」「豊田市」) から地域を引く。地域マスタはサーバーでだけ読む */
 export const lookupSearchAreas: AreaLookup = (word) => {
   index ??= buildIndex();
