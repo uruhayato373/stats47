@@ -6,7 +6,7 @@ export const LINK_CARD_IMAGE = { width:1200, height:630, safeLeft:285, safeWidth
 const LINE_HEIGHT=1.04;
 const isAscii=(c:string)=>/^[\x20-\x7e]$/.test(c);
 /** 途中で切らない並び (英数字・単位の添字・つなぎの罫線)。 */
-const isUnbroken=(c:string)=>c!==' '&&(isAscii(c)||/^[²³₂─—]$/.test(c));
+const isUnbroken=(c:string)=>c!==' '&&(isAscii(c)||/^[²³─—]$/.test(c));
 const charWidth=(c:string)=>/^[%+@MW]$/.test(c)?1:isAscii(c)?0.62:1;
 // 行頭に置けない文字と、行末に置けない文字 (描画側の word-break: break-word と同じ禁則)。
 const NO_LINE_START=/^[、。，．・：；？！）」』】〕》〉％…ー々ぁぃぅぇぉっゃゅょァィゥェォッャュョ]$/;
@@ -32,7 +32,8 @@ export function countLinkCardTitleLines(text:string,fontSize:number) {
 }
 
 export function resolveLinkCardTitleLayout(title:string,maxHeight=370) {
-  const text=title.trim();
+  // 同梱フォントに下付き数字の字形が無く四角に化けるので、画像の中だけ普通の数字にする (CO₂ → CO2)。
+  const text=title.trim().replace(/[₀-₉]/g,(c)=>String(c.charCodeAt(0)-0x2080));
   if(!text)throw Error('OGPの主題が空です');
   const units=Array.from(text).reduce((sum,c)=>sum+(/^[\x20-\x7e]$/.test(c)?0.58:1),0);
   // 5 lines at 64px remain readable in the observed 220x150 note crop.

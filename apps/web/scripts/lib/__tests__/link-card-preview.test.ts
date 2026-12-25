@@ -54,6 +54,10 @@ describe('external link-card readability', () => {
       for(const line of lines.slice(1))expect(line).not.toMatch(/^[、。？！）」ーっゃゅょッャュョ]/);
       for(const line of lines.slice(0,-1))expect(line).not.toMatch(/[（「]$/);
     });
+    // 同梱フォントに ₂ の字形が無く、描くと四角に化ける。
+    it('draws subscript digits as normal digits', async () => {
+      expect((await titleLines('家庭部門のCO₂排出量推計')).join('')).toBe('家庭部門のCO2排出量推計');
+    });
     it('keeps a number on one line', async () => {
       expect((await titleLines('整備士の年収、東京と沖縄で1.70倍の差')).some((line)=>line.includes('1.70倍'))).toBe(true);
     });
