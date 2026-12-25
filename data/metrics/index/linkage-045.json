@@ -5251,7 +5251,7 @@
     },
     {
       "metricKey": "junior-high-full-school-lunch-rate",
-      "pageId": null,
+      "pageId": "ranking:junior-high-full-school-lunch-rate",
       "title": "完全給食を受けている中学生の割合",
       "sources": [],
       "recipe": {
@@ -7375,6 +7375,10 @@
         },
         {
           "pageId": "blog:bread-vs-rice-expenditure",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-spending-pattern",
           "kind": "blog"
         },
         {

@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 325,
+    "count": 326,
     "representatives": [
       {
         "rankingKey": "births",
@@ -182,7 +182,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 140,
+    "count": 142,
     "representatives": [
       {
         "rankingKey": "fishery-species-catch-bonito",
@@ -489,18 +489,18 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "ＪＲ貨物発送量が最も多い県は？"
       },
       {
-        "rankingKey": "total-overnight-guests",
-        "title": "延べ宿泊者数",
-        "readerLabel": "延べ宿泊者数",
-        "subtitle": "総数",
-        "hook": "延べ宿泊者数が最も多い県は？"
+        "rankingKey": "domestic-travel-consumption-by-destination",
+        "title": "日本人旅行者の県内消費額",
+        "readerLabel": "日本人旅行者の県内消費額",
+        "subtitle": "全目的・宿泊と日帰り",
+        "hook": "日本人旅行者の県内消費額が最も多い県は？"
       }
     ]
   },
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 613,
+    "count": 616,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -940,7 +940,7 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "moped-count",
   "air-cargo-transport",
   "jr-freight-shipment",
-  "total-overnight-guests",
+  "domestic-travel-consumption-by-destination",
   "avg-height-high-school-2nd-male",
   "elementary-school-children-count",
   "junior-high-school-students-count",

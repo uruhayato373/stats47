@@ -150,7 +150,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "agriculture-forestry-census": {
-    "categoryKey": "economy",
+    "categoryKey": "agriculture",
     "representatives": [
       {
         "rankingKey": "agricultural-farm-count",
@@ -2052,6 +2052,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "national-migration-survey": {
+    "categoryKey": "population",
+    "representatives": [
+      {
+        "rankingKey": "u-turn-rate-by-birth-prefecture",
+        "title": "Uターン率",
+        "readerLabel": "Uターン率",
+        "subtitle": "県外で暮らした人のうち、生まれた県に戻った人の割合"
+      }
+    ]
+  },
   "national-price-statistics-survey": {
     "categoryKey": "economy",
     "representatives": [
@@ -2745,6 +2756,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "デジタル教科書の整備率",
         "readerLabel": "デジタル教科書の整備率",
         "subtitle": "中学校"
+      }
+    ]
+  },
+  "school-lunch-survey": {
+    "categoryKey": "educationsports",
+    "representatives": [
+      {
+        "rankingKey": "junior-high-full-school-lunch-rate",
+        "title": "完全給食を受けている中学生の割合",
+        "readerLabel": "完全給食を受けている中学生の割合",
+        "subtitle": "公立中学校"
+      },
+      {
+        "rankingKey": "school-lunch-monthly-fee-elementary",
+        "title": "学校給食費（食材費相当額）の平均月額",
+        "readerLabel": "学校給食費（食材費相当額）の平均月額",
+        "subtitle": "公立小学校"
+      },
+      {
+        "rankingKey": "school-lunch-monthly-fee-junior-high",
+        "title": "学校給食費（食材費相当額）の平均月額",
+        "readerLabel": "学校給食費（食材費相当額）の平均月額",
+        "subtitle": "公立中学校"
       }
     ]
   },

@@ -1480,6 +1480,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:population-density-urbanization",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:densely-inhabited-district-population-ratio",
           "kind": "ranking"
         }

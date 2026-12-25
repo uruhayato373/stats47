@@ -165,7 +165,7 @@ test("image-only scope is distinct and validated before staging or any snapshot 
   });
   assert.equal(imageScopeStep.env.RANKING_KEYS, "${{ inputs.ranking_image_keys }}");
   assert.equal(imageScopeStep.env.SNAPSHOT_TASK, "${{ inputs.only }}");
-  assert.equal(syncImageStep.env.RANKING_KEYS, "${{ inputs.ranking_image_keys }}");
+  assert.equal(syncImageStep.env.RANKING_KEYS, "${{ inputs.ranking_image_keys || steps.pending-ogp.outputs.keys }}");
   assert.equal(sync.jobs["sync-ranking-keys"].with.ranking_image_keys, "${{ inputs.ranking_image_keys }}");
   assert.equal(step(sync, "sync", "Regenerate snapshots").env.RANKING_KEYS, "${{ inputs.ranking_keys }}");
   const steps = sync.jobs.sync.steps;
@@ -218,6 +218,18 @@ for (const task of ["ranking-values", "blog", "page-components", "invalid-task"]
     assert.equal(result.calls.length, 0, "task rejection precedes even TS registry loading");
   });
 }
+
+// 作り直し待ち (2026-12-25 に 5,200 件) が上限 50 件をキーの名前順で埋め、新しいキーの OGP が作られずにデプロイ後のスモークが落ちた
+test("image scope が空なら、本番へ出ていない画像の無いキーを KNOWN の確定後・生成の前に選ぶ", () => {
+  const steps = rankingKeys.jobs["sync-ranking-keys"].steps;
+  const at = (name) => steps.findIndex((s) => s.name?.includes(name));
+  const pending = steps[at("Pending keys without og:image")];
+  assert.equal(pending.id, "pending-ogp");
+  assert.equal(pending.if, "inputs.ranking_image_keys == ''");
+  assert.match(pending.run, /pending-ranking-ogp\.mjs/);
+  assert.ok(at("Regenerate known") < at("Pending keys without og:image"));
+  assert.ok(at("Pending keys without og:image") < at("Generate changed ranking OGP"));
+});
 
 test("empty image scope retains default known self-heal and does not restrict unrelated tasks", () => {
   for (const task of ["master", "ranking-values", "blog", ""]) {

@@ -6213,6 +6213,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:welfare-expenses-squeeze",
+          "kind": "blog"
+        },
+        {
           "pageId": "product:data-p-04",
           "kind": "product-analysis"
         },

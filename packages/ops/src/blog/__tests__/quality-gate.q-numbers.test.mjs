@@ -82,3 +82,10 @@ test('記事ディレクトリを渡しても article.md を読む', () => {
   const r = runGate(article('Q', BODY), CHART, { asDir: true });
   assert.ok(numberBlocker(r));
 });
+
+test('frontmatter が途中で閉じ published が本文へ落ちた稿を止める', () => {
+  const broken = (r) => r.blockers.find((b) => b.includes('途中で閉じている'));
+  const ok = article('Q', BODY);
+  assert.equal(broken(runGate(ok, CHART)), undefined);
+  assert.ok(broken(runGate(ok.replace('published: false', '---\npublished: false'), CHART)));
+});
