@@ -211,9 +211,9 @@ function RankingResultCard({ result, query }: { result: SearchResult; query: str
                                 {typeIcons[result.type]}
                             </div>
                             <div className="min-w-0">
-                                <h3 className="text-base font-semibold group-hover:text-primary transition-colors leading-snug">
+                                <h2 className="text-base font-semibold group-hover:text-primary transition-colors leading-snug">
                                     {normalizeUnitsInText(result.title)}
-                                </h3>
+                                </h2>
                                 {/* 同じ題名の結果 (総人口・外国人人口など) は副題 (人口10万人当たり・国籍など) でしか見分けられないので、
                                     題名に続く濃い文字で出す (UI-FIX-OTHER-SEARCH-20261206) */}
                                 {result.subtitle && (
@@ -261,9 +261,9 @@ function BlogResultCard({ result, query }: { result: SearchResult; query: string
                                 {typeIcons[result.type]}
                             </div>
                             <div className="min-w-0">
-                                <h3 className="text-base font-semibold group-hover:text-primary transition-colors leading-snug">
+                                <h2 className="text-base font-semibold group-hover:text-primary transition-colors leading-snug">
                                     {normalizeUnitsInText(result.title)}
-                                </h3>
+                                </h2>
                                 {result.category && (
                                     <p className="text-xs text-muted-foreground mt-0.5">
                                         {result.category}

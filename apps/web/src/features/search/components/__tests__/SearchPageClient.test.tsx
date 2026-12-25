@@ -29,6 +29,16 @@ describe("SearchPageClient の操作と計測", () => {
     expect(trackSearch).not.toHaveBeenCalled();
   });
 
+  it("見出しは h1 の次が h2 で、段を飛ばさない", () => {
+    render(page("人口", [result, { ...result, id: "2", type: "blog", title: "人口の記事", url: "/blog/x" }]));
+    const levels = screen.getAllByRole("heading").map((heading) => Number(heading.tagName[1]));
+    expect(levels.length).toBeGreaterThan(3);
+    levels.reduce((previous, level) => {
+      expect(level).toBeLessThanOrEqual(previous + 1);
+      return level;
+    }, 1);
+  });
+
   it("検索欄からの検索は件数が決まってから 1 回、0 件のページは別のイベントで 1 回記録する", () => {
     const { rerender } = render(page("人口", [result]));
     fireEvent.change(screen.getByRole("textbox"), { target: { value: "該当なし" } });

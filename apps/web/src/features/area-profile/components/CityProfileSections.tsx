@@ -109,6 +109,7 @@ export function CityProfileSections({ profile, cityShortName }: Props) {
                 <ValueTable
                   fold={{ head: 8, tail: 0 }}
                   ariaLabel={`${cityShortName}の産業ごとの従業者`}
+                  scrollRegion
                   columns={[
                     { key: "industry", header: "産業", rowHeader: true },
                     { key: "employees", header: "従業者（人）" },
