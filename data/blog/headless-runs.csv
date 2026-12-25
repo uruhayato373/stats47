@@ -875,3 +875,9 @@ b500-g01-a6-12260801,2026-12-25,cleaning-expenses-prefecture-rank-shift-basics,c
 b500-g01-a6-12260801,2026-12-25,school-bag-consumption-quantity-three-year-average-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58141,18333,0.4159,pass,PASS,132
 b500-g01-a6-12260801,2026-12-25,total-inpatients-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,3,54020,20450,0.4206,pass,PASS,144
 b500-g01-a6-12260801,2026-12-25,sports-participation-rate-yoga-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,73439,21924,0.5130,pass,PASS,149
+b500-g01-a7-12260806,2026-12-25,block-park-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,14976,6263,0.1225,pass,PASS,47
+b500-g01-a7-12260806,2026-12-25,general-hospital-avg-length-of-stay-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37106,10183,0.2502,pass,REVISE,71
+b500-g01-a7-12260806,2026-12-25,construction-employed-under30-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36183,25632,0.4010,pass,PASS,191
+b500-g01-a7-12260806,2026-12-25,consumer-price-difference-index-healthcare-four-groups-basics,claude-sonnet,claude-sonnet,low,3,3,57006,21683,0.4448,pass,PASS,213
+b500-g01-a7-12260806,2026-12-25,national-university-student-ratio-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50732,24119,0.4441,pass,REVISE,264
+b500-g01-a7-12260806,2026-12-25,single-households-age65plus-female-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36678,18164,0.3283,pass,PASS,224

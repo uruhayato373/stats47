@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "neighborhood-park-count",
+  "year": "2023",
+  "unit": "箇所",
+  "label": "近隣公園数",
+  "source": "r2:app/ranking/neighborhood-park-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug block-park-count-top10-overlap-prefecture-gap --keys neighborhood-park-count --year 2023"
+}

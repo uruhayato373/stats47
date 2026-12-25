@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "single-households-age65plus-female",
+      "year": "2020",
+      "sourceName": "総務省「令和2年国勢調査」人口等基本集計 第12-1表",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "single-households-age65plus-male",
+      "year": "2020",
+      "sourceName": "総務省「令和2年国勢調査」人口等基本集計 第12-1表",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "65歳以上の女性単独世帯数と65歳以上の男性単独世帯数",
+  "unit": "世帯",
+  "year": "2020"
+}
