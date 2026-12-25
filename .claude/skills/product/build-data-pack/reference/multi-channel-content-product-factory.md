@@ -13,6 +13,9 @@ tags: [収益化, note, KDP, Brain, コンテンツ販売, AI, product-factory]
 > `.claude/todo/backlog.md#MULTICHANNEL-CONTENT-PRODUCT-01`。
 > 本文書はClaude Code／商品管理エージェント向けの詳細な実装・運用参照資料であり、進捗状態を重複管理しない。
 
+> **2026-12-25 の状態**: 未実装の提案である。上のカードは `.claude/todo/` に無く、本文の `products:content:*` の npm script も
+> `package.json` に無い。KDP は 2026-12-03 に新規投資をやめた。実装の指示として使わず、着手するときは事業戦略と照らして起票し直す。
+
 ## 0. 決定
 
 stats47の公的統計、記事、地図、チャート、Remotion動画、Office生成基盤、行政の現場での実務知識を

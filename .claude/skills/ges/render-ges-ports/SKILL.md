@@ -274,4 +274,3 @@ GES は WebGL ベースの SPA のため、`state` で取得できる要素が�
 
 - ESP 生成: `apps/ges/scripts/generate-port-projects.ts`
 - 都道府県版 ESP 生成: `apps/ges/scripts/generate-projects.ts`
-- browser-use パターン: `.claude/agents/browser-publisher.md`
