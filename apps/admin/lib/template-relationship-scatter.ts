@@ -49,7 +49,8 @@ const NAMED_DOT_R = 13;
 const MUNICIPAL_DOT_R = 4;
 const MUNICIPAL_NAMED_DOT_R = 9;
 // A lowercase l reads as a vertical bar at 320px; the axis shows the litre symbol as L.
-export const unitLabel = (unit: string) => (unit === 'l' ? 'L' : unit);
+// 単位が「（全国=100）」のように括弧ごと書かれた指標は、軸で括弧が二重にならないよう外す
+export const unitLabel = (unit: string) => (unit === 'l' ? 'L' : unit.replace(/^[（(]([^（）()]*)[）)]$/, '$1'));
 
 function yearRows(raw: unknown, metric: typeof averageTemperature) {
   const input = parseStatsValuesPayload(raw);
