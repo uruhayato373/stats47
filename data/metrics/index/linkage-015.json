@@ -4913,6 +4913,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:consumption-expenditure-multi-person-households-per-month",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:real-disposable-income-vs-per-capita-social-welfare",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:social-welfare-expenses-prefecture",
           "kind": "ranking"
         }

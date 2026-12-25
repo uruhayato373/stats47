@@ -3220,10 +3220,6 @@
           "kind": "area-theme"
         },
         {
-          "pageId": "blog:foreign-residents-diversity-map",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:foreign-resident-count-korea",
           "kind": "ranking"
         },
@@ -3718,6 +3714,10 @@
         {
           "pageId": "area-theme:47000:healthcare",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:general-bed-utilization-pressure-map",
+          "kind": "blog"
         },
         {
           "pageId": "blog:hospital-bed-utilization-map",

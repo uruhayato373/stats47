@@ -568,6 +568,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:energy-infrastructure-gas-electricity",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:gasoline-car-society-map",
           "kind": "blog"
         },

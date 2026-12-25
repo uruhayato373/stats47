@@ -1870,10 +1870,6 @@
           "kind": "area"
         },
         {
-          "pageId": "blog:aging-rate-akita-vs-okinawa",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:crude-death-rate",
           "kind": "ranking"
         },
@@ -1966,6 +1962,10 @@
       "consumers": [
         {
           "pageId": "blog:deaths-cerebrovascular-disease-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:salt-intake-male-age-adjusted-vs-deaths-cerebrovascular",
           "kind": "blog"
         },
         {

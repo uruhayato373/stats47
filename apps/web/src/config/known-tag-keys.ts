@@ -10,7 +10,7 @@
  * 更新タイミング: ブログ公開で R2 blog snapshot が変わった後。commit + デプロイで反映。
  *
  * 最終生成日: 2026-12-25
- * 件数: 905
+ * 件数: 899
  */
 export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "1000世帯あたり",
@@ -43,7 +43,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "ITコンサル",
   "IT人材",
   "JSON設計",
-  "LPガス",
   "NextJS",
   "Remotion",
   "SEO",
@@ -283,7 +282,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "人口集中地区",
   "人手不足",
   "介護",
-  "介護福祉士",
   "介護職",
   "付加価値",
   "令和7年国勢調査",
@@ -294,7 +292,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "住宅地価",
   "住宅着工",
   "佐賀県",
-  "体位",
   "体格",
   "体育館",
   "体重",
@@ -584,7 +581,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "核家族世帯",
   "格差",
   "桃",
-  "梅雨",
   "梨",
   "森林",
   "森林面積",
@@ -751,7 +747,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "職種別",
   "育児",
   "育成就労制度",
-  "脱炭素",
   "自主財源",
   "自動化",
   "自動車",
@@ -879,7 +874,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "音楽教育",
   "風力発電",
   "食パン",
-  "食品インフレ",
   "食品消費",
   "食文化",
   "食料価格",

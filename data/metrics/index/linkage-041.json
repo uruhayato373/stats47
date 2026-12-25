@@ -366,10 +366,6 @@
           "kind": "blog"
         },
         {
-          "pageId": "blog:urban-parks-green-infrastructure",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:block-park-count-per-100km2",
           "kind": "ranking"
         }
@@ -4136,6 +4132,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:dual-income-household-ratio-vs-persons-on-public-assistance",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:persons-on-public-assistance",
           "kind": "ranking"
