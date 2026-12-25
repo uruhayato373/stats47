@@ -576,7 +576,8 @@ export function scatterChartFromArticleData(
   const presentation = presentationOf(data, colorMetric);
   const subject = presentation.colorScheme === DEFAULT_SEQUENTIAL_SCHEME ? SCATTER_CATEGORY_SCHEME[text(colorMetric?.category)] : undefined;
   return {
-    title: sameMetric && text(data.title) ? text(data.title).replace(/\s*[×x]\s*/, 'と') : scatterTitle(`${xName}と${yName}`, text(data.title)),
+    // `figureTitle` is the article's own name for the figure, for two metrics whose names read alike.
+    title: text(data.figureTitle) || (sameMetric && text(data.title) ? text(data.title).replace(/\s*[×x]\s*/, 'と') : scatterTitle(`${xName}と${yName}`, text(data.title))),
     meta: xYear === yYear ? xYear : `横軸 ${xYear}・縦軸 ${yYear}`,
     source: sources.filter((name) => !sources.some((other) => name.startsWith(`${other}（`))).join('・'),
     presentation: subject ? ({ ...presentation, colorScheme: subject } as MetricPresentation) : presentation,

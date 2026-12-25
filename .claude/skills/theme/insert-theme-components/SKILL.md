@@ -77,5 +77,5 @@ primary_agent: theme-component-builder
 ## 関連
 
 - 正典: `.claude/rules/data-storage.md`（page_components）
-- 設計: `/design-theme-charts` / reader: `apps/web/src/features/stat-charts/services/page-components-snapshot.ts`
+- 設計: `/design-theme-charts` / reader: `apps/web/src/components/stat-charts/services/page-components-snapshot.ts`
 - 生成: `apps/web/scripts/export-page-components-snapshot.ts` / 検証: `apps/web/scripts/verify-page-components-snapshot.ts`

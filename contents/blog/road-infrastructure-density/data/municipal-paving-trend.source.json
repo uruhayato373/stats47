@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "municipal-road-paving-rate"
+  ],
+  "year": "1975-2023",
+  "unit": "%",
+  "label": "市町村道の舗装率の推移",
+  "source": "r2:app/ranking/municipal-road-paving-rate/values.json",
+  "transform": "47都道府県の値の単純平均",
+  "upstream": "metric config (data/metrics) → e-Stat → R2 app/ranking"
+}

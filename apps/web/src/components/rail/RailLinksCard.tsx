@@ -68,6 +68,11 @@ interface RailLinksCardProps {
   trackingSurface: NavSurface;
   /** 狭幅で本文下へ積まれるとき details/summary で畳む (見た目は RailCard 共通) */
   collapsible?: boolean;
+  /**
+   * list の行末の矢印 (既定: 出す)。数百本を並べる一覧では外す。1 行に要素 3 つが増え、県のページでは
+   * 約 700 行で HTML の数割を占めていた (TRAFFIC-WEB-PERF-01)
+   */
+  chevron?: boolean;
   /** chips を横スクロール 1 行にする (狭幅の本文上部など) */
   horizontalOnMobile?: boolean;
   /**
@@ -115,9 +120,10 @@ function RailLinks({
   trackingSurface,
   horizontalOnMobile,
   columns = 1,
+  chevron,
 }: Pick<
   RailLinksCardProps,
-  'items' | 'layout' | 'trackingSurface' | 'horizontalOnMobile' | 'columns'
+  'items' | 'layout' | 'trackingSurface' | 'horizontalOnMobile' | 'columns' | 'chevron'
 > & { label: string }) {
   if (layout === 'media') {
     return (
@@ -223,7 +229,8 @@ function RailLinks({
   if (layout === 'list') {
     return (
       // 行はカードの本文余白 (16px) の中に区切り線で並べる。行の寸法は RailNavRow が持つ (ここで上書きしない)
-      <nav className="flex flex-col divide-y divide-border" aria-label={label}>
+      // 導線名は nav に 1 回だけ付ける (クリック監視は一番近い祖先の値を読む)。行ごとに繰り返さない
+      <nav className="flex flex-col divide-y divide-border" aria-label={label} {...navSurfaceProps(trackingSurface)}>
         {items.map((item) => (
           <RailNavRow
             key={item.id}
@@ -231,7 +238,8 @@ function RailLinks({
             aria-label={item.ariaLabel}
             active={item.active}
             leading={item.icon}
-            {...trackingProps(item, trackingSurface)}
+            chevron={chevron}
+            data-nav-label={item.trackingLabel ?? item.label}
             trailing={
               item.count !== undefined
                 ? item.count.toLocaleString('ja-JP')
@@ -290,6 +298,7 @@ export function RailLinksCard({
   horizontalOnMobile = false,
   columns = 1,
   frame = 'card',
+  chevron,
 }: RailLinksCardProps) {
   const content = (
     <>
@@ -300,6 +309,7 @@ export function RailLinksCard({
         trackingSurface={trackingSurface}
         horizontalOnMobile={horizontalOnMobile}
         columns={columns}
+        chevron={chevron}
       />
       {/* 一覧への導線も他の行と同じリンク行 (同じ行高と行末の ChevronRight) にする */}
       {moreLink && (

@@ -20,7 +20,7 @@ PORT=5000 npm run admin    # ポート上書き
 
 ## 画面
 
-メニューの正本は `data/business/domains.json` (`lib/nav-registry.ts` が読む)。画面の一覧はホーム (`/`) と、領域ごとの概要 `/domains/<id>` で見る。ここには複製しない。URL の転送は持たない (旧 URL は 404)。
+メニューの正本は `data/business/domains.json` (`lib/nav-registry.ts` が読む)。画面の一覧はホーム (`/`) と、領域ごとの概要 `/domains/<id>` で見る。ここには複製しない。URL の転送は持たない (旧 URL は 404)。 左メニューの最上部には作業の入口が 5 つある (`WORK_ENTRIES`。今日の判断・アクセスを調べる・記事とデータを作る・公開と配信を確かめる・結果を残す)。既存の画面を作業の順に束ねるだけで、画面と領域は増やさない。
 コンテンツは種類ごとに管理する。自サイトの中身 (ランキング・テーマ・ブログ) は `/site`、外に出す媒体 (note・Kindle・SNS) は `/channel` に画面があり、4 つの型 (参照型など) は各画面の絞り込みで選ぶ。型 × 媒体の件数の表は `/strategy/expansion`。
 
 「管理」領域の画面が読むデータは次のとおり。
@@ -103,6 +103,7 @@ note家計の媒体展開は同じ投稿IDの`production.input`で固定数値�
 
 ## UI の変更を検証する
 
+- 「アクセスを調べる」(`/site/page-audit?tab=decline`) で、検索が減った URL を表示減・順位低下・CTR 低下・着地後の失速・計測不足に分ける。重ならない 28 日どうしだけを比べ、判別の条件は `lib/search-decline.ts` に置く。1 ページを開くと、分析記録の処置・対照、原票の期日、全 URL 検査の指摘を元の記録から読む。画面に処置や期日を書き写さない。県内版の公開時期別の比較は `/site/municipality-rankings`。
 - 「サイト → ページ品質」(`/site/page-audit`) で、指摘の原因と状態を絞る。週次の非検出と修正後の確認は分ける。状態変更は `.claude/scripts/page-quality/ui-findings.ts` 経由で行う。
 - 変更前のローカル広告プレビューを起動し、ルートで `npm run layout:review -- --baseline --pages ranking,pref-theme --widths 390,768,1440`。変更後は同じ引数から `--baseline` を外す。別ポートは `--base-url http://127.0.0.1:3367`、別の作業ツリーで起動した版は `--revision <コミット>` を指定。途中失敗時は直前の索引を維持する。撮影はローカルのみ、保存期間は `config/local-resources.json` に従う。
 - 「レイアウト確認」(`/site/layout-review`) で同一 URL・同じ幅の画像と広告枠を確認する。赤は代替表示で、自動広告の配信状況や実際の視認率は計測できない。判断の根拠は「参考サイト」と既存の品質記録に残す。

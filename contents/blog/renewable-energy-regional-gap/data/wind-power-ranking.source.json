@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2017",
+  "unit": "kW",
+  "label": "風力発電の設備容量",
+  "formula": "wind-power-capacity",
+  "inputs": [
+    {
+      "rankingKey": "wind-power-capacity",
+      "year": "2017"
+    }
+  ],
+  "source": "社会・人口統計体系",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

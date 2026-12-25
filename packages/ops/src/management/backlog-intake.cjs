@@ -13,7 +13,7 @@
  * 正典: `.claude/rules/todo-standards.md` §7
  */
 
-const { fenceTracker, openBacklogIds, parseAnnual, parseBacklog, TIER, WAIT_PLACEMENT } = require('./backlog-lib.cjs');
+const { fenceTracker, openBacklogIds, parseAnnual, parseBacklog, reviewHandoffs, TIER, WAIT_PLACEMENT } = require('./backlog-lib.cjs');
 
 /** 題がこの値以上似ていれば「同じ仕事かもしれない」として示す (文字 2 つ組の Dice 係数) */
 const SIMILAR_TITLE_MIN = 0.5;
@@ -238,7 +238,7 @@ function setTag(tagLine, pattern, values) {
  *
  * @param {{backlog:string, annual:string}} texts
  * @param {string} id
- * @param {{tier?:string, due?:string|null, wip?:boolean, waits?:string[], executor?:string}} change tier は high/mid/low/hold。書かない軸は変えない
+ * @param {{tier?:string, due?:string|null, wip?:boolean, waits?:string[], executor?:string, step?:string, agents?:Set<string>}} change tier は high/mid/low/hold。書かない軸は変えない
  * @param {string} note カードの末尾に足す行
  */
 function updateCard(texts, id, change, note) {
@@ -254,6 +254,17 @@ function updateCard(texts, id, change, note) {
   const lines = all.slice(card.startLine - 1, card.endLine);
   const tagAt = lines.findIndex((l) => l.startsWith('タグ:'));
   if (tagAt < 0) throw new Error(`${id}: タグ行が無い`);
+  if (change.step !== undefined) {
+    const fenced = fenceTracker();
+    const prefix = /^- \*\*(?:引継ぎ|担当工程)\*\*/;
+    const targets = lines.flatMap((line, index) => !fenced(line) && prefix.test(line) ? [index] : []);
+    if (targets.length !== 1 || /[\r\n]/.test(change.step)) throw new Error(`${id}: 担当工程か引継ぎを1行だけ指定`);
+    const at = targets[0];
+    lines[at] = lines[at].match(prefix)[0] + ' ' + change.step;
+    reviewHandoffs([{ ...card, body: lines.join('\n') }], {
+      all: true, agents: change.agents, ledgerItems: {}, quarantined: new Set(),
+    });
+  }
   if (change.due !== undefined) lines[tagAt] = setTag(lines[tagAt], /\[期日:[^\]]*\]/g, due ? [`[期日:${due}]`] : []);
   if (change.wip !== undefined) lines[tagAt] = setTag(lines[tagAt], /\[進行中\]/g, change.wip ? ['[進行中]'] : []);
   if (change.executor) lines[tagAt] = lines[tagAt].replace(/\[実行:[^\]]*\]/, `[実行:${change.executor}]`);

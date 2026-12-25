@@ -18,7 +18,6 @@ primary_agent: theme-portfolio-manager
 |---|---|
 | 1 テーマの指標・図・章の改善を提案する (表 1〜3・承認・検証の形) | `reference/theme-proposal-format.md`、視点は `data/themes/viewpoints/selection.json` (管理画面 `/data/theme-viewpoints`) |
 | 採択済みの指標・チャート改善を実装へ渡す | `reference/theme-improvement-execution.md` |
-| 定義・比較時の注意カードを実装する | `reference/theme-guidance-implementation.md` |
 | keep/split/merge/parent-hub判定やURL移行を設計する | `reference/theme-taxonomy-reorganization.md` |
 
 進捗と優先度は `.claude/todo/backlog.md` を正典とし、reference文書へstatusを重複記録しない。

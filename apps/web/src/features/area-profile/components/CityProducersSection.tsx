@@ -53,6 +53,7 @@ export function CityProducersSection({ producers, cityShortName, prefName }: Pro
       >
         <ValueTable
           ariaLabel={`${cityShortName}の農業と漁業の経営体`}
+          scrollRegion
           columns={[
             { key: "kind", header: "産業", rowHeader: true },
             { key: "total", header: "経営体" },

@@ -274,7 +274,7 @@ primary_agent: strategy-advisor
 
 `/nsm-experiment propose` を呼んで、現状メトリクスから新規実験候補 3-5 件を rubric 付きで取得する。
 
-- 入力: `data/nsm/weekly-snapshots/YYYY-Www.json` + `.claude/skills/management/nsm-experiment/references/playbook.md`
+- 入力: `data/nsm/weekly-snapshots/YYYY-Www.json` + `.claude/skills/management/nsm-experiment/reference/playbook.md`
 - 出力: 候補リスト（impact / effort / learning / certainty の加重合計順）
 - 候補は Phase 3 の Must / Should の選択肢として検討する
 

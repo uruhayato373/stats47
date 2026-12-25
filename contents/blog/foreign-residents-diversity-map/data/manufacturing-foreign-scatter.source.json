@@ -1,0 +1,39 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.39046821220200756,
+  "n": 47,
+  "year": "2023/2025",
+  "label": "製造業の規模と外国人の割合",
+  "formula": "x = manufacturing-shipment-amount ÷ total-population、y = foreign-resident-count ÷ total-population × 100",
+  "inputs": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "foreign-resident-count",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2025"
+    }
+  ],
+  "source": "経済構造実態調査 2023・国勢調査 2025",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

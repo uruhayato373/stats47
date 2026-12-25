@@ -37,7 +37,7 @@ setGlobalDispatcher(new EnvHttpProxyAgent({
 
 **Playwright の直接リクエストは別経路 (2026-11-13 実測)**: note の更新道具が会社 PC で `HTTP 503`「ブロックされました」になる原因は、
 `ctx.request` (APIRequestContext) がプロキシを見ないことだった (同じ GET が、指定なし 503・`proxy: { server: HTTPS_PROXY }` で 200・
-ページ内 `fetch` は元から 200)。`.claude/scripts/note/lib/note-session.mjs` の `launchContext` が `HTTPS_PROXY` のある環境でだけ
+ページ内 `fetch` は元から 200)。`packages/ops/src/note/lib/note-session.mjs` の `launchContext` が `HTTPS_PROXY` のある環境でだけ
 context にプロキシを渡す。素の Node `fetch` の読み取りには引き続きこの preload が要る (`NODE_OPTIONS="--import file:///…/proxy-preload.mjs"` と
 `NODE_EXTRA_CA_CERTS`)。この形で本文のリンク置換 4 本を会社 PC から公開できた。画像のアップロードが通るかは未検証
 (`NOTE-FIGURE-ROLLOUT-01` の仮説)。503 を「アップロードがフィルターで止まる」と決めつけず、どの経路のリクエストかを先に切り分ける。

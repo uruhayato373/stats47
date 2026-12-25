@@ -156,7 +156,7 @@ test.describe("smoke: 管理画面の疎通", () => {
     await (await sidebarOf(page)).getByRole("link", { name: "経営状況", exact: true }).click();
     await expect(page).toHaveURL(/\/strategy\/status$/);
 
-    await (await sidebarOf(page)).getByRole("link", { name: "ホーム", exact: true }).click();
+    await (await sidebarOf(page)).getByRole("link", { name: "今日の判断", exact: true }).click();
     await expect(page).toHaveURL(/\/$/);
   });
 

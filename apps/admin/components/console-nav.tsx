@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ChartNoAxesCombinedIcon } from "lucide-react";
 
 import { Sidebar, SidebarContent, SidebarHeader, SidebarMenu, SidebarMenuButton, SidebarMenuItem, Badge } from "@stats47/components";
-import { NAV_GROUPS } from "@/lib/nav-registry";
+import { NAV_GROUPS, WORK_ENTRIES } from "@/lib/nav-registry";
 
 import { ConsoleNavLinks } from "./console-nav-links";
 
@@ -25,7 +25,8 @@ export function ConsoleSidebar() {
         <Badge variant="secondary">local</Badge>
       </SidebarHeader>
       <SidebarContent>
-        <ConsoleNavLinks groups={NAV_GROUPS} />
+        {/* ホームは「今日の判断」とロゴから開くので、領域の側には重ねて出さない */}
+        <ConsoleNavLinks work={WORK_ENTRIES} groups={NAV_GROUPS.filter((group) => group.title)} />
       </SidebarContent>
     </Sidebar>
   );

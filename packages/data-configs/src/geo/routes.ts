@@ -21,6 +21,15 @@ export const GEO_INDEXABLE_ROUTES = [
   ...GEO_STAGE_LANDINGS,
 ];
 
+/**
+ * 分析を 1 つの県で開くリンク先。県別の着地ページがある組はそこを、無い組は転送先の `?pref=` を直接指す
+ * (`/geo/<分析>/<県>/overlap` をどの県にも書くと、着地の無い県は毎回 301 を経由する)。
+ */
+export function geoPrefectureHref(analysisSlug: string, prefCode: string): string {
+  const landing = `/geo/${analysisSlug}/${prefCode}/overlap`;
+  return GEO_STAGE_LANDINGS.includes(landing) ? landing : `/geo/${analysisSlug}?pref=${prefCode}`;
+}
+
 export function resolveGeoStageRoute(
   path: string
 ):

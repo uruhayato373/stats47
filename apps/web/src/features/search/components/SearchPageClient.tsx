@@ -13,17 +13,24 @@ import { FooterAdSlot } from "@/features/ads";
 
 import { trackSearch, trackSearchNoResults } from "@/lib/analytics/events";
 
-import { buildSearchUrl, toggleSearchTag, withSearchType, type SearchFilterState } from "../lib/search-url";
+import { buildSearchUrl, EMPTY_SEARCH_FILTERS, toggleSearchTag, withSearchType, type SearchFilterState } from "../lib/search-url";
 
 import { contentTypeLabels, SearchFilters } from "./SearchFilters";
 import { SearchInput } from "./SearchInput";
 import { SearchResults } from "./SearchResults";
 
+import type { SearchArea } from "../lib/search-intent";
 import type { SearchIndexMeta, SearchResult } from "../types";
 
 interface SearchPageClientProps {
   /** URL の検索語と絞り込みでサーバーが検索した結果 */
   results: SearchResult[];
+  /** 検索語の地名から直接開ける地域 */
+  areas?: SearchArea[];
+  /** 検索の条件に使わなかった年 */
+  ignoredYear?: string;
+  /** 絞り込みで 0 件のとき、絞り込みを外すと見つかる結果 */
+  nearby?: SearchResult[];
   query: string;
   filters: SearchFilterState;
   filterMeta: SearchIndexMeta;
@@ -33,7 +40,7 @@ interface SearchPageClientProps {
  * 検索語と絞り込みの正本は URL。操作は URL を進めるだけで、結果・件数・見出しはサーバーが URL から描き直す。
  * 直接開いたとき・最初の絞り込み・戻る・進むが同じ経路を通る (SEARCH-FILTER-SYNC-01)。
  */
-export function SearchPageClient({ results, query, filters: urlFilters, filterMeta }: SearchPageClientProps) {
+export function SearchPageClient({ results, areas = [], ignoredYear, nearby = [], query, filters: urlFilters, filterMeta }: SearchPageClientProps) {
   const router = useRouter();
   const [isSearching, startTransition] = useTransition();
   // 遷移が終わるまでの間も、選んだ項目をすぐ選択済みに見せる
@@ -62,7 +69,7 @@ export function SearchPageClient({ results, query, filters: urlFilters, filterMe
   useEffect(() => {
     if (submittedQuery.current === query) trackSearch({ searchTerm: query, resultsCount: results.length });
     submittedQuery.current = null;
-    if (query && results.length === 0) trackSearchNoResults({ searchTerm: query });
+    if (query && results.length === 0 && areas.length === 0) trackSearchNoResults({ searchTerm: query });
     // 検索語が替わったときに 1 回だけ記録する (絞り込みの変更は検索の回数に数えない)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [query]);
@@ -74,9 +81,7 @@ export function SearchPageClient({ results, query, filters: urlFilters, filterMe
   return (
     <PanelGrid className="md:grid-cols-[1fr_240px]">
       <div className="md:col-start-1 md:row-start-1">
-        {/* key: 戻る・進むで検索語が替わったとき、入力欄も URL の検索語に戻す */}
         <SearchInput
-          key={query}
           onSearch={handleSearch}
           placeholder="ランキング・ブログ記事を検索..."
           defaultValue={query}
@@ -130,7 +135,14 @@ export function SearchPageClient({ results, query, filters: urlFilters, filterMe
             <Skeleton className="h-24 w-full" />
           </div>
         ) : (
-          <SearchResults results={results} query={query} />
+          <SearchResults
+            results={results}
+            areas={areas}
+            ignoredYear={ignoredYear}
+            nearby={nearby}
+            query={query}
+            onClearFilters={() => applyFilters(EMPTY_SEARCH_FILTERS)}
+          />
         )}
 
         {!isSearching && results.length > 0 && <FooterAdSlot />}

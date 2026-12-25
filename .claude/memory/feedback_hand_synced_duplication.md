@@ -39,5 +39,5 @@ index を経由して初めて分かる欠落だった。
 4. **配信物の"入口"を監視対象にする。** 個々のページが 200 でも、
    index・一覧・sitemap から漏れていれば到達されない。
 
-関連: [[feedback-mutation-test-passes-wrongly]] (検査対象の取りこぼし) /
-[[feedback-develop-had-no-ci-gate]] (ゲートが無い箇所に壊れが溜まる)
+関連: [[feedback_mutation_test_passes_wrongly]] (検査対象の取りこぼし) /
+[[feedback_develop_had_no_ci_gate]] (ゲートが無い箇所に壊れが溜まる)

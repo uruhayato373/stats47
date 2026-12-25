@@ -1,0 +1,58 @@
+{
+  "title": "1校当たりの生徒の増加数",
+  "subtitle": "2019〜2024年度の増加数・生徒数は減少",
+  "unit": "人",
+  "year": "2019〜2024",
+  "derived": "R2 app/stats/junior-high-school-students-count/cities.json と junior-high-school-count/cities.json の2019・2024年度。市792のうち両年度とも校数1以上の790市で 生徒数÷校数 を計算 (政令指定都市は1市、行政区は除く)。生徒数が減り1校当たりが増えた市を増加数の順に抽出",
+  "source": "文部科学省「学校基本調査」（社会・人口統計体系）",
+  "data": [
+    {
+      "pref": "和歌山・有田市",
+      "areaName": "和歌山・有田市",
+      "value": 435.8,
+      "rank": 1
+    },
+    {
+      "pref": "静岡・下田市",
+      "areaName": "静岡・下田市",
+      "value": 295.5,
+      "rank": 2
+    },
+    {
+      "pref": "長野・大町市",
+      "areaName": "長野・大町市",
+      "value": 276.0,
+      "rank": 3
+    },
+    {
+      "pref": "富山・黒部市",
+      "areaName": "富山・黒部市",
+      "value": 247.5,
+      "rank": 4
+    },
+    {
+      "pref": "福岡・田川市",
+      "areaName": "福岡・田川市",
+      "value": 234.2,
+      "rank": 5
+    },
+    {
+      "pref": "福井・大野市",
+      "areaName": "福井・大野市",
+      "value": 166.4,
+      "rank": 6
+    },
+    {
+      "pref": "福岡・大川市",
+      "areaName": "福岡・大川市",
+      "value": 151.5,
+      "rank": 7
+    },
+    {
+      "pref": "北海道・砂川市",
+      "areaName": "北海道・砂川市",
+      "value": 112.0,
+      "rank": 8
+    }
+  ]
+}

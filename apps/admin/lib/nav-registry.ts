@@ -47,6 +47,72 @@ export const NAV_GROUPS: readonly NavGroup[] = [
   })),
 ];
 
+/** 作業の入口。href は最初に開く画面、screens はその作業で続けて使う既存の画面 */
+export type WorkEntry = { label: string; href: string; screens: readonly NavItem[] };
+
+/**
+ * 左メニューの最上部に置く 5 つの作業の入口 (TRAFFIC-ADMIN-01)。画面は増やさず、下の領域のメニューにある画面を作業の順に束ねる。
+ * 領域のメニューは今までどおり全部残す。現在地 (パンくず) は領域の側だけで決める。
+ */
+export const WORK_ENTRIES: readonly WorkEntry[] = [
+  {
+    label: "今日の判断",
+    href: "/",
+    screens: [
+      { href: "/", label: "収益と流入の変化" },
+      { href: "/plan/status", label: "作業と承認待ち" },
+      { href: "/strategy/effects", label: "判定日を迎えた施策" },
+      { href: "/ops/quality", label: "計測と配信の遅れ" },
+    ],
+  },
+  {
+    label: "アクセスを調べる",
+    href: "/site/page-audit?tab=decline",
+    screens: [
+      { href: "/site/page-audit?tab=decline", label: "検索が減った URL" },
+      { href: "/site/index-coverage", label: "検索の登録" },
+      { href: "/strategy/revenue?tab=pages", label: "ページ別の閲覧と収益" },
+      { href: "/site/municipality-rankings", label: "市区町村の公開時期別" },
+    ],
+  },
+  {
+    label: "記事とデータを作る",
+    href: "/site/questions",
+    screens: [
+      { href: "/site/questions", label: "問い" },
+      { href: "/site/blog", label: "記事" },
+      { href: "/site/rankings", label: "都道府県ランキング" },
+      { href: "/data/assets", label: "データ資産" },
+    ],
+  },
+  {
+    label: "公開と配信を確かめる",
+    href: "/site/queues",
+    screens: [
+      { href: "/site/queues", label: "公開待ち" },
+      { href: "/channel/status", label: "投稿の状況" },
+      { href: "/ops/workflows", label: "自動処理の成否" },
+    ],
+  },
+  {
+    label: "結果を残す",
+    href: "/plan/reviews/analyses",
+    screens: [
+      { href: "/plan/reviews/analyses", label: "分析と判断の記録" },
+      { href: "/plan/reviews/weekly", label: "週次の振り返り" },
+      { href: "/strategy/effects", label: "効果の判定" },
+      { href: "/docs", label: "文書" },
+    ],
+  },
+];
+
+/** 入口の中の画面か。query 付きの画面 (?tab=decline) は query まで一致したときだけ当たりにする */
+export function isWorkScreenActive(pathname: string, searchParams: Pick<URLSearchParams, "get">, href: string): boolean {
+  const [path, query] = href.split("?");
+  if (path === "/" ? pathname !== "/" : pathname !== path && !pathname.startsWith(path + "/")) return false;
+  return !query || [...new URLSearchParams(query)].every(([key, value]) => searchParams.get(key) === value);
+}
+
 /** 枝の中まで含めた全項目の href (現在地の親子判定とテストが使う) */
 export function navHrefs(groups: readonly NavGroup[]): string[] {
   return groups.flatMap((g) => g.items.flatMap((e) => (isBranch(e) ? e.children.map((c) => c.href) : [e.href])));

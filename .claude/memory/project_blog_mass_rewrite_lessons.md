@@ -10,7 +10,7 @@ metadata:
 2026-06-13、公開済みブログ 173 本 (blocker>0 pending) を Workflow (article-writer→blog-critic→revise→critic) で一括フルリライトした際の教訓。
 
 **1. である調是正を「正規表現の copula 一括置換」でやってはならない (実証済)**
-`である。/だ。/だった。/ではない。` 等 copula 文末だけを機械置換すると、動詞終止形・形容詞終止 (〜もたらす。/〜連なる。/〜多い。) が常体のまま残り「です。」と混在して**文体が崩壊**する。`quality-gate.mjs` は copula しか検出しないため **gate は通ってしまい崩壊に気づけない**。→ 必ず **article-writer agent で文単位に ですます完全化**する。正典に追記済: [[feedback_evidence_based_judgment]] 系の `.claude/rules/blog-quality-standards.md`「文体」§ + `audit-published-blog.mjs` の flagメッセージも修正済。**Why**: gate(機械floor)を品質と取り違えた典型。**How to apply**: 文体修正は agent タスクに回す。決定的スクリプトは「関連セクション削除」など文体無関係なものに限る。
+`である。/だ。/だった。/ではない。` 等 copula 文末だけを機械置換すると、動詞終止形・形容詞終止 (〜もたらす。/〜連なる。/〜多い。) が常体のまま残り「です。」と混在して**文体が崩壊**する。`quality-gate.mjs` は copula しか検出しないため **gate は通ってしまい崩壊に気づけない**。→ 必ず **article-writer agent で文単位に ですます完全化**する。正典に追記済: `.claude/rules/evidence-based-judgment.md` 系の `.claude/rules/blog-quality-standards.md`「文体」§ + `audit-published-blog.mjs` の flagメッセージも修正済。**Why**: gate(機械floor)を品質と取り違えた典型。**How to apply**: 文体修正は agent タスクに回す。決定的スクリプトは「関連セクション削除」など文体無関係なものに限る。
 
 **2. 173本を1 Workflow で writer→critic→revise→critic 全自動 = トークン爆発 + session limit**
 実測: agent 678体・**14.3M tokens**・68分で **session limit 到達** (Asia/Tokyo の枠)。writer は110本完走したが critic 段が大量に失敗 (review.md 12本のみ生成)。resume してもトータル 25M 超見込み。**How to apply**: ブログ大量リライトは **1バッチ 20-30 本に分割**し、バッチ間で結果確認する。writer(article-writer)は quality-gate 反復+SVG生成+全文書き換えで 1本あたり ~10万tok と重い。critic は別段で追走するため writer 先行 → critic が枠を食い潰す構図になりやすい。[[project_blog_brushup_dbless_scaffold]] の直列dispatch教訓と同系。

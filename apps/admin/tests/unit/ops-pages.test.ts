@@ -191,6 +191,8 @@ describe("quality server", () => {
           total: 1080,
           byStatus: { both: 974, jsonOnly: 0, neither: 106 },
         }),
+        "data/blog/internal-link-audit.json": JSON.stringify({ generatedAt: "2026-12-11T00:00:00.000Z", articles: 974, totalLinks: 10, byType: {} }),
+        "data/site/url-audit.json": JSON.stringify({ generatedAt: "2026-12-25T00:00:00.000Z", totals: { total: 5, ok: 5, fix: 0, unverified: 0 }, byType: { blog: { total: 1045 } } }),
       },
     });
     // テーマカタログの完全性監査は本物の 56 テーマを毎回検証して 15 秒を超えることがあった (2026-10-09 実測)。
@@ -206,6 +208,11 @@ describe("quality server", () => {
     // 撒いていないキューは存在しないと分かる形で返る (throw しない)
     expect(d.queues.filter((q: any) => !q.exists).length).toBeGreaterThan(0);
     expect(d.queuesWithDefects).toBe(1);
+    // 監査の後に増えた記事を「調べて異常なし」と読まないよう、記録と現行の記事数を並べる
+    expect(d.queues.find((q: any) => q.key === "internal-link").articles).toEqual({ recorded: 974, current: 1045 });
+    expect(svg.articles).toBeNull();
+    // 担当の無い監査は作り直されずに古くなるので、全キューが担当を持つ
+    expect(d.queues.every((q: any) => q.owner)).toBe(true);
     vi.doUnmock("@/lib/server/catalog-audit");
   });
 });

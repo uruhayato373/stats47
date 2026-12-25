@@ -27,6 +27,8 @@ paths:
    (独自URL SSOTは持たない)、本番へ直接アクセスして並列数を制限しながら静的解析を行う。
    `quality-suite-weekly.yml` の page-quality job が `--concurrency 12 --skip-rsc --browser-representative` で実行し、
    error違反があれば `page-quality-alert,auto-generated` ラベルでIssueを起票する。
+   - **`--rotate N`**: 県内の市区町村ランキング (`/municipalities/ranking/<key>/<県>`・約 3.3 万ページ) だけを N 週で一巡させる。
+     ほかの URL は毎週すべて調べる。見送った件数はログに出す。既定 (指定なし) は全件で、2026-12-19 は全件だと 120 分に収まらず打ち切られた。
    - **全URL (静的)**: 上記の肥大化・重複に加え、画像切れ (`broken_images`)・空の見出し (`empty_headings`)・
      「データ出典」見出しの重複 (`duplicate_data_source_sections`)・新しいタブで開かない外部リンク
      (`external_links_same_tab`。規約は `docs/01_技術設計/04_デザインシステム.md`「外部リンク」)・

@@ -1,0 +1,63 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.5268363076113954,
+  "n": 43,
+  "year": "x:2020-2023/y:2020-2023",
+  "label": "システムコンサルタント・設計者とソフトウェア作成者の年収",
+  "formula": "x=system-consultant-annual-income, y=software-engineer-annual-income (各4年平均)",
+  "inputs": [
+    {
+      "rankingKey": "system-consultant-annual-income",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "system-consultant-annual-income",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "system-consultant-annual-income",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "system-consultant-annual-income",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "software-engineer-annual-income",
+      "year": "2023"
+    }
+  ],
+  "source": "厚生労働省「賃金構造基本統計調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "excludedAreas": [
+    "福井県",
+    "三重県",
+    "徳島県",
+    "鹿児島県"
+  ],
+  "expectedPointCount": 43,
+  "exclusionReason": "2020〜2023年のいずれかの年に値がないか、順位の対象外の参考値のため",
+  "axes": {
+    "x": {
+      "year": "2020〜2023年平均",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020〜2023年平均",
+      "proof": "manifest"
+    }
+  }
+}

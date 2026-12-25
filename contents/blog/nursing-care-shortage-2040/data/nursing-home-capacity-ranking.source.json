@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2023",
+  "unit": "人",
+  "label": "老人ホームの定員数（65歳以上人口千人当たり）",
+  "formula": "nursing-home-capacity-per-1000-65plus",
+  "inputs": [
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "year": "2023"
+    }
+  ],
+  "source": "厚生労働省「社会福祉施設等調査」「介護サービス施設・事業所調査」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

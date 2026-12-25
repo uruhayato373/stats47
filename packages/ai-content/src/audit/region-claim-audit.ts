@@ -5,6 +5,8 @@ import { REGIONS, fetchPrefectures } from "@stats47/area";
  *
  * 2026-12-24 の 6 件の突き合わせで、審査モデルが合格にした解説に、3 対 3 の東北を「平均を下回る県が目立つ」、
  * 5 県すべてが下回る中国を「下回る県が多い」と書いた文が残っていた。数え間違いはモデルでなくコードで見つける。
+ * 2026-12-25 に公開中の全件を照合し、香川県が四国の最高なのに「徳島県が最も高い」と書いた解説が見つかったので、
+ * 「地方内で最も高い / 低い」と「N 県すべてが平均以下」も見る。
  * 言い回しが型に合わない文は判定しない (誤検知を出す検査は使われなくなるため、取りこぼしの側に倒す)。
  */
 export interface RegionClaimRow {
@@ -56,7 +58,7 @@ export function findRegionClaimErrors(
       }
       // 「すべて平均を下回る」(県名を挙げて「いずれも」と書く文は上で見る)
       const all = sentence.match(new RegExp(`(?:すべて|全て|全県|いずれ|全\\d+[都道府県]+)[^、。]{0,25}?${SIDE}`));
-      if (all && pick(sentence).length === 0 && !/以外|除|ほか|他|東北|北海道|北陸|甲信|東海|首都圏|九州|沖縄|山陰|山陽|側|内陸|\d県/.test(sentence) && !members.every(isAbove(all[1]))) {
+      if (all && pick(sentence).length === 0 && !/以外|除|ほか|他|東北|北海道|北陸|甲信|東海|首都圏|九州|沖縄|山陰|山陽|側|内陸|南関東|北関東|のうち|\d県/.test(sentence) && !members.every(isAbove(all[1]))) {
         add(all[0], side(all[1]));
       }
       // 「平均を下回る県が多い / 目立つ」
@@ -84,6 +86,27 @@ export function findRegionClaimErrors(
         const [name, edge] = m[1].startsWith("最") ? [m[2], m[1]] : [m[1], m[2]];
         const want = edge === "最上位" ? Math.min(...ranks) : Math.max(...ranks);
         if (byName.get(name)?.rank !== want) add(m[0], `地方内の${edge}は${names(members.filter((r) => r.rank === want))}`);
+      }
+      // 「地方内で最も高い徳島県」「徳島県は…地方内で最も高い」。順位の並びでなく値で比べる (低いほど上位の指標があるため)
+      const HIGH = "高|多|大き|長|広";
+      const MOST = `(?:地方内|${region.regionName}(?:地方)?の中)で(?:は)?最も(${HIGH}|低|少な|小さ|短|狭)(?:い)?`;
+      const mosts = [
+        ...[...sentence.matchAll(new RegExp(`${MOST}(?:のは|水準の|値の)?(${NAME})`, "g"))].map((m) => [m[2], m[1], m[0]] as const),
+        ...[...sentence.matchAll(new RegExp(`(?<![、・とや])(${NAME})(?:は|が)((?:(?!${NAME}|一方|ものの)[^。]){0,30}?)${MOST}(?!い?(?:${NAME}|の))`, "g"))].map((m) => [m[1], m[3], m[0]] as const),
+      ];
+      for (const [name, word, raw] of mosts) {
+        const row = byName.get(name);
+        const values = members.map((r) => r.value);
+        const want = new RegExp(HIGH).test(word) ? Math.max(...values) : Math.min(...values);
+        // 幅・差の大小と、東北だけ・南北関東だけの比較は、県の値の大小と別の話なので見ない
+        if (/幅|差|超過|東北では|[南北]関東/.test(raw + sentence.slice(0, sentence.indexOf(raw)))) continue;
+        if (row && row.value !== want) add(raw, `地方内で最も${word}のは${names(members.filter((r) => r.value === want))}`);
+      }
+      // 「4県すべてが平均を下回る」「7府県すべてが単純平均以下」。県数が地方の全県と一致するときだけ見る
+      const every = sentence.match(new RegExp(`(\\d+)[都道府県]+(?:の)?(?:すべて|全て)(?:が|は)[^、。]{0,20}?平均(?:を[^、。]{0,10}?(上回|下回)(?!らな|りませ|らず)|(以下|以上))`));
+      if (every && Number(every[1]) === members.length && pick(sentence).length === 0 && !/以外|除|ほか|他の/.test(sentence) && !errors.some((e) => sentence.includes(e.raw))) {
+        const bad = members.filter((r) => (every[2] === "上回" ? r.value <= average : every[2] === "下回" ? r.value >= average : every[3] === "以下" ? r.value > average : r.value < average));
+        if (bad.length > 0) add(every[0], `当てはまらないのは${names(bad)} (全${members.length})`);
       }
     }
   }

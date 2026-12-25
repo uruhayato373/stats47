@@ -1,0 +1,19 @@
+{
+  "kind": "calculated",
+  "year": "2025",
+  "unit": "％",
+  "label": "人口に占める外国人の割合",
+  "formula": "foreign-resident-count ÷ total-population × 100 (小数第2位に丸め)",
+  "inputs": [
+    {
+      "rankingKey": "foreign-resident-count",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2025"
+    }
+  ],
+  "source": "国勢調査 2025 (総務省統計局)",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

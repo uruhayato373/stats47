@@ -111,7 +111,8 @@ for (const target of [
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
         await page.getByRole('button', { name: '共有', exact: true }).click();
         const menu = page.getByRole('menu');
-        await expect(menu.getByRole('menuitem')).toHaveCount(5);
+        await expect(menu.getByRole('menuitem')).toHaveCount(6);
+        await expect(menu.getByRole('menuitem', { name: '出典つきでコピー' })).toBeVisible();
         const bounds = await menu.boundingBox();
         expect(bounds!.x).toBeGreaterThanOrEqual(0);
         expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(width);

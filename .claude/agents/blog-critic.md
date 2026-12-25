@@ -90,7 +90,7 @@ effort: high
 
 - `contents/blog/<slug>/article.md` + `data/` — **read only** (記事本文・data は触らない)
 - `.local/r2/app/blog/<slug>/` — read only (data JSON)
-- `data/blog/SHARED-failure-cases.md` — read (failure ledger 参照)
+- `.claude/skills/blog/SHARED-failure-cases.md` — read (failure ledger 参照)
 - `contents/blog/<slug>/review.md` — **write (本 agent の唯一の書き込み先)**
 - `data/blog/critic-findings/<date>.jsonl` — append (`record-critic-findings.mjs` 経由でのみ。指摘の台帳)
 

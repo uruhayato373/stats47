@@ -284,6 +284,13 @@ export default async function MunicipalityRankingPage({
               <ShareButtons
                 title={headingTitle}
                 shareText={firstRow ? `${headingTitle}、1位は${listName(firstRow.areaName)}！ #stats47` : undefined}
+                citation={{
+                  title: headingTitle,
+                  scope: `全国${snapshot.count.toLocaleString('ja-JP')}市区町村`,
+                  yearName: snapshot.yearName,
+                  unit: displayUnit,
+                  sourceNames: [item.source.name],
+                }}
                 variant="menu"
               />
             }
@@ -321,7 +328,9 @@ export default async function MunicipalityRankingPage({
         }
         footer={
           <p className="-mx-4 border-t px-4 pt-3 text-xs text-muted-foreground">
-            全国は形を簡略化しています。都道府県で絞り込むと、県内の詳しい地図を表示します。灰色は比較対象外 (データなし) の地域です。
+            全国は形を簡略化しています。
+            {hasPrefectureRankings && '表で都道府県を選ぶと、県内の詳しい地図のページへ進めます。'}
+            灰色は比較対象外 (データなし) の地域です。
           </p>
         }
         className="gap-0!"
@@ -347,6 +356,7 @@ export default async function MunicipalityRankingPage({
                 total={snapshot.values.length}
                 initialCount={topRows.length}
                 prefectures={prefectures.map(({ prefCode, prefName }) => ({ prefCode, prefName }))}
+                prefecturePageCodes={hasPrefectureRankings ? linkedPrefectures.map(({ prefCode }) => prefCode) : []}
               >
                 <ValueTable
                   // 上位 10 件だけ見せ、残りは「上位50件まで見る」で開く (畳んだ行も HTML に残る)。

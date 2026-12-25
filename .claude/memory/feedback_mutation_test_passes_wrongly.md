@@ -8,7 +8,7 @@ metadata:
   modified: 2026-08-20T12:54:15.490Z
 ---
 
-「全 PASS を疑え」で 1 件壊して検証する ([[feedback-exit-code-not-via-pipe]]) のは正しいが、
+「全 PASS を疑え」で 1 件壊して検証する ([[feedback_exit_code_not_via_pipe]]) のは正しいが、
 **その壊し方 (probe) 自体が的を外していると、結果を二重に誤読する**。2026-08-20 に 1 セッションで
 2 回踏んだ。
 
@@ -56,5 +56,5 @@ probe の欠陥と検査対象の欠陥が見分けられない。
 - **部分文字列一致を単語境界で検算する。** キー名の照合は `(^|[^a-z0-9-])key([^a-z0-9-]|$)`。
 - **「生成済み」は生成した環境でのみ有効。** `.local/` `node_modules/` は git を渡らない。
 
-関連: [[feedback-exit-code-not-via-pipe]] (測り方の誤り) / このメモは probe・読み取り・
+関連: [[feedback_exit_code_not_via_pipe]] (測り方の誤り) / このメモは probe・読み取り・
 **対象の取りこぼし**の誤り。

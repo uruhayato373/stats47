@@ -1,0 +1,32 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.5004904367575443,
+  "n": 47,
+  "year": "2022",
+  "label": "15〜64歳1人当たりの地方債現在高と将来負担比率（2022年度）",
+  "formula": "x=local-debt-current÷15〜64歳人口, y=future-burden-ratio",
+  "inputs": [
+    {
+      "rankingKey": "local-debt-current",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "future-burden-ratio",
+      "year": "2022"
+    }
+  ],
+  "source": "総務省「都道府県決算状況調」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "year": "2022年度",
+      "proof": "manifest"
+    },
+    "y": {
+      "metricKey": "future-burden-ratio",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

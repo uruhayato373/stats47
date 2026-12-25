@@ -49,7 +49,7 @@ ranking の middleware は、転送の台帳 (`data/site/url-history/ranking-red
                                        develop に一覧の記録が入ってから develop→main の PR を開けば、1 回のリリースで 200 になる。
                                        値のある指標の取り直しは data-ingester (/page-data-batch --metric <key>) に委譲・確認
 1. 派生の作り直しを CI で確かめる    → 値の取り込み (data-refresh.yml) のあと、同じ workflow が
-                                       .claude/scripts/sync-snapshots/run.sh で派生 snapshot (ranking-items・
+                                       .claude/skills/db/sync-snapshots/run.sh で派生 snapshot (ranking-items・
                                        calculated-stats・ranking-values 等) を自動で作り直す。
                                        同じ run の job sync-ranking-keys (sync-ranking-keys.yml。sync-snapshots.yml も
                                        同じものを呼ぶ) が公開の一覧 (KNOWN / SITEMAP とその lastmod / 掲載の重み /

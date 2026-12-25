@@ -28,4 +28,13 @@ export const SITEMAP_SEGMENTS = [
   'municipalities',
 ] as const;
 
+/**
+ * 検索に出してよい (robots で止めていない) が、サイトマップにはまだ載せていないページの種別 (`data/content/routes.json` の kind)。
+ * 公開 URL の全件検査 (`scripts/audit-public-urls.ts`) は、ここにある種別を「載せ忘れ」と数えない。載せると決めたら行を消す。
+ */
+export const SITEMAP_HELD_KINDS: Readonly<Record<string, string>> = {
+  'area-theme-cities':
+    '県内の市区町村を比べるページ (24 テーマ × 47 県)。公開時に「サイトマップにはまだ載せない」とした (2026-10-31 のコミット 12a22ed6de)。その後に載せる決定の記録は無い',
+};
+
 export type SitemapSegment = (typeof SITEMAP_SEGMENTS)[number];

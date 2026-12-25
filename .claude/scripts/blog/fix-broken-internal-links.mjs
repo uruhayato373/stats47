@@ -1,13 +1,19 @@
 #!/usr/bin/env node
 /**
- * fix-broken-internal-links.mjs — 壊れている内部リンクを置換表に従って決定的に是正する
+ * fix-broken-internal-links.mjs — 公開記事の壊れた内部リンクと、家計調査の対象の書き漏れを決定的に是正する
  *
  * 入力: R2 の公開記事 (既定) / 置換表 `.claude/scripts/blog/data/broken-link-remap.json`
  * 出力: `.local/blog-linkfix/out/<slug>/article.md` (変更があった記事のみ) + レポート
  *
- * 変換は 2 種類だけ。散文は一切変更しない。
+ * 変換は 4 種類だけ。元の文を変えるのは、置換表の textFixes に全文を書いた箇所に限る。同じ記事を 2 回上書きしないよう、1 回の出力にまとめる。
  *   remap  (to: "/ranking/xxx") … リンク先だけ差し替える。アンカーテキストはそのまま
- *   unlink (to: null)           … markdown リンクはテキストだけ残す / source-link カードは行ごと削除
+ *   unlink (to: null)           … markdown リンクはテキストだけ残す / source-link カードと、リンクだけの行は行ごと削除。
+ *                                 廃止したページは query 付き (/correlation?x=…) でも同じページなので、query があっても外す
+ *
+ *   scope … 家計調査の県別の値の対象 (県庁所在市・二人以上の世帯) が書かれていない記事に、決まった 1 文を足す
+ *            (条件は packages/ops/src/audit/household-survey-scope.mjs)
+ *
+ *   textFixes … 記事を名指しした文の差し替え。元の文がちょうど 1 か所に無ければ止まる (改稿済みの記事を壊さない)
  *
  * 「意味の合う実在ページが無いのに近そうな所へ飛ばす」ことはしない (置換表の reason を参照)。
  *
@@ -19,6 +25,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { datasetDir } from "../../../config/datasets.mjs";
+import { addHouseholdScope } from "../../../packages/ops/src/audit/household-survey-scope.mjs";
+import { applyLinkRemap, applyTextFixes } from "../../../packages/ops/src/audit/internal-link-remap.mjs";
 import { R2_PUBLIC_BASE_URL, SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -34,73 +43,15 @@ const slugIdx = argv.indexOf("--slug");
 const SLUG_FILTER =
   slugIdx >= 0 && argv[slugIdx + 1] ? new Set(argv[slugIdx + 1].split(",").map((s) => s.trim())) : null;
 
-const REMAP = JSON.parse(fs.readFileSync(REMAP_FILE, "utf8")).remap;
+const { remap: REMAP, textFixes: TEXT_FIXES = [] } = JSON.parse(fs.readFileSync(REMAP_FILE, "utf8"));
 const TARGETS = Object.keys(REMAP).filter((k) => !k.startsWith("_"));
-/** 削除跡の目印 (本文に現れない制御文字)。最後に周囲の改行ごと畳む */
-const SENTINEL = "\uE000";
-
-function escapeRe(s) {
-  return s.replace(/[.*+?^${}()|[\]\\/-]/g, "\\$&");
-}
-/** 相対・絶対 (https://stats47.jp/...) の両方にマッチする href パターン */
-function hrefPattern(href) {
-  return `(?:https?://(?:www\\.)?stats47\\.jp)?${escapeRe(href)}/?`;
-}
-
-/** 1 記事を変換する。戻り値 {content, changes[]} */
-export function fixArticle(content) {
-  let out = content;
-  const changes = [];
-
-  for (const href of TARGETS) {
-    const to = REMAP[href].to;
-    const hp = hrefPattern(href);
-
-    // ① source-link カード (削除時は前後の改行を触らず番兵を置き、最後に局所的に詰める)
-    const cardRe = new RegExp(`[ \\t]*<source-link\\s+href="${hp}"[^>]*>[\\s\\S]*?</source-link>[ \\t]*`, "g");
-    out = out.replace(cardRe, (m) => {
-      if (to) {
-        changes.push({ href, to, kind: "card-remap" });
-        return m.replace(new RegExp(`href="${hp}"`), `href="${to}"`);
-      }
-      changes.push({ href, to: null, kind: "card-remove" });
-      return SENTINEL;
-    });
-
-    // ② markdown リンク
-    const mdRe = new RegExp(`\\[([^\\]]*)\\]\\(${hp}\\)`, "g");
-    out = out.replace(mdRe, (m, text) => {
-      if (to) {
-        changes.push({ href, to, kind: "link-remap" });
-        return `[${text}](${to})`;
-      }
-      changes.push({ href, to: null, kind: "link-unlink" });
-      return text;
-    });
-  }
-
-  if (changes.some((c) => c.kind === "link-unlink")) {
-    // unlink で「あわせて見る:」行のリンクが全て消えた場合、案内文だけが残ると意味を成さないので行ごと削除。
-    // 1 本でもリンクが残っていれば、生き残ったセグメントだけを " / " で繋ぎ直す。
-    out = out.replace(/^あわせて見る:[^\n]*$/gm, (line) => {
-      const kept = line
-        .replace(/^あわせて見る:\s*/, "")
-        .split(" / ")
-        .map((seg) => seg.trim())
-        .filter((seg) => /\[[^\]]*\]\(\//.test(seg));
-      return kept.length ? `あわせて見る: ${kept.join(" / ")}` : SENTINEL;
-    });
-  }
-
-  // 削除跡 (番兵) の周囲だけを詰める。元から 3 連改行のある記事があるので全体置換はしない。
-  if (out.includes(SENTINEL)) {
-    out = out
-      .replace(new RegExp(`\\n{2,}${SENTINEL}\\n{2,}`, "g"), "\n\n") // 段落として独立していた → 空行 1 つ
-      .replace(new RegExp(`\\n${SENTINEL}\\n`, "g"), "\n") // 行として存在していた → 行ごと消す
-      .replace(new RegExp(`^${SENTINEL}\\n?|\\n?${SENTINEL}$`, "g"), "") // 先頭・末尾
-      .replace(new RegExp(SENTINEL, "g"), "");
-  }
-  return { content: out, changes };
+/** 指標の定義 (data/metrics) から、対象の判定に要る項目だけを読む */
+function metricOf(key) {
+  const file = path.join(ROOT, datasetDir("metrics.definitions"), `${key}.ts`);
+  if (!fs.existsSync(file)) return undefined;
+  const text = fs.readFileSync(file, "utf8");
+  const field = (name) => new RegExp(`"?${name}"?:\\s*"([^"]*)"`).exec(text)?.[1];
+  return { note: field("note"), source: { kind: field("kind"), displayName: field("displayName") } };
 }
 
 // 毎回 R2 の現行版を読む。_src は取得した版の控えで、読み戻さない
@@ -165,6 +116,8 @@ async function main() {
 
   const report = [];
   const byReason = {};
+  const scoped = [];
+  const manual = [];
   let i = 0;
   await Promise.all(
     Array.from({ length: CONCURRENCY }, async () => {
@@ -172,8 +125,12 @@ async function main() {
         const slug = slugs[i++];
         const body = await fetchArticle(slug);
         if (!body) continue;
-        const { content, changes } = fixArticle(body);
-        if (!changes.length) continue;
+        const fixes = TEXT_FIXES.filter((fix) => fix.slug === slug);
+        const { content: linked, changes } = applyLinkRemap(applyTextFixes(body, fixes), REMAP);
+        const { content, added, reason } = addHouseholdScope(linked, metricOf);
+        if (added) scoped.push(slug);
+        if (reason === "mixed" || reason === "contradiction") manual.push(slug);
+        if (!changes.length && !added && !fixes.length) continue;
         for (const c of changes) {
           const k = `${c.href} → ${c.to ?? "(リンク解除)"}`;
           byReason[k] = (byReason[k] || 0) + 1;
@@ -197,6 +154,8 @@ async function main() {
   for (const [k, v] of Object.entries(byReason).sort((a, b) => b[1] - a[1])) {
     console.log(`| ${k} | ${v} |`);
   }
+  console.log(`\n文の差し替え: ${TEXT_FIXES.length} か所`);
+  console.log(`家計調査の対象を足す記事: ${scoped.length} / 対象の違う指標が混ざるか単身世帯で差を説明していて人が直す記事: ${manual.length} (${manual.sort().join(", ")})`);
   console.log(`\n変更記事: ${report.map((r) => r.slug).join(", ")}`);
   if (APPLY) console.log(`\n出力: ${path.relative(ROOT, OUT_DIR)}/<slug>/article.md`);
   else console.log(`\n--apply で ${path.relative(ROOT, OUT_DIR)} に書き出します`);

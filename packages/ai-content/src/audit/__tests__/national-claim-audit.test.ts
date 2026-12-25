@@ -79,4 +79,11 @@ describe("findNationalClaimErrors", () => {
     expect(kinds("1位の北海道が最下位の沖縄県の47倍です。", times)).toEqual([]);
     expect(kinds("1位の北海道が最下位の沖縄県の30倍です。", times)).toEqual(["value"]);
   });
+
+  it("基本の単位と違う単位で表示する指標は、表示の値と照合する (kW の指標を MW で書いた正しい文が止まり、1,000 倍の誤りが通っていた)", () => {
+    const power = { unit: "kW", display: { unit: "MW", factor: 0.001 } };
+    expect(kinds("1位は北海道で、4.7MWです。1位の北海道と最下位の沖縄県の差は4.6MWです。47都道府県の単純平均は2.4MWです。", power)).toEqual([]);
+    expect(kinds("1位は北海道で、4,700MWです。", power)).toEqual(["value"]);
+    expect(kinds("1位は北海道で、4,700kWです。", power)).toEqual([]);
+  });
 });
