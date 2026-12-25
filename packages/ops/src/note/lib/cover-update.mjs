@@ -1,8 +1,7 @@
-import { createHash } from 'node:crypto';
 import sharp from 'sharp';
+import { sha256 } from '../../shared/node-io.mjs';
 
-export const sha256 = (value) =>
-  createHash('sha256').update(value).digest('hex');
+export { sha256 };
 export const assetPath = (url) =>
   url ? new URL(url).origin + new URL(url).pathname : null;
 

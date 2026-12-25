@@ -276,6 +276,32 @@ test("テスト・型宣言・コメント・変数名の any・unknown は数�
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
   const result = run(root); assert.equal(result.status, 0, result.stdout + result.stderr);
 });
+function localHelpers(files) {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "stats47-local-helper-"));
+  try {
+    for (const [file, source] of Object.entries(files)) {
+      fs.mkdirSync(path.dirname(path.join(root, file)), { recursive: true });
+      fs.writeFileSync(path.join(root, file), source);
+    }
+    return JSON.parse(run(root).stdout).newFindings.filter((item) => item.code === "LOCAL_HELPER").map((item) => `${item.file}:${item.line}`).sort();
+  } finally { fs.rmSync(root, { recursive: true, force: true }); }
+}
+test("小さい共通関数の自前定義 (sha256・readJson・parseArgs・parseCsv) を LOCAL_HELPER として検出する", () => {
+  assert.deepEqual(localHelpers({
+    "packages/ops/src/a.mjs": "export const sha256 = (b) => createHash('sha256').update(b).digest('hex');\nfunction readJson(p) {\nexport const sha256 = text => hash(text);\n",
+    "apps/admin/lib/b.ts": "const readJson = <T,>(p: string) => JSON.parse(p) as T;\n",
+    "packages/gis/src/c.ts": "function parseCsvLine(line: string) {\nfunction parseArgs(argv: string[]) {\n",
+  }), ["apps/admin/lib/b.ts:1", "packages/gis/src/c.ts:1", "packages/gis/src/c.ts:2", "packages/ops/src/a.mjs:1", "packages/ops/src/a.mjs:2", "packages/ops/src/a.mjs:3"]);
+});
+test("正本・値の代入・node:util を包む関数・ops を読めない下位のパッケージ・テストは LOCAL_HELPER にしない", () => {
+  assert.deepEqual(localHelpers({
+    "packages/ops/src/shared/node-io.mjs": "export const sha256 = (data) => data;\n",
+    "packages/ops/src/value.mjs": "const sha256 = createHash('sha256').update(b).digest('hex');\nconst { readJson } = deps;\nasync function readJson(url) {\n",
+    "packages/ops/src/wrap.mjs": "import { parseArgs as parse } from 'node:util';\nfunction parseArgs(argv) {\n",
+    "packages/gis/src/low.ts": "export const sha256 = (b: Buffer) => b;\n",
+    "packages/ops/src/__tests__/t.test.mjs": "const readJson = (p) => p;\n",
+  }), []);
+});
 test("baseline にある any は通り、同じ内容の行が増えると止まる (件数の ratchet)", (t) => {
   const line = "export const f = (x: any) => x;\n";
   const root = anyFixture({ "apps/web/src/a.ts": line });

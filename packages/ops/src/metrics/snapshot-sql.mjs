@@ -13,11 +13,11 @@ import { DatabaseSync } from "node:sqlite";
 import { parse } from "csv-parse/sync";
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 import { PAGES_FINALIZED_FILE, QUERIES_FINALIZED_FILE } from "./lib/gsc-demand.mjs";
+import { readJson } from "../shared/node-io.mjs";
 import { classifyPageSurface } from "./page-type.mjs";
 
 export const DEFAULT_LIMIT = 200;
 
-const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
 /** ページの URL か pagePath → 結合に使う path (host・query・# を外す) */
 const toPath = (page) => page.replace(/^https?:\/\/[^/]+/, "").split(/[?#]/)[0] || "/";
 const pageColumns = (page) => {
