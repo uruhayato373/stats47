@@ -27,6 +27,7 @@ export const REASONS = Object.freeze({
 /**
  * 1 URL の判定。最初に当たった理由を主な理由にし、ほかの理由も残す (合計は主な理由で 1 回だけ数える)。
  * @param {{intent:"index"|"noindex"|"redirect"|"gone"|"absent", route:{kind:string,hops?:number,finalKind?:string,sameRegion?:boolean},
+ *   sitemapHeld?:boolean (検索に出してよいが、サイトマップへ載せるのは見送っている種別),
  *   inSitemap:boolean, inLiveSitemap:boolean|null, inbound:number|null, data:"ok"|"missing"|"unread"|"none"}} row
  */
 export function judgeUrl(row) {
@@ -43,7 +44,7 @@ export function judgeUrl(row) {
     if (row.intent === "noindex" && row.inSitemap) reasons.push("sitemap-noindex");
     if (row.intent === "index") {
       if (row.data === "missing") reasons.push("data-missing");
-      if (!row.inSitemap) reasons.push("sitemap-gap");
+      if (!row.inSitemap && !row.sitemapHeld) reasons.push("sitemap-gap");
       if (row.inbound === 0) reasons.push("orphan");
       if (row.data === "unread") reasons.push("body-unread");
       if (row.inSitemap && row.inLiveSitemap === false) reasons.push("not-in-live-sitemap");

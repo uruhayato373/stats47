@@ -31,6 +31,12 @@ test("意図して終えた URL は正常で、復活していたら是正にす
   assert.equal(judged({ intent: "gone", route: { kind: "page" }, inSitemap: false }).reason, "gone-not-410");
 });
 
+test("サイトマップ: 載せ忘れは是正、見送りと決めた種別は正常。見送りでも孤立は見つける", () => {
+  assert.equal(judged({ inSitemap: false }).reason, "sitemap-gap");
+  assert.equal(judged({ inSitemap: false, sitemapHeld: true }).verdict, "ok");
+  assert.equal(judged({ inSitemap: false, sitemapHeld: true, inbound: 0 }).reason, "orphan");
+});
+
 test("取れなかったものを 0 や正常にしない", () => {
   assert.equal(judged({ inLiveSitemap: null }).verdict, "unverified");
   assert.equal(judged({ data: "unread" }).verdict, "unverified");

@@ -53,6 +53,11 @@ describe('Geo比較の共有URL', () => {
         floodExposureShare: 30,
         stationAccessPopulation: 40,
         stationAccessShare: 40,
+        hrefs: {
+          landPrice: `/geo/population-land-price?pref=${areaCode.slice(0, 2)}`,
+          floodRisk: `/geo/population-flood-risk?pref=${areaCode.slice(0, 2)}`,
+          stationAccess: `/geo/population-station-access?pref=${areaCode.slice(0, 2)}`,
+        },
       })
     );
     window.history.replaceState(
@@ -73,7 +78,7 @@ describe('Geo比較の共有URL', () => {
     ).toBeInTheDocument();
     expect(
       screen.getByRole('link', { name: 'この県の地点の重なりを見る →' })
-    ).toHaveAttribute('href', '/geo/population-land-price/28/overlap');
+    ).toHaveAttribute('href', '/geo/population-land-price?pref=28');
     view.unmount();
     render(
       <GeoDecisionExplorer

@@ -98,6 +98,8 @@ const STATIC_PAGES: MetadataRoute.Sitemap = [
   { url: `${BASE_URL}/ranking`, changeFrequency: 'weekly', priority: 0.8 },
   { url: `${BASE_URL}/areas`, changeFrequency: 'weekly', priority: 0.8 },
   { url: `${BASE_URL}/themes`, changeFrequency: 'weekly', priority: 0.8 },
+  // タグの一覧 (robots は index)。2026-12-25 まで載せ忘れていた
+  { url: `${BASE_URL}/blog/tags`, changeFrequency: 'weekly', priority: 0.4 },
   ...GEO_PAGES,
   // /gis-cross/* (廃止 2026-05-29) → /themes に統合。各ページは middleware で 301 転送:
   //  migration-flow → /themes/population-dynamics, depopulation-medical → /themes/healthcare,

@@ -15,7 +15,7 @@ import { SURVEY_HUB_ALIASES } from "@stats47/data-configs/content/href";
 import { describe, it, expect, beforeAll, afterAll } from "vitest";
 
 import { SITEMAP_BLOG_ENTRIES, SITEMAP_SURVEY_IDS, SITEMAP_TAG_ENTRIES } from "@/config/sitemap-blog-entries";
-import { SITEMAP_SEGMENTS } from "@/config/sitemap-segments";
+import { SITEMAP_HELD_KINDS, SITEMAP_SEGMENTS } from "@/config/sitemap-segments";
 
 import sitemap, { generateSitemaps } from "../sitemap";
 
@@ -79,6 +79,13 @@ describe("sitemap: NEXT_PHASE=phase-production-build (実 reader)", () => {
     expect(entries.some((e) => e.url.endsWith("/japan"))).toBe(true);
     // 日本全体のテーマは 2026-11-12 にすべて全国のテーマへ 301 したので載せない (地域のハブ /japan だけ)
     expect(entries.some((e) => e.url.includes("/japan/"))).toBe(false);
+  });
+
+  it("載せるのを見送った種別 (SITEMAP_HELD_KINDS) は出さず、タグ一覧は出す", async () => {
+    const urls = (await Promise.all((await generateSitemaps()).map(({ id }) => sitemap({ id })))).flat().map((entry) => entry.url);
+    expect(Object.keys(SITEMAP_HELD_KINDS)).toEqual(["area-theme-cities"]);
+    expect(urls.filter((url) => /\/areas\/\d{5}\/[a-z-]+\/cities$/.test(url))).toEqual([]);
+    expect(urls).toContain("https://stats47.jp/blog/tags");
   });
 
   it("Xで公開するGeo県別stageをstatic sitemapへ含める", async () => {
