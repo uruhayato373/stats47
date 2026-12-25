@@ -1297,6 +1297,7 @@ updated: 2026-12-15
 - **観測 (2026-12-24)** 12/24 タイル地図のライト版で、最小の段のタイル (沖縄) が枠線なしで背景に溶けて見えず、神奈川のラベルが「神奈」になる。記事 municipality-industry-concentration の manufacturing-top-share-map.svg で観測。共通の描画 (packages/svg-builder/src/charts/choropleth.ts) 側の直しが要る
 - **観測 (2026-12-25)** 2026-12-25 型の制約で残した 3 点: 散布図は市名を描けず、県庁所在市の値 (家計調査) でも県名になる (savings-rate-gap・tuition-expenditure-ranking は本文に注記)。折れ線の始点のラベルが線に重なる (savings-rate-trend)。散布図の出典で「家計調査」が 2 回出る。散布図の labelPoints は優先の指定で、近い点と重なる県は描かれず本文に出る県へ回る (名前と点の対応は正しい)
 - **観測 (2026-12-25)** 2026-12-25 記事のランキング図は data の value から順位を付け直すので、値を丸めて保存すると公式と違う同点が出る (small-business-dominance-map の 3 枚。公式は小数 2 桁、保存は 1 桁)。差し替え稿 41 本の図 42 枚を公式の順位と照合し、読者に見えるずれはこの 3 枚だけだった。公開中の記事の図は未照合。quality-gate に、rankingKey を持つ図の値と R2 の値の桁を照合する検査を足す
+- **観測 (2026-12-25)** 2026-12-25 small-business-dominance-map の 3 枚は公式の小数 2 桁に戻して直した。計算で作った指標の図 5 枚 (business-tax・elderly-share-of-single・it-workers・it-workplace・nights-per-guest) は、表示の桁で同じ値を「同点」と出す。誤りではないが、丸める前の値で並べる方式にそろえるかを決める
 
 ### [BRAND-PROBLEM-FRAMING-FOLLOWUP-01] 「元県庁職員」を外した訴求の差し替えで残った後片付けと、本番への反映
 タグ: [コンテンツ品質] [種類:改善] [実行:ユーザー] [起票:2026-12-02] [領域:商品] [待ち:判断]
@@ -1632,6 +1633,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 共有用画像の折り返しの修正を本番へ反映 (PR #1500) し、ブログ全 1,045 本の画像を作り直した (run 51716965950・51717490447・51719821397・51722394952)。61 本で、公開中の画像と新しい描き方の画像の一致を確認。残り: (1) household-spending-before-after-inflation は題が 6 行になり上の帯に触れる。link-card-copy.ts に短い見出しを足す (全種類の画像が作り直しの対象になるので、次に部品を変えるときにまとめる)。(2) ランキングの画像は週次の自動修復で 500 件ずつ入れ替わる。
 - **観測 (2026-12-25)** 折り返しの変わるランキングの共有用画像 188 件を作り直した (run 51724371137・51724777254・51725209539・51725503267)。公開中 5,253 件の実際の題で測ると、行頭・行末の崩れは 160 件、数字の途中の改行などは 28 件 (前の 124 件・77 件は内部の指標名で数えた値)。188 件とも生成記録と公開画像の SHA が一致。残りのランキングは折り返しが変わらないので急がない。別の不具合: 同梱の Noto Sans JP に ₂ の字形が無く、CO₂ の題が四角に化ける。ランキング 6 件 (regional-*co2-emissions-estimate) とブログ 3 件 (food-manufacturing-establishments-vs-regional-transport-co2・manufacturing-shipment-amount-vs-regional-industry-co2・regional-co2-emissions-estimate-prefecture-gap)。直すには描く前に ₂ を 2 に置き換えて main へ出し、9 件だけ作り直す。household-spending-before-after-inflation の短い見出しも同じ変更にまとめる。
 - **観測 (2026-12-25)** CO₂ の文字化け (画像の中だけ下付き数字を普通の数字に) と、household-spending-before-after-inflation の短い見出しを develop に入れ、10 枚を手元で描いて確認した。本番は未反映。次のリリースの後に generate-ogp-images を 2 回流す: type=blog external_only=true slugs=food-manufacturing-establishments-vs-regional-transport-co2,manufacturing-shipment-amount-vs-regional-industry-co2,regional-co2-emissions-estimate-prefecture-gap,household-spending-before-after-inflation と、type=ranking ranking_keys=regional-co2-emissions-estimate,regional-household-co2-emissions-estimate,regional-industry-co2-emissions-estimate,regional-transport-co2-emissions-estimate,regional-business-co2-emissions-estimate,regional-waste-co2-emissions-estimate (どちらも apply=true)。リリース前に流しても直らない。
+- **観測 (2026-12-25)** 2026-12-25 quality-gate の VALUE_MISMATCH と CORRELATION_MISMATCH の誤検知を、さらに 5 本 (nursing・debt・road・it・heating) で確認。図に無い相関と、単位の違う値 (万人と人口千人当たり) を別の図と照合している
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
