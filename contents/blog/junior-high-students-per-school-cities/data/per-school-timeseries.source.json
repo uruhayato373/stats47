@@ -6,7 +6,7 @@
   ],
   "year": "2015-2024",
   "unit": "人",
-  "label": "1校当たりの中学生の数の推移",
+  "label": "中学校1校当たりの生徒数の推移",
   "source": "r2:app/ranking/junior-high-school-students-count/values.json, r2:app/ranking/junior-high-school-count/values.json",
   "transform": "市区町村の値で 生徒数 ÷ 校数 を年度ごとに計算 (小数第1位)。中央値は校数1以上の市",
   "upstream": "metric config (data/metrics) → e-Stat → R2 app/ranking"
