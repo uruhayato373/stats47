@@ -104,6 +104,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** PR #1498 をマージし本番へ反映 (デプロイ run 51692410235 成功)。33本とも本番で 200・図あり・正規URL一致・noindex なし・サイトマップ掲載・OGP画像 200 を確認。
 - **観測 (2026-12-25)** D03 (男女の賃金差) の下書きを作成: employment-location-quotient-manufacturing-vs-gender-wage。審査 PASS・背景画像・公開直前の検査まで合格 (published: false)。公開はオーナーの承認待ち。公開後に issue:D03 へ answers を足す。
 - **観測 (2026-12-25)** D03 の記事を R2 へ公開 (run 51702803142)。本文・図4枚・画像の配信 200 を確認し、issue:D03 へ answers を結んだ。記事ページは次の main デプロイで開く。
+- **観測 (2026-12-25)** PR #1499 をマージし本番へ反映 (デプロイ run 51707797684 成功)。D03 の記事が本番で 200・図あり・サイトマップ掲載。これで問い57件のうち34件の記事が公開済み、残り23件は分析記録に書ける条件を記載。
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -200,6 +201,7 @@ updated: 2026-12-15
 - **完了条件**: 指標を 1 件足したときに変わる索引が、内容の変わった項目を持つファイルだけになる。`npm run metrics:check` と data-configs のテストが通り、CI の書き戻しが 1 回成功する。
 - 判断の経緯: `data/reviews/analyses/2026-12-25-repo-maintainability.md`
 - **起票元** リポジトリの整理の調査
+- **観測 (2026-12-25)** 実装済み (12/25・CI の書き戻しは未確認)。置き場をキーの sha256 で 64 ファイルに固定した (packages/data-configs/scripts/lib/metric-linkage-shards.ts)。作り直した索引は旧索引と 6,051 件すべて同じ中身で、c48659c293 を新しい割り当てで再現すると差分は 60 ファイル・約 51 万行から 50 ファイル・約 3,300 行になる。書き戻す 3 本の workflow は develop を checkout するので、main の古いコードで戻ることはない。読み手には catalog-pulled.mjs (catalog.mjs・audit-indicator-expansion.mjs) もあり、キー順に並べて返す形にした。残り: develop に push したあと、CI の書き戻しが 1 回成功し、差分が変わった指標の分だけであることを確かめる
 
 ### [GEO-KML-SCOPE-01] 地域・路線・メッシュ単位のKMLを配布可能なものから順番に追加する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト]
@@ -920,6 +922,7 @@ updated: 2026-12-15
 - **統合 (2026-11-30・WINDOWS-LOCAL-TEST-FAILURES-01)**: Windows の手元でだけ落ちるテスト 4 種 (時間切れ・一時パス長・空の snapshot・agent-models のパス区切り) も、このカードで CI と同じく通す。完了条件は「Windows で当該のテストと検査がすべて通る」
 - **変更 (2026-12-17)** 残りは Windows の実機でしか再現しない (EBUSY・改行・起動)。Mac では region-page-no-comparison.test.ts が通り、gone-blog-publication.test.ts は無くなっている
 - **観測 (2026-12-25)** 12/25 preflight:pr で 73 中 7 件が落ちた。r2-keys と year-code の鏡 4 件は作業ツリーだけ CRLF (取り直すと合格)。Sitemap / Tag Keys と seo-meta-facts は証明書とプロキシを渡すと合格。残り 1 件は main の先行 (取り込みで解消)。push 前のテスト measurement.test.mjs は python3 が Store の空コマンドで落ちたので、その場で直した
+- **観測 (2026-12-25)** 12/25 data-configs の vitest で estat-table-reader.test.ts の 1 件が、期待値の /private/tmp/… が C:\private\tmp\… になって落ちたので、その場で直した。recipe.test.ts の全指標のレシピの検査は単独で 138 秒かかり、ほかの検査と並行すると 180 秒の上限で時間切れになる
 
 ### [PRODUCT-LP-SHOWCASE-01] 商品の LP (サイトの商品ページと note の記事) を、1 つの画像指定から全商品へ作れる仕組みとゲートにする
 タグ: [収益化] [種類:改善] [実行:対話] [検証:npx tsx apps/web/scripts/generate-product-storefront.ts --check] [起票:2026-11-10] [領域:商品] [待ち:ログイン]
@@ -1510,6 +1513,7 @@ updated: 2026-12-15
 - **観測 (2026-12-23)** 2026-12-23 地域の比較ページの残りのエラー表示を直した (本番反映済み: PR #1487・main 0bc920498・sync-snapshots only=page-components の run 51351961724)。古い番号の図は登録済みの指標へ付け替え、県内総生産と1人当たり県民所得は平成23年基準 (2006〜2018年度) と題に書いた。上下水道は軸の上限100を東京都の値が超えていた。財政の2枚は年を足した指標 (ops.retained) を引き当てから外していた。平均年収の数値カード4枚は指標キーを読めなかった。外した図は6枚: cmp-ict-internet・cmp-mining-sales・cmp-mining-net-value・cmp-mining-land-price・kpi-mining-land-price (指標が410か、いまの値が無い) と cmp-mining-industry-mix (生の表を読む経路が無い)。手元で17分野ともエラー表示0。番号が引けない図はテスト (fetch-estat-data-r2-compat.test.ts) で止まる。本番の確認 (12-23 23:12): 17分野とも200で、図のエラー表示は反映前の19件 (雇用10・経済4・鉱工業2・社会保障2・エネルギー1) から0件。HbA1cのページの注記 (78.5%・青森県56.4%・石川県88.1%) も表示を確認
 - **観測 (2026-12-24)** 2026-12-24。記事 avg-height-high-school-2nd-male・home-ownership-rate-ranking・treatment-rate-hypertension-outpatient-prefecture-gap に根拠の無い原因の説明がある。次の指標候補は個人企業の後継者・中学校の完全給食率・農地集積率。問い 118 件のうち新しい記事 57 件は topic-queue に登録しただけで未執筆
 - **観測 (2026-12-25)** ブログの共有用画像 (ogp.png) で、題の折り返しの行頭に「、」が来る。day-time-population-ratio-vs-penal-code-offenses-recognized と general-hospital-avg-length-of-stay-vs-general-hospital-bed の2枚で確認。折り返しに行頭禁則が無い。
+- **観測 (2026-12-25)** 共有用画像の行頭の読点を直した (LinkCardOgp の折り返しを break-word に。テストは link-card-preview.test.ts)。公開中の題で測ると、行頭の崩れはブログ 117 本・ランキング 124 件、数字の途中の改行など折り返しが変わるのはブログ 67 本・ランキング 77 件。残りは画像の作り直し。main へ出してから generate-ogp-images (blog・external_only) を流す。先に作り直すと、main の古い描画で動く土曜の週次修復が元へ戻す。部品の変更で全種類が作り直しの対象になるが、折り返しの変わらない画像は同じバイトになる (灯油の記事で確認)。
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]

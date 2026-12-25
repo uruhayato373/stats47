@@ -23,6 +23,7 @@ import {
 import { buildRecipe } from '../src/recipe';
 import { productMetricKeys, type ProductMetricReferences } from '../src/product-metric-keys';
 import { METRICS_DIR, REPO_ROOT } from './_lib';
+import { buildMetricLinkageShards } from './lib/metric-linkage-shards';
 import { checkMetricSchema, METRIC_SCHEMA_PATH } from './metric-schema';
 import { checkThemePropsSchema } from './theme-props-schema';
 import { datasetPath, datasetDir } from '../../../config/datasets.mjs';
@@ -225,16 +226,7 @@ if (!validateIndex(index))
   throw new Error(
     'Invalid linkage index: ' + JSON.stringify(validateIndex.errors)
   );
-// Small deterministic shards keep the complete reverse index reviewable in git.
-const shards = new Map<string, string>();
-for (let offset = 0; offset < entries.length; offset += 100) {
-  const name = 'linkage-' + String(offset / 100).padStart(3, '0') + '.json';
-  const shard = { version: 1, entries: entries.slice(offset, offset + 100) } satisfies MetricLinkageIndex;
-  const content = JSON.stringify(shard, null, 2) + '\n';
-  if (Buffer.byteLength(content) > 1_048_576)
-    throw new Error('Metric linkage shard exceeds repository size budget: ' + name);
-  shards.set(name, content);
-}
+const shards = buildMetricLinkageShards(entries);
 const existing = existsSync(indexDir) ? readdirSync(indexDir).filter(name => /^linkage(?:-\d+)?\.json$/.test(name)) : [];
 if (process.argv.includes('--write-index')) {
   mkdirSync(indexDir, { recursive: true });

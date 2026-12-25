@@ -96,7 +96,7 @@ stats47.jp の **OGP 画像 / note カバー画像 / サイト内リンクカー
   生成済みは再生成しない。元画像・実際の入力/参照画像・完成版・目視記録をprivate R2へimmutableに保存してread-back照合する。
   公開は `update-note-branding.mjs --reviewed-covers --keys ... --commit`。account・公開URL・採用SHAを照合し、名前と説明を維持する。
   upload途中の不明な結果は自動再投稿しない。note配信画像は1200×628へ変換された実測があるため、公開原寸・正方形を再確認する。
-- サイト: `LinkCardOgp.tsx` / `external-card-render.ts` / `link-card-copy.ts`。長い記事名は原文の完全一致で編集見出しへ対応付ける。対象条件は切り捨てない。
+- サイト: `LinkCardOgp.tsx` / `external-card-render.ts` / `link-card-copy.ts`。長い記事名は原文の完全一致で編集見出しへ対応付ける。対象条件は切り捨てない。題の折り返しは `word-break: break-word` に任せる (句読点・小書きの行頭と、数字の途中の改行を防ぐ。`break-all` に戻さない)。行が増えて枠を超える題は `resolveLinkCardTitleLayout` が64pxまで小さくする。
   主題64px以上・中央630pxの安全域。不透明な明色面で文字を支え、補助説明より主題を優先する。
 - ranking/areas/products/themes/default: `generate-ogp-images.ts` → exact publisher。themeも静的R2とし旧URLは互換redirect。
 - ブログの外部OGPのみ更新: `refresh-blog-ogp.ts`。既存manifestと内部サムネイル/背景のSHAを照合して同じbundleへ保持する。
