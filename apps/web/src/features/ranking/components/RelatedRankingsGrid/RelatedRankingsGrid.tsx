@@ -14,9 +14,7 @@ import { yearCodeOf } from "@/features/survey";
 import { navSurfaceProps } from "@/lib/analytics/events";
 
 import { RelatedRankingMapLoader } from "./RelatedRankingMapLoader";
-
-/** 格子が 1 列 (スマホ) のときに出す枚数 (2026-11-26 オーナー判断。9 枚が縦に並ぶと長すぎた) */
-const SINGLE_COLUMN_LIMIT = 3;
+import { selectRelatedRankings, SINGLE_COLUMN_LIMIT } from "./select-related-rankings";
 
 interface RelatedRankingsGridProps {
   /** 現在表示中の rankingKey (除外用) */
@@ -32,11 +30,8 @@ interface RelatedRankingsGridProps {
 /**
  * 同カテゴリの関連ランキング grid (本文中段用)。注目ランキングと同じ地図付きのカードを記事と同じ格子 (CardGrid) に並べる (2026-11-26 オーナー判断)
  *
- * /ranking 詳細ページの AI 考察セクション直後に配置し、内部リンク密度を上げる。
- * sidebar (RankingItemsSidebar) と重複するが、本文中段にも展開することで:
- * - Google bot の内部リンク発見率↑
- * - sidebar を閉じている read mode でも回遊可能
- * - クロール budget の効率改善 (GSC 未indexed URL の indexation 促進)
+ * /ranking 詳細ページで、ほかのランキングへ行く一覧はこれ 1 つ。右レールの分野の一覧と「同じ調査のランキング」は
+ * クリックが少なく重なっていたので外した (2026-12-25 オーナー決定。W49 のクリック: 本文 166・右レール 57・同じ調査 55)。
  */
 export async function RelatedRankingsGrid({
   rankingKey,
@@ -48,10 +43,12 @@ export async function RelatedRankingsGrid({
   const result = await readRankingItemsByCategory(categoryKey);
   if (!isOk(result)) return null;
 
-  // 現在のランキングを除いた上位 limit 件 (最新年の無い指標は地図を作れないので出さない)
-  const items = result.data
-    .filter((item) => item.rankingKey !== rankingKey && yearCodeOf(item.latestYear))
-    .slice(0, limit);
+  // 最新年の無い指標は地図を作れないので出さない (今のランキングは、近い指標を選ぶ基準なので渡す)
+  const items = selectRelatedRankings(
+    result.data.filter((item) => item.rankingKey === rankingKey || yearCodeOf(item.latestYear)),
+    rankingKey,
+    limit,
+  );
 
   if (items.length === 0) return null;
 

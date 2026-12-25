@@ -117,7 +117,7 @@ export function RankingPageClientShell({
             areaType={model.areaType}
             rankingItem={model.rankingItem}
             surveys={model.originalSurveys}
-            surveyRelatedItems={model.surveyRelatedItems}
+            category={model.breadcrumbCategory}
           />
         ),
         correlation: (

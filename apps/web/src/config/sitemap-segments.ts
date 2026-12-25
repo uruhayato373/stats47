@@ -34,7 +34,7 @@ export const SITEMAP_SEGMENTS = [
  */
 export const SITEMAP_HELD_KINDS: Readonly<Record<string, string>> = {
   'area-theme-cities':
-    '県内の市区町村を比べるページ (24 テーマ × 47 県)。公開時に「サイトマップにはまだ載せない」とした (2026-10-31 のコミット 12a22ed6de)。その後に載せる決定の記録は無い',
+    '県内の市区町村を比べるページ (24 テーマ × 47 県)。公開時に「サイトマップにはまだ載せない」とした (2026-10-31 のコミット 12a22ed6de)。2026-12-25 のオーナー判断で 2027-01-20 まで見送り、県内版ランキングの判定と同じ日に決める',
 };
 
 export type SitemapSegment = (typeof SITEMAP_SEGMENTS)[number];
