@@ -54,6 +54,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** P0: RELATED-ARTICLES-EFFECT-01 と KAKEI-REFLECT-EFFECT-01 は期日超過だが、記録済みの計測は W50 (〜12/12) まで。W51 は 12/26 土曜の収集で入るので、その記録を読んで improvement-triage へ渡す。12/25 時点の release:status は main との差分0件
 - **変更 (2026-12-25)** 統合と検証を終えた。統合枝 feat/traffic-3d-1225、解説 201 件は feat/traffic-3d-ai-content。記事 41 本はすべて審査 PASS。状態の表・公開の順番・戻し方・観測日は data/reviews/analyses/2026-12-25-traffic-3d-results.md。push・本番・R2・公開はオーナーの承認待ち
 - **変更 (2026-12-25)** 2026-12-25 コード・200 記事の一括修正・解説 202 件・差し替え 33 本を本番に出した。残りは次のリリース (画面の変更 3 件と新しい記事 8 本) だけ。記録は data/reviews/analyses/2026-12-25-traffic-3d-results.md
+- **観測 (2026-12-25)** 2026-12-25 17:15 解説 202 ページのうち 12 ページが、大阪の拠点からはまだ旧い解説を返す (R2 は 202 件とも新しい)。拠点の手元の写し (regional cache) は revalidate の 24 時間で切れる仕様で、消去のコマンドは届かない。12-26 18 時以降に outpatient-count・male-part-time-hourly-wage-pre2019・total-area-including-northern-territories-and-takeshima を見て、旧いままなら別の原因を調べる
 
 ### [CONTENT-WEEK-RELEASE-01] コンテンツ拡充の成果 (指標100件・県内ランキング6,420ページ) を R2 と本番へ反映する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-24] [期日:2027-01-21] [領域:データ]
