@@ -1514,6 +1514,7 @@ updated: 2026-12-15
 - **観測 (2026-12-24)** 2026-12-24。記事 avg-height-high-school-2nd-male・home-ownership-rate-ranking・treatment-rate-hypertension-outpatient-prefecture-gap に根拠の無い原因の説明がある。次の指標候補は個人企業の後継者・中学校の完全給食率・農地集積率。問い 118 件のうち新しい記事 57 件は topic-queue に登録しただけで未執筆
 - **観測 (2026-12-25)** ブログの共有用画像 (ogp.png) で、題の折り返しの行頭に「、」が来る。day-time-population-ratio-vs-penal-code-offenses-recognized と general-hospital-avg-length-of-stay-vs-general-hospital-bed の2枚で確認。折り返しに行頭禁則が無い。
 - **観測 (2026-12-25)** 共有用画像の行頭の読点を直した (LinkCardOgp の折り返しを break-word に。テストは link-card-preview.test.ts)。公開中の題で測ると、行頭の崩れはブログ 117 本・ランキング 124 件、数字の途中の改行など折り返しが変わるのはブログ 67 本・ランキング 77 件。残りは画像の作り直し。main へ出してから generate-ogp-images (blog・external_only) を流す。先に作り直すと、main の古い描画で動く土曜の週次修復が元へ戻す。部品の変更で全種類が作り直しの対象になるが、折り返しの変わらない画像は同じバイトになる (灯油の記事で確認)。
+- **観測 (2026-12-25)** 共有用画像の折り返しの修正を本番へ反映 (PR #1500) し、ブログ全 1,045 本の画像を作り直した (run 51716965950・51717490447・51719821397・51722394952)。61 本で、公開中の画像と新しい描き方の画像の一致を確認。残り: (1) household-spending-before-after-inflation は題が 6 行になり上の帯に触れる。link-card-copy.ts に短い見出しを足す (全種類の画像が作り直しの対象になるので、次に部品を変えるときにまとめる)。(2) ランキングの画像は週次の自動修復で 500 件ずつ入れ替わる。
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
