@@ -3,7 +3,7 @@ import {
   CollapsibleContent,
   CollapsibleTrigger,
 } from '@stats47/components';
-import { DecisionNav, Decisions } from '@/components/home/decisions';
+import { DecisionNav, Decisions, SearchDeclines } from '@/components/home/decisions';
 import { KpiHeadline } from '@/components/home/kpi-headline';
 import { NextMoves } from '@/components/home/next-moves';
 import { PageHeading } from '@/components/ops/primitives';
@@ -20,6 +20,7 @@ export default function HomePage() {
       >
         <DecisionNav />
       </PageHeading>
+      <SearchDeclines />
       <Decisions />
       <KpiHeadline />
       <Collapsible>
