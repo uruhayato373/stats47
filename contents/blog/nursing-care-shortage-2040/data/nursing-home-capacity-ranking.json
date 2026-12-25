@@ -1,12 +1,12 @@
 {
-  "title": "老人ホーム定員数",
+  "title": "老人ホームの定員数（65歳以上人口千人当たり）",
   "subtitle": "2023年",
-  "label": "老人ホーム定員数",
+  "label": "老人ホームの定員数（65歳以上人口千人当たり）",
+  "readerLabel": "老人ホームの定員数（65歳以上人口千人当たり）",
   "unit": "人",
   "year": "2023",
   "rankingKey": "nursing-home-capacity-per-1000-65plus",
-  "source": "e-Stat（政府統計の総合窓口）",
-  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "source": "厚生労働省「社会福祉施設等調査」「介護サービス施設・事業所調査」（社会・人口統計体系）",
   "data": [
     {
       "rank": 1,
@@ -191,7 +191,7 @@
       "areaCode": "21000"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "areaName": "兵庫県",
       "pref": "兵庫県",
       "value": 37.9,
@@ -247,7 +247,7 @@
       "areaCode": "15000"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "areaName": "長野県",
       "pref": "長野県",
       "value": 35,

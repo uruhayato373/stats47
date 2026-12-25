@@ -1,0 +1,19 @@
+{
+  "kind": "calculated",
+  "year": "2014",
+  "unit": "所",
+  "label": "情報通信業の事業所数（人口10万人当たり）",
+  "formula": "number-of-establishments-information-communication ÷ total-population × 100000",
+  "inputs": [
+    {
+      "rankingKey": "number-of-establishments-information-communication",
+      "year": "2014"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2014"
+    }
+  ],
+  "source": "総務省統計局「経済センサス」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

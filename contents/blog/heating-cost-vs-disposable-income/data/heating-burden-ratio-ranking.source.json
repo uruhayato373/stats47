@@ -1,14 +1,31 @@
 {
-  "kind": "manual",
-  "label": "実質可処分所得に対する暖房費負担率",
+  "kind": "calculated",
+  "year": "2025",
   "unit": "%",
-  "year": "2024",
-  "transform": "暖房関連支出合計（年額・heating-cost-combined-ranking.jsonのvalue）÷ 実質可処分所得（月額×12で年額換算、real-disposable-incomeのvalue）×100",
-  "source": "計算値: heating-cost-combined-ranking.json と r2:app/ranking/real-disposable-income/values.json (2024年、月額) から算出",
-  "upstream": "metric config (packages/data-configs) → e-Stat/家計調査 → R2 app/ranking",
-  "accessedAt": "2026-07-20",
-  "extraction": "実質可処分所得（月額）を12倍して年額換算し、暖房費合計（年額）との比率を算出",
-  "verification": "実質可処分所得は家計調査の勤労者世帯月額値であることをmetric configのnumeratorKey (disposable-income-worker-households, SSDS L3130) から確認し年換算した",
-  "restore": "上記2ファイルのvalueから heat/incomeAnnual*100 を都道府県ごとに再計算",
-  "generatedBy": "manual-calculation"
+  "label": "可処分所得に対する電気・ガス・灯油代の比率",
+  "formula": "(kerosene-consumption-expenditure + electricity-consumption-expenditure + city-gas-consumption-expenditure + propane-gas-consumption-expenditure) ÷ (disposable-income-worker-households × 12) × 100",
+  "inputs": [
+    {
+      "rankingKey": "kerosene-consumption-expenditure",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "electricity-consumption-expenditure",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "city-gas-consumption-expenditure",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "propane-gas-consumption-expenditure",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "year": "2025"
+    }
+  ],
+  "source": "総務省統計局「家計調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
 }

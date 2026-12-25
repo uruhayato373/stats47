@@ -1,45 +1,27 @@
 {
-  "kind": "scatter",
-  "xKey": "ratio-65-plus",
-  "yKey": "nursing-welfare-facility-count-per-100k-65plus",
-  "year": "x:2024/y:2023",
-  "xSource": "r2:app/ranking/ratio-65-plus/values.json",
-  "ySource": "r2:app/ranking/nursing-welfare-facility-count-per-100k-65plus/values.json",
-  "verifiedBy": "article-link+axis-range",
-  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
-  "rangeVerification": {
-    "x": {
-      "svgRange": [
-        21,
-        42
-      ],
-      "ssotRange": [
-        22.7,
-        39.5
-      ],
-      "scale": 1,
-      "cov": 1
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.620298519421024,
+  "n": 47,
+  "year": "2023",
+  "label": "65歳以上人口割合と介護老人福祉施設数（2023年）",
+  "formula": "x=ratio-65-plus, y=nursing-welfare-facility-count-per-100k-65plus",
+  "inputs": [
+    {
+      "rankingKey": "ratio-65-plus",
+      "year": "2023"
     },
-    "y": {
-      "svgRange": [
-        13,
-        45
-      ],
-      "ssotRange": [
-        15.4,
-        40.5
-      ],
-      "scale": 1,
-      "cov": 1
+    {
+      "rankingKey": "nursing-welfare-facility-count-per-100k-65plus",
+      "year": "2023"
     }
-  },
-  "restoredFrom": "restore-scatter-from-svg.mjs",
-  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base nursing-care-shortage-2040/aging-vs-nursing-facility-scatter --apply",
-  "fetchedAt": "2026-06-20T22:22:30.919Z",
+  ],
+  "source": "総務省統計局「社会・人口統計体系」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
   "axes": {
     "x": {
       "metricKey": "ratio-65-plus",
-      "year": "2024年",
+      "year": "2023年",
       "proof": "values"
     },
     "y": {

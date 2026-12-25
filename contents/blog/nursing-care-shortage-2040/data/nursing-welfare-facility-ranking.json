@@ -1,12 +1,12 @@
 {
-  "title": "介護老人福祉施設数",
+  "title": "介護老人福祉施設数（65歳以上人口10万人当たり）",
   "subtitle": "2023年",
-  "label": "介護老人福祉施設数",
+  "label": "介護老人福祉施設数（65歳以上人口10万人当たり）",
+  "readerLabel": "介護老人福祉施設数（65歳以上人口10万人当たり）",
   "unit": "所",
   "year": "2023",
   "rankingKey": "nursing-welfare-facility-count-per-100k-65plus",
-  "source": "e-Stat（政府統計の総合窓口）",
-  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "source": "厚生労働省「社会福祉施設等調査」「介護サービス施設・事業所調査」（社会・人口統計体系）",
   "data": [
     {
       "rank": 1,
@@ -121,7 +121,7 @@
       "areaCode": "33000"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "areaName": "宮崎県",
       "pref": "宮崎県",
       "value": 27.1,
@@ -143,17 +143,17 @@
     },
     {
       "rank": 20,
-      "areaName": "栃木県",
-      "pref": "栃木県",
-      "value": 25.8,
-      "areaCode": "09000"
-    },
-    {
-      "rank": 21,
       "areaName": "長野県",
       "pref": "長野県",
       "value": 25.8,
       "areaCode": "20000"
+    },
+    {
+      "rank": 20,
+      "areaName": "栃木県",
+      "pref": "栃木県",
+      "value": 25.8,
+      "areaCode": "09000"
     },
     {
       "rank": 22,
@@ -163,14 +163,14 @@
       "areaCode": "12000"
     },
     {
-      "rank": 23,
+      "rank": 22,
       "areaName": "富山県",
       "pref": "富山県",
       "value": 25.5,
       "areaCode": "16000"
     },
     {
-      "rank": 24,
+      "rank": 22,
       "areaName": "滋賀県",
       "pref": "滋賀県",
       "value": 25.5,
@@ -212,7 +212,7 @@
       "areaCode": "21000"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "areaName": "広島県",
       "pref": "広島県",
       "value": 24,
@@ -240,7 +240,7 @@
       "areaCode": "19000"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "areaName": "静岡県",
       "pref": "静岡県",
       "value": 23.3,
@@ -269,17 +269,17 @@
     },
     {
       "rank": 38,
-      "areaName": "北海道",
-      "pref": "北海道",
-      "value": 22.8,
-      "areaCode": "01000"
-    },
-    {
-      "rank": 39,
       "areaName": "石川県",
       "pref": "石川県",
       "value": 22.8,
       "areaCode": "17000"
+    },
+    {
+      "rank": 38,
+      "areaName": "北海道",
+      "pref": "北海道",
+      "value": 22.8,
+      "areaCode": "01000"
     },
     {
       "rank": 40,
@@ -289,7 +289,7 @@
       "areaCode": "11000"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "areaName": "大分県",
       "pref": "大分県",
       "value": 22.7,
