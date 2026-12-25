@@ -4,7 +4,8 @@
     "to が null のものは『意味の合う実在ページが無い』ため remap せず unlink する",
     "(アンカーテキストは残し、リンクだけ外す)。誤った行き先へ飛ばすより無リンクを選ぶ。",
     "to を書くのは『アンカーテキストの指す指標が実在 metric の title と一致する』場合だけ。",
-    "根拠は reason に記す。新しい壊れリンクを直すときも同じ規律で追記する。"
+    "根拠は reason に記す。新しい壊れリンクを直すときも同じ規律で追記する。",
+    "textFixes は記事を名指しした文の差し替え。from は公開中の本文の全文を写す (1 か所に一致しなければ道具が止まる)。根拠は reason に書く。"
   ],
   "remap": {
     "/ranking/per-capita-kenmin-shotoku-h27": {
@@ -135,7 +136,6 @@
       "to": "/category/infrastructure",
       "reason": "交通は 17 軸では infrastructure"
     },
-
     "/ranking/alcohol-consumption-per-adult": {
       "to": null,
       "reason": "酒類は品目別 (清酒・発泡酒等) のみで、アルコール総消費量の指標が存在しない"
@@ -168,7 +168,6 @@
       "to": null,
       "reason": "輸送用機械器具に限定した出荷額指標がない"
     },
-
     "/ranking/elderly-population-ratio": {
       "to": "/ranking/ratio-65-plus",
       "reason": "アンカー「都道府県別の高齢化率ランキング」。title「65歳以上人口割合」が完全一致し prefecture entity を持つ。同名 metric elderly-population-ratio は entities:[city] のみで /ranking/ に無い (live 410)"
@@ -189,65 +188,279 @@
       "to": null,
       "reason": "アンカー「観光資源数ランキング」。元キーは isActive:false (live 410)。active な prefecture metric に観光資源系が無い (国内/海外観光旅行の行動者率は別指標のため飛ばさない)"
     },
-
-    "/blog/medical-access-regional-gap": { "to": null, "reason": "published:false (未公開)" },
-    "/blog/food-culture-prefecture-map": { "to": null, "reason": "published:false (未公開)" },
-    "/blog/gender-wage-gap-ranking": { "to": null, "reason": "published:false かつ R2 に本文なし" },
-    "/blog/tokyo-real-income-after-rent": { "to": null, "reason": "published:false かつ R2 に本文なし" },
-    "/blog/population-decline-regional-gap": { "to": null, "reason": "published:false (未公開)" },
-    "/blog/cc-estat-12-industry-treemap": { "to": null, "reason": "all.json に存在しない記事" },
-    "/blog/cc-estat-13-popchange-choropleth": { "to": null, "reason": "all.json に存在しない記事" },
-    "/blog/job-salary-39-comparison": { "to": null, "reason": "GONE_BLOG_SLUGS (410 Gone)" },
-    "/ranking/penal-code-offenses-recognized-per-1000": { "to": "/ranking/criminal-recognition-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/foreign-resident-count-per-100k": { "to": "/ranking/foreign-resident-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/general-hospital-bed-count-per-100k": { "to": "/ranking/general-hospital-bed-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/manufacturing-shipment-amount-per-employee": { "to": "/ranking/manufacturing-shipment-amount?norm=manufacturing-shipment-amount-per-employee", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/physicians-in-medical-facilities-per-100k": { "to": "/ranking/physicians-in-medical-facilities?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/bank-deposit-balance-per-person": { "to": "/ranking/domestic-bank-deposit-balance?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/block-park-count-per-100km2": { "to": "/ranking/block-park-count?norm=block-park-count-per-100km2", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/department-supermarket-count-per-100k": { "to": "/ranking/department-supermarket-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/disaster-damage-amount-per-person": { "to": "/ranking/disaster-damage-amount?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/elementary-school-students-per-teacher": { "to": "/ranking/elementary-school-children-count?norm=elementary-school-students-per-teacher", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/outpatient-rate-per-1000": { "to": "/ranking/outpatient-count?norm=outpatient-rate-per-1000", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/per-capita-child-welfare-expenditure-under17-pref-municipal": { "to": "/ranking/child-welfare-expenses-prefecture?norm=per-capita-child-welfare-expenditure-under17-pref-municipal", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/per-capita-social-welfare-expenditure-pref-municipal": { "to": "/ranking/social-welfare-expenses-prefecture?norm=per-capita-social-welfare-expenditure-pref-municipal", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/police-officer-count-per-population": { "to": "/ranking/police-officer-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/public-bath-count-per-100k": { "to": "/ranking/public-bath-count?norm=public-bath-count-per-100k", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/urban-park-area-per-person": { "to": "/ranking/urban-parks-area?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/urban-park-count-per-100km2": { "to": "/ranking/urban-parks?norm=urban-park-count-per-100km2", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/blog/beef-consumption-prefecture-gap": { "to": "/blog/beef-consumption-quantity", "reason": "統合した記事 (301 の転送先・台帳 site.blog-redirects)。転送を経由せず直接指す" },
-    "/blog/natto-consumption-expenditure": { "to": "/blog/natto-consumption-east-west-divide", "reason": "統合した記事 (301 の転送先・台帳 site.blog-redirects)。転送を経由せず直接指す" },
-    "/blog/software-engineer-income-gap": { "to": "/blog/software-engineer-salary-prefecture-gap", "reason": "統合した記事 (301 の転送先・台帳 site.blog-redirects)。転送を経由せず直接指す" },
-    "/blog/wheat-flour-consumption-food-culture-gap": { "to": "/blog/wheat-flour-consumption-prefecture", "reason": "統合した記事 (301 の転送先・台帳 site.blog-redirects)。転送を経由せず直接指す" },
-    "/ranking/accidental-deaths-per-100k": { "to": "/ranking/death-accident?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/annual-sales-amount-per-employee": { "to": "/ranking/annual-sales-amount?norm=annual-sales-amount-per-employee", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/annual-sales-amount-per-establishment": { "to": "/ranking/annual-sales-amount?norm=annual-sales-amount-per-establishment", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/barber-beauty-salon-count-per-100k": { "to": "/ranking/barber-beauty-salon-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/commute-avg-time-male-employed": { "to": "/ranking/commute-avg-time-male?norm=commute-avg-time-male-employed", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/cultivated-land-area-per-household": { "to": "/ranking/cultivated-area?norm=cultivated-land-area-per-household", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/deaths-cerebrovascular-disease-per-100k": { "to": "/ranking/deaths-cerebrovascular-disease?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/dental-checkup-persons-per-1000": { "to": "/ranking/dental-checkup-persons?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/elementary-school-children-1-per": { "to": "/ranking/elementary-school-children-count?norm=elementary-school-children-1-per", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/fire-damage-casualties-per-population": { "to": "/ranking/fire-damage-casualties-per-accident?norm=fire-damage-casualties-per-population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/general-hospital-count-per-100k": { "to": "/ranking/general-hospital-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/households-on-public-assistance-per-1000": { "to": "/ranking/households-on-public-assistance?norm=households-on-public-assistance-per-1000", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/junior-high-school-students-per-teacher": { "to": "/ranking/junior-high-school-students-count?norm=junior-high-school-students-per-teacher", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/liver-disease-death-rate": { "to": "/ranking/liver-disease-death-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/manufacturing-shipment-amount-per-establishment": { "to": "/ranking/manufacturing-shipment-amount?norm=manufacturing-shipment-amount-per-establishment", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/neighborhood-park-count-per-100km2": { "to": "/ranking/neighborhood-park-count?norm=neighborhood-park-count-per-100km2", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/per-capita-elderly-welfare-expenditure-65plus-pref-municipal": { "to": "/ranking/elderly-welfare-expenses-prefecture?norm=per-capita-elderly-welfare-expenditure-65plus-pref-municipal", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/per-capita-police-expenditure-pref-municipal": { "to": "/ranking/police-expenses-prefecture?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/persons-on-public-assistance-per-1000": { "to": "/ranking/persons-on-public-assistance?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/pneumonia-death-rate": { "to": "/ranking/pneumonia-death-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/post-office-count-per-100km2": { "to": "/ranking/post-office-count?norm=post-office-count-per-100km2", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/private-life-insurance-contract-amount-per-household": { "to": "/ranking/private-life-insurance-amount-per-contract?norm=private-life-insurance-contract-amount-per-household", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/public-phone-count-per-1000": { "to": "/ranking/public-phone-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/retail-store-count-per-1000": { "to": "/ranking/retail-store-count?norm=retail-store-count-per-1000", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/suicides-per-100k": { "to": "/ranking/suicide-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/theft-offenses-recognized-per-1000": { "to": "/ranking/theft-offenses-recognized?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/traffic-accident-casualties-per-population": { "to": "/ranking/traffic-accident-casualties-per-100-accidents?norm=traffic-accident-casualties-per-population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/traffic-accident-count-per-population": { "to": "/ranking/traffic-accident-count?norm=per_population", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/ranking/traffic-accident-deaths-per-100k": { "to": "/ranking/traffic-accident-deaths-per-100-accidents?norm=traffic-accident-deaths-per-100k", "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す" },
-    "/correlation": { "to": null, "reason": "相関ツールは廃止 (410)。2 指標を並べる代わりのページが無いので外す (2026-12-25・9 記事 10 か所)" }
-  }
+    "/blog/medical-access-regional-gap": {
+      "to": null,
+      "reason": "published:false (未公開)"
+    },
+    "/blog/food-culture-prefecture-map": {
+      "to": null,
+      "reason": "published:false (未公開)"
+    },
+    "/blog/gender-wage-gap-ranking": {
+      "to": null,
+      "reason": "published:false かつ R2 に本文なし"
+    },
+    "/blog/tokyo-real-income-after-rent": {
+      "to": null,
+      "reason": "published:false かつ R2 に本文なし"
+    },
+    "/blog/population-decline-regional-gap": {
+      "to": null,
+      "reason": "published:false (未公開)"
+    },
+    "/blog/cc-estat-12-industry-treemap": {
+      "to": null,
+      "reason": "all.json に存在しない記事"
+    },
+    "/blog/cc-estat-13-popchange-choropleth": {
+      "to": null,
+      "reason": "all.json に存在しない記事"
+    },
+    "/blog/job-salary-39-comparison": {
+      "to": null,
+      "reason": "GONE_BLOG_SLUGS (410 Gone)"
+    },
+    "/ranking/penal-code-offenses-recognized-per-1000": {
+      "to": "/ranking/criminal-recognition-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/foreign-resident-count-per-100k": {
+      "to": "/ranking/foreign-resident-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/general-hospital-bed-count-per-100k": {
+      "to": "/ranking/general-hospital-bed-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/manufacturing-shipment-amount-per-employee": {
+      "to": "/ranking/manufacturing-shipment-amount?norm=manufacturing-shipment-amount-per-employee",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/physicians-in-medical-facilities-per-100k": {
+      "to": "/ranking/physicians-in-medical-facilities?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/bank-deposit-balance-per-person": {
+      "to": "/ranking/domestic-bank-deposit-balance?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/block-park-count-per-100km2": {
+      "to": "/ranking/block-park-count?norm=block-park-count-per-100km2",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/department-supermarket-count-per-100k": {
+      "to": "/ranking/department-supermarket-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/disaster-damage-amount-per-person": {
+      "to": "/ranking/disaster-damage-amount?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/elementary-school-students-per-teacher": {
+      "to": "/ranking/elementary-school-children-count?norm=elementary-school-students-per-teacher",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/outpatient-rate-per-1000": {
+      "to": "/ranking/outpatient-count?norm=outpatient-rate-per-1000",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/per-capita-child-welfare-expenditure-under17-pref-municipal": {
+      "to": "/ranking/child-welfare-expenses-prefecture?norm=per-capita-child-welfare-expenditure-under17-pref-municipal",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/per-capita-social-welfare-expenditure-pref-municipal": {
+      "to": "/ranking/social-welfare-expenses-prefecture?norm=per-capita-social-welfare-expenditure-pref-municipal",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/police-officer-count-per-population": {
+      "to": "/ranking/police-officer-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/public-bath-count-per-100k": {
+      "to": "/ranking/public-bath-count?norm=public-bath-count-per-100k",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/urban-park-area-per-person": {
+      "to": "/ranking/urban-parks-area?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/urban-park-count-per-100km2": {
+      "to": "/ranking/urban-parks?norm=urban-park-count-per-100km2",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/blog/beef-consumption-prefecture-gap": {
+      "to": "/blog/beef-consumption-quantity",
+      "reason": "統合した記事 (301 の転送先・台帳 site.blog-redirects)。転送を経由せず直接指す"
+    },
+    "/blog/natto-consumption-expenditure": {
+      "to": "/blog/natto-consumption-east-west-divide",
+      "reason": "統合した記事 (301 の転送先・台帳 site.blog-redirects)。転送を経由せず直接指す"
+    },
+    "/blog/software-engineer-income-gap": {
+      "to": "/blog/software-engineer-salary-prefecture-gap",
+      "reason": "統合した記事 (301 の転送先・台帳 site.blog-redirects)。転送を経由せず直接指す"
+    },
+    "/blog/wheat-flour-consumption-food-culture-gap": {
+      "to": "/blog/wheat-flour-consumption-prefecture",
+      "reason": "統合した記事 (301 の転送先・台帳 site.blog-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/accidental-deaths-per-100k": {
+      "to": "/ranking/death-accident?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/annual-sales-amount-per-employee": {
+      "to": "/ranking/annual-sales-amount?norm=annual-sales-amount-per-employee",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/annual-sales-amount-per-establishment": {
+      "to": "/ranking/annual-sales-amount?norm=annual-sales-amount-per-establishment",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/barber-beauty-salon-count-per-100k": {
+      "to": "/ranking/barber-beauty-salon-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/commute-avg-time-male-employed": {
+      "to": "/ranking/commute-avg-time-male?norm=commute-avg-time-male-employed",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/cultivated-land-area-per-household": {
+      "to": "/ranking/cultivated-area?norm=cultivated-land-area-per-household",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/deaths-cerebrovascular-disease-per-100k": {
+      "to": "/ranking/deaths-cerebrovascular-disease?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/dental-checkup-persons-per-1000": {
+      "to": "/ranking/dental-checkup-persons?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/elementary-school-children-1-per": {
+      "to": "/ranking/elementary-school-children-count?norm=elementary-school-children-1-per",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/fire-damage-casualties-per-population": {
+      "to": "/ranking/fire-damage-casualties-per-accident?norm=fire-damage-casualties-per-population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/general-hospital-count-per-100k": {
+      "to": "/ranking/general-hospital-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/households-on-public-assistance-per-1000": {
+      "to": "/ranking/households-on-public-assistance?norm=households-on-public-assistance-per-1000",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/junior-high-school-students-per-teacher": {
+      "to": "/ranking/junior-high-school-students-count?norm=junior-high-school-students-per-teacher",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/liver-disease-death-rate": {
+      "to": "/ranking/liver-disease-death-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/manufacturing-shipment-amount-per-establishment": {
+      "to": "/ranking/manufacturing-shipment-amount?norm=manufacturing-shipment-amount-per-establishment",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/neighborhood-park-count-per-100km2": {
+      "to": "/ranking/neighborhood-park-count?norm=neighborhood-park-count-per-100km2",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/per-capita-elderly-welfare-expenditure-65plus-pref-municipal": {
+      "to": "/ranking/elderly-welfare-expenses-prefecture?norm=per-capita-elderly-welfare-expenditure-65plus-pref-municipal",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/per-capita-police-expenditure-pref-municipal": {
+      "to": "/ranking/police-expenses-prefecture?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/persons-on-public-assistance-per-1000": {
+      "to": "/ranking/persons-on-public-assistance?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/pneumonia-death-rate": {
+      "to": "/ranking/pneumonia-death-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/post-office-count-per-100km2": {
+      "to": "/ranking/post-office-count?norm=post-office-count-per-100km2",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/private-life-insurance-contract-amount-per-household": {
+      "to": "/ranking/private-life-insurance-amount-per-contract?norm=private-life-insurance-contract-amount-per-household",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/public-phone-count-per-1000": {
+      "to": "/ranking/public-phone-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/retail-store-count-per-1000": {
+      "to": "/ranking/retail-store-count?norm=retail-store-count-per-1000",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/suicides-per-100k": {
+      "to": "/ranking/suicide-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/theft-offenses-recognized-per-1000": {
+      "to": "/ranking/theft-offenses-recognized?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/traffic-accident-casualties-per-population": {
+      "to": "/ranking/traffic-accident-casualties-per-100-accidents?norm=traffic-accident-casualties-per-population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/traffic-accident-count-per-population": {
+      "to": "/ranking/traffic-accident-count?norm=per_population",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/ranking/traffic-accident-deaths-per-100k": {
+      "to": "/ranking/traffic-accident-deaths-per-100-accidents?norm=traffic-accident-deaths-per-100k",
+      "reason": "同じ指標の親ページ (301 の転送先・台帳 site.ranking-redirects)。転送を経由せず直接指す"
+    },
+    "/correlation": {
+      "to": null,
+      "reason": "相関ツールは廃止 (410)。2 指標を並べる代わりのページが無いので外す (2026-12-25・9 記事 10 か所)"
+    }
+  },
+  "textFixes": [
+    {
+      "slug": "microwave-consumption-expenditure-prefecture-gap",
+      "from": "それでも、上位に目立つ県の顔ぶれには、いくつか読み取れることがあります。1位の東京都と2位の福岡県は、いずれも人口の多い大都市を抱え、単身世帯や共働き世帯が多い地域です。調理の時間を節約したい世帯が多いほど、電子レンジを買い替えたり、高機能な機種を選んだりする傾向は強まると考えられます。\n\nただし、これは仮説にとどまります。実際、同じ大都市圏を抱える大阪府は576円で41位、兵庫県は998円で39位と、金額は大きく下回りました。大都市だから高い、という説明は成り立ちません。",
+      "to": "1位の東京都と2位の福岡県は、どちらも人口の多い大都市を抱えています。しかし、同じように大都市のある大阪府は576円で41位、兵庫県は998円で39位でした。大都市だから高い、という説明は成り立ちません。上位の2県に並んだ理由は、この値からは分かりません。",
+      "reason": "二人以上の世帯の値なのに「単身世帯が多い」で差を説明し、買い替えの傾向にも根拠が無い"
+    },
+    {
+      "slug": "pocket-money-group-consumption-expenditure-prefecture-gap",
+      "from": "単身世帯が多い地域では、その分が小さくなるかもしれません。東京都が29位であることと世帯構成を結びつけたくなりますが、東京都の世帯構成はこの記事のデータにないため、関係があるかどうかは言えません。",
+      "to": "この調査の県別の値は二人以上の世帯だけのものなので、一人暮らしが多い県かどうかは、この金額に直接は表れません。県ごとの世帯人数は、この記事のデータにはありません。",
+      "reason": "二人以上の世帯の値なのに、単身世帯の多さで金額が下がると書いている"
+    },
+    {
+      "slug": "recreational-services-group-consumption-expenditure",
+      "from": "東京都は単身世帯が多いと言われる地域です。単身世帯は世帯あたりの支出が小さくなりやすく、娯楽を楽しむ機会が多くても、1世帯の合計額には表れにくい面があります。対して埼玉県は、家族で暮らす世帯が多い住宅地を抱えているのかもしれません。ただし、世帯構成の数字は今回の実データに含まれていないため、ここでは可能性の指摘にとどめます。",
+      "to": "ただし、この調査の県別の値は二人以上の世帯だけのものです。東京都に一人暮らしが多いことは、この順位の理由にはなりません。世帯の人数や子どもの数は今回のデータに含まれていないため、埼玉県が東京都を上回った理由は、ここでは確かめられません。",
+      "reason": "二人以上の世帯の値なのに、東京都の単身世帯の多さで順位を説明している"
+    },
+    {
+      "slug": "social-expenses-group-consumption-expenditure-prefecture-gap",
+      "from": "- 単身世帯が多い地域と、複数人で暮らす世帯が多い地域では、同じ交際費でも使い方が変わる可能性があります。\n",
+      "to": "",
+      "reason": "二人以上の世帯の値なので、単身世帯の多さは差の理由にならない"
+    },
+    {
+      "slug": "household-survey-clothing-footwear-expenditure-prefecture",
+      "from": "この指標は家計調査に基づく平均的な支出額で、",
+      "to": "この指標は全国家計構造調査に基づく、都道府県全域の二人以上の世帯の平均支出額（10〜11月の月平均）で、",
+      "reason": "指標の定義では原典が全国家計構造調査。家計調査 (県庁所在市) と書いていた"
+    },
+    {
+      "slug": "gasoline-consumption-quantity-vs-public-assistance",
+      "from": "家計調査にもとづく1世帯あたりの購入量で、単位はリットルです。県内の販売総量ではありません。",
+      "to": "家計調査にもとづく1世帯あたりの購入量で、単位はリットルです。都道府県庁所在市に住む二人以上の世帯の値で、県内の販売総量ではありません。",
+      "reason": "家計調査の対象が書かれていない (本文の単身世帯は生活保護の説明なので矛盾ではない)"
+    }
+  ]
 }

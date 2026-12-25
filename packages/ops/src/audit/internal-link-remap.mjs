@@ -78,3 +78,12 @@ export function applyLinkRemap(content, remap) {
   }
   return { content: out, changes };
 }
+
+/** 記事を名指しした文の差し替え。元の文がちょうど 1 か所に無ければ、改稿済みとみなして止める */
+export function applyTextFixes(content, fixes) {
+  return fixes.reduce((text, { slug, from, to }) => {
+    const count = text.split(from).length - 1;
+    if (count !== 1) throw new Error(`${slug}: 差し替える文が ${count} か所にある (1 か所のはず): ${from.slice(0, 40)}`);
+    return text.replace(from, () => to);
+  }, content);
+}
