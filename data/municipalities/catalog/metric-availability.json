@@ -1678,44 +1678,94 @@
       ]
     },
     "arrivals-from-abroad-foreign": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "arrivals-from-abroad": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "departures-abroad-foreign": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "departures-abroad": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "net-migration-aged-0-14": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "net-migration-aged-20s-female": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "net-migration-aged-20s-male": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "net-migration-aged-20s": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "net-migration-aged-30s": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "net-migration-aged-65-plus": {
-      "status": "candidate",
-      "reason": "e-Stat の実測で2025年・1,741市区町村の値を確認済み (2026-12-24)。R2 の cities.json が未取り込みのため公開集合に入れない"
+      "status": "published",
+      "entityPolicyKey": "standard-municipality-v1",
+      "comparisonModes": [
+        "ranking",
+        "prefecture-filter",
+        "municipality-search"
+      ]
     },
     "floor-area-per-owner-occupied-dwelling": {
       "status": "unsupported",

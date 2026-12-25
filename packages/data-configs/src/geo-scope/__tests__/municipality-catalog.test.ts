@@ -105,7 +105,8 @@ describe('municipality geo scope and catalog', () => {
     // 2026-11-16: 値が全行一致した重複 3 件 (manufacturing-shipment・per-taxpayer-income・retail-stores-per) を外して寄せた (730 → 727)。
     // 2026-12-24: R2 に値があり原表と全件一致した産業の 4 件を公開 (727 → 731)。残りの city 指標もすべて判定を記録した。
     // 2026-12-24: ふるさと納税 2・米 3・居住期間と転入 4・田の面積・標準財政規模・着工床面積・1事業所あたり出荷額・通勤 60 分以上を R2 に取り込んで公開 (731 → 745)。
-    expect(KNOWN_MUNICIPALITY_RANKING_KEYS.size).toBe(745);
+    // 2026-12-25: 国外からの転入・国外への転出 4 と年齢別の転入超過数 6 を R2 に取り込み、原表と照合して公開 (745 → 755)。
+    expect(KNOWN_MUNICIPALITY_RANKING_KEYS.size).toBe(755);
     for (const key of [
       'manufacturing-gross-value-added',
       'manufacturing-value-added-ratio',
