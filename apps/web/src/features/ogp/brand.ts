@@ -1,7 +1,5 @@
-import { BRAND_PRIMARY } from '@stats47/types';
-
 export const BRAND = {
-  primary: BRAND_PRIMARY,
+  primary: '#304BC6',
   primaryDark: '#263C9F',
   secondary: '#9CC8ED',
   success: '#10B981',

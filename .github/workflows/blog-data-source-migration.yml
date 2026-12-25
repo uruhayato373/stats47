@@ -9,12 +9,15 @@ name: 🧾 Blog data source migration (source.json / article.md → R2)
 #   migrate-bodies           … 本文の手書き「データ出典」節を移行する (引用のみ → 削除 / 説明を含む → 改名)。
 #                               R2 の all.json に sources が焼かれている必要がある (先に sync-snapshots only=blog)。
 #                               Kindle 書籍の章の記事は本文を変えない (スクリプト側で除外)
+#   fix-internal-links       … 転送・廃止になったリンクの置き換えと、家計調査の対象 (県庁所在市・二人以上の世帯) の追記。
+#                               置換表は .claude/scripts/blog/data/broken-link-remap.json。記事と CDN の控えも消す
 #   repair-published-frontmatter … SHAで原本を限定し、descriptionの引用符だけ修復。本文と公開日を保持する。
 #
 # 安全設計:
 # - dry_run 既定 true。書き込みは dry_run=false を明示したときだけ。put 後に GET で内容を照合する
 # - 書き込むのは app/blog/<slug>/{article.md,data/*.source.json} だけ (push-article-md-r2.ts の対象制限)
-# - 原本は artifact に保存する (ロールバックは同じスクリプトに --src _src で書き戻す)
+# - 原本は artifact に保存する (ロールバックは同じスクリプトに --src _src で書き戻す)。
+#   article.md は push-article-md-r2.ts が上書きの直前に private R2 の blog-archive/<slug>/ へも残す
 # - concurrency group r2-write で他の R2 writer と直列化する
 
 on:
@@ -28,6 +31,7 @@ on:
         options:
           - backfill-display-sources
           - migrate-bodies
+          - fix-internal-links
           - repair-published-frontmatter
           - rebuild-blog-index
       dry_run:
@@ -37,6 +41,7 @@ on:
 
 permissions:
   contents: read
+  actions: write # 31 分後の 2 回目の消去 (purge-cdn.yml) を起動するため (fix-internal-links)
 
 concurrency:
   group: r2-write
@@ -82,6 +87,9 @@ jobs:
             migrate-bodies)
               npx tsx .claude/scripts/blog/migrate-data-source-sections.ts --apply 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
               ;;
+            fix-internal-links)
+              node .claude/scripts/blog/fix-broken-internal-links.mjs --apply 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+              ;;
             repair-published-frontmatter)
               npx tsx .claude/scripts/blog/repair-published-frontmatter.ts 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
               ;;
@@ -96,14 +104,37 @@ jobs:
       - name: 📤 Push to R2
         if: inputs.mode != 'rebuild-blog-index'
         env:
+          MODE: ${{ inputs.mode }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           set -o pipefail
-          ARGS=(--src .local/blog-datasource-fix/out)
+          SRC=.local/blog-datasource-fix/out
+          if [ "$MODE" = "fix-internal-links" ]; then SRC=.local/blog-linkfix/out; fi
+          ARGS=(--src "$SRC")
           if [ "$DRY_RUN" = "false" ]; then
             ARGS+=(--apply)
           fi
           npx tsx .claude/scripts/blog/push-article-md-r2.ts "${ARGS[@]}" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # 記事の ISR のエントリを消してから CDN を消す (blog-auto-publish.yml と同じ順。逆だと旧版が戻る)
+      - name: 🧹 Purge rewritten articles
+        if: inputs.mode == 'fix-internal-links' && inputs.dry_run == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WORKER_CACHE_PURGE_SECRET: ${{ secrets.WORKER_CACHE_PURGE_SECRET }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ vars.CLOUDFLARE_ZONE_ID || secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          ROUTES=(); URLS=()
+          for DIR in .local/blog-linkfix/out/*/; do
+            SLUG=$(basename "$DIR")
+            ROUTES+=("/blog/$SLUG"); URLS+=("https://stats47.jp/blog/$SLUG")
+          done
+          npx tsx packages/r2-storage/src/scripts/purge-isr-routes.ts --routes "${ROUTES[@]}" --apply
+          npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}"
+          npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
+          gh workflow run purge-cdn.yml --repo "$GITHUB_REPOSITORY" --ref develop -f urls="${URLS[*]}" -f delay_minutes=31 \
+            || echo "::warning::2 回目の消去を起動できなかった。31 分後に purge-cdn.yml を urls 指定で手動実行する"
 
       - name: 🧮 Restore published article metadata after syntax repair
         if: (inputs.mode == 'repair-published-frontmatter' && inputs.dry_run == 'false') || inputs.mode == 'rebuild-blog-index'
@@ -122,6 +153,8 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: blog-data-source-migration-${{ inputs.mode }}-${{ github.run_id }}
-          path: .local/blog-datasource-fix/
+          path: |
+            .local/blog-datasource-fix/
+            .local/blog-linkfix/
           if-no-files-found: ignore
           retention-days: 30
