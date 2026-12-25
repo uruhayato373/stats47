@@ -29,7 +29,7 @@ import "dotenv/config";
  *     [--retries 1] [--revise-rounds 1] [--limit 3] [--concurrency 1] [--run-id ID] [--from-review] [--dry-run]
  *
  *   --slugs 省略時は article.prompt.txt があり article.md が無い slug を名前順に --limit 件
- *   --concurrency は同時に書く本数 (1〜3)
+ *   --concurrency は同時に書く本数 (1〜6。4 以上はオーナーの了承がある量産だけ)
  *   --dry-run は LLM を呼ばず、対象と prompt 長だけ出す
  *   --fix-majors は、審査が PASS でも major の指摘が残るとき、指摘を author に返して 1 周だけ書き直し、
  *     新しいプロセスで審査し直す。書き直した版が PASS しなければ、PASS した元の版に戻す
@@ -430,7 +430,7 @@ async function main() {
   if (!isEngine(AUTHOR)) throw new Error(`--author は claude-haiku|claude-sonnet|claude-opus|gemini-api: ${AUTHOR}`);
   if (CRITIC !== "none" && !isEngine(CRITIC)) throw new Error(`--critic が不正: ${CRITIC}`);
   if (!Number.isInteger(RETRIES) || RETRIES < 0 || RETRIES > 2) throw new Error("--retries は 0〜2");
-  if (!Number.isInteger(CONCURRENCY) || CONCURRENCY < 1 || CONCURRENCY > 3) throw new Error("--concurrency は 1〜3");
+  if (!Number.isInteger(CONCURRENCY) || CONCURRENCY < 1 || CONCURRENCY > 6) throw new Error("--concurrency は 1〜6");
   if (!Number.isInteger(REVISE_ROUNDS) || REVISE_ROUNDS < 0 || REVISE_ROUNDS > 2) {
     throw new Error("--revise-rounds は 0〜2");
   }
@@ -445,6 +445,7 @@ async function main() {
 
   // 既定は直列。並列にすると一時スロットリングで author 分を捨てることがある (ランキング解説 batch1 の実測)。
   // claude-cli-runner が一時スロットリングを待って再試行するので、量産バッチは 3 本まで並べる。
+  // 6 本はブログ500本の制作でオーナーが了承した上限 (2026-12-26)。
   const results: SlugResult[] = [];
   const pending = [...slugs];
   const worker = async () => {
