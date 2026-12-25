@@ -264,6 +264,12 @@ ${sorted.filter((k) => lastmod.result.has(k)).map((k) => `  ["${k}", "${lastmod.
   );
 }
 
+// 引数は取らない。--help などを付けて呼ばれたときに、生成物を書き換えずに止まる
+if (process.argv.length > 2) {
+  console.error("使い方: node .claude/scripts/gsc/build-sitemap-ranking-keys.cjs (引数なし。実行すると 2 つの生成物を書き換える)");
+  process.exit(process.argv.includes("--help") ? 0 : 2);
+}
+
 main().catch((error) => {
   console.error(error);
   process.exit(1);

@@ -25,18 +25,7 @@ import { ogpImageUrl, ogpImageKeys } from "@/lib/metadata/ogp-image";
 
 import type { Metadata } from "next";
 
-/**
- * テーマダッシュボード動的ルート (2026-05-28 移行)
- *
- * 旧: 17 個の静的 `app/themes/<key>/page.tsx` ハードコード
- * 新: 1 個の動的 `[themeSlug]/page.tsx` で全テーマを生成
- *
- * 例外: `themes/local-finance/page.tsx`
- * は都道府県/市区町村切替 UI を持つため static のまま維持。
- * Next.js のルート優先順位 (static > dynamic) で正しく解決される。
- *
- * Plan: /root/.claude/plans/ok-validated-stroustrup.md Phase 3
- */
+/** テーマの全国ページ。全テーマをこの 1 つのルートで描く (市区町村の財政だけは `themes/local-finance/cities` を別に持つ) */
 
 /**
  * force-dynamic（毎リクエスト Cloudflare Workers ランタイムで描画）。
