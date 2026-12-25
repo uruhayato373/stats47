@@ -65,6 +65,11 @@ export const FULLBLEED_SUBJECT_OVERRIDES: Readonly<Record<string, string>> = {
   'dementia-death-rate-prefecture-gap': 'Subject: exactly one pair of plain reading glasses resting on a folded knitted blanket beside a cup of green tea. No heads, profiles, faces, brains, puzzle pieces, or human silhouettes.',
   // 2026-12-25: 指定なしでは、学校や財政の題なのにパン・おにぎり・じゃがいも・メロン・菓子・硬貨と電卓が出た
   'junior-high-students-per-school-cities': 'Subject: exactly one plain navy canvas shoulder bag used by junior high school students, closed, beside a small bundle of sharpened wooden pencils. No elementary school randoseru backpacks, food, emblems, name tags, lettering, or people.',
+  // 2026-12-25: 指定なしでは、通勤の題なのに弁当と、数字の入った文字盤の時計が出た
+  'commute-destination-urayasu-vs-machida': 'Subject: exactly two plain leather commuter pass holders, closed and seen from the back, one navy and one tan, each on its own simple strap, laid pointing in different directions. No visible cards, tickets, food, bags, lettering, or people.',
+  'tokyo-commuter-share-vs-long-commute-cities': 'Subject: exactly two plain leather briefcases of clearly different size, closed, standing side by side with a small analog wristwatch resting in front. The watch face is completely blank with only two hands and no numerals, marks, or lettering. No food, papers, alarm clocks, or people.',
+  // 2026-12-25: 指定なしでは、宿泊の記事と同じスーツケースの構図になった
+  'travel-spending-recovery-prefecture-gap': 'Subject: exactly one souvenir box wrapped in plain indigo furoshiki cloth with a simple knot, beside one closed brown leather wallet, suggesting money spent on a trip. No suitcases, cameras, coins, banknotes, cards, tickets, or lettering.',
   'local-allocation-tax-total-per-capita-ratio': 'Subject: exactly one large plain ceramic pitcher of water beside a row of three small clear glasses filled to clearly different levels, suggesting differences being evened out from one source. No food, teapots, coins, or money.',
   'same-size-cities-expenditure-mix': 'Subject: exactly three plain linen drawstring pouches of the same shape standing in one row, stuffed to clearly different fullness, suggesting one budget split in different proportions. No food, coins, money, calculators, jars, or printed marks.',
   // 2026-12-07: 共通の指示文のままでは生の魚 (海鮮丼) が出た
