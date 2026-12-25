@@ -78,7 +78,7 @@ if (!arg) {
 
 // arg が .md ファイルパス (contents/blog ドラフト等) ならそのまま検査する。
 // それ以外は slug とみなし .local/r2/app/blog/<slug>/ を解決する (CI publish パイプライン用)。
-const looksLikePath = arg.endsWith('.md') || arg.includes('/');
+const looksLikePath = arg.endsWith('.md') || /[\\/]/.test(arg); // Windows のパスは \ 区切り
 let articlePath;
 let dataDir;
 let staleStaging = false;
@@ -823,9 +823,10 @@ checks.criticReviewed = hasCriticPass;
 // 規則 (apps/web/scripts/lib/blog-background-status.ts) を TS の CLI で呼ぶ。CLI を実行できないときは warning。
 const isOutboxDraft = /(?:^|\/)contents\/blog\//.test(articlePath.split(path.sep).join('/'));
 if (isPublished && isOutboxDraft) {
+  // Windows の npx は npx.cmd で spawnSync から起動できず、背景の無い記事が警告だけで通っていた。node に tsx を読ませる
   const run = spawnSync(
-    'npx',
-    ['tsx', path.join(PROJECT_ROOT, 'apps/web/scripts/check-blog-background.ts'), '--article', articlePath],
+    process.execPath,
+    ['--import', 'tsx', path.join(PROJECT_ROOT, 'apps/web/scripts/check-blog-background.ts'), '--article', articlePath],
     { cwd: PROJECT_ROOT, encoding: 'utf8', timeout: 120_000 }
   );
   let status = null;

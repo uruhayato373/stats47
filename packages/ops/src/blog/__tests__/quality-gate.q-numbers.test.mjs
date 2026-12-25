@@ -15,6 +15,7 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// ゲートは .ts を読む。型を外せない Node (22.14 など) でも動くよう tsx を通す
 const GATE = path.resolve(__dirname, '../quality-gate.mjs');
 
 const article = (archetype, body) => `---
@@ -43,7 +44,7 @@ function runGate(md, dataFiles, { asDir = false } = {}) {
   try {
     let out;
     try {
-      out = execFileSync('node', [GATE, asDir ? dir : path.join(dir, 'article.md')], { encoding: 'utf8' });
+      out = execFileSync('node', ['--import', 'tsx', GATE, asDir ? dir : path.join(dir, 'article.md')], { encoding: 'utf8' });
     } catch (e) {
       out = e.stdout;
     }
