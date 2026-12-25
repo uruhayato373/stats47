@@ -51,7 +51,7 @@ npm run blog-images:codex -- ingest-article \
   --slug <slug> --input <generated-path> --prompt-hash <sha256-...>  # 公開前は --article <article.md> も付ける
 
 # 公開前staged記事のbundleを生成
-npx tsx apps/web/scripts/generate-blog-thumbnails.ts --slug <slug>
+npx tsx --tsconfig apps/web/scripts/tsconfig.ogp.json apps/web/scripts/generate-blog-thumbnails.ts --slug <slug>
 ```
 
 Codex (`mcp__codex__codex`、sandbox read-only・approval-policy never・cwd は repo root) へは次の定型文だけを渡し、
