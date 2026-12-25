@@ -1022,6 +1022,7 @@ updated: 2026-11-25
 - **実行順** `node .claude/scripts/estat/measure-expansion-impact.mjs` → `node .claude/scripts/estat/build-expansion-queue.mjs` → `npm run estat:expansion-audit -- --proposals /tmp/reviewed-proposals.json` → `node .claude/scripts/estat/build-expansion-queue.mjs --next 20`。公開追跡、検査の版、候補の件数を管理画面で照合。対象は levelGap が真かつ検証済み変更案と一致する既存キーだけ。--preview の結果は投入しない。
 - **実装条件** 県版に表示のあるカテゴリで、対象となる候補が出たら `npm run backlog -- update --id RANKING-PREF-LEVEL-GAP-01 --waits none --reason "確定週と採用根拠を記載"` で着手可能に戻す。年延長37件は changes.years を確認し、市の全行不変、最新年47県、調査と単位の一致を再検査。公開・isActive変更・R2正本上書きは承認範囲を確認する。公開後は実URL・内部リンク・canonical・インデックス方針と次の確定28日を照合。
 - **変更 (2026-12-15)** 先行30件は12月15日に公開を確認。最短の28日間が終了する2027年1月12日以降、最初の土曜に確定週の有無を確認。待たずにできる検証は別IDへ分けた。
+- **観測 (2026-12-25)** 2026-12-25 中学校の数と生徒数の市区町村値には義務教育学校 (全国 94→238 校) が入らない。学校の指標の県版を作るときは、対象に含まない学校の種類を注記に書く
 
 ### [CYCLE-HEALTH-01] 「検出 → 起票 → 計画 → 実行 → 完了 → 振り返り」のサイクルを各段の停滞信号つきで確実に回す
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-09-25] [領域:管理] [待ち:観測] [期日:2027-01-16]
