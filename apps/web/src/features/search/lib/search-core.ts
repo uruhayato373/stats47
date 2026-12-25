@@ -96,11 +96,27 @@ function missingWords(result: MatchTarget, intent: SearchIntent): number {
   return intent.words.filter((word) => !satisfiesIntent(result, intent, word)).length;
 }
 
-/** 並べ順の段。探している統計の語を満たさない結果は、地名や「一人暮らし」を満たさない結果より後ろにする */
-function missingWeight(result: MatchTarget, intent: SearchIntent): number {
-  return intent.words
-    .filter((word) => !satisfiesIntent(result, intent, word))
-    .reduce((sum, word) => sum + (word.kind === "topic" && !word.modifier ? intent.words.length : 1), 0);
+/** 探している統計の語 (地名・単位・年と「一人暮らし」のような限定を除く) */
+const isSubject = (word: SearchWord) => word.kind === "topic" && !word.modifier;
+
+/** 題か副題に、その語の言い方のどれかが入っているか */
+function titleHas(result: { title: string; subtitle?: string }, word: SearchWord): boolean {
+  const title = normalizeTitle(`${result.title} ${result.subtitle ?? ""}`);
+  return word.names.some(
+    (name, i) => title.includes(normalizeTitle(name)) || (word.alternatives[i].length > 0 && word.alternatives[i].every((t) => title.includes(t))),
+  );
+}
+
+/**
+ * 並べ順の段 (小さいほど前)。左から順に比べる。
+ * 1. 探している統計の語を満たさない数 2. その語が題・副題に無く、説明でしか触れていない数 3. 地名・単位・限定の語を満たさない数
+ * 2 が無いと、説明に「家賃」「東京」「一人暮らし」が全部ある別の話題の記事が、家賃の統計より上に出る
+ */
+function matchTier(result: MatchTarget & { title: string; subtitle?: string }, intent: SearchIntent): [number, number, number] {
+  const missing = intent.words.filter((word) => !satisfiesIntent(result, intent, word));
+  const missingSubjects = missing.filter(isSubject).length;
+  const onlyInDescription = intent.words.filter((word) => isSubject(word) && !missing.includes(word) && !titleHas(result, word)).length;
+  return [missingSubjects, onlyInDescription, missing.length - missingSubjects];
 }
 
 /** 言い換えも空白も無い、トークン 1 つの検索か (一部一致が無い) */
@@ -159,7 +175,7 @@ const BASE_SUBTITLE = /^(?:総額|総数)$/;
 const isBaseMetric = (subtitle: string | undefined) => !subtitle || BASE_SUBTITLE.test(subtitle);
 
 /**
- * 一致の強さの順に並べ直す。1. 題名が検索語と同じ 2. 満たさない語の少ない順 (探している統計の語を重く見る)。
+ * 一致の強さの順に並べ直す。満たさない語の少ない順 (matchTier) で、同じ段では題名が検索語と同じものを先にする。
  * 同じ段の中は MiniSearch の点数順のまま。ただし同じ題・同じ種別の指標が並ぶときは、総額・総数を派生 (1事業所当たりなど) より先にする。
  * 点数だけだと「総人口」で「全国総人口に占める人口割合」が「総人口」のランキングより先に出ていた (2026-12-21 本番の索引)
  */
@@ -173,18 +189,20 @@ export function orderByMatchStrength<T extends MatchTarget & { title: string; su
   const topics = intent.words.filter((word) => word.kind === "topic");
   const titles = new Set([target, ...(topics.length === 1 ? topics[0].names.map(normalizeTitle) : [])]);
   const single = isSingleToken(intent) || intent.words.length === 0;
-  const strength = (r: T): number => {
-    const missing = single || !r.queryTerms ? 0 : missingWeight(r, intent);
-    return titles.has(normalizeTitle(r.title)) ? missing - 0.5 : missing;
-  };
+  // 同じ段の中では、題が統計の名前そのものの結果を先にする
+  const strength = (r: T): number[] => [
+    ...(single || !r.queryTerms ? [0, 0, 0] : matchTier(r, intent)),
+    titles.has(normalizeTitle(r.title)) ? 0 : 1,
+  ];
+  const compare = (a: number[], b: number[]) => a.map((value, i) => value - b[i]).find((diff) => diff !== 0) ?? 0;
   const ordered = results
     .map((r, index) => ({ r, index, s: strength(r) }))
-    .sort((a, b) => a.s - b.s || a.index - b.index);
+    .sort((a, b) => compare(a.s, b.s) || a.index - b.index);
 
   // 同じ題の組の中だけで入れ替える (組の占める位置は変えない)。副題の語で探しているときは点数順のまま
   const groups = new Map<string, number[]>();
   ordered.forEach(({ r, s }, position) => {
-    const key = `${s}|${r.type}|${r.title}`;
+    const key = `${s.join()}|${r.type}|${r.title}`;
     groups.set(key, [...(groups.get(key) ?? []), position]);
   });
   const output = ordered.map(({ r }) => r);

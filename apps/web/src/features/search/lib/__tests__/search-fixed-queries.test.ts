@@ -50,6 +50,17 @@ describe("固定の検索語で、探している統計が上位 3 件に入る"
     expect(response.areas?.map((a) => a.code)).toEqual(["13000"]);
   });
 
+  it("探している統計が説明にしか出てこない記事を、題にある結果より上に出さない", () => {
+    // 「一人暮らしが肉と車に回す割合は小さい」は、説明に家賃も東京もあるので 3 語すべてに当たる
+    expect(search("一人暮らし 家賃 東京").results[0].title).toContain("家賃");
+    expect(search("一人暮らし 家賃").results[0].title).toContain("家賃");
+  });
+
+  it("「持ち家率」「小学生数」は、統計での呼び名が違っても元の統計が 1 位", () => {
+    expect(top3("持ち家率 富山")[0]).toBe("/ranking/home-ownership-rate-kakei");
+    expect(top3("小学生数 愛知")[0]).toBe("/ranking/elementary-school-children-count");
+  });
+
   it("「熊本 犯罪」は上位 3 件とも刑法犯の統計で、県名だけに当たる記事を出さない", () => {
     const response = search("熊本 犯罪");
     for (const result of response.results.slice(0, 3)) expect(result.title).toContain("刑法犯認知件数");
