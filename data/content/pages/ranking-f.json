@@ -2274,6 +2274,30 @@
       "published": true
     },
     {
+      "id": "ranking:full-time-workers-aged-45-plus",
+      "kind": "ranking",
+      "key": "full-time-workers-aged-45-plus",
+      "title": "一般労働者数",
+      "href": "/ranking/full-time-workers-aged-45-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:full-time-workers-aged-55-plus",
+      "kind": "ranking",
+      "key": "full-time-workers-aged-55-plus",
+      "title": "一般労働者数",
+      "href": "/ranking/full-time-workers-aged-55-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:full-time-workers-aged-65-plus",
+      "kind": "ranking",
+      "key": "full-time-workers-aged-65-plus",
+      "title": "一般労働者数",
+      "href": "/ranking/full-time-workers-aged-65-plus",
+      "published": false
+    },
+    {
       "id": "ranking:fulltime-physicians-general-hospital-per-100beds",
       "kind": "ranking",
       "key": "fulltime-physicians-general-hospital-per-100beds",
@@ -5354,6 +5378,22 @@
       "published": true
     },
     {
+      "id": "ranking:handball-throw-junior-high2-female",
+      "kind": "ranking",
+      "key": "handball-throw-junior-high2-female",
+      "title": "ハンドボール投げの平均記録",
+      "href": "/ranking/handball-throw-junior-high2-female",
+      "published": false
+    },
+    {
+      "id": "ranking:handball-throw-junior-high2-male",
+      "kind": "ranking",
+      "key": "handball-throw-junior-high2-male",
+      "title": "ハンドボール投げの平均記録",
+      "href": "/ranking/handball-throw-junior-high2-male",
+      "published": false
+    },
+    {
       "id": "ranking:happoshu-consumption-expenditure",
       "kind": "ranking",
       "key": "happoshu-consumption-expenditure",
@@ -5688,6 +5728,14 @@
       "title": "病弱・身体虚弱担当教員数",
       "href": "/ranking/health-impairment-teachers-public",
       "published": true
+    },
+    {
+      "id": "ranking:health-insurance-association-medical-cost-gap",
+      "kind": "ranking",
+      "key": "health-insurance-association-medical-cost-gap",
+      "title": "協会けんぽの1人当たり医療費",
+      "href": "/ranking/health-insurance-association-medical-cost-gap",
+      "published": false
     },
     {
       "id": "ranking:health-insurance-premium-consumption-expenditure",
@@ -16130,6 +16178,14 @@
       "published": true
     },
     {
+      "id": "ranking:nursery-capacity",
+      "kind": "ranking",
+      "key": "nursery-capacity",
+      "title": "保育所等の定員数",
+      "href": "/ranking/nursery-capacity",
+      "published": false
+    },
+    {
       "id": "ranking:nursery-children-per-nursery-teacher",
       "kind": "ranking",
       "key": "nursery-children-per-nursery-teacher",
@@ -16184,6 +16240,14 @@
       "title": "保育士の平均年収",
       "href": "/ranking/nursery-teacher-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:nursery-teacher-count",
+      "kind": "ranking",
+      "key": "nursery-teacher-count",
+      "title": "保育所等の保育士数",
+      "href": "/ranking/nursery-teacher-count",
+      "published": false
     },
     {
       "id": "ranking:nursery-teacher-count-dedicated",

@@ -6653,6 +6653,38 @@
       "themes": []
     },
     {
+      "metricKey": "standing-long-jump-junior-high2-male",
+      "pageId": null,
+      "title": "立ち幅跳びの平均記録",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I431201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I431201"
+        },
+        "derived": false,
+        "configHash": "36bfde86e882d471"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:standing-long-jump-junior-high2-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tertiary-activity-avg-time-male-age-25-34",
       "pageId": null,
       "title": "3次活動の平均時間",

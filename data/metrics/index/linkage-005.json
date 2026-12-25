@@ -2259,6 +2259,38 @@
       "themes": []
     },
     {
+      "metricKey": "full-time-workers-aged-55-plus",
+      "pageId": null,
+      "title": "一般労働者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F341205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F341205"
+        },
+        "derived": false,
+        "configHash": "783ba1aa72018cbd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:full-time-workers-aged-55-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "futon-consumption-expenditure",
       "pageId": "ranking:futon-consumption-expenditure",
       "title": "布団消費支出額",

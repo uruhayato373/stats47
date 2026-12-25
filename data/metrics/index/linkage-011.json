@@ -3883,6 +3883,38 @@
       "themes": []
     },
     {
+      "metricKey": "handball-throw-junior-high2-female",
+      "pageId": null,
+      "title": "ハンドボール投げの平均記録",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I423202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I423202"
+        },
+        "derived": false,
+        "configHash": "fa0926b6d9dc4e89"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:handball-throw-junior-high2-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hilly-area-direct-payment-area",
       "pageId": "ranking:hilly-area-direct-payment-area",
       "title": "中山間地域の直接支払の交付面積",

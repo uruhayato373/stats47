@@ -4770,6 +4770,38 @@
       ]
     },
     {
+      "metricKey": "public-nursery-capacity",
+      "pageId": null,
+      "title": "保育所等の定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J250501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J250501"
+        },
+        "derived": false,
+        "configHash": "ad72138f9d097dc8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-nursery-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-works-expenditure-ratio-pref-finance",
       "pageId": "ranking:public-works-expenditure-ratio-pref-finance",
       "title": "土木費割合",

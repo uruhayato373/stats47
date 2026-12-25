@@ -972,6 +972,38 @@
       ]
     },
     {
+      "metricKey": "child-welfare-facility-staff-count-excl-nursery",
+      "pageId": null,
+      "title": "児童福祉施設等の従事者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J250203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J250203"
+        },
+        "derived": false,
+        "configHash": "93cc513e18836b81"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:child-welfare-facility-staff-count-excl-nursery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "city-gas-supply-area-household-ratio",
       "pageId": "ranking:city-gas-supply-area-household-ratio",
       "title": "都市ガス供給区域内世帯比率",
@@ -5501,6 +5533,13 @@
       "sources": [
         {
           "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H770101"
+          }
+        },
+        {
+          "role": "city",
           "statsDataId": "0000020208",
           "filters": {
             "cdCat01": "H770101"
@@ -5510,11 +5549,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0000020208",
+          "statsDataId": "0000010108",
           "cdCat01": "H770101"
         },
         "derived": false,
-        "configHash": "3db53d5195b962b6"
+        "configHash": "90b13e590c72cdfe"
       },
       "dependencies": [],
       "normalizationDependencies": [],

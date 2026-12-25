@@ -7770,6 +7770,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-nursery-capacity",
+      "kind": "ranking",
+      "key": "public-nursery-capacity",
+      "title": "保育所等の定員数",
+      "href": "/ranking/public-nursery-capacity",
+      "published": false
+    },
+    {
       "id": "ranking:public-nursery-enrolled-children",
       "kind": "ranking",
       "key": "public-nursery-enrolled-children",
@@ -7800,6 +7808,14 @@
       "title": "公営保育所等在所児比率",
       "href": "/ranking/public-nursery-student-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:public-nursery-teacher-count",
+      "kind": "ranking",
+      "key": "public-nursery-teacher-count",
+      "title": "保育所等の保育士数",
+      "href": "/ranking/public-nursery-teacher-count",
+      "published": false
     },
     {
       "id": "ranking:public-phone-count",
@@ -12714,6 +12730,22 @@
       "published": false
     },
     {
+      "id": "ranking:softball-throw-elementary5-female",
+      "kind": "ranking",
+      "key": "softball-throw-elementary5-female",
+      "title": "ソフトボール投げの平均記録",
+      "href": "/ranking/softball-throw-elementary5-female",
+      "published": false
+    },
+    {
+      "id": "ranking:softball-throw-elementary5-male",
+      "kind": "ranking",
+      "key": "softball-throw-elementary5-male",
+      "title": "ソフトボール投げの平均記録",
+      "href": "/ranking/softball-throw-elementary5-male",
+      "published": false
+    },
+    {
       "id": "ranking:software-engineer-annual-income",
       "kind": "ranking",
       "key": "software-engineer-annual-income",
@@ -13584,6 +13616,38 @@
       "title": "標準化死亡率",
       "href": "/ranking/standardized-mortality-rate-per-1000",
       "published": true
+    },
+    {
+      "id": "ranking:standing-long-jump-elementary5-female",
+      "kind": "ranking",
+      "key": "standing-long-jump-elementary5-female",
+      "title": "立ち幅跳びの平均記録",
+      "href": "/ranking/standing-long-jump-elementary5-female",
+      "published": false
+    },
+    {
+      "id": "ranking:standing-long-jump-elementary5-male",
+      "kind": "ranking",
+      "key": "standing-long-jump-elementary5-male",
+      "title": "立ち幅跳びの平均記録",
+      "href": "/ranking/standing-long-jump-elementary5-male",
+      "published": false
+    },
+    {
+      "id": "ranking:standing-long-jump-junior-high2-female",
+      "kind": "ranking",
+      "key": "standing-long-jump-junior-high2-female",
+      "title": "立ち幅跳びの平均記録",
+      "href": "/ranking/standing-long-jump-junior-high2-female",
+      "published": false
+    },
+    {
+      "id": "ranking:standing-long-jump-junior-high2-male",
+      "kind": "ranking",
+      "key": "standing-long-jump-junior-high2-male",
+      "title": "立ち幅跳びの平均記録",
+      "href": "/ranking/standing-long-jump-junior-high2-male",
+      "published": false
     },
     {
       "id": "ranking:staple-prepared-foods-group-consumption-expenditure",

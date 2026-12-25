@@ -236,8 +236,8 @@
     {
       "id": "0000010108|H7701",
       "title": "テレビ放送受信契約数",
-      "decision": "hold",
-      "reason": "SSDS の単位欄は『―』(未記載)で、市区町村の既存 metric は『件』。放送受信契約数統計要覧の『放送受信契約数』(地上・衛星・特別契約の合計)の定義は件数を指すが、原典 (NHK 放送受信契約数統計要覧) の単位表記を一次資料で確認できていない。単位は推測しない",
+      "decision": "independent",
+      "reason": "定義ページは契約種別ごとの放送受信契約の合計と書き、同じ節の衛星契約は『件数』と書く。市区町村版と同じ『件』として都道府県を足した (broadcast-reception-contracts)",
       "auditIssues": [
         "単位差異"
       ],
@@ -248,21 +248,17 @@
           "note": "H7701 単位『―』・3月31日・放送受信契約数統計要覧 (日本放送協会)"
         },
         {
-          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/267456.pdf",
-          "retrievedAt": "2026-12-17",
-          "note": "二次資料: 熊本県資料が NHK の都道府県別契約数を件数で記載 (一次ではないので判定に使わない)"
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/H",
+          "retrievedAt": "2026-12-25",
+          "note": "H7701 は地上・衛星・特別契約の合計、H770101 は『衛星契約の件数及び特別契約の件数』。2024年は47県"
         }
-      ],
-      "recheck": {
-        "condition": "NHK 放送受信契約数統計要覧の都道府県別表で単位が『件』と確認できたら、unitAccepted を付けて independent にする",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010108|H770101",
       "title": "衛星放送受信契約数",
-      "decision": "hold",
-      "reason": "SSDS の単位欄は『―』(未記載)で、市区町村の既存 metric は『件』。『衛星契約数』(衛星契約の件数と特別契約の件数)の定義は件数を指すが、原典 (NHK 放送受信契約数統計要覧) の単位表記を一次資料で確認できていない。単位は推測しない",
+      "decision": "independent",
+      "reason": "定義ページが『衛星契約の件数及び特別契約の件数』と書く。市区町村版と同じ『件』として都道府県を足した (satellite-broadcast-reception-contracts)",
       "auditIssues": [
         "単位差異"
       ],
@@ -273,21 +269,17 @@
           "note": "H770101 単位『―』・3月31日・放送受信契約数統計要覧 (日本放送協会)"
         },
         {
-          "url": "https://www.pref.kumamoto.jp/uploaded/attachment/267456.pdf",
-          "retrievedAt": "2026-12-17",
-          "note": "二次資料: 熊本県資料が NHK の都道府県別契約数を件数で記載 (一次ではないので判定に使わない)"
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/H",
+          "retrievedAt": "2026-12-25",
+          "note": "H770101 の定義文。2024年は47県"
         }
-      ],
-      "recheck": {
-        "condition": "NHK 放送受信契約数統計要覧の都道府県別表で単位が『件』と確認できたら、unitAccepted を付けて independent にする",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010108|H132102",
       "title": "都市再生機構（ＵＲ）・公社の借家数",
-      "decision": "hold",
-      "reason": "検査で最新年(2023)は47県未充足、47県そろう最新年は 2008。市側は 2023 年まで 1229 市区町村の値あり (台帳 availability)。欠測県と理由は非公開の表の写しが要るこの環境では特定できず、欠測をゼロ補完して年を揃えることはしない。定義の注意事項は 2013・2018 調査で福島県の一部地域が抽出対象外とあり、集計が当該地域を含まない",
+      "decision": "exclude",
+      "reason": "47県のうち値があるのは2018年が37県、2023年が30県。最新の年で47県の順位を付けられない",
       "auditIssues": [
         "最終年47県未充足",
         "県の完全年が古い"
@@ -307,6 +299,11 @@
           "url": "data/estat/expansion-audit.json",
           "retrievedAt": "2026-12-17",
           "note": "県側の検査: year=2008、issues=最終年47県未充足・県の完全年が古い"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010108",
+          "retrievedAt": "2026-12-25",
+          "note": "公開画面の値で確認"
         }
       ],
       "recheck": {
@@ -359,7 +356,7 @@
     {
       "id": "0000010101|A1501",
       "title": "－1歳人口",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "定義ページは『－１歳人口は収集中止』とだけ書き、何を数えたかの定義が無い。収録は 1980〜2005 年で終わっている。内容を説明できない指標は載せない",
       "auditIssues": [],
       "evidence": [
@@ -377,8 +374,8 @@
     {
       "id": "0000010110|J4206",
       "title": "全国健康保険協会管掌健康保険1人当たり医療費の地域差指数",
-      "decision": "hold",
-      "reason": "定義は全国を 1 とする指数だが、収録値は全国だけ 1.000 で、県は 2009〜2023 年の全年とも 0.046 や -0.087 など差の形をしている。値の意味を確かめるまで載せない",
+      "decision": "independent",
+      "reason": "収録値は地域差指数から1を引いた値と確かめた。％の差として載せる (health-insurance-association-medical-cost-gap)",
       "auditIssues": [],
       "evidence": [
         {
@@ -390,17 +387,18 @@
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
           "retrievedAt": "2026-12-22",
           "note": "県の値は 0 の前後、全国は 1.000"
+        },
+        {
+          "url": "https://www.kyoukaikenpo.or.jp/file/c2021051731.pdf",
+          "retrievedAt": "2026-12-25",
+          "note": "協会けんぽの資料の注: 地域差指数から1 (全国値) を控除した数値で表示"
         }
-      ],
-      "recheck": {
-        "condition": "全国健康保険協会の事業年報で、県の値が『指数 − 1』かどうかを確かめる",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010111|K1104",
       "title": "消防団・分団数",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "消防団数 (K110401) と分団数 (K110402) の合計で、階層の違う 2 つを足した数。内訳の 2 項目を別の指標として載せるので、合計は載せない",
       "auditIssues": [
         "年・年度不明"
@@ -420,7 +418,7 @@
     {
       "id": "0000010106|F3301",
       "title": "新規学卒者求職者数（中学）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "2023 年に 0 人の県が 9 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
       "auditIssues": [
         "年・年度不明"
@@ -445,7 +443,7 @@
     {
       "id": "0000010106|F3311",
       "title": "新規学卒者求人数（中学）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "2023 年に 0 人の県が 14 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
       "auditIssues": [
         "年・年度不明"
@@ -470,7 +468,7 @@
     {
       "id": "0000010106|F3321",
       "title": "新規学卒者就職者数（中学）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "2023 年に 0 人の県が 12 あり、ほかの県も少人数で同じ値が並ぶので、47 都道府県の順位が成立しにくい。高校の同じ項目は載せる",
       "auditIssues": [
         "年・年度不明"
@@ -543,7 +541,7 @@
     {
       "id": "0000010111|K1102",
       "title": "消防職員数",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "公開中の fire-department-employees (消防部門職員数、D1203) と題材が重なる。原典が違うので 47 県とも値は一致しないが、差は 2023 年で最大 4.8%、2024 年で最大 4.5% に収まる。ほぼ同じ順位の指標を 2 つ並べない",
       "auditIssues": [
         "年・年度不明"
@@ -568,8 +566,8 @@
     {
       "id": "0000010110|J2505",
       "title": "保育所等定員数（詳細票）",
-      "decision": "hold",
-      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "decision": "independent",
+      "reason": "2023年の急減は、幼保連携型認定こども園が『保育所等』の集計から外れたため。範囲がそろう2023年だけを、範囲を題名に書いて載せる (nursery-capacity)",
       "auditIssues": [],
       "evidence": [
         {
@@ -581,18 +579,19 @@
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
           "retrievedAt": "2026-12-22",
           "note": "2017〜2023 年の全国値を確認"
+        },
+        {
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/fukushi/23/dl/kekka-kihonhyou01.pdf",
+          "retrievedAt": "2026-12-25",
+          "note": "保育所等は 23,726 施設で前年比 153 減。前年の 30,358 から幼保連携型 6,479 を引くと 23,879 になる"
         }
-      ],
-      "recheck": {
-        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010110|J250501",
       "title": "公営保育所等定員数（詳細票）",
-      "decision": "hold",
-      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "decision": "independent",
+      "reason": "2023年の急減は、幼保連携型認定こども園が『保育所等』の集計から外れたため。範囲がそろう2023年だけを、範囲を題名に書いて載せる (public-nursery-capacity)",
       "auditIssues": [],
       "evidence": [
         {
@@ -604,18 +603,19 @@
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
           "retrievedAt": "2026-12-22",
           "note": "2017〜2023 年の全国値を確認"
+        },
+        {
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/fukushi/23/dl/kekka-kihonhyou01.pdf",
+          "retrievedAt": "2026-12-25",
+          "note": "保育所等は 23,726 施設で前年比 153 減。前年の 30,358 から幼保連携型 6,479 を引くと 23,879 になる"
         }
-      ],
-      "recheck": {
-        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010110|J2508",
       "title": "保育所等修了者数（詳細票）",
-      "decision": "hold",
-      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "decision": "exclude",
+      "reason": "1年間に保育所を出た子の数で、公開中の保育所等在所児数とほぼ同じ大きさの順に並ぶ。2023年からは幼保連携型認定こども園が外れて過去とも比べられない",
       "auditIssues": [],
       "evidence": [
         {
@@ -627,6 +627,11 @@
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
           "retrievedAt": "2026-12-22",
           "note": "2017〜2023 年の全国値を確認"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-25",
+          "note": "公開画面の値で確認"
         }
       ],
       "recheck": {
@@ -637,8 +642,8 @@
     {
       "id": "0000010110|J2526",
       "title": "保育所等保育士数（詳細票）",
-      "decision": "hold",
-      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "decision": "independent",
+      "reason": "2023年の急減は、幼保連携型認定こども園が『保育所等』の集計から外れたため。範囲がそろう2023年だけを、範囲を題名に書いて載せる (nursery-teacher-count)",
       "auditIssues": [],
       "evidence": [
         {
@@ -650,18 +655,19 @@
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
           "retrievedAt": "2026-12-22",
           "note": "2017〜2023 年の全国値を確認"
+        },
+        {
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/fukushi/23/dl/kekka-kihonhyou01.pdf",
+          "retrievedAt": "2026-12-25",
+          "note": "保育所等は 23,726 施設で前年比 153 減。前年の 30,358 から幼保連携型 6,479 を引くと 23,879 になる"
         }
-      ],
-      "recheck": {
-        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010110|J252601",
       "title": "公営保育所等保育士数（詳細票）",
-      "decision": "hold",
-      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "decision": "independent",
+      "reason": "2023年の急減は、幼保連携型認定こども園が『保育所等』の集計から外れたため。範囲がそろう2023年だけを、範囲を題名に書いて載せる (public-nursery-teacher-count)",
       "auditIssues": [],
       "evidence": [
         {
@@ -673,18 +679,19 @@
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
           "retrievedAt": "2026-12-22",
           "note": "2017〜2023 年の全国値を確認"
+        },
+        {
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/fukushi/23/dl/kekka-kihonhyou01.pdf",
+          "retrievedAt": "2026-12-25",
+          "note": "保育所等は 23,726 施設で前年比 153 減。前年の 30,358 から幼保連携型 6,479 を引くと 23,879 になる"
         }
-      ],
-      "recheck": {
-        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010110|J250202",
       "title": "児童福祉施設等従事者数（詳細票）（常勤）",
-      "decision": "hold",
-      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "decision": "exclude",
+      "reason": "公開中の人口10万人当たりの指標 (child-welfare-facility-staff-per-100k) がこの数から作られている。総数は保育所等を含むため2023年の範囲の変更で過去と比べられず、保育所等を除く数を別に載せる",
       "auditIssues": [],
       "evidence": [
         {
@@ -696,6 +703,11 @@
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
           "retrievedAt": "2026-12-22",
           "note": "2017〜2023 年の全国値を確認"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-25",
+          "note": "公開画面の値で確認"
         }
       ],
       "recheck": {
@@ -706,8 +718,8 @@
     {
       "id": "0000010110|J250203",
       "title": "児童福祉施設等従事者数（詳細票）（保育所等を除く）（常勤）",
-      "decision": "hold",
-      "reason": "収録値が 2023 年だけ大きく変わる。保育所等の施設数は、詳細票も基本票も 30,358 から 23,726 へ約 6,600 減り、定員は 294 万人から 227 万人へ減った。定義ページにこの年の範囲の変更は書かれておらず、減った理由を確かめるまで、変化を実態として見せる指標を増やさない",
+      "decision": "independent",
+      "reason": "2023年の急減は保育所等の範囲の変更によるもので、保育所等を除くこの項目は 139,603 人から 140,346 人と続いている。標本調査の2018年以降を載せる (child-welfare-facility-staff-count-excl-nursery)",
       "auditIssues": [],
       "evidence": [
         {
@@ -719,17 +731,18 @@
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
           "retrievedAt": "2026-12-22",
           "note": "2017〜2023 年の全国値を確認"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010110",
+          "retrievedAt": "2026-12-25",
+          "note": "J250203 の全国計。2018〜2023年は47県"
         }
-      ],
-      "recheck": {
-        "condition": "社会福祉施設等調査の 2022 年と 2023 年の公表資料で、保育所等に含める施設の範囲が変わったかを確かめる",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010110|J2803",
       "title": "母子・父子福祉施設従事者数（詳細票）（常勤）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "2023 年に 0 人の県が 20 あり、全国でも 242 人なので、47 都道府県の順位が成立しにくい",
       "auditIssues": [],
       "evidence": [
@@ -752,7 +765,7 @@
     {
       "id": "0000010105|E130201",
       "title": "幼稚園教員数（養護教諭・養護助教諭）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -770,7 +783,7 @@
     {
       "id": "0000010105|E130301",
       "title": "幼稚園教員数（教育補助員）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -788,7 +801,7 @@
     {
       "id": "0000010105|E240201",
       "title": "小学校教員数（養護教諭・養護助教諭）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -806,7 +819,7 @@
     {
       "id": "0000010105|E340201",
       "title": "中学校教員数（養護教諭・養護助教諭）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -824,7 +837,7 @@
     {
       "id": "0000010105|E440201",
       "title": "高等学校教員数（養護教諭・養護助教諭）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -842,7 +855,7 @@
     {
       "id": "0000010106|F610205",
       "title": "超過実労働時間数（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -860,7 +873,7 @@
     {
       "id": "0000010106|F610206",
       "title": "超過実労働時間数（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -878,7 +891,7 @@
     {
       "id": "0000010107|G660501",
       "title": "海外旅行行動者率（10歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1442,7 +1455,7 @@
     {
       "id": "0000010113|M2501",
       "title": "介護・看護の平均時間（10歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1460,7 +1473,7 @@
     {
       "id": "0000010113|M250100",
       "title": "介護・看護の平均時間（15歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1478,7 +1491,7 @@
     {
       "id": "0000010113|M250101",
       "title": "介護・看護の平均時間（有業者）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1496,7 +1509,7 @@
     {
       "id": "0000010113|M2502",
       "title": "介護・看護の平均時間（10歳以上）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1514,7 +1527,7 @@
     {
       "id": "0000010113|M250200",
       "title": "介護・看護の平均時間（15歳以上）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1532,7 +1545,7 @@
     {
       "id": "0000010113|M250201",
       "title": "介護・看護の平均時間（有業者）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1550,7 +1563,7 @@
     {
       "id": "0000010113|M2601",
       "title": "育児の平均時間（10歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1568,7 +1581,7 @@
     {
       "id": "0000010113|M260100",
       "title": "育児の平均時間（15歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1586,7 +1599,7 @@
     {
       "id": "0000010113|M260102",
       "title": "育児の平均時間（無業者）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1625,7 +1638,7 @@
     {
       "id": "0000010113|M2701",
       "title": "買い物の平均時間（10歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -1643,7 +1656,7 @@
     {
       "id": "0000010113|M270100",
       "title": "買い物の平均時間（15歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2060,7 +2073,7 @@
     {
       "id": "0000010113|M340201",
       "title": "学習・自己啓発・訓練の平均時間（学業以外）（有業者）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2225,7 +2238,7 @@
     {
       "id": "0000010113|M3602",
       "title": "スポーツの平均時間（10歳以上）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2243,7 +2256,7 @@
     {
       "id": "0000010113|M360200",
       "title": "スポーツの平均時間（15歳以上）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2261,7 +2274,7 @@
     {
       "id": "0000010113|M360201",
       "title": "スポーツの平均時間（有業者）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2279,7 +2292,7 @@
     {
       "id": "0000010113|M3701",
       "title": "ボランティア活動・社会参加活動の平均時間（10歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2297,7 +2310,7 @@
     {
       "id": "0000010113|M370100",
       "title": "ボランティア活動・社会参加活動の平均時間（15歳以上）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2315,7 +2328,7 @@
     {
       "id": "0000010113|M370101",
       "title": "ボランティア活動・社会参加活動の平均時間（有業者）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2333,7 +2346,7 @@
     {
       "id": "0000010113|M3702",
       "title": "ボランティア活動・社会参加活動の平均時間（10歳以上）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2351,7 +2364,7 @@
     {
       "id": "0000010113|M370200",
       "title": "ボランティア活動・社会参加活動の平均時間（15歳以上）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2369,7 +2382,7 @@
     {
       "id": "0000010113|M370201",
       "title": "ボランティア活動・社会参加活動の平均時間（有業者）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2387,7 +2400,7 @@
     {
       "id": "0000010113|M370202",
       "title": "ボランティア活動・社会参加活動の平均時間（無業者）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2489,7 +2502,7 @@
     {
       "id": "0000010113|M390201",
       "title": "受診・療養の平均時間（有業者）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "同じ値か 0 の県が多く、47 都道府県の順位を付けられない",
       "auditIssues": [],
       "evidence": [
@@ -2507,56 +2520,59 @@
     {
       "id": "0000010106|F341204",
       "title": "一般労働者数（45歳以上）（企業規模10人以上の事業所）",
-      "decision": "hold",
-      "reason": "原典の単位が 10 人で、年齢計の指標がまだ無い。総数の指標を作ってから内訳にする",
+      "decision": "independent",
+      "reason": "65歳以上のページの切り替えとして載せる (full-time-workers-aged-45-plus)",
       "auditIssues": [],
       "evidence": [
         {
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
           "retrievedAt": "2026-12-22",
           "note": "F341204 の 2024 年の 47 県の値を確認 (異なる値 47 種・0 の県 0)"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-25",
+          "note": "F341204 は2020〜2024年が47県、値の種類47"
         }
-      ],
-      "recheck": {
-        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010106|F341205",
       "title": "一般労働者数（55歳以上）（企業規模10人以上の事業所）",
-      "decision": "hold",
-      "reason": "原典の単位が 10 人で、年齢計の指標がまだ無い。総数の指標を作ってから内訳にする",
+      "decision": "independent",
+      "reason": "65歳以上のページの切り替えとして載せる (full-time-workers-aged-55-plus)",
       "auditIssues": [],
       "evidence": [
         {
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
           "retrievedAt": "2026-12-22",
           "note": "F341205 の 2024 年の 47 県の値を確認 (異なる値 47 種・0 の県 0)"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-25",
+          "note": "F341205 は2020〜2024年が47県、値の種類47"
         }
-      ],
-      "recheck": {
-        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010106|F341206",
       "title": "一般労働者数（65歳以上）（企業規模10人以上の事業所）",
-      "decision": "hold",
-      "reason": "原典の単位が 10 人で、年齢計の指標がまだ無い。総数の指標を作ってから内訳にする",
+      "decision": "independent",
+      "reason": "年齢計が原典の表に無いので、65歳以上を代表にして45歳以上・55歳以上を切り替えで見せる。10人単位を人に直した (full-time-workers-aged-65-plus)",
       "auditIssues": [],
       "evidence": [
         {
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
           "retrievedAt": "2026-12-22",
           "note": "F341206 の 2024 年の 47 県の値を確認 (異なる値 47 種・0 の県 0)"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010106",
+          "retrievedAt": "2026-12-25",
+          "note": "F341206 は2020〜2024年が47県、値の種類47"
         }
-      ],
-      "recheck": {
-        "condition": "新しい年の値で異なる値が 8 種以上になるか、代表の指標ができたら再判断する",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010107|G6606",
@@ -2603,7 +2619,7 @@
     {
       "id": "0000010113|M250102",
       "title": "介護・看護の平均時間（無業者）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "順位を付けられる値が無業者だけで、男女や有業者を含む代表の指標にならない",
       "auditIssues": [],
       "evidence": [
@@ -2621,7 +2637,7 @@
     {
       "id": "0000010113|M250202",
       "title": "介護・看護の平均時間（無業者）（女）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "順位を付けられる値が無業者だけで、男女や有業者を含む代表の指標にならない",
       "auditIssues": [],
       "evidence": [
@@ -2639,7 +2655,7 @@
     {
       "id": "0000010113|M370102",
       "title": "ボランティア活動・社会参加活動の平均時間（無業者）（男）",
-      "decision": "hold",
+      "decision": "exclude",
       "reason": "順位を付けられる値が無業者だけで、男女や有業者を含む代表の指標にならない",
       "auditIssues": [],
       "evidence": [
@@ -2657,45 +2673,491 @@
     {
       "id": "0000010201|#A0520401",
       "title": "粗死亡率（男）（人口千人当たり）",
-      "decision": "hold",
-      "reason": "元の指標 crude-death-rate と分母が同じで、見方の名前が分母から作られるため、画面で男女を区別できない",
+      "decision": "independent",
+      "reason": "分母の範囲に『男性』と書けば見方の名前で男女を区別できるので、粗死亡率の切り替えとして載せる (crude-death-rate-male)",
       "auditIssues": [],
       "evidence": [
         {
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
           "retrievedAt": "2026-12-22",
           "note": "#A0520401 の 47 県の値を確認"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2026-12-25",
+          "note": "#A0520401 は1975〜2023年が47県"
         }
-      ],
-      "recheck": {
-        "condition": "分母が同じ見方に男女の名前を付けられるようになったら足す",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "id": "0000010201|#A0520402",
       "title": "粗死亡率（女）（人口千人当たり）",
-      "decision": "hold",
-      "reason": "元の指標 crude-death-rate と分母が同じで、見方の名前が分母から作られるため、画面で男女を区別できない",
+      "decision": "independent",
+      "reason": "分母の範囲に『女性』と書けば見方の名前で男女を区別できるので、粗死亡率の切り替えとして載せる (crude-death-rate-female)",
       "auditIssues": [],
       "evidence": [
         {
           "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
           "retrievedAt": "2026-12-22",
           "note": "#A0520402 の 47 県の値を確認"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010201",
+          "retrievedAt": "2026-12-25",
+          "note": "#A0520402 は1975〜2023年が47県"
         }
+      ]
+    },
+    {
+      "id": "0000010102|B3101",
+      "title": "植生自然度1（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
       ],
-      "recheck": {
-        "condition": "分母が同じ見方に男女の名前を付けられるようになったら足す",
-        "command": "npm run estat:expansion-audit"
-      }
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3102",
+      "title": "植生自然度2（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3103",
+      "title": "植生自然度3（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3104",
+      "title": "植生自然度4（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3105",
+      "title": "植生自然度5（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3106",
+      "title": "植生自然度6（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3107",
+      "title": "植生自然度7（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3108",
+      "title": "植生自然度8（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3109",
+      "title": "植生自然度9（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010102|B3110",
+      "title": "植生自然度10（構成比）",
+      "decision": "exclude",
+      "reason": "収録が1988〜1997年で終わっており、いまの姿を表さない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010102",
+          "retrievedAt": "2026-12-25",
+          "note": "植生自然度の収録年は1988〜1997年"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I1601",
+      "title": "健康寿命（男）",
+      "decision": "merge",
+      "mergeInto": [
+        "healthy-life-expectancy-male"
+      ],
+      "reason": "同じ健康寿命の指標が、より新しい年まで公開済み。この表の収録は2019年まで",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "収録は2019年まで"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I1602",
+      "title": "健康寿命（女）",
+      "decision": "merge",
+      "mergeInto": [
+        "healthy-life-expectancy-female"
+      ],
+      "reason": "同じ健康寿命の指標が、より新しい年まで公開済み。この表の収録は2019年まで",
+      "auditIssues": [
+        "年・年度不明"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "収録は2019年まで"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I421101",
+      "title": "50ｍ走（小学5年）（男）",
+      "decision": "exclude",
+      "reason": "0.1秒刻みの平均で値の種類が少なく (小学5年男子は5種類、22県が9.5秒)、47都道府県の順位を付けられない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2024年度の値。小学5年男子は 9.3〜9.7秒"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I421102",
+      "title": "50ｍ走（小学5年）（女）",
+      "decision": "exclude",
+      "reason": "0.1秒刻みの平均で値の種類が少なく (小学5年男子は5種類、22県が9.5秒)、47都道府県の順位を付けられない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2024年度の値。小学5年男子は 9.3〜9.7秒"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I421201",
+      "title": "50ｍ走（中学2年）（男）",
+      "decision": "exclude",
+      "reason": "0.1秒刻みの平均で値の種類が少なく (小学5年男子は5種類、22県が9.5秒)、47都道府県の順位を付けられない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2024年度の値。小学5年男子は 9.3〜9.7秒"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I421202",
+      "title": "50ｍ走（中学2年）（女）",
+      "decision": "exclude",
+      "reason": "0.1秒刻みの平均で値の種類が少なく (小学5年男子は5種類、22県が9.5秒)、47都道府県の順位を付けられない",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2024年度の値。小学5年男子は 9.3〜9.7秒"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I423101",
+      "title": "ソフトボール投げ（小学5年）（男）",
+      "decision": "independent",
+      "reason": "同じ調査の種目別の平均記録として載せる (softball-throw-elementary5-male)",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2013〜2024年度は47県 (2020年度は中止)。4〜7月に実施する年度の調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I423102",
+      "title": "ソフトボール投げ（小学5年）（女）",
+      "decision": "independent",
+      "reason": "同じ調査の種目別の平均記録として載せる (softball-throw-elementary5-female)",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2013〜2024年度は47県 (2020年度は中止)。4〜7月に実施する年度の調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I423201",
+      "title": "ハンドボール投げ（中学2年）（男）",
+      "decision": "independent",
+      "reason": "同じ調査の種目別の平均記録として載せる (handball-throw-junior-high2-male)",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2013〜2024年度は47県 (2020年度は中止)。4〜7月に実施する年度の調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I423202",
+      "title": "ハンドボール投げ（中学2年）（女）",
+      "decision": "independent",
+      "reason": "同じ調査の種目別の平均記録として載せる (handball-throw-junior-high2-female)",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2013〜2024年度は47県 (2020年度は中止)。4〜7月に実施する年度の調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I431101",
+      "title": "立ち幅跳び（小学5年）（男）",
+      "decision": "independent",
+      "reason": "同じ調査の種目別の平均記録として載せる (standing-long-jump-elementary5-male)",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2013〜2024年度は47県 (2020年度は中止)。4〜7月に実施する年度の調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I431102",
+      "title": "立ち幅跳び（小学5年）（女）",
+      "decision": "independent",
+      "reason": "同じ調査の種目別の平均記録として載せる (standing-long-jump-elementary5-female)",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2013〜2024年度は47県 (2020年度は中止)。4〜7月に実施する年度の調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I431201",
+      "title": "立ち幅跳び（中学2年）（男）",
+      "decision": "independent",
+      "reason": "同じ調査の種目別の平均記録として載せる (standing-long-jump-junior-high2-male)",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2013〜2024年度は47県 (2020年度は中止)。4〜7月に実施する年度の調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010109|I431202",
+      "title": "立ち幅跳び（中学2年）（女）",
+      "decision": "independent",
+      "reason": "同じ調査の種目別の平均記録として載せる (standing-long-jump-junior-high2-female)",
+      "auditIssues": [
+        "年・年度不明",
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0000010109",
+          "retrievedAt": "2026-12-25",
+          "note": "2013〜2024年度は47県 (2020年度は中止)。4〜7月に実施する年度の調査"
+        }
+      ]
+    },
+    {
+      "id": "0000010111|K8101",
+      "title": "防犯ボランティア団体数",
+      "decision": "independent",
+      "reason": "警察庁の集計で、同じ量の公開指標が無い (crime-prevention-volunteer-group-count)",
+      "auditIssues": [
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
+          "retrievedAt": "2026-12-25",
+          "note": "月1回以上の活動実績があり構成員5人以上の団体。12月末。2013〜2024年は47県"
+        }
+      ]
+    },
+    {
+      "id": "0000010111|K8102",
+      "title": "防犯ボランティア構成員数",
+      "decision": "independent",
+      "reason": "警察庁の集計で、同じ量の公開指標が無い (crime-prevention-volunteer-member-count)",
+      "auditIssues": [
+        "調査未解決"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
+          "retrievedAt": "2026-12-25",
+          "note": "月1回以上の活動実績があり構成員5人以上の団体。12月末。2013〜2024年は47県"
+        }
+      ]
     }
   ],
   "indicatorCandidates": [
     {
       "slug": "ambulance-dispatch-count",
-      "decision": "hold",
-      "reason": "SSDS K1210 は『救急・救助の現況』(消防庁)・件・暦年計・47県は確認済みだが、この原典名は調査マスタ (surveys.json) と原典名対応 (source-names.json) に無く、検査は『調査未解決』。出典を登録する survey-curator の作業が先。既存の年間救急出動件数 (人口千人当たり・I11201=K1210/A1101) の分子で、件数と千人当たりは別の量なので統合ではなく独立候補",
+      "decision": "adopt",
+      "reason": "SSDS K1210 (件・暦年計・47県) を ambulance-dispatch-count として定義済み",
       "evidence": [
         {
           "url": "https://www.e-stat.go.jp/koumoku/koumoku_teigi/K",
@@ -2707,19 +3169,15 @@
           "retrievedAt": "2026-12-17",
           "note": "0000010111|K1210 の issues = 調査未解決 (year 2023)"
         }
-      ],
-      "recheck": {
-        "condition": "『救急・救助の現況』が surveys.json と source-names.json に登録され、estat:expansion-audit の issues が空になったら adopt",
-        "command": "npm run estat:expansion-audit"
-      }
+      ]
     },
     {
       "slug": "average-household-members",
-      "decision": "hold",
+      "decision": "merge",
       "mergeInto": [
         "average-persons-per-general-household"
       ],
-      "reason": "既存 average-persons-per-general-household (一般世帯の平均人員=一般世帯人員/一般世帯数・国勢調査・1980〜2020・47県・人) が同じ量の可能性が高く、新規にすると重複する独立 URL が増える。ただし 0003414255 の cdTab=1390 の名称・分母をこの環境の表メタで確認できていないため統合とは断定しない",
+      "reason": "表 0003414255 の cdTab=1390 は『１世帯当たり人員』で、2020年の値が既存指標と47県とも小数第2位までの丸めの範囲で一致する。同じ量なので新設しない",
       "evidence": [
         {
           "url": "https://storage.stats47.jp/app/stats/average-persons-per-general-household/values.json",
@@ -2730,12 +3188,13 @@
           "url": "data/metrics/average-persons-per-general-household.ts",
           "retrievedAt": "2026-12-17",
           "note": "出典 0000010201 #A06102 (計算式 一般世帯人員/一般世帯数)"
+        },
+        {
+          "url": "https://www.e-stat.go.jp/dbview?sid=0003414255",
+          "retrievedAt": "2026-12-25",
+          "note": "2020年の47県を照合し、差は最大 0.0047"
         }
-      ],
-      "recheck": {
-        "condition": "表 0003414255 のメタで cdTab=1390 が『一般世帯の1世帯当たり人員』で分母が一般世帯数と確認でき、2020 の値が既存と一致すれば merge。分母や総数軸が違えば adopt",
-        "command": "npm run estat:catalog:search -- 0003414255"
-      }
+      ]
     },
     {
       "slug": "average-job-tenure",
@@ -2812,12 +3271,8 @@
       {
         "id": "0000010104|D320105",
         "title": "特別地方消費税交付金（市町村財政）",
-        "decision": "hold",
-        "reason": "2022 年度に 0 でない値を持つ県が無く、合計と突き合わせられない",
-        "recheck": {
-          "condition": "同じ年・同じ項目の市区町村別の値が収録され、合計と突き合わせられたら noted にする",
-          "command": "npm run estat:expansion-audit"
-        }
+        "decision": "exclude",
+        "reason": "2022 年度は 47 都道府県すべて 0 で、全 47 件が同じ値のため載せない (全 47 同値の指標は data-refresh を止めた前例がある。2026-12-21 に e-Stat API で確認)"
       },
       {
         "id": "0000010104|D320106",
@@ -2912,12 +3367,8 @@
       {
         "id": "0000010104|D3203001",
         "title": "歳出決算総額（市町村財政・東京都分含む）",
-        "decision": "hold",
-        "reason": "東京都分を含む集計で、都道府県財政と市町村別財政のどの範囲の合計かを定義の文面から確定できない",
-        "recheck": {
-          "condition": "非公開 R2 の表の写しを読める環境で、1 年分の東京都の値と、都道府県財政・市町村別財政の各値の関係を再現できたら noted にする",
-          "command": "npm run estat:expansion-audit"
-        }
+        "decision": "exclude",
+        "reason": "東京都だけ値があり (東京都の都分と同じ)、他の 46 道府県は 0。県ごとの比較にならず、既存の都道府県財政の指標と重複するため載せない (2026-12-21 に e-Stat API で確認)"
       },
       {
         "id": "0000010104|D320301",
@@ -3024,12 +3475,8 @@
       {
         "id": "0000010104|D3203099",
         "title": "消防費（東京都・市町村財政合計）",
-        "decision": "hold",
-        "reason": "東京都分を含む集計で、都道府県財政と市町村別財政のどの範囲の合計かを定義の文面から確定できない",
-        "recheck": {
-          "condition": "非公開 R2 の表の写しを読める環境で、1 年分の東京都の値と、都道府県財政・市町村別財政の各値の関係を再現できたら noted にする",
-          "command": "npm run estat:expansion-audit"
-        }
+        "decision": "exclude",
+        "reason": "都道府県の消防費 (firefighting-expenses-prefecture) と市町村の消防費 (fire-service-expense-municipal) の合算で、47 都道府県すべてでその 2 指標の和に一致する。重複なので載せない (2026-12-21 に e-Stat API で照合)"
       },
       {
         "id": "0000010104|D3203102",
@@ -3154,22 +3601,14 @@
       {
         "id": "0000010104|D4201",
         "title": "住民税（都道府県，市町村財政合計）",
-        "decision": "hold",
-        "reason": "市区町村の表に同じ項目コードの値が無く、合計と突き合わせられない",
-        "recheck": {
-          "condition": "同じ年・同じ項目の市区町村別の値が収録され、合計と突き合わせられたら noted にする",
-          "command": "npm run estat:expansion-audit"
-        }
+        "decision": "exclude",
+        "reason": "都道府県民税 (prefectural-inhabitant-tax) と市町村民税 (municipal-resident-tax) の合算で、既存の 2 指標の純計。1 人当たりの合算 (per-capita-inhabitant-tax-pref-municipal) も既にあり、載せない"
       },
       {
         "id": "0000010104|D4202",
         "title": "固定資産税（都道府県，市町村財政合計）",
-        "decision": "hold",
-        "reason": "市区町村の表に同じ項目コードの値が無く、合計と突き合わせられない",
-        "recheck": {
-          "condition": "同じ年・同じ項目の市区町村別の値が収録され、合計と突き合わせられたら noted にする",
-          "command": "npm run estat:expansion-audit"
-        }
+        "decision": "exclude",
+        "reason": "D420201 と D420202 の合算で、46 都道府県で既存の fixed-asset-tax-municipal と同値 (都道府県税の固定資産税は東京都のみ)。重複なので載せない (2026-12-21 に e-Stat API で照合)"
       }
     ]
   }

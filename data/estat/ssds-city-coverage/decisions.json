@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "surveyedAt": "2026-12-17",
+ "surveyedAt": "2026-12-25",
  "items": {
   "0000020201|A161001": {
    "title": "未婚者割合（15歳以上人口）",
@@ -30,9 +30,8 @@
    "title": "将来推計人口（2020年）",
    "latestYear": 2017,
    "municipalities": 1682,
-   "decision": "hold",
-   "reason": "2017年推計の2020年の値で、2020年国勢調査の実績に置き換わっている",
-   "recheck": "なし (過ぎた年の推計)"
+   "decision": "exclude",
+   "reason": "2017年推計の2020年の値で、2020年国勢調査の実績に置き換わっている"
   },
   "0000020201|A710101": {
    "title": "一般世帯数",
@@ -46,7 +45,7 @@
    "title": "一般世帯人員数",
    "latestYear": 2020,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "一般世帯人員の総数は総人口とほぼ同じ大きさの順に並び、町の違いを読めない",
    "recheck": "1 世帯当たりの人員として出すとき"
   },
@@ -62,7 +61,7 @@
    "title": "第2次産業事業所数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -70,7 +69,7 @@
    "title": "第3次産業事業所数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -78,7 +77,7 @@
    "title": "事業所数（公務を除く）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -86,7 +85,7 @@
    "title": "事業所数（非農林漁業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -94,7 +93,7 @@
    "title": "事業所数（非農林漁業（公務を除く））",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -102,7 +101,7 @@
    "title": "事業所数（電気・ガス・熱供給・水道業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -110,7 +109,7 @@
    "title": "事業所数（卸売業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -118,7 +117,7 @@
    "title": "事業所数（小売業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -126,7 +125,7 @@
    "title": "事業所数（学術研究、専門・技術サービス業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -134,7 +133,7 @@
    "title": "事業所数（宿泊業、飲食サービス業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -142,7 +141,7 @@
    "title": "事業所数（生活関連サービス業、娯楽業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -150,7 +149,7 @@
    "title": "事業所数（複合サービス事業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -158,7 +157,7 @@
    "title": "事業所数（サービス業（他に分類されないもの））",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -166,7 +165,7 @@
    "title": "事業所数（公務（他に分類されるものを除く））",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -174,7 +173,7 @@
    "title": "事業所数（国・地方公共団体）（経済センサス‐基礎調査結果）",
    "latestYear": 2019,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2019年の国・地方公共団体の事業所数。庁舎や学校の数で、町の産業の比較に使えない",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -182,7 +181,7 @@
    "title": "事業所数（国）（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -190,7 +189,7 @@
    "title": "事業所数（地方公共団体）（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -198,7 +197,7 @@
    "title": "事業所数（都道府県）（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -206,7 +205,7 @@
    "title": "事業所数（市町村）（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -214,7 +213,7 @@
    "title": "第1次産業事業所数（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -222,7 +221,7 @@
    "title": "第2次産業事業所数（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -230,7 +229,7 @@
    "title": "第3次産業事業所数（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -238,7 +237,7 @@
    "title": "従業者数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -246,7 +245,7 @@
    "title": "第2次産業従業者数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -254,7 +253,7 @@
    "title": "第3次産業従業者数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -262,7 +261,7 @@
    "title": "従業者数（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -270,7 +269,7 @@
    "title": "従業者数（公務を除く）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -278,7 +277,7 @@
    "title": "従業者数（農業、林業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -286,7 +285,7 @@
    "title": "従業者数（漁業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -294,7 +293,7 @@
    "title": "従業者数（非農林漁業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -302,7 +301,7 @@
    "title": "従業者数（非農林漁業（公務を除く））",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -310,7 +309,7 @@
    "title": "従業者数（鉱業、採石業、砂利採取業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -318,7 +317,7 @@
    "title": "従業者数（建設業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -326,7 +325,7 @@
    "title": "従業者数（製造業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -334,7 +333,7 @@
    "title": "従業者数（電気・ガス・熱供給・水道業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -342,7 +341,7 @@
    "title": "従業者数（情報通信業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -350,7 +349,7 @@
    "title": "従業者数（運輸業、郵便業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -358,7 +357,7 @@
    "title": "従業者数（卸売業、小売業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -366,7 +365,7 @@
    "title": "従業者数（卸売業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -374,7 +373,7 @@
    "title": "従業者数（小売業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -382,7 +381,7 @@
    "title": "従業者数（金融業、保険業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -390,7 +389,7 @@
    "title": "従業者数（不動産業、物品賃貸業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -398,7 +397,7 @@
    "title": "従業者数（学術研究、専門・技術サービス業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -406,7 +405,7 @@
    "title": "従業者数（宿泊業、飲食サービス業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -414,7 +413,7 @@
    "title": "従業者数（生活関連サービス業、娯楽業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -422,7 +421,7 @@
    "title": "従業者数（教育、学習支援業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -430,7 +429,7 @@
    "title": "従業者数（医療、福祉）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -438,7 +437,7 @@
    "title": "従業者数（複合サービス事業）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -446,7 +445,7 @@
    "title": "従業者数（サービス業（他に分類されないもの））",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -454,7 +453,7 @@
    "title": "従業者数（公務（他に分類されるものを除く））",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -462,7 +461,7 @@
    "title": "従業者数（国・地方公共団体）（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -470,7 +469,7 @@
    "title": "従業者数（国）（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -478,7 +477,7 @@
    "title": "従業者数（地方公共団体）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -486,7 +485,7 @@
    "title": "従業者数（都道府県）（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -494,7 +493,7 @@
    "title": "従業者数（市町村）（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -502,7 +501,7 @@
    "title": "第1次産業従業者数（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -510,7 +509,7 @@
    "title": "第2次産業従業者数（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -518,7 +517,7 @@
    "title": "第3次産業従業者数（経済センサス‐基礎調査結果）",
    "latestYear": 2014,
    "municipalities": 1740,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -526,7 +525,7 @@
    "title": "専業農家数（販売農家）",
    "latestYear": 2014,
    "municipalities": 1707,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -534,44 +533,24 @@
    "title": "兼業農家数（販売農家）",
    "latestYear": 2014,
    "municipalities": 1707,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
-  },
-  "0000020203|C350201": {
-   "title": "卸売業事業所数",
-   "latestYear": 2021,
-   "municipalities": 1741,
-   "decision": "candidate",
-   "reason": "2021年・1,741 市区町村。卸売業の従業者数・年間商品販売額が公開済みで、事業所数だけが欠けている",
-   "surveyId": "economic-census-activity",
-   "theme": "retail-commerce"
   },
   "0000020203|C350202": {
    "title": "小売業事業所数",
    "latestYear": 2021,
    "municipalities": 1741,
-   "decision": "hold",
-   "reason": "2021年・1,741 市区町村。公開中の都道府県版 (retail-establishments-by-prefecture、表 0004003256) とは集計の範囲が違い、2021年の県の値は 47 県とも一致しない (北海道 36,771 と 31,345)。同じ題名で並べると読み手が取り違える (2026-12-22 に照合)",
-   "recheck": "2 つの事業所数の範囲の違いを題名で書き分けるか、都道府県版を社会・人口統計体系に揃えるかを決めたとき",
+   "decision": "exclude",
+   "reason": "小売店の数は、経済センサスの民営事業所の数 (retail-store-count) を1,741市区町村で公開済み。数える範囲だけが違う3本目の小売業の事業所数を並べると、読み手が取り違える",
    "surveyId": "economic-census-activity",
    "theme": "retail-commerce"
-  },
-  "0000020203|C350302": {
-   "title": "小売業従業者数",
-   "latestYear": 2021,
-   "municipalities": 1741,
-   "decision": "candidate",
-   "reason": "2021年・1,741 市区町村。指標の定義はあるが市区町村で公開していない",
-   "surveyId": "economic-census-activity",
-   "theme": "retail-commerce",
-   "metricKey": "retail-employees"
   },
   "0000020203|C5401": {
    "title": "標準価格（平均価格）（住宅地）",
    "latestYear": 2009,
    "municipalities": 1602,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2009年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -579,7 +558,7 @@
    "title": "標準価格（平均価格）（商業地）",
    "latestYear": 2009,
    "municipalities": 1362,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2009年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -587,7 +566,7 @@
    "title": "標準価格（平均価格）（工業地）",
    "latestYear": 2005,
    "municipalities": 401,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2005年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -595,7 +574,7 @@
    "title": "売上金額（民営）（電気・ガス・熱供給・水道業）",
    "latestYear": 2020,
    "municipalities": 642,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "2020年の値があるのは 642 市区町村だけで、秘匿の町が多く順位が偏る",
    "recheck": "値のある市区町村が 1,500 を超えたとき"
   },
@@ -603,7 +582,7 @@
    "title": "公債費比率（市町村財政）",
    "latestYear": 2007,
    "municipalities": 1673,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2007年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -611,17 +590,15 @@
    "title": "標準財政規模（市町村財政）",
    "latestYear": 2023,
    "municipalities": 1741,
-   "decision": "candidate",
-   "reason": "2023年度・1,741 市区町村で値がすべて異なる。指標の定義はあるが市区町村で公開していない",
-   "surveyId": "local-finance",
-   "theme": "local-finance",
-   "metricKey": "standard-financial-scale-municipal"
+   "decision": "merge",
+   "reason": "同じ量の標準財政規模を市区町村で公開済み",
+   "mergeInto": "standard-financial-scale-municipal"
   },
   "0000020204|D2214": {
    "title": "実質赤字比率（市町村財政）",
    "latestYear": 2023,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "全市区町村の値が同じ (赤字の団体が無い)",
    "recheck": "赤字の団体が出て値の種類が 2 以上になったとき"
   },
@@ -629,7 +606,7 @@
    "title": "連結実質赤字比率（市町村財政）",
    "latestYear": 2023,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "全市区町村の値が同じ (赤字の団体が無い)",
    "recheck": "赤字の団体が出て値の種類が 2 以上になったとき"
   },
@@ -637,7 +614,7 @@
    "title": "特別地方消費税交付金（市町村財政）",
    "latestYear": 2022,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 1 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -645,7 +622,7 @@
    "title": "軽油引取税交付金（市町村財政）",
    "latestYear": 2022,
    "municipalities": 815,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "815 市区町村のうち値の種類が 20 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -653,7 +630,7 @@
    "title": "保健所費（市町村財政）",
    "latestYear": 2022,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 123 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -661,7 +638,7 @@
    "title": "失業対策費（市町村財政）",
    "latestYear": 2022,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 42 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -669,7 +646,7 @@
    "title": "特別支援学校費（市町村財政）",
    "latestYear": 2022,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 85 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -677,7 +654,7 @@
    "title": "失業対策事業費（市町村財政）",
    "latestYear": 2022,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 2 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -685,7 +662,7 @@
    "title": "義務教育学校数",
    "latestYear": 2024,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 8 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -693,7 +670,7 @@
    "title": "義務教育学校前期課程学級数",
    "latestYear": 2024,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 36 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -701,7 +678,7 @@
    "title": "義務教育学校後期課程学級数",
    "latestYear": 2024,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 23 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -709,7 +686,7 @@
    "title": "義務教育学校教員数",
    "latestYear": 2024,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 73 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -717,7 +694,7 @@
    "title": "義務教育学校前期課程児童数",
    "latestYear": 2024,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 140 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -725,7 +702,7 @@
    "title": "義務教育学校後期課程生徒数",
    "latestYear": 2024,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 127 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -733,7 +710,7 @@
    "title": "1951～1960年建築住宅数",
    "latestYear": 2013,
    "municipalities": 811,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -741,7 +718,7 @@
    "title": "1961～1970年建築住宅数",
    "latestYear": 2013,
    "municipalities": 811,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -749,7 +726,7 @@
    "title": "1960年以前建築住宅数",
    "latestYear": 2013,
    "municipalities": 811,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -757,7 +734,7 @@
    "title": "2006～2008年9月建築住宅数",
    "latestYear": 2008,
    "municipalities": 1102,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2008年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -765,7 +742,7 @@
    "title": "2011～2013年9月建築住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -781,7 +758,7 @@
    "title": "水洗トイレのある住宅数",
    "latestYear": 2008,
    "municipalities": 1102,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2008年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -789,7 +766,7 @@
    "title": "自動火災感知設備あり住宅数",
    "latestYear": 2008,
    "municipalities": 1102,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2008年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -797,7 +774,7 @@
    "title": "2009年以降における住宅の耐震改修工事をした持ち家総数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -805,7 +782,7 @@
    "title": "最寄りの保育所までの距離が100ｍ未満の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -813,7 +790,7 @@
    "title": "最寄りの保育所までの距離が100～200ｍ未満の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -821,7 +798,7 @@
    "title": "最寄りの保育所までの距離が200～500ｍ未満の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -829,7 +806,7 @@
    "title": "最寄りの保育所までの距離が500～1000ｍ未満の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -837,7 +814,7 @@
    "title": "最寄りの保育所までの距離が1000ｍ以上の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -845,7 +822,7 @@
    "title": "最寄りの保育所までの距離が100m未満の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -853,7 +830,7 @@
    "title": "最寄りの保育所までの距離が100～200m未満の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -861,7 +838,7 @@
    "title": "最寄りの保育所までの距離が200～500m未満の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -869,7 +846,7 @@
    "title": "最寄りの保育所までの距離が500～1000m未満の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -877,7 +854,7 @@
    "title": "最寄りの保育所までの距離が1000m以上の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -885,7 +862,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が250ｍ未満の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -893,7 +870,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が250～500ｍ未満の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -901,7 +878,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が500～1000ｍ未満の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -909,7 +886,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が1000～2000ｍ未満の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -917,7 +894,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が2000ｍ以上の住宅数",
    "latestYear": 2013,
    "municipalities": 1115,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2013年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -925,7 +902,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が250m未満の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -933,7 +910,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が250～500m未満の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -941,7 +918,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が500～1000m未満の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -949,7 +926,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が1000～2000m未満の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -957,7 +934,7 @@
    "title": "最寄りの老人デイサービスセンターまでの距離が2000m以上の住宅に住んでいる普通世帯数",
    "latestYear": 2018,
    "municipalities": 1086,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2018年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1053,7 +1030,7 @@
    "title": "し尿処理人口",
    "latestYear": 2002,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2002年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1061,7 +1038,7 @@
    "title": "ごみ処理人口",
    "latestYear": 2002,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2002年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1069,7 +1046,7 @@
    "title": "ごみ総排出量（自家処理量）",
    "latestYear": 2023,
    "municipalities": 1718,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "自家処理量は値の種類が 34 しか無く、ほとんどの町が 0 で順位にならない",
    "recheck": "値の種類が 100 を超えたとき"
   },
@@ -1085,7 +1062,7 @@
    "title": "小売店数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1093,7 +1070,7 @@
    "title": "飲食店数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1101,7 +1078,7 @@
    "title": "大型小売店数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1109,7 +1086,7 @@
    "title": "百貨店、総合スーパー数（事業所・企業統計調査結果）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1157,7 +1134,7 @@
    "title": "介護老人保健施設数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1165,7 +1142,7 @@
    "title": "介護老人保健施設定員数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1173,7 +1150,7 @@
    "title": "保護施設数（詳細票）（医療保護施設を除く）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1181,7 +1158,7 @@
    "title": "老人福祉施設数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1189,7 +1166,7 @@
    "title": "養護老人ホーム数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1197,7 +1174,7 @@
    "title": "養護老人ホーム定員数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1205,7 +1182,7 @@
    "title": "介護老人福祉施設数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1213,7 +1190,7 @@
    "title": "介護老人福祉施設定員数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1221,7 +1198,7 @@
    "title": "軽費老人ホーム数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1229,7 +1206,7 @@
    "title": "軽費老人ホーム定員数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1237,7 +1214,7 @@
    "title": "老人介護支援センター数",
    "latestYear": 2009,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2009年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1245,7 +1222,7 @@
    "title": "老人憩の家数",
    "latestYear": 2009,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2009年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1253,7 +1230,7 @@
    "title": "有料老人ホーム数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1261,7 +1238,7 @@
    "title": "有料老人ホーム定員数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1269,7 +1246,7 @@
    "title": "老人ホーム数",
    "latestYear": 2007,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2007年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1277,7 +1254,7 @@
    "title": "身体障害者更生援護施設数",
    "latestYear": 2011,
    "municipalities": 1713,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2011年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1285,7 +1262,7 @@
    "title": "児童福祉施設等数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1293,7 +1270,7 @@
    "title": "保育所等数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1301,7 +1278,7 @@
    "title": "公営保育所等数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1309,7 +1286,7 @@
    "title": "へき地保育所数",
    "latestYear": 2014,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1317,7 +1294,7 @@
    "title": "へき地保育所在所児数",
    "latestYear": 2014,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1325,7 +1302,7 @@
    "title": "知的障害者援護施設数",
    "latestYear": 2011,
    "municipalities": 1713,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2011年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1333,7 +1310,7 @@
    "title": "母子・父子福祉施設数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1341,7 +1318,7 @@
    "title": "母子・父子福祉施設数（基本票）",
    "latestYear": 2023,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 3 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -1349,7 +1326,7 @@
    "title": "障害者支援施設等数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1357,7 +1334,7 @@
    "title": "精神障害者社会復帰施設数",
    "latestYear": 2011,
    "municipalities": 1713,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2011年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1365,7 +1342,7 @@
    "title": "婦人保護施設数（詳細票）",
    "latestYear": 2017,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2017年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1373,7 +1350,7 @@
    "title": "婦人保護施設数（基本票）",
    "latestYear": 2023,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "1,741 市区町村のうち値の種類が 3 で、0 の町が大半を占め順位にならない",
    "recheck": "値の種類が 200 を超えたとき"
   },
@@ -1381,7 +1358,7 @@
    "title": "国民健康保険給付件数",
    "latestYear": 2014,
    "municipalities": 1675,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1389,7 +1366,7 @@
    "title": "国民健康保険医療費件数（診療費）",
    "latestYear": 2014,
    "municipalities": 1544,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1397,7 +1374,7 @@
    "title": "国民健康保険被保険者受診率（1000人当たり）",
    "latestYear": 2014,
    "municipalities": 1544,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1405,7 +1382,7 @@
    "title": "国民健康保険被保険者1人当たり診療費",
    "latestYear": 2014,
    "municipalities": 1544,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1413,7 +1390,7 @@
    "title": "国民健康保険医療費金額（診療費）",
    "latestYear": 2014,
    "municipalities": 1544,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2014年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1429,9 +1406,8 @@
    "title": "将来推計人口（2020年）",
    "latestYear": 2017,
    "municipalities": 1682,
-   "decision": "hold",
-   "reason": "2017年推計の2020年の値で、2020年国勢調査の実績に置き換わっている",
-   "recheck": "なし (過ぎた年の推計)"
+   "decision": "exclude",
+   "reason": "2017年推計の2020年の値で、2020年国勢調査の実績に置き換わっている"
   },
   "0000020301|#A0191002": {
    "title": "将来推計人口（2025年）",
@@ -1489,21 +1465,11 @@
    "mergeInto": "census-population-change-rate-5y",
    "reason": "同じ国勢調査の5年間の人口増減率が公開済み"
   },
-  "0000020304|#D02213": {
-   "title": "標準財政規模（市町村財政）",
-   "latestYear": 2023,
-   "municipalities": 1741,
-   "decision": "candidate",
-   "reason": "2023年度・1,741 市区町村で値がすべて異なる。指標の定義はあるが市区町村で公開していない (D2213 と同じ量)",
-   "surveyId": "local-finance",
-   "theme": "local-finance",
-   "metricKey": "standard-financial-scale-municipal"
-  },
   "0000020304|#D02214": {
    "title": "実質赤字比率（市町村財政）",
    "latestYear": 2023,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "全市区町村の値が同じ (赤字の団体が無い)",
    "recheck": "赤字の団体が出て値の種類が 2 以上になったとき"
   },
@@ -1511,7 +1477,7 @@
    "title": "連結実質赤字比率（市町村財政）",
    "latestYear": 2023,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "全市区町村の値が同じ (赤字の団体が無い)",
    "recheck": "赤字の団体が出て値の種類が 2 以上になったとき"
   },
@@ -1519,7 +1485,7 @@
    "title": "小売店数（事業所・企業統計調査結果）（人口千人当たり）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1527,7 +1493,7 @@
    "title": "飲食店数（事業所・企業統計調査結果）（人口千人当たり）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1535,7 +1501,7 @@
    "title": "大型小売店数（事業所・企業統計調査結果）（人口10万人当たり）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1543,7 +1509,7 @@
    "title": "百貨店数（事業所・企業統計調査結果）（人口10万人当たり）",
    "latestYear": 2006,
    "municipalities": 1741,
-   "decision": "hold",
+   "decision": "exclude",
    "reason": "最新が2006年で、その後の値が無い",
    "recheck": "新しい年の値が収録されたとき"
   },
@@ -1575,17 +1541,17 @@
    "title": "介護老人福祉施設（詳細票）（65歳以上人口10万人当たり）",
    "latestYear": null,
    "municipalities": null,
-   "decision": "hold",
-   "reason": "統計表の写しに値の行が無い",
-   "recheck": "写しを取り直して値が入ったとき (ESTAT-TABLE-SNAPSHOTS-01)"
+   "decision": "merge",
+   "reason": "同じ65歳以上人口10万人当たりの介護老人福祉施設数を市区町村で公開済み (都道府県の表 0000010210 の #J02205 を出典にする指標)",
+   "mergeInto": "nursing-welfare-facility-count-per-100k-65plus"
   },
   "0000020310|#J02206": {
    "title": "介護老人福祉施設（基本票）（65歳以上人口10万人当たり）",
    "latestYear": null,
    "municipalities": null,
-   "decision": "hold",
-   "reason": "統計表の写しに値の行が無い",
-   "recheck": "写しを取り直して値が入ったとき (ESTAT-TABLE-SNAPSHOTS-01)"
+   "decision": "merge",
+   "reason": "同じ65歳以上人口10万人当たりの介護老人福祉施設数を市区町村で公開済み (都道府県の表 0000010210 の #J02205 を出典にする指標)",
+   "mergeInto": "nursing-welfare-facility-count-per-100k-65plus"
   }
  }
 }

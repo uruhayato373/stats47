@@ -4376,6 +4376,40 @@
       "themes": []
     },
     {
+      "metricKey": "nursery-teacher-count",
+      "pageId": null,
+      "title": "保育所等の保育士数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2526"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2526"
+        },
+        "derived": false,
+        "configHash": "0a062147439eaf44"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "public-nursery-teacher-count"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:nursery-teacher-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "occupation-personal-service-workers",
       "pageId": "ranking:occupation-personal-service-workers",
       "title": "職業別就業者数",

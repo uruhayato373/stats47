@@ -860,6 +860,38 @@
       "themes": []
     },
     {
+      "metricKey": "crude-death-rate-female",
+      "pageId": null,
+      "title": "粗死亡率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010201",
+          "filters": {
+            "cdCat01": "#A0520402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010201",
+          "cdCat01": "#A0520402"
+        },
+        "derived": false,
+        "configHash": "1ac31916d174ba71"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crude-death-rate-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cup-noodles-consumption-quantity",
       "pageId": "ranking:cup-noodles-consumption-quantity",
       "title": "カップ麺消費量",
@@ -5722,6 +5754,38 @@
       "consumers": [
         {
           "pageId": "ranking:sports-goods-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "standing-long-jump-junior-high2-female",
+      "pageId": null,
+      "title": "立ち幅跳びの平均記録",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I431202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I431202"
+        },
+        "derived": false,
+        "configHash": "37a6f7d56033b282"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:standing-long-jump-junior-high2-female",
           "kind": "ranking"
         }
       ],

@@ -6442,6 +6442,38 @@
       "themes": []
     },
     {
+      "metricKey": "standing-long-jump-elementary5-female",
+      "pageId": null,
+      "title": "立ち幅跳びの平均記録",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I431102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I431102"
+        },
+        "derived": false,
+        "configHash": "774ec9dea46be4d9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:standing-long-jump-elementary5-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "theme-population-pyramid-65-69-female",
       "pageId": null,
       "title": "5歳階級別人口",

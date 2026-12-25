@@ -5382,6 +5382,17 @@
       ]
     },
     {
+      "id": "sns:1216",
+      "kind": "sns",
+      "key": "1216",
+      "title": "ぶりの年間購入量。富山市を65g差で抜いたのは？",
+      "href": "https://www.instagram.com/reel/DhXine3w7CM/",
+      "published": true,
+      "rankingKeys": [
+        "yellowtail-consumption-quantity"
+      ]
+    },
+    {
       "id": "sns:122",
       "kind": "sns",
       "key": "122",
@@ -14674,6 +14685,11 @@
     {
       "from": "sns:1215",
       "to": "ranking:cake-consumption-expenditure",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1216",
+      "to": "ranking:yellowtail-consumption-quantity",
       "relation": "uses"
     },
     {

@@ -2466,6 +2466,41 @@
       "themes": []
     },
     {
+      "metricKey": "full-time-workers-aged-65-plus",
+      "pageId": null,
+      "title": "一般労働者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F341206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F341206"
+        },
+        "derived": false,
+        "configHash": "ab2f3b758a2f296a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "full-time-workers-aged-45-plus",
+        "full-time-workers-aged-55-plus"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:full-time-workers-aged-65-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "game-console-consumption-quantity",
       "pageId": "ranking:game-console-consumption-quantity",
       "title": "ゲーム機購入数量",

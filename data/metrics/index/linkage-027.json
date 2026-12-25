@@ -1303,7 +1303,10 @@
         "configHash": "2898b3382668f603"
       },
       "dependencies": [],
-      "normalizationDependencies": [],
+      "normalizationDependencies": [
+        "crude-death-rate-female",
+        "crude-death-rate-male"
+      ],
       "consumers": [
         {
           "pageId": "area-theme:01000:aging-society",
