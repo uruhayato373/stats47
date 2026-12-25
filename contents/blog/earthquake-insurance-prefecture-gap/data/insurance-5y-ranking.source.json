@@ -1,0 +1,31 @@
+{
+  "kind": "calculated",
+  "year": "2021〜2025",
+  "unit": "円",
+  "label": "火災・地震保険料の年間支出額（5年平均）",
+  "formula": "fire-earthquake-insurance-consumption-expenditure の2021〜2025年の単純平均",
+  "inputs": [
+    {
+      "rankingKey": "fire-earthquake-insurance-consumption-expenditure",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "fire-earthquake-insurance-consumption-expenditure",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "fire-earthquake-insurance-consumption-expenditure",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "fire-earthquake-insurance-consumption-expenditure",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "fire-earthquake-insurance-consumption-expenditure",
+      "year": "2025"
+    }
+  ],
+  "source": "総務省統計局「家計調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

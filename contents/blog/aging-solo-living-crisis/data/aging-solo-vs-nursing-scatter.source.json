@@ -1,21 +1,26 @@
 {
-  "kind": "scatter",
-  "xKey": "single-person-household-old-population-ratio",
-  "yKey": "nursing-welfare-facility-count-per-100k-65plus",
-  "year": "x:2020/y:2023",
-  "xSource": "r2:app/ranking/single-person-household-old-population-ratio/values.json",
-  "ySource": "r2:app/ranking/nursing-welfare-facility-count-per-100k-65plus/values.json",
-  "fetchedAt": "2026-08-11T23:17:35.520Z",
-  "restoredFrom": "scatter-restore-from-ssot (session 2026-08-12)",
-  "verifiedBy": "article-title-value-match",
-  "verifiedMatchRate": {
-    "x": 1,
-    "y": 0.957
-  },
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug aging-solo-living-crisis --keys single-person-household-old-population-ratio,nursing-welfare-facility-count-per-100k-65plus --data-name aging-solo-vs-nursing-scatter",
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": -0.3957938120556548,
+  "n": 47,
+  "year": "2020/2023",
+  "label": "高齢者の一人暮らしの割合と介護老人福祉施設数",
+  "formula": "x=elderly-living-alone-rate, y=nursing-welfare-facility-count-per-100k-65plus",
+  "inputs": [
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "nursing-welfare-facility-count-per-100k-65plus",
+      "year": "2023"
+    }
+  ],
+  "source": "総務省統計局「社会・人口統計体系」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
   "axes": {
     "x": {
-      "metricKey": "single-person-household-old-population-ratio",
+      "metricKey": "elderly-living-alone-rate",
       "year": "2020年",
       "proof": "values"
     },

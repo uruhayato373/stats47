@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "doctor-annual-income"
+  ],
+  "year": "2020-2023",
+  "unit": "万円",
+  "label": "医師の平均年収の動き",
+  "source": "r2:app/ranking/doctor-annual-income/values.json",
+  "transform": "県の値をそのまま使用",
+  "upstream": "metric config (data/metrics) → e-Stat → R2 app/ranking"
+}

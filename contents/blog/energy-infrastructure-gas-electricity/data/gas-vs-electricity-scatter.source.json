@@ -1,41 +1,23 @@
 {
-  "kind": "scatter",
-  "xKey": "city-gas-supply-area-household-ratio",
-  "yKey": "electricity-demand",
-  "year": "x:2016/y:2023",
-  "xSource": "r2:app/ranking/city-gas-supply-area-household-ratio/values.json",
-  "ySource": "r2:app/ranking/electricity-demand/values.json",
-  "verifiedBy": "article-link+axis-range",
-  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
-  "rangeVerification": {
-    "x": {
-      "svgRange": [
-        23.4,
-        106.7
-      ],
-      "ssotRange": [
-        23.4,
-        106.7
-      ],
-      "scale": 1,
-      "cov": 1
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.8103948575687986,
+  "n": 47,
+  "year": "2016/2023",
+  "label": "都市ガスの供給区域内世帯比率と電力需要量",
+  "formula": "x=city-gas-supply-area-household-ratio, y=electricity-demand ÷ 10000",
+  "inputs": [
+    {
+      "rankingKey": "city-gas-supply-area-household-ratio",
+      "year": "2016"
     },
-    "y": {
-      "svgRange": [
-        3416535,
-        75521853
-      ],
-      "ssotRange": [
-        3416535,
-        75521853
-      ],
-      "scale": 1,
-      "cov": 1
+    {
+      "rankingKey": "electricity-demand",
+      "year": "2023"
     }
-  },
-  "restoredFrom": "restore-scatter-from-svg.mjs",
-  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base energy-infrastructure-gas-electricity/gas-vs-electricity-scatter --apply",
-  "fetchedAt": "2026-06-20T22:22:15.332Z",
+  ],
+  "source": "社会・人口統計体系、経済産業省資源エネルギー庁",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
   "axes": {
     "x": {
       "metricKey": "city-gas-supply-area-household-ratio",
@@ -45,6 +27,7 @@
     "y": {
       "metricKey": "electricity-demand",
       "year": "2023年度",
+      "scale": 10000,
       "proof": "values"
     }
   }

@@ -1,10 +1,11 @@
 {
-  "title": "歯科衛生士の平均年収の推移",
+  "chartType": "line",
+  "title": "歯科衛生士の平均年収の動き",
+  "subtitle": "2020〜2023年",
   "unit": "万円",
   "series": [
     {
-      "label": "岐阜県",
-      "color": "#1565c0",
+      "label": "岐阜",
       "data": [
         {
           "year": 2020,
@@ -15,58 +16,50 @@
           "value": 353.7
         },
         {
+          "year": 2022,
+          "value": 326.6
+        },
+        {
           "year": 2023,
           "value": 667.6
         }
       ]
     },
     {
-      "label": "長野県",
-      "color": "#e53935",
+      "label": "東京",
       "data": [
         {
           "year": 2020,
-          "value": 512.7
+          "value": 392.6
         },
         {
           "year": 2021,
-          "value": 308.5
+          "value": 407.0
+        },
+        {
+          "year": 2022,
+          "value": 467.8
         },
         {
           "year": 2023,
-          "value": 353.6
+          "value": 473.8
         }
       ]
     },
     {
-      "label": "大分県",
-      "color": "#43a047",
+      "label": "福島",
       "data": [
         {
           "year": 2020,
-          "value": 273.7
-        },
-        {
-          "year": 2021,
-          "value": 314.3
-        },
-        {
-          "year": 2023,
-          "value": 482.7
-        }
-      ]
-    },
-    {
-      "label": "福島県",
-      "color": "#fb8c00",
-      "data": [
-        {
-          "year": 2020,
-          "value": 373
+          "value": 373.0
         },
         {
           "year": 2021,
           "value": 376.1
+        },
+        {
+          "year": 2022,
+          "value": 322.7
         },
         {
           "year": 2023,
