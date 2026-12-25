@@ -4115,6 +4115,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:elderly-workers-ratio-vs-long-term-care-certification-rate",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:elderly-workers-ratio",
           "kind": "municipality-ranking"
         },
@@ -5824,6 +5828,10 @@
       "consumers": [
         {
           "pageId": "blog:elementary-school-children-count",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-students-per-teacher-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -8262,6 +8270,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:elementary-school-students-per-teacher-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:students-per-teacher-class-size-gap",
           "kind": "blog"
         },
@@ -8312,6 +8324,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:elementary-school-students-per-teacher-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:elementary-school-teachers-prefecture-gap",
           "kind": "blog"

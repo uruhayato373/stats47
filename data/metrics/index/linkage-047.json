@@ -3134,6 +3134,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:owner-occupied-housing-ratio-vs-rent-per-3-3m2-private",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:rent-per-3-3m2-private-rental",
           "kind": "ranking"
         }
@@ -3236,6 +3240,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:rent-per-tatami-exclusive-dwellings-vs-commute-avg-time",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:rent-per-tatami-exclusive-dwellings",
           "kind": "municipality-ranking"

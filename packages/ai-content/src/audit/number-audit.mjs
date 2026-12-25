@@ -92,7 +92,8 @@ export function unitMultiplier(unit) {
   if (!/^[百千万億兆]/.test(unit.trim())) return 1;
   // 解釈は正典へ委譲。解釈できない単位は 1 とみなす (ここは「倍率を掛けない」が正しい既定で、
   // 換算の可否を問う conversionFactor とは役割が違う)。
-  return unitScaleMultiplier(unit) ?? 1;
+  // 「千台･km/12h」のように全体は解釈できない単位も、本文の「61,603千台」は抽出器が千倍して読むので、頭の位だけは揃える。
+  return unitScaleMultiplier(unit) ?? scalePrefixMultiplier(unit.trim().match(/^[百千万億兆]+/)[0]) ?? 1;
 }
 
 /**
@@ -136,6 +137,8 @@ export function extractNumericClaims(text) {
     const after = s.slice(m.index + m[0].length);
     // 年表記 (2021年 / 2021年度) は数値主張ではない
     if (!suffix && /^\s*年/.test(after)) continue;
+    // 「人口で除して10万倍した値」は計算方法の説明で、観測値の主張ではない
+    if (/^\s*倍し(?:た|て)/.test(after) && /^10*$/.test(digits)) continue;
     raw.push({
       start: m.index,
       end: m.index + m[0].length,

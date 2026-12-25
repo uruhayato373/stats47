@@ -82,6 +82,10 @@ export function findNationalClaimErrors(text: string | null | undefined, input: 
       // 単位が指標の単位と違う数 (別の量) は見ない
       const units = [input.unit, input.display?.unit ?? ""].map((u) => half(u).replace(new RegExp(`^(?:${PREFIX})`), "")).filter(Boolean);
       if (!units.some((u) => m[4].startsWith(u))) continue;
+      // 単位が「年」の指標で「静岡県で、2022年は73.75年」の年は値ではない
+      if (/^年/.test(m[4]) && /^(?:19|20)\d{2}$/.test(m[3])) continue;
+      // 単位が「倍」の指標で「1位の福井県が最下位の神奈川県の2.2倍」は県どうしの比。比として正しければ値ではない
+      if (/^倍/.test(m[4]) && m[0].startsWith(`${m[1]}の`) && rows.some((r) => r !== row && before.includes(r.areaName) && matches(m[3], r.value / row.value, input, Boolean(m[2])))) continue;
       if (!matches(m[3], row.value, input, Boolean(m[2]))) add("value", m[0], `${m[1]}は${shown(row.value)}`);
     }
     // 「平均を上回るのは14都道府県、下回るのは33県」

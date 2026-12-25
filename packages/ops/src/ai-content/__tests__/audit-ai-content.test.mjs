@@ -125,3 +125,27 @@ test("stale-year: 解説の年が観測値の最新年より古ければ blocker
   // 照合コンテキストが無いオフライン検査では判定しない (作り直しの列の判定は year-freshness が持つ)
   assert.equal(hasCode(auditRow(row), "stale-year"), false);
 });
+
+test("指標名にある括弧は数値の挿入とみなさず、値の括弧書きは止める", () => {
+  const ctx = {
+    count: 47, byAreaName: new Map(), allowed: [], min: 0, max: 5000, unitMult: 1,
+    claims: { title: "小学生（7〜12歳）の交通事故死傷者数", subtitle: "", unit: "人", areas: [], average: 222, max: 1141, min: 23 },
+  };
+  const has = (text, claims = {}, code = "paren-number") => {
+    const row = { ...rowWithCommentary(47), insights: text };
+    return auditRow(row, { valueContext: { ...ctx, claims: { ...ctx.claims, ...claims } } }).blockers.some((f) => f.code === code);
+  };
+  assert.equal(has("小学生（7～12歳）の死傷者数です。"), false);
+  assert.equal(has("最も多いのは東京都（1,141人）です。"), true);
+  assert.equal(has("小学生（7～12歳）の死傷者数です。", { title: "交通事故死傷者数", subtitle: "小学生：7～12歳" }), false);
+  const birth = { title: "9,500g未満の出生率" };
+  assert.equal(has("9,500g未満で生まれた子の率です。", birth, "out-of-range-number"), false);
+  assert.equal(has("東京都は9,600人です。", birth, "out-of-range-number"), true);
+});
+
+test("観測値を渡さない監査 (是正キュー) でも、渡した指標名の括弧は止めない", () => {
+  const row = { ...rowWithCommentary(47), insights: "小学生（7～12歳）の死傷者数です。" };
+  const has = (options) => auditRow(row, options).blockers.some((f) => f.code === "paren-number");
+  assert.equal(has({ names: { title: "交通事故死傷者数", subtitle: "小学生：7～12歳" } }), false);
+  assert.equal(has({}), true);
+});

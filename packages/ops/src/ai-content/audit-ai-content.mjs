@@ -109,7 +109,7 @@ export function auditRow(row, options = {}) {
   const hasPublishedNational = options.hasPublishedNational ?? valueContext?.hasPublishedNational ?? false;
   const checkNumbers = (label, text) => {
     if (!text || !valueContext) return;
-    const bad = findOutOfRangeNumbers(text, valueContext);
+    const bad = findOutOfRangeNumbers(text, valueContext).filter((b) => !ownName.match(/\d[\d,.]*/g)?.includes(b.raw));
     if (bad.length) {
       add(
         numbersLevel,
@@ -122,6 +122,10 @@ export function auditRow(row, options = {}) {
     }
   };
 
+  // 指標名・副題そのものにある表記 (「7～12歳」「2,500g未満」など) は数値の挿入ではない
+  const nameKey = (t) => String(t ?? "").normalize("NFKC").replace(/〜/g, "~").replace(/\s/g, "");
+  const names = options.names ?? valueContext?.claims;
+  const ownName = nameKey(`${names?.title ?? ""}|${names?.subtitle ?? ""}`);
   const checkParenNumbers = (label, text) => {
     if (!text) return;
     const bad = [];
@@ -132,6 +136,7 @@ export function auditRow(row, options = {}) {
       if (!/[0-9０-９]/.test(c)) continue;      // 数字を含まない括弧は対象外
       if (YEAR_PAREN_RE.test(c)) continue;      // (2020年度) は許容
       if (PAREN_ALLOW_PREFIX.test(c)) continue; // (出典…) 等は許容
+      if (ownName.includes(nameKey(c))) continue;
       bad.push(`(${c.trim()})`);
     }
     if (bad.length) {
@@ -406,7 +411,9 @@ export async function loadValueContext({ key, yearCode }) {
   return {
     ...ctx,
     claims: ctx.hasDuplicateAreas || !nums.length ? null : {
+      title: item?.item?.title ?? "",
       subtitle: item?.item?.subtitle ?? "",
+      unit: item?.item?.unit ?? "",
       areas: prefectures.map((v) => ({ areaName: v.areaName, value: v.value })),
       average: nums.reduce((a, b) => a + b, 0) / nums.length,
       national: values.find(isNational)?.value,

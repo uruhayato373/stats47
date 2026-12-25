@@ -1,44 +1,14 @@
 {
   "version": 1,
   "keys": {
-    "average-height-primary-school-fifth-grade-male": {
-      "failCount": 1,
-      "lastReason": "agent-record-missing:ranking-content-author",
-      "lastFailedAt": "2026-08-20",
-      "firstFailedAt": "2026-08-20"
-    },
     "miscellaneous-school-count": {
       "failCount": 1,
       "lastReason": "agent-record-missing:ranking-content-author",
       "lastFailedAt": "2026-08-20",
       "firstFailedAt": "2026-08-20"
     },
-    "number-of-hotel-rooms": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
-    "public-bath-count-per-100k": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
     "public-kindergarten-ratio": {
       "failCount": 3,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
-    "treatment-rate-diabetes-inpatient": {
-      "failCount": 2,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-09-05",
-      "firstFailedAt": "2026-09-05"
-    },
-    "education-expense-municipal": {
-      "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-09-05",
       "firstFailedAt": "2026-09-05"
@@ -49,223 +19,25 @@
       "lastFailedAt": "2026-11-15",
       "firstFailedAt": "2026-11-12"
     },
-    "population-aged-14-19": {
+    "employment-location-quotient-manufacturing": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
     },
-    "population-not-working-or-studying": {
+    "employment-location-quotient-information-communication": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
     },
-    "population-aged-14-19-male": {
+    "employment-location-quotient-health-welfare": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",
       "firstFailedAt": "2026-12-24"
     },
-    "food-expenditure-ratio-multi-person-households": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "three-wheeled-light-vehicle-count": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "single-father-households-2-children": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "consumer-price-regional-difference-index-food-51-cities-avg-100": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "consumer-price-regional-difference-index-total-51-cities-avg-100": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "divorced-population-female-age-50-59": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "divorced-population-female-age-80-84": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "driver-license-holders-class1-ordinary-under-3-5t-75plus": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "driver-license-holders-class1-medium-under-11t": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "dual-income-households-without-children": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "elderly-medical-visit-rate": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-construction-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-education-learning-support-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-fishery-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-information-communication-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-living-related-entertainment-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-manufacturing-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-real-estate-leasing-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-scientific-research-professional-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-transport-postal-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-utilities-upto2005": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-unclassifiable-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employed-persons-utilities-from2010": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "employment-insurance-daily-worker-benefit-amount": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "foreign-suspect-cases-received-count": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "general-clinic-count-neurological-medicine": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "general-hospital-count-allergy": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "golf-driving-range-count-public": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "health-checkup-hba1c-65-plus-rate": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "insurance-premiums-worker-households": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "main-households-with-employee-head-commute-90min-plus": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "nurse-count-medical-facilities": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "patient-survey-outpatients-heart-disease-patient-residence": {
-      "failCount": 1,
-      "lastReason": "claude-local",
-      "lastFailedAt": "2026-12-24",
-      "firstFailedAt": "2026-12-24"
-    },
-    "primary-activity-avg-time-female-nonworking": {
+    "high-school-new-graduates-job-opening-ratio": {
       "failCount": 1,
       "lastReason": "claude-local",
       "lastFailedAt": "2026-12-24",

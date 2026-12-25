@@ -174,14 +174,12 @@ async function fetchValueHealth(key) {
  * .mjs から直接 fetch する。TS パッケージを import できないための再実装なので、
  * **条件を変えるときは両方を合わせる**こと。
  */
-async function fetchActiveRankingKeys(areaType = "prefecture") {
+async function fetchActiveRankingItems(areaType = "prefecture") {
   const res = await fetch(`${RANKING_ITEMS_URL}?cb=${Date.now()}`);
   if (!res.ok) throw new Error(`ranking_items snapshot 取得失敗 ${res.status}: ${RANKING_ITEMS_URL}`);
   const snapshot = await res.json();
   const items = snapshot?.items ?? [];
-  return items
-    .filter((it) => it.areaType === areaType && it.isActive)
-    .map((it) => it.rankingKey);
+  return items.filter((it) => it.areaType === areaType && it.isActive);
 }
 
 /**
@@ -208,7 +206,7 @@ function applyValueHealth(entry, valueHealth) {
   return entry;
 }
 
-function classify(key, gsc, fetched) {
+function classify(key, gsc, fetched, names) {
   const base = {
     rankingKey: key,
     impressions: gsc.impressions,
@@ -218,7 +216,7 @@ function classify(key, gsc, fetched) {
   if (!fetched.present) {
     return { ...base, status: "needs-regen", reason: fetched.fetchError ? `fetch-error:${fetched.fetchError}` : "missing", blockers: [] };
   }
-  const audit = auditRow(fetched.row);
+  const audit = auditRow(fetched.row, { names });
   if (audit.ok) {
     // lastModified = R2 上で「いつ修正/反映されたか」(ISO でなく HTTP-date)。updatedAt は content 自己申告 (null の場合あり)
     return {
@@ -248,11 +246,13 @@ async function buildQueue(scope = "gsc") {
   if (!gsc) throw new Error(`GSC pages.csv が見つかりません (${GSC_SNAP_DIR})`);
   const keyMap = parseRankingKeysFromGsc(gsc.path);
 
+  // 指標名にある「7～12歳」などを数値の挿入と読まないよう、監査に名前を渡す (公開の監査と判定をそろえる)
+  const active = await fetchActiveRankingItems();
+  const namesOf = new Map(active.map((it) => [it.rankingKey, { title: it.title, subtitle: it.subtitle }]));
   let keys;
   if (scope === "all") {
     // 全件スコープ: active 全キー。GSC に無いキーは impressions 0 で末尾に並ぶ
-    const active = await fetchActiveRankingKeys();
-    keys = active;
+    keys = active.map((it) => it.rankingKey);
     process.stderr.write(
       `[build-queue] scope=all: active ${keys.length} 件 (GSC 流入あり ${keys.filter((k) => keyMap.has(k)).length} 件) を R2 で判定中…\n`,
     );
@@ -270,7 +270,7 @@ async function buildQueue(scope = "gsc") {
         // ai-content (生成物) と values (接地データ) を同時に取る。直列にすると倍の時間がかかる。
         const [content, valueHealth] = await Promise.all([fetchAiContent(k), fetchValueHealth(k)]);
         // 解説の年が values の最新年より古ければ作り直す (新しい年が取り込まれたあとに古い年を語らせない)
-        const fresh = applyYearFreshness(classify(k, gscOf(k), content), {
+        const fresh = applyYearFreshness(classify(k, gscOf(k), content, namesOf.get(k)), {
           contentYear: content.row?.yearCode,
           dataYear: valueHealth?.yearCode,
         });
