@@ -25,6 +25,8 @@ interface UseDataTableOptions<TData> {
   enableRowSelection?: boolean;
   getRowId?: (row: TData) => string;
   onSelectionChange?: (selectedRows: TData[]) => void;
+  initialPageIndex?: number;
+  onPageIndexChange?: (pageIndex: number) => void;
   meta?: Record<string, unknown>;
 }
 
@@ -42,6 +44,8 @@ export function useDataTable<TData>({
   enableRowSelection = false,
   getRowId,
   onSelectionChange,
+  initialPageIndex = 0,
+  onPageIndexChange,
   meta,
 }: UseDataTableOptions<TData>): Table<TData> {
   const [sorting, setSorting] = React.useState<SortingState>(defaultSorting);
@@ -71,6 +75,7 @@ export function useDataTable<TData>({
     },
     initialState: {
       pagination: {
+        pageIndex: initialPageIndex,
         pageSize: maxRows,
       },
       sorting: defaultSorting,
@@ -82,6 +87,14 @@ export function useDataTable<TData>({
     getRowId,
     meta,
   });
+
+  const pageIndex = table.getState().pagination.pageIndex;
+  const lastPageIndexRef = React.useRef(pageIndex);
+  React.useEffect(() => {
+    if (lastPageIndexRef.current === pageIndex) return;
+    lastPageIndexRef.current = pageIndex;
+    onPageIndexChange?.(pageIndex);
+  }, [pageIndex, onPageIndexChange]);
 
   const lastSelectedIdsRef = React.useRef<string[]>([]);
 

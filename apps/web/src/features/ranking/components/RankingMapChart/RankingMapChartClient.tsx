@@ -18,6 +18,7 @@ import { colorViewOf, colorViewsFor, withColorView, type StatsSchema, type TopoJ
 import { Map as MapIcon } from "lucide-react";
 
 
+import { ChartErrorBoundary } from "@/components/charts/ChartErrorBoundary";
 import { ChartEmptyState } from "@/components/charts/ChartState";
 import { fetchTopology } from "@/components/charts/geo-topology";
 import { SingleSelectToggleGroup } from "@/components/molecules/SingleSelectToggleGroup";
@@ -239,21 +240,23 @@ export function RankingMapChartClient({
               aria-label={`${rankingItem.title}の${areaLabel}別カラーマップ`}
             >
               {mapShapes ? (
-                <RankingSvgMap
-                  {...mapShapes}
-                  data={filteredData}
-                  colorConfig={mapConfig}
-                  unit={valueDisplay?.unit ?? formatUnitForDisplay(rankingItem.unit)}
-                  // 表示単位が無ければ表 (RankingDataTable) と同じく観測値の桁で書く (RankingSvgMap が resolveValuePrecision で決める)。
-                  // 定義の decimalPlaces を使うと、同じ県の値の桁が地図と表で食い違う (UI-FOLLOWUP-02)
-                  decimalPlaces={valueDisplay?.precision}
-                  conversionFactor={valueDisplay?.factor}
-                  formatValue={municipalityValueText ? formatMunicipalityValue : undefined}
-                  colorNote={activeView && `${activeView.label}: ${activeView.description}`}
-                  borderColor={getLeafletBorderColor(theme)}
-                  selectedCode={areaType === "prefecture" ? selectedPrefectureCode : undefined}
-                  onAreaClick={areaHrefs ? handleAreaNavigate : areaType === "prefecture" ? handlePrefectureClick : undefined}
-                />
+                <ChartErrorBoundary bordered={false} height={200}>
+                  <RankingSvgMap
+                    {...mapShapes}
+                    data={filteredData}
+                    colorConfig={mapConfig}
+                    unit={valueDisplay?.unit ?? formatUnitForDisplay(rankingItem.unit)}
+                    // 表示単位が無ければ表 (RankingDataTable) と同じく観測値の桁で書く (RankingSvgMap が resolveValuePrecision で決める)。
+                    // 定義の decimalPlaces を使うと、同じ県の値の桁が地図と表で食い違う (UI-FOLLOWUP-02)
+                    decimalPlaces={valueDisplay?.precision}
+                    conversionFactor={valueDisplay?.factor}
+                    formatValue={municipalityValueText ? formatMunicipalityValue : undefined}
+                    colorNote={activeView && `${activeView.label}: ${activeView.description}`}
+                    borderColor={getLeafletBorderColor(theme)}
+                    selectedCode={areaType === "prefecture" ? selectedPrefectureCode : undefined}
+                    onAreaClick={areaHrefs ? handleAreaNavigate : areaType === "prefecture" ? handlePrefectureClick : undefined}
+                  />
+                </ChartErrorBoundary>
               ) : (
                 <Skeleton className="h-full min-h-[200px] w-full rounded-none" />
               )}

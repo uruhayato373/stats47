@@ -22,6 +22,8 @@ test.describe("代表routeのアクセシビリティ", () => {
     test(`${route.name} に重大なaxe違反がない`, async ({ page }) => {
       await page.goto(route.path, { waitUntil: "domcontentloaded" });
       await expect(page.getByRole("heading", { level: 1 })).toBeVisible({ timeout: 15_000 });
+      // 出現のフェードの途中で測ると、文字色が背景と混ざって出そろった後と違う比になる
+      await page.addStyleTag({ content: "*, *::before, *::after { animation: none !important; transition: none !important; }" });
 
       const results = await new AxeBuilder({ page })
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])

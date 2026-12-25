@@ -43,6 +43,8 @@ export function DataTable<TData>({
     rowClassName,
     showRowCount = true,
     showPagination = true,
+    initialPageIndex,
+    onPageIndexChange,
     ariaLabel,
     caption,
 }: DataTableProps<TData> & { className?: string }) {
@@ -61,6 +63,8 @@ export function DataTable<TData>({
         enableRowSelection,
         getRowId,
         onSelectionChange,
+        initialPageIndex,
+        onPageIndexChange,
         meta,
     });
 

@@ -24,7 +24,7 @@ import { ValueTable } from '@/components/surface';
 
 import { getSpecialWardCodes, readMunicipalityRanking } from '@/features/municipalities/server';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
-import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/server';
+import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/region.server';
 
 import { generateOGMetadata } from '@/lib/metadata/og-generator';
 

@@ -103,15 +103,15 @@ test.describe("検索ページ", () => {
 
   test("直接開いた検索結果で、最初の絞り込みから URL・件数・結果がそろい、戻る・進むでも一致する", async ({ page }) => {
     await page.goto("/search?q=%E4%BA%BA%E5%8F%A3", { waitUntil: "networkidle" }); // q=人口
-    const summary = page.getByText(/「人口」の検索結果: \d+件/);
+    const summary = page.getByText(/「人口」の検索結果 \d+ 件/);
     const allCount = await summary.textContent();
 
     await page.getByRole("radio", { name: "ブログ記事" }).click();
     await expect(page).toHaveURL(/type=blog/);
     await expect(summary).not.toHaveText(allCount ?? "");
     const blogCount = await summary.textContent();
-    // 見出しの下の件数 (サーバーが描く) と一覧の件数が同じで、ランキングの結果が混ざらない
-    await expect(page.getByText((blogCount ?? "").replace(": ", " ").replace("件", " 件"))).toBeVisible();
+    // 件数の文は見出しの下の 1 か所だけにあり、ランキングの結果が混ざらない
+    await expect(summary).toHaveCount(1);
     await expect(page.locator("#main-content a[href^='/ranking/']")).toHaveCount(0);
 
     // 解除
@@ -136,6 +136,6 @@ test.describe("検索ページ", () => {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("「病院」の検索結果");
     await page.goBack();
     await expect(getSearchInput(page)).toHaveValue("人口");
-    await expect(page.getByText(/「人口」の検索結果: \d+件/)).toBeVisible();
+    await expect(page.getByText(/「人口」の検索結果 \d+ 件/)).toBeVisible();
   });
 });

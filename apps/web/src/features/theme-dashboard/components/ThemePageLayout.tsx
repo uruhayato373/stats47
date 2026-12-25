@@ -13,6 +13,7 @@ import { normalizeUnitsInText } from '@stats47/data-configs/unit';
 import { NATIONAL_AREA_NAME, getRankingTitle, type AreaThemeCommentary } from '@stats47/ranking';
 import { getSurveyTaxonomyEntries, resolveThemeSurveyTaxonomy } from '@stats47/ranking/survey';
 
+import { ChartErrorBoundary } from '@/components/charts/ChartErrorBoundary';
 import { FaqSection } from '@/components/content/FaqSection';
 import { PageShell, PanelGrid } from '@/components/layout';
 import { THEME_HEROES } from '@/components/layout/page-heroes';
@@ -216,7 +217,7 @@ export async function ThemePageLayout({
       if (!areaContext && isAreaTheme(theme.themeKey) && PREFECTURE_ONLY_SECTIONS.has(key)) return [];
       const Section = THEME_SECTION_REGISTRY[key];
       return Section
-        ? [[key, <Suspense key={key} fallback={null}><Section /></Suspense>]]
+        ? [[key, <ChartErrorBoundary key={key}><Suspense fallback={null}><Section /></Suspense></ChartErrorBoundary>]]
         : [];
     })
   );
