@@ -189,6 +189,7 @@ updated: 2026-11-25
 - **観測 (2026-12-16)** 2026-12-16: 全国のテーマの台帳に無い指標は、公式の全国の系列を取りに行かないようにした (load-theme-data.ts)。台帳は catalogs.json と kakei-catalogs.json を束ねる JAPAN_CATALOGS を読む (catalogs.json だけだと家計の指標が落ちる)。テーマの全 1,657 指標を公開 R2 と突き合わせ、系列がある 372 指標のうち台帳に無いのは day-time-population-ratio の 1 つだけだった (全国では常に 100 なので f74008e19 で意図して外した指標)。逆に台帳にあって系列が無いのは railway-passengers と railway-station-count。手元の /themes/household-food-spending は 200 で、開発ログに不在の警告は無い。テスト 400 件と web の型検査が通過。未デプロイ。残りは本番のログで読み取りの失敗の有無を確かめること (12-26 の県内比較の測定と合わせる)
 - **変更 (2026-12-16)** develop で実装済み・未デプロイ。残りは本番反映後のログで読み取りの失敗の有無を見るだけ
 - **観測 (2026-12-20)** 2026-12-20 #1393 (Theme Alert 12-18): household-food-spending の表示検査が 1440px・390px とも HTTP 503 と見出しの待ち時間切れ。12-20 09:50 JST の本番は 200 (0.24 秒) で、検査の時点だけ落ちていた
+- **観測 (2026-12-25)** 担当 B の実測 (ローカル): テーマのページは 1 回の描画で R2 を 107〜141 ファイル (12〜18MB) 読む。同じファイルの重複取得は 9 画面で 0 件。本番のログは未確認
 
 ### [METRIC-DISPLAY-UNIT-WIRING-01] 指標の定義の表示単位 (display) を全画面で効かせる前に、71 指標の換算を監査する
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-02] [領域:サイト] [期日:2026-12-26] [待ち:観測]
@@ -616,6 +617,7 @@ updated: 2026-11-25
 - **変更 (2026-12-15)** 2026-12-15 の実測 (目標に届いていない): 12-12 の schedule run 48950044659 (main) は 10 job 中 9 job success、Page quality audit も success (前回 cancelled を解消)。失敗は Theme quality audit の 1 job のみで『AssertionError [ERR_ASSERTION]: Missing evidence: .local/ci/theme-followup/plan.json』(08:11:49Z、artifact theme-followup-evidence から plan.json が取れていない)。run の結論は failure。12-07 の workflow_dispatch run 47922422613 は success だったが schedule の main は 5 週連続で success なし。 / 残り: Theme quality audit の plan.json 欠落の原因調査と修正、その後に main で 1 回 success (Issue #1202 自動クローズ) / 次に見る日: 2026-12-19 (次の土曜の schedule run。修正後は dispatch でも確認可)
 - **観測 (2026-12-16)** 2026-12-16: 「Missing evidence: …/plan.json」の原因は欠落ではなかった。run 48950044659 の artifact に plan.json は有り、モデルが証拠を絶対パスで返したため、検査がリポジトリのルートを二重に付けて「無い」と判定していた。record-theme-review.mjs が記録するときにリポジトリ内の絶対パスを相対へ直すようにした (テスト 1 件を追加)。週次は main で走るので、効くのは次の本番反映の後。反映後の週次が success になるかで確かめる。
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。run 50380268595 は Theme (Unknown theme・checksum 不一致)・OGP (exit 128)・Page quality (120 分超過)。打ち切りなのにアラートを閉じる step が success で走った。
+- **観測 (2026-12-25)** 12-19 の run 50380268595 は、県内の市区町村ランキングが増えて 39,431 URL になり Page quality audit が 120 分で打ち切られた。県内のページだけ 8 週で一巡する --rotate 8 と上限 150 分の変更 (12295c9977) を用意した。週次は main の定義で動くので、main に入るまでは同じ失敗が続く見込み。同じ run には Unknown theme・HTTP 503・OGP の在庫コミットの時間切れもあった
 
 ### [CI-SPEED-STATIC-GATES-HEAVY-STEPS-01] Static Gates の重い step (Commit-back Contract 115 秒 / SEO Meta Factual 46 秒) を軽くするか scheduled へ寄せる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node .claude/scripts/lib/check-runtime-budget.cjs] [起票:2026-09-18] [領域:管理] [待ち:観測] [期日:2026-12-26]
