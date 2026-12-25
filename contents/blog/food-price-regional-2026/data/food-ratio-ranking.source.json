@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2025",
+  "unit": "%",
+  "label": "食料費割合（二人以上の世帯）",
+  "formula": "food-expenditure-ratio-multi-person-households",
+  "inputs": [
+    {
+      "rankingKey": "food-expenditure-ratio-multi-person-households",
+      "year": "2025"
+    }
+  ],
+  "source": "総務省統計局「社会・人口統計体系」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}
