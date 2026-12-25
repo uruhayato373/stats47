@@ -391,7 +391,7 @@ async function repairSemiconductorScatter(): Promise<Repair> {
     `${R2}/${rankingR2Key("manufacturing-shipment-amount", "values")}`
   );
   const partition = asArray<any>(ranking?.partitions).find(
-    (item) => String(item?.yearCode) === '2023'
+    (item) => String(item?.yearCode) === '2019'
   );
   const manufacturing = new Map<string, { areaName: string; value: number }>(
     asArray<any>(partition?.values).map((item) => [
@@ -433,16 +433,16 @@ async function repairSemiconductorScatter(): Promise<Repair> {
 
   return {
     json: {
-      title: '製造業規模 × 半導体依存度',
-      label: '半導体依存度（電子部品出荷額2020 ÷ 製造品出荷額等2023）',
+      title: '製造業の規模 × 電子部品の割合（2019年）',
+      label: '電子部品の割合（電子部品の出荷額 ÷ 製造品出荷額等・2019年）',
       xLabel: '製造品出荷額等',
-      yLabel: '半導体依存度',
+      yLabel: '電子部品の割合',
       xUnit: '兆円',
       yUnit: '%',
-      yearX: '2023',
-      yearY: '2020/2023',
+      yearX: '2019',
+      yearY: '2019',
       expectedPointCount: 45,
-      note: '電子部品は2020年、製造品出荷額等は2023年度。高知県・沖縄県は電子部品出荷額が秘匿値(X)のため除外。年次が異なるため依存度は目安。',
+      note: 'どちらも2019年の実績（2020年工業統計調査・従業者4人以上の事業所）。高知県・沖縄県は電子部品出荷額が秘匿値(X)のため除外。分子は品目別の出荷額なので割合は目安。',
       points,
     },
     source: {
@@ -452,21 +452,21 @@ async function repairSemiconductorScatter(): Promise<Repair> {
         {
           rankingKey: 'manufacturing-shipment-amount',
           source: `r2:${rankingR2Key("manufacturing-shipment-amount", "values")}`,
-          year: '2023',
+          year: '2019',
           label: '製造品出荷額等',
         },
         {
           statsDataId: '0003448099',
           params: { cdCat01: '28', cdCat02: '01020' },
-          year: '2020',
+          year: '2019', // 統計表は2020年調査。中身は2019年の実績
           label: '電子部品・デバイス・電子回路製造業 出荷額',
         },
       ],
       formula:
         'x=製造品出荷額等(百万円)/1,000,000; y=電子部品出荷額(百万円)/製造品出荷額等(百万円)*100',
-      year: '2020/2023',
+      year: '2019',
       unit: '%',
-      label: '半導体依存度（電子部品出荷額2020 ÷ 製造品出荷額等2023）',
+      label: '電子部品の割合（電子部品の出荷額 ÷ 製造品出荷額等・2019年）',
       excludedAreas: ['高知県', '沖縄県'],
       exclusionReason: 'e-Stat原表の電子部品出荷額が秘匿値(X)のため',
       restore:
