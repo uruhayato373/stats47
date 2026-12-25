@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 import { cleanupFixtureRoot, makeFixtureRoot } from "../helpers/fixture-root";
@@ -275,7 +275,14 @@ describe("workflows server (.local/ci/workflows.json)", () => {
 
 describe("r2Freshness (quality server)", () => {
   let root: string;
-  afterEach(() => root && cleanupFixtureRoot(root));
+  // quality は本物のテーマカタログの監査も読み込み、Windows ではそれだけで 120 秒を超える (2026-12-25 実測)。ここでは使わない
+  beforeEach(() => {
+    vi.doMock("@/lib/server/catalog-audit", () => ({ catalogAuditSummary: () => ({}) }));
+  });
+  afterEach(() => {
+    vi.doUnmock("@/lib/server/catalog-audit");
+    if (root) cleanupFixtureRoot(root);
+  });
 
   it("fresh 以外は鮮度切れに数える (読めなかった key を健全と混同しない)", async () => {
     root = makeFixtureRoot({
