@@ -1621,6 +1621,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 公開中の junior-high-school-students-count-prefecture-gap は、中学生の出生年の説明が誤っている (12〜15 年ほど前に生まれた 3 学年分が正しい)。直した稿を contents/blog に非公開で用意した。公開の上書きはオーナーの承認待ち
 - **観測 (2026-12-25)** 2026-12-25 差し替え稿の審査で見つけた検査の不足: (1) quality-gate の VALUE_MISMATCH が、県内の構成比や人口千人当たりの値を別の指標と突き合わせて誤検知する (foreign-residents 3件・junior-high-school-students-count 6件) (2) 法令の URL の末尾を統計表 ID と読んで blocker にする (3) 図の代わりの文と実物の食い違い、全病床と一般病床の取り違えは機械で見ていない (4) blog-critic.md は前回の指摘が未解消なら REVISE、critic-review-protocol.md は BLOCK がなければ PASS で、MAJOR の扱いが違う
 - **観測 (2026-12-25)** 2026-12-25 記事の是正で見つけた道具の不足: (1) 図の画像内の出典が、年ごとの補完元 (supplementalSources) を反映しない。food-price-regional-2026 と高齢単身世帯の 2025 年の値が「社会・人口統計体系」と出る (2) quality-gate の CORRELATION_MISMATCH が、図とは別の指標の相関を書いた文にも出る (nursing-care-shortage-2040・prefectural-debt-future-burden・small-business-dominance-map・chinese-noodles・energy・general-bed) (3) 散布図の型に、中央値や区分の境界線を引く設定が無い (annual-precipitation-rainy-season-gap)
+- **観測 (2026-12-25)** 2026-12-25 5 月から止まっていた記事構造の検査 (data/blog/structure-audit.json) を公開中 1,049 本で作り直した。違反は 64 本で、多くは案内の囲みの連続。直しは fix-source-link-placement.mjs (決定的) で、R2 の反映は承認後。chart-audit.json は 9/5 のまま (図の SVG 全件が要る。作り直しは audit-chart-quality.mjs)
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
