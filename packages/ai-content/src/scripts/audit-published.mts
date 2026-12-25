@@ -8,7 +8,7 @@ import "dotenv/config";
  * 取得できなかったキーは「合格」に数えず、unread に分ける。
  *
  * Usage (リポジトリの根で):
- *   NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=https://storage.stats47.jp \
+ *   NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=<公開 R2 の URL> \
  *     npx tsx packages/ai-content/src/scripts/audit-published.mts [--keys a,b] [--gsc <pages.csv>] [--out <file.json>]
  */
 import fs from "node:fs";
@@ -42,7 +42,7 @@ function impressionsByKey(file: string | undefined): Map<string, number> {
   const rows = fs.readFileSync(file, "utf8").split("\n").slice(1);
   return new Map(
     rows.flatMap((line) => {
-      const m = line.match(/^https:\/\/stats47\.jp\/ranking\/([a-z0-9-]+),\d+,(\d+),/);
+      const m = line.match(/^https:\/\/[^/,]+\/ranking\/([a-z0-9-]+),\d+,(\d+),/);
       return m ? [[m[1], Number(m[2])] as const] : [];
     }),
   );
