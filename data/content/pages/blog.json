@@ -6463,14 +6463,15 @@
       "id": "blog:heating-cost-vs-disposable-income",
       "kind": "blog",
       "key": "heating-cost-vs-disposable-income",
-      "title": "秋田の手取りはなぜ目減りする？",
+      "title": "電気・ガス・灯油代は手取りと比べてどれだけ？｜青森市5.95%・東京都区部2.75%",
       "href": "/blog/heating-cost-vs-disposable-income",
       "published": true,
       "rankingKeys": [
         "city-gas-consumption-expenditure",
+        "disposable-income-worker-households",
         "electricity-consumption-expenditure",
         "kerosene-consumption-expenditure",
-        "real-disposable-income"
+        "propane-gas-consumption-expenditure"
       ],
       "tagIds": [
         "tag:t-e9d26aac7191",
@@ -6956,16 +6957,13 @@
       "href": "/blog/household-solo-vs-dualincome",
       "published": true,
       "rankingKeys": [
-        "average-persons-per-general-household",
         "dual-income-household-ratio",
-        "nuclear-family-households-ratio",
         "single-person-household-ratio"
       ],
       "tagIds": [
-        "tag:household-structure",
-        "tag:single-person-households",
         "tag:dual-income-households",
-        "tag:nuclear-families",
+        "tag:single-person-households",
+        "tag:household-structure",
         "tag:t-b27b459fa39a"
       ]
     },
@@ -7070,16 +7068,16 @@
       "published": true,
       "rankingKeys": [
         "average-persons-per-general-household",
-        "dual-income-household-ratio",
+        "elderly-single-households",
+        "general-households",
         "nuclear-family-households-ratio",
         "single-person-household-ratio"
       ],
       "tagIds": [
         "tag:household-structure",
         "tag:single-person-households",
-        "tag:nuclear-families",
-        "tag:single-parent-households",
-        "tag:dual-income-households"
+        "tag:t-b27b459fa39a",
+        "tag:t-5e631b14cc84"
       ]
     },
     {
@@ -7988,12 +7986,16 @@
       "id": "blog:it-establishments-prefecture",
       "kind": "blog",
       "key": "it-establishments-prefecture",
-      "title": "IT企業の数も東京に103倍集中｜情報通信業の事業所が少ない県で、エンジニアはどう戦うか (2014)",
+      "title": "情報通信業の事業所はどれだけ東京に集まる？｜2021年は37%、人口当たりでは福岡が3位",
       "href": "/blog/it-establishments-prefecture",
       "published": true,
       "rankingKeys": [
-        "number-of-establishments-information-communication",
-        "telework-rate"
+        "employed-persons-information-communication-from2010",
+        "information-private-employees",
+        "information-private-establishments",
+        "software-engineer-annual-income",
+        "telework-rate",
+        "total-population"
       ],
       "tagIds": [
         "tag:economy",
@@ -8218,9 +8220,14 @@
       "href": "/blog/junior-high-school-students-count-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "elementary-school-children-count",
         "junior-high-school-students-count"
       ],
-      "tagIds": []
+      "tagIds": [
+        "tag:middle-schools",
+        "tag:education",
+        "tag:t-3dfcbdc38d3e"
+      ]
     },
     {
       "id": "blog:kagawa-food-culture",
@@ -9119,15 +9126,17 @@
       "id": "blog:local-tax-regional-gap",
       "kind": "blog",
       "key": "local-tax-regional-gap",
-      "title": "埼玉に733万人いても地方税が薄い真因──法人税収が東京に流れるベッドタウン構造",
+      "title": "埼玉の1人当たり都道府県税はなぜ37位？｜事業税は39位、その他の税の合計は44位",
       "href": "/blog/local-tax-regional-gap",
       "published": true,
       "rankingKeys": [
+        "business-tax",
+        "day-time-population-ratio",
         "fiscal-strength-index-prefecture",
+        "local-allocation-tax-prefecture",
+        "local-allocation-tax-ratio-pref-finance",
         "local-tax-prefecture",
-        "per-capita-inhabitant-tax-pref-municipal",
-        "per-taxpayer-taxable-income",
-        "population-growth-rate",
+        "prefectural-inhabitant-tax",
         "total-population"
       ],
       "tagIds": [
@@ -10917,14 +10926,15 @@
       "id": "blog:nursing-care-shortage-2040",
       "kind": "blog",
       "key": "nursing-care-shortage-2040",
-      "title": "2040年に介護人材69万人不足",
+      "title": "特養は島根、老人ホームの定員は宮崎が1位｜介護の施設と人手を高齢者の人口当たりで比べる",
       "href": "/blog/nursing-care-shortage-2040",
       "published": true,
       "rankingKeys": [
-        "elderly-welfare-expenditure-ratio-pref-finance",
+        "care-worker-annual-income",
         "nursing-home-capacity-per-1000-65plus",
         "nursing-home-staff-per-100k-65plus",
         "nursing-welfare-facility-count-per-100k-65plus",
+        "paid-nursing-home-count-per-100k-65plus",
         "ratio-65-plus"
       ],
       "tagIds": [
@@ -12470,12 +12480,15 @@
       "id": "blog:prefectural-debt-future-burden",
       "kind": "blog",
       "key": "prefectural-debt-future-burden",
-      "title": "県債は誰が返す? 47都道府県",
+      "title": "県の借金は働く世代1人当たりいくら？｜秋田255万円・東京41万円、返す負担の順位は別",
       "href": "/blog/prefectural-debt-future-burden",
       "published": true,
       "rankingKeys": [
+        "future-burden-ratio",
+        "local-debt-current",
         "local-debt-current-ratio",
-        "production-age-population-ratio",
+        "population-aged-15-64-female",
+        "population-aged-15-64-male",
         "ratio-65-plus"
       ],
       "tagIds": []
@@ -13165,11 +13178,14 @@
       "id": "blog:renewable-energy-regional-gap",
       "kind": "blog",
       "key": "renewable-energy-regional-gap",
-      "title": "再エネが届く県、届かない県",
+      "title": "太陽光パネルのある家が多い県は？｜数は愛知20.8万戸、割合は佐賀11.2%が1位",
       "href": "/blog/renewable-energy-regional-gap",
       "published": true,
       "rankingKeys": [
+        "annual-sunshine-duration",
+        "detached-house-ratio",
         "electricity-generation-capacity",
+        "solar-panel-housing-rate",
         "solar-power-housing",
         "wind-power-capacity"
       ],
@@ -13346,13 +13362,16 @@
       "id": "blog:road-infrastructure-density",
       "kind": "blog",
       "key": "road-infrastructure-density",
-      "title": "道路網の「密度」で見る県力",
+      "title": "市町村道の舗装率が低い県は？｜岩手59.8%・佐賀96.6%、下位は雪国だけではない",
       "href": "/blog/road-infrastructure-density",
       "published": true,
       "rankingKeys": [
         "average-road-traffic-volume",
-        "gas-station-count-per-100km",
-        "road-length-per-km2"
+        "average-temperature",
+        "main-road-paving-rate",
+        "municipal-road-paving-rate",
+        "road-length-per-km2",
+        "road-municipal-length"
       ],
       "tagIds": [
         "tag:roads",
@@ -13691,12 +13710,13 @@
       "id": "blog:savings-rate-gap",
       "kind": "blog",
       "key": "savings-rate-gap",
-      "title": "貯蓄率トップの埼玉が預金残高では中位──フローとストックはなぜ一致しないか",
+      "title": "貯蓄率が高い市は貯金も多い？｜5年平均は福井市42.9%、貯蓄額の1位は東京都区部2,702万円",
       "href": "/blog/savings-rate-gap",
       "published": true,
       "rankingKeys": [
         "avg-savings-rate-worker-households",
-        "bank-deposit-balance-per-person"
+        "disposable-income-worker-households",
+        "household-savings-balance"
       ],
       "tagIds": [
         "tag:savings-rate",
@@ -14364,16 +14384,17 @@
       "id": "blog:small-business-dominance-map",
       "kind": "blog",
       "key": "small-business-dominance-map",
-      "title": "事業所の6割が従業者4人以下の県",
+      "title": "4人以下の事業所が多い県は？｜和歌山62.8%・千葉53.4%、働く人の割合では1割前後",
       "href": "/blog/small-business-dominance-map",
       "published": true,
       "rankingKeys": [
         "employee-ratio-1-4-employee-establishments-private",
         "employee-ratio-300plus-employee-establishments-private",
         "establishment-ratio-1-4-employees-private",
-        "establishment-ratio-300plus-employees-private",
-        "secondary-industry-establishment-ratio",
-        "tertiary-industry-establishment-ratio"
+        "manufacturing-private-employees",
+        "manufacturing-private-establishments",
+        "private-establishments",
+        "private-establishments-individual"
       ],
       "tagIds": [
         "tag:smes",
@@ -15125,7 +15146,7 @@
       "id": "blog:system-consultant-income-ranking",
       "kind": "blog",
       "key": "system-consultant-income-ranking",
-      "title": "システムコンサルタントの年収トップは秋田、東京は伸び悩む？なぜ高年収IT職は大都市に偏らないのか (2023)",
+      "title": "システムコンサルタントの年収、秋田1位は本当？｜推計の労働者数は20人、4年平均では神奈川876万円",
       "href": "/blog/system-consultant-income-ranking",
       "published": true,
       "rankingKeys": [
@@ -16007,13 +16028,15 @@
       "id": "blog:tuition-expenditure-ranking",
       "kind": "blog",
       "key": "tuition-expenditure-ranking",
-      "title": "授業料の県差9.6倍｜東京・秋田で何が違う",
+      "title": "授業料の支出が多い市は？｜5年平均は東京都区部18.9万円・秋田市4.1万円、差の6割は私立大学",
       "href": "/blog/tuition-expenditure-ranking",
       "published": true,
       "rankingKeys": [
+        "disposable-income-worker-households",
         "elementary-tutoring-consumption-expenditure",
         "high-school-tutoring-consumption-expenditure",
         "junior-high-tutoring-consumption-expenditure",
+        "private-university-consumption-expenditure",
         "tuition-consumption-expenditure"
       ],
       "tagIds": [
@@ -16335,13 +16358,15 @@
       "id": "blog:unmarried-rate-40years-crisis",
       "kind": "blog",
       "key": "unmarried-rate-40years-crisis",
-      "title": "未婚率40年の推移",
+      "title": "30代前半の男性、39都道府県で過半数が未婚",
       "href": "/blog/unmarried-rate-40years-crisis",
       "published": true,
       "rankingKeys": [
         "marriages-per-total-population",
         "total-fertility-rate",
-        "unmarried-ratio-male-30-34"
+        "unmarried-ratio-female-30-34",
+        "unmarried-ratio-male-30-34",
+        "unmarried-ratio-male-45-49"
       ],
       "tagIds": [
         "tag:population",

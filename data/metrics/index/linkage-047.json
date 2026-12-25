@@ -5138,6 +5138,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:road-infrastructure-density",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:safe-driving-5-features",
           "kind": "blog"
         },
@@ -7154,6 +7158,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:road-infrastructure-density",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:road-municipal-length",
           "kind": "ranking"

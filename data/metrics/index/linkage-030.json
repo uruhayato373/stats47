@@ -5739,6 +5739,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:nursing-care-shortage-2040",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:paid-nursing-home-count-per-100k-65plus",
           "kind": "ranking"
         }

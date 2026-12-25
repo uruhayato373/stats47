@@ -8343,6 +8343,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:private-establishments",
           "kind": "municipality-ranking"
         },
@@ -8581,6 +8585,10 @@
         },
         {
           "pageId": "blog:gas-expenditure-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:heating-cost-vs-disposable-income",
           "kind": "blog"
         },
         {

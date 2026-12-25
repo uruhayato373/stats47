@@ -2257,6 +2257,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:household-structure-transformation",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:elderly-single-households",
           "kind": "municipality-ranking"
         },
@@ -6924,6 +6928,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:prefectural-debt-future-burden",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:population-aged-15-64-male",
           "kind": "municipality-ranking"

@@ -4865,6 +4865,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:manufacturing-private-establishments",
           "kind": "municipality-ranking"
         },

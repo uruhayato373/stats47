@@ -4501,6 +4501,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:road-infrastructure-density",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:main-road-paving-rate",
           "kind": "ranking"
         },
@@ -6440,6 +6444,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:local-tax-regional-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:prefectural-inhabitant-tax",
           "kind": "ranking"
