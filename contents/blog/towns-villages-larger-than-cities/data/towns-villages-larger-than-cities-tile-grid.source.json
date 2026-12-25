@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "year": "2025",
+  "unit": "人",
+  "derived": "R2 app/municipalities/ranking/total-population/values.json (2025年)。1,741市区町村を名称の末尾で市792・町743・村183・特別区23に分け、県ごとに人口が最も多い町村を抽出。政令指定都市の区は含まない。",
+  "source": "r2:app/municipalities/ranking/total-population/values.json",
+  "restore": "同ファイルを名称の末尾で分類し直す"
+}
