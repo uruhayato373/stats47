@@ -1055,6 +1055,7 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: オーナー承認で書き直した 9 本を公開した (製造業の愛知・医薬品・貯蓄・家計支出・通信費・国際協力ボランティア・エンゲル係数の 3 本)。8 本の run 49796784712 は、索引作りで R2 の読み取りが 1 件 409 を返して止まり、キャッシュの消去が飛んだ。8 本を指定して流し直し (run 49802588331)、409 は 3 回まで読み直すようにした
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「contents/blog/per-capita-income-gap/review.md の判定を読み、PASS なら承認用の差分一覧を作る」。確かめ方: contents/blog に per-capita-income-gap が無く本番の本文が差し替え稿と一致し、beer-peak の扱いが記録されている
 - **変更 (2026-12-17)** 残るのは per-capita-income-gap (審査 PASS・未公開) の公開の承認と、beer-peak の年間値を年次表に直すかの判断。ほかの 2 本と移した 8 本は公開済み
+- **観測 (2026-12-25)** 2026-12-25 家計調査の対象 (都道府県庁所在市・二人以上の世帯) を書いていない公開記事は 131 本 (前の検査の 81 本は拾い漏れがあった)。124 本は決まった 1 文を機械で足せる (64a24dc107・fix-broken-internal-links.mjs。dry-run だけで R2 は未変更)。残る 7 本は人が直す: bank-deposit-balance-shikoku-anomaly・household-survey-clothing-footwear-expenditure-prefecture (対象の違う指標が混ざる)、microwave・pocket-money-group・recreational-services-group・social-expenses-group・gasoline-consumption-quantity-vs-public-assistance (単身世帯を含まない値なのに、単身世帯で差を説明している疑い)。反映は記事内リンクの置換と同じ 1 回で行い、オーナーの承認が要る
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト] [待ち:承認]
