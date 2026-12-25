@@ -134,6 +134,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** TRAFFIC-3D-01 / P0 12/25〜27。全1,011記事と県表5,253件の鮮度・定義・図・類似性を再点検。提案§3の6分野×4型を既存稿・先行下書き33本と突合し全24案を新規・加筆・統合・理由付き保留に分類、可能な稿を審査まで進める。中学生数は TRAFFIC-SCHOOL-01 に一本化。#1481は効果台帳の新規29・更新38を採用。
 - **観測 (2026-12-25)** TRAFFIC-3D-01 A2/A4: 記事1,045/1,045本に処置を付けた (差し替え稿33・機械検査だけで要修正なし677・図の年が古い122 ほか)。24企画は新規8・加筆1・統合10・保留5。原稿41本は published: false、機械検査41/41 blocker 0。審査は執筆者と別の担当で実施中
 - **観測 (2026-12-25)** 2026-12-25 新しい記事 8 本の背景を作り、目で確かめた (95fea6e16e)。共通の指示文のままだと、学校と財政の題 4 本で食べ物など題と関係の薄い絵が出た。題材を名指しした 3 本は apps/web/scripts/lib/blog-fullbleed-background.ts に記録した
+- **観測 (2026-12-25)** 2026-12-25 .claude/scripts/blog/rerender-scatter-canonical.mts が統計表 0003448099 を 2020 年と固定している。中身は 2019 年実績なので、半導体の記事 (semiconductor-electronics-regional-map) の図を再描画すると年の誤りが戻る
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -1582,6 +1583,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** CO₂ の文字化け (画像の中だけ下付き数字を普通の数字に) と、household-spending-before-after-inflation の短い見出しを develop に入れ、10 枚を手元で描いて確認した。本番は未反映。次のリリースの後に generate-ogp-images を 2 回流す: type=blog external_only=true slugs=food-manufacturing-establishments-vs-regional-transport-co2,manufacturing-shipment-amount-vs-regional-industry-co2,regional-co2-emissions-estimate-prefecture-gap,household-spending-before-after-inflation と、type=ranking ranking_keys=regional-co2-emissions-estimate,regional-household-co2-emissions-estimate,regional-industry-co2-emissions-estimate,regional-transport-co2-emissions-estimate,regional-business-co2-emissions-estimate,regional-waste-co2-emissions-estimate (どちらも apply=true)。リリース前に流しても直らない。
 - **観測 (2026-12-25)** 2026-12-25 quality-gate の VALUE_MISMATCH と CORRELATION_MISMATCH の誤検知を、さらに 5 本 (nursing・debt・road・it・heating) で確認。図に無い相関と、単位の違う値 (万人と人口千人当たり) を別の図と照合している
 - **観測 (2026-12-25)** 共有用画像の不具合は完了。PR #1501 を本番へ反映し、CO₂ の 9 枚と household-spending-before-after-inflation を作り直した (run 51733717505・51734126178)。公開中の 10 枚を目で確かめ、文字化けもはみ出しも無い。
+- **観測 (2026-12-25)** 2026-12-25 政令指定都市の「他市区町村への通勤者数」(commuters-to-other-municipalities、社会・人口統計体系 F2705) が、地域ページの通勤の流れ (app/city-flow) と 20 市すべてで合わない。横浜市は 1,080,277 人と 621,078 人。[仮説] 前者は市内の別の区への通勤を含む。検証: 国勢調査 0003454524 の横浜市の区どうしの就業者数を足し、差の 459,199 人と一致するか見る。一致したら指標の note に範囲を書く
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
