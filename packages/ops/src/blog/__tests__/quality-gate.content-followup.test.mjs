@@ -14,6 +14,7 @@ import { resolveSlugArticle } from '../lib/resolve-article.mjs';
 import { checkValueClaims } from '../lint/article-factual-check.mjs';
 import { lintTitlePromises } from '../lint/title-promise-lint.mjs';
 
+// ゲートは .ts を読む。型を外せない Node (22.14 など) でも動くよう tsx を通す
 const GATE = fileURLToPath(new URL('../quality-gate.mjs', import.meta.url));
 
 function tmp(t) {
@@ -51,7 +52,7 @@ test('(6) 型から作られていない統計の図を quality-gate が blocker
   const dir = tmp(t);
   write(path.join(dir, 'article.md'), '---\ntitle: 題\npublished: false\n---\n\n![図](data/a-timeseries.svg)\n');
   write(path.join(dir, 'data/a-timeseries.svg'), '<svg viewBox="0 0 680 420" width="680" height="420"><polyline points="0,0 1,1"/></svg>');
-  const out = JSON.parse(spawnSync(process.execPath, [GATE, path.join(dir, 'article.md')], { encoding: 'utf8' }).stdout);
+  const out = JSON.parse(spawnSync(process.execPath, ['--import', 'tsx', GATE, path.join(dir, 'article.md')], { encoding: 'utf8' }).stdout);
   assert.equal(out.checks.nonTemplateCharts, 1);
   assert.ok(out.blockers.some((w) => w.includes('型から作られていない統計の図')));
 });

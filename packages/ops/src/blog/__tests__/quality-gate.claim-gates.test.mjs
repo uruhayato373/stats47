@@ -29,6 +29,7 @@ import {
 } from '../lint/metric-name-lint.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// ゲートは .ts を読む。型を外せない Node (22.14 など) でも動くよう tsx を通す
 const GATE = path.resolve(__dirname, '../quality-gate.mjs');
 
 const article = ({ title, seoTitle, body }) => `---
@@ -206,7 +207,7 @@ function runGate(md, charts) {
   try {
     let out;
     try {
-      out = execFileSync('node', [GATE, path.join(dir, 'article.md')], { encoding: 'utf8' });
+      out = execFileSync('node', ['--import', 'tsx', GATE, path.join(dir, 'article.md')], { encoding: 'utf8' });
     } catch (e) {
       out = e.stdout; // blocker があると exit 1。stdout の JSON を読む
     }

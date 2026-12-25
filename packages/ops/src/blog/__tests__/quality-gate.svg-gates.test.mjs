@@ -16,6 +16,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// ゲートは .ts を読む。型を外せない Node (22.14 など) でも動くよう tsx を通す
 const GATE = path.resolve(__dirname, '../quality-gate.mjs');
 
 const GOOD_SVG =
@@ -136,7 +137,7 @@ function convertToScatterFixture(f, svg = GOOD_SCATTER_SVG) {
 function runGate(dir) {
   try {
     return JSON.parse(
-      execFileSync('node', [GATE, path.join(dir, 'article.md')], {
+      execFileSync('node', ['--import', 'tsx', GATE, path.join(dir, 'article.md')], {
         encoding: 'utf8',
       })
     );
