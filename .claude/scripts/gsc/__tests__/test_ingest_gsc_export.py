@@ -173,7 +173,7 @@ class ValidationAndView(unittest.TestCase):
         code = (f"import importlib.util,sys;sys.dont_write_bytecode=True;"
                 f"s=importlib.util.spec_from_file_location('i',{str(Path(ingest.__file__))!r});m=importlib.util.module_from_spec(s);s.loader.exec_module(m);"
                 f"m.DRILLDOWN_DIR={out!r};m.SUBMITTED_HISTORY={hist!r};sys.argv=['x','--src',{src!r},'--week','2026-W46','--date','2026-11-11'];m.main()")
-        res = subprocess.run([sys.executable, "-I", "-c", code], capture_output=True, text=True)
+        res = subprocess.run([sys.executable, "-I", "-X", "utf8", "-c", code], capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(res.returncode, 0, res.stderr)
         self.assertIn("取り違え", res.stderr)
         self.assertFalse(os.path.exists(os.path.join(out, "2026-W46", "submitted-totals.json")))
