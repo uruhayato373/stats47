@@ -7,6 +7,6 @@
   "unit": "%",
   "label": "平均貯蓄率の推移",
   "source": "r2:app/ranking/avg-savings-rate-worker-households/values.json",
-  "transform": "47都道府県の値の単純平均",
+  "transform": "47の県庁所在市の値の単純平均",
   "upstream": "metric config (data/metrics) → e-Stat → R2 app/ranking"
 }
