@@ -10,7 +10,7 @@ originSessionId: 931dd251-e8f5-4988-a5c5-a6306131c5ff
 
 **LCP 要素を PSI Lighthouse トレースで特定してから施策を立てる。仮説で動かない。**
 
-PSI fetch script (`.claude/scripts/psi/fetch-psi-audit.mjs`) は `lcp-breakdown-insight` audit から LCP 要素 (selector, snippet) と breakdown (TTFB / resourceLoadDelay / resourceLoadDuration / elementRenderDelay) を抽出する。これを見てから対策を決める。
+PSI fetch script (`packages/ops/src/psi/fetch-psi-audit.mjs`) は `lcp-breakdown-insight` audit から LCP 要素 (selector, snippet) と breakdown (TTFB / resourceLoadDelay / resourceLoadDuration / elementRenderDelay) を抽出する。これを見てから対策を決める。
 
 ## 反証された仮説
 

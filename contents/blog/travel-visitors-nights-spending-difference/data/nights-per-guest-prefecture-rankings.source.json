@@ -1,0 +1,19 @@
+{
+  "kind": "calculated",
+  "year": "2024",
+  "unit": "泊",
+  "label": "宿泊者1人当たりの泊数",
+  "formula": "total-overnight-guests ÷ actual-overnight-guests",
+  "inputs": [
+    {
+      "rankingKey": "total-overnight-guests",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "year": "2024"
+    }
+  ],
+  "source": "観光庁「宿泊旅行統計調査」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

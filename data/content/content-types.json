@@ -2064,6 +2064,46 @@
       "id": "blog:geo-flood-zone-hospitals-schools",
       "type": "type:reference",
       "reason": "洪水浸水想定区域にある病院と学校の割合を県別に示す。問いの台帳に結びつかない"
+    },
+    {
+      "id": "blog:junior-high-students-per-school-cities",
+      "type": "type:paper",
+      "reason": "中学生の減少と1校当たり生徒数の増加が同じ市で起きるかを790市で検証する。問い E07 は小学校の統廃合と子育て世帯の転出入を問うもので、本記事では答えにならない"
+    },
+    {
+      "id": "blog:students-per-school-vs-per-class",
+      "type": "type:textbook",
+      "reason": "1校当たりと1学級当たりの生徒数の違いと使い分けを説明する"
+    },
+    {
+      "id": "blog:manufacturing-shipment-vs-per-establishment-cities",
+      "type": "type:reference",
+      "reason": "市区町村の出荷額の総額と1事業所当たりの順位を示し、付加価値額と従業者数との違いを添える"
+    },
+    {
+      "id": "blog:household-survey-capital-city-vs-prefecture",
+      "type": "type:textbook",
+      "reason": "家計調査の県別の値が県庁所在市の値であることと、読むときのずれを説明する"
+    },
+    {
+      "id": "blog:rice-bread-noodle-price-or-quantity",
+      "type": "type:paper",
+      "reason": "米・パン・麺類の支出の増加が量と平均価格のどちらから来たかを分解する。問いの台帳に同じ問いは無い"
+    },
+    {
+      "id": "blog:local-allocation-tax-total-per-capita-ratio",
+      "type": "type:reference",
+      "reason": "地方交付税の総額・1人当たり・歳入に占める割合の順位を並べる"
+    },
+    {
+      "id": "blog:travel-visitors-nights-spending-difference",
+      "type": "type:textbook",
+      "reason": "実宿泊者数・延べ宿泊者数・旅行消費額の違いと使い分けを説明する"
+    },
+    {
+      "id": "blog:same-size-cities-expenditure-mix",
+      "type": "type:paper",
+      "reason": "人口が近い25市で歳出に占める経費の割合が違うかを調べる。問いの台帳に同じ問いは無い"
     }
   ]
 }

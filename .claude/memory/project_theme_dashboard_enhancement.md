@@ -17,7 +17,7 @@ type: project
 aging-society:6, occupation-salary:5, population-dynamics:5, safety:4, consumer-prices:3, foreign-residents:3, healthcare:3, labor-wages:3, education-culture:2, labor-mobility:2, living-housing:2, local-economy:3, manufacturing:2, real-income:2, tourism:2
 
 **エージェント・スキル:**
-- `.claude/agents/theme-enhancer.md` — 4スキル担当
+- `.claude/agents/theme-component-builder.md` — チャートの監査・編集（旧 theme-enhancer）
 - `/optimize-themes` — GSC/GA4 + 競合調査 + ギャップ分析で優先度付きアクション出力
 - `/audit-theme-components` — page_components vs IndicatorSet のギャップ分析
 - `/design-theme-charts` — チャート設計（componentProps JSON 生成）
@@ -25,7 +25,7 @@ aging-society:6, occupation-salary:5, population-dynamics:5, safety:4, consumer-
 
 **Why:** テーマページのチャートが safety 以外ほぼ空だった。ranking-chart/kpi-card がテーマページ非対応だった。
 
-**How to apply:** 定期的に `/optimize-themes --all` でデータ駆動の改善サイクルを回す。新テーマ追加時は theme-designer → theme-enhancer の連携で。
+**How to apply:** 定期的に `/optimize-themes --all` でデータ駆動の改善サイクルを回す。新テーマ追加時は theme-designer → theme-component-builder の連携で。
 
 
 ## 2026-09-11 テーマ追加時の導線ゲート

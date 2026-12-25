@@ -535,8 +535,9 @@ jobs:
     if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.only == 'all' || inputs.only == 'page-quality') }}
     runs-on: ubuntu-latest
     # 2026-09-23 の実測: 全 6,227 URL の静的検査が CI では並列 8 で 54.5 分 (手元の約 3.5 倍)。
-    # スクショ・agent 確認を足しても収まるよう 120 分。
-    timeout-minutes: 120
+    # 2026-12-19 は県内の市区町村ランキングが増えて 39,431 URL になり、120 分で打ち切られて結果が残らなかった (run 50380268595)。
+    # 県内のページだけ 8 週で一巡し (--rotate 8・今週 約 1.8 万 URL)、2026-12-12 の実測 (13,782 URL で 101 分) から見込む約 115 分に余裕を足して 150 分。
+    timeout-minutes: 150
     permissions:
       contents: write
       issues: write
@@ -574,7 +575,7 @@ jobs:
         id: audit
         run: |
           set +e
-          npm run page-quality:audit-weekly -- --base-url https://stats47.jp --concurrency 12 --skip-rsc --browser-representative 2>&1 | tee /tmp/page-quality-audit.log
+          npm run page-quality:audit-weekly -- --base-url https://stats47.jp --concurrency 12 --skip-rsc --browser-representative --rotate 8 2>&1 | tee /tmp/page-quality-audit.log
           echo "exit_code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
 
       - name: 🧹 Prune old snapshots

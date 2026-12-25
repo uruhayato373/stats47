@@ -85,6 +85,7 @@ updated: 2026-11-25
 - **観測 (2026-12-17)** **GIS ページの残り (2026-12-17・GEO-UIUX-SPEED-01 から)**: ① /geo/datasets/A31a と A53 の区画名が「配布区画 01_10・分割1」「配布区画 82・分割1」のように番号のままで、地域が読めない。国土数値情報の公式の仕様書で番号の意味を確かめ、apps/web/src/features/geo-analysis/lib/geo-source-label.ts に足す ② data/geo/source-pages.json の A03 の確認記録が中部圏 1 ファイル (1,762 地物) のままなので、次の本番リリース後に apps/web/scripts/audit-geo-source-pages.ts で取り直す
 - **観測 (2026-12-19)** 2026-12-19 週次監査 internal-links でブログ本文の壊れリンク 2 件 (981 記事・ユニーク 1391 件中)。ログ .local/weekly-audits/2026-12-19/internal-links.log。PSI 最新日は 76 計測中 48 が error、LCP は /themes/labor-wages と /ranking/total-population が 10 秒超 (W50 レビュー)
 - **観測 (2026-12-21)** 2026-12-21 30幅の点検で /survey のスマホ (320〜1251px の一部) は調査カードの代表指標の1行が truncate で切れ、末尾の指標リンクが見えないままTabでフォーカスを受ける (例 390px「理学療法士等の平均年収」left=338)。1行で省く形は 2026-11-26 オーナー判断なので見た目は変えていない。直すならフォーカス時に見える形か、見えない分を tab 順から外すかをオーナーが選ぶ
+- **観測 (2026-12-25)** 2026-12-25 21 ページ×4 幅×明暗の確認で残ったもの: トップの幅 320 で、地図の県タイル 5 個 (青森・秋田・岩手・山形・宮城) の高さが 20px で 24px に届かない (同じ県への別のリンクはある)。幅 1280 のトップ・ランキング・Geo で、右列の順位のリンクが広告枠から 9px しか離れていない
 
 ### [CI-LIVE-R2-TEST-FLAKE-01] 単体テストと PR のビルドが公開 R2 の一時的な不調で落ちる
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-10-29] [領域:サイト] [期日:2026-12-26] [待ち:観測]
@@ -189,6 +190,8 @@ updated: 2026-11-25
 - **観測 (2026-12-16)** 2026-12-16: 全国のテーマの台帳に無い指標は、公式の全国の系列を取りに行かないようにした (load-theme-data.ts)。台帳は catalogs.json と kakei-catalogs.json を束ねる JAPAN_CATALOGS を読む (catalogs.json だけだと家計の指標が落ちる)。テーマの全 1,657 指標を公開 R2 と突き合わせ、系列がある 372 指標のうち台帳に無いのは day-time-population-ratio の 1 つだけだった (全国では常に 100 なので f74008e19 で意図して外した指標)。逆に台帳にあって系列が無いのは railway-passengers と railway-station-count。手元の /themes/household-food-spending は 200 で、開発ログに不在の警告は無い。テスト 400 件と web の型検査が通過。未デプロイ。残りは本番のログで読み取りの失敗の有無を確かめること (12-26 の県内比較の測定と合わせる)
 - **変更 (2026-12-16)** develop で実装済み・未デプロイ。残りは本番反映後のログで読み取りの失敗の有無を見るだけ
 - **観測 (2026-12-20)** 2026-12-20 #1393 (Theme Alert 12-18): household-food-spending の表示検査が 1440px・390px とも HTTP 503 と見出しの待ち時間切れ。12-20 09:50 JST の本番は 200 (0.24 秒) で、検査の時点だけ落ちていた
+- **観測 (2026-12-25)** 担当 B の実測 (ローカル): テーマのページは 1 回の描画で R2 を 107〜141 ファイル (12〜18MB) 読む。同じファイルの重複取得は 9 画面で 0 件。本番のログは未確認
+- **観測 (2026-12-25)** 2026-12-25 テーマのページは 1 回の描画で R2 を 107〜141 ファイル (12〜18MB) 読む (手元の本番ビルドで計測)。同じファイルの二重取得は 9 画面で 0 件
 
 ### [METRIC-DISPLAY-UNIT-WIRING-01] 指標の定義の表示単位 (display) を全画面で効かせる前に、71 指標の換算を監査する
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-02] [領域:サイト] [期日:2026-12-26] [待ち:観測]
@@ -336,6 +339,8 @@ updated: 2026-11-25
 - **期日の引き直し (2026-12-06)**: サイト内リンクの監査の取り直し待ち。12-12 の weekly:audits の結果で壊れ 0 を確かめる
 - **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): internal-link-audit.json は generatedAt 2026-12-11T22:42Z・974 記事・5,092 リンク・broken 0 (byType 全種 0)。完了条件の『410 が 0 件』は満たす。ただし gh の internal-link-audit-weekly.yml の最新 run は 2026-10-24 (success) で、10-31 以降の定期 run は無い。 / 残り: 統合した BLOG-LINKROT-01 の判定 (是正前後の GSC coverage 比較と、ブログ→ranking 回遊の判定) が未記録。weekly workflow が 10-24 以降走っていない理由 (weekly:audits をローカルで取っている)。 / 次に見る日: 2026-12-19 (12-19 の週次で weekly:audits を取り直し broken 0 と回遊の値を読む)
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。/correlation (10 記事) と /blog/medical-access-regional-gap (1 記事) が 410。置換表に足して R2 本文を直す (承認が要る)。
+- **観測 (2026-12-25)** TRAFFIC-3D-01 A2: food-spending-pattern に 410 を返す /correlation へのリンクが残る。壊れ0の記録 (12/11) は /ranking 系が対象だったかを確かめる
+- **観測 (2026-12-25)** 記事内リンクの全件検査で、転送を経由する 50 種 79 か所と、廃止した /correlation への 10 か所 (9 記事) を置換表に入れた。dry-run は 1,045 記事中 70 記事・89 か所。R2 には反映していない。表示時の単位の変換がリンク先の km2 を km² に書き換え、公開中の 9 記事・15 か所が 410 や図の欠けになる不具合も見つけて直した (7aa509c63e)。反映の順は、この修正を本番に出してから fix-broken-internal-links.mjs の --apply。data/blog/internal-link-audit.json の「broken 0」は /correlation を拾えていないので、週次監査の対象も確かめる
 
 ### [METRIC-HOUSEHOLD-ASSET-SUBTITLE-01] 家計の金融資産と農家総所得の指標に「1世帯当たり」の印が無く、総額と判定される
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:データ] [期日:2026-12-31] [待ち:時期]
@@ -615,6 +620,7 @@ updated: 2026-11-25
 - **変更 (2026-12-15)** 2026-12-15 の実測 (目標に届いていない): 12-12 の schedule run 48950044659 (main) は 10 job 中 9 job success、Page quality audit も success (前回 cancelled を解消)。失敗は Theme quality audit の 1 job のみで『AssertionError [ERR_ASSERTION]: Missing evidence: .local/ci/theme-followup/plan.json』(08:11:49Z、artifact theme-followup-evidence から plan.json が取れていない)。run の結論は failure。12-07 の workflow_dispatch run 47922422613 は success だったが schedule の main は 5 週連続で success なし。 / 残り: Theme quality audit の plan.json 欠落の原因調査と修正、その後に main で 1 回 success (Issue #1202 自動クローズ) / 次に見る日: 2026-12-19 (次の土曜の schedule run。修正後は dispatch でも確認可)
 - **観測 (2026-12-16)** 2026-12-16: 「Missing evidence: …/plan.json」の原因は欠落ではなかった。run 48950044659 の artifact に plan.json は有り、モデルが証拠を絶対パスで返したため、検査がリポジトリのルートを二重に付けて「無い」と判定していた。record-theme-review.mjs が記録するときにリポジトリ内の絶対パスを相対へ直すようにした (テスト 1 件を追加)。週次は main で走るので、効くのは次の本番反映の後。反映後の週次が success になるかで確かめる。
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。run 50380268595 は Theme (Unknown theme・checksum 不一致)・OGP (exit 128)・Page quality (120 分超過)。打ち切りなのにアラートを閉じる step が success で走った。
+- **観測 (2026-12-25)** 12-19 の run 50380268595 は、県内の市区町村ランキングが増えて 39,431 URL になり Page quality audit が 120 分で打ち切られた。県内のページだけ 8 週で一巡する --rotate 8 と上限 150 分の変更 (12295c9977) を用意した。週次は main の定義で動くので、main に入るまでは同じ失敗が続く見込み。同じ run には Unknown theme・HTTP 503・OGP の在庫コミットの時間切れもあった
 
 ### [CI-SPEED-STATIC-GATES-HEAVY-STEPS-01] Static Gates の重い step (Commit-back Contract 115 秒 / SEO Meta Factual 46 秒) を軽くするか scheduled へ寄せる
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node .claude/scripts/lib/check-runtime-budget.cjs] [起票:2026-09-18] [領域:管理] [待ち:観測] [期日:2026-12-26]
@@ -918,6 +924,7 @@ updated: 2026-11-25
   流入が増えた記事は遷移率が低い (automotive-industry 3.8%・PV 442、childcare-friendly 1.6%・316、livable-composite 0.9%・217、suicide-rate 0%・132)。総合ランキングの記事は本文に順位表を持つので、ランキングへの遷移率の低さはリンクの不足と決められない [仮説]。検証: 遷移率の低い 4 本で、記事を読み終えた人 (read-progress 100%) の次のページの内訳を GA4 で出す。
   再現: `node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-01 --end 2026-11-28 --dims pageReferrer --metrics screenPageViews --filter 'pagePath^=/ranking/' --filter 'pageReferrer*=stats47.jp/blog/' --japan --limit 5000`。
 - **変更 (2026-12-20)** W50で部品不明2825/13544を確認。広告とSNSの同時変更を避け、1/4に実験の終了を確認してから計測変更を判断。
+- **観測 (2026-12-25)** 2026-12-25 市区町村の全国版の表のページ送り・条件の解除・地図と表の切替は、どのイベントにもならない。絞り込みと「すべて表示」は 6544eac684 で ui_interaction に載せた
 
 ### [SNS-REFERRAL-MEASURE-01] X・Instagram・Threads からサイトへの送客を流入元別に毎月測り、SNS 領域の構えを判断する材料にする
 タグ: [SNS・マーケ] [種類:改善] [実行:対話] [起票:2026-10-07] [領域:チャネル] [期日:2027-01-02] [待ち:観測]
@@ -1015,6 +1022,7 @@ updated: 2026-11-25
 - **実行順** `node .claude/scripts/estat/measure-expansion-impact.mjs` → `node .claude/scripts/estat/build-expansion-queue.mjs` → `npm run estat:expansion-audit -- --proposals /tmp/reviewed-proposals.json` → `node .claude/scripts/estat/build-expansion-queue.mjs --next 20`。公開追跡、検査の版、候補の件数を管理画面で照合。対象は levelGap が真かつ検証済み変更案と一致する既存キーだけ。--preview の結果は投入しない。
 - **実装条件** 県版に表示のあるカテゴリで、対象となる候補が出たら `npm run backlog -- update --id RANKING-PREF-LEVEL-GAP-01 --waits none --reason "確定週と採用根拠を記載"` で着手可能に戻す。年延長37件は changes.years を確認し、市の全行不変、最新年47県、調査と単位の一致を再検査。公開・isActive変更・R2正本上書きは承認範囲を確認する。公開後は実URL・内部リンク・canonical・インデックス方針と次の確定28日を照合。
 - **変更 (2026-12-15)** 先行30件は12月15日に公開を確認。最短の28日間が終了する2027年1月12日以降、最初の土曜に確定週の有無を確認。待たずにできる検証は別IDへ分けた。
+- **観測 (2026-12-25)** 2026-12-25 中学校の数と生徒数の市区町村値には義務教育学校 (全国 94→238 校) が入らない。学校の指標の県版を作るときは、対象に含まない学校の種類を注記に書く
 
 ### [CYCLE-HEALTH-01] 「検出 → 起票 → 計画 → 実行 → 完了 → 振り返り」のサイクルを各段の停滞信号つきで確実に回す
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-09-25] [領域:管理] [待ち:観測] [期日:2027-01-16]

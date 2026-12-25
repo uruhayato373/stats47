@@ -1,0 +1,33 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": -0.3957938120556548,
+  "n": 47,
+  "year": "2020/2023",
+  "label": "高齢者の一人暮らしの割合と介護老人福祉施設数",
+  "formula": "x=elderly-living-alone-rate, y=nursing-welfare-facility-count-per-100k-65plus",
+  "inputs": [
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "nursing-welfare-facility-count-per-100k-65plus",
+      "year": "2023"
+    }
+  ],
+  "source": "総務省統計局「社会・人口統計体系」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "metricKey": "elderly-living-alone-rate",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursing-welfare-facility-count-per-100k-65plus",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

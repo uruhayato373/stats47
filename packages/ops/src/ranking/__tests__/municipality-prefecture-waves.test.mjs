@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 
-import { aggregateImpressions, formatWaves, groupMissingPrefectures, isoWeekEnd, summarizeWaves } from "../municipality-prefecture-waves.mjs";
+import { aggregateImpressions, formatWaves, groupMissingPrefectures, isoWeekEnd, summarizeWaves, waveWeeklySearch } from "../municipality-prefecture-waves.mjs";
 
 /**
  * 守る意図 (2026-12-08 MUNI-PREF-RANKING-WAVES-01): 県内ページを約 100 指標ずつ出し、4 週ごとに伸びを確かめてから次へ進む。
@@ -48,10 +48,13 @@ describe("summarizeWaves", () => {
   });
 
   it("28 日の窓に出す前の日が入る週は待ち、窓が丸ごと出した後なら全国版の平均と比べる", () => {
-    const released = (keys) => ({ id: "w", status: "released", decidedAt: "2026-10-01", releasedAt: "2026-11-02", keys });
-    // W48 の窓は 11-02〜11-29 で、出した日 11-02 から丸ごと入る
+    const released = (keys) => ({ id: "w", status: "released", decidedAt: "2026-10-01", releasedAt: "2026-10-30", keys });
+    // 取得は 3 日遅れるので W48 の窓は 10-30〜11-26。週の日曜 (11-29) まで続くと読むと、公開前の日が混ざった窓で判定してしまう
     const waiting = summarizeWaves(ledger([released(["x"])]), { today: "2026-12-01", week: "2026-W47", rows, commentaryDone: new Set() });
     assert.equal(waiting.waves[0].state, "waiting");
+    // 記録の終わり (11-19) より後に出した段階は、表示 0 ではなく未計測と書く
+    const later = summarizeWaves(ledger([{ ...released(["x"]), releasedAt: "2026-11-25" }]), { today: "2026-12-01", week: "2026-W47", rows, commentaryDone: new Set() });
+    assert.match(formatWaves(later), /表示 未計測 \(記録は 2026-11-19 まで\)/);
     const up = summarizeWaves(ledger([released(["x"])]), { today: "2026-12-01", week: "2026-W48", rows, commentaryDone: new Set() });
     assert.equal(up.waves[0].state, "expand");
     assert.equal(up.waves[0].perPage, 50);
@@ -65,7 +68,7 @@ describe("summarizeWaves", () => {
   it("予定の段階が残っている間は次の段階を案に出さない", () => {
     const summary = summarizeWaves(
       ledger([
-        { id: "w0", status: "released", decidedAt: "2026-10-01", releasedAt: "2026-11-02", keys: ["x"] },
+        { id: "w0", status: "released", decidedAt: "2026-10-01", releasedAt: "2026-10-30", keys: ["x"] },
         { id: "w1", status: "planned", decidedAt: "2026-12-08", commentaryKeys: [], keys: ["b"] },
       ]),
       { today: "2026-12-10", week: "2026-W48", rows, commentaryDone: new Set() }
@@ -97,5 +100,40 @@ describe("groupMissingPrefectures", () => {
       { today: "2026-12-24", week: null, rows: [], commentaryDone: new Set() }
     );
     assert.equal(summary.waves[0].pages, 45 + 47);
+  });
+});
+
+describe("waveWeeklySearch", () => {
+  const ledger = {
+    waves: [
+      { id: "w0", status: "released", releasedAt: "2026-11-05", keys: ["a"] },
+      { id: "w1", status: "released", releasedAt: "2026-12-01", keys: ["b"] },
+      { id: "w2", status: "planned", keys: ["c"] },
+    ],
+    missingPrefectures: [{ prefectures: ["47"], keys: ["a"] }],
+  };
+  const rows = [
+    { ...page("a/28000", 10), clicks: "2" },
+    { ...page("a/13000", 5), clicks: "0" },
+    { ...page("a", 99), clicks: "9" },
+    { ...page("b/28000", 7), clicks: "1" },
+  ];
+  const week = (id, periodStart, periodEnd, r) => ({ week: id, periodStart, periodEnd, rows: r });
+
+  it("公開の束を混ぜず、全国版も足さない。ページ数は作らない県を除く", () => {
+    const [w0, w1, ...rest] = waveWeeklySearch(ledger, [week("W50", "2026-12-04", "2026-12-10", rows)]);
+    assert.deepEqual([w0.pages, w0.weeks[0].shown, w0.weeks[0].clicked, w0.weeks[0].clicks, w0.weeks[0].impressions], [46, 2, 1, 2, 15]);
+    assert.deepEqual([w1.pages, w1.weeks[0].clicks, w1.weeks[0].impressions], [47, 1, 7]);
+    assert.equal(rest.length, 0);
+  });
+
+  it("未取得・公開前・公開日を含む週を、0 件の週と区別する", () => {
+    const [w0, w1] = waveWeeklySearch(ledger, [
+      week("W47", "2026-11-13", "2026-11-19", null),
+      week("W49", "2026-11-27", "2026-12-03", rows),
+      week("W50", "2026-12-04", "2026-12-10", []),
+    ]);
+    assert.deepEqual(w0.weeks.map((w) => [w.state, w.clicks]), [["not-recorded", null], ["full", 2], ["full", 0]]);
+    assert.deepEqual(w1.weeks.map((w) => [w.state, w.clicks, w.daysAfterRelease]), [["before-release", null, 0], ["partial", 1, 3], ["full", 0, 10]]);
   });
 });

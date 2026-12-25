@@ -75,4 +75,4 @@ createdAtは保持し、県別解説は対象/平均ラベルだけを置換し�
 再構築し、active prefectureのTS/KNOWN集合とも突合する。2026-09-07に旧2154件のキューから3指標が欠落し、
 その3件はactive・最新47観測あり・AIは404だった。件数の足し算で全件完了とせず、集合差分と最新R2監査で判定する。
 
-関連: [[feedback_evidence_based_judgment]] [[project_ranking_publish_pipeline_gap]] [[feedback_shared_working_copy_git_race]]
+関連: `.claude/rules/evidence-based-judgment.md` [[project_ranking_publish_pipeline_gap]] [[feedback_shared_working_copy_git_race]]

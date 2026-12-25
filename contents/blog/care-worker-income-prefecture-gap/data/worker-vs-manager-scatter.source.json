@@ -1,0 +1,55 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.7140766609208276,
+  "n": 47,
+  "year": "x:2020-2023/y:2020-2023",
+  "label": "介護職員とケアマネジャーの平均年収（4年平均）",
+  "formula": "x=care-worker-annual-income, y=care-manager-annual-income (2020〜2023年の単純平均)",
+  "inputs": [
+    {
+      "rankingKey": "care-worker-annual-income",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "care-manager-annual-income",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "care-manager-annual-income",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "care-manager-annual-income",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "care-manager-annual-income",
+      "year": "2023"
+    }
+  ],
+  "source": "厚生労働省「賃金構造基本統計調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "year": "2020〜2023年平均",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020〜2023年平均",
+      "proof": "manifest"
+    }
+  }
+}

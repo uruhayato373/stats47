@@ -6,14 +6,14 @@ import dynamic from "next/dynamic";
 
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 
-import { ChartLoadingCard } from "@/components/charts/ChartState";
+import { ChartLoading } from "@/components/charts/ChartState";
 
 import type { StackedAreaData } from "../../../adapters/toStackedAreaData";
 import type { StackedAreaDataNode } from "@stats47/visualization/d3";
 
 const D3StackedAreaChart = dynamic(
   () => import("@stats47/visualization/d3").then((mod) => mod.D3StackedAreaChart),
-  { ssr: false, loading: () => <ChartLoadingCard /> }
+  { ssr: false, loading: () => <ChartLoading viewBox={[800, 310]} /> }
 );
 
 interface StackedAreaDashboardClientProps {

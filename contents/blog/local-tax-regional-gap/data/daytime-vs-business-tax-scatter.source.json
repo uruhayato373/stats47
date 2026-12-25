@@ -1,0 +1,36 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.6888635019422114,
+  "n": 47,
+  "year": "2020/2022",
+  "label": "昼夜間人口比率と1人当たりの事業税",
+  "formula": "x=day-time-population-ratio, y=business-tax ÷ total-population ÷ 10",
+  "inputs": [
+    {
+      "rankingKey": "day-time-population-ratio",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "business-tax",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2022"
+    }
+  ],
+  "source": "総務省統計局「社会・人口統計体系」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "metricKey": "day-time-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "year": "2022年度",
+      "proof": "manifest"
+    }
+  }
+}

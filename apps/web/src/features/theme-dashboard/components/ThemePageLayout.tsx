@@ -6,13 +6,14 @@ import { fetchPrefectures } from '@stats47/area';
 import { isNationalAreaCode } from '@stats47/area/area-code';
 import { METRICS_REGISTRY } from '@stats47/data-configs';
 import { hrefFor } from "@stats47/data-configs/content/href";
-import { scopeHrefsForPrefectureTheme } from '@stats47/data-configs/geo-scope';
+import { forMunicipalityTheme, scopeHrefsForPrefectureTheme } from '@stats47/data-configs/geo-scope';
 import { MUNICIPALITY_THEME_FOR_PREFECTURE_THEME } from '@stats47/data-configs/geo-scope/scope-theme-map';
 import { THEME_CATALOGS } from '@stats47/data-configs/theme-catalog';
 import { normalizeUnitsInText } from '@stats47/data-configs/unit';
 import { NATIONAL_AREA_NAME, getRankingTitle, type AreaThemeCommentary } from '@stats47/ranking';
 import { getSurveyTaxonomyEntries, resolveThemeSurveyTaxonomy } from '@stats47/ranking/survey';
 
+import { ChartErrorBoundary } from '@/components/charts/ChartErrorBoundary';
 import { FaqSection } from '@/components/content/FaqSection';
 import { PageShell, PanelGrid } from '@/components/layout';
 import { THEME_HEROES } from '@/components/layout/page-heroes';
@@ -216,7 +217,7 @@ export async function ThemePageLayout({
       if (!areaContext && isAreaTheme(theme.themeKey) && PREFECTURE_ONLY_SECTIONS.has(key)) return [];
       const Section = THEME_SECTION_REGISTRY[key];
       return Section
-        ? [[key, <Suspense key={key} fallback={null}><Section /></Suspense>]]
+        ? [[key, <ChartErrorBoundary key={key}><Suspense fallback={null}><Section /></Suspense></ChartErrorBoundary>]]
         : [];
     })
   );
@@ -228,6 +229,8 @@ export async function ThemePageLayout({
   const [chapterRow1, chapterRow2, endRow] = isAdFree
     ? [[], [], []]
     : composeAdRows([['adsense'], ['adsense'], ['adsense']], [THEMES_CONTENT, THEME_ROW_2, THEME_END], []);
+  const hasMunicipalityPages =
+    isAreaTheme(theme.themeKey) && Object.hasOwn(MUNICIPALITY_THEME_FOR_PREFECTURE_THEME, theme.themeKey);
   const providerPrefecture = areaContext ?? initialPrefecture;
   // 指標カードの時系列と章の図の結果を初回描画で渡す (表示直後の POST を出さない。GSC-CRAWL-WASTE-01)
   const initialThemeData = await loadInitialThemeData({
@@ -265,7 +268,7 @@ export async function ThemePageLayout({
               themes={THEME_SWITCHER_THEMES}
               areaContext={areaContext ? { areaCode: areaContext.areaCode } : undefined}
               hasAreaPages={isAreaTheme(theme.themeKey)}
-              hasMunicipalityPages={isAreaTheme(theme.themeKey) && Object.hasOwn(MUNICIPALITY_THEME_FOR_PREFECTURE_THEME, theme.themeKey)}
+              hasMunicipalityPages={hasMunicipalityPages}
               scopeHrefs={scopeHrefsForPrefectureTheme(theme.themeKey)}
               prefectureCities={areaContext ? prefectureCityOptions(areaContext.areaCode) : undefined}
             />
@@ -450,6 +453,15 @@ export async function ThemePageLayout({
                     label: t.title,
                     href: hrefFor('area-theme', { areaCode: areaContext.areaCode, themeSlug: t.themeKey }),
                   }))}
+                  // 県内の市区町村を比べるページへの入口は地域の Sheet (押すまで HTML に無い) だけだったので、ここに 1 本置く (2026-12-25)
+                  moreLink={
+                    hasMunicipalityPages
+                      ? {
+                          href: hrefFor('area-theme-cities', { areaCode: areaContext.areaCode, themeSlug: theme.themeKey }),
+                          label: `${areaContext.areaName}の市区町村別の${forMunicipalityTheme(theme).title}`,
+                        }
+                      : undefined
+                  }
                   trackingSurface="theme_region"
                 />
               )}

@@ -29,6 +29,10 @@ export interface DataTableProps<TData> {
   showRowCount?: boolean;
   /** ページ送りを出すか (既定 true)。全行を 1 ページに描いて枠の中でスクロールさせる表は false にする */
   showPagination?: boolean;
+  /** 最初に開くページ (0 始まり)。一覧へ戻ったときに同じページから見せる */
+  initialPageIndex?: number;
+  /** ページ送りで開いたページ (0 始まり) を知らせる */
+  onPageIndexChange?: (pageIndex: number) => void;
   /** テーブルのアクセシブル名 (aria-label) — スクリーンリーダー向け */
   ariaLabel?: string;
   /** テーブルの caption (sr-only で SEO + a11y、視覚的には非表示) */

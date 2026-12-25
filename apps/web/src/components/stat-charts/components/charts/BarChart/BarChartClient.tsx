@@ -10,7 +10,7 @@ import {
   type ChartDataNode,
 } from "@stats47/visualization/d3";
 
-import { ChartLoadingCard } from "@/components/charts/ChartState";
+import { ChartLoading } from "@/components/charts/ChartState";
 
 import { CHART_COLORS } from "../../../constants";
 
@@ -18,7 +18,7 @@ import type { BarChartData } from "../../../types/visualization";
 
 const BarChart = dynamic(
   () => import("@stats47/visualization/d3/BarChart").then((mod) => mod.BarChart),
-  { ssr: false, loading: () => <ChartLoadingCard /> }
+  { ssr: false, loading: () => <ChartLoading viewBox={[800, 330]} /> }
 );
 
 interface BarChartClientProps {

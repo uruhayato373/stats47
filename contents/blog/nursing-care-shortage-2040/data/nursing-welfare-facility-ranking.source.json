@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2023",
+  "unit": "所",
+  "label": "介護老人福祉施設数（65歳以上人口10万人当たり）",
+  "formula": "nursing-welfare-facility-count-per-100k-65plus",
+  "inputs": [
+    {
+      "rankingKey": "nursing-welfare-facility-count-per-100k-65plus",
+      "year": "2023"
+    }
+  ],
+  "source": "厚生労働省「社会福祉施設等調査」「介護サービス施設・事業所調査」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

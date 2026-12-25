@@ -12,6 +12,7 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 import { normalizeUnitForAxis } from '@stats47/data-configs/theme-catalog/types';
 import { classifyUnitComparability } from '@stats47/data-configs/unit';
 
+import { ChartErrorBoundary } from '@/components/charts/ChartErrorBoundary';
 import { getChartColor } from '@/components/charts/ChartPalette';
 import { ChartLoading } from '@/components/charts/ChartState';
 import { SourcesSheet } from '@/components/charts/SourcesSheet';
@@ -643,13 +644,15 @@ export function MetricSwitcherPanel({
                     {chartState.notices.join('')}
                   </p>
                 )}
-                <LineChartClient
-                  chartData={chartState.data}
-                  yDomain={chartState.leftDomain}
-                  rightYDomain={chartState.rightDomain}
-                  // 指標の系列の名前と色は数値タイルの色の印が示す。全国の破線を重ねるとき (県を選び 1 指標) だけ凡例で区別する
-                  hideLegend={!chartState.hasComparison}
-                />
+                <ChartErrorBoundary bordered={false} height={CHART_HEIGHT} resetKey={`${checkedKeysKey}:${areaCode}`}>
+                  <LineChartClient
+                    chartData={chartState.data}
+                    yDomain={chartState.leftDomain}
+                    rightYDomain={chartState.rightDomain}
+                    // 指標の系列の名前と色は数値タイルの色の印が示す。全国の破線を重ねるとき (県を選び 1 指標) だけ凡例で区別する
+                    hideLegend={!chartState.hasComparison}
+                  />
+                </ChartErrorBoundary>
               </>
             ) : (
               <p className="text-xs text-muted-foreground">

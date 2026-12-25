@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2020",
+  "unit": "%",
+  "label": "65歳以上人口に占める一人暮らしの割合",
+  "formula": "elderly-living-alone-rate",
+  "inputs": [
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "year": "2020"
+    }
+  ],
+  "source": "総務省統計局「国勢調査」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

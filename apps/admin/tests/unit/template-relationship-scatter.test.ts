@@ -134,6 +134,14 @@ describe('blog scatter as the shared type', () => {
     expect(chart.xLabel).toContain('2019年の健康寿命');
     expect(chart.yLabel).toContain('2022年の健康寿命');
   });
+  it('uses the figureTitle written in the data when two metric names read alike', () => {
+    // 「日本人旅行者1人の県内消費額と日本人旅行者の県内消費額」では何と何の比較か読めなかった
+    const chart = scatterChartFromArticleData({ ...articleData(), title: '別の題', figureTitle: '1人当たりの消費額と県内の合計' }, {
+      x: { metric: { title: '日本人旅行者1人の県内消費額' }, year: '2025年' }, y: { metric: { title: '日本人旅行者の県内消費額' }, year: '2025年' }, prefCodeOf, unitLabel, sourceNames: ['調査'],
+    });
+    if ('skip' in chart) throw Error(chart.skip);
+    expect(chart.title).toBe('1人当たりの消費額と県内の合計');
+  });
   it('reads the prefectures named in the chart section, in order, without taking 京都 from 東京都', () => {
     const md = '## はじめに\n大阪府の話です。\n\n## 関係を見る\n![図](data/a-scatter.svg)\n\n東京都と沖縄が外れ、北海道も続きます。<source-link href="/ranking/kyoto">京都</source-link>\n\n## まとめ\n広島県の話です。\n';
     const names = ['北海道', '東京都', '京都府', '大阪府', '広島県', '沖縄県'];

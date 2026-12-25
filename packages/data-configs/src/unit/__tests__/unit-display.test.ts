@@ -36,6 +36,15 @@ describe("formatUnitForDisplay", () => {
 });
 
 describe("normalizeUnitsInText", () => {
+  it("リンク先と画像の参照は変えず、同じ行の文章の単位だけをそろえる (キーが km2 で終わるリンクが 410 になっていた)", () => {
+    expect(normalizeUnitsInText("100km2当たりの[公園数（100km2当たり）](/ranking/urban-park-count-per-100km2)は5％")).toBe(
+      "100km²当たりの[公園数（100km²当たり）](/ranking/urban-park-count-per-100km2)は5%",
+    );
+    const card = '<source-link href="/ranking/block-park-count?norm=block-park-count-per-100km2">';
+    expect(normalizeUnitsInText(`${card}3.3m2の家賃</source-link>`)).toBe(`${card}3.3m²の家賃</source-link>`);
+    expect(normalizeUnitsInText("![図](data/rent-per-3-3m2.svg)")).toBe("![図](data/rent-per-3-3m2.svg)");
+  });
+
   it("数字の直後の全角％だけを半角にし、ほかの全角文字は残す", () => {
     expect(normalizeUnitsInText("全体の約14.35％です（推計）")).toBe("全体の約14.35%です（推計）");
     expect(normalizeUnitsInText("100 ％になる")).toBe("100%になる");

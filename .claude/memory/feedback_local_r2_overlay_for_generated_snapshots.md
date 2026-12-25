@@ -12,4 +12,4 @@ metadata:
 
 **Why:** 2026-10-28 の行政区の内訳の確認で、使い捨ての中継を scratchpad に自作した。CI と同じ定義を使わないと、手元で確かめた範囲と本番に出る範囲がずれる。
 
-**How to apply:** 生成器を `--output-root .local/r2` で動かし、`node .github/scripts/r2-overlay-server.mjs <port>` を背景で起動してから dev を立てる。R2 には書かない (反映はデプロイの exact manifest)。関連: [[dev-server-web-only]]
+**How to apply:** 生成器を `--output-root .local/r2` で動かし、`node .github/scripts/r2-overlay-server.mjs <port>` を背景で起動してから dev を立てる。R2 には書かない (反映はデプロイの exact manifest)。関連: [[feedback_dev_server_web_only]]

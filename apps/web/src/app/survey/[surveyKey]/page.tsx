@@ -355,7 +355,7 @@ export default async function SurveyPage({ params }: PageProps) {
                 {latestYear && ` ・ 最新 ${latestYear} 年`}
                 {` ・ ${areaLabel}`}
                 {municipalityRankings.length > 0 && (
-                  <a href="#municipality-rankings" className="ml-2 text-primary hover:underline">
+                  <a href="#municipality-rankings" className="ml-2 text-primary underline underline-offset-2">
                     市区町村別の{municipalityRankings.length}件を見る
                   </a>
                 )}

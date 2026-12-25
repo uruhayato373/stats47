@@ -58,7 +58,7 @@
 - [recurrence guard scripts](project_recurrence_guard_scripts.md)・[page quality ui review](project_page_quality_ui_review.md) — 過去事故由来の guard 一覧 / 週次ページ品質とスクショ確認
 - [city choropleth design](project_city_choropleth_design.md)・[sankey landing views](project_sankey_landing_views.md) — 市区町村コロプレスの設計結論 / Sankey 着地ビュー
 - [theme dashboard enhancement](project_theme_dashboard_enhancement.md)・[careerdata expansion](project_careerdata_expansion.md) — テーマページ強化計画 / CareerData.jp 展開
-- [redesign bundle](project_redesign_bundle.md)・[bundled CJS dataset paths](feedback_bundled_cjs_dataset_paths.md) — リデザイン案の取込と /apply-redesign / 管理画面の CJS は __dirname が /ROOT
+- [redesign bundle](project_redesign_bundle.md)・[bundled CJS dataset paths](feedback_bundled_cjs_dataset_paths.md) — 旧改装案の記録 (置き場は消えた) / 管理画面の CJS は __dirname が /ROOT
 
 ## ブログ・ランキング解説
 - [blog publish cloud first](project_blog_publish_cloud_first.md)・[blog auto publish reconcile](project_blog_auto_publish_reconcile_limits.md) — 公開は publish-blog.yml、直列ディスパッチ / 公開の skip と停止の条件

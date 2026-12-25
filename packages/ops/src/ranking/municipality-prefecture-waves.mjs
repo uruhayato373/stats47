@@ -13,6 +13,7 @@
  *     段階の側に厳しい比べ方にしてあり、これを上回れば次の段階へ進める。下回れば止めて、sitemap から外すかを決める。
  */
 
+import { resolvePeriods } from "../metrics/periods.mjs";
 import { PREFECTURE_COUNT, to2DigitPrefCode } from "../../../area/mirror/prefectures.cjs";
 
 /** 出してから判定するまでの日数。GSC の写しは 28 日の集計なので、その窓が丸ごと出した後に入るまで待つ */
@@ -67,7 +68,8 @@ export function aggregateImpressions(rows) {
  */
 export function summarizeWaves(ledger, { today, week, rows, commentaryDone }) {
   const { prefByKey, nationalPerPage } = aggregateImpressions(rows);
-  const weekEnd = week ? isoWeekEnd(week) : null;
+  // 写しの 28 日の窓は、取得の遅れの分だけ週の日曜より早く終わる。日曜で比べると公開前の日が混ざった窓で判定してしまう
+  const weekEnd = week ? resolvePeriods({ source: "gsc", week }).rolling28d.periodEnd : null;
   const missingCount = new Map((ledger.missingPrefectures ?? []).flatMap((group) => group.keys.map((key) => [key, group.prefectures.length])));
   const waves = ledger.waves.map((wave) => {
     const pages = wave.keys.reduce((sum, key) => sum + PREFECTURE_COUNT - (missingCount.get(key) ?? 0), 0);
@@ -89,7 +91,7 @@ export function summarizeWaves(ledger, { today, week, rows, commentaryDone }) {
       };
     }
     const perPage = pages ? impressions / pages : 0;
-    const measured = { ...base, impressions, perPage, nationalPerPage };
+    const measured = { ...base, releasedAt: wave.releasedAt, impressions, perPage, nationalPerPage };
     if (!wave.releasedAt) return { ...measured, state: "released-no-date", next: "本番に出た日 (releasedAt) が無いので 4 週の判定はしない" };
     // 28 日の窓 (weekEnd を含む 28 日) が丸ごと出した日以降に入った最初の週末
     const judgeOn = new Date(toDate(wave.releasedAt).getTime() + (JUDGE_AFTER_DAYS - 1) * DAY_MS).toISOString().slice(0, 10);
@@ -107,11 +109,45 @@ export function summarizeWaves(ledger, { today, week, rows, commentaryDone }) {
   const proposeNext = !planned && lastReleased?.state === "expand" && ledger.queue.length > 0;
   return {
     week,
+    weekEnd,
     nationalPerPage,
     waves,
     queue: ledger.queue.length,
     nextWave: proposeNext ? ledger.queue.slice(0, WAVE_SIZE) : [],
   };
+}
+
+/**
+ * 公開の束ごとの、週別 (確定 7 日) の検索の実績。束どうしは足さず、公開日と比べられるかを週ごとに付ける。
+ *   - rows が無い週は「未取得」(値は null)。0 で埋めない
+ *   - 公開前の週は「公開前」、公開日をまたぐ週は「公開日を含む」とし、7 日ぶんの実績として扱わない
+ *   - 行があるページだけが shown に入る。行の無いページが 0 表示だったかは記録から分からない
+ * @param {{ waves: Array<{ id: string, status: string, releasedAt?: string, keys: string[] }>, missingPrefectures?: Array<{ prefectures: string[], keys: string[] }> }} ledger
+ * @param {Array<{ week: string, periodStart: string, periodEnd: string, rows: Array<{ page: string, clicks: string|number, impressions: string|number }>|null }>} weeks
+ */
+export function waveWeeklySearch(ledger, weeks) {
+  const missingCount = new Map((ledger.missingPrefectures ?? []).flatMap((group) => group.keys.map((key) => [key, group.prefectures.length])));
+  return ledger.waves
+    .filter((wave) => wave.status === "released" && wave.releasedAt)
+    .map((wave) => {
+      const keys = new Set(wave.keys);
+      const pages = wave.keys.reduce((sum, key) => sum + PREFECTURE_COUNT - (missingCount.get(key) ?? 0), 0);
+      return {
+        id: wave.id,
+        releasedAt: wave.releasedAt,
+        metrics: wave.keys.length,
+        pages,
+        weeks: weeks.map(({ week, periodStart, periodEnd, rows }) => {
+          const base = { week, periodStart, periodEnd, daysAfterRelease: daysBetween(wave.releasedAt, periodEnd) + 1 };
+          const empty = { shown: null, clicked: null, clicks: null, impressions: null };
+          if (periodEnd < wave.releasedAt) return { ...base, ...empty, state: "before-release", daysAfterRelease: 0 };
+          if (rows === null) return { ...base, ...empty, state: "not-recorded" };
+          const hit = rows.filter((row) => keys.has(PREF_PAGE.exec(row.page)?.[1]));
+          const sum = (field) => hit.reduce((total, row) => total + (Number(row[field]) || 0), 0);
+          return { ...base, state: periodStart < wave.releasedAt ? "partial" : "full", shown: hit.length, clicked: hit.filter((row) => Number(row.clicks) > 0).length, clicks: sum("clicks"), impressions: sum("impressions") };
+        }),
+      };
+    });
 }
 
 /**
@@ -138,7 +174,7 @@ export function formatWaves(summary) {
   const lines = [`県名×市区町村ランキングの段階 (GSC ${summary.week ?? "写しなし"} / 全国版の 1 ページあたり表示 ${summary.nationalPerPage?.toFixed(1) ?? "-"})`];
   for (const wave of summary.waves) {
     const head = `- ${wave.id} [${wave.state}] ${wave.metrics} 指標 / ${wave.pages} ページ`;
-    const numbers = wave.status === "released" ? ` / 表示 ${wave.impressions} (1 ページあたり ${wave.perPage.toFixed(1)})` : ` / 解説 ${wave.commentary.done}/${wave.commentary.total}`;
+    const numbers = wave.status !== "planned" && summary.weekEnd && wave.releasedAt > summary.weekEnd ? ` / 表示 未計測 (記録は ${summary.weekEnd} まで)` : wave.status === "released" ? ` / 表示 ${wave.impressions} (1 ページあたり ${wave.perPage.toFixed(1)})` : ` / 解説 ${wave.commentary.done}/${wave.commentary.total}`;
     lines.push(`${head}${numbers} — ${wave.next}`);
   }
   lines.push(`- 順番待ち ${summary.queue} 指標`);

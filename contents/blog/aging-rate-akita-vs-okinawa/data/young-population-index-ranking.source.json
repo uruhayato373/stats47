@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2022",
+  "unit": "人",
+  "label": "年少人口指数（15〜64歳100人当たりの15歳未満人口）",
+  "formula": "young-population-index",
+  "inputs": [
+    {
+      "rankingKey": "young-population-index",
+      "year": "2022"
+    }
+  ],
+  "source": "総務省統計局「社会・人口統計体系」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

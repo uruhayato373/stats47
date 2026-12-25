@@ -1,0 +1,43 @@
+{
+  "kind": "calculated",
+  "year": "2020〜2023",
+  "unit": "万円",
+  "label": "ケアマネジャーと介護職員の年収の差（4年平均）",
+  "formula": "care-manager-annual-income − care-worker-annual-income (それぞれ2020〜2023年の単純平均)",
+  "inputs": [
+    {
+      "rankingKey": "care-worker-annual-income",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "care-worker-annual-income",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "care-manager-annual-income",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "care-manager-annual-income",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "care-manager-annual-income",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "care-manager-annual-income",
+      "year": "2023"
+    }
+  ],
+  "source": "厚生労働省「賃金構造基本統計調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

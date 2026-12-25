@@ -149,7 +149,7 @@ GSC 表示のあるランキングは全キーの ~40% で、imp の大半は He
 > **配信データ側の欠陥**だった: `vacant-housing-rate` は unit が「％」なのに values が空き家戸数
 > (ai-content の率が正しい)、`dairy-cattle-count` は partition が 45 件で**北海道が欠落**し rank が
 > 繰り上がっていた。**再生成する前に「どちらが正しいか」を必ず確認する** — 壊れた観測値に合わせて
-> 書き換えると品質が劣化する。観測値側なら `data-ingester` / `/audit-ranking-data-integrity` へ回す。
+> 書き換えると品質が劣化する。観測値側なら `data-ingester` / `packages/ranking/src/scripts/audit-ranking-data-integrity.ts` へ回す。
 
 実行:
 

@@ -49,6 +49,24 @@ describe('共有メニュー', () => {
     expect(write).toHaveBeenCalledWith(window.location.href);
   });
 
+  it('出典を渡したページだけ、出典つきでコピーできる', async () => {
+    const user = userEvent.setup();
+    const write = vi.spyOn(navigator.clipboard, 'writeText');
+    render(
+      <ShareButtons
+        title="総人口"
+        url="https://stats47.jp/ranking/total-population"
+        variant="menu"
+        citation={{ title: '総人口', yearName: '2024年', sourceNames: ['人口推計'] }}
+      />,
+    );
+    await user.tab();
+    await user.keyboard('{Enter}');
+    await user.click(await screen.findByRole('menuitem', { name: '出典つきでコピー' }));
+    expect(write.mock.calls[0]![0]).toMatch(/^総人口（2024年）\n出典: 人口推計\n.*https:\/\/stats47\.jp\/ranking\/total-population/);
+    expect(trackShare).toHaveBeenCalledExactlyOnceWith({ method: '出典つきでコピー', contentType: 'page' });
+  });
+
   it('リンクをコピーするとメニューを閉じても成功表示が残る', async () => {
     const user = userEvent.setup();
     const write = vi.spyOn(navigator.clipboard, 'writeText');

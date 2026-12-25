@@ -1,0 +1,33 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": -0.5818357772212096,
+  "n": 47,
+  "year": "2021",
+  "label": "小さな事業所の割合と、大きな事業所で働く人の割合（2021年）",
+  "formula": "x=establishment-ratio-1-4-employees-private, y=employee-ratio-300plus-employee-establishments-private",
+  "inputs": [
+    {
+      "rankingKey": "establishment-ratio-1-4-employees-private",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "employee-ratio-300plus-employee-establishments-private",
+      "year": "2021"
+    }
+  ],
+  "source": "総務省統計局「経済センサス」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "metricKey": "establishment-ratio-1-4-employees-private",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employee-ratio-300plus-employee-establishments-private",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2025",
+  "unit": "%",
+  "label": "一般世帯に占める65歳以上の単独世帯の割合",
+  "formula": "single-person-household-old-population-ratio",
+  "inputs": [
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "year": "2025"
+    }
+  ],
+  "source": "総務省統計局「国勢調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

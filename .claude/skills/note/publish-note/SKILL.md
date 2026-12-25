@@ -374,7 +374,7 @@ node .claude/scripts/note/probe-create-form.mjs        # 「投稿」ドロッ�
 - note 記事テンプレート: `/post-note-ranking` スキル
 - note 記事執筆: `/write-note-section` スキル
 - note 記事編集: `/edit-note-draft` スキル
-- 自動化パターン: `.claude/agents/browser-publisher.md` の note.com セクション
+- エディタの操作: `.claude/skills/note/publish-note/references/editor-operations.md`
 
 
 ## 公開済みの記事の価格を変える

@@ -42,12 +42,12 @@ import {
   generateAreaProfileStructuredData,
 } from '@/features/area-profile';
 import { AreaGeoInsightsSection } from '@/features/geo-analysis/area';
-import { AREA_THEMES } from '@/features/theme-dashboard/listing.server';
 import {
+  AREA_THEMES,
   AreaThemeCommentarySection,
   buildFaqStructuredData,
   readAreaThemeCommentary,
-} from '@/features/theme-dashboard/server';
+} from '@/features/theme-dashboard/region.server';
 
 import {
   AREA_AFTER_DATABOOK,
@@ -334,6 +334,7 @@ export default async function AreaProfilePage({ params }: PageProps) {
                 layout="list"
                 // 約 600〜720 本あり、開いたままだとスマホの高さの半分以上を占める。リンクは畳んでも HTML に残る
                 collapsible
+                chevron={false}
                 trackingSurface="municipality_prefecture"
               />
             </PanelGrid>
