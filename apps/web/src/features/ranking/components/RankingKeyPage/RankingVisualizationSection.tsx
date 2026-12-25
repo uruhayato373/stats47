@@ -63,6 +63,8 @@ interface RankingVisualizationSectionProps {
      * URL の ?pref を使わない (テーマの過疎×医療は、押した県の重なりの地図をパネルの下に開く)
      */
     onSelectArea?: (areaCode: string | null) => void;
+    /** 県の詳細を開いた県 (URL の ?pref から開いたときも)。端末内の「最近見たランキング」が条件として覚える */
+    onAreaViewed?: (areaCode: string) => void;
     /** ページが決めた表示単位。地図・表・県の詳細が同じ単位・倍率・小数桁で値を書く */
     valueDisplay?: RankingValueDisplay | null;
 }
@@ -86,6 +88,7 @@ export function RankingVisualizationSection({
     title,
     highlightAreaCode = null,
     onSelectArea,
+    onAreaViewed,
     valueDisplay,
 }: RankingVisualizationSectionProps) {
     const unitLabel = areaType === "city" ? "市区町村" : areaScope?.name ?? "都道府県";
@@ -107,9 +110,12 @@ export function RankingVisualizationSection({
         if (areaType !== "prefecture" || onSelectArea) return;
         const fromUrl = areaCodeFromPrefParam(new URLSearchParams(window.location.search).get(PREF_PARAM));
         // 描画の後に 1 度だけ URL を読む (テーマの県選択 ThemePrefectureContext と同じ形)
-        // eslint-disable-next-line react-hooks/set-state-in-effect
-        if (fromUrl) setDetailAreaCode(fromUrl);
-    }, [areaType, onSelectArea]);
+        if (fromUrl) {
+            // eslint-disable-next-line react-hooks/set-state-in-effect
+            setDetailAreaCode(fromUrl);
+            onAreaViewed?.(fromUrl);
+        }
+    }, [areaType, onSelectArea, onAreaViewed]);
 
     const openDetail = useCallback((areaCode: string | null, source: "map" | "table" | "detail_sheet" | "search") => {
         if (onSelectArea) {
@@ -120,13 +126,14 @@ export function RankingVisualizationSection({
         setDetailAreaCode(areaCode);
         writePrefParam(areaCode);
         if (areaCode) {
+            onAreaViewed?.(areaCode);
             trackUiInteraction({
                 action: source === "detail_sheet" ? "region_select" : "detail_open",
                 target: source,
                 areaCode,
             });
         }
-    }, [onSelectArea]);
+    }, [onSelectArea, onAreaViewed]);
 
     return (
         <ChartPanel

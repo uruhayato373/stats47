@@ -26,9 +26,9 @@ import { NextRequest } from "next/server";
 import { PREFECTURE_AREA_CODES, to2DigitPrefCode } from "@stats47/area";
 import { AREA_DATABOOK_TEMPLATE, CATEGORY_KEYS, collectTemplateMetricKeys } from "@stats47/data-configs";
 import { CONTENT_NAVIGATION, contentTagIds, type ContentLink, type ContentPage } from "@stats47/data-configs/content";
-import { CONTENT_ENTITY_LINKS } from "@stats47/data-configs/content/pages";
 import { hrefFor, SURVEY_HUB_ALIASES, surveyHubSourceIds } from "@stats47/data-configs/content/href";
 import { selectContentRecommendations, selectNeighborMunicipalityRankings } from "@stats47/data-configs/content/navigation";
+import { CONTENT_ENTITY_LINKS } from "@stats47/data-configs/content/pages";
 import { GEO_ANALYSIS_SLUGS, GEO_CONTENT_LIFECYCLE, geoPrefectureHref, GEO_INDEXABLE_ROUTES, GEO_LAYERS, GEO_PREF_CODES, GEO_STAGE_LANDINGS } from "@stats47/data-configs/geo";
 import {
   isMunicipalityPrefectureRankingPage,
@@ -39,13 +39,19 @@ import {
   municipalityMetricKeysForPrefectureTheme,
 } from "@stats47/data-configs/geo-scope";
 import { MUNICIPALITY_THEME_FOR_PREFECTURE_THEME } from "@stats47/data-configs/geo-scope/scope-theme-map";
-import { INFRA_NETWORKS } from "@stats47/gis/infra-history";
 import { publishedGeoQuestionPaths } from "@stats47/gis/geo-questions";
+import { INFRA_NETWORKS } from "@stats47/gis/infra-history";
 import { buildMunicipalityPrefectureRanking } from "@stats47/ranking";
 import { readActiveKeysForSitemapFromR2, readRankingItemsByCategoryFromR2, readRankingItemsBySurveyFromR2, readSurveysFromR2 } from "@stats47/ranking/server";
 import { municipalityRankingsForSurvey } from "@stats47/ranking/survey";
 import { isOk } from "@stats47/types";
 
+import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { comparePopulation, followRedirects, groupByWave, judgeUrl, keepsRegion, measureReach, REASONS, summarizeUrls } from "../../../packages/ops/src/audit/public-url-audit-core.mjs";
+import { inspectPageHtml, LIVE_REPRESENTATIVES } from "../../../packages/ops/src/audit/public-url-live.mjs";
+import { readCatalogPages } from "../../../packages/ops/src/content-types/content-types-io.mjs";
+import { parseCsv } from "../../../packages/ops/src/search-growth/lib/sources.mjs";
+import { R2_PUBLIC_BASE_URL, SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
 import sitemap, { generateSitemaps } from "../src/app/sitemap";
 import { BLOG_SLUG_REDIRECTS } from "../src/config/blog-redirects";
 import { CATEGORY_BLOG_TAG_KEYS } from "../src/config/category-blog-tag-keys";
@@ -54,22 +60,17 @@ import { GONE_BLOG_SLUGS } from "../src/config/gone-blog-slugs";
 import { GONE_RANKING_KEYS } from "../src/config/gone-ranking-keys";
 import { GONE_TAG_KEYS } from "../src/config/gone-tag-keys";
 import { MUNICIPALITY_RANKING_SLUG_REDIRECTS } from "../src/config/municipality-ranking-redirects";
-import { UNPUBLISHED_BLOG_SLUGS } from "../src/config/unpublished-blog-slugs";
 import { SITEMAP_HELD_KINDS, SITEMAP_SEGMENTS } from "../src/config/sitemap-segments";
+import { UNPUBLISHED_BLOG_SLUGS } from "../src/config/unpublished-blog-slugs";
 import { listPublishableCitiesInPrefecture, PUBLISHABLE_CITIES } from "../src/features/area-profile/constants/publishable-cities";
 import { getSpecialWardCodes } from "../src/features/municipalities/services/special-ward-codes";
-import { selectSidebarItems } from "../src/features/ranking/components/RankingSidebar/select-sidebar-items";
 import { STOREFRONT_PRODUCTS } from "../src/features/products";
+import { selectRelatedRankings } from "../src/features/ranking/components/RelatedRankingsGrid/select-related-rankings";
 import { AREA_THEME_SLUGS } from "../src/features/theme-dashboard/config/area-theme-slugs";
 import { MIN_INDEXABLE_TAG_ARTICLES } from "../src/lib/url-policy";
 import middleware from "../src/middleware";
+
 import { extractInternalLinks } from "./lib/internal-link-lint.mjs";
-import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
-import { comparePopulation, followRedirects, groupByWave, judgeUrl, keepsRegion, measureReach, REASONS, summarizeUrls } from "../../../packages/ops/src/audit/public-url-audit-core.mjs";
-import { inspectPageHtml, LIVE_REPRESENTATIVES } from "../../../packages/ops/src/audit/public-url-live.mjs";
-import { readCatalogPages } from "../../../packages/ops/src/content-types/content-types-io.mjs";
-import { parseCsv } from "../../../packages/ops/src/search-growth/lib/sources.mjs";
-import { R2_PUBLIC_BASE_URL, SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 const argv = process.argv.slice(2);
@@ -420,8 +421,8 @@ async function main() {
         return [muni(s[2]), ...prefSiblings.get(s[2])!, ...neighbors.get(s[2])!.filter((k) => isMunicipalityPrefectureRankingPage(k, s[3])).map((k) => muniPref(k, s[3]))];
       case "ranking": {
         const category = rankingCategory.get(s[1]);
-        const items = (category ? categoryItems.get(category)! : []).map((i) => ({ ...i, areaType: "prefecture" }));
-        return [...selectSidebarItems(items, s[1], "prefecture").map((i) => ranking(i.rankingKey)), ...relatedArticles(`ranking:${s[1]}`, 3), ...PREFECTURE_AREA_CODES.map(area), ...(KNOWN_MUNICIPALITY_RANKING_KEYS.has(s[1]) ? [muni(s[1])] : [])];
+        const items = category ? categoryItems.get(category)! : [];
+        return [...selectRelatedRankings(items, s[1], 9).map((i) => ranking(i.rankingKey)), ...relatedArticles(`ranking:${s[1]}`, 3), ...PREFECTURE_AREA_CODES.map(area), ...(KNOWN_MUNICIPALITY_RANKING_KEYS.has(s[1]) ? [muni(s[1])] : [])];
       }
       case "blog": {
         const article = articles.find((a) => a.slug === s[1]);

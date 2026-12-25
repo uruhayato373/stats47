@@ -15,7 +15,7 @@
  * このページは Server Component と Client Component を組み合わせた
  * **Composition Pattern** を採用している。
  *
- * - `RankingMapChart` / `RankingItemsSidebar` は **Server Component**（内部で非同期データ取得を行う）。
+ * - `RankingMapChart` / `RelatedRankingsGrid` は **Server Component**（内部で非同期データ取得を行う）。
  *   Client Component 内では Server Component を直接 import できないため、
  *   **本ページ（Server Component）でレンダリングし `ReactNode` props として注入する**。
  *
@@ -24,7 +24,7 @@
  *
  * @see {@link RankingKeyPageClient} レイアウトおよびインタラクティブUI
  * @see {@link RankingMapChart} 都道府県地図（Server Component → Suspense → Client Component）
- * @see {@link RankingItemsSidebar} 関連ランキング一覧サイドバー（Server Component）
+ * @see {@link RelatedRankingsGrid} 本文の関連ランキング（Server Component）
  */
 
 import { notFound } from "next/navigation";

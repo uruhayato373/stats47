@@ -8,7 +8,6 @@ export { SurveyTaxonomyCard } from './components/SurveyTaxonomyCard';
 export { SurveyOutboundLinkArea } from './components/SurveyOutboundLinkArea';
 export {
   excludeFeaturedQuestions,
-  prioritizeSurveyRankings,
   selectSurveyRepresentativeRankings,
   type SurveyRepresentativeCandidate,
 } from './select-survey-representative-rankings';

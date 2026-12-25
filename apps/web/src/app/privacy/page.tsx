@@ -7,6 +7,7 @@
  * 主な内容:
  * - 個人情報の取得と利用目的
  * - Cookie使用について（Google Analytics）
+ * - 端末内の保存（最近見たランキング。希望した人だけ）
  * - 広告配信について（Google AdSense）
  * - 第三者提供
  * - 安全管理措置
@@ -64,7 +65,7 @@ function LegalSection({ number, title, children }: LegalSectionProps) {
 // 静的ページとして生成（24時間ごとに再検証）
 
 // 最終更新日（静的ページなので定数化）
-const LAST_UPDATED_DATE = new Date("2026-05-21");
+const LAST_UPDATED_DATE = new Date("2026-12-25");
 
 // 外部リンクURL
 const EXTERNAL_LINKS = {
@@ -263,6 +264,17 @@ export default function PrivacyPage() {
                 <p>
                   ブラウザの設定により、Cookieを無効にすることができます。
                   ただし、Cookieを無効にした場合、一部の機能が正常に動作しない可能性があります。
+                </p>
+              </div>
+              <div>
+                <h3 className="text-sm font-semibold mb-3">
+                  4.3 端末内の保存（最近見たランキング）
+                </h3>
+                <p>
+                  ランキングのページの「最近見たランキング」を利用者が自分で有効にした場合に限り、
+                  直近3件のランキングの名前、見ていた年とそのときの最新の年、計算方法、詳細を開いた都道府県を、
+                  お使いのブラウザの保存領域（localStorage）に保存します。Cookieは使わず、保存した内容を当サービスや第三者へ送信しません。
+                  初期設定は無効です。同じ場所の「一覧を消す」「保存をやめて消す」で、いつでも削除・停止できます。
                 </p>
               </div>
             </div>
