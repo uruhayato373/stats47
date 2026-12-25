@@ -13,7 +13,7 @@ tags:
   - 都道府県ランキング
 publishedAt: 2026-06-13
 updatedAt: 2026-12-25
-published: false
+published: true
 ogImage: /blog/care-worker-income-prefecture-gap/og.png
 ---
 

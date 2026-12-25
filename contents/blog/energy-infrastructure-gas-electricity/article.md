@@ -5,7 +5,7 @@ subtitle: "都市ガス・電力・ガソリンの統計を、年度と定義を
 description: "2023年度の発電電力量は千葉が1位で約8,064万MWh、電力需要量は東京が最も多く約7,552万MWhです。福井の発電量は需要の約7倍、埼玉は1.5%でした。都市ガスの供給区域内世帯比率（2016年度）とガソリン販売量の推移も合わせて、県ごとの違いを確かめます。"
 category: infrastructure
 tags: [都市ガス, 電力, エネルギー, ガソリン]
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-25
 ---

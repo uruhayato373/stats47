@@ -12,7 +12,7 @@ tags:
 category: population
 publishedAt: 2026-03-05
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 高齢者の一人暮らしが多い県を調べると、1位が高知県の表と、1位が東京都の表が見つかります。どちらも国勢調査の値で、間違いではありません。割り算の分母が違います。

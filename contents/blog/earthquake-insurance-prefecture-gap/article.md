@@ -6,7 +6,7 @@ description: "2025年の火災・地震保険料の支出額は富山市が31,39
 category: landweather
 publishedAt: 2026-05-16
 updatedAt: 2026-12-25
-published: false
+published: true
 tags:
   - 地震
   - 保険

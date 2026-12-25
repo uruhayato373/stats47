@@ -14,7 +14,7 @@ tags:
   - 医師偏在
 publishedAt: 2026-06-07
 updatedAt: 2026-12-25
-published: false
+published: true
 ogImage: /blog/doctor-income-prefecture-gap/og.png
 ---
 

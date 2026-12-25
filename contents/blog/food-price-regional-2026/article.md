@@ -7,7 +7,7 @@ category: economy
 archetype: B
 publishedAt: 2026-05-16
 updatedAt: 2026-12-25
-published: false
+published: true
 tags:
   - 食料価格
   - 消費者物価指数

@@ -12,7 +12,7 @@ category: population
 archetype: B
 publishedAt: 2026-08-28
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 牛肉をたくさん買う県ほど、45〜49歳の男性の未婚者割合が低い。47都道府県のデータを並べると、相関係数はマイナス0.47で（牛肉は県庁所在市の二人以上の世帯が買った量）、右下がりの並びが現れます。牛肉を食べることと結婚に、何か関係があるのでしょうか。
