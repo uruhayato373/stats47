@@ -22,7 +22,7 @@ on:
   workflow_call:
     inputs:
       ranking_image_keys:
-        description: 'ranking OGP の対象キーのカンマ区切り (呼び元で検証済み・最大50件)。空なら KNOWN の欠落分を最大50件'
+        description: 'ranking OGP の対象キーのカンマ区切り (呼び元で検証済み・最大50件)。空なら未公開で画像の無いキー、それも無ければ KNOWN の欠落分を最大50件'
         required: false
         type: string
         default: ''
@@ -112,6 +112,16 @@ jobs:
           # develop の metrics:check が古い逆引きで落ちる (BLOG-LEDGER-PUBLISH-SYNC-01)
           npm run metrics:build-index
 
+      # 指定が無いとき、本番へ出ていないキーのうち og:image が無いものを先に選ぶ。上限 50 件は作り直し待ち
+      # (2026-12-25 に 5,200 件) がキーの名前順で埋めるので、任せると新しいキーが漏れ、デプロイ後のスモークが 404 で落ちる。
+      - name: 🔍 Pending keys without og:image
+        id: pending-ogp
+        if: inputs.ranking_image_keys == ''
+        run: |
+          KNOWN_KEYS_FILE="packages/ranking/src/config/known-ranking-keys.ts"
+          git show "origin/main:${KNOWN_KEYS_FILE}" > "$RUNNER_TEMP/main-known-keys.ts"
+          node packages/ops/src/ogp/pending-ranking-ogp.mjs "$KNOWN_KEYS_FILE" "$RUNNER_TEMP/main-known-keys.ts" | tee -a "$GITHUB_OUTPUT"
+
       # 新規 ranking の OGP を即生成 (KNOWN 確定直後・source=known で新キーも拾う)。
       # 未生成だと og:image が 404 になるため公開時に先回りする。欠落分のみ生成 (self-heal)。
       # 通常の新規key数に合わせて1回50件に制限する。初回manifest移行は
@@ -121,7 +131,7 @@ jobs:
       # 生成・publish失敗はkeys PRも止め、画像なしrankingの公開を防ぐ。
       - name: 🖼 Generate changed ranking OGP
         env:
-          RANKING_KEYS: ${{ inputs.ranking_image_keys }}
+          RANKING_KEYS: ${{ inputs.ranking_image_keys || steps.pending-ogp.outputs.keys }}
           SITE_ORIGIN: https://stats47.jp
           CLOUDFLARE_R2_BUCKET_NAME: stats47
           R2_S3_ENDPOINT: https://${{ inputs.cloudflare_account_id }}.r2.cloudflarestorage.com
