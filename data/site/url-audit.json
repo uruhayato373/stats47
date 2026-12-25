@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:44:46.503Z",
+ "generatedAt": "2026-12-25T04:37:24.457Z",
  "command": "npx tsx --tsconfig apps/web/tsconfig.json -r ./packages/ranking/src/scripts/setup-cli.js apps/web/scripts/audit-public-urls.ts --live --write",
  "scope": {
   "offline": false,
@@ -14,19 +14,19 @@
  },
  "totals": {
   "total": 92951,
-  "ok": 89883,
-  "fix": 3068,
-  "unverified": 0
+  "ok": 92950,
+  "fix": 0,
+  "unverified": 1
  },
  "byType": {
   "page": {
    "total": 23,
    "ok": 22,
-   "fix": 1,
-   "unverified": 0,
+   "fix": 0,
+   "unverified": 1,
    "index": 20,
    "noindex": 3,
-   "sitemap": 19,
+   "sitemap": 20,
    "maxDepth": 2,
    "unreachable": 0
   },
@@ -43,25 +43,25 @@
   },
   "geo": {
    "total": 13,
-   "ok": 8,
-   "fix": 5,
+   "ok": 13,
+   "fix": 0,
    "unverified": 0,
    "index": 13,
    "noindex": 0,
    "sitemap": 13,
    "maxDepth": 2,
-   "unreachable": 5
+   "unreachable": 0
   },
   "geo-population-station-access": {
    "total": 2,
-   "ok": 0,
-   "fix": 2,
+   "ok": 2,
+   "fix": 0,
    "unverified": 0,
    "index": 2,
    "noindex": 0,
    "sitemap": 2,
-   "maxDepth": null,
-   "unreachable": 2
+   "maxDepth": 2,
+   "unreachable": 0
   },
   "geo-history": {
    "total": 165,
@@ -197,14 +197,14 @@
   },
   "city-theme": {
    "total": 41784,
-   "ok": 39852,
-   "fix": 1932,
+   "ok": 41784,
+   "fix": 0,
    "unverified": 0,
    "index": 1932,
    "noindex": 39852,
    "sitemap": 1932,
-   "maxDepth": null,
-   "unreachable": 1932
+   "maxDepth": 3,
+   "unreachable": 0
   },
   "municipality-theme": {
    "total": 24,
@@ -241,14 +241,14 @@
   },
   "area-theme-cities": {
    "total": 1128,
-   "ok": 0,
-   "fix": 1128,
+   "ok": 1128,
+   "fix": 0,
    "unverified": 0,
    "index": 1128,
    "noindex": 0,
    "sitemap": 0,
-   "maxDepth": null,
-   "unreachable": 1128
+   "maxDepth": 3,
+   "unreachable": 0
   },
   "category-compare": {
    "total": 17,
@@ -351,8 +351,7 @@
   }
  },
  "reasons": {
-  "orphan": 1939,
-  "sitemap-gap": 1129
+  "not-in-live-sitemap": 1
  },
  "baseline": {
   "source": "2026-12-24 の調査値",
@@ -420,138 +419,31 @@
   ]
  },
  "sitemap": {
-  "configured": 46669,
+  "configured": 46670,
+  "held": [
+   {
+    "type": "area-theme-cities",
+    "count": 1128,
+    "reason": "県内の市区町村を比べるページ (24 テーマ × 47 県)。公開時に「サイトマップにはまだ載せない」とした (2026-10-31 のコミット 12a22ed6de)。その後に載せる決定の記録は無い"
+   }
+  ],
   "live": 46669,
   "liveExtra": 0,
   "liveExtraSample": [],
   "unreadSegments": []
  },
  "fixes": {
-  "orphan": {
-   "label": "HTML のリンクがどのページからも無い",
-   "owner": "B",
-   "count": 3067,
+  "not-in-live-sitemap": {
+   "label": "手元の設定にはあるが、配信中のサイトマップに無い (次のリリース待ち)",
+   "owner": "親",
+   "count": 1,
    "byType": {
-    "geo": 5,
-    "geo-population-station-access": 2,
-    "city-theme": 1932,
-    "area-theme-cities": 1128
+    "page": 1
    },
    "urls": [
-    "/geo/population-land-price/47/overlap",
-    "/areas/04000/cities/04100/foreign-residents",
-    "/areas/09000/cities/09201/living-housing",
-    "/areas/10000/cities/10202/childcare-services",
-    "/areas/11000/cities/11203/labor-mobility",
-    "/areas/12000/cities/12100/labor-wages",
-    "/areas/12000/cities/12204/long-term-care",
-    "/areas/13000/cities/13104/waste-recycling",
-    "/areas/13000/cities/13111/healthcare",
-    "/areas/13000/cities/13114/regional-transport",
-    "/areas/13000/cities/13117/agriculture-production",
-    "/areas/13000/cities/13121/education-culture",
-    "/areas/13000/cities/13201/aging-society",
-    "/areas/14000/cities/14100/business-demography",
-    "/areas/14000/cities/14201/occupation-salary",
-    "/areas/16000/cities/16201/local-economy",
-    "/areas/20000/cities/20201/single-parent-households",
-    "/areas/22000/cities/22130/local-finance",
-    "/areas/23000/cities/23202/manufacturing",
-    "/areas/23000/cities/23206/disability-support",
-    "/areas/25000/cities/25201/land-property-market",
-    "/areas/27000/cities/27140/safety",
-    "/areas/27000/cities/27207/population-dynamics",
-    "/areas/27000/cities/27227/retail-commerce",
-    "/areas/28000/cities/28202/foreign-residents",
-    "/areas/29000/cities/29201/living-housing",
-    "/areas/33000/cities/33100/childcare-services",
-    "/areas/34000/cities/34207/labor-mobility",
-    "/areas/39000/cities/39201/labor-wages",
-    "/areas/40000/cities/40130/long-term-care",
-    "/areas/44000/cities/44201/waste-recycling",
-    "/areas/47000/cities/47201/healthcare",
-    "/areas/02000/long-term-care/cities",
-    "/areas/05000/labor-mobility/cities",
-    "/areas/08000/aging-society/cities",
-    "/areas/10000/agriculture-production/cities",
-    "/areas/13000/manufacturing/cities",
-    "/areas/15000/childcare-services/cities",
-    "/areas/18000/foreign-residents/cities",
-    "/areas/20000/regional-transport/cities",
-    "/areas/23000/waste-recycling/cities",
-    "/areas/26000/local-economy/cities",
-    "/areas/28000/retail-commerce/cities",
-    "/areas/31000/safety/cities",
-    "/areas/33000/long-term-care/cities",
-    "/areas/36000/labor-mobility/cities",
-    "/areas/39000/aging-society/cities",
-    "/areas/41000/agriculture-production/cities",
-    "/areas/44000/manufacturing/cities",
-    "/areas/46000/childcare-services/cities"
+    "/blog/tags"
    ],
-   "urlsAreSample": true
-  },
-  "sitemap-gap": {
-   "label": "検索に出す設定なのにサイトマップに無い",
-   "owner": "B",
-   "count": 1129,
-   "byType": {
-    "page": 1,
-    "area-theme-cities": 1128
-   },
-   "urls": [
-    "/blog/tags",
-    "/areas/01000/disability-support/cities",
-    "/areas/02000/long-term-care/cities",
-    "/areas/03000/single-parent-households/cities",
-    "/areas/04000/childcare-services/cities",
-    "/areas/05000/business-demography/cities",
-    "/areas/06000/retail-commerce/cities",
-    "/areas/07000/forestry-timber/cities",
-    "/areas/08000/agriculture-production/cities",
-    "/areas/09000/land-property-market/cities",
-    "/areas/10000/waste-recycling/cities",
-    "/areas/11000/local-finance/cities",
-    "/areas/12000/labor-mobility/cities",
-    "/areas/13000/occupation-salary/cities",
-    "/areas/14000/foreign-residents/cities",
-    "/areas/15000/education-culture/cities",
-    "/areas/16000/safety/cities",
-    "/areas/17000/healthcare/cities",
-    "/areas/18000/manufacturing/cities",
-    "/areas/19000/labor-wages/cities",
-    "/areas/20000/local-economy/cities",
-    "/areas/21000/living-housing/cities",
-    "/areas/22000/aging-society/cities",
-    "/areas/23000/population-dynamics/cities",
-    "/areas/23000/regional-transport/cities",
-    "/areas/24000/disability-support/cities",
-    "/areas/25000/long-term-care/cities",
-    "/areas/26000/single-parent-households/cities",
-    "/areas/27000/childcare-services/cities",
-    "/areas/28000/business-demography/cities",
-    "/areas/29000/retail-commerce/cities",
-    "/areas/30000/forestry-timber/cities",
-    "/areas/31000/agriculture-production/cities",
-    "/areas/32000/land-property-market/cities",
-    "/areas/33000/waste-recycling/cities",
-    "/areas/34000/local-finance/cities",
-    "/areas/35000/labor-mobility/cities",
-    "/areas/36000/occupation-salary/cities",
-    "/areas/37000/foreign-residents/cities",
-    "/areas/38000/education-culture/cities",
-    "/areas/39000/safety/cities",
-    "/areas/40000/healthcare/cities",
-    "/areas/41000/manufacturing/cities",
-    "/areas/42000/labor-wages/cities",
-    "/areas/43000/local-economy/cities",
-    "/areas/44000/living-housing/cities",
-    "/areas/45000/aging-society/cities",
-    "/areas/46000/population-dynamics/cities",
-    "/areas/46000/regional-transport/cities",
-    "/areas/47000/disability-support/cities"
-   ],
-   "urlsAreSample": true
+   "urlsAreSample": false
   }
  },
  "links": {
@@ -788,33 +680,6 @@
      "/blog/mie-food-culture"
     ],
     "final": "/blog/wheat-flour-consumption-prefecture",
-    "result": "転送"
-   },
-   {
-    "target": "/geo/population-flood-risk/28/overlap",
-    "owner": "B",
-    "from": [
-     "/geo/compare"
-    ],
-    "final": "/geo/population-flood-risk?pref=28&stage=overlap",
-    "result": "転送"
-   },
-   {
-    "target": "/geo/population-land-price/28/overlap",
-    "owner": "B",
-    "from": [
-     "/geo/compare"
-    ],
-    "final": "/geo/population-land-price?pref=28&stage=overlap",
-    "result": "転送"
-   },
-   {
-    "target": "/geo/population-station-access/28/overlap",
-    "owner": "B",
-    "from": [
-     "/geo/compare"
-    ],
-    "final": "/geo/population-station-access?pref=28&stage=overlap",
     "result": "転送"
    },
    {
@@ -1121,11 +986,10 @@
     "2": 3
    },
    "geo": {
-    "2": 8,
-    "到達しない": 5
+    "2": 13
    },
    "geo-population-station-access": {
-    "到達しない": 2
+    "2": 2
    },
    "geo-history": {
     "2": 1,
@@ -1168,7 +1032,7 @@
     "2": 1741
    },
    "city-theme": {
-    "到達しない": 1932
+    "3": 1932
    },
    "municipality-theme": {
     "2": 24
@@ -1180,7 +1044,7 @@
     "2": 32787
    },
    "area-theme-cities": {
-    "到達しない": 1128
+    "3": 1128
    }
   },
   "singleSource": {
@@ -1191,7 +1055,9 @@
    "product": 27,
    "blog": 22,
    "survey": 173,
-   "municipality-theme": 23
+   "city-theme": 1932,
+   "municipality-theme": 23,
+   "area-theme-cities": 1128
   },
   "singleSourceArticles": [
    "/blog/miyagi-migration-flow",
@@ -1982,10 +1848,10 @@
   {"path":"/survey","type":"page","status":"取得","links":703,"model":262,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo","type":"page","status":"取得","links":105,"model":103,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo/layers","type":"page","status":"取得","links":144,"model":142,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
-  {"path":"/geo/compare","type":"page","status":"取得","links":94,"model":89,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
+  {"path":"/geo/compare","type":"page","status":"取得","links":94,"model":92,"missing":3,"missingSample":["/geo/population-land-price","/geo/population-flood-risk","/geo/population-station-access"],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo/history","type":"page","status":"取得","links":92,"model":92,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo/ic-population","type":"page","status":"取得","links":93,"model":91,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
-  {"path":"/geo/population-flood-risk","type":"geo","status":"取得","links":149,"model":89,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
+  {"path":"/geo/population-flood-risk","type":"geo","status":"取得","links":149,"model":92,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo/history/expressway","type":"geo-history","status":"取得","links":145,"model":144,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Dataset","Organization","WebSite"],"problems":[]},
   {"path":"/geo/history/railway/kanto","type":"geo-history","status":"取得","links":108,"model":91,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Dataset","Organization","WebSite"],"problems":[]},
   {"path":"/geo/datasets/N02","type":"geo-datasets","status":"取得","links":141,"model":89,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Dataset","Organization","WebSite"],"problems":[]},
@@ -2004,10 +1870,10 @@
   {"path":"/municipalities/ranking/manufacturing-shipment-amount","type":"municipality-ranking","status":"取得","links":199,"model":142,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Dataset","FAQPage","Organization","WebSite"],"problems":[]},
   {"path":"/municipalities/ranking/manufacturing-shipment-amount/23000","type":"municipality-pref-ranking","status":"取得","links":198,"model":141,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/municipalities/ranking/junior-high-school-students-count/04000","type":"municipality-pref-ranking","status":"取得","links":178,"model":142,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
-  {"path":"/areas/23000","type":"area","status":"取得","links":1041,"model":1014,"missing":0,"missingSample":[],"structuredData":["AdministrativeArea","BreadcrumbList","FAQPage","Organization","WebSite"],"problems":[]},
-  {"path":"/areas/23000/population-dynamics","type":"area-theme","status":"取得","links":254,"model":231,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","CollectionPage","FAQPage","Organization","WebSite"],"problems":[]},
+  {"path":"/areas/23000","type":"area","status":"取得","links":1041,"model":1017,"missing":3,"missingSample":["/geo/population-land-price","/geo/population-flood-risk","/geo/population-station-access"],"structuredData":["AdministrativeArea","BreadcrumbList","FAQPage","Organization","WebSite"],"problems":[]},
+  {"path":"/areas/23000/population-dynamics","type":"area-theme","status":"取得","links":254,"model":235,"missing":4,"missingSample":["/geo/population-land-price","/geo/population-flood-risk","/geo/population-station-access","/areas/23000/population-dynamics/cities"],"structuredData":["BreadcrumbList","CollectionPage","FAQPage","Organization","WebSite"],"problems":[]},
   {"path":"/areas/23000/population-dynamics/cities","type":"area-theme-cities","status":"取得","links":258,"model":229,"missing":0,"missingSample":[],"structuredData":["Organization","WebSite"],"problems":[]},
-  {"path":"/areas/23000/cities/23100","type":"city","status":"取得","links":414,"model":143,"missing":0,"missingSample":[],"structuredData":["AdministrativeArea","BreadcrumbList","Organization","WebSite"],"problems":[]},
+  {"path":"/areas/23000/cities/23100","type":"city","status":"取得","links":414,"model":166,"missing":23,"missingSample":["/areas/23000/cities/23100/population-dynamics","/areas/23000/cities/23100/aging-society","/areas/23000/cities/23100/living-housing","/areas/23000/cities/23100/local-economy","/areas/23000/cities/23100/labor-wages"],"structuredData":["AdministrativeArea","BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/areas/23000/cities/23100/population-dynamics","type":"city-theme","status":"取得","links":229,"model":229,"missing":0,"missingSample":[],"structuredData":["Organization","WebSite"],"problems":[]}
  ]
 }

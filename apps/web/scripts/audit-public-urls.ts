@@ -29,7 +29,7 @@ import { CONTENT_NAVIGATION, contentTagIds, type ContentLink, type ContentPage }
 import { CONTENT_ENTITY_LINKS } from "@stats47/data-configs/content/pages";
 import { hrefFor, SURVEY_HUB_ALIASES, surveyHubSourceIds } from "@stats47/data-configs/content/href";
 import { selectContentRecommendations, selectNeighborMunicipalityRankings } from "@stats47/data-configs/content/navigation";
-import { GEO_ANALYSIS_SLUGS, GEO_INDEXABLE_ROUTES, GEO_LAYERS, GEO_PREF_CODES, GEO_STAGE_LANDINGS } from "@stats47/data-configs/geo";
+import { GEO_ANALYSIS_SLUGS, GEO_CONTENT_LIFECYCLE, geoPrefectureHref, GEO_INDEXABLE_ROUTES, GEO_LAYERS, GEO_PREF_CODES, GEO_STAGE_LANDINGS } from "@stats47/data-configs/geo";
 import {
   isMunicipalityPrefectureRankingPage,
   KNOWN_MUNICIPALITY_RANKING_KEYS,
@@ -55,7 +55,7 @@ import { GONE_RANKING_KEYS } from "../src/config/gone-ranking-keys";
 import { GONE_TAG_KEYS } from "../src/config/gone-tag-keys";
 import { MUNICIPALITY_RANKING_SLUG_REDIRECTS } from "../src/config/municipality-ranking-redirects";
 import { UNPUBLISHED_BLOG_SLUGS } from "../src/config/unpublished-blog-slugs";
-import { SITEMAP_SEGMENTS } from "../src/config/sitemap-segments";
+import { SITEMAP_HELD_KINDS, SITEMAP_SEGMENTS } from "../src/config/sitemap-segments";
 import { listPublishableCitiesInPrefecture, PUBLISHABLE_CITIES } from "../src/features/area-profile/constants/publishable-cities";
 import { getSpecialWardCodes } from "../src/features/municipalities/services/special-ward-codes";
 import { selectSidebarItems } from "../src/features/ranking/components/RankingSidebar/select-sidebar-items";
@@ -92,6 +92,7 @@ type Row = {
   type: string;
   intent: "index" | "noindex" | "redirect" | "gone" | "absent";
   inSitemap: boolean;
+  sitemapHeld: boolean;
   inLiveSitemap: boolean | null;
   data: "ok" | "missing" | "unread" | "none";
   route: { kind: string; hops?: number; final?: string; finalKind?: string; sameRegion?: boolean };
@@ -197,7 +198,7 @@ async function main() {
   }
   const index = new Set<string>(inSitemap.keys());
   const redirectedPages: string[] = [];
-  // robots の指定が無い (= 検索に出る) のに、サイトマップの生成には入っていないページ
+  // robots の指定が無い (= 検索に出る) が、サイトマップの生成には入っていないことがあるページ
   index.add("/blog/tags");
   for (const areaCode of PREFECTURE_AREA_CODES) {
     for (const themeSlug of cityThemes) index.add(hrefFor("area-theme-cities", { areaCode, themeSlug }));
@@ -359,6 +360,10 @@ async function main() {
   // テーマの指標のうち、図だけに使うもの (年齢階級別の人口など) はランキングのページが無く、リンクも描かれない
   const themeRankings = (themeSlug: string) => (themeKeys.get(themeSlug) ?? []).map(ranking).filter((u) => index.has(u));
   const areaThemes = (areaCode: string) => [...AREA_THEME_SLUGS].map((themeSlug) => hrefFor("area-theme", { areaCode, themeSlug }));
+  // 県を指定して分析を開くリンク。県別の着地がある組はそこ、無い組は分析のページ (?pref= は同じページなので外す)
+  const geoAnalysis = (slug: string, areaCode: string) => geoPrefectureHref(slug, to2DigitPrefCode(areaCode)).split("?")[0];
+  /** 県ページの「空間分析」に出る分析 (features/geo-analysis の GEO_CROSS_ANALYSIS_SLUGS と同じ 3 つ。県別の着地はこの 3 つにだけある) */
+  const areaGeoSlugs = [...new Set(GEO_STAGE_LANDINGS.map((path) => path.split("/")[2]))];
   const infraScopes = new Map(INFRA_NETWORKS.map((n) => [n.key as string, [...index].filter((u) => u.startsWith(`/geo/history/${n.key}/`))]));
   const datasets = [...index].filter((u) => u.startsWith("/geo/datasets/"));
 
@@ -382,12 +387,13 @@ async function main() {
         if (path === "/geo/layers") return [...datasets, ...GEO_LAYERS.map((l) => `/geo/layers/${l.slug}`)];
         if (path === "/geo/history") return INFRA_NETWORKS.map((n) => `/geo/history/${n.key}`);
         if (path === "/geo/ic-population") return ["/geo/history", "/geo/history/expressway", "/geo/map"];
-        if (path === "/geo/compare") return ["population-flood-risk", "population-land-price", "population-station-access"].map((a) => `/geo/${a}/28/overlap`);
+        if (path === "/geo/compare") return areaGeoSlugs.map((slug) => geoAnalysis(slug, "28000"));
         return [];
       case "geo-history":
         return ["/geo/history", `/geo/history/${s[2]}`, ...(s[3] ? [] : infraScopes.get(s[2]) ?? [])];
       case "geo":
-        return s.length === 2 ? [] : [`/geo/${s[1]}`];
+        // 分析のページの「47都道府県の全データ」の県名
+        return s.length === 2 ? (areaGeoSlugs.includes(s[1]) ? PREFECTURE_AREA_CODES.map((code) => geoAnalysis(s[1], code)) : []) : [`/geo/${s[1]}`];
       case "category":
         return [...(categoryItems.get(s[1]) ?? []).map((i) => ranking(i.rankingKey)), ...PREFECTURE_AREA_CODES.map(area), ...(CATEGORY_BLOG_TAG_KEYS[s[1]] ? [tag(CATEGORY_BLOG_TAG_KEYS[s[1]]!)] : [])];
       case "survey":
@@ -395,13 +401,15 @@ async function main() {
       case "theme":
         return [...themeRankings(s[1]), ...(AREA_THEME_SLUGS.has(s[1]) ? PREFECTURE_AREA_CODES.map((areaCode) => hrefFor("area-theme", { areaCode, themeSlug: s[1] })) : [])];
       case "area":
-        return [...areaThemes(s[1]), ...citiesIn(s[1]), ...databookKeys.map(ranking), ...[...MUNICIPALITY_PREFECTURE_RANKING_KEYS].filter((k) => isMunicipalityPrefectureRankingPage(k, s[1])).map((k) => muniPref(k, s[1]))];
+        return [...areaThemes(s[1]), ...areaGeoSlugs.map((slug) => geoAnalysis(slug, s[1])), ...citiesIn(s[1]), ...databookKeys.map(ranking), ...[...MUNICIPALITY_PREFECTURE_RANKING_KEYS].filter((k) => isMunicipalityPrefectureRankingPage(k, s[1])).map((k) => muniPref(k, s[1]))];
       case "area-theme":
-        return [area(s[1]), ...themeRankings(s[2]), ...areaThemes(s[1]), ...PREFECTURE_AREA_CODES.map((areaCode) => hrefFor("area-theme", { areaCode, themeSlug: s[2] }))];
+        return [area(s[1]), ...themeRankings(s[2]), ...areaThemes(s[1]), ...PREFECTURE_AREA_CODES.map((areaCode) => hrefFor("area-theme", { areaCode, themeSlug: s[2] })),
+          ...GEO_CONTENT_LIFECYCLE.filter((c) => areaGeoSlugs.includes(c.analysisSlug) && c.themeKeys.includes(s[2])).map((c) => geoAnalysis(c.analysisSlug, s[1])),
+          ...(cityThemes.includes(s[2]) ? [hrefFor("area-theme-cities", { areaCode: s[1], themeSlug: s[2] })] : [])];
       case "area-theme-cities":
         return municipalityMetricKeysForPrefectureTheme(s[2]).map((k) => muniIn(k, s[1]));
       case "city":
-        return [area(s[1]), ...citiesIn(s[1])];
+        return [area(s[1]), ...citiesIn(s[1]), ...cityThemes.filter((slug) => isCityThemeIndexable(s[3], slug)).map((themeSlug) => hrefFor("city-theme", { areaCode: s[1], cityCode: s[3], themeSlug }))];
       case "city-theme":
         return municipalityMetricKeysForPrefectureTheme(s[4]).filter((k) => municipalityData.get(k)?.cities.has(s[3])).map((k) => muniIn(k, s[1]));
       case "municipality-theme":
@@ -449,6 +457,7 @@ async function main() {
     const row: Row = {
       url, type, intent, route,
       inSitemap: segment !== undefined,
+      sitemapHeld: type in SITEMAP_HELD_KINDS,
       inLiveSitemap: live,
       data: intent === "index" ? dataOf(url, type) : "none",
       depth: depth.get(url) ?? null,
@@ -597,6 +606,8 @@ async function main() {
       f.urls.push(r.url);
     }
   }
+  // 意図して載せていない種別。是正には数えないが、件数と理由を残して見落としと区別する
+  const held = Object.entries(SITEMAP_HELD_KINDS).map(([type, reason]) => ({ type, count: rows.filter((r) => r.type === type && r.intent === "index" && !r.inSitemap).length, reason }));
   const liveExtra = [...liveAll].filter((u) => !inSitemap.has(u));
   const issues = [...linkIssues.values()].sort((a, b) => b.from.length - a.from.length || a.target.localeCompare(b.target));
   // 指標ごとの表は 1 行に 1 指標で書き、差分で読めるようにする
@@ -608,7 +619,7 @@ async function main() {
     byType: summary.byType,
     reasons: summary.reasons,
     baseline: { source: "2026-12-24 の調査値", rows: comparePopulation(BASELINE, indexCounts), blogPublishedAfter: articles.filter((a) => a.publishedAt >= "2026-12-25").map((a) => a.slug) },
-    sitemap: { configured: inSitemap.size, live: OFFLINE ? null : liveAll.size, liveExtra: liveExtra.length, liveExtraSample: liveExtra.slice(0, 10), unreadSegments: [...liveSitemap].filter(([, s]) => s === null).map(([k]) => k) },
+    sitemap: { configured: inSitemap.size, held, live: OFFLINE ? null : liveAll.size, liveExtra: liveExtra.length, liveExtraSample: liveExtra.slice(0, 10), unreadSegments: [...liveSitemap].filter(([, s]) => s === null).map(([k]) => k) },
     fixes: Object.fromEntries(Object.entries(fixes).map(([k, f]) => [k, { ...f, urls: f.urls.length > 300 ? f.urls.filter((_, i) => i % Math.ceil(f.urls.length / 50) === 0) : f.urls, urlsAreSample: f.urls.length > 300 }])),
     links: { broken: issues.filter((i) => i.result !== "転送"), redirected: issues.filter((i) => i.result === "転送") },
     unregistered,
