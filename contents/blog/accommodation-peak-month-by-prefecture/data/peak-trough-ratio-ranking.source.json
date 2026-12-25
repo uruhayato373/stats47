@@ -1,0 +1,17 @@
+{
+  "kind": "manual",
+  "year": "2025",
+  "url": "https://www.mlit.go.jp/kankocho/content/002052218.xlsx",
+  "sourceName": "宿泊旅行統計調査",
+  "accessedAt": "2026-12-25",
+  "sha256": "2a39b306f7326b68979a1173357250b5dfe25b0cfe06195e14ab81702a17da22",
+  "table": "推移表のシート「旧1-2」都道府県別 延べ宿泊者数（月別・全施設・2025年の確定値）",
+  "unit": "倍",
+  "formula": "47都道府県ごとに、月の1日当たり延べ宿泊者数の最大 ÷ 最小",
+  "displaySources": [
+    {
+      "label": "宿泊旅行統計調査（2025年確定値）",
+      "surveyId": "accommodation-survey"
+    }
+  ]
+}

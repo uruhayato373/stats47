@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "year": "2020",
+  "unit": "市区町村",
+  "derived": "市の外の通勤先のうち最多の1か所が、市の外へ通う就業者に占める割合で分けた市区町村の数。市の外へ通う就業者が1,000人以上の市区町村（東京23区を除く）",
+  "source": "r2: app/city-flow/<市区町村コード>.json",
+  "restore": "元のファイルの値を derived の式で取り直す",
+  "displaySources": [
+    {
+      "label": "国勢調査（2020年）",
+      "surveyId": "census"
+    }
+  ]
+}

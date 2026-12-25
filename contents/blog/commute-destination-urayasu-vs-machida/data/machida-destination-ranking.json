@@ -1,0 +1,35 @@
+{
+  "title": "町田市から通う先（上位5）",
+  "subtitle": "2020年",
+  "unit": "人",
+  "year": "2020",
+  "derived": "町田市に住む就業者の従業地のうち、市の外の上位5（commute.outflow.partners）",
+  "source": "総務省「国勢調査」",
+  "data": [
+    {
+      "areaName": "東京23区",
+      "value": 38217,
+      "rank": 1
+    },
+    {
+      "areaName": "横浜市",
+      "value": 17706,
+      "rank": 2
+    },
+    {
+      "areaName": "相模原市",
+      "value": 13500,
+      "rank": 3
+    },
+    {
+      "areaName": "川崎市",
+      "value": 8833,
+      "rank": 4
+    },
+    {
+      "areaName": "八王子市",
+      "value": 4825,
+      "rank": 5
+    }
+  ]
+}

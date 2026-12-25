@@ -1,0 +1,17 @@
+{
+  "kind": "manual",
+  "year": "2025",
+  "url": "https://www.mlit.go.jp/kankocho/content/002027511.xlsx",
+  "sourceName": "旅行・観光消費動向調査",
+  "accessedAt": "2026-12-25",
+  "baseUrl2019": "https://www.mlit.go.jp/kankocho/content/002027517.xlsx",
+  "unit": "％",
+  "formula": "(2025年の延べ訪問者数 ÷ 2019年の延べ訪問者数 − 1) × 100",
+  "restore": "packages/ops/src/themes/ingest-tourism-consumption.mjs の DOMESTIC_HISTORY_SOURCES と SOURCES.domestic の原表 (SHA固定) から取り直す",
+  "displaySources": [
+    {
+      "label": "旅行・観光消費動向調査（2019年・2025年の都道府県別集計）",
+      "surveyId": "travel-tourism-consumption-survey"
+    }
+  ]
+}
