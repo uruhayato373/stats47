@@ -185,7 +185,6 @@ export default function PrivacyPage() {
             当サービスは、以下の場合に個人情報を取得することがあります。
           </p>
           <ul className="space-y-2">
-            <li>ユーザー登録時（メールアドレス、ユーザー名など）</li>
             <li>
               お問い合わせフォーム送信時（お名前、メールアドレス、お問い合わせ内容）
             </li>
@@ -286,10 +285,9 @@ export default function PrivacyPage() {
           <LegalSection number="5" title="広告配信について">
             <div className="space-y-4">
               <p>
-                現在、当サービスでは第三者配信の広告サービス（Google
-                AdSense）による広告表示と関連スクリプトを一時停止しています。
-                将来再開する場合、広告配信プロバイダーは、ユーザーが当サービスや他のウェブサイトにアクセスした際の情報に基づいて、
-                適切な広告を配信することがあります。
+                当サービスでは、第三者配信の広告サービス（Google AdSense）を利用して広告を掲載しています。
+                Googleなどの第三者配信事業者は、Cookieを使用して、ユーザーが当サービスや他のウェブサイトに過去にアクセスした際の情報に基づいて広告を配信します。
+                ユーザーは、下記の広告設定から、パーソナライズド広告を無効にできます。
               </p>
               <div>
                 <h3 className="text-sm font-semibold mb-3">
@@ -311,7 +309,7 @@ export default function PrivacyPage() {
                         </a>
                       </li>
                       <li>
-                        Google AdSenseのオプトアウト:{" "}
+                        Googleの広告設定:{" "}
                         <a
                           href={EXTERNAL_LINKS.googleAdSettings}
                           target="_blank"
@@ -325,10 +323,6 @@ export default function PrivacyPage() {
                   </li>
                 </ul>
               </div>
-              <p>
-                Google AdSenseを再開した場合、広告配信プロバイダーはCookieを使用して、ユーザーが過去にアクセスしたウェブサイトの情報に基づいて広告を配信することがあります。
-                ユーザーは、上記のオプトアウトページから、パーソナライズド広告を停止できます。
-              </p>
               <div>
                 <h3 className="text-sm font-semibold mb-3">
                   5.2 アフィリエイトプログラムについて
@@ -345,7 +339,6 @@ export default function PrivacyPage() {
                     <strong>Amazonアソシエイト・プログラム</strong>
                     （Amazon.co.jp を宣伝しリンクすることによって紹介料を得る手段を提供する、アフィリエイトプログラム）
                   </li>
-                  <li>その他、第三者が運営するアフィリエイトサービス</li>
                 </ul>
                 <p className="mt-2">
                   これらのプログラムにおいて、広告配信事業者がCookie等を使用して

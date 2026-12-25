@@ -327,6 +327,11 @@ if (checks.internalLinks < 3) {
     `internalLinks < 3 (actual: ${checks.internalLinks}) — PageRank 還流不足`
   );
 }
+// frontmatter が途中で閉じると published などの行が本文へ落ち、公開の判定から外れて素通りする (2026-12-25 観測)
+const frontmatter = content.match(/^---\n[\s\S]*?\n---\n/)?.[0];
+if (!frontmatter || /^(title|seoTitle|description|published|publishedAt):/m.test(content.slice(frontmatter.length))) {
+  blockers.push('frontmatter が無いか途中で閉じている (title / published などの行が本文に出ている)');
+}
 if (!checks.hasSeoTitle) {
   blockers.push('seoTitle frontmatter 欠落');
 }
