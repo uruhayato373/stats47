@@ -120,6 +120,15 @@ export function RankingKeyPageClient({
         return `${displayInfo.title}、1位は${top.areaName}！ ${areaScope.name === CAPITAL_CITY_SCOPE.name ? "あなたの県の県庁所在市" : "あなたの県"}は何位？ #stats47`;
     }, [rankingValues, displayInfo.title, areaScope.name]);
 
+    // 画面に出ている年・計算方法・単位で引用文を作る (開いたときの値で固定しない)
+    const citation = {
+        title: displayInfo.title,
+        scope: currentAreaType === "prefecture" ? `47${areaScope.countNoun}` : "市区町村",
+        yearName: activeRankingItem.availableYears?.find((year) => year.yearCode === currentYear)?.yearName ?? rankingItem.latestYear?.yearName,
+        unit: valueDisplay?.unit ?? displayInfo.unit,
+        sourceNames: rankingItem.source ? [rankingItem.source.name] : [],
+    };
+
     // ヒーローカードのメタ操作行: 年度 select + 都道府県/市区町村 seg
     const metaControls = (
         <>
@@ -198,7 +207,7 @@ export function RankingKeyPageClient({
                 updatedAt={activeRankingItem.updatedAt}
                 latestYear={activeRankingItem.latestYear}
                 nowYear={nowYear}
-                shareButton={<ShareButtons title={displayInfo.title} shareText={shareText} variant="menu" />}
+                shareButton={<ShareButtons title={displayInfo.title} shareText={shareText} citation={citation} variant="menu" />}
                 qualifier={headerQualifier}
             />
             {/* 最初の画面で答え (年・1 位・最下位・値と単位) を読めるようにする。市区町村は表を先に見せる形のまま */}

@@ -14,6 +14,7 @@ import { Check, Facebook, Link as LinkIcon, Share2 } from "lucide-react";
 import { trackShare } from "@/lib/analytics/events";
 
 import { useClipboard } from "./hooks/use-clipboard";
+import { formatCitation, type ShareCitation } from "./utils/format-citation";
 import { generateShareLinks } from "./utils/generate-share-links";
 
 interface ShareButtonsProps {
@@ -22,6 +23,8 @@ interface ShareButtonsProps {
   variant?: "simple" | "prominent" | "menu";
   /** X用のカスタムシェア文（省略時はtitle + #stats47） */
   shareText?: string;
+  /** 統計名・対象・年・単位・出典。渡すと menu に「出典つきでコピー」を出す (いま画面に出ている年と計算方法を渡す) */
+  citation?: ShareCitation;
   /** 表示するプラットフォーム名でフィルタ（省略時は全表示） */
   platforms?: string[];
 }
@@ -84,6 +87,7 @@ export function ShareButtons({
   url,
   variant = "simple",
   shareText,
+  citation,
   platforms,
 }: ShareButtonsProps) {
   // URL を渡さないページは、押したときの URL (年・計算方法・開いた県の ?year= / ?norm= / ?pref= を含む) を共有する。
@@ -95,6 +99,13 @@ export function ShareButtons({
   const copy = () => {
     trackShare({ method: "リンクをコピー", contentType: "page" });
     void copyToClipboard();
+  };
+  const { copied: citationCopied, copy: copyCitationToClipboard } = useClipboard(() =>
+    citation ? formatCitation(citation, resolveShareUrl(), new Date()) : "",
+  );
+  const copyCitation = () => {
+    trackShare({ method: "出典つきでコピー", contentType: "page" });
+    void copyCitationToClipboard();
   };
   const isProminent = variant === "prominent";
 
@@ -119,8 +130,8 @@ export function ShareButtons({
     return (
       <DropdownMenu>
         <DropdownMenuTrigger render={<Button variant="outline" />}>
-          {copied ? <Check aria-hidden="true" /> : <Share2 aria-hidden="true" />}
-          {copied ? "コピーしました" : "共有"}
+          {copied || citationCopied ? <Check aria-hidden="true" /> : <Share2 aria-hidden="true" />}
+          {copied || citationCopied ? "コピーしました" : "共有"}
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end" className="w-48">
           {shareLinks.map((link) => (
@@ -132,6 +143,7 @@ export function ShareButtons({
           <DropdownMenuItem onClick={copy}>
             リンクをコピー
           </DropdownMenuItem>
+          {citation && <DropdownMenuItem onClick={copyCitation}>出典つきでコピー</DropdownMenuItem>}
         </DropdownMenuContent>
       </DropdownMenu>
     );

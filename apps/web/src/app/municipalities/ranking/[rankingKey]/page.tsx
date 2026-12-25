@@ -284,6 +284,13 @@ export default async function MunicipalityRankingPage({
               <ShareButtons
                 title={headingTitle}
                 shareText={firstRow ? `${headingTitle}、1位は${listName(firstRow.areaName)}！ #stats47` : undefined}
+                citation={{
+                  title: headingTitle,
+                  scope: `全国${snapshot.count.toLocaleString('ja-JP')}市区町村`,
+                  yearName: snapshot.yearName,
+                  unit: displayUnit,
+                  sourceNames: [item.source.name],
+                }}
                 variant="menu"
               />
             }
