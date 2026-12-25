@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dress-shirt-consumption-quantity",
+  "year": "2025",
+  "unit": "枚",
+  "label": "ワイシャツ購入数量",
+  "source": "r2:app/ranking/dress-shirt-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dress-shirt-consumption-quantity-change-direction-prefecture-gap --keys dress-shirt-consumption-quantity --year 2025"
+}

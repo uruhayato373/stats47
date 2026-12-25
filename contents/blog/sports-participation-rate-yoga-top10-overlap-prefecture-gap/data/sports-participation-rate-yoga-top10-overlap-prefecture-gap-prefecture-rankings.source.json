@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-yoga",
+  "year": "2021",
+  "unit": "％",
+  "label": "ヨガの行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-yoga/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-yoga-top10-overlap-prefecture-gap --keys sports-participation-rate-yoga --year 2021"
+}

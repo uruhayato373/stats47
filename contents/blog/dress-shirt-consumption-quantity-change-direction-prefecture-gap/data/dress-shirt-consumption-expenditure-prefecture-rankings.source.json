@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dress-shirt-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ワイシャツ消費支出額",
+  "source": "r2:app/ranking/dress-shirt-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dress-shirt-consumption-quantity-change-direction-prefecture-gap --keys dress-shirt-consumption-expenditure --year 2025"
+}
