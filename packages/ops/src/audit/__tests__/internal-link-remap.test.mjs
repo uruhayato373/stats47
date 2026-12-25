@@ -30,6 +30,7 @@ test("統合した指標は同じ計算方法の親ページを直接指し、�
 test("名指しの文の差し替えは 1 か所だけ直し、元の文が無いか重なる記事では止まる", () => {
   const fix = { slug: "a", from: "単身世帯が多いからです。", to: "理由は分かりません。" };
   assert.equal(applyTextFixes("東京は1位。単身世帯が多いからです。", [fix]), "東京は1位。理由は分かりません。");
+  assert.equal(applyTextFixes("東京は1位。理由は分かりません。", [fix]), "東京は1位。理由は分かりません。");
   assert.throws(() => applyTextFixes("改稿済みの本文", [fix]), /0 か所/);
   assert.throws(() => applyTextFixes(fix.from + fix.from, [fix]), /2 か所/);
 });

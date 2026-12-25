@@ -130,7 +130,7 @@ async function main() {
         const { content, added, reason } = addHouseholdScope(linked, metricOf);
         if (added) scoped.push(slug);
         if (reason === "mixed" || reason === "contradiction") manual.push(slug);
-        if (!changes.length && !added && !fixes.length) continue;
+        if (content === body) continue;
         for (const c of changes) {
           const k = `${c.href} → ${c.to ?? "(リンク解除)"}`;
           byReason[k] = (byReason[k] || 0) + 1;
@@ -154,7 +154,7 @@ async function main() {
   for (const [k, v] of Object.entries(byReason).sort((a, b) => b[1] - a[1])) {
     console.log(`| ${k} | ${v} |`);
   }
-  console.log(`\n文の差し替え: ${TEXT_FIXES.length} か所`);
+  console.log(`\n文の差し替えの登録: ${TEXT_FIXES.length} か所 (反映済みは数えない)`);
   console.log(`家計調査の対象を足す記事: ${scoped.length} / 対象の違う指標が混ざるか単身世帯で差を説明していて人が直す記事: ${manual.length} (${manual.sort().join(", ")})`);
   console.log(`\n変更記事: ${report.map((r) => r.slug).join(", ")}`);
   if (APPLY) console.log(`\n出力: ${path.relative(ROOT, OUT_DIR)}/<slug>/article.md`);

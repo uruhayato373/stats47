@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T04:37:24.457Z",
+ "generatedAt": "2026-12-25T07:31:55.501Z",
  "command": "npx tsx --tsconfig apps/web/tsconfig.json -r ./packages/ranking/src/scripts/setup-cli.js apps/web/scripts/audit-public-urls.ts --live --write",
  "scope": {
   "offline": false,
@@ -13,17 +13,17 @@
   "registrationObservedAt": "2026-12-17"
  },
  "totals": {
-  "total": 92951,
-  "ok": 92950,
+  "total": 92945,
+  "ok": 92945,
   "fix": 0,
-  "unverified": 1
+  "unverified": 0
  },
  "byType": {
   "page": {
    "total": 23,
-   "ok": 22,
+   "ok": 23,
    "fix": 0,
-   "unverified": 1,
+   "unverified": 0,
    "index": 20,
    "noindex": 3,
    "sitemap": 20,
@@ -174,12 +174,12 @@
    "unreachable": 0
   },
   "tag": {
-   "total": 905,
-   "ok": 905,
+   "total": 899,
+   "ok": 899,
    "fix": 0,
    "unverified": 0,
    "index": 78,
-   "noindex": 827,
+   "noindex": 821,
    "sitemap": 78,
    "maxDepth": 3,
    "unreachable": 0
@@ -350,9 +350,7 @@
    "unreachable": 0
   }
  },
- "reasons": {
-  "not-in-live-sitemap": 1
- },
+ "reasons": {},
  "baseline": {
   "source": "2026-12-24 の調査値",
   "rows": [
@@ -424,526 +422,18 @@
    {
     "type": "area-theme-cities",
     "count": 1128,
-    "reason": "県内の市区町村を比べるページ (24 テーマ × 47 県)。公開時に「サイトマップにはまだ載せない」とした (2026-10-31 のコミット 12a22ed6de)。その後に載せる決定の記録は無い"
+    "reason": "県内の市区町村を比べるページ (24 テーマ × 47 県)。公開時に「サイトマップにはまだ載せない」とした (2026-10-31 のコミット 12a22ed6de)。2026-12-25 のオーナー判断で 2027-01-20 まで見送り、県内版ランキングの判定と同じ日に決める"
    }
   ],
-  "live": 46669,
+  "live": 46670,
   "liveExtra": 0,
   "liveExtraSample": [],
   "unreadSegments": []
  },
- "fixes": {
-  "not-in-live-sitemap": {
-   "label": "手元の設定にはあるが、配信中のサイトマップに無い (次のリリース待ち)",
-   "owner": "親",
-   "count": 1,
-   "byType": {
-    "page": 1
-   },
-   "urls": [
-    "/blog/tags"
-   ],
-   "urlsAreSample": false
-  }
- },
+ "fixes": {},
  "links": {
-  "broken": [
-   {
-    "target": "/correlation",
-    "owner": "A",
-    "from": [
-     "/blog/savings-rate-gap",
-     "/blog/energy-consumption-structure-shift",
-     "/blog/overnight-guests-inbound-recovery",
-     "/blog/unmarried-rate-40years-crisis",
-     "/blog/food-spending-pattern",
-     "/blog/local-tax-regional-gap",
-     "/blog/household-structure-transformation",
-     "/blog/aging-solo-living-crisis",
-     "/blog/nursing-care-shortage-2040"
-    ],
-    "final": "/correlation",
-    "result": "410"
-   }
-  ],
-  "redirected": [
-   {
-    "target": "/ranking/penal-code-offenses-recognized-per-1000",
-    "owner": "A",
-    "from": [
-     "/blog/day-time-population-ratio-vs-penal-code-offenses-recognized",
-     "/blog/penal-code-offenses-recognized-per-1000-prefecture-gap",
-     "/blog/vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
-     "/blog/police-officer-density-vs-crime-gap",
-     "/blog/cc-estat-09-radar-prefecture",
-     "/blog/cc-estat-15-crime-small-multiple"
-    ],
-    "final": "/ranking/criminal-recognition-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/foreign-resident-count-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/foreign-resident-count-per-100k-vs-census-population-change",
-     "/blog/foreign-resident-five-percent-municipalities",
-     "/blog/foreign-population-growth-rate",
-     "/blog/foreign-residents-diversity-map"
-    ],
-    "final": "/ranking/foreign-resident-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/general-hospital-bed-count-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/general-hospital-avg-length-of-stay-vs-general-hospital-bed",
-     "/blog/general-hospital-bed-count-per-100k-vs-national-medical",
-     "/blog/inpatient-rate-prefecture-gap"
-    ],
-    "final": "/ranking/general-hospital-bed-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/manufacturing-shipment-amount-per-employee",
-    "owner": "A",
-    "from": [
-     "/blog/manufacturing-shipment-prefecture-ranking",
-     "/blog/manufacturing-productivity",
-     "/blog/manufacturing-aichi-dominance"
-    ],
-    "final": "/ranking/manufacturing-shipment-amount?norm=manufacturing-shipment-amount-per-employee",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/physicians-in-medical-facilities-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/hospital-bed-utilization-map",
-     "/blog/childcare-friendly-prefecture-ranking",
-     "/blog/health-life-expectancy-structure"
-    ],
-    "final": "/ranking/physicians-in-medical-facilities?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/bank-deposit-balance-per-person",
-    "owner": "A",
-    "from": [
-     "/blog/bank-deposit-balance-shikoku-anomaly",
-     "/blog/savings-rate-gap"
-    ],
-    "final": "/ranking/domestic-bank-deposit-balance?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/block-park-count-per-100km2",
-    "owner": "A",
-    "from": [
-     "/blog/park-green-space-gap",
-     "/blog/urban-parks-green-infrastructure"
-    ],
-    "final": "/ranking/block-park-count?norm=block-park-count-per-100km2",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/department-supermarket-count-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/department-supermarket-count-per-100k-prefecture-gap",
-     "/blog/convenience-store-density-map"
-    ],
-    "final": "/ranking/department-supermarket-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/disaster-damage-amount-per-person",
-    "owner": "A",
-    "from": [
-     "/blog/disaster-damage-per-person-prefecture-gap",
-     "/blog/earthquake-insurance-prefecture-gap"
-    ],
-    "final": "/ranking/disaster-damage-amount?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/elementary-school-students-per-teacher",
-    "owner": "A",
-    "from": [
-     "/blog/elementary-school-students-per-teacher-prefecture-gap",
-     "/blog/students-per-teacher-class-size-gap"
-    ],
-    "final": "/ranking/elementary-school-children-count?norm=elementary-school-students-per-teacher",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/outpatient-rate-per-1000",
-    "owner": "A",
-    "from": [
-     "/blog/outpatient-rate-per-1000-vs-treatment-rate-hypertension",
-     "/blog/outpatient-rate-per-1000-prefecture-gap"
-    ],
-    "final": "/ranking/outpatient-count?norm=outpatient-rate-per-1000",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/per-capita-child-welfare-expenditure-under17-pref-municipal",
-    "owner": "A",
-    "from": [
-     "/blog/prefectural-assembly-female-share-vs-per-capita-child",
-     "/blog/childcare-friendly-prefecture-ranking"
-    ],
-    "final": "/ranking/child-welfare-expenses-prefecture?norm=per-capita-child-welfare-expenditure-under17-pref-municipal",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/per-capita-social-welfare-expenditure-pref-municipal",
-    "owner": "A",
-    "from": [
-     "/blog/consumption-expenditure-multi-person-households-per-month",
-     "/blog/real-disposable-income-vs-per-capita-social-welfare"
-    ],
-    "final": "/ranking/social-welfare-expenses-prefecture?norm=per-capita-social-welfare-expenditure-pref-municipal",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/police-officer-count-per-population",
-    "owner": "A",
-    "from": [
-     "/blog/police-officer-count-vs-police-officer-count-per-population",
-     "/blog/police-officer-density-vs-crime-gap"
-    ],
-    "final": "/ranking/police-officer-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/public-bath-count-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/public-bath-count-per-100k-prefecture-gap",
-     "/blog/barber-beauty-salon-regional-gap"
-    ],
-    "final": "/ranking/public-bath-count?norm=public-bath-count-per-100k",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/urban-park-area-per-person",
-    "owner": "A",
-    "from": [
-     "/blog/childcare-friendly-prefecture-ranking",
-     "/blog/urban-parks-green-infrastructure"
-    ],
-    "final": "/ranking/urban-parks-area?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/urban-park-count-per-100km2",
-    "owner": "A",
-    "from": [
-     "/blog/park-green-space-gap",
-     "/blog/urban-parks-green-infrastructure"
-    ],
-    "final": "/ranking/urban-parks?norm=urban-park-count-per-100km2",
-    "result": "転送"
-   },
-   {
-    "target": "/blog/beef-consumption-prefecture-gap",
-    "owner": "A",
-    "from": [
-     "/blog/local-production-local-consumption-meat"
-    ],
-    "final": "/blog/beef-consumption-quantity",
-    "result": "転送"
-   },
-   {
-    "target": "/blog/natto-consumption-expenditure",
-    "owner": "A",
-    "from": [
-     "/blog/kakei-number-one-city-rotation"
-    ],
-    "final": "/blog/natto-consumption-east-west-divide",
-    "result": "転送"
-   },
-   {
-    "target": "/blog/software-engineer-income-gap",
-    "owner": "A",
-    "from": [
-     "/blog/koumuin-ai-tenshoku-1500man"
-    ],
-    "final": "/blog/software-engineer-salary-prefecture-gap",
-    "result": "転送"
-   },
-   {
-    "target": "/blog/wheat-flour-consumption-food-culture-gap",
-    "owner": "A",
-    "from": [
-     "/blog/mie-food-culture"
-    ],
-    "final": "/blog/wheat-flour-consumption-prefecture",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/accidental-deaths-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/accidental-deaths-per-100k-prefecture-gap"
-    ],
-    "final": "/ranking/death-accident?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/annual-sales-amount-per-employee",
-    "owner": "A",
-    "from": [
-     "/blog/commercial-sales-productivity-gap"
-    ],
-    "final": "/ranking/annual-sales-amount?norm=annual-sales-amount-per-employee",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/annual-sales-amount-per-establishment",
-    "owner": "A",
-    "from": [
-     "/blog/commercial-sales-productivity-gap"
-    ],
-    "final": "/ranking/annual-sales-amount?norm=annual-sales-amount-per-establishment",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/barber-beauty-salon-count-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/barber-beauty-salon-regional-gap"
-    ],
-    "final": "/ranking/barber-beauty-salon-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/commute-avg-time-male-employed",
-    "owner": "A",
-    "from": [
-     "/blog/rent-per-tatami-exclusive-dwellings-vs-commute-avg-time"
-    ],
-    "final": "/ranking/commute-avg-time-male?norm=commute-avg-time-male-employed",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/cultivated-land-area-per-household",
-    "owner": "A",
-    "from": [
-     "/blog/farmland-crisis-abandoned-land"
-    ],
-    "final": "/ranking/cultivated-area?norm=cultivated-land-area-per-household",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/deaths-cerebrovascular-disease-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/salt-intake-male-age-adjusted-vs-deaths-cerebrovascular"
-    ],
-    "final": "/ranking/deaths-cerebrovascular-disease?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/dental-checkup-persons-per-1000",
-    "owner": "A",
-    "from": [
-     "/blog/dental-checkup-persons-per-1000-prefecture-gap"
-    ],
-    "final": "/ranking/dental-checkup-persons?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/elementary-school-children-1-per",
-    "owner": "A",
-    "from": [
-     "/blog/elementary-school-children-1-per-vs-academic-achievement"
-    ],
-    "final": "/ranking/elementary-school-children-count?norm=elementary-school-children-1-per",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/fire-damage-casualties-per-population",
-    "owner": "A",
-    "from": [
-     "/blog/cup-noodles-consumption-expenditure-vs-fire-damage"
-    ],
-    "final": "/ranking/fire-damage-casualties-per-accident?norm=fire-damage-casualties-per-population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/general-hospital-count-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/livable-prefecture-composite-ranking"
-    ],
-    "final": "/ranking/general-hospital-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/households-on-public-assistance-per-1000",
-    "owner": "A",
-    "from": [
-     "/blog/households-on-public-assistance-per-1000-prefecture-gap"
-    ],
-    "final": "/ranking/households-on-public-assistance?norm=households-on-public-assistance-per-1000",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/junior-high-school-students-per-teacher",
-    "owner": "A",
-    "from": [
-     "/blog/students-per-teacher-class-size-gap"
-    ],
-    "final": "/ranking/junior-high-school-students-count?norm=junior-high-school-students-per-teacher",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/liver-disease-death-rate",
-    "owner": "A",
-    "from": [
-     "/blog/alcohol-sales-per-adult-total-vs-liver-disease-death-rate"
-    ],
-    "final": "/ranking/liver-disease-death-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/manufacturing-shipment-amount-per-establishment",
-    "owner": "A",
-    "from": [
-     "/blog/manufacturing-productivity"
-    ],
-    "final": "/ranking/manufacturing-shipment-amount?norm=manufacturing-shipment-amount-per-establishment",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/neighborhood-park-count-per-100km2",
-    "owner": "A",
-    "from": [
-     "/blog/park-green-space-gap"
-    ],
-    "final": "/ranking/neighborhood-park-count?norm=neighborhood-park-count-per-100km2",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/per-capita-elderly-welfare-expenditure-65plus-pref-municipal",
-    "owner": "A",
-    "from": [
-     "/blog/elderly-welfare-expenditure-prefecture-gap"
-    ],
-    "final": "/ranking/elderly-welfare-expenses-prefecture?norm=per-capita-elderly-welfare-expenditure-65plus-pref-municipal",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/per-capita-police-expenditure-pref-municipal",
-    "owner": "A",
-    "from": [
-     "/blog/police-officer-density-vs-crime-gap"
-    ],
-    "final": "/ranking/police-expenses-prefecture?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/persons-on-public-assistance-per-1000",
-    "owner": "A",
-    "from": [
-     "/blog/dual-income-household-ratio-vs-persons-on-public-assistance"
-    ],
-    "final": "/ranking/persons-on-public-assistance?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/pneumonia-death-rate",
-    "owner": "A",
-    "from": [
-     "/blog/pneumonia-death-rate-prefecture-gap"
-    ],
-    "final": "/ranking/pneumonia-death-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/post-office-count-per-100km2",
-    "owner": "A",
-    "from": [
-     "/blog/post-office-last-window"
-    ],
-    "final": "/ranking/post-office-count?norm=post-office-count-per-100km2",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/private-life-insurance-contract-amount-per-household",
-    "owner": "A",
-    "from": [
-     "/blog/specific-health-checkup-participation-rate-vs-private-life"
-    ],
-    "final": "/ranking/private-life-insurance-amount-per-contract?norm=private-life-insurance-contract-amount-per-household",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/public-phone-count-per-1000",
-    "owner": "A",
-    "from": [
-     "/blog/public-phone-count-per-1000-prefecture-gap"
-    ],
-    "final": "/ranking/public-phone-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/retail-store-count-per-1000",
-    "owner": "A",
-    "from": [
-     "/blog/convenience-store-density-map"
-    ],
-    "final": "/ranking/retail-store-count?norm=retail-store-count-per-1000",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/suicides-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/suicide-rate-aging-nexus"
-    ],
-    "final": "/ranking/suicide-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/theft-offenses-recognized-per-1000",
-    "owner": "A",
-    "from": [
-     "/blog/crime-rate-regional-gap"
-    ],
-    "final": "/ranking/theft-offenses-recognized?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/traffic-accident-casualties-per-population",
-    "owner": "A",
-    "from": [
-     "/blog/traffic-accident-deaths-regional-risk"
-    ],
-    "final": "/ranking/traffic-accident-casualties-per-100-accidents?norm=traffic-accident-casualties-per-population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/traffic-accident-count-per-population",
-    "owner": "A",
-    "from": [
-     "/blog/safe-driving-5-features"
-    ],
-    "final": "/ranking/traffic-accident-count?norm=per_population",
-    "result": "転送"
-   },
-   {
-    "target": "/ranking/traffic-accident-deaths-per-100k",
-    "owner": "A",
-    "from": [
-     "/blog/traffic-accident-deaths-regional-risk"
-    ],
-    "final": "/ranking/traffic-accident-deaths-per-100-accidents?norm=traffic-accident-deaths-per-100k",
-    "result": "転送"
-   }
-  ]
+  "broken": [],
+  "redirected": []
  },
  "unregistered": {
   "crawled-not-indexed": {
@@ -1053,7 +543,7 @@
    "geo-history": 162,
    "geo-datasets": 47,
    "product": 27,
-   "blog": 22,
+   "blog": 23,
    "survey": 173,
    "city-theme": 1932,
    "municipality-theme": 23,
@@ -1067,6 +557,7 @@
    "/blog/tokyo-municipal-finance",
    "/blog/accidental-deaths-per-100k-prefecture-gap",
    "/blog/tokyo-migration-flow",
+   "/blog/department-supermarket-count-per-100k-prefecture-gap",
    "/blog/pneumonia-death-rate-prefecture-gap",
    "/blog/public-phone-count-per-1000-prefecture-gap",
    "/blog/ishikawa-municipal-finance",
@@ -1844,11 +1335,11 @@
   {"path":"/themes","type":"page","status":"取得","links":89,"model":88,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/municipalities","type":"page","status":"取得","links":113,"model":112,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/blog","type":"page","status":"取得","links":170,"model":113,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
-  {"path":"/blog/tags","type":"page","status":"取得","links":994,"model":994,"missing":0,"missingSample":[],"structuredData":["Organization","WebSite"],"problems":[]},
+  {"path":"/blog/tags","type":"page","status":"取得","links":994,"model":988,"missing":0,"missingSample":[],"structuredData":["Organization","WebSite"],"problems":[]},
   {"path":"/survey","type":"page","status":"取得","links":703,"model":262,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo","type":"page","status":"取得","links":105,"model":103,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo/layers","type":"page","status":"取得","links":144,"model":142,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
-  {"path":"/geo/compare","type":"page","status":"取得","links":94,"model":92,"missing":3,"missingSample":["/geo/population-land-price","/geo/population-flood-risk","/geo/population-station-access"],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
+  {"path":"/geo/compare","type":"page","status":"取得","links":94,"model":92,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo/history","type":"page","status":"取得","links":92,"model":92,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo/ic-population","type":"page","status":"取得","links":93,"model":91,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/geo/population-flood-risk","type":"geo","status":"取得","links":149,"model":92,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
@@ -1864,16 +1355,16 @@
   {"path":"/survey/census","type":"survey","status":"取得","links":851,"model":845,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/themes/population-dynamics","type":"theme","status":"取得","links":202,"model":178,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","CollectionPage","FAQPage","Organization","WebSite"],"problems":[]},
   {"path":"/tag/教育","type":"tag","status":"取得","links":176,"model":175,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
-  {"path":"/blog/alcohol-sales-per-adult-total-vs-liver-disease-death-rate","type":"blog","status":"取得","links":102,"model":93,"missing":0,"missingSample":[],"structuredData":["Article","Organization","WebSite"],"problems":[]},
-  {"path":"/ranking/manufacturing-shipment-amount","type":"ranking","status":"取得","links":174,"model":148,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Dataset","FAQPage","Organization","WebSite"],"problems":[]},
+  {"path":"/blog/alcohol-sales-per-adult-total-vs-liver-disease-death-rate","type":"blog","status":"取得","links":102,"model":94,"missing":1,"missingSample":["/ranking/liver-disease-death-count"],"structuredData":["Article","Organization","WebSite"],"problems":[]},
+  {"path":"/ranking/manufacturing-shipment-amount","type":"ranking","status":"取得","links":174,"model":148,"missing":1,"missingSample":["/blog/manufacturing-shipment-prefecture-ranking"],"structuredData":["BreadcrumbList","Dataset","FAQPage","Organization","WebSite"],"problems":[]},
   {"path":"/municipalities/themes/population-dynamics","type":"municipality-theme","status":"取得","links":229,"model":229,"missing":0,"missingSample":[],"structuredData":["Organization","WebSite"],"problems":[]},
   {"path":"/municipalities/ranking/manufacturing-shipment-amount","type":"municipality-ranking","status":"取得","links":199,"model":142,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Dataset","FAQPage","Organization","WebSite"],"problems":[]},
   {"path":"/municipalities/ranking/manufacturing-shipment-amount/23000","type":"municipality-pref-ranking","status":"取得","links":198,"model":141,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/municipalities/ranking/junior-high-school-students-count/04000","type":"municipality-pref-ranking","status":"取得","links":178,"model":142,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","Organization","WebSite"],"problems":[]},
-  {"path":"/areas/23000","type":"area","status":"取得","links":1041,"model":1017,"missing":3,"missingSample":["/geo/population-land-price","/geo/population-flood-risk","/geo/population-station-access"],"structuredData":["AdministrativeArea","BreadcrumbList","FAQPage","Organization","WebSite"],"problems":[]},
-  {"path":"/areas/23000/population-dynamics","type":"area-theme","status":"取得","links":254,"model":235,"missing":4,"missingSample":["/geo/population-land-price","/geo/population-flood-risk","/geo/population-station-access","/areas/23000/population-dynamics/cities"],"structuredData":["BreadcrumbList","CollectionPage","FAQPage","Organization","WebSite"],"problems":[]},
+  {"path":"/areas/23000","type":"area","status":"取得","links":1041,"model":1017,"missing":0,"missingSample":[],"structuredData":["AdministrativeArea","BreadcrumbList","FAQPage","Organization","WebSite"],"problems":[]},
+  {"path":"/areas/23000/population-dynamics","type":"area-theme","status":"取得","links":255,"model":235,"missing":0,"missingSample":[],"structuredData":["BreadcrumbList","CollectionPage","FAQPage","Organization","WebSite"],"problems":[]},
   {"path":"/areas/23000/population-dynamics/cities","type":"area-theme-cities","status":"取得","links":258,"model":229,"missing":0,"missingSample":[],"structuredData":["Organization","WebSite"],"problems":[]},
-  {"path":"/areas/23000/cities/23100","type":"city","status":"取得","links":414,"model":166,"missing":23,"missingSample":["/areas/23000/cities/23100/population-dynamics","/areas/23000/cities/23100/aging-society","/areas/23000/cities/23100/living-housing","/areas/23000/cities/23100/local-economy","/areas/23000/cities/23100/labor-wages"],"structuredData":["AdministrativeArea","BreadcrumbList","Organization","WebSite"],"problems":[]},
+  {"path":"/areas/23000/cities/23100","type":"city","status":"取得","links":437,"model":166,"missing":0,"missingSample":[],"structuredData":["AdministrativeArea","BreadcrumbList","Organization","WebSite"],"problems":[]},
   {"path":"/areas/23000/cities/23100/population-dynamics","type":"city-theme","status":"取得","links":229,"model":229,"missing":0,"missingSample":[],"structuredData":["Organization","WebSite"],"problems":[]}
  ]
 }
