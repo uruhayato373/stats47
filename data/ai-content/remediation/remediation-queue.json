@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:22:48.327Z",
+  "generatedAt": "2026-12-25T07:27:52.408Z",
   "gscSnapshot": "2026-W50",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
@@ -36208,9 +36208,12 @@
       "status": "done",
       "reason": "ok",
       "blockers": [],
-      "warns": [],
-      "lastModified": "Sun, 06 Dec 2026 03:15:02 GMT",
-      "updatedAt": "2026-11-22T23:59:57.213Z"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Fri, 25 Dec 2026 07:25:12 GMT",
+      "updatedAt": "2026-12-25T04:55:04.909Z"
     },
     {
       "rankingKey": "standard-price-change-rate-residential",

@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-25T07:22:48.327Z
+- 生成: 2026-12-25T07:27:52.408Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,6 +21,7 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
+| Fri, 25 Dec 2026 07:25:12 GMT | sports-facility-count | 1 |
 | Fri, 25 Dec 2026 07:20:36 GMT | zoo-count | 172 |
 | Fri, 25 Dec 2026 07:20:36 GMT | retail-store-count-alt | 162 |
 | Fri, 25 Dec 2026 07:20:36 GMT | secondary-industry-employees-per-establishment-census | 57 |
@@ -35,7 +36,6 @@
 | Fri, 25 Dec 2026 07:20:35 GMT | natural-disaster-destroyed-houses | 69 |
 | Fri, 25 Dec 2026 07:20:35 GMT | number-of-establishments-medical-welfare | 12 |
 | Fri, 25 Dec 2026 07:20:35 GMT | prefectural-cultural-property-protection-expenditure | 7 |
-| Fri, 25 Dec 2026 07:20:35 GMT | prefectural-income-growth-rate-h23 | 2 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
