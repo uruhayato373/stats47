@@ -3614,6 +3614,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:same-size-cities-expenditure-mix",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:public-assistance-expense-municipal",
           "kind": "municipality-ranking"
         },

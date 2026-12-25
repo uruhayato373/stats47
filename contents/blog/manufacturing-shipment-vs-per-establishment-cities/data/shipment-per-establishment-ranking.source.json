@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "year": "2023",
-  "unit": "億円",
-  "derived": "製造品出荷額等 ÷ 製造業の事業所数。事業所が50以上ある市区町村の上位10",
-  "source": "r2: app/stats/manufacturing-shipment-amount/cities.json, app/stats/manufacturing-establishments/cities.json",
-  "restore": "元のファイルの値を derived の式で計算し直す"
-}

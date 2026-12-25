@@ -1069,6 +1069,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:same-size-cities-expenditure-mix",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:debt-service-by-nature-municipal",
           "kind": "municipality-ranking"
         },

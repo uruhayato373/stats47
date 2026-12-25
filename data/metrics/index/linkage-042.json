@@ -9184,6 +9184,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:same-size-cities-expenditure-mix",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:total-expenditure-municipal",
           "kind": "municipality-ranking"
         },

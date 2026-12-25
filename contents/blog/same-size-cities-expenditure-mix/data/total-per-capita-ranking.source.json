@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "year": "2022",
-  "unit": "万円",
-  "derived": "歳出決算総額 ÷ 2020年国勢調査人口",
-  "source": "r2: app/stats/total-expenditure-municipal/cities.json, app/stats/total-population/cities.json",
-  "restore": "元のファイルの値を derived の式で計算し直す"
-}

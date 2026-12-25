@@ -7209,6 +7209,25 @@
       "r2Path": "blog/household-structure-transformation/article.md"
     },
     {
+      "slug": "household-survey-capital-city-vs-prefecture",
+      "title": "家計調査の「県」は、県庁所在市のこと",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "consumption-expenditure-multi-person-households-kakei",
+        "consumption-expenditure-multi-person-households-national-survey",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:consumption-expenditure",
+        "tag:t-0a0d805c8717",
+        "tag:t-3dfcbdc38d3e"
+      ],
+      "r2Path": "blog/household-survey-capital-city-vs-prefecture/article.md"
+    },
+    {
       "slug": "household-survey-clothing-footwear-expenditure-prefecture",
       "title": "衣料と靴への支出が最も多いのはどこ？",
       "status": "published",
@@ -8385,6 +8404,24 @@
       "r2Path": "blog/junior-high-school-students-count-prefecture-gap/article.md"
     },
     {
+      "slug": "junior-high-students-per-school-cities",
+      "title": "生徒は減ったのに中学校は大きくなった市",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "junior-high-school-count",
+        "junior-high-school-students-count"
+      ],
+      "tagIds": [
+        "tag:middle-schools",
+        "tag:education",
+        "tag:t-0f04bb93e80e",
+        "tag:population-decline"
+      ],
+      "r2Path": "blog/junior-high-students-per-school-cities/article.md"
+    },
+    {
       "slug": "kagawa-food-culture",
       "title": "香川の食卓｜「他の麺類」が最下位級でも、うどん県が麺嫌いと言えない理由",
       "status": "published",
@@ -9201,6 +9238,25 @@
       "r2Path": null
     },
     {
+      "slug": "local-allocation-tax-total-per-capita-ratio",
+      "title": "交付税が多い県は、北海道か島根か",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "local-allocation-tax-prefecture",
+        "local-allocation-tax-ratio-pref-finance",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:local-allocation-tax",
+        "tag:local-government-finance",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/local-allocation-tax-total-per-capita-ratio/article.md"
+    },
+    {
       "slug": "local-debt-current-ratio-prefecture-gap",
       "title": "地方債1位は静岡208%・東京41%、なぜ板挟みの県が借金漬けか",
       "status": "published",
@@ -9657,6 +9713,24 @@
         "tag:t-7055152b9ab6"
       ],
       "r2Path": "blog/manufacturing-shipment-prefecture-ranking/article.md"
+    },
+    {
+      "slug": "manufacturing-shipment-vs-per-establishment-cities",
+      "title": "出荷額1位は豊田市、1事業所当たりでは田原市",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "manufacturing-establishments",
+        "manufacturing-shipment-amount"
+      ],
+      "tagIds": [
+        "tag:manufacturing",
+        "tag:t-7055152b9ab6",
+        "tag:t-0f04bb93e80e",
+        "tag:value-added"
+      ],
+      "r2Path": "blog/manufacturing-shipment-vs-per-establishment-cities/article.md"
     },
     {
       "slug": "manufacturing-strength-factory-size",
@@ -13513,6 +13587,29 @@
       "r2Path": "blog/retail-store-count-vs-nurses-per-100k-population/article.md"
     },
     {
+      "slug": "rice-bread-noodle-price-or-quantity",
+      "title": "米・パン・麺の支出増は、量か値段か",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "bread-consumption-quantity",
+        "noodles-group-consumption-expenditure",
+        "noodles-group-consumption-quantity",
+        "rice-consumption-expenditure",
+        "rice-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:prices",
+        "tag:t-1aac8b956f80",
+        "tag:t-433c68371a3d",
+        "tag:t-7b96c26b45e8"
+      ],
+      "r2Path": "blog/rice-bread-noodle-price-or-quantity/article.md"
+    },
+    {
       "slug": "rice-consumption-quantity-ranking",
       "title": "米どころ新潟、消費トップに届かず",
       "status": "published",
@@ -13896,6 +13993,27 @@
       ],
       "tagIds": [],
       "r2Path": "blog/salt-intake-male-age-adjusted-vs-deaths-cerebrovascular/article.md"
+    },
+    {
+      "slug": "same-size-cities-expenditure-mix",
+      "title": "人口10万人の市で、義務的経費はどう違うか",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "debt-service-by-nature-municipal",
+        "personnel-expense-municipal",
+        "public-assistance-expense-municipal",
+        "total-expenditure-municipal",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:government-expenditure",
+        "tag:public-finance",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/same-size-cities-expenditure-mix/article.md"
     },
     {
       "slug": "sashimi-platter-consumption-quantity-prefecture-gap",
@@ -15163,6 +15281,25 @@
       "r2Path": "blog/strawberry-consumption-prefecture-gap/article.md"
     },
     {
+      "slug": "students-per-school-vs-per-class",
+      "title": "大きな学校の県は、学級も大人数か",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "junior-high-school-classes",
+        "junior-high-school-count",
+        "junior-high-school-students-count"
+      ],
+      "tagIds": [
+        "tag:middle-schools",
+        "tag:education",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/students-per-school-vs-per-class/article.md"
+    },
+    {
       "slug": "students-per-teacher-class-size-gap",
       "title": "教員1人当たり児童は都会ほど多い",
       "status": "published",
@@ -16191,6 +16328,27 @@
       ],
       "tagIds": [],
       "r2Path": "blog/travel-participation-rate-homecoming-prefecture-gap/article.md"
+    },
+    {
+      "slug": "travel-visitors-nights-spending-difference",
+      "title": "観光の順位は、人数・泊数・金額で変わる",
+      "status": "published",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "rankingKeys": [
+        "actual-overnight-guests",
+        "domestic-travel-consumption-by-destination",
+        "domestic-travel-spending-per-visitor-by-destination",
+        "total-overnight-guests"
+      ],
+      "tagIds": [
+        "tag:tourism",
+        "tag:accommodation",
+        "tag:travel",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/travel-visitors-nights-spending-difference/article.md"
     },
     {
       "slug": "treatment-rate-asthma-outpatient-prefecture-gap",

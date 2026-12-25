@@ -7081,6 +7081,25 @@
       ]
     },
     {
+      "id": "blog:household-survey-capital-city-vs-prefecture",
+      "kind": "blog",
+      "key": "household-survey-capital-city-vs-prefecture",
+      "title": "家計調査の「県」は、県庁所在市のこと",
+      "href": "/blog/household-survey-capital-city-vs-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "consumption-expenditure-multi-person-households-kakei",
+        "consumption-expenditure-multi-person-households-national-survey",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:consumption-expenditure",
+        "tag:t-0a0d805c8717",
+        "tag:t-3dfcbdc38d3e"
+      ]
+    },
+    {
       "id": "blog:household-survey-clothing-footwear-expenditure-prefecture",
       "kind": "blog",
       "key": "household-survey-clothing-footwear-expenditure-prefecture",
@@ -8230,6 +8249,24 @@
       ]
     },
     {
+      "id": "blog:junior-high-students-per-school-cities",
+      "kind": "blog",
+      "key": "junior-high-students-per-school-cities",
+      "title": "生徒は減ったのに中学校は大きくなった市",
+      "href": "/blog/junior-high-students-per-school-cities",
+      "published": true,
+      "rankingKeys": [
+        "junior-high-school-count",
+        "junior-high-school-students-count"
+      ],
+      "tagIds": [
+        "tag:middle-schools",
+        "tag:education",
+        "tag:t-0f04bb93e80e",
+        "tag:population-decline"
+      ]
+    },
+    {
       "id": "blog:kagawa-food-culture",
       "kind": "blog",
       "key": "kagawa-food-culture",
@@ -9036,6 +9073,25 @@
       "tagIds": []
     },
     {
+      "id": "blog:local-allocation-tax-total-per-capita-ratio",
+      "kind": "blog",
+      "key": "local-allocation-tax-total-per-capita-ratio",
+      "title": "交付税が多い県は、北海道か島根か",
+      "href": "/blog/local-allocation-tax-total-per-capita-ratio",
+      "published": true,
+      "rankingKeys": [
+        "local-allocation-tax-prefecture",
+        "local-allocation-tax-ratio-pref-finance",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:local-allocation-tax",
+        "tag:local-government-finance",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
       "id": "blog:local-debt-current-ratio-prefecture-gap",
       "kind": "blog",
       "key": "local-debt-current-ratio-prefecture-gap",
@@ -9491,6 +9547,24 @@
         "tag:manufacturing",
         "tag:economy",
         "tag:t-7055152b9ab6"
+      ]
+    },
+    {
+      "id": "blog:manufacturing-shipment-vs-per-establishment-cities",
+      "kind": "blog",
+      "key": "manufacturing-shipment-vs-per-establishment-cities",
+      "title": "出荷額1位は豊田市、1事業所当たりでは田原市",
+      "href": "/blog/manufacturing-shipment-vs-per-establishment-cities",
+      "published": true,
+      "rankingKeys": [
+        "manufacturing-establishments",
+        "manufacturing-shipment-amount"
+      ],
+      "tagIds": [
+        "tag:manufacturing",
+        "tag:t-7055152b9ab6",
+        "tag:t-0f04bb93e80e",
+        "tag:value-added"
       ]
     },
     {
@@ -13289,6 +13363,29 @@
       ]
     },
     {
+      "id": "blog:rice-bread-noodle-price-or-quantity",
+      "kind": "blog",
+      "key": "rice-bread-noodle-price-or-quantity",
+      "title": "米・パン・麺の支出増は、量か値段か",
+      "href": "/blog/rice-bread-noodle-price-or-quantity",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "bread-consumption-quantity",
+        "noodles-group-consumption-expenditure",
+        "noodles-group-consumption-quantity",
+        "rice-consumption-expenditure",
+        "rice-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:prices",
+        "tag:t-1aac8b956f80",
+        "tag:t-433c68371a3d",
+        "tag:t-7b96c26b45e8"
+      ]
+    },
+    {
       "id": "blog:rice-consumption-quantity-ranking",
       "kind": "blog",
       "key": "rice-consumption-quantity-ranking",
@@ -13662,6 +13759,27 @@
         "salt-intake-male-age-adjusted"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:same-size-cities-expenditure-mix",
+      "kind": "blog",
+      "key": "same-size-cities-expenditure-mix",
+      "title": "人口10万人の市で、義務的経費はどう違うか",
+      "href": "/blog/same-size-cities-expenditure-mix",
+      "published": true,
+      "rankingKeys": [
+        "debt-service-by-nature-municipal",
+        "personnel-expense-municipal",
+        "public-assistance-expense-municipal",
+        "total-expenditure-municipal",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:government-expenditure",
+        "tag:public-finance",
+        "tag:t-0f04bb93e80e"
+      ]
     },
     {
       "id": "blog:sashimi-platter-consumption-quantity-prefecture-gap",
@@ -14898,6 +15016,25 @@
       ]
     },
     {
+      "id": "blog:students-per-school-vs-per-class",
+      "kind": "blog",
+      "key": "students-per-school-vs-per-class",
+      "title": "大きな学校の県は、学級も大人数か",
+      "href": "/blog/students-per-school-vs-per-class",
+      "published": true,
+      "rankingKeys": [
+        "junior-high-school-classes",
+        "junior-high-school-count",
+        "junior-high-school-students-count"
+      ],
+      "tagIds": [
+        "tag:middle-schools",
+        "tag:education",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
       "id": "blog:students-per-teacher-class-size-gap",
       "kind": "blog",
       "key": "students-per-teacher-class-size-gap",
@@ -15889,6 +16026,27 @@
         "travel-participation-rate-homecoming"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:travel-visitors-nights-spending-difference",
+      "kind": "blog",
+      "key": "travel-visitors-nights-spending-difference",
+      "title": "観光の順位は、人数・泊数・金額で変わる",
+      "href": "/blog/travel-visitors-nights-spending-difference",
+      "published": true,
+      "rankingKeys": [
+        "actual-overnight-guests",
+        "domestic-travel-consumption-by-destination",
+        "domestic-travel-spending-per-visitor-by-destination",
+        "total-overnight-guests"
+      ],
+      "tagIds": [
+        "tag:tourism",
+        "tag:accommodation",
+        "tag:travel",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-0a0d805c8717"
+      ]
     },
     {
       "id": "blog:treatment-rate-asthma-outpatient-prefecture-gap",

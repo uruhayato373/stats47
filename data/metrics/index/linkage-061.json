@@ -4955,6 +4955,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:same-size-cities-expenditure-mix",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:personnel-expense-municipal",
           "kind": "municipality-ranking"
         },

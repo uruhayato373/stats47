@@ -4765,6 +4765,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:students-per-school-vs-per-class",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:junior-high-school-classes",
           "kind": "ranking"
         }

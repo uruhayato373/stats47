@@ -15,6 +15,7 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// ゲートは .ts を読む。型を外せない Node (22.14 など) でも動くよう tsx を通す
 const GATE = path.resolve(__dirname, '../quality-gate.mjs');
 const NG_NAME = 'NG_PATTERN: title 「N位」だけで終わる';
 
@@ -27,7 +28,7 @@ function titleBlocked(title) {
     );
     let stdout;
     try {
-      stdout = execFileSync('node', [GATE, path.join(dir, 'article.md')], { encoding: 'utf8' });
+      stdout = execFileSync('node', ['--import', 'tsx', GATE, path.join(dir, 'article.md')], { encoding: 'utf8' });
     } catch (e) {
       stdout = e.stdout; // blocker があると exit 1。JSON は stdout に出ている
     }

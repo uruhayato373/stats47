@@ -76,6 +76,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 公開中の市区町村 14 指標を、配信中の値と原表の全行で照合し、不一致は 0 件だった。e-Stat 由来の 11 指標は統計表の公開画面 (dbview) の値、ふるさと納税 2 指標は総務省の Excel と比べた。割合は原表の人数・世帯数から計算し直し、小数 1 桁の丸めの範囲で一致した。製造業の 1 事業所当たり出荷額は、配信中の出荷額と事業所数からの計算だけを確かめ、元の 2 指標は原表と照合していない。原表が 0 人で割合を 0 と計算できる浜通りの町 (例 双葉町 07546) は、配信では値なしになっている。残りは 2027-01-21 の登録数と表示の記録
 - **観測 (2026-12-25)** 残っていた保留を 0 にした。e-Stat のファイル提供 751 調査・一般の表・小地域、市区町村の候補 138 件のうち 128 件、国土数値情報 51 件に、理由つきの採否を書いた (`data/estat/table-decisions/decisions.json`・`data/municipalities/catalog/metric-availability.json`・`data/geo/ksj/license-policy.json`)。県別の新しい指標 9 件 (給食費の小・中、中学校の完全給食、Uターン率、70 歳以上の事業主、金融資産、純資産、農業の後継者、農業従事者の 65 歳以上) を定義し、4 件 (ジニ係数 2・住宅負債・農業経営体数) に 2024・2025 年を足した。給食費は 2021 年度まで保護者負担額で定義が違うため 2023・2025 年度だけ。市区町村の平均寿命は `life-expectancy-at-birth-*` で公開済みなので作らない。手元の枝 `content/issue-articles-publish` だけにあり、未 push・R2 未取り込み・本番未反映。
 - **次の手 (R2 と本番の承認が要る)** ① develop へ push (`ingest-new-metrics.yml` が e-Stat の 3 件を取り込む。年を足した e-Stat の 3 件は `data-refresh` で更新) ② main へ出した後に `external-metric-ingest` の `source-files` で 6 件を取り込む ③ 市区町村 10 件 (海外からの転入・転出 4、年齢別の転入超過 6) を `data-refresh` の municipality・範囲 all で取り込み、台帳を published にする ④ 本番で 200・首位の値・サイトマップを確かめる。
+- **観測 (2026-12-25)** 2026-12-25。R2 に市区町村10指標 (国外転出入4・年齢別の転入超過数6) と e-Stat 新規3指標を取り込み、e-Stat の統計表と全行照合して違い0件。1回目のリリースは PR #1503。残りはファイル由来7指標とジニ係数2件・住宅負債の取り込み、2回目のリリース
 
 ### [BLOG-SAFE-DRIVING-REWRITE-01] 交通事故の記事 (5つの特徴) の、データと合わない主張を直して書き直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
@@ -976,6 +977,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 12/25 会社の PC で全件を流し、落ちた 6 件を直した。直した後に合格したのは theme:quality:test (583 件・失敗 0)、admin の ops-pages、web の right-rail-banner-contract。鏡の検査 4 本は、eol=lf なのに CRLF のまま残っていた 980 ファイルを LF に直して合格。apps/web の scripts 298 件は失敗 0。残り: data-refresh-scoped-workflow.test.mjs の全件の流し直し (本文を bash の引数で渡すと約 8,000 文字で切れるので、ファイルで渡す形にした。1 件約 50 秒で全体は約 38 分)、preflight:pr の通し、Node を 22.18 以上に上げるかの判断 (オーナー)
 - **観測 (2026-12-25)** 12/25 packages/ops/src/themes の ingest-bridge-inspection-age・ingest-cultural-heritage・ingest-property-prices も python3 を直接起動する。この PC の python3 は Store の空コマンドなので、取り込みは動かない見込み (未実行)
 - **観測 (2026-12-25)** 12/25 data-refresh-scoped-workflow.test.mjs は修正後に 58 件すべて合格 (約 52 分)。別に npm run test:claude-lib-contracts がこの PC で 532 件中 13 件落ちる (同じ一覧の CI の job は合格)。state-r2-migration.test.cjs 5 件・quality-gate.title-ng.test.mjs 6 件・quality-gate.content-followup.test.mjs 1 件・theme-weekly-workflow.test.mjs 1 件で、出ているエラーは --import への Windows の絶対パス、.ts の読み込み (Node 22.14)、パスの * が展開されないこと
+- **観測 (2026-12-25)** 12/25 上の 13 件を直し、この PC で test:claude-lib-contracts (535 件と 32 件) と packages/ops/src/blog のテスト 242 件の失敗が 0 になった。前半が落ちて流れていなかった後半の 5 件と、同じ起動方法の兄弟 5 ファイルも直した。本体の不具合が 2 つあった: 記事ゲート quality-gate.mjs は C:\ の形のフォルダを slug と取り違え、背景の検査を npx で呼ぶため Windows では動かず、背景の無い記事が警告だけで通っていた。残り: themes の取り込み 3 本の python3、preflight:pr の通し、Node を 22.18 以上に上げるかの判断 (オーナー)
 
 ### [PRODUCT-LP-SHOWCASE-01] 商品の LP (サイトの商品ページと note の記事) を、1 つの画像指定から全商品へ作れる仕組みとゲートにする
 タグ: [収益化] [種類:改善] [実行:対話] [検証:npx tsx apps/web/scripts/generate-product-storefront.ts --check] [起票:2026-11-10] [領域:商品] [待ち:ログイン]

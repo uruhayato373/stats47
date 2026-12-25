@@ -7,6 +7,7 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const test = require('node:test');
+const { pathToFileURL } = require('node:url');
 const yaml = require('js-yaml');
 
 const ROOT = path.resolve(__dirname, '..', '..', '..', '..');
@@ -16,8 +17,11 @@ const stepsOf = (doc, job) => doc.jobs[job].steps;
 const runOf = (step) => String(step.run || '');
 const indexOfStep = (steps, re) => steps.findIndex((s) => re.test(runOf(s)));
 
+// Windows の絶対パスは import() に渡せないので file URL にする
+const importRepo = (rel) => import(pathToFileURL(path.join(ROOT, rel)).href);
+
 async function datasets() {
-  return import(path.join(ROOT, 'config/datasets.mjs'));
+  return importRepo('config/datasets.mjs');
 }
 
 test('3 つの置き場は R2 state/ を正本にし、git 管理外の live/ に置いて、git の寿命は持たない', async () => {
@@ -42,7 +46,7 @@ test('3 つの置き場は R2 state/ を正本にし、git 管理外の live/ �
 });
 
 test('git の寿命 (RETENTION_POLICIES) から cloudflare と gsc を外した', async () => {
-  const { RETENTION_POLICIES } = await import(path.join(ROOT, '.claude/scripts/lib/prune-state-snapshots.mjs'));
+  const { RETENTION_POLICIES } = await importRepo('.claude/scripts/lib/prune-state-snapshots.mjs');
   assert.equal(RETENTION_POLICIES.cloudflare, undefined);
   assert.equal(RETENTION_POLICIES.gsc, undefined);
 });
@@ -133,7 +137,7 @@ test('search-growth-weekly は正規化済みの観測を R2 へ出し、出せ�
 });
 
 test('update-digest の history は、手元に snapshot の無い日の既存の行を消さず、日付で上書き・追加して昇順にする', async () => {
-  const { mergeHistoryRows } = await import(path.join(ROOT, '.claude/scripts/cloudflare/update-digest.mjs'));
+  const { mergeHistoryRows } = await importRepo('.claude/scripts/cloudflare/update-digest.mjs');
   const existing = ['2026-12-01,1', '2026-12-02,2', '2026-12-03,3'];
   const snapshots = new Map([['2026-12-03', '2026-12-03,33'], ['2026-12-04', '2026-12-04,4']]);
   assert.deepEqual(mergeHistoryRows(existing, snapshots), ['2026-12-01,1', '2026-12-02,2', '2026-12-03,33', '2026-12-04,4']);
@@ -141,7 +145,7 @@ test('update-digest の history は、手元に snapshot の無い日の既存�
 });
 
 test('読み手は R2 の写し (live/) から読み、無いときは落ちずに missing として扱う', async () => {
-  const { NORMALIZE_SOURCES, PROJECT_ROOT } = await import(path.join(ROOT, 'packages/ops/src/search-growth/lib/sources.mjs'));
+  const { NORMALIZE_SOURCES, PROJECT_ROOT } = await importRepo('packages/ops/src/search-growth/lib/sources.mjs');
   assert.ok(PROJECT_ROOT);
   const cloudflare = NORMALIZE_SOURCES.find((s) => s.name === 'cloudflare');
   const inspection = NORMALIZE_SOURCES.find((s) => s.name === 'inspection');
@@ -159,8 +163,8 @@ test('読み手は R2 の写し (live/) から読み、無いときは落ちず�
 });
 
 test('search-growth の正規化済み観測は、手元の latest.json が無ければ R2 から取った live/latest.json を読む', async () => {
-  const { PATHS, readLatestObservations } = await import(path.join(ROOT, 'packages/ops/src/search-growth/lib/state.mjs'));
-  assert.match(PATHS.latestPulled, /data\/search-growth\/live\/latest\.json$/);
+  const { PATHS, readLatestObservations } = await importRepo('packages/ops/src/search-growth/lib/state.mjs');
+  assert.match(PATHS.latestPulled.split(path.sep).join('/'), /data\/search-growth\/live\/latest\.json$/);
   assert.equal(typeof readLatestObservations, 'function');
   if (!fs.existsSync(PATHS.latest) && !fs.existsSync(PATHS.latestPulled)) {
     assert.deepEqual(readLatestObservations({ observations: [] }), { observations: [] });
