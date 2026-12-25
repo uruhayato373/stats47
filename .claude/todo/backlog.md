@@ -923,6 +923,8 @@ updated: 2026-12-15
 - **変更 (2026-12-17)** 残りは Windows の実機でしか再現しない (EBUSY・改行・起動)。Mac では region-page-no-comparison.test.ts が通り、gone-blog-publication.test.ts は無くなっている
 - **観測 (2026-12-25)** 12/25 preflight:pr で 73 中 7 件が落ちた。r2-keys と year-code の鏡 4 件は作業ツリーだけ CRLF (取り直すと合格)。Sitemap / Tag Keys と seo-meta-facts は証明書とプロキシを渡すと合格。残り 1 件は main の先行 (取り込みで解消)。push 前のテスト measurement.test.mjs は python3 が Store の空コマンドで落ちたので、その場で直した
 - **観測 (2026-12-25)** 12/25 data-configs の vitest で estat-table-reader.test.ts の 1 件が、期待値の /private/tmp/… が C:\private\tmp\… になって落ちたので、その場で直した。recipe.test.ts の全指標のレシピの検査は単独で 138 秒かかり、ほかの検査と並行すると 180 秒の上限で時間切れになる
+- **観測 (2026-12-25)** 12/25 会社の PC で全件を流し、落ちた 6 件を直した。直した後に合格したのは theme:quality:test (583 件・失敗 0)、admin の ops-pages、web の right-rail-banner-contract。鏡の検査 4 本は、eol=lf なのに CRLF のまま残っていた 980 ファイルを LF に直して合格。apps/web の scripts 298 件は失敗 0。残り: data-refresh-scoped-workflow.test.mjs の全件の流し直し (本文を bash の引数で渡すと約 8,000 文字で切れるので、ファイルで渡す形にした。1 件約 50 秒で全体は約 38 分)、preflight:pr の通し、Node を 22.18 以上に上げるかの判断 (オーナー)
+- **観測 (2026-12-25)** 12/25 packages/ops/src/themes の ingest-bridge-inspection-age・ingest-cultural-heritage・ingest-property-prices も python3 を直接起動する。この PC の python3 は Store の空コマンドなので、取り込みは動かない見込み (未実行)
 
 ### [PRODUCT-LP-SHOWCASE-01] 商品の LP (サイトの商品ページと note の記事) を、1 つの画像指定から全商品へ作れる仕組みとゲートにする
 タグ: [収益化] [種類:改善] [実行:対話] [検証:npx tsx apps/web/scripts/generate-product-storefront.ts --check] [起票:2026-11-10] [領域:商品] [待ち:ログイン]
@@ -2106,6 +2108,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **完了条件**: 共通の置き場と縮小専用の検査が PR CI で動き、新しい重複を足すと落ちる。`better-sqlite3` の 2 か所は、消したか、残す理由が書かれている。残りの置き換えはこのカードで追わず、検査の基準の縮小に任せる。
 - 判断の経緯: `data/reviews/analyses/2026-12-25-repo-maintainability.md`
 - **起票元** リポジトリの整理の調査
+- **観測 (2026-12-25)** 実装済み (12/25・CI は未確認)。置き場は packages/ops/src/shared/node-io.mjs (sha256・readJson) で、5 ファイルを置き換えた。縮小専用の検査は maintenance-debt の LOCAL_HELPER に相乗りさせ、試しに重複を足すと止まることを確認した。better-sqlite3 は web・remotion から消し、型を使う gis に @types だけ足した。gis と local-resources のテスト、web の next build (CLOUDFLARE_WORKERS=true) は合格。残り: OpenNext がまとめる工程 (デプロイの CI) と、PR か develop の CI で検査が通ることを確かめて閉じる
 
 ### [AGRI-CENSUS-2025-01] 農業経営体数を 2025 年農林業センサスの値へ差し替える (県のランキングと市区町村ページ)
 タグ: [コンテンツ品質] [種類:改善] [実行:機械] [起票:2026-12-24] [領域:サイト]
