@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cup-noodles-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "カップ麺消費量",
+  "source": "r2:app/ranking/cup-noodles-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cup-noodles-consumption-quantity-change-direction-basics --keys cup-noodles-consumption-quantity --year 2025"
+}

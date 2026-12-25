@@ -899,3 +899,9 @@ b500-g01-b2-12260825,2026-12-25,national-university-student-ratio-rank-shift-pre
 b500-g01-c1-12260834,2026-12-25,flood-damage-total-four-groups-basics,claude-sonnet,claude-sonnet,medium,2,0,22443,13212,0.1373,reject,,109
 b500-g01-c1-12260834,2026-12-25,assembly-expenses-prefecture-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32843,18205,0.2786,pass,PASS,152
 b500-g01-c1-12260834,2026-12-25,long-absence-middle-school-illness-per-1000-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,2,64810,34535,0.5622,pass,REVISE,270
+b500-g02-a1-12260839,2026-12-25,births-second-child-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37409,9906,0.2487,pass,REVISE,80
+b500-g02-a1-12260839,2026-12-25,road-total-length-with-expressway-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36531,13468,0.2808,pass,PASS,102
+b500-g02-a1-12260839,2026-12-25,cup-noodles-consumption-quantity-change-direction-basics,claude-sonnet,claude-sonnet,low,2,2,37523,15174,0.3018,pass,PASS,112
+b500-g02-a1-12260839,2026-12-25,junior-high-club-per100-badminton-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37960,11240,0.2642,pass,REVISE,82
+b500-g02-a1-12260839,2026-12-25,vinegar-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49631,18063,0.3791,pass,PASS,139
+b500-g02-a1-12260839,2026-12-25,business-closure-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60081,21141,0.4517,pass,PASS,149

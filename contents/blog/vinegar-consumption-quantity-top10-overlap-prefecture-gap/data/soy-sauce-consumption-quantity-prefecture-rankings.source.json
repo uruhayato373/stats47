@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "soy-sauce-consumption-quantity",
+  "year": "2025",
+  "unit": "ml",
+  "label": "しょう油消費量",
+  "source": "r2:app/ranking/soy-sauce-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug vinegar-consumption-quantity-top10-overlap-prefecture-gap --keys soy-sauce-consumption-quantity --year 2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "business-closure-rate",
+  "yKey": "business-opening-rate",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "% × %",
+  "source": "r2:app/ranking/business-closure-rate/values.json × r2:app/ranking/business-opening-rate/values.json",
+  "label": "廃業率と開業率",
+  "pearsonR": 0.11443801896957871,
+  "axes": {
+    "x": {
+      "metricKey": "business-closure-rate",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "business-opening-rate",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
