@@ -1,14 +1,17 @@
 #!/usr/bin/env node
 /**
- * fix-broken-internal-links.mjs — 壊れている内部リンクを置換表に従って決定的に是正する
+ * fix-broken-internal-links.mjs — 公開記事の壊れた内部リンクと、家計調査の対象の書き漏れを決定的に是正する
  *
  * 入力: R2 の公開記事 (既定) / 置換表 `.claude/scripts/blog/data/broken-link-remap.json`
  * 出力: `.local/blog-linkfix/out/<slug>/article.md` (変更があった記事のみ) + レポート
  *
- * 変換は 2 種類だけ。散文は一切変更しない。
+ * 変換は 3 種類だけ。元の文は変えない。同じ記事を 2 回上書きしないよう、1 回の出力にまとめる。
  *   remap  (to: "/ranking/xxx") … リンク先だけ差し替える。アンカーテキストはそのまま
  *   unlink (to: null)           … markdown リンクはテキストだけ残す / source-link カードと、リンクだけの行は行ごと削除。
  *                                 廃止したページは query 付き (/correlation?x=…) でも同じページなので、query があっても外す
+ *
+ *   scope … 家計調査の県別の値の対象 (県庁所在市・二人以上の世帯) が書かれていない記事に、決まった 1 文を足す
+ *            (条件は packages/ops/src/audit/household-survey-scope.mjs)
  *
  * 「意味の合う実在ページが無いのに近そうな所へ飛ばす」ことはしない (置換表の reason を参照)。
  *
@@ -20,6 +23,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { addHouseholdScope } from "../../../packages/ops/src/audit/household-survey-scope.mjs";
 import { applyLinkRemap } from "../../../packages/ops/src/audit/internal-link-remap.mjs";
 import { R2_PUBLIC_BASE_URL, SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
 
@@ -38,6 +42,15 @@ const SLUG_FILTER =
 
 const REMAP = JSON.parse(fs.readFileSync(REMAP_FILE, "utf8")).remap;
 const TARGETS = Object.keys(REMAP).filter((k) => !k.startsWith("_"));
+/** 指標の定義 (data/metrics) から、対象の判定に要る項目だけを読む */
+function metricOf(key) {
+  const file = path.join(ROOT, "data/metrics", `${key}.ts`);
+  if (!fs.existsSync(file)) return undefined;
+  const text = fs.readFileSync(file, "utf8");
+  const field = (name) => new RegExp(`"?${name}"?:\\s*"([^"]*)"`).exec(text)?.[1];
+  return { note: field("note"), source: { kind: field("kind"), displayName: field("displayName") } };
+}
+
 // 毎回 R2 の現行版を読む。_src は取得した版の控えで、読み戻さない
 // (2026-10-28: 7 月の控えを読み戻し、2025 年国勢調査で改稿した記事を 2020 年版で上書きする修正版を作った)。
 async function fetchArticle(slug) {
@@ -100,6 +113,8 @@ async function main() {
 
   const report = [];
   const byReason = {};
+  const scoped = [];
+  const manual = [];
   let i = 0;
   await Promise.all(
     Array.from({ length: CONCURRENCY }, async () => {
@@ -107,8 +122,11 @@ async function main() {
         const slug = slugs[i++];
         const body = await fetchArticle(slug);
         if (!body) continue;
-        const { content, changes } = applyLinkRemap(body, REMAP);
-        if (!changes.length) continue;
+        const { content: linked, changes } = applyLinkRemap(body, REMAP);
+        const { content, added, reason } = addHouseholdScope(linked, metricOf);
+        if (added) scoped.push(slug);
+        if (reason === "mixed" || reason === "contradiction") manual.push(slug);
+        if (!changes.length && !added) continue;
         for (const c of changes) {
           const k = `${c.href} → ${c.to ?? "(リンク解除)"}`;
           byReason[k] = (byReason[k] || 0) + 1;
@@ -132,6 +150,7 @@ async function main() {
   for (const [k, v] of Object.entries(byReason).sort((a, b) => b[1] - a[1])) {
     console.log(`| ${k} | ${v} |`);
   }
+  console.log(`\n家計調査の対象を足す記事: ${scoped.length} / 対象の違う指標が混ざるか単身世帯で差を説明していて人が直す記事: ${manual.length} (${manual.sort().join(", ")})`);
   console.log(`\n変更記事: ${report.map((r) => r.slug).join(", ")}`);
   if (APPLY) console.log(`\n出力: ${path.relative(ROOT, OUT_DIR)}/<slug>/article.md`);
   else console.log(`\n--apply で ${path.relative(ROOT, OUT_DIR)} に書き出します`);
