@@ -267,6 +267,8 @@ export function parseUnit(raw: string | null | undefined): UnitSemantics {
 
   // e-Stat の一部の表は百万円を「100万円」と書く (6次産業化総合調査 0004038816)。同じ大きさの単位として読む。
   if (normalized === "100万円") return { ...parseUnit("百万円"), normalized };
+  // 賃金構造基本統計調査の労働者数は「10人」単位 (社会・人口統計体系 F341204 など)。人の 10 倍として読む。
+  if (normalized === "10人") return { ...parseUnit("人"), normalized, scaleExponent: 1 };
 
   const denominator = parseDenominator(normalized);
   const hasDenominator = denominator !== null;

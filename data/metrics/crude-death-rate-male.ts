@@ -5,7 +5,7 @@ export const crudeDeathRateMale: MetricConfig = {
   "isActive": true,
   "key": "crude-death-rate-male",
   "title": "粗死亡率",
-  "subtitle": "男性・人口千人当たり",
+  "subtitle": "男性人口千人当たり",
   "description": "1年間の男性の死亡数を男性の人口で割り、人口1,000人当たりで表した値。",
   "note": "年齢構成の違いを含む。高齢者の多い県ほど高く出る。",
   "denominator": { "kind": "population", "per": 1000, "scope": "男性" },

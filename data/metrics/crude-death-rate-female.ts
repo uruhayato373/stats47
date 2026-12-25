@@ -5,7 +5,7 @@ export const crudeDeathRateFemale: MetricConfig = {
   "isActive": true,
   "key": "crude-death-rate-female",
   "title": "粗死亡率",
-  "subtitle": "女性・人口千人当たり",
+  "subtitle": "女性人口千人当たり",
   "description": "1年間の女性の死亡数を女性の人口で割り、人口1,000人当たりで表した値。",
   "note": "年齢構成の違いを含む。高齢者の多い県ほど高く出る。",
   "denominator": { "kind": "population", "per": 1000, "scope": "女性" },

@@ -8,8 +8,8 @@ export const healthInsuranceAssociationMedicalCostGap: MetricConfig = {
   "key": "health-insurance-association-medical-cost-gap",
   "title": "協会けんぽの1人当たり医療費",
   "subtitle": "全国との差・年齢調整後",
-  "description": "協会けんぽの加入者1人当たり医療費が、年齢構成の違いをならしたうえで全国より何％高いか低いか。",
-  "note": "全国健康保険協会の地域差指数から1を引いた値を％で表す。0より大きければ全国より高い。",
+  "description": "協会けんぽの加入者1人当たり医療費が、年齢構成の違いをならしたうえで全国よりどれだけ高いか低いか。",
+  "note": "全国健康保険協会の地域差指数から1を引いた値。0.1は全国より10％高く、-0.1は10％低いことを表す。",
   "denominator": "none",
   "unit": "指数",
   "category": "socialsecurity",
@@ -33,9 +33,8 @@ export const healthInsuranceAssociationMedicalCostGap: MetricConfig = {
     "isReversed": true
   },
   "display": {
-    "conversionFactor": 100,
-    "decimalPlaces": 1,
-    "displayUnit": "％"
+    "conversionFactor": 1,
+    "decimalPlaces": 3
   },
   "calculation": {
     "isCalculated": false
