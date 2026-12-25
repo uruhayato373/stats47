@@ -829,3 +829,13 @@ issue-1225c,2026-12-24,penal-code-offenses-recognized-per-1000-prefecture-gap,cl
 issue-1225c,2026-12-24,moving-in-excess-rate-prefecture-gap,claude-sonnet,claude-sonnet,low,4,2,39178,27271,0.4037,pass,PASS,200
 issue-1225c,2026-12-24,total-overnight-guests-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,27668,13174,0.2424,pass,PASS,96
 blog-20261225005729,2026-12-25,employment-location-quotient-manufacturing-vs-gender-wage,claude-sonnet,claude-sonnet,low,2,2,35158,27629,0.4169,pass,PASS,196
+b500-pilot2,2026-12-25,cup-noodles-consumption-quantity-middle-half-basics,claude-sonnet,claude-sonnet,low,2,0,20811,9047,0.1737,reject,,67
+b500-pilot2,2026-12-25,inbound-visitors-by-destination-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38179,14830,0.3010,pass,PASS,103
+b500-pilot2,2026-12-25,eggs-group-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,15521,14153,0.2036,pass,PASS,107
+b500-pilot2,2026-12-25,consumer-price-difference-index-overall-rank-shift-how-to,claude-sonnet,claude-sonnet,low,2,0,24038,16059,0.2567,reject,,117
+b500-pilot2,2026-12-25,regional-transport-co2-emissions-estimate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38548,13208,0.2863,pass,PASS,94
+b500-pilot3,2026-12-25,cup-noodles-consumption-quantity-middle-half-basics,claude-sonnet,claude-sonnet,low,2,2,36262,11055,0.2556,pass,REVISE,82
+b500-pilot3,2026-12-25,inbound-visitors-by-destination-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48123,14592,0.3384,pass,PASS,101
+b500-pilot3,2026-12-25,eggs-group-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,15735,6662,0.1296,pass,PASS,49
+b500-pilot3,2026-12-25,consumer-price-difference-index-overall-rank-shift-how-to,claude-sonnet,claude-sonnet,low,2,0,22605,9639,0.1868,reject,,71
+b500-pilot3,2026-12-25,regional-transport-co2-emissions-estimate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39899,14140,0.3010,pass,PASS,97
