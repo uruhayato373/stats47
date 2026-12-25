@@ -1593,6 +1593,8 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 2026-12-25 都道府県の財政力指数 (fiscal-strength-index-prefecture) は小数 5 桁で表示され、図も 5 桁になる。桁を減らすかは市区町村側と表示をそろえて決める
 - **観測 (2026-12-25)** 2026-12-25 2023・2024 年度の財政指標の図のデータを fetch-ranking-data-r2.mjs で取り直すと、出典が総務省の決算カードでなく社会・人口統計体系になる。指標定義の years ごとの source を読ませる。今の記事 3 本 (local-government-debt-burden・fiscal-self-reliance-gap・local-finance-theme-overview) は図のデータの source を手で直した
 - **観測 (2026-12-25)** 2026-12-25 agricultural-employment-population の値は 2015-02-01 現在 (2014 年度) だが、暦年の指標として「2014年」と表示される
+- **観測 (2026-12-25)** 2026-12-25 article-factual-check.mjs は地図の図 (*-map.json) の順位を索引せず、地図の指標の順位を本文に書くと別の指標と照らして RANK_MISMATCH になる (food-consumption-prefecture-battle)
+- **観測 (2026-12-25)** 2026-12-25 household-ratio-main-earner-employee-commute-90min の単位「普通世帯千世帯対」が%と読み違えられ、記事が 10 倍の値を載せた。表示の単位を見直す。同じ指標の埼玉県の時系列は 1993 年 68.2・1998 年 116.2・2003 年 88.4・2008 年 48.6・2018 年 38 と大きく動くので、推移に使う前に原典で確かめる
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1625,6 +1627,7 @@ updated: 2026-12-15
 - **観測 (2026-12-24)** 12/24 metrics:regen-derived は content:sync がテーマの型の生成より先に走るため、テーマの定義を変えた回は content:check が古いと言って落ちる。metrics:build-index と content:sync をやり直すと解消する
 - **観測 (2026-12-24)** 12/24 デプロイ後の自動取り込み (plan-metric-ingest.mjs) が、単引用符で書いた external の指標 73 件を除外できていなかったのを直した (run 51484233888 の失敗)。定義を別ファイルから読む 3 件 (agricultural-output・healthy-life-expectancy-male/female) は文字の照合では判定できず残る。また、手動の dispatch は r2-write で待っている run を取り消す (r2-isr-gc の 51484243366 を取り消したので手で流し直した)
 - **観測 (2026-12-25)** 2026-12-25 解説の公開 (publish-ai-content.yml) は ISR の保存版を消さず、201 件の公開で一部のページが旧い解説のまま残った。ISR の消去は足した。ブログと同じ 31 分後の 2 回目の消去は actions: write の追加が要るので入れていない (権限の変更はオーナーの判断)
+- **観測 (2026-12-25)** 2026-12-25 公開前の新しい記事の URL を開くと、410 が s-maxage=604800 で Cloudflare に 7 日残る。main のデプロイの後に、新しく一覧に載った記事の URL を CDN から消す手順が要る
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
