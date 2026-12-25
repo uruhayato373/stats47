@@ -53,6 +53,10 @@ node .claude/scripts/management/check-review-cadence.mjs
 | GSC の月次接続 | `node .claude/scripts/gsc/audit-operations-cycle.mjs --stage monthly` |
 | GSC画面監査・技術是正 | `data/gsc/ui-audits/`、`data/improvement/gsc-improvement/improvement-log.md`、`.claude/todo/backlog.md`。対象月の監査・修正・本番確認・Google再検証を読み、月末以降の観測は後続確認として分ける。全理由・メッセージ・拡張の月次画面点検は `.claude/skills/analytics/gsc-improvement/SKILL.md`「画面監査・技術是正とレビューへの引き渡し」に従う |
 
+### サイト成長施策
+
+`npm run growth:queue -- review YYYY-MM` に対象月を渡す。「計測→記録→改善サイクル」に、暦月内の検収ID・再開理由、現在の保留と次回確認日、対象週の確定GSC・国内GA4の推移を記す。現在地と月内実績を分け、公開履歴・効果判定・モデル使用量と突合する。未公開、観測中、欠測は成果に算入しない。継続・縮小・見送りの理由を残し、次月に優先する工程を最大2件、同節の独立行に `growth-focus: C2 A4` の形式で記す。該当なしは `growth-focus: none`。週次の指定を優先し、検収済みの工程は自動で開き直さない。
+
 ## Phase 2: 判定
 
 1. **前月の重点の判定**: 前月の月次計画の `focus_themes` ごとに、ゴールに対して達成・一部・未達を書く。未達は原因

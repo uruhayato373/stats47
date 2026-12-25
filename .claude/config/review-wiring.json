@@ -32,6 +32,10 @@
       "handoffSection": "来週への申し送り",
       "inputs": [
         {
+          "label": "成長施策の検収・保留と確定期間の検索・回遊実績",
+          "run": "npm run growth:queue -- review"
+        },
+        {
           "label": "NSM 週次 snapshot",
           "run": "node .claude/scripts/metrics/snapshot-weekly-metrics.mjs"
         },
@@ -127,6 +131,10 @@
       ],
       "handoffSection": "来月への申し送り",
       "inputs": [
+        {
+          "label": "成長施策の検収・保留と確定期間の検索・回遊実績",
+          "run": "npm run growth:queue -- review"
+        },
         {
           "label": "前月の週次レビュー",
           "read": "data/reviews/weekly"
