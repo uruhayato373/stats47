@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-25T07:12:46.280Z
+- 生成: 2026-12-25T07:18:13.859Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Fri, 25 Dec 2026 07:10:40 GMT | soba-udon-dining-consumption-expenditure | 601 |
-| Fri, 25 Dec 2026 07:10:40 GMT | tsunami-evacuation-tower-count | 175 |
-| Fri, 25 Dec 2026 07:10:40 GMT | wind-power-capacity | 116 |
-| Fri, 25 Dec 2026 07:10:40 GMT | sashimi-platter-consumption-quantity | 84 |
-| Fri, 25 Dec 2026 07:10:40 GMT | tomato-consumption-quantity | 67 |
-| Fri, 25 Dec 2026 07:10:40 GMT | utilities-expenditure-total | 65 |
-| Fri, 25 Dec 2026 07:10:40 GMT | shellfish-group-consumption-quantity | 41 |
-| Fri, 25 Dec 2026 07:10:40 GMT | water-supply-population-ratio-2012on | 0 |
-| Fri, 25 Dec 2026 07:10:39 GMT | pm25-general-station-compliance-rate | 157 |
-| Fri, 25 Dec 2026 07:10:39 GMT | landslide-special-warning-zone-count | 45 |
-| Fri, 25 Dec 2026 07:10:39 GMT | prefectural-public-building-floor-area | 42 |
-| Fri, 25 Dec 2026 07:10:39 GMT | lowest-temperature | 39 |
-| Fri, 25 Dec 2026 07:10:39 GMT | regional-business-co2-emissions-estimate | 27 |
-| Fri, 25 Dec 2026 07:10:39 GMT | individual-evacuation-plan-covered-persons | 18 |
-| Fri, 25 Dec 2026 07:10:39 GMT | opendata-adoption-rate-municipalities | 7 |
+| Fri, 25 Dec 2026 07:16:01 GMT | swimming-pool-public | 121 |
+| Fri, 25 Dec 2026 07:16:01 GMT | sushi-dining-consumption-expenditure | 94 |
+| Fri, 25 Dec 2026 07:16:01 GMT | road-total-length-with-expressway | 53 |
+| Fri, 25 Dec 2026 07:16:01 GMT | total-assessed-land-area | 13 |
+| Fri, 25 Dec 2026 07:16:01 GMT | training-gym-public | 10 |
+| Fri, 25 Dec 2026 07:16:01 GMT | tertiary-industry-employees-per-establishment-census | 7 |
+| Fri, 25 Dec 2026 07:16:01 GMT | road-tunnel-condition-iii-count | 6 |
+| Fri, 25 Dec 2026 07:16:01 GMT | steep-slope-special-warning-zone-count | 1 |
+| Fri, 25 Dec 2026 07:16:00 GMT | regional-household-co2-emissions-estimate | 88 |
+| Fri, 25 Dec 2026 07:16:00 GMT | road-peak-travel-speed | 65 |
+| Fri, 25 Dec 2026 07:16:00 GMT | road-bridge-diagnosed-count | 63 |
+| Fri, 25 Dec 2026 07:16:00 GMT | per-capita-kenmin-shotoku-h23 | 17 |
+| Fri, 25 Dec 2026 07:16:00 GMT | museum-like-facility-visitors | 9 |
+| Fri, 25 Dec 2026 07:16:00 GMT | prefectural-income-growth-rate-h17 | 1 |
+| Fri, 25 Dec 2026 07:16:00 GMT | other-clothing-misc-consumption-expenditure | 0 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
