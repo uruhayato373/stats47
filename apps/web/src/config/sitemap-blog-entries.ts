@@ -7,7 +7,7 @@
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
  * 最終生成日: 2026-12-25
- * 件数: blog 1053 / tag 83 / survey 175
+ * 件数: blog 1057 / tag 85 / survey 175
  */
 
 export interface SitemapBlogEntry {
@@ -31,6 +31,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "academic-achievement-test-prefecture-ranking", lastModified: "2026-09-05" },
   { slug: "accidental-deaths-per-100k-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "accommodation-expenditure-ranking", lastModified: "2026-07-10" },
+  { slug: "accommodation-peak-month-by-prefecture", lastModified: "2026-12-25" },
   { slug: "adult-sneakers-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "advancement-plus-employment-rate-prefecture", lastModified: "2026-09-05" },
   { slug: "aging-rate-akita-vs-okinawa", lastModified: "2026-12-25" },
@@ -182,6 +183,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "commute-by-bicycle-prefecture-gap", lastModified: "2026-09-02" },
   { slug: "commute-by-car-prefecture-gap", lastModified: "2026-08-30" },
   { slug: "commute-car-train-share-prefecture-gap", lastModified: "2026-12-10" },
+  { slug: "commute-destination-urayasu-vs-machida", lastModified: "2026-12-25" },
   { slug: "commuter-ratio-from-other-municipalities-prefecture-gap", lastModified: "2026-12-06" },
   { slug: "company-housing-rent-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "complainant-count-prefecture-gap", lastModified: "2026-10-28" },
@@ -970,6 +972,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "tofu-consumption-prefecture-gap", lastModified: "2026-11-02" },
   { slug: "toilet-paper-consumption-expenditure-prefecture-gap", lastModified: "2026-08-31" },
   { slug: "tokushima-food-culture", lastModified: "2026-11-09" },
+  { slug: "tokyo-commuter-share-vs-long-commute-cities", lastModified: "2026-12-25" },
   { slug: "tokyo-food-culture", lastModified: "2026-11-09" },
   { slug: "tokyo-migration-flow", lastModified: "2026-12-07" },
   { slug: "tokyo-municipal-finance", lastModified: "2026-12-22" },
@@ -988,6 +991,7 @@ export const SITEMAP_BLOG_ENTRIES: readonly SitemapBlogEntry[] = [
   { slug: "transportation-group-consumption-expenditure-prefecture-gap", lastModified: "2026-11-04" },
   { slug: "travel-behavior-gender-gap", lastModified: "2026-05-28T11:39:53.464Z" },
   { slug: "travel-participation-rate-homecoming-prefecture-gap", lastModified: "2026-10-28" },
+  { slug: "travel-spending-recovery-prefecture-gap", lastModified: "2026-12-25" },
   { slug: "travel-visitors-nights-spending-difference", lastModified: "2026-12-25" },
   { slug: "treatment-rate-asthma-outpatient-prefecture-gap", lastModified: "2026-12-07" },
   { slug: "treatment-rate-cerebrovascular-outpatient-prefecture-gap", lastModified: "2026-10-28" },
@@ -1093,7 +1097,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "人口", lastModified: "2026-08-29" },
   { tagKey: "人口減少", lastModified: "2026-12-25" },
   { tagKey: "介護", lastModified: "2026-11-23" },
-  { tagKey: "住宅", lastModified: "2026-11-23" },
+  { tagKey: "住宅", lastModified: "2026-12-25" },
   { tagKey: "健康", lastModified: "2026-08-28" },
   { tagKey: "共働き", lastModified: "2026-08-28" },
   { tagKey: "出生率", lastModified: "2026-05-17" },
@@ -1101,7 +1105,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "北海道", lastModified: "2026-10-09" },
   { tagKey: "医療", lastModified: "2026-12-17" },
   { tagKey: "医療費", lastModified: "2026-09-05" },
-  { tagKey: "国勢調査", lastModified: "2026-12-22" },
+  { tagKey: "国勢調査", lastModified: "2026-12-25" },
   { tagKey: "地名", lastModified: "2026-07-17" },
   { tagKey: "地域差", lastModified: "2026-12-17" },
   { tagKey: "地域格差", lastModified: "2026-12-17" },
@@ -1110,6 +1114,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "子育て", lastModified: "2026-11-23" },
   { tagKey: "家計", lastModified: "2026-11-09" },
   { tagKey: "家計調査", lastModified: "2026-12-25" },
+  { tagKey: "宿泊", lastModified: "2026-12-25" },
   { tagKey: "将来推計人口", lastModified: "2026-12-22" },
   { tagKey: "将来負担比率", lastModified: "2026-12-22" },
   { tagKey: "少子化", lastModified: "2026-12-22" },
@@ -1121,6 +1126,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "教育", lastModified: "2026-12-25" },
   { tagKey: "教育格差", lastModified: "2026-11-09" },
   { tagKey: "教育費", lastModified: "2026-11-09" },
+  { tagKey: "旅行", lastModified: "2026-12-25" },
   { tagKey: "東京都", lastModified: "2026-10-23" },
   { tagKey: "東北", lastModified: "2026-07-12" },
   { tagKey: "格差", lastModified: "2026-11-09" },
@@ -1149,7 +1155,7 @@ export const SITEMAP_TAG_ENTRIES: readonly SitemapTagEntry[] = [
   { tagKey: "賃金構造基本統計調査", lastModified: "2026-06-13" },
   { tagKey: "転職", lastModified: "2026-06-15" },
   { tagKey: "農業", lastModified: "2026-10-09" },
-  { tagKey: "通勤", lastModified: "2026-10-09" },
+  { tagKey: "通勤", lastModified: "2026-12-25" },
   { tagKey: "進学率", lastModified: "2026-11-09" },
   { tagKey: "都道府県", lastModified: "2026-12-17" },
   { tagKey: "都道府県ランキング", lastModified: "2026-12-25" },

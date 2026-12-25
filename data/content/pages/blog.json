@@ -147,6 +147,23 @@
       ]
     },
     {
+      "id": "blog:accommodation-peak-month-by-prefecture",
+      "kind": "blog",
+      "key": "accommodation-peak-month-by-prefecture",
+      "title": "混む月は8月だけ？県別の宿泊の調べ方",
+      "href": "/blog/accommodation-peak-month-by-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "total-overnight-guests"
+      ],
+      "tagIds": [
+        "tag:tourism",
+        "tag:accommodation",
+        "tag:travel",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
       "id": "blog:adult-sneakers-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "adult-sneakers-consumption-expenditure-prefecture-gap",
@@ -2614,6 +2631,21 @@
         "commuters-total"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:commute-destination-urayasu-vs-machida",
+      "kind": "blog",
+      "key": "commute-destination-urayasu-vs-machida",
+      "title": "市外通勤の割合が近くても行き先は違う",
+      "href": "/blog/commute-destination-urayasu-vs-machida",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:t-e2f4e57b1b26",
+        "tag:t-0f04bb93e80e",
+        "tag:t-c43b306ae4fe",
+        "tag:t-db192b8bb5b2"
+      ]
     },
     {
       "id": "blog:commuter-ratio-from-other-municipalities-prefecture-gap",
@@ -15691,6 +15723,21 @@
       ]
     },
     {
+      "id": "blog:tokyo-commuter-share-vs-long-commute-cities",
+      "kind": "blog",
+      "key": "tokyo-commuter-share-vs-long-commute-cities",
+      "title": "23区通いが同じでも通勤時間は違う",
+      "href": "/blog/tokyo-commuter-share-vs-long-commute-cities",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:t-e2f4e57b1b26",
+        "tag:t-0f04bb93e80e",
+        "tag:t-c43b306ae4fe",
+        "tag:housing"
+      ]
+    },
+    {
       "id": "blog:tokyo-food-culture",
       "kind": "blog",
       "key": "tokyo-food-culture",
@@ -16037,6 +16084,21 @@
         "travel-participation-rate-homecoming"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:travel-spending-recovery-prefecture-gap",
+      "kind": "blog",
+      "key": "travel-spending-recovery-prefecture-gap",
+      "title": "日本人旅行の消費増、訪問は戻った？",
+      "href": "/blog/travel-spending-recovery-prefecture-gap",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:tourism",
+        "tag:travel",
+        "tag:t-f5fe8ea46391",
+        "tag:t-0a0d805c8717"
+      ]
     },
     {
       "id": "blog:travel-visitors-nights-spending-difference",
