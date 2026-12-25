@@ -336,6 +336,7 @@ updated: 2026-11-25
 - **期日の引き直し (2026-12-06)**: サイト内リンクの監査の取り直し待ち。12-12 の weekly:audits の結果で壊れ 0 を確かめる
 - **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): internal-link-audit.json は generatedAt 2026-12-11T22:42Z・974 記事・5,092 リンク・broken 0 (byType 全種 0)。完了条件の『410 が 0 件』は満たす。ただし gh の internal-link-audit-weekly.yml の最新 run は 2026-10-24 (success) で、10-31 以降の定期 run は無い。 / 残り: 統合した BLOG-LINKROT-01 の判定 (是正前後の GSC coverage 比較と、ブログ→ranking 回遊の判定) が未記録。weekly workflow が 10-24 以降走っていない理由 (weekly:audits をローカルで取っている)。 / 次に見る日: 2026-12-19 (12-19 の週次で weekly:audits を取り直し broken 0 と回遊の値を読む)
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。/correlation (10 記事) と /blog/medical-access-regional-gap (1 記事) が 410。置換表に足して R2 本文を直す (承認が要る)。
+- **観測 (2026-12-25)** TRAFFIC-3D-01 A2: food-spending-pattern に 410 を返す /correlation へのリンクが残る。壊れ0の記録 (12/11) は /ranking 系が対象だったかを確かめる
 
 ### [METRIC-HOUSEHOLD-ASSET-SUBTITLE-01] 家計の金融資産と農家総所得の指標に「1世帯当たり」の印が無く、総額と判定される
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:データ] [期日:2026-12-31] [待ち:時期]
