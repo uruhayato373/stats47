@@ -17,5 +17,17 @@
     }
   ],
   "source": "観光庁「旅行・観光消費動向調査」",
-  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "metricKey": "domestic-travel-spending-per-visitor-by-destination",
+      "year": "2025年（暦年）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "domestic-travel-consumption-by-destination",
+      "year": "2025年（暦年）",
+      "proof": "values"
+    }
+  }
 }
