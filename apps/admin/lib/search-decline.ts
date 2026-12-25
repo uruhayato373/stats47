@@ -4,6 +4,8 @@
  * 記録に無いページは null のまま持ち、0 と混ぜない (GSC の記録は表示のあった URL しか載らず、載らない理由は区別できない)。
  */
 
+import { isPrefectureAreaCode } from "@stats47/area/area-code";
+
 export interface SearchRecord {
   clicks: number;
   impressions: number;
@@ -56,7 +58,7 @@ export function declineFlags(search: Pair<SearchRecord>, landing: Pair<LandingRe
 
 /** 都道府県コード (5 桁)。県を持たない URL は null (全国) */
 export function regionOfPath(path: string): string | null {
-  return path.match(/\/(\d{2}000)(?=\/|$)/)?.[1] ?? null;
+  return path.split("/").find(isPrefectureAreaCode) ?? null;
 }
 
 export interface DeclineRow {
@@ -125,7 +127,7 @@ export function parseDeclineState(params: Record<string, string | string[] | und
     before: week(one(params.before)),
     after: week(one(params.after)),
     flag: flag && Object.hasOwn(DECLINE_FLAGS, flag) ? (flag as DeclineFlag) : null,
-    region: region === "national" || (region && /^\d{2}000$/.test(region)) ? region : null,
+    region: region === "national" || (region && isPrefectureAreaCode(region)) ? region : null,
     surface: one(params.surface),
     q: one(params.q) ?? "",
     sort: sort && Object.hasOwn(DECLINE_SORTS, sort) ? (sort as DeclineSort) : "impact",

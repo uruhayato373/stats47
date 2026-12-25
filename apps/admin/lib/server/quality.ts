@@ -72,12 +72,40 @@ function currentArticleCount(): number | null {
 
 const Q = "data";
 
+/** 監査の記録のうち、この画面が読む項目。記録ごとに持つ項目が違うので、どれも無いことがある */
+interface QueueFile {
+  generatedAt?: string;
+  generated_at?: string;
+  mode?: string;
+  total?: number;
+  checked?: number;
+  defectCount?: number;
+  totalLinks?: number;
+  articles?: number;
+  metricTotal?: number;
+  needsWorkCount?: number;
+  articlesScanned?: number;
+  articlesViolating?: number;
+  articlesWithCharts?: number;
+  articlesWithErrors?: number;
+  totalSvgs?: number;
+  articlesDarkModeNonCompliant?: number;
+  totals?: Record<string, number>;
+  summary?: Record<string, number>;
+  byStatus?: Record<string, number>;
+  byVerdict?: Record<string, number>;
+  byClass?: Record<string, number>;
+  byType?: Record<string, { total?: number; broken?: number }>;
+  violations?: { severity?: string; url?: string }[];
+  results?: unknown[];
+}
+
 function q(
   key: string,
   label: string,
   file: string,
   defectLabel: string,
-  extract: (d: any) => { generatedAt?: string | null; total?: number | null; defects?: number | null; detail?: string; articles?: number | null },
+  extract: (d: QueueFile) => { generatedAt?: string | null; total?: number | null; defects?: number | null; detail?: string; articles?: number | null },
 ): QualityQueue {
   const base: QualityQueue = {
     ...REBUILD[key]!,
@@ -93,7 +121,7 @@ function q(
     detail: "",
   };
   if (!base.exists) return base;
-  const r = wrap(() => extract(readJson<any>(file)));
+  const r = wrap(() => extract(readJson<QueueFile>(file)));
   if (typeof r === "object" && r !== null && "error" in r) {
     return { ...base, error: (r as { error: string }).error };
   }
@@ -275,7 +303,7 @@ export function qualityQueues(): QualityQueue[] {
       (d) => {
         const violations = Array.isArray(d.violations) ? d.violations : [];
         const errorUrls = new Set(
-          violations.filter((v: { severity?: string }) => v.severity === "error").map((v: { url?: string }) => v.url)
+          violations.filter((v) => v.severity === "error").map((v) => v.url)
         );
         return {
           generatedAt: d.generated_at,

@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 
+import { to2DigitPrefCode } from '@stats47/area/area-code';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 
@@ -54,9 +55,9 @@ describe('Geo比較の共有URL', () => {
         stationAccessPopulation: 40,
         stationAccessShare: 40,
         hrefs: {
-          landPrice: `/geo/population-land-price?pref=${areaCode.slice(0, 2)}`,
-          floodRisk: `/geo/population-flood-risk?pref=${areaCode.slice(0, 2)}`,
-          stationAccess: `/geo/population-station-access?pref=${areaCode.slice(0, 2)}`,
+          landPrice: `/geo/population-land-price?pref=${to2DigitPrefCode(areaCode)}`,
+          floodRisk: `/geo/population-flood-risk?pref=${to2DigitPrefCode(areaCode)}`,
+          stationAccess: `/geo/population-station-access?pref=${to2DigitPrefCode(areaCode)}`,
         },
       })
     );

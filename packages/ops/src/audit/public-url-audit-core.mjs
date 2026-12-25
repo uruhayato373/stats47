@@ -6,6 +6,8 @@
  * 判定 (verdict) は掲載の意図と配信だけで決め、登録の状態は参考の列として残す。
  */
 
+import { isPrefectureAreaCode, prefectureAreaCodeOf } from "../../../area/mirror/prefectures.cjs";
+
 export const VERDICTS = Object.freeze(["ok", "fix", "unverified"]);
 
 /** 是正と未検証の理由。表示名と、直す担当を 1 か所に持つ。 */
@@ -149,11 +151,11 @@ export function followRedirects(url, resolve, max = 5) {
 /** URL の中の都道府県コード (5 桁・末尾 000)。転送の前後で地域が変わっていないかを見るために使う。 */
 export function regionOf(url) {
   const [path, query = ""] = url.split("?");
-  const inPath = path.match(/\/(\d{2}000)(?=\/|$)/)?.[1];
+  const inPath = path.split("/").find(isPrefectureAreaCode);
   const inQuery = new URLSearchParams(query).get("pref");
   if (inPath) return inPath;
   if (!inQuery) return null;
-  return /^\d{2}$/.test(inQuery) ? `${inQuery}000` : inQuery;
+  return /^\d{2}$/.test(inQuery) ? prefectureAreaCodeOf(inQuery) : inQuery;
 }
 
 /** 転送の前に地域が指定されていたのに、後で別の地域になる・地域が消えるなら false。 */

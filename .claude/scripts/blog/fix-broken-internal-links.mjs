@@ -25,6 +25,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { datasetDir } from "../../../config/datasets.mjs";
 import { addHouseholdScope } from "../../../packages/ops/src/audit/household-survey-scope.mjs";
 import { applyLinkRemap, applyTextFixes } from "../../../packages/ops/src/audit/internal-link-remap.mjs";
 import { R2_PUBLIC_BASE_URL, SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
@@ -46,7 +47,7 @@ const { remap: REMAP, textFixes: TEXT_FIXES = [] } = JSON.parse(fs.readFileSync(
 const TARGETS = Object.keys(REMAP).filter((k) => !k.startsWith("_"));
 /** 指標の定義 (data/metrics) から、対象の判定に要る項目だけを読む */
 function metricOf(key) {
-  const file = path.join(ROOT, "data/metrics", `${key}.ts`);
+  const file = path.join(ROOT, datasetDir("metrics.definitions"), `${key}.ts`);
   if (!fs.existsSync(file)) return undefined;
   const text = fs.readFileSync(file, "utf8");
   const field = (name) => new RegExp(`"?${name}"?:\\s*"([^"]*)"`).exec(text)?.[1];

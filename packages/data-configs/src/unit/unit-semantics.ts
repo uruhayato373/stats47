@@ -61,6 +61,8 @@ const SCALED_BASE_UNITS: ReadonlyArray<readonly [string, string, string, number]
   ["m2", "area", "m2", 0],
   ["ha", "area", "m2", 4],
   ["km2", "area", "m2", 6],
+  // 社会・人口統計体系の総面積の単位「１００Ｋm2」(= 100km²)
+  ["100Km2", "area", "m2", 8],
   ["kWh", "energy", "Wh", 3],
   ["MWh", "energy", "Wh", 6],
   // 熱量 (ジュール)。SSDS・都道府県別エネルギー消費統計の最終エネルギー消費量 (TJ)、1人当たり (GJ)、

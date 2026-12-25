@@ -1,9 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { prefectureAreaCodeOf } from "../../../../area/mirror/prefectures.cjs";
 
 import { rotateUrls } from "../lib/rotate-urls.ts";
 
-const prefPages = Array.from({ length: 400 }, (_, i) => ({ path: `/municipalities/ranking/metric-${i}/${String((i % 47) + 1).padStart(2, "0")}000`, template: "other" }));
+const prefPages = Array.from({ length: 400 }, (_, i) => ({ path: `/municipalities/ranking/metric-${i}/${prefectureAreaCodeOf((i % 47) + 1)}`, template: "other" }));
 const always = ["/", "/municipalities/ranking/metric-1", "/areas/13000/cities/13101", "/ranking/x", "/blog/y"].map((path) => ({ path, template: "other" }));
 const week = (n) => new Date(Date.UTC(2026, 11, 26) + n * 7 * 24 * 60 * 60 * 1000);
 
