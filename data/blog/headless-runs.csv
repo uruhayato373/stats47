@@ -896,3 +896,6 @@ b500-g01-b2-12260825,2026-12-25,dental-technician-rate-four-groups-prefecture-ga
 b500-g01-b2-12260825,2026-12-25,cleaning-expenses-prefecture-rank-shift-basics,claude-sonnet,claude-sonnet,medium,3,2,55036,42418,0.6443,pass,PASS,319
 b500-g01-b2-12260825,2026-12-25,general-hospital-avg-length-of-stay-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41227,23114,0.3960,pass,PASS,189
 b500-g01-b2-12260825,2026-12-25,national-university-student-ratio-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39463,33481,0.4926,pass,PASS,259
+b500-g01-c1-12260834,2026-12-25,flood-damage-total-four-groups-basics,claude-sonnet,claude-sonnet,medium,2,0,22443,13212,0.1373,reject,,109
+b500-g01-c1-12260834,2026-12-25,assembly-expenses-prefecture-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32843,18205,0.2786,pass,PASS,152
+b500-g01-c1-12260834,2026-12-25,long-absence-middle-school-illness-per-1000-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,2,64810,34535,0.5622,pass,REVISE,270
