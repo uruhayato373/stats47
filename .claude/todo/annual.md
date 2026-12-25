@@ -338,6 +338,7 @@ updated: 2026-11-25
 - **変更 (2026-12-15)** 2026-12-15 の実測 (一部だけ確かめた): internal-link-audit.json は generatedAt 2026-12-11T22:42Z・974 記事・5,092 リンク・broken 0 (byType 全種 0)。完了条件の『410 が 0 件』は満たす。ただし gh の internal-link-audit-weekly.yml の最新 run は 2026-10-24 (success) で、10-31 以降の定期 run は無い。 / 残り: 統合した BLOG-LINKROT-01 の判定 (是正前後の GSC coverage 比較と、ブログ→ranking 回遊の判定) が未記録。weekly workflow が 10-24 以降走っていない理由 (weekly:audits をローカルで取っている)。 / 次に見る日: 2026-12-19 (12-19 の週次で weekly:audits を取り直し broken 0 と回遊の値を読む)
 - **変更 (2026-12-22)** 2026-12-22 照合で未達。/correlation (10 記事) と /blog/medical-access-regional-gap (1 記事) が 410。置換表に足して R2 本文を直す (承認が要る)。
 - **観測 (2026-12-25)** TRAFFIC-3D-01 A2: food-spending-pattern に 410 を返す /correlation へのリンクが残る。壊れ0の記録 (12/11) は /ranking 系が対象だったかを確かめる
+- **観測 (2026-12-25)** 記事内リンクの全件検査で、転送を経由する 50 種 79 か所と、廃止した /correlation への 10 か所 (9 記事) を置換表に入れた。dry-run は 1,045 記事中 70 記事・89 か所。R2 には反映していない。表示時の単位の変換がリンク先の km2 を km² に書き換え、公開中の 9 記事・15 か所が 410 や図の欠けになる不具合も見つけて直した (7aa509c63e)。反映の順は、この修正を本番に出してから fix-broken-internal-links.mjs の --apply。data/blog/internal-link-audit.json の「broken 0」は /correlation を拾えていないので、週次監査の対象も確かめる
 
 ### [METRIC-HOUSEHOLD-ASSET-SUBTITLE-01] 家計の金融資産と農家総所得の指標に「1世帯当たり」の印が無く、総額と判定される
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-10-28] [領域:データ] [期日:2026-12-31] [待ち:時期]
