@@ -59,7 +59,7 @@ const REBUILD: Record<string, { rebuild: string | null; owner: string }> = {
   provenance: weekly("provenance"),
   "structure-audit": { rebuild: "node .claude/scripts/blog/audit-article-structure.mjs --base contents/blog", owner: STOPPED },
   "chart-audit": { rebuild: "node .claude/scripts/blog/audit-chart-quality.mjs --base contents/blog", owner: STOPPED },
-  "page-quality": { rebuild: "npm run weekly:collect", owner: "週次レビュー (土曜の計測)" },
+  "page-quality": { rebuild: "npm run state:pull -- page-quality", owner: "週次の自動検査 (quality-suite-weekly。結果は R2)" },
 };
 
 /** 現行の公開記事数。全 URL の検査の記録から読む (無ければ比べない) */
