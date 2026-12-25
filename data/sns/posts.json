@@ -43827,7 +43827,7 @@
     },
     {
       "id": 1216,
-      "status": "scheduled",
+      "status": "posted",
       "approval": {
         "state": "approved",
         "by": "owner",
@@ -43836,7 +43836,7 @@
         "note": "2026-12-20 オーナーがチャットで追加リール5本すべて承認。12月22〜26日各日1本。"
       },
       "created_at": "2026-12-20T03:57:49.080Z",
-      "updated_at": "2026-12-20T04:29:50.959Z",
+      "updated_at": "2026-12-25T10:16:28.769Z",
       "platform": "instagram",
       "post_type": "reel",
       "domain": "ranking",
@@ -43870,7 +43870,10 @@
           "mime": "video/mp4",
           "source": ".local/r2/sns/ig-dec26/yellowtail-consumption-quantity.mp4"
         }
-      ]
+      ],
+      "posted_at": "2026-12-25T10:16:23.000Z",
+      "post_url": "https://www.instagram.com/reel/DhXine3w7CM/",
+      "external_id": "17970877058982604"
     },
     {
       "id": 1217,
