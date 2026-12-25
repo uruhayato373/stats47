@@ -859,6 +859,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:general-bed-utilization-pressure-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:average-length-of-stay",
           "kind": "ranking"
         }
@@ -2209,7 +2213,19 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:cc-estat-09-radar-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:day-time-population-ratio-vs-penal-code-offenses-recognized",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:penal-code-offenses-recognized-per-1000-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
           "kind": "blog"
         },
         {
@@ -2652,6 +2668,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:convenience-store-density-map",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:department-supermarket-count",
           "kind": "municipality-ranking"

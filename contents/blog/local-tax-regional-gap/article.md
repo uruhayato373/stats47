@@ -12,7 +12,7 @@ tags:
 category: economy
 publishedAt: 2026-03-05
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 埼玉県は人口が多く、東京都へ通う人も多い県です。それでも、県が集めた地方税を人口1人当たりにすると、2022年度は13.9万円で、47都道府県の37位でした。

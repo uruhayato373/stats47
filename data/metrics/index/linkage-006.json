@@ -8364,6 +8364,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:foreign-residents-diversity-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:resident-foreigner-china",
           "kind": "ranking"
         }

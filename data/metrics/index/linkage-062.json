@@ -690,10 +690,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "blog:avg-height-high-school-2nd-male",
-          "kind": "blog"
-        },
-        {
           "pageId": "blog:child-height-regional-gap",
           "kind": "blog"
         },
@@ -2399,6 +2395,10 @@
         {
           "pageId": "area-theme:47000:long-term-care",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:aging-solo-living-crisis",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:elderly-living-alone-rate",

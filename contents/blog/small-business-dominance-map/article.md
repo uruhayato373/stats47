@@ -11,7 +11,7 @@ tags:
 category: commercial
 publishedAt: 2026-03-09
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 従業者が4人以下の事業所は、どの県でも半分を超えています。2021年は、和歌山県が62.8%で最も高く、最も低い千葉県でも53.4%でした。

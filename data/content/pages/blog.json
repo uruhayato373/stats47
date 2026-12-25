@@ -182,14 +182,14 @@
       "id": "blog:aging-rate-akita-vs-okinawa",
       "kind": "blog",
       "key": "aging-rate-akita-vs-okinawa",
-      "title": "高齢化が進む県ほど子どもがいない｜秋田は沖縄の約2.9倍、なぜ東京も「危うい」のか",
+      "title": "老年化指数は秋田が沖縄の約2.9倍｜東京は高齢者の割合も、働く世代当たりの子どもも最少",
       "href": "/blog/aging-rate-akita-vs-okinawa",
       "published": true,
       "rankingKeys": [
-        "crude-death-rate",
-        "dependent-population-index",
+        "aging-index",
         "ratio-65-plus",
-        "young-population-index"
+        "young-population-index",
+        "young-population-ratio"
       ],
       "tagIds": [
         "tag:aging-population",
@@ -202,10 +202,12 @@
       "id": "blog:aging-solo-living-crisis",
       "kind": "blog",
       "key": "aging-solo-living-crisis",
-      "title": "高齢者の5人に1人がひとり暮らし",
+      "title": "高齢者の一人暮らしが多いのは高知？東京？｜「世帯に占める割合」と「高齢者に占める割合」で順位が変わる",
       "href": "/blog/aging-solo-living-crisis",
       "published": true,
       "rankingKeys": [
+        "elderly-living-alone-rate",
+        "elderly-single-households",
         "nursing-welfare-facility-count-per-100k-65plus",
         "single-person-household-old-population-ratio"
       ],
@@ -446,6 +448,7 @@
       "published": true,
       "rankingKeys": [
         "alcohol-sales-per-adult-total",
+        "liver-disease-death-count",
         "liver-disease-death-rate"
       ],
       "tagIds": []
@@ -520,18 +523,18 @@
       "id": "blog:annual-precipitation-rainy-season-gap",
       "kind": "blog",
       "key": "annual-precipitation-rainy-season-gap",
-      "title": "降水量トップは静岡だが雨の日数トップは富山｜梅雨で分かれる47都道府県の雨タイプ (2024)",
+      "title": "雨の「量」と「日数」は1位の県が違う｜2024年は静岡3,753.5mm、富山182日",
       "href": "/blog/annual-precipitation-rainy-season-gap",
       "published": true,
       "rankingKeys": [
         "annual-precipitation",
-        "annual-precipitation-days"
+        "annual-precipitation-days",
+        "average-temperature"
       ],
       "tagIds": [
         "tag:landweather",
         "tag:annual-precipitation",
         "tag:precipitation",
-        "tag:t-fcb32e0e8d4d",
         "tag:climate"
       ]
     },
@@ -771,19 +774,17 @@
       "id": "blog:avg-height-high-school-2nd-male",
       "kind": "blog",
       "key": "avg-height-high-school-2nd-male",
-      "title": "高校2年男子の身長、新潟・福井171cmが沖縄より3.4cm高い理由とは",
+      "title": "高校2年男子の身長、新潟・福井が171cm",
       "href": "/blog/avg-height-high-school-2nd-male",
       "published": true,
       "rankingKeys": [
-        "average-height-middle-school-second-grade-male",
         "avg-height-high-school-2nd-male"
       ],
       "tagIds": [
         "tag:height",
         "tag:t-17ece02134ec",
         "tag:t-735120cb7ebb",
-        "tag:t-3fad53d47b9c",
-        "tag:t-eaf79e41621e"
+        "tag:t-3fad53d47b9c"
       ]
     },
     {
@@ -936,8 +937,10 @@
       "href": "/blog/barber-beauty-salon-regional-gap",
       "published": true,
       "rankingKeys": [
+        "barber-beauty-salon-count",
         "barber-beauty-salon-count-per-100k",
         "cleaning-shop-count-per-100k",
+        "public-bath-count",
         "public-bath-count-per-100k"
       ],
       "tagIds": [
@@ -1055,6 +1058,7 @@
       "published": true,
       "rankingKeys": [
         "beef-consumption-quantity",
+        "pork-consumption-quantity",
         "unmarried-ratio-male-45-49"
       ],
       "tagIds": [
@@ -1642,7 +1646,7 @@
       "id": "blog:care-worker-income-prefecture-gap",
       "kind": "blog",
       "key": "care-worker-income-prefecture-gap",
-      "title": "介護職の年収は県で102万円違う｜広島411万vs大分309万、ケアマネで逆転する謎",
+      "title": "介護職員の年収は県でどれだけ違う？｜4年平均は愛知404万円、沖縄298万円",
       "href": "/blog/care-worker-income-prefecture-gap",
       "published": true,
       "rankingKeys": [
@@ -1651,7 +1655,6 @@
       ],
       "tagIds": [
         "tag:t-cd8cb9c94bb4",
-        "tag:t-582a899f5773",
         "tag:t-14fd9d310d3f",
         "tag:t-9d01c70f1116",
         "tag:t-3dfcbdc38d3e"
@@ -1863,6 +1866,7 @@
       "href": "/blog/cc-estat-09-radar-prefecture",
       "published": true,
       "rankingKeys": [
+        "criminal-recognition-count",
         "household-survey-education-expenditure",
         "national-medical-expense-per-person",
         "penal-code-offenses-recognized-per-1000",
@@ -2266,13 +2270,16 @@
       "href": "/blog/childcare-friendly-prefecture-ranking",
       "published": true,
       "rankingKeys": [
+        "child-welfare-expenses-prefecture",
         "childcare-employment-rate",
         "infant-mortality-rate-per-1000-births",
         "nursery-utilization-rate",
         "per-capita-child-welfare-expenditure-under17-pref-municipal",
+        "physicians-in-medical-facilities",
         "physicians-in-medical-facilities-per-100k",
         "total-fertility-rate",
-        "urban-park-area-per-person"
+        "urban-park-area-per-person",
+        "urban-parks-area"
       ],
       "tagIds": [
         "tag:t-c5df6550e8af",
@@ -2342,7 +2349,7 @@
       "id": "blog:chinese-noodles-expenditure-ranking",
       "kind": "blog",
       "key": "chinese-noodles-expenditure-ranking",
-      "title": "中華めん上位の東北、即席麺では中位以下?",
+      "title": "中華めんの支出が多い市は即席麺が少なめ｜2025年の1位は秋田市の6,940円",
       "href": "/blog/chinese-noodles-expenditure-ranking",
       "published": true,
       "rankingKeys": [
@@ -2526,6 +2533,7 @@
       "href": "/blog/commercial-sales-productivity-gap",
       "published": true,
       "rankingKeys": [
+        "annual-sales-amount",
         "annual-sales-amount-per-employee",
         "annual-sales-amount-per-establishment",
         "food-retail-store-count-per-1000"
@@ -2716,7 +2724,8 @@
       "published": true,
       "rankingKeys": [
         "consumption-expenditure-multi-person-households-per-month",
-        "per-capita-social-welfare-expenditure-pref-municipal"
+        "per-capita-social-welfare-expenditure-pref-municipal",
+        "social-welfare-expenses-prefecture"
       ],
       "tagIds": []
     },
@@ -2766,8 +2775,9 @@
       "published": true,
       "rankingKeys": [
         "convenience-store-count-per-100k",
-        "department-supermarket-count-per-100k",
+        "department-supermarket-count",
         "large-retail-store-count-per-100k",
+        "retail-store-count",
         "retail-store-count-per-1000"
       ],
       "tagIds": [
@@ -2953,6 +2963,7 @@
       "published": true,
       "rankingKeys": [
         "cup-noodles-consumption-expenditure",
+        "fire-damage-casualties-per-accident",
         "fire-damage-casualties-per-population"
       ],
       "tagIds": []
@@ -3161,6 +3172,7 @@
       "href": "/blog/day-time-population-ratio-vs-penal-code-offenses-recognized",
       "published": true,
       "rankingKeys": [
+        "criminal-recognition-count",
         "day-time-population-ratio",
         "penal-code-offenses-recognized-per-1000"
       ],
@@ -3302,11 +3314,12 @@
       "id": "blog:dental-hygienist-income-prefecture-gap",
       "kind": "blog",
       "key": "dental-hygienist-income-prefecture-gap",
-      "title": "歯科衛生士の年収は県で2.5倍違う｜なぜ岐阜が突出?",
+      "title": "歯科衛生士の年収は県の順位が毎年入れ替わる｜4年平均の上位は神奈川・岐阜・東京",
       "href": "/blog/dental-hygienist-income-prefecture-gap",
       "published": true,
       "rankingKeys": [
-        "dental-hygienist-annual-income"
+        "dental-hygienist-annual-income",
+        "dentist-annual-income"
       ],
       "tagIds": [
         "tag:t-d84d72f7c459",
@@ -3522,11 +3535,13 @@
       "id": "blog:doctor-income-prefecture-gap",
       "kind": "blog",
       "key": "doctor-income-prefecture-gap",
-      "title": "医師の年収は沖縄1853万円｜なぜ石川は935万円で最下位? 2023",
+      "title": "医師の年収は石川が2位から47位へ｜1年だけの県別ランキングでは決められない",
       "href": "/blog/doctor-income-prefecture-gap",
       "published": true,
       "rankingKeys": [
-        "doctor-annual-income"
+        "dentist-annual-income",
+        "doctor-annual-income",
+        "nurse-annual-income"
       ],
       "tagIds": [
         "tag:t-e69128cff20d",
@@ -3723,6 +3738,7 @@
       "published": true,
       "rankingKeys": [
         "dual-income-household-ratio",
+        "persons-on-public-assistance",
         "persons-on-public-assistance-per-1000"
       ],
       "tagIds": []
@@ -3837,10 +3853,11 @@
       "id": "blog:earthquake-insurance-prefecture-gap",
       "kind": "blog",
       "key": "earthquake-insurance-prefecture-gap",
-      "title": "宮城の地震保険料は本当に低いのか",
+      "title": "仙台市の火災・地震保険料は本当に低いのか｜26年分の推移で確かめる",
       "href": "/blog/earthquake-insurance-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "disaster-damage-amount",
         "disaster-damage-amount-per-person",
         "fire-earthquake-insurance-consumption-expenditure"
       ],
@@ -4255,20 +4272,21 @@
       "id": "blog:energy-infrastructure-gas-electricity",
       "kind": "blog",
       "key": "energy-infrastructure-gas-electricity",
-      "title": "都市ガス世帯率107%の県と23%の県",
+      "title": "電気をつくる県と使う県はどれだけ違う？｜埼玉の発電量は需要の1.5%、福井は7倍",
       "href": "/blog/energy-infrastructure-gas-electricity",
       "published": true,
       "rankingKeys": [
+        "city-gas-sales-volume",
         "city-gas-supply-area-household-ratio",
         "electricity-demand",
+        "electricity-generation-capacity",
         "gasoline-sales-volume"
       ],
       "tagIds": [
         "tag:city-gas",
         "tag:electricity",
         "tag:energy",
-        "tag:decarbonization",
-        "tag:lpg"
+        "tag:gasoline"
       ]
     },
     {
@@ -4367,11 +4385,11 @@
       "id": "blog:engineer-vs-professions-income",
       "kind": "blog",
       "key": "engineer-vs-professions-income",
-      "title": "ソフトウェアエンジニアの年収は専門職で中位｜医師1443万 vs ソフト508万、年収を左右する「職種の壁」 (2023)",
+      "title": "ITエンジニア（ソフトウェア作成者）の年収は29職種の11番目",
       "href": "/blog/engineer-vs-professions-income",
       "published": true,
       "rankingKeys": [
-        "software-engineer-annual-income",
+        "nurse-annual-income",
         "system-consultant-annual-income"
       ],
       "tagIds": [
@@ -5016,7 +5034,7 @@
       "id": "blog:food-price-regional-2026",
       "kind": "blog",
       "key": "food-price-regional-2026",
-      "title": "食品インフレで家計が割れる県、割れない県はなぜ分かれる",
+      "title": "食料の値段が高い県と、食費の割合が高い県は違う｜2025年は沖縄と大阪",
       "href": "/blog/food-price-regional-2026",
       "published": true,
       "rankingKeys": [
@@ -5026,8 +5044,7 @@
       "tagIds": [
         "tag:t-50010f05b4d4",
         "tag:consumer-price-index",
-        "tag:engel-coefficient",
-        "tag:t-e142f2bc0d0b",
+        "tag:food-expenditure",
         "tag:household-finance"
       ]
     },
@@ -5220,11 +5237,13 @@
       "href": "/blog/foreign-residents-diversity-map",
       "published": true,
       "rankingKeys": [
-        "foreign-resident-count-china",
-        "foreign-resident-count-korea",
-        "foreign-resident-count-per-100k",
-        "foreign-resident-count-usa",
+        "foreign-resident-count",
         "manufacturing-shipment-amount",
+        "resident-foreigner-asia",
+        "resident-foreigner-china",
+        "resident-foreigner-korea",
+        "resident-foreigner-population",
+        "resident-foreigner-south-america",
         "total-population"
       ],
       "tagIds": [
@@ -5908,11 +5927,14 @@
       "id": "blog:general-bed-utilization-pressure-map",
       "kind": "blog",
       "key": "general-bed-utilization-pressure-map",
-      "title": "病床利用率はなぜ西日本で高い?｜佐賀82.4%・福島66.4%、唯一60%台の意外 (2024)",
+      "title": "病床利用率の県差は高齢化や病床数だけでは説明できない｜佐賀82.4%・福島66.4%",
       "href": "/blog/general-bed-utilization-pressure-map",
       "published": true,
       "rankingKeys": [
-        "bed-utilization-rate"
+        "average-length-of-stay",
+        "bed-utilization-rate",
+        "general-hospital-bed-occupancy-rate",
+        "ratio-65-plus"
       ],
       "tagIds": [
         "tag:t-640f62209d37",
@@ -5930,6 +5952,7 @@
       "published": true,
       "rankingKeys": [
         "general-hospital-avg-length-of-stay",
+        "general-hospital-bed-count",
         "general-hospital-bed-count-per-100k"
       ],
       "tagIds": []
@@ -6821,7 +6844,7 @@
         "avg-daily-inpatients-general-hospital-per-100k",
         "general-hospital-bed-occupancy-rate",
         "inpatient-rate-per-100k",
-        "physicians-in-medical-facilities-per-100k"
+        "physicians-in-medical-facilities"
       ],
       "tagIds": []
     },
@@ -8934,6 +8957,7 @@
       "href": "/blog/livable-prefecture-composite-ranking",
       "published": true,
       "rankingKeys": [
+        "general-hospital-count",
         "general-hospital-count-per-100k",
         "maximum-temperature",
         "owner-occupied-housing-ratio",
@@ -9452,8 +9476,7 @@
       "href": "/blog/manufacturing-shipment-prefecture-ranking",
       "published": true,
       "rankingKeys": [
-        "manufacturing-shipment-amount",
-        "manufacturing-shipment-amount-per-employee"
+        "manufacturing-shipment-amount"
       ],
       "tagIds": [
         "tag:manufacturing",
@@ -12437,6 +12460,7 @@
       "href": "/blog/prefectural-assembly-female-share-vs-per-capita-child",
       "published": true,
       "rankingKeys": [
+        "child-welfare-expenses-prefecture",
         "per-capita-child-welfare-expenditure-under17-pref-municipal",
         "prefectural-assembly-female-share"
       ],
@@ -12991,7 +13015,8 @@
       "published": true,
       "rankingKeys": [
         "per-capita-social-welfare-expenditure-pref-municipal",
-        "real-disposable-income"
+        "real-disposable-income",
+        "social-welfare-expenses-prefecture"
       ],
       "tagIds": []
     },
@@ -13176,6 +13201,7 @@
       "href": "/blog/rent-per-tatami-exclusive-dwellings-vs-commute-avg-time",
       "published": true,
       "rankingKeys": [
+        "commute-avg-time-male",
         "commute-avg-time-male-employed",
         "rent-per-tatami-exclusive-dwellings"
       ],
@@ -13501,6 +13527,7 @@
         "ratio-65-plus",
         "road-length-per-km2",
         "road-traffic-law-violation-arrest-count-per-population",
+        "traffic-accident-count",
         "traffic-accident-count-per-population",
         "traffic-accident-deaths-per-100-accidents"
       ],
@@ -13611,6 +13638,7 @@
       "href": "/blog/salt-intake-male-age-adjusted-vs-deaths-cerebrovascular",
       "published": true,
       "rankingKeys": [
+        "deaths-cerebrovascular-disease",
         "deaths-cerebrovascular-disease-per-100k",
         "salt-intake-male-age-adjusted"
       ],
@@ -14569,6 +14597,7 @@
       "href": "/blog/specific-health-checkup-participation-rate-vs-private-life",
       "published": true,
       "rankingKeys": [
+        "private-life-insurance-amount-per-contract",
         "private-life-insurance-contract-amount-per-household",
         "specific-health-checkup-participation-rate"
       ],
@@ -16329,7 +16358,7 @@
       "href": "/blog/urban-parks-green-infrastructure",
       "published": true,
       "rankingKeys": [
-        "block-park-count-per-100km2",
+        "block-park-count",
         "urban-park-area-per-person",
         "urban-park-count-per-100km2"
       ],
@@ -16451,6 +16480,7 @@
       "href": "/blog/vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
       "published": true,
       "rankingKeys": [
+        "criminal-recognition-count",
         "penal-code-offenses-recognized-per-1000",
         "vacant-housing-ratio"
       ],

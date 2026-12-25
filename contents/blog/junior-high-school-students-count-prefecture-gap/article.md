@@ -5,7 +5,7 @@ description: 中学校の生徒数は東京都と鳥取県で約22倍の開き�
 slug: junior-high-school-students-count-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-25
-published: false
+published: true
 tags:
   - 中学校
   - 教育

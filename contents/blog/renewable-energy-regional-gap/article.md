@@ -6,7 +6,7 @@ description: "太陽光発電の機器がある住宅は、数では愛知の20.
 category: energy
 archetype: B
 tags: [再生可能エネルギー, 太陽光発電, 風力発電, カーボンニュートラル, GX]
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-25
 ---

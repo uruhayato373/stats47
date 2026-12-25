@@ -7020,6 +7020,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:specific-health-checkup-participation-rate-vs-private-life",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:private-life-insurance-amount-per-contract",
           "kind": "ranking"
         }

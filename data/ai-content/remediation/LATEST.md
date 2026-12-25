@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-25T07:07:55.158Z
+- 生成: 2026-12-25T07:27:52.408Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Fri, 25 Dec 2026 07:03:24 GMT | road-tunnel-condition-iv-count | 8 |
-| Fri, 25 Dec 2026 07:03:23 GMT | total-area-excluding-northern-territories-and-takeshima | 1313 |
-| Fri, 25 Dec 2026 07:03:23 GMT | road-tunnel-diagnosed-count | 277 |
-| Fri, 25 Dec 2026 07:03:23 GMT | roundwood-production-volume | 249 |
-| Fri, 25 Dec 2026 07:03:23 GMT | regional-waste-co2-emissions-estimate | 59 |
-| Fri, 25 Dec 2026 07:03:23 GMT | sixth-industry-agriculture-entities | 23 |
-| Fri, 25 Dec 2026 07:03:23 GMT | road-traffic-congestion | 20 |
-| Fri, 25 Dec 2026 07:03:23 GMT | tableware-consumption-expenditure | 6 |
-| Fri, 25 Dec 2026 07:03:22 GMT | regional-co2-emissions-estimate | 682 |
-| Fri, 25 Dec 2026 07:03:22 GMT | owner-occupied-housing-ratio | 137 |
-| Fri, 25 Dec 2026 07:03:22 GMT | other-japanese-sweets-consumption-expenditure | 99 |
-| Fri, 25 Dec 2026 07:03:22 GMT | regional-transport-co2-emissions-estimate | 77 |
-| Fri, 25 Dec 2026 07:03:22 GMT | public-construction-contract-amount | 51 |
-| Fri, 25 Dec 2026 07:03:22 GMT | occupied-dwellings | 15 |
-| Fri, 25 Dec 2026 07:03:22 GMT | prime-contractor-completed-construction-public | 2 |
+| Fri, 25 Dec 2026 07:25:12 GMT | sports-facility-count | 1 |
+| Fri, 25 Dec 2026 07:20:36 GMT | zoo-count | 172 |
+| Fri, 25 Dec 2026 07:20:36 GMT | retail-store-count-alt | 162 |
+| Fri, 25 Dec 2026 07:20:36 GMT | secondary-industry-employees-per-establishment-census | 57 |
+| Fri, 25 Dec 2026 07:20:36 GMT | port-inbound-ships | 55 |
+| Fri, 25 Dec 2026 07:20:36 GMT | tsunami-evacuation-building-count | 43 |
+| Fri, 25 Dec 2026 07:20:36 GMT | transport-communication-expenditure-total | 14 |
+| Fri, 25 Dec 2026 07:20:36 GMT | regional-perinatal-center-count | 12 |
+| Fri, 25 Dec 2026 07:20:36 GMT | urban-parks-area | 0 |
+| Fri, 25 Dec 2026 07:20:36 GMT | womens-pants-consumption-expenditure | 0 |
+| Fri, 25 Dec 2026 07:20:35 GMT | physicians-in-medical-facilities | 132 |
+| Fri, 25 Dec 2026 07:20:35 GMT | other-vegetable-pickles-consumption-expenditure | 103 |
+| Fri, 25 Dec 2026 07:20:35 GMT | natural-disaster-destroyed-houses | 69 |
+| Fri, 25 Dec 2026 07:20:35 GMT | number-of-establishments-medical-welfare | 12 |
+| Fri, 25 Dec 2026 07:20:35 GMT | prefectural-cultural-property-protection-expenditure | 7 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
