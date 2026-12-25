@@ -1,13 +1,15 @@
 {
-  "kind": "ranking",
-  "rankingKey": "number-of-establishments-information-communication",
-  "year": "2014",
+  "kind": "calculated",
+  "year": "2021",
   "unit": "所",
-  "label": "事業所数",
-  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
-  "source": "r2:app/ranking/number-of-establishments-information-communication/values.json",
-  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug it-establishments-prefecture --keys number-of-establishments-information-communication --data-name it-establishments-prefecture-prefecture-rankings",
-  "fetchedAt": "2026-06-23T05:17:37.019Z",
-  "generatedBy": "fetch-ranking-data-r2.mjs"
+  "label": "情報通信業の事業所数（民営）",
+  "formula": "information-private-establishments",
+  "inputs": [
+    {
+      "rankingKey": "information-private-establishments",
+      "year": "2021"
+    }
+  ],
+  "source": "総務省・経済産業省「令和3年経済センサス‐活動調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
 }

@@ -2,7 +2,7 @@
   "kind": "calculated",
   "year": "2025",
   "unit": "%",
-  "label": "可処分所得に対する電気・ガス・灯油代の比率",
+  "label": "可処分所得と比べた電気・ガス・灯油代の比率",
   "formula": "(kerosene-consumption-expenditure + electricity-consumption-expenditure + city-gas-consumption-expenditure + propane-gas-consumption-expenditure) ÷ (disposable-income-worker-households × 12) × 100",
   "inputs": [
     {

@@ -1,0 +1,31 @@
+{
+  "kind": "calculated",
+  "year": "2021〜2025",
+  "unit": "円",
+  "label": "私立大学の授業料等の年間支出額",
+  "formula": "private-university-consumption-expenditure の2021〜2025年の単純平均",
+  "inputs": [
+    {
+      "rankingKey": "private-university-consumption-expenditure",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "private-university-consumption-expenditure",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "private-university-consumption-expenditure",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "private-university-consumption-expenditure",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "private-university-consumption-expenditure",
+      "year": "2025"
+    }
+  ],
+  "source": "総務省統計局「家計調査」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}
