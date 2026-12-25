@@ -1056,6 +1056,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「contents/blog/per-capita-income-gap/review.md の判定を読み、PASS なら承認用の差分一覧を作る」。確かめ方: contents/blog に per-capita-income-gap が無く本番の本文が差し替え稿と一致し、beer-peak の扱いが記録されている
 - **変更 (2026-12-17)** 残るのは per-capita-income-gap (審査 PASS・未公開) の公開の承認と、beer-peak の年間値を年次表に直すかの判断。ほかの 2 本と移した 8 本は公開済み
 - **観測 (2026-12-25)** 2026-12-25 家計調査の対象 (都道府県庁所在市・二人以上の世帯) を書いていない公開記事は 131 本 (前の検査の 81 本は拾い漏れがあった)。124 本は決まった 1 文を機械で足せる (64a24dc107・fix-broken-internal-links.mjs。dry-run だけで R2 は未変更)。残る 7 本は人が直す: bank-deposit-balance-shikoku-anomaly・household-survey-clothing-footwear-expenditure-prefecture (対象の違う指標が混ざる)、microwave・pocket-money-group・recreational-services-group・social-expenses-group・gasoline-consumption-quantity-vs-public-assistance (単身世帯を含まない値なのに、単身世帯で差を説明している疑い)。反映は記事内リンクの置換と同じ 1 回で行い、オーナーの承認が要る
+- **観測 (2026-12-25)** 2026-12-25 上の 7 本を読んで確定。差し替え表 (broken-link-remap.json の textFixes) に 6 本を載せた: 単身世帯で差を説明していた 4 本、出典を家計調査と取り違えていた被服の 1 本 (正しくは全国家計構造調査・都道府県全域)、対象を足す gasoline-vs-public-assistance。bank-deposit は家計調査をリンクで紹介しているだけなので変えない。機械で 1 文を足すのは 126 本になった。残りは R2 への反映の承認だけ
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト] [待ち:承認]
