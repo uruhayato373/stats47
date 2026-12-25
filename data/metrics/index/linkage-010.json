@@ -6704,6 +6704,30 @@
       "themes": []
     },
     {
+      "metricKey": "school-lunch-monthly-fee-junior-high",
+      "pageId": null,
+      "title": "学校給食費（食材費相当額）の平均月額",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040482708"
+        },
+        "fetcherKey": "manual",
+        "configHash": "9cdfbe99cd45b5c4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:school-lunch-monthly-fee-junior-high",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "secondary-education-school-count",
       "pageId": "ranking:secondary-education-school-count",
       "title": "中等教育学校数",
@@ -7123,6 +7147,52 @@
         },
         {
           "pageId": "ranking:smartphone-ownership-multi-person-households-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sole-proprietor-aged-70-plus-rate",
+      "pageId": null,
+      "title": "70歳以上の事業主の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003421713",
+          "filters": {
+            "cdTab": "920",
+            "cdCat01": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003421713",
+          "cdCat01": "0",
+          "cdTab": "920"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "6",
+              "7"
+            ],
+            "denominatorCodes": [
+              "0"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "92e58e8f3f537c14"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sole-proprietor-aged-70-plus-rate",
           "kind": "ranking"
         }
       ],

@@ -874,6 +874,14 @@
       "published": true
     },
     {
+      "id": "survey:national-migration-survey",
+      "kind": "survey",
+      "key": "national-migration-survey",
+      "title": "社会保障・人口問題基本調査（人口移動調査）",
+      "href": "/survey/national-migration-survey",
+      "published": false
+    },
+    {
       "id": "survey:national-price-statistics-survey",
       "kind": "survey",
       "key": "national-price-statistics-survey",
@@ -1160,6 +1168,14 @@
       "title": "学校における教育の情報化の実態等に関する調査",
       "href": "/survey/school-ict-environment-survey",
       "published": true
+    },
+    {
+      "id": "survey:school-lunch-survey",
+      "kind": "survey",
+      "key": "school-lunch-survey",
+      "title": "学校給食実施状況等調査",
+      "href": "/survey/school-lunch-survey",
+      "published": false
     },
     {
       "id": "survey:service-industry-dynamics-survey",

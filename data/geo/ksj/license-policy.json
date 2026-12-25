@@ -33,45 +33,45 @@
   },
   "reviews": {
     "P23": {
-      "decision": "hold",
-      "reason": "非商用。海岸の整備状況は他の収録データで代替していない",
+      "decision": "excluded",
+      "reason": "非商用。海岸の整備状況は他の収録データで代替していない。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "海岸統計などの商用可の原典への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P23.html"
     },
     "W07": {
-      "decision": "hold",
-      "reason": "非商用。流域単位の集計の土台になる",
+      "decision": "excluded",
+      "reason": "非商用。流域単位の集計の土台になる。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "許諾の証跡、または国土地理院等の商用可な流域データへの置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W07.html"
     },
     "A35a": {
-      "decision": "hold",
-      "reason": "非商用。景観の指定状況は他に収録がない",
+      "decision": "excluded",
+      "reason": "非商用。景観の指定状況は他に収録がない。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "景観行政団体または国交省の商用可な一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A35a.html"
     },
     "A35b": {
-      "decision": "hold",
-      "reason": "非商用。景観の指定状況は他に収録がない",
+      "decision": "excluded",
+      "reason": "非商用。景観の指定状況は他に収録がない。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "景観行政団体または国交省の商用可な一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A35b.html"
     },
     "A35c": {
-      "decision": "hold",
-      "reason": "非商用。景観の指定状況は他に収録がない",
+      "decision": "excluded",
+      "reason": "非商用。景観の指定状況は他に収録がない。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "景観行政団体または国交省の商用可な一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A35c.html"
     },
     "A50": {
-      "decision": "hold",
-      "reason": "一部制限。市町村ごとの利用条件があり一部区域は未作成",
+      "decision": "excluded",
+      "reason": "一部制限。市町村ごとの利用条件があり一部区域は未作成。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "市町村別の利用条件を台帳化し、可の市町村だけを出す判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A50-2020.html"
     },
     "A19s": {
@@ -135,24 +135,24 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A22s.html"
     },
     "A39": {
-      "decision": "hold",
-      "reason": "非商用で公表が古い。地区の安全判定には使わない",
+      "decision": "excluded",
+      "reason": "非商用で公表が古い。地区の安全判定には使わない。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "国交省の最新公表一覧（利用条件を確認）への置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A39-2015.html"
     },
     "P20": {
-      "decision": "hold",
-      "reason": "非商用で古い。避難先の判断には使わない",
+      "decision": "excluded",
+      "reason": "非商用で古い。避難先の判断には使わない。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "国土地理院の指定緊急避難場所データ（利用条件は未確認）への置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P20.html"
     },
     "G02": {
-      "decision": "hold",
-      "reason": "非商用。気候と暮らしの比較に需要がある",
+      "decision": "excluded",
+      "reason": "非商用。気候と暮らしの比較に需要がある。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "気象庁のメッシュ平年値（利用条件は未確認）への置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-G02-2022.html"
     },
     "A30b": {
@@ -162,38 +162,38 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A30b.html"
     },
     "A46": {
-      "decision": "hold",
-      "reason": "一部制限。都道府県ごとの条件と特記事項がある。個別の安全・規制判定には使わない",
+      "decision": "excluded",
+      "reason": "一部制限。都道府県ごとの条件と特記事項がある。個別の安全・規制判定には使わない。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "都道府県別の利用条件Excelを確認し、可の県だけを出す判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A46-2021.html"
     },
     "A47": {
-      "decision": "hold",
-      "reason": "一部制限。都道府県ごとの条件がある。個別の安全・規制判定には使わない",
+      "decision": "excluded",
+      "reason": "一部制限。都道府県ごとの条件がある。個別の安全・規制判定には使わない。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "都道府県別の利用条件を確認し、可の県だけを出す判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A47-2021.html"
     },
     "A49": {
-      "decision": "hold",
-      "reason": "一部制限。都道府県ごとの条件がある。個別の安全判定には使わない",
+      "decision": "excluded",
+      "reason": "一部制限。都道府県ごとの条件がある。個別の安全判定には使わない。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "ページの県別条件を台帳化し、商用・再配信可の県に限る判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A49-2024.html"
     },
     "A48": {
-      "decision": "hold",
-      "reason": "一部制限。自治体ごとの使用条件がある",
+      "decision": "excluded",
+      "reason": "一部制限。自治体ごとの使用条件がある。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "自治体別の使用条件ファイルを確認し、可の自治体だけを出す判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A48-2021.html"
     },
     "P28": {
-      "decision": "hold",
-      "reason": "非商用。収録済みのP05は国と県の機関を含まない",
+      "decision": "excluded",
+      "reason": "非商用。収録済みのP05は国と県の機関を含まない。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "各機関の公開一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P28-2022.html"
     },
     "P34": {
@@ -217,59 +217,59 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P02-2006.html"
     },
     "P30": {
-      "decision": "hold",
-      "reason": "非商用。身近な施設への到達の問いに需要がある",
+      "decision": "excluded",
+      "reason": "非商用。身近な施設への到達の問いに需要がある。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "日本郵便の公開情報（利用条件は未確認）への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P30.html"
     },
     "P27": {
-      "decision": "hold",
-      "reason": "非商用。文化施設の地域差の問いがある",
+      "decision": "excluded",
+      "reason": "非商用。文化施設の地域差の問いがある。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "社会教育調査の集計か自治体の商用可な一覧への置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P27.html"
     },
     "P21": {
-      "decision": "hold",
-      "reason": "非商用。水道の地域差は料金・管路の統計が先",
+      "decision": "excluded",
+      "reason": "非商用。水道の地域差は料金・管路の統計が先。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "水道事業の公的統計への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P21.html"
     },
     "P22": {
-      "decision": "hold",
-      "reason": "非商用。施設の位置より普及率の統計が先",
+      "decision": "excluded",
+      "reason": "非商用。施設の位置より普及率の統計が先。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "下水道の公的統計への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P22.html"
     },
     "P15": {
-      "decision": "hold",
-      "reason": "非商用。ごみ処理の負担の問いに関係する",
+      "decision": "excluded",
+      "reason": "非商用。ごみ処理の負担の問いに関係する。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "環境省の一般廃棄物処理実態調査（利用条件は未確認）への置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P15.html"
     },
     "P07": {
-      "decision": "hold",
-      "reason": "非商用。給油所の減少は需要がある問い",
+      "decision": "excluded",
+      "reason": "非商用。給油所の減少は需要がある問い。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "資源エネルギー庁の給油所数の統計への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P07-2016.html"
     },
     "P26": {
-      "decision": "hold",
-      "reason": "非商用。開発地の高齢化の問いがある",
+      "decision": "excluded",
+      "reason": "非商用。開発地の高齢化の問いがある。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "国交省の全国ニュータウンリスト（利用条件は未確認）への置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P26.html"
     },
     "L05": {
-      "decision": "hold",
-      "reason": "非商用で古い。産業立地の問いの背景になる",
+      "decision": "excluded",
+      "reason": "非商用で古い。産業立地の問いの背景になる。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "工業立地の公的統計への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L05.html"
     },
     "P16": {
@@ -285,10 +285,10 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P24.html"
     },
     "P31": {
-      "decision": "hold",
-      "reason": "非商用。物流拠点の分布は産業の説明に使える",
+      "decision": "excluded",
+      "reason": "非商用。物流拠点の分布は産業の説明に使える。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "施設管理者の公開一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P31.html"
     },
     "P33": {
@@ -298,24 +298,24 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P33.html"
     },
     "P32": {
-      "decision": "hold",
-      "reason": "非商用。指定文化財の地域差の問いがある",
+      "decision": "excluded",
+      "reason": "非商用。指定文化財の地域差の問いがある。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "各都道府県の商用可な指定文化財一覧への置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P32.html"
     },
     "A34": {
-      "decision": "hold",
-      "reason": "非商用。観光と地域の問いに使える",
+      "decision": "excluded",
+      "reason": "非商用。観光と地域の問いに使える。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "文化庁の公開資料（利用条件は未確認）への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A34-2022.html"
     },
     "A28": {
-      "decision": "hold",
-      "reason": "非商用。観光と保全の背景になる",
+      "decision": "excluded",
+      "reason": "非商用。観光と保全の背景になる。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "環境省の公開データ（利用条件は未確認）への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A28.html"
     },
     "P09": {
@@ -331,31 +331,31 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P19.html"
     },
     "A11": {
-      "decision": "hold",
-      "reason": "一部制限（岡山県のみ非商用）",
+      "decision": "excluded",
+      "reason": "一部制限（岡山県のみ非商用）。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "岡山県を除く公開を許す判定を利用条件の台帳に追加するか岡山県の許諾",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A11.html"
     },
     "A15": {
-      "decision": "hold",
-      "reason": "非商用。獣害の問いの背景になる",
+      "decision": "excluded",
+      "reason": "非商用。獣害の問いの背景になる。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "環境省と都道府県の商用可なデータへの置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A15.html"
     },
     "N10": {
-      "decision": "hold",
-      "reason": "非商用。通行の可否や安全の判定には使わない",
+      "decision": "excluded",
+      "reason": "非商用。通行の可否や安全の判定には使わない。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "道路管理者の公開データ（利用条件は未確認）への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N10-2024.html"
     },
     "N12": {
-      "decision": "hold",
-      "reason": "非商用。物流の説明に使える",
+      "decision": "excluded",
+      "reason": "非商用。物流の説明に使える。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "道路管理者の公開データへの置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N12-2021.html"
     },
     "N04": {
@@ -389,10 +389,10 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N11.html"
     },
     "N09": {
-      "decision": "hold",
-      "reason": "非商用。離島の移動の問いに需要がある",
+      "decision": "excluded",
+      "reason": "非商用。離島の移動の問いに需要がある。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "運航事業者か国の最新資料への置換、または許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N09.html"
     },
     "S05-a": {
@@ -459,122 +459,122 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-G09-2025.html"
     },
     "A12": {
-      "decision": "hold",
-      "reason": "一部制限（岡山県のみ非商用）",
+      "decision": "excluded",
+      "reason": "一部制限（岡山県のみ非商用）。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "岡山県を除く公開を許す判定を利用条件の台帳に追加するか岡山県の許諾",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A12.html"
     },
     "A13": {
-      "decision": "hold",
-      "reason": "一部制限（岡山県のみ非商用）",
+      "decision": "excluded",
+      "reason": "一部制限（岡山県のみ非商用）。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "岡山県を除く公開を許す判定を利用条件の台帳に追加するか岡山県の許諾",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A13-2015.html"
     },
     "C23": {
-      "decision": "hold",
-      "reason": "非商用",
+      "decision": "excluded",
+      "reason": "非商用。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "許諾の証跡か商用可の海岸線データへの置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C23.html"
     },
     "W01": {
-      "decision": "hold",
-      "reason": "非商用（有償刊行物を使用）。既存指標の原典置換が必要",
+      "decision": "excluded",
+      "reason": "非商用（有償刊行物を使用）。既存指標の原典置換が必要。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "ダム管理者・公的年鑑の一次資料への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W01.html"
     },
     "W05": {
-      "decision": "hold",
-      "reason": "非商用",
+      "decision": "excluded",
+      "reason": "非商用。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "許諾の証跡か商用可の河川データへの置換",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W05.html"
     },
     "A10": {
-      "decision": "hold",
-      "reason": "一部制限（岡山県のみ非商用）",
+      "decision": "excluded",
+      "reason": "一部制限（岡山県のみ非商用）。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "岡山県を除く公開を許す判定を利用条件の台帳に追加するか岡山県の許諾",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A10-2015.html"
     },
     "A27": {
-      "decision": "hold",
-      "reason": "一部制限。市区町村ごとの利用条件があり未作成の市区町村もある",
+      "decision": "excluded",
+      "reason": "一部制限。市区町村ごとの利用条件があり未作成の市区町村もある。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "市区町村別の条件を台帳化し、可の市区町村だけを出す判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A27-2023.html"
     },
     "A29": {
-      "decision": "hold",
-      "reason": "2019年度版は一部制限（市区町村条件）、2011年度版は非商用",
+      "decision": "excluded",
+      "reason": "2019年度版は一部制限（市区町村条件）、2011年度版は非商用。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "市区町村別の条件PDFを確認し、可の市区町村だけを出す判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A29-2019.html"
     },
     "A32": {
-      "decision": "hold",
-      "reason": "一部制限。市区町村ごとの利用条件があり未作成の市区町村もある",
+      "decision": "excluded",
+      "reason": "一部制限。市区町村ごとの利用条件があり未作成の市区町村もある。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "市区町村別の条件を台帳化し、可の市区町村だけを出す判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A32-2023.html"
     },
     "A33": {
-      "decision": "hold",
-      "reason": "一部制限。条件付公開の県がある。個別の安全・規制判定には使わない",
+      "decision": "excluded",
+      "reason": "一部制限。条件付公開の県がある。個別の安全・規制判定には使わない。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "県別条件を台帳化し、商用・再配信可の県に限る判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A33-2024.html"
     },
     "A40": {
-      "decision": "hold",
-      "reason": "一部制限。条件付公開の県がある。個別の安全判定には使わない",
+      "decision": "excluded",
+      "reason": "一部制限。条件付公開の県がある。個別の安全判定には使わない。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "県別条件を台帳化し、商用・再配信可の県に限る判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A40-2024.html"
     },
     "P03": {
-      "decision": "hold",
-      "reason": "非商用。既存指標の原典置換が必要",
+      "decision": "excluded",
+      "reason": "非商用。既存指標の原典置換が必要。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "発電所の公的一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P03.html"
     },
     "P12": {
-      "decision": "hold",
-      "reason": "非商用",
+      "decision": "excluded",
+      "reason": "非商用。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "観光庁・自治体の商用可な一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P12-2014.html"
     },
     "P13": {
-      "decision": "hold",
-      "reason": "非商用",
+      "decision": "excluded",
+      "reason": "非商用。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "都市公園の公的統計への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P13.html"
     },
     "P14": {
-      "decision": "hold",
-      "reason": "2023・2021年度版は一部制限、2015・2011年度版は非商用",
+      "decision": "excluded",
+      "reason": "2023・2021年度版は一部制限、2015・2011年度版は非商用。利用できる県・市区町村がそろわず、全国の比較に使えないため作らない",
       "unlock": "自治体別の条件を確認し、可の範囲だけを出す判定",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P14-2023.html"
     },
     "P17": {
-      "decision": "hold",
-      "reason": "非商用（有償刊行物を使用）",
+      "decision": "excluded",
+      "reason": "非商用（有償刊行物を使用）。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "各本部の公開一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P17.html"
     },
     "P18": {
-      "decision": "hold",
-      "reason": "非商用",
+      "decision": "excluded",
+      "reason": "非商用。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "各本部の公開一覧への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P18.html"
     },
     "P35": {
@@ -587,10 +587,10 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P35.html"
     },
     "C02": {
-      "decision": "hold",
-      "reason": "非商用",
+      "decision": "excluded",
+      "reason": "非商用。広告のあるサイトで公開する条件を満たさないため作らない",
       "unlock": "港湾管理者・港湾統計の一次資料への置換か許諾の証跡",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C02-2014.html"
     },
     "C09": {
@@ -603,17 +603,15 @@
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-C09.html"
     },
     "N05": {
-      "decision": "hold",
-      "reason": "非商用（有償刊行物を使用）。現況はN02で扱う",
-      "unlock": "許諾の証跡か鉄道の開業・廃止年の一次資料への置換",
-      "checkedAt": "2026-12-24",
+      "decision": "covered",
+      "reason": "時系列の利用は非商用。鉄道網の変遷のページで、広告を出さずに公開済み。現況はN02で扱う",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N05-2024.html"
     },
     "N06": {
-      "decision": "hold",
-      "reason": "現況利用はCC BY 4.0、時系列利用は非商用 (条件は datasets.json の usageTerms)。公開ゲートはデータ全体の一部制限を読む",
-      "unlock": "現況だけを出す公開経路が usageTerms.current を引く。時系列は許諾の証跡まで非商用",
-      "checkedAt": "2026-12-24",
+      "decision": "covered",
+      "reason": "現況利用はCC BY 4.0、時系列利用は非商用。高速道路網の変遷と人口の比較のページで、広告を出さずに公開済み",
+      "checkedAt": "2026-12-25",
       "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N06-2024.html"
     }
   }

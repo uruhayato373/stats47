@@ -87,3 +87,32 @@ export function readPrefectureRows(workbook, { sheet: sheetName, headers, nameCo
   });
   return { prefectures, national };
 }
+
+/** シートを (行, 列) の 1 始まりで読む関数にする。xls (readXls のシート) は 0 始まりなのでずらす */
+export const sheetReader = (sheet) => (sheet.rows instanceof Map
+  ? (r, c) => text(sheet.rows.get(r - 1)?.get(c - 1))
+  : (r, c) => text(cellValue(sheet.getCell(r, c))));
+
+const SCAN_ROWS = 200;
+
+/**
+ * 47 県が県の順に続く行のまとまりを探して読む。地方と県の両方に「北海道」「沖縄」がある表でも、47 行続くのは県だけなので取り違えない。
+ * headers は [行, 列, 見出し]。戻り値の after は、まとまりの直後の行の番号 (全国の行が下にある表で使う)。
+ */
+export function readPrefectureRun(at, { headers, nameColumn, columns }) {
+  for (const [r, c, label] of headers) assert.equal(at(r, c), label, `header ${r},${c}`);
+  const named = (r, p) => [p.prefName, shortName(p.prefName)].includes(at(r, nameColumn));
+  const starts = Array.from({ length: SCAN_ROWS }, (_, i) => i + 1).filter((r) => PREFECTURES.every((p, i) => named(r + i, p)));
+  assert.equal(starts.length, 1, `47 県が続く行のまとまりが ${starts.length} 個`);
+  const number = (r, c) => {
+    const value = Number(at(r, c) || NaN);
+    assert.ok(Number.isFinite(value) && value >= 0, `${r} 行 ${c} 列が数値でない: ${at(r, c)}`);
+    return value;
+  };
+  return { rows: PREFECTURES.map((_, i) => columns.map((c) => number(starts[0] + i, c))), after: starts[0] + PREFECTURES.length, number };
+}
+
+/** 列ごとの 47 県の合計が全国の値と一致すること */
+export function assertNationalSum(rows, national, label) {
+  national.forEach((expected, i) => assert.equal(rows.reduce((sum, row) => sum + row[i], 0), expected, `${label}: ${i + 1} 列目の合計`));
+}

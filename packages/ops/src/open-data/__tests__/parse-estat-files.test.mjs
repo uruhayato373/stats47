@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import ExcelJS from 'exceljs';
 import { PREFECTURES } from '../../../../area/mirror/prefectures.cjs';
-import { parseUsForcesArea, readCareInsuranceColumn, readGenericDrugShares, readPrefectureRows } from '../lib/parse-estat-files.mjs';
+import { parseUsForcesArea, readCareInsuranceColumn, readGenericDrugShares, readPrefectureRows, readPrefectureRun, sheetReader, assertNationalSum } from '../lib/parse-estat-files.mjs';
 import { shortName } from '../lib/parse-source-tables.mjs';
 
 function careWorkbook({ national = 47 * 10 } = {}) {
@@ -63,4 +63,26 @@ test('県名で行を探す表は、見出しと全国の合計が合うとき�
   assert.throws(() => readPrefectureRows(rowsWorkbook({ national: 49 }), rowsSpec), /sum of column 2/);
   assert.equal(readPrefectureRows(rowsWorkbook({ national: 49 }), { ...rowsSpec, rounding: 1 }).national[0], 49);
   assert.throws(() => readPrefectureRows(rowsWorkbook({ header: '割合' }), rowsSpec), /header 2,2/);
+});
+
+/** 地方の行にも「北海道」「沖縄」があり、47 県の行はその下に続く表 */
+function runWorkbook({ skip = null } = {}) {
+  const sheet = new ExcelJS.Workbook().addWorksheet('t');
+  sheet.getRow(2).values = ['地域', '人数'];
+  sheet.getRow(3).values = ['全国', 47];
+  sheet.getRow(4).values = ['北海道', 1];
+  sheet.getRow(5).values = ['沖縄', 1];
+  PREFECTURES.forEach((p, i) => { if (i !== skip) sheet.getRow(10 + i).values = [p.prefName, 1]; });
+  return sheet;
+}
+const runSpec = { headers: [[2, 2, '人数']], nameColumn: 1, columns: [2] };
+
+test('地方と県の両方に同じ名前がある表は、47 県が続く行だけを読む', () => {
+  const run = readPrefectureRun(sheetReader(runWorkbook()), runSpec);
+  assert.equal(run.rows.length, 47);
+  assert.equal(run.after, 57);
+  assertNationalSum(run.rows, [47], '人数');
+  assert.throws(() => assertNationalSum(run.rows, [48], '人数'), /人数: 1 列目の合計/);
+  assert.throws(() => readPrefectureRun(sheetReader(runWorkbook({ skip: 20 })), runSpec), /まとまりが 0 個/);
+  assert.throws(() => readPrefectureRun(sheetReader(runWorkbook()), { ...runSpec, headers: [[2, 2, '割合']] }), /header 2,2/);
 });

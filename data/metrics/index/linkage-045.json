@@ -5250,6 +5250,30 @@
       ]
     },
     {
+      "metricKey": "junior-high-full-school-lunch-rate",
+      "pageId": null,
+      "title": "完全給食を受けている中学生の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=0&statInfId=000040482726"
+        },
+        "fetcherKey": "manual",
+        "configHash": "182317b5ef6c908c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-high-full-school-lunch-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kindergarten-teachers-teaching-assistant",
       "pageId": "ranking:kindergarten-teachers-teaching-assistant",
       "title": "幼稚園教員数",
