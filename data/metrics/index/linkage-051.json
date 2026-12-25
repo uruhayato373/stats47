@@ -2680,6 +2680,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:long-commute-telework-potential",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:employee-head-households-commute-90min-plus",
           "kind": "municipality-ranking"
         },
