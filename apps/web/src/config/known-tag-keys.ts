@@ -10,7 +10,7 @@
  * 更新タイミング: ブログ公開で R2 blog snapshot が変わった後。commit + デプロイで反映。
  *
  * 最終生成日: 2026-12-25
- * 件数: 899
+ * 件数: 897
  */
 export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "1000世帯あたり",
@@ -102,7 +102,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "つくだ煮",
   "なす",
   "のど飴",
-  "ひとり親世帯",
   "ふりかけ",
   "ぶどう",
   "ぶり",
@@ -577,7 +576,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "柿",
   "栃木",
   "栃木県",
-  "核家族",
   "核家族世帯",
   "格差",
   "桃",

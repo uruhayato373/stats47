@@ -2318,6 +2318,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:savings-rate-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:household-savings-balance",
           "kind": "ranking"
         },
@@ -4629,6 +4633,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:prefectural-debt-future-burden",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:population-aged-15-64-female",
           "kind": "municipality-ranking"

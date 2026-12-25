@@ -2573,6 +2573,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:prefectural-debt-future-burden",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:self-financing-ratio-prefecture-gap",
           "kind": "blog"
         },
@@ -3485,6 +3489,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:small-business-dominance-map",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:private-establishments-individual",
           "kind": "municipality-ranking"
