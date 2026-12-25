@@ -8,7 +8,15 @@ import { MunicipalityRankingExplorer } from '../components/MunicipalityRankingEx
  * 守る意図: 全国版の市区町村ランキングは 1 指標 1 URL でキャッシュする。
  * - 初期表示ではサーバーが描いた上位の表だけを見せ、全行の JSON を読まない (読むのは操作したときだけ・1 回だけ)
  * - 絞り込み・51 位以下の表示は URL を書き換えない (?pref= / ?page= / ?q= を作らない)
+ * - 市区町村のページから戻ったら、同じ条件・ページ・位置から続けて比べられる (条件は履歴の 1 件に覚える)
+ * - 画面内の操作は page_view にならないので、ui_interaction で数える (2026-11-14 以降、絞り込みが計測から消えていた)
  */
+
+const { trackUiInteraction } = vi.hoisted(() => ({ trackUiInteraction: vi.fn() }));
+vi.mock('@/lib/analytics/events', async (original) => ({
+  ...(await original<typeof import('@/lib/analytics/events')>()),
+  trackUiInteraction,
+}));
 
 const values = Array.from({ length: 120 }, (_, index) => ({
   areaCode: String(10000 + index),
@@ -35,6 +43,7 @@ function renderExplorer() {
       total={values.length}
       initialCount={50}
       prefectures={prefectures}
+      prefecturePageCodes={['02000']}
     >
       <table data-testid="server-top">
         <tbody>
@@ -58,6 +67,8 @@ beforeEach(() => {
   fetchMock.mockReset();
   fetchMock.mockImplementation(async () => Response.json({ rankingKey: 'population', yearCode: '2020', values }));
   vi.stubGlobal('fetch', fetchMock);
+  trackUiInteraction.mockReset();
+  window.history.replaceState(null, '');
   vi.spyOn(window.history, 'pushState');
   vi.spyOn(window.history, 'replaceState');
 });
@@ -98,8 +109,12 @@ describe('MunicipalityRankingExplorer', () => {
     await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/^1件$/));
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(window.history.pushState).not.toHaveBeenCalled();
-    expect(window.history.replaceState).not.toHaveBeenCalled();
+    // 履歴への書き込みは URL を渡さない
+    for (const call of vi.mocked(window.history.replaceState).mock.calls) expect(call).toHaveLength(2);
     expect(window.location.search).toBe('');
+    // 1 文字ごとではなく、打ち始めの 1 回だけ数える
+    expect(trackUiInteraction).toHaveBeenCalledTimes(1);
+    expect(trackUiInteraction).toHaveBeenCalledWith({ action: 'filter', target: 'table' });
   });
 
   it('「すべての自治体を表示」で 51 位以下まで読み、条件の解除で上位の表へ戻す', async () => {
@@ -124,6 +139,12 @@ describe('MunicipalityRankingExplorer', () => {
     await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/^60件$/));
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect((await dataRows())[0]).toHaveTextContent('61位');
+    expect(trackUiInteraction).toHaveBeenCalledWith({ action: 'filter', target: 'table', areaCode: '02000' });
+    // 県内ランキングのページがある県だけ、そのページへ案内する
+    expect(screen.getByRole('link', { name: /青森県の県内順位と地図を見る/ })).toHaveAttribute(
+      'href',
+      '/municipalities/ranking/population/02000'
+    );
     expect(window.history.pushState).not.toHaveBeenCalled();
     expect(window.location.search).toBe('');
   }, 20000);
@@ -171,5 +192,63 @@ describe('MunicipalityRankingExplorer', () => {
     expect(screen.queryByTestId('server-top')).not.toBeInTheDocument();
     expect(screen.queryByRole('table', { name: '市区町村の順位' })).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: '再読み込み' })).toBeInTheDocument();
+  });
+
+  it('公開していない県を選んでも、県内ランキングのページへは案内しない', async () => {
+    window.history.replaceState(
+      { municipalityExplorer: { rankingKey: 'population', prefectureCode: '01000' } },
+      ''
+    );
+    renderExplorer();
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/^60件$/));
+    expect(screen.queryByRole('link', { name: /県内順位と地図を見る/ })).not.toBeInTheDocument();
+  });
+
+  it('市区町村のページから戻ると、条件・ページ・縦の位置を戻し、Next.js の履歴の値を消さない', async () => {
+    const scrollTo = vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
+    vi.stubGlobal(
+      'ResizeObserver',
+      class {
+        constructor(private callback: () => void) {}
+        observe() {
+          this.timer = setInterval(this.callback, 5);
+        }
+        timer?: ReturnType<typeof setInterval>;
+        unobserve() {}
+        disconnect() {
+          clearInterval(this.timer);
+        }
+      }
+    );
+    window.history.replaceState({ __NA: true, tree: 'next' }, '');
+    const first = renderExplorer();
+    fireEvent.click(screen.getByRole('button', { name: 'すべての自治体を表示（120件）' }));
+    expect(trackUiInteraction).toHaveBeenCalledWith({ action: 'expand', target: 'table' });
+    await dataRows();
+    fireEvent.click(screen.getByRole('button', { name: /次のページに移動/ }));
+    await waitFor(async () => expect((await dataRows())[0]).toHaveTextContent('51位'));
+    vi.stubGlobal('scrollY', 900);
+    const link = screen.getAllByRole('link')[0];
+    link.addEventListener('click', (event) => event.preventDefault());
+    fireEvent.click(link);
+    expect(window.history.state).toMatchObject({ __NA: true, tree: 'next' });
+    first.unmount();
+
+    scrollTo.mockClear();
+    trackUiInteraction.mockClear();
+    renderExplorer();
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/^120件$/));
+    expect((await dataRows())[0]).toHaveTextContent('51位');
+    await waitFor(() => expect(scrollTo).toHaveBeenCalledWith({ top: 900, behavior: 'instant' }));
+    // 復元は利用者の操作ではないので数えない
+    expect(trackUiInteraction).not.toHaveBeenCalled();
+  });
+
+  it('別の指標の条件や、形の違う履歴の値は使わない', () => {
+    window.history.replaceState({ municipalityExplorer: { rankingKey: 'other', query: '自治体1' } }, '');
+    renderExplorer();
+    expect(screen.getByRole('searchbox')).toHaveValue('');
+    expect(screen.getByTestId('server-top')).toBeInTheDocument();
+    expect(fetchMock).not.toHaveBeenCalled();
   });
 });
