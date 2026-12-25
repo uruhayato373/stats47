@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "flood-damage-bridge",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "水害橋梁被害額",
+  "source": "r2:app/ranking/flood-damage-bridge/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug flood-damage-bridge-top10-overlap-prefecture-gap --keys flood-damage-bridge --year 2023"
+}

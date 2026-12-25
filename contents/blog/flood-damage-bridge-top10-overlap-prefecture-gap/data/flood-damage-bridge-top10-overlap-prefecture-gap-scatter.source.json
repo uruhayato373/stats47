@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "flood-damage-bridge",
+  "yKey": "flood-damage-road",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/flood-damage-bridge/values.json × r2:app/ranking/flood-damage-road/values.json",
+  "label": "水害橋梁被害額と水害道路被害額",
+  "pearsonR": 0.08372883871056575,
+  "axes": {
+    "x": {
+      "metricKey": "flood-damage-bridge",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "flood-damage-road",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

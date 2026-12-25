@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cultivated-area",
+  "year": "2024",
+  "unit": "ｈａ",
+  "label": "耕地面積",
+  "source": "r2:app/ranking/cultivated-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cultivated-area-top10-overlap-prefecture-gap --keys cultivated-area --year 2024"
+}
