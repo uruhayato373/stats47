@@ -1493,6 +1493,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22: 浸水の記事 geo-flood-zone-hospitals-schools の順位図が、県ごとに年度の違う浸水想定区域データをまとめて「2025年」と示す。本文では断り済み。図の年の表示を複数年度に対応させる。
 - **観測 (2026-12-23)** 2026-12-23 地域の比較ページの残りのエラー表示を直した (本番反映済み: PR #1487・main 0bc920498・sync-snapshots only=page-components の run 51351961724)。古い番号の図は登録済みの指標へ付け替え、県内総生産と1人当たり県民所得は平成23年基準 (2006〜2018年度) と題に書いた。上下水道は軸の上限100を東京都の値が超えていた。財政の2枚は年を足した指標 (ops.retained) を引き当てから外していた。平均年収の数値カード4枚は指標キーを読めなかった。外した図は6枚: cmp-ict-internet・cmp-mining-sales・cmp-mining-net-value・cmp-mining-land-price・kpi-mining-land-price (指標が410か、いまの値が無い) と cmp-mining-industry-mix (生の表を読む経路が無い)。手元で17分野ともエラー表示0。番号が引けない図はテスト (fetch-estat-data-r2-compat.test.ts) で止まる。本番の確認 (12-23 23:12): 17分野とも200で、図のエラー表示は反映前の19件 (雇用10・経済4・鉱工業2・社会保障2・エネルギー1) から0件。HbA1cのページの注記 (78.5%・青森県56.4%・石川県88.1%) も表示を確認
 - **観測 (2026-12-24)** 2026-12-24。記事 avg-height-high-school-2nd-male・home-ownership-rate-ranking・treatment-rate-hypertension-outpatient-prefecture-gap に根拠の無い原因の説明がある。次の指標候補は個人企業の後継者・中学校の完全給食率・農地集積率。問い 118 件のうち新しい記事 57 件は topic-queue に登録しただけで未執筆
+- **観測 (2026-12-25)** ブログの共有用画像 (ogp.png) で、題の折り返しの行頭に「、」が来る。day-time-population-ratio-vs-penal-code-offenses-recognized と general-hospital-avg-length-of-stay-vs-general-hospital-bed の2枚で確認。折り返しに行頭禁則が無い。
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
