@@ -8,7 +8,7 @@ export function loadMetricLinkage(directory) {
   const shards = fs.readdirSync(directory).filter((name) => /^linkage-\d{3}\.json$/.test(name)).sort();
   if (shards.length === 0) throw new Error(`指標逆引き索引が無い: ${directory}`);
   const keys = new Set();
-  return shards.flatMap((name) => {
+  const entries = shards.flatMap((name) => {
     const shard = JSON.parse(fs.readFileSync(path.join(directory, name), "utf8"));
     if (shard.version !== 1 || !Array.isArray(shard.entries) || shard.entries.length === 0) throw new Error(`不正な指標逆引き索引: ${name}`);
     for (const entry of shard.entries) {
@@ -17,6 +17,8 @@ export function loadMetricLinkage(directory) {
     }
     return shard.entries;
   });
+  // ファイルの割り当てはキーのハッシュなので、呼び出し側へはキー順に揃えて渡す
+  return entries.sort((a, b) => (a.metricKey < b.metricKey ? -1 : 1));
 }
 
 /** manifest + index/surveys.json + index/tables/<statCode>.json を読み、全表行を 1 配列に連結する */

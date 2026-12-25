@@ -199,6 +199,7 @@ updated: 2026-12-15
 - **完了条件**: 指標を 1 件足したときに変わる索引が、内容の変わった項目を持つファイルだけになる。`npm run metrics:check` と data-configs のテストが通り、CI の書き戻しが 1 回成功する。
 - 判断の経緯: `data/reviews/analyses/2026-12-25-repo-maintainability.md`
 - **起票元** リポジトリの整理の調査
+- **観測 (2026-12-25)** 実装済み (12/25・CI の書き戻しは未確認)。置き場をキーの sha256 で 64 ファイルに固定した (packages/data-configs/scripts/lib/metric-linkage-shards.ts)。作り直した索引は旧索引と 6,051 件すべて同じ中身で、c48659c293 を新しい割り当てで再現すると差分は 60 ファイル・約 51 万行から 50 ファイル・約 3,300 行になる。書き戻す 3 本の workflow は develop を checkout するので、main の古いコードで戻ることはない。読み手には catalog-pulled.mjs (catalog.mjs・audit-indicator-expansion.mjs) もあり、キー順に並べて返す形にした。残り: develop に push したあと、CI の書き戻しが 1 回成功し、差分が変わった指標の分だけであることを確かめる
 
 ### [GEO-KML-SCOPE-01] 地域・路線・メッシュ単位のKMLを配布可能なものから順番に追加する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト]
@@ -919,6 +920,7 @@ updated: 2026-12-15
 - **統合 (2026-11-30・WINDOWS-LOCAL-TEST-FAILURES-01)**: Windows の手元でだけ落ちるテスト 4 種 (時間切れ・一時パス長・空の snapshot・agent-models のパス区切り) も、このカードで CI と同じく通す。完了条件は「Windows で当該のテストと検査がすべて通る」
 - **変更 (2026-12-17)** 残りは Windows の実機でしか再現しない (EBUSY・改行・起動)。Mac では region-page-no-comparison.test.ts が通り、gone-blog-publication.test.ts は無くなっている
 - **観測 (2026-12-25)** 12/25 preflight:pr で 73 中 7 件が落ちた。r2-keys と year-code の鏡 4 件は作業ツリーだけ CRLF (取り直すと合格)。Sitemap / Tag Keys と seo-meta-facts は証明書とプロキシを渡すと合格。残り 1 件は main の先行 (取り込みで解消)。push 前のテスト measurement.test.mjs は python3 が Store の空コマンドで落ちたので、その場で直した
+- **観測 (2026-12-25)** 12/25 data-configs の vitest で estat-table-reader.test.ts の 1 件が、期待値の /private/tmp/… が C:\private\tmp\… になって落ちたので、その場で直した。recipe.test.ts の全指標のレシピの検査は単独で 138 秒かかり、ほかの検査と並行すると 180 秒の上限で時間切れになる
 
 ### [PRODUCT-LP-SHOWCASE-01] 商品の LP (サイトの商品ページと note の記事) を、1 つの画像指定から全商品へ作れる仕組みとゲートにする
 タグ: [収益化] [種類:改善] [実行:対話] [検証:npx tsx apps/web/scripts/generate-product-storefront.ts --check] [起票:2026-11-10] [領域:商品] [待ち:ログイン]
