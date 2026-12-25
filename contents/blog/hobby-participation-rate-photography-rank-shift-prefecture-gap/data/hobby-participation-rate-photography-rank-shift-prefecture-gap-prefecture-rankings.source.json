@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-photography",
+  "year": "2021",
+  "unit": "％",
+  "label": "写真の撮影・プリントの行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-photography/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-photography-rank-shift-prefecture-gap --keys hobby-participation-rate-photography --year 2021"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-photography",
+  "yKey": "hobby-participation-rate-painting",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-photography/values.json × r2:app/ranking/hobby-participation-rate-painting/values.json",
+  "label": "写真の撮影・プリントをした人の割合と絵画・彫刻の制作をした人の割合",
+  "pearsonR": 0.8081882527530428,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-photography",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-painting",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

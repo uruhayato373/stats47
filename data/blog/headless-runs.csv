@@ -863,3 +863,9 @@ b500-g01-a4-12260754,2026-12-25,care-worker-annual-income-difference-prefecture-
 b500-g01-a4-12260754,2026-12-25,assembly-expenses-prefecture-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,18868,6265,0.1381,reject,,47
 b500-g01-a4-12260754,2026-12-25,vacant-housing-for-sale-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34856,10159,0.2410,pass,REVISE,75
 b500-g01-a4-12260754,2026-12-25,dental-technician-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35037,11767,0.2578,pass,REVISE,83
+b500-g01-a5-12260758,2026-12-25,flood-damage-total-four-groups-basics,claude-sonnet,claude-sonnet,low,2,0,22443,6136,0.1511,reject,,43
+b500-g01-a5-12260758,2026-12-25,long-absence-middle-school-illness-per-1000-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22646,6160,0.1522,reject,,45
+b500-g01-a5-12260758,2026-12-25,marriages-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,36325,19244,0.3377,pass,PASS,141
+b500-g01-a5-12260758,2026-12-25,girls-school-uniform-consumption-quantity-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37219,14131,0.2902,pass,REVISE,104
+b500-g01-a5-12260758,2026-12-25,business-opening-establishments-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,66598,21022,0.4766,pass,PASS,145
+b500-g01-a5-12260758,2026-12-25,hobby-participation-rate-photography-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37223,11947,0.2683,pass,PASS,85

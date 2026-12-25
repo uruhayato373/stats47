@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "divorces",
+  "year": "2024",
+  "unit": "組",
+  "label": "離婚件数",
+  "source": "r2:app/ranking/divorces/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug marriages-rank-shift-basics --keys divorces --year 2024"
+}
