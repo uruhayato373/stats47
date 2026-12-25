@@ -495,6 +495,38 @@
  * 印刷 (資料・授業での配布)。操作と広告を除き、画面で畳んだ表の行とタブの裏の表を全部出す。
  * 値・年・単位・出典は本文にあるものをそのまま印刷する (印刷専用の文は足さない)。
  */
+/* JavaScript を止めた画面。長いページの本文は body の末尾の hidden の箱で届き、スクリプトが読み込み中の枠と差し替えるので、
+   スクリプトが無いと見出しだけで本文も表も出ない。その箱をそのまま見せ、差し替わらない枠を消す。
+   preflight の [hidden] の !important に勝つには、それより前の layer に置く (!important は前の layer が強い)。 */
+@layer theme {
+  @media (scripting: none) {
+    [hidden][id^='S:'] {
+      display: block !important;
+    }
+
+    /* 左のメニューは画面に固定され、枠の外へ出た本文を覆う。主な入口はフッターにもある */
+    main > template[id^='B:'] ~ *,
+    .animate-pulse,
+    [data-slot='sidebar'] {
+      display: none !important;
+    }
+
+    [data-slot='sidebar-wrapper'],
+    [data-slot='sidebar-inset'] {
+      min-height: 0 !important;
+    }
+
+    /* タブと折りたたみは押しても動かないので、裏の表と畳んだ行も出す (印刷と同じ) */
+    [data-viz-panel] {
+      display: block !important;
+    }
+
+    [data-folded='true'] tr[data-fold] {
+      display: table-row !important;
+    }
+  }
+}
+
 @media print {
   .portal-header,
   [data-slot='sidebar'],
