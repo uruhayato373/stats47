@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 325,
+    "count": 326,
     "representatives": [
       {
         "rankingKey": "births",
@@ -182,7 +182,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 140,
+    "count": 142,
     "representatives": [
       {
         "rankingKey": "fishery-species-catch-bonito",
@@ -500,7 +500,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 613,
+    "count": 616,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",

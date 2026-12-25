@@ -16,7 +16,7 @@
  *                 必ず git commit してからデプロイ。
  *
  * 最終生成日: 2026-12-25
- * 件数: 5256
+ * 件数: 5262
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -717,6 +717,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "cooking-oil-consumption-quantity",
   "core-agricultural-workers",
   "core-agricultural-workers-individual-farms",
+  "core-farm-worker-aged-65-plus-rate",
   "cosmetic-cream-consumption-expenditure",
   "cpi-change-rate-clothing",
   "cpi-change-rate-culture-recreation",
@@ -1449,6 +1450,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "farm-expenditure-household-expenses",
   "farm-household-expenditure-per-month",
   "farm-income-disposable-income",
+  "farm-successor-secured-rate",
   "farmers-market-sales-amount",
   "farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha",
   "farms-by-cultivated-area-commercial-farms-area-0-5-to-1-0ha",
@@ -2514,6 +2516,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "junior-high-club-per100-table-tennis",
   "junior-high-club-per100-track-and-field",
   "junior-high-club-per100-volleyball",
+  "junior-high-full-school-lunch-rate",
   "junior-high-school-advancement-rate",
   "junior-high-school-classes",
   "junior-high-school-classes-multi-grade-public",
@@ -4361,6 +4364,8 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "school-education-cost-per-pupil-junior-high",
   "school-education-cost-per-pupil-kindergarten",
   "school-lunch-consumption-expenditure",
+  "school-lunch-monthly-fee-elementary",
+  "school-lunch-monthly-fee-junior-high",
   "school-teacher-annual-income",
   "schoolwork-avg-time-male",
   "science-museum-count",
@@ -4973,6 +4978,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "turnip-harvest-volume",
   "turnover-rate",
   "two-wheeled-light-vehicle-count",
+  "u-turn-rate-by-birth-prefecture",
   "umbrella-consumption-expenditure",
   "umbrella-consumption-quantity",
   "ume-harvest-volume",
