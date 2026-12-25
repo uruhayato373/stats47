@@ -12,7 +12,7 @@ tags:
 category: population
 publishedAt: 2026-03-09
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 老年化指数は、15歳未満の人口100人に対して65歳以上の人口が何人いるかを表す数です。2022年は秋田県が417.4で最も高く、沖縄県が143.3で最も低く、約2.9倍の開きがあります。

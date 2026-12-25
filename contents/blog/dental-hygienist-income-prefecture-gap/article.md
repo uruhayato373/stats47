@@ -14,7 +14,7 @@ tags:
   - 医療職
 publishedAt: 2026-06-13
 updatedAt: 2026-12-25
-published: false
+published: true
 ogImage: /blog/dental-hygienist-income-prefecture-gap/og.png
 ---
 

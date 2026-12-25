@@ -13,7 +13,7 @@ category: population
 archetype: B
 publishedAt: 2026-03-05
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 外国人が最も多い都道府県は東京都です。2025年の国勢調査では69万2,864人で、全国の外国人人口の約2割が東京都に住んでいます。人数では愛知県と大阪府が30万人台で続き、上位には人口の多い都府県が並びます。

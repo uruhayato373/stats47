@@ -12,7 +12,7 @@ category: laborwage
 archetype: B
 publishedAt: 2026-03-29
 updatedAt: 2026-12-25
-published: false
+published: true
 ---
 
 育児をしている人のうち、仕事を持っている人の割合は、都道府県で11ポイント以上の差があります。2022年の調査では鳥取県が93.4%で最も高く、愛知県が82.0%で最も低くなりました。

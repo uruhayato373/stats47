@@ -14,7 +14,7 @@ tags:
   - ラーメン
 publishedAt: 2026-07-10
 updatedAt: 2026-12-25
-published: false
+published: true
 ogImage: /blog/chinese-noodles-expenditure-ranking/og.png
 ---
 
