@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pots-kettles-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "鍋・やかん消費支出額",
+  "source": "r2:app/ranking/pots-kettles-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pots-kettles-consumption-quantity-middle-half-prefecture-gap --keys pots-kettles-consumption-expenditure --year 2025"
+}

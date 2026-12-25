@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "female-parttime-workers",
+  "yKey": "male-parttime-workers",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/female-parttime-workers/values.json × r2:app/ranking/male-parttime-workers/values.json",
+  "label": "女性パートタイム労働者数と男性パートタイム労働者数",
+  "pearsonR": 0.9930840024281489,
+  "axes": {
+    "x": {
+      "metricKey": "female-parttime-workers",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "male-parttime-workers",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

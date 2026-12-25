@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "male-parttime-workers",
+  "year": "2024",
+  "unit": "人",
+  "label": "男性パートタイム労働者数",
+  "source": "r2:app/ranking/male-parttime-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug female-parttime-workers-top10-overlap-prefecture-gap --keys male-parttime-workers --year 2024"
+}

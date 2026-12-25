@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "sports-participation-rate-basketball",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "sports-participation-rate-volleyball",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "バスケットボールの行動者率からバレーボールの行動者率を引いた差",
+  "unit": "ポイント",
+  "year": "2021"
+}
