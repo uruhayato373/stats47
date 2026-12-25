@@ -29,13 +29,20 @@ const half = (s: string) => s.replace(/[０-９．，％]/g, (c) => String.fromC
 const unitScale = (unit: string) => SCALE[unit.match(new RegExp(`^(${PREFIX})`))?.[1] ?? ""] ?? 1;
 
 /** 本文の数が観測値の表記でありうるか。書いた桁の丸め・切り捨てを許す */
-function matches(written: string, actual: number, input: NationalClaimInput, approx: boolean): boolean {
+function matches(written: string, actual: number, input: NationalClaimInput, approx: boolean, tail = ""): boolean {
   let value = 0;
   let step = 1;
   for (const m of written.matchAll(new RegExp(`(\\d[\\d,]*(?:\\.\\d+)?)\\s*(${PREFIX})?`, "g"))) {
     const scale = SCALE[m[2] ?? ""] ?? 1;
     value += Number(m[1].replace(/,/g, "")) * scale;
     step = 10 ** -(m[1].split(".")[1]?.length ?? 0) * scale;
+  }
+  // 「5,287MW」のように表示の単位で書いた数は、基本の単位 (kW) ではなく表示の値と比べる。
+  // 「470万円」の万は数の側で読むので、ここへ来るのは位の字で始まらない表示の単位だけ
+  const shownUnit = input.display && input.display.unit !== input.unit ? half(input.display.unit) : "";
+  if (input.display && shownUnit && tail.startsWith(shownUnit)) {
+    const c = Math.abs(actual) * input.display.factor;
+    return Math.abs(value - c) <= Math.max(step * 1.001, c * (approx ? 0.05 : 1e-6));
   }
   const candidates = [Math.abs(actual) * unitScale(input.unit)];
   // 「100人」「人口千人対」のように、単位が分母や束を含むものは元の数のまま書くことがある
@@ -86,7 +93,7 @@ export function findNationalClaimErrors(text: string | null | undefined, input: 
       if (/^年/.test(m[4]) && /^(?:19|20)\d{2}$/.test(m[3])) continue;
       // 単位が「倍」の指標で「1位の福井県が最下位の神奈川県の2.2倍」は県どうしの比。比として正しければ値ではない
       if (/^倍/.test(m[4]) && m[0].startsWith(`${m[1]}の`) && rows.some((r) => r !== row && before.includes(r.areaName) && matches(m[3], r.value / row.value, input, Boolean(m[2])))) continue;
-      if (!matches(m[3], row.value, input, Boolean(m[2]))) add("value", m[0], `${m[1]}は${shown(row.value)}`);
+      if (!matches(m[3], row.value, input, Boolean(m[2]), m[4])) add("value", m[0], `${m[1]}は${shown(row.value)}`);
     }
     // 「平均を上回るのは14都道府県、下回るのは33県」
     if (!new RegExp(REGION).test(sentence) && !/以上|うち|上位|下位|倍|割|ポイント|\d円|範囲/.test(sentence)) {
@@ -99,14 +106,14 @@ export function findNationalClaimErrors(text: string | null | undefined, input: 
       for (const m of sentence.matchAll(new RegExp(`差は(約)?${NUM}(ポイント|[^\\d、。,]{1,6}|(?=、))`, "g"))) {
         if (/^(?:倍|割|位)|^.{1,4}(?:超|以上|未満|近)/.test(m[3])) continue;
         if (/^(?:で|と|に|$)/.test(m[3]) && input.unit && !/^[（(]|指数|ポイント|=/.test(input.unit)) add("unit-missing", m[0], `1位と最下位の差は${shown(max - min)} (単位を書く)`);
-        else if (!matches(m[2], max - min, input, Boolean(m[1]))) add("gap", m[0], `1位と最下位の差は${shown(max - min)}`);
+        else if (!matches(m[2], max - min, input, Boolean(m[1]), m[3])) add("gap", m[0], `1位と最下位の差は${shown(max - min)}`);
       }
     }
     // 「47都道府県の単純平均は約1,289人」
     for (const m of sentence.matchAll(new RegExp(`(?:都道府県の単純平均|全国値)は(約)?${NUM}([^\\d、。,]{1,6})`, "g"))) {
       if (/あたり|当たり|より|超|以上|未満|近く|前後|^(?:倍|割|位|年|番)/.test(m[3])) continue;
       if (new RegExp(REGION).test(sentence.slice(0, m.index))) continue;
-      if (!matches(m[2], input.average, input, Boolean(m[1]))) add("average", m[0], `平均は${shown(input.average)} (単位も確かめる)`);
+      if (!matches(m[2], input.average, input, Boolean(m[1]), m[3])) add("average", m[0], `平均は${shown(input.average)} (単位も確かめる)`);
     }
     // 「上位5都道府県の合計は全体の約36.8%」
     const rateSum = /上位\d+[都道府県]+[^。%]{0,20}合計は約?\d+(?:\.\d+)?%/.exec(sentence);
