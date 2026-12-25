@@ -1,0 +1,74 @@
+{
+  "title": "人口の多い町・村と、少ない市",
+  "subtitle": "2025年・人口の多い町村と少ない市",
+  "unit": "人",
+  "palette": "green",
+  "rightPalette": "orange",
+  "highLabel": "人口の多い町・村",
+  "lowLabel": "人口の少ない市",
+  "derived": "R2 app/municipalities/ranking/total-population/values.json (2025年)。1,741市区町村を名称の末尾で市792・町743・村183・特別区23に分け、町村の上位5と市の下位5を抽出。政令指定都市の区は含まない。",
+  "source": "総務省「国勢調査」2025年",
+  "data": [
+    {
+      "pref": "広島・府中町",
+      "areaName": "広島・府中町",
+      "value": 51172,
+      "rank": 1
+    },
+    {
+      "pref": "茨城・阿見町",
+      "areaName": "茨城・阿見町",
+      "value": 49667,
+      "rank": 2
+    },
+    {
+      "pref": "愛知・東浦町",
+      "areaName": "愛知・東浦町",
+      "value": 48924,
+      "rank": 3
+    },
+    {
+      "pref": "福岡・粕屋町",
+      "areaName": "福岡・粕屋町",
+      "value": 48490,
+      "rank": 4
+    },
+    {
+      "pref": "神奈川・寒川町",
+      "areaName": "神奈川・寒川町",
+      "value": 48081,
+      "rank": 5
+    },
+    {
+      "pref": "石川・珠洲市",
+      "areaName": "石川・珠洲市",
+      "value": 8459,
+      "rank": 788
+    },
+    {
+      "pref": "北海道・赤平市",
+      "areaName": "北海道・赤平市",
+      "value": 8261,
+      "rank": 789
+    },
+    {
+      "pref": "北海道・三笠市",
+      "areaName": "北海道・三笠市",
+      "value": 6901,
+      "rank": 790
+    },
+    {
+      "pref": "北海道・夕張市",
+      "areaName": "北海道・夕張市",
+      "value": 5610,
+      "rank": 791
+    },
+    {
+      "pref": "北海道・歌志内市",
+      "areaName": "北海道・歌志内市",
+      "value": 2448,
+      "rank": 792
+    }
+  ],
+  "year": "2025"
+}

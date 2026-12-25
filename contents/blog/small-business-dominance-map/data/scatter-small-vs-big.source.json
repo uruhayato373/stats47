@@ -1,0 +1,51 @@
+{
+  "kind": "scatter",
+  "xKey": "establishment-ratio-1-4-employees-private",
+  "yKey": "employee-ratio-300plus-employee-establishments-private",
+  "year": "x:2021/y:2021",
+  "xSource": "r2:app/ranking/establishment-ratio-1-4-employees-private/values.json",
+  "ySource": "r2:app/ranking/employee-ratio-300plus-employee-establishments-private/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        53,
+        63
+      ],
+      "ssotRange": [
+        53.42,
+        62.79
+      ],
+      "scale": 1,
+      "cov": 1
+    },
+    "y": {
+      "svgRange": [
+        5,
+        30
+      ],
+      "ssotRange": [
+        4.95,
+        29.06
+      ],
+      "scale": 1,
+      "cov": 1
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base small-business-dominance-map/scatter-small-vs-big --apply",
+  "fetchedAt": "2026-06-20T22:22:38.487Z",
+  "axes": {
+    "x": {
+      "metricKey": "establishment-ratio-1-4-employees-private",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employee-ratio-300plus-employee-establishments-private",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

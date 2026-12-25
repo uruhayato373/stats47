@@ -1,0 +1,15 @@
+{
+  "kind": "derived",
+  "derivedFrom": [
+    {
+      "rankingKey": "number-of-establishments-information-communication"
+    }
+  ],
+  "source": "r2:app/ranking/number-of-establishments-information-communication/values.json",
+  "formula": "各年の有限な都道府県値の単純平均",
+  "year": "2009-2014",
+  "chartType": "line",
+  "dataFile": "it-establishments-prefecture-national-trend.json",
+  "unit": "所",
+  "label": "情報通信業の事業所数 47都道府県の平均の推移"
+}
