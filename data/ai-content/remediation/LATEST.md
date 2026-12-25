@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-25T07:18:13.859Z
+- 生成: 2026-12-25T07:22:48.327Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Fri, 25 Dec 2026 07:16:01 GMT | swimming-pool-public | 121 |
-| Fri, 25 Dec 2026 07:16:01 GMT | sushi-dining-consumption-expenditure | 94 |
-| Fri, 25 Dec 2026 07:16:01 GMT | road-total-length-with-expressway | 53 |
-| Fri, 25 Dec 2026 07:16:01 GMT | total-assessed-land-area | 13 |
-| Fri, 25 Dec 2026 07:16:01 GMT | training-gym-public | 10 |
-| Fri, 25 Dec 2026 07:16:01 GMT | tertiary-industry-employees-per-establishment-census | 7 |
-| Fri, 25 Dec 2026 07:16:01 GMT | road-tunnel-condition-iii-count | 6 |
-| Fri, 25 Dec 2026 07:16:01 GMT | steep-slope-special-warning-zone-count | 1 |
-| Fri, 25 Dec 2026 07:16:00 GMT | regional-household-co2-emissions-estimate | 88 |
-| Fri, 25 Dec 2026 07:16:00 GMT | road-peak-travel-speed | 65 |
-| Fri, 25 Dec 2026 07:16:00 GMT | road-bridge-diagnosed-count | 63 |
-| Fri, 25 Dec 2026 07:16:00 GMT | per-capita-kenmin-shotoku-h23 | 17 |
-| Fri, 25 Dec 2026 07:16:00 GMT | museum-like-facility-visitors | 9 |
-| Fri, 25 Dec 2026 07:16:00 GMT | prefectural-income-growth-rate-h17 | 1 |
-| Fri, 25 Dec 2026 07:16:00 GMT | other-clothing-misc-consumption-expenditure | 0 |
+| Fri, 25 Dec 2026 07:20:36 GMT | zoo-count | 172 |
+| Fri, 25 Dec 2026 07:20:36 GMT | retail-store-count-alt | 162 |
+| Fri, 25 Dec 2026 07:20:36 GMT | secondary-industry-employees-per-establishment-census | 57 |
+| Fri, 25 Dec 2026 07:20:36 GMT | port-inbound-ships | 55 |
+| Fri, 25 Dec 2026 07:20:36 GMT | tsunami-evacuation-building-count | 43 |
+| Fri, 25 Dec 2026 07:20:36 GMT | transport-communication-expenditure-total | 14 |
+| Fri, 25 Dec 2026 07:20:36 GMT | regional-perinatal-center-count | 12 |
+| Fri, 25 Dec 2026 07:20:36 GMT | urban-parks-area | 0 |
+| Fri, 25 Dec 2026 07:20:36 GMT | womens-pants-consumption-expenditure | 0 |
+| Fri, 25 Dec 2026 07:20:35 GMT | physicians-in-medical-facilities | 132 |
+| Fri, 25 Dec 2026 07:20:35 GMT | other-vegetable-pickles-consumption-expenditure | 103 |
+| Fri, 25 Dec 2026 07:20:35 GMT | natural-disaster-destroyed-houses | 69 |
+| Fri, 25 Dec 2026 07:20:35 GMT | number-of-establishments-medical-welfare | 12 |
+| Fri, 25 Dec 2026 07:20:35 GMT | prefectural-cultural-property-protection-expenditure | 7 |
+| Fri, 25 Dec 2026 07:20:35 GMT | prefectural-income-growth-rate-h23 | 2 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
