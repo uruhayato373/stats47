@@ -6,14 +6,14 @@ import dynamic from "next/dynamic";
 
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 
-import { ChartLoadingCard } from "@/components/charts/ChartState";
+import { ChartLoading } from "@/components/charts/ChartState";
 
 import type { MixedChartData } from "../../../types/visualization";
 import type { TimeSeriesDataNode } from "@stats47/visualization/d3";
 
 const MixedChart = dynamic(
   () => import("@stats47/visualization/d3/MixedChart").then((mod) => mod.MixedChart),
-  { ssr: false, loading: () => <ChartLoadingCard /> }
+  { ssr: false, loading: () => <ChartLoading viewBox={[800, 310]} /> }
 );
 
 interface MixedChartClientProps {
