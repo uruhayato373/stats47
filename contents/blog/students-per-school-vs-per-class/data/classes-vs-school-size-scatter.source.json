@@ -1,0 +1,25 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": 0.9644568385346526,
+  "n": 47,
+  "year": "2024",
+  "label": "1校当たりの生徒数と学級数",
+  "formula": "学級数 ÷ 学校数、生徒数 ÷ 学校数",
+  "inputs": [
+    {
+      "rankingKey": "junior-high-school-students-count",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-count",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "junior-high-school-classes",
+      "year": "2024"
+    }
+  ],
+  "source": "文部科学省「学校基本調査」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

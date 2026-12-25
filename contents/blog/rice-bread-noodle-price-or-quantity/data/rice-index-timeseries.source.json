@@ -1,0 +1,13 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "rice-consumption-expenditure",
+    "rice-consumption-quantity"
+  ],
+  "year": "2015-2025",
+  "unit": "",
+  "label": "米の支出・量・価格（2019年=100）",
+  "source": "r2:app/ranking/rice-consumption-expenditure/values.json, r2:app/ranking/rice-consumption-quantity/values.json",
+  "transform": "47市の単純平均の支出額・購入量と、その比 (平均価格) を2019年=100に直す",
+  "upstream": "metric config (data/metrics) → e-Stat → R2 app/ranking"
+}
