@@ -49,6 +49,17 @@ describe("SearchPageClient の操作と計測", () => {
     expect(trackSearchNoResults).toHaveBeenCalledExactlyOnceWith({ searchTerm: "該当なし" });
   });
 
+  it("検索語を消した後、遷移が終わっても入力欄にフォーカスが残り、戻ると欄も URL の検索語に戻る", () => {
+    const { rerender } = render(page("人口", [result]));
+    fireEvent.click(screen.getByRole("button", { name: "検索語を消す" }));
+    rerender(page("", []));
+    const input = screen.getByRole<HTMLInputElement>("textbox");
+    expect(document.activeElement).toBe(input);
+    expect(input.value).toBe("");
+    rerender(page("人口", [result]));
+    expect(input.value).toBe("人口");
+  });
+
   it("0 件のときは一覧への道を出し、地域のページがあれば 0 件として数えない", () => {
     const props = { query: "豊田市", results: [], filters: EMPTY_SEARCH_FILTERS, filterMeta: { categories: [], blogTags: [], blogYears: [] } };
     const { rerender } = render(<SearchPageClient {...props} areas={[{ code: "23211", name: "豊田市", level: "municipality", prefectureCode: "23000", prefectureName: "愛知県" }]} />);

@@ -81,9 +81,7 @@ export function SearchPageClient({ results, areas = [], ignoredYear, nearby = []
   return (
     <PanelGrid className="md:grid-cols-[1fr_240px]">
       <div className="md:col-start-1 md:row-start-1">
-        {/* key: 戻る・進むで検索語が替わったとき、入力欄も URL の検索語に戻す */}
         <SearchInput
-          key={query}
           onSearch={handleSearch}
           placeholder="ランキング・ブログ記事を検索..."
           defaultValue={query}
