@@ -253,21 +253,6 @@ updated: 2026-12-15
 - **変更 (2026-12-25)** 10 案のうち 7 案の下書きと UTM・判定基準を用意した (2026-12-25-reuse-materials.md)。配信と連絡は承認待ち
 - **観測 (2026-12-25)** 2026-12-25 公開の承認にこの件の配信・連絡・訂正窓口は含まれない。オーナーの判断待ちのまま
 
-### [METRICS-INDEX-SHARD-01] 指標が1件増えるだけで逆引き索引の全ファイルが書き換わるのを直す
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run metrics:check] [起票:2026-12-25] [領域:管理]
-
-- **担当工程** [M] `devops-runner` 区切り方を変えた索引を手元で作り、`c48659c293` と同じ追加で変わるファイル数を比べる。
-- **現状 (2026-12-25 実測)**: `data/metrics/index/linkage-*.json` (61 ファイル・14MB) は、キーの順に並べて 100 件ずつ区切る (`packages/data-configs/scripts/check-metric-contract.ts` の `offset += 100`)。指標が 1 件増えると、それより後ろの項目が次のファイルへずれる。
-- **証拠**: 11-25 以降の 94 コミットで計 475 万行 (追加 + 削除) が変わり、上位 6 コミットが 57% を占める。`c48659c293` は追加 90 件・内容の変更 5 件に対し、ファイルを移っただけの項目が 2,922 件で、差分は 60 ファイル・約 51 万行。`24ad572261` は追加 43 件・変更 0 件で約 43 万行。
-- **困ること**: 差分が読めない。CI の書き戻しと手元の変更が同じファイルで競合しやすくなり、git の容量も増える。
-- **次 / 順序**: ① 区切りを、件数ではなくキーから決まる固定の割り当て (キーのハッシュで 64 個など) に変える。1 ファイル 1 MiB の上限の検査は残す。② 「100 件以下」「キーの順に並ぶ」を前提にした `metric-linkage.test.ts` を、全指標が 1 回ずつ載ることと割り当てが正しいことの検査に直す。③ `npm run metrics:build-index` で作り直し、1 回だけ大きな差分としてコミットする。④ 指標を 1 件足して、変わるファイルがその指標と、つながりのある指標の分だけかを確かめる。
-- **影響する所**: 書き手は `sync-ranking-keys.yml`・`publish-blog.yml`・`blog-auto-publish.yml`・`regen-derived.sh`・`issue-answer-publish.mjs`。中身を読むのはテスト 2 本 (`metric-linkage.test.ts`・`product-metric-keys.test.ts`) と、鮮度を見る `metrics:check`。ほかはエージェントが逆引きに使う (`metric-config-standards.md`)。ファイル名を変えるなら `workflow-commit-back.test.cjs` の fixture も直す。
-- **停止条件**: 定期実行は main の workflow で動く。リリースの PR が開いている間は develop へ入れない。直したあとも月の差分が大きければ、索引を git に置くのをやめる案を別に判断する (この段階では消さない)。
-- **完了条件**: 指標を 1 件足したときに変わる索引が、内容の変わった項目を持つファイルだけになる。`npm run metrics:check` と data-configs のテストが通り、CI の書き戻しが 1 回成功する。
-- 判断の経緯: `data/reviews/analyses/2026-12-25-repo-maintainability.md`
-- **起票元** リポジトリの整理の調査
-- **観測 (2026-12-25)** 実装済み (12/25・CI の書き戻しは未確認)。置き場をキーの sha256 で 64 ファイルに固定した (packages/data-configs/scripts/lib/metric-linkage-shards.ts)。作り直した索引は旧索引と 6,051 件すべて同じ中身で、c48659c293 を新しい割り当てで再現すると差分は 60 ファイル・約 51 万行から 50 ファイル・約 3,300 行になる。書き戻す 3 本の workflow は develop を checkout するので、main の古いコードで戻ることはない。読み手には catalog-pulled.mjs (catalog.mjs・audit-indicator-expansion.mjs) もあり、キー順に並べて返す形にした。残り: develop に push したあと、CI の書き戻しが 1 回成功し、差分が変わった指標の分だけであることを確かめる
-
 ### [GEO-KML-SCOPE-01] 地域・路線・メッシュ単位のKMLを配布可能なものから順番に追加する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト]
 
@@ -999,6 +984,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 12/25 data-configs の vitest で estat-table-reader.test.ts の 1 件が、期待値の /private/tmp/… が C:\private\tmp\… になって落ちたので、その場で直した。recipe.test.ts の全指標のレシピの検査は単独で 138 秒かかり、ほかの検査と並行すると 180 秒の上限で時間切れになる
 - **観測 (2026-12-25)** 12/25 会社の PC で全件を流し、落ちた 6 件を直した。直した後に合格したのは theme:quality:test (583 件・失敗 0)、admin の ops-pages、web の right-rail-banner-contract。鏡の検査 4 本は、eol=lf なのに CRLF のまま残っていた 980 ファイルを LF に直して合格。apps/web の scripts 298 件は失敗 0。残り: data-refresh-scoped-workflow.test.mjs の全件の流し直し (本文を bash の引数で渡すと約 8,000 文字で切れるので、ファイルで渡す形にした。1 件約 50 秒で全体は約 38 分)、preflight:pr の通し、Node を 22.18 以上に上げるかの判断 (オーナー)
 - **観測 (2026-12-25)** 12/25 packages/ops/src/themes の ingest-bridge-inspection-age・ingest-cultural-heritage・ingest-property-prices も python3 を直接起動する。この PC の python3 は Store の空コマンドなので、取り込みは動かない見込み (未実行)
+- **観測 (2026-12-25)** 12/25 data-refresh-scoped-workflow.test.mjs は修正後に 58 件すべて合格 (約 52 分)。別に npm run test:claude-lib-contracts がこの PC で 532 件中 13 件落ちる (同じ一覧の CI の job は合格)。state-r2-migration.test.cjs 5 件・quality-gate.title-ng.test.mjs 6 件・quality-gate.content-followup.test.mjs 1 件・theme-weekly-workflow.test.mjs 1 件で、出ているエラーは --import への Windows の絶対パス、.ts の読み込み (Node 22.14)、パスの * が展開されないこと
 
 ### [PRODUCT-LP-SHOWCASE-01] 商品の LP (サイトの商品ページと note の記事) を、1 つの画像指定から全商品へ作れる仕組みとゲートにする
 タグ: [収益化] [種類:改善] [実行:対話] [検証:npx tsx apps/web/scripts/generate-product-storefront.ts --check] [起票:2026-11-10] [領域:商品] [待ち:ログイン]
@@ -2201,6 +2187,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - 判断の経緯: `data/reviews/analyses/2026-12-25-repo-maintainability.md`
 - **起票元** リポジトリの整理の調査
 - **観測 (2026-12-25)** 実装済み (12/25・CI は未確認)。置き場は packages/ops/src/shared/node-io.mjs (sha256・readJson) で、5 ファイルを置き換えた。縮小専用の検査は maintenance-debt の LOCAL_HELPER に相乗りさせ、試しに重複を足すと止まることを確認した。better-sqlite3 は web・remotion から消し、型を使う gis に @types だけ足した。gis と local-resources のテスト、web の next build (CLOUDFLARE_WORKERS=true) は合格。残り: OpenNext がまとめる工程 (デプロイの CI) と、PR か develop の CI で検査が通ることを確かめて閉じる
+- **観測 (2026-12-25)** 12/25 develop の CI 51751049531 が合格し、縮小専用の検査も CI で動いた。取り込んだ別の変更の重複 1 件 (audit-public-urls.ts の readJson) をこの検査で見つけて直した。残りは、次のリリースの deploy-workers.yml で OpenNext がまとめる工程が better-sqlite3 なしで通ることの確認だけ
 
 ### [AGRI-CENSUS-2025-01] 農業経営体数を 2025 年農林業センサスの値へ差し替える (県のランキングと市区町村ページ)
 タグ: [コンテンツ品質] [種類:改善] [実行:機械] [起票:2026-12-24] [領域:サイト]
