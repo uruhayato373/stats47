@@ -1,8 +1,9 @@
 // @vitest-environment node
-import { describe, expect, it } from 'vitest';
-import { assertLinkCardTextLayout } from '../link-card-preview';
 import satori from 'satori';
+import { describe, expect, it } from 'vitest';
+
 import { LinkCardOgp, resolveLinkCardTitleLayout } from '../../../src/features/ogp/LinkCardOgp';
+import { assertLinkCardTextLayout } from '../link-card-preview';
 import { loadFonts } from '../satori-image-render';
 
 describe('external link-card readability', () => {
