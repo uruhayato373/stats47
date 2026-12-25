@@ -4247,6 +4247,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:food-spending-pattern",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:rice-bread-noodle-price-or-quantity",
           "kind": "blog"
         },
