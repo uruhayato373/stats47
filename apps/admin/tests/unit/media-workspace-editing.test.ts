@@ -65,7 +65,8 @@ describe("記事の改善方針の編集", () => {
     await screen.findByText("改善方針と確認結果を保存しました。");
     const saved = calls.filter((c) => c.method === "PATCH");
     expect(saved).toEqual([{ url: "/api/content-quality", method: "PATCH", body: { id: "note/a", revision: "rev-note/a", review: expect.objectContaining({ policy: "図2を差し替える" }) } }]);
-    expect(leaves()).toBe(false);
+    // 警告は描画の直後 (useEffect) に外れる。文が出た瞬間に確かめると CI で落ちた (2026-12-25)
+    await waitFor(() => expect(leaves()).toBe(false));
   });
 
   it("保存を断られたら理由を出し、編集内容と未保存の警告を残す", async () => {
