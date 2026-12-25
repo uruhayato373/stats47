@@ -7,6 +7,9 @@ metadata:
   originSessionId: 34bf9d1e-cb24-4725-b8d0-920f69f882ea
 ---
 
+> **現状 (2026-12-25)**: 下の置き場 `.claude/design-system/redesign/` とスキル `/apply-redesign` はリポジトリに無い。実装の指示として使わない。
+> 現在のデザインの正本は `docs/01_技術設計/04_デザインシステム.md`。
+
 Claude Design (claude.ai/design) でモックした 11 ページ × 各 4 案のリデザイン案を `.claude/design-system/redesign/` に取り込み済み（バンドル元: `~/Downloads/stats47-ranking-handoff (13).zip`、2026-05-22）。
 
 - **真実源**: `.claude/design-system/redesign/INDEX.md`（11ページのステータス・採用案・PR）。プロトタイプ本体は `redesign/project/`。

@@ -38,7 +38,7 @@ quality-gate.mjs:164-169 から自動呼び出し。CLI 単独でも実行可:
 node .claude/scripts/lib/article-factual-check.mjs <article-path>
 ```
 
-利用 skill: `/auto-brushup-batch`, `/publish-article`, `/draft-from-trend` 等 (P0-P3 全実装、commit `2972dc5d`)。
+利用 skill: `/brushup-blog`, `/publish-article`, `/draft-from-trend` 等 (P0-P3 全実装、commit `2972dc5d`)。
 
 ## 未確定 / 次の検証
 
@@ -57,4 +57,4 @@ node .claude/scripts/lib/article-factual-check.mjs <article-path>
 - WARN 17 slug は `history.entries[i].warn` に記録済、手動 fix candidate
 - 8 FAIL slug は history.json から除外済 → 検出力検証後に再 brushup 可能
 
-**関連**: [[feedback_evidence_based_judgment]] (実証ベース判定ルール)、`.claude/rules/evidence-based-judgment.md`、`.claude/skills/blog/auto-brushup-batch/SKILL.md`、`.claude/scripts/blog/quality-gate.mjs`、`.claude/scripts/lib/article-factual-check.mjs`
+**関連**: `.claude/rules/evidence-based-judgment.md` (実証ベース判定ルール)、`.claude/rules/evidence-based-judgment.md`、`.claude/skills/blog/auto-brushup-batch/SKILL.md`、`.claude/scripts/blog/quality-gate.mjs`、`.claude/scripts/lib/article-factual-check.mjs`

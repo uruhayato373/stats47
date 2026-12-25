@@ -12,4 +12,4 @@ blog-critic を起動するときは、記事 (`contents/blog/<slug>/`) があ�
 
 **Why:** 2026-11-30 に、メインの worktree から別のエージェントの worktree にある記事を審査させたところ、worktree をまたぐ書き込みを止める hook が review.md の書き込みを止めた。審査役は REVISE と判定したのに、古い PASS の review.md が残り、quality-gate はそれを見て通ってしまう状態になった。
 
-**How to apply:** 記事を直したエージェントの worktree の記事を審査するなら、そのブランチを先に自分の worktree へ取り込んでから審査役を起動する。審査の結果は review.md の articleSha256 が今の本文と一致しているかで確かめる。あわせて、審査役 1 体の PASS をそのまま信じない。同じ日に 1 体目が見逃した指標の定義の誤り (公的部門だけの投資額を民間込みと書いた) を、2 体目が見つけた。関連: [[feedback-agent-output-contract]]
+**How to apply:** 記事を直したエージェントの worktree の記事を審査するなら、そのブランチを先に自分の worktree へ取り込んでから審査役を起動する。審査の結果は review.md の articleSha256 が今の本文と一致しているかで確かめる。あわせて、審査役 1 体の PASS をそのまま信じない。同じ日に 1 体目が見逃した指標の定義の誤り (公的部門だけの投資額を民間込みと書いた) を、2 体目が見つけた。関連: [[feedback_agent_output_contract]]

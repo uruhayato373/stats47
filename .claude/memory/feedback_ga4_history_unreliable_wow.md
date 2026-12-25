@@ -23,4 +23,4 @@ metadata:
 
 **対策**: チャネル内訳は保持し、期間合計はcountry=Japan・dimensionなしで別照会する。欠けた集計をチャネル和や0で代替しない。既存snapshotは保持し、照合証拠を別保存する。
 
-**証拠**: `data/ga4/reconciliations/2026-10-17-2026-W41.json`、`.claude/scripts/metrics/__tests__/metrics-reader-ga4.test.mjs`。
+**証拠**: `data/ga4/reconciliations/2026-10-17-2026-W41.json`、`packages/ops/src/metrics/__tests__/metrics-reader-ga4.test.mjs`。

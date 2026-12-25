@@ -93,7 +93,7 @@ commit は index に関係なく指定パスの作業ツリー内容だけを co
 三段に分けない。検査 (preflight/型) は add 前に済ませる。commit 直後に `git show --stat HEAD` で自分のファイル**だけ**が
 入ったことを確認する。
 
-関連: [[project_env_local_ci_consolidation]] [[project_dbless_migration_2026_05_29]] [[project_blog_publish_cloud_first]] [[project_blog_mass_rewrite_lessons]] [[feedback_sync_snapshots_checks_out_main]]
+関連: [[project_env_local_ci_consolidation]] `.claude/rules/data-storage.md` [[project_blog_publish_cloud_first]] [[project_blog_mass_rewrite_lessons]] [[feedback_sync_snapshots_checks_out_main]]
 
 **作業共有と回収の境界 (2026-09-14)**:
 - **問題**: Codexの作業登録が共有ガードへ届かず、既存のworktree回収処理はGitの削除拒否後にも削除へ進めた。
