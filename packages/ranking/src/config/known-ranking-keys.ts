@@ -16,7 +16,7 @@
  *                 必ず git commit してからデプロイ。
  *
  * 最終生成日: 2026-12-25
- * 件数: 5253
+ * 件数: 5256
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -1481,6 +1481,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "financial-assets-balance-multi-person-households",
   "financial-assets-balance-savings-balance-multi-person-households",
   "financial-assets-balance-savings-balance-worker-households",
+  "financial-assets-per-household",
   "financial-debt-balance",
   "financial-liabilities-balance-worker-households-two-or-more-person",
   "financial-literacy-correct-rate",
@@ -3081,6 +3082,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "neighborhood-park-count",
   "neonatal-deaths",
   "neonatal-mortality-rate-per-1000-births",
+  "net-assets-per-household",
   "net-decrease-rate-land-house-loans-worker-households",
   "net-exports-imports-discrepancy-real-h23",
   "net-exports-imports-discrepancy-real-h27",
@@ -4604,6 +4606,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "solar-power-housing",
   "solar-power-system-ownership-multi-person-households",
   "solar-water-heater-dwellings",
+  "sole-proprietor-aged-70-plus-rate",
   "sole-proprietor-operating-profit",
   "sole-proprietor-sales",
   "sole-proprietor-sales-per-worker",

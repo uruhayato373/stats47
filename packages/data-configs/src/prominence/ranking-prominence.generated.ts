@@ -319,7 +319,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 1605,
+    "count": 1608,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
