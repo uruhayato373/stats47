@@ -1,8 +1,0 @@
-{
-  "kind": "derived",
-  "year": "2022",
-  "unit": "万円",
-  "derived": "扶助費 ÷ 2020年国勢調査人口。人口9万5千人以上10万5千人未満の25市から上位5市と下位5市",
-  "source": "r2: app/stats/public-assistance-expense-municipal/cities.json, app/stats/total-population/cities.json",
-  "restore": "元のファイルの値を derived の式で計算し直す"
-}

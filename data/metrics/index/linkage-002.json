@@ -1367,6 +1367,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:household-survey-capital-city-vs-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:consumption-expenditure-multi-person-households-kakei",
           "kind": "municipality-ranking"
         },
