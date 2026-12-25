@@ -167,7 +167,7 @@ node packages/ops/src/blog/build-article-prompt.mjs --slug <slug> --archetype <F
 - `.claude/skills/blog/generate-article-charts/SKILL.md`
 - `.claude/skills/blog/md-syntax/SKILL.md`
 - `.claude/skills/blog/brushup-blog/SKILL.md` (公開後の是正・反復)
-- `.claude/skills/blog/proofread-article/SKILL.md`
+- `.claude/skills/blog/blog-review/SKILL.md`
 
 ## 完了条件
 

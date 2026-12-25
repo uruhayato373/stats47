@@ -83,4 +83,4 @@ ranking cardが404で、デプロイ後のroute smokeが失敗した。
 - master同期時の画像は候補11・更新0・現行11件となり、無関係な再生成が無いことも確認した。
   公開後証跡は `data/content-operations/content-release-2026-09-08.json`、障害管理はIssue #931。
 
-[[project_dbless_migration_2026_05_29]] [[feedback_check_why_removed_before_reviving]]
+`.claude/rules/data-storage.md` [[feedback_check_why_removed_before_reviving]]

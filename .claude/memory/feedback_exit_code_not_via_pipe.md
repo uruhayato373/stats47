@@ -53,5 +53,5 @@ metadata:
 切れること [仮説・BACKLOG `GIT-PUSH-SSH-TIMEOUT-01`]。**exit 141 を見たら、パイプより先に「長いフックの後の
 ネットワーク書き込み」を疑う**。原因をひとつ見つけて止まらず、その原因を外した条件で再現するかを確かめてから記録する。
 
-関連: [[feedback-shared-working-copy-git-race]] (同セッションで並行作業と交錯した際、
+関連: [[feedback_shared_working_copy_git_race]] (同セッションで並行作業と交錯した際、
 「green なのに何もしない」silent no-op と組み合わさると誤診が連鎖する)

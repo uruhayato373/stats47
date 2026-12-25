@@ -10,7 +10,17 @@ import {
 import { Grid, Section, Stack } from '@/components/layout-primitives';
 import { ErrorNote } from '@/components/ops/primitives';
 import { readDecisions, readEffects } from '@/lib/server/decisions';
+import { searchDecline } from '@/lib/server/search-decline';
 import { hasError } from '@/lib/server/state-io';
+import {
+  DECLINE_FLAGS,
+  FLAG_KEYS,
+  declineHref,
+  filterDecline,
+  parseDeclineState,
+  sortDecline,
+  type DeclineFlag,
+} from '@/lib/search-decline';
 
 const yen = (n: number | null) =>
   n == null ? '—' : '¥' + Math.round(n).toLocaleString('ja-JP');
@@ -59,6 +69,47 @@ function shortTitle(title: string) {
     .split(/[（(。]|が、/)[0]
     .trim();
   return subject.length > 24 ? subject.slice(0, 23) + '…' : subject;
+}
+
+/** 検索が減ったページの上位。ここから同じ期間のまま根拠と確認日へ進む */
+export function SearchDeclines() {
+  const data = searchDecline({ before: null, after: null });
+  if (hasError(data)) return <Section title="検索が減ったページ"><ErrorNote error={data.error} /></Section>;
+  const state = { ...parseDeclineState({}), before: data.before.week, after: data.after.week };
+  const count = (flag: DeclineFlag) => data.rows.filter((r) => r.flags.includes(flag)).length;
+  const clicks = sortDecline(filterDecline(data.rows, { ...state, flag: 'impressions' }), 'impact').slice(0, 3);
+  const landing = sortDecline(filterDecline(data.rows, { ...state, flag: 'landing' }), 'landing').slice(0, 2);
+  return (
+    <Section
+      title="検索が減ったページ"
+      count={data.before.period.periodStart + '〜' + data.before.period.periodEnd + ' と ' + data.after.period.periodStart + '〜' + data.after.period.periodEnd}
+      note="検索は GSC・全世界・28 日、着地後は GA4・国内・28 日。"
+    >
+      <nav aria-label="減り方の種類" className="flex flex-wrap gap-2">
+        {FLAG_KEYS.map((flag) => (
+          <Link key={flag} className={buttonVariants({ variant: 'outline', size: 'sm' })} href={declineHref(state, { flag, sort: flag === 'landing' ? 'landing' : 'impact' })}>
+            {DECLINE_FLAGS[flag].label} {count(flag).toLocaleString('ja-JP')}
+          </Link>
+        ))}
+      </nav>
+      <DataTable columns={['ページ', '減り方', '前 → 後']}>
+        {clicks.map((r) => (
+          <Row key={r.path}>
+            <Cell><Link className={link} href={declineHref(state, { url: r.path })}>{r.title}</Link></Cell>
+            <Cell nowrap>検索クリック</Cell>
+            <Cell nowrap>{r.search.before?.clicks} → {r.search.after?.clicks}</Cell>
+          </Row>
+        ))}
+        {landing.map((r) => (
+          <Row key={'landing' + r.path}>
+            <Cell><Link className={link} href={declineHref(state, { url: r.path })}>{r.title}</Link></Cell>
+            <Cell nowrap>着地あたりのページ数</Cell>
+            <Cell nowrap>{r.landing.before?.pagesPerSession} → {r.landing.after?.pagesPerSession}</Cell>
+          </Row>
+        ))}
+      </DataTable>
+    </Section>
+  );
 }
 
 export function Decisions() {

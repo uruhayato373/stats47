@@ -10,13 +10,9 @@
  * 原因は「単一週スナップショットの 0 impression」を「価値なし」と誤判定し、
  * indexed 済みページまで落としたこと。
  *
- * 本スクリプトは利用可能な **全週の pages.csv の和集合** を取ることで、
- * 「ある時点で indexed され検索表示された実績がある」キーを保守的に拾う。
- * 一度も impressions を得ていないキー (= 実質 crawled-not-indexed の長期滞留) のみを
- * sitemap から外し、クロール予算を温存する。
- *
- * さらに既存 INDEXABLE_RANKING_KEYS も和集合に含め、過去に indexable 判定された
- * キーの取りこぼしを防ぐ (二重の安全弁)。
+ * 本スクリプトは利用可能な **全週の pages.csv の和集合**・既存 INDEXABLE_RANKING_KEYS・全 KNOWN_RANKING_KEYS を合わせ、
+ * いまの KNOWN_RANKING_KEYS で絞る (INDEXING-SITEMAP-02)。このため出力は KNOWN の全件と一致し、検索の表示が
+ * 一度も無いキーも載る (2026-12-24 の生成で 5,253 件、うち INDEXABLE だけが足したものは 0 件)。
  *
  * ## キーごとの lastmod (GSC-SITEMAP-LASTMOD-01・2026-11-25)
  * 出力には SITEMAP_RANKING_LASTMOD (key → YYYY-MM-DD) も別ファイルへ出す。値は R2 の

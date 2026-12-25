@@ -12,7 +12,7 @@ metadata:
 **Why:** メモリの少ない Mac では本番ビルドが作業時間の大半を占める。1 回のビルドで見つかる不具合は、まとめて直してから次の 1 回で確かめれば足りる。
 
 **How to apply:**
-- 画面の確認はまず dev (`npm run dev:web`) で行う。dev が壊れていたら、本番ビルドを繰り返す前に dev を直す作業を提案する ([[feedback-dev-server-web-only]])
+- 画面の確認はまず dev (`npm run dev:web`) で行う。dev が壊れていたら、本番ビルドを繰り返す前に dev を直す作業を提案する ([[feedback_dev_server_web_only]])
 - 本番ビルドは節目に 1 回。その 1 回で線の格子の検査・見本との測り比べ・画面の目視をまとめて行い、見つけた修正はためて次の節目に回す
 - 入口は `npm run check:release-local` (本番ビルド 1 回を代表ページの検査と共有する)
 - 同日に dev が使えなかった原因は 2 つで、どちらも直した: ① Turbopack が `/sitemap.xml` の route と metadata の衝突で全ページ 500 (index の route を `app/sitemap-index.xml/` へ移し rewrites で書き換え)、② `127.0.0.1` で開くと Next.js 16 の dev が開発用リソースを止めて hydrate しない (`allowedDevOrigins: ["127.0.0.1"]`)。「dev でボタンが動かない」ときは、まず URL を `localhost` に変えて比べる

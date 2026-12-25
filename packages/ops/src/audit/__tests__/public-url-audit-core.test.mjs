@@ -1,0 +1,91 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+
+import { comparePopulation, followRedirects, groupByWave, judgeUrl, keepsRegion, measureReach, regionOf, summarizeUrls } from "../public-url-audit-core.mjs";
+import { inspectPageHtml } from "../public-url-live.mjs";
+
+const page = (over = {}) => ({ url: "/a", type: "ranking", intent: "index", route: { kind: "page" }, inSitemap: true, inLiveSitemap: true, inbound: 3, data: "ok", depth: 2, ...over });
+const judged = (over) => {
+  const row = page(over);
+  return { ...row, ...judgeUrl(row) };
+};
+
+test("合計は母数と一致し、同じ URL の二重計上と判定漏れは落とす", () => {
+  const rows = [judged({ url: "/a" }), judged({ url: "/b", inbound: 0 }), judged({ url: "/c", data: "unread" })];
+  const { totals, byType } = summarizeUrls(rows);
+  assert.deepEqual(totals, { total: 3, ok: 1, fix: 1, unverified: 1 });
+  assert.equal(byType.ranking.total, 3);
+  assert.throws(() => summarizeUrls([rows[0], rows[0]]), /2 回/);
+  assert.throws(() => summarizeUrls([page()]), /判定の無い/);
+});
+
+test("理由が複数あっても 1 URL は 1 回だけ数え、是正を未検証より優先する", () => {
+  const row = judged({ data: "unread", inbound: 0 });
+  assert.equal(row.verdict, "fix");
+  assert.deepEqual(row.reasons, ["orphan", "body-unread"]);
+  assert.equal(summarizeUrls([row]).totals.total, 1);
+});
+
+test("意図して終えた URL は正常で、復活していたら是正にする", () => {
+  assert.equal(judged({ intent: "gone", route: { kind: "gone" }, inSitemap: false, inbound: null }).verdict, "ok");
+  assert.equal(judged({ intent: "gone", route: { kind: "page" }, inSitemap: false }).reason, "gone-not-410");
+});
+
+test("取れなかったものを 0 や正常にしない", () => {
+  assert.equal(judged({ inLiveSitemap: null }).verdict, "unverified");
+  assert.equal(judged({ data: "unread" }).verdict, "unverified");
+  assert.equal(judged({ data: "missing" }).verdict, "fix");
+  assert.equal(comparePopulation({ blog: 10 }, {})[0].diff, null);
+});
+
+test("孤立: どこからもリンクが無いページを見つけ、自分へのリンクは入口に数えない", () => {
+  const links = { "/": ["/a"], "/a": ["/b", "/gone"], "/b": ["/"], "/alone": ["/alone"] };
+  const unknown = [];
+  const { depth, inbound } = measureReach(Object.keys(links), (u) => links[u], { onUnknown: (from, to) => unknown.push([from, to]) });
+  assert.equal(depth.get("/b"), 2);
+  assert.equal(depth.has("/alone"), false);
+  assert.equal(inbound.get("/alone").count, 0);
+  assert.deepEqual(unknown, [["/a", "/gone"]]);
+});
+
+test("別の地域への転送・地域が消える転送を誤りにする", () => {
+  assert.equal(regionOf("/municipalities/ranking/x?pref=23"), "23000");
+  assert.equal(keepsRegion("/municipalities/ranking/x?pref=23000", "/municipalities/ranking/x/23000"), true);
+  assert.equal(keepsRegion("/municipalities/ranking/x?pref=23000", "/municipalities/ranking/x/13000"), false);
+  assert.equal(keepsRegion("/municipalities/ranking/x?pref=23000", "/municipalities/ranking/x"), false);
+  const redirect = { kind: "redirect", hops: 1, finalKind: "page" };
+  assert.equal(judged({ intent: "redirect", route: { ...redirect, sameRegion: false } }).reason, "wrong-region");
+  assert.equal(judged({ intent: "absent", route: { ...redirect } }).reason, "wrong-region");
+  assert.equal(judged({ intent: "absent", route: { kind: "gone" } }).verdict, "ok");
+});
+
+test("転送の連鎖・循環・転送先の消滅を分ける", () => {
+  const map = { "/1": "/2", "/2": "/3", "/x": "/y", "/y": "/x", "/d": "/dead" };
+  const resolve = (u) => (map[u] ? { kind: "redirect", location: map[u] } : { kind: u === "/dead" ? "gone" : "page" });
+  assert.equal(followRedirects("/1", resolve).hops, 2);
+  assert.equal(followRedirects("/x", resolve).finalKind, "loop");
+  assert.equal(judged({ intent: "redirect", route: followRedirects("/1", resolve) }).reason, "redirect-chain");
+  assert.equal(judged({ intent: "redirect", route: followRedirects("/x", resolve) }).reason, "redirect-to-dead");
+  assert.equal(judged({ intent: "redirect", route: followRedirects("/d", resolve) }).reason, "redirect-to-dead");
+});
+
+test("公開の束は合計を保ち、束の分からない URL を黙って捨てない", () => {
+  const rows = [
+    { url: "/p/1", inLiveSitemap: true, search: { impressions: 5, clicks: 1 } },
+    { url: "/p/2", inLiveSitemap: null, search: null },
+  ];
+  const [g] = groupByWave(rows, () => "wave-1");
+  assert.deepEqual([g.pages, g.inLiveSitemap, g.liveUnread, g.shown, g.clicks], [2, 1, 1, 1, 1]);
+  assert.throws(() => groupByWave(rows, () => null), /束が分からない/);
+});
+
+test("代表ページ: 実行前の HTML のリンクだけを数え、正規 URL の食い違いを見つける", () => {
+  const html = `<title>x</title><link rel="canonical" href="https://e.jp/a?x=1&amp;y=2"/><meta name="robots" content="noindex, follow"/>
+    <a class="k" href="/b?norm=1#h">b</a><a href="https://e.jp/c">c</a><script>"<a href=\\"/hidden\\">"</script>
+    <script type="application/ld+json">{"@type":"Dataset","name":"n","description":"d","url":"https://e.jp/other"}</script>`;
+  const result = inspectPageHtml(html, "https://e.jp");
+  assert.deepEqual(result.links, ["/b?norm=1", "/c"]);
+  assert.equal(result.canonical, "https://e.jp/a?x=1&y=2");
+  assert.equal(result.noindex, true);
+  assert.match(result.structuredDataProblems[0], /正規 URL と違う/);
+});

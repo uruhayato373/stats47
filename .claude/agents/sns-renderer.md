@@ -59,7 +59,7 @@ Remotion は以下 2 領域の担当。他方式と役割を混同しないこ�
 - 記事別 OGP の動的テキスト生成 → Satori（`apps/web/src/app/**/opengraph-image.tsx`）
 - note 表紙・X バナー・ブランド素材の一枚画像 → `/image-prompt` スキル（外部 AI 画像生成）
 
-Remotion 製 OGP の手順・バリエーション一覧は `apps/remotion/src/features/ogp/README.md`、セーフゾーン規約は `apps/remotion/src/shared/components/layouts/OgpSafeZone.tsx` の JSDoc を参照。
+OGP のセーフゾーン規約は `apps/remotion/src/shared/components/layouts/OgpSafeZone.tsx` の JSDoc を参照。
 
 ## Output Contract
 

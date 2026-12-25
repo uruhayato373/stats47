@@ -16,4 +16,4 @@ metadata:
 - 改善策カタログ §3.A.A1 (Cookie banner SSR + visibility:hidden 切替) は **server で cookie を読まない** 実装（Client component の `useEffect` で document.cookie を見て visibility 切替）を採用する
 - "Server で cookie を読んで完全に消す" は GDPR 上必須ではない。Client での visibility:hidden だけで LCP candidate scoring からは除外される
 - `next build` 出力で SSG ページが `○ Static` のままか確認する（`ƒ Dynamic` に変わっていたら本ルール違反）
-- 関連: [[feedback-lcp-optimization]] (LCP 要素特定の重要性)
+- 関連: [[feedback_lcp_optimization]] (LCP 要素特定の重要性)

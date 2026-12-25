@@ -7,7 +7,7 @@ metadata:
   originSessionId: dfcc7188-5af9-45c9-a74d-624210d4acd3
 ---
 
-`.claude/scripts/lib/scan-pending-improvements.mjs` は **`.claude/todo/improvements.md` の
+`packages/ops/src/effect-verdict/scan-pending-improvements.mjs` は **`.claude/todo/improvements.md` の
 マークダウンテーブル**を走査し、`status: pending | in-progress | effect/pending` の行を Tier 順に
 抽出する CLI ツール。旧 `docs/05_改善ログ/*.md` 走査版は廃止済 (2026-06-06 のバックログ統合)。
 
@@ -15,16 +15,16 @@ metadata:
 
 ```bash
 # 全 active 施策を Markdown table 表示
-node .claude/scripts/lib/scan-pending-improvements.mjs --format markdown
+node packages/ops/src/effect-verdict/scan-pending-improvements.mjs --format markdown
 
 # 今週末まで due の Tier 1/2 (weekly-plan が呼ぶパターン)
-node .claude/scripts/lib/scan-pending-improvements.mjs --due-before 2026-05-24 --tier 1,2
+node packages/ops/src/effect-verdict/scan-pending-improvements.mjs --due-before 2026-05-24 --tier 1,2
 
 # deployed_at から 14 日以上経過した行 (triage が呼ぶパターン・2026-07-30 実装)
-node .claude/scripts/lib/scan-pending-improvements.mjs --overdue-days 14
+node packages/ops/src/effect-verdict/scan-pending-improvements.mjs --overdue-days 14
 
 # JSON 出力 (デフォルト、agent 用)
-node .claude/scripts/lib/scan-pending-improvements.mjs
+node packages/ops/src/effect-verdict/scan-pending-improvements.mjs
 ```
 
 ## パーサーの挙動
@@ -45,7 +45,7 @@ node .claude/scripts/lib/scan-pending-improvements.mjs
 `overdue_days` を出すようにしても、**実バックログでは deploy 日を持つ 5 行がすべて
 `effect/pending` のため 超過 は 0 のまま**だった。`effect/pending` を含めるか (triage-matrix 側の
 変更) か、バックログの status 運用を変えるかはオーナー判断が必要 (2026-07-30 時点で未決)。
-フィールド側の動作は fixture で検証済 (`.claude/scripts/lib/__tests__/write-past-effects.test.mjs`
+フィールド側の動作は fixture で検証済 (`packages/ops/src/effect-verdict/__tests__/write-past-effects.test.mjs`
 の「triage-matrix の超過バケットが 0 以外になる」)。
 
 ## 関連

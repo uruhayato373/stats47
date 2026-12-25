@@ -33,7 +33,7 @@ Windows で初めて実行したときに毎回デバッグからやり直しに
 - **パス区切りの比較 (2026-10-27 追記)**: `path.join` / `path.relative` は Windows で `\` を返すが、
   TypeScript の `resolveModuleName` は `/` を返す。`\` の定数と `endsWith` で比べると Windows だけ一致せず、
   境界テストの陽性対照が落ち、`node_modules` の除外も効かなかった (CI の Linux では通るので気づけない)。
-  台帳に書く相対パスも `\` のまま入りかけた (`.claude/scripts/sns/lib/material-reconciliation.mjs`)。
+  台帳に書く相対パスも `\` のまま入りかけた (`packages/ops/src/sns/lib/material-reconciliation.mjs`)。
   比較・正規表現・台帳に書く前に `/` へそろえる: `split(path.sep).join("/")` か `replace(/\\/g, "/")`。
   `replaceAll` は tsconfig の lib が es2021 未満のパッケージ (product-factory・ranking) で型エラーになるので使わない。
 - `git grep` の pathspec `apps/*/src` はディレクトリの中身に当たらない。`:(glob)apps/*/src/**` と書く。

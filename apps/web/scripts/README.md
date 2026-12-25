@@ -1,164 +1,29 @@
-# Scripts
+# apps/web/scripts
 
-`apps/web/scripts/` のユーティリティスクリプト集。
+公開アプリの入力を作る・確かめる CLI の置き場。**1 本ずつの目的と引数は、各ファイルの冒頭の説明が正本**で、ここには一覧を写さない
+(写した一覧は古くなる。2026-12-25 に D1 時代の説明を消した)。データの置き場は `.claude/rules/data-storage.md`。
 
----
+## 目的から探す
 
-## 📋 スクリプト一覧
+| 目的 | スクリプト | 書き込み先 |
+|---|---|---|
+| 公開 URL を全件検査する | `audit-public-urls.ts` | `data/site/url-audit.json` (`--write` のときだけ) |
+| 公開データの契約を検査する | `audit-public-data-contract.ts` (`npm run audit:public-data-contract`) | 引数で渡した JSON |
+| サイトマップ・公開キーの一覧を作り直す | `generate-known-ranking-keys.ts`・`generate-known-tag-keys.ts`・`generate-sitemap-blog-entries.ts` | `packages/ranking/src/config/`・`apps/web/src/config/` の生成物 |
+| 検索の索引を作る | `generate-search-index.ts` (`npm run generate:search-index --workspace apps/web`) | ビルドの入力 |
+| R2 へ出す JSON を作る | `export-*-snapshot.ts` | R2 (書き込みは CI だけ) |
+| 画像を作る | `generate-ogp-images.ts`・`generate-blog-thumbnails*.ts`・`theme-thumbnails.ts` | R2 (書き込みは CI だけ) |
+| 開発サーバーを動かす | `dev-server.ts` (`npm run dev:web`) | なし |
+| commit 前の検査 | `pre-commit-checks.sh` (`.husky/README.md`) | なし |
 
-| スクリプト | コマンド | 説明 |
-|-----------|---------|------|
-| `generate-sitemap.ts` | `npm run generate:sitemap` | SEO用サイトマップXML生成 |
-| `validate-env.ts` | `npm run validate:env` | 環境変数の検証 |
-| `pre-commit-checks.sh` | Git pre-commit hook | コミット前チェック |
+書き込みを伴うものは、既定が確認だけか、`--write` などの明示が要るかをファイル冒頭で確かめてから実行する。
 
----
-
-## generate-sitemap.ts
-
-### 概要
-
-ローカルD1データベースから全ページURLを取得し、SEO用サイトマップXML (`public/sitemap.xml`) を生成します。
-
-### 使用方法
+## 公開 URL の全件検査
 
 ```bash
-npm run generate:sitemap
+npx tsx --tsconfig apps/web/tsconfig.json -r ./packages/ranking/src/scripts/setup-cli.js \
+  apps/web/scripts/audit-public-urls.ts --live --write
 ```
 
-### 出力ファイル
-
-- **出力先**: `public/sitemap.xml`
-- **フォーマット**: XML Sitemap形式 (sitemap.org準拠)
-
-### 生成対象ページ
-
-| ページタイプ | URL例 | priority | changefreq |
-|-------------|-------|----------|-----------|
-| トップページ | `/` | 1.0 | daily |
-| ランキング一覧 | `/ranking` | 0.9 | daily |
-| ランキング詳細 | `/ranking/{rankingKey}` | 0.9 | monthly |
-| ダッシュボード | `/{categoryKey}/{subcategoryKey}/dashboard/{areaCode}` | 0.8 | weekly |
-| エリアプロファイル | `/area-profile/{areaCode}` | 0.8 | weekly |
-| ブログ記事 | `/blog/{category}/{slug}/{time}` | 0.9 | monthly |
-| ブログカテゴリ | `/blog/{category}` | 0.8 | weekly |
-| カテゴリ | `/{categoryKey}` | 0.5 | weekly |
-| サブカテゴリ | `/{categoryKey}/{subcategoryKey}` | 0.4 | weekly |
-
-### データソース
-
-| テーブル | 用途 |
-|---------|------|
-| `categories`, `subcategories` | カテゴリページ |
-| `ranking_items` | ランキング詳細（`is_active = 1`のみ） |
-| `dashboard_configs` | ダッシュボード（`is_active = 1`のみ） |
-| `articles` | ブログ記事（`published = 1`のみ） |
-
-### トラブルシューティング
-
-#### エラー: データベースファイルが見つからない
-
-```
-ローカルD1データベースファイルが見つかりません。
-```
-
-**解決方法**:
-```bash
-# 一度wrangler devを起動してローカルD1を初期化
-npx wrangler dev
-# Ctrl+Cで停止後、再度実行
-npm run generate:sitemap
-```
-
-#### エラー: テーブルが存在しない
-
-データベースマイグレーションが未適用の可能性があります。
-
-```bash
-# マイグレーション適用
-npm run db:migrate:local
-```
-
-### 拡張方法
-
-新しいページタイプを追加する場合:
-
-```typescript
-// generate-sitemap.ts 内に追加
-
-async function generateNewPageUrls(baseUrl: string, db: D1Database): Promise<SitemapUrl[]> {
-  const urls: SitemapUrl[] = [];
-
-  // データベースからデータ取得
-  const items = await db
-    .prepare("SELECT * FROM new_table WHERE is_active = 1")
-    .all();
-
-  // URL生成
-  for (const item of items.results) {
-    urls.push({
-      loc: `${baseUrl}/new-page/${item.slug}`,
-      lastmod: new Date().toISOString(),
-      changefreq: "weekly",
-      priority: 0.8,
-    });
-  }
-
-  return urls;
-}
-
-// main関数内で呼び出し
-try {
-  console.log("新しいページを追加中...");
-  const newPageUrls = await generateNewPageUrls(baseUrl, db);
-  urls.push(...newPageUrls);
-  console.log(`新しいページの追加を完了 (${newPageUrls.length}件)`);
-} catch (error) {
-  console.warn("新しいページの取得に失敗:", error);
-}
-```
-
----
-
-## validate-env.ts
-
-### 概要
-
-必須の環境変数が設定されているか検証します。
-
-### 使用方法
-
-```bash
-npm run validate:env
-```
-
----
-
-## pre-commit-checks.sh
-
-### 概要
-
-Gitコミット前に自動実行されるチェックスクリプト。
-
-### チェック内容
-
-- TypeScript型チェック
-- ESLint
-- 環境変数検証
-
-### 設定
-
-`.git/hooks/pre-commit` にシンボリックリンクまたはコピーして使用。
-
-```bash
-# シンボリックリンク作成
-ln -s ../../apps/web/scripts/pre-commit-checks.sh .git/hooks/pre-commit
-chmod +x .git/hooks/pre-commit
-```
-
----
-
-## 関連ドキュメント
-
-- **データの置き場 (完全DBレス)**: [.claude/rules/data-storage.md](../../../.claude/rules/data-storage.md)
-- **メタデータ配置ルール**: [apps/web/src/lib/metadata/README.md](../src/lib/metadata/README.md)
+約 1 分。全 URL を正常・是正・未検証に 1 回ずつ数える。是正かリンク切れがあれば終了コード 1、入力やルートの台帳の不備なら 2。掲載の判定は公開アプリの関数を
+そのまま呼ぶ。入力 (公開データ) を読めないときは書かずに止まる。

@@ -340,4 +340,4 @@ node .claude/scripts/notebooklm/notebooklm-cross-query.mjs --json \
 - `/generate-article-charts` — 記事用チャート SVG 生成
 - `/search-estat` — `--deep` ループで白書アングルに合う統計表を探索
 - `/fetch-estat-data` — 新規データの e-Stat API 取得（`--deep` ループのデータ補完）
-- `/expert-review` — 企画の専門家レビュー
+- `/blog-review` — 記事のレビュー

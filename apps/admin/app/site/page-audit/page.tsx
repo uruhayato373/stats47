@@ -9,6 +9,7 @@ import { pageQualitySummary, type MetricValue } from "@/lib/server/page-quality"
 
 import { weeklyAudit } from "@/lib/server/page-audit";
 import { hasError } from "@/lib/server/state-io";
+import { Decline } from "./decline";
 import { Findings } from "./findings";
 import { Impact } from "./impact";
 
@@ -65,16 +66,16 @@ export default async function PageQualityAuditPage({
   const tab = params.tab ?? (params.template || params.showAll || params.severity ? "technical" : "findings");
   return (
     <>
-      <PageHeading title="ページ品質監査" source="週次UI監査・AdSense週次履歴・GA4国内28日集計">
+      <PageHeading title="ページ品質監査" source="GSC・GA4の週次記録・分析記録・原票・週次UI監査・AdSense週次履歴">
         <p className="text-sm text-muted-foreground">どの画面に問題が残り、改善の前後で読者の操作や広告収益はどう変わったか。</p>
       </PageHeading>
       <nav className="flex flex-wrap gap-2" aria-label="ページ品質監査">
-        {[["findings", "画面の指摘"], ["impact", "操作と収益の比較"], ["technical", "URL監査"]].map(([key, label]) => (
+        {[["decline", "検索の減少"], ["findings", "画面の指摘"], ["impact", "操作と収益の比較"], ["technical", "URL監査"]].map(([key, label]) => (
           <Link key={key} href={`/site/page-audit?tab=${key}`} aria-current={tab === key ? "page" : undefined}
             className={buttonVariants({ variant: tab === key ? "default" : "outline", size: "sm" })}>{label}</Link>
         ))}
       </nav>
-      {tab === "impact" ? <Impact release={params.release} platform={params.platform} group={params.group} followUp={params.period === "second"} /> :
+      {tab === "decline" ? <Decline params={params} /> : tab === "impact" ? <Impact release={params.release} platform={params.platform} group={params.group} followUp={params.period === "second"} /> :
         tab === "technical" ? <Technical params={params} /> : <Findings status={params.status} reason={params.reason} />}
       <div className="flex flex-wrap gap-4 text-sm underline underline-offset-4">
         <Link href="/site/layout-review">レイアウト確認</Link>
