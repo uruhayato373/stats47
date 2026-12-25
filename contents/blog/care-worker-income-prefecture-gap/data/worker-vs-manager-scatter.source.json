@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "care-worker-annual-income",
+  "yKey": "care-manager-annual-income",
+  "year": "2023",
+  "xLabel": "介護職員の年収",
+  "yLabel": "ケアマネの年収",
+  "xUnit": "万円",
+  "yUnit": "万円",
+  "source": [
+    "r2:app/ranking/care-worker-annual-income/values.json",
+    "r2:app/ranking/care-manager-annual-income/values.json"
+  ],
+  "upstream": "metric config → e-Stat → R2 app/ranking (x軸/y軸の2指標)",
+  "verifiedMatchRate": 100,
+  "generatedBy": "backfill-source.mjs",
+  "note": "source-backfill(scatter): x/y値をSSOTと照合しxKey/yKeyを確定",
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}

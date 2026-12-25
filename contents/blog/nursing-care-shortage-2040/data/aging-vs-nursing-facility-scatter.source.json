@@ -1,0 +1,51 @@
+{
+  "kind": "scatter",
+  "xKey": "ratio-65-plus",
+  "yKey": "nursing-welfare-facility-count-per-100k-65plus",
+  "year": "x:2024/y:2023",
+  "xSource": "r2:app/ranking/ratio-65-plus/values.json",
+  "ySource": "r2:app/ranking/nursing-welfare-facility-count-per-100k-65plus/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        21,
+        42
+      ],
+      "ssotRange": [
+        22.7,
+        39.5
+      ],
+      "scale": 1,
+      "cov": 1
+    },
+    "y": {
+      "svgRange": [
+        13,
+        45
+      ],
+      "ssotRange": [
+        15.4,
+        40.5
+      ],
+      "scale": 1,
+      "cov": 1
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base nursing-care-shortage-2040/aging-vs-nursing-facility-scatter --apply",
+  "fetchedAt": "2026-06-20T22:22:30.919Z",
+  "axes": {
+    "x": {
+      "metricKey": "ratio-65-plus",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursing-welfare-facility-count-per-100k-65plus",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
