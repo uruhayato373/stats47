@@ -353,3 +353,4 @@
 {"key":"45cbd312d81b42bc","date":"2026-12-25","slug":"population-density-urbanization","mode":"expert","verdict":"REVISE","severity":"BLOCK","type":"region","summary":"見出し「東京や大阪に接する密度の高い県は昼の人口が少ない」は誤りです。"}
 {"key":"5ee047da06e93796","date":"2026-12-25","slug":"fertility-rate-prefecture-gap","mode":"expert","verdict":"REVISE","severity":"BLOCK","type":"year","summary":"「妻の平均初婚年齢は2023年が最新で」(導入) と「平均初婚年齢（妻）は2023年が最新のため」(相関の節) は誤りです。"}
 {"key":"d40c98e2201a2f45","date":"2026-12-25","slug":"unemployment-structure","mode":"expert","verdict":"PASS","severity":"MAJOR","type":"definition","summary":"有効求人倍率は指標定義 (data/metrics/active-job-opening-ratio.ts) では新規学卒者とパートタイムを含みません。"}
+{"key":"6e064c04e6b32986","date":"2026-12-25","slug":"travel-spending-recovery-prefecture-gap","mode":"expert","verdict":"REVISE","severity":"BLOCK","type":"definition","summary":"「合計の動き」の節の「この図の合計は、複数の県を訪れた旅行を県ごとに重ねて数えた値です」は、消費額には当てはまりません。"}

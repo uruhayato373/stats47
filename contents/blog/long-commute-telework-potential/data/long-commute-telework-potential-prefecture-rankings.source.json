@@ -1,0 +1,20 @@
+{
+  "kind": "calculated",
+  "year": "2018",
+  "unit": "％",
+  "inputs": [
+    {
+      "rankingKey": "household-ratio-main-earner-employee-commute-90min",
+      "year": "2018"
+    }
+  ],
+  "formula": "元の値（普通世帯1,000世帯当たりの世帯数）÷ 10 = 普通世帯に占める割合（％）",
+  "source": "r2:app/ranking/household-ratio-main-earner-employee-commute-90min/values.json",
+  "restore": "元のファイルの2018年の値を formula の式で割り直す",
+  "displaySources": [
+    {
+      "label": "住宅・土地統計調査（2018年）",
+      "surveyId": "housing-land-survey"
+    }
+  ]
+}
