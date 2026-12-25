@@ -76,6 +76,7 @@ updated: 2026-12-15
 - 停止条件: 作り直しの合格率が 80% を下回ったら、指示文を直してから続ける。
 - **起票元** 2026-12-22 の抜き取り審査
 - **観測 (2026-12-25)** TRAFFIC-3D-01 A2: 公開中の解説5,253件を観測値と全件照合し、合格5,051・不合格202。対象は data/ai-content/remediation/published-audit.json。共働き世帯割合の解説の誤り3か所は訂正文を記録済み
+- **観測 (2026-12-25)** 2026-12-25 不合格 202 件のうち 201 件を作り直し、機械の検査と意味の審査に合格 (枝 feat/traffic-3d-ai-content・公開待ち)。残る 1 件 total-area-including-northern-territories-and-takeshima は、表示単位を 100km² から km² に直した定義が本番に出て、配信の項目が作り直された後に回す。公開は contents/ai-content を develop に push すると始まり、1 回 40 件まで。残りは workflow を keys 空で起動すると続きから出る (計 6 回)。途中で見つけた検査側の誤り 2 件も直した: 表示単位 (MW など) の数を元の単位と比べていた / 指数の基準「全国平均を100」を単純平均へ言い換えていた (公開中 5,253 件では 0 件)
 
 ### [BLOG-SAFE-DRIVING-REWRITE-01] 交通事故の記事 (5つの特徴) の、データと合わない主張を直して書き直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
@@ -1619,6 +1620,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** TRAFFIC-3D-01 A2: 図の題と描いた指標が食い違う公開記事が8本あり、差し替え稿を用意した (7ab9514993)。公開前の検査はこの食い違いを止めない。図の設定の指標キーと題・本文の指標名を照合する検査を quality-gate に足す。県の単純平均を「全国平均」と書く誤りも検査に掛からず、occupation-income-gap-pilot-vs-careworker・truck-driver-2024-crisis・working-hours-overtime-gap に残る。truck-driver-2024-crisis は図の元データが無く値を確かめられない。証拠 data/reviews/analyses/2026-12-25-article-audit.md
 - **観測 (2026-12-25)** 公開中の junior-high-school-students-count-prefecture-gap は、中学生の出生年の説明が誤っている (12〜15 年ほど前に生まれた 3 学年分が正しい)。直した稿を contents/blog に非公開で用意した。公開の上書きはオーナーの承認待ち
 - **観測 (2026-12-25)** 2026-12-25 差し替え稿の審査で見つけた検査の不足: (1) quality-gate の VALUE_MISMATCH が、県内の構成比や人口千人当たりの値を別の指標と突き合わせて誤検知する (foreign-residents 3件・junior-high-school-students-count 6件) (2) 法令の URL の末尾を統計表 ID と読んで blocker にする (3) 図の代わりの文と実物の食い違い、全病床と一般病床の取り違えは機械で見ていない (4) blog-critic.md は前回の指摘が未解消なら REVISE、critic-review-protocol.md は BLOCK がなければ PASS で、MAJOR の扱いが違う
+- **観測 (2026-12-25)** 2026-12-25 記事の是正で見つけた道具の不足: (1) 図の画像内の出典が、年ごとの補完元 (supplementalSources) を反映しない。food-price-regional-2026 と高齢単身世帯の 2025 年の値が「社会・人口統計体系」と出る (2) quality-gate の CORRELATION_MISMATCH が、図とは別の指標の相関を書いた文にも出る (nursing-care-shortage-2040・prefectural-debt-future-burden・small-business-dominance-map・chinese-noodles・energy・general-bed) (3) 散布図の型に、中央値や区分の境界線を引く設定が無い (annual-precipitation-rainy-season-gap)
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
