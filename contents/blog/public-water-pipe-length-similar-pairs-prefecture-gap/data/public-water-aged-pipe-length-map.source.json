@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-water-aged-pipe-length",
+  "year": "2024",
+  "unit": "km",
+  "label": "法定耐用年数を経過した水道管路延長",
+  "source": "r2:app/ranking/public-water-aged-pipe-length/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-water-pipe-length-similar-pairs-prefecture-gap --keys public-water-aged-pipe-length --year 2024"
+}

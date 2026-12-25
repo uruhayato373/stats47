@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "child-rearing-allowance-recipients",
+  "year": "2018",
+  "unit": "人",
+  "label": "児童扶養手当受給者数",
+  "source": "r2:app/ranking/child-rearing-allowance-recipients/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-rearing-allowance-recipients-five-year-change-prefecture-gap --keys child-rearing-allowance-recipients --year 2018"
+}
