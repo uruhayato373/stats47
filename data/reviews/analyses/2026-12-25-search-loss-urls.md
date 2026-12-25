@@ -14,14 +14,14 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 
 |処置|A1|A2|A3|A4|B|C|計|
 |---|---:|---:|---:|---:|---:|---:|---:|
-|変更しない（需要・季節を照合）|54|0|0|27|0|0|81|
-|変更しない（上振れの戻り）|35|0|3|6|4|14|62|
+|変更しない（需要・季節を照合）|51|0|0|26|0|0|77|
+|変更しない（上振れの戻り）|34|0|3|6|4|14|61|
 |到達経路を点検（C1）|0|0|0|0|0|50|50|
 |順位の再判定まで本文を維持|0|28|0|0|0|0|28|
-|検索語を照合してから冒頭と題を判断|0|0|0|0|15|0|15|
-|年を更新|3|2|0|4|2|3|14|
+|差し替え稿を審査へ|8|1|0|3|2|1|15|
+|検索語を照合してから冒頭と題を判断|0|0|0|0|14|0|14|
+|年を更新|2|1|0|3|1|3|10|
 |役割の書き分けと相互リンク|2|2|0|0|1|1|6|
-|差し替え稿を審査へ|3|0|0|1|0|1|5|
 |順位帯・端末を固定して再計測|0|0|5|0|0|0|5|
 |変更しない（題名変更の観測中）|1|0|0|1|0|0|2|
 |計|98|32|8|39|22|69|268|
@@ -66,13 +66,13 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 
 |パス|問い|クリック|表示|順位|7日クリック|同じ指標の他ページ|変更日|対照|処置|根拠|
 |---|---|---|---|---|---|---|---|---|---|---|
-|/blog/foreign-residents-diversity-map|外国人が最も多い県、少ない県|290→164→32|4105→3405→1345|4.7→4.5→4.53|19→9→12→6→5|2件 0→0|2026-05-28|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに71%|
+|/blog/foreign-residents-diversity-map|外国人が最も多い県、少ない県|290→164→32|4105→3405→1345|4.7→4.5→4.53|19→9→12→6→5|2件 0→0|2026-05-28|条件に合うページなし|差し替え稿を審査へ|題の年と値の年の食い違い、国籍の説明の誤りを直した稿がある|
 |/ranking/avg-height-high-school-2nd-male|平均身長（高校2年・男子）|278→237→121|7547→7460→5156|6.08→5.99→6.63|78→46→55→14→6|4件 32→17|2026-11-05|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに44%|
 |/blog/rice-harvest-volume-prefecture-gap|日本の米作はなぜ東北・北陸に集中するのか|68→124→38|5288→8110→3435|6.89→6.68→7.17|17→10→7→16→5|1件 0→0|2026-06-04|条件に合うページなし|差し替え稿を審査へ|contents/blog に未公開の差し替え稿がある|
 |/blog/academic-achievement-test-prefecture-ranking|学力トップは東京｜なぜ都市部と北陸が並ぶ?|190→131→47|4200→5445→1769|6.42→6.52→7.31|35→17→12→16→2|1件 15→11|2026-09-05|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに55%|
 |/ranking/police-officer-count|警察官数（総数）|13→95→27|500→2210→887|5.57→4.86→5.54|22→12→8→3→4|1件 0→0|2026-11-27|条件に合うページなし|変更しない（上振れの戻り）|W42の13クリックに対し後期27|
 |/blog/alcohol-prefecture-map|酒の販売量が東京で最多に見える理由は?|144→139→74|2060→1960→1046|6.0→4.92→4.48|13→12→21→23→18|2件 1→3|2026-10-23|/blog/curry-roux-consumption-gap、/blog/tofu-consumption-prefecture-gap|変更しない（需要・季節を照合）|7日クリックは減っていない|
-|/blog/annual-precipitation-rainy-season-gap|降水量トップは静岡だが雨の日数トップは富山｜梅雨で分かれる47都道府県の雨タイプ (2024)|12→88→32|1338→5083→1212|7.78→7.42→8.41|29→17→12→1→2|2件 45→22|2026-06-06|条件に合うページなし|変更しない（上振れの戻り）|W42の12クリックに対し後期32|
+|/blog/annual-precipitation-rainy-season-gap|降水量トップは静岡だが雨の日数トップは富山｜梅雨で分かれる47都道府県の雨タイプ (2024)|12→88→32|1338→5083→1212|7.78→7.42→8.41|29→17→12→1→2|2件 45→22|2026-06-06|条件に合うページなし|差し替え稿を審査へ|県の単純平均を全国平均と呼んだ箇所を直した稿がある|
 |/ranking/specific-health-checkup-participation-rate|特定健診受診率（40～74歳・県別推計対象者が分母）|60→118→67|533→1139→681|5.68→5.74→5.47|19→19→12→20→16|4件 6→3|2026-09-10|/ranking/psychiatric-hospital-avg-length-of-stay、/ranking/abortion-rate|変更しない（上振れの戻り）|W42の60クリックに対し後期67|
 |/ranking/raw-milk-production|生乳生産量（年間の生乳生産量（出荷・未出荷を含む））|15→57→11|420→2177→668|4.73→5.33→5.24|9→2→5→3→1|0件 0→0|2026-09-10|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに88%|
 |/blog/frozen-gyoza-spending-prefecture-gap|宇都宮と浜松、餃子日本一はどっち?|20→51→8|1310→2412→1169|9.2→6.65→6.08|18→2→6→0→0|2件 10→2|2026-11-02|/blog/potato-consumption-quantity、/blog/chicken-consumption-prefecture-gap|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに89%|
@@ -87,7 +87,7 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 |/ranking/pachinko-shop-density-per-10k|パチンコ店舗数（人口1万人当たり）|73→89→56|2984→2478→1198|5.52→6.12→6.66|38→10→11→8→27|3件 14→4|2026-10-21|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに255%|
 |/blog/households-on-public-assistance-per-1000-prefecture-gap|生活保護率、なぜ大阪と沖縄で高いのか|20→46→14|1084→2243→653|8.04→7.62→8.44|17→5→3→3→3|0件 0→0|2026-08-30|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに86%|
 |/ranking/elementary-school-children-count|小学校児童数（総数）|31→52→23|1961→2073→1295|7.2→7.06→8.02|12→4→6→9→4|49件 275→363|2026-11-05|/ranking/junior-high-club-per100-soft-tennis|役割の書き分けと相互リンク|同じ指標の他ページ 275→363クリック|
-|/blog/energy-infrastructure-gas-electricity|都市ガス世帯率107%の県と23%の県|17→38→10|627→936→545|7.72→7.32→7.36|12→1→0→5→4|1件 0→1|2026-05-28|/blog/unmarried-rate-40years-crisis、/blog/household-structure-daytime-population-gap|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに138%|
+|/blog/energy-infrastructure-gas-electricity|都市ガス世帯率107%の県と23%の県|17→38→10|627→936→545|7.72→7.32→7.36|12→1→0→5→4|1件 0→1|2026-05-28|/blog/unmarried-rate-40years-crisis、/blog/household-structure-daytime-population-gap|差し替え稿を審査へ|発電電力量の図に別の指標が描かれていた。直した稿がある|
 |/blog/local-tax-revenue-gap|地方税だけで回る県、回らない県|37→57→29|1095→1683→1291|6.73→6.59→7.54|16→5→3→13→8|1件 0→0|2026-05-28|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに138%|
 |/blog/prefecture-population-city-concentration|県の人口が1つの都市に集まる県はどこか|34→36→9|958→927→523|7.23→7.66→7.49|9→1→3→1→4|35件 33→27|2026-07-16|/blog/household-structure-daytime-population-gap、/blog/unmarried-rate-40years-crisis|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに160%|
 |/ranking/confectionery-consumption-expenditure|菓子類消費支出額|2→28→1|60→366→73|5.63→5.6→5.82|6→1→0→0→0|1件 11→4|2026-11-15|/ranking/per-capita-fixed-asset-tax-pref-municipal、/ranking/potato-consumption-quantity|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに83%|
@@ -96,7 +96,7 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 |/blog/self-financing-ratio-prefecture-gap|自主財源が最多なのは東京89%・最下位高知26%｜なぜ37県が歳入の半分を国に頼る? (2022)|15→47→21|332→2173→1005|4.41→5.35→5.95|9→7→4→5→5|1件 0→0|2026-06-23|条件に合うページなし|変更しない（上振れの戻り）|W42の15クリックに対し後期21|
 |/ranking/manufacturing-establishments|製造業事業所数|5→49→23|141→1113→773|4.53→5.55→6.2|11→3→6→5→9|28件 18→22|2026-11-05|条件に合うページなし|変更しない（上振れの戻り）|W42の5クリックに対し後期23|
 |/ranking/meal-avg-time-male|食事の平均時間（男性）|7→26→0|61→215→29|6.02→5.57→5.45|6→0→0→0→0|1件 0→0|2026-11-05|/ranking/scheduled-salary-male、/ranking/disabled-employment-rate|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに100%|
-|/blog/household-structure-transformation|日本の世帯は「小さく」なった|40→38→13|1063→1307→659|6.78→6.94→6.29|10→2→4→4→3|3件 47→8|2026-05-28|条件に合うページなし|年を更新|average-persons-per-general-household 2020→2025・single-person-household-ratio 2020→2025|
+|/blog/household-structure-transformation|日本の世帯は「小さく」なった|40→38→13|1063→1307→659|6.78→6.94→6.29|10→2→4→4→3|3件 47→8|2026-05-28|条件に合うページなし|差し替え稿を審査へ|順位の誤りと図の年を直した稿がある|
 |/ranking/kerosene-consumption-quantity|灯油消費量|25→51→26|263→481→266|4.57→4.64→4.15|3→9→6→4→7|1件 0→0|2026-11-05|/ranking/pasta-consumption-quantity、/ranking/bacon-consumption-quantity|変更しない（上振れの戻り）|W42の25クリックに対し後期26|
 |/ranking/food-manufacturing-establishments|食料品製造業の事業所数（中分類09・個人経営を除く全規模・再集計参考値）|6→32→9|471→1256→482|6.0→4.79→5.13|2→3→3→1→2|2件 13→2|2026-10-08|条件に合うページなし|変更しない（上振れの戻り）|W42の6クリックに対し後期9|
 |/blog/mobile-contracts-over-population|携帯契約数が人口を超える県|11→31→10|397→776→311|7.03→7.46→8.19|11→2→3→2→3|1件 0→0|2026-05-28|/blog/public-phone-prefecture-vanishing|変更しない（上振れの戻り）|W42の11クリックに対し後期10|
@@ -119,7 +119,7 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 |/ranking/average-age-of-first-marriage-wife|平均初婚年齢（妻）（妻の年齢）|3→22→6|207→495→228|9.25→6.66→6.23|7→1→4→1→0|1件 2→2|2026-11-05|/ranking/nuclear-family-household-count、/ranking/densely-populated-area|変更しない（上振れの戻り）|W42の3クリックに対し後期6|
 |/ranking/cheese-consumption-quantity|チーズ消費量|16→28→12|339→501→255|5.21→4.73→4.08|5→2→5→3→2|0件 0→0|2026-11-05|/ranking/pasta-consumption-quantity、/ranking/bacon-consumption-quantity|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに100%|
 |/ranking/cup-noodles-consumption-quantity|カップ麺消費量|25→37→21|732→641→426|4.68→4.96→4.26|4→9→8→0→4|0件 0→0|2026-11-05|/ranking/fresh-seafood-consumption-quantity、/ranking/bacon-consumption-quantity|変更しない（上振れの戻り）|W42の25クリックに対し後期21|
-|/blog/avg-height-high-school-2nd-male|高校2年男子の身長、新潟・福井171cmが沖縄より3.4cm高い理由とは|39→31→16|5864→6260→3267|7.7→7.93→7.33|11→0→8→3→5|4件 238→122|2026-06-21|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに183%|
+|/blog/avg-height-high-school-2nd-male|高校2年男子の身長、新潟・福井171cmが沖縄より3.4cm高い理由とは|39→31→16|5864→6260→3267|7.7→7.93→7.33|11→0→8→3→5|4件 238→122|2026-06-21|条件に合うページなし|差し替え稿を審査へ|書き直した稿がある|
 |/blog/sewerage-coverage-rate-prefecture-gap|下水道普及率、なぜ東京と徳島で差が開くのか|9→20→5|682→1470→515|7.38→7.22→7.85|5→3→0→2→0|1件 15→5|2026-09-02|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに40%|
 |/ranking/convenience-store-count-commercial|コンビニエンスストア店舗数|81→23→8|2552→1065→230|5.18→7.89→8.54|4→1→5→1→1|2件 8→7|2026-11-05|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに100%|
 |/ranking/food-manufacturing-shipment-amount|食料品製造業の製造品出荷額等（中分類09・個人経営を除く全規模・再集計参考値）|10→22→7|502→646→193|5.61→5.04→5.22|5→2→2→3→0|1件 0→1|2026-10-08|/ranking/manufacturing-industry-added-value|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに60%|
@@ -177,7 +177,7 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 |/blog/health-life-expectancy-structure|健康寿命トップはなぜ3年で変わる?|41→34→1|2946→1455→279|6.68→8.32→11.43|4→1→0→0→0|2件 7→5|2026-10-07|/blog/abortion-rate-prefecture-gap|順位の再判定まで本文を維持|平均順位 8.32→11.43。コアアップデート完了から7日後に比べる|
 |/ranking/garbage-total-output|ごみ総排出量（総数）|1→44→11|37→1650→734|5.84→5.33→7.38|21→5→1→4→1|30件 39→35|2026-11-05|条件に合うページなし|順位の再判定まで本文を維持|平均順位 5.33→7.38。コアアップデート完了から7日後に比べる|
 |/ranking/wine-consumption-quantity|ワイン消費量|11→34→2|185→232→54|4.66→3.91→6.3|0→0→2→0→0|0件 0→0|2026-11-05|/ranking/pickled-plum-consumption-quantity、/ranking/cabbage-consumption-quantity|順位の再判定まで本文を維持|平均順位 3.91→6.3。コアアップデート完了から7日後に比べる|
-|/blog/household-solo-vs-dualincome|都市は独居、地方は共働き|2→34→4|157→1022→220|7.2→6.7→12.24|4→1→1→2→0|3件 51→17|2026-05-28|/blog/half-population-elderly-municipalities、/blog/unmarried-rate-40years-crisis|年を更新|average-persons-per-general-household 2020→2025・nuclear-family-households-ratio 2020→2025・single-person-household-ratio 2020→2025|
+|/blog/household-solo-vs-dualincome|都市は独居、地方は共働き|2→34→4|157→1022→220|7.2→6.7→12.24|4→1→1→2→0|3件 51→17|2026-05-28|/blog/half-population-elderly-municipalities、/blog/unmarried-rate-40years-crisis|差し替え稿を審査へ|世帯数の誤りを直した稿がある|
 |/blog/carpenter-income-prefecture-gap|大工の最高年収は広島682万円｜大都市を超える地方の県、なぜ稼げる? (2023)|1→24→0|25→284→99|6.24→9.99→13.55|2→0→0→0→0|1件 3→2|2026-06-04|/blog/housing-cost-livability-trend、/blog/earthquake-renovation-rate-prefecture-gap|順位の再判定まで本文を維持|平均順位 9.99→13.55。コアアップデート完了から7日後に比べる|
 |/blog/railway-theme-overview|鉄道3指標でみる県差、沖縄はなぜ特異なのか|18→31→7|799→1219→327|7.75→6.87→9.73|6→2→4→0→1|2件 27→6|2026-08-30|条件に合うページなし|順位の再判定まで本文を維持|平均順位 6.87→9.73。コアアップデート完了から7日後に比べる|
 |/blog/unemployment-structure|求人が多い県ほど失業者が少ない──なぜ北陸は「雇用最強」になれたのか|21→27→4|1095→1346→265|6.28→6.15→9.65|5→1→1→1→1|22件 8→22|2026-05-28|/blog/working-hours-overtime-gap|役割の書き分けと相互リンク|同じ指標の他ページ 8→22クリック|
@@ -230,11 +230,11 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 |/blog/precipitation-snow-regional-gap|「雨が多い」と「雨の日が多い」は別物──47都道府県を4タイプに分類すると見えてくること|52→45→20|4257→2805→1023|7.09→7.45→9.11|15→5→6→2→7|2件 88→34|2026-05-28|/blog/annual-sunshine-duration-prefecture-gap、/blog/sunshine-pacific-vs-nihonkai|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに125%|
 |/ranking/single-person-households|単独世帯数|3→25→2|74→294→45|7.14→6.37→5.18|10→0→0→2→0|1件 3→3|2026-11-05|/ranking/densely-populated-area、/ranking/nuclear-family-household-count|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに100%|
 |/ranking/high-school-count|高等学校数（総数）|12→29→7|392→1352→608|6.38→6.84→8.54|6→3→3→1→0|24件 8→9|2026-11-05|/ranking/junior-high-club-per100-soft-tennis、/ranking/miscellaneous-school-students|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに50%|
-|/blog/aging-solo-living-crisis|高齢者の5人に1人がひとり暮らし|43→45→24|1725→1900→596|8.07→7.71→9.02|4→7→6→6→5|2件 0→1|2026-05-28|条件に合うページなし|年を更新|single-person-household-old-population-ratio 2020→2025|
+|/blog/aging-solo-living-crisis|高齢者の5人に1人がひとり暮らし|43→45→24|1725→1900→596|8.07→7.71→9.02|4→7→6→6→5|2件 0→1|2026-05-28|条件に合うページなし|差し替え稿を審査へ|平均の呼び方を直した稿がある。年の更新は YEARS-DOWNSTREAM-FOLLOW-01 に残る|
 |/blog/farmland-crisis-abandoned-land|耕作放棄地42.3万ha、なぜ東北に集中?|36→37→16|1188→1223→465|6.27→6.85→8.6|8→7→3→4→2|2件 0→0|2026-05-28|/blog/dairy-cattle-hokkaido-monopoly、/blog/fishery-workers-prefecture-gap|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに17%|
 |/ranking/food-self-sufficiency-rate-calorie|食料自給率（カロリーベース）|19→26→5|4084→2418→515|4.58→5.48→7.29|6→2→2→1→0|3件 3→0|2026-12-01|条件に合うページなし|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに67%|
 |/blog/food-spending-pattern|「食」の消費パターン県間比較|17→31→11|390→468→279|6.21→5.76→7.59|5→1→3→2→5|2件 10→13|2026-05-28|/blog/instant-noodles-consumption-prefecture-gap、/blog/sake-consumption-prefecture-gap|年を更新|bread-consumption-expenditure 2024→2025・cup-noodles-consumption-expenditure 2024→2025・fresh-udon-soba-consumption-expenditure 2024→2025・rice-consumption-expenditure 2024→2025|
-|/blog/renewable-energy-regional-gap|再エネが届く県、届かない県|22→31→12|463→577→251|6.55→8.34→6.48|6→3→3→3→3|3件 3→3|2026-05-28|/blog/new-housing-starts-prefecture-gap|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに100%|
+|/blog/renewable-energy-regional-gap|再エネが届く県、届かない県|22→31→12|463→577→251|6.55→8.34→6.48|6→3→3→3→3|3件 3→3|2026-05-28|/blog/new-housing-starts-prefecture-gap|差し替え稿を審査へ|風力の図に太陽光の住宅数が描かれていた。直した稿がある|
 |/ranking/grilled-eel-consumption-expenditure|うなぎのかば焼き消費支出額|44→24→5|712→499→202|4.58→4.26→6.1|1→1→3→1→0|1件 0→0|2026-11-15|/ranking/pasta-consumption-quantity、/ranking/bacon-consumption-quantity|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに0%|
 |/ranking/pig-count|豚飼養頭数（子取り用めす・種おす・肥育豚等の合計）|6→19→0|375→1017→224|7.29→5.84→6.89|3→0→0→0→0|1件 0→0|2026-10-08|/ranking/fishery-species-catch-snow-crab、/ranking/forestry-mushroom-output-value|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに100%|
 |/ranking/retail-store-count|小売店数（総数）|19→25→7|422→446→297|4.05→3.9→5.64|4→3→1→2→1|27件 3→9|2026-11-05|/ranking/convenience-store-sales-monthly、/ranking/manufacturing-establishment-site-area|変更しない（需要・季節を照合）|7日クリックの減りのうちW47までに33%|
@@ -265,7 +265,7 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 |---|---|---|---|---|---|---|---|---|---|---|
 |/ranking/public-bath-count|一般公衆浴場数（総数）|0→1→6|6→185→1986|7.83→7.48→6.25|1→0→0→2→4|0件 0→0|2026-11-05|/ranking/tertiary-industry-establishment-ratio-census、/ranking/number-of-hotel-rooms|検索語を照合してから冒頭と題を判断|URL別の検索語が保存されていない|
 |/blog/roadside-station-count-prefecture-gap|道の駅が多い県は休憩しやすい？|18→12→8|9134→3413→1178|8.63→7.65→8.3|7→0→5→1→2|3件 4→2|2026-09-06|条件に合うページなし|検索語を照合してから冒頭と題を判断|URL別の検索語が保存されていない|
-|/blog/towns-villages-larger-than-cities|市より人口が多い町があるのはなぜか|0→1→0|10→118→1086|9.5→8.45→8.52|1→0→0→0→0|35件 68→36|2026-07-16|/blog/municipality-population-decline-tiers、/blog/aging-rate-akita-vs-okinawa|検索語を照合してから冒頭と題を判断|URL別の検索語が保存されていない|
+|/blog/towns-villages-larger-than-cities|市より人口が多い町があるのはなぜか|0→1→0|10→118→1086|9.5→8.45→8.52|1→0→0→0→0|35件 68→36|2026-07-16|/blog/municipality-population-decline-tiers、/blog/aging-rate-akita-vs-okinawa|差し替え稿を審査へ|書き直した稿がある|
 |/blog/kanagawa-food-culture|神奈川の食卓｜ハムとしゅうまいの首位、なぜ横浜?|3→4→7|87→99→593|5.97→5.23→4.74|1→0→3→4→0|1件 2→4|2026-11-09|/blog/okayama-food-culture、/blog/fukui-food-culture|変更しない（上振れの戻り）|W42の3クリックに対し後期7|
 |/ranking/average-height-high-school-second-grade-female|平均身長（高校2年・女子）|2→1→1|23→69→586|6.96→6.81→7.29|1→0→0→0→1|0件 0→0|2026-11-05|/ranking/hobby-participation-rate-cinema、/ranking/hobby-participation-rate-classical-music|検索語を照合してから冒頭と題を判断|URL別の検索語が保存されていない|
 |/blog/child-height-regional-gap|牛乳をよく飲む高知が身長最下位|6→6→7|485→510→571|8.68→7.51→8.14|2→0→4→2→1|2件 16→11|2026-05-28|/blog/university-advancement-capacity、/blog/library-museum-cultural-capital|検索語を照合してから冒頭と題を判断|URL別の検索語が保存されていない|
@@ -279,7 +279,7 @@ tasks: [TRAFFIC-3D-01, SEARCH-EXISTING-PAGES-01, BLOG-GROWTH-2026-01]
 |/ranking/public-phone-count|公衆電話設置台数（総数）|19→11→5|6661→509→360|6.47→6.5→6.22|2→1→0→2→2|4件 26→12|2026-11-05|/ranking/post-office-count、/ranking/pc-ownership-multi-person-households-per-1000|検索語を照合してから冒頭と題を判断|URL別の検索語が保存されていない|
 |/blog/sewage-treatment-coverage-rate-vs-flush-toilet-population|汚水処理人口普及率はなぜ水洗化率と一致しないのか|9→11→5|412→809→341|7.23→7.19→8.22|2→1→1→2→1|3件 14→3|2026-08-31|/blog/main-road-paving-rate-prefecture-gap、/blog/paved-road-total-length|検索語を照合してから冒頭と題を判断|URL別の検索語が保存されていない|
 |/ranking/fishery-species-catch-bonito|カツオ漁獲量|3→8→4|413→918→338|7.75→6.83→8.6|1→3→1→0→0|2件 69→34|2026-11-05|/ranking/forestry-mushroom-output-value、/ranking/fishery-species-catch-snow-crab|変更しない（上振れの戻り）|W42の3クリックに対し後期4|
-|/blog/local-tax-regional-gap|埼玉に733万人いても地方税が薄い真因──法人税収が東京に流れるベッドタウン構造|12→10→3|492→552→333|6.12→5.84→6.64|6→3→0→0→0|2件 10→8|2026-05-28|/blog/okinawa-municipal-finance、/blog/prefectural-debt-future-burden|年を更新|total-population 2022→2025|
+|/blog/local-tax-regional-gap|埼玉に733万人いても地方税が薄い真因──法人税収が東京に流れるベッドタウン構造|12→10→3|492→552→333|6.12→5.84→6.64|6→3→0→0→0|2件 10→8|2026-05-28|/blog/okinawa-municipal-finance、/blog/prefectural-debt-future-burden|差し替え稿を審査へ|平均の呼び方を直した稿がある。年の更新は YEARS-DOWNSTREAM-FOLLOW-01 に残る|
 |/blog/wholesale-annual-sales-amount-prefecture-gap|卸売業の販売額はなぜ東京都に集中するのか|5→3→4|228→395→333|5.48→5.79→5.05|1→1→0→3→0|18件 29→32|2026-09-02|/blog/banana-consumption-quantity、/blog/cheese-expenditure-ranking|検索語を照合してから冒頭と題を判断|URL別の検索語が保存されていない|
 |/blog/prefectural-height-male-female-gap|なぜ東北の子は背が高い?──小5身長は青森141.4cm vs 愛媛138.5cm、半世紀続く東西差|1→5→4|18→388→328|5.33→7.08→6.9|1→2→1→1→0|3件 8→10|2026-06-23|/blog/library-museum-cultural-capital、/blog/education-cost-per-child|変更しない（上振れの戻り）|W42の1クリックに対し後期4|
 |/blog/manufacturing-shipment-prefecture-ranking|製造品出荷額は愛知59兆円が別格──なぜ太平洋ベルトに集中するのか|2→11→4|53→731→323|6.21→6.77→8.3|2→3→0→1→0|58件 1083→645|2026-11-14|/blog/manufacturing-output-outlier-cities|変更しない（上振れの戻り）|W42の2クリックに対し後期4|

@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "year": "2023",
+  "unit": "万円",
+  "derived": "47都道府県すべてで値がある28職種の、都道府県の値の単純平均",
+  "source": "r2: app/ranking/*-annual-income/values.json",
+  "restore": "元のファイルの値を derived の式で計算し直す"
+}

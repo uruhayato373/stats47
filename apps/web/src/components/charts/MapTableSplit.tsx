@@ -69,10 +69,10 @@ export function MapTableSplit({ map, table, defaultTab = "map", onTabChange, ove
           部品が 840px (地図 460px + 表 380px) を超えたら地図を 460px に止め、残りを表に回す (表の列は比率どおりに伸びる) */}
       <div className="@min-[640px]/viz:grid @min-[640px]/viz:grid-cols-[minmax(0,1fr)_380px] @min-[840px]/viz:grid-cols-[460px_minmax(0,1fr)]">
         {/* 狭い幅は地図だけを 420px で描く。並べる幅では表と同じ高さに伸ばす (最低 440px) */}
-        <div className={panelClassName(activeTab === "map", "h-[420px] @min-[640px]/viz:h-auto @min-[640px]/viz:min-h-[440px]")}>
+        <div data-viz-panel="map" className={panelClassName(activeTab === "map", "h-[420px] @min-[640px]/viz:h-auto @min-[640px]/viz:min-h-[440px]")}>
           {map}
         </div>
-        <div className={panelClassName(activeTab === "table", "px-2.5 py-2 @min-[640px]/viz:border-l")}>
+        <div data-viz-panel="table" className={panelClassName(activeTab === "table", "px-2.5 py-2 @min-[640px]/viz:border-l")}>
           {table}
         </div>
       </div>

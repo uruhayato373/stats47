@@ -39,6 +39,45 @@ describe("SearchPageClient の操作と計測", () => {
     expect(trackSearchNoResults).toHaveBeenCalledExactlyOnceWith({ searchTerm: "該当なし" });
   });
 
+  it("0 件のときは一覧への道を出し、地域のページがあれば 0 件として数えない", () => {
+    const props = { query: "豊田市", results: [], filters: EMPTY_SEARCH_FILTERS, filterMeta: { categories: [], blogTags: [], blogYears: [] } };
+    const { rerender } = render(<SearchPageClient {...props} areas={[{ code: "23211", name: "豊田市", level: "municipality", prefectureCode: "23000", prefectureName: "愛知県" }]} />);
+    expect(screen.getByRole("link", { name: "豊田市（愛知県）" }).getAttribute("href")).toBe("/areas/23000/cities/23211");
+    expect(trackSearchNoResults).not.toHaveBeenCalled();
+    rerender(<SearchPageClient {...props} query="該当なし" />);
+    expect(screen.getByRole("link", { name: "市区町村の統計" }).getAttribute("href")).toBe("/municipalities");
+    expect(trackSearchNoResults).toHaveBeenCalledOnce();
+  });
+
+  it("絞り込みが原因の 0 件では、外すと見つかる結果と、検索語を保って外すボタンを出す", () => {
+    render(
+      <SearchPageClient
+        query="人口"
+        results={[]}
+        nearby={[result]}
+        filters={{ ...EMPTY_SEARCH_FILTERS, type: "ranking", category: "tourism" }}
+        filterMeta={{ categories: [], blogTags: [], blogYears: [] }}
+      />,
+    );
+    expect(screen.getByRole("link", { name: /総人口/ })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "絞り込みを外す" }));
+    expect(push).toHaveBeenCalledWith(`/search?q=${encodeURIComponent("人口")}`, { scroll: false });
+  });
+
+  it("使わなかった年と、県内の順位へ進む結果を示す", () => {
+    render(
+      <SearchPageClient
+        query="熊本 犯罪 1950年"
+        results={[{ ...result, type: "municipality-ranking", regionName: "熊本県" }]}
+        ignoredYear="1950年"
+        filters={EMPTY_SEARCH_FILTERS}
+        filterMeta={{ categories: [], blogTags: [], blogYears: [] }}
+      />,
+    );
+    expect(screen.getByText("熊本県内の順位")).toBeTruthy();
+    expect(screen.getByText(/1950年では絞り込んでいません/)).toBeTruthy();
+  });
+
   it("記事とランキングの概要の ％ を、ほかの画面と同じ半角で書く", () => {
     const { container } = render(page("人口", [
       { ...result, description: "増減率は+1.35％です。" },

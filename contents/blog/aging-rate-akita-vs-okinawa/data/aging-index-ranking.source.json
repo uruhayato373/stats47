@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2022",
+  "unit": "",
+  "label": "老年化指数",
+  "formula": "aging-index",
+  "inputs": [
+    {
+      "rankingKey": "aging-index",
+      "year": "2022"
+    }
+  ],
+  "source": "社会・人口統計体系",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

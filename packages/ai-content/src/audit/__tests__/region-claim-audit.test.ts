@@ -44,4 +44,22 @@ describe("findRegionClaimErrors", () => {
     expect(inChugoku("山口県は平均を上回っていません。")).toHaveLength(0);
     expect(findRegionClaimErrors("## 北陸\nすべての県が平均を上回ります。", chugoku, 86.1)).toHaveLength(0);
   });
+
+  it("地方内で最も高い / 低い県を値で確かめる", () => {
+    expect(inChugoku("地方内で最も高い山口県でも平均には届きません。")).toHaveLength(0);
+    expect(inChugoku("広島県は77で地方内で最も高い位置にあります。")).toHaveLength(1);
+    expect(inChugoku("鳥取県は全国36位で、地方内で最も低い値です。")).toHaveLength(0);
+    expect(inChugoku("広島県は平均を下回り、山口県が地方内で最も高くなっています。")).toHaveLength(0);
+  });
+
+  it("全県の数を挙げた「すべて」も確かめ、一部の県だけの文は判定しない", () => {
+    expect(inChugoku("5県すべてが47都道府県の単純平均以下です。")).toHaveLength(0);
+    expect(inTohoku("7道県すべてが47都道府県の単純平均を下回ります。")).toHaveLength(1);
+    expect(inTohoku("東北の6県すべてが47都道府県の単純平均を下回ります。")).toHaveLength(0);
+  });
+
+  it("別の県を指す「地方内で最も低い B県」と、転出超過の幅は判定しない", () => {
+    expect(inChugoku("山口県は上位に入り、地方内で最も低い鳥取県は36位です。")).toHaveLength(0);
+    expect(inChugoku("広島県は転出超過の幅が地方内で最も大きくなっています。")).toHaveLength(0);
+  });
 });

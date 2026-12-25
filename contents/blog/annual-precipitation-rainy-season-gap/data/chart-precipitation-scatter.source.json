@@ -1,0 +1,51 @@
+{
+  "kind": "scatter",
+  "xKey": "annual-precipitation",
+  "yKey": "annual-precipitation-days",
+  "year": "x:2024/y:2024",
+  "xSource": "r2:app/ranking/annual-precipitation/values.json",
+  "ySource": "r2:app/ranking/annual-precipitation-days/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        1000,
+        3500
+      ],
+      "ssotRange": [
+        1027.5,
+        3753.5
+      ],
+      "scale": 1,
+      "cov": 0.917
+    },
+    "y": {
+      "svgRange": [
+        100,
+        180
+      ],
+      "ssotRange": [
+        86,
+        182
+      ],
+      "scale": 1,
+      "cov": 0.833
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base annual-precipitation-rainy-season-gap/chart-precipitation-scatter --apply",
+  "fetchedAt": "2026-06-20T22:22:08.312Z",
+  "axes": {
+    "x": {
+      "metricKey": "annual-precipitation",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "annual-precipitation-days",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

@@ -24,6 +24,9 @@ import { ShareButtons } from "@/components/molecules/ShareButtons";
 
 // ページ見出し付近では「共有」1ボタンのメニューにまとめる
 <ShareButtons title="統計データのページ" variant="menu" />
+
+// 統計のページでは、いま出ている年・単位と元の統計名を渡すと「出典つきでコピー」が出る
+<ShareButtons title="総人口" variant="menu" citation={{ title: "総人口", scope: "47都道府県", yearName: "2024年", unit: "人", sourceNames: ["人口推計"] }} />
 ```
 
 ## ディレクトリ構造

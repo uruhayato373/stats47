@@ -1,0 +1,3045 @@
+{
+ "generatedAt": "2026-12-25T03:27:24.497Z",
+ "total": 5253,
+ "unread": [],
+ "passed": 5051,
+ "failed": 202,
+ "byCode": {
+  "scope-missing": 179,
+  "region-claim": 25
+ },
+ "keys": [
+  {
+   "rankingKey": "bread-consumption-quantity",
+   "title": "パン消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (食パンと他のパンの合計) が本文に無く、全体の値と読める。書かれていない語: 食パンと他のパンの合計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (食パンと他のパンの合計) が本文に無く、全体の値と読める。書かれていない語: 食パンと他のパンの合計"
+    }
+   ],
+   "impressions": 1449
+  },
+  {
+   "rankingKey": "dual-income-household-ratio",
+   "title": "共働き世帯割合",
+   "yearCode": "2020",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "関東: 「7県すべてが47都道府県の単純平均を下回」→ 当てはまらないのは茨城県・栃木県・群馬県 (全7)"
+    },
+    {
+     "code": "region-claim",
+     "message": "近畿: 「7府県すべてが47都道府県の単純平均以下」→ 当てはまらないのは三重県・滋賀県 (全7)"
+    },
+    {
+     "code": "region-claim",
+     "message": "四国: 「徳島県が25.92％で四国の中では最も高い」→ 地方内で最も高のは香川県"
+    }
+   ],
+   "impressions": 1354
+  },
+  {
+   "rankingKey": "regional-co2-emissions-estimate",
+   "title": "地域のCO₂排出量推計",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (標準的手法・エネルギー起源と一般廃棄物焼却) が本文に無く、全体の値と読める。書かれていない語: 標準的手法・エネルギー起源と一般廃棄物焼却"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (標準的手法・エネルギー起源と一般廃棄物焼却) が本文に無く、全体の値と読める。書かれていない語: 標準的手法・エネルギー起源と一般廃棄物焼却"
+    }
+   ],
+   "impressions": 682
+  },
+  {
+   "rankingKey": "soba-udon-dining-consumption-expenditure",
+   "title": "日本そば・うどん消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (外食の食事代) が本文に無く、全体の値と読める。書かれていない語: 外食の食事代"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (外食の食事代) が本文に無く、全体の値と読める。書かれていない語: 外食の食事代"
+    }
+   ],
+   "impressions": 601
+  },
+  {
+   "rankingKey": "bread-group-consumption-quantity",
+   "title": "パン消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    }
+   ],
+   "impressions": 506
+  },
+  {
+   "rankingKey": "inbound-travel-consumption-by-destination",
+   "title": "訪日外国人旅行者の県内消費額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (全目的・宿泊と日帰り) が本文に無く、全体の値と読める。書かれていない語: 全目的・宿泊と日帰り"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (全目的・宿泊と日帰り) が本文に無く、全体の値と読める。書かれていない語: 全目的・宿泊と日帰り"
+    }
+   ],
+   "impressions": 457
+  },
+  {
+   "rankingKey": "fresh-seafood-consumption-quantity",
+   "title": "生鮮魚介消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (鮮魚と貝類の合計) が本文に無く、全体の値と読める。書かれていない語: 鮮魚と貝類の合計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (鮮魚と貝類の合計) が本文に無く、全体の値と読める。書かれていない語: 鮮魚と貝類の合計"
+    }
+   ],
+   "impressions": 435
+  },
+  {
+   "rankingKey": "dining-out-consumption-expenditure",
+   "title": "外食消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (一般外食+学校給食) が本文に無く、全体の値と読める。書かれていない語: 一般外食・学校給食"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (一般外食+学校給食) が本文に無く、全体の値と読める。書かれていない語: 一般外食・学校給食"
+    }
+   ],
+   "impressions": 418
+  },
+  {
+   "rankingKey": "average-road-traffic-volume",
+   "title": "道路平均交通量",
+   "yearCode": "2020",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (昼間12時間の平均交通量) が本文に無く、全体の値と読める。書かれていない語: 昼間12時間の平均交通量"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (昼間12時間の平均交通量) が本文に無く、全体の値と読める。書かれていない語: 昼間12時間の平均交通量"
+    }
+   ],
+   "impressions": 402
+  },
+  {
+   "rankingKey": "manufacturing-establishment-site-area",
+   "title": "製造業事業所敷地面積",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "中国: 「いずれも47都道府県の単純平均を上回」→ 平均を上回る=岡山県・広島県・山口県 (全5)"
+    }
+   ],
+   "impressions": 283
+  },
+  {
+   "rankingKey": "road-tunnel-diagnosed-count",
+   "title": "道路トンネルの診断済総数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    }
+   ],
+   "impressions": 277
+  },
+  {
+   "rankingKey": "road-total-length",
+   "title": "道路実延長",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (合計（高速道路を除く）) が本文に無く、全体の値と読める。書かれていない語: 高速道路を除く"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (合計（高速道路を除く）) が本文に無く、全体の値と読める。書かれていない語: 高速道路を除く"
+    }
+   ],
+   "impressions": 272
+  },
+  {
+   "rankingKey": "roundwood-production-volume",
+   "title": "素材生産量",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (木材需給報告書・国産材) が本文に無く、全体の値と読める。書かれていない語: 木材需給報告書・国産材"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (木材需給報告書・国産材) が本文に無く、全体の値と読める。書かれていない語: 木材需給報告書・国産材"
+    }
+   ],
+   "impressions": 249
+  },
+  {
+   "rankingKey": "dairy-cattle-count",
+   "title": "乳用牛飼養頭数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (乳用牛（めす）の飼養頭数合計) が本文に無く、全体の値と読める。書かれていない語: めす・の飼養頭数合計"
+    }
+   ],
+   "impressions": 242
+  },
+  {
+   "rankingKey": "consumer-price-difference-index-overall",
+   "title": "消費者物価地域差指数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総合) が本文に無く、全体の値と読める。書かれていない語: 総合"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総合) が本文に無く、全体の値と読める。書かれていない語: 総合"
+    }
+   ],
+   "impressions": 236
+  },
+  {
+   "rankingKey": "pig-count",
+   "title": "豚飼養頭数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (子取り用めす・種おす・肥育豚等の合計) が本文に無く、全体の値と読める。書かれていない語: 子取り用めす・種おす・肥育豚等の合計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (子取り用めす・種おす・肥育豚等の合計) が本文に無く、全体の値と読める。書かれていない語: 子取り用めす・種おす・肥育豚等の合計"
+    }
+   ],
+   "impressions": 224
+  },
+  {
+   "rankingKey": "aquarium-count",
+   "title": "登録・相当水族館数",
+   "yearCode": "2015",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (登録博物館と博物館相当施設の合計（博物館類似施設を除く）) が本文に無く、全体の値と読める。書かれていない語: 登録博物館と博物館相当施設の合計・博物館類似施設を除く"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (登録博物館と博物館相当施設の合計（博物館類似施設を除く）) が本文に無く、全体の値と読める。書かれていない語: 登録博物館と博物館相当施設の合計・博物館類似施設を除く"
+    }
+   ],
+   "impressions": 219
+  },
+  {
+   "rankingKey": "individual-evacuation-plan-coverage-rate",
+   "title": "個別避難計画の作成率",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日現在"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日現在"
+    }
+   ],
+   "impressions": 216
+  },
+  {
+   "rankingKey": "tsunami-evacuation-tower-count",
+   "title": "津波避難タワー等数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (内閣府調査・4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 内閣府調査・4月1日現在"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (内閣府調査・4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 内閣府調査・4月1日現在"
+    }
+   ],
+   "impressions": 175
+  },
+  {
+   "rankingKey": "zoo-count",
+   "title": "登録・相当動物園数",
+   "yearCode": "2015",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (登録博物館と博物館相当施設の合計（博物館類似施設を除く）) が本文に無く、全体の値と読める。書かれていない語: 登録博物館と博物館相当施設の合計・博物館類似施設を除く"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (登録博物館と博物館相当施設の合計（博物館類似施設を除く）) が本文に無く、全体の値と読める。書かれていない語: 登録博物館と博物館相当施設の合計・博物館類似施設を除く"
+    }
+   ],
+   "impressions": 172
+  },
+  {
+   "rankingKey": "retail-store-count-alt",
+   "title": "小売店数",
+   "yearCode": "2021",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総数（経済センサス）) が本文に無く、全体の値と読める。書かれていない語: 経済センサス"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総数（経済センサス）) が本文に無く、全体の値と読める。書かれていない語: 経済センサス"
+    }
+   ],
+   "impressions": 162
+  },
+  {
+   "rankingKey": "general-perinatal-center-count",
+   "title": "総合周産期母子医療センター数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年4月1日時点・指定施設) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日時点・指定施設"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年4月1日時点・指定施設) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日時点・指定施設"
+    }
+   ],
+   "impressions": 159
+  },
+  {
+   "rankingKey": "convenience-store-sales-monthly",
+   "title": "コンビニエンスストア販売額（都道府県別・年計）",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (月次) が本文に無く、全体の値と読める。書かれていない語: 月次"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (月次) が本文に無く、全体の値と読める。書かれていない語: 月次"
+    }
+   ],
+   "impressions": 157
+  },
+  {
+   "rankingKey": "pm25-general-station-compliance-rate",
+   "title": "PM2.5の環境基準達成率",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (一般環境大気測定局) が本文に無く、全体の値と読める。書かれていない語: 一般環境大気測定局"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (一般環境大気測定局) が本文に無く、全体の値と読める。書かれていない語: 一般環境大気測定局"
+    }
+   ],
+   "impressions": 157
+  },
+  {
+   "rankingKey": "disabled-employment-rate",
+   "title": "障害者就職率",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "四国: 「4県すべてが平均を上回」→ 当てはまらないのは香川県 (全4)"
+    }
+   ],
+   "impressions": 148
+  },
+  {
+   "rankingKey": "domestic-travel-consumption-by-destination",
+   "title": "日本人旅行者の県内消費額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (全目的・宿泊と日帰り) が本文に無く、全体の値と読める。書かれていない語: 全目的・宿泊と日帰り"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (全目的・宿泊と日帰り) が本文に無く、全体の値と読める。書かれていない語: 全目的・宿泊と日帰り"
+    }
+   ],
+   "impressions": 145
+  },
+  {
+   "rankingKey": "cod-roe-consumption-quantity",
+   "title": "たらこ消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "九州・沖縄: 「平均を上回る県が多」→ 平均を上回る=福岡県・佐賀県・熊本県・宮崎県 (全8)"
+    }
+   ],
+   "impressions": 138
+  },
+  {
+   "rankingKey": "swimming-pool-public",
+   "title": "水泳プール数（公共）",
+   "yearCode": "2021",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (屋内・屋外合計) が本文に無く、全体の値と読める。書かれていない語: 屋内・屋外合計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (屋内・屋外合計) が本文に無く、全体の値と読める。書かれていない語: 屋内・屋外合計"
+    }
+   ],
+   "impressions": 121
+  },
+  {
+   "rankingKey": "consumer-price-difference-index-housing",
+   "title": "消費者物価地域差指数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (住居) が本文に無く、全体の値と読める。書かれていない語: 住居"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (住居) が本文に無く、全体の値と読める。書かれていない語: 住居"
+    }
+   ],
+   "impressions": 117
+  },
+  {
+   "rankingKey": "wind-power-capacity",
+   "title": "風力発電導入量（設備容量）",
+   "yearCode": "2017",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (発電容量) が本文に無く、全体の値と読める。書かれていない語: 発電容量"
+    }
+   ],
+   "impressions": 116
+  },
+  {
+   "rankingKey": "delivery-hospital-count",
+   "title": "分娩取扱病院数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2023年10月1日・分娩取扱あり) が本文に無く、全体の値と読める。書かれていない語: 2023年10月1日・分娩取扱あり"
+    }
+   ],
+   "impressions": 115
+  },
+  {
+   "rankingKey": "landslide-warning-zone-count",
+   "title": "土砂災害警戒区域数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    }
+   ],
+   "impressions": 110
+  },
+  {
+   "rankingKey": "fishing-port-count-by-type",
+   "title": "漁港数（漁港種類計）",
+   "yearCode": "2003",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (種類別) が本文に無く、全体の値と読める。書かれていない語: 種類別"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (種類別) が本文に無く、全体の値と読める。書かれていない語: 種類別"
+    }
+   ],
+   "impressions": 108
+  },
+  {
+   "rankingKey": "gyoza-frozen-consumption-expenditure",
+   "title": "ぎょうざ消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (冷凍品を除く) が本文に無く、全体の値と読める。書かれていない語: 冷凍品を除く"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (冷凍品を除く) が本文に無く、全体の値と読める。書かれていない語: 冷凍品を除く"
+    }
+   ],
+   "impressions": 105
+  },
+  {
+   "rankingKey": "other-vegetable-pickles-consumption-expenditure",
+   "title": "他の野菜の漬物消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "九州・沖縄: 「いずれにも平均を下回」→ 平均を下回る=福岡県・佐賀県・長崎県・熊本県・大分県・鹿児島県・沖縄県 (全8)"
+    }
+   ],
+   "impressions": 103
+  },
+  {
+   "rankingKey": "pm25-compliant-general-station-count",
+   "title": "PM2.5の環境基準達成局数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (一般環境大気測定局) が本文に無く、全体の値と読める。書かれていない語: 一般環境大気測定局"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (一般環境大気測定局) が本文に無く、全体の値と読める。書かれていない語: 一般環境大気測定局"
+    }
+   ],
+   "impressions": 100
+  },
+  {
+   "rankingKey": "other-japanese-sweets-consumption-expenditure",
+   "title": "他の和生菓子消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "北海道・東北: 「平均を下回る道県が目立」→ 平均を下回る=北海道・青森県・岩手県 (全7)"
+    }
+   ],
+   "impressions": 99
+  },
+  {
+   "rankingKey": "sushi-dining-consumption-expenditure",
+   "title": "すし(外食)消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (外食の食事代) が本文に無く、全体の値と読める。書かれていない語: 外食の食事代"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (外食の食事代) が本文に無く、全体の値と読める。書かれていない語: 外食の食事代"
+    }
+   ],
+   "impressions": 94
+  },
+  {
+   "rankingKey": "regional-household-co2-emissions-estimate",
+   "title": "家庭部門のCO₂排出量推計",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (標準的手法による活動量按分) が本文に無く、全体の値と読める。書かれていない語: 標準的手法による活動量按分"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (標準的手法による活動量按分) が本文に無く、全体の値と読める。書かれていない語: 標準的手法による活動量按分"
+    }
+   ],
+   "impressions": 88
+  },
+  {
+   "rankingKey": "layer-hen-count",
+   "title": "採卵鶏の成鶏めす飼養羽数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (6か月以上の成鶏めす・種鶏とひなを除く) が本文に無く、全体の値と読める。書かれていない語: 6か月以上の成鶏めす・種鶏とひなを除く"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (6か月以上の成鶏めす・種鶏とひなを除く) が本文に無く、全体の値と読める。書かれていない語: 6か月以上の成鶏めす・種鶏とひなを除く"
+    }
+   ],
+   "impressions": 86
+  },
+  {
+   "rankingKey": "sashimi-platter-consumption-quantity",
+   "title": "さしみ盛合わせ消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "近畿: 「いずれも平均を下回」→ 平均を下回る=京都府・大阪府・兵庫県・奈良県・和歌山県 (全7)"
+    }
+   ],
+   "impressions": 84
+  },
+  {
+   "rankingKey": "regional-transport-co2-emissions-estimate",
+   "title": "運輸部門のCO₂排出量推計",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (自動車・鉄道・船舶。航空を含まない) が本文に無く、全体の値と読める。書かれていない語: 自動車・鉄道・船舶。航空を含まない"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (自動車・鉄道・船舶。航空を含まない) が本文に無く、全体の値と読める。書かれていない語: 自動車・鉄道・船舶。航空を含まない"
+    }
+   ],
+   "impressions": 77
+  },
+  {
+   "rankingKey": "candy-consumption-expenditure",
+   "title": "キャンデー消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "中部: 「平均を上回る県が目立」→ 平均を上回る=新潟県・富山県・石川県・長野県 (全9)"
+    }
+   ],
+   "impressions": 76
+  },
+  {
+   "rankingKey": "public-construction-contract-count",
+   "title": "公共工事の請負契約件数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (施工都道府県別・1件500万円以上) が本文に無く、全体の値と読める。書かれていない語: 施工都道府県別・1件500万円以上"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (施工都道府県別・1件500万円以上) が本文に無く、全体の値と読める。書かれていない語: 施工都道府県別・1件500万円以上"
+    }
+   ],
+   "impressions": 75
+  },
+  {
+   "rankingKey": "births-first-child",
+   "title": "第1子の出生数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 子の住所地別・確定数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 2024年・子の住所地別・確定数"
+    }
+   ],
+   "impressions": 71
+  },
+  {
+   "rankingKey": "natural-disaster-destroyed-houses",
+   "title": "自然災害による全壊住家棟数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年（2025年4月1日現在）) が本文に無く、全体の値と読める。書かれていない語: 2024年・2025年4月1日現在"
+    }
+   ],
+   "impressions": 69
+  },
+  {
+   "rankingKey": "road-heavy-vehicle-share",
+   "title": "一般道路の12時間大型車混入率",
+   "yearCode": "2021",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (一般道路計・12時間・令和3年度センサス) が本文に無く、全体の値と読める。書かれていない語: 一般道路計・12時間・令和3年度センサス"
+    }
+   ],
+   "impressions": 67
+  },
+  {
+   "rankingKey": "tomato-consumption-quantity",
+   "title": "トマト消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "九州・沖縄: 「平均を上回る県が比較的多」→ 平均を上回る=福岡県・佐賀県・熊本県・宮崎県 (全8)"
+    }
+   ],
+   "impressions": 67
+  },
+  {
+   "rankingKey": "road-peak-travel-speed",
+   "title": "一般道路の混雑時旅行速度",
+   "yearCode": "2021",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (一般道路計・朝夕・令和3年度センサス) が本文に無く、全体の値と読める。書かれていない語: 朝夕・令和3年度センサス"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (一般道路計・朝夕・令和3年度センサス) が本文に無く、全体の値と読める。書かれていない語: 朝夕・令和3年度センサス"
+    }
+   ],
+   "impressions": 65
+  },
+  {
+   "rankingKey": "utilities-expenditure-total",
+   "title": "光熱・水道費",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (電気・ガス・他の光熱・上下水道への支出総額) が本文に無く、全体の値と読める。書かれていない語: 電気・ガス・他の光熱・上下水道への支出総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (電気・ガス・他の光熱・上下水道への支出総額) が本文に無く、全体の値と読める。書かれていない語: 電気・ガス・他の光熱・上下水道への支出総額"
+    }
+   ],
+   "impressions": 65
+  },
+  {
+   "rankingKey": "clothing-footwear-expenditure-total",
+   "title": "被服及び履物費",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (衣類・下着・履物・洗濯代などへの支出総額) が本文に無く、全体の値と読める。書かれていない語: 衣類・下着・洗濯代などへの支出総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (衣類・下着・履物・洗濯代などへの支出総額) が本文に無く、全体の値と読める。書かれていない語: 衣類・下着・履物・洗濯代などへの支出総額"
+    }
+   ],
+   "impressions": 64
+  },
+  {
+   "rankingKey": "road-bridge-diagnosed-count",
+   "title": "道路橋の診断済総数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    }
+   ],
+   "impressions": 63
+  },
+  {
+   "rankingKey": "regional-waste-co2-emissions-estimate",
+   "title": "一般廃棄物焼却のCO₂排出量推計",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (プラスチックごみ・合成繊維の焼却由来) が本文に無く、全体の値と読める。書かれていない語: プラスチックごみ・合成繊維の焼却由来"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (プラスチックごみ・合成繊維の焼却由来) が本文に無く、全体の値と読める。書かれていない語: プラスチックごみ・合成繊維の焼却由来"
+    }
+   ],
+   "impressions": 59
+  },
+  {
+   "rankingKey": "education-expenditure-total",
+   "title": "教育費",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (授業料等・教科書・補習教育への支出総額) が本文に無く、全体の値と読める。書かれていない語: 授業料等・教科書・補習教育への支出総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (授業料等・教科書・補習教育への支出総額) が本文に無く、全体の値と読める。書かれていない語: 授業料等・教科書・補習教育への支出総額"
+    }
+   ],
+   "impressions": 57
+  },
+  {
+   "rankingKey": "secondary-industry-employees-per-establishment-census",
+   "title": "第2次産業従業者数",
+   "yearCode": "2006",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (経済センサス) が本文に無く、全体の値と読める。書かれていない語: 経済センサス"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (経済センサス) が本文に無く、全体の値と読める。書かれていない語: 経済センサス"
+    }
+   ],
+   "impressions": 57
+  },
+  {
+   "rankingKey": "alcohol-sales-per-adult-total",
+   "title": "成人1人あたり酒類販売(消費)数量",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (酒類計(14区分の合計)) が本文に無く、全体の値と読める。書かれていない語: 酒類計・14区分の合計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (酒類計(14区分の合計)) が本文に無く、全体の値と読める。書かれていない語: 酒類計・14区分の合計"
+    }
+   ],
+   "impressions": 56
+  },
+  {
+   "rankingKey": "fit-fip-installed-capacity",
+   "title": "FIT・FIP再エネ導入設備容量",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (新規認定分と旧制度移行分の累積合計) が本文に無く、全体の値と読める。書かれていない語: 新規認定分と旧制度移行分の累積合計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (新規認定分と旧制度移行分の累積合計) が本文に無く、全体の値と読める。書かれていない語: 新規認定分と旧制度移行分の累積合計"
+    }
+   ],
+   "impressions": 55
+  },
+  {
+   "rankingKey": "port-inbound-ships",
+   "title": "入港船舶隻数（港湾統計）",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (港湾統計調査) が本文に無く、全体の値と読める。書かれていない語: 港湾統計調査"
+    }
+   ],
+   "impressions": 55
+  },
+  {
+   "rankingKey": "road-total-length-with-expressway",
+   "title": "道路実延長（高速道路を含む）",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (合計（高速道路を含む）) が本文に無く、全体の値と読める。書かれていない語: 高速道路を含む"
+    }
+   ],
+   "impressions": 53
+  },
+  {
+   "rankingKey": "public-construction-contract-amount",
+   "title": "公共工事の請負契約額",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (施工都道府県別・1件500万円以上) が本文に無く、全体の値と読める。書かれていない語: 施工都道府県別・1件500万円以上"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (施工都道府県別・1件500万円以上) が本文に無く、全体の値と読める。書かれていない語: 施工都道府県別・1件500万円以上"
+    }
+   ],
+   "impressions": 51
+  },
+  {
+   "rankingKey": "births-second-child",
+   "title": "第2子の出生数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 子の住所地別・確定数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 2024年・子の住所地別・確定数"
+    }
+   ],
+   "impressions": 50
+  },
+  {
+   "rankingKey": "fresh-vegetables-group-consumption-quantity",
+   "title": "生鮮野菜消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    }
+   ],
+   "impressions": 50
+  },
+  {
+   "rankingKey": "beauty-salon-count",
+   "title": "美容所数",
+   "yearCode": "2020",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (美容所の施設数) が本文に無く、全体の値と読める。書かれていない語: 美容所の施設数"
+    }
+   ],
+   "impressions": 47
+  },
+  {
+   "rankingKey": "auto-insurance-penetration-bodily-injury-fixed",
+   "title": "自動車保険普及率",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (人身傷害定額払) が本文に無く、全体の値と読める。書かれていない語: 人身傷害定額払"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (人身傷害定額払) が本文に無く、全体の値と読める。書かれていない語: 人身傷害定額払"
+    },
+    {
+     "code": "region-claim",
+     "message": "九州・沖縄: 「平均を下回る県が多」→ 平均を下回る=大分県・宮崎県・鹿児島県・沖縄県 (全8)"
+    }
+   ],
+   "impressions": 46
+  },
+  {
+   "rankingKey": "factory-establishment-count",
+   "title": "工場立地件数",
+   "yearCode": "2020",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (年間の新規工場立地件数) が本文に無く、全体の値と読める。書かれていない語: 年間の新規工場立地件数"
+    }
+   ],
+   "impressions": 46
+  },
+  {
+   "rankingKey": "landslide-special-warning-zone-count",
+   "title": "土砂災害特別警戒区域数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "region-claim",
+     "message": "中部: 「平均を上回る県が多」→ 平均を上回る=長野県・岐阜県・静岡県・愛知県 (全9)"
+    }
+   ],
+   "impressions": 45
+  },
+  {
+   "rankingKey": "tsunami-evacuation-building-count",
+   "title": "津波避難ビル数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (内閣府調査・4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 内閣府調査・4月1日現在"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (内閣府調査・4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 内閣府調査・4月1日現在"
+    }
+   ],
+   "impressions": 43
+  },
+  {
+   "rankingKey": "prefectural-public-building-floor-area",
+   "title": "都道府県有建物の延面積",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (行政財産・普通財産の合計／年度末) が本文に無く、全体の値と読める。書かれていない語: 行政財産・普通財産の合計・年度末"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (行政財産・普通財産の合計／年度末) が本文に無く、全体の値と読める。書かれていない語: 行政財産・普通財産の合計・年度末"
+    }
+   ],
+   "impressions": 42
+  },
+  {
+   "rankingKey": "shellfish-group-consumption-quantity",
+   "title": "貝類消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    }
+   ],
+   "impressions": 41
+  },
+  {
+   "rankingKey": "heatstroke-deaths",
+   "title": "熱中症による死亡数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (人口動態統計（確定数）) が本文に無く、全体の値と読める。書かれていない語: 人口動態統計・確定数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (人口動態統計（確定数）) が本文に無く、全体の値と読める。書かれていない語: 人口動態統計・確定数"
+    }
+   ],
+   "impressions": 40
+  },
+  {
+   "rankingKey": "fresh-seafood-group-consumption-quantity",
+   "title": "生鮮魚介消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    }
+   ],
+   "impressions": 39
+  },
+  {
+   "rankingKey": "ambulance-transported-deaths",
+   "title": "救急搬送人員（初診時死亡）",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (救急自動車・2024年中) が本文に無く、全体の値と読める。書かれていない語: 救急自動車・2024年中"
+    }
+   ],
+   "impressions": 37
+  },
+  {
+   "rankingKey": "criminal-recognition-count",
+   "title": "刑法犯認知件数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総数（旧統計）) が本文に無く、全体の値と読める。書かれていない語: 旧統計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総数（旧統計）) が本文に無く、全体の値と読める。書かれていない語: 旧統計"
+    }
+   ],
+   "impressions": 37
+  },
+  {
+   "rankingKey": "census-population-change-5y",
+   "title": "5年間の人口増減数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2020年→2025年（国勢調査）) が本文に無く、全体の値と読める。書かれていない語: 2020年→2025年・国勢調査"
+    }
+   ],
+   "impressions": 36
+  },
+  {
+   "rankingKey": "individual-evacuation-plan-listed-persons",
+   "title": "避難行動要支援者名簿の掲載人数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日現在"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日現在"
+    }
+   ],
+   "impressions": 36
+  },
+  {
+   "rankingKey": "disaster-damage-amount",
+   "title": "災害被害額",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総額) が本文に無く、全体の値と読める。書かれていない語: 総額"
+    }
+   ],
+   "impressions": 34
+  },
+  {
+   "rankingKey": "bento-consumption-expenditure",
+   "title": "弁当消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "四国: 「いずれも平均を下回」→ 平均を下回る=徳島県・香川県・愛媛県 (全4)"
+    }
+   ],
+   "impressions": 33
+  },
+  {
+   "rankingKey": "dairy-eggs-group-consumption-expenditure",
+   "title": "乳卵類消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "九州・沖縄: 「平均を上回る県が多」→ 平均を上回る=なし (全8)"
+    }
+   ],
+   "impressions": 33
+  },
+  {
+   "rankingKey": "census-population-change-rate-5y",
+   "title": "5年間の人口増減率",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2020年→2025年（国勢調査）) が本文に無く、全体の値と読める。書かれていない語: 2020年→2025年・国勢調査"
+    }
+   ],
+   "impressions": 31
+  },
+  {
+   "rankingKey": "inbound-visit-sample-by-destination",
+   "title": "訪日外国人の県別訪問回答数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2025年・全目的・一般客) が本文に無く、全体の値と読める。書かれていない語: 全目的・一般客"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2025年・全目的・一般客) が本文に無く、全体の値と読める。書かれていない語: 2025年・全目的・一般客"
+    }
+   ],
+   "impressions": 31
+  },
+  {
+   "rankingKey": "freelance-count",
+   "title": "フリーランス人口",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (本業または副業がフリーランスの者) が本文に無く、全体の値と読める。書かれていない語: 本業または副業がフリーランスの者"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (本業または副業がフリーランスの者) が本文に無く、全体の値と読める。書かれていない語: 本業または副業がフリーランスの者"
+    }
+   ],
+   "impressions": 30
+  },
+  {
+   "rankingKey": "auto-insurance-penetration-bodily-injury-actual",
+   "title": "自動車保険普及率",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (人身傷害実損払) が本文に無く、全体の値と読める。書かれていない語: 人身傷害実損払"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (人身傷害実損払) が本文に無く、全体の値と読める。書かれていない語: 人身傷害実損払"
+    }
+   ],
+   "impressions": 29
+  },
+  {
+   "rankingKey": "regional-business-co2-emissions-estimate",
+   "title": "業務その他部門のCO₂排出量推計",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (標準的手法による活動量按分) が本文に無く、全体の値と読める。書かれていない語: 標準的手法による活動量按分"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (標準的手法による活動量按分) が本文に無く、全体の値と読める。書かれていない語: 標準的手法による活動量按分"
+    }
+   ],
+   "impressions": 27
+  },
+  {
+   "rankingKey": "hospital-bed-count",
+   "title": "病院病床数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (6月末現在・全病床) が本文に無く、全体の値と読める。書かれていない語: 6月末現在・全病床"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (6月末現在・全病床) が本文に無く、全体の値と読める。書かれていない語: 6月末現在・全病床"
+    }
+   ],
+   "impressions": 25
+  },
+  {
+   "rankingKey": "fresh-fruits-group-consumption-quantity",
+   "title": "生鮮果物消費量",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (分類計の公表値) が本文に無く、全体の値と読める。書かれていない語: 分類計の公表値"
+    }
+   ],
+   "impressions": 24
+  },
+  {
+   "rankingKey": "furusato-tax-deduction-municipal-prefecture",
+   "title": "ふるさと納税の市町村民税控除額",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (県内課税分・推計値含む) が本文に無く、全体の値と読める。書かれていない語: 県内課税分・推計値含む"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (県内課税分・推計値含む) が本文に無く、全体の値と読める。書かれていない語: 県内課税分・推計値含む"
+    }
+   ],
+   "impressions": 24
+  },
+  {
+   "rankingKey": "ambulance-transported-persons",
+   "title": "救急自動車による搬送人員",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (救急自動車・2024年中) が本文に無く、全体の値と読める。書かれていない語: 救急自動車・2024年中"
+    }
+   ],
+   "impressions": 23
+  },
+  {
+   "rankingKey": "sixth-industry-agriculture-entities",
+   "title": "6次産業農業生産関連事業体数",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (農産加工) が本文に無く、全体の値と読める。書かれていない語: 農産加工"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (農産加工) が本文に無く、全体の値と読める。書かれていない語: 農産加工"
+    }
+   ],
+   "impressions": 23
+  },
+  {
+   "rankingKey": "alcohol-sales-per-adult-shochu",
+   "title": "成人1人あたり酒類販売(消費)数量",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (焼酎(連続式+単式)) が本文に無く、全体の値と読める。書かれていない語: 連続式・単式"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (焼酎(連続式+単式)) が本文に無く、全体の値と読める。書かれていない語: 連続式・単式"
+    }
+   ],
+   "impressions": 22
+  },
+  {
+   "rankingKey": "births-mother-age40plus",
+   "title": "母が40歳以上の出生数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 子の住所地別・確定数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 2024年・子の住所地別・確定数"
+    }
+   ],
+   "impressions": 22
+  },
+  {
+   "rankingKey": "dairy-cattle-holdings",
+   "title": "乳用牛飼養戸数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (乳用牛を飼養する飼養者の戸数) が本文に無く、全体の値と読める。書かれていない語: 乳用牛を飼養する飼養者の戸数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (乳用牛を飼養する飼養者の戸数) が本文に無く、全体の値と読める。書かれていない語: 乳用牛を飼養する飼養者の戸数"
+    }
+   ],
+   "impressions": 21
+  },
+  {
+   "rankingKey": "male-parttime-workers",
+   "title": "男性パートタイム労働者数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (現行) が本文に無く、全体の値と読める。書かれていない語: 現行"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (現行) が本文に無く、全体の値と読める。書かれていない語: 現行"
+    }
+   ],
+   "impressions": 20
+  },
+  {
+   "rankingKey": "outpatient-count",
+   "title": "通院者率",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (社会・人口統計体系) が本文に無く、全体の値と読める。書かれていない語: 社会・人口統計体系"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (社会・人口統計体系) が本文に無く、全体の値と読める。書かれていない語: 社会・人口統計体系"
+    }
+   ],
+   "impressions": 20
+  },
+  {
+   "rankingKey": "road-traffic-congestion",
+   "title": "一般道路の混雑度",
+   "yearCode": "2021",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (一般道路計・令和3年度センサス) が本文に無く、全体の値と読める。書かれていない語: 一般道路計・令和3年度センサス"
+    }
+   ],
+   "impressions": 20
+  },
+  {
+   "rankingKey": "ambulance-transported-moderate",
+   "title": "救急搬送人員（中等症）",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (救急自動車・2024年中) が本文に無く、全体の値と読める。書かれていない語: 救急自動車・2024年中"
+    }
+   ],
+   "impressions": 18
+  },
+  {
+   "rankingKey": "individual-evacuation-plan-covered-persons",
+   "title": "個別避難計画が作成された人数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日現在"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年4月1日現在) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日現在"
+    }
+   ],
+   "impressions": 18
+  },
+  {
+   "rankingKey": "owner-occupied-housing-ratio",
+   "title": "持ち家比率",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "北海道・東北: 「山形県が全国1位」→ 山形県は全国2位"
+    }
+   ],
+   "impressions": 18
+  },
+  {
+   "rankingKey": "physicians-in-medical-facilities",
+   "title": "医師数",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (医療施設に従事する数) が本文に無く、全体の値と読める。書かれていない語: 医療施設に従事する数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (医療施設に従事する数) が本文に無く、全体の値と読める。書かれていない語: 医療施設に従事する数"
+    }
+   ],
+   "impressions": 18
+  },
+  {
+   "rankingKey": "per-capita-kenmin-shotoku-h23",
+   "title": "1人当たり県民所得",
+   "yearCode": "2018",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (H23年基準) が本文に無く、全体の値と読める。書かれていない語: H23年基準"
+    }
+   ],
+   "impressions": 17
+  },
+  {
+   "rankingKey": "steep-slope-warning-zone-count",
+   "title": "急傾斜地崩壊の警戒区域数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    }
+   ],
+   "impressions": 17
+  },
+  {
+   "rankingKey": "future-population-change-rate-2050",
+   "title": "将来人口増減率",
+   "yearCode": "2050",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2020年→2050年) が本文に無く、全体の値と読める。書かれていない語: 2020年→2050年"
+    }
+   ],
+   "impressions": 16
+  },
+  {
+   "rankingKey": "barber-shop-count",
+   "title": "理容所数",
+   "yearCode": "2020",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (理容所の施設数) が本文に無く、全体の値と読める。書かれていない語: 理容所の施設数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (理容所の施設数) が本文に無く、全体の値と読める。書かれていない語: 理容所の施設数"
+    }
+   ],
+   "impressions": 15
+  },
+  {
+   "rankingKey": "elementary-long-term-absent-students",
+   "title": "小学校長期欠席児童数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (年度間30日以上) が本文に無く、全体の値と読める。書かれていない語: 年度間30日以上"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (年度間30日以上) が本文に無く、全体の値と読める。書かれていない語: 年度間30日以上"
+    }
+   ],
+   "impressions": 15
+  },
+  {
+   "rankingKey": "gdp-growth-rate-pref-h23",
+   "title": "県内総生産額対前年増加率",
+   "yearCode": "2018",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (H23年基準) が本文に無く、全体の値と読める。書かれていない語: H23年基準"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (H23年基準) が本文に無く、全体の値と読める。書かれていない語: H23年基準"
+    }
+   ],
+   "impressions": 15
+  },
+  {
+   "rankingKey": "home-nursing-visit-cases",
+   "title": "訪問看護・指導の実施件数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (病院・一般診療所、2023年9月) が本文に無く、全体の値と読める。書かれていない語: 病院・一般診療所"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (病院・一般診療所、2023年9月) が本文に無く、全体の値と読める。書かれていない語: 病院・一般診療所・2023年9月"
+    }
+   ],
+   "impressions": 15
+  },
+  {
+   "rankingKey": "sixth-industry-agriculture-sales",
+   "title": "6次産業農業生産関連事業体年間販売金額",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (農産加工) が本文に無く、全体の値と読める。書かれていない語: 農産加工"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (農産加工) が本文に無く、全体の値と読める。書かれていない語: 農産加工"
+    }
+   ],
+   "impressions": 15
+  },
+  {
+   "rankingKey": "company-housing-rent-consumption-expenditure",
+   "title": "給与住宅家賃消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "九州・沖縄: 「平均を上回る県が目立」→ 平均を上回る=福岡県・佐賀県・熊本県・大分県 (全8)"
+    }
+   ],
+   "impressions": 14
+  },
+  {
+   "rankingKey": "transport-communication-expenditure-total",
+   "title": "交通・通信費",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (交通・自動車等関係費・通信への支出総額) が本文に無く、全体の値と読める。書かれていない語: 自動車等関係費・通信への支出総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (交通・自動車等関係費・通信への支出総額) が本文に無く、全体の値と読める。書かれていない語: 交通・自動車等関係費・通信への支出総額"
+    }
+   ],
+   "impressions": 14
+  },
+  {
+   "rankingKey": "ambulance-transported-mild",
+   "title": "救急搬送人員（軽症）",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (救急自動車・2024年中) が本文に無く、全体の値と読める。書かれていない語: 救急自動車・2024年中"
+    }
+   ],
+   "impressions": 13
+  },
+  {
+   "rankingKey": "buried-cultural-property-specialist-count",
+   "title": "埋蔵文化財専門職員数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2025年5月1日・県と市町村等の合計) が本文に無く、全体の値と読める。書かれていない語: 2025年5月1日・県と市町村等の合計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2025年5月1日・県と市町村等の合計) が本文に無く、全体の値と読める。書かれていない語: 2025年5月1日・県と市町村等の合計"
+    }
+   ],
+   "impressions": 13
+  },
+  {
+   "rankingKey": "convenience-store-sales",
+   "title": "コンビニエンスストア販売額",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (年間販売額) が本文に無く、全体の値と読める。書かれていない語: 年間販売額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (年間販売額) が本文に無く、全体の値と読める。書かれていない語: 年間販売額"
+    }
+   ],
+   "impressions": 13
+  },
+  {
+   "rankingKey": "lowest-temperature",
+   "title": "最低気温",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (日最低気温の月平均の最低値) が本文に無く、全体の値と読める。書かれていない語: 日最低気温の月平均の最低値"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (日最低気温の月平均の最低値) が本文に無く、全体の値と読める。書かれていない語: 日最低気温の月平均の最低値"
+    }
+   ],
+   "impressions": 13
+  },
+  {
+   "rankingKey": "maximum-temperature",
+   "title": "最高気温",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (日最高気温の月平均の最高値) が本文に無く、全体の値と読める。書かれていない語: 日最高気温の月平均の最高値"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (日最高気温の月平均の最高値) が本文に無く、全体の値と読める。書かれていない語: 日最高気温の月平均の最高値"
+    }
+   ],
+   "impressions": 13
+  },
+  {
+   "rankingKey": "designated-museum-visitors",
+   "title": "指定施設の入館者数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (博物館法第31条・美術博物館等を含む) が本文に無く、全体の値と読める。書かれていない語: 博物館法第31条・美術博物館等を含む"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (博物館法第31条・美術博物館等を含む) が本文に無く、全体の値と読める。書かれていない語: 博物館法第31条・美術博物館等を含む"
+    }
+   ],
+   "impressions": 12
+  },
+  {
+   "rankingKey": "home-medical-visit-cases",
+   "title": "訪問診療の実施件数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (病院・一般診療所、2023年9月) が本文に無く、全体の値と読める。書かれていない語: 病院・一般診療所"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (病院・一般診療所、2023年9月) が本文に無く、全体の値と読める。書かれていない語: 病院・一般診療所・2023年9月"
+    }
+   ],
+   "impressions": 12
+  },
+  {
+   "rankingKey": "housing-expenditure-total",
+   "title": "住居費",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (家賃・設備修繕など住居への支出総額) が本文に無く、全体の値と読める。書かれていない語: 家賃・設備修繕など住居への支出総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (家賃・設備修繕など住居への支出総額) が本文に無く、全体の値と読める。書かれていない語: 家賃・設備修繕など住居への支出総額"
+    }
+   ],
+   "impressions": 12
+  },
+  {
+   "rankingKey": "nhk-fee-consumption-expenditure",
+   "title": "NHK放送受信料消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "四国: 「平均を上回る県が多」→ 平均を上回る=なし (全4)"
+    }
+   ],
+   "impressions": 12
+  },
+  {
+   "rankingKey": "regional-perinatal-center-count",
+   "title": "地域周産期母子医療センター数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年4月1日時点・指定施設) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日時点・指定施設"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年4月1日時点・指定施設) が本文に無く、全体の値と読める。書かれていない語: 2026年4月1日時点・指定施設"
+    }
+   ],
+   "impressions": 12
+  },
+  {
+   "rankingKey": "total-assessed-land-area",
+   "title": "評価総地積",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (課税対象土地) が本文に無く、全体の値と読める。書かれていない語: 課税対象土地"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (課税対象土地) が本文に無く、全体の値と読める。書かれていない語: 課税対象土地"
+    }
+   ],
+   "impressions": 12
+  },
+  {
+   "rankingKey": "bed-utilization-rate",
+   "title": "病床利用率",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (病院の全病床の利用率) が本文に無く、全体の値と読める。書かれていない語: 病院の全病床の利用率"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (病院の全病床の利用率) が本文に無く、全体の値と読める。書かれていない語: 病院の全病床の利用率"
+    }
+   ],
+   "impressions": 11
+  },
+  {
+   "rankingKey": "female-part-time-hourly-wage-pre2019",
+   "title": "女性パートタイムの給与",
+   "yearCode": "2019",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (〜2018年) が本文に無く、全体の値と読める。書かれていない語: 〜2018年"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (〜2018年) が本文に無く、全体の値と読める。書かれていない語: 〜2018年"
+    }
+   ],
+   "impressions": 11
+  },
+  {
+   "rankingKey": "fit-fip-new-approved-installed-capacity",
+   "title": "FIT・FIP再エネ導入設備容量（新規認定分）",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (制度開始後に認定された設備の累積導入容量) が本文に無く、全体の値と読める。書かれていない語: 制度開始後に認定された設備の累積導入容量"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (制度開始後に認定された設備の累積導入容量) が本文に無く、全体の値と読める。書かれていない語: 制度開始後に認定された設備の累積導入容量"
+    }
+   ],
+   "impressions": 11
+  },
+  {
+   "rankingKey": "debris-flow-warning-zone-count",
+   "title": "土石流の警戒区域数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    }
+   ],
+   "impressions": 10
+  },
+  {
+   "rankingKey": "training-gym-public",
+   "title": "トレーニング場数",
+   "yearCode": "2021",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (公共) が本文に無く、全体の値と読める。書かれていない語: 公共"
+    }
+   ],
+   "impressions": 10
+  },
+  {
+   "rankingKey": "census-household-change-rate-5y",
+   "title": "5年間の世帯増減率",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "近畿: 「平均を下回る県が目立」→ 平均を下回る=三重県・奈良県・和歌山県 (全7)"
+    }
+   ],
+   "impressions": 9
+  },
+  {
+   "rankingKey": "fit-transition-installed-capacity",
+   "title": "再エネ導入設備容量（旧制度移行認定分）",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (制度開始前からの設備がFITへ移行した累積容量) が本文に無く、全体の値と読める。書かれていない語: 制度開始前からの設備がFITへ移行した累積容量"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (制度開始前からの設備がFITへ移行した累積容量) が本文に無く、全体の値と読める。書かれていない語: 制度開始前からの設備がFITへ移行した累積容量"
+    }
+   ],
+   "impressions": 9
+  },
+  {
+   "rankingKey": "household-savings-balance",
+   "title": "貯蓄現在高",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (家計調査の貯蓄・負債編) が本文に無く、全体の値と読める。書かれていない語: 家計調査の貯蓄・負債編"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (家計調査の貯蓄・負債編) が本文に無く、全体の値と読める。書かれていない語: 家計調査の貯蓄・負債編"
+    }
+   ],
+   "impressions": 9
+  },
+  {
+   "rankingKey": "museum-like-facility-visitors",
+   "title": "博物館類似施設の入館者数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (登録博物館・指定施設以外) が本文に無く、全体の値と読める。書かれていない語: 登録博物館・指定施設以外"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (登録博物館・指定施設以外) が本文に無く、全体の値と読める。書かれていない語: 登録博物館・指定施設以外"
+    }
+   ],
+   "impressions": 9
+  },
+  {
+   "rankingKey": "road-bridge-condition-iv-count",
+   "title": "道路橋の判定区分Ⅳの施設数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    }
+   ],
+   "impressions": 9
+  },
+  {
+   "rankingKey": "ambulance-transported-other",
+   "title": "救急搬送人員（その他）",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (救急自動車・2024年中) が本文に無く、全体の値と読める。書かれていない語: 救急自動車・2024年中"
+    }
+   ],
+   "impressions": 8
+  },
+  {
+   "rankingKey": "botanical-garden-count",
+   "title": "登録・相当植物園数",
+   "yearCode": "2015",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (登録博物館と博物館相当施設の合計（博物館類似施設を除く）) が本文に無く、全体の値と読める。書かれていない語: 登録博物館と博物館相当施設の合計・博物館類似施設を除く"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (登録博物館と博物館相当施設の合計（博物館類似施設を除く）) が本文に無く、全体の値と読める。書かれていない語: 登録博物館と博物館相当施設の合計・博物館類似施設を除く"
+    }
+   ],
+   "impressions": 8
+  },
+  {
+   "rankingKey": "delivery-clinic-count",
+   "title": "分娩取扱一般診療所数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2023年10月1日・分娩取扱あり) が本文に無く、全体の値と読める。書かれていない語: 2023年10月1日・分娩取扱あり"
+    }
+   ],
+   "impressions": 8
+  },
+  {
+   "rankingKey": "furniture-household-expenditure-total",
+   "title": "家具・家事用品費",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (家庭用耐久財・寝具・家事雑貨などへの支出総額) が本文に無く、全体の値と読める。書かれていない語: 家庭用耐久財・寝具・家事雑貨などへの支出総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (家庭用耐久財・寝具・家事雑貨などへの支出総額) が本文に無く、全体の値と読める。書かれていない語: 家庭用耐久財・寝具・家事雑貨などへの支出総額"
+    }
+   ],
+   "impressions": 8
+  },
+  {
+   "rankingKey": "number-of-establishments-medical-welfare",
+   "title": "事業所数",
+   "yearCode": "2014",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (医療、福祉) が本文に無く、全体の値と読める。書かれていない語: 医療・福祉"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (医療、福祉) が本文に無く、全体の値と読める。書かれていない語: 医療・福祉"
+    }
+   ],
+   "impressions": 8
+  },
+  {
+   "rankingKey": "road-tunnel-condition-iv-count",
+   "title": "道路トンネルの判定区分Ⅳの施設数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    }
+   ],
+   "impressions": 8
+  },
+  {
+   "rankingKey": "births-mother-age25to29",
+   "title": "母が25〜29歳の出生数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 子の住所地別・確定数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 2024年・子の住所地別・確定数"
+    }
+   ],
+   "impressions": 7
+  },
+  {
+   "rankingKey": "book-magazine-retail-annual-sales",
+   "title": "書籍・雑誌小売業年間商品販売額",
+   "yearCode": "2006",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総額) が本文に無く、全体の値と読める。書かれていない語: 総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総額) が本文に無く、全体の値と読める。書かれていない語: 総額"
+    }
+   ],
+   "impressions": 7
+  },
+  {
+   "rankingKey": "deposit-balance",
+   "title": "預貯金残高",
+   "yearCode": "2004",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総額) が本文に無く、全体の値と読める。書かれていない語: 総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総額) が本文に無く、全体の値と読める。書かれていない語: 総額"
+    }
+   ],
+   "impressions": 7
+  },
+  {
+   "rankingKey": "male-part-time-hourly-wage-pre2019",
+   "title": "男性パートタイムの給与",
+   "yearCode": "2019",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (〜2018年) が本文に無く、全体の値と読める。書かれていない語: 〜2018年"
+    }
+   ],
+   "impressions": 7
+  },
+  {
+   "rankingKey": "opendata-adoption-rate-municipalities",
+   "title": "オープンデータ取組済み市区町村の割合",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (市区町村総数に占める取組済み市区町村) が本文に無く、全体の値と読める。書かれていない語: 市区町村総数に占める取組済み市区町村"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (市区町村総数に占める取組済み市区町村) が本文に無く、全体の値と読める。書かれていない語: 市区町村総数に占める取組済み市区町村"
+    }
+   ],
+   "impressions": 7
+  },
+  {
+   "rankingKey": "prefectural-cultural-property-protection-expenditure",
+   "title": "都道府県の文化財保護経費",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年度決算・国庫財源込み) が本文に無く、全体の値と読める。書かれていない語: 2024年度決算・国庫財源込み"
+    }
+   ],
+   "impressions": 7
+  },
+  {
+   "rankingKey": "tertiary-industry-employees-per-establishment-census",
+   "title": "第3次産業従業者数",
+   "yearCode": "2006",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (経済センサス) が本文に無く、全体の値と読める。書かれていない語: 経済センサス"
+    }
+   ],
+   "impressions": 7
+  },
+  {
+   "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
+   "title": "総面積",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (北方地域及び竹島を除く) が本文に無く、全体の値と読める。書かれていない語: 北方地域及び竹島を除く"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (北方地域及び竹島を除く) が本文に無く、全体の値と読める。書かれていない語: 北方地域及び竹島を除く"
+    }
+   ],
+   "impressions": 7
+  },
+  {
+   "rankingKey": "alcohol-sales-per-adult-wine",
+   "title": "成人1人あたり酒類販売(消費)数量",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (果実酒(ワイン等)) が本文に無く、全体の値と読める。書かれていない語: 果実酒・ワイン等"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (果実酒(ワイン等)) が本文に無く、全体の値と読める。書かれていない語: 果実酒・ワイン等"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "bod-pollution-load",
+   "title": "BOD汚濁負荷量",
+   "yearCode": "2019",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (生化学的酸素要求量（BOD）の汚濁負荷量) が本文に無く、全体の値と読める。書かれていない語: 生化学的酸素要求量・BOD・の汚濁負荷量"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "car-parts-consumption-expenditure",
+   "title": "自動車等部品消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "関東: 「平均を下回る都県が目立」→ 平均を下回る=埼玉県・千葉県・東京都 (全7)"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "dentists-in-medical-facilities",
+   "title": "歯科医師数",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (医療施設に従事する数) が本文に無く、全体の値と読める。書かれていない語: 医療施設に従事する数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (医療施設に従事する数) が本文に無く、全体の値と読める。書かれていない語: 医療施設に従事する数"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "flood-affected-municipalities",
+   "title": "水害被災市区町村数（一般資産等）",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "近畿: 「平均を上回る県が中心」→ 平均を上回る=京都府・奈良県・和歌山県 (全7)"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "furusato-tax-deduction-prefectural-prefecture",
+   "title": "ふるさと納税の道府県民税控除額",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (県内課税分・推計値含む) が本文に無く、全体の値と読める。書かれていない語: 県内課税分・推計値含む"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (県内課税分・推計値含む) が本文に無く、全体の値と読める。書かれていない語: 県内課税分・推計値含む"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "male-parttime-workers-upto2019",
+   "title": "男性パートタイム労働者数",
+   "yearCode": "2019",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (〜2018年) が本文に無く、全体の値と読める。書かれていない語: 〜2018年"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (〜2018年) が本文に無く、全体の値と読める。書かれていない語: 〜2018年"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "road-tunnel-condition-iii-count",
+   "title": "道路トンネルの判定区分Ⅲの施設数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "tableware-consumption-expenditure",
+   "title": "茶わん・皿・鉢消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "中国: 「いずれも47都道府県の単純平均を下回」→ 平均を下回る=鳥取県・島根県・広島県・山口県 (全5)"
+    }
+   ],
+   "impressions": 6
+  },
+  {
+   "rankingKey": "births-mother-under25",
+   "title": "母が25歳未満の出生数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 子の住所地別・確定数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 2024年・子の住所地別・確定数"
+    }
+   ],
+   "impressions": 5
+  },
+  {
+   "rankingKey": "broadband-contract-count-excluding-39-4g",
+   "title": "ブロードバンドサービス契約数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (3.9〜4世代携帯電話アクセスサービスを除く) が本文に無く、全体の値と読める。書かれていない語: 3.9〜4世代携帯電話アクセスサービスを除く"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (3.9〜4世代携帯電話アクセスサービスを除く) が本文に無く、全体の値と読める。書かれていない語: 3.9〜4世代携帯電話アクセスサービスを除く"
+    }
+   ],
+   "impressions": 5
+  },
+  {
+   "rankingKey": "cod-pollution-load",
+   "title": "COD汚濁負荷量",
+   "yearCode": "2019",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (化学的酸素要求量（COD）の汚濁負荷量) が本文に無く、全体の値と読める。書かれていない語: 化学的酸素要求量・COD・の汚濁負荷量"
+    }
+   ],
+   "impressions": 5
+  },
+  {
+   "rankingKey": "female-parttime-workers",
+   "title": "女性パートタイム労働者数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (現行) が本文に無く、全体の値と読める。書かれていない語: 現行"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (現行) が本文に無く、全体の値と読める。書かれていない語: 現行"
+    }
+   ],
+   "impressions": 5
+  },
+  {
+   "rankingKey": "gas-consumption-expenditure",
+   "title": "ガス代消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (都市ガス+プロパンガス) が本文に無く、全体の値と読める。書かれていない語: 都市ガス・プロパンガス"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (都市ガス+プロパンガス) が本文に無く、全体の値と読める。書かれていない語: 都市ガス・プロパンガス"
+    }
+   ],
+   "impressions": 5
+  },
+  {
+   "rankingKey": "household-debt-balance",
+   "title": "負債現在高",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (家計調査の貯蓄・負債編) が本文に無く、全体の値と読める。書かれていない語: 家計調査の貯蓄・負債編"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (家計調査の貯蓄・負債編) が本文に無く、全体の値と読める。書かれていない語: 家計調査の貯蓄・負債編"
+    }
+   ],
+   "impressions": 5
+  },
+  {
+   "rankingKey": "integrated-kindergarten-enrollment",
+   "title": "幼保連携型認定こども園在園者数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (学校基本調査) が本文に無く、全体の値と読める。書かれていない語: 学校基本調査"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (学校基本調査) が本文に無く、全体の値と読める。書かれていない語: 学校基本調査"
+    }
+   ],
+   "impressions": 5
+  },
+  {
+   "rankingKey": "car-insurance-voluntary-consumption-expenditure",
+   "title": "自動車保険料(任意)消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (任意保険の保険料) が本文に無く、全体の値と読める。書かれていない語: 任意保険の保険料"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (任意保険の保険料) が本文に無く、全体の値と読める。書かれていない語: 任意保険の保険料"
+    }
+   ],
+   "impressions": 4
+  },
+  {
+   "rankingKey": "debris-flow-special-warning-zone-count",
+   "title": "土石流の特別警戒区域数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    }
+   ],
+   "impressions": 4
+  },
+  {
+   "rankingKey": "elderly-general-worker-old-population-ratio",
+   "title": "高齢一般労働者割合",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (現行) が本文に無く、全体の値と読める。書かれていない語: 現行"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (現行) が本文に無く、全体の値と読める。書かれていない語: 現行"
+    }
+   ],
+   "impressions": 4
+  },
+  {
+   "rankingKey": "health-medical-expenditure-total",
+   "title": "保健医療費",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (医薬品・健康保持用摂取品・医療サービスへの支出総額) が本文に無く、全体の値と読める。書かれていない語: 医薬品・健康保持用摂取品・医療サービスへの支出総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (医薬品・健康保持用摂取品・医療サービスへの支出総額) が本文に無く、全体の値と読める。書かれていない語: 医薬品・健康保持用摂取品・医療サービスへの支出総額"
+    }
+   ],
+   "impressions": 4
+  },
+  {
+   "rankingKey": "births-mother-age30to34",
+   "title": "母が30〜34歳の出生数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 子の住所地別・確定数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 2024年・子の住所地別・確定数"
+    }
+   ],
+   "impressions": 3
+  },
+  {
+   "rankingKey": "cpi-regional-difference-index-total-tokyo100",
+   "title": "消費者物価地域差指数",
+   "yearCode": "2009",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総合：東京都区部＝100) が本文に無く、全体の値と読める。書かれていない語: 総合：東京都区部＝100"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総合：東京都区部＝100) が本文に無く、全体の値と読める。書かれていない語: 総合：東京都区部＝100"
+    }
+   ],
+   "impressions": 3
+  },
+  {
+   "rankingKey": "female-parttime-workers-upto2019",
+   "title": "女性パートタイム労働者数",
+   "yearCode": "2019",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (〜2018年) が本文に無く、全体の値と読める。書かれていない語: 〜2018年"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (〜2018年) が本文に無く、全体の値と読める。書かれていない語: 〜2018年"
+    }
+   ],
+   "impressions": 3
+  },
+  {
+   "rankingKey": "nurse-salary",
+   "title": "看護師の所定内給与（月額）",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (看護師の所定内給与額) が本文に無く、全体の値と読める。書かれていない語: 看護師の所定内給与額"
+    }
+   ],
+   "impressions": 3
+  },
+  {
+   "rankingKey": "broadband-service-contract-count",
+   "title": "ブロードバンドサービス契約数",
+   "yearCode": "2017",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (3.9〜4世代携帯電話アクセスを含む旧系列) が本文に無く、全体の値と読める。書かれていない語: 3.9〜4世代携帯電話アクセスを含む旧系列"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (3.9〜4世代携帯電話アクセスを含む旧系列) が本文に無く、全体の値と読める。書かれていない語: 3.9〜4世代携帯電話アクセスを含む旧系列"
+    }
+   ],
+   "impressions": 2
+  },
+  {
+   "rankingKey": "prefectural-income-growth-rate-h23",
+   "title": "県民所得対前年増加率",
+   "yearCode": "2018",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (H23年基準) が本文に無く、全体の値と読める。書かれていない語: H23年基準"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (H23年基準) が本文に無く、全体の値と読める。書かれていない語: H23年基準"
+    }
+   ],
+   "impressions": 2
+  },
+  {
+   "rankingKey": "prime-contractor-completed-construction-public",
+   "title": "元請完成工事高",
+   "yearCode": "2007",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (公共工事) が本文に無く、全体の値と読める。書かれていない語: 公共工事"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (公共工事) が本文に無く、全体の値と読める。書かれていない語: 公共工事"
+    }
+   ],
+   "impressions": 2
+  },
+  {
+   "rankingKey": "total-area-including-northern-territories-and-takeshima",
+   "title": "総面積",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (北方地域及び竹島を含む) が本文に無く、全体の値と読める。書かれていない語: 北方地域及び竹島を含む"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (北方地域及び竹島を含む) が本文に無く、全体の値と読める。書かれていない語: 北方地域及び竹島を含む"
+    }
+   ],
+   "impressions": 2
+  },
+  {
+   "rankingKey": "births-mother-age35to39",
+   "title": "母が35〜39歳の出生数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 子の住所地別・確定数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2024年・子の住所地別・確定数) が本文に無く、全体の値と読める。書かれていない語: 2024年・子の住所地別・確定数"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "dental-guidance-persons",
+   "title": "歯科保健指導延人員",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総数（別統計）) が本文に無く、全体の値と読める。書かれていない語: 別統計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総数（別統計）) が本文に無く、全体の値と読める。書かれていない語: 別統計"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "information-communication-expenditure",
+   "title": "情報通信関係費",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (固定電話通信料・移動電話通信料・NHK放送受信料・ケーブルテレビ受信料・他の受信料の合計) が本文に無く、全体の値と読める。書かれていない語: 固定電話通信料・移動電話通信料・NHK放送受信料・ケーブルテレビ受信料・他の受信料の合計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (固定電話通信料・移動電話通信料・NHK放送受信料・ケーブルテレビ受信料・他の受信料の合計) が本文に無く、全体の値と読める。書かれていない語: 固定電話通信料・移動電話通信料・NHK放送受信料・ケーブルテレビ受信料・他の受信料の合計"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "landslip-warning-zone-count",
+   "title": "地滑りの警戒区域数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "mens-underwear-group-consumption-expenditure",
+   "title": "男性用下着類消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "中国: 「いずれも47都道府県の単純平均を下回」→ 平均を下回る=鳥取県・島根県・岡山県・山口県 (全5)"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "nonregular-job-change-wish-rate",
+   "title": "非正規雇用者の転職希望割合",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (現在の仕事を辞めて他の仕事を希望) が本文に無く、全体の値と読める。書かれていない語: 現在の仕事を辞めて他の仕事を希望"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (現在の仕事を辞めて他の仕事を希望) が本文に無く、全体の値と読める。書かれていない語: 現在の仕事を辞めて他の仕事を希望"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "other-clothing-misc-2025-group-consumption-expenditure",
+   "title": "他の被服のその他消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2025年改定の品目分類) が本文に無く、全体の値と読める。書かれていない語: 2025年改定の品目分類"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2025年改定の品目分類) が本文に無く、全体の値と読める。書かれていない語: 2025年改定の品目分類"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "prefectural-income-growth-rate-h17",
+   "title": "県民所得対前年増加率",
+   "yearCode": "2014",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (H17年基準) が本文に無く、全体の値と読める。書かれていない語: H17年基準"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (H17年基準) が本文に無く、全体の値と読める。書かれていない語: H17年基準"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "road-bridge-condition-iii-count",
+   "title": "道路橋の判定区分Ⅲの施設数",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (全道路管理者・施設所在地別) が本文に無く、全体の値と読める。書かれていない語: 全道路管理者・施設所在地別"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "sports-facility-count",
+   "title": "社会体育施設数",
+   "yearCode": "2015",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総数（別統計）) が本文に無く、全体の値と読める。書かれていない語: 別統計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総数（別統計）) が本文に無く、全体の値と読める。書かれていない語: 別統計"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "steep-slope-special-warning-zone-count",
+   "title": "急傾斜地崩壊の特別警戒区域数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "total-assessed-land-area-ratio",
+   "title": "評価総地積割合",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (課税対象土地) が本文に無く、全体の値と読める。書かれていない語: 課税対象土地"
+    }
+   ],
+   "impressions": 1
+  },
+  {
+   "rankingKey": "broadcasting-fees-group-consumption-expenditure",
+   "title": "放送受信料消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "関東: 「平均を上回る県が目立」→ 平均を上回る=埼玉県・千葉県・神奈川県 (全7)"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "car-insurance-mandatory-consumption-expenditure",
+   "title": "自動車保険料(自賠責)消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (自賠責保険の保険料) が本文に無く、全体の値と読める。書かれていない語: 自賠責保険の保険料"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "commuter-ratio-from-other-municipalities",
+   "title": "他市区町村からの通勤者比率",
+   "yearCode": "2020",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "関東: 「全県が47都道府県の単純平均を上回」→ 平均を上回る=茨城県・群馬県・埼玉県・千葉県・東京都・神奈川県 (全7)"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "cpi-regional-difference-index-total-51cities100",
+   "title": "消費者物価地域差指数",
+   "yearCode": "2013",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総合) が本文に無く、全体の値と読める。書かれていない語: 総合"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総合) が本文に無く、全体の値と読める。書かれていない語: 総合"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "cultivated-area",
+   "title": "耕地面積",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総面積) が本文に無く、全体の値と読める。書かれていない語: 総面積"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総面積) が本文に無く、全体の値と読める。書かれていない語: 総面積"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "dental-checkup-guidance-persons",
+   "title": "歯科健診・保健指導延人員",
+   "yearCode": "2020",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総数（別統計）) が本文に無く、全体の値と読める。書かれていない語: 別統計"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総数（別統計）) が本文に無く、全体の値と読める。書かれていない語: 別統計"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "fixed-asset-tax-municipal",
+   "title": "固定資産税",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (市町村税) が本文に無く、全体の値と読める。書かれていない語: 市町村税"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (市町村税) が本文に無く、全体の値と読める。書かれていない語: 市町村税"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "general-project-investment-disaster-recovery",
+   "title": "一般事業投資額",
+   "yearCode": "2006",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (災害復旧) が本文に無く、全体の値と読める。書かれていない語: 災害復旧"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (災害復旧) が本文に無く、全体の値と読める。書かれていない語: 災害復旧"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "general-project-investment-erosion-flood-control",
+   "title": "一般事業投資額",
+   "yearCode": "2006",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (治山治水) が本文に無く、全体の値と読める。書かれていない語: 治山治水"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (治山治水) が本文に無く、全体の値と読める。書かれていない語: 治山治水"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "historic-site-scenic-natural-monument-count",
+   "title": "史跡・名勝・天然記念物の件数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (国指定・特別を含む) が本文に無く、全体の値と読める。書かれていない語: 国指定・特別を含む"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (国指定・特別を含む) が本文に無く、全体の値と読める。書かれていない語: 国指定・特別を含む"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "landslip-special-warning-zone-count",
+   "title": "地滑りの特別警戒区域数",
+   "yearCode": "2026",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2026年6月30日時点の指定区域数) が本文に無く、全体の値と読める。書かれていない語: 2026年6月30日時点の指定区域数"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "municipal-general-administration-staff",
+   "title": "一般行政部門職員数",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (市町村) が本文に無く、全体の値と読める。書かれていない語: 市町村"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "nonregular-continuation-wish-rate",
+   "title": "非正規雇用者の継続就業希望割合",
+   "yearCode": "2022",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (追加就業希望を含まない) が本文に無く、全体の値と読める。書かれていない語: 追加就業希望を含まない"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (追加就業希望を含まない) が本文に無く、全体の値と読める。書かれていない語: 追加就業希望を含まない"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "occupied-dwellings",
+   "title": "居住世帯あり住宅数",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "関東: 「平均を下回る県が目立」→ 平均を下回る=栃木県・群馬県 (全7)"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "other-clothing-misc-consumption-expenditure",
+   "title": "他の被服のその他消費支出額",
+   "yearCode": "2024",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2020年改定の品目分類) が本文に無く、全体の値と読める。書かれていない語: 2020年改定の品目分類"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2020年改定の品目分類) が本文に無く、全体の値と読める。書かれていない語: 2020年改定の品目分類"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "other-living-expenditure-total",
+   "title": "その他の消費支出",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (理美容・たばこ・交際費・仕送りなどへの支出総額) が本文に無く、全体の値と読める。書かれていない語: 理美容・たばこ・交際費・仕送りなどへの支出総額"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (理美容・たばこ・交際費・仕送りなどへの支出総額) が本文に無く、全体の値と読める。書かれていない語: 理美容・たばこ・交際費・仕送りなどへの支出総額"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "urban-parks-area",
+   "title": "都市公園面積",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (総面積) が本文に無く、全体の値と読める。書かれていない語: 総面積"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (総面積) が本文に無く、全体の値と読める。書かれていない語: 総面積"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "water-supply-population-ratio-2012on",
+   "title": "上水道給水人口比率",
+   "yearCode": "2023",
+   "findings": [
+    {
+     "code": "scope-missing",
+     "message": "faq: 指標の限定 (2012年以降) が本文に無く、全体の値と読める。書かれていない語: 2012年以降"
+    },
+    {
+     "code": "scope-missing",
+     "message": "insights: 指標の限定 (2012年以降) が本文に無く、全体の値と読める。書かれていない語: 2012年以降"
+    }
+   ],
+   "impressions": 0
+  },
+  {
+   "rankingKey": "womens-pants-consumption-expenditure",
+   "title": "婦人用スラックス消費支出額",
+   "yearCode": "2025",
+   "findings": [
+    {
+     "code": "region-claim",
+     "message": "中部: 「平均を上回る県が目立」→ 平均を上回る=富山県・長野県・静岡県・愛知県 (全9)"
+    }
+   ],
+   "impressions": 0
+  }
+ ]
+}
