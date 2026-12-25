@@ -2,6 +2,8 @@
 
 import { useEffect, useState, useTransition } from 'react';
 
+import dynamic from 'next/dynamic';
+
 import { isNationalAreaCode } from '@stats47/area/area-code';
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import { ChartLegendLeadProvider } from '@stats47/visualization/d3/chart-legend-lead';
@@ -15,10 +17,14 @@ import { loadThemeChartResultBatched } from '../lib/batched-theme-chart-result';
 import { type ThemeChartLoadResult } from '../lib/theme-chart-result';
 
 import { useInitialThemeChartResult } from './InitialThemeDataContext';
-import { MarkdownSectionRenderer } from './MarkdownSectionRenderer';
 import { ThemeChartResultRenderer } from './ThemeChartResultRenderer';
 
 import type { MarkdownSectionComponentProps } from '../types';
+
+// 文章の章を持つテーマは一部だけ。markdown の変換器は、その章を描くページでだけ読む (HTML にはサーバーで描いた文が入る)
+const MarkdownSectionRenderer = dynamic(() =>
+  import('./MarkdownSectionRenderer').then((mod) => mod.MarkdownSectionRenderer),
+);
 
 interface Props {
   chart: PageComponent;

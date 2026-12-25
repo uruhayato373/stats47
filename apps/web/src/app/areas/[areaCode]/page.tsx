@@ -42,12 +42,12 @@ import {
   generateAreaProfileStructuredData,
 } from '@/features/area-profile';
 import { AreaGeoInsightsSection } from '@/features/geo-analysis/area';
-import { AREA_THEMES } from '@/features/theme-dashboard/listing.server';
 import {
+  AREA_THEMES,
   AreaThemeCommentarySection,
   buildFaqStructuredData,
   readAreaThemeCommentary,
-} from '@/features/theme-dashboard/server';
+} from '@/features/theme-dashboard/region.server';
 
 import {
   AREA_AFTER_DATABOOK,

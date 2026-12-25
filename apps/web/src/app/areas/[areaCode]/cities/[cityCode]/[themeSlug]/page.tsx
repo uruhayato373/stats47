@@ -22,7 +22,7 @@ import { getCityRouteContext } from '@/features/area-profile';
 import { CITY_FINANCE_NATIONAL_LABEL, CityFinanceTrendChart, cityFinanceTrendView, cityFinanceTypeLabel } from '@/features/municipalities';
 import { getSpecialWardCodes, readCityFinanceTrend, readMunicipalityRanking } from '@/features/municipalities/server';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
-import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/server';
+import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/region.server';
 
 import { UrlPolicy } from '@/lib/url-policy';
 
