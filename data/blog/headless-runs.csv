@@ -917,3 +917,9 @@ b500-g02-a2-12260843,2026-12-25,food-manufacturing-establishments-similar-pairs-
 b500-g02-a2-12260843,2026-12-25,sausage-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59211,18799,0.4248,pass,PASS,140
 b500-g02-a2-12260843,2026-12-25,civil-engineering-expense-municipal-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37402,12472,0.2743,pass,PASS,93
 b500-g02-a2-12260843,2026-12-25,prefectural-natural-park-count-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16678,7814,0.1448,pass,PASS,61
+b500-g02-a3-12260847,2026-12-25,ratio-never-married-15-plus-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,18769,5801,0.1331,reject,,42
+b500-g02-a3-12260847,2026-12-25,cucumber-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39275,10091,0.2580,pass,REVISE,76
+b500-g02-a3-12260847,2026-12-25,junior-high-club-per100-baseball-soft-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49610,17059,0.3690,pass,REVISE,125
+b500-g02-a3-12260847,2026-12-25,patent-registration-count-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,31861,12309,0.2505,pass,PASS,92
+b500-g02-a3-12260847,2026-12-25,traffic-accident-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37445,16684,0.3166,pass,REVISE,119
+b500-g02-a3-12260847,2026-12-25,renovation-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36693,10897,0.2557,pass,PASS,88
