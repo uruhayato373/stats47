@@ -246,6 +246,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "broadcast-reception-contract-statistics": {
+    "categoryKey": "ict",
+    "representatives": [
+      {
+        "rankingKey": "broadcast-reception-contracts",
+        "title": "テレビ放送受信契約数",
+        "readerLabel": "テレビ放送受信契約数"
+      },
+      {
+        "rankingKey": "satellite-broadcast-reception-contracts",
+        "title": "衛星放送受信契約数",
+        "readerLabel": "衛星放送受信契約数"
+      }
+    ]
+  },
   "building-demolition-statistics": {
     "categoryKey": "infrastructure",
     "representatives": [

@@ -973,7 +973,7 @@
     },
     {
       "metricKey": "child-welfare-facility-staff-count-excl-nursery",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-facility-staff-count-excl-nursery",
       "title": "児童福祉施設等の従事者数",
       "sources": [
         {
@@ -5528,7 +5528,7 @@
     },
     {
       "metricKey": "satellite-broadcast-reception-contracts",
-      "pageId": null,
+      "pageId": "ranking:satellite-broadcast-reception-contracts",
       "title": "衛星放送受信契約数",
       "sources": [
         {
