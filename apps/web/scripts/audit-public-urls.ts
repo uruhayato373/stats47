@@ -69,6 +69,7 @@ import { comparePopulation, followRedirects, groupByWave, judgeUrl, keepsRegion,
 import { inspectPageHtml, LIVE_REPRESENTATIVES } from "../../../packages/ops/src/audit/public-url-live.mjs";
 import { readCatalogPages } from "../../../packages/ops/src/content-types/content-types-io.mjs";
 import { parseCsv } from "../../../packages/ops/src/search-growth/lib/sources.mjs";
+import { readJson } from "../../../packages/ops/src/shared/node-io.mjs";
 import { R2_PUBLIC_BASE_URL, SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
@@ -82,7 +83,7 @@ process.env.R2_PUBLIC_FETCH_URL ||= R2;
 const UA = "Mozilla/5.0 (compatible; stats47-url-audit/1.0)";
 /** 配信元は短い時間に取りすぎると 403 を返す (2026-12-25 に同時 24〜32 本で約 25 件)。一度に取る数を抑え、断られたら長めに待つ */
 const CONCURRENCY = 8;
-const readJson = (path: string) => JSON.parse(readFileSync(resolve(ROOT, path), "utf8"));
+const readRepoJson = (path: string) => readJson(resolve(ROOT, path));
 
 /** 2026-12-24 の調査値 (TRAFFIC-3D-01)。増減の説明に使う */
 const BASELINE = { blog: 1011, ranking: 5253, "municipality-ranking": 745, "municipality-pref-ranking": 32787 };
@@ -156,7 +157,7 @@ function resolveOnce(path: string): { kind: "page" | "gone" | "redirect"; locati
 }
 
 /** URL → 種別 (data/content/routes.json の pattern。上から順に照合する正本の並び) */
-const ROUTES = (readJson(datasetPath("content.routes")).routes as { pattern: string; kind: string }[]).map((r) => ({
+const ROUTES = (readRepoJson(datasetPath("content.routes")).routes as { pattern: string; kind: string }[]).map((r) => ({
   kind: r.kind,
   regex: new RegExp(`^${r.pattern.replace(/\[[^\]]+\]/g, "[^/]+")}$`),
 }));
@@ -278,8 +279,8 @@ async function main() {
   for (const row of parseCsv(readFileSync(resolve(ROOT, gscDir, gscWeek, "pages.csv"), "utf8")).rows) {
     search.set(toPath(row.page.split(/[?#]/)[0]), { impressions: Number(row.impressions), clicks: Number(row.clicks) });
   }
-  const gscWindow = readJson(`${gscDir}/${gscWeek}/summary.json`).rolling28d;
-  const queue = readJson(datasetPath("gsc.coverage-queue"));
+  const gscWindow = readRepoJson(`${gscDir}/${gscWeek}/summary.json`).rolling28d;
+  const queue = readRepoJson(datasetPath("gsc.coverage-queue"));
   const notIndexed = new Map<string, string>(queue.queue.map((q: { url: string; gsc_category: string }) => [toPath(q.url), q.gsc_category]));
   const registrationOf = (url: string) =>
     search.has(url) ? "検索で表示あり" : notIndexed.has(url) ? `未登録 (${notIndexed.get(url)})` : "記録なし";
@@ -482,7 +483,7 @@ async function main() {
     add(url, type, route.kind === "redirect" ? "redirect" : "gone", route);
   };
   for (const path of redirectedPages) addLegacy(path, "旧 その他のページ");
-  for (const row of readJson(datasetPath("site.ranking-redirects")).redirects) addLegacy(`/ranking/${row.from}`, "旧 都道府県ランキング");
+  for (const row of readRepoJson(datasetPath("site.ranking-redirects")).redirects) addLegacy(`/ranking/${row.from}`, "旧 都道府県ランキング");
   for (const key of GONE_RANKING_KEYS) addLegacy(`/ranking/${key}`, "旧 都道府県ランキング");
   for (const slug of [...Object.keys(BLOG_SLUG_REDIRECTS), ...GONE_BLOG_SLUGS, ...UNPUBLISHED_BLOG_SLUGS]) addLegacy(`/blog/${slug}`, "旧 記事");
   for (const key of GONE_TAG_KEYS) addLegacy(`/tag/${key}`, "旧 タグ");
@@ -490,7 +491,7 @@ async function main() {
     addLegacy(`/municipalities/ranking/${from}`, "旧 市区町村ランキング");
     addLegacy(`/municipalities/ranking/${from}/23000`, "旧 市区町村ランキング");
   }
-  for (const row of readJson(datasetPath("site.theme-redirects")).areaCategoryRedirects ?? []) {
+  for (const row of readRepoJson(datasetPath("site.theme-redirects")).areaCategoryRedirects ?? []) {
     const category = row.categoryKey;
     if (!AREA_THEME_SLUGS.has(category)) addLegacy(`/areas/23000/${category}`, "旧 県×分野");
   }
@@ -522,7 +523,7 @@ async function main() {
   for (const [from, target] of unknownLinks) checkLink(from, target, cachedTypeOf(from) === "blog" ? "A" : "B");
 
   // ---------------------------------------------------------------- 県内ランキングの公開時期別・有効な地域と年
-  const ledger = readJson(datasetPath("municipalities.prefecture-ranking"));
+  const ledger = readRepoJson(datasetPath("municipalities.prefecture-ranking"));
   const waveByKey = new Map<string, string>(ledger.waves.flatMap((w: { id: string; keys: string[] }) => w.keys.map((k) => [k, w.id])));
   const prefRows = rows.filter((r) => r.type === "municipality-pref-ranking");
   const waves = groupByWave(prefRows, (r: Row) => waveByKey.get(r.url.split("/")[3])).map((g: { wave: string }) => {
