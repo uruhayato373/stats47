@@ -1,6 +1,6 @@
 "use client";
 
-import { Button } from "@stats47/components";
+import { Button } from "@stats47/components/atoms/ui/button";
 
 import Link from "@/components/atoms/SiteLink";
 import { PageShell } from "@/components/layout";

@@ -61,6 +61,8 @@ interface RankingKeyPageClientProps {
     breadcrumb?: React.ReactNode;
     /** 同じ指標の市区町村ページへのリンク (既存の関連付けからサーバーで解決) */
     municipalityLink?: React.ReactNode;
+    /** 引用文に書く元の統計の名前。ページ下の出典の一覧と同じ解決 (サーバー) から渡す */
+    citationSourceNames?: string[];
     /** 見出しの最新年が古いかを測る基準の年 (西暦)。サーバーが描画時に決めて渡す */
     nowYear: number;
 }
@@ -77,6 +79,7 @@ export function RankingKeyPageClient({
     sections = {},
     breadcrumb,
     municipalityLink,
+    citationSourceNames = [],
     nowYear,
 }: RankingKeyPageClientProps) {
     const {
@@ -126,7 +129,7 @@ export function RankingKeyPageClient({
         scope: currentAreaType === "prefecture" ? `47${areaScope.countNoun}` : "市区町村",
         yearName: activeRankingItem.availableYears?.find((year) => year.yearCode === currentYear)?.yearName ?? rankingItem.latestYear?.yearName,
         unit: valueDisplay?.unit ?? displayInfo.unit,
-        sourceNames: rankingItem.source ? [rankingItem.source.name] : [],
+        sourceNames: citationSourceNames,
     };
 
     // ヒーローカードのメタ操作行: 年度 select + 都道府県/市区町村 seg
