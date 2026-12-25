@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-24T16:44:01.520Z
+- 生成: 2026-12-25T06:59:36.376Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -14,28 +14,28 @@
 
 ## 進捗 (progress-history.csv より)
 
-- 消化ペース: **38.3 件/日** (2026-07-30 からの平均)
+- 消化ペース: **38.1 件/日** (2026-07-30 からの平均)
 - 残り 0 件 → **完了見込み 約 0 日**
 
 ## いつ修正したか (done を R2 last-modified 降順・上位15)
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Thu, 24 Dec 2026 16:42:08 GMT | vehicle-kilometers-traveled | 0 |
-| Thu, 24 Dec 2026 16:35:45 GMT | junior-high-school-expenses-prefecture | 3 |
-| Thu, 24 Dec 2026 16:35:45 GMT | monthly-average-actual-working-hours-female-pre2019 | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | strawberry-harvest-volume | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | students-requiring-japanese-instruction | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | sweet-corn-harvest-volume | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | sweet-potato-harvest-volume | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | taro-harvest-volume | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | tomato-harvest-volume | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | tropical-night-days-normal | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | ume-harvest-volume | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | us-forces-exclusive-facility-area | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | watermelon-harvest-volume | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | wheat-harvest-volume | 0 |
-| Thu, 24 Dec 2026 16:29:28 GMT | worker-health-checkup-findings-rate | 0 |
+| Fri, 25 Dec 2026 06:57:38 GMT | road-total-length | 272 |
+| Fri, 25 Dec 2026 06:57:37 GMT | public-construction-contract-count | 75 |
+| Fri, 25 Dec 2026 06:57:37 GMT | road-heavy-vehicle-share | 67 |
+| Fri, 25 Dec 2026 06:57:37 GMT | steep-slope-warning-zone-count | 17 |
+| Fri, 25 Dec 2026 06:57:37 GMT | sixth-industry-agriculture-sales | 15 |
+| Fri, 25 Dec 2026 06:57:37 GMT | road-bridge-condition-iv-count | 9 |
+| Fri, 25 Dec 2026 06:57:37 GMT | road-bridge-condition-iii-count | 1 |
+| Fri, 25 Dec 2026 06:57:37 GMT | total-assessed-land-area-ratio | 1 |
+| Fri, 25 Dec 2026 06:57:36 GMT | inbound-travel-consumption-by-destination | 457 |
+| Fri, 25 Dec 2026 06:57:36 GMT | fresh-seafood-consumption-quantity | 435 |
+| Fri, 25 Dec 2026 06:57:36 GMT | pig-count | 224 |
+| Fri, 25 Dec 2026 06:57:36 GMT | individual-evacuation-plan-coverage-rate | 216 |
+| Fri, 25 Dec 2026 06:57:36 GMT | landslide-warning-zone-count | 110 |
+| Fri, 25 Dec 2026 06:57:36 GMT | pm25-compliant-general-station-count | 100 |
+| Fri, 25 Dec 2026 06:57:36 GMT | male-parttime-workers | 20 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
