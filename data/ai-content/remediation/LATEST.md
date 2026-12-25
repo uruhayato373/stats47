@@ -1,6 +1,6 @@
 # ranking ai-content 是正キュー (LATEST)
 
-- 生成: 2026-12-25T06:59:36.376Z
+- 生成: 2026-12-25T07:07:55.158Z
 - GSC snapshot: 2026-W50 / スコープ: R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)
 - done 判定: R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ
 - スコープ境界: このキューは**都道府県ランキング (app/ranking) 専用**。市区町村 (公開 745 key・app/municipalities) と全国 (/japan) は対象外 — 別契約 (backlog MUNI-AI-CONTENT-01 / JAPAN-COMMENTARY-01、正典 ranking-content-standards.md §スコープ境界)
@@ -21,21 +21,21 @@
 
 | R2 last-modified | key | impressions |
 |---|---|---|
-| Fri, 25 Dec 2026 06:57:38 GMT | road-total-length | 272 |
-| Fri, 25 Dec 2026 06:57:37 GMT | public-construction-contract-count | 75 |
-| Fri, 25 Dec 2026 06:57:37 GMT | road-heavy-vehicle-share | 67 |
-| Fri, 25 Dec 2026 06:57:37 GMT | steep-slope-warning-zone-count | 17 |
-| Fri, 25 Dec 2026 06:57:37 GMT | sixth-industry-agriculture-sales | 15 |
-| Fri, 25 Dec 2026 06:57:37 GMT | road-bridge-condition-iv-count | 9 |
-| Fri, 25 Dec 2026 06:57:37 GMT | road-bridge-condition-iii-count | 1 |
-| Fri, 25 Dec 2026 06:57:37 GMT | total-assessed-land-area-ratio | 1 |
-| Fri, 25 Dec 2026 06:57:36 GMT | inbound-travel-consumption-by-destination | 457 |
-| Fri, 25 Dec 2026 06:57:36 GMT | fresh-seafood-consumption-quantity | 435 |
-| Fri, 25 Dec 2026 06:57:36 GMT | pig-count | 224 |
-| Fri, 25 Dec 2026 06:57:36 GMT | individual-evacuation-plan-coverage-rate | 216 |
-| Fri, 25 Dec 2026 06:57:36 GMT | landslide-warning-zone-count | 110 |
-| Fri, 25 Dec 2026 06:57:36 GMT | pm25-compliant-general-station-count | 100 |
-| Fri, 25 Dec 2026 06:57:36 GMT | male-parttime-workers | 20 |
+| Fri, 25 Dec 2026 07:03:24 GMT | road-tunnel-condition-iv-count | 8 |
+| Fri, 25 Dec 2026 07:03:23 GMT | total-area-excluding-northern-territories-and-takeshima | 1313 |
+| Fri, 25 Dec 2026 07:03:23 GMT | road-tunnel-diagnosed-count | 277 |
+| Fri, 25 Dec 2026 07:03:23 GMT | roundwood-production-volume | 249 |
+| Fri, 25 Dec 2026 07:03:23 GMT | regional-waste-co2-emissions-estimate | 59 |
+| Fri, 25 Dec 2026 07:03:23 GMT | sixth-industry-agriculture-entities | 23 |
+| Fri, 25 Dec 2026 07:03:23 GMT | road-traffic-congestion | 20 |
+| Fri, 25 Dec 2026 07:03:23 GMT | tableware-consumption-expenditure | 6 |
+| Fri, 25 Dec 2026 07:03:22 GMT | regional-co2-emissions-estimate | 682 |
+| Fri, 25 Dec 2026 07:03:22 GMT | owner-occupied-housing-ratio | 137 |
+| Fri, 25 Dec 2026 07:03:22 GMT | other-japanese-sweets-consumption-expenditure | 99 |
+| Fri, 25 Dec 2026 07:03:22 GMT | regional-transport-co2-emissions-estimate | 77 |
+| Fri, 25 Dec 2026 07:03:22 GMT | public-construction-contract-amount | 51 |
+| Fri, 25 Dec 2026 07:03:22 GMT | occupied-dwellings | 15 |
+| Fri, 25 Dec 2026 07:03:22 GMT | prime-contractor-completed-construction-public | 2 |
 
 ## 次にやるべき上位20 (impressions 降順)
 
