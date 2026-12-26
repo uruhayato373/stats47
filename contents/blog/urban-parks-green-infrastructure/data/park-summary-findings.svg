@@ -1,5 +1,5 @@
-<!-- data-source: park-summary-findings.json | generated: 2026-12-26T07:58:53.106Z -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 334" width="960" height="334" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="この記事でわかったこと">
+<!-- data-source: park-summary-findings.json | generated: 2026-12-26T08:19:07.760Z -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="この記事でわかったこと">
   <style>
     .svg-bg{fill:#ffffff}
     .svg-plot{fill:#f9fafb}
@@ -18,22 +18,22 @@
     .svg-grid{stroke:#334155}
     }
   </style>
-  <rect width="960" height="334" class="svg-bg"/>
+  <rect width="960" height="356" class="svg-bg"/>
   <text x="480" y="46" text-anchor="middle" font-size="26" font-weight="bold" class="svg-title">この記事でわかったこと</text>
   <rect x="40" y="72" width="880" height="50" class="svg-plot" rx="8"/>
   <circle cx="58" cy="97" r="18" fill="#dc2626"/>
   <text x="58" y="103" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">1</text>
   <text x="90" y="103.6" font-size="18" class="svg-title"><tspan x="90" dy="0">1人当たり公園面積は最大6.4倍の格差。北海道27.84m2に対し東京都4.34m2</tspan></text>
-  <rect x="40" y="132" width="880" height="50" class="svg-plot" rx="8"/>
-  <circle cx="58" cy="157" r="18" fill="#dc2626"/>
-  <text x="58" y="163" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">2</text>
-  <text x="90" y="163.6" font-size="18" class="svg-title"><tspan x="90" dy="0">面積と数は別の指標。東京は1人当たり面積は最下位だが公園数は616.8所で1位</tspan></text>
-  <rect x="40" y="192" width="880" height="50" class="svg-plot" rx="8"/>
-  <circle cx="58" cy="217" r="18" fill="#dc2626"/>
-  <text x="58" y="223" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">3</text>
-  <text x="90" y="223.6" font-size="18" class="svg-title"><tspan x="90" dy="0">東京都の内訳は街区公園6962箇所、近隣公園324箇所、運動公園45箇所</tspan></text>
-  <rect x="40" y="252" width="880" height="50" class="svg-plot" rx="8"/>
-  <circle cx="58" cy="277" r="18" fill="#dc2626"/>
-  <text x="58" y="283" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">4</text>
-  <text x="90" y="283.6" font-size="18" class="svg-title"><tspan x="90" dy="0">公園はグリーンインフラ。防災・ヒートアイランド緩和・健康増進など多機能</tspan></text>
+  <rect x="40" y="132" width="880" height="72" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="168" r="18" fill="#dc2626"/>
+  <text x="58" y="174" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">2</text>
+  <text x="90" y="163.6" font-size="18" class="svg-title"><tspan x="90" dy="0">面積と数は別の指標。東京は1人当たり面積は最下位だが可住地面積100km²当たりの公園数</tspan><tspan x="90" dy="22">は616.8所で1位</tspan></text>
+  <rect x="40" y="214" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="239" r="18" fill="#dc2626"/>
+  <text x="58" y="245" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">3</text>
+  <text x="90" y="245.6" font-size="18" class="svg-title"><tspan x="90" dy="0">東京都の内訳は街区公園6962箇所、近隣公園324箇所、運動公園45箇所</tspan></text>
+  <rect x="40" y="274" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="299" r="18" fill="#dc2626"/>
+  <text x="58" y="305" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">4</text>
+  <text x="90" y="305.6" font-size="18" class="svg-title"><tspan x="90" dy="0">公園はグリーンインフラ。防災・ヒートアイランド緩和・健康増進など多機能</tspan></text>
 </svg>
