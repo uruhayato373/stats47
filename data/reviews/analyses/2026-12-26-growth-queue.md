@@ -32,7 +32,7 @@ tasks: [GROWTH-QUEUE-01, BLOG-GROWTH-2026-01, PV-100K-LEVERS-01, DATA-PACK-ROLLO
 
 ## 検索語の変化
 
-確定7日の表示は W50 の100,598から W51 の138,335へ増えた。12-12 の1日だけで49,887表示、CTR 1.18%。「地方交付税を最も受け取っている都道府県は？」とその言い換えが、`/ranking/local-allocation-tax-ratio-pref-finance` に23,268表示・103クリックで集まった (88表示から)。同じ話題で `/ranking/local-allocation-tax-prefecture` は11,141表示・53クリック、`/blog/allocation-tax-area` は5,120表示・25クリック。 この3ページは A1 の100件の記録に処置が無い。A4 の最初に、交付額と歳入に占める割合のどちらを聞かれているかを分け、冒頭の答えと相互の案内を直す。 A5 には、A2 の途中で見つけた `tuna-medical-expense` と `tuna-consumption-quantity-vs-national-medical-expense-per`、`inflation-rate-prefecture-gap` と `cpi-change-regional-pattern` の2組を加える。
+確定7日の表示は W50 の100,598から W51 の138,335へ増えた。12-12 の1日だけで49,887表示、CTR 1.18%。「地方交付税を最も受け取っている都道府県は？」とその言い換えが、`/ranking/local-allocation-tax-ratio-pref-finance` に23,268表示・103クリックで集まった (88表示から)。同じ話題で `/ranking/local-allocation-tax-prefecture` は11,141表示・53クリック、`/blog/allocation-tax-area` は5,120表示・25クリック。 サイト全体の表示は 12-11 が12,580、12-12 が49,887、12-13 が17,238で、増えたのは1日だけだった。割合のページは A1 で「金額の順位とは異なる」という案内を入れてあり、金額のページにも同じ案内と説明を足した。記事は冒頭で首位の道と金額を答えているので変えない。1日だけの増加なので、続く需要とはみなさない。A5 には、A2 の途中で見つけた `tuna-medical-expense` と `tuna-consumption-quantity-vs-national-medical-expense-per`、`inflation-rate-prefecture-gap` と `cpi-change-regional-pattern` の2組を加える。
 
 - 1日の急増なので、表示の増加を施策の成果にも、続く需要にも数えない。
 - 問いは総額の1位を聞いている。最も多く表示されたのは歳入に占める割合のページで、問いと指標が違う。
