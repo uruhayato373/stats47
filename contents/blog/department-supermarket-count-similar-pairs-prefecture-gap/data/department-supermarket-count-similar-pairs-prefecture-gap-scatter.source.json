@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "department-supermarket-count",
+  "yKey": "large-retail-store-count",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "店 × 事業所",
+  "source": "r2:app/ranking/department-supermarket-count/values.json × r2:app/ranking/large-retail-store-count/values.json",
+  "label": "百貨店、総合スーパー数と大型小売店数",
+  "pearsonR": 0.9675166844166403,
+  "axes": {
+    "x": {
+      "metricKey": "department-supermarket-count",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "large-retail-store-count",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

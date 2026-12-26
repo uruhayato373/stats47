@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "emergency-hospital-general-clinic-count-per-100k",
+  "year": "2023",
+  "unit": "施設",
+  "label": "救急告示病院・一般診療所数",
+  "source": "r2:app/ranking/emergency-hospital-general-clinic-count-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug emergency-hospital-general-clinic-count-per-100k-rank-shift-prefecture-gap --keys emergency-hospital-general-clinic-count-per-100k --year 2023"
+}

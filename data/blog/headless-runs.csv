@@ -2031,3 +2031,9 @@ b1000-g08-a4-12270130,2026-12-26,criminal-arrest-rate-similar-pairs-prefecture-g
 b1000-g08-a4-12270130,2026-12-26,physical-disability-certificates-issued-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37393,13439,0.2839,pass,PASS,95
 b1000-g08-a5-12270138,2026-12-26,manufacturing-establishment-site-area-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38944,13221,0.2880,pass,PASS,92
 b1000-g08-a5-12270138,2026-12-26,room-utilization-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,31486,20864,0.3346,pass,PASS,153
+b1000-g08-b1-12270141,2026-12-26,resident-registry-population-japanese-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41017,13624,0.3003,pass,PASS,100
+b1000-g08-b1-12270141,2026-12-26,public-phone-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40978,15944,0.3233,pass,PASS,106
+b1000-g08-b1-12270141,2026-12-26,emergency-hospital-general-clinic-count-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,58062,22444,0.4567,pass,PASS,150
+b1000-g08-b1-12270141,2026-12-26,resident-registry-population-total-four-groups-basics,claude-sonnet,claude-sonnet,medium,2,2,40860,19848,0.3619,pass,PASS,146
+b1000-g08-b1-12270141,2026-12-26,scallop-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42879,36076,0.5323,pass,PASS,261
+b1000-g08-b1-12270141,2026-12-26,department-supermarket-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43567,40433,0.5786,pass,PASS,299
