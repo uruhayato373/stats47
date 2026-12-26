@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "final-energy-consumption-per-capita",
+  "yKey": "final-energy-consumption",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "GJ × TJ",
+  "source": "r2:app/ranking/final-energy-consumption-per-capita/values.json × r2:app/ranking/final-energy-consumption/values.json",
+  "label": "1人当たり最終エネルギー消費量と最終エネルギー消費量",
+  "pearsonR": 0.1663683089950081,
+  "axes": {
+    "x": {
+      "metricKey": "final-energy-consumption-per-capita",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "final-energy-consumption",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
