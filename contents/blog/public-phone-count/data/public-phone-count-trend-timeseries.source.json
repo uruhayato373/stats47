@@ -1,0 +1,15 @@
+{
+  "kind": "derived",
+  "derivedFrom": [
+    {
+      "rankingKey": "public-phone-count"
+    }
+  ],
+  "source": "r2:app/ranking/public-phone-count/values.json",
+  "formula": "各年の有限な都道府県値を合計",
+  "year": "1975-2024",
+  "chartType": "line",
+  "dataFile": "public-phone-count-trend-timeseries.json",
+  "unit": "台",
+  "label": "公衆電話設置台数 全国合計の推移（1975〜2024年）"
+}
