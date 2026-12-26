@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "study-participation-rate-english",
+  "year": "2021",
+  "unit": "％",
+  "label": "英語学習の行動者率",
+  "source": "r2:app/ranking/study-participation-rate-english/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug study-participation-rate-english-four-groups-prefecture-gap --keys study-participation-rate-english --year 2021"
+}

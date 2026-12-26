@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "three-generation-household-members",
+  "year": "2020",
+  "unit": "人",
+  "label": "3世代世帯人員",
+  "source": "r2:app/ranking/three-generation-household-members/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug three-generation-household-members-difference-prefecture-gap --keys three-generation-household-members --year 2020"
+}

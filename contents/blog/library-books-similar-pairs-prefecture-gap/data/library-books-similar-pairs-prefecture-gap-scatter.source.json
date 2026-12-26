@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "library-books",
+  "yKey": "library-staff-full-time",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "冊 × 人",
+  "source": "r2:app/ranking/library-books/values.json × r2:app/ranking/library-staff-full-time/values.json",
+  "label": "図書館蔵書数と図書館職員数",
+  "pearsonR": 0.9552299876321105,
+  "axes": {
+    "x": {
+      "metricKey": "library-books",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-staff-full-time",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

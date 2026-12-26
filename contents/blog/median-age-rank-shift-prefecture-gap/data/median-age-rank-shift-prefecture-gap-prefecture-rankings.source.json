@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "median-age",
+  "year": "2025",
+  "unit": "歳",
+  "label": "年齢中位数",
+  "source": "r2:app/ranking/median-age/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug median-age-rank-shift-prefecture-gap --keys median-age --year 2025"
+}
