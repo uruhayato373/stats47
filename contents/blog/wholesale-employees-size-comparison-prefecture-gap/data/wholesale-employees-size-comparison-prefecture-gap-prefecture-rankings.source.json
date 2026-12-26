@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "wholesale-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "卸売業従業者数",
+  "source": "r2:app/ranking/wholesale-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug wholesale-employees-size-comparison-prefecture-gap --keys wholesale-employees --year 2021"
+}

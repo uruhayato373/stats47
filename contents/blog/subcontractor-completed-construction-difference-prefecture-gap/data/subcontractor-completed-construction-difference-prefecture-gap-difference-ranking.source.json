@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "subcontractor-completed-construction",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "prime-contractor-completed-construction",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "下請完成工事高から元請完成工事高を引いた差",
+  "unit": "百万円",
+  "year": "2023"
+}

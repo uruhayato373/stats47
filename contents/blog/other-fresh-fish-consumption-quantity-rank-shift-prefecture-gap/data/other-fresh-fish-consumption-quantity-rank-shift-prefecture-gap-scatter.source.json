@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-fresh-fish-consumption-quantity",
+  "yKey": "other-fresh-fish-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/other-fresh-fish-consumption-quantity/values.json × r2:app/ranking/other-fresh-fish-consumption-expenditure/values.json",
+  "label": "他の鮮魚消費量と他の鮮魚への支出",
+  "pearsonR": 0.781327467762392,
+  "axes": {
+    "x": {
+      "metricKey": "other-fresh-fish-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-fresh-fish-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-transfer-tax-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "地方譲与税（市町村財政）",
+  "source": "r2:app/ranking/local-transfer-tax-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-assigned-tax-prefecture-size-comparison-prefecture-gap --keys local-transfer-tax-municipal --year 2022"
+}

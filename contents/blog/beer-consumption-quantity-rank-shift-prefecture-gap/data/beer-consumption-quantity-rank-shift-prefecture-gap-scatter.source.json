@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "beer-consumption-quantity",
+  "yKey": "milk-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "l × l",
+  "source": "r2:app/ranking/beer-consumption-quantity/values.json × r2:app/ranking/milk-consumption-quantity/values.json",
+  "label": "ビール消費量と牛乳消費量",
+  "pearsonR": 0.21125846852507427,
+  "axes": {
+    "x": {
+      "metricKey": "beer-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "milk-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

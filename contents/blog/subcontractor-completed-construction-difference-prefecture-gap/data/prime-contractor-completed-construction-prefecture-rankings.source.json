@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prime-contractor-completed-construction",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "元請完成工事高",
+  "source": "r2:app/ranking/prime-contractor-completed-construction/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug subcontractor-completed-construction-difference-prefecture-gap --keys prime-contractor-completed-construction --year 2023"
+}
