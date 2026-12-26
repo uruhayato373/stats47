@@ -1152,3 +1152,15 @@ b500-g06-a1-12261218,2026-12-26,carrot-consumption-quantity-change-direction-pre
 b500-g06-a1-12261218,2026-12-26,spinach-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40906,43812,0.6017,pass,PASS,324
 b500-g06-a1-12261218,2026-12-26,commute-on-foot-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38217,11674,0.2696,pass,REVISE,89
 b500-g06-a1-12261218,2026-12-26,fishery-species-catch-sea-bream-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47529,17324,0.3633,pass,PASS,124
+b500-g06-a2-12261229,2026-12-26,sports-participation-rate-judo-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39437,11205,0.2698,pass,REVISE,82
+b500-g06-a2-12261229,2026-12-26,strawberry-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36680,12595,0.2727,pass,PASS,91
+b500-g06-a2-12261229,2026-12-26,volunteer-activity-annual-participation-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58079,19947,0.4318,pass,PASS,139
+b500-g06-a2-12261229,2026-12-26,moving-in-rate-difference-how-to,claude-sonnet,claude-sonnet,low,2,2,36936,10459,0.2523,pass,PASS,78
+b500-g06-a2-12261229,2026-12-26,fresh-fruits-group-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38939,16901,0.3248,pass,PASS,121
+b500-g06-a2-12261229,2026-12-26,furusato-tax-deduction-municipal-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39938,12114,0.2809,pass,REVISE,93
+b500-g06-a2-12261229,2026-12-26,consumer-price-difference-index-food-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36488,15921,0.3051,pass,PASS,116
+b500-g06-a2-12261229,2026-12-26,hobby-participation-rate-video-games-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36777,13471,0.2818,pass,PASS,97
+b500-g06-a2-12261229,2026-12-26,residential-building-construction-cost-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36063,25313,0.3974,pass,PASS,186
+b500-g06-a2-12261229,2026-12-26,medical-welfare-industry-annual-income-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37479,11458,0.2645,pass,PASS,83
+b500-g06-a2-12261229,2026-12-26,floor-area-per-dwelling-rented-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40528,17011,0.3322,pass,REVISE,116
+b500-g06-a2-12261229,2026-12-26,prefectural-eltax-online-application-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51796,21660,0.4238,pass,PASS,166

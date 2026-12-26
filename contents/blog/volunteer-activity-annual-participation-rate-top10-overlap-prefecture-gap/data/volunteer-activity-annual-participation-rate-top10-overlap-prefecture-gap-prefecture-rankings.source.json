@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "volunteer-activity-annual-participation-rate-10plus",
+  "year": "2021",
+  "unit": "％",
+  "label": "ボランティア活動の年間行動者率",
+  "source": "r2:app/ranking/volunteer-activity-annual-participation-rate-10plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug volunteer-activity-annual-participation-rate-top10-overlap-prefecture-gap --keys volunteer-activity-annual-participation-rate-10plus --year 2021"
+}

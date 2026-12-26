@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prefectural-recruitment-online-application-rate",
+  "year": "2022",
+  "unit": "%",
+  "label": "職員採用試験申込のオンライン申請率",
+  "source": "r2:app/ranking/prefectural-recruitment-online-application-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefectural-eltax-online-application-rate-top10-overlap-prefecture-gap --keys prefectural-recruitment-online-application-rate --year 2022"
+}

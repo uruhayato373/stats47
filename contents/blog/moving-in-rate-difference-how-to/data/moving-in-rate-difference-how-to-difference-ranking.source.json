@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "moving-in-rate",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "moving-in-rate-japanese",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "転入率（外国人移動者を含む）から転入率（日本人移動者）を引いた差",
+  "unit": "ポイント",
+  "year": "2024"
+}

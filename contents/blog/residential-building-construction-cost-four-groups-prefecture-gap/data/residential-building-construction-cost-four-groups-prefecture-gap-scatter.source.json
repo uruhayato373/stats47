@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "residential-building-construction-cost",
+  "yKey": "residential-building-starts",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "万円 × 棟",
+  "source": "r2:app/ranking/residential-building-construction-cost/values.json × r2:app/ranking/residential-building-starts/values.json",
+  "label": "着工居住用建築物工事費予定額と着工居住用建築物数",
+  "pearsonR": 0.8985985860422492,
+  "axes": {
+    "x": {
+      "metricKey": "residential-building-construction-cost",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "residential-building-starts",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

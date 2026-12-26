@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manufacturing-industry-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "製造業で働く人の平均年収",
+  "source": "r2:app/ranking/manufacturing-industry-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-welfare-industry-annual-income-top10-overlap-prefecture-gap --keys manufacturing-industry-annual-income --year 2023"
+}

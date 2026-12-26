@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "prefectural-eltax-online-application-rate",
+  "yKey": "prefectural-recruitment-online-application-rate",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "% × %",
+  "source": "r2:app/ranking/prefectural-eltax-online-application-rate/values.json × r2:app/ranking/prefectural-recruitment-online-application-rate/values.json",
+  "label": "地方税申告手続（eLTAX）のオンライン申請率と職員採用試験申込のオンライン申請率",
+  "pearsonR": 0.13757327882065395,
+  "axes": {
+    "x": {
+      "metricKey": "prefectural-eltax-online-application-rate",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "prefectural-recruitment-online-application-rate",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

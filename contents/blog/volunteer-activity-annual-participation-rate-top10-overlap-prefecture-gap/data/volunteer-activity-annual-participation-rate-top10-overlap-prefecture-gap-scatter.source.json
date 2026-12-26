@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "volunteer-activity-annual-participation-rate-10plus",
+  "yKey": "community-building-volunteer-participation-rate-10plus",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/volunteer-activity-annual-participation-rate-10plus/values.json × r2:app/ranking/community-building-volunteer-participation-rate-10plus/values.json",
+  "label": "ボランティア活動をした人の割合とまちづくり活動をした人の割合",
+  "pearsonR": 0.955053014073939,
+  "axes": {
+    "x": {
+      "metricKey": "volunteer-activity-annual-participation-rate-10plus",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "community-building-volunteer-participation-rate-10plus",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
