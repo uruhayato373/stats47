@@ -1,4 +1,4 @@
-<!-- data-source: head-vs-actual-scatter.json | generated: 2026-12-26T03:34:42.501Z -->
+<!-- data-source: head-vs-actual-scatter.json | generated: 2026-12-26T06:16:36.756Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="世帯主収入と実収入・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
@@ -13,5 +13,5 @@
       <text x="592.4751561861389" y="469.17052267331917" text-anchor="end" font-size="32" font-weight="700">山口県</text><text x="651.4977520873474" y="418.247092906289" text-anchor="end" font-size="32" font-weight="700">富山県</text><text x="579.6019151048052" y="506.57445781193417" text-anchor="end" font-size="32" font-weight="700">山形県</text><text x="944.1818181818181" y="348.39637065947784" text-anchor="end" font-size="32" font-weight="700">東京都</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">世帯主収入（万円・1世帯当たり）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">実収入（万円・1世帯当たり）</text>
-      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：家計調査・社会・人口統計体系</text>
     </g></svg>

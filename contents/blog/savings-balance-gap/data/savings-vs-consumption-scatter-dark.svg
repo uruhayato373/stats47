@@ -1,4 +1,4 @@
-<!-- data-source: savings-vs-consumption-scatter.json | generated: 2026-12-26T03:51:00.685Z -->
+<!-- data-source: savings-vs-consumption-scatter.json | generated: 2026-12-26T06:16:47.678Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="消費支出と貯蓄現在高・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="449.54402963807354" y="466.02526624692894" text-anchor="start" font-size="32" font-weight="700">兵庫県</text><text x="885.028783129097" y="370.3363885409922" text-anchor="end" font-size="32" font-weight="700">東京都</text><text x="887.3542319749217" y="502.31231252456075" text-anchor="end" font-size="32" font-weight="700">埼玉県</text><text x="796.6617269877457" y="469.25500335017364" text-anchor="end" font-size="32" font-weight="700">千葉県</text>
       <text x="592" y="1252" text-anchor="middle" font-size="30">消費支出（万円・1世帯当たり）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">貯蓄現在高（万円・1世帯当たり）</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：家計調査・社会・人口統計体系</text>
     </g></svg>

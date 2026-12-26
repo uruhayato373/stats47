@@ -1,4 +1,4 @@
-<!-- data-source: psychiatric-bed-count- -elementary-school-count-scatter.json | generated: 2026-12-26T03:50:15.820Z -->
+<!-- data-source: psychiatric-bed-count- -elementary-school-count-scatter.json | generated: 2026-12-26T06:16:47.211Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="精神病床数と小学校数・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
@@ -13,5 +13,5 @@
       <text x="934.8427055282749" y="328.79310344827593" text-anchor="end" font-size="32" font-weight="700">東京都</text><text x="834.6097086819406" y="545.5549212148893" text-anchor="end" font-size="32" font-weight="700">大阪府</text><text x="617.3794622928158" y="555.7855674811602" text-anchor="end" font-size="32" font-weight="700">愛知県</text><text x="911.5196060078049" y="541.6074446220599" text-anchor="middle" font-size="32" font-weight="700">北海道</text>
       <text x="592" y="1252" text-anchor="middle" font-size="30">精神病床数（床）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">小学校数（校）</text>
-      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：医療施設調査・社会・人口統計体系</text>
     </g></svg>

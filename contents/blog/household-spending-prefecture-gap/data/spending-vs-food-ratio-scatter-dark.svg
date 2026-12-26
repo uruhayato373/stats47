@@ -1,4 +1,4 @@
-<!-- data-source: spending-vs-food-ratio-scatter.json | generated: 2026-12-26T05:43:10.248Z -->
+<!-- data-source: spending-vs-food-ratio-scatter.json | generated: 2026-12-26T06:16:37.286Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="消費支出と食料費割合・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="944.1818181818182" y="1101.206896551724" text-anchor="end" font-size="32" font-weight="700">愛知県</text><text x="846.2177258478201" y="905.038314176245" text-anchor="start" font-size="32" font-weight="700">富山県</text><text x="856.4531205471648" y="978.6015325670497" text-anchor="end" font-size="32" font-weight="700">広島県</text><text x="839.6973496722713" y="1052.164750957854" text-anchor="start" font-size="32" font-weight="700">山形県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">消費支出（万円・1世帯当たり）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">食料費割合（%）</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：家計調査</text>
     </g></svg>

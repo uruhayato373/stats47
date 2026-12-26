@@ -16,12 +16,13 @@
     "x": {
       "metricKey": "household-head-income-worker-households-per-month",
       "year": "2025年",
+      "scale": 10,
       "proof": "values"
     },
     "y": {
       "metricKey": "actual-income-worker-households-per-month",
       "year": "2025年",
-      "scale": 1000,
+      "scale": 10000,
       "proof": "values"
     }
   }

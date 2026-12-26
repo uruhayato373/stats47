@@ -1,4 +1,4 @@
-<!-- data-source: vacant-housing-rate- -old-population-index-scatter.json | generated: 2026-12-26T03:16:45.028Z -->
+<!-- data-source: vacant-housing-rate- -old-population-index-scatter.json | generated: 2026-12-26T06:16:47.220Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="空き家率と老年人口指数・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
@@ -13,5 +13,5 @@
       <text x="930" y="609.1209645746602" text-anchor="middle" font-size="32" font-weight="700">和歌山県</text><text x="597.5151515151515" y="328.79310344827593" text-anchor="end" font-size="32" font-weight="700">秋田県</text><text x="223.81818181818178" y="909.4230618176105" text-anchor="start" font-size="32" font-weight="700">埼玉県</text><text x="324.66666666666663" y="1101.2068965517242" text-anchor="start" font-size="32" font-weight="700">東京都</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">空き家率（%・総住宅数に占める）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">老年人口指数（‐・15～64歳人口100人当たり）</text>
-      <text x="64" y="1310" font-size="30" fill="#475569">出典：住宅・土地統計調査・社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：住宅・土地統計調査・国勢調査</text>
     </g></svg>

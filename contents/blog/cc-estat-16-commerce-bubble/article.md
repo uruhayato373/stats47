@@ -227,7 +227,7 @@ console.log("wrote /tmp/bubble.svg");
 x が人口、y が販売額の場合、「1 人当たり販売額」が同じ点は 1 本の直線に並びます。両対数軸では軸の範囲が別々なので、図の対角線は一定の 1 人当たり額になりません。基準線は、決めた 1 人当たり額 `perCapita` (円/人) から 2 点を計算して引きます。
 
 ```javascript
-const perCapita = 1_000_000; // 基準にする 1 人当たり販売額 (円/人)
+const perCapita = 5_020_000; // 2023 年の全国平均 (47 県の販売額の合計 ÷ 人口の合計、円/人)
 const [p0, p1] = x.domain();
 g.append("line")
   .attr("x1", x(p0)).attr("y1", y(p0 * perCapita))
