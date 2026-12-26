@@ -1,5 +1,5 @@
-<!-- data-source: gasoline-summary-findings.json | generated: 2026-12-26T07:12:25.806Z -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="この記事でわかったこと">
+<!-- data-source: gasoline-summary-findings.json | generated: 2026-12-26T07:44:52.511Z -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="この記事でわかったこと">
   <style>
     .svg-bg{fill:#ffffff}
     .svg-plot{fill:#f9fafb}
@@ -18,7 +18,7 @@
     .svg-grid{stroke:#334155}
     }
   </style>
-  <rect width="960" height="460" class="svg-bg"/>
+  <rect width="960" height="416" class="svg-bg"/>
   <text x="480" y="46" text-anchor="middle" font-size="26" font-weight="bold" class="svg-title">この記事でわかったこと</text>
   <rect x="40" y="72" width="880" height="72" class="svg-plot" rx="8"/>
   <circle cx="58" cy="108" r="18" fill="#dc2626"/>
@@ -27,17 +27,17 @@
   <rect x="40" y="154" width="880" height="50" class="svg-plot" rx="8"/>
   <circle cx="58" cy="179" r="18" fill="#dc2626"/>
   <text x="58" y="185" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">2</text>
-  <text x="90" y="185.6" font-size="18" class="svg-title"><tspan x="90" dy="0">販売量の上位は人口集中の大都市圏だが、北海道は広域・長距離移動で5位に入る</tspan></text>
-  <rect x="40" y="214" width="880" height="72" class="svg-plot" rx="8"/>
-  <circle cx="58" cy="250" r="18" fill="#dc2626"/>
-  <text x="58" y="256" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">3</text>
-  <text x="90" y="245.6" font-size="18" class="svg-title"><tspan x="90" dy="0">給油所密度（道路100kmあたり）は岩手1.4・島根1.6が最下位グループで、道路が長い</tspan><tspan x="90" dy="22">県の一部で密度が低い</tspan></text>
-  <rect x="40" y="296" width="880" height="50" class="svg-plot" rx="8"/>
-  <circle cx="58" cy="321" r="18" fill="#dc2626"/>
-  <text x="58" y="327" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">4</text>
-  <text x="90" y="327.6" font-size="18" class="svg-title"><tspan x="90" dy="0">ガソリン型（北海道）と都市ガス型（東京・大阪）にエネルギー消費が二極化している</tspan></text>
-  <rect x="40" y="356" width="880" height="72" class="svg-plot" rx="8"/>
-  <circle cx="58" cy="392" r="18" fill="#dc2626"/>
-  <text x="58" y="398" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">5</text>
-  <text x="90" y="387.6" font-size="18" class="svg-title"><tspan x="90" dy="0">都市ガス供給世帯は東京 688万戸に対し島根 約7万戸で、地方はプロパンガス依存になりや</tspan><tspan x="90" dy="22">すい</tspan></text>
+  <text x="90" y="185.6" font-size="18" class="svg-title"><tspan x="90" dy="0">販売量の上位は大都市圏の都府県で、北海道も5位に入る</tspan></text>
+  <rect x="40" y="214" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="239" r="18" fill="#dc2626"/>
+  <text x="58" y="245" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">3</text>
+  <text x="90" y="245.6" font-size="18" class="svg-title"><tspan x="90" dy="0">道路100kmあたりの給油所密度は岩手1.4が47位、島根1.6も下位</tspan></text>
+  <rect x="40" y="274" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="299" r="18" fill="#dc2626"/>
+  <text x="58" y="305" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">4</text>
+  <text x="90" y="305.6" font-size="18" class="svg-title"><tspan x="90" dy="0">ガソリンと都市ガスの販売量は正の相関（約0.88）。北海道はガソリン5位・都市ガス12位</tspan></text>
+  <rect x="40" y="334" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="359" r="18" fill="#dc2626"/>
+  <text x="58" y="365" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">5</text>
+  <text x="90" y="365.6" font-size="18" class="svg-title"><tspan x="90" dy="0">都市ガス供給区域内の世帯は東京約689万戸、島根約7万戸（2016年度）</tspan></text>
 </svg>
