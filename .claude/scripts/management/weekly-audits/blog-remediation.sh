@@ -45,6 +45,8 @@ ratchet chart-axes "q.summary && q.summary.unproved" data/blog/chart-axes-queue.
 ratchet chart-values "q.summary && q.summary.staleValues" data/blog/chart-axes-queue.json data/blog/chart-axes-LATEST.md
 
 npx tsx .claude/scripts/blog/rerender-scatter-canonical.mts --probe-only --require-canonical --verify-sources || failed+=("scatter-integrity")
+echo "=== 改稿で本文かリンクが減った下書き (公開の前に公開版と読み比べる) ==="
+npm run -s blog:compare-published || true
 echo "=== 今週のリライト候補 ==="
 node .claude/scripts/blog/compose-daily-rewrite-issue.mjs --next "${NEXT:-10}" || true
 if [ "${#failed[@]}" -gt 0 ]; then echo "落ちた検査: ${failed[*]} (詳細は data/blog/*-LATEST.md)"; exit 1; fi
