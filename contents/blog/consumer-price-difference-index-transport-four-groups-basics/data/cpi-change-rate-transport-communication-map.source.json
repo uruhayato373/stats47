@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cpi-change-rate-transport-communication",
+  "year": "2024",
+  "unit": "％",
+  "label": "消費者物価指数変化率",
+  "source": "r2:app/ranking/cpi-change-rate-transport-communication/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug consumer-price-difference-index-transport-four-groups-basics --keys cpi-change-rate-transport-communication --year 2024"
+}

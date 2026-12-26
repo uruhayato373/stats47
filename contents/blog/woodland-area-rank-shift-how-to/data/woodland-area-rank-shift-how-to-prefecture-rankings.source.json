@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "woodland-area",
+  "year": "2019",
+  "unit": "ｈａ",
+  "label": "森林面積",
+  "source": "r2:app/ranking/woodland-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug woodland-area-rank-shift-how-to --keys woodland-area --year 2019"
+}

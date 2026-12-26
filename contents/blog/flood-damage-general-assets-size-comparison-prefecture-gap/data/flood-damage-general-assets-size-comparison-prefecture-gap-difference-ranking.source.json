@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "flood-damage-general-assets",
+      "year": "2023",
+      "sourceName": "水害統計調査",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "flood-damage-public-infrastructure",
+      "year": "2023",
+      "sourceName": "水害統計調査",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "水害一般資産等被害額から水害公共土木施設被害額を引いた差",
+  "unit": "百万円",
+  "year": "2023"
+}

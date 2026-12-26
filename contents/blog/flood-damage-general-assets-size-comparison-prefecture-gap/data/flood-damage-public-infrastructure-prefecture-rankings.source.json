@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "flood-damage-public-infrastructure",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "水害公共土木施設被害額",
+  "source": "r2:app/ranking/flood-damage-public-infrastructure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug flood-damage-general-assets-size-comparison-prefecture-gap --keys flood-damage-public-infrastructure --year 2023"
+}

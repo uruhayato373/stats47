@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "forest-area-ratio",
+  "year": "2019",
+  "unit": "％",
+  "label": "森林面積割合",
+  "source": "r2:app/ranking/forest-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug woodland-area-rank-shift-how-to --keys forest-area-ratio --year 2019"
+}
