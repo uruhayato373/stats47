@@ -12,7 +12,7 @@ tags:
   - 降水量
   - 気候
 publishedAt: 2026-06-07
-updatedAt: "2026-12-26"
+updatedAt: 2026-12-26
 published: false
 ogImage: /blog/annual-precipitation-rainy-season-gap/og.png
 ---
@@ -75,6 +75,8 @@ ogImage: /blog/annual-precipitation-rainy-season-gap/og.png
 
 > [!NOTE]
 > 降水量には、雪やあられを溶かした水の量も含みます。日本海側の降水日数には、冬の雪の日も入っています。
+
+降水量を降水日数で割ると、雨や雪が降った日1日あたりの量の目安になります。2024年の静岡県は3,753.5mmを113日で割って約33.2mm、富山県は2,652mmを182日で割って約14.6mmです。年間の量が多い静岡県は少ない日数にまとまって降り、富山県は少しずつ多くの日に降っていたことになります。
 
 ## 傘や洗濯で気にするなら日数、水害で気にするなら短い時間の雨量
 

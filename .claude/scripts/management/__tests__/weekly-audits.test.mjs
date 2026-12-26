@@ -130,4 +130,5 @@ test("収益比較の取得不整合が監査の失敗として伝わる",()=>{
 test("検索語の重なりの一覧を作れないときは監査の失敗として伝わる", () => {
   assert.equal(runScript("search-overlap").status, 0);
   assert.equal(runScript("search-overlap", { FAIL_ON: "gsc:query-overlap" }).status, 1);
+  assert.equal(runScript("search-overlap", { FAIL_ON: "gsc:unanswered" }).status, 1);
 });

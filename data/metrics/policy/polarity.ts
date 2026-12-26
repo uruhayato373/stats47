@@ -39,6 +39,8 @@ export interface PolarityEntry {
 
 /** 明示的に極性が確定した metric のみ。未収載 = 未割当 (推測しない)。 */
 export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
+  // 2026-12-26 震度観測の回数。
+  "earthquake-count-seismic-intensity-1-plus": { polarity: "higher-is-worse", evidence: "地震の揺れを観測した回数で、多いほど揺れを受ける機会が多い" },
   // 2026-12-24 旅行消費単価 2 指標。
   "domestic-travel-spending-per-visitor-by-destination": { polarity: "neutral", evidence: "旅行者1人当たりの消費額は旅行の日数や目的の構成でも変わる量で、高いことの良し悪しは決まらない" },
   "inbound-travel-spending-per-visitor-by-destination": { polarity: "neutral", evidence: "旅行者1人当たりの消費額は旅行の日数や目的の構成でも変わる量で、高いことの良し悪しは決まらない" },
@@ -3943,6 +3945,8 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
  * 後から根拠が出れば METRIC_POLARITY へ移す。ここに残すのは同じ議論の再演を防ぐため。
  */
 export const EXCLUDED_FROM_SEED: ReadonlyArray<{ key: string; reason: string }> = [
+  // 人工死産率
+  { key: "induced-stillbirth-rate", reason: "母体保護法による中絶を含み、価値判断が分かれる指標で、良し悪しを機械が決めるべきでない" },
   // 人工妊娠中絶実施率
   { key: "abortion-rate", reason: "価値判断が分かれる指標で、良し悪しを機械が決めるべきでない" },
   // 労働者災害補償保険給付平均支給額
