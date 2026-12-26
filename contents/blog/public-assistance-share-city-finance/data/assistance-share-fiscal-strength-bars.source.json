@@ -1,7 +1,7 @@
 {
   "kind": "derived",
-  "source": "r2:app/stats/public-assistance-purpose-expense-municipal/cities.json + r2:app/stats/total-expenditure-municipal/cities.json + r2:app/stats/fiscal-strength-index/cities.json",
-  "transform": "歳出に占める生活保護費の割合で市区を3区分し、区分ごとの財政力指数の中央値を計算する",
+  "source": "r2:app/stats/total-expenditure-municipal/cities.json + r2:app/stats/fiscal-strength-index/cities.json",
+  "transform": "歳出に占める生活保護の扶助費の割合で市を3区分し、区分ごとの財政力指数の中央値を計算する",
   "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
   "areaScope": {
     "level": "municipality",

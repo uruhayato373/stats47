@@ -2,10 +2,12 @@
   "question": "G09 高齢化が進むと生活保護は増えるのか",
   "metrics": [
     {
-      "alias": "aged",
+      "alias": "old",
       "key": "ratio-65-plus",
       "years": [
         2005,
+        2012,
+        2019,
         2022
       ]
     },
@@ -14,7 +16,60 @@
       "key": "persons-on-public-assistance-per-1000",
       "years": [
         2005,
+        2012,
+        2019,
         2022
+      ]
+    },
+    {
+      "alias": "elderly",
+      "key": "elderly-on-public-assistance-per-1000-65plus",
+      "years": [
+        2005,
+        2012,
+        2019,
+        2022
+      ]
+    },
+    {
+      "alias": "eh",
+      "key": "public-assistance-actual-households-elderly",
+      "years": [
+        2005,
+        2012,
+        2019,
+        2022
+      ]
+    },
+    {
+      "alias": "hh",
+      "key": "public-assistance-actual-households-receiving",
+      "years": [
+        2005,
+        2012,
+        2019,
+        2022
+      ]
+    },
+    {
+      "alias": "np",
+      "key": "national-pension-average-monthly-amount",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "alias": "ep",
+      "key": "employees-pension-average-monthly-amount",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "alias": "own",
+      "key": "owner-occupied-housing-ratio",
+      "years": [
+        2023
       ]
     }
   ]

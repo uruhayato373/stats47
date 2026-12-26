@@ -825,7 +825,7 @@
       "analysis": "analysis:G09-aging-public-assistance",
       "template": "grouped-bar",
       "title": "高齢化の速さと生活保護の変化",
-      "reads": "高齢化の進みの区分で保護人員の変化の中央値はほぼ同じ",
+      "reads": "高齢化の進みの区分で、保護の変化の中央値は大きく変わらない",
       "scope": "prefecture",
       "metrics": [
         {
@@ -834,6 +834,14 @@
         },
         {
           "key": "ratio-65-plus",
+          "year": 2012
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2019
+        },
+        {
+          "key": "ratio-65-plus",
           "year": 2022
         },
         {
@@ -842,12 +850,79 @@
         },
         {
           "key": "persons-on-public-assistance-per-1000",
+          "year": 2012
+        },
+        {
+          "key": "persons-on-public-assistance-per-1000",
+          "year": 2019
+        },
+        {
+          "key": "persons-on-public-assistance-per-1000",
           "year": 2022
+        },
+        {
+          "key": "elderly-on-public-assistance-per-1000-65plus",
+          "year": 2005
+        },
+        {
+          "key": "elderly-on-public-assistance-per-1000-65plus",
+          "year": 2012
+        },
+        {
+          "key": "elderly-on-public-assistance-per-1000-65plus",
+          "year": 2019
+        },
+        {
+          "key": "elderly-on-public-assistance-per-1000-65plus",
+          "year": 2022
+        },
+        {
+          "key": "public-assistance-actual-households-elderly",
+          "year": 2005
+        },
+        {
+          "key": "public-assistance-actual-households-elderly",
+          "year": 2012
+        },
+        {
+          "key": "public-assistance-actual-households-elderly",
+          "year": 2019
+        },
+        {
+          "key": "public-assistance-actual-households-elderly",
+          "year": 2022
+        },
+        {
+          "key": "public-assistance-actual-households-receiving",
+          "year": 2005
+        },
+        {
+          "key": "public-assistance-actual-households-receiving",
+          "year": 2012
+        },
+        {
+          "key": "public-assistance-actual-households-receiving",
+          "year": 2019
+        },
+        {
+          "key": "public-assistance-actual-households-receiving",
+          "year": 2022
+        },
+        {
+          "key": "national-pension-average-monthly-amount",
+          "year": 2026
+        },
+        {
+          "key": "employees-pension-average-monthly-amount",
+          "year": 2026
+        },
+        {
+          "key": "owner-occupied-housing-ratio",
+          "year": 2023
         }
       ],
       "supports": [
-        "groups.0.medianY",
-        "groups.2.medianY"
+        "rows.2.all"
       ],
       "destinations": [
         {
@@ -858,9 +933,23 @@
       ],
       "chart": {
         "name": "aging-speed-assistance-change-bars",
-        "meta": "千人当たり被保護人員の変化の中央値（人）・2005年から2022年",
+        "alt": "高齢化の速さで分けた、全年齢と65歳以上の被保護者の割合の変化の中央値",
+        "meta": "千人当たり被保護者の変化の中央値（人）・2005年から2022年",
         "source": "人口推計・被保護者調査",
-        "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの千人当たり被保護人員の変化の中央値を計算する",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "全年齢",
+            "field": "all"
+          },
+          {
+            "label": "65歳以上",
+            "field": "elderly"
+          }
+        ],
+        "unit": "人",
+        "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの千人当たり被保護者の変化の中央値を計算する",
         "displaySources": [
           {
             "label": "人口推計・国勢調査"
@@ -868,17 +957,7 @@
           {
             "label": "被保護者調査"
           }
-        ],
-        "alt": "高齢化の速さと生活保護の変化",
-        "rows": "groups",
-        "category": "label",
-        "series": [
-          {
-            "label": "人口千人当たりの被保護人員の変化",
-            "field": "medianY"
-          }
-        ],
-        "unit": "人"
+        ]
       }
     },
     {
@@ -954,21 +1033,17 @@
       "id": "figure:I13-assistance-share-fiscal-strength-bars",
       "analysis": "analysis:I13-public-assistance-city-finance",
       "template": "grouped-bar",
-      "title": "生活保護費の割合と財政力指数",
+      "title": "生活保護の扶助費の割合と財政力指数",
       "reads": "割合の高い区分のほうが指数の中央値が高いが、都市の規模が重なっている",
       "scope": "municipality",
       "metrics": [
         {
-          "key": "public-assistance-purpose-expense-municipal",
-          "year": 2022
-        },
-        {
           "key": "total-expenditure-municipal",
-          "year": 2022
+          "year": 2018
         },
         {
           "key": "fiscal-strength-index",
-          "year": 2022
+          "year": 2018
         }
       ],
       "supports": [
@@ -984,15 +1059,15 @@
       ],
       "chart": {
         "name": "assistance-share-fiscal-strength-bars",
-        "meta": "財政力指数の中央値・2022年度",
+        "meta": "財政力指数の中央値・2018年度",
         "source": "地方財政状況調査",
-        "transform": "歳出に占める生活保護費の割合で市区を3区分し、区分ごとの財政力指数の中央値を計算する",
+        "transform": "歳出に占める生活保護の扶助費の割合で市を3区分し、区分ごとの財政力指数の中央値を計算する",
         "displaySources": [
           {
             "label": "地方財政状況調査"
           }
         ],
-        "alt": "生活保護費の割合と財政力指数",
+        "alt": "生活保護の扶助費の割合と財政力指数",
         "rows": "groups",
         "category": "label",
         "series": [

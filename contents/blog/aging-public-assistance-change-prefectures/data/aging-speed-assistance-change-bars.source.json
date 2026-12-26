@@ -1,7 +1,7 @@
 {
   "kind": "derived",
-  "source": "r2:app/stats/ratio-65-plus/values.json + r2:app/stats/persons-on-public-assistance-per-1000/values.json",
-  "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの千人当たり被保護人員の変化の中央値を計算する",
+  "source": "全国家計構造調査 (2019年) の高齢者のいる世帯の貯蓄現在高",
+  "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの千人当たり被保護者の変化の中央値を計算する",
   "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
   "displaySources": [
     {

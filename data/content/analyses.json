@@ -1179,10 +1179,9 @@
       "question": "高齢化が進むと生活保護は増えるのか",
       "spec": ".claude/scripts/analysis/growth/specs/aging-public-assistance.json",
       "script": ".claude/scripts/analysis/growth/g09.ts",
-      "finding": "生活保護の人員は多くの県で増えたが、高齢化の進み方が大きい県ほど多く増えたわけではない (相関係数-0.05、区分の中央値は千人当たり+4.20人と+4.41人)。",
+      "finding": "生活保護を受ける人の割合は多くの県で上がったが、高齢化が速い県ほど多く増えたとは言えない (相関係数は2005→2022年で-0.05、2012→2022年で0.24と期間で動く)。65歳以上の被保護者の割合の県の差は、高齢化よりも国民年金の月額や持ち家比率の低さと一緒に現れる。",
       "caveats": [
-        "対象は47地域で、値がそろわない0地域は含みません。",
-        "高齢化は全国で進んでおり、県の間の進み方の違いを比べた結果である。全国の保護の増加と高齢化の関係を否定するものではない。",
+        "県の平均どうしの比較で、個人がどうして保護を受けるかは分からない。",
         "保護の受け方は申請の窓口や制度の運用にも左右される。"
       ],
       "observedAt": "2026-12-26",
@@ -1202,8 +1201,8 @@
         ],
         "sourceLinks": [
           {
-            "href": "/ranking/ratio-65-plus",
-            "label": "65歳以上の割合を県別に見る"
+            "href": "/ranking/elderly-on-public-assistance-per-1000-65plus",
+            "label": "65歳以上の被保護者の割合を県別に見る"
           },
           {
             "href": "/ranking/persons-on-public-assistance-per-1000",
@@ -1218,80 +1217,80 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "65歳以上の割合の上昇で3区分した人口千人当たりの被保護人員の変化の中央値は4.2人、3.88人、4.41人。",
-          "evidence": "groups",
+          "result": "高齢化の速さと保護の変化の相関は2005→2022年-0.05、2012→2022年0.24。",
+          "evidence": "rows",
           "status": "done"
         },
         {
           "layer": "data",
-          "result": "65歳以上の割合は総務省の人口推計や国勢調査、被保護人員は厚生労働省の被保護者調査の値です。",
+          "result": "被保護者調査の人員と世帯、65歳以上の割合、年金の月額、持ち家比率、高齢者のいる世帯の貯蓄。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "population",
-          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "result": "47都道府県。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "decomposition",
           "status": "na",
-          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+          "reason": "足して合計になる量の分解ではないため"
         },
         {
           "layer": "robustness",
-          "result": "全体-0.05、東京都を除く-0.02、平均から標準偏差の3倍を超える地域を除く0.30、順位の相関0.12、人口の対数の影響を引く0.01。",
+          "result": "65歳以上に限ると2005→2022年-0.15、2012→2022年-0.00。",
           "evidence": "robustness",
           "status": "done"
         },
         {
           "layer": "measurement",
-          "result": "生活保護は被保護実人員の人口千人当たりで測った。世帯数や扶助費は使っていない。",
-          "evidence": "medianY",
+          "result": "保護は千人当たりの被保護者、年齢をそろえる比較は65歳以上の人口千人当たりで測った。",
+          "evidence": "n",
           "status": "done"
         },
         {
           "layer": "baseline",
-          "result": "全都道府県の中央値は65歳以上の割合の上昇9.6ポイント、人口千人当たりの被保護人員の変化4.1人。",
-          "evidence": "medianX",
+          "result": "全年齢の被保護者の割合の中央値は8.52人から13.22人へ。",
+          "evidence": "baseline",
           "status": "done"
         },
         {
           "layer": "counterexample",
-          "result": "傾きの逆側にある都道府県が大きい側に8、小さい側に7ある。",
-          "evidence": "counterHigh",
+          "result": "65歳以上の被保護者の割合は沖縄県が最も高い。",
+          "evidence": "counter",
           "status": "done"
         },
         {
           "layer": "limits",
-          "result": "2時点だけの差で、途中の景気や制度の変更の影響は分けられません。",
-          "evidence": "interval",
+          "result": "年金と持ち家の差は、高齢化と保護の間の原因を示さない。",
+          "evidence": "n",
           "status": "done"
         },
         {
           "layer": "figures",
-          "result": "高齢化の進みの区分で保護人員の変化の中央値はほぼ同じ",
-          "evidence": "groups",
+          "result": "高齢化の速さの区分ごとの変化を読む。",
+          "evidence": "rows",
           "status": "done"
         }
       ],
       "claims": [
         {
-          "text": "対象は47地域。",
-          "value": "n"
+          "text": "2005→2022年の相関は-0.05。",
+          "value": "speed0522"
         },
         {
-          "text": "相関係数は-0.05。",
-          "value": "correlation"
+          "text": "2012→2022年の相関は0.24。",
+          "value": "speed1222"
         },
         {
-          "text": "「高齢化の進みが小さい」の中央値は4.2人。",
-          "value": "groups.0.medianY"
+          "text": "国民年金の月額と65歳以上の被保護者の割合の相関は-0.90。",
+          "value": "nationalPensionCorr"
         },
         {
-          "text": "「進みが大きい」の中央値は4.41人。",
-          "value": "groups.2.medianY"
+          "text": "持ち家比率との相関は-0.77。",
+          "value": "ownCorr"
         }
       ]
     },
@@ -1435,11 +1434,11 @@
       "question": "生活保護が多い市町村の財政はどうなっているか",
       "spec": ".claude/scripts/analysis/growth/specs/public-assistance-city-finance.json",
       "script": ".claude/scripts/analysis/growth/i13.ts",
-      "finding": "生活保護費の割合が高い市の財政力が弱いとは言えない。割合が高い区分の財政力指数の中央値は0.73で低い区分の0.45を上回るが、人口の規模の影響を引くと相関は-0.07になる。",
+      "finding": "生活保護の扶助費の割合が高い市の財政が弱いとは言えない。割合が高い区分の財政力指数の中央値は0.77で低い区分の0.49を上回るが、人口の規模の影響を引くと相関は-0.08になる。扶助費の4分の3は国の負担である。",
       "caveats": [
-        "対象は861地域で、値がそろわない880地域は含みません。",
-        "町村の多くは生活保護費を都道府県が負担するため、対象は生活保護費を持つ市区に限る。",
-        "保護費の4分の3は国が負担し、残りも地方交付税の計算に入るため、歳出の割合は市の持ち出しの割合ではない。"
+        "対象は836地域で、値がそろわない905地域は含みません。",
+        "町村の多くは生活保護費を都道府県が負担するため、対象は扶助費の生活保護費がある市に限る。",
+        "市の一般財源で払う分の多くは地方交付税の算定にも入るため、歳出の割合は市の持ち出しの割合ではない。"
       ],
       "observedAt": "2026-12-26",
       "article": {
@@ -1474,19 +1473,19 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "歳出に占める生活保護費の割合で3区分した財政力指数の中央値は0.45、0.56、0.73。",
+          "result": "歳出に占める生活保護の扶助費の割合で3区分した財政力指数の中央値は0.49、0.56、0.77。",
           "evidence": "groups",
           "status": "done"
         },
         {
           "layer": "data",
-          "result": "歳出と財政力指数は総務省の地方財政状況調査の値です。",
+          "result": "歳出、扶助費の内訳、財政力指数は総務省の地方財政状況調査の値です。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "population",
-          "result": "1,741地域のうち861地域を使い、880地域は値がそろわず除いた。",
+          "result": "1,741地域のうち836地域を使い、905地域は値がそろわず除いた。",
           "evidence": "n",
           "status": "done"
         },
@@ -1497,31 +1496,31 @@
         },
         {
           "layer": "robustness",
-          "result": "全体0.32、東京23区を除く0.32、平均から標準偏差の3倍を超える地域を除く0.36、順位の相関0.39、人口の対数の影響を引く-0.07。",
+          "result": "全体0.30、政令指定都市を除く0.28、平均から標準偏差の3倍を超える地域を除く0.35、順位の相関0.37、人口の対数の影響を引く-0.08。",
           "evidence": "robustness",
           "status": "done"
         },
         {
           "layer": "measurement",
-          "result": "財政の強さは財政力指数で測った。経常収支比率や基金の残高は使っていない。",
+          "result": "財政の強さは財政力指数で、生活保護の重さは扶助費の歳出に占める割合で測った。経常収支比率や基金の残高は使っていない。",
           "evidence": "medianY",
           "status": "done"
         },
         {
           "layer": "baseline",
-          "result": "全市区の中央値は歳出に占める生活保護費の割合3.09%、財政力指数0.59。",
+          "result": "全市の中央値は歳出に占める生活保護の扶助費の割合3.27%、財政力指数0.61。",
           "evidence": "medianX",
           "status": "done"
         },
         {
           "layer": "counterexample",
-          "result": "傾きの逆側にある市区が大きい側に68、小さい側に96ある。",
+          "result": "傾きの逆側にある市が大きい側に70、小さい側に95ある。",
           "evidence": "counterHigh",
           "status": "done"
         },
         {
           "layer": "limits",
-          "result": "国の負担や地方交付税があるため、保護費の割合はそのまま市の負担の重さではありません。",
+          "result": "東京の特別区は財政力指数の値がないため含みません。",
           "evidence": "interval",
           "status": "done"
         },
@@ -1534,20 +1533,28 @@
       ],
       "claims": [
         {
-          "text": "対象は861地域。",
+          "text": "対象は836地域。",
           "value": "n"
         },
         {
-          "text": "相関係数は0.32。",
+          "text": "相関係数は0.30。",
           "value": "correlation"
         },
         {
-          "text": "「割合が低い」の中央値は0.45。",
+          "text": "「割合が低い」の中央値は0.49。",
           "value": "groups.0.medianY"
         },
         {
-          "text": "「割合が高い」の中央値は0.73。",
+          "text": "「割合が高い」の中央値は0.77。",
           "value": "groups.2.medianY"
+        },
+        {
+          "text": "扶助費のうち国庫支出金の割合の中央値。",
+          "value": "nationalShare"
+        },
+        {
+          "text": "一般財源の割合の中央値。",
+          "value": "generalShareOfAid"
         }
       ]
     },

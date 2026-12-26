@@ -2,24 +2,17 @@
   "question": "I13 生活保護が多い市町村の財政はどうなっているか",
   "metrics": [
     {
-      "alias": "assist",
-      "key": "public-assistance-purpose-expense-municipal",
-      "years": [
-        2022
-      ]
-    },
-    {
       "alias": "spend",
       "key": "total-expenditure-municipal",
       "years": [
-        2022
+        2018
       ]
     },
     {
       "alias": "fiscal",
       "key": "fiscal-strength-index",
       "years": [
-        2022
+        2018
       ]
     }
   ]
