@@ -1,0 +1,61 @@
+{
+  "kind": "calculated",
+  "unit": "指標スコア（0〜1）",
+  "year": "2020〜2024（指標ごとの調査年）",
+  "label": "上位3県の指標別スコア",
+  "inputs": [
+    {
+      "rankingKey": "total-fertility-rate",
+      "year": "2024",
+      "label": "合計特殊出生率",
+      "direction": "高いほど良い",
+      "source": "r2:app/ranking/total-fertility-rate/values.json"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "year": "2020",
+      "label": "保育所等利用率",
+      "direction": "高いほど良い",
+      "source": "r2:app/ranking/nursery-utilization-rate/values.json"
+    },
+    {
+      "rankingKey": "infant-mortality-rate-per-1000-births",
+      "year": "2023",
+      "label": "乳児死亡率（出生千対）",
+      "direction": "低いほど良い",
+      "source": "r2:app/ranking/infant-mortality-rate-per-1000-births/values.json"
+    },
+    {
+      "rankingKey": "physicians-in-medical-facilities-per-100k",
+      "year": "2022",
+      "label": "医療施設従事医師数（人口10万人当たり）",
+      "direction": "高いほど良い",
+      "source": "r2:app/ranking/physicians-in-medical-facilities-per-100k/values.json"
+    },
+    {
+      "rankingKey": "per-capita-child-welfare-expenditure-under17-pref-municipal",
+      "year": "2022",
+      "label": "児童福祉費（17歳以下1人当たり）",
+      "direction": "高いほど良い",
+      "source": "r2:app/ranking/per-capita-child-welfare-expenditure-under17-pref-municipal/values.json"
+    },
+    {
+      "rankingKey": "childcare-employment-rate",
+      "year": "2022",
+      "label": "育児をしている人の就業率",
+      "direction": "高いほど良い",
+      "source": "r2:app/ranking/childcare-employment-rate/values.json"
+    },
+    {
+      "rankingKey": "urban-park-area-per-person",
+      "year": "2023",
+      "label": "都市公園面積（1人当たり）",
+      "direction": "高いほど良い",
+      "source": "r2:app/ranking/urban-park-area-per-person/values.json"
+    }
+  ],
+  "formula": "各指標で、良い側から数えた順位を 0〜100 点に直す（(47 - r) / 46 × 100。同じ値の県は平均順位 r を使う。乳児死亡率は低い側を良い側とする）。7指標を等しい重みで平均して総合スコアとする。表示は小数第2位を四捨五入。",
+  "upstream": "metric config → e-Stat → R2 app/ranking",
+  "transform": "top3 of composite-ranking",
+  "note": "2026-12-26 に合計特殊出生率を2024年へ更新した。"
+}
