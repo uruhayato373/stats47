@@ -43,7 +43,9 @@ ${Math.sign(r.robustness[0].r) !== 0 && r.robustness.every((c) => Math.sign(c.r)
   ? "どの条件でも符号は変わらず、大きさも大きくは弱まりませんでした。"
   : r.robustness.every((c) => Math.abs(c.r) < 0.2)
     ? "どの条件でも相関係数はごく小さい値でした。関係があるとは言いにくい結果です。"
-    : "条件によって大きさや符号が変わります。一つの係数だけを取り出して関係の有無を言うことはできません。"}`;
+    : r.robustness.every((c) => Math.sign(c.r) === Math.sign(r.correlation))
+      ? "符号はどの条件でも同じですが、大きさは条件によって変わります。一つの係数だけを取り出して関係の強さを言うことはできません。"
+      : "条件によって符号が入れ替わります。一つの係数だけを取り出して関係の有無を言うことはできません。"}`;
 
 export function counterText(r: Relation, w: Words) {
   const list = (items: Relation["counterHigh"]) => items.slice(0, 4).map((c) => `- ${c.name}は、${w.x}が${n(c.x)}${w.xUnit}、${w.y}が${n(c.y)}${w.yUnit}です`).join("\n");

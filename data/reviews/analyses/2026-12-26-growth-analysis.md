@@ -141,7 +141,7 @@ tasks: [GROWTH-QUEUE-01]
 ```bash
 npx tsx --env-file=<.env.development> .claude/scripts/analysis/growth/build.ts <module>
 npm run analysis:check
-npm run analysis:numbers -- --strict --slug <slug>
+npm run analysis:numbers -- --strict --article contents/blog/<slug>/article.md --summary contents/blog/<slug>/data/analysis-summary.json
 ```
 
 2つの値の関係の問い (`defs.ts` と `relation.ts`、`lib.ts` の `relation()`) に共通の計算は次のとおり。
