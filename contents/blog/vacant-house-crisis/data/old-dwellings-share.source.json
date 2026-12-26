@@ -1,0 +1,20 @@
+{
+  "kind": "derived-table",
+  "rankingKeys": [
+    "dwellings-built-1970-or-earlier",
+    "total-dwellings"
+  ],
+  "year": "2023",
+  "unit": "％",
+  "transform": "1970年以前に建てられた住宅数 / 総住宅数 * 100",
+  "source": [
+    "r2:app/ranking/dwellings-built-1970-or-earlier/values.json",
+    "r2:app/ranking/total-dwellings/values.json"
+  ],
+  "displaySources": [
+    {
+      "label": "総務省「住宅・土地統計調査」",
+      "url": "https://www.stat.go.jp/data/jyutaku/"
+    }
+  ]
+}
