@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "standardized-mortality-rate-per-1000",
+  "yKey": "crude-death-rate",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人口千対 × 人口千対",
+  "source": "r2:app/ranking/standardized-mortality-rate-per-1000/values.json × r2:app/ranking/crude-death-rate/values.json",
+  "label": "標準化死亡率と粗死亡率",
+  "pearsonR": 0.46734967858268467,
+  "axes": {
+    "x": {
+      "metricKey": "standardized-mortality-rate-per-1000",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "crude-death-rate",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

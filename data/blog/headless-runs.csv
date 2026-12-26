@@ -1981,3 +1981,15 @@ b1000-g07-b1-12270053,2026-12-26,tomato-consumption-expenditure-similar-pairs-ba
 b1000-g07-b1-12270053,2026-12-26,inflow-population-within-prefecture-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,20851,7330,0.1567,pass,PASS,51
 b1000-g07-b1-12270053,2026-12-26,architect-annual-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,58714,44444,0.6793,pass,PASS,316
 b1000-g07-b1-12270053,2026-12-26,tissue-paper-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,67172,47623,0.7449,pass,PASS,335
+b1000-g08-a1-12270104,2026-12-26,mobile-phone-bill-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37775,12870,0.2798,pass,PASS,94
+b1000-g08-a1-12270104,2026-12-26,national-health-insurance-visit-rate-per-1000-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37036,13359,0.2817,pass,PASS,96
+b1000-g08-a1-12270104,2026-12-26,life-expectancy-65-male-difference-basics,claude-sonnet,claude-sonnet,low,3,3,57889,18027,0.4118,pass,PASS,128
+b1000-g08-a1-12270104,2026-12-26,new-graduate-starting-salary-university-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16900,5754,0.1251,pass,PASS,44
+b1000-g08-a1-12270104,2026-12-26,new-graduate-scheduled-salary-highschool-male-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37355,13921,0.2886,pass,PASS,99
+b1000-g08-a1-12270104,2026-12-26,sports-participation-rate-gym-training-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37410,20004,0.3497,pass,PASS,145
+b1000-g08-a1-12270104,2026-12-26,standardized-mortality-rate-per-1000-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37792,15576,0.3069,pass,PASS,111
+b1000-g08-a1-12270104,2026-12-26,public-nursery-student-ratio-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35471,24153,0.3834,pass,PASS,176
+b1000-g08-a1-12270104,2026-12-26,workers-in-other-municipality-same-prefecture-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37202,10919,0.2580,pass,PASS,77
+b1000-g08-a1-12270104,2026-12-26,utilities-budget-share-kakei-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,39748,13508,0.2941,pass,PASS,96
+b1000-g08-a1-12270104,2026-12-26,densely-inhabited-district-population-density-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37296,19006,0.3392,pass,PASS,141
+b1000-g08-a1-12270104,2026-12-26,movie-theater-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61567,24112,0.4874,pass,PASS,171

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursery-utilization-rate",
+  "year": "2020",
+  "unit": "％",
+  "label": "保育所等利用率",
+  "source": "r2:app/ranking/nursery-utilization-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-nursery-student-ratio-rank-shift-prefecture-gap --keys nursery-utilization-rate --year 2020"
+}

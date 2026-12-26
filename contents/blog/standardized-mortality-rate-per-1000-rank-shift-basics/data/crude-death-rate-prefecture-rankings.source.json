@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "crude-death-rate",
+  "year": "2020",
+  "unit": "人口千対",
+  "label": "粗死亡率",
+  "source": "r2:app/ranking/crude-death-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standardized-mortality-rate-per-1000-rank-shift-basics --keys crude-death-rate --year 2020"
+}

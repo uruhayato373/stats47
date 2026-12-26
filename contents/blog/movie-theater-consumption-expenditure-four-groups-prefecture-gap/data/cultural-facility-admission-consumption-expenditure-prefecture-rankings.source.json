@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cultural-facility-admission-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "文化施設入場料消費支出額",
+  "source": "r2:app/ranking/cultural-facility-admission-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug movie-theater-consumption-expenditure-four-groups-prefecture-gap --keys cultural-facility-admission-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-nursery-student-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "公営保育所等在所児比率",
+  "source": "r2:app/ranking/public-nursery-student-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-nursery-student-ratio-rank-shift-prefecture-gap --keys public-nursery-student-ratio --year 2020"
+}

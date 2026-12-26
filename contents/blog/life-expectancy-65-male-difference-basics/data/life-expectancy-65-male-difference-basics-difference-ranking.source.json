@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "life-expectancy-65-male",
+      "year": "2020",
+      "sourceName": "人口動態統計",
+      "unit": "年"
+    },
+    {
+      "rankingKey": "average-life-expectancy-female-65",
+      "year": "2020",
+      "sourceName": "人口動態統計",
+      "unit": "年"
+    }
+  ],
+  "formula": "A − B",
+  "label": "平均余命（男性 65歳時点）から平均余命（女性 65歳時点）を引いた差",
+  "unit": "年",
+  "year": "2020"
+}

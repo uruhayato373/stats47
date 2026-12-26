@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "utilities-budget-share-kakei",
+  "yKey": "utilities-expenditure-total",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × 円",
+  "source": "r2:app/ranking/utilities-budget-share-kakei/values.json × r2:app/ranking/utilities-expenditure-total/values.json",
+  "label": "消費支出に占める光熱・水道の割合と光熱・水道費",
+  "pearsonR": 0.8094285743517641,
+  "axes": {
+    "x": {
+      "metricKey": "utilities-budget-share-kakei",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "utilities-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

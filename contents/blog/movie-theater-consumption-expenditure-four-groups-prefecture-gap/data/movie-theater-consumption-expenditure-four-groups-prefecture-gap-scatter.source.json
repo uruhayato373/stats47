@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "movie-theater-consumption-expenditure",
+  "yKey": "cultural-facility-admission-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/movie-theater-consumption-expenditure/values.json × r2:app/ranking/cultural-facility-admission-consumption-expenditure/values.json",
+  "label": "映画・演劇等入場料への支出と文化施設入場料への支出",
+  "pearsonR": 0.3312759660292814,
+  "axes": {
+    "x": {
+      "metricKey": "movie-theater-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cultural-facility-admission-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

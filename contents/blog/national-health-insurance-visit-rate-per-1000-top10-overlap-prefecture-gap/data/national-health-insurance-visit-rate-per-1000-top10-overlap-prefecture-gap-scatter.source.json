@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-health-insurance-visit-rate-per-1000",
+  "yKey": "national-health-insurance-medical-expense-per-person",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "被保険者千対 × 円",
+  "source": "r2:app/ranking/national-health-insurance-visit-rate-per-1000/values.json × r2:app/ranking/national-health-insurance-medical-expense-per-person/values.json",
+  "label": "国民健康保険受診率と国民健康保険診療費",
+  "pearsonR": 0.6109628592903025,
+  "axes": {
+    "x": {
+      "metricKey": "national-health-insurance-visit-rate-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-health-insurance-medical-expense-per-person",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

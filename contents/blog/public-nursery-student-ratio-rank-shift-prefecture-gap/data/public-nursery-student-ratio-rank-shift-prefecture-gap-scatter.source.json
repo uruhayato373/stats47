@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-nursery-student-ratio",
+  "yKey": "nursery-utilization-rate",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/public-nursery-student-ratio/values.json × r2:app/ranking/nursery-utilization-rate/values.json",
+  "label": "公営保育所等在所児比率と保育所等利用率",
+  "pearsonR": -0.5798740023578243,
+  "axes": {
+    "x": {
+      "metricKey": "public-nursery-student-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursery-utilization-rate",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

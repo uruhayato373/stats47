@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "densely-inhabited-district-population-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "人口集中地区人口比率",
+  "source": "r2:app/ranking/densely-inhabited-district-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug densely-inhabited-district-population-density-rank-shift-basics --keys densely-inhabited-district-population-ratio --year 2020"
+}

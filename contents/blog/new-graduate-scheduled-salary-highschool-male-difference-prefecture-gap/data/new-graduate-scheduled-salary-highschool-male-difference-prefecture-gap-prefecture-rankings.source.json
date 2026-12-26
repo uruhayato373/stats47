@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "new-graduate-scheduled-salary-highschool-male",
+  "year": "2024",
+  "unit": "千円",
+  "label": "新規学卒者所定内給与額（高卒・男性）",
+  "source": "r2:app/ranking/new-graduate-scheduled-salary-highschool-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug new-graduate-scheduled-salary-highschool-male-difference-prefecture-gap --keys new-graduate-scheduled-salary-highschool-male --year 2024"
+}

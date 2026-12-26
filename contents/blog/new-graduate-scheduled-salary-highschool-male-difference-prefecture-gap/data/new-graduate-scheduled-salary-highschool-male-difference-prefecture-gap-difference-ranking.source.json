@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-graduate-scheduled-salary-highschool-male",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-university-male",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "新規学卒者所定内給与額（高卒・男性）から新規学卒者所定内給与額（大卒・男性）を引いた差",
+  "unit": "千円",
+  "year": "2024"
+}
