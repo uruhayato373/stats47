@@ -73,7 +73,7 @@ published: false
 
 **東京都は116.1%で圧倒的1位**。常住人口の16%にあたる約226万人が、毎日他県から流入している計算です。103.9%の大阪府も同じ構造ですが、東京の突出度は段違いです。
 
-![昼夜間人口比率ランキング（上位10・下位10）](data/daytime-population-ranking.svg)
+![昼夜間人口比率ランキング（上位5・下位5）](data/daytime-population-ranking.svg)
 
 <source-link href="/ranking/day-time-population-ratio">47都道府県の昼夜間人口比率ランキングをもっと見る</source-link>
 

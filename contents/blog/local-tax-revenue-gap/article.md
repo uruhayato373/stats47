@@ -23,7 +23,7 @@ updatedAt: 2026-12-26
 
 ## 地方税割合ランキング──歳入の何%を自力で稼いでいるか
 
-![地方税割合 上位10・下位10](data/local-tax-ratio-ranking.svg)
+![地方税割合 上位5・下位5](data/local-tax-ratio-ranking.svg)
 
 <data-source url="https://www.e-stat.go.jp/dbview?sid=0000010204" label="e-Stat 社会・人口統計体系"></data-source>
 

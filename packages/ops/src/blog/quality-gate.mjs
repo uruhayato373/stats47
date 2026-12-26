@@ -36,6 +36,7 @@ import { lintConsecutiveCallouts, lintSourceLinkPlacement } from './lint/article
 import { lintParenNumbers } from './lint/paren-number-lint.mjs';
 import { lintStatsTableIds } from './lint/stats-table-id-lint.mjs';
 import { lintRelatedLinkNames } from './lint/related-link-lint.mjs';
+import { lintFigureCount } from './lint/figure-count-lint.mjs';
 import { lintFigureDefinition } from './lint/figure-definition-lint.mjs';
 import { lintMetricScope } from './lint/metric-scope-lint.mjs';
 import { lintBodyYearSuffix, lintFigureYearMention } from './lint/figure-year-lint.mjs';
@@ -791,6 +792,13 @@ blockers.push(...figureDefinition.blockers);
 const metricScope = lintMetricScope(content, articleCharts);
 blockers.push(...metricScope.blockers);
 warnings.push(...metricScope.warnings);
+// 図に出ていない件数の代替テキストと、同じ値の県に違う順位を付けた文 (2026-12-26 追加、figure-count-lint.mjs)
+const figureCount = lintFigureCount(content, (file) => {
+  const target = path.join(path.dirname(articlePath), file);
+  return fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : null;
+});
+checks.figureCount = figureCount.blockers.length;
+blockers.push(...figureCount.blockers);
 const hypernym = lintHypernymMetricNames(content, articleCharts);
 checks.hypernymMetricNames = hypernym.warnings.length;
 warnings.push(...hypernym.warnings);

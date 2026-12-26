@@ -20,7 +20,7 @@ published: false
 
 ## 自殺率ランキング（人口10万人当たり）
 
-![自殺率 上位10・下位10](data/suicide-ranking.svg)
+![自殺率 上位5・下位5](data/suicide-ranking.svg)
 
 <data-source url="https://www.e-stat.go.jp/dbview?sid=0000010209" label="e-Stat 社会・人口統計体系"></data-source>
 
