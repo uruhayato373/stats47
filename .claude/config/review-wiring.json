@@ -32,7 +32,7 @@
       "handoffSection": "来週への申し送り",
       "inputs": [
         {
-          "label": "成長施策の検収・保留と確定期間の検索・回遊実績",
+          "label": "成長施策の検収・実行不能と検索・回遊の事後評価",
           "run": "npm run growth:queue -- review"
         },
         {
@@ -132,7 +132,7 @@
       "handoffSection": "来月への申し送り",
       "inputs": [
         {
-          "label": "成長施策の検収・保留と確定期間の検索・回遊実績",
+          "label": "成長施策の検収・実行不能と検索・回遊の事後評価",
           "run": "npm run growth:queue -- review"
         },
         {

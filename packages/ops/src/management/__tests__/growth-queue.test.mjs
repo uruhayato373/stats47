@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { advance, board, focusFrom, periodReport, weeksIn } from "../growth-queue.mjs";
+import { advance, blockReasons, board, focusFrom, periodReport, weeksIn } from "../growth-queue.mjs";
 
 const at = "2026-12-25T23:00:00.000Z";
 const today = "2026-12-26";
@@ -20,17 +20,47 @@ test("照合を飛ばさず、同一担当の二重着手と根拠のない完�
   assert.throws(() => step(active, "A1", "done"));
   assert.throws(() => step(active, "A1", "save", { note: " " }));
   assert.throws(() => step(active, "B1", "done", { commit }));
-  assert.throws(() => step(active, "A1", "wait", { until: today }));
-  assert.throws(() => step(active, "A1", "wait", { until: "2027-02-30" }));
+  assert.throws(() => step(active, "A1", "partial", { commit }));
 });
 
-test("中断点を復元し、待機中は別工程へ、期限後は再確認する", () => {
-  let events = step(step(ready, "A1", "start"), "A1", "save", { note: "残り10件" });
-  assert.deepEqual(board(events, today).resume, ["A1"]);
-  assert.equal(board(events, today).rows.find(r => r.id === "A1").note, "残り10件");
-  events = step(events, "A1", "wait", { until: "2026-12-30" });
-  assert.deepEqual(board(events, today).next, ["A3", "B1", "C1"]);
-  assert.deepEqual(board(events, "2026-12-30").next, ["A1", "B1", "C1"]);
+test("承認や観測で止めず、旧waitも期限前に着手できる", () => {
+  const active = step(ready, "A1", "start");
+  const until = "2027-01-31";
+  assert.throws(() => step(active, "A1", "wait", { until }), /日付待ちは廃止/);
+  for (const reason of ["approval", "observation", "review", "experiment", undefined]) {
+    assert.throws(() => step(active, "A1", "block", { reason }), /実行不能の理由/);
+  }
+  const old = [...active, { id: "A1", at, action: "wait", until, note: "観測" }];
+  assert.deepEqual(board(old, today).next, ["A1", "B1", "C1"]);
+  assert.deepEqual(board(finish(old, "A1"), today).next, ["A3", "B1", "C1"]);
+});
+
+test("実行不能の工程だけを外し、同じ日でも制約解消時に戻す", () => {
+  const active = step(step(ready, "A1", "start"), "A1", "save", { note: "残り10件" });
+  assert.deepEqual(board(active, today).resume, ["A1"]);
+  assert.equal(board(active, today).rows.find(r => r.id === "A1").note, "残り10件");
+  for (const reason of blockReasons) {
+    const events = step(active, "A1", "block", { reason });
+    assert.deepEqual(board(events, today).blocked, ["A1"]);
+    assert.deepEqual(board(events, today).next, ["A3", "B1", "C1"]);
+    assert.deepEqual(board(step(events, "A1", "reopen"), today).next, ["A1", "B1", "C1"]);
+  }
+});
+
+test("残る制約があっても統合を検査できるが、全件完了にはならない", () => {
+  let events = step(step(ready, "A1", "start"), "A1", "block", { reason: "source" });
+  for (let i = 0; i < 13; i++) events = finish(events, board(events, today).next[0]);
+  assert.deepEqual(board(events, today).next, ["Z0"]);
+  events = step(events, "Z0", "start");
+  assert.throws(() => step(events, "Z0", "done", { commit }), /partial/);
+  assert.throws(() => step(events, "Z0", "partial"), /コミット/);
+  events = step(events, "Z0", "partial", { commit });
+  assert.deepEqual(board(events, today).next, []);
+  assert.equal(periodReport(events, "2026-12").closed.length, 14); // P0 + 13
+  events = finish(step(events, "A1", "reopen"), "A1");
+  assert.deepEqual(board(events, today).next, ["Z0"]);
+  assert.throws(() => step(step(events, "Z0", "start"), "Z0", "partial", { commit }));
+  assert.equal(periodReport(finish(events, "Z0"), "2026-12").closed.length, 16);
 });
 
 test("レビューの工程IDだけを最大2個読み、進行中は差し替えない", () => {

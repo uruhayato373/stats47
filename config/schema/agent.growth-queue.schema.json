@@ -12,11 +12,16 @@
         "type": "object",
         "additionalProperties": false,
         "required": ["id", "action", "at", "note"],
+        "allOf": [
+          { "if": { "properties": { "action": { "const": "block" } } }, "then": { "required": ["reason"] } },
+          { "if": { "properties": { "action": { "enum": ["done", "partial"] } } }, "then": { "required": ["commit"] } }
+        ],
         "properties": {
           "id": { "pattern": "^(P0|[AC][1-5]|B[1-4]|Z0)$", "type": "string" },
-          "action": { "enum": ["start", "save", "wait", "done", "reopen"] },
+          "action": { "enum": ["start", "save", "wait", "block", "partial", "done", "reopen"] },
           "at": { "type": "string", "format": "date-time" },
           "note": { "type": "string", "minLength": 1 },
+          "reason": { "enum": ["source", "access", "technical", "accuracy", "rights", "external", "capacity"] },
           "until": { "type": "string", "format": "date" },
           "commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" }
         }

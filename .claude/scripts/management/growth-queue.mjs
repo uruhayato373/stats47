@@ -49,16 +49,17 @@ function report(events, period) {
   const { weeks, changes, closed } = periodReport(events, period);
   console.log(period, "作業実績（JST、公開・効果判定は別）", "期間中の検収", closed.map(r => r.id).join(" ") || "なし");
   for (const e of changes.filter(e => e.action !== "save")) {
-    console.log(jstDateOf(e.at), e.id, e.action, e.note, e.commit ?? e.until ?? "");
+    console.log(jstDateOf(e.at), e.id, e.action, e.note, e.commit ?? e.reason ?? e.until ?? "");
   }
   if (period.includes("W")) weeks.unshift(isoWeekOf(addDays(isoWeekRange(period).monday, -7)));
   for (const week of weeks) console.log(week, metrics("gsc", week), "|", metrics("ga4", week));
 }
 
 function show(events, focus) {
-  const { next, resume, rows } = board(events, today, focus);
+  const { next, resume, blocked, rows } = board(events, today, focus);
   console.log(today, "現在地 / レビュー重点", focus.join(" ") || "指定なし");
-  for (const r of rows) console.log(r.id, r.state, r.title, r.note ?? "", r.until ?? r.commit ?? "");
+  for (const r of rows) console.log(r.id, r.state, r.title, r.note ?? "", r.reason ?? r.commit ?? "");
+  if (blocked.length) console.log("実行不能", blocked.join(" "), "解除時は reopen");
   console.log("再開", resume.join(" ") || "なし", "/ 着手可", next.join(" ") || "なし");
 }
 
@@ -70,11 +71,12 @@ function run([cmd = "status", id, arg, text, ...rest]) {
     if (cmd === "review") report(events, id);
     return show(events, focus);
   }
-  if (!["start", "save", "wait", "done", "reopen"].includes(cmd) || rest.length
-      || (text && !["done", "wait"].includes(cmd))) throw Error("start/save/reopen ID 'メモ' | wait ID 日付 '理由' | done ID SHA '検収根拠'");
+  if (cmd === "wait") throw Error("日付待ちは廃止。通常承認・観測を待たず実装し、検収後に done");
+  if (!["start", "save", "block", "done", "partial", "reopen"].includes(cmd) || rest.length
+      || (text && !["done", "partial", "block"].includes(cmd))) throw Error("start/save/reopen ID メモ | block ID 理由コード 根拠 | done/partial ID SHA 検収根拠");
   const event = { id, action: cmd, note: arg };
-  if (cmd === "wait") Object.assign(event, { until: arg, note: text });
-  if (cmd === "done") {
+  if (cmd === "block") Object.assign(event, { reason: arg, note: text });
+  if (cmd === "done" || cmd === "partial") {
     if (!/^[0-9a-f]{7,40}$/.test(arg ?? "")) throw Error("成果を含むコミットのSHAを指定");
     const commit = git("rev-parse", "--verify", arg + "^{commit}");
     git("merge-base", "--is-ancestor", commit, "HEAD");
