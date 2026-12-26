@@ -39,7 +39,7 @@ describe("Cloudflare Workers Cache configuration", () => {
       resolve(WEB_ROOT, "src/open-next-worker-proxy.js"),
       "utf8",
     );
-    expect(gateway).toContain("shouldBypassPageCache(request)");
+    expect(gateway).toContain("shouldBypassPageCache(request, new URL(request.url).pathname)");
     expect(gateway).toContain("openNextWorker.fetch(request, env, ctx)");
     expect(gateway).toContain("ctx.exports.CachedApp");
     // middleware は Next.js に flight ヘッダーを剥がされるため、

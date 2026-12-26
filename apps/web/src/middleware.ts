@@ -215,7 +215,12 @@ function checkContentTypePolicy(
   {
     const directTagMatch = pathname.match(/^\/tag\/([^/]+)\/?$/);
     if (directTagMatch) {
-      const tagKey = decodeURIComponent(directTagMatch[1]);
+      let tagKey: string;
+      try {
+        tagKey = decodeURIComponent(directTagMatch[1]);
+      } catch {
+        return gone(); // %E3%81 のように途中で切れた表記。例外のままだと 500 になる
+      }
       // 旧英語スラグを日本語キーへリダイレクト。
       // ★リダイレクト先が生きている場合のみ 301。死んでいるなら 301→410 のチェーンを作らず
       //   直接 410 を返す (本ファイル冒頭 UrlPolicy の規約「リダイレクト先が unknown なら直接 410」)。
@@ -273,11 +278,6 @@ function checkContentTypePolicy(
   // 内部リンクで誘導する設計に移行（CorrelationSection 経由）。
   // /correlation 本体・配下パス・query 版すべて 410。
   if (isRetiredPath(pathname)) {
-    return gone();
-  }
-
-  // /dashboard/* (legacy redirect でカバーされない亜種を捕捉)
-  if (pathname.startsWith('/dashboard') || pathname.includes('/dashboard/')) {
     return gone();
   }
 
@@ -605,6 +605,9 @@ export default function middleware(req: NextRequest) {
   // --- Section 1: 旧 URL 構造の 301/410 ---
   const legacyResponse = tryLegacyRedirect(pathname, req.url);
   if (legacyResponse) return legacyResponse;
+
+  // /dashboard/* の亜種は 410。県コードの正しい旧 URL を県ページへ移す tryLegacyRedirect より後に置く
+  if (pathname.startsWith('/dashboard') || pathname.includes('/dashboard/')) return gone();
 
   // --- Section 3: /areas/* の判定 ---
   const areasResponse = checkAreasPolicy(pathname, req);

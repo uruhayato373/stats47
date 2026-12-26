@@ -206,6 +206,27 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [KNIP-OOM-01] knip がメモリ不足で落ち、未使用コードの検査が動かない
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-26] [領域:管理]
+
+`npm run knip` が 2026-12-26 の Mac mini で 2 回続けて exit 134 (`oxc_allocator/src/arena/utils.rs:112:5: out of memory`)。knip 6.39.0・Node v26.14.0・RAM 16GB・スワップ 15.4GB 中 14.5GB 使用。
+
+- **[仮説]** 端末のメモリ不足。確かめ方: 他のアプリを閉じるか再起動した直後に `npm run knip` を実行する。通れば端末の負荷、落ちれば knip か解析対象の量を疑う。
+- **完了条件**: `npm run knip` が終了コード 134 以外で終わり、未使用コードの一覧が出る。
+
+### [WEB-RELIABILITY-AUDIT-01] apps/web の監査で残した 4 件 (失敗の長期保存・R2 の代替・切り替えの失敗・Geo の 404) を直す
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-26] [領域:サイト]
+
+2026-12-26 の監査 (探索 5・反証 4 エージェント) で残した 4 件。同じ監査のうち、テーマページの共有キャッシュ・旧指標のダウンロードの転送・人口の 2 県比較の地図・旧 /dashboard の 301・復号できない /tag/ は `fix/web-reliability-audit` で直した。
+
+1. **一時的な読み取り失敗の結果が長く保存される**: 全系列ダウンロードは欠けた列のまま 30 日 (`packages/ranking/src/services/get-ranking-download-series.ts` が err を空配列にする)。/blog・/blog/tags・/survey・トップ・/geo/layers は `data-page-unavailable` の印が無く 24 時間。市区町村テーマ 2 ページ (`areas/**/cities`) は ISR に 24 時間。
+2. **R2 バインディング失敗時の公開 URL への代替が Workers で動かない見込み**: `packages/r2-storage/src/lib/operations/fetch.ts` の redirect: "error" を workerd が受け付けない (バイナリの文言で確認。実行での再現は未実施)。
+3. **年・計算方法の切り替えの通信失敗でページ全体がエラー画面になる**: `useRankingPageState.ts` の applyValuesAndSeries に catch が無い。
+4. **Geo 記事が R2 の一時失敗を 404 にする**: `GeoCrossAnalysisArticle.tsx`。
+
+- **関連**: `/api/ranking-card/<旧キー>` と `/api/ranking-data/<旧キー>` は見方の指定を受け取れず、統合先の総数へ転送したまま。監査時点で記事に見方付きの旧キーのカードは無かった。
+- **完了条件**: 1〜4 それぞれに、回帰テスト付きで直した記録か、残す理由が書いてある。
+
 ### [CODE-DESIGN-AUDIT-01] 可視化と Geo のコードを部品の分け方と領域の境界の観点で 1 回監査するかを決める
 タグ: [インフラ・計測] [種類:意思決定] [実行:対話] [起票:2026-12-26] [領域:サイト] [待ち:承認]
 
