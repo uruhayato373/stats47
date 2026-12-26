@@ -146,6 +146,30 @@
       "action": "save",
       "note": "反証済み (growth-c の 2026-12-26-growth-analysis.md): 成り立つ12 条件付き17 崩れる9 台帳の条件不足6。直せるものを作り直し、残りは要確認へ移す。その後 blog-critic",
       "at": "2026-12-26T04:59:10.661Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "61本に直近5年の答えを追記済み (growth-a)。blog-critic が54本+61本の計115本を審査中。残り9本は審査済みPASS。REVISEを直して取り込む",
+      "at": "2026-12-26T05:12:45.136Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "61本に直近5年の答えを追記済み (growth-a)。blog-critic が54本+61本の計115本を審査中。残り9本は審査済みPASS。REVISEを直して取り込む",
+      "at": "2026-12-26T05:12:55.633Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "審査中: 115本 (blog-critic、growth-a)。並行して A4 の66本 (A2と重複なし) を growth-b で先行。対象一覧 .local/growth-review/a4-targets.json。A2 の done 後に A4 を start して検収する",
+      "at": "2026-12-26T05:22:51.477Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "審査115本完了 (PASS72 REVISE43)。growth-a で blog-editor が指摘92本と図の定義31本を処置中。その後 delta 再審査50本→取り込み",
+      "at": "2026-12-26T05:34:09.553Z"
     }
   ]
 }

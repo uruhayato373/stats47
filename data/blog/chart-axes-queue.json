@@ -1,13 +1,1582 @@
 {
   "summary": {
-    "charts": 194,
-    "typed": 194,
+    "charts": 275,
+    "typed": 275,
     "notTyped": 0,
-    "unproved": 0,
-    "byIssue": {},
-    "rankedCharts": 1925,
-    "staleValues": 0
+    "unproved": 8,
+    "byIssue": {
+      "axis-mismatch": 1,
+      "no-axes": 7
+    },
+    "rankedCharts": 2513,
+    "staleValues": 1,
+    "definitionMismatches": 214,
+    "definitionArticles": 133
   },
-  "items": [],
-  "stale": []
+  "items": [
+    {
+      "slug": "beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
+      "base": "beef-consumption-quantity--unmarried-ratio-male-45-49-scatter",
+      "issues": [
+        "axis-mismatch"
+      ]
+    },
+    {
+      "slug": "fiscal-strength-vs-current-balance-municipal",
+      "base": "fiscal-strength-vs-current-balance-scatter",
+      "issues": [
+        "no-axes"
+      ]
+    },
+    {
+      "slug": "household-survey-capital-city-vs-prefecture",
+      "base": "survey-comparison-scatter",
+      "issues": [
+        "no-axes"
+      ]
+    },
+    {
+      "slug": "local-allocation-tax-total-per-capita-ratio",
+      "base": "per-capita-vs-ratio-scatter",
+      "issues": [
+        "no-axes"
+      ]
+    },
+    {
+      "slug": "manufacturing-strength-factory-size",
+      "base": "workforce-productivity-scatter",
+      "issues": [
+        "no-axes"
+      ]
+    },
+    {
+      "slug": "students-per-school-vs-per-class",
+      "base": "classes-vs-school-size-scatter",
+      "issues": [
+        "no-axes"
+      ]
+    },
+    {
+      "slug": "vacant-houses-population-decline",
+      "base": "population-vs-abandoned-vacancy-scatter",
+      "issues": [
+        "no-axes"
+      ]
+    },
+    {
+      "slug": "vacant-houses-population-decline",
+      "base": "population-vs-rental-vacancy-scatter",
+      "issues": [
+        "no-axes"
+      ]
+    }
+  ],
+  "stale": [
+    {
+      "slug": "beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
+      "base": "unmarried-ratio-male-45-49-prefecture-rankings",
+      "rankingKey": "unmarried-ratio-male-45-49",
+      "year": "2020"
+    }
+  ],
+  "definition": [
+    {
+      "slug": "academic-achievement-test-prefecture-ranking",
+      "base": "academic-achievement-ranking",
+      "kind": "year",
+      "written": "2025年",
+      "expected": "2025年度"
+    },
+    {
+      "slug": "academic-achievement-test-prefecture-ranking",
+      "base": "academic-achievement-test-prefecture-ranking-map",
+      "kind": "year",
+      "written": "2025年",
+      "expected": "2025年度"
+    },
+    {
+      "slug": "advancement-plus-employment-rate-prefecture",
+      "base": "advancement-rate-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "advancement-plus-employment-rate-prefecture",
+      "base": "job-ratio-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "agriculture-output-employment-productivity-gap",
+      "base": "agricultural-employment-2014-ranking",
+      "kind": "year",
+      "written": "2014年度",
+      "expected": "2014年"
+    },
+    {
+      "slug": "airport-count-vs-general-project-investment-agriculture",
+      "base": "general-project-investment-agriculture-forestry-fisheries-prefecture-rankings",
+      "kind": "year",
+      "written": "2006年",
+      "expected": "2006年度"
+    },
+    {
+      "slug": "allocation-tax-area",
+      "base": "allocation-tax-area-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "allocation-tax-area",
+      "base": "allocation-tax-area-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "annual-minimum-relative-humidity-prefecture-gap",
+      "base": "annual-minimum-relative-humidity-prefecture-gap-map",
+      "kind": "year",
+      "written": "2007年度",
+      "expected": "2007年"
+    },
+    {
+      "slug": "annual-minimum-relative-humidity-prefecture-gap",
+      "base": "annual-minimum-relative-humidity-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2007年度",
+      "expected": "2007年"
+    },
+    {
+      "slug": "avg-height-high-school-2nd-male-vs-fish-pickled-consumption",
+      "base": "avg-height-high-school-2nd-male-vs-fish-pickled-consumption-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "avg-height-high-school-2nd-male-vs-floor-area-new-owner",
+      "base": "avg-height-high-school-2nd-male-vs-floor-area-new-owner-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "avg-height-high-school-2nd-male-vs-floor-area-new-owner",
+      "base": "floor-area-new-owner-dwelling-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "avg-height-high-school-2nd-male-vs-rice-cracker-consumption",
+      "base": "avg-height-high-school-2nd-male-vs-rice-cracker-consumption-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "bank-deposit-balance-shikoku-anomaly",
+      "base": "bank-deposit-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "barber-beauty-salon-regional-gap",
+      "base": "barber-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "barber-beauty-salon-regional-gap",
+      "base": "barber-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "beef-consumption-quantity-vs-municipal-road-paving-rate",
+      "base": "municipal-road-paving-rate-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
+      "base": "unmarried-ratio-male-45-49-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "beef-unmarried-ratio",
+      "base": "unmarried-ratio-male-45-49-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "bread-consumption-expenditure-vs-high-school-advancement",
+      "base": "high-school-advancement-rate-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "campsite-public-vs-paved-road-main-length",
+      "base": "paved-road-main-length-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "campsite-public-vs-road-expressway-length",
+      "base": "road-expressway-length-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "cc-estat-14-energy-area-chart",
+      "base": "electricity-demand-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "commercial-sales-productivity-gap",
+      "base": "annual-sales-amount-per-employee-ranking",
+      "kind": "year",
+      "written": "2022年度",
+      "expected": "2022年"
+    },
+    {
+      "slug": "commercial-sales-productivity-gap",
+      "base": "annual-sales-amount-per-establishment-ranking",
+      "kind": "year",
+      "written": "2022年度",
+      "expected": "2022年"
+    },
+    {
+      "slug": "consumer-price-regional-gap",
+      "base": "food-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "小売物価統計調査（構造編）"
+    },
+    {
+      "slug": "consumer-price-regional-gap",
+      "base": "utilities-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "小売物価統計調査（構造編）"
+    },
+    {
+      "slug": "consumption-expenditure-multi-person-households-per-month",
+      "base": "per-capita-social-welfare-expenditure-pref-municipal-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "dairy-cattle-count",
+      "base": "total-population-ranking",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "dental-checkup-persons-per-1000-prefecture-gap",
+      "base": "dental-checkup-persons-per-1000-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "dental-checkup-persons-per-1000-prefecture-gap",
+      "base": "dental-checkup-persons-per-1000-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "designated-difficult-disease-prefecture-gap",
+      "base": "designated-difficult-disease-prefecture-gap-map",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "designated-difficult-disease-prefecture-gap",
+      "base": "designated-difficult-disease-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "dual-income-household-ratio-vs-public-assistance-housing",
+      "base": "public-assistance-housing-beneficiaries-per-1000-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "education-cost-per-child",
+      "base": "elementary-cost-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "education-cost-per-child",
+      "base": "elementary-cost-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "education-expenses-gap",
+      "base": "education-per-student-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "education-expenses-gap",
+      "base": "education-per-student-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "elderly-welfare-expenditure-prefecture-gap",
+      "base": "elderly-welfare-expenditure-prefecture-gap-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "elderly-welfare-expenditure-prefecture-gap",
+      "base": "elderly-welfare-expenditure-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "electricity-demand-gap",
+      "base": "electricity-demand-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "electricity-demand-gap",
+      "base": "energy-per-capita-tile-grid",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "energy-consumption-structure-shift",
+      "base": "energy-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "energy-consumption-structure-shift",
+      "base": "energy-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "expenditure-structure-comparison",
+      "base": "welfare-ratio-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "expenditure-structure-comparison",
+      "base": "welfare-ratio-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "female-lecture-prefecture-gap",
+      "base": "female-class-lecture-count-per-million-female-prefecture-rankings",
+      "kind": "year",
+      "written": "2020年",
+      "expected": "2020年度"
+    },
+    {
+      "slug": "fertility-fiscal-nexus",
+      "base": "fiscal-strength-index-top5-bottom5",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "fewest-hospitals-prefecture",
+      "base": "hospital-count-ranking",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "医療施設調査"
+    },
+    {
+      "slug": "firefighting-capacity-gap",
+      "base": "fire-dept-density-ranking",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "firefighting-capacity-gap",
+      "base": "fire-expenditure-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "firefighting-capacity-gap",
+      "base": "fire-member-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "fiscal-health-50years-trend",
+      "base": "fiscal-map",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "fiscal-health-50years-trend",
+      "base": "fiscal-ranking",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "flood-damage-public-infrastructure-prefecture-gap",
+      "base": "flood-damage-public-infrastructure-prefecture-gap-map",
+      "kind": "year",
+      "written": "2014年度",
+      "expected": "2014年"
+    },
+    {
+      "slug": "flood-damage-public-infrastructure-prefecture-gap",
+      "base": "flood-damage-public-infrastructure-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2014年度",
+      "expected": "2014年"
+    },
+    {
+      "slug": "flood-damage-total-prefecture-gap",
+      "base": "flood-damage-total-prefecture-gap-map",
+      "kind": "year",
+      "written": "2014年度",
+      "expected": "2014年"
+    },
+    {
+      "slug": "flood-damage-total-prefecture-gap",
+      "base": "flood-damage-total-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2014年度",
+      "expected": "2014年"
+    },
+    {
+      "slug": "foreign-resident-population-prefecture-gap",
+      "base": "foreign-resident-population-prefecture-gap-map",
+      "kind": "year",
+      "written": "2024年度",
+      "expected": "2024年"
+    },
+    {
+      "slug": "foreign-resident-population-prefecture-gap",
+      "base": "foreign-resident-population-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年度",
+      "expected": "2024年"
+    },
+    {
+      "slug": "forest-coverage-woodland-economy",
+      "base": "chart4-forest-road-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "forest-coverage-woodland-economy",
+      "base": "chart5-artificial-forest-ranking",
+      "kind": "year",
+      "written": "2007年",
+      "expected": "2007年度"
+    },
+    {
+      "slug": "future-burden-ratio-extreme-gap",
+      "base": "future-burden-ratio-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "future-burden-ratio-extreme-gap",
+      "base": "future-burden-ratio-tile-grid",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "garbage-total-output",
+      "base": "garbage-total-output-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "gasoline-car-society-map",
+      "base": "gasoline-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "gasoline-car-society-map",
+      "base": "gasoline-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "high-school-advancement-rate",
+      "base": "high-school-advancement-rate-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "high-school-advancement-rate",
+      "base": "high-school-advancement-rate-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "highway-japan-58years",
+      "base": "expressway-length-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "household-structure-transformation",
+      "base": "average-persons-per-general-household-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "household-structure-transformation",
+      "base": "household-structure-transformation-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "households-on-public-assistance-per-1000-prefecture-gap",
+      "base": "households-on-public-assistance-per-1000-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "households-on-public-assistance-per-1000-prefecture-gap",
+      "base": "households-on-public-assistance-per-1000-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "ict-digital-divide-composite-analysis",
+      "base": "mobile-contract-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "inbound-overnight-guests-prefecture",
+      "base": "inbound-national-trend",
+      "kind": "year",
+      "written": "2024年度",
+      "expected": "2024年"
+    },
+    {
+      "slug": "inbound-overnight-stay-concentration",
+      "base": "inbound-overnight-stay-concentration-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年度",
+      "expected": "2024年"
+    },
+    {
+      "slug": "kei-car-density-prefecture-gap",
+      "base": "kei-car-density-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "late-elderly-medical-expense-prefecture-gap",
+      "base": "late-elderly-medical-expense-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "library-museum-cultural-capital",
+      "base": "library-lending-tilemap",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "library-museum-cultural-capital",
+      "base": "museum-ranking",
+      "kind": "year",
+      "written": "2015年",
+      "expected": "2015年度"
+    },
+    {
+      "slug": "local-allocation-tax-prefecture-vs-agriculture-forestry",
+      "base": "agriculture-forestry-fisheries-expenses-prefecture-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-allocation-tax-prefecture-vs-agriculture-forestry",
+      "base": "local-allocation-tax-prefecture-vs-agriculture-forestry-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-allocation-tax-prefecture-vs-cultivated-area",
+      "base": "local-allocation-tax-prefecture-vs-cultivated-area-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-allocation-tax-prefecture-vs-total-area-excluding",
+      "base": "local-allocation-tax-prefecture-vs-total-area-excluding-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-debt-current-ratio-prefecture-gap",
+      "base": "local-debt-current-ratio-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-debt-current-ratio-prefecture-gap",
+      "base": "local-debt-current-ratio-tile-grid",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-tax-prefecture-vs-railway-passengers",
+      "base": "local-tax-prefecture-vs-railway-passengers-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-tax-prefecture-vs-railway-passengers",
+      "base": "railway-passengers-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "local-tax-revenue-gap",
+      "base": "allocation-tax-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-tax-revenue-gap",
+      "base": "local-tax-ratio-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-tax-revenue-gap",
+      "base": "national-treasury-disbursement-ratio-pref-finance-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "local-tax-revenue-gap",
+      "base": "taxpayer-ratio-per-pref-resident-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "main-road-paving-rate-prefecture-gap",
+      "base": "main-road-paving-rate-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "main-road-paving-rate-prefecture-gap",
+      "base": "main-road-paving-rate-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "main-road-paving-rate-vs-apple-consumption-quantity",
+      "base": "main-road-paving-rate-vs-apple-consumption-quantity-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "minimum-wage-1000yen-breakthrough",
+      "base": "minimum-wage-top5-bottom5",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "minimum-wage-1000yen-prefecture",
+      "base": "minimum-wage-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "minimum-wage-increase-rate-prefecture-gap",
+      "base": "minimum-wage-2024-ranking",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "miscellaneous-school-students-prefecture-gap",
+      "base": "miscellaneous-school-students-prefecture-gap-map",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "miscellaneous-school-students-prefecture-gap",
+      "base": "miscellaneous-school-students-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "mobile-contracts-over-population",
+      "base": "mobile-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "mobile-contracts-over-population",
+      "base": "mobile-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "national-pension-full-exemption-rate-prefecture-gap",
+      "base": "national-pension-full-exemption-rate-prefecture-gap-map",
+      "kind": "year",
+      "written": "2006年",
+      "expected": "2006年度"
+    },
+    {
+      "slug": "national-pension-full-exemption-rate-prefecture-gap",
+      "base": "national-pension-full-exemption-rate-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2006年",
+      "expected": "2006年度"
+    },
+    {
+      "slug": "national-pension-payment-rate-prefecture-gap",
+      "base": "national-pension-payment-rate-prefecture-gap-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "national-pension-payment-rate-prefecture-gap",
+      "base": "national-pension-payment-rate-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "natto-child-weight-correlation",
+      "base": "average-weight-primary-school-fifth-grade-male-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "new-rental-starts-prefecture-gap",
+      "base": "new-rental-starts-prefecture-gap-map",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "new-rental-starts-prefecture-gap",
+      "base": "new-rental-starts-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "pachinko-education-cost",
+      "base": "high-school-education-cost-fulltime-per-student-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "pachinko-shop-density-per-10k-vs-high-school-education-cost",
+      "base": "high-school-education-cost-fulltime-per-student-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "park-green-space-gap",
+      "base": "block-park-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "park-green-space-gap",
+      "base": "national-park-area-ranking",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "park-green-space-gap",
+      "base": "nature-park-area-ratio-ranking",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "park-green-space-gap",
+      "base": "neighborhood-park-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "park-green-space-gap",
+      "base": "urban-park-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "paved-road-total-length",
+      "base": "paved-road-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "peach-consumption-quantity-vs-disaster-relief-expenses",
+      "base": "disaster-relief-expenses-prefecture-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
+      "base": "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap-map",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
+      "base": "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "per-taxpayer-taxable-income-vs-unmarried-ratio-male-30-34",
+      "base": "unmarried-ratio-male-30-34-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "pharmacy-count-prefecture-ranking",
+      "base": "pharmacy-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "police-officer-density-vs-crime-gap",
+      "base": "police-density-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年度",
+      "expected": "2024年"
+    },
+    {
+      "slug": "pollution-complaints-regional-map",
+      "base": "complaints-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "pollution-complaints-regional-map",
+      "base": "complaints-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "post-office-last-window",
+      "base": "post-office-map",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "post-office-last-window",
+      "base": "post-office-ranking",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "prefectural-debt-future-burden",
+      "base": "future-burden-ratio-ranking",
+      "kind": "source",
+      "written": "総務省「都道府県決算状況調」（社会・人口統計体系）",
+      "expected": "総務省「都道府県決算カード」"
+    },
+    {
+      "slug": "prefectural-height-male-female-gap",
+      "base": "height-female-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "prefectural-height-male-female-gap",
+      "base": "height-male-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "psychiatric-bed-count-vs-elementary-school-count",
+      "base": "elementary-school-count-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "psychiatric-bed-count-vs-neighborhood-park-count",
+      "base": "neighborhood-park-count-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "psychiatric-bed-count-vs-standard-fiscal-demand-municipality",
+      "base": "standard-fiscal-demand-municipality-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "public-phone-count",
+      "base": "public-phone-count-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "public-phone-prefecture-vanishing",
+      "base": "public-phone-top-bottom",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "purchasing-power-adjusted",
+      "base": "income-ranking",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "railway-theme-overview",
+      "base": "jr-passenger-transport-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "railway-theme-overview",
+      "base": "railway-passengers-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "ratio-65-plus-vs-young-population-ratio",
+      "base": "ratio-65-plus-vs-young-population-ratio-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "ratio-65-plus-vs-young-population-ratio",
+      "base": "young-population-ratio-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "real-disposable-income-reversal",
+      "base": "per-capita-prefectural-income-h27-prefecture-rankings",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "real-disposable-income-vs-per-capita-social-welfare",
+      "base": "per-capita-social-welfare-expenditure-pref-municipal-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "real-disposable-income-vs-taxpayer-ratio-per-pref-resident",
+      "base": "taxpayer-ratio-per-pref-resident-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "real-income-taxpayer",
+      "base": "taxpayer-ratio-per-pref-resident-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "recycling-rate-gap",
+      "base": "disposal-capacity-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "recycling-rate-gap",
+      "base": "final-disposal-amount-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "recycling-rate-gap",
+      "base": "recycling-rate-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "retail-sales-amount-by-prefecture-prefecture-gap",
+      "base": "retail-sales-amount-by-prefecture-prefecture-gap-map",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "retail-sales-amount-by-prefecture-prefecture-gap",
+      "base": "retail-sales-amount-by-prefecture-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "road-infrastructure-density",
+      "base": "municipal-paving-rate-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "road-infrastructure-density",
+      "base": "road-density-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "road-length-per-km2-vs-average-road-traffic-volume",
+      "base": "average-road-traffic-volume-prefecture-rankings",
+      "kind": "year",
+      "written": "2020年",
+      "expected": "2020年度"
+    },
+    {
+      "slug": "road-length-per-km2-vs-average-road-traffic-volume",
+      "base": "road-length-per-km2-vs-average-road-traffic-volume-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "road-length-per-km2-vs-local-special-grant-prefecture",
+      "base": "local-special-grant-prefecture-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "road-length-per-km2-vs-local-special-grant-prefecture",
+      "base": "road-length-per-km2-vs-local-special-grant-prefecture-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "school-nonattendance-pattern",
+      "base": "nonattendance-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "school-nonattendance-pattern",
+      "base": "nonattendance-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "school-nonattendance-pattern",
+      "base": "per-child-public-elementary-school-expenditure-pref-municipal-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "self-financing-ratio-prefecture-gap",
+      "base": "self-financing-ratio-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "sewage-treatment-coverage-rate-prefecture-gap",
+      "base": "sewage-treatment-coverage-rate-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "sewage-treatment-coverage-rate-prefecture-gap",
+      "base": "sewage-treatment-coverage-rate-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "sewage-treatment-coverage-rate-vs-flush-toilet-population",
+      "base": "flush-toilet-population-ratio-prefecture-rankings",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "sewage-treatment-coverage-rate-vs-flush-toilet-population",
+      "base": "sewage-treatment-coverage-rate-vs-flush-toilet-population-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "sewage-treatment-coverage-rate-vs-sewerage-penetration-rate",
+      "base": "sewage-treatment-coverage-rate-vs-sewerage-penetration-rate-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "sewage-treatment-coverage-rate-vs-sewerage-penetration-rate",
+      "base": "sewerage-penetration-rate-2012on-prefecture-rankings",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "sewerage-coverage-rate-prefecture-gap",
+      "base": "sewerage-coverage-rate-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "sewerage-coverage-rate-prefecture-gap",
+      "base": "sewerage-coverage-rate-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "sewerage-water-supply-gap",
+      "base": "sewerage-map",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "sewerage-water-supply-gap",
+      "base": "sewerage-ranking",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "sex-ratio-age-20-39-vs-unmarried-ratio-male-30-34",
+      "base": "unmarried-ratio-male-30-34-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "sixth-industry-direct-sales",
+      "base": "non-agricultural-income-ratio-top-bottom",
+      "kind": "year",
+      "written": "2003年度",
+      "expected": "2003年"
+    },
+    {
+      "slug": "sixth-industry-direct-sales",
+      "base": "total-farm-household-income-top-bottom",
+      "kind": "year",
+      "written": "2003年度",
+      "expected": "2003年"
+    },
+    {
+      "slug": "swimming-pool-public-vs-post-office-count",
+      "base": "post-office-count-prefecture-rankings",
+      "kind": "year",
+      "written": "2024年",
+      "expected": "2024年度"
+    },
+    {
+      "slug": "swimming-pool-public-vs-smoke-emission-facility-count",
+      "base": "smoke-emission-facility-count-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "swimming-pool-public-vs-total-administrative-investment",
+      "base": "total-administrative-investment-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "swimming-pool-public-vs-total-general-project-investment",
+      "base": "total-general-project-investment-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "tissue-paper-consumption-expenditure-vs-average-weight",
+      "base": "average-weight-primary-school-fifth-grade-male-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "total-population-prefecture-gap",
+      "base": "total-population-prefecture-gap-map",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "total-population-prefecture-gap",
+      "base": "total-population-prefecture-gap-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "treatment-rate-asthma-outpatient-prefecture-gap",
+      "base": "treatment-rate-asthma-outpatient-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年度",
+      "expected": "2023年"
+    },
+    {
+      "slug": "treatment-rate-asthma-outpatient-prefecture-gap",
+      "base": "treatment-rate-asthma-outpatient-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年度",
+      "expected": "2023年"
+    },
+    {
+      "slug": "treatment-rate-cerebrovascular-outpatient-prefecture-gap",
+      "base": "treatment-rate-cerebrovascular-outpatient-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年度",
+      "expected": "2023年"
+    },
+    {
+      "slug": "treatment-rate-cerebrovascular-outpatient-prefecture-gap",
+      "base": "treatment-rate-cerebrovascular-outpatient-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年度",
+      "expected": "2023年"
+    },
+    {
+      "slug": "treatment-rate-diabetes-outpatient-prefecture-gap",
+      "base": "treatment-rate-diabetes-outpatient-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年度",
+      "expected": "2023年"
+    },
+    {
+      "slug": "treatment-rate-diabetes-outpatient-prefecture-gap",
+      "base": "treatment-rate-diabetes-outpatient-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年度",
+      "expected": "2023年"
+    },
+    {
+      "slug": "tuna-consumption-medical-expense-correlation",
+      "base": "national-health-insurance-medical-expense-per-person-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "tuna-consumption-quantity-vs-national-medical-expense-per",
+      "base": "national-medical-expense-per-person-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "tuna-medical-expense",
+      "base": "national-medical-expense-per-person-prefecture-rankings",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "tutoring-cost-university-advancement-gap",
+      "base": "advancement-rate-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "university-new-graduates-unemployment-rate-prefecture-gap",
+      "base": "university-new-graduates-unemployment-rate-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "university-new-graduates-unemployment-rate-prefecture-gap",
+      "base": "university-new-graduates-unemployment-rate-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "unmarried-rate-40years-crisis",
+      "base": "unmarried-rate-40years-crisis-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "urban-parks-green-infrastructure",
+      "base": "park-area-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "urban-parks-green-infrastructure",
+      "base": "park-area-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "voluntary-car-insurance-rate-bodily-injury-prefecture-gap",
+      "base": "voluntary-car-insurance-rate-bodily-injury-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "voluntary-car-insurance-rate-bodily-injury-prefecture-gap",
+      "base": "voluntary-car-insurance-rate-bodily-injury-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "waste-management-recycling-gap",
+      "base": "disposal-capacity-bar",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "waste-management-recycling-gap",
+      "base": "recycling-tilemap",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "water-infrastructure-crisis",
+      "base": "facility-capacity-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "water-infrastructure-crisis",
+      "base": "sewerage-population-ranking",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "water-infrastructure-crisis",
+      "base": "water-supply-tilemap",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "water-infrastructure-crisis",
+      "base": "water-supply-volume-ranking",
+      "kind": "year",
+      "written": "2022年",
+      "expected": "2022年度"
+    },
+    {
+      "slug": "water-sewage-crisis",
+      "base": "sewerage-map",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "water-sewage-crisis",
+      "base": "sewerage-ranking",
+      "kind": "year",
+      "written": "2021年",
+      "expected": "2021年度"
+    },
+    {
+      "slug": "water-supply-population-prefecture-gap",
+      "base": "water-supply-population-prefecture-gap-map",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "water-supply-population-prefecture-gap",
+      "base": "water-supply-population-prefecture-gap-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "wind-power-capacity-prefecture-gap",
+      "base": "wind-power-capacity-prefecture-rankings",
+      "kind": "year",
+      "written": "2017年",
+      "expected": "2017年度"
+    },
+    {
+      "slug": "wind-power-capacity-prefecture-gap",
+      "base": "wind-power-turbine-count-prefecture-rankings",
+      "kind": "year",
+      "written": "2017年",
+      "expected": "2017年度"
+    },
+    {
+      "slug": "workplace-accident-regional-map",
+      "base": "avg-payment-ranking",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "workplace-accident-regional-map",
+      "base": "workers-compensation-insurance-benefits-rate-prefecture-rankings",
+      "kind": "year",
+      "written": "2023年",
+      "expected": "2023年度"
+    },
+    {
+      "slug": "young-population-ratio-prefecture-gap",
+      "base": "young-population-ratio-prefecture-gap-map",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    },
+    {
+      "slug": "young-population-ratio-prefecture-gap",
+      "base": "young-population-ratio-prefecture-gap-prefecture-rankings",
+      "kind": "source",
+      "written": "社会・人口統計体系",
+      "expected": "国勢調査"
+    }
+  ]
 }
