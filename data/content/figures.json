@@ -3649,6 +3649,182 @@
           }
         ]
       }
+    },
+    {
+      "id": "figure:M02-product-land-climate-correlation-bars",
+      "analysis": "analysis:M02-agriculture-climate-or-land",
+      "template": "grouped-bar",
+      "title": "品目ごとの土地と気候との対応",
+      "reads": "米だけは田の割合との対応が目立って強く、他の品目はどちらとも弱い",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "cultivated-land-area-paddy",
+          "year": 2017
+        },
+        {
+          "key": "cultivated-area",
+          "year": 2017
+        },
+        {
+          "key": "average-temperature",
+          "year": 2008
+        },
+        {
+          "key": "average-temperature",
+          "year": 2009
+        },
+        {
+          "key": "average-temperature",
+          "year": 2010
+        },
+        {
+          "key": "average-temperature",
+          "year": 2011
+        },
+        {
+          "key": "average-temperature",
+          "year": 2012
+        },
+        {
+          "key": "average-temperature",
+          "year": 2013
+        },
+        {
+          "key": "average-temperature",
+          "year": 2014
+        },
+        {
+          "key": "average-temperature",
+          "year": 2015
+        },
+        {
+          "key": "average-temperature",
+          "year": 2016
+        },
+        {
+          "key": "average-temperature",
+          "year": 2017
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2008
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2009
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2010
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2011
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2012
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2013
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2014
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2015
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2016
+        },
+        {
+          "key": "annual-sunshine-duration",
+          "year": 2017
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2008
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2009
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2010
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2011
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2012
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2013
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2014
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2015
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2016
+        },
+        {
+          "key": "annual-precipitation",
+          "year": 2017
+        }
+      ],
+      "supports": [
+        "riceLand"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "agriculture-output-climate-or-land",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "product-land-climate-correlation-bars",
+        "alt": "米、野菜、果実、畜産の産出額の割合と、田の割合や気候との相関の強さ",
+        "meta": "相関係数の絶対値（気候は3つのうち最大）・47都道府県・2017年",
+        "source": "生産農業所得統計・耕地面積統計・気象観測",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "土地（田の割合）",
+            "field": "land"
+          },
+          {
+            "label": "気候（最も強い要素）",
+            "field": "climate"
+          }
+        ],
+        "unit": "",
+        "transform": "県ごとの品目の産出額の割合と、耕地に占める田の割合、10年平均の気温・日照時間・降水量との相関係数の絶対値を計算する",
+        "displaySources": [
+          {
+            "label": "生産農業所得統計"
+          },
+          {
+            "label": "耕地及び作付面積統計"
+          }
+        ]
+      }
     }
   ]
 }

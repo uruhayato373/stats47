@@ -5427,6 +5427,121 @@
           "value": "thirtiesNet"
         }
       ]
+    },
+    {
+      "id": "analysis:M02-agriculture-climate-or-land",
+      "issue": "issue:M02",
+      "status": "draft",
+      "stage": "figures",
+      "question": "農業・漁業の産地は、気候と土地のどちらで決まるのか",
+      "spec": ".claude/scripts/analysis/growth/specs/agriculture-climate-or-land.json",
+      "script": ".claude/scripts/analysis/growth/m02.ts",
+      "finding": "米の産地は気候より土地の条件との結びつきが強い。米の産出額の割合は田の割合との相関係数が0.76で、気候の3要素で最も強い日照時間との-0.53より大きい。野菜・果実・畜産は、どちらとの対応も米より弱い。",
+      "caveats": [
+        "土地の条件は耕地に占める田の割合だけで、傾斜や土壌は含まない。",
+        "漁業の産地は扱っていない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "agriculture-output-climate-or-land",
+        "titleHint": "農業の産地は、気候と土地のどちらで決まるのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/agriculture-production",
+            "label": "農業生産のテーマ"
+          },
+          {
+            "href": "/ranking/agricultural-output",
+            "label": "農業産出額の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/agricultural-output",
+            "label": "農業産出額を県別に見る"
+          },
+          {
+            "href": "/ranking/cultivated-area",
+            "label": "耕地面積を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "気候",
+        "土地"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "米の割合と田の割合の相関は0.76。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "品目別の産出額の構成比 (2017年)、耕地に占める田の割合 (2017年)、気温・日照・降水量の10年平均。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県すべて。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではないため"
+        },
+        {
+          "layer": "robustness",
+          "result": "北海道を除くと0.76、順位の相関では0.88。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "土地は田の割合、気候は県の代表地点の観測値。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "米の割合の平均は22.7%、田の割合の平均は63.1%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "田の割合が高いのに米の割合が低い県が5ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "田の割合は米作りのための土地改良の結果でもあり、どちらが先かは分からない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "品目ごとに土地と気候の対応の強さを読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "米の割合と田の割合の相関は0.76。",
+          "value": "riceLand"
+        },
+        {
+          "text": "米の割合と日照時間の相関は-0.53。",
+          "value": "riceSun"
+        }
+      ]
     }
   ]
 }
