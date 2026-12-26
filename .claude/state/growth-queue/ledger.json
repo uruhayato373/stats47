@@ -182,6 +182,50 @@
       "action": "save",
       "note": "審査38本 PASS18 REVISE20。growth-c で定型文の除去と指摘の処置中。その後 20本+変更分の再審査→取り込み",
       "at": "2026-12-26T05:53:09.515Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "再審査112本 (growth-a round2.txt) 実行中。A4は指摘処置済み (growth-b beb980a333) で再審査待ち。C3は growth-d (codex/growth-d-1226) で先行着手",
+      "at": "2026-12-26T06:07:31.813Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "124本を取り込み済み (growth-a)。再審査 PASS96、REVISE16は親が処置。短い3本に答えを追加し全件gate合格。直した約19本の差分審査だけ残る→done",
+      "at": "2026-12-26T06:19:51.891Z"
+    },
+    {
+      "id": "C2",
+      "action": "save",
+      "note": "再審査 PASS33 REVISE5。growth-c で残りの指摘と短い10本の処置中。A4は取り込み済み (A2のdone後にstart→done)。次はA5をgrowth-bで",
+      "at": "2026-12-26T06:27:43.802Z"
+    },
+    {
+      "id": "A2",
+      "action": "done",
+      "note": "年を更新した124本。審査3回 (最終 PASS、REVISE3は親が処置)、全件quality-gate合格、図の年・出典の検査を恒久化",
+      "commit": "14a05652cf469686a1aa3befab18441e229ffa8a",
+      "at": "2026-12-26T06:30:25.538Z"
+    },
+    {
+      "id": "A4",
+      "action": "start",
+      "note": "先行着手分を検収",
+      "at": "2026-12-26T06:30:25.686Z"
+    },
+    {
+      "id": "A4",
+      "action": "done",
+      "note": "66本を照合し28本を差し替え稿に、33本は変更なし、見送り5。再審査 PASS27、REVISE1は環境省の最新値で処置、全件gate合格",
+      "commit": "14a05652cf469686a1aa3befab18441e229ffa8a",
+      "at": "2026-12-26T06:30:25.851Z"
+    },
+    {
+      "id": "A5",
+      "action": "start",
+      "note": "growth-b で重複と統合候補の差別化",
+      "at": "2026-12-26T06:30:25.992Z"
     }
   ]
 }

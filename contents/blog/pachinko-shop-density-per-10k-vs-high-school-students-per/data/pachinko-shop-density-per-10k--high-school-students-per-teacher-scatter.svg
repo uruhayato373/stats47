@@ -1,99 +1,17 @@
-<!-- data-source: pachinko-shop-density-per-10k- -high-school-students-per-teacher-scatter.json | generated: 2026-08-30T05:47:21.611Z -->
-<svg width="720" height="720" viewBox="0 0 720 720" xmlns="http://www.w3.org/2000/svg" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="パチンコ店舗数 と 高等学校生徒数 の関係">
-  <title>パチンコ店舗数 と 高等学校生徒数 の関係</title>
-  
-  <style>
-    .svg-bg{fill:#ffffff}
-    .svg-plot{fill:#f9fafb}
-    .svg-plot-border{stroke:#d1d5db}
-    .svg-title{fill:#1f2937}
-    .svg-axis{fill:#374151}
-    .svg-tick{fill:#6b7280}
-    .svg-grid{stroke:#e5e7eb}
-    @media (prefers-color-scheme:dark){
-    .svg-bg{fill:#0f172a}
-    .svg-plot{fill:#1e293b}
-    .svg-plot-border{stroke:#334155}
-    .svg-title{fill:#e2e8f0}
-    .svg-axis{fill:#cbd5e1}
-    .svg-tick{fill:#94a3b8}
-    .svg-grid{stroke:#334155}
-    }
-  </style>
-  <rect width="720" height="720" class="svg-bg"/>
-  <text x="360" y="22" text-anchor="middle" font-size="14" font-weight="bold" class="svg-title">パチンコ店舗数 と 高等学校生徒数 の関係</text>
-  <!-- プロットエリア -->
-  <rect x="80" y="56" width="600" height="600" class="svg-plot svg-plot-border" stroke-width="1"/>
-  <!-- グリッド -->
-  <line x1="107.3" y1="56" x2="107.3" y2="656" class="svg-grid" stroke-width="1"/>
-  <text x="107.3" y="670" text-anchor="middle" font-size="8.5" class="svg-tick">0.4</text>
-  <line x1="289.1" y1="56" x2="289.1" y2="656" class="svg-grid" stroke-width="1"/>
-  <text x="289.1" y="670" text-anchor="middle" font-size="8.5" class="svg-tick">0.6</text>
-  <line x1="470.9" y1="56" x2="470.9" y2="656" class="svg-grid" stroke-width="1"/>
-  <text x="470.9" y="670" text-anchor="middle" font-size="8.5" class="svg-tick">0.8</text>
-  <line x1="652.7" y1="56" x2="652.7" y2="656" class="svg-grid" stroke-width="1"/>
-  <text x="652.7" y="670" text-anchor="middle" font-size="8.5" class="svg-tick">1</text>
-  <line x1="80" y1="655.5" x2="680" y2="655.5" class="svg-grid" stroke-width="1"/>
-  <text x="76" y="658.5" text-anchor="end" font-size="8.5" class="svg-tick">8</text>
-  <line x1="80" y1="509.6" x2="680" y2="509.6" class="svg-grid" stroke-width="1"/>
-  <text x="76" y="512.6" text-anchor="end" font-size="8.5" class="svg-tick">10</text>
-  <line x1="80" y1="363.7" x2="680" y2="363.7" class="svg-grid" stroke-width="1"/>
-  <text x="76" y="366.7" text-anchor="end" font-size="8.5" class="svg-tick">12</text>
-  <line x1="80" y1="217.8" x2="680" y2="217.8" class="svg-grid" stroke-width="1"/>
-  <text x="76" y="220.8" text-anchor="end" font-size="8.5" class="svg-tick">14</text>
-  <line x1="80" y1="71.8" x2="680" y2="71.8" class="svg-grid" stroke-width="1"/>
-  <text x="76" y="74.8" text-anchor="end" font-size="8.5" class="svg-tick">16</text>
-  <!-- 軸ラベル -->
-  <text x="380" y="698" text-anchor="middle" font-size="10" class="svg-axis">パチンコ店舗数（軒）</text>
-  <text x="14" y="356" text-anchor="middle" font-size="10" class="svg-axis" transform="rotate(-90,14,356)">高等学校生徒数（人）</text>
-  <!-- 回帰直線 -->
-  <line x1="80.0" y1="215.2" x2="680.0" y2="596.5" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 3" opacity="0.7"/>
-  <!-- ドット -->
-  <circle cx="380.0" cy="414.7" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>北海道：X=0.7 Y=11.3</title></circle>
-  <circle cx="470.9" cy="446.1" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>青森県：X=0.8 Y=10.87</title></circle>
-  <circle cx="380.0" cy="503.7" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>岩手県：X=0.7 Y=10.08</title></circle>
-  <circle cx="289.1" cy="360.0" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>宮城県：X=0.6 Y=12.05</title></circle>
-  <circle cx="561.8" cy="478.2" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>秋田県：X=0.9 Y=10.43</title></circle>
-  <circle cx="289.1" cy="447.6" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>山形県：X=0.6 Y=10.85</title></circle>
-  <circle cx="470.9" cy="431.5" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>福島県：X=0.8 Y=11.07</title></circle>
-  <circle cx="289.1" cy="319.9" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>茨城県：X=0.6 Y=12.6</title></circle>
-  <circle cx="289.1" cy="253.5" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>栃木県：X=0.6 Y=13.51</title></circle>
-  <circle cx="198.2" cy="299.5" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>群馬県：X=0.5 Y=12.88</title></circle>
-  <circle cx="198.2" cy="184.9" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>埼玉県：X=0.5 Y=14.45</title></circle>
-  <circle cx="107.3" cy="200.2" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>千葉県：X=0.4 Y=14.24</title></circle>
-  <circle cx="107.3" cy="97.4" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>東京都：X=0.4 Y=15.65</title></circle>
-  <circle cx="107.3" cy="157.9" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>神奈川県：X=0.4 Y=14.82</title></circle>
-  <circle cx="198.2" cy="301.6" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>新潟県：X=0.5 Y=12.85</title></circle>
-  <circle cx="198.2" cy="409.6" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>富山県：X=0.5 Y=11.37</title></circle>
-  <circle cx="198.2" cy="318.4" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>石川県：X=0.5 Y=12.62</title></circle>
-  <circle cx="470.9" cy="338.9" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>福井県：X=0.8 Y=12.34</title></circle>
-  <circle cx="198.2" cy="346.2" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>山梨県：X=0.5 Y=12.24</title></circle>
-  <circle cx="289.1" cy="379.0" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>長野県：X=0.6 Y=11.79</title></circle>
-  <circle cx="198.2" cy="352.0" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>岐阜県：X=0.5 Y=12.16</title></circle>
-  <circle cx="289.1" cy="219.9" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>静岡県：X=0.6 Y=13.97</title></circle>
-  <circle cx="198.2" cy="163.0" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>愛知県：X=0.5 Y=14.75</title></circle>
-  <circle cx="198.2" cy="295.8" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>三重県：X=0.5 Y=12.93</title></circle>
-  <circle cx="198.2" cy="281.2" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>滋賀県：X=0.5 Y=13.13</title></circle>
-  <circle cx="198.2" cy="340.3" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>京都府：X=0.5 Y=12.32</title></circle>
-  <circle cx="198.2" cy="201.7" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>大阪府：X=0.5 Y=14.22</title></circle>
-  <circle cx="198.2" cy="308.9" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>兵庫県：X=0.5 Y=12.75</title></circle>
-  <circle cx="107.3" cy="295.8" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>奈良県：X=0.4 Y=12.93</title></circle>
-  <circle cx="289.1" cy="425.7" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>和歌山県：X=0.6 Y=11.15</title></circle>
-  <circle cx="470.9" cy="525.6" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>鳥取県：X=0.8 Y=9.78</title></circle>
-  <circle cx="470.9" cy="530.0" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>島根県：X=0.8 Y=9.72</title></circle>
-  <circle cx="198.2" cy="345.4" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>岡山県：X=0.5 Y=12.25</title></circle>
-  <circle cx="380.0" cy="296.5" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>広島県：X=0.7 Y=12.92</title></circle>
-  <circle cx="289.1" cy="435.2" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>山口県：X=0.6 Y=11.02</title></circle>
-  <circle cx="289.1" cy="478.2" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>徳島県：X=0.6 Y=10.43</title></circle>
-  <circle cx="380.0" cy="387.7" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>香川県：X=0.7 Y=11.67</title></circle>
-  <circle cx="380.0" cy="443.9" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>愛媛県：X=0.7 Y=10.9</title></circle>
-  <circle cx="561.8" cy="614.6" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>高知県：X=0.9 Y=8.56</title></circle>
-  <circle cx="198.2" cy="157.9" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>福岡県：X=0.5 Y=14.82</title></circle>
-  <circle cx="289.1" cy="422.8" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>佐賀県：X=0.6 Y=11.19</title></circle>
-  <circle cx="470.9" cy="470.2" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>長崎県：X=0.8 Y=10.54</title></circle>
-  <circle cx="289.1" cy="369.5" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>熊本県：X=0.6 Y=11.92</title></circle>
-  <circle cx="470.9" cy="454.1" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>大分県：X=0.8 Y=10.76</title></circle>
-  <circle cx="470.9" cy="417.6" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>宮崎県：X=0.8 Y=11.26</title></circle>
-  <circle cx="652.7" cy="497.2" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>鹿児島県：X=1 Y=10.17</title></circle>
-  <circle cx="198.2" cy="344.7" r="4" fill="#64748b" fill-opacity="0.85" stroke="#475569" stroke-width="1"><title>沖縄県：X=0.5 Y=12.26</title></circle>
-</svg>
+<!-- data-source: pachinko-shop-density-per-10k- -high-school-students-per-teacher-scatter.json | generated: 2026-12-26T05:52:17.675Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="パチンコ店舗数と高等学校生徒数・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="63" font-weight="700">パチンコ店舗数と高等学校生徒数</text>
+      <text x="64" y="184" font-size="32" fill="#475569">横軸 2025年・縦軸 2024年度</text>
+      
+      <defs><clipPath id="scatter-plot"><rect x="168" y="256" width="832" height="896"/></clipPath></defs>
+      <rect x="168" y="256" width="832" height="896" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <line x1="205.81818181818184" x2="205.81818181818184" y1="256" y2="1152" stroke="#E2E8F0"/><text x="205.81818181818184" y="1196" text-anchor="middle" font-size="30" fill="#475569">0.4</text><line x1="457.93939393939394" x2="457.93939393939394" y1="256" y2="1152" stroke="#E2E8F0"/><text x="457.93939393939394" y="1196" text-anchor="middle" font-size="30" fill="#475569">0.6</text><line x1="710.0606060606061" x2="710.0606060606061" y1="256" y2="1152" stroke="#E2E8F0"/><text x="710.0606060606061" y="1196" text-anchor="middle" font-size="30" fill="#475569">0.8</text><line x1="962.1818181818181" x2="962.1818181818181" y1="256" y2="1152" stroke="#E2E8F0"/><text x="962.1818181818181" y="1196" text-anchor="middle" font-size="30" fill="#475569">1</text><line x1="168" x2="1000" y1="1151.2156023539712" y2="1151.2156023539712" stroke="#E2E8F0"/><text x="152" y="1161.2156023539712" text-anchor="end" font-size="30" fill="#475569">8</text><line x1="168" x2="1000" y1="933.3273673459463" y2="933.3273673459463" stroke="#E2E8F0"/><text x="152" y="943.3273673459463" text-anchor="end" font-size="30" fill="#475569">10</text><line x1="168" x2="1000" y1="715.4391323379214" y2="715.4391323379214" stroke="#E2E8F0"/><text x="152" y="725.4391323379214" text-anchor="end" font-size="30" fill="#475569">12</text><line x1="168" x2="1000" y1="497.55089732989654" y2="497.55089732989654" stroke="#E2E8F0"/><text x="152" y="507.55089732989654" text-anchor="end" font-size="30" fill="#475569">14</text><line x1="168" x2="1000" y1="279.6626623218717" y2="279.6626623218717" stroke="#E2E8F0"/><text x="152" y="289.6626623218717" text-anchor="end" font-size="30" fill="#475569">16</text>
+      <line x1="168" x2="1000" y1="493.732237775474" y2="1063.19382522254" stroke="#94A3B8" stroke-width="3" stroke-dasharray="12 8" clip-path="url(#scatter-plot)"/>
+      <circle data-pref="01000" cx="583.9999999999999" cy="791.70001459073" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="02000" cx="710.0606060606061" cy="838.5459851174555" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="03000" cx="583.9999999999999" cy="924.6118379456253" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="04000" cx="457.93939393939394" cy="709.9919264627207" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="06000" cx="457.93939393939394" cy="840.7248674675358" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="07000" cx="710.0606060606061" cy="816.757161616653" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="08000" cx="457.93939393939394" cy="650.072661835514" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="09000" cx="457.93939393939394" cy="550.9335149068627" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="10000" cx="331.8787878787879" cy="619.5683089343904" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="11000" cx="331.8787878787879" cy="448.526044453091" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="12000" cx="205.81818181818184" cy="471.4043091289336" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="14000" cx="205.81818181818184" cy="408.2167209766063" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="15000" cx="331.8787878787879" cy="622.8366324595108" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="16000" cx="331.8787878787879" cy="784.0739263654493" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="17000" cx="331.8787878787879" cy="647.8937794854339" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="18000" cx="710.0606060606061" cy="678.3981323865573" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="19000" cx="331.8787878787879" cy="689.2925441369584" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="20000" cx="457.93939393939394" cy="738.3173970137641" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="21000" cx="331.8787878787879" cy="698.0080735372794" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="22000" cx="457.93939393939394" cy="500.81922085501685" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="23000" cx="331.8787878787879" cy="415.84280920188723" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="24000" cx="331.8787878787879" cy="614.1211030591899" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="25000" cx="331.8787878787879" cy="592.3322795583873" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="26000" cx="331.8787878787879" cy="680.5770147366375" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="27000" cx="331.8787878787879" cy="473.58319147901375" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="28000" cx="331.8787878787879" cy="633.731044209912" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="29000" cx="205.81818181818184" cy="614.1211030591899" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="30000" cx="457.93939393939394" cy="808.0416322163319" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="31000" cx="710.0606060606061" cy="957.2950731968292" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="32000" cx="710.0606060606061" cy="963.8317202470697" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="33000" cx="331.8787878787879" cy="688.2031029619184" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="34000" cx="583.9999999999999" cy="615.21054423423" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="35000" cx="457.93939393939394" cy="822.2043674918536" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="36000" cx="457.93939393939394" cy="886.481396819221" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="37000" cx="583.9999999999999" cy="751.3906911142456" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="38000" cx="583.9999999999999" cy="835.2776615923351" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="40000" cx="331.8787878787879" cy="408.2167209766063" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="41000" cx="457.93939393939394" cy="803.6838675161716" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="42000" cx="710.0606060606061" cy="874.4975438937797" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="43000" cx="457.93939393939394" cy="724.1546617382425" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="44000" cx="710.0606060606061" cy="850.5298380428969" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="45000" cx="710.0606060606061" cy="796.0577792908907" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="47000" cx="331.8787878787879" cy="687.1136617868783" r="10" fill="#91c0a3" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="46000" cx="962.1818181818181" cy="914.8068673702642" r="13" fill="#0a7232" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="05000" cx="836.1212121212121" cy="886.481396819221" r="13" fill="#0a7232" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="39000" cx="836.1212121212121" cy="1090.2068965517242" r="13" fill="#0a7232" stroke="#FFFFFF" stroke-width="2"/><circle data-pref="13000" cx="205.81818181818184" cy="317.79310344827604" r="13" fill="#0a7232" stroke="#FFFFFF" stroke-width="2"/>
+      <text x="944.1818181818181" y="925.8068673702642" text-anchor="end" font-size="32" font-weight="700">鹿児島県</text><text x="836.1212121212121" y="863.481396819221" text-anchor="middle" font-size="32" font-weight="700">秋田県</text><text x="818.1212121212121" y="1101.2068965517242" text-anchor="end" font-size="32" font-weight="700">高知県</text><text x="223.81818181818184" y="328.79310344827604" text-anchor="start" font-size="32" font-weight="700">東京都</text>
+      <text x="584" y="1252" text-anchor="middle" font-size="30">パチンコ店舗数（軒・人口1万人当たり）</text>
+      <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">高等学校生徒数（人・教員1人当たり）</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：全日本遊技事業協同組合連合会・社会・人口統計体系</text>
+    </g></svg>

@@ -120,7 +120,8 @@ export function rankingChartFromArticleData(
   const yearLabel = subtitleYear ?? (/^\d{4}$/.test(text(data.year)) ? `${text(data.year)}年` : TITLE_YEAR.exec(written)?.[1] ?? text(data.subtitle));
   if (!title) return { skip: '図の名前がデータに無い' };
   // Image text takes no arrow (lintSvgContent): a period written 「2020年→2025年」 reads 「2020年から2025年」.
-  const subtitle = text(opts.metric?.subtitle).replace(/→/g, 'から');
+  // 「（社会・人口統計体系の指標）」は同名の指標を見分ける書き方。出典は画像の下に、その年の調査名で出る
+  const subtitle = text(opts.metric?.subtitle).replace(/→/g, 'から').replace(/（[^（）]*の指標）/g, '');
   // A subtitle that already names the capital cities is enough; otherwise the scope is added in one word.
   const scope = isCapitalCityScope(opts.metric) && !subtitle.includes(CAPITAL_CITY_SCOPE) ? CAPITAL_CITY_SCOPE : '';
   return {
@@ -215,8 +216,8 @@ export function chartSourceName(data: unknown, manifest: Record<string, unknown>
   return (key && metricSource(key)) || '';
 }
 
-/** The survey an axis's year came from: a year another survey fills in names that survey, not the metric's main one. */
-function axisSourceName(metric: ScatterMetric | undefined, year: string | null) {
+/** The survey a year's values came from: a year another survey fills in names that survey, not the metric's main one. */
+export function axisSourceName(metric: ScatterMetric | undefined, year: string | null) {
   const filled = metric?.supplementalSources?.find((s) => s.years.includes(Number(year?.slice(0, 4))));
   return text(filled?.source.displayName) || text(metric?.source?.displayName);
 }
@@ -557,7 +558,9 @@ export function scatterChartFromArticleData(
     return unit.length <= 8 && !/\d{4}|当たり|あたり|に占める/.test(unit) ? unit : '';
   };
   // Large quantities read in 万・億 on the axis too (one display unit per axis, from the unit canon).
-  const axis = (name: string, unit: string, values: number[], scope: string, asWritten?: boolean, metric?: ArticleMetric) => {
+  const axis = (name: string, rawUnit: string, values: number[], scope: string, asWritten?: boolean, metric?: ArticleMetric) => {
+    // 指数の単位は e-Stat で「‐」と書かれる。読者には意味が無いので出さない
+    const unit = /^[-‐－―]$/.test(rawUnit) ? '' : rawUnit;
     if (asWritten) {
       const detail = [unit && opts.unitLabel(unit), scope].filter(Boolean).join('・');
       return { label: detail && !name.includes(detail) ? `${name}（${detail}）` : name, format: undefined };
