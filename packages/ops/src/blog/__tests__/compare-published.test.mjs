@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { compareArticle } from '../compare-published.mjs';
+import { compareArticle, headlineOnlyNumbers } from '../compare-published.mjs';
 
 const article = (body, title = 't') => `---\ntitle: ${title}\n---\n${body}`;
 const text = 'あ'.repeat(100);
@@ -20,4 +20,8 @@ test('長さが同じでも、指標や記事へのリンクが消えたら候�
 });
 test('画像のパスやタグの増減を本文の長さに数えない', () => {
   assert.equal(compareArticle(article(`${text}![図](data/${'x'.repeat(300)}.svg)`), article(text)).ratio, 1);
+});
+test('本文を新しい順位へ直し、題に古い順位が残ったら候補にする', () => {
+  assert.deepEqual(headlineOnlyNumbers(article('京都府は24位、47都道府県の平均は1,234円', '京都44位、47都道府県で1234円')), ['44']);
+  assert.equal(compareArticle(article(text), article(text, '京都44位')).review, true);
 });
