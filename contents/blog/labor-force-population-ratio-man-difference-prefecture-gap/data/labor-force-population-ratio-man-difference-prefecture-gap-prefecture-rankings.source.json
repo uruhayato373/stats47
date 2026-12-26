@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "labor-force-population-ratio-man",
+  "year": "2020",
+  "unit": "％",
+  "label": "労働力人口比率（男性）",
+  "source": "r2:app/ranking/labor-force-population-ratio-man/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug labor-force-population-ratio-man-difference-prefecture-gap --keys labor-force-population-ratio-man --year 2020"
+}

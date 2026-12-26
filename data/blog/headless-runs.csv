@@ -1722,3 +1722,15 @@ b1000-g03-a2-12262113,2026-12-26,cabbage-consumption-quantity-top10-overlap-pref
 b1000-g03-a2-12262113,2026-12-26,regional-business-co2-emissions-estimate-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,41245,12321,0.2882,pass,PASS,85
 b1000-g03-a2-12262113,2026-12-26,senility-death-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35379,12013,0.2616,pass,PASS,85
 b1000-g03-a2-12262113,2026-12-26,bread-group-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49182,25732,0.4540,pass,PASS,193
+b1000-g03-a3-12262122,2026-12-26,crab-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37445,11054,0.2603,pass,REVISE,83
+b1000-g03-a3-12262122,2026-12-26,delivery-hospital-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39736,16509,0.3240,pass,REVISE,116
+b1000-g03-a3-12262122,2026-12-26,labor-force-population-ratio-man-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16198,6877,0.1336,pass,PASS,52
+b1000-g03-a3-12262122,2026-12-26,hospital-bed-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35263,11465,0.2557,pass,REVISE,88
+b1000-g03-a3-12262122,2026-12-26,habitable-area-ratio-top10-overlap-basics,claude-sonnet,claude-sonnet,low,3,3,58148,26393,0.4965,pass,PASS,184
+b1000-g03-a3-12262122,2026-12-26,landslide-warning-zone-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39550,14747,0.3057,pass,PASS,102
+b1000-g03-a3-12262122,2026-12-26,primary-industry-workers-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52064,16544,0.3737,pass,PASS,115
+b1000-g03-a3-12262122,2026-12-26,persimmon-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57057,18051,0.4087,pass,PASS,130
+b1000-g03-a3-12262122,2026-12-26,electricity-generation-capacity-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52775,14145,0.3525,pass,PASS,100
+b1000-g03-a3-12262122,2026-12-26,tofu-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59794,23657,0.4757,pass,PASS,170
+b1000-g03-a3-12262122,2026-12-26,public-bath-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,72634,31396,0.6045,pass,PASS,218
+b1000-g03-a3-12262122,2026-12-26,specialized-school-students-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56692,26153,0.4883,pass,PASS,185

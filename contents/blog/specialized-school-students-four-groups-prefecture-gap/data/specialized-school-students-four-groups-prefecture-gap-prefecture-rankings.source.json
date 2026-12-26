@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "specialized-school-students",
+  "year": "2024",
+  "unit": "人",
+  "label": "専修学校生徒数（総数）",
+  "source": "r2:app/ranking/specialized-school-students/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug specialized-school-students-four-groups-prefecture-gap --keys specialized-school-students --year 2024"
+}

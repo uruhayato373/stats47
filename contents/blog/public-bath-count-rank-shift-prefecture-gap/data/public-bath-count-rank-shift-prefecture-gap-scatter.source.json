@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-bath-count",
+  "yKey": "barber-beauty-salon-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/public-bath-count/values.json × r2:app/ranking/barber-beauty-salon-count/values.json",
+  "label": "一般公衆浴場数と理容・美容所数",
+  "pearsonR": 0.688518434433221,
+  "axes": {
+    "x": {
+      "metricKey": "public-bath-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "barber-beauty-salon-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

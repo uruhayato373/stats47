@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "labor-force-population-ratio-man",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "labor-force-population-ratio-woman",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "労働力人口比率（男性）から労働力人口比率（女性）を引いた差",
+  "unit": "ポイント",
+  "year": "2020"
+}
