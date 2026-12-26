@@ -39,6 +39,8 @@ export interface PolarityEntry {
 
 /** 明示的に極性が確定した metric のみ。未収載 = 未割当 (推測しない)。 */
 export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
+  // 2026-12-26 震度観測の回数。
+  "earthquake-count-seismic-intensity-1-plus": { polarity: "higher-is-worse", evidence: "地震の揺れを観測した回数で、多いほど揺れを受ける機会が多い" },
   // 2026-12-24 旅行消費単価 2 指標。
   "domestic-travel-spending-per-visitor-by-destination": { polarity: "neutral", evidence: "旅行者1人当たりの消費額は旅行の日数や目的の構成でも変わる量で、高いことの良し悪しは決まらない" },
   "inbound-travel-spending-per-visitor-by-destination": { polarity: "neutral", evidence: "旅行者1人当たりの消費額は旅行の日数や目的の構成でも変わる量で、高いことの良し悪しは決まらない" },

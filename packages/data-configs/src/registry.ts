@@ -1175,6 +1175,7 @@ import { earlyNeonatalDeaths } from "../../../data/metrics/early-neonatal-deaths
 import { earmarkedTaxLocal } from "../../../data/metrics/earmarked-tax-local";
 import { earmarkedTaxMunicipalTax } from "../../../data/metrics/earmarked-tax-municipal-tax";
 import { earmarkedTaxPrefecturalTax } from "../../../data/metrics/earmarked-tax-prefectural-tax";
+import { earthquakeCountSeismicIntensity1Plus } from "../../../data/metrics/earthquake-count-seismic-intensity-1-plus";
 import { earthquakeRenovationRate } from "../../../data/metrics/earthquake-renovation-rate";
 import { earthquakeRetrofitHousing } from "../../../data/metrics/earthquake-retrofit-housing";
 import { edamameHarvestVolume } from "../../../data/metrics/edamame-harvest-volume";
@@ -7270,6 +7271,7 @@ const METRICS: readonly MetricConfig[] = [
   earmarkedTaxLocal,
   earmarkedTaxMunicipalTax,
   earmarkedTaxPrefecturalTax,
+  earthquakeCountSeismicIntensity1Plus,
   earthquakeRenovationRate,
   earthquakeRetrofitHousing,
   edamameHarvestVolume,
