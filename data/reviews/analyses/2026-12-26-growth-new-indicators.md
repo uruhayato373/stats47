@@ -12,7 +12,7 @@ tasks: [INDICATOR-CANDIDATES-01]
 
 ## 調べた範囲
 
-- 県の統計資料から拾った候補の台帳 (`data/open-data/prefecture-statistics/indicator-candidates.json`) の17行、8種類。各行の `notes` と `overlappingMetricKeys` に判定を書いた。
+- 県の統計資料から拾った候補の台帳 (`data/open-data/prefecture-statistics/indicator-candidates.json`) の17行、7種類 (献血者数と献血量を分けると8種類)。各行の `notes` と `overlappingMetricKeys` に判定を書いた。
 - SSDS の拡充キュー (`data/estat/expansion-queue.json`)。`--next` の検査済み候補は0件。検査前の候補は17件で、男女の内訳でないものは47件。
 - 救急出動件数 (K1210) は `ambulance-dispatch-count` と人口千人当たりの `annual-emergency-dispatches-per-1000` が既にある。
 
@@ -30,8 +30,9 @@ tasks: [INDICATOR-CANDIDATES-01]
 |SSDS の重要文化財・史跡名勝天然記念物・消防職員数・消防団と分団の数|見送り|同じ対象を別の出典の指標で公開済み|
 |SSDS の中学新規学卒者の求人・求職・就職の人数|見送り|需要は未確認。人数は人口の多さに左右される|
 |SSDS の将来推計人口・総人口の男女・UR の借家数|対象外|市区町村版がある既存指標の県版で、既存の定義の変更になる (今回の範囲外)|
-|SSDS の詳細票の施設数|見送り|基本票の同じ指標が公開済みか、監査が内訳と判定している|
-|SSDS の「-1歳人口」・植生自然度・経営耕地面積規模別の農家数|見送り|最新が2005年以前の値か年が不明|
+|SSDS の詳細票の施設数・定員数 (19件)|見送り|基本票の同じ指標が公開済み|
+|SSDS の詳細票の保育所等修了者数と従事者数 (3件)|見送り|需要は未確認の実数で、人口の多さに左右される|
+|SSDS の植生自然度・経営耕地面積規模別の農家数|見送り|最新が2004年以前の値か年が不明|
 
 ## 採用した指標の定義
 
