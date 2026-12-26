@@ -1,10 +1,17 @@
 {
-  "kind": "ranking",
-  "rankingKey": "convenience-store-count-per-100k",
-  "year": "2014",
-  "unit": "所",
-  "source": "r2:app/ranking/convenience-store-count-per-100k/values.json",
-  "verifiedMatchRate": 100,
-  "schemeSource": "item.json",
-  "note": "SSOTから取得。既存地図の表示値と照合し metric+年を確定 (SVGから逆復元しない)"
+  "kind": "calculated",
+  "year": "2024",
+  "unit": "店",
+  "label": "人口10万人当たりのコンビニ店舗数",
+  "formula": "convenience-store-count-commercial (2024) / total-population (2024) * 100000、小数第1位に四捨五入",
+  "inputs": [
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2024"
+    }
+  ]
 }
