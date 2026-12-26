@@ -67,7 +67,7 @@ export default custom<R>({
   },
   finding: (r) => `地方交付税の埋め合わせ (控除の${n(r.compensationRate)}%、交付団体だけ) を入れると、ふるさと納税の受入額が税収の減りを下回る町は${n(r.losers)}市区町村 (${n(r.loserShare, 1)}%) で、入れない場合の${n(r.grossLosers)}から大きく減る。政令指定都市は${n(r.designated.total)}市のうち${n(r.designated.losers)}市が下回る。`,
   caveats: ["交付団体かどうかは2022年度の基準財政収入額と需要額の大小で見分けた近似で、実際の交付税の決定とは一致しない町がありうる。", "返礼品の経費は含まない。受入額は2025年度、控除額は2025年の寄附に対する2026年度の課税で、期間が少しずれる。"],
-  claims: (r) => [[`埋め合わせ後に下回る町は${n(r.losers)}。`, "losers"], [`埋め合わせ前に下回る町は${n(r.grossLosers)}。`, "grossLosers"], [`受入の上位1割の町が受入額の${n(r.top10Share, 1)}%を集める。`, "top10Share"]],
+  claims: (r) => [[`人口20万人以上では${n(r.rows[3].value, 1)}%が埋め合わせ後も下回る。`, "rows.3.value"], [`埋め合わせ後に下回る町は${n(r.losers)}。`, "losers"], [`埋め合わせ前に下回る町は${n(r.grossLosers)}。`, "grossLosers"], [`受入の上位1割の町が受入額の${n(r.top10Share, 1)}%を集める。`, "top10Share"]],
   figure: { name: "furusato-loser-share-population-bars", template: "grouped-bar", title: "人口の規模と受入が税収の減りを下回る町の割合", reads: "どの人口の区分でも、交付税の埋め合わせを入れると下回る町の割合が下がる", scope: "municipality", supports: ["rows.3.value"], alt: "人口の規模ごとの、受入額が税収の減りを下回る町の割合。交付税の埋め合わせを入れた場合と入れない場合", meta: "受入額が税収の減りを下回る市区町村の割合（%）・2025年度と2025年分", source: "ふるさと納税に関する現況調査・地方財政状況調査・国勢調査", rows: "rows", category: "label", series: [{ label: "埋め合わせを入れる", field: "value" }, { label: "埋め合わせを入れない", field: "gross" }], unit: "%", transform: "市区町村ごとに受入額から市町村民税の控除額を引く。埋め合わせを入れる場合は交付団体の控除額を4分の1にする。負の町の割合を2020年の人口の区分ごとに計算する", displaySources: [{ label: "ふるさと納税に関する現況調査" }, { label: "地方財政状況調査" }, { label: "国勢調査", surveyId: "census" }] },
   views: (r) => ({
     question: `埋め合わせ後に下回る町は${n(r.losers)}、上回る町は${n(r.winners)}。`,
@@ -82,9 +82,9 @@ export default custom<R>({
   }),
   title: "ふるさと納税で損している町は？交付税の埋め合わせまで入れて比べる", seoTitle: "ふるさと納税で損している自治体は？控除額と交付税の75%補填を比較",
   description: (r) => `受入額と住民税の控除額を市区町村ごとに比べました。交付税の埋め合わせを入れると、下回る町は${n(r.grossLosers)}から${n(r.losers)}に減ります。埋め合わせのない東京23区などは別です。`,
-  lead: (r) => `**交付税の埋め合わせまで入れると、受入額が税収の減りを下回る町は、${n(r.n)}市区町村のうち${n(r.losers)}でした。** 割合では${n(r.loserShare, 1)}%です。埋め合わせを入れないと${n(r.grossLosers)}になり、町の損得の見え方は大きく変わります。
+  lead: (r) => `**交付税の埋め合わせまで入れると、受入額が税収の減りを下回る町は、${n(r.n)}市区町村のうち${n(r.losers)}でした。** 割合では${n(r.loserShare, 1)}%です。埋め合わせを入れないと${n(r.grossLosers)}になり、町の損得の見え方は大きく変わります。同じ町でも、交付税を受けるかどうかで結果が入れ替わることがあります。
 
-地方交付税を受ける町は、控除で減った市町村民税の${n(r.compensationRate)}%が交付税の計算で埋め合わされます。交付税を受けない町と東京23区には、この埋め合わせがありません ([練馬区の説明](https://www.city.nerima.tokyo.jp/kusei/zaisei/oshirase/hurusato.html))。市町村の税収を交付税の計算に入れる割合が75%であることは、[地方交付税法の基準税率の定め](https://laws.e-gov.go.jp/law/325AC0000000211)に定められています。`,
+地方交付税を受ける町は、控除で減った市町村民税の${n(r.compensationRate)}%が交付税の計算で埋め合わされます。交付税を受けない町と東京23区には、この埋め合わせがありません ([練馬区の説明](https://www.city.nerima.tokyo.jp/kusei/zaisei/oshirase/hurusato.html))。市町村の税収を交付税の計算に入れる割合が75%であることは、[総務省の地方交付税の解説](https://www.soumu.go.jp/main_sosiki/c-zaisei/kouhu.html)に示されています。`,
   figureHeading: "人口の規模で分けて見る",
   reading: (r) => `${r.rows.map((x) => `${x.label}では、埋め合わせを入れると${n(x.value, 1)}%、入れないと${n(x.gross, 1)}%`).join("。")}の町が下回ります。
 

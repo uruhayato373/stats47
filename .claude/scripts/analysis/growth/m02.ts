@@ -12,7 +12,7 @@ interface R extends CustomResult {
 }
 
 export default custom<R>({
-  key: "agriculture-climate-or-land", issue: "issue:M02", slug: "agriculture-output-climate-or-land",
+  key: "agriculture-climate-or-land", issue: "issue:M02", parked: "農業・漁業の産地の土地条件 (地形・土壌) が測れていない", slug: "agriculture-output-climate-or-land",
   question: "農業・漁業の産地は、気候と土地のどちらで決まるのか",
   typeReason: "問いの台帳 M02 のうち農業を扱う。品目ごとの産出額の割合が田の割合と気候のどちらに対応するかを比べる",
   questionTerms: ["気候", "土地"],

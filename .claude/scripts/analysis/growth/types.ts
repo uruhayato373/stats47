@@ -26,6 +26,8 @@ export interface Analysis<R = any> {
   slug: string;
   question: string;
   titleHint: string;
+  /** 要確認に移した理由。あるうちは台帳へ書き戻さない (条件は data/reviews/analyses/2026-12-26-growth-analysis.md) */
+  parked?: string;
   typeReason: string;
   questionTerms: string[];
   metrics: Array<{ alias: string; key: string; years: number[] }>;

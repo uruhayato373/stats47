@@ -27,6 +27,7 @@ const LAYERS = ["question", "data", "population", "decomposition", "robustness",
 
 async function build(name: string) {
   const a: Analysis = (await import(`./${name}.ts`)).default;
+  if (a.parked) { console.log(`- ${name} は要確認のため作らない: ${a.parked}`); return; }
   const result = await a.run();
   const id = `analysis:${a.issue.slice("issue:".length)}-${a.key}`;
   const outDir = join(ROOT, ".local/analysis/growth", a.key);

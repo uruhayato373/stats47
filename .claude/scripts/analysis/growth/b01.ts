@@ -4,7 +4,7 @@ import { relationAnalysis } from "./relation";
 
 export default relationAnalysis({
   ...DEFS.b01,
-  key: "foreign-residents-crime", issue: "issue:B01", slug: "foreign-residents-increase-crime-change",
+  key: "foreign-residents-crime", issue: "issue:B01", parked: "在留外国人の年齢構成と国籍別の扱いの資料が無く、値は県だけ", slug: "foreign-residents-increase-crime-change",
   question: "外国人が増えた地域で、犯罪は増えたか",
   typeReason: "問いの台帳 B01 に答える。外国人の増え方と刑法犯認知件数の変化を都道府県で比べる",
   questionTerms: ["外国人", "犯罪"],
@@ -14,7 +14,7 @@ export default relationAnalysis({
   sourceLinks: [["/ranking/foreign-resident-count-per-100k", "外国人の人口を県別に見る"], ["/ranking/penal-code-offenses-recognized-per-1000", "刑法犯認知件数を県別に見る"]],
   title: "外国人が増えた県で犯罪は増えた？2010年と2020年", seoTitle: "外国人が増えた地域で犯罪は増えたか｜都道府県の10年の変化",
   description: () => "2010年から2020年の外国人の増え方と、刑法犯認知件数の変化を47都道府県で比べました。犯罪はどの区分でも大きく減り、増え方との関係は見えません。",
-  finding: (r) => `外国人が大きく増えた県でも犯罪は増えていない。人口千人当たりの刑法犯認知件数はどの区分でも減り (中央値${signed(r.groups[0].medianY, 2)}%〜${signed(r.groups[2].medianY, 2)}%)、外国人の増え方との相関は${n(r.correlation, 2)}だった。`,
+  finding: (r) => `外国人が大きく増えた県でも犯罪は増えていない。人口千人当たりの刑法犯認知件数はどの区分でも減り (中央値${signed(Math.min(...r.groups.map((g) => g.medianY)), 2)}%〜${signed(Math.max(...r.groups.map((g) => g.medianY)), 2)}%)、外国人の増え方との相関は${n(r.correlation, 2)}だった。`,
   caveats: ["刑法犯認知件数は警察が把握した件数で、通報や取締りの仕方でも変わる。", "問いは市区町村の単位だが、市区町村の認知件数は2008年までしか無いため、都道府県で比べた。"],
   lead: (r) => `**外国人が大きく増えた県でも、犯罪は増えていませんでした。** 2010年から2020年にかけて、人口千人当たりの刑法犯認知件数は多くの県で大きく減っています。外国人の増え方との相関係数は${n(r.correlation, 2)}で、関係は見えません。
 

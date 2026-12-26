@@ -6,7 +6,7 @@ interface R extends CustomResult {
   rows: Array<{ label: string; value: number }>;
   counts: number; perCapita2019: number; perCapita2023: number; perCapitaExTokyo2019: number; perCapitaExTokyo2023: number;
   interval2019: { low: number; high: number }; interval2023: { low: number; high: number };
-  confidenceLevel: number; minChange: number; medianChange2019: number; medianChange2023: number;
+  confidenceLevel: number; minChange: number; gap: Array<{ name: string; count: number; per: number; pop: number }>; medianChange2019: number; medianChange2023: number;
 }
 
 export default custom<R>({
@@ -34,6 +34,7 @@ export default custom<R>({
     const v = { counts: corr(r23, "count"), perCapita2019: corr(r19, "per"), perCapita2023: corr(r23, "per"), perCapitaExTokyo2019: corr(noTokyo(r19), "per"), perCapitaExTokyo2023: corr(noTokyo(r23), "per") };
     return {
       confidenceLevel: 95, n: r23.length, ...v, interval2019: ci(r19), interval2023: ci(r23),
+      gap: [...r23].sort((a, b) => b.per - b.count - (a.per - a.count)).slice(0, 3).map((p) => ({ name: p.name, count: round(p.count, 1), per: round(p.per, 1), pop: round((at(pop, p.code, 2023)! / at(pop, p.code, 2013)! - 1) * 100, 1) })),
       minChange: round(Math.min(...r23.map((p) => p.per)), 1), medianChange2019: round(median(r19.map((p) => p.per)), 2), medianChange2023: round(median(r23.map((p) => p.per)), 2),
       rows: [
         { label: "人口比 2023まで", value: v.perCapita2023 },
@@ -71,17 +72,23 @@ export default custom<R>({
 
 高齢化がゆるい側の県でも出動は増えていて、人口当たりの増減率の中央値は2023年まで${signed(r.medianChange2023, 2)}%でした。`,
   figureHeading: "測り方ごとの相関係数",
-  reading: (r) => `件数の増え方は、人口が減った県では小さくなります。人口当たりにすると分母の人口が減る分だけ増え方が大きく出るため、人口が減って高齢化が進んだ県が上に並びやすくなります。高齢化との相関は、この分母の効果を含んでいる可能性があります。
+  reading: (r) => `件数の増え方は、人口が減った県では小さくなります。人口当たりにすると分母の人口が減る分だけ増え方が大きく出るため、人口が減って高齢化が進んだ県が上に並びやすくなります。高齢化との相関は、この分母の効果を含んでいる可能性があります。件数と人口当たりの値の開きが大きい県は次のとおりです。
+
+${r.gap.map((g) => `- ${g.name}は人口が${signed(g.pop, 1)}%で、件数は${signed(g.count, 1)}%、人口当たりは${signed(g.per, 1)}%です`).join("\n")}
 
 2019年までの相関の95%の幅は${n(r.interval2019.low, 2)}から${n(r.interval2019.high, 2)}で、0を含みます。2023年までの幅は${n(r.interval2023.low, 2)}から${n(r.interval2023.high, 2)}です。`,
   method: `件数は消防庁の救急・救助の現況の県の値、人口は各年の人口推計の値です。2013年から2019年と2013年から2023年の、件数の増減率と人口当たり件数の増減率を出し、同じ期間の65歳以上の割合の上昇幅 (ポイント) との相関係数を47都道府県で計算しました。`,
-  robust: (r) => `東京都を除くと、人口当たりの相関係数は2019年までで${n(r.perCapitaExTokyo2019, 2)}、2023年までで${n(r.perCapitaExTokyo2023, 2)}でした。2023年までの比較でも、東京都を含むかどうかで値は変わります。`,
+  robust: (r) => `東京都を除くと、人口当たりの相関係数は2019年までで${n(r.perCapitaExTokyo2019, 2)}、2023年までで${n(r.perCapitaExTokyo2023, 2)}でした。2023年までの比較でも、東京都を含むかどうかで値は変わります。
+
+終点を2019年にした比較は、2020年以降の感染症の流行の影響を避けるためです。2023年の件数には流行や暑さの影響が残っている可能性があり、その影響が県ごとに違うと、高齢化の速さとの関係のように見えることがあります。人口当たりの出動の増減率の中央値は、2019年までが${signed(r.medianChange2019, 2)}%、2023年までが${signed(r.medianChange2023, 2)}%でした。後の4年の伸びが大きいため、終点の選び方で県の順番も入れ替わります。`,
   counter: (r) => `高齢化の進み方が中央値より小さくても、出動が大きく増えた県があります。
 
 ${r.counter.map((c: any) => `- ${c.name}は65歳以上の割合の上昇が${n(c.aging, 2)}ポイントで、人口当たりの出動は${signed(c.change, 1)}%でした`).join("\n")}
 
-熱中症の増加や単身の高齢者の増加など、割合に表れない要因が考えられますが、ここでは確かめていません。`,
-  limits: ["出動の理由は分けていません。", "65歳以上の割合は、75歳以上の急増の度合いを直接は表しません。", "出動の多さは、近くの診療所や夜間の相談窓口の有無にも左右されます。"],
+熱中症の増加や単身の高齢者の増加など、割合に表れない要因が考えられますが、ここでは確かめていません。
+
+この結果は、高齢の人ほど救急車を呼ぶことが少ないという意味ではありません。県全体の増え方の違いを、高齢化の速さの違いだけでは説明しきれないという意味です。個人の利用のしかたを調べるには、年齢別の搬送の記録が必要です。`,
+  limits: ["出動の理由は分けていません。急病、けが、病院どうしの転院では、高齢化との結びつき方が違う可能性があります。", "65歳以上の割合は、75歳以上の急増の度合いを直接は表しません。", "出動の多さは、近くの診療所や夜間の相談窓口の有無にも左右されます。"],
   data: `救急出動は総務省消防庁の救急・救助の現況、人口は総務省の人口推計の値です。`,
   closing: "県ごとの出動件数と高齢者の割合は次のランキングで確かめられます。急な体調不良で迷うときは、地域の救急の相談の番号も使えます。",
 });

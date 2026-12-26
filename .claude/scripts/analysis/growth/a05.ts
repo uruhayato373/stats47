@@ -4,7 +4,7 @@ import { relationAnalysis } from "./relation";
 
 export default relationAnalysis({
   ...DEFS.nursery,
-  key: "nursery-waiting-fertility", issue: "issue:A05", slug: "nursery-waiting-children-fertility-rate",
+  key: "nursery-waiting-fertility", issue: "issue:A05", parked: "市の単位の待機児童の値が無い", slug: "nursery-waiting-children-fertility-rate",
   question: "保育所に入りやすい市ほど、出生率は高いか",
   typeReason: "問いの台帳 A05 に答える。市の待機児童の値が無いため、県の待機児童の割合と合計特殊出生率を比べる",
   questionTerms: ["保育所に入りやすい", "出生率"],

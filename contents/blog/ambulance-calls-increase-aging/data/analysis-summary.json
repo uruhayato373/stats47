@@ -14,6 +14,26 @@
     "low": 0.21,
     "high": 0.76
   },
+  "gap": [
+    {
+      "name": "秋田県",
+      "count": 21,
+      "per": 39,
+      "pop": -13
+    },
+    {
+      "name": "青森県",
+      "count": 27.5,
+      "per": 43.9,
+      "pop": -11.4
+    },
+    {
+      "name": "岩手県",
+      "count": 28.5,
+      "per": 43.5,
+      "pop": -10.5
+    }
+  ],
   "minChange": 15.8,
   "medianChange2019": 14.28,
   "medianChange2023": 34.56,

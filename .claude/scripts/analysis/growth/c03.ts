@@ -4,7 +4,7 @@ import { relationAnalysis } from "./relation";
 
 export default relationAnalysis({
   ...DEFS.c03,
-  key: "income-crime", issue: "issue:C03", slug: "taxable-income-crime-rate-prefectures",
+  key: "income-crime", issue: "issue:C03", parked: "市町村の認知件数、昼夜間人口比、密度の統制、罪種別が足りない", slug: "taxable-income-crime-rate-prefectures",
   question: "所得が低い地域ほど、犯罪は多いか",
   typeReason: "問いの台帳 C03 に答える。県の課税対象所得と刑法犯認知件数を比べる",
   questionTerms: ["所得が低い地域", "犯罪"],

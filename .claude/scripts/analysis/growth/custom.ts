@@ -19,6 +19,7 @@ export interface CustomConfig<R extends CustomResult> {
   key: string; issue: string; slug: string; question: string; typeReason: string; questionTerms: string[];
   metrics: Array<{ alias: string; key: string; years: number[] }>;
   sources?: string;
+  parked?: string;
   links: Array<[string, string]>;
   sourceLinks: Array<[string, string]>;
   run(): Promise<R>;
@@ -45,7 +46,7 @@ export function custom<R extends CustomResult>(c: CustomConfig<R>): Analysis<R> 
   return {
     key: c.key, issue: c.issue, slug: c.slug, question: c.question, titleHint: c.title, typeReason: c.typeReason,
     questionTerms: c.questionTerms, metrics: c.metrics, sources: c.sources, links: c.links, sourceLinks: c.sourceLinks,
-    run: c.run, finding: c.finding,
+    run: c.run, finding: c.finding, parked: c.parked,
     caveats: () => c.caveats,
     claims: c.claims,
     views(r) {

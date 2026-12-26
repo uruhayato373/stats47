@@ -31,6 +31,7 @@ export interface RelationConfig {
   closing: string;
   figure: { name: string; title: string; reads: string; unit?: string; meta: string; source: string; transform: string; displaySources: Array<{ label: string; surveyId?: string }> };
   measurement: string;
+  parked?: string;
   /** 指標の外の表 (e-Stat) を先に読む */
   prepare?(): Promise<void>;
   /** 関係の計算の外で本文に使う値 (海の無い県など) */
@@ -53,7 +54,7 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
     supports: ["groups.0.medianY", "groups.2.medianY"],
   });
   return {
-    key: c.key, issue: c.issue, slug: c.slug, question: c.question, titleHint: c.title, typeReason: c.typeReason,
+    parked: c.parked, key: c.key, issue: c.issue, slug: c.slug, question: c.question, titleHint: c.title, typeReason: c.typeReason,
     questionTerms: c.questionTerms, metrics: c.metrics, links: c.links, sourceLinks: c.sourceLinks,
     async run() {
       await c.prepare?.();

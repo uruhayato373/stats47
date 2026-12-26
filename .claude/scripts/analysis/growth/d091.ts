@@ -13,9 +13,9 @@ interface R extends CustomResult {
 }
 
 export default custom<R>({
-  key: "public-assistance-household-types", issue: "issue:D09-1", slug: "public-assistance-rate-household-types",
+  key: "public-assistance-household-types", issue: "issue:D09-1", parked: "保護開始の理由の表 (統計表29-2) を取り込んでいない", slug: "public-assistance-rate-household-types",
   question: "生活保護を受ける人が多い地域で、受ける理由は何か",
-  typeReason: "問いの台帳 D09-1 に答える。受給の理由そのものの県別値が無いため、受けている世帯の類型の違いを保護率の高い県と低い県で比べる",
+  typeReason: "問いの台帳 D09-1 に答える。受給の理由の県別の表を取り込んでいないため、受けている世帯の類型の違いを保護率の高い県と低い県で比べる",
   questionTerms: ["生活保護", "理由"],
   metrics: [{ alias: "rate", key: "persons-on-public-assistance-per-1000", years: [2022] }],
   sources: "厚生労働省の被保護者調査をもとにした社会・人口統計体系の世帯類型別の被保護世帯数 (e-Stat 0000010110)",
@@ -68,7 +68,7 @@ export default custom<R>({
       counter: sorted.filter((i) => i.rate > median(items.map((x) => x.rate)) && i.share["高齢者世帯"] < 50).slice(0, 4).map((i) => ({ name: i.name, rate: round(i.rate, 1), elderly: round(i.share["高齢者世帯"], 0) })),
     };
   },
-  finding: (r) => `生活保護を受ける理由の県別の値は無いが、受けている世帯を見ると、保護率の高い県でも低い県でも高齢者世帯が中心で内訳は似ている (上位${n(r.groupSize)}県の高齢者世帯の割合の中央値は${n(r.topElderly, 1)}%、下位は${n(r.bottomElderly, 1)}%)。違いが見えるのは母子世帯で、${n(r.singleTop, 1)}%と${n(r.singleBottom, 1)}%だった。`,
+  finding: (r) => `保護を始めた理由の県別の表 (被保護者調査の統計表29-2) は取り込んでおらず、受けている世帯を見ると、保護率の高い県でも低い県でも高齢者世帯が中心で内訳は似ている (上位${n(r.groupSize)}県の高齢者世帯の割合の中央値は${n(r.topElderly, 1)}%、下位は${n(r.bottomElderly, 1)}%)。違いが見えるのは母子世帯で、${n(r.singleTop, 1)}%と${n(r.singleBottom, 1)}%だった。`,
   caveats: ["受給の開始理由ではなく、受けている世帯の類型を比べている。", "世帯類型は1世帯を1つに分けるため、高齢で病気の人は高齢者世帯に入る。"],
   claims: (r) => [[`上位10県の高齢者世帯の割合は${n(r.topElderly, 1)}%。`, "topElderly"], [`下位10県は${n(r.bottomElderly, 1)}%。`, "bottomElderly"], [`保護率と母子世帯の割合の相関は${n(r.corrSingle, 2)}。`, "corrSingle"]],
   figure: { name: "assistance-household-type-share-bars", template: "grouped-bar", title: "保護率の高い県と低い県の世帯の内訳", reads: "どちらの群も高齢者世帯が最も大きく内訳は似ていて、母子世帯の割合は上位の県が高い", scope: "prefecture", supports: ["topElderly"], alt: "保護率の上位10県と下位10県の被保護世帯の類型別の割合", meta: "世帯類型の割合の中央値（%）・2022年度", source: "被保護者調査", rows: "rows", category: "label", series: [{ label: "保護率の上位10県", field: "top" }, { label: "下位10県", field: "bottom" }], unit: "%", transform: "保護率の上位10県と下位10県で、被保護世帯に占める高齢者、傷病・障害者、母子、その他の世帯の割合の中央値を計算する", displaySources: [{ label: "被保護者調査" }] },
@@ -100,7 +100,7 @@ export default custom<R>({
 ` + (r.counter.length ? `保護率が高い県でも、高齢者世帯が半数に届かない県があります。
 
 ${r.counter.map((c: any) => `- ${c.name}は保護率が千人当たり${n(c.rate, 1)}人で、高齢者世帯は${n(c.elderly)}%です`).join("\n")}` : `保護率が中央値より高い県では、どこも高齢者世帯が半数以上でした。高齢者世帯が中心という形は、保護率の高低で変わりません。`),
-  limits: ["受け始めた理由 (病気、失業、収入の減少など) の県別の値は使っていません。", "世帯の類型は世帯の中の1つの特徴で決まるため、複数の事情を持つ世帯の内訳は分かりません。", "保護率の差には、物価に応じた保護の基準、働く場の多さ、年金の受給の状況、頼れる家族の有無なども関係すると考えられますが、ここでは比べていません。", "保護を受けられるのに申請していない世帯は、この値に含まれません。"],
+  limits: ["受け始めた理由 (病気、失業、収入の減少など) の県別の表は取り込んでおらず、この分析では使っていません。", "世帯の類型は世帯の中の1つの特徴で決まるため、複数の事情を持つ世帯の内訳は分かりません。", "保護率の差には、物価に応じた保護の基準、働く場の多さ、年金の受給の状況、頼れる家族の有無なども関係すると考えられますが、ここでは比べていません。", "保護を受けられるのに申請していない世帯は、この値に含まれません。"],
   data: `厚生労働省の被保護者調査をもとにした社会・人口統計体系の値です。`,
   closing: "県ごとの保護率と世帯数は次のランキングで確かめられます。生活に困っているときは、住んでいる市町村の福祉の窓口や福祉事務所に相談できます。保護の申請は、誰でもできる権利です。年金や手当を受けていても、収入が基準より少なければ、不足する分の保護を受けられる場合があります。受けられるかどうかは、世帯の収入や資産の状況を福祉事務所が確かめて決めます。県の保護率が高いか低いかは、個々の世帯が保護を受けられるかどうかとは関係ありません。世帯の内訳の値は年度ごとに公表されるので、高齢化が進むなかで内訳がどう変わるかを続けて見ることもできます。",
 });

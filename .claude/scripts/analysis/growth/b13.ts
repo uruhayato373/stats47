@@ -4,7 +4,7 @@ import { relationAnalysis } from "./relation";
 
 export default relationAnalysis({
   ...DEFS.b13,
-  key: "foreign-residents-vacancy", issue: "issue:B13", slug: "foreign-residents-vacant-housing-municipalities",
+  key: "foreign-residents-vacancy", issue: "issue:B13", parked: "外国人の住宅形態が足りず、人口の増減をそろえると関係が残らない", slug: "foreign-residents-vacant-housing-municipalities",
   question: "外国人が多い町は空き家が少なくなるのか",
   typeReason: "問いの台帳 B13 に答える。市区町村の外国人の割合と空き家率を比べる",
   questionTerms: ["外国人", "空き家"],

@@ -23,11 +23,12 @@ export default relationAnalysis({
       topObese: rank.slice(0, 5).map((p): Named => ({ name: p.name, v: round(p.y, 1) })),
       bottomObese: rank.slice(-3).map((p): Named => ({ name: p.name, v: round(p.y, 1) })),
       ranks: { iwate: rankOf("岩手県"), tokushima: rankOf("徳島県"), kochi: rankOf("高知県") },
+      picks: Object.fromEntries(Object.entries({ iwate: "岩手県", tokushima: "徳島県", kochi: "高知県" }).map(([k, name]) => [k, round(pairs.find((p) => p.name === name)!.y, 1)])),
       male: { correlation: round(pearson(both.map((o) => o.x), both.map((o) => o.v)), 2), top: maleTop.slice(0, 3).map((o) => ({ name: o.name, v: round(o.v, 1) })) },
     };
   },
-  alt: (r: any) => `国民健康・栄養調査の20〜69歳の男性の平均BMI (2024年、年齢の構成を調整) で測ると、高い県は${r.male.top.map((t: any) => `${t.name} (${n(t.v, 1)})`).join("、")}で、健診の割合の順とは違います。車の割合との相関係数は${n(r.male.correlation, 2)}でした。男性の平均値は標本調査の値で、県ごとの幅が広いため、この記事では健診の割合を主な指標にしています。`,
-  claims: () => [["岩手県の順位。", "ranks.iwate"], ["男性の平均BMIと車の割合の相関係数。", "male.correlation"]],
+  alt: (r: any) => `国民健康・栄養調査の20〜69歳の男性の平均BMI (2024年、年齢の構成を調整) で測ると、高い県は${r.male.top.map((t: any) => t.name).join("、")}で、平均値はいずれも${n(r.male.top[0].v, 1)}です。健診の割合で高い県の順とは違います。車の割合との相関係数は${n(r.male.correlation, 2)}でした。男性の平均値は標本調査の値で、県ごとの幅が広いため、この記事では健診の割合を主な指標にしています。`,
+  claims: () => [["岩手県のBMI25以上の割合。", "picks.iwate"], ["男性の平均BMIと車の割合の相関係数。", "male.correlation"]],
   links: [["/themes/health-checkups", "健診・生活習慣のテーマ"], ["/blog/commute-car-train-share-prefecture-gap", "車通勤の割合の記事"]],
   sourceLinks: [["/ranking/health-checkup-bmi-25-plus-rate", "BMI25以上の人の割合を県別に見る"], ["/ranking/commute-by-car", "車で通勤・通学する人を県別に見る"]],
   title: "肥満が多い県はどこで、車社会と関係するのか", seoTitle: "肥満が多い県は車社会？健診のBMI25以上の割合と車通勤を47都道府県で比較",
@@ -39,7 +40,7 @@ export default relationAnalysis({
 車で移動する地域は歩く量が少なく、肥満が増えるという説明があります。健診の結果と車の割合の並びを確かめました。`,
   reading: (r: any) => `車の割合が小さい区分のBMI25以上の割合の中央値は${n(r.groups[0].medianY, 1)}%、大きい区分は${n(r.groups[2].medianY, 1)}%でした。
 
-割合が高い県は${r.topObese.slice(0, 5).map((t: any) => t.name).join("、")}、低い県は${r.bottomObese.map((t: any) => t.name).join("、")}です。沖縄県の割合は2位の県を大きく上回り、車の割合だけでは説明できません。順位で見ると、岩手県は${n(r.ranks.iwate)}位、徳島県は${n(r.ranks.tokushima)}位、高知県は${n(r.ranks.kochi)}位と、順位はそろいません。`,
+割合が高い県は${r.topObese.slice(0, 5).map((t: any) => t.name).join("、")}、低い県は${r.bottomObese.map((t: any) => t.name).join("、")}です。沖縄県の割合はほかの県から大きく離れていて、車の割合だけでは説明できません。男性の平均BMIで上位の岩手県、徳島県、高知県も、健診の割合では${n(r.picks.iwate, 1)}%、${n(r.picks.tokushima, 1)}%、${n(r.picks.kochi, 1)}%とそろいません。`,
   method: `BMI25以上の割合は、厚生労働省の第11回NDBオープンデータの2023年度の特定健診で、受診者の住所地ごとに集計した男女の合計です。年齢調整はしていません。車の割合は国勢調査の自宅外通勤・通学の手段のうち、自家用車の人数を、自家用車、鉄道、バス、自転車、オートバイ、徒歩の合計で割りました。`,
   limits: ["健診を受けた40〜74歳の人の値で、受けていない人や若い人は含みません。", "年齢調整をしていないので、受診者の年齢の構成の違いが残ります。", "健診と車の割合は調査の年が違います。車の割合は通勤・通学の手段だけです。", "県の平均どうしの比較で、車に乗る人が太っているかどうかは分かりません。"],
   data: `BMIの割合は厚生労働省のNDBオープンデータ、男性の平均BMIは国民健康・栄養調査、車の割合は総務省の国勢調査の値です。`,
