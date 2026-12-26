@@ -48,6 +48,13 @@ tasks: [GROWTH-QUEUE-01, BLOG-GROWTH-2026-01, PV-100K-LEVERS-01, DATA-PACK-ROLLO
 
 A〜Cの14施策はすべて専用の枝 `codex/growth-queue-1226` に入り、公開はしていない。工程ごとの成果SHAと件数は `npm run growth:queue -- status`、詳しい採否は同じ日付の `2026-12-26-growth-*.md` にある。効果はまだ測っていない。
 
+記事の原稿は312本を変えた (すべて `published: false`)。今の本文に対する審査は306本が合格で、うち300本は品質検査も通り公開できる。残る12本は公開しない。
+
+- 分析の裏付けが足りない6本: agriculture-output-climate-or-land、foreign-residents-increase-crime-change、foreign-residents-vacant-housing-municipalities、nursery-waiting-children-fertility-rate、public-assistance-rate-household-types、taxable-income-crime-rate-prefectures
+- 審査は合格だが字数の下限に届かない6本: ambulance-calls-increase-aging、births-decline-women-or-rate、income-quintile-savings-and-debt、population-decline-natural-or-migration、prefecture-welfare-expense-growth-by-field、tokyo-area-net-inflow-by-age
+
+審査で繰り返し見つかった「同じ値なのに違う順位」と「図は上位5なのに代替テキストは上位10」は、`figure-count-lint.mjs` として品質検査に入れた。図のデータの順位も86本で同じ値を同じ順位にそろえた。
+
 ## 8項目の自動化
 
 |項目|動かすもの|今回足したもの|読む場面|
@@ -55,7 +62,7 @@ A〜Cの14施策はすべて専用の枝 `codex/growth-queue-1226` に入り、�
 |SEOの改善候補|`growth-levers.mjs`、`extract-low-ctr-ranking-pages.mjs`、`npm run growth:queue -- review <週か月>`|未判断のCTR候補など6種類の残り件数を1画面に出す|週次・月次|
 |内部リンク|`weekly:audits` の internal-links|公開URL全体の切れ・転送・重複・比較の連なり (`npm run audit:public-urls`) と、関連記事の内訳 (`audit-ranking-related-articles.ts`)|週次|
 |データ更新|`weekly:audits` の blog-remediation と estat-year-coverage|公表済みの新しい年がある記事の抽出、図を最新年で取り直す `refresh-chart-year.mjs`|週次|
-|記事・図表の監査|`quality-gate.mjs` と blog-remediation|図の年と出典の照合、家計調査と県の会計の対象の断り、図の定義をそろえる `align-figure-definition.mjs`|記事ごとと週次|
+|記事・図表の監査|`quality-gate.mjs` と blog-remediation|図の年と出典の照合、家計調査と県の会計の対象の断り、図の定義をそろえる `align-figure-definition.mjs`、順位と図の件数の照合 `figure-count-lint.mjs`|記事ごとと週次|
 |重複の検出|`npm run gsc:query-overlap`|同じ検索語で重なるページの組|週次|
 |新しい指標の発掘|`npm run gsc:unanswered`|検索されているのにページの無い語の一覧|週次|
 |効果の測定|`npm run growth:pages` と `npm run effect-verdict`|公開日の翌日から28日を、直していない同じ種類のページと比べる|週次|

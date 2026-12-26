@@ -1710,6 +1710,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 2026-12-26 TRAFFIC-3D-01 から引き継ぎ: 単位「普通世帯千世帯対」を%と取り違える誤りは、読めた公開記事 1,070 本では long-commute-telework-potential だけだった (訂正済み)。読めなかった 20 本は未確認。R2 の article.md を読み直し、同じ単位の指標を%と書いていないかを見る
 - **観測 (2026-12-26)** 成長キュー: あさりの兵庫県2025年は支出額223円に対し数量が0gで、取り込みか原表の値が誤っている疑いがある (公開R2で確認)。work-accident-severity の単位「（日/時間）」は e-Stat の定義 (1,000延べ実労働時間あたり) と合わず、ランキングと図に出る。quality-gate は、割り算の図で分子と同じ年の分母があるのに別の年を使っても通し、代替テキストの「上位10」と図の上位5の食い違いも止めない
 - **観測 (2026-12-26)** 成長キュー: 品質検査に、図の件数と代替テキストの食い違い・同じ値の県の順位違いを足した (figure-count-lint.mjs)。地図で最も濃い区分の県の一部だけを「特に濃い」と書く誤り (3本で観測) は、まだ検査に無い
+- **観測 (2026-12-26)** 2026-12-26: data/metrics/suicides-per-100k.ts の題が「自殺者数」のため、率の図が件数の題で作られる。population-migration の未使用 social-vs-natural-scatter.json は縦軸が人口増減率なのに自然増減率と表示。overnight-guests-inbound-recovery に本文で使わない accommodation-type-trend.svg が残る
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1752,6 +1753,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 2026-12-26 週次レビューの振り分け先になっている improvements の行は、判定を終えて削除すると DG084 が error になる。完了を実行台帳に記録してから消す手順が improvement-triage に無い。KAKEI-REFLECT-EFFECT-01 (期日 2027-01-16) が要る 20 URL 指定の最終クロール日も、週次の url-inspection が集計しか残さないので取れない
 - **観測 (2026-12-26)** 2026-12-26 上限を超えた W50 の related-articles.csv は分冊にして例外から外した (METRICS-SNAPSHOT-SIZE-01)。残る恒久の直しは color-policies/policies.json。別件: develop の Visualization Render Golden が checkout だけで 10 分の制限を使い切り取り消しになった (run 51853555714・再実行で合格)
 - **観測 (2026-12-26)** 2026-12-26 seo-keyword-cycle-daily.yml の run 51874305505 が失敗。AI の提案の method と、実際に変えた項目が食い違い、packages/ops/src/search-growth/keyword-review.mjs:47 の検査が公開前に止めた (サイトへの変更なし)。直前の5回は成功4・skip1。次も同じ理由で落ちたら、json-schema で method と property の対応を縛るか、1回だけ再提案させる
+- **観測 (2026-12-26)** 2026-12-26: quality-gate の警告の誤検知。単位「人（人口10万対）」を10000倍の乖離と出し、偏相関を単純相関との不一致と出す (treatment-rate-diabetes、psychiatric-bed-count-vs-elementary-school-count)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
