@@ -44,6 +44,19 @@
       "action": "start",
       "note": "担当 codex/growth-a-1226 順位の再判定待ち28件と観測中4件",
       "at": "2026-12-26T02:50:54.523Z"
+    },
+    {
+      "id": "A3",
+      "action": "done",
+      "note": "32件: 改善2 既対応3 見送り26 要確認1。根拠 2026-12-26-growth-search-loss.md。sales-amount-private の公開中AI解説の作り直しが残る。URL別の過去検索語は欠測",
+      "commit": "2ae75cdd71d4b46ad613d24671cd538c960d601a",
+      "at": "2026-12-26T02:58:04.536Z"
+    },
+    {
+      "id": "A2",
+      "action": "start",
+      "note": "担当 codex/growth-a-1226 stale-data-years 187本を再生成し28日表示100以上を先に更新。A1とA3の記事11本の審査も同じ束",
+      "at": "2026-12-26T02:58:04.647Z"
     }
   ]
 }
