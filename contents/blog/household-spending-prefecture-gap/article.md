@@ -24,7 +24,7 @@ published: false
 
 ![消費支出ランキング](data/spending-ranking.svg)
 
-<data-source url="https://www.e-stat.go.jp/dbview?sid=0000010212" label="e-Stat 社会・人口統計体系"></data-source>
+<data-source url="https://www.e-stat.go.jp/dbview?sid=0002070003" label="e-Stat 家計調査（表 0002070003）"></data-source>
 
 **消費支出が最も多いのは愛知県**で、約36.8万円/月です。2位の埼玉県は約35.8万円、3位の[東京都](/areas/13000)は約35.8万円と続きます。4位は広島県の約35.3万円、5位は富山県の約34.5万円です。
 
@@ -41,12 +41,12 @@ published: false
 
 ![食料費割合マップ](data/food-ratio-map.svg)
 
-<data-source url="https://www.e-stat.go.jp/dbview?sid=0000010212" label="e-Stat 社会・人口統計体系"></data-source>
+<data-source url="https://www.e-stat.go.jp/dbview?sid=0002070003" label="e-Stat 家計調査（表 0002070003）"></data-source>
 
 食料費が消費支出に占める割合を都道府県マップで見ると、地域によって差があります。
 
 > [!NOTE]
-> この記事の食料費割合は社会・人口統計体系の系列で、家計調査が公表するエンゲル係数とは値も順位も一致しません。
+> この記事の食料費割合は、家計調査の用途分類の食料を消費支出で割って計算した系列で、公表のエンゲル係数とは一致しません。
 
 - **大阪府・長崎県・沖縄県が上位** -- 大阪府は32.2%で全国1位、長崎県は31.9%で2位、沖縄県は31.7%で3位です。新潟県・兵庫県・宮崎県は31.3%で4位に並びます
 - **愛知県と茨城県が最下位グループ** -- 愛知県は25.9%で最も低く、茨城県は26.1%で46位、山形県は26.3%で45位です。愛知県は消費支出が1位で、食料費割合は最も低くなっています
@@ -62,7 +62,7 @@ published: false
 
 ![消費支出と食料費割合の散布図](data/spending-vs-food-ratio-scatter.svg)
 
-<data-source url="https://www.e-stat.go.jp/dbview?sid=0000010212" label="e-Stat 社会・人口統計体系"></data-source>
+<data-source url="https://www.e-stat.go.jp/dbview?sid=0002070003" label="e-Stat 家計調査（表 0002070003）"></data-source>
 
 横軸に消費支出、縦軸に食料費割合をとると、**消費支出が多い県ほど食料費割合が低い**傾向があります。相関係数は-0.58で、中程度の負の相関です。ただし横軸の消費支出は縦軸の割合の分母でもあります。食料費の金額（消費支出×食料費割合）は47県で月7.6万〜10.7万円に収まり、県の間で消費支出ほど違わないので、消費支出が多い県ほど割合が低く出ます。所得を使った分析ではないので、「エンゲルの法則」を直接確かめたものでもありません。
 
@@ -81,7 +81,7 @@ published: false
 
 ![教養娯楽費割合ランキング](data/culture-recreation-expenditure-ratio-multi-person-households-prefecture-rankings.svg)
 
-<data-source url="https://www.e-stat.go.jp/dbview?sid=0000010212" label="e-Stat 社会・人口統計体系"></data-source>
+<data-source url="https://www.e-stat.go.jp/dbview?sid=0002070003" label="e-Stat 家計調査（表 0002070003）"></data-source>
 
 **教養娯楽費割合**では埼玉県が13.2%、東京都が11.7%、兵庫県が10.9%で上位3位を占め、最下位の[沖縄県](/areas/47000)は6.9%で、1位との差は6.3ポイントです。47都道府県の単純平均は9.4%です。兵庫県は食料費割合でも上位ですが、埼玉県と東京都の食料費割合は平均に近い水準です。この割合は消費支出に占める教養娯楽費の比率であり、この記事のデータだけでは、その差が所得や施設の多さによるものかどうかまでは確かめられません。
 
@@ -91,7 +91,7 @@ published: false
 
 ![被服及び履物費割合ランキング](data/clothing-footwear-expenditure-ratio-multi-person-households-prefecture-rankings.svg)
 
-<data-source url="https://www.e-stat.go.jp/dbview?sid=0000010212" label="e-Stat 社会・人口統計体系"></data-source>
+<data-source url="https://www.e-stat.go.jp/dbview?sid=0002070003" label="e-Stat 家計調査（表 0002070003）"></data-source>
 
 **被服及び履物費割合**では埼玉県・京都府・広島県が3.7%で並んで1位です。4位は東京都の3.6%です。最も低いのは[青森県](/areas/02000)の2.3%で、沖縄県の2.4%、島根県の2.5%が続きます。1位と最下位の差は1.4ポイントで、教養娯楽費割合の6.3ポイント、食料費割合の6.3ポイントより小さく、費目によって地域差の大きさが違います。
 
