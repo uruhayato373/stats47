@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "architect-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "建築技術者の平均年収",
+  "readerLabel": "建築技術者の平均年収",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/architect-annual-income/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug architect-annual-income-prefecture-gap --keys architect-annual-income --with-map",
+  "fetchedAt": "2026-12-06T09:07:53.624Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
