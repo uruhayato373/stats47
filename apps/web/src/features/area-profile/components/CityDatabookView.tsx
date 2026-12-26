@@ -1,8 +1,7 @@
 import { Fragment, type ReactNode } from "react";
 
 import { CITY_TOP_BAND, selectCityHighlights } from "@stats47/area-profile";
-import { hrefFor } from "@stats47/data-configs/content/href";
-import { groupCityDatabookSectionsByChapter, listCityDatabookThemes, municipalityThemePageSlugFor } from "@stats47/data-configs/geo-scope";
+import { groupCityDatabookSectionsByChapter, listCityDatabookThemes } from "@stats47/data-configs/geo-scope";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import {
   prefectureInsideLabel,
@@ -19,6 +18,7 @@ import { SectionCard, ValueTable } from "@/components/surface";
 import { RankedValueGrid } from "@/features/area-databook";
 
 import { navSurfaceProps } from "@/lib/analytics/events";
+import { municipalityMetricHref, municipalityThemeHrefInPrefecture } from "@/lib/municipality-scope-href";
 
 import { AreaHighlightList } from "./AreaHighlightList";
 import { CityNeighborsSection } from "./CityNeighborsSection";
@@ -49,11 +49,6 @@ const FIELD_LINKS_CLASS =
   "[&>a]:inline-flex [&>a]:h-7 [&>a]:items-center [&>a]:rounded-md [&>a]:border [&>a]:border-border " +
   "[&>a]:bg-background [&>a]:px-2.5 [&>a]:text-xs [&>a]:font-medium [&>a]:text-foreground [&>a]:transition-colors " +
   "[&>a:hover]:bg-muted [&>a:focus-visible]:outline-hidden [&>a:focus-visible]:ring-2 [&>a:focus-visible]:ring-ring/50";
-
-/** 市区町村の指標は全国の市区町村ランキングへつなぐ (県内の位置は表の県内順位で読める)。 */
-function metricHref(metric: CityDatabookMetric): string {
-  return hrefFor("municipality-ranking", { rankingKey: metric.rankingKey });
-}
 
 function formatValue(value: number): string {
   return value.toLocaleString("ja-JP", { maximumFractionDigits: 2 });
@@ -86,6 +81,10 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHeadl
   const otherThemes = listCityDatabookThemes().filter((theme) => !shownThemes.has(theme.slug));
   const prefectureCount = headline[0]?.prefectureCount;
   const inside = prefectureInsideLabel(prefName);
+  // 見ている県を失わないよう、指標と分野の行き先は県内の比較にする (全国版へは行き先のページから移れる)
+  const prefCode = databook.prefectureCode;
+  const metricHref = (metric: CityDatabookMetric) => municipalityMetricHref(metric.rankingKey, prefCode);
+  const themeCitiesHref = (slug: string) => municipalityThemeHrefInPrefecture(slug, prefCode);
 
   return (
     <>
@@ -158,7 +157,7 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHeadl
       <section aria-labelledby="city-sections">
         <SectionHeader
           title={<span id="city-sections">分野別のデータ</span>}
-          description={`${Object.keys(metrics).length}指標。指標名から全国の市区町村ランキングへ移れます`}
+          description={`${Object.keys(metrics).length}指標。指標名から${inside}の市区町村ランキングへ移れます`}
         />
         <nav aria-label="分野" className={FIELD_LINKS_CLASS}>
           {databook.sections.map((section) => (
@@ -189,11 +188,11 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHeadl
                       title={section.title}
                       action={
                         <Link
-                          href={hrefFor("municipality-theme", { themeSlug: municipalityThemePageSlugFor(section.themeSlug) ?? section.themeSlug })}
+                          href={themeCitiesHref(section.themeSlug)}
                           data-nav-label={`theme:${section.themeSlug}`}
                           className="text-xs text-primary hover:underline"
                         >
-                          市区町村を比べる ›
+                          {inside}で比べる ›
                         </Link>
                       }
                     />
@@ -245,13 +244,13 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHeadl
         {otherThemes.length > 0 && (
           <nav aria-label="ほかの分野" className="mt-6 text-sm" {...navSurfaceProps("area_databook")}>
             <p className="text-muted-foreground">
-              この表に載せていない分野も、市区町村どうしで比べられます。
+              この表に載せていない分野も、{inside}の市区町村どうしで比べられます。
             </p>
             <div className={`mt-2 ${FIELD_LINKS_CLASS}`}>
               {otherThemes.map((theme) => (
                 <Link
                   key={theme.slug}
-                  href={hrefFor("municipality-theme", { themeSlug: municipalityThemePageSlugFor(theme.slug) ?? theme.slug })}
+                  href={themeCitiesHref(theme.slug)}
                   data-nav-label={`theme:${theme.slug}`}
                 >
                   {theme.title}

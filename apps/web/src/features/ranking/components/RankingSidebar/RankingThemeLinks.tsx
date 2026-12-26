@@ -1,16 +1,18 @@
+import { THEME_CATALOGS } from '@stats47/data-configs/theme-catalog';
 import { LayoutGrid } from 'lucide-react';
 
 import { RailRowKindIcon } from '@/components/rail';
 
 import { RelatedContentNavigation } from '@/features/content-navigation/RelatedContentNavigation';
 import { readRankingRelatedArticles } from '@/features/content-navigation/server';
+import { themeMetricAnchorId } from '@/features/theme-dashboard/anchors';
 
 /** テーマの行の左端に、種類 (テーマ) の色付きの四角を置く (調査・ランキングの行と見分ける) */
 function themeRowIcon() {
   return <RailRowKindIcon kind="theme" />;
 }
 
-/** この指標を使うテーマ。テーマが無い指標では何も出さない */
+/** この指標を使うテーマ。テーマが無い指標では何も出さない。行き先はテーマの中のこの指標の場所 (県のページへ移っても hash は残る) */
 export function RankingThemeLinks({ rankingKey }: { rankingKey: string }) {
   return (
     <RelatedContentNavigation
@@ -21,6 +23,10 @@ export function RankingThemeLinks({ rankingKey }: { rankingKey: string }) {
       kinds={['theme']}
       limit={3}
       surface="ranking_theme"
+      hashFor={(item) => {
+        const catalog = THEME_CATALOGS[item.key];
+        return catalog ? themeMetricAnchorId(catalog, rankingKey) : undefined;
+      }}
     />
   );
 }

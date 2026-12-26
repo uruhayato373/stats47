@@ -15,6 +15,7 @@ export async function RelatedContentNavigation({
   surface,
   icon,
   itemIcon,
+  hashFor,
   ...context
 }: ContentContext & {
   title: string;
@@ -22,7 +23,15 @@ export async function RelatedContentNavigation({
   icon?: ReactNode;
   /** 各行の左端のアイコン */
   itemIcon?: (item: ContentRecommendation) => ReactNode;
+  /** 行き先のページの中の位置 (先頭の # は付けない)。見ていた指標の場所へ着かせる。クエリは使わない */
+  hashFor?: (item: ContentRecommendation) => string | undefined;
 }) {
-  const items = await readContentRecommendations(context);
+  const recommended = await readContentRecommendations(context);
+  const items = hashFor
+    ? recommended.map((item) => {
+        const hash = hashFor(item);
+        return hash ? { ...item, href: `${item.href}#${hash}` } : item;
+      })
+    : recommended;
   return <ContentNavigation title={title} surface={surface} icon={icon} itemIcon={itemIcon} items={items} />;
 }

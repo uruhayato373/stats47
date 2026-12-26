@@ -77,6 +77,41 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
+describe('MunicipalityRankingExplorer: 見ていた県を引き継ぐ', () => {
+  afterEach(() => {
+    document.cookie = 'preferred-prefecture=;max-age=0;path=/';
+  });
+
+  it('県のページで見ていた県があれば、URL を変えずに県内ランキングへの入口を出す', async () => {
+    document.cookie = 'preferred-prefecture=02000;path=/';
+    renderExplorer();
+    expect((await screen.findByRole('link', { name: '青森県の県内順位と地図を見る →' })).getAttribute('href')).toBe(
+      '/municipalities/ranking/population/02000'
+    );
+    expect(window.history.replaceState).not.toHaveBeenCalled();
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it('県内ランキングのページが無いときは、この表をその県に 1 回で絞れる (勝手には絞らない)', async () => {
+    document.cookie = 'preferred-prefecture=01000;path=/';
+    renderExplorer();
+    expect(screen.queryByRole('link', { name: /の県内順位と地図を見る/ })).toBeNull();
+    expect(fetchMock).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: '北海道だけを表示' }));
+    const rows = await dataRows();
+    expect(rows.length).toBeGreaterThan(0);
+    expect(rows.every((row) => row.textContent?.includes('北海道'))).toBe(true);
+    expect(screen.getByText('60件')).toBeTruthy();
+    expect(window.history.pushState).not.toHaveBeenCalled();
+  });
+
+  it('覚えていないときは何も足さない', () => {
+    renderExplorer();
+    expect(screen.queryByRole('link', { name: /の県内順位と地図を見る/ })).toBeNull();
+    expect(screen.queryByRole('button', { name: /だけを表示$/ })).toBeNull();
+  });
+});
+
 describe('MunicipalityRankingExplorer', () => {
   it('初期表示ではサーバーの上位の表だけを見せ、全行の JSON を読まない', () => {
     renderExplorer();
