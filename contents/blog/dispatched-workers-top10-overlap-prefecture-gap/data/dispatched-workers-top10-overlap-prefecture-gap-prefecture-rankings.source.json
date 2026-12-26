@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dispatched-workers",
+  "year": "2020",
+  "unit": "人",
+  "label": "雇用者数（派遣社員）",
+  "source": "r2:app/ranking/dispatched-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dispatched-workers-top10-overlap-prefecture-gap --keys dispatched-workers --year 2020"
+}

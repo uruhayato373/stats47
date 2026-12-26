@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "forestry-mushroom-output-value",
+      "year": "2024",
+      "sourceName": "農林水産省「令和6年林業産出額」",
+      "unit": "千万円"
+    },
+    {
+      "rankingKey": "forestry-output-value",
+      "year": "2024",
+      "sourceName": "農林水産省「令和6年林業産出額」",
+      "unit": "千万円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "栽培きのこ類産出額と林業産出額",
+  "unit": "千万円",
+  "year": "2024"
+}

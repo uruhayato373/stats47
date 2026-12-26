@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dispatched-workers",
+  "yKey": "part-time-workers",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dispatched-workers/values.json × r2:app/ranking/part-time-workers/values.json",
+  "label": "雇用者数（派遣社員）と雇用者数（パート・アルバイト・その他）",
+  "pearsonR": 0.9818039495408089,
+  "axes": {
+    "x": {
+      "metricKey": "dispatched-workers",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "part-time-workers",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

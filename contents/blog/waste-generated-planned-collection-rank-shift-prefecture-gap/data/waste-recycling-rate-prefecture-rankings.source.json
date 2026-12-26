@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "waste-recycling-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "ごみのリサイクル率",
+  "source": "r2:app/ranking/waste-recycling-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-generated-planned-collection-rank-shift-prefecture-gap --keys waste-recycling-rate --year 2023"
+}

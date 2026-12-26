@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "waste-generated-planned-collection",
+  "yKey": "waste-recycling-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "t × ％",
+  "source": "r2:app/ranking/waste-generated-planned-collection/values.json × r2:app/ranking/waste-recycling-rate/values.json",
+  "label": "ごみの計画収集量とごみのリサイクル率",
+  "pearsonR": 0.3525660542556975,
+  "axes": {
+    "x": {
+      "metricKey": "waste-generated-planned-collection",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "waste-recycling-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

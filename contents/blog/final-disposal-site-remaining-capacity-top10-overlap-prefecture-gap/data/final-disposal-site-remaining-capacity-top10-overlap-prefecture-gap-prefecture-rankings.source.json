@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "final-disposal-site-remaining-capacity",
+  "year": "2023",
+  "unit": "千ｍ3",
+  "label": "最終処分場残余容量",
+  "source": "r2:app/ranking/final-disposal-site-remaining-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug final-disposal-site-remaining-capacity-top10-overlap-prefecture-gap --keys final-disposal-site-remaining-capacity --year 2023"
+}
