@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "social-welfare-expenditure-ratio-pref-finance",
+  "yKey": "elderly-welfare-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/social-welfare-expenditure-ratio-pref-finance/values.json × r2:app/ranking/elderly-welfare-expenditure-ratio-pref-finance/values.json",
+  "label": "社会福祉費割合と老人福祉費割合",
+  "pearsonR": 0.5349651514412447,
+  "axes": {
+    "x": {
+      "metricKey": "social-welfare-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-welfare-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-bowling",
+  "year": "2021",
+  "unit": "％",
+  "label": "ボウリングの行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-bowling/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-bowling-four-groups-prefecture-gap --keys sports-participation-rate-bowling --year 2021"
+}

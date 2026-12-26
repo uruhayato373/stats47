@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pension-benefit-total",
+  "yKey": "employees-pension-insured-count",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 人",
+  "source": "r2:app/ranking/pension-benefit-total/values.json × r2:app/ranking/employees-pension-insured-count/values.json",
+  "label": "厚生年金受給権者年金総額と厚生年金保険被保険者数",
+  "pearsonR": 0.7573311714307107,
+  "axes": {
+    "x": {
+      "metricKey": "pension-benefit-total",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employees-pension-insured-count",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

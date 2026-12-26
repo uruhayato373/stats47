@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sewage-flush-toilet-population",
+  "year": "2021",
+  "unit": "人",
+  "label": "下水道によるトイレ水洗化人口",
+  "source": "r2:app/ranking/sewage-flush-toilet-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug water-supply-annual-volume-rank-shift-prefecture-gap --keys sewage-flush-toilet-population --year 2021"
+}

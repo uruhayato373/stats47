@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "water-supply-annual-volume",
+  "year": "2021",
+  "unit": "千m3",
+  "label": "上水道年間給水量",
+  "source": "r2:app/ranking/water-supply-annual-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug water-supply-annual-volume-rank-shift-prefecture-gap --keys water-supply-annual-volume --year 2021"
+}
