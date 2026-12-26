@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "per-capita-fixed-asset-tax-pref-municipal",
+  "yKey": "per-taxpayer-taxable-income",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/per-capita-fixed-asset-tax-pref-municipal/values.json × r2:app/ranking/per-taxpayer-taxable-income/values.json",
+  "label": "固定資産税と課税対象所得",
+  "pearsonR": 0.7315760587077013,
+  "axes": {
+    "x": {
+      "metricKey": "per-capita-fixed-asset-tax-pref-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "per-taxpayer-taxable-income",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

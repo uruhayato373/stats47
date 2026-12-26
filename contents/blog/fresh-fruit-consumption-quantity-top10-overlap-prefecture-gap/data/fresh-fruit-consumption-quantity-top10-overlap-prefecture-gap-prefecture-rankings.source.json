@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fresh-fruit-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "生鮮果物消費量",
+  "source": "r2:app/ranking/fresh-fruit-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fresh-fruit-consumption-quantity-top10-overlap-prefecture-gap --keys fresh-fruit-consumption-quantity --year 2025"
+}

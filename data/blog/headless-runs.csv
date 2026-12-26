@@ -1637,3 +1637,15 @@ b1000-g01-b1-12262002,2026-12-26,sweet-potato-consumption-quantity-rank-shift-pr
 b1000-g01-c1-12262007,2026-12-26,workers-by-place-of-work-rank-shift-basics,claude-sonnet,claude-sonnet,medium,2,2,37002,18413,0.2900,pass,PASS,139
 b1000-g01-c1-12262007,2026-12-26,inbound-travel-consumption-by-destination-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40302,25027,0.3650,pass,PASS,182
 b1000-g01-c1-12262007,2026-12-26,public-water-aged-pipe-length-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39806,40404,0.5164,pass,PASS,303
+b1000-g02-a1-12262012,2026-12-26,per-capita-fixed-asset-tax-pref-municipal-four-groups-basics,claude-sonnet,claude-sonnet,low,1,1,16477,6396,0.1299,pass,PASS,48
+b1000-g02-a1-12262012,2026-12-26,treatment-rate-cerebrovascular-inpatient-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39462,10471,0.2625,pass,PASS,76
+b1000-g02-a1-12262012,2026-12-26,psychiatric-hospital-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56192,18832,0.4131,pass,PASS,131
+b1000-g02-a1-12262012,2026-12-26,local-allocation-tax-ratio-pref-finance-difference-basics,claude-sonnet,claude-sonnet,low,2,2,37411,14708,0.2967,pass,REVISE,114
+b1000-g02-a1-12262012,2026-12-26,engel-coefficient-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,45937,19775,0.3815,pass,PASS,147
+b1000-g02-a1-12262012,2026-12-26,road-tunnel-diagnosed-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37789,18150,0.3326,pass,PASS,128
+b1000-g02-a1-12262012,2026-12-26,annual-sunshine-duration-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,36757,15768,0.3047,pass,REVISE,117
+b1000-g02-a1-12262012,2026-12-26,young-population-ratio-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36930,16820,0.3159,pass,PASS,118
+b1000-g02-a1-12262012,2026-12-26,regular-employees-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50277,15258,0.3537,pass,PASS,110
+b1000-g02-a1-12262012,2026-12-26,japan-health-insurance-society-enrollees-per-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37259,13058,0.2796,pass,PASS,93
+b1000-g02-a1-12262012,2026-12-26,ketchup-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37806,15247,0.3037,pass,PASS,108
+b1000-g02-a1-12262012,2026-12-26,fresh-fruit-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71798,31321,0.6004,pass,PASS,226

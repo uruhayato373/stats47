@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "treatment-rate-cerebrovascular-inpatient",
+  "year": "2023",
+  "unit": "人（人口10万対）",
+  "label": "脳血管疾患の受療率（入院）",
+  "source": "r2:app/ranking/treatment-rate-cerebrovascular-inpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug treatment-rate-cerebrovascular-inpatient-rank-shift-prefecture-gap --keys treatment-rate-cerebrovascular-inpatient --year 2023"
+}
