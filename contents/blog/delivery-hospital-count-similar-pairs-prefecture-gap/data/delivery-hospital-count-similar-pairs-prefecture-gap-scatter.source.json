@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "delivery-hospital-count",
+  "yKey": "psychiatric-hospital-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/delivery-hospital-count/values.json × r2:app/ranking/psychiatric-hospital-count/values.json",
+  "label": "分娩取扱病院数と精神科病院数",
+  "pearsonR": 0.6933988971991366,
+  "axes": {
+    "x": {
+      "metricKey": "delivery-hospital-count",
+      "year": "2023-10-01時点",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "psychiatric-hospital-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

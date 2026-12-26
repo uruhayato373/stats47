@@ -1748,3 +1748,7 @@ b1000-g03-a4-12262132,2026-12-26,national-assessment-elementary-school-enjoyment
 b1000-g03-a4-12262132,2026-12-26,travel-participation-rate-day-trip-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56989,21064,0.4386,pass,PASS,141
 b1000-g03-a5-12262141,2026-12-26,vacant-housing-for-rent-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,24180,7037,0.1671,reject,,46
 b1000-g03-a5-12262141,2026-12-26,womens-stockings-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37940,12656,0.2783,pass,PASS,91
+b1000-g03-b1-12262143,2026-12-26,delivery-hospital-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,22694,18410,0.2749,pass,PASS,136
+b1000-g03-b1-12262143,2026-12-26,social-increase-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41016,25060,0.4146,pass,PASS,178
+b1000-g03-b1-12262143,2026-12-26,hospital-bed-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39288,21459,0.3717,pass,PASS,157
+b1000-g03-b1-12262143,2026-12-26,crab-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,58133,50370,0.7362,pass,REVISE,371

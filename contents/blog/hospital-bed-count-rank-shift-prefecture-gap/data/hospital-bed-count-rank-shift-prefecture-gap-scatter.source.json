@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hospital-bed-count",
+  "yKey": "average-length-of-stay",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "床 × 日",
+  "source": "r2:app/ranking/hospital-bed-count/values.json × r2:app/ranking/average-length-of-stay/values.json",
+  "label": "病院病床数と平均在院日数",
+  "pearsonR": -0.3127538020984569,
+  "axes": {
+    "x": {
+      "metricKey": "hospital-bed-count",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "average-length-of-stay",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}
