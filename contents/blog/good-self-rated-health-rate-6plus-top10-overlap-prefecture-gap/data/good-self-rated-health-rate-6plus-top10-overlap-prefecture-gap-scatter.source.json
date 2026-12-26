@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "good-self-rated-health-rate-6plus",
+  "yKey": "stress-or-worry-rate-12plus",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/good-self-rated-health-rate-6plus/values.json × r2:app/ranking/stress-or-worry-rate-12plus/values.json",
+  "label": "自分の健康をよい・まあよいと感じる人の割合と悩みやストレスがある人の割合",
+  "pearsonR": -0.13146596284429654,
+  "axes": {
+    "x": {
+      "metricKey": "good-self-rated-health-rate-6plus",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "stress-or-worry-rate-12plus",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-hba1c-65-plus-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "HbA1cが6.5%以上の人の割合",
+  "source": "r2:app/ranking/health-checkup-hba1c-65-plus-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-bmi-25-plus-rate-rank-shift-prefecture-gap --keys health-checkup-hba1c-65-plus-rate --year 2023"
+}
