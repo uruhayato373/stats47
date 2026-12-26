@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-baseball",
+  "year": "2021",
+  "unit": "％",
+  "label": "野球の行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-baseball/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-baseball-four-groups-prefecture-gap --keys sports-participation-rate-baseball --year 2021"
+}

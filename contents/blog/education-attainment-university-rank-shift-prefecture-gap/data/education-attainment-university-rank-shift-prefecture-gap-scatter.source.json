@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "education-attainment-university",
+  "yKey": "final-education-university-graduate-school-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/education-attainment-university/values.json × r2:app/ranking/final-education-university-graduate-school-ratio/values.json",
+  "label": "最終学歴人口と最終学歴が大学・大学院卒の者の割合",
+  "pearsonR": 0.7496779985089603,
+  "axes": {
+    "x": {
+      "metricKey": "education-attainment-university",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "final-education-university-graduate-school-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

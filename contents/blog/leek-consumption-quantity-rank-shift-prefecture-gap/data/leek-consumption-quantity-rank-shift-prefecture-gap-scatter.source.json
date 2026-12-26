@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "leek-consumption-quantity",
+  "yKey": "leek-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/leek-consumption-quantity/values.json × r2:app/ranking/leek-consumption-expenditure/values.json",
+  "label": "ねぎ消費量とねぎへの支出",
+  "pearsonR": 0.5611552997844442,
+  "axes": {
+    "x": {
+      "metricKey": "leek-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "leek-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -2152,3 +2152,15 @@ b1000-g10-b1-12270324,2026-12-26,golf-green-fee-consumption-expenditure-similar-
 b1000-g10-b1-12270324,2026-12-26,public-hall-count-city-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,53058,22109,0.4333,pass,PASS,165
 b1000-g10-b1-12270324,2026-12-26,scheduled-salary-male-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44345,20080,0.3782,pass,PASS,138
 b1000-g10-c1-12270331,2026-12-26,population-aged-under-15-male-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38053,18455,0.2924,pass,PASS,135
+b1000-g11-a1-12270334,2026-12-26,workers-in-other-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47500,15173,0.3417,pass,PASS,109
+b1000-g11-a1-12270334,2026-12-26,health-checkup-breakfast-skipping-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40315,16920,0.3304,pass,PASS,114
+b1000-g11-a1-12270334,2026-12-26,auto-mechanic-annual-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,24227,6071,0.1576,reject,,42
+b1000-g11-a1-12270334,2026-12-26,fresh-udon-soba-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,56974,28831,0.5162,pass,PASS,202
+b1000-g11-a1-12270334,2026-12-26,leek-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39800,25310,0.4123,pass,PASS,189
+b1000-g11-a1-12270334,2026-12-26,telephone-subscription-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36638,13943,0.2860,pass,REVISE,103
+b1000-g11-a1-12270334,2026-12-26,commercial-establishments-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22969,6731,0.1592,reject,,48
+b1000-g11-a1-12270334,2026-12-26,single-mother-public-assistance-households-similar-pairs-basics,claude-sonnet,claude-sonnet,low,2,2,37526,33600,0.4861,pass,PASS,246
+b1000-g11-a1-12270334,2026-12-26,detached-houses-wooden-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35154,14197,0.2826,pass,PASS,104
+b1000-g11-a1-12270334,2026-12-26,sports-participation-rate-baseball-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37425,14920,0.2989,pass,PASS,109
+b1000-g11-a1-12270334,2026-12-26,education-attainment-university-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,72928,30165,0.5933,pass,PASS,212
+b1000-g11-a1-12270334,2026-12-26,city-gas-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59268,24032,0.4774,pass,PASS,169

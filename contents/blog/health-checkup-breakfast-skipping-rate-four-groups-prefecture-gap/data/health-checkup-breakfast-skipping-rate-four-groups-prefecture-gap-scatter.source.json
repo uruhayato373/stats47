@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-breakfast-skipping-rate",
+  "yKey": "health-checkup-fast-walking-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-breakfast-skipping-rate/values.json × r2:app/ranking/health-checkup-fast-walking-rate/values.json",
+  "label": "朝食欠食が週3回以上の割合と同年代の同性より歩く速度が速い人の割合",
+  "pearsonR": 0.5740361373229828,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-breakfast-skipping-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-fast-walking-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}
