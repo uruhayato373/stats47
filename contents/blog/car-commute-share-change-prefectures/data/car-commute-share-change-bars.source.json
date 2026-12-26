@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/commute-by-car/values.json + r2:app/stats/commute-by-train/values.json + r2:app/stats/commute-by-bus/values.json + r2:app/stats/commute-by-bicycle/values.json + r2:app/stats/commute-by-motorcycle/values.json + r2:app/stats/commute-on-foot/values.json",
+  "transform": "自家用車の人数を6つの交通手段の人数の合計で割り、2010年の割合で47都道府県を3区分して各年の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    }
+  ]
+}

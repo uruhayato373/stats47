@@ -4102,6 +4102,716 @@
           "value": "rows.3.value"
         }
       ]
+    },
+    {
+      "id": "analysis:C12-1-fire-deaths-decomposition",
+      "issue": "issue:C12-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "火事で亡くなる率が高い県は、出火が多いのか、1件の火事で亡くなる人が多いのか",
+      "spec": ".claude/scripts/analysis/growth/specs/fire-deaths-decomposition.json",
+      "script": ".claude/scripts/analysis/growth/fire.ts",
+      "finding": "火事で亡くなる率の県の差は、出火の多さより、出火1件当たりに亡くなる人の多さで多くが説明できる。差の64%が1件当たりの死者の多さ、36%が出火の多さによる。",
+      "caveats": [
+        "死者数は県の人口が少ないと年ごとの揺れが大きいため、5年の合計を使った。",
+        "1件当たりの死者の多さの理由 (住宅の古さ、年齢、夜間の火災など) はこの値では分けられない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "fire-death-rate-incidents-or-severity",
+        "titleHint": "火事で亡くなる率が高い県は、火事が多い県なのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/safety",
+            "label": "安全のテーマ"
+          },
+          {
+            "href": "/ranking/fire-deaths-per-100k",
+            "label": "火災死亡者数の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/fire-deaths-per-100k",
+            "label": "火災で亡くなった人数を県別に見る"
+          },
+          {
+            "href": "/ranking/fire-incident-count",
+            "label": "出火件数を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "出火",
+        "亡くなる"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "死亡率の差のうち1件当たりの死者で説明できる割合は64%。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "出火件数と火災死亡者数 (2019〜2023年の平均) と総人口。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県すべて。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "死亡率の対数のばらつきを出火率と1件当たり死者に分けると合計100%。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "出火の寄与は全体で36.1%、東京都を除くと39.1%、人口100万人以上では35.4%。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "死亡率は人口10万人当たり、出火率も同じ分母、1件当たりの死者は出火100件当たり。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全国は死亡率1.14、出火率29.1。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "出火が多いのに死亡率が低い県が5以上ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "1件当たりの死者が多い理由はこの値では分からない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "区分ごとの出火率と1件当たりの死者の差を読む。高い区分は両方が高い。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "1件当たりの死者の寄与は64%。",
+          "value": "severityShare"
+        },
+        {
+          "text": "死亡率が高い区分の1件当たりの死者は128。",
+          "value": "rows.2.severity"
+        },
+        {
+          "text": "全国の死亡率は人口10万人当たり1.14人。",
+          "value": "nationalRate"
+        }
+      ]
+    },
+    {
+      "id": "analysis:A03-1-births-decline-decomposition",
+      "issue": "issue:A03-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "出生数が減ったのは、母親になる世代が減ったからか、1人当たりの出生が減ったからか",
+      "spec": ".claude/scripts/analysis/growth/specs/births-decline-decomposition.json",
+      "script": ".claude/scripts/analysis/growth/births.ts",
+      "finding": "出生数の減少のうち、母親になる世代の女性が減ったことで説明できるのは、20〜39歳を基準にすると46%、15〜49歳を基準にすると31%で、残りは女性1人当たりの出生が減ったことによる。",
+      "caveats": [
+        "分け方は女性の年齢の範囲で大きく変わる。20〜39歳のほうが出産の中心の年代に近い。",
+        "女性1人当たりの出生の減少には、結婚する人の減少と夫婦の子どもの数の減少の両方が含まれる。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "births-decline-women-or-rate",
+        "titleHint": "出生数が減ったのは、女性が減ったからか、産む数が減ったからか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/ranking/total-fertility-rate",
+            "label": "合計特殊出生率の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/births",
+            "label": "出生数を県別に見る"
+          },
+          {
+            "href": "/ranking/total-fertility-rate",
+            "label": "合計特殊出生率を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "出生数",
+        "母親になる世代"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "女性の人数の寄与は20〜39歳基準で46%、15〜49歳基準で31%。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "人口動態調査の出生数 (各3年平均) と国勢調査の女性人口 (2015年・2020年)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "全国は47都道府県の合計。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "出生数の対数の変化を女性の人数と1人当たりに分けると合計100%。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "20〜39歳基準46.0%、15〜49歳基準30.8%、東京都を除く20〜39歳基準52.4%。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "1人当たりの出生は、女性の年齢の範囲全体で割った値で、年齢の中の偏りを含む。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "県ごとの女性の人数の寄与の中央値は65.6%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "女性の人数の寄与が半分を超える県が36ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "出生率が下がった理由は分けていない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "2つの基準での内訳の違いを読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "出生数は−15.7%。",
+          "value": "change"
+        },
+        {
+          "text": "20〜39歳の女性は−7.6%。",
+          "value": "women20"
+        },
+        {
+          "text": "20〜39歳を基準にした女性の人数の寄与は46%。",
+          "value": "share39"
+        }
+      ]
+    },
+    {
+      "id": "analysis:B11-1-population-decline-natural-social",
+      "issue": "issue:B11-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "人口が減った県では、自然減と転出のどちらが大きいのか",
+      "spec": ".claude/scripts/analysis/growth/specs/population-decline-natural-social.json",
+      "script": ".claude/scripts/analysis/growth/natural.ts",
+      "finding": "2015〜2020年に人口が減った39道県のうち39道県で、自然減の影響が転出などの移動より大きかった。減った分の合計のうち自然減で説明できるのは98%だった。",
+      "caveats": [
+        "移動の分は、国勢調査の人口の変化から出生と死亡の差を引いた残りで、外国人の出入国や調査の差を含む。",
+        "出生と死亡は暦年、人口は10月の値で、期間が数か月ずれる。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "population-decline-natural-or-migration",
+        "titleHint": "人口が減った県では、自然減と転出のどちらが大きいのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/ranking/natural-increase-rate",
+            "label": "自然増減率の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/total-population",
+            "label": "総人口を県別に見る"
+          },
+          {
+            "href": "/ranking/births",
+            "label": "出生数を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "自然減",
+        "転出"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "自然減が大きい道県は39のうち39。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "国勢調査の総人口 (2015・2020年) と人口動態調査の出生数・死亡数 (2016〜2020年)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県。人口が減ったのは39。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "減った県の合計の人口減を自然増減と移動などに分けると合計100%。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "自然減の割合は全体97.6%、減り方の大きい8県72.4%、小さい8県165.7%。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "移動は直接の数ではなく残りの計算。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "県の中央値は自然増減-2.3%、移動など-0.0%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "人口が増えた県が8あり、移動の増加が自然減を上回った。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "移動の内訳 (国内と国外、年齢) は分けていない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "減り方の大きい県の自然増減と移動の差を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "人口が減った県は39。",
+          "value": "declined"
+        },
+        {
+          "text": "そのうち自然減が大きいのは39。",
+          "value": "naturalMain"
+        },
+        {
+          "text": "自然減の割合は98%。",
+          "value": "naturalShare"
+        }
+      ]
+    },
+    {
+      "id": "analysis:I13-1-welfare-expense-growth",
+      "issue": "issue:I13-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "都道府県の民生費は、何の分野で増えたのか",
+      "spec": ".claude/scripts/analysis/growth/specs/welfare-expense-growth.json",
+      "script": ".claude/scripts/analysis/growth/welfare.ts",
+      "finding": "都道府県の民生費は2,012年度から2,022年度に+27.1%増えた。増えた分は老人福祉費が43%、児童福祉費が39%、社会福祉費が37%を占め、生活保護費と災害救助費は減った。",
+      "caveats": [
+        "都道府県の会計の値で、市区町村が使う民生費は含まない。",
+        "国の制度の変更で、都道府県の負担の範囲が変わった支出がある。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "prefecture-welfare-expense-growth-by-field",
+        "titleHint": "都道府県の民生費は、何の分野で増えたのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/local-finance",
+            "label": "地方財政のテーマ"
+          },
+          {
+            "href": "/blog/welfare-expenses-squeeze",
+            "label": "民生費と土木費の推移の記事"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/welfare-expenses-prefecture",
+            "label": "民生費を県別に見る"
+          },
+          {
+            "href": "/ranking/elderly-welfare-expenses-prefecture",
+            "label": "老人福祉費を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "民生費",
+        "増えた"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "民生費は7.30兆円から9.28兆円へ。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "地方財政状況調査の都道府県の民生費と内訳 (2012年度・2022年度)。内訳の合計が民生費と一致する。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県の合計。民生費が増えた県は44。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "増加を5分野に分けると合計100%。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "老人福祉費の寄与は42.6%、2019年度までは37.7%、東京都を除くと48.6%。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "名目の金額で、物価の調整はしていない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "2012年度は7.30兆円、2019年度までの伸びは+12.1%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "2分野は金額が減った。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "市区町村の支出と国の支出は含まない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "分野ごとの2時点の金額を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "民生費は9.28兆円。",
+          "value": "totalTo"
+        },
+        {
+          "text": "増加の43%が老人福祉費。",
+          "value": "elderlyShare"
+        },
+        {
+          "text": "児童福祉費は39%。",
+          "value": "childShare"
+        }
+      ]
+    },
+    {
+      "id": "analysis:H13-1-car-commute-change",
+      "issue": "issue:H13-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "車で通勤する人の割合は、この10年で減ったのか",
+      "spec": ".claude/scripts/analysis/growth/specs/car-commute-change.json",
+      "script": ".claude/scripts/analysis/growth/car.ts",
+      "finding": "車で通勤・通学する人の割合は、この10年で減ったのではなく、47都道府県のうち45県で増えた。県の中央値は70.5%から74.7%になった。",
+      "caveats": [
+        "2020年の調査は感染症の流行の時期で、通勤の手段が一時的に変わった可能性がある。",
+        "割合は通勤・通学の人の手段で、買い物などの移動は含まない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "car-commute-share-change-prefectures",
+        "titleHint": "車で通勤する人は、この10年で減ったのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/regional-transport",
+            "label": "地域の交通のテーマ"
+          },
+          {
+            "href": "/blog/commute-car-train-share-prefecture-gap",
+            "label": "自家用車通勤の割合の記事"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/commute-by-car",
+            "label": "車で通勤・通学する人を県別に見る"
+          },
+          {
+            "href": "/ranking/commute-by-train",
+            "label": "鉄道で通勤・通学する人を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "車",
+        "減った"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "車の割合が増えた県は45。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "国勢調査の通勤・通学の手段別の人数 (2010年・2020年)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県すべて。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではないため"
+        },
+        {
+          "layer": "robustness",
+          "result": "6手段で45県、3手段で36県、1ポイントを超える増加は43県。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "手段を複数使う人は、主な手段または併用として数え方の違いがある。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全国は53.6%から55.1%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "増えなかった県は2ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "2020年の一時的な影響と長期の傾向は分けていない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "車の割合の区分ごとの2時点の中央値を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "割合が増えたのは45県。",
+          "value": "up"
+        },
+        {
+          "text": "中央値は74.7%。",
+          "value": "medianTo"
+        }
+      ]
+    },
+    {
+      "id": "analysis:J01-1-temperature-rise-by-prefecture",
+      "issue": "issue:J01-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "どの県で気温は上がったのか",
+      "spec": ".claude/scripts/analysis/growth/specs/temperature-rise-by-prefecture.json",
+      "script": ".claude/scripts/analysis/growth/temperature.ts",
+      "finding": "47都道府県すべてで気温は上がった。1975〜1984年と2015〜2024年の10年平均の差の中央値は+1.69℃で、最も大きい広島県は+2.17℃、小さい東京都でも+1.02℃だった。",
+      "caveats": [
+        "値は各県の代表の観測地点の年平均気温で、県全体の平均ではない。",
+        "都市化の影響や観測地点の移転を分けていない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "prefecture-average-temperature-rise",
+        "titleHint": "どの県の気温が上がったのか｜40年の10年平均で比べる",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/climate",
+            "label": "気候のテーマ"
+          },
+          {
+            "href": "/ranking/average-temperature",
+            "label": "年平均気温の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/average-temperature",
+            "label": "年平均気温を県別に見る"
+          },
+          {
+            "href": "/ranking/annual-precipitation",
+            "label": "年間の降水量を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "気温",
+        "県"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "上がった県は47、中央値は1.69℃。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "県の年平均気温 (1975〜1984年と2015〜2024年)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県。期間内に欠けた年がある県は1で、残りの年の平均を使った。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではないため"
+        },
+        {
+          "layer": "robustness",
+          "result": "10年平均で1.69℃、起点を1985年にすると1.18℃、5年平均では1.82℃。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "代表地点の観測値。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "中央値1.69℃、平均1.72℃。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "上昇が最も小さい県でも1.02℃上がった。下がった県はない。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "都市化の影響と気候の変化の影響は分けていない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "地方ごとの2期間の平均を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "中央値は1.69℃の上昇。",
+          "value": "medianDiff"
+        },
+        {
+          "text": "気温が上がった県は47。",
+          "value": "up"
+        }
+      ]
     }
   ]
 }

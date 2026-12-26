@@ -1,0 +1,53 @@
+{
+  "question": "I13-1 都道府県の民生費は、何の分野で増えたのか",
+  "metrics": [
+    {
+      "alias": "total",
+      "key": "welfare-expenses-prefecture",
+      "years": [
+        2012,
+        2022
+      ]
+    },
+    {
+      "alias": "p1",
+      "key": "social-welfare-expenses-prefecture",
+      "years": [
+        2012,
+        2022
+      ]
+    },
+    {
+      "alias": "p2",
+      "key": "elderly-welfare-expenses-prefecture",
+      "years": [
+        2012,
+        2022
+      ]
+    },
+    {
+      "alias": "p3",
+      "key": "child-welfare-expenses-prefecture",
+      "years": [
+        2012,
+        2022
+      ]
+    },
+    {
+      "alias": "p4",
+      "key": "public-assistance-expenses-prefecture",
+      "years": [
+        2012,
+        2022
+      ]
+    },
+    {
+      "alias": "p5",
+      "key": "disaster-relief-expenses-prefecture",
+      "years": [
+        2012,
+        2022
+      ]
+    }
+  ]
+}

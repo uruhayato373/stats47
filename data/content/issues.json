@@ -12099,6 +12099,78 @@
       "pitfall": "感染症と暑さの影響を含む",
       "sensitive": false,
       "status": "active"
+    },
+    {
+      "id": "issue:C12-1",
+      "level": "minor",
+      "question": "火事で亡くなる率が高い県は、出火が多いのか、1件の火事で亡くなる人が多いのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:safety",
+      "dataNote": "消防の統計",
+      "pitfall": "死者数の少ない県は年ごとの揺れが大きい",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:A03-1",
+      "level": "minor",
+      "question": "出生数が減ったのは、母親になる世代が減ったからか、1人当たりの出生が減ったからか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:population-dynamics",
+      "dataNote": "国勢調査・人口動態調査",
+      "pitfall": "女性の年齢の範囲で内訳が変わる",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:B11-1",
+      "level": "minor",
+      "question": "人口が減った県では、自然減と転出のどちらが大きいのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:population-dynamics",
+      "dataNote": "国勢調査・人口動態調査",
+      "pitfall": "移動は差の残りで外国人の出入国を含む",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:I13-1",
+      "level": "minor",
+      "question": "都道府県の民生費は、何の分野で増えたのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:local-finance",
+      "dataNote": "地方財政状況調査",
+      "pitfall": "市区町村の支出を含まない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:H13-1",
+      "level": "minor",
+      "question": "車で通勤する人の割合は、この10年で減ったのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:regional-transport",
+      "dataNote": "国勢調査",
+      "pitfall": "2020年は感染症の時期",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:J01-1",
+      "level": "minor",
+      "question": "どの県で気温は上がったのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:climate",
+      "dataNote": "社会・人口統計体系",
+      "pitfall": "代表地点の値で都市化を含む",
+      "sensitive": false,
+      "status": "active"
     }
   ]
 }

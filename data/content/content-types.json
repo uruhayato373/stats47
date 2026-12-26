@@ -2264,6 +2264,36 @@
       "id": "blog:furusato-donation-deduction-balance-municipalities",
       "type": "type:paper",
       "reason": "問いの台帳 H08 に答える。受入額と住民税の控除額を市区町村ごとに差し引いて比べる"
+    },
+    {
+      "id": "blog:fire-death-rate-incidents-or-severity",
+      "type": "type:paper",
+      "reason": "火災の死亡率を出火率と出火1件当たりの死者数に分けて県の差を説明する"
+    },
+    {
+      "id": "blog:births-decline-women-or-rate",
+      "type": "type:paper",
+      "reason": "出生数の減少を女性の人数の変化と女性1人当たりの出生の変化に分ける"
+    },
+    {
+      "id": "blog:population-decline-natural-or-migration",
+      "type": "type:paper",
+      "reason": "2015〜2020年の人口の変化を出生と死亡の差と、それ以外の移動に分ける"
+    },
+    {
+      "id": "blog:prefecture-welfare-expense-growth-by-field",
+      "type": "type:paper",
+      "reason": "都道府県の民生費の増加を分野ごとに分ける"
+    },
+    {
+      "id": "blog:car-commute-share-change-prefectures",
+      "type": "type:paper",
+      "reason": "2010年と2020年の通勤・通学手段の構成を県ごとに比べる"
+    },
+    {
+      "id": "blog:prefecture-average-temperature-rise",
+      "type": "type:paper",
+      "reason": "10年平均の気温の変化を県ごとに比べる"
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "threshold": 1,
+  "n": 47,
+  "fromYear": 2010,
+  "toYear": 2020,
+  "modes": 6,
+  "up": 45,
+  "medianFrom": 70.5,
+  "medianTo": 74.7,
+  "medianDiff": 3.1,
+  "rows": [
+    {
+      "label": "車が少ない県",
+      "from": 51,
+      "to": 54.2
+    },
+    {
+      "label": "中くらい",
+      "from": 70.5,
+      "to": 74.7
+    },
+    {
+      "label": "車が多い県",
+      "from": 77.9,
+      "to": 81.1
+    }
+  ],
+  "baseline": {
+    "national2010": 53.6,
+    "national2020": 55.1
+  },
+  "robustness": [
+    {
+      "case": "6つの手段で割る",
+      "value": 45
+    },
+    {
+      "case": "車・鉄道・バスの3手段で割る",
+      "value": 36
+    },
+    {
+      "case": "割合が1ポイントを超えて増えた県",
+      "value": 43
+    }
+  ],
+  "counter": [
+    {
+      "name": "東京都",
+      "from": 11.5,
+      "to": 10.6
+    },
+    {
+      "name": "神奈川県",
+      "from": 24.8,
+      "to": 24.1
+    }
+  ]
+}

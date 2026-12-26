@@ -1,0 +1,70 @@
+{
+  "n": 47,
+  "birthsFrom": 995463,
+  "birthsTo": 839210,
+  "change": -15.7,
+  "women20": -7.6,
+  "women49": -5.1,
+  "share49": 31,
+  "share39": 46,
+  "perShare39": 54,
+  "perShare49": 69,
+  "womenMajor": 36,
+  "tokyoShare": -9,
+  "rows": [
+    {
+      "label": "20〜39歳の女性で分ける",
+      "women": 46,
+      "rate": 54
+    },
+    {
+      "label": "15〜49歳の女性で分ける",
+      "women": 31,
+      "rate": 69
+    }
+  ],
+  "shares": {
+    "女性の人数の減少": 46,
+    "女性1人当たりの出生の減少": 54
+  },
+  "baseline": {
+    "womenShare": 46,
+    "medianPref": 65.6
+  },
+  "robustness": [
+    {
+      "case": "20〜39歳の女性を基準",
+      "value": 46
+    },
+    {
+      "case": "15〜49歳の女性を基準",
+      "value": 30.8
+    },
+    {
+      "case": "東京都を除く20〜39歳基準",
+      "value": 52.4
+    }
+  ],
+  "counter": [
+    {
+      "name": "高知県",
+      "share": 92
+    },
+    {
+      "name": "徳島県",
+      "share": 84
+    },
+    {
+      "name": "鹿児島県",
+      "share": 83
+    },
+    {
+      "name": "山梨県",
+      "share": 82
+    },
+    {
+      "name": "宮崎県",
+      "share": 82
+    }
+  ]
+}

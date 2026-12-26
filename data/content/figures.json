@@ -2802,6 +2802,596 @@
           }
         ]
       }
+    },
+    {
+      "id": "figure:C12-1-fire-rate-severity-bars",
+      "analysis": "analysis:C12-1-fire-deaths-decomposition",
+      "template": "grouped-bar",
+      "title": "火災の死亡率の区分と出火・1件当たりの死者",
+      "reads": "死亡率の高い区分は1件当たりの死者が目立って多く、出火の率もやや高い",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "fire-incident-count",
+          "year": 2019
+        },
+        {
+          "key": "fire-incident-count",
+          "year": 2020
+        },
+        {
+          "key": "fire-incident-count",
+          "year": 2021
+        },
+        {
+          "key": "fire-incident-count",
+          "year": 2022
+        },
+        {
+          "key": "fire-incident-count",
+          "year": 2023
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2019
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2020
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2021
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2022
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2023
+        },
+        {
+          "key": "total-population",
+          "year": 2019
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2021
+        },
+        {
+          "key": "total-population",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "rows.2.severity"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "fire-death-rate-incidents-or-severity",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "fire-rate-severity-bars",
+        "alt": "死亡率で分けた県の区分ごとの出火率と出火1件当たりの死者数",
+        "meta": "全国を100とした区分の中央値・2019〜2023年",
+        "source": "消防の統計・人口推計",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "出火の率",
+            "field": "incidents"
+          },
+          {
+            "label": "1件当たりの死者",
+            "field": "severity"
+          }
+        ],
+        "unit": "",
+        "transform": "火災死亡率で47都道府県を3区分し、区分ごとの人口当たり出火件数と出火100件当たり死者数の中央値を全国の値で割って100を掛ける",
+        "displaySources": [
+          {
+            "label": "消防防災の統計"
+          },
+          {
+            "label": "人口推計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:A03-1-births-decline-split-bars",
+      "analysis": "analysis:A03-1-births-decline-decomposition",
+      "template": "grouped-bar",
+      "title": "出生数の減少の内訳",
+      "reads": "基準にする年齢の範囲で女性の人数の寄与が変わり、どちらでも1人当たりの減少が無視できない",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2014
+        },
+        {
+          "key": "births",
+          "year": 2015
+        },
+        {
+          "key": "births",
+          "year": 2016
+        },
+        {
+          "key": "births",
+          "year": 2019
+        },
+        {
+          "key": "births",
+          "year": 2020
+        },
+        {
+          "key": "births",
+          "year": 2021
+        }
+      ],
+      "supports": [
+        "share39"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "births-decline-women-or-rate",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "births-decline-split-bars",
+        "alt": "出生数の減少を女性の人数と1人当たりの出生に分けた割合",
+        "meta": "出生数の減少に占める割合（%）・2014〜16年から2019〜21年",
+        "source": "国勢調査・人口動態調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "女性の人数の減少",
+            "field": "women"
+          },
+          {
+            "label": "1人当たりの出生の減少",
+            "field": "rate"
+          }
+        ],
+        "unit": "%",
+        "transform": "出生数の対数の変化を、女性の人数の対数の変化と女性1人当たり出生数の対数の変化に分け、それぞれの割合を出す",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:B11-1-natural-social-change-bars",
+      "analysis": "analysis:B11-1-population-decline-natural-social",
+      "template": "grouped-bar",
+      "title": "減り方が大きい県の内訳",
+      "reads": "人口の減り方が大きい県でも、自然減の割合が移動などの減少より大きい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "total-population",
+          "year": 2015
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "births",
+          "year": 2016
+        },
+        {
+          "key": "births",
+          "year": 2017
+        },
+        {
+          "key": "births",
+          "year": 2018
+        },
+        {
+          "key": "births",
+          "year": 2019
+        },
+        {
+          "key": "births",
+          "year": 2020
+        },
+        {
+          "key": "death-count",
+          "year": 2016
+        },
+        {
+          "key": "death-count",
+          "year": 2017
+        },
+        {
+          "key": "death-count",
+          "year": 2018
+        },
+        {
+          "key": "death-count",
+          "year": 2019
+        },
+        {
+          "key": "death-count",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "naturalShare"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "population-decline-natural-or-migration",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "natural-social-change-bars",
+        "alt": "人口の減り方が大きい8県の自然増減と移動などの増減の割合",
+        "meta": "2015年の人口に対する割合（%）・2015〜2020年",
+        "source": "国勢調査・人口動態調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "自然増減",
+            "field": "natural"
+          },
+          {
+            "label": "移動などの増減",
+            "field": "social"
+          }
+        ],
+        "unit": "%",
+        "transform": "2020年と2015年の人口の差から、2016〜2020年の出生数と死亡数の差を引いて移動などの増減とし、それぞれ2015年の人口で割る",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:I13-1-welfare-expense-field-bars",
+      "analysis": "analysis:I13-1-welfare-expense-growth",
+      "template": "grouped-bar",
+      "title": "民生費の分野ごとの推移",
+      "reads": "老人福祉費と児童福祉費と社会福祉費が増え、生活保護費と災害救助費は減った",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "welfare-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "welfare-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "social-welfare-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "social-welfare-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "elderly-welfare-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "elderly-welfare-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "child-welfare-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "child-welfare-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "public-assistance-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "public-assistance-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "disaster-relief-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "disaster-relief-expenses-prefecture",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "totalTo"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "prefecture-welfare-expense-growth-by-field",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "welfare-expense-field-bars",
+        "alt": "都道府県の民生費の分野別の2012年度と2022年度の額",
+        "meta": "全国の都道府県の合計（兆円）・年度",
+        "source": "地方財政状況調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "2012年度",
+            "field": "from"
+          },
+          {
+            "label": "2022年度",
+            "field": "to"
+          }
+        ],
+        "unit": "兆円",
+        "transform": "47都道府県の民生費の内訳を分野ごとに合計し、2012年度と2022年度を比べる",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:H13-1-car-commute-share-change-bars",
+      "analysis": "analysis:H13-1-car-commute-change",
+      "template": "grouped-bar",
+      "title": "車の割合の10年の変化",
+      "reads": "車の割合が少ない県でも多い県でも、2010年より2020年の中央値が高いか同じ",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "commute-by-car",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-car",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-train",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-train",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-bus",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-bus",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-bicycle",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-bicycle",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-motorcycle",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-motorcycle",
+          "year": 2020
+        },
+        {
+          "key": "commute-on-foot",
+          "year": 2010
+        },
+        {
+          "key": "commute-on-foot",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "medianTo"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "car-commute-share-change-prefectures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "car-commute-share-change-bars",
+        "alt": "車の割合の区分ごとの2010年と2020年の中央値",
+        "meta": "通勤・通学で車を使う割合の中央値（%）・国勢調査",
+        "source": "国勢調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "2010年",
+            "field": "from"
+          },
+          {
+            "label": "2020年",
+            "field": "to"
+          }
+        ],
+        "unit": "%",
+        "transform": "自家用車の人数を6つの交通手段の人数の合計で割り、2010年の割合で47都道府県を3区分して各年の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:J01-1-region-temperature-rise-bars",
+      "analysis": "analysis:J01-1-temperature-rise-by-prefecture",
+      "template": "grouped-bar",
+      "title": "地方ごとの10年平均の気温",
+      "reads": "どの地方でも2015〜2024年の平均は1975〜1984年より高い",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "average-temperature",
+          "year": 1975
+        },
+        {
+          "key": "average-temperature",
+          "year": 1976
+        },
+        {
+          "key": "average-temperature",
+          "year": 1977
+        },
+        {
+          "key": "average-temperature",
+          "year": 1978
+        },
+        {
+          "key": "average-temperature",
+          "year": 1979
+        },
+        {
+          "key": "average-temperature",
+          "year": 1980
+        },
+        {
+          "key": "average-temperature",
+          "year": 1981
+        },
+        {
+          "key": "average-temperature",
+          "year": 1982
+        },
+        {
+          "key": "average-temperature",
+          "year": 1983
+        },
+        {
+          "key": "average-temperature",
+          "year": 1984
+        },
+        {
+          "key": "average-temperature",
+          "year": 2015
+        },
+        {
+          "key": "average-temperature",
+          "year": 2016
+        },
+        {
+          "key": "average-temperature",
+          "year": 2017
+        },
+        {
+          "key": "average-temperature",
+          "year": 2018
+        },
+        {
+          "key": "average-temperature",
+          "year": 2019
+        },
+        {
+          "key": "average-temperature",
+          "year": 2020
+        },
+        {
+          "key": "average-temperature",
+          "year": 2021
+        },
+        {
+          "key": "average-temperature",
+          "year": 2022
+        },
+        {
+          "key": "average-temperature",
+          "year": 2023
+        },
+        {
+          "key": "average-temperature",
+          "year": 2024
+        }
+      ],
+      "supports": [
+        "medianDiff"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "prefecture-average-temperature-rise",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "region-temperature-rise-bars",
+        "alt": "地方ごとの1975〜1984年と2015〜2024年の年平均気温",
+        "meta": "地方内の県の10年平均の気温（℃）",
+        "source": "気象庁の観測をもとにした社会・人口統計体系",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "1975〜1984年",
+            "field": "from"
+          },
+          {
+            "label": "2015〜2024年",
+            "field": "to"
+          }
+        ],
+        "unit": "℃",
+        "transform": "県ごとに各期間の年平均気温を10年平均し、地方内の県で平均する",
+        "displaySources": [
+          {
+            "label": "社会・人口統計体系"
+          }
+        ]
+      }
     }
   ]
 }
