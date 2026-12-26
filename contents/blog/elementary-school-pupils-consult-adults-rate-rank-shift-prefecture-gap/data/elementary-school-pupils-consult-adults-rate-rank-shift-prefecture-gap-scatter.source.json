@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elementary-school-pupils-consult-adults-rate",
+  "yKey": "junior-high-school-students-consult-adults-rate",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/elementary-school-pupils-consult-adults-rate/values.json × r2:app/ranking/junior-high-school-students-consult-adults-rate/values.json",
+  "label": "学校の大人にいつでも相談できる小学生の割合と学校の大人にいつでも相談できる中学生の割合",
+  "pearsonR": 0.7662638326952902,
+  "axes": {
+    "x": {
+      "metricKey": "elementary-school-pupils-consult-adults-rate",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-school-students-consult-adults-rate",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "emergency-medical-system-hospital-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "designated-emergency-hospital-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "A − B",
+  "label": "救急医療体制病院数から救急告示病院数を引いた差",
+  "unit": "施設",
+  "year": "2023"
+}

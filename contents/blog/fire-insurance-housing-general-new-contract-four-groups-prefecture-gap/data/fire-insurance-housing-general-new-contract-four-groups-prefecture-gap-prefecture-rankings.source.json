@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-insurance-housing-general-new-contract-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "火災保険住宅物件・一般物件新契約件数",
+  "source": "r2:app/ranking/fire-insurance-housing-general-new-contract-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-insurance-housing-general-new-contract-four-groups-prefecture-gap --keys fire-insurance-housing-general-new-contract-count --year 2023"
+}
