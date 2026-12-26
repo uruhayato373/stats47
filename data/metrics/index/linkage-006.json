@@ -7365,6 +7365,43 @@
       ]
     },
     {
+      "metricKey": "physicians-in-medical-facilities-per-100k-city",
+      "pageId": null,
+      "title": "医師数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "physicians-in-medical-facilities",
+            "denominatorKey": "resident-registry-population-total",
+            "scaleFactor": 100000,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "8b5f41b493eafaef"
+      },
+      "dependencies": [
+        "physicians-in-medical-facilities",
+        "resident-registry-population-total"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:physicians-in-medical-facilities-per-100k-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:physicians-in-medical-facilities-per-100k-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "police-officer-count",
       "pageId": "ranking:police-officer-count",
       "title": "警察官数",

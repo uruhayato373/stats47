@@ -978,6 +978,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:crude-birth-rate-city",
+      "kind": "municipality-ranking",
+      "key": "crude-birth-rate-city",
+      "title": "粗出生率の市区町村ランキング",
+      "href": "/municipalities/ranking/crude-birth-rate-city",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:crude-death-rate-city",
+      "kind": "municipality-ranking",
+      "key": "crude-death-rate-city",
+      "title": "粗死亡率の市区町村ランキング",
+      "href": "/municipalities/ranking/crude-death-rate-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:cultivated-area",
       "kind": "municipality-ranking",
       "key": "cultivated-area",
@@ -2034,6 +2050,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:elementary-school-students-per-school-city",
+      "kind": "municipality-ranking",
+      "key": "elementary-school-students-per-school-city",
+      "title": "小学校児童数の市区町村ランキング",
+      "href": "/municipalities/ranking/elementary-school-students-per-school-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:elementary-school-teachers",
       "kind": "municipality-ranking",
       "key": "elementary-school-teachers",
@@ -2719,6 +2743,14 @@
       "key": "fax-ownership",
       "title": "ファクシミリ（コピー付を含む）所有数量の市区町村ランキング",
       "href": "/municipalities/ranking/fax-ownership",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:final-education-university-graduate-school-ratio",
+      "kind": "municipality-ranking",
+      "key": "final-education-university-graduate-school-ratio",
+      "title": "最終学歴が大学・大学院卒の者の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/final-education-university-graduate-school-ratio",
       "published": false
     },
     {
@@ -3762,6 +3794,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:junior-high-school-students-per-school-city",
+      "kind": "municipality-ranking",
+      "key": "junior-high-school-students-per-school-city",
+      "title": "中学校生徒数の市区町村ランキング",
+      "href": "/municipalities/ranking/junior-high-school-students-per-school-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:junior-high-school-teachers",
       "kind": "municipality-ranking",
       "key": "junior-high-school-teachers",
@@ -3978,12 +4018,28 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:local-allocation-tax-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "local-allocation-tax-ratio-municipal",
+      "title": "歳入に占める地方交付税の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/local-allocation-tax-ratio-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:local-bond-balance-municipal",
       "kind": "municipality-ranking",
       "key": "local-bond-balance-municipal",
       "title": "地方債現在高の市区町村ランキング",
       "href": "/municipalities/ranking/local-bond-balance-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:local-bond-balance-per-capita-municipal",
+      "kind": "municipality-ranking",
+      "key": "local-bond-balance-per-capita-municipal",
+      "title": "地方債現在高の市区町村ランキング",
+      "href": "/municipalities/ranking/local-bond-balance-per-capita-municipal",
+      "published": false
     },
     {
       "id": "municipality-ranking:local-consumption-tax-grant-municipal",
@@ -5610,6 +5666,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:own-source-revenue-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "own-source-revenue-ratio-municipal",
+      "title": "自主財源比率の市区町村ランキング",
+      "href": "/municipalities/ranking/own-source-revenue-ratio-municipal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:owner-and-for-sale-housing-starts",
       "kind": "municipality-ranking",
       "key": "owner-and-for-sale-housing-starts",
@@ -5816,6 +5880,14 @@
       "title": "医師数の市区町村ランキング",
       "href": "/municipalities/ranking/physicians-in-medical-facilities",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:physicians-in-medical-facilities-per-100k-city",
+      "kind": "municipality-ranking",
+      "key": "physicians-in-medical-facilities-per-100k-city",
+      "title": "医師数の市区町村ランキング",
+      "href": "/municipalities/ranking/physicians-in-medical-facilities-per-100k-city",
+      "published": false
     },
     {
       "id": "municipality-ranking:physicians-medical-facilities",
@@ -6394,6 +6466,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:population-density-per-km2-total-area",
+      "kind": "municipality-ranking",
+      "key": "population-density-per-km2-total-area",
+      "title": "総面積1km²当たり人口密度の市区町村ランキング",
+      "href": "/municipalities/ranking/population-density-per-km2-total-area",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:population-migration-net-municipality",
       "kind": "municipality-ranking",
       "key": "population-migration-net-municipality",
@@ -6770,6 +6850,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:projected-population-index-2050-city",
+      "kind": "municipality-ranking",
+      "key": "projected-population-index-2050-city",
+      "title": "将来推計人口の指数の市区町村ランキング",
+      "href": "/municipalities/ranking/projected-population-index-2050-city",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:property-income-municipal",
       "kind": "municipality-ranking",
       "key": "property-income-municipal",
@@ -6800,6 +6888,14 @@
       "title": "扶助費の市区町村ランキング",
       "href": "/municipalities/ranking/public-assistance-expense-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:public-assistance-expense-ratio-municipal",
+      "kind": "municipality-ranking",
+      "key": "public-assistance-expense-ratio-municipal",
+      "title": "歳出に占める生活保護費の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/public-assistance-expense-ratio-municipal",
+      "published": false
     },
     {
       "id": "municipality-ranking:public-assistance-purpose-expense-municipal",
@@ -7872,6 +7968,14 @@
       "title": "65歳以上世帯員の単独世帯の割合の市区町村ランキング",
       "href": "/municipalities/ranking/single-person-household-old-population-ratio",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:single-person-household-ratio",
+      "kind": "municipality-ranking",
+      "key": "single-person-household-ratio",
+      "title": "単独世帯割合の市区町村ランキング",
+      "href": "/municipalities/ranking/single-person-household-ratio",
+      "published": false
     },
     {
       "id": "municipality-ranking:single-person-households",

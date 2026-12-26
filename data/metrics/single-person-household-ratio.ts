@@ -15,8 +15,21 @@ export const singlePersonHouseholdRatio: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  // 社会・人口統計体系の市区町村の割合の表には単独世帯割合が無いので、同じ基礎データの単独世帯数を一般世帯数で割る
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0000020201",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": ["A810105"],
+      "denominatorCodes": ["A710101"],
+    },
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
   "entities": [
     "prefecture",
+    "city",
   ],
   "years": {
     "years": [

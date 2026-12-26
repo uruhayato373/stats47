@@ -783,7 +783,9 @@ import { criminalRecognitionCountOfTheftCrimeRate } from "../../../data/metrics/
 import { criminalRecognitionCountOfViolentCrimeRate } from "../../../data/metrics/criminal-recognition-count-of-violent-crime-rate";
 import { criminalRecognitionCount } from "../../../data/metrics/criminal-recognition-count";
 import { croquetteConsumptionExpenditure } from "../../../data/metrics/croquette-consumption-expenditure";
+import { crudeBirthRateCity } from "../../../data/metrics/crude-birth-rate-city";
 import { crudeBirthRate } from "../../../data/metrics/crude-birth-rate";
+import { crudeDeathRateCity } from "../../../data/metrics/crude-death-rate-city";
 import { crudeDeathRateFemale } from "../../../data/metrics/crude-death-rate-female";
 import { crudeDeathRateMale } from "../../../data/metrics/crude-death-rate-male";
 import { crudeDeathRate } from "../../../data/metrics/crude-death-rate";
@@ -1307,6 +1309,7 @@ import { elementarySchoolPupilsPublic } from "../../../data/metrics/elementary-s
 import { elementarySchoolPupilsSingleGradePublic } from "../../../data/metrics/elementary-school-pupils-single-grade-public";
 import { elementarySchoolPupilsSpecialNeedsPublic } from "../../../data/metrics/elementary-school-pupils-special-needs-public";
 import { elementarySchoolReturneePupils } from "../../../data/metrics/elementary-school-returnee-pupils";
+import { elementarySchoolStudentsPerSchoolCity } from "../../../data/metrics/elementary-school-students-per-school-city";
 import { elementarySchoolStudentsPerTeacher } from "../../../data/metrics/elementary-school-students-per-teacher";
 import { elementarySchoolTeachersFemale } from "../../../data/metrics/elementary-school-teachers-female";
 import { elementarySchoolTeachersMale } from "../../../data/metrics/elementary-school-teachers-male";
@@ -2835,6 +2838,7 @@ import { juniorHighSchoolStudentsCountFemale } from "../../../data/metrics/junio
 import { juniorHighSchoolStudentsCountMale } from "../../../data/metrics/junior-high-school-students-count-male";
 import { juniorHighSchoolStudentsCount } from "../../../data/metrics/junior-high-school-students-count";
 import { juniorHighSchoolStudentsMultiGradePublic } from "../../../data/metrics/junior-high-school-students-multi-grade-public";
+import { juniorHighSchoolStudentsPerSchoolCity } from "../../../data/metrics/junior-high-school-students-per-school-city";
 import { juniorHighSchoolStudentsPerTeacher } from "../../../data/metrics/junior-high-school-students-per-teacher";
 import { juniorHighSchoolStudentsPublic } from "../../../data/metrics/junior-high-school-students-public";
 import { juniorHighSchoolStudentsSingleGradePublic } from "../../../data/metrics/junior-high-school-students-single-grade-public";
@@ -3010,9 +3014,11 @@ import { loanFundsPrefecture } from "../../../data/metrics/loan-funds-prefecture
 import { loansExpenseMunicipal } from "../../../data/metrics/loans-expense-municipal";
 import { localAllocationTaxMunicipal } from "../../../data/metrics/local-allocation-tax-municipal";
 import { localAllocationTaxPrefecture } from "../../../data/metrics/local-allocation-tax-prefecture";
+import { localAllocationTaxRatioMunicipal } from "../../../data/metrics/local-allocation-tax-ratio-municipal";
 import { localAllocationTaxRatioPrefFinance } from "../../../data/metrics/local-allocation-tax-ratio-pref-finance";
 import { localAssignedTaxPrefecture } from "../../../data/metrics/local-assigned-tax-prefecture";
 import { localBondBalanceMunicipal } from "../../../data/metrics/local-bond-balance-municipal";
+import { localBondBalancePerCapitaMunicipal } from "../../../data/metrics/local-bond-balance-per-capita-municipal";
 import { localBondsPrefecture } from "../../../data/metrics/local-bonds-prefecture";
 import { localConsumptionTaxGrantMunicipal } from "../../../data/metrics/local-consumption-tax-grant-municipal";
 import { localDebtCurrentRatio } from "../../../data/metrics/local-debt-current-ratio";
@@ -3908,6 +3914,7 @@ import { overseasTravelAnnualParticipationRate10plus } from "../../../data/metri
 import { overseasTravelAnnualParticipationRate15plus } from "../../../data/metrics/overseas-travel-annual-participation-rate-15plus";
 import { overtimePayAdminPrefecture } from "../../../data/metrics/overtime-pay-admin-prefecture";
 import { ownSourceRevenueMunicipal } from "../../../data/metrics/own-source-revenue-municipal";
+import { ownSourceRevenueRatioMunicipal } from "../../../data/metrics/own-source-revenue-ratio-municipal";
 import { ownedHousingOtherThanCurrentResidenceForRent } from "../../../data/metrics/owned-housing-other-than-current-residence-for-rent";
 import { ownerAndForSaleHousingStarts } from "../../../data/metrics/owner-and-for-sale-housing-starts";
 import { ownerHousingFloorAreaStarts } from "../../../data/metrics/owner-housing-floor-area-starts";
@@ -4096,6 +4103,7 @@ import { physicallyDisabledJobPlacementCount } from "../../../data/metrics/physi
 import { physicallyDisabledRehabilitationFacilityCount } from "../../../data/metrics/physically-disabled-rehabilitation-facility-count";
 import { physicallyDisabledRehabilitationFacilityStaffCountDedicated } from "../../../data/metrics/physically-disabled-rehabilitation-facility-staff-count-dedicated";
 import { physicallyDisabledRehabilitationFacilityStaffCountFulltime } from "../../../data/metrics/physically-disabled-rehabilitation-facility-staff-count-fulltime";
+import { physiciansInMedicalFacilitiesPer100kCity } from "../../../data/metrics/physicians-in-medical-facilities-per-100k-city";
 import { physiciansInMedicalFacilitiesPer100k } from "../../../data/metrics/physicians-in-medical-facilities-per-100k";
 import { physiciansInMedicalFacilities } from "../../../data/metrics/physicians-in-medical-facilities";
 import { physiciansMedicalFacilities } from "../../../data/metrics/physicians-medical-facilities";
@@ -4500,6 +4508,7 @@ import { projectedPopulation2045City } from "../../../data/metrics/projected-pop
 import { projectedPopulation2045 } from "../../../data/metrics/projected-population-2045";
 import { projectedPopulation2050City } from "../../../data/metrics/projected-population-2050-city";
 import { projectedPopulation2050 } from "../../../data/metrics/projected-population-2050";
+import { projectedPopulationIndex2050City } from "../../../data/metrics/projected-population-index-2050-city";
 import { propaneGasConsumptionExpenditure } from "../../../data/metrics/propane-gas-consumption-expenditure";
 import { propaneGasConsumptionQuantity } from "../../../data/metrics/propane-gas-consumption-quantity";
 import { propertyExpensesPrefecture } from "../../../data/metrics/property-expenses-prefecture";
@@ -4564,6 +4573,7 @@ import { publicAssistanceAidedPersons } from "../../../data/metrics/public-assis
 import { publicAssistanceEducationBeneficiariesPer1000 } from "../../../data/metrics/public-assistance-education-beneficiaries-per-1000";
 import { publicAssistanceExpenditureRatioPrefFinance } from "../../../data/metrics/public-assistance-expenditure-ratio-pref-finance";
 import { publicAssistanceExpenseMunicipal } from "../../../data/metrics/public-assistance-expense-municipal";
+import { publicAssistanceExpenseRatioMunicipal } from "../../../data/metrics/public-assistance-expense-ratio-municipal";
 import { publicAssistanceExpensesPrefecture } from "../../../data/metrics/public-assistance-expenses-prefecture";
 import { publicAssistanceFacilityCapacityPer1000 } from "../../../data/metrics/public-assistance-facility-capacity-per-1000";
 import { publicAssistanceFacilityResidentsPer1000 } from "../../../data/metrics/public-assistance-facility-residents-per-1000";
@@ -6868,7 +6878,9 @@ const METRICS: readonly MetricConfig[] = [
   criminalRecognitionCountOfViolentCrimeRate,
   criminalRecognitionCount,
   croquetteConsumptionExpenditure,
+  crudeBirthRateCity,
   crudeBirthRate,
+  crudeDeathRateCity,
   crudeDeathRateFemale,
   crudeDeathRateMale,
   crudeDeathRate,
@@ -7392,6 +7404,7 @@ const METRICS: readonly MetricConfig[] = [
   elementarySchoolPupilsSingleGradePublic,
   elementarySchoolPupilsSpecialNeedsPublic,
   elementarySchoolReturneePupils,
+  elementarySchoolStudentsPerSchoolCity,
   elementarySchoolStudentsPerTeacher,
   elementarySchoolTeachersFemale,
   elementarySchoolTeachersMale,
@@ -8920,6 +8933,7 @@ const METRICS: readonly MetricConfig[] = [
   juniorHighSchoolStudentsCountMale,
   juniorHighSchoolStudentsCount,
   juniorHighSchoolStudentsMultiGradePublic,
+  juniorHighSchoolStudentsPerSchoolCity,
   juniorHighSchoolStudentsPerTeacher,
   juniorHighSchoolStudentsPublic,
   juniorHighSchoolStudentsSingleGradePublic,
@@ -9095,9 +9109,11 @@ const METRICS: readonly MetricConfig[] = [
   loansExpenseMunicipal,
   localAllocationTaxMunicipal,
   localAllocationTaxPrefecture,
+  localAllocationTaxRatioMunicipal,
   localAllocationTaxRatioPrefFinance,
   localAssignedTaxPrefecture,
   localBondBalanceMunicipal,
+  localBondBalancePerCapitaMunicipal,
   localBondsPrefecture,
   localConsumptionTaxGrantMunicipal,
   localDebtCurrentRatio,
@@ -9993,6 +10009,7 @@ const METRICS: readonly MetricConfig[] = [
   overseasTravelAnnualParticipationRate15plus,
   overtimePayAdminPrefecture,
   ownSourceRevenueMunicipal,
+  ownSourceRevenueRatioMunicipal,
   ownedHousingOtherThanCurrentResidenceForRent,
   ownerAndForSaleHousingStarts,
   ownerHousingFloorAreaStarts,
@@ -10181,6 +10198,7 @@ const METRICS: readonly MetricConfig[] = [
   physicallyDisabledRehabilitationFacilityCount,
   physicallyDisabledRehabilitationFacilityStaffCountDedicated,
   physicallyDisabledRehabilitationFacilityStaffCountFulltime,
+  physiciansInMedicalFacilitiesPer100kCity,
   physiciansInMedicalFacilitiesPer100k,
   physiciansInMedicalFacilities,
   physiciansMedicalFacilities,
@@ -10585,6 +10603,7 @@ const METRICS: readonly MetricConfig[] = [
   projectedPopulation2045,
   projectedPopulation2050City,
   projectedPopulation2050,
+  projectedPopulationIndex2050City,
   propaneGasConsumptionExpenditure,
   propaneGasConsumptionQuantity,
   propertyExpensesPrefecture,
@@ -10649,6 +10668,7 @@ const METRICS: readonly MetricConfig[] = [
   publicAssistanceEducationBeneficiariesPer1000,
   publicAssistanceExpenditureRatioPrefFinance,
   publicAssistanceExpenseMunicipal,
+  publicAssistanceExpenseRatioMunicipal,
   publicAssistanceExpensesPrefecture,
   publicAssistanceFacilityCapacityPer1000,
   publicAssistanceFacilityResidentsPer1000,
