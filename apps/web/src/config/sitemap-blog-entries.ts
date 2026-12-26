@@ -6,8 +6,8 @@
  * ビルド時は R2 に到達できないため、sitemap.ts はこの git 定数を読む。
  * 詳細な背景は生成スクリプトの docstring を参照。
  *
- * 最終生成日: 2026-12-25
- * 件数: blog 1057 / tag 85 / survey 177
+ * 最終生成日: 2026-12-26
+ * 件数: blog 1057 / tag 85 / survey 178
  */
 
 export interface SitemapBlogEntry {
@@ -1188,6 +1188,7 @@ export const SITEMAP_SURVEY_IDS: readonly string[] = [
   "air-pollution-control-law-status",
   "area-survey",
   "boj-statistics",
+  "broadcast-reception-contract-statistics",
   "building-demolition-statistics",
   "buried-cultural-property-statistics",
   "care-service-facility-survey",

@@ -103,7 +103,8 @@ export default async function CityThemePage({ params }: PageProps) {
   const loaded = await Promise.all(
     // 対応する市区町村テーマ (1 対 1 の対応と、市区町村テーマ側から寄せた分) の指標をまとめる (4 段目でそろえた)
     municipalityMetricKeysForPrefectureTheme(theme.themeKey).map(async (rankingKey) => {
-      const { item, values } = await readMunicipalityRanking(rankingKey).catch(() => ({ item: null, values: null }));
+      // 読み取りの失敗は投げる。欠けた画面を返すと ISR が 24 時間保存する
+      const { item, values } = await readMunicipalityRanking(rankingKey);
       if (!item || !values) return null;
       const row = values.values.find((v) => v.areaCode === cityCode);
       if (!row) return null;

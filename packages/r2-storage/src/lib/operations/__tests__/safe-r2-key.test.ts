@@ -101,6 +101,7 @@ describe("fetchFromR2 のキー検証", () => {
     expect(url.pathname).toBe(pathname);
     expect(url.search).toBe("");
     expect(url.hash).toBe("");
-    expect(options?.redirect).toBe("error");
+    // manual は転送先を追わない。3xx が失敗になることは fetch-priority.test.ts が見る
+    expect(options?.redirect).toBe("manual");
   });
 });

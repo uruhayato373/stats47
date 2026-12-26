@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 328,
+    "count": 326,
     "representatives": [
       {
         "rankingKey": "births",
@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 356,
+    "count": 354,
     "representatives": [
       {
         "rankingKey": "employed-people-ratio-primary",
@@ -498,7 +498,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 624,
+    "count": 619,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -642,7 +642,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 943,
+    "count": 941,
     "representatives": [
       {
         "rankingKey": "death-count",

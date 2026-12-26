@@ -21,6 +21,8 @@ import { selectContentRecommendations } from "@stats47/data-configs/content/navi
 import { CONTENT_ENTITY_LINKS, CONTENT_PAGE_GROUPS, readContentPageGroup } from "@stats47/data-configs/content/pages";
 
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
+import { isoWeekOf } from "../../../packages/ops/src/metrics/periods.mjs";
 import { parseCsv } from "../../../packages/ops/src/search-growth/lib/sources.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
 import { rankingArticleRejection, selectRankingRelated } from "../src/features/content-navigation/select-ranking-related";
@@ -91,16 +93,12 @@ function readTraffic(rankings: Map<string, { fit: string; after: string[]; rejec
     const file = resolve(directory, week, "related-articles.csv");
     if (!existsSync(file)) continue;
     const dates = new Map<string, Record<string, string>[]>();
-    for (const row of parseCsv(readFileSync(file, "utf8")).rows as Record<string, string>[]) {
+    for (const row of parseCsv(readCsvParts(file)).rows as Record<string, string>[]) {
       dates.set(row.date, [...(dates.get(row.date) ?? []), row]);
     }
     for (const [date, rows] of dates) byDate.set(date, rows);
   }
-  const weekOf = (date: string) => {
-    const day = new Date(`${date.slice(0, 4)}-${date.slice(4, 6)}-${date.slice(6)}T00:00:00Z`);
-    day.setUTCDate(day.getUTCDate() - ((day.getUTCDay() + 6) % 7));
-    return day.toISOString().slice(0, 10);
-  };
+  const weekOf = (date: string) => isoWeekOf(`${date.slice(0, 4)}-${date.slice(4, 6)}-${date.slice(6)}`);
   const daysInWeek = new Map<string, number>();
   for (const date of byDate.keys()) daysInWeek.set(weekOf(date), (daysInWeek.get(weekOf(date)) ?? 0) + 1);
   const weeks = [...daysInWeek].filter(([, days]) => days === 7).map(([week]) => week).sort();
@@ -139,7 +137,7 @@ function readTraffic(rankings: Map<string, { fit: string; after: string[]; rejec
     for (const [labels, total] of entries) console.log(`|${labels.join("|")}|${total.impressions}|${total.clicks}|${rate(total)}|`);
   };
   const entries = (map: Map<string, Total>) => [...map].map(([key, total]) => [key.split("|"), total] as [string[], Total]);
-  console.log(`\n## 表示とクリック (ランキングの関連記事、国内、${weeks[0]} 開始の週から ${weeks.at(-1)} 開始の週まで ${weeks.length} 週)`);
+  console.log(`\n## 表示とクリック (ランキングの関連記事、国内、${weeks[0]} から ${weeks.at(-1)} まで ${weeks.length} 週)`);
   table("週の初日|端末", entries(byWeek).sort((a, b) => a[0].join().localeCompare(b[0].join())));
   table("表示した記事の扱い", entries(byStatus).sort((a, b) => b[1].impressions - a[1].impressions));
   table("URL|端末", entries(byUrl).sort((a, b) => b[1].impressions - a[1].impressions).slice(0, 15));

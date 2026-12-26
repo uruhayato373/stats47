@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { analyzeMultiYear, parseArgs } from "../multiyear-position.mjs";
+import { NATIONAL_AREA_CODE, PREF_AREA_CODES } from "../../../../area/mirror/prefectures.cjs";
+import { analyzeMultiYear, readOptions } from "../multiyear-position.mjs";
 
-const AREAS = Array.from({ length: 47 }, (_, i) => ({ code: `${String(i + 1).padStart(2, "0")}000`, name: `県${i + 1}` }));
-const NATIONAL = { areaCode: "00000", areaName: "全国", value: 999999 };
+const AREAS = PREF_AREA_CODES.map((code, i) => ({ code, name: `県${i + 1}` }));
+const NATIONAL = { areaCode: NATIONAL_AREA_CODE, areaName: "全国", value: 999999 };
 
 /** year → (県の番号 0..46 → 値) */
 function rowsOf(years) {
@@ -69,7 +70,7 @@ test("47 県そろわない年があれば止める", () => {
 });
 
 test("不明な引数と値の無い引数は止める", () => {
-  assert.throws(() => parseArgs(["key", "--year", "5"]), /不明な引数/);
-  assert.throws(() => parseArgs(["key", "--years"]), /値が無い/);
-  assert.deepEqual(parseArgs(["key", "--years", "3", "--focus", "青森県,東京都"]), { key: "key", years: 3, focus: ["青森県", "東京都"] });
+  assert.throws(() => readOptions(["key", "--year", "5"]));
+  assert.throws(() => readOptions(["key", "--years"]));
+  assert.deepEqual(readOptions(["key", "--years", "3", "--focus", "青森県,東京都"]), { key: "key", years: 3, focus: ["青森県", "東京都"] });
 });

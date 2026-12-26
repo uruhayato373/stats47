@@ -11,15 +11,16 @@
  * 入力: data/gsc/snapshots/<週>/page-queries.csv (28 日)。隣の週とは 21 日重なるので、件数の前週比は取らない。
  * 見出し付き URL (#...) は同じページにまとめる。GSC は匿名化した検索語と上限を超えた行を返さないので、件数は下限。
  */
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { datasetDir } from "../../../../config/datasets.mjs";
+import { SITE_ORIGIN as SITE } from "../../../types/mirror/site-config.cjs";
+import { readCsvParts } from "../metrics/lib/csv-parts.cjs";
 import { parseCsv } from "../metrics/lib/measurement-cycle.mjs";
 
 const ROOT = resolve(fileURLToPath(new URL("../../../../", import.meta.url)));
-const SITE = "https://stats47.jp";
 
 /** 1 ページがその検索語で持つ最低の表示回数。1〜数回の表示は順位の揺れで出るため、重なりに数えない。 */
 export const MIN_IMPRESSIONS = 10;
@@ -70,13 +71,10 @@ export function findOverlaps(rows, { minImpressions = MIN_IMPRESSIONS, minShared
   return { queries: byQuery.size, pairs: list };
 }
 
-/** 分冊 (page-queries.part2.csv …) があれば続けて読む。 */
+/** 分冊があれば共通の関数がつないで返す。 */
 export function readPageQueries(week, dir = join(ROOT, datasetDir("gsc.snapshots"))) {
   const first = join(dir, week, "page-queries.csv");
-  const rows = parseCsv(readFileSync(first, "utf8"));
-  for (let n = 2; existsSync(first.replace(/\.csv$/, `.part${n}.csv`)); n++) {
-    rows.push(...parseCsv(readFileSync(first.replace(/\.csv$/, `.part${n}.csv`), "utf8")));
-  }
+  const rows = parseCsv(readCsvParts(first));
   if (!rows.length || !("query" in rows[0]) || !("page" in rows[0])) throw new Error(`検索語とページの行が無い: ${first}`);
   return rows;
 }

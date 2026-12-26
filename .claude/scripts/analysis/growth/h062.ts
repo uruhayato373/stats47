@@ -1,3 +1,4 @@
+import { to2DigitPrefCode, to5DigitPrefCode } from "../../../../packages/area/src/utils/area-code";
 import { custom, type CustomResult } from "./custom";
 import { at, load, median, round } from "./lib";
 import { n, signed } from "./md";
@@ -26,7 +27,7 @@ export default custom<R>({
     const calc = (year: number) => {
       const prefs = [...own.values()].map((o) => {
         const code = o.code;
-        const bigs = BIG.filter((b) => b.slice(0, 2) === code.slice(0, 2) && at(cOcc, b, year) !== null);
+        const bigs = BIG.filter((b) => to2DigitPrefCode(b) === to2DigitPrefCode(code) && at(cOcc, b, year) !== null);
         const bo = bigs.reduce((s, b) => s + at(cOwn, b, year)!, 0), bc = bigs.reduce((s, b) => s + at(cOcc, b, year)!, 0);
         const po = at(own, code, year)!, pc = at(occ, code, year)!;
         return { code, name: o.name, ratio: (po / pc) * 100, rest: ((po - bo) / (pc - bc)) * 100, po, pc, bo, bc };
@@ -57,7 +58,7 @@ export default custom<R>({
       rank: rankOf(h.ratio, now.prefs.map((p) => p.ratio)), restRank: rankOf(h.rest, now.prefs.map((p) => p.rest)),
       nationalRest: round(now.nationalRest, 1),
       restGap: round(Math.abs(h.rest - now.nationalRest), 1), lowFloor: 5000,
-      lowTowns: [...cOwn.values()].filter((c) => c.code.startsWith("01") && c.code !== "01100" && c.code !== "01000" && (at(cOcc, c.code, 2023) ?? 0) >= 5000).map((c) => ({ name: c.name, ratio: round((at(cOwn, c.code, 2023)! / at(cOcc, c.code, 2023)!) * 100, 1) })).sort((a, b) => a.ratio - b.ratio).slice(0, 5),
+      lowTowns: [...cOwn.values()].filter((c) => to5DigitPrefCode(c.code) === "01000" && c.code !== "01100" && c.code !== "01000" && (at(cOcc, c.code, 2023) ?? 0) >= 5000).map((c) => ({ name: c.name, ratio: round((at(cOwn, c.code, 2023)! / at(cOcc, c.code, 2023)!) * 100, 1) })).sort((a, b) => a.ratio - b.ratio).slice(0, 5),
       rows: [
         { label: "全国", value: round(now.national, 1) }, { label: "北海道", value: round(h.ratio, 1) },
         { label: "札幌市", value: round((h.bo / h.bc) * 100, 1) }, { label: "他の道内", value: round(h.rest, 1) },

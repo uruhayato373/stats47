@@ -61,6 +61,7 @@ import { loadFailureState, quarantinedKeys } from "../../../packages/ops/src/ai-
 import { orderForGeneration } from "../../../packages/ops/src/ai-content/lib/generation-order.mjs";
 import { isAnchorRow } from "../../../packages/ops/src/gsc/analyze-ctr-seesaw.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..", "..", "..");
@@ -106,7 +107,7 @@ function latestGscPagesCsv() {
 }
 
 function parseRankingKeysFromGsc(csvPath) {
-  const lines = readFileSync(csvPath, "utf8").trim().split("\n");
+  const lines = readCsvParts(csvPath).trim().split("\n");
   const out = new Map(); // key -> {impressions, clicks, position}
   for (let i = 1; i < lines.length; i++) {
     const cols = lines[i].split(",");

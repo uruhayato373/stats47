@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 
-import { NATIONAL_AREA_CODE } from "../../../../../area/mirror/prefectures.cjs";
+import { NATIONAL_AREA_CODE, to5DigitPrefCode } from "../../../../../area/mirror/prefectures.cjs";
 
 import {
   alignWithDefinition,
@@ -172,7 +172,7 @@ const part = (year, rows) => ({
 });
 const vacancy = {
   partitions: [
-    part("2018", [["01000", "北海道", 13.51], ["02000", "青森県", 15.02], ["13000", "東京都", 10.63], ["00000", "全国", 13.6]]),
+    part("2018", [["01000", "北海道", 13.51], ["02000", "青森県", 15.02], ["13000", "東京都", 10.63], [NATIONAL_AREA_CODE, "全国", 13.6]]),
     part("2023", [["01000", "北海道", 15.64], ["02000", "青森県", 16.72], ["13000", "東京都", 10.92]]),
   ],
 };
@@ -461,11 +461,11 @@ describe("compareWithYear", () => {
 describe("planUnitScale (図と R2 の単位)", () => {
   const chart = (unit, values) => ({
     unit,
-    data: values.map(([areaName, value], i) => ({ rank: i + 1, areaName, value, areaCode: `0${i + 1}000` })),
+    data: values.map(([areaName, value], i) => ({ rank: i + 1, areaName, value, areaCode: to5DigitPrefCode(i + 1) })),
   });
   const part = (yearCode, unit, values) => ({
     yearCode,
-    values: values.map(([areaName, value], i) => ({ areaName, value, unit, areaCode: `0${i + 1}000` })),
+    values: values.map(([areaName, value], i) => ({ areaName, value, unit, areaCode: to5DigitPrefCode(i + 1) })),
   });
 
   it("千円の図に円の値を入れるときは 1/1000 に換算し、順位は換算前の値で付ける", () => {
@@ -512,14 +512,14 @@ describe("planUnitScale (図と R2 の単位)", () => {
 describe("散布図の軸の単位が年で変わるとき", () => {
   const values = (unit2025, v2025) => ({
     partitions: [
-      { yearCode: "2024", values: [1, 2, 3].map((i) => ({ areaCode: `0${i}000`, areaName: `県${i}県`, value: i * 1000, unit: "円" })) },
-      { yearCode: "2025", values: [1, 2, 3].map((i) => ({ areaCode: `0${i}000`, areaName: `県${i}県`, value: v2025(i), unit: unit2025 })) },
+      { yearCode: "2024", values: [1, 2, 3].map((i) => ({ areaCode: to5DigitPrefCode(i), areaName: `県${i}県`, value: i * 1000, unit: "円" })) },
+      { yearCode: "2025", values: [1, 2, 3].map((i) => ({ areaCode: to5DigitPrefCode(i), areaName: `県${i}県`, value: v2025(i), unit: unit2025 })) },
     ],
   });
   const other = {
     partitions: ["2024", "2025"].map((yearCode) => ({
       yearCode,
-      values: [1, 2, 3].map((i) => ({ areaCode: `0${i}000`, areaName: `県${i}県`, value: i + Number(yearCode === "2025"), unit: "人" })),
+      values: [1, 2, 3].map((i) => ({ areaCode: to5DigitPrefCode(i), areaName: `県${i}県`, value: i + Number(yearCode === "2025"), unit: "人" })),
     })),
   };
   const data = { title: "甲と乙（2024年）", points: [1, 2, 3].map((i) => ({ label: `県${i}県`, x: i * 1000, y: i })) };

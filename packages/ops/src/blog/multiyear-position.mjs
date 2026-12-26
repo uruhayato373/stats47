@@ -22,15 +22,16 @@
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
+import { parseArgs } from "node:util";
 
+import { isPrefectureAreaCode, PREFECTURE_COUNT } from "../../../area/mirror/prefectures.cjs";
 import { rankingR2Key } from "../../../r2-storage/mirror/r2-keys.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../types/mirror/site-config.cjs";
 
 const TOP = 5;
-const PREFECTURE_COUNT = 47;
 const MODES = new Set(["mean", "sum", "compound"]);
 
-const isPrefecture = (row) => /^\d{2}000$/.test(row.areaCode) && row.areaCode !== "00000";
+const isPrefecture = (row) => isPrefectureAreaCode(row.areaCode);
 const yearOf = (row) => String(row.yearCode).slice(0, 4);
 const round = (value, digits) => Math.round((value + Number.EPSILON) * 10 ** digits) / 10 ** digits;
 
@@ -187,19 +188,18 @@ async function loadValues(key, file) {
 const USAGE =
   "usage: node packages/ops/src/blog/multiyear-position.mjs <rankingKey> [--years N] [--latest YYYY] [--mode mean|sum|compound] [--per <rankingKey>] [--scale N] [--focus 県名,..] [--file path] [--per-file path]";
 
-export function parseArgs(argv) {
-  const flags = { "--years": "years", "--latest": "latest", "--mode": "mode", "--per": "per", "--scale": "scale", "--focus": "focus", "--file": "file", "--per-file": "perFile" };
-  const out = {};
-  for (let i = 0; i < argv.length; i++) {
-    const arg = argv[i];
-    if (flags[arg]) {
-      const value = argv[++i];
-      if (value === undefined) throw new Error(`${arg} の値が無い`);
-      out[flags[arg]] = value;
-    } else if (!arg.startsWith("--") && !out.key) out.key = arg;
-    else throw new Error(`不明な引数: ${arg}`);
-  }
-  if (!out.key) throw new Error("rankingKey が無い");
+/** 引数を分析の指定に直す。知らない引数・値の無い引数は node:util の parseArgs が例外にする */
+export function readOptions(argv) {
+  const text = { type: "string" };
+  const { values, positionals } = parseArgs({
+    args: argv,
+    allowPositionals: true,
+    options: { years: text, latest: text, mode: text, per: text, scale: text, focus: text, file: text, "per-file": text },
+  });
+  if (positionals.length !== 1) throw new Error("rankingKey を 1 つ指定する");
+  const { "per-file": perFile, ...rest } = values;
+  const out = { key: positionals[0], ...rest };
+  if (perFile !== undefined) out.perFile = perFile;
   if (out.years !== undefined) out.years = Number(out.years);
   if (out.scale !== undefined) out.scale = Number(out.scale);
   if (out.focus !== undefined) out.focus = out.focus.split(",").filter(Boolean);
@@ -211,7 +211,7 @@ async function main(argv) {
     console.log(USAGE);
     return;
   }
-  const args = parseArgs(argv);
+  const args = readOptions(argv);
   const values = await loadValues(args.key, args.file);
   const per = args.per ? await loadValues(args.per, args.perFile) : null;
   const result = analyzeMultiYear(values.rows, { ...args, perRows: per?.rows });

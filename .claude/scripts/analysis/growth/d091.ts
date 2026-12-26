@@ -1,3 +1,4 @@
+import { NATIONAL_AREA_CODE } from "../../../../packages/area/src/utils/area-code";
 import { custom, type CustomResult } from "./custom";
 import { at, estat, load, median, pearson, round, spearman } from "./lib";
 import { n, signed } from "./md";
@@ -31,7 +32,7 @@ export default custom<R>({
       return v;
     };
     const [year, early] = [2022, 2012];
-    const build = (y: number) => [...rate.keys()].filter((c) => c !== "00000").map((code) => {
+    const build = (y: number) => [...rate.keys()].filter((c) => c !== NATIONAL_AREA_CODE).map((code) => {
       const total = val(code, "J1102", y);
       const share = Object.fromEntries(TYPES.map(([id, label]) => [label, (val(code, id, y) / total) * 100]));
       share[OTHER] = 100 - TYPES.reduce((s, [, label]) => s + share[label], 0);
@@ -45,7 +46,7 @@ export default custom<R>({
     const labels = [...TYPES.map(([, l]) => l), OTHER];
     const med = (xs: typeof items, l: string) => round(median(xs.map((i) => i.share[l])), 1);
     const corr = (xs: typeof items, l: string) => round(pearson(xs.map((i) => i.rate), xs.map((i) => i.share[l])), 2);
-    const nat = (item: string) => (val("00000", item, year) / val("00000", "J1102", year)) * 100;
+    const nat = (item: string) => (val(NATIONAL_AREA_CODE, item, year) / val(NATIONAL_AREA_CODE, "J1102", year)) * 100;
     const earlyItems = build(early);
     return {
       n: items.length, year, early, half: 50, groupSize: 10,

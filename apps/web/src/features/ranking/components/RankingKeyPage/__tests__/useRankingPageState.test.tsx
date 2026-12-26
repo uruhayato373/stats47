@@ -100,6 +100,31 @@ describe('ranking display transitions', () => {
     expect(result.current.normalizationType).toBeUndefined();
     expect(window.location.search).not.toContain('norm=');
   });
+  it('通信の失敗で例外が返っても、表示と URL を切り替える前に戻し、エラー画面にしない', async () => {
+    vi.mocked(fetchRankingValuesAction).mockRejectedValue(new TypeError('Failed to fetch'));
+    const { result } = renderHook(useSubject);
+    await act(async () => result.current.handleNormalizationChange('per_area'));
+    expect(result.current.rankingValues).toEqual(values);
+    expect(result.current.normalizationType).toBeUndefined();
+    expect(result.current.isPending).toBe(false);
+    expect(window.location.search).not.toContain('norm=');
+
+    await act(async () => result.current.handleYearChange('2022'));
+    expect(result.current.currentYear).toBe('2024');
+    expect(window.location.search).toBe('?year=2024');
+  });
+  it('後から選んだ年が出た後に前の通信が失敗しても、新しい年の表示と URL を戻さない', async () => {
+    let failEarlier!: (error: Error) => void;
+    vi.mocked(fetchRankingValuesAction)
+      .mockReturnValueOnce(new Promise((_, reject) => { failEarlier = reject; }))
+      .mockResolvedValueOnce(ok(normalized));
+    const { result } = renderHook(useSubject);
+    act(() => result.current.handleYearChange('2022'));
+    await act(async () => result.current.handleYearChange('2023'));
+    await act(async () => failEarlier(new TypeError('Failed to fetch')));
+    expect(result.current.currentYear).toBe('2023');
+    expect(window.location.search).toBe('?year=2023');
+  });
   it('ignores a late response after a newer year has been selected', async () => {
     const earlier =
       deferred<Awaited<ReturnType<typeof fetchRankingValuesAction>>>();

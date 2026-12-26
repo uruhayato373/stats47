@@ -48,6 +48,7 @@ import {
 import { GA4_PROPERTY_ID } from "../../../packages/types/mirror/site-config.cjs";
 import { createGa4DataClient } from "../../../packages/ops/src/google/google-client.cjs";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { writeCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const DEFAULT_PROPERTY_ID = GA4_PROPERTY_ID;
 
@@ -188,7 +189,7 @@ async function main() {
       orderBys: [{ metric: { metricName: "screenPageViews" }, desc: true }],
     });
     const rows = raw.map((r) => toRow(r, dims, metrics));
-    writeFileSync(join(outDir, "pages.csv"), toCsv(rows, [...dims, ...metrics]));
+    writeCsvParts(join(outDir, "pages.csv"), toCsv(rows, [...dims, ...metrics]));
     summaryLines.push(`pages.csv: ${rows.length} rows`);
   } catch (e) {
     errors.push(`pages: ${e.message}`);
@@ -210,7 +211,7 @@ async function main() {
     try {
       const raw = await runReportPaged(analyticsdata, property, report.request);
       const rows = raw.map(report.map);
-      writeFileSync(join(outDir, `${report.name}.csv`), toCsv(rows, report.columns));
+      writeCsvParts(join(outDir, `${report.name}.csv`), toCsv(rows, report.columns));
       metadata = buildThemeReportMetadata({ period: periods.rolling28d, rowCount: rows.length });
       summaryLines.push(`${report.name}.csv: ${rows.length} rows (Japan-only・rolling28d)`);
     } catch (error) {
@@ -305,7 +306,7 @@ async function main() {
     let metadata;
     try {
       const rows = await report.fetch();
-      writeFileSync(join(outDir, `${report.name}.csv`), toCsv(rows, report.columns));
+      writeCsvParts(join(outDir, `${report.name}.csv`), toCsv(rows, report.columns));
       metadata = buildThemeReportMetadata({ period: periods.rolling28d, rowCount: rows.length });
       summaryLines.push(`${report.name}.csv: ${rows.length} rows (Japan-only・rolling28d)`);
     } catch (error) {

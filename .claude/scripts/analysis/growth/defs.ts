@@ -1,4 +1,5 @@
 /** 関係の問いの値の作り方。単位と年はここに固定し、本文は結果の値だけを使う */
+import { to5DigitPrefCode } from "../../../../packages/area/src/utils/area-code";
 import { estat, load } from "./lib";
 import { pct, type RelationConfig } from "./relation";
 
@@ -64,7 +65,7 @@ export async function prepareWorking() {
   if (working.size) return;
   const city = await load("population-aged-15-64", "city");
   for (const [code, o] of city) {
-    const pref = `${code.slice(0, 2)}000`;
+    const pref = to5DigitPrefCode(code);
     const a = o.byYear["2010"], b = o.byYear["2020"];
     if (a === undefined || b === undefined) continue;
     const cur = working.get(pref) ?? { a: 0, b: 0 };

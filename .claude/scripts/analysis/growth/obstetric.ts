@@ -1,3 +1,4 @@
+import { to5DigitPrefCode } from "../../../../packages/area/src/utils/area-code";
 import { custom, type CustomResult } from "./custom";
 import { load, median, pearson, round, sum } from "./lib";
 import { n, signed } from "./md";
@@ -24,7 +25,8 @@ export default custom<R>({
   sourceLinks: [["/municipalities/ranking/births", "出生数を市区町村で見る"], ["/ranking/births", "出生数を県別に見る"]],
   async run() {
     const prefs = await load("total-population");
-    const prefName = (code: string) => prefs.get(`${code.slice(0, 2)}000`)!.name;
+    // 二次医療圏のコードは県の 2 桁 + 連番 2 桁 (市区町村コードではない)
+    const prefName = (code: string) => prefs.get(to5DigitPrefCode(Math.floor(Number(code) / 100)))!.name;
     const d = await obstetricAreas();
     const a = d.areas;
     const decreased = a.filter((x) => x.f1 < x.f0), same = a.filter((x) => x.f1 === x.f0), up = a.filter((x) => x.f1 > x.f0);

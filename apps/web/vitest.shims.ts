@@ -22,9 +22,9 @@ export class NextResponse extends Response {
     });
   }
 
-  static redirect(url: string | URL, status?: number) {
+  static redirect(url: string | URL, init?: number | ResponseInit) {
     return new Response(null, {
-      status: status || 307,
+      status: (typeof init === "number" ? init : init?.status) ?? 307,
       headers: {
         Location: typeof url === "string" ? url : url.toString(),
       },

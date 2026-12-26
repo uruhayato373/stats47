@@ -696,8 +696,8 @@ GSC スナップショットで以下に該当する記事は brushup 候補:
 検証コマンド (改修候補抽出):
 
 ```bash
-awk -F',' 'NR>1 && $1 ~ /\/blog\// && $3 >= 200 && ($4+0) < 0.02 && ($4+0) > 0 {print $0}' \
-  data/gsc/snapshots/<week>/pages.csv | \
+find data/gsc/snapshots/<week> \( -name 'pages.csv' -o -name 'pages.part*.csv' \) -exec cat {} + | \
+  awk -F',' 'NR>1 && $1 ~ /\/blog\// && $3 >= 200 && ($4+0) < 0.02 && ($4+0) > 0 {print $0}' | \
   sort -t',' -k3 -rn | head -20
 ```
 

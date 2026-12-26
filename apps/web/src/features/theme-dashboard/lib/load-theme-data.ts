@@ -19,6 +19,8 @@ export interface ThemePageData {
   indicatorDataMap: Record<string, ThemeIndicatorData>;
   /** カタログの指標カード編成。カタログに編成が無いテーマは undefined。 */
   metricGroups?: CatalogMetricGroup[];
+  /** 取り直しても読めず、落とした指標がある (R2 に無いだけの指標は含めない)。欠けた画面を保存しない判定に使う */
+  hasFailedReads?: true;
 }
 
 /**
@@ -120,6 +122,7 @@ export async function loadThemeData(
     )
   );
 
+  let hasFailedReads = rankingItemResults.some((result) => result === null || !isOk(result));
   const validItems: { key: string; item: RankingItem }[] = [];
   for (let i = 0; i < allKeys.length; i++) {
     const result = rankingItemResults[i];
@@ -147,10 +150,12 @@ export async function loadThemeData(
     if (areaType === "city") {
       return limit(() => readWithOneRetry(() => readRankingValuesFromR2(key, "city", yearCode)))
         .then((result) => {
-          const values = isOk(result) ? result.data : [];
+          if (!isOk(result)) throw result.error;
+          const values = result.data;
           return { key, values, nationalValue: undefined as number | undefined, nationalSeries: undefined as { year: number; value: number }[] | undefined };
         })
         .catch((error) => {
+          hasFailedReads = true;
           logger.error({ error, key, yearCode }, "テーマダッシュボード: city values 取得失敗");
           return { key, values: [] as RankingValue[], nationalValue: undefined as number | undefined, nationalSeries: undefined as { year: number; value: number }[] | undefined };
         });
@@ -160,7 +165,8 @@ export async function loadThemeData(
     // 最新年の値と都道府県平均の推移を構築。公式の全国値は別に取得する。
     return limit(() => readThemePrefectureValues(key))
       .then((result) => {
-        const all = isOk(result) ? result.data : [];
+        if (!isOk(result)) throw result.error;
+        const all = result.data;
         const ny = yearCode.slice(0, 4);
         const values = all.filter((v) => String(v.yearCode).slice(0, 4) === ny);
         const nationalSeries = buildNationalSeries(all);
@@ -173,6 +179,7 @@ export async function loadThemeData(
         };
       })
       .catch((error) => {
+        hasFailedReads = true;
         logger.error({ error, key }, "テーマダッシュボード: ranking values 取得失敗 (R2)");
         return { key, values: [] as RankingValue[], nationalValue: undefined as number | undefined, nationalSeries: undefined as { year: number; value: number }[] | undefined };
       });
@@ -229,5 +236,9 @@ export async function loadThemeData(
 
   if (Object.keys(indicatorDataMap).length === 0) return null;
 
-  return { indicatorDataMap, ...(metricGroups ? { metricGroups } : {}) };
+  return {
+    indicatorDataMap,
+    ...(metricGroups ? { metricGroups } : {}),
+    ...(hasFailedReads ? { hasFailedReads: true as const } : {}),
+  };
 }

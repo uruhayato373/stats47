@@ -1,4 +1,5 @@
 // @vitest-environment node
+import { to5DigitPrefCode } from '@stats47/area/area-code';
 import { describe, expect, it } from 'vitest';
 
 import {
@@ -66,7 +67,7 @@ describe('種別 (市・区・町・村)', () => {
   const row = (areaCode: string, areaName: string, rank: number) => ({
     areaCode,
     areaName,
-    prefectureCode: `${areaCode.slice(0, 2)}000`,
+    prefectureCode: to5DigitPrefCode(areaCode),
     value: 100 - rank,
     rank,
   });

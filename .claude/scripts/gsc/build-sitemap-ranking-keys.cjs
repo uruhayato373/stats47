@@ -30,6 +30,7 @@
 const fs = require("fs");
 const path = require("path");
 const { datasetDir } = require("../../../config/datasets.mjs");
+const { readCsvParts } = require("../../../packages/ops/src/metrics/lib/csv-parts.cjs");
 
 const PROJECT_ROOT = path.resolve(__dirname, "../../..");
 const SNAPSHOTS_DIR = path.join(
@@ -53,7 +54,7 @@ const RANKING_PREFIX_RE = /^https?:\/\/[^/]+\/ranking\/([^/?#]+)/;
 /** pages.csv (page,clicks,impressions,ctr,position) を読み、imp>=閾値 の ranking キーを返す */
 function keysFromPagesCsv(csvPath) {
   const keys = new Set();
-  const text = fs.readFileSync(csvPath, "utf8");
+  const text = readCsvParts(csvPath);
   const lines = text.split(/\r?\n/);
   for (let i = 1; i < lines.length; i++) {
     const line = lines[i];

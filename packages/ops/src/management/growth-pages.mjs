@@ -17,6 +17,7 @@ import { join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
+import { readCsvParts } from "../metrics/lib/csv-parts.cjs";
 import { parseCsv } from "../metrics/lib/measurement-cycle.mjs";
 
 const ROOT = resolve(fileURLToPath(new URL(".", import.meta.url)), "../../../..");
@@ -30,7 +31,7 @@ export const kindOf = (path) => (/^\/blog\/[a-z0-9-]+$/.test(path) ? "blog" : /^
 function readWeek(week) {
   const { rolling28d } = JSON.parse(readFileSync(join(SNAPSHOTS, week, "summary.json"), "utf8"));
   const pages = new Map();
-  for (const row of parseCsv(readFileSync(join(SNAPSHOTS, week, "pages.csv"), "utf8"))) {
+  for (const row of parseCsv(readCsvParts(join(SNAPSHOTS, week, "pages.csv")))) {
     const path = row.page.replace(/^https?:\/\/[^/]+/, "");
     if (kindOf(path)) pages.set(path, { clicks: Number(row.clicks), impressions: Number(row.impressions), position: Number(row.position) });
   }

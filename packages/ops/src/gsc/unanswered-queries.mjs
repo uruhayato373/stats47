@@ -17,6 +17,8 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 
 import { datasetDir } from "../../../../config/datasets.mjs";
+import { SITE_ORIGIN } from "../../../types/mirror/site-config.cjs";
+import { readCsvParts } from "../metrics/lib/csv-parts.cjs";
 import { parseCsv } from "../metrics/lib/measurement-cycle.mjs";
 
 const ROOT = resolve(fileURLToPath(new URL("../../../../", import.meta.url)));
@@ -94,12 +96,7 @@ export function groupQueries(rows) {
   return [...groups.values()].sort((a, b) => b.impressions - a.impressions);
 }
 
-function readCsvParts(file) {
-  if (!existsSync(file)) return [];
-  const rows = parseCsv(readFileSync(file, "utf8"));
-  for (let n = 2; existsSync(file.replace(/\.csv$/, `.part${n}.csv`)); n++) rows.push(...parseCsv(readFileSync(file.replace(/\.csv$/, `.part${n}.csv`), "utf8")));
-  return rows;
-}
+const readRows = (file) => (existsSync(file) ? parseCsv(readCsvParts(file)) : []);
 
 /** 公開ページの題に、指標の副題・表示名とテーマの別名を足した照合の対象 */
 export async function loadDocuments(root = ROOT) {
@@ -131,9 +128,9 @@ export async function main(argv = process.argv.slice(2)) {
   const dir = join(ROOT, datasetDir("gsc.snapshots"));
   const weeks = readdirSync(dir).filter((w) => /^\d{4}-W\d{2}$/.test(w) && existsSync(join(dir, w, "queries.csv"))).sort();
   if (!weeks.length) throw new Error("queries.csv のある週が無い");
-  const groups = groupQueries(weeks.flatMap((w) => readCsvParts(join(dir, w, "queries.csv"))));
+  const groups = groupQueries(weeks.flatMap((w) => readRows(join(dir, w, "queries.csv"))));
   const documents = await loadDocuments();
-  const landing = new Map(readCsvParts(join(dir, weeks.at(-1), "page-queries.csv")).map((r) => [r.query, r.page.replace("https://stats47.jp", "")]));
+  const landing = new Map(readRows(join(dir, weeks.at(-1), "page-queries.csv")).map((r) => [r.query, r.page.replace(SITE_ORIGIN, "")]));
   const results = groups.filter((g) => g.impressions >= Number(o.min)).map((g) => {
     const match = bestMatch(g.terms, documents);
     const top = [...g.queries].sort((a, b) => b.impressions - a.impressions)[0].query;

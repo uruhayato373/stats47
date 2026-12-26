@@ -2,6 +2,7 @@
  * 独自分析の企画 (2026-12-26) が共通で使う読み込みと集計。値は公開の R2 と e-Stat から読み、丸め以外の補完はしない。
  * 1 企画 = 1 モジュール (同じディレクトリ)。build.ts が結果・仕様・台帳・図・下書きを作る。
  */
+import { isNationalAreaCode, isPrefectureAreaCode, to2DigitPrefCode } from "../../../../packages/area/src/utils/area-code";
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -36,7 +37,7 @@ export async function load(key: string, level: Level = "prefecture"): Promise<Ma
   const out = new Map<string, Obs>();
   for (const r of rows) {
     if (typeof r.value !== "number") continue;
-    if (level === "prefecture" && r.areaCode === "00000") continue;
+    if (level === "prefecture" && isNationalAreaCode(r.areaCode)) continue;
     if (keep && !keep.has(r.areaCode)) continue;
     const o = out.get(r.areaCode) ?? { code: r.areaCode, name: r.areaName, byYear: {} };
     o.byYear[String(r.yearCode).slice(0, 4)] = r.value;
@@ -50,9 +51,9 @@ export const at = (m: Map<string, Obs>, code: string, year: number): number | nu
 /** 市区町村の名前に県名を足す (同じ名前の町があるため) */
 let prefNames: Map<string, string> | null = null;
 export async function areaLabel(code: string, name: string): Promise<string> {
-  if (code.endsWith("000")) return name;
-  prefNames ??= new Map([...(await load("total-population"))].map(([c, o]) => [c.slice(0, 2), o.name]));
-  return `${prefNames.get(code.slice(0, 2)) ?? ""}${name}`;
+  if (isPrefectureAreaCode(code)) return name;
+  prefNames ??= new Map([...(await load("total-population"))].map(([c, o]) => [to2DigitPrefCode(c), o.name]));
+  return `${prefNames.get(to2DigitPrefCode(code)) ?? ""}${name}`;
 }
 
 export const round = (v: number, d = 1) => Number(v.toFixed(d));

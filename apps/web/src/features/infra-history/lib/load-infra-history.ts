@@ -9,6 +9,7 @@ import {
   type InfraHistorySummary,
   type InfraNetworkKey,
 } from '@stats47/gis/infra-history';
+import { logger } from '@stats47/logger/server';
 import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 /**
@@ -23,7 +24,8 @@ export const loadInfraHistorySummary = cache(async (
       await fetchFromR2AsJson<unknown>(infraHistoryKeys.summary(network)),
       network,
     );
-  } catch {
+  } catch (error) {
+    logger.error({ error, network }, '交通網の変遷の要約を読めませんでした');
     return null;
   }
 });
@@ -55,7 +57,8 @@ export async function loadInfraHistoryEvidence(
       conservation: manifest.conservation,
       excludedUnknownYear: manifest.input.excludedUnknownYear,
     };
-  } catch {
+  } catch (error) {
+    logger.error({ error, network }, '交通網の変遷の検算を読めませんでした');
     return null;
   }
 }

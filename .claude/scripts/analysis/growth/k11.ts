@@ -1,3 +1,4 @@
+import { to2DigitPrefCode } from "../../../../packages/area/src/utils/area-code";
 import { custom, type CustomResult } from "./custom";
 import { FOOD, k11Compute } from "./k11run";
 import { mean, round } from "./lib";
@@ -26,7 +27,7 @@ export default custom<R>({
   async run() {
     const { measure, codes } = await k11Compute();
     // 家計調査の値は県庁所在市の世帯のもの。県名で書かない
-    const cityOf = (name: string) => CITY[Number(codes.find((c) => c.name === name)!.code.slice(0, 2)) - 1];
+    const cityOf = (name: string) => CITY[Number(to2DigitPrefCode(codes.find((c) => c.name === name)!.code)) - 1];
     const before = measure(BEFORE), after = measure(AFTER), early = measure(EARLY);
     const periods = [[2007, 2008, 2009], [2010, 2011, 2012], [2013, 2014, 2015], [2016, 2017, 2018], [2019, 2020, 2021], [2022, 2023, 2024]];
     const timeline = periods.map((y) => ({ label: `${String(y[0]).slice(2)}〜${String(y[2]).slice(2)}年`, d: round(measure(y).meanDistance, 2) }));

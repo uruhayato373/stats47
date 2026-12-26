@@ -8,10 +8,10 @@
  * INDEXING-SITEMAP-02: 「コンテンツ実体のある URL」= active・prefecture対応・R2実在。
  * 2026-05-05 の単一週絞り込みによる大量インデックス削除を回避する設計 (詳細はスクリプト docstring)。
  *
- * 集計週: 2026-W17, 2026-W18, 2026-W19, 2026-W20, 2026-W21, 2026-W22, 2026-W23, 2026-W24, 2026-W25, 2026-W26, 2026-W27, 2026-W28, 2026-W29, 2026-W30, 2026-W31, 2026-W32, 2026-W33, 2026-W34, 2026-W35, 2026-W36, 2026-W37, 2026-W38, 2026-W39, 2026-W40, 2026-W41, 2026-W42, 2026-W43, 2026-W44, 2026-W45, 2026-W46, 2026-W47, 2026-W48, 2026-W49, 2026-W50
- *   週別 impressions>=1 キー数: 2026-W17: 339 / 2026-W18: 621 / 2026-W19: 681 / 2026-W20: 798 / 2026-W21: 822 / 2026-W22: 842 / 2026-W23: 835 / 2026-W24: 924 / 2026-W25: 961 / 2026-W26: 1015 / 2026-W27: 1057 / 2026-W28: 1124 / 2026-W29: 1136 / 2026-W30: 1167 / 2026-W31: 1168 / 2026-W32: 1165 / 2026-W33: 1181 / 2026-W34: 1294 / 2026-W35: 1293 / 2026-W36: 1288 / 2026-W37: 1293 / 2026-W38: 1308 / 2026-W39: 1391 / 2026-W40: 1463 / 2026-W41: 1547 / 2026-W42: 1614 / 2026-W43: 1678 / 2026-W44: 1732 / 2026-W45: 1827 / 2026-W46: 1978 / 2026-W47: 2051 / 2026-W48: 2081 / 2026-W49: 2099 / 2026-W50: 2089
- * 和集合: 5285 キー (INDEXABLE +0 / KNOWN +3110 / INDEXABLE 総数 330 / KNOWN 総数 5285)
- * 生成日: 2026-12-25
+ * 集計週: 2026-W17, 2026-W18, 2026-W19, 2026-W20, 2026-W21, 2026-W22, 2026-W23, 2026-W24, 2026-W25, 2026-W26, 2026-W27, 2026-W28, 2026-W29, 2026-W30, 2026-W31, 2026-W32, 2026-W33, 2026-W34, 2026-W35, 2026-W36, 2026-W37, 2026-W38, 2026-W39, 2026-W40, 2026-W41, 2026-W42, 2026-W43, 2026-W44, 2026-W45, 2026-W46, 2026-W47, 2026-W48, 2026-W49, 2026-W50, 2026-W51
+ *   週別 impressions>=1 キー数: 2026-W17: 339 / 2026-W18: 621 / 2026-W19: 681 / 2026-W20: 798 / 2026-W21: 822 / 2026-W22: 842 / 2026-W23: 835 / 2026-W24: 924 / 2026-W25: 961 / 2026-W26: 1015 / 2026-W27: 1057 / 2026-W28: 1124 / 2026-W29: 1136 / 2026-W30: 1167 / 2026-W31: 1168 / 2026-W32: 1165 / 2026-W33: 1181 / 2026-W34: 1294 / 2026-W35: 1293 / 2026-W36: 1288 / 2026-W37: 1293 / 2026-W38: 1308 / 2026-W39: 1391 / 2026-W40: 1463 / 2026-W41: 1547 / 2026-W42: 1614 / 2026-W43: 1678 / 2026-W44: 1732 / 2026-W45: 1827 / 2026-W46: 1978 / 2026-W47: 2051 / 2026-W48: 2081 / 2026-W49: 2099 / 2026-W50: 2089 / 2026-W51: 2111
+ * 和集合: 5274 キー (INDEXABLE +0 / KNOWN +3052 / INDEXABLE 総数 330 / KNOWN 総数 5274)
+ * 生成日: 2026-12-26
  *
  * 安全弁: url-policy.ts shouldIncludeInSitemap は本セットが空の場合 KNOWN 全件に
  *         フォールバックする (生成失敗時の大量削除を防ぐ)。
@@ -757,8 +757,6 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "croquette-consumption-expenditure",
   "crude-birth-rate",
   "crude-death-rate",
-  "crude-death-rate-female",
-  "crude-death-rate-male",
   "cucumber-consumption-expenditure",
   "cucumber-consumption-quantity",
   "cucumber-harvest-volume",
@@ -1702,8 +1700,6 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "fruits-group-consumption-expenditure",
   "fulfillment-rate",
   "full-time-farms-commercial-farms",
-  "full-time-workers-aged-45-plus",
-  "full-time-workers-aged-55-plus",
   "full-time-workers-aged-65-plus",
   "fulltime-physicians-general-hospital-per-100beds",
   "funeral-expense-consumption-expenditure",
@@ -2050,7 +2046,6 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "hamburger-consumption-expenditure",
   "handbag-consumption-expenditure",
   "handbag-consumption-quantity",
-  "handball-throw-junior-high2-female",
   "handball-throw-junior-high2-male",
   "happoshu-consumption-expenditure",
   "happoshu-consumption-quantity",
@@ -4072,12 +4067,10 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "public-kindergarten-student-ratio",
   "public-multipurpose-sports-ground-count-per-million",
   "public-museum-count",
-  "public-nursery-capacity",
   "public-nursery-enrolled-children",
   "public-nursery-facility-count",
   "public-nursery-ratio",
   "public-nursery-student-ratio",
-  "public-nursery-teacher-count",
   "public-phone-count",
   "public-rent-consumption-expenditure",
   "public-rent-consumption-quantity",
@@ -4621,7 +4614,6 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "social-welfare-facility-count",
   "social-welfare-facility-staff-count-fulltime",
   "socializing-avg-time-male",
-  "softball-throw-elementary5-female",
   "softball-throw-elementary5-male",
   "software-engineer-annual-income",
   "solar-panel-housing-rate",
@@ -4722,10 +4714,7 @@ export const SITEMAP_RANKING_KEYS = new Set<string>([
   "standard-price-change-rate-residential",
   "standardized-mortality-japanese",
   "standardized-mortality-rate-per-1000",
-  "standing-long-jump-elementary5-female",
   "standing-long-jump-elementary5-male",
-  "standing-long-jump-junior-high2-female",
-  "standing-long-jump-junior-high2-male",
   "staple-prepared-foods-group-consumption-expenditure",
   "started-building-construction-cost",
   "started-building-floor-area",

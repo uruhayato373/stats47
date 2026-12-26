@@ -15,6 +15,7 @@ import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 import { PAGES_FINALIZED_FILE, QUERIES_FINALIZED_FILE } from "./lib/gsc-demand.mjs";
 import { readJson } from "../shared/node-io.mjs";
 import { classifyPageSurface } from "./page-type.mjs";
+import { readCsvParts } from "./lib/csv-parts.cjs";
 
 export const DEFAULT_LIMIT = 200;
 
@@ -46,7 +47,7 @@ const weekly = (dataset, file, period, dimension, values, columns, dims) => ({
       if (!existsSync(path)) continue;
       const span = period(join(base, week));
       if (!span) continue;
-      for (const row of parse(readFileSync(path, "utf8"), { columns: true, skip_empty_lines: true })) {
+      for (const row of parse(readCsvParts(path), { columns: true, skip_empty_lines: true })) {
         const numbers = values.map((name) => {
           const value = Number(row[name]);
           if (!row[name] || Number.isNaN(value)) throw new Error(`${path}: ${name} が数値ではない (${row[name]})`);

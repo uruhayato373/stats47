@@ -2,6 +2,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+import { to2DigitPrefCode } from "../../../../packages/area/src/utils/area-code";
 import { at, CACHE, estat, load, type Obs } from "./lib";
 
 interface Cls { "@code": string; "@name": string }
@@ -65,7 +66,7 @@ export async function obstetricAreas() {
   const fac0 = await facilities([{ id: "0003124681", area: "cat01", status: "cat02" }, { id: "0003124715", area: "cat01", status: "cat02" }]);
   const fac1 = await facilities([{ id: "0004024958", area: "cat02", status: "cat01" }, { id: "0004024959", area: "cat02", status: "cat01" }]);
   // 町から市への移行でコードが変わるので、県の番号と名前 (市町村の字を除く) で顔ぶれを比べる
-  const signature = (ms: Member[]) => ms.map((m) => `${m.code.slice(0, 2)}:${m.name.replace(/[市町村]$/, "")}`).sort().join(",");
+  const signature = (ms: Member[]) => ms.map((m) => `${to2DigitPrefCode(m.code)}:${m.name.replace(/[市町村]$/, "")}`).sort().join(",");
   const before = new Map([...list0].map(([k, v]) => [signature(v.list), k]));
 
   const areas: Area[] = [];

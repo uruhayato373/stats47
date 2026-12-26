@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "period": {
-    "periodStart": "2026-12-16",
-    "periodEnd": "2026-12-22",
+    "periodStart": "2026-12-17",
+    "periodEnd": "2026-12-23",
     "windowDays": 7
   },
-  "inputHash": "9dbfc8103c378422903e47f43631f60cf0175ea214405f82c5facfccac8dba0a",
+  "inputHash": "7aa5282cd3a27a5dc74cf219ee2b083f3276e56bc764d1abd4ba9b307ce1da27",
   "movements": [
     {
       "keyword": "看護師 給料ランキング 都道府県",
@@ -25,6 +25,15 @@
       "beforeImpressions": 1,
       "impressions": 1,
       "change": 77
+    },
+    {
+      "keyword": "教養娯楽費",
+      "targetPath": "/blog/culture-recreation-expenditure-total-prefecture-gap",
+      "before": 10.5,
+      "after": 84,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": -73.5
     },
     {
       "keyword": "薬局数",
@@ -63,49 +72,40 @@
       "change": -71
     },
     {
-      "keyword": "空き家率",
+      "keyword": "空き家の数",
       "targetPath": "/themes/living-housing",
-      "before": 28.666666666666668,
-      "after": 98,
+      "before": 88,
+      "after": 20.5,
       "beforeImpressions": 3,
-      "impressions": 1,
-      "change": -69.33333333333333
-    },
-    {
-      "keyword": "静岡県最低賃金",
-      "targetPath": "/areas/22000/labor-wages",
-      "before": 68,
-      "after": 4,
-      "beforeImpressions": 1,
-      "impressions": 1,
-      "change": 64
-    },
-    {
-      "keyword": "青森市 人口",
-      "targetPath": "/areas/02000/cities/02201",
-      "before": 10,
-      "after": 73,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": -63
+      "impressions": 4,
+      "change": 67.5
     },
     {
       "keyword": "大阪人口",
       "targetPath": "/areas/27000/cities/27100",
       "before": 68.5,
-      "after": 8,
+      "after": 9.5,
       "beforeImpressions": 2,
-      "impressions": 1,
-      "change": 60.5
+      "impressions": 2,
+      "change": 59
+    },
+    {
+      "keyword": "神奈川県人口",
+      "targetPath": "/municipalities/ranking/total-population/14000",
+      "before": 9,
+      "after": 67.5,
+      "beforeImpressions": 2,
+      "impressions": 2,
+      "change": -58.5
     }
   ],
   "verdicts": [],
   "selected": {
     "keyword": "うつ病が多い都道府県",
     "targetPath": "/ranking/treatment-rate-mood-disorder-outpatient",
-    "rank": 3.344,
-    "impressions": 125,
-    "clicks": 5,
+    "rank": 3.389261744966443,
+    "impressions": 149,
+    "clicks": 7,
     "group": 5,
     "previousMethod": null,
     "editableFile": "data/metrics/treatment-rate-mood-disorder-outpatient.ts"

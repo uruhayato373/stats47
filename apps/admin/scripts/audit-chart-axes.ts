@@ -141,17 +141,20 @@ export function staleLinesOf(series: { label?: string; data?: unknown }[], rows:
   });
 }
 
+type ChartJson = Record<string, unknown>;
+
 /** ランキング・地図の点データが、書かれた年の指標の値を今も再現するか。照らせない図は null */
-async function staleChart(slug: string, base: string, data: any, source: any): Promise<StaleChart | null> {
+async function staleChart(slug: string, base: string, data: ChartJson | ChartJson[] | null, source: ChartJson | null): Promise<StaleChart | null> {
   if (!source || !data) return null;
   const rankingKey = source.rankingKey ?? source.metricKey;
-  if (Array.isArray(data?.series) && typeof rankingKey === 'string' && !/[+|]/.test(rankingKey)) {
-    const lines = staleLinesOf(data.series, ((await valuesOf(rankingKey)) ?? []) as ObservedRow[]);
+  const { series, data: nested, rows: table } = (Array.isArray(data) ? {} : data) as ChartJson;
+  if (Array.isArray(series) && typeof rankingKey === 'string' && !/[+|]/.test(rankingKey)) {
+    const lines = staleLinesOf(series, ((await valuesOf(rankingKey)) ?? []) as ObservedRow[]);
     return lines.length ? { slug, base, rankingKey, year: lines.join('・') } : null;
   }
   const year = String(source.year ?? '');
-  if (!['ranking', 'metric'].includes(source.kind) || typeof rankingKey !== 'string' || /[+|]/.test(rankingKey) || !/^\d{4}$/.test(year)) return null;
-  const raw = (Array.isArray(data) ? data : Array.isArray(data?.data) ? data.data : Array.isArray(data?.rows) ? data.rows : []) as Record<string, unknown>[];
+  if (!['ranking', 'metric'].includes(String(source.kind)) || typeof rankingKey !== 'string' || /[+|]/.test(rankingKey) || !/^\d{4}$/.test(year)) return null;
+  const raw = (Array.isArray(data) ? data : Array.isArray(nested) ? nested : Array.isArray(table) ? table : []) as Record<string, unknown>[];
   const points = raw.filter((p) => typeof p.value === 'number').map((p) => ({ value: p.value as number, code: p.areaCode ? String(p.areaCode).slice(0, 2) : shortToCode.get(String(p.areaName ?? p.label ?? p.pref ?? p.name ?? '').replace(/\uFFFD/g, '')) }));
   // 県の 1 年分の図だけを照らす。市区町村の図 (47 県より多い) や時系列の図は別の形
   if (points.length < 5 || points.length > 47 || points.some((p) => !p.code) || new Set(points.map((p) => p.code)).size !== points.length) return null;

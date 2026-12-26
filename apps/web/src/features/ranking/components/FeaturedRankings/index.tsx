@@ -47,9 +47,11 @@ export async function FeaturedRankings({
   trackHomeEvents = true,
 }: FeaturedRankingsProps) {
   let gridItems: FeaturedRankingGridItem[] = [];
+  let isIncomplete = false;
 
   try {
     const featuredResult = await getFeaturedRankings(limit);
+    if (!isOk(featuredResult)) isIncomplete = true;
     if (isOk(featuredResult) && featuredResult.data) {
       const seenKeys = new Set<string>();
       const uniqueItems = featuredResult.data.filter((item) => {
@@ -100,6 +102,7 @@ export async function FeaturedRankings({
             return readRankingValuesFromR2(item.rankingKey, "prefecture", yearCode);
           }),
         );
+        if (results.some((result) => !isOk(result))) isIncomplete = true;
         fetchTargets.forEach((item, idx) => fallbackValues.set(item.rankingKey, results[idx]));
       }
 
@@ -147,6 +150,7 @@ export async function FeaturedRankings({
       });
     }
   } catch (error) {
+    isIncomplete = true;
     logger.error(
       {
         error: error instanceof Error ? error.message : String(error),
@@ -157,13 +161,17 @@ export async function FeaturedRankings({
   }
 
   if (gridItems.length === 0) {
-    return null;
+    return isIncomplete ? (
+      <p role="alert" data-page-unavailable="featured-rankings" className="p-4 text-sm text-muted-foreground">
+        注目のランキングを読み込めませんでした。時間をおいて再読み込みしてください。
+      </p>
+    ) : null;
   }
 
   // 見出しと横スクロールの枠は呼び出し側 (HorizontalCardCarouselFrame) が持つ。
   // 見出し付きの格子で並べる表示は使い手が無く 2026-11-03 に外した。
   return (
-    <div>
+    <div data-page-unavailable={isIncomplete ? "featured-rankings" : undefined}>
       <FeaturedRankingGrid items={gridItems} trackHomeEvents={trackHomeEvents} />
     </div>
   );

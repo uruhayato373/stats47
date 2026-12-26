@@ -51,16 +51,16 @@ export async function fetchRankingValuesAction(
       // 選んだ年の値が無ければ、その系列の選んだ年以前で最も新しい年を返す。行の yearCode で画面の年も合わせる
       if (values.length === 0) {
         const seriesItem = await readRankingItemFromR2(seriesOption.metric, areaType);
-        const fallbackYear = isOk(seriesItem)
-          ? (seriesItem.data?.availableYears ?? [])
-              .map((year) => year.yearCode)
-              .filter((code) => code.slice(0, 4) <= yearCode.slice(0, 4))
-              .sort()
-              .at(-1)
-          : undefined;
+        if (!isOk(seriesItem)) return seriesItem;
+        const fallbackYear = (seriesItem.data?.availableYears ?? [])
+          .map((year) => year.yearCode)
+          .filter((code) => code.slice(0, 4) <= yearCode.slice(0, 4))
+          .sort()
+          .at(-1);
         if (fallbackYear) {
           const fallback = await readRankingValuesFromR2(seriesOption.metric, areaType, fallbackYear);
-          if (isOk(fallback)) values = fallback.data;
+          if (!isOk(fallback)) return fallback;
+          values = fallback.data;
         }
       }
     } else if (safeNormalizationType) {
@@ -77,6 +77,8 @@ export async function fetchRankingValuesAction(
       } else {
         // フォールバック: 実行時計算（カスタム denominatorKey 等）
         values = await computeNormalization(rankingItem, yearCode, safeNormalizationType);
+        // 計算値を読めず代替計算も値を出せなかったときは、「値が無い」ではなく失敗として返す
+        if (values.length === 0 && !isOk(normResult)) return normResult;
       }
     } else {
       // DB から取得（なければ e-Stat API からオンデマンド取得 + キャッシュ）

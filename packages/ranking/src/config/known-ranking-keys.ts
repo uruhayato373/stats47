@@ -16,7 +16,7 @@
  *                 必ず git commit してからデプロイ。
  *
  * 最終生成日: 2026-12-25
- * 件数: 5285
+ * 件数: 5274
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -759,8 +759,6 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "croquette-consumption-expenditure",
   "crude-birth-rate",
   "crude-death-rate",
-  "crude-death-rate-female",
-  "crude-death-rate-male",
   "cucumber-consumption-expenditure",
   "cucumber-consumption-quantity",
   "cucumber-harvest-volume",
@@ -1704,8 +1702,6 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "fruits-group-consumption-expenditure",
   "fulfillment-rate",
   "full-time-farms-commercial-farms",
-  "full-time-workers-aged-45-plus",
-  "full-time-workers-aged-55-plus",
   "full-time-workers-aged-65-plus",
   "fulltime-physicians-general-hospital-per-100beds",
   "funeral-expense-consumption-expenditure",
@@ -2052,7 +2048,6 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "hamburger-consumption-expenditure",
   "handbag-consumption-expenditure",
   "handbag-consumption-quantity",
-  "handball-throw-junior-high2-female",
   "handball-throw-junior-high2-male",
   "happoshu-consumption-expenditure",
   "happoshu-consumption-quantity",
@@ -4074,12 +4069,10 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "public-kindergarten-student-ratio",
   "public-multipurpose-sports-ground-count-per-million",
   "public-museum-count",
-  "public-nursery-capacity",
   "public-nursery-enrolled-children",
   "public-nursery-facility-count",
   "public-nursery-ratio",
   "public-nursery-student-ratio",
-  "public-nursery-teacher-count",
   "public-phone-count",
   "public-rent-consumption-expenditure",
   "public-rent-consumption-quantity",
@@ -4623,7 +4616,6 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "social-welfare-facility-count",
   "social-welfare-facility-staff-count-fulltime",
   "socializing-avg-time-male",
-  "softball-throw-elementary5-female",
   "softball-throw-elementary5-male",
   "software-engineer-annual-income",
   "solar-panel-housing-rate",
@@ -4724,10 +4716,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "standard-price-change-rate-residential",
   "standardized-mortality-japanese",
   "standardized-mortality-rate-per-1000",
-  "standing-long-jump-elementary5-female",
   "standing-long-jump-elementary5-male",
-  "standing-long-jump-junior-high2-female",
-  "standing-long-jump-junior-high2-male",
   "staple-prepared-foods-group-consumption-expenditure",
   "started-building-construction-cost",
   "started-building-floor-area",

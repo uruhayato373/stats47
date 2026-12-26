@@ -127,6 +127,11 @@ export function QuestionMap({ title, unitOfArea, groups, areas, names, points }:
               })}
           </svg>
           {!current && <p className="absolute inset-0 grid place-items-center text-muted-foreground">地図データを読み込んでいます…</p>}
+          {current && !current.project && (
+            <p role="status" className="absolute inset-0 grid place-items-center text-muted-foreground">
+              地図データを読み込めませんでした。時間をおいて開き直してください。
+            </p>
+          )}
         </div>
         <ChartLegend
           layout="list"

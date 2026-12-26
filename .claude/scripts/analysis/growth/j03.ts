@@ -1,3 +1,4 @@
+import { to2DigitPrefCode } from "../../../../packages/area/src/utils/area-code";
 import { DEFS } from "./defs";
 import { at, load, median, round, spearman, type Obs, type Pair } from "./lib";
 import { n, signed } from "./md";
@@ -15,12 +16,12 @@ export default relationAnalysis({
       const a = pop(p.code, 2005), b = pop(p.code, 2010), c = pop(p.code, 2015);
       return a && b && c ? [{ x: p.x, after: (c / b - 1) * 100, accel: (c / b - 1) * 100 - (b / a - 1) * 100 }] : [];
     });
-    const outside = pairs.filter((p) => !["03", "04", "07"].includes(p.code.slice(0, 2)));
+    const outside = pairs.filter((p) => !["03", "04", "07"].includes(to2DigitPrefCode(p.code)));
     const top20 = new Set(top.map((p) => p.code));
     return {
       outsideN: outside.length, outsideRank: round(spearman(outside.map((p) => p.x), outside.map((p) => p.y)), 2),
       outsideTopMedian: round(median([...outside].sort((a, b) => b.x - a.x).slice(0, 20).map((p) => p.y)), 2),
-      topIn3: pairs.filter((p) => top20.has(p.code) && ["03", "04", "07"].includes(p.code.slice(0, 2))).length,
+      topIn3: pairs.filter((p) => top20.has(p.code) && ["03", "04", "07"].includes(to2DigitPrefCode(p.code))).length,
       topDown: top.filter((p) => p.y < 0).length, topAmount: round(median(top.map((p) => p.x)), 2),
       topCount: 20, topMedian: round(median(top.map((p) => p.y)), 2), allMedian: round(median(pairs.map((p) => p.y)), 2),
       topNames: top.slice(0, 4).map((p) => ({ name: p.name, y: round(p.y, 2) })),
