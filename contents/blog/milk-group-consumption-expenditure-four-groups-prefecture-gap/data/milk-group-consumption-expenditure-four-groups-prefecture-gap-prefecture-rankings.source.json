@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "milk-group-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "牛乳消費支出額",
+  "source": "r2:app/ranking/milk-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug milk-group-consumption-expenditure-four-groups-prefecture-gap --keys milk-group-consumption-expenditure --year 2025"
+}

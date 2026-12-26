@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "garbage-landfill-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "ごみ埋立率",
+  "source": "r2:app/ranking/garbage-landfill-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-recycling-rate-rank-shift-prefecture-gap --keys garbage-landfill-rate --year 2023"
+}

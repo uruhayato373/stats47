@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "milk-consumption-quantity",
+  "yKey": "milk-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "l × 円",
+  "source": "r2:app/ranking/milk-consumption-quantity/values.json × r2:app/ranking/milk-group-consumption-expenditure/values.json",
+  "label": "牛乳消費量と牛乳への支出",
+  "pearsonR": 0.9547989584161702,
+  "axes": {
+    "x": {
+      "metricKey": "milk-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "milk-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

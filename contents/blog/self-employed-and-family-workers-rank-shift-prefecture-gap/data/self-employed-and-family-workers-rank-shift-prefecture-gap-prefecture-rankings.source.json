@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "self-employed-and-family-workers",
+  "year": "2020",
+  "unit": "人",
+  "label": "自営業主及び家族従業者数",
+  "source": "r2:app/ranking/self-employed-and-family-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug self-employed-and-family-workers-rank-shift-prefecture-gap --keys self-employed-and-family-workers --year 2020"
+}

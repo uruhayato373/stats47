@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "resident-registry-households-japanese",
+  "yKey": "total-fertility-rate",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "世帯 × ",
+  "source": "r2:app/ranking/resident-registry-households-japanese/values.json × r2:app/ranking/total-fertility-rate/values.json",
+  "label": "住民基本台帳世帯数と合計特殊出生率",
+  "pearsonR": -0.5434643900367142,
+  "axes": {
+    "x": {
+      "metricKey": "resident-registry-households-japanese",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-fertility-rate",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

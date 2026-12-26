@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "waste-recycling-rate",
+  "yKey": "garbage-landfill-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/waste-recycling-rate/values.json × r2:app/ranking/garbage-landfill-rate/values.json",
+  "label": "ごみのリサイクル率とごみ埋立率",
+  "pearsonR": -0.5673888467424025,
+  "axes": {
+    "x": {
+      "metricKey": "waste-recycling-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "garbage-landfill-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "carrot-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "にんじん消費量",
+  "source": "r2:app/ranking/carrot-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug carrot-consumption-expenditure-rank-shift-prefecture-gap --keys carrot-consumption-quantity --year 2025"
+}

@@ -1649,3 +1649,15 @@ b1000-g02-a1-12262012,2026-12-26,regular-employees-four-groups-prefecture-gap,cl
 b1000-g02-a1-12262012,2026-12-26,japan-health-insurance-society-enrollees-per-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37259,13058,0.2796,pass,PASS,93
 b1000-g02-a1-12262012,2026-12-26,ketchup-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37806,15247,0.3037,pass,PASS,108
 b1000-g02-a1-12262012,2026-12-26,fresh-fruit-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71798,31321,0.6004,pass,PASS,226
+b1000-g02-a2-12262022,2026-12-26,waste-recycling-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16101,5599,0.1204,pass,PASS,41
+b1000-g02-a2-12262022,2026-12-26,births-third-child-plus-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38018,11337,0.2654,pass,REVISE,83
+b1000-g02-a2-12262022,2026-12-26,resident-registry-households-japanese-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51145,20088,0.4054,pass,PASS,147
+b1000-g02-a2-12262022,2026-12-26,banana-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38071,27139,0.4237,pass,PASS,199
+b1000-g02-a2-12262022,2026-12-26,dispatched-workers-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22111,6761,0.1560,reject,,47
+b1000-g02-a2-12262022,2026-12-26,milk-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57461,24032,0.4701,pass,PASS,177
+b1000-g02-a2-12262022,2026-12-26,self-employed-and-family-workers-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34878,11164,0.2511,pass,PASS,82
+b1000-g02-a2-12262022,2026-12-26,general-revenue-ratio-pref-finance-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37136,19502,0.3435,pass,PASS,133
+b1000-g02-a2-12262022,2026-12-26,milk-group-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,53823,20413,0.4194,pass,PASS,141
+b1000-g02-a2-12262022,2026-12-26,carrot-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38223,17534,0.3282,pass,PASS,137
+b1000-g02-a2-12262022,2026-12-26,individual-evacuation-plan-coverage-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60875,18334,0.4268,pass,PASS,125
+b1000-g02-a2-12262022,2026-12-26,pickled-plum-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37275,27283,0.4219,pass,PASS,202

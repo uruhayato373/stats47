@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "resident-registry-households-japanese",
+  "year": "2024",
+  "unit": "世帯",
+  "label": "住民基本台帳世帯数",
+  "source": "r2:app/ranking/resident-registry-households-japanese/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug resident-registry-households-japanese-top10-overlap-prefecture-gap --keys resident-registry-households-japanese --year 2024"
+}

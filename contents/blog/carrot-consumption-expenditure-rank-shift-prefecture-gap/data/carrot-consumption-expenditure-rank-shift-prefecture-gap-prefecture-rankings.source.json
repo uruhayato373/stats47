@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "carrot-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "にんじん消費支出額",
+  "source": "r2:app/ranking/carrot-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug carrot-consumption-expenditure-rank-shift-prefecture-gap --keys carrot-consumption-expenditure --year 2025"
+}
