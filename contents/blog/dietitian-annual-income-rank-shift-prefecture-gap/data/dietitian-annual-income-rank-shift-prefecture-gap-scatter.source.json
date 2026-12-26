@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dietitian-annual-income",
+  "yKey": "doctor-annual-income",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/dietitian-annual-income/values.json × r2:app/ranking/doctor-annual-income/values.json",
+  "label": "栄養士の平均年収と医師の平均年収",
+  "pearsonR": -0.07424708277542422,
+  "axes": {
+    "x": {
+      "metricKey": "dietitian-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "doctor-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

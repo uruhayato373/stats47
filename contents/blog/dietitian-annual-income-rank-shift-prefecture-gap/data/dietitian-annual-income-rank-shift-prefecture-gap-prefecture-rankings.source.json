@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dietitian-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "栄養士の平均年収",
+  "source": "r2:app/ranking/dietitian-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dietitian-annual-income-rank-shift-prefecture-gap --keys dietitian-annual-income --year 2023"
+}

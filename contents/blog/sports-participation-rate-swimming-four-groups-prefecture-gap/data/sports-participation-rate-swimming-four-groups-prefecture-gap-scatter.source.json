@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-participation-rate-swimming",
+  "yKey": "sports-participation-rate-yoga",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/sports-participation-rate-swimming/values.json × r2:app/ranking/sports-participation-rate-yoga/values.json",
+  "label": "水泳をした人の割合とヨガをした人の割合",
+  "pearsonR": 0.6215222151375094,
+  "axes": {
+    "x": {
+      "metricKey": "sports-participation-rate-swimming",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sports-participation-rate-yoga",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
