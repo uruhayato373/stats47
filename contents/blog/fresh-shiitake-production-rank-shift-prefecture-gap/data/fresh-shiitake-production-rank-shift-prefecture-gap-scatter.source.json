@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fresh-shiitake-production",
+  "yKey": "dried-shiitake-production",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "t × t",
+  "source": "r2:app/ranking/fresh-shiitake-production/values.json × r2:app/ranking/dried-shiitake-production/values.json",
+  "label": "生しいたけの生産量と乾しいたけの生産量",
+  "pearsonR": 0.12122449265032134,
+  "axes": {
+    "x": {
+      "metricKey": "fresh-shiitake-production",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dried-shiitake-production",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

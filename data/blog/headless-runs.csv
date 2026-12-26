@@ -2300,3 +2300,15 @@ b1000-g13-a2-12270537,2026-12-26,fire-insurance-claims-paid-amount-similar-pairs
 b1000-g13-a2-12270537,2026-12-26,fire-service-officers-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17142,6926,0.1378,pass,PASS,52
 b1000-g13-a2-12270537,2026-12-26,fire-pump-vehicle-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38110,11299,0.2654,pass,PASS,77
 b1000-g13-a2-12270537,2026-12-26,fire-insurance-housing-general-new-contract-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,72274,27287,0.5619,pass,PASS,191
+b1000-g13-a3-12270546,2026-12-26,floor-area-per-owner-occupied-dwelling-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38251,17945,0.3324,pass,PASS,128
+b1000-g13-a3-12270546,2026-12-26,foreign-actual-overnight-guests-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49161,19418,0.3908,pass,PASS,133
+b1000-g13-a3-12270546,2026-12-26,fire-water-source-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48986,22028,0.4162,pass,PASS,158
+b1000-g13-a3-12270546,2026-12-26,foreign-guest-nights-taiwan-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38718,13140,0.2863,pass,REVISE,94
+b1000-g13-a3-12270546,2026-12-26,foreign-guest-nights-china-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57557,21258,0.4428,pass,PASS,150
+b1000-g13-a3-12270546,2026-12-26,foreign-guest-nights-south-korea-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50087,26425,0.4646,pass,PASS,190
+b1000-g13-a3-12270546,2026-12-26,fresh-shiitake-production-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57025,18402,0.4121,pass,PASS,134
+b1000-g13-a3-12270546,2026-12-26,gas-station-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36087,16626,0.3106,pass,REVISE,121
+b1000-g13-a3-12270546,2026-12-26,general-clinic-count-nephrology-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48047,14007,0.3322,pass,PASS,103
+b1000-g13-a3-12270546,2026-12-26,general-clinic-count-neurological-medicine-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37981,11262,0.2645,pass,REVISE,78
+b1000-g13-a3-12270546,2026-12-26,general-clinic-count-neurosurgery-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36138,14986,0.2944,pass,PASS,116
+b1000-g13-a3-12270546,2026-12-26,general-clinic-count-obstetrics-gynecology-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71628,20785,0.4943,pass,PASS,142
