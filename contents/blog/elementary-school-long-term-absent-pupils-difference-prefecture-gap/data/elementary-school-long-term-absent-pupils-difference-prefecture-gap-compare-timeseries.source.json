@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elementary-school-long-term-absent-pupils-illness-30-days-plus",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "elementary-school-long-term-absence-school-refusal",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "小学校長期欠席児童数（病気）と小学校長期欠席児童数（不登校）",
+  "unit": "人",
+  "year": "2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "gas-station-count",
+  "yKey": "light-and-small-special-vehicle-count",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "箇所 × 台",
+  "source": "r2:app/ranking/gas-station-count/values.json × r2:app/ranking/light-and-small-special-vehicle-count/values.json",
+  "label": "給油所数と軽自動車及び小型特殊自動車台数",
+  "pearsonR": 0.9187267698849468,
+  "axes": {
+    "x": {
+      "metricKey": "gas-station-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "light-and-small-special-vehicle-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

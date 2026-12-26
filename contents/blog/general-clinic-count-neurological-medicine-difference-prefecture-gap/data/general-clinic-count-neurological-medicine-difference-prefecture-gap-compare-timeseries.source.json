@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "general-clinic-count-neurological-medicine",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "general-hospital-count-neurological-medicine",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "診療科目別一般診療所数と診療科目別一般病院数",
+  "unit": "施設",
+  "year": "2023"
+}

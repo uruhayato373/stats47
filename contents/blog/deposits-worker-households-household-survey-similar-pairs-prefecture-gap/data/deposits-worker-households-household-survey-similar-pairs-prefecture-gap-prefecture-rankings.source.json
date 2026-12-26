@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "deposits-worker-households-household-survey",
+  "year": "2025",
+  "unit": "円",
+  "label": "預貯金",
+  "source": "r2:app/ranking/deposits-worker-households-household-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug deposits-worker-households-household-survey-similar-pairs-prefecture-gap --keys deposits-worker-households-household-survey --year 2025"
+}

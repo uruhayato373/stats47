@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "deposits-worker-households-household-survey",
+  "yKey": "regular-income-worker-households-kakei",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/deposits-worker-households-household-survey/values.json × r2:app/ranking/regular-income-worker-households-kakei/values.json",
+  "label": "預貯金と経常収入",
+  "pearsonR": 0.910900849490814,
+  "axes": {
+    "x": {
+      "metricKey": "deposits-worker-households-household-survey",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "regular-income-worker-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
