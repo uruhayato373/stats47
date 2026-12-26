@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sixth-industry-agriculture-entities",
+  "year": "2017",
+  "unit": "事業体",
+  "label": "6次産業農業生産関連事業体数",
+  "source": "r2:app/ranking/sixth-industry-agriculture-entities/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sixth-industry-agriculture-entities-five-year-change-prefecture-gap --keys sixth-industry-agriculture-entities --year 2017"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commercial-establishments",
+  "yKey": "manufacturing-establishments",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/commercial-establishments/values.json × r2:app/ranking/manufacturing-establishments/values.json",
+  "label": "商業事業所数と製造業事業所数",
+  "pearsonR": 0.8487981504176356,
+  "axes": {
+    "x": {
+      "metricKey": "commercial-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "manufacturing-establishments",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
