@@ -70,6 +70,19 @@
       "action": "start",
       "note": "担当 codex/growth-b-1226 全ランキングの関連記事。GA4の表示とクリックをURL・端末別に集計",
       "at": "2026-12-26T03:00:12.874Z"
+    },
+    {
+      "id": "C1",
+      "action": "done",
+      "note": "100企画: 採用25 既対応27 見送り28 要確認20。根拠 2026-12-26-growth-municipalities.md。新13指標は公開待ち。統合後に data-configs 1611件・市区町村36件・型・metrics:check・check-datasets・docs 合格。data:check はR2認証切れ、regen-derived の最終段は未実行",
+      "commit": "dee5a35c117d6747418cd487357ef69cf194fa84",
+      "at": "2026-12-26T03:08:10.308Z"
+    },
+    {
+      "id": "C2",
+      "action": "start",
+      "note": "担当 codex/growth-c-1226 独自分析50企画。制作は制作担当、反証は analysis-critic を分ける",
+      "at": "2026-12-26T03:08:10.408Z"
     }
   ]
 }
