@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "late-stage-elderly-medical-expenses-per-person",
+  "yKey": "national-health-insurance-treatment-cost-per-insured",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/late-stage-elderly-medical-expenses-per-person/values.json × r2:app/ranking/national-health-insurance-treatment-cost-per-insured/values.json",
+  "label": "1人当たり後期高齢者医療費と国民健康保険被保険者1人当たり診療費",
+  "pearsonR": 0.528717968248895,
+  "axes": {
+    "x": {
+      "metricKey": "late-stage-elderly-medical-expenses-per-person",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-health-insurance-treatment-cost-per-insured",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

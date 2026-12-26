@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "late-elderly-medical-expense-per-insured",
+  "year": "2023",
+  "unit": "円",
+  "label": "後期高齢者医療費",
+  "source": "r2:app/ranking/late-elderly-medical-expense-per-insured/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug late-stage-elderly-insured-count-top10-overlap-basics --keys late-elderly-medical-expense-per-insured --year 2023"
+}

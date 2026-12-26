@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-prefecture-job-placements-general",
+  "year": "2024",
+  "unit": "件",
+  "label": "他県への就職件数",
+  "source": "r2:app/ranking/other-prefecture-job-placements-general/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug job-placements-general-annual-total-difference-prefecture-gap --keys other-prefecture-job-placements-general --year 2024"
+}

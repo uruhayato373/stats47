@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "late-stage-elderly-insured-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "後期高齢者医療被保険者数",
+  "source": "r2:app/ranking/late-stage-elderly-insured-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug late-stage-elderly-insured-count-top10-overlap-basics --keys late-stage-elderly-insured-count --year 2023"
+}

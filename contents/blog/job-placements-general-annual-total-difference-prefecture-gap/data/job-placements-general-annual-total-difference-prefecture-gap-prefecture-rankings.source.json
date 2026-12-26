@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "job-placements-general-annual-total",
+  "year": "2024",
+  "unit": "件",
+  "label": "就職件数（一般）",
+  "source": "r2:app/ranking/job-placements-general-annual-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug job-placements-general-annual-total-difference-prefecture-gap --keys job-placements-general-annual-total --year 2024"
+}

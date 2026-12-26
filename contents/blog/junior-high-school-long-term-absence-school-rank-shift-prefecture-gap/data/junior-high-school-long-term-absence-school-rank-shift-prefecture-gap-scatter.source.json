@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-high-school-long-term-absence-school-refusal",
+  "yKey": "junior-high-school-long-term-absent-students-illness-30-days-plus",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/junior-high-school-long-term-absence-school-refusal/values.json × r2:app/ranking/junior-high-school-long-term-absent-students-illness-30-days-plus/values.json",
+  "label": "中学校長期欠席生徒数（不登校）と中学校長期欠席生徒数（病気）",
+  "pearsonR": 0.8750550400222764,
+  "axes": {
+    "x": {
+      "metricKey": "junior-high-school-long-term-absence-school-refusal",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-school-long-term-absent-students-illness-30-days-plus",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

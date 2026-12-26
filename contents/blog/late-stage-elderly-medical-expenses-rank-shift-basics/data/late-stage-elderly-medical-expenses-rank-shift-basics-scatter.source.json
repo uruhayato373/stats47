@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "late-stage-elderly-medical-expenses",
+  "yKey": "late-stage-elderly-medical-expenses-per-person",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千円 × 円",
+  "source": "r2:app/ranking/late-stage-elderly-medical-expenses/values.json × r2:app/ranking/late-stage-elderly-medical-expenses-per-person/values.json",
+  "label": "後期高齢者医療費と1人当たり後期高齢者医療費",
+  "pearsonR": 0.15926930855728122,
+  "axes": {
+    "x": {
+      "metricKey": "late-stage-elderly-medical-expenses",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "late-stage-elderly-medical-expenses-per-person",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

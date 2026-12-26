@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "kindergarten-enrolled-children-public",
+  "yKey": "public-kindergarten-student-ratio",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/kindergarten-enrolled-children-public/values.json × r2:app/ranking/public-kindergarten-student-ratio/values.json",
+  "label": "幼稚園在園者数と公立幼稚園在園者比率",
+  "pearsonR": 0.41922464454372155,
+  "axes": {
+    "x": {
+      "metricKey": "kindergarten-enrolled-children-public",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-kindergarten-student-ratio",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

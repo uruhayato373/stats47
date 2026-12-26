@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-long-term-absent-students-illness-30-days-plus",
+  "year": "2023",
+  "unit": "人",
+  "label": "中学校長期欠席生徒数（病気）",
+  "source": "r2:app/ranking/junior-high-school-long-term-absent-students-illness-30-days-plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-long-term-absence-school-rank-shift-prefecture-gap --keys junior-high-school-long-term-absent-students-illness-30-days-plus --year 2023"
+}

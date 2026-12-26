@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "labor-union-member-count",
+  "yKey": "workers-general-per-10-persons",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 10人",
+  "source": "r2:app/ranking/labor-union-member-count/values.json × r2:app/ranking/workers-general-per-10-persons/values.json",
+  "label": "労働組合員数と労働者数",
+  "pearsonR": 0.9904774252071257,
+  "axes": {
+    "x": {
+      "metricKey": "labor-union-member-count",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "workers-general-per-10-persons",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

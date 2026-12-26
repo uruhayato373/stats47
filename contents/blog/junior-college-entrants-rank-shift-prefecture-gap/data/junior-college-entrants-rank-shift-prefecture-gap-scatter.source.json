@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-college-entrants",
+  "yKey": "in-prefecture-graduates-entering-other-prefecture-junior-college",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/junior-college-entrants/values.json × r2:app/ranking/in-prefecture-graduates-entering-other-prefecture-junior-college/values.json",
+  "label": "短期大学入学者数と当該県の高校出身者で他県の短期大学入学者数",
+  "pearsonR": 0.5750716536982701,
+  "axes": {
+    "x": {
+      "metricKey": "junior-college-entrants",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "in-prefecture-graduates-entering-other-prefecture-junior-college",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
