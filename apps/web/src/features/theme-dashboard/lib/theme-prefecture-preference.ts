@@ -44,6 +44,12 @@ export function resolveInitialThemePrefecture({
   return DEFAULT_THEME_PREFECTURE;
 }
 
+/** ブラウザが覚えている県 (`document.cookie`)。覚えていない・全国を選んだときは null */
+export function readThemePrefecturePreference(cookie: string): ThemePrefectureSelection | null {
+  const entry = cookie.split("; ").find((pair) => pair.startsWith(`${THEME_PREFECTURE_COOKIE_NAME}=`));
+  return resolveThemePrefectureCode(entry?.slice(THEME_PREFECTURE_COOKIE_NAME.length + 1));
+}
+
 export function writeThemePrefecturePreference(areaCode: string | null): void {
   const value = areaCode ?? THEME_PREFECTURE_SET_VALUE;
   document.cookie = `${THEME_PREFECTURE_COOKIE_NAME}=${encodeURIComponent(value)};path=/;max-age=${COOKIE_MAX_AGE_SECONDS};SameSite=Lax`;

@@ -459,7 +459,7 @@ async function main() {
       case "city":
         return [area(s[1]), ...citiesIn(s[1]), ...cityThemes.filter((slug) => isCityThemeIndexable(s[3], slug)).map((themeSlug) => hrefFor("city-theme", { areaCode: s[1], cityCode: s[3], themeSlug }))];
       case "city-theme":
-        return municipalityMetricKeysForPrefectureTheme(s[4]).filter((k) => municipalityData.get(k)?.cities.has(s[3])).map((k) => muniIn(k, s[1]));
+        return [hrefFor("city", { areaCode: s[1], cityCode: s[3] }), ...municipalityMetricKeysForPrefectureTheme(s[4]).filter((k) => municipalityData.get(k)?.cities.has(s[3])).map((k) => muniIn(k, s[1]))];
       case "municipality-theme":
         return municipalityMetricKeysForPrefectureTheme(s[2]).map(muni);
       case "municipality-ranking":

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 
 import { isPrefectureAreaCode, PREFECTURE_CODE_2DIGIT_RE, to5DigitPrefCode, to2DigitPrefCode } from "@stats47/area/area-code";
 import { ChartPanel } from "@stats47/components";
+import { Button } from "@stats47/components/atoms/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@stats47/components/atoms/ui/select";
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
 import { Map as MapIcon } from "lucide-react";
@@ -12,6 +13,7 @@ import { MapTableSplit } from "@/components/charts/MapTableSplit";
 
 
 import type { AreaType } from "@/features/area";
+import { useRememberedPrefectureCode } from "@/features/theme-dashboard/region-memory";
 
 import { trackUiInteraction } from "@/lib/analytics/events";
 
@@ -101,6 +103,9 @@ export function RankingVisualizationSection({
     // 表の並び・順位は変えず、地域コード順の一覧から同じ詳細を開く。
     const choices = useMemo(() => detailRows.filter((row) => isPrefectureAreaCode(row.areaCode))
         .sort((a, b) => a.areaCode.localeCompare(b.areaCode)), [detailRows]);
+    // 県のページ・テーマで見ていた県 (Cookie)。地図と表で強調し、順位を押せば詳細が開く。テーマの県ごとの表示 (onSelectArea) では使わない
+    const rememberedCode = useRememberedPrefectureCode();
+    const remembered = onSelectArea ? undefined : choices.find((row) => row.areaCode === rememberedCode);
     const picker = useRef<HTMLButtonElement>(null);
     const fromPicker = useRef(false);
     const [detailAreaCode, setDetailAreaCode] = useState<string | null>(null);
@@ -117,7 +122,7 @@ export function RankingVisualizationSection({
         }
     }, [areaType, onSelectArea, onAreaViewed]);
 
-    const openDetail = useCallback((areaCode: string | null, source: "map" | "table" | "detail_sheet" | "search") => {
+    const openDetail = useCallback((areaCode: string | null, source: "map" | "table" | "detail_sheet" | "search" | "remembered") => {
         if (onSelectArea) {
             onSelectArea(areaCode);
             return;
@@ -143,6 +148,17 @@ export function RankingVisualizationSection({
             action={
                 <div className="flex flex-col items-end gap-1.5 @sm:flex-row @sm:items-center">
                   <div className="flex flex-wrap items-center justify-end gap-2">
+                    {remembered && (
+                        <Button
+                            variant="outline"
+                            className="min-h-10"
+                            disabled={isPending}
+                            aria-label={`${remembered.areaName}は${remembered.rank}位。詳細を開く`}
+                            onClick={() => openDetail(remembered.areaCode, "remembered")}
+                        >
+                            {remembered.areaName} {remembered.rank}位
+                        </Button>
+                    )}
                     {choices.length > 0 && !onSelectArea && (
                         <Select
                             value={null}
@@ -190,7 +206,7 @@ export function RankingVisualizationSection({
                         bare
                         colorViewSwitch
                         mapClassName="h-full"
-                        selectedPrefectureCode={detailAreaCode ?? highlightAreaCode}
+                        selectedPrefectureCode={detailAreaCode ?? highlightAreaCode ?? remembered?.areaCode ?? null}
                         onPrefectureClick={(code) => openDetail(code, "map")}
                         valueDisplay={valueDisplay}
                     />
@@ -202,7 +218,7 @@ export function RankingVisualizationSection({
                         areaScope={areaScope}
                         bare
                         onSelectArea={areaType === "prefecture" ? (code) => openDetail(code, "table") : undefined}
-                        selectedAreaCode={detailAreaCode ?? highlightAreaCode}
+                        selectedAreaCode={detailAreaCode ?? highlightAreaCode ?? remembered?.areaCode ?? null}
                         valueDisplay={valueDisplay}
                     />
                 }
