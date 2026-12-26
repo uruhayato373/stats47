@@ -68,6 +68,9 @@ export default async function NoteContentPage({ searchParams }: { searchParams: 
           Git記事台帳の公開記録と制作中の記事を確認します。本文はR2に保存します。この画面の「未公開」はnote.com管理画面の下書き件数ではありません。
         </p>
         <div className="flex flex-wrap gap-2">
+          <Link href="/product/ledger#note-rollout" className={buttonVariants({ variant: "outline", size: "sm" })}>
+            無料記事・商品・会員実習の配信計画
+          </Link>
           <Link href="/channel/note/covers" className={buttonVariants({ variant: "outline", size: "sm" })}>
             カバー画像を分類別に確認する
           </Link>

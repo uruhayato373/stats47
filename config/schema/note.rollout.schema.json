@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "無料note、商品見本、会員実習の企画と公開前提",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "planPublishedOn", "windowsCheckedOn", "series", "specials", "campaigns"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "planPublishedOn": { "type": ["string", "null"], "format": "date" },
+    "windowsCheckedOn": { "type": ["string", "null"], "format": "date" },
+    "series": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/lesson" } },
+    "specials": { "type": "array", "items": { "allOf": [{ "$ref": "#/definitions/lesson" }, { "required": ["sourceKey"] }] } },
+    "campaigns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["productId", "sourceKey", "exampleId", "headline", "lead", "exercise", "member", "question"],
+        "properties": {
+          "productId": { "type": "string", "pattern": "^P-[0-9]+$" },
+          "sourceKey": { "$ref": "#/definitions/key" },
+          "exampleId": { "$ref": "#/definitions/key" },
+          "headline": { "$ref": "#/definitions/text" },
+          "lead": { "$ref": "#/definitions/text" },
+          "exercise": { "$ref": "#/definitions/text" },
+          "member": { "$ref": "#/definitions/text" },
+          "question": { "$ref": "#/definitions/text" }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "key": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "text": { "type": "string", "pattern": "\\S" },
+    "lesson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "topic", "deliverable", "question"],
+      "properties": {
+        "key": { "type": "string", "pattern": "^membership-[a-z0-9-]+$" },
+        "sourceKey": { "$ref": "#/definitions/key" },
+        "topic": { "$ref": "#/definitions/text" },
+        "deliverable": { "$ref": "#/definitions/text" },
+        "question": { "$ref": "#/definitions/text" }
+      }
+    }
+  }
+}

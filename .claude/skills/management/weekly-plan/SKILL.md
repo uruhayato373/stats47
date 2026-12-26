@@ -46,6 +46,7 @@ primary_agent: strategy-advisor
   node -e 'const s=require("./packages/ops/src/sns/sns-posts-store.cjs");const by={};for(const p of s.loadAll()){const k=(p.domain||"?")+"/"+(p.platform||"?")+"/"+(p.status||"?");by[k]=(by[k]||0)+1}console.log(JSON.stringify(by,null,2))'
   ```
 - .local/r2/blog/ 配下の記事数（公開済み / 下書き）
+- `npm run -s note:rollout` から無料記事、商品導線の点検、会員連載の候補を取り出す。採用分は `npm run -s note:rollout -- --key <キー>` で既存の下書きと作成例を確認する。プラン公開待ちでも非公開の準備は進められる。手順は `docs/30_note記事企画/note戦略.md`「商品と会員実習の配信計画」。計画への採用は配信の許可を兼ねない。
 - ブログ記事の未実行企画（`ls docs/30_note記事企画/backlog/ 2>/dev/null | head -20` 件数）
 
 出力形式: 「投稿可能なコンテンツ数」「記事パイプラインの状態」「ボトルネック」

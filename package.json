@@ -118,6 +118,7 @@
     "preflight:pr": "node .claude/scripts/lib/preflight-commit.mjs --pr",
     "test:content-routines": "node --test .claude/scripts/lib/__tests__/content-generation-routine.test.cjs .claude/scripts/lib/__tests__/summarize-claude-execution.test.mjs .claude/scripts/lib/__tests__/record-claude-usage.test.mjs",
     "test:ig-ledger": "node --test packages/ops/src/sns/__tests__/ig-ledger-core.test.cjs packages/ops/src/sns/__tests__/instagram-post-from-schedule.test.cjs",
+    "note:rollout": "node .claude/scripts/note/rollout.mjs",
     "note:article": "node .claude/scripts/note/note-article.mjs",
     "note:price": "node .claude/scripts/note/update-note-price.mjs",
     "products:ledger": "node .claude/scripts/products/build-product-ledger.mjs",
