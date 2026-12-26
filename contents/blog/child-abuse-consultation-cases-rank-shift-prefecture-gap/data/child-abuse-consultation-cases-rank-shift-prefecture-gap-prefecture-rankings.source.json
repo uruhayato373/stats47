@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "child-abuse-consultation-cases",
+  "year": "2023",
+  "unit": "件",
+  "label": "児童相談所における児童虐待相談の対応件数",
+  "source": "r2:app/ranking/child-abuse-consultation-cases/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-abuse-consultation-cases-rank-shift-prefecture-gap --keys child-abuse-consultation-cases --year 2023"
+}

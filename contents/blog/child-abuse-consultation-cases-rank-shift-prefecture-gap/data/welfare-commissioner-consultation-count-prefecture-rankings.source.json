@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-commissioner-consultation-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "民生委員（児童委員）相談・支援件数",
+  "source": "r2:app/ranking/welfare-commissioner-consultation-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-abuse-consultation-cases-rank-shift-prefecture-gap --keys welfare-commissioner-consultation-count --year 2023"
+}
