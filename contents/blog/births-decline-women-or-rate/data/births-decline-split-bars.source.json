@@ -1,7 +1,7 @@
 {
   "kind": "derived",
   "source": "国勢調査の女性の年齢5歳階級人口 (e-Stat 0004019348・0003445162) と人口動態調査の出生数",
-  "transform": "出生数の対数の変化を、女性の人数の対数の変化と女性1人当たり出生数の対数の変化に分け、それぞれの割合を出す",
+  "transform": "母の年齢5区分ごとに、女性の人数の変化と出生率の変化の寄与を平均の値で分けて合計する",
   "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
   "displaySources": [
     {

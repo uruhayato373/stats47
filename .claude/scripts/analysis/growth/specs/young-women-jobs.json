@@ -2,8 +2,8 @@
   "question": "B06-1 若い女性が大都市へ出ていくのは地元に仕事が少ないからか",
   "metrics": [
     {
-      "alias": "day",
-      "key": "day-time-population-ratio",
+      "alias": "age",
+      "key": "population-aged-15-64",
       "years": [
         2020
       ]

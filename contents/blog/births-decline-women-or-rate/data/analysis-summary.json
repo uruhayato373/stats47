@@ -1,70 +1,101 @@
 {
   "n": 47,
-  "birthsFrom": 995463,
+  "birthsFrom": 991423,
   "birthsTo": 839210,
-  "change": -15.7,
+  "change": -15.4,
   "women20": -7.6,
   "women49": -5.1,
-  "share49": 31,
-  "share39": 46,
-  "perShare39": 54,
-  "perShare49": 69,
-  "womenMajor": 36,
-  "tokyoShare": -9,
-  "rows": [
+  "womenShare": 53,
+  "rateShare": 47,
+  "ageGroups": 5,
+  "coarse49": 32,
+  "coarse39": 47,
+  "womenMajor": 40,
+  "prefMedian": 68.7,
+  "tokyoShare": 8,
+  "groups": [
     {
-      "label": "20〜39歳の女性で分ける",
-      "women": 46,
-      "rate": 54
+      "label": "15〜24歳",
+      "women": 577.3,
+      "womenChange": -2.7,
+      "rateChange": -20.9
     },
     {
-      "label": "15〜49歳の女性で分ける",
-      "women": 31,
-      "rate": 69
+      "label": "25〜29歳",
+      "women": 302.3,
+      "womenChange": -5.9,
+      "rateChange": -10.4
+    },
+    {
+      "label": "30〜34歳",
+      "women": 325.7,
+      "womenChange": -10.9,
+      "rateChange": -5.6
+    },
+    {
+      "label": "35〜39歳",
+      "women": 369.3,
+      "womenChange": -11.1,
+      "rateChange": -1.9
+    },
+    {
+      "label": "40歳以上",
+      "women": 908,
+      "womenChange": -1.4,
+      "rateChange": -6.4
+    }
+  ],
+  "rows": [
+    {
+      "label": "5つの年齢で分ける",
+      "women": 53,
+      "rate": 47
+    },
+    {
+      "label": "20〜39歳をまとめる",
+      "women": 47,
+      "rate": 53
+    },
+    {
+      "label": "15〜49歳をまとめる",
+      "women": 32,
+      "rate": 68
     }
   ],
   "shares": {
-    "女性の人数の減少": 46,
-    "女性1人当たりの出生の減少": 54
+    "女性の人数と年齢構成": 52.7,
+    "年齢ごとの出生率の低下": 47.3
   },
   "baseline": {
-    "womenShare": 46,
-    "medianPref": 65.6
+    "womenShare": 52.7,
+    "medianPref": 68.7
   },
   "robustness": [
     {
-      "case": "20〜39歳の女性を基準",
-      "value": 46
+      "case": "5つの年齢で分ける",
+      "value": 52.7
     },
     {
-      "case": "15〜49歳の女性を基準",
-      "value": 30.8
+      "case": "20〜39歳をまとめる",
+      "value": 47.1
     },
     {
-      "case": "東京都を除く20〜39歳基準",
-      "value": 52.4
+      "case": "東京都を除いて5つの年齢で分ける",
+      "value": 58.8
     }
   ],
   "counter": [
     {
-      "name": "高知県",
-      "share": 92
+      "name": "東京都",
+      "share": 8
     },
     {
-      "name": "徳島県",
-      "share": 84
+      "name": "埼玉県",
+      "share": 39
     },
     {
-      "name": "鹿児島県",
-      "share": 83
-    },
-    {
-      "name": "山梨県",
-      "share": 82
-    },
-    {
-      "name": "宮崎県",
-      "share": 82
+      "name": "沖縄県",
+      "share": 41
     }
   ]
 }

@@ -5,7 +5,61 @@
       "alias": "births",
       "key": "births",
       "years": [
-        2014,
+        2015,
+        2016,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    {
+      "alias": "u25",
+      "key": "births-mother-under25",
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    {
+      "alias": "a25",
+      "key": "births-mother-age25to29",
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    {
+      "alias": "a30",
+      "key": "births-mother-age30to34",
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    {
+      "alias": "a35",
+      "key": "births-mother-age35to39",
+      "years": [
+        2015,
+        2016,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    {
+      "alias": "a40",
+      "key": "births-mother-age40plus",
+      "years": [
         2015,
         2016,
         2019,

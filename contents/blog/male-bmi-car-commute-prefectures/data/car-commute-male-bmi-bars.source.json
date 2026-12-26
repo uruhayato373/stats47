@@ -1,11 +1,11 @@
 {
   "kind": "derived",
-  "source": "r2:app/stats/commute-by-car/values.json + r2:app/stats/commute-by-train/values.json + r2:app/stats/commute-by-bus/values.json + r2:app/stats/commute-by-bicycle/values.json + r2:app/stats/commute-by-motorcycle/values.json + r2:app/stats/commute-on-foot/values.json + r2:app/stats/bmi-male-20to69-age-adjusted/values.json",
-  "transform": "通勤・通学の車の割合で47都道府県を3区分し、区分ごとの男性BMI (年齢調整値) の中央値を計算する",
+  "source": "r2:app/stats/commute-by-car/values.json + r2:app/stats/commute-by-train/values.json + r2:app/stats/commute-by-bus/values.json + r2:app/stats/commute-by-bicycle/values.json + r2:app/stats/commute-by-motorcycle/values.json + r2:app/stats/commute-on-foot/values.json + r2:app/stats/bmi-male-20to69-age-adjusted/values.json + r2:app/stats/health-checkup-bmi-25-plus-rate/values.json",
+  "transform": "通勤・通学の車の割合で47都道府県を3区分し、区分ごとのBMI25以上の割合の中央値を計算する",
   "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
   "displaySources": [
     {
-      "label": "国民健康・栄養調査"
+      "label": "NDBオープンデータ"
     },
     {
       "label": "国勢調査",

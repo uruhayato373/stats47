@@ -87,23 +87,6 @@ export async function prepareMigration20s() {
   }
 }
 
-export const obstetricFacilities = new Map<string, Map<number, number>>();
-export async function prepareObstetrics() {
-  if (obstetricFacilities.size) return;
-  const rows = await estat({ statsDataId: "0000010109", cdCat01: "I530120,I530121,I530216,I530217" });
-  const seen = new Map<string, number>();
-  for (const r of rows) {
-    const v = Number(r.$);
-    if (!Number.isFinite(v)) continue;
-    const year = Number(r["@time"].slice(0, 4));
-    const byYear = obstetricFacilities.get(r["@area"]) ?? new Map<number, number>();
-    byYear.set(year, (byYear.get(year) ?? 0) + v);
-    obstetricFacilities.set(r["@area"], byYear);
-    seen.set(`${r["@area"]}-${year}`, (seen.get(`${r["@area"]}-${year}`) ?? 0) + 1);
-  }
-  for (const [key, count] of seen) if (/-(2014|2023)$/.test(key) && count !== 4) throw new Error(`産科の施設の区分が欠ける ${key}`);
-}
-
 export const cityMigration20s = new Map<string, number>();
 export async function prepareCityMigration() {
   if (cityMigration20s.size) return;
@@ -122,9 +105,6 @@ export const DEFS: Record<string, Def> = {
   "lodging": { level: "prefecture", prepare: prepareMigration20s, metrics: [m("stay", "total-overnight-guests", 2014, 2019), m("pop", "total-population", 2015)],
     x: (v) => { const a = v("stay", 2014), b = v("stay", 2019); return a && b ? (b / a - 1) * 100 : null; },
     y: (v, code) => { const mg = prefMigration20s.get(code), p = v("pop", 2015); const a = mg?.get(2014), b = mg?.get(2019); return a !== undefined && b !== undefined && p ? ((b - a) / p) * 1000 : null; } },
-  "obstetric": { level: "prefecture", prepare: prepareObstetrics, metrics: [m("births", "births", 2014, 2023)],
-    x: (_v, code) => { const o = obstetricFacilities.get(code); const a = o?.get(2014), b = o?.get(2023); return a && b ? (b / a - 1) * 100 : null; },
-    y: (v) => { const a = v("births", 2014), b = v("births", 2023); return a && b ? (b / a - 1) * 100 : null; } },
   "stay20s": { level: "city", prepare: prepareCityMigration, metrics: [m("pop", "total-population", 2015, 2020, 2025)],
     x: (v, code) => { const g = cityMigration20s.get(code), p = v("pop", 2015); return g !== undefined && p && p >= 5000 ? (g / p) * 1000 : null; },
     y: (v) => { const a = v("pop", 2020), b = v("pop", 2025), p = v("pop", 2015); return a && b && p && p >= 5000 ? (b / a - 1) * 100 : null; } },
@@ -185,7 +165,7 @@ export const DEFS: Record<string, Def> = {
     y: (_v, code) => { const b = w(2020, code); return b && b.adult >= 500 ? (b.young / b.adult) * 1000 : null; } },
   "b061": { level: "city", prepare: prepareWomen, metrics: [m("day", "day-time-population-ratio", 2020), m("move", "net-migration-aged-20s-female", 2020, 2021, 2022)],
     x: (v) => v("day", 2020), y: (v, code) => { const b = w(2020, code), t = total(v, "move", [2020, 2021, 2022]); return b && t !== null && b.twenties >= 200 ? (t / b.twenties) * 100 : null; } },
-  "f08": { level: "prefecture", metrics: [m("car", "commute-by-car", 2020), m("train", "commute-by-train", 2020), m("bus", "commute-by-bus", 2020), m("bike", "commute-by-bicycle", 2020), m("moto", "commute-by-motorcycle", 2020), m("foot", "commute-on-foot", 2020), m("bmi", "bmi-male-20to69-age-adjusted", 2024)],
+  "f08": { level: "prefecture", metrics: [m("car", "commute-by-car", 2020), m("train", "commute-by-train", 2020), m("bus", "commute-by-bus", 2020), m("bike", "commute-by-bicycle", 2020), m("moto", "commute-by-motorcycle", 2020), m("foot", "commute-on-foot", 2020), m("bmi", "bmi-male-20to69-age-adjusted", 2024), m("obese", "health-checkup-bmi-25-plus-rate", 2023)],
     x: (v) => { const parts = ["car", "train", "bus", "bike", "moto", "foot"].map((a) => v(a, 2020)); return parts.some((p) => p === null) ? null : (parts[0]! / (parts as number[]).reduce((s, p) => s + p, 0)) * 100; },
-    y: (v) => v("bmi", 2024) },
+    y: (v) => v("obese", 2023) },
 };

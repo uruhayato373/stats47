@@ -1,6 +1,14 @@
 {
   "n": 47,
   "year": 2023,
+  "gap": -3.86,
+  "bigAverage": 48.9,
+  "nationalShare": 33.3,
+  "effects": {
+    "rest": -2.91,
+    "share": -1.18,
+    "sapporo": 0.23
+  },
   "national": 60.9,
   "hokkaido": 57,
   "sapporo": 49.4,
@@ -8,8 +16,8 @@
   "sapporoShare": 39.9,
   "rank": 5,
   "restRank": 3,
-  "nationalRest": 63.7,
-  "restGap": 1.7,
+  "nationalRest": 66.9,
+  "restGap": 4.9,
   "rows": [
     {
       "label": "全国",
@@ -29,7 +37,11 @@
     },
     {
       "label": "大都市以外",
-      "value": 63.7
+      "value": 66.9
+    },
+    {
+      "label": "大都市平均",
+      "value": 48.9
     }
   ],
   "shares": {
@@ -38,7 +50,7 @@
   },
   "baseline": {
     "national": 60.9,
-    "nationalRest": 63.7,
+    "nationalRest": 66.9,
     "medianPref": 67.8
   },
   "robustness": [
@@ -52,7 +64,7 @@
     },
     {
       "case": "2023年の札幌市以外と政令市を除く全国の差",
-      "value": -1.6
+      "value": -4.8
     }
   ],
   "counter": [

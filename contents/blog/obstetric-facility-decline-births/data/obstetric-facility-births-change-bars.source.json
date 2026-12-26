@@ -1,7 +1,7 @@
 {
   "kind": "derived",
   "source": "r2:app/stats/births/values.json",
-  "transform": "産婦人科と産科を掲げる一般病院と診療所の数の増減率で47都道府県を3区分し、区分ごとの出生数の増減率の中央値を計算する",
+  "transform": "分娩を取り扱う病院と診療所の数の増減で二次医療圏を分け、圏の市区町村の出生数を合計した増減率の中央値を計算する",
   "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
   "displaySources": [
     {

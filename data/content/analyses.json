@@ -2575,11 +2575,12 @@
       "question": "若い女性が大都市へ出ていくのは地元に仕事が少ないからか",
       "spec": ".claude/scripts/analysis/growth/specs/young-women-jobs.json",
       "script": ".claude/scripts/analysis/growth/b061.ts",
-      "finding": "若い女性の流出は、地元の仕事の少なさだけでは説明できない。昼に人が集まる町でも20代女性の転入超過率の中央値は−8.49%で、昼に人が出ていく町の−9.15%と大きくは変わらない (相関係数0.12)。",
+      "finding": "若い女性の流出は、町の働き先の少なさでは説明できない。町で働く人の比が大きい町ほど、20代女性の転入超過率は低い側にあり (順位の相関係数-0.30、中央値は働き先の少ない町−5.76%、多い町−13.65%)、流出が小さいとは言えない。",
       "caveats": [
         "対象は1,321地域で、値がそろわない420地域は含みません。",
-        "昼夜間人口比率は通勤と通学を合わせた人の集まり方で、女性向けの仕事の数ではない。",
-        "移動は2020〜2022年の3年で、感染症の影響を受けた時期を含む。"
+        "町で働く人の数は男女と年齢を分けず、若い女性が就きたい仕事の数ではない。",
+        "移動は2020〜2022年の3年で、感染症の影響を受けた時期を含む。",
+        "通勤で隣の町へ働きに行ける町は、町内の働き先が少なくても人が住み続ける。"
       ],
       "observedAt": "2026-12-26",
       "article": {
@@ -2590,10 +2591,6 @@
           {
             "href": "/themes/population-dynamics",
             "label": "人口の動きのテーマ"
-          },
-          {
-            "href": "/ranking/day-time-population-ratio",
-            "label": "昼夜間人口比率のランキング"
           }
         ],
         "sourceLinks": [
@@ -2602,8 +2599,8 @@
             "label": "20代女性の転入超過を市区町村で見る"
           },
           {
-            "href": "/municipalities/ranking/day-time-population-ratio",
-            "label": "昼夜間人口比率を市区町村で見る"
+            "href": "/municipalities/ranking/population-aged-15-64",
+            "label": "15〜64歳の人口を市区町村で見る"
           }
         ]
       },
@@ -2614,13 +2611,13 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "昼夜間人口比率で3区分した20代女性の転入超過率の中央値は-9.15%、-12.06%、-8.49%。",
+          "result": "町で働く人の比で3区分した20代女性の転入超過率の中央値は-5.76%、-9.54%、-13.65%。",
           "evidence": "groups",
           "status": "done"
         },
         {
           "layer": "data",
-          "result": "昼夜間人口は総務省の国勢調査、移動は総務省の住民基本台帳人口移動報告の値です。",
+          "result": "働く人の数と人口は総務省の国勢調査、移動は総務省の住民基本台帳人口移動報告、所得は総務省の市町村税課税状況の値です。",
           "evidence": "n",
           "status": "done"
         },
@@ -2637,37 +2634,37 @@
         },
         {
           "layer": "robustness",
-          "result": "全体0.12、東京23区を除く0.04、平均から標準偏差の3倍を超える地域を除く0.04、順位の相関0.02、人口の対数の影響を引く0.12。",
+          "result": "全体0.02、東京23区を除く-0.17、平均から標準偏差の3倍を超える地域を除く-0.21、順位の相関-0.30、人口の対数の影響を引く0.08。",
           "evidence": "robustness",
           "status": "done"
         },
         {
           "layer": "measurement",
-          "result": "地元の仕事の多さは昼夜間人口比率で代わりに測った。求人数や業種は使っていない。",
+          "result": "地元の仕事の多さは従業地の就業者数を15〜64歳の人口で割った値で測った。求人数や業種は使っていない。",
           "evidence": "medianY",
           "status": "done"
         },
         {
           "layer": "baseline",
-          "result": "全市区町村の中央値は昼夜間人口比率96.2%、20代女性の転入超過率-9.49%。",
+          "result": "全市区町村の中央値は町で働く人の比84.2%、20代女性の転入超過率-9.49%。",
           "evidence": "medianX",
           "status": "done"
         },
         {
           "layer": "counterexample",
-          "result": "傾きの逆側にある市区町村が大きい側に199、小さい側に228ある。",
+          "result": "傾きの逆側にある市区町村が大きい側に288、小さい側に289ある。",
           "evidence": "counterHigh",
           "status": "done"
         },
         {
           "layer": "limits",
-          "result": "昼間の人口には学生も含まれ、大学のある町は仕事が少なくても比率が高くなります。",
+          "result": "都心の区のように働く人の比が極端に大きい町があるため、値をそのまま使う相関係数は、順位の相関係数と大きく違います。",
           "evidence": "interval",
           "status": "done"
         },
         {
           "layer": "figures",
-          "result": "昼に人が集まる区分でも20代女性の流出は他の区分と同じ程度",
+          "result": "働き先が多い区分ほど20代女性の転入超過率の中央値は低い",
           "evidence": "groups",
           "status": "done"
         }
@@ -2678,16 +2675,24 @@
           "value": "n"
         },
         {
-          "text": "相関係数は0.12。",
+          "text": "相関係数は0.02。",
           "value": "correlation"
         },
         {
-          "text": "「昼に人が出ていく」の中央値は-9.15%。",
+          "text": "「働き先が少ない」の中央値は-5.76%。",
           "value": "groups.0.medianY"
         },
         {
-          "text": "「昼に人が集まる」の中央値は-8.49%。",
+          "text": "「働き先が多い」の中央値は-13.65%。",
           "value": "groups.2.medianY"
+        },
+        {
+          "text": "所得と20代女性の転入超過率の順位の相関係数。",
+          "value": "incomeMoveRank"
+        },
+        {
+          "text": "働き先の比と所得の順位の相関係数。",
+          "value": "incomeRank"
         }
       ]
     },
@@ -2699,17 +2704,17 @@
       "question": "肥満が多い県はどこで、車社会と関係するか",
       "spec": ".claude/scripts/analysis/growth/specs/obesity-car-society.json",
       "script": ".claude/scripts/analysis/growth/f08.ts",
-      "finding": "肥満の指標の男性のBMIは岩手県、徳島県、高知県で高い。車社会の県との関係は弱く (相関係数0.23、95%の幅-0.01〜0.41)、人口の規模の影響を引くと-0.01になる。",
+      "finding": "肥満の指標 (特定健診のBMI25以上の割合) は沖縄県、青森県、北海道で高い。車社会の県との関係は弱い (相関係数0.23、95%の幅0.01〜0.41、人口の規模の影響を引くと0.26)。",
       "caveats": [
         "対象は47地域で、値がそろわない0地域は含みません。",
-        "国民健康・栄養調査は標本調査で、県ごとの平均の信頼区間は広い。",
+        "特定健診を受けた40〜74歳の値で、全県民の割合ではない。年齢調整していない。",
         "BMIは肥満の目安で、体脂肪や内臓脂肪を直接は測らない。",
         "車の割合は通勤・通学の手段で、日常の運動量そのものではない。"
       ],
       "observedAt": "2026-12-26",
       "article": {
         "slug": "male-bmi-car-commute-prefectures",
-        "titleHint": "肥満が多い県は車社会なのか",
+        "titleHint": "肥満が多い県はどこで、車社会と関係するのか",
         "chars": "1600-3200",
         "links": [
           {
@@ -2723,8 +2728,8 @@
         ],
         "sourceLinks": [
           {
-            "href": "/ranking/bmi-male-20to69-age-adjusted",
-            "label": "男性のBMIを県別に見る"
+            "href": "/ranking/health-checkup-bmi-25-plus-rate",
+            "label": "BMI25以上の人の割合を県別に見る"
           },
           {
             "href": "/ranking/commute-by-car",
@@ -2739,13 +2744,13 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "通勤・通学の車の割合で3区分した男性の年齢調整BMIの中央値は23.7kg/m²、24.1kg/m²、24.05kg/m²。",
+          "result": "通勤・通学の車の割合で3区分したBMI25以上の人の割合の中央値は28.9%、30.4%、30%。",
           "evidence": "groups",
           "status": "done"
         },
         {
           "layer": "data",
-          "result": "BMIは厚生労働省の国民健康・栄養調査、車の割合は総務省の国勢調査の値です。",
+          "result": "BMIの割合は厚生労働省のNDBオープンデータ、男性の平均BMIは国民健康・栄養調査、車の割合は総務省の国勢調査の値です。",
           "evidence": "n",
           "status": "done"
         },
@@ -2762,37 +2767,37 @@
         },
         {
           "layer": "robustness",
-          "result": "全体0.23、東京都を除く0.20、平均から標準偏差の3倍を超える地域を除く0.20、順位の相関0.20、人口の対数の影響を引く-0.01。",
+          "result": "全体0.23、東京都を除く0.19、平均から標準偏差の3倍を超える地域を除く0.21、順位の相関0.14、人口の対数の影響を引く0.26。",
           "evidence": "robustness",
           "status": "done"
         },
         {
           "layer": "measurement",
-          "result": "肥満はBMIの年齢調整値、車社会は通勤・通学の車の割合で測った。",
+          "result": "肥満は特定健診のBMI25以上の割合、車社会は通勤・通学の車の割合で測った。",
           "evidence": "medianY",
           "status": "done"
         },
         {
           "layer": "baseline",
-          "result": "全都道府県の中央値は通勤・通学の車の割合74.66%、男性の年齢調整BMI24kg/m²。",
+          "result": "全都道府県の中央値は通勤・通学の車の割合74.7%、BMI25以上の人の割合29.2%。",
           "evidence": "medianX",
           "status": "done"
         },
         {
           "layer": "counterexample",
-          "result": "傾きの逆側にある都道府県が大きい側に6、小さい側に5ある。",
+          "result": "傾きの逆側にある都道府県が大きい側に7、小さい側に6ある。",
           "evidence": "counterHigh",
           "status": "done"
         },
         {
           "layer": "limits",
-          "result": "国民健康・栄養調査は標本調査で、県ごとの値の幅は広く、小さな差は偶然の範囲に入ります。",
+          "result": "健診を受けた40〜74歳の人の値で、受けていない人や若い人は含みません。",
           "evidence": "interval",
           "status": "done"
         },
         {
           "layer": "figures",
-          "result": "車の割合の区分でBMIの中央値の差は小さい",
+          "result": "車の割合の区分でBMI25以上の割合の中央値の差は小さい",
           "evidence": "groups",
           "status": "done"
         }
@@ -2807,12 +2812,20 @@
           "value": "correlation"
         },
         {
-          "text": "「車が少ない」の中央値は23.7kg/m²。",
+          "text": "「車が少ない」の中央値は28.9%。",
           "value": "groups.0.medianY"
         },
         {
-          "text": "「車が多い」の中央値は24.05kg/m²。",
+          "text": "「車が多い」の中央値は30%。",
           "value": "groups.2.medianY"
+        },
+        {
+          "text": "岩手県の順位。",
+          "value": "ranks.iwate"
+        },
+        {
+          "text": "男性の平均BMIと車の割合の相関係数。",
+          "value": "male.correlation"
         }
       ]
     },
@@ -3820,16 +3833,15 @@
       "question": "救急出動が大きく増えた県は、高齢化が急に進んだ県なのか",
       "spec": ".claude/scripts/analysis/growth/specs/ambulance-calls-aging.json",
       "script": ".claude/scripts/analysis/growth/ambulance.ts",
-      "finding": "高齢化が急に進んだ県ほど救急出動の増え方が大きい傾向がある (相関係数0.53、東京都を除くと0.39)。ただし高齢化がゆるい県でも出動は+31.84%増えていた。",
+      "finding": "救急出動の増え方と高齢化の速さの関係は、測り方で消える。人口当たりで2023年まで比べると相関係数は0.53だが、件数で比べると-0.10、感染症の流行前の2019年までにすると0.34 (95%の幅-0.01〜0.60) になる。",
       "caveats": [
-        "対象は47地域で、値がそろわない0地域は含みません。",
         "2023年は感染症の流行や暑さの影響で出動が多かった年を含む。",
         "出動件数は同じ人の複数回の利用を含む。"
       ],
       "observedAt": "2026-12-26",
       "article": {
         "slug": "ambulance-calls-increase-aging",
-        "titleHint": "救急出動が増えた県は高齢化が進んだ県なのか",
+        "titleHint": "救急出動が増えた県は、高齢化が進んだ県なのか",
         "chars": "1600-3200",
         "links": [
           {
@@ -3859,80 +3871,76 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "65歳以上の割合の上昇で3区分した人口当たり救急出動の増減率の中央値は31.84%、33.68%、38.83%。",
-          "evidence": "groups",
+          "result": "相関係数は人口当たり2023年まで0.53、2019年まで0.34、件数-0.10。",
+          "evidence": "rows",
           "status": "done"
         },
         {
           "layer": "data",
-          "result": "救急出動は総務省消防庁の救急・救助の現況、人口は総務省の人口推計の値です。",
+          "result": "消防庁の救急出動件数、人口推計、65歳以上の割合 (2013年・2019年・2023年)。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "population",
-          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "result": "47都道府県。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "decomposition",
           "status": "na",
-          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+          "reason": "足して合計になる量の分解ではないため"
         },
         {
           "layer": "robustness",
-          "result": "全体0.53、東京都を除く0.39、平均から標準偏差の3倍を超える地域を除く0.39、順位の相関0.42、人口の対数の影響を引く0.45。",
+          "result": "東京都を除くと2019年まで0.19、2023年まで0.39。",
           "evidence": "robustness",
           "status": "done"
         },
         {
           "layer": "measurement",
-          "result": "救急の需要は人口当たりの出動件数で、高齢化は65歳以上の割合の変化で測った。",
-          "evidence": "medianY",
+          "result": "救急の需要は出動件数とその人口当たりの値、高齢化は65歳以上の割合の変化で測った。",
+          "evidence": "n",
           "status": "done"
         },
         {
           "layer": "baseline",
-          "result": "全都道府県の中央値は65歳以上の割合の上昇5.1ポイント、人口当たり救急出動の増減率34.56%。",
-          "evidence": "medianX",
+          "result": "人口当たりの出動の増減率の中央値は2023年まで+34.56%。",
+          "evidence": "baseline",
           "status": "done"
         },
         {
           "layer": "counterexample",
-          "result": "傾きの逆側にある都道府県が大きい側に3、小さい側に6ある。",
-          "evidence": "counterHigh",
+          "result": "高齢化がゆるい側でも出動が大きく増えた県が3以上ある。",
+          "evidence": "counter",
           "status": "done"
         },
         {
           "layer": "limits",
-          "result": "出動の理由 (急病、けが、転院など) は分けていません。",
-          "evidence": "interval",
+          "result": "出動の理由 (急病、けが、転院) と年齢は分けていない。",
+          "evidence": "n",
           "status": "done"
         },
         {
           "layer": "figures",
-          "result": "高齢化が急な区分ほど出動の増減率の中央値が高く、ゆるい区分でも大きく増えている",
-          "evidence": "groups",
+          "result": "測り方ごとの相関係数の違いを読む。",
+          "evidence": "rows",
           "status": "done"
         }
       ],
       "claims": [
         {
-          "text": "対象は47地域。",
-          "value": "n"
+          "text": "件数の増減率との相関は-0.10。",
+          "value": "counts"
         },
         {
-          "text": "相関係数は0.53。",
-          "value": "correlation"
+          "text": "人口当たり2019年までの相関は0.34。",
+          "value": "perCapita2019"
         },
         {
-          "text": "「ゆるい」の中央値は31.84%。",
-          "value": "groups.0.medianY"
-        },
-        {
-          "text": "「急」の中央値は38.83%。",
-          "value": "groups.2.medianY"
+          "text": "人口当たり2023年までの相関は0.53。",
+          "value": "perCapita2023"
         }
       ]
     },
@@ -3944,7 +3952,7 @@
       "question": "北海道の持ち家率はなぜ低いのか",
       "spec": ".claude/scripts/analysis/growth/specs/hokkaido-owner-occupancy.json",
       "script": ".claude/scripts/analysis/growth/h062.ts",
-      "finding": "北海道の持ち家率は57.0%で全国の60.9%より低い。住宅の39.9%を占める札幌市の持ち家率が49.4%と低いことが大きく、札幌市を除くと62.0%になる。",
+      "finding": "北海道の持ち家率は57.0%で全国の60.9%より低い。差の−3.86ポイントのうち−2.91は札幌市以外の道内が全国の大都市以外より低いこと、−1.18は大都市の住宅の比率が高いことで、札幌市の持ち家率 (49.4%) は大都市の平均 (48.9%) 並みである (+0.23)。",
       "caveats": [
         "住宅・土地統計調査は標本調査で、市の値には誤差がある。",
         "札幌市以外にも持ち家率の低い市がある。理由は住宅の形や転勤の多さなど、この値の外にある。"
@@ -3952,7 +3960,7 @@
       "observedAt": "2026-12-26",
       "article": {
         "slug": "hokkaido-owner-occupancy-sapporo",
-        "titleHint": "北海道の持ち家率はなぜ低いのか｜札幌市とそれ以外に分ける",
+        "titleHint": "北海道の持ち家率はなぜ低いのか｜札幌市のせいだけではない",
         "chars": "1600-3200",
         "links": [
           {
@@ -3982,7 +3990,7 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "北海道の持ち家率は57.0%、札幌市以外は62.0%。",
+          "result": "全国との差は−3.86ポイントで、道内の札幌市以外の分が−2.91。",
           "evidence": "rows",
           "status": "done"
         },
@@ -4006,7 +4014,7 @@
         },
         {
           "layer": "robustness",
-          "result": "全国との差は2023年−3.9、2018年−4.9ポイント。大都市を除くと−1.6ポイント。",
+          "result": "全国との差は2023年−3.9、2018年−4.9ポイント。大都市を除くと−4.8ポイント。",
           "evidence": "robustness",
           "status": "done"
         },
@@ -4036,7 +4044,7 @@
         },
         {
           "layer": "figures",
-          "result": "札幌市とそれ以外の持ち家率の差を読む。",
+          "result": "札幌市と大都市平均、札幌市以外と大都市を除く全国の差を読む。",
           "evidence": "rows",
           "status": "done"
         }
@@ -4053,6 +4061,10 @@
         {
           "text": "札幌市以外の北海道は62.0%。",
           "value": "rest"
+        },
+        {
+          "text": "全国との差のうち札幌市以外の道内の分は−2.91ポイント。",
+          "value": "effects.rest"
         }
       ]
     },
@@ -4064,15 +4076,15 @@
       "question": "ふるさと納税で得をしている町・損をしている町はどこか",
       "spec": ".claude/scripts/analysis/growth/specs/furusato-net-by-town.json",
       "script": ".claude/scripts/analysis/growth/h08.ts",
-      "finding": "ふるさと納税の受入額が住民税の控除額を下回る町は356市区町村 (20.5%)。大きな市ほどその割合が高く、政令指定都市は20市のうち18市が下回る。",
+      "finding": "地方交付税の埋め合わせ (控除の75%、交付団体だけ) を入れると、ふるさと納税の受入額が税収の減りを下回る町は171市区町村 (9.8%) で、入れない場合の356から大きく減る。政令指定都市は20市のうち7市が下回る。",
       "caveats": [
-        "控除額は市町村民税の分だけで、地方交付税による埋め合わせと返礼品の経費を含まない。",
-        "受入額は2025年度、控除額は2025年の寄附に対する2026年度の課税で、期間が少しずれる。"
+        "交付団体かどうかは2022年度の基準財政収入額と需要額の大小で見分けた近似で、実際の交付税の決定とは一致しない町がありうる。",
+        "返礼品の経費は含まない。受入額は2025年度、控除額は2025年の寄附に対する2026年度の課税で、期間が少しずれる。"
       ],
       "observedAt": "2026-12-26",
       "article": {
         "slug": "furusato-donation-deduction-balance-municipalities",
-        "titleHint": "ふるさと納税で得をしている町、損をしている町",
+        "titleHint": "ふるさと納税で損している町は？交付税の埋め合わせまで入れて比べる",
         "chars": "1600-3200",
         "links": [
           {
@@ -4102,19 +4114,19 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "受入が控除を下回る町は356、上回る町は1,384。",
+          "result": "埋め合わせ後に下回る町は171、上回る町は1,569。",
           "evidence": "rows",
           "status": "done"
         },
         {
           "layer": "data",
-          "result": "ふるさと納税に関する現況調査の受入額 (2025年度) と市町村民税の控除額 (2026年度課税)。",
+          "result": "ふるさと納税に関する現況調査の受入額 (2025年度) と市町村民税の控除額 (2026年度課税)、市町村の基準財政収入額と需要額 (2022年度)。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "population",
-          "result": "値のそろう1,740市区町村。",
+          "result": "値のそろう1,740市区町村。うち不交付と見なした町は89。",
           "evidence": "n",
           "status": "done"
         },
@@ -4125,53 +4137,53 @@
         },
         {
           "layer": "robustness",
-          "result": "控除を引くと下回る町は356、受入の半分を経費とすると513、23区を除くと333。",
+          "result": "埋め合わせを入れない場合は356、受入の半分を経費とすると259、23区を除くと148。",
           "evidence": "robustness",
           "status": "done"
         },
         {
           "layer": "measurement",
-          "result": "受入額と控除額の差は自治体の収支の一部で、交付税の調整と経費を含まない。",
+          "result": "受入額と税収の減りの差は自治体の収支の一部で、返礼品の経費を含まない。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "baseline",
-          "result": "市区町村の差の中央値は1.34億円。",
+          "result": "市区町村の差の中央値は2.07億円。",
           "evidence": "baseline",
           "status": "done"
         },
         {
           "layer": "counterexample",
-          "result": "人口20万人以上でも受入が控除を上回る市が5以上ある。",
+          "result": "政令指定都市のうち7市は埋め合わせ後も下回る。",
           "evidence": "counter",
           "status": "done"
         },
         {
           "layer": "limits",
-          "result": "地方交付税の埋め合わせ後の実質の損得は、この値からは出せない。",
+          "result": "交付団体の区分は近似で、実際の交付税の額は確かめていない。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "figures",
-          "result": "人口の区分ごとの下回る町の割合を読む。",
+          "result": "人口の区分ごとに、埋め合わせの有無で割合がどう変わるかを読む。",
           "evidence": "rows",
           "status": "done"
         }
       ],
       "claims": [
         {
-          "text": "受入額が控除額を下回る町は356。",
+          "text": "埋め合わせ後に下回る町は171。",
           "value": "losers"
+        },
+        {
+          "text": "埋め合わせ前に下回る町は356。",
+          "value": "grossLosers"
         },
         {
           "text": "受入の上位1割の町が受入額の56.4%を集める。",
           "value": "top10Share"
-        },
-        {
-          "text": "人口20万人以上では76.9%が受入より控除が大きい。",
-          "value": "rows.3.value"
         }
       ]
     },
@@ -4303,9 +4315,9 @@
       "question": "出生数が減ったのは、母親になる世代が減ったからか、1人当たりの出生が減ったからか",
       "spec": ".claude/scripts/analysis/growth/specs/births-decline-decomposition.json",
       "script": ".claude/scripts/analysis/growth/births.ts",
-      "finding": "出生数の減少のうち、母親になる世代の女性が減ったことで説明できるのは、20〜39歳を基準にすると46%、15〜49歳を基準にすると31%で、残りは女性1人当たりの出生が減ったことによる。",
+      "finding": "出生数の減少は、母親になる世代の女性の人数と年齢の構成の変化 (53%) と、同じ年齢の女性1人当たりの出生の減少 (47%) がほぼ半々である。",
       "caveats": [
-        "分け方は女性の年齢の範囲で大きく変わる。20〜39歳のほうが出産の中心の年代に近い。",
+        "分け方は女性の年齢の区切りで変わる。年齢を粗くまとめると、年齢構成の変化が1人当たりの減少に入る。",
         "女性1人当たりの出生の減少には、結婚する人の減少と夫婦の子どもの数の減少の両方が含まれる。"
       ],
       "observedAt": "2026-12-26",
@@ -4341,13 +4353,13 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "女性の人数の寄与は20〜39歳基準で46%、15〜49歳基準で31%。",
+          "result": "全国では、女性の人数と年齢構成の寄与は53%、年齢ごとの出生率の低下は47%。",
           "evidence": "rows",
           "status": "done"
         },
         {
           "layer": "data",
-          "result": "人口動態調査の出生数 (各3年平均) と国勢調査の女性人口 (2015年・2020年)。",
+          "result": "人口動態調査の母の年齢別の出生数 (2015〜16年と2019〜21年の平均) と国勢調査の女性の5歳階級人口 (2015年・2020年)。",
           "evidence": "n",
           "status": "done"
         },
@@ -4359,31 +4371,31 @@
         },
         {
           "layer": "decomposition",
-          "result": "出生数の対数の変化を女性の人数と1人当たりに分けると合計100%。",
+          "result": "出生数の変化を、年齢区分ごとの女性の人数の変化と出生率の変化に分けると合計100%。",
           "evidence": "shares",
           "status": "done"
         },
         {
           "layer": "robustness",
-          "result": "20〜39歳基準46.0%、15〜49歳基準30.8%、東京都を除く20〜39歳基準52.4%。",
+          "result": "5区分52.7%、20〜39歳まとめ47.1%、東京都を除く5区分58.8%。",
           "evidence": "robustness",
           "status": "done"
         },
         {
           "layer": "measurement",
-          "result": "1人当たりの出生は、女性の年齢の範囲全体で割った値で、年齢の中の偏りを含む。",
+          "result": "出生率は年齢区分の女性当たりの出生数で、合計特殊出生率とは違う。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "baseline",
-          "result": "県ごとの女性の人数の寄与の中央値は65.6%。",
+          "result": "県ごとの女性の寄与の中央値は68.7%。",
           "evidence": "baseline",
           "status": "done"
         },
         {
           "layer": "counterexample",
-          "result": "女性の人数の寄与が半分を超える県が36ある。",
+          "result": "県の内訳では女性の寄与が半分を超える県が40あり、全国の半々と違う。",
           "evidence": "counter",
           "status": "done"
         },
@@ -4395,23 +4407,23 @@
         },
         {
           "layer": "figures",
-          "result": "2つの基準での内訳の違いを読む。",
+          "result": "年齢の区切り方ごとの内訳の違いを読む。",
           "evidence": "rows",
           "status": "done"
         }
       ],
       "claims": [
         {
-          "text": "出生数は−15.7%。",
+          "text": "出生数は−15.4%。",
           "value": "change"
         },
         {
-          "text": "20〜39歳の女性は−7.6%。",
-          "value": "women20"
+          "text": "女性の人数と年齢構成の寄与は53%。",
+          "value": "womenShare"
         },
         {
-          "text": "20〜39歳を基準にした女性の人数の寄与は46%。",
-          "value": "share39"
+          "text": "年齢ごとの出生率の低下の寄与は47%。",
+          "value": "rateShare"
         }
       ]
     },
@@ -5021,16 +5033,15 @@
       "question": "産婦人科が減った地域で、出産はどうなったか",
       "spec": ".claude/scripts/analysis/growth/specs/obstetric-facilities-births.json",
       "script": ".claude/scripts/analysis/growth/obstetric.ts",
-      "finding": "産婦人科が大きく減った県ほど出産の数の減り方もやや大きいが、どの区分でも出生数は約3割減った (中央値−32.00%と−27.70%、相関係数0.39)。どちらが先かはこの比較では分からない。",
+      "finding": "分娩を扱う産婦人科などの施設が無くなった二次医療圏の出産の数 (住む人の出生数) は全体より大きく減ったが、出生数の少ない圏どうしで比べると、無くなった圏 (中央値−41.8%) と残った圏 (−41.2%) の差はほとんどない。施設が無くなったことで出生がさらに減った、とは読めない。",
       "caveats": [
-        "対象は47地域で、値がそろわない0地域は含みません。",
-        "施設の数は診療科として掲げる病院と診療所で、実際に分娩を扱う施設の数ではない。",
-        "出生数が減ったために施設が閉じる向きと、施設が減って出産の場所が変わる向きの両方がありうる。"
+        "出生数は母の住所地の数で、どこで産んだかではない。",
+        "出生数が減ったために施設が分娩をやめる向きも、施設が無くなって人が移る向きもありうる。"
       ],
       "observedAt": "2026-12-26",
       "article": {
         "slug": "obstetric-facility-decline-births",
-        "titleHint": "産婦人科が減った県で、出産はどうなったのか",
+        "titleHint": "産婦人科の分娩が無くなった地域で、出産はどうなったのか",
         "chars": "1600-3200",
         "links": [
           {
@@ -5044,12 +5055,12 @@
         ],
         "sourceLinks": [
           {
-            "href": "/ranking/births",
-            "label": "出生数を県別に見る"
+            "href": "/municipalities/ranking/births",
+            "label": "出生数を市区町村で見る"
           },
           {
-            "href": "/ranking/total-population",
-            "label": "総人口を県別に見る"
+            "href": "/ranking/births",
+            "label": "出生数を県別に見る"
           }
         ]
       },
@@ -5060,80 +5071,80 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "産婦人科・産科を掲げる施設の増減率で3区分した出生数の増減率の中央値は-32%、-29.8%、-27.7%。",
-          "evidence": "groups",
+          "result": "施設が無くなった圏の出生数の中央値は−41.8%、全体は−33.4%。",
+          "evidence": "rows",
           "status": "done"
         },
         {
           "layer": "data",
-          "result": "施設の数は厚生労働省の医療施設調査をもとにした社会・人口統計体系の値、出生数は人口動態調査の値です。",
+          "result": "医療施設調査の分娩取扱施設数 (二次医療圏、2014年と2023年) と人口動態調査の市区町村の出生数。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "population",
-          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "result": "二次医療圏335のうち、市区町村の顔ぶれが同じで値のそろう319圏。",
           "evidence": "n",
           "status": "done"
         },
         {
           "layer": "decomposition",
           "status": "na",
-          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+          "reason": "足して合計になる量の分解ではないため"
         },
         {
           "layer": "robustness",
-          "result": "全体0.39、東京都を除く0.34、平均から標準偏差の3倍を超える地域を除く0.39、順位の相関0.39、人口の対数の影響を引く0.26。",
+          "result": "出生数1,000人未満の圏でも、無くなった圏は−41.8%、残った圏は−41.2%。",
           "evidence": "robustness",
           "status": "done"
         },
         {
           "layer": "measurement",
-          "result": "出産の体制は産婦人科・産科を掲げる施設の数で代わりに測った。",
-          "evidence": "medianY",
+          "result": "出産の体制は分娩を取り扱う病院と診療所の数、出産は住所地の出生数で測った。",
+          "evidence": "n",
           "status": "done"
         },
         {
           "layer": "baseline",
-          "result": "全都道府県の中央値は産婦人科・産科を掲げる施設の増減率-14.75%、出生数の増減率-29.84%。",
-          "evidence": "medianX",
+          "result": "全圏の出生数の増減率の中央値は−33.4%。",
+          "evidence": "baseline",
           "status": "done"
         },
         {
           "layer": "counterexample",
-          "result": "傾きの逆側にある都道府県が大きい側に6、小さい側に5ある。",
-          "evidence": "counterHigh",
+          "result": "施設が無くなっても減り方が全体より小さめの圏がある。",
+          "evidence": "counter",
           "status": "done"
         },
         {
           "layer": "limits",
-          "result": "診療科を掲げていても分娩を扱わない施設があります。分娩を扱う施設の数の推移は、この値では分かりません。",
-          "evidence": "interval",
+          "result": "出産した場所と通院の時間は分からない。",
+          "evidence": "n",
           "status": "done"
         },
         {
           "layer": "figures",
-          "result": "どの区分も出生数は大きく減り、施設が大きく減った区分の減り方がやや大きい",
-          "evidence": "groups",
+          "result": "施設の増減の区分ごとの出生数の変化を読む。",
+          "evidence": "rows",
           "status": "done"
         }
       ],
       "claims": [
         {
-          "text": "対象は47地域。",
-          "value": "n"
+          "text": "分娩を扱う施設は全国で2,363から1,858へ。",
+          "value": "national1"
         },
         {
-          "text": "相関係数は0.39。",
-          "value": "correlation"
+          "text": "施設が無くなった圏は14。",
+          "value": "lost"
         },
         {
-          "text": "「大きく減った」の中央値は-32%。",
-          "value": "groups.0.medianY"
+          "text": "小さい圏どうしでは無くなった圏が−41.8%。",
+          "value": "smallLostMedian"
         },
         {
-          "text": "「減り方が小さい」の中央値は-27.7%。",
-          "value": "groups.2.medianY"
+          "text": "残った圏は−41.2%。",
+          "value": "smallKeptMedian"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "kind": "derived",
-  "source": "r2:app/stats/day-time-population-ratio/cities.json + r2:app/stats/net-migration-aged-20s-female/cities.json",
-  "transform": "昼夜間人口比率で市区町村を3区分し、区分ごとの20代女性の3年の転入超過率の中央値を計算する",
+  "source": "r2:app/stats/population-aged-15-64/cities.json + r2:app/stats/net-migration-aged-20s-female/cities.json",
+  "transform": "従業地の就業者数を15〜64歳の人口で割った値で市区町村を3区分し、区分ごとの20代女性の3年の転入超過率の中央値を計算する",
   "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
   "areaScope": {
     "level": "municipality",
