@@ -370,3 +370,140 @@ tasks: [GROWTH-QUEUE-01]
 - 出典を複数持つ指標の図は、最初の出典名を下端に出すため、2024年の値に「2019年全国家計構造調査」と出る図があった。
 - 公開中の本文の誤り: 沖縄の持家率の最下位の年数、福井の首位の年、秋田の空き家率の順位、製造業付加価値の上位3県の隣接。下書きで直した。
 - `tuna-medical-expense` と `tuna-consumption-quantity-vs-national-medical-expense-per` は同じ2指標を扱う。統合の候補。
+
+## 下書き124本の読み比べ (内容の戻しと削除)
+
+年を更新した下書き124本を公開版と比べた処置の記録。処置は重なるので、次の内訳は「戻した」「消した」「直しただけ」「変更なし」の順に最初に当てはまるものへ数えた。
+戻した 15 本、消した 65 本、直しただけ 9 本、変更なし 35 本。
+
+- 確認の深さは記事で違う。審査済み25本と第2・第3の束は本文を読んだ。第4・第5の束は公開版との差分の行、順位と値の機械照合、失ったリンク、助言や強い断定の語の検索で確かめ、全文は通読していない記事がある。
+- 消した節の主なもの: 「全国の平均と中位の県」「前の年からの動き」、家計の助言、買う回数や理由の推測。
+- 61本は本文が下限の1,600字を割る (表の右の列)。公開版の地方別や中位の順位の列挙は、文字数を満たすための列挙になると判断して戻していない。この61本は公開しない。
+- 相関の出典JSON (`partialRPopulation`) には、総人口を統制して計算し直した値と一致しないものがある (納豆、まぐろと医療費、空き家と高齢化)。本文は計算し直せる値にそろえた。
+
+|slug|戻した|消した|直した|下限割れの字数|
+|---|---|---|---|---|
+|`accommodation-expenditure-ranking`|リンク3|節1|本文|1430|
+|`annual-sales-amount-prefecture-gap`|-|-|-|-|
+|`aomori-food-culture`|リンク5|-|題・説明・本文|1595|
+|`avg-height-high-school-2nd-male-vs-fish-pickled-consumption`|-|-|-|-|
+|`avg-height-high-school-2nd-male`|-|-|-|-|
+|`avg-savings-rate-worker-households-prefecture-gap`|-|節2|題・説明・本文|1327|
+|`beef-consumption-quantity-vs-unmarried-ratio-male-45-49`|リンク2|-|本文・図データ|-|
+|`beer-vs-happoshu-shift`|-|-|本文|-|
+|`blanket-consumption-expenditure-prefecture-gap`|-|節2|本文|1200|
+|`burdock-consumption-quantity-prefecture-gap`|-|文|-|-|
+|`cake-consumption-expenditure-prefecture-gap`|-|節2|-|1029|
+|`cc-estat-08-bar-chart-race`|-|-|-|-|
+|`cc-estat-10-wage-box-plot`|-|-|-|-|
+|`cc-estat-16-commerce-bubble`|-|-|-|-|
+|`childcare-friendly-prefecture-ranking`|-|-|-|-|
+|`childrens-clothes-consumption-expenditure-prefecture-gap`|-|節3|本文|1153|
+|`chinese-noodles-consumption-expenditure-prefecture-gap`|-|節1|-|1475|
+|`clothing-footwear-expenditure-total-prefecture-gap`|-|節3|題・説明・本文|1143|
+|`cocoa-consumption-expenditure-prefecture-gap`|-|節3|本文|1204|
+|`coffee-drink-consumption-expenditure-prefecture-gap`|-|節2|-|1194|
+|`communication-cost-burden`|-|-|-|-|
+|`consumer-price-difference-index-utilities-prefecture-gap`|-|-|-|-|
+|`cooking-oil-consumption-quantity-prefecture-gap`|-|節2|本文|1459|
+|`cpi-change-rate-culture-recreation-prefecture-gap`|-|節2|本文|1375|
+|`cpi-change-rate-food-prefecture-gap`|-|節3|本文|1098|
+|`cpi-change-regional-pattern`|リンク7、食料と光熱の型の値 (R2)|-|題・説明・本文|1558|
+|`culture-recreation-expenditure-total-prefecture-gap`|-|-|-|-|
+|`cut-flowers-consumption-expenditure-prefecture-gap`|-|節2|-|1289|
+|`deaths-hypertensive-diseases-prefecture-gap`|-|-|-|-|
+|`delivery-fee-consumption-expenditure-prefecture-gap`|-|節2|-|1268|
+|`dental-clinic-count-prefecture-gap`|-|-|-|-|
+|`divorces-prefecture-gap`|-|-|-|-|
+|`dried-udon-soba-consumption-expenditure-prefecture-gap`|-|節2|-|1332|
+|`dual-income-reversal`|-|文|題・説明|-|
+|`electricity-bill-hike-impact`|割合と水準がともに高い道県 (R2)|節1|本文|1595|
+|`eyeglasses-consumption-expenditure-prefecture-gap`|-|節1|-|1486|
+|`fabric-softener-consumption-expenditure-prefecture-gap`|-|節2|-|1159|
+|`female-scheduled-earnings-prefecture-gap`|-|節2|-|1150|
+|`fertility-fiscal-nexus`|-|-|-|-|
+|`fish-canned-consumption-expenditure-prefecture-gap`|-|節2|本文|1435|
+|`flavor-seasoning-consumption-expenditure-prefecture-gap`|-|節3|本文|1172|
+|`flood-affected-rivers-prefecture-gap`|-|文|-|1428|
+|`flood-damage-public-infrastructure-prefecture-gap`|-|節3|題・説明・本文|1182|
+|`flood-damage-total-prefecture-gap`|-|-|-|-|
+|`food-self-sufficiency-rate-calorie-vs-national-assessment`|-|-|-|-|
+|`food-self-sufficiency-rate-calorie-vs-passport-issuance`|-|-|題・説明・本文|-|
+|`foreign-residents-diversity-map`|-|-|-|-|
+|`fresh-fruit-consumption-quantity-prefecture-gap`|-|節3|本文|1318|
+|`fresh-shiitake-consumption-quantity-prefecture-gap`|-|文|-|-|
+|`fried-tofu-consumption-expenditure-prefecture-gap`|-|-|-|-|
+|`frozen-food-consumption-expenditure-prefecture-gap`|-|節2|-|1378|
+|`future-burden-ratio-extreme-gap`|-|-|-|-|
+|`game-console-consumption-expenditure-prefecture-gap`|-|節1|本文|1360|
+|`game-software-consumption-expenditure-prefecture-gap`|-|節2|本文|1322|
+|`gasoline-expenditure-ranking`|-|節1|-|1423|
+|`general-households-prefecture-gap`|-|-|-|-|
+|`gini-coefficient-disposable-income-prefecture-gap`|-|節1|題・説明・本文|1280|
+|`grilled-eel-consumption-expenditure-prefecture-gap`|-|節2|本文|1208|
+|`gunma-food-culture`|リンク5、品目ごとの支出と数量 (R2)|-|題・説明・本文|-|
+|`home-ownership-rate-ranking`|-|-|題・説明|-|
+|`household-spending-prefecture-gap`|-|-|-|-|
+|`ict-digital-divide-composite-analysis`|リンク6、指標ごとの内訳 (R2)|-|題・説明・本文|-|
+|`infant-deaths-prefecture-gap`|-|節3|本文|818|
+|`inflation-rate-prefecture-gap`|-|文|-|-|
+|`information-communication-coefficient-ranking`|リンク2、係数の定義と相関|-|題・説明・本文|-|
+|`ketchup-consumption-expenditure-prefecture-gap`|-|節3|本文|1328|
+|`lettuce-consumption-quantity-prefecture-gap`|-|節2|本文|-|
+|`lipstick-consumption-expenditure-prefecture-gap`|-|節2|本文|1071|
+|`local-tax-revenue-gap`|-|-|-|-|
+|`lotus-root-green-beans-mandarin-consumption`|-|-|-|-|
+|`low-cost-low-income-prefectures`|リンク2、名目の可処分所得 (R2 disposable-income-worker-households)|-|題・説明・本文・図データ|-|
+|`manufacturing-aichi-dominance`|-|-|-|-|
+|`manufacturing-industry-added-value-prefecture-gap`|-|-|-|-|
+|`manufacturing-shipment-amount-vs-manufacturing`|-|-|題・説明・本文|-|
+|`marriages-prefecture-gap`|-|-|-|-|
+|`mens-clothing-consumption-expenditure-prefecture-gap`|-|節2|本文|1163|
+|`middle-school-height-east-west-puzzle`|-|-|-|-|
+|`municipality-count-prefecture-gap`|-|-|-|-|
+|`natto-child-weight-correlation`|-|文|題・説明・本文|-|
+|`natural-increase-rate-prefecture-gap`|-|-|-|-|
+|`notebooks-paper-consumption-expenditure-prefecture-gap`|-|節2|-|1223|
+|`nuclear-power-plant-count-prefecture-gap`|-|-|-|-|
+|`other-fresh-fish-consumption-quantity-prefecture-gap`|-|節2|-|1365|
+|`other-fresh-fruit-consumption-quantity-prefecture-gap`|-|節2|本文|1407|
+|`other-japanese-sweets-consumption-expenditure-prefecture-gap`|-|文|-|-|
+|`other-processed-meat-consumption-expenditure-prefecture-gap`|-|節1|本文|1456|
+|`other-stationery-consumption-expenditure-prefecture-gap`|-|節3|本文|1181|
+|`other-vegetable-pickles-consumption-expenditure-prefecture`|-|節3|本文|1264|
+|`pachinko-shop-density-per-10k-vs-dependent-population-index`|-|-|本文|-|
+|`peach-consumption-expenditure-prefecture-gap`|-|節3|-|1073|
+|`pear-consumption-expenditure-prefecture-gap`|-|節2|本文|1365|
+|`persimmon-consumption-expenditure-prefecture-gap`|-|節2|-|1478|
+|`pickled-plum-consumption-expenditure-prefecture-gap`|-|節2|本文|1347|
+|`pickled-plum-consumption-quantity-prefecture-gap`|-|節2|-|1185|
+|`pneumonia-death-rate-prefecture-gap`|-|節2|題・説明・本文|1262|
+|`price-index-high-low-prefecture`|リンク3|-|題・説明・本文|-|
+|`psychiatric-bed-count-vs-elementary-school-count`|-|-|-|-|
+|`psychiatric-hospital-count-prefecture-gap`|-|文|-|-|
+|`public-bath-consumption-expenditure-prefecture-gap`|-|-|-|-|
+|`public-bath-count-per-100k-prefecture-gap`|-|-|-|-|
+|`railway-station-count-prefecture-gap`|-|-|本文|-|
+|`real-disposable-income-reversal`|リンク7、県民所得との比較 (R2)|-|題・説明・本文|-|
+|`real-income-taxpayer`|-|-|本文|-|
+|`regular-cash-salary-male-prefecture-gap`|-|節2|本文|1240|
+|`savings-balance-gap`|-|-|-|-|
+|`savory-bread-consumption-expenditure-prefecture-gap`|-|節3|-|1141|
+|`soba-udon-dining-consumption-expenditure-prefecture-gap`|リンク1、品目分類の確認結果 (公開版)|節3|本文|-|
+|`table-salt-consumption-quantity-prefecture-gap`|-|節2|本文|1251|
+|`taxi-fare-consumption-expenditure-prefecture-gap`|-|節4|本文|1229|
+|`toilet-paper-consumption-expenditure-prefecture-gap`|-|節2|-|1157|
+|`toothbrush-consumption-expenditure-prefecture-gap`|-|節3|本文|1173|
+|`toothpaste-consumption-expenditure-prefecture-gap`|-|節4|題・説明・本文|1235|
+|`tuna-consumption-quantity-vs-national-medical-expense-per`|-|-|本文|-|
+|`tuna-medical-expense`|-|文|題・説明・本文|-|
+|`tutoring-cost-university-advancement-gap`|リンク4|節1|題・説明・本文|1519|
+|`umbrella-consumption-quantity-prefecture-gap`|-|節2|-|1404|
+|`vacant-house-crisis`|リンク1、古い住宅の割合と耐震改修 (R2の2023年値で図データを追加)|-|題・説明・本文・図データ|-|
+|`vacant-housing-aging-correlation`|-|-|-|-|
+|`vacant-housing-rate-vs-dependent-population-index`|-|-|本文|-|
+|`vacuum-cleaner-consumption-quantity-prefecture-gap`|-|節1|-|1265|
+|`vinegar-consumption-quantity-prefecture-gap`|-|節2|-|1277|
+|`washing-machine-consumption-quantity-prefecture-gap`|-|節1|-|1334|
+|`western-food-dining-consumption-expenditure-prefecture-gap`|-|節2|-|1189|
+|`womens-clothing-expenditure-ranking`|リンク1|-|本文|-|
