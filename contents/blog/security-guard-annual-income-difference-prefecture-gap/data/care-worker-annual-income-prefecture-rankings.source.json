@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "care-worker-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "介護職員の平均年収",
+  "source": "r2:app/ranking/care-worker-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug security-guard-annual-income-difference-prefecture-gap --keys care-worker-annual-income --year 2023"
+}

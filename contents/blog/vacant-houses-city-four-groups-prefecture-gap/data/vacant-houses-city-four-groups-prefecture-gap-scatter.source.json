@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "vacant-houses-city",
+  "yKey": "vacant-housing-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × ％",
+  "source": "r2:app/ranking/vacant-houses-city/values.json × r2:app/ranking/vacant-housing-ratio/values.json",
+  "label": "空き家数と空き家比率",
+  "pearsonR": -0.43396814286804286,
+  "axes": {
+    "x": {
+      "metricKey": "vacant-houses-city",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vacant-housing-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

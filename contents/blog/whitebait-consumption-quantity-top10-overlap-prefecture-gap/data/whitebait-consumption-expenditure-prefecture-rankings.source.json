@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "whitebait-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "しらす干し消費支出額",
+  "source": "r2:app/ranking/whitebait-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug whitebait-consumption-quantity-top10-overlap-prefecture-gap --keys whitebait-consumption-expenditure --year 2025"
+}

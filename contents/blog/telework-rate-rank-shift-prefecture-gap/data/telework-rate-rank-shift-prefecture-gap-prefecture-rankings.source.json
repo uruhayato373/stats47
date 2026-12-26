@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "telework-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "テレワーク実施率",
+  "source": "r2:app/ranking/telework-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug telework-rate-rank-shift-prefecture-gap --keys telework-rate --year 2022"
+}
