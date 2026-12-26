@@ -44,6 +44,7 @@ ratchet chart-type "q.summary && q.summary.notTyped" data/blog/chart-axes-queue.
 ratchet chart-axes "q.summary && q.summary.unproved" data/blog/chart-axes-queue.json data/blog/chart-axes-LATEST.md
 ratchet chart-values "q.summary && q.summary.staleValues" data/blog/chart-axes-queue.json data/blog/chart-axes-LATEST.md
 ratchet chart-definition "q.summary && q.summary.definitionMismatches" data/blog/chart-axes-queue.json data/blog/chart-axes-LATEST.md
+ratchet metric-scope "q.summary && q.summary.scopeArticles" data/blog/chart-axes-queue.json data/blog/chart-axes-LATEST.md
 
 npx tsx .claude/scripts/blog/rerender-scatter-canonical.mts --probe-only --require-canonical --verify-sources || failed+=("scatter-integrity")
 echo "=== 改稿で本文かリンクが減った下書き (公開の前に公開版と読み比べる) ==="

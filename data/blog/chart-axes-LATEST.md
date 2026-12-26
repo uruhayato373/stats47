@@ -234,3 +234,18 @@
 - workplace-accident-regional-map/workers-compensation-insurance-benefits-rate-prefecture-rankings: 「2023年」→「2023年度」
 - young-population-ratio-prefecture-gap/young-population-ratio-prefecture-gap-map: 「社会・人口統計体系」→「国勢調査」
 - young-population-ratio-prefecture-gap/young-population-ratio-prefecture-gap-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+
+## 値の範囲を取り違えた記事 (12 記事)
+
+- beef-consumption-quantity-vs-municipal-road-paving-rate: METRIC_SCOPE_CITY: beef-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- beef-consumption-quantity-vs-unmarried-ratio-male-45-49: METRIC_SCOPE_CITY: beef-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- bread-consumption-expenditure-vs-final-education-university: METRIC_SCOPE_CITY: bread-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- bread-consumption-expenditure-vs-high-school-advancement: METRIC_SCOPE_CITY: bread-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- clam-consumption-quantity-prefecture-gap: METRIC_SCOPE_CITY: clam-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- household-utensils-group-consumption-expenditure-prefecture: METRIC_SCOPE_CITY: household-utensils-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- local-allocation-tax-prefecture-vs-agriculture-forestry: METRIC_SCOPE_FINANCE: local-allocation-tax-prefecture・agriculture-forestry-fisheries-expenses-prefecture は県の会計だけの値です。市町村分を含むと読める文を確かめてください: 「> 地方交付税は市町村への交付分を含む都道府県単位の合計額であり、各都道府県庁が独自に使える予算の全体像を示すものではありません」
+- local-tax-prefecture-vs-railway-passengers: METRIC_SCOPE_FINANCE: local-tax-prefecture は県の会計だけの値です。市町村分を含むと読める文を確かめてください: 「> 地方税は道府県税と市町村税を合わせた都道府県内の合計額です」
+- persimmon-consumption-expenditure-prefecture-gap: METRIC_SCOPE_CITY: persimmon-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- pocket-money-group-consumption-expenditure-prefecture-gap: METRIC_SCOPE_CITY: pocket-money-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- recreational-services-group-consumption-expenditure: METRIC_SCOPE_CITY: recreational-services-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- western-food-dining-consumption-expenditure-prefecture-gap: METRIC_SCOPE_CITY: western-food-dining-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください

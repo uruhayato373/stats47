@@ -11,7 +11,8 @@
     "rankedCharts": 2513,
     "staleValues": 1,
     "definitionMismatches": 214,
-    "definitionArticles": 133
+    "definitionArticles": 133,
+    "scopeArticles": 12
   },
   "items": [
     {
@@ -1577,6 +1578,56 @@
       "kind": "source",
       "written": "社会・人口統計体系",
       "expected": "国勢調査"
+    }
+  ],
+  "scope": [
+    {
+      "slug": "beef-consumption-quantity-vs-municipal-road-paving-rate",
+      "message": "METRIC_SCOPE_CITY: beef-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
+      "message": "METRIC_SCOPE_CITY: beef-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "bread-consumption-expenditure-vs-final-education-university",
+      "message": "METRIC_SCOPE_CITY: bread-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "bread-consumption-expenditure-vs-high-school-advancement",
+      "message": "METRIC_SCOPE_CITY: bread-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "clam-consumption-quantity-prefecture-gap",
+      "message": "METRIC_SCOPE_CITY: clam-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "household-utensils-group-consumption-expenditure-prefecture",
+      "message": "METRIC_SCOPE_CITY: household-utensils-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "local-allocation-tax-prefecture-vs-agriculture-forestry",
+      "message": "METRIC_SCOPE_FINANCE: local-allocation-tax-prefecture・agriculture-forestry-fisheries-expenses-prefecture は県の会計だけの値です。市町村分を含むと読める文を確かめてください: 「> 地方交付税は市町村への交付分を含む都道府県単位の合計額であり、各都道府県庁が独自に使える予算の全体像を示すものではありません」"
+    },
+    {
+      "slug": "local-tax-prefecture-vs-railway-passengers",
+      "message": "METRIC_SCOPE_FINANCE: local-tax-prefecture は県の会計だけの値です。市町村分を含むと読める文を確かめてください: 「> 地方税は道府県税と市町村税を合わせた都道府県内の合計額です」"
+    },
+    {
+      "slug": "persimmon-consumption-expenditure-prefecture-gap",
+      "message": "METRIC_SCOPE_CITY: persimmon-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "pocket-money-group-consumption-expenditure-prefecture-gap",
+      "message": "METRIC_SCOPE_CITY: pocket-money-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "recreational-services-group-consumption-expenditure",
+      "message": "METRIC_SCOPE_CITY: recreational-services-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
+    },
+    {
+      "slug": "western-food-dining-consumption-expenditure-prefecture-gap",
+      "message": "METRIC_SCOPE_CITY: western-food-dining-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください"
     }
   ]
 }

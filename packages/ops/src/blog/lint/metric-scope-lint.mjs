@@ -43,7 +43,7 @@ export function lintMetricScope(markdown, charts, scopeOf = readMetricScope) {
     blockers.push(`METRIC_SCOPE_CITY: ${city.map((s) => s.key).join("・")} は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください`);
   }
   const finance = scopes.filter((s) => s.prefectureFinance);
-  const sentence = finance.length > 0 && body.split(/[。\n]/).find((s) => INCLUDES_MUNICIPAL.test(s) && !/含みません|含まない|含めない|含まず|合わせると|別/.test(s));
+  const sentence = finance.length > 0 && body.split(/[。\n]/).find((s) => INCLUDES_MUNICIPAL.test(s) && !/含みません|含まない|含めない|含まず|合わせると|かどうか|別/.test(s));
   if (sentence) {
     warnings.push(`METRIC_SCOPE_FINANCE: ${finance.map((s) => s.key).join("・")} は県の会計だけの値です。市町村分を含むと読める文を確かめてください: 「${sentence.trim().slice(0, 80)}」`);
   }
