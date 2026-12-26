@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "young-population-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "15歳未満人口割合",
+  "source": "r2:app/ranking/young-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-density-per-km2-total-area-four-groups-prefecture-gap --keys young-population-ratio --year 2024"
+}

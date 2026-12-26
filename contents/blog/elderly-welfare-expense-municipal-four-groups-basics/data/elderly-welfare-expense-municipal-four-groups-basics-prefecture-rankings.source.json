@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-welfare-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "老人福祉費",
+  "source": "r2:app/ranking/elderly-welfare-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-welfare-expense-municipal-four-groups-basics --keys elderly-welfare-expense-municipal --year 2022"
+}

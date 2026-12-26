@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "urbanization-control-area-city",
+  "yKey": "urbanization-control-area-ratio",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "ｈａ × ％",
+  "source": "r2:app/ranking/urbanization-control-area-city/values.json × r2:app/ranking/urbanization-control-area-ratio/values.json",
+  "label": "市街化調整区域面積と市街化調整区域面積比率",
+  "pearsonR": 0.6294252556556087,
+  "axes": {
+    "x": {
+      "metricKey": "urbanization-control-area-city",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "urbanization-control-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-graduates-employed-in-prefecture",
+  "year": "2023",
+  "unit": "人",
+  "label": "高等学校卒業者の就職者のうち県内就職者数",
+  "source": "r2:app/ranking/high-school-graduates-employed-in-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-graduates-out-of-prefecture-job-rank-shift-prefecture-gap --keys high-school-graduates-employed-in-prefecture --year 2023"
+}

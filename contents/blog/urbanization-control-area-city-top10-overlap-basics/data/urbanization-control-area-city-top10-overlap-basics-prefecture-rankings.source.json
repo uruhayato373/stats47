@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "urbanization-control-area-city",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "市街化調整区域面積",
+  "source": "r2:app/ranking/urbanization-control-area-city/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug urbanization-control-area-city-top10-overlap-basics --keys urbanization-control-area-city --year 2023"
+}

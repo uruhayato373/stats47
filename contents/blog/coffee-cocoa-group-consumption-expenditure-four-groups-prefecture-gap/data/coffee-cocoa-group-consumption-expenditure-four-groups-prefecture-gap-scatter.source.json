@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "coffee-cocoa-group-consumption-expenditure",
+  "yKey": "coffee-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/coffee-cocoa-group-consumption-expenditure/values.json × r2:app/ranking/coffee-consumption-expenditure/values.json",
+  "label": "コーヒー・ココアへの支出とコーヒーへの支出",
+  "pearsonR": 0.7501320469817659,
+  "axes": {
+    "x": {
+      "metricKey": "coffee-cocoa-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "coffee-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1698,3 +1698,15 @@ b1000-g02-c1-12262059,2026-12-26,waste-generated-planned-collection-rank-shift-p
 b1000-g02-c1-12262059,2026-12-26,forestry-mushroom-output-value-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38772,20499,0.3163,pass,PASS,154
 b1000-g02-c1-12262059,2026-12-26,dispatched-workers-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38084,23503,0.3459,pass,PASS,170
 b1000-g02-c1-12262059,2026-12-26,final-disposal-site-remaining-capacity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,50460,26408,0.4213,pass,PASS,189
+b1000-g03-a1-12262105,2026-12-26,cod-roe-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37477,12751,0.2774,pass,PASS,89
+b1000-g03-a1-12262105,2026-12-26,konbu-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16655,5516,0.1218,pass,PASS,43
+b1000-g03-a1-12262105,2026-12-26,coffee-cocoa-group-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38242,18435,0.3373,pass,PASS,135
+b1000-g03-a1-12262105,2026-12-26,salmon-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37931,20084,0.3525,pass,PASS,149
+b1000-g03-a1-12262105,2026-12-26,owner-occupied-housing-ratio-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37576,12594,0.2762,pass,PASS,87
+b1000-g03-a1-12262105,2026-12-26,high-school-graduates-out-of-prefecture-job-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38218,13433,0.2872,pass,PASS,97
+b1000-g03-a1-12262105,2026-12-26,black-tea-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59344,23293,0.4703,pass,PASS,167
+b1000-g03-a1-12262105,2026-12-26,urbanization-control-area-city-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,37489,13883,0.2888,pass,PASS,98
+b1000-g03-a1-12262105,2026-12-26,waste-generated-group-collection-difference-basics,claude-sonnet,claude-sonnet,low,3,3,55678,20055,0.4232,pass,PASS,149
+b1000-g03-a1-12262105,2026-12-26,population-density-per-km2-total-area-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36254,14473,0.2897,pass,PASS,103
+b1000-g03-a1-12262105,2026-12-26,elderly-welfare-expense-municipal-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,38221,16116,0.3140,pass,PASS,110
+b1000-g03-a1-12262105,2026-12-26,traffic-accident-injuries-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36028,12923,0.2733,pass,PASS,94
