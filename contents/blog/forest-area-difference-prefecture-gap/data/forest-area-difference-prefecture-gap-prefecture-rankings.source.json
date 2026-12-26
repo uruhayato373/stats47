@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "forest-area",
+  "year": "2019",
+  "unit": "ｈａ",
+  "label": "林野面積",
+  "source": "r2:app/ranking/forest-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug forest-area-difference-prefecture-gap --keys forest-area --year 2019"
+}

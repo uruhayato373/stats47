@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bacon-consumption-expenditure",
+  "yKey": "natto-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/bacon-consumption-expenditure/values.json × r2:app/ranking/natto-consumption-expenditure/values.json",
+  "label": "ベーコンへの支出と納豆への支出",
+  "pearsonR": 0.5204273962041871,
+  "axes": {
+    "x": {
+      "metricKey": "bacon-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "natto-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

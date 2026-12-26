@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "industrial-exclusive-area-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "工業専用地域面積比率",
+  "source": "r2:app/ranking/industrial-exclusive-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug exclusive-industrial-district-area-four-groups-basics --keys industrial-exclusive-area-ratio --year 2023"
+}

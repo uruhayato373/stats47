@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "forest-area",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    },
+    {
+      "rankingKey": "habitable-area",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "林野面積と可住地面積",
+  "unit": "ｈａ",
+  "year": "2019"
+}

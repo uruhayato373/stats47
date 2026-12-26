@@ -2466,3 +2466,15 @@ b1000-g16-a1-12270755,2026-12-26,pension-benefit-total-four-groups-prefecture-ga
 b1000-g16-a1-12270755,2026-12-26,occupied-dwellings-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37027,12928,0.2774,pass,PASS,92
 b1000-g16-a1-12270755,2026-12-26,education-attainment-junior-college-four-groups-basics,claude-sonnet,claude-sonnet,low,3,2,48178,24060,0.4333,pass,PASS,172
 b1000-g16-a1-12270755,2026-12-26,non-store-retailer-count-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57576,25773,0.4880,pass,PASS,180
+b1000-g16-a2-12270804,2026-12-26,sports-participation-rate-bowling-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37918,11348,0.2651,pass,REVISE,80
+b1000-g16-a2-12270804,2026-12-26,trademark-registration-count-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32101,10611,0.2345,pass,REVISE,81
+b1000-g16-a2-12270804,2026-12-26,tomato-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37458,16229,0.3121,pass,PASS,116
+b1000-g16-a2-12270804,2026-12-26,bacon-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37780,12785,0.2790,pass,PASS,92
+b1000-g16-a2-12270804,2026-12-26,water-supply-annual-volume-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52481,14570,0.3556,pass,REVISE,99
+b1000-g16-a2-12270804,2026-12-26,utilities-expenditure-total-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58563,16814,0.4024,pass,PASS,120
+b1000-g16-a2-12270804,2026-12-26,forest-area-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56377,28054,0.5060,pass,PASS,203
+b1000-g16-a2-12270804,2026-12-26,clothing-footwear-expenditure-total-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,72620,29606,0.5865,pass,PASS,205
+b1000-g16-a2-12270804,2026-12-26,exclusive-industrial-district-area-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,38142,14566,0.2982,pass,PASS,104
+b1000-g16-a2-12270804,2026-12-26,social-welfare-expenditure-ratio-pref-finance-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35832,10079,0.2441,pass,REVISE,73
+b1000-g16-a2-12270804,2026-12-26,industrial-and-quasi-industrial-area-four-groups-basics,claude-sonnet,claude-sonnet,low,3,3,58654,25515,0.4897,pass,PASS,179
+b1000-g16-a2-12270804,2026-12-26,minicar-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55675,17067,0.3933,pass,PASS,122

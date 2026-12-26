@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "habitable-area",
+  "year": "2019",
+  "unit": "ｈａ",
+  "label": "可住地面積",
+  "source": "r2:app/ranking/habitable-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug forest-area-difference-prefecture-gap --keys habitable-area --year 2019"
+}

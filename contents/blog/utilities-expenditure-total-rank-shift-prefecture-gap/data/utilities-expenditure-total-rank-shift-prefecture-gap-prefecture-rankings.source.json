@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "utilities-expenditure-total",
+  "year": "2025",
+  "unit": "円",
+  "label": "光熱・水道費",
+  "source": "r2:app/ranking/utilities-expenditure-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug utilities-expenditure-total-rank-shift-prefecture-gap --keys utilities-expenditure-total --year 2025"
+}
