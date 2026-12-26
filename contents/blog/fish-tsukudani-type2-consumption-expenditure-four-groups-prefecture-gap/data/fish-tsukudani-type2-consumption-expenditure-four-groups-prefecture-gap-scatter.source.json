@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fish-tsukudani-type2-consumption-expenditure",
+  "yKey": "konbu-tsukudani-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/fish-tsukudani-type2-consumption-expenditure/values.json × r2:app/ranking/konbu-tsukudani-consumption-quantity/values.json",
+  "label": "魚介のつくだ煮への支出とこんぶつくだ煮消費量",
+  "pearsonR": 0.3483600977261293,
+  "axes": {
+    "x": {
+      "metricKey": "fish-tsukudani-type2-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "konbu-tsukudani-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

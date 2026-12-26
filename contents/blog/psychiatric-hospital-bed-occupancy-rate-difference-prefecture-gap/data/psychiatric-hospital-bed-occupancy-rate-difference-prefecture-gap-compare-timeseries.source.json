@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "psychiatric-hospital-bed-occupancy-rate",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "general-hospital-bed-occupancy-rate",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "精神科病院病床利用率と一般病院病床利用率",
+  "unit": "％",
+  "year": "2023"
+}

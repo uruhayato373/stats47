@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "healthy-life-expectancy-female",
+      "year": "2022",
+      "sourceName": "厚生労働省「健康寿命の令和4年値について」",
+      "unit": "年"
+    },
+    {
+      "rankingKey": "healthy-life-expectancy-male",
+      "year": "2022",
+      "sourceName": "厚生労働省「健康寿命の令和4年値について」",
+      "unit": "年"
+    }
+  ],
+  "formula": "A − B",
+  "label": "健康寿命（女性）から健康寿命（男性）を引いた差",
+  "unit": "年",
+  "year": "2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "peach-consumption-expenditure",
+  "yKey": "peach-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/peach-consumption-expenditure/values.json × r2:app/ranking/peach-consumption-quantity/values.json",
+  "label": "桃への支出と桃消費量",
+  "pearsonR": 0.9168583890829766,
+  "axes": {
+    "x": {
+      "metricKey": "peach-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "peach-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

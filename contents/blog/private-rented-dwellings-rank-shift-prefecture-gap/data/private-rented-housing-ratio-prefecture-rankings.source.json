@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-rented-housing-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "民営借家比率",
+  "source": "r2:app/ranking/private-rented-housing-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-rented-dwellings-rank-shift-prefecture-gap --keys private-rented-housing-ratio --year 2023"
+}

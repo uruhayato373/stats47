@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-rented-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "民営借家数",
+  "source": "r2:app/ranking/private-rented-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-rented-dwellings-rank-shift-prefecture-gap --keys private-rented-dwellings --year 2023"
+}

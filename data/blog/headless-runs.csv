@@ -1900,3 +1900,15 @@ b1000-g06-a3-12262340,2026-12-26,ground-meat-consumption-expenditure-similar-pai
 b1000-g06-a3-12262340,2026-12-26,soy-sauce-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37391,22419,0.3737,pass,PASS,160
 b1000-g06-a3-12262340,2026-12-26,population-growth-rate-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36474,23453,0.3804,pass,PASS,169
 b1000-g06-a3-12262340,2026-12-26,melon-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38210,21543,0.3683,pass,PASS,152
+b1000-g06-a4-12262349,2026-12-26,healthy-life-expectancy-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47533,15754,0.3477,pass,PASS,115
+b1000-g06-a4-12262349,2026-12-26,nuclear-family-households-ratio-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37781,16660,0.3177,pass,REVISE,122
+b1000-g06-a4-12262349,2026-12-26,moving-in-excess-rate-japanese-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38723,22576,0.3806,pass,REVISE,170
+b1000-g06-a4-12262349,2026-12-26,psychiatric-hospital-bed-occupancy-rate-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36834,15697,0.3043,pass,PASS,110
+b1000-g06-a4-12262349,2026-12-26,fish-tsukudani-type2-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39604,16178,0.3202,pass,PASS,116
+b1000-g06-a4-12262349,2026-12-26,judo-therapist-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36395,14503,0.2906,pass,PASS,102
+b1000-g06-a4-12262349,2026-12-26,local-assigned-tax-prefecture-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36867,11794,0.2654,pass,REVISE,82
+b1000-g06-a4-12262349,2026-12-26,mens-sweater-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38009,18074,0.3328,pass,REVISE,134
+b1000-g06-a4-12262349,2026-12-26,private-rented-dwellings-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56744,18365,0.4106,pass,PASS,131
+b1000-g06-a4-12262349,2026-12-26,resident-foreigner-north-america-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52388,17905,0.3886,pass,PASS,119
+b1000-g06-a4-12262349,2026-12-26,subcontractor-completed-construction-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37233,9401,0.2429,pass,REVISE,69
+b1000-g06-a4-12262349,2026-12-26,peach-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57134,27062,0.4991,pass,PASS,191

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "healthy-life-expectancy-male",
+  "year": "2022",
+  "unit": "年",
+  "label": "健康寿命（男性）",
+  "source": "r2:app/ranking/healthy-life-expectancy-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug healthy-life-expectancy-female-difference-prefecture-gap --keys healthy-life-expectancy-male --year 2022"
+}
