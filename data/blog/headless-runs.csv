@@ -2073,3 +2073,15 @@ b1000-g09-a3-12270211,2026-12-26,chuhai-consumption-quantity-top10-overlap-prefe
 b1000-g09-a3-12270211,2026-12-26,public-construction-contract-amount-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37885,17827,0.3298,pass,PASS,124
 b1000-g09-a3-12270211,2026-12-26,per-student-public-high-school-expenditure-pref-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,0,22917,7274,0.1644,reject,,51
 b1000-g09-a3-12270211,2026-12-26,frozen-food-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60610,24547,0.4879,pass,PASS,173
+b1000-g09-a4-12270219,2026-12-26,associate-professor-annual-income-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50191,18986,0.3906,pass,PASS,135
+b1000-g09-a4-12270219,2026-12-26,recreational-goods-group-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60450,28076,0.5225,pass,PASS,195
+b1000-g09-a4-12270219,2026-12-26,resident-foreigner-asia-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71606,33708,0.6235,pass,PASS,241
+b1000-g09-a4-12270219,2026-12-26,fresh-vegetables-group-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37640,14622,0.2968,pass,PASS,107
+b1000-g09-a4-12270219,2026-12-26,deaths-cerebral-infarction-per-100k-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58222,30405,0.5369,pass,PASS,212
+b1000-g09-a4-12270219,2026-12-26,treatment-rate-circulatory-outpatient-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39039,15611,0.3123,pass,PASS,109
+b1000-g09-a4-12270219,2026-12-26,miscellaneous-school-students-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50823,13486,0.3381,pass,REVISE,94
+b1000-g09-a4-12270219,2026-12-26,finance-insurance-private-net-value-added-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,72140,28866,0.5772,pass,PASS,205
+b1000-g09-a4-12270219,2026-12-26,fish-paste-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40504,32000,0.4820,pass,PASS,226
+b1000-g09-a4-12270219,2026-12-26,prefectural-general-administration-staff-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58103,36188,0.5943,pass,PASS,252
+b1000-g09-a4-12270219,2026-12-26,junior-high-club-per100-soccer-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38356,14337,0.2968,pass,PASS,99
+b1000-g09-a4-12270219,2026-12-26,auto-insurance-penetration-bodily-injury-fixed-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37227,16562,0.3145,pass,REVISE,119

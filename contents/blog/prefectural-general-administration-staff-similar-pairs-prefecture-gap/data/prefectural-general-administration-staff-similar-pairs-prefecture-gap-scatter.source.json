@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "prefectural-general-administration-staff",
+  "yKey": "education-department-staff",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/prefectural-general-administration-staff/values.json × r2:app/ranking/education-department-staff/values.json",
+  "label": "一般行政部門職員数と教育部門職員数",
+  "pearsonR": 0.8524453838709364,
+  "axes": {
+    "x": {
+      "metricKey": "prefectural-general-administration-staff",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "education-department-staff",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

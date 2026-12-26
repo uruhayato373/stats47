@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-department-staff",
+  "year": "2024",
+  "unit": "人",
+  "label": "教育部門職員数",
+  "source": "r2:app/ranking/education-department-staff/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefectural-general-administration-staff-similar-pairs-prefecture-gap --keys education-department-staff --year 2024"
+}

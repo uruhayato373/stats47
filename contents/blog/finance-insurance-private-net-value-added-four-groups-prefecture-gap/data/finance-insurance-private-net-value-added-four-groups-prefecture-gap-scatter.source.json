@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "finance-insurance-private-net-value-added",
+  "yKey": "agriculture-forestry-fisheries-private-net-value-added",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/finance-insurance-private-net-value-added/values.json × r2:app/ranking/agriculture-forestry-fisheries-private-net-value-added/values.json",
+  "label": "業種別の純付加価値額（民営・金融業、保険業）と業種別の純付加価値額（民営・農林漁業）",
+  "pearsonR": -0.029923562443008127,
+  "axes": {
+    "x": {
+      "metricKey": "finance-insurance-private-net-value-added",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "agriculture-forestry-fisheries-private-net-value-added",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}
