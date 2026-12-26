@@ -1175,6 +1175,7 @@ import { earlyNeonatalDeaths } from "../../../data/metrics/early-neonatal-deaths
 import { earmarkedTaxLocal } from "../../../data/metrics/earmarked-tax-local";
 import { earmarkedTaxMunicipalTax } from "../../../data/metrics/earmarked-tax-municipal-tax";
 import { earmarkedTaxPrefecturalTax } from "../../../data/metrics/earmarked-tax-prefectural-tax";
+import { earthquakeCountSeismicIntensity1Plus } from "../../../data/metrics/earthquake-count-seismic-intensity-1-plus";
 import { earthquakeRenovationRate } from "../../../data/metrics/earthquake-renovation-rate";
 import { earthquakeRetrofitHousing } from "../../../data/metrics/earthquake-retrofit-housing";
 import { edamameHarvestVolume } from "../../../data/metrics/edamame-harvest-volume";
@@ -2610,6 +2611,7 @@ import { individualEvacuationPlanCoverageRate } from "../../../data/metrics/indi
 import { individualEvacuationPlanCoveredPersons } from "../../../data/metrics/individual-evacuation-plan-covered-persons";
 import { individualEvacuationPlanListedPersons } from "../../../data/metrics/individual-evacuation-plan-listed-persons";
 import { inducedHousingStandardHouseholds } from "../../../data/metrics/induced-housing-standard-households";
+import { inducedStillbirthRate } from "../../../data/metrics/induced-stillbirth-rate";
 import { industrialAndQuasiIndustrialArea } from "../../../data/metrics/industrial-and-quasi-industrial-area";
 import { industrialAndSemiIndustrialAreaRatio } from "../../../data/metrics/industrial-and-semi-industrial-area-ratio";
 import { industrialDistrictArea } from "../../../data/metrics/industrial-district-area";
@@ -7270,6 +7272,7 @@ const METRICS: readonly MetricConfig[] = [
   earmarkedTaxLocal,
   earmarkedTaxMunicipalTax,
   earmarkedTaxPrefecturalTax,
+  earthquakeCountSeismicIntensity1Plus,
   earthquakeRenovationRate,
   earthquakeRetrofitHousing,
   edamameHarvestVolume,
@@ -8705,6 +8708,7 @@ const METRICS: readonly MetricConfig[] = [
   individualEvacuationPlanCoveredPersons,
   individualEvacuationPlanListedPersons,
   inducedHousingStandardHouseholds,
+  inducedStillbirthRate,
   industrialAndQuasiIndustrialArea,
   industrialAndSemiIndustrialAreaRatio,
   industrialDistrictArea,
