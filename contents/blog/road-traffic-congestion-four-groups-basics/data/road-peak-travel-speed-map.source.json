@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-peak-travel-speed",
+  "year": "2021",
+  "unit": "km/h",
+  "label": "一般道路の混雑時旅行速度",
+  "source": "r2:app/ranking/road-peak-travel-speed/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-traffic-congestion-four-groups-basics --keys road-peak-travel-speed --year 2021"
+}

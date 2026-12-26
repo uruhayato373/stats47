@@ -1073,3 +1073,10 @@ b500-g04-a4-12261108,2026-12-26,certified-childcare-center-education-cost-per-fi
 b500-g04-a4-12261108,2026-12-26,fulltime-physicians-general-hospital-per-100beds-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,74482,23114,0.5290,pass,PASS,164
 b500-g04-a5-12261118,2026-12-26,employed-people-ratio-secondary-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49200,21086,0.4076,pass,PASS,151
 b500-g04-a5-12261118,2026-12-26,standard-fiscal-demand-municipality-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57599,27800,0.5084,pass,PASS,203
+b500-g04-b1-12261121,2026-12-26,public-construction-contract-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42795,19780,0.3690,pass,PASS,139
+b500-g04-b1-12261121,2026-12-26,tsunami-evacuation-tower-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,61932,29695,0.5447,pass,PASS,215
+b500-g04-b1-12261121,2026-12-26,road-traffic-congestion-four-groups-basics,claude-sonnet,claude-sonnet,medium,3,3,64046,31969,0.5758,pass,PASS,229
+b500-g04-b1-12261121,2026-12-26,refrigerator-consumption-quantity-three-year-average-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,23523,17149,0.2656,pass,PASS,124
+b500-g04-b1-12261121,2026-12-26,pharmacy-count-per-100k-top10-overlap-how-to,claude-sonnet,claude-sonnet,medium,2,2,43492,20522,0.3792,pass,PASS,141
+b500-g04-b1-12261121,2026-12-26,movers-in-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,1,48446,19781,0.3916,pass,PASS,143
+b500-g04-b1-12261121,2026-12-26,nonprimary-enterprises-under5-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,58834,25673,0.4920,pass,REVISE,190

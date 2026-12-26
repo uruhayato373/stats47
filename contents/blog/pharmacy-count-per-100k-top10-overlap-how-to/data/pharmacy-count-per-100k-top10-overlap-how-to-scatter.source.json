@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pharmacy-count-per-100k",
+  "yKey": "pharmacy-count-per-100km2",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/pharmacy-count-per-100k/values.json × r2:app/ranking/pharmacy-count-per-100km2/values.json",
+  "label": "人口10万人あたり薬局数と薬局数",
+  "pearsonR": -0.17513307136367964,
+  "axes": {
+    "x": {
+      "metricKey": "pharmacy-count-per-100k",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "pharmacy-count-per-100km2",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

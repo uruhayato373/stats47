@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "road-traffic-congestion",
+  "yKey": "road-peak-travel-speed",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "比 × km/h",
+  "source": "r2:app/ranking/road-traffic-congestion/values.json × r2:app/ranking/road-peak-travel-speed/values.json",
+  "label": "一般道路の混雑度と一般道路の混雑時旅行速度",
+  "pearsonR": -0.8976357123963218,
+  "axes": {
+    "x": {
+      "metricKey": "road-traffic-congestion",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "road-peak-travel-speed",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

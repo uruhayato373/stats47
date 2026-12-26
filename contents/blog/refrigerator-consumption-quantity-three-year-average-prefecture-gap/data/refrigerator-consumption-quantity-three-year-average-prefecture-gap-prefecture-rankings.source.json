@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "refrigerator-consumption-quantity",
+  "year": "2025",
+  "unit": "台",
+  "label": "電気冷蔵庫購入数量",
+  "source": "r2:app/ranking/refrigerator-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug refrigerator-consumption-quantity-three-year-average-prefecture-gap --keys refrigerator-consumption-quantity --year 2025"
+}

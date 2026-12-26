@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-construction-contract-count",
+  "yKey": "public-construction-contract-amount",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "件 × 百万円",
+  "source": "r2:app/ranking/public-construction-contract-count/values.json × r2:app/ranking/public-construction-contract-amount/values.json",
+  "label": "公共工事の請負契約件数と公共工事の請負契約額",
+  "pearsonR": 0.7591892244721623,
+  "axes": {
+    "x": {
+      "metricKey": "public-construction-contract-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-construction-contract-amount",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tsunami-evacuation-building-count",
+  "year": "2023",
+  "unit": "棟",
+  "label": "津波避難ビル数",
+  "source": "r2:app/ranking/tsunami-evacuation-building-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tsunami-evacuation-tower-count-difference-prefecture-gap --keys tsunami-evacuation-building-count --year 2023"
+}
