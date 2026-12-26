@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "skin-lotion-consumption-expenditure",
+  "yKey": "cosmetic-cream-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/skin-lotion-consumption-expenditure/values.json × r2:app/ranking/cosmetic-cream-consumption-expenditure/values.json",
+  "label": "化粧水への支出と化粧クリームへの支出",
+  "pearsonR": 0.5029787889206464,
+  "axes": {
+    "x": {
+      "metricKey": "skin-lotion-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cosmetic-cream-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

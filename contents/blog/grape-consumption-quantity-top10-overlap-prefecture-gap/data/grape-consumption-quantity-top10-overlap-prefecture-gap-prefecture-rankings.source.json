@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "grape-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "ぶどう消費量",
+  "source": "r2:app/ranking/grape-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug grape-consumption-quantity-top10-overlap-prefecture-gap --keys grape-consumption-quantity --year 2025"
+}

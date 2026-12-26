@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bean-sprouts-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "もやし消費支出額",
+  "source": "r2:app/ranking/bean-sprouts-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bean-sprouts-consumption-quantity-four-groups-prefecture-gap --keys bean-sprouts-consumption-expenditure --year 2025"
+}

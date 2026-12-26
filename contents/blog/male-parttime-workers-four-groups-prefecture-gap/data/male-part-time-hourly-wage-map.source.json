@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "male-part-time-hourly-wage",
+  "year": "2024",
+  "unit": "円",
+  "label": "男性パートタイムの給与",
+  "source": "r2:app/ranking/male-part-time-hourly-wage/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug male-parttime-workers-four-groups-prefecture-gap --keys male-part-time-hourly-wage --year 2024"
+}

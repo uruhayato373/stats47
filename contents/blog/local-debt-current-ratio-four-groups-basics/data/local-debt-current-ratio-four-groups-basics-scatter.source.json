@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "local-debt-current-ratio",
+  "yKey": "local-tax-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/local-debt-current-ratio/values.json × r2:app/ranking/local-tax-ratio-pref-finance/values.json",
+  "label": "地方債現在高の割合と地方税割合",
+  "pearsonR": -0.21942501625624655,
+  "axes": {
+    "x": {
+      "metricKey": "local-debt-current-ratio",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "local-tax-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

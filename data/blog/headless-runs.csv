@@ -1753,3 +1753,15 @@ b1000-g03-b1-12262143,2026-12-26,social-increase-four-groups-prefecture-gap,clau
 b1000-g03-b1-12262143,2026-12-26,hospital-bed-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39288,21459,0.3717,pass,PASS,157
 b1000-g03-b1-12262143,2026-12-26,crab-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,58133,50370,0.7362,pass,REVISE,371
 b1000-g03-c1-12262149,2026-12-26,vacant-housing-for-rent-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39160,17169,0.2830,pass,PASS,121
+b1000-g04-a1-12262151,2026-12-26,bean-sprouts-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37538,10948,0.2596,pass,PASS,76
+b1000-g04-a1-12262151,2026-12-26,lotus-root-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39857,13156,0.2910,pass,PASS,94
+b1000-g04-a1-12262151,2026-12-26,physical-therapist-annual-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37704,20519,0.3560,pass,PASS,147
+b1000-g04-a1-12262151,2026-12-26,skin-lotion-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40172,11968,0.2804,pass,PASS,83
+b1000-g04-a1-12262151,2026-12-26,ham-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,54398,16957,0.3871,pass,REVISE,123
+b1000-g04-a1-12262151,2026-12-26,vacant-housing-rate-rank-shift-basics,claude-sonnet,claude-sonnet,low,1,1,16206,14075,0.2056,pass,PASS,105
+b1000-g04-a1-12262151,2026-12-26,local-debt-current-ratio-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,37204,16412,0.3129,pass,PASS,116
+b1000-g04-a1-12262151,2026-12-26,grape-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36733,12106,0.2680,pass,PASS,90
+b1000-g04-a1-12262151,2026-12-26,instant-noodles-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35168,10795,0.2486,pass,PASS,80
+b1000-g04-a1-12262151,2026-12-26,food-expenditure-total-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57449,15435,0.3841,pass,PASS,110
+b1000-g04-a1-12262151,2026-12-26,male-parttime-workers-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56347,21495,0.4403,pass,PASS,149
+b1000-g04-a1-12262151,2026-12-26,unmarried-ratio-female-40-44-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56617,27568,0.5021,pass,PASS,195

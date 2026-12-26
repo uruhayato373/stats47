@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "instant-noodles-consumption-quantity",
+  "yKey": "instant-noodles-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/instant-noodles-consumption-quantity/values.json × r2:app/ranking/instant-noodles-consumption-expenditure/values.json",
+  "label": "即席麺消費量と即席麺への支出",
+  "pearsonR": 0.9421913231954406,
+  "axes": {
+    "x": {
+      "metricKey": "instant-noodles-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "instant-noodles-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

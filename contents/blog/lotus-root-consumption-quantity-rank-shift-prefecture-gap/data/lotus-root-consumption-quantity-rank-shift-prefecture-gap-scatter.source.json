@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "lotus-root-consumption-quantity",
+  "yKey": "lotus-root-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/lotus-root-consumption-quantity/values.json × r2:app/ranking/lotus-root-consumption-expenditure/values.json",
+  "label": "れんこん消費量とれんこんへの支出",
+  "pearsonR": 0.8547435313064059,
+  "axes": {
+    "x": {
+      "metricKey": "lotus-root-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "lotus-root-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
