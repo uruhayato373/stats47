@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "per-capita-national-tax-collected",
+  "yKey": "per-taxpayer-taxable-income",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/per-capita-national-tax-collected/values.json × r2:app/ranking/per-taxpayer-taxable-income/values.json",
+  "label": "国税徴収決定済額と課税対象所得",
+  "pearsonR": 0.7926023825878927,
+  "axes": {
+    "x": {
+      "metricKey": "per-capita-national-tax-collected",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "per-taxpayer-taxable-income",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-capita-national-tax-collected",
+  "year": "2023",
+  "unit": "千円",
+  "label": "国税徴収決定済額",
+  "source": "r2:app/ranking/per-capita-national-tax-collected/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-capita-national-tax-collected-rank-shift-prefecture-gap --keys per-capita-national-tax-collected --year 2023"
+}

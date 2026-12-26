@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bonito-consumption-expenditure",
+  "yKey": "bonito-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/bonito-consumption-expenditure/values.json × r2:app/ranking/bonito-consumption-quantity/values.json",
+  "label": "かつおへの支出とかつお消費量",
+  "pearsonR": 0.9819729195240047,
+  "axes": {
+    "x": {
+      "metricKey": "bonito-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bonito-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

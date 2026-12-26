@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "taxable-income-total",
+  "yKey": "per-taxpayer-taxable-income",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/taxable-income-total/values.json × r2:app/ranking/per-taxpayer-taxable-income/values.json",
+  "label": "課税対象所得（総数）と課税対象所得（所得割の納税義務者1人当たり）",
+  "pearsonR": 0.9081562315606825,
+  "axes": {
+    "x": {
+      "metricKey": "taxable-income-total",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "per-taxpayer-taxable-income",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

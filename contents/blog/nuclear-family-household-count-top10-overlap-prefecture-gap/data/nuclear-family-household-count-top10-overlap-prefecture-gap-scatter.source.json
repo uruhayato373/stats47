@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nuclear-family-household-count",
+  "yKey": "nuclear-family-households-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "世帯 × ％",
+  "source": "r2:app/ranking/nuclear-family-household-count/values.json × r2:app/ranking/nuclear-family-households-ratio/values.json",
+  "label": "核家族世帯数と核家族世帯割合",
+  "pearsonR": -0.22368696100122795,
+  "axes": {
+    "x": {
+      "metricKey": "nuclear-family-household-count",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nuclear-family-households-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

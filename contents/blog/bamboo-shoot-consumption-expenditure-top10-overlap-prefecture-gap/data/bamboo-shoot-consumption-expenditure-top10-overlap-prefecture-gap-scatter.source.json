@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bamboo-shoot-consumption-expenditure",
+  "yKey": "bamboo-shoot-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/bamboo-shoot-consumption-expenditure/values.json × r2:app/ranking/bamboo-shoot-consumption-quantity/values.json",
+  "label": "たけのこへの支出とたけのこ消費量",
+  "pearsonR": 0.537027832011516,
+  "axes": {
+    "x": {
+      "metricKey": "bamboo-shoot-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bamboo-shoot-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

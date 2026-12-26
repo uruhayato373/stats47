@@ -1608,3 +1608,15 @@ b1000-g01-a2-12261934,2026-12-26,beef-consumption-quantity-top10-overlap-prefect
 b1000-g01-a2-12261934,2026-12-26,late-elderly-medical-expense-per-insured-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35270,18938,0.3304,pass,PASS,132
 b1000-g01-a2-12261934,2026-12-26,municipal-resident-tax-four-groups-basics,claude-sonnet,claude-sonnet,low,3,3,56922,23547,0.4631,pass,PASS,164
 b1000-g01-a2-12261934,2026-12-26,local-tax-revenue-municipal-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,54829,34251,0.5618,pass,PASS,246
+b1000-g01-a3-12261944,2026-12-26,inbound-travel-consumption-by-destination-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,24710,6423,0.1631,reject,,43
+b1000-g01-a3-12261944,2026-12-26,moving-out-rate-japanese-difference-basics,claude-sonnet,claude-sonnet,low,2,2,36461,17426,0.3201,pass,PASS,128
+b1000-g01-a3-12261944,2026-12-26,total-overnight-guests-foreign-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51594,22406,0.4304,pass,PASS,167
+b1000-g01-a3-12261944,2026-12-26,taxable-income-total-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,39370,19876,0.3562,pass,PASS,136
+b1000-g01-a3-12261944,2026-12-26,long-absence-primary-school-illness-per-1000-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38771,16907,0.3241,pass,PASS,120
+b1000-g01-a3-12261944,2026-12-26,per-capita-national-tax-collected-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,73648,23631,0.5309,pass,PASS,160
+b1000-g01-a3-12261944,2026-12-26,nuclear-family-household-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38212,16714,0.3200,pass,PASS,119
+b1000-g01-a3-12261944,2026-12-26,commute-by-bicycle-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37257,12021,0.2692,pass,PASS,85
+b1000-g01-a3-12261944,2026-12-26,sweet-potato-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39259,16752,0.3245,pass,REVISE,121
+b1000-g01-a3-12261944,2026-12-26,bonito-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37623,13079,0.2813,pass,PASS,94
+b1000-g01-a3-12261944,2026-12-26,bamboo-shoot-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,75790,21282,0.5160,pass,PASS,147
+b1000-g01-a3-12261944,2026-12-26,miso-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58889,34468,0.5802,pass,PASS,247

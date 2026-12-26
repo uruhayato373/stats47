@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-taxpayer-taxable-income",
+  "year": "2024",
+  "unit": "千円",
+  "label": "課税対象所得（所得割の納税義務者1人当たり）",
+  "source": "r2:app/ranking/per-taxpayer-taxable-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug taxable-income-total-top10-overlap-basics --keys per-taxpayer-taxable-income --year 2024"
+}

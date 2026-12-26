@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bonito-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "かつお消費量",
+  "source": "r2:app/ranking/bonito-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bonito-consumption-expenditure-rank-shift-prefecture-gap --keys bonito-consumption-quantity --year 2025"
+}

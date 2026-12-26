@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "long-absence-primary-school-illness-per-1000",
+  "yKey": "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "児童千対 × 児童千対",
+  "source": "r2:app/ranking/long-absence-primary-school-illness-per-1000/values.json × r2:app/ranking/elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000/values.json",
+  "label": "病気による小学校長期欠席児童比率と不登校による小学校長期欠席児童比率",
+  "pearsonR": 0.02963182953613229,
+  "axes": {
+    "x": {
+      "metricKey": "long-absence-primary-school-illness-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}
