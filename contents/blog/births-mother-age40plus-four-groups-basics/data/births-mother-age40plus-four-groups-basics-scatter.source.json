@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "births-mother-age40plus",
+  "yKey": "population-aged-40-plus",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/births-mother-age40plus/values.json × r2:app/ranking/population-aged-40-plus/values.json",
+  "label": "母が40歳以上の出生数と40歳以上人口",
+  "pearsonR": 0.958325756515992,
+  "axes": {
+    "x": {
+      "metricKey": "births-mother-age40plus",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-aged-40-plus",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

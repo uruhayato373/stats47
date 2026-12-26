@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "current-balance-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "経常収支比率",
+  "source": "r2:app/ranking/current-balance-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug current-balance-ratio-rank-shift-prefecture-gap --keys current-balance-ratio --year 2024"
+}

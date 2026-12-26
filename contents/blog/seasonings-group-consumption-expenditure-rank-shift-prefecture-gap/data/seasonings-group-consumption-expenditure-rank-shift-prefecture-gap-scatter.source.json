@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "seasonings-group-consumption-expenditure",
+  "yKey": "mayonnaise-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/seasonings-group-consumption-expenditure/values.json × r2:app/ranking/mayonnaise-consumption-expenditure/values.json",
+  "label": "調味料への支出とマヨネーズ・マヨネーズ風調味料への支出",
+  "pearsonR": 0.28199415127625715,
+  "axes": {
+    "x": {
+      "metricKey": "seasonings-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mayonnaise-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

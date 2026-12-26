@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-service-expense-municipal",
+  "yKey": "housing-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/fire-service-expense-municipal/values.json × r2:app/ranking/housing-expense-municipal/values.json",
+  "label": "消防費と住宅費",
+  "pearsonR": 0.770209613511849,
+  "axes": {
+    "x": {
+      "metricKey": "fire-service-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "housing-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

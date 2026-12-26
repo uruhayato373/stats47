@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dementia-death-rate",
+  "year": "2024",
+  "unit": "人",
+  "label": "認知症死亡率",
+  "source": "r2:app/ranking/dementia-death-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dementia-death-rate-five-year-change-prefecture-gap --keys dementia-death-rate --year 2024"
+}

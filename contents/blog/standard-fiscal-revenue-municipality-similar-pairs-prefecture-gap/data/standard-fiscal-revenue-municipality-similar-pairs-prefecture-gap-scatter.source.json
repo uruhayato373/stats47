@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "standard-fiscal-revenue-municipality",
+  "yKey": "education-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/standard-fiscal-revenue-municipality/values.json × r2:app/ranking/education-expense-municipal/values.json",
+  "label": "基準財政収入額と教育費",
+  "pearsonR": 0.9600468429276084,
+  "axes": {
+    "x": {
+      "metricKey": "standard-fiscal-revenue-municipality",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "education-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

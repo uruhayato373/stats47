@@ -2200,3 +2200,15 @@ b1000-g11-a4-12270402,2026-12-26,agricultural-output-four-groups-prefecture-gap,
 b1000-g11-a4-12270402,2026-12-26,library-books-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,67827,23242,0.5037,pass,PASS,164
 b1000-g11-a4-12270402,2026-12-26,dementia-death-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35278,13366,0.2748,pass,REVISE,99
 b1000-g11-a4-12270402,2026-12-26,births-mother-age40plus-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,37007,13810,0.2861,pass,REVISE,95
+b1000-g11-a5-12270412,2026-12-26,seasonings-group-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37778,8551,0.2366,pass,REVISE,62
+b1000-g11-a5-12270412,2026-12-26,fire-service-expense-municipal-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35227,12100,0.2619,pass,REVISE,85
+b1000-g11-b1-12270414,2026-12-26,telephone-subscription-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40453,25167,0.4135,pass,PASS,181
+b1000-g11-b1-12270414,2026-12-26,current-balance-ratio-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42808,28672,0.4579,pass,PASS,201
+b1000-g11-b1-12270414,2026-12-26,light-and-small-special-vehicle-count-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,59576,46571,0.7040,pass,PASS,340
+b1000-g11-b1-12270414,2026-12-26,standard-fiscal-revenue-municipality-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42450,23570,0.4055,pass,PASS,173
+b1000-g11-b1-12270414,2026-12-26,cook-annual-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,1,39820,27389,0.4332,pass,PASS,191
+b1000-g11-b1-12270414,2026-12-26,detergents-group-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44135,26593,0.4425,pass,PASS,180
+b1000-g11-b1-12270414,2026-12-26,births-mother-age40plus-four-groups-basics,claude-sonnet,claude-sonnet,medium,2,2,42012,26238,0.4304,pass,PASS,185
+b1000-g11-b1-12270414,2026-12-26,dementia-death-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,58073,37850,0.6108,pass,PASS,269
+b1000-g11-b1-12270414,2026-12-26,fire-service-expense-municipal-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40064,18347,0.3437,pass,PASS,130
+b1000-g11-b1-12270414,2026-12-26,seasonings-group-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42547,26402,0.4342,pass,PASS,190
