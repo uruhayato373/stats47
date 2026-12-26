@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "laundry-beauty-bath-industry-revenue",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "洗濯・理容・美容・浴場業の企業売上高",
+  "source": "r2:app/ranking/laundry-beauty-bath-industry-revenue/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug laundry-beauty-bath-industry-revenue-rank-shift-prefecture-gap --keys laundry-beauty-bath-industry-revenue --year 2020"
+}

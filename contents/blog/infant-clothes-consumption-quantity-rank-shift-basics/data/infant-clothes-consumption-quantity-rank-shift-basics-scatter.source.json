@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "infant-clothes-consumption-quantity",
+  "yKey": "infant-clothes-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "着 × 円",
+  "source": "r2:app/ranking/infant-clothes-consumption-quantity/values.json × r2:app/ranking/infant-clothes-consumption-expenditure/values.json",
+  "label": "乳児服購入数量と乳児服への支出",
+  "pearsonR": 0.7727384779941463,
+  "axes": {
+    "x": {
+      "metricKey": "infant-clothes-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "infant-clothes-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nonprimary-enterprises-count",
+  "year": "2021",
+  "unit": "企業等",
+  "label": "非農林漁業の企業数（会社・個人）",
+  "source": "r2:app/ranking/nonprimary-enterprises-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nonprimary-enterprises-employees-rank-shift-prefecture-gap --keys nonprimary-enterprises-count --year 2021"
+}

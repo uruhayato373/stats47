@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nonprimary-enterprises-employees",
+  "yKey": "nonprimary-enterprises-count",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 企業等",
+  "source": "r2:app/ranking/nonprimary-enterprises-employees/values.json × r2:app/ranking/nonprimary-enterprises-count/values.json",
+  "label": "非農林漁業の企業従業者数（会社・個人）と非農林漁業の企業数（会社・個人）",
+  "pearsonR": 0.9187712290737845,
+  "axes": {
+    "x": {
+      "metricKey": "nonprimary-enterprises-employees",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nonprimary-enterprises-count",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

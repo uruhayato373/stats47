@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "monthly-average-actual-working-hours-female",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "時間"
+    },
+    {
+      "rankingKey": "monthly-average-actual-working-hours-male",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "時間"
+    }
+  ],
+  "formula": "A − B",
+  "label": "月間平均実労働時間数（女性）から月間平均実労働時間数（男性・1人当たり月間平均）を引いた差",
+  "unit": "時間",
+  "year": "2024"
+}

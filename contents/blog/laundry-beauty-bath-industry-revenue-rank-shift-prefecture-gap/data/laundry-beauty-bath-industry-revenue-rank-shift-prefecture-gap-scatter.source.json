@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "laundry-beauty-bath-industry-revenue",
+  "yKey": "laundry-beauty-bath-industry-net-value-added",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/laundry-beauty-bath-industry-revenue/values.json × r2:app/ranking/laundry-beauty-bath-industry-net-value-added/values.json",
+  "label": "洗濯・理容・美容・浴場業の企業売上高と洗濯・理容・美容・浴場業の企業純付加価値額",
+  "pearsonR": 0.9913316560972003,
+  "axes": {
+    "x": {
+      "metricKey": "laundry-beauty-bath-industry-revenue",
+      "year": "2020年（2021年調査）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "laundry-beauty-bath-industry-net-value-added",
+      "year": "2020年（2021年調査）",
+      "proof": "values"
+    }
+  }
+}
