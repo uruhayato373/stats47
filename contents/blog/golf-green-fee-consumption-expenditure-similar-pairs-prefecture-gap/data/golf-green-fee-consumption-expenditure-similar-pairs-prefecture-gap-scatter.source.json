@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "golf-green-fee-consumption-expenditure",
+  "yKey": "golf-equipment-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/golf-green-fee-consumption-expenditure/values.json × r2:app/ranking/golf-equipment-consumption-expenditure/values.json",
+  "label": "ゴルフプレー料金への支出とゴルフ用具への支出",
+  "pearsonR": 0.5000957193327487,
+  "axes": {
+    "x": {
+      "metricKey": "golf-green-fee-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "golf-equipment-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

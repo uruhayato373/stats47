@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-graduate-starting-salary-college-male",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "new-graduate-starting-salary-university-male",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "新規学卒者初任給（短大卒・男性）から新規学卒者初任給（大卒・男性）を引いた差",
+  "unit": "千円",
+  "year": "2019"
+}

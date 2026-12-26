@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-salted-dried-fish-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "他の塩干魚介消費量",
+  "source": "r2:app/ranking/other-salted-dried-fish-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-salted-dried-fish-consumption-quantity-rank-shift-prefecture-gap --keys other-salted-dried-fish-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "new-graduate-starting-salary-college-male",
+  "year": "2019",
+  "unit": "千円",
+  "label": "新規学卒者初任給（短大卒・男性）",
+  "source": "r2:app/ranking/new-graduate-starting-salary-college-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug new-graduate-starting-salary-college-male-difference-prefecture-gap --keys new-graduate-starting-salary-college-male --year 2019"
+}

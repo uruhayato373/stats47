@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "womens-pants-consumption-quantity",
+  "yKey": "womens-pants-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "本 × 円",
+  "source": "r2:app/ranking/womens-pants-consumption-quantity/values.json × r2:app/ranking/womens-pants-consumption-expenditure/values.json",
+  "label": "婦人用スラックス購入数量と婦人用スラックスへの支出",
+  "pearsonR": 0.7686024023419198,
+  "axes": {
+    "x": {
+      "metricKey": "womens-pants-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "womens-pants-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
