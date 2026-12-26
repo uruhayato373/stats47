@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "regional-household-co2-emissions-estimate",
+  "year": "2023",
+  "unit": "千t-CO₂",
+  "label": "家庭部門のCO₂排出量推計",
+  "source": "r2:app/ranking/regional-household-co2-emissions-estimate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug regional-industry-co2-emissions-estimate-size-comparison-prefecture-gap --keys regional-household-co2-emissions-estimate --year 2023"
+}

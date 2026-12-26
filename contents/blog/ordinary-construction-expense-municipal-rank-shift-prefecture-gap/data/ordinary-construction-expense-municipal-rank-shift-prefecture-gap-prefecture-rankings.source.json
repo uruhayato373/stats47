@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ordinary-construction-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "普通建設事業費",
+  "source": "r2:app/ranking/ordinary-construction-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ordinary-construction-expense-municipal-rank-shift-prefecture-gap --keys ordinary-construction-expense-municipal --year 2022"
+}

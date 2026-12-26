@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "total-dwellings",
+  "yKey": "wooden-dwellings",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/total-dwellings/values.json × r2:app/ranking/wooden-dwellings/values.json",
+  "label": "総住宅数と木造住宅数",
+  "pearsonR": 0.9460516862288972,
+  "axes": {
+    "x": {
+      "metricKey": "total-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "wooden-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

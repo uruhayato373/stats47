@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-supplements-group-consumption-expenditure",
+  "yKey": "health-medical-expenditure-total",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/health-supplements-group-consumption-expenditure/values.json × r2:app/ranking/health-medical-expenditure-total/values.json",
+  "label": "健康保持用摂取品への支出と保健医療費",
+  "pearsonR": 0.47688227429592245,
+  "axes": {
+    "x": {
+      "metricKey": "health-supplements-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-medical-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

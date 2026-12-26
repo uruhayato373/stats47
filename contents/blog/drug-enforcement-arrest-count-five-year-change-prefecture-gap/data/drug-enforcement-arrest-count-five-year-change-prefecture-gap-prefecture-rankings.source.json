@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "drug-enforcement-arrest-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "覚醒剤取締検挙件数",
+  "source": "r2:app/ranking/drug-enforcement-arrest-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug drug-enforcement-arrest-count-five-year-change-prefecture-gap --keys drug-enforcement-arrest-count --year 2023"
+}

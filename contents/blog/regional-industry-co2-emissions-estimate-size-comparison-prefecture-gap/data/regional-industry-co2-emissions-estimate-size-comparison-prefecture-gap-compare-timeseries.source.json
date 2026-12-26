@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "regional-industry-co2-emissions-estimate",
+      "year": "2023",
+      "sourceName": "環境省 部門別CO₂排出量の現況推計",
+      "unit": "千t-CO₂"
+    },
+    {
+      "rankingKey": "regional-household-co2-emissions-estimate",
+      "year": "2023",
+      "sourceName": "環境省 部門別CO₂排出量の現況推計",
+      "unit": "千t-CO₂"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "産業部門のCO₂排出量推計と家庭部門のCO₂排出量推計",
+  "unit": "千t-CO₂",
+  "year": "2023"
+}

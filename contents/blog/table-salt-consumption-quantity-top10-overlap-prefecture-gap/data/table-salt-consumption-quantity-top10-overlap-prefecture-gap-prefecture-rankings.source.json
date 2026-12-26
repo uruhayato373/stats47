@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "table-salt-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "食塩消費量",
+  "source": "r2:app/ranking/table-salt-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug table-salt-consumption-quantity-top10-overlap-prefecture-gap --keys table-salt-consumption-quantity --year 2025"
+}

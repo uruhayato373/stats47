@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "hobby-participation-rate-popular-music",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-music-listening",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "ポピュラー音楽鑑賞の行動者率からCD・スマートフォンなどによる音楽鑑賞の行動者率を引いた差",
+  "unit": "ポイント",
+  "year": "2021"
+}

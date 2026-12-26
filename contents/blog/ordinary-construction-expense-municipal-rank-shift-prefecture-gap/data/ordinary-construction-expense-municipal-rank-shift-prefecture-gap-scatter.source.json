@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ordinary-construction-expense-municipal",
+  "yKey": "disaster-recovery-project-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/ordinary-construction-expense-municipal/values.json × r2:app/ranking/disaster-recovery-project-expense-municipal/values.json",
+  "label": "普通建設事業費と災害復旧事業費",
+  "pearsonR": -0.05434684942909454,
+  "axes": {
+    "x": {
+      "metricKey": "ordinary-construction-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "disaster-recovery-project-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
