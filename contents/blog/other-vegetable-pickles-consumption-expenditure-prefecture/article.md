@@ -1,5 +1,5 @@
 ---
-title: 「他の野菜の漬物」への支出、千葉が1位
+title: 「他の野菜の漬物」への支出、千葉は高知の3.4倍
 seoTitle: "他の野菜の漬物消費支出額 都道府県ランキング(家計調査 2025年)"
 description: 2025年の家計調査で「他の野菜の漬物」への支出が最も多いのは千葉県の6,605円、最も少ないのは高知県の1,954円で3.4倍の差があります。名産地の印象と順位を照らし合わせます。
 slug: other-vegetable-pickles-consumption-expenditure-prefecture

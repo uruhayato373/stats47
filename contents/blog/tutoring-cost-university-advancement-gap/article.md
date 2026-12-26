@@ -1,5 +1,5 @@
 ---
-title: "塾代5年平均30位の京都府は進学率1位"
+title: "京都府は塾代の5年平均が30位でも進学率は首位"
 seoTitle: "高校生の塾代と進学率｜塾代の5年平均30位の京都府が進学率1位 (5年平均)"
 subtitle: "塾代の1年の順位は大きく動くため、5年の平均で確かめる"
 slug: tutoring-cost-university-advancement-gap
