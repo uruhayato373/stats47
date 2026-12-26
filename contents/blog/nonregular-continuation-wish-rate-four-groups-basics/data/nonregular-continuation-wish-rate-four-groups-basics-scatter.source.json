@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nonregular-continuation-wish-rate",
+  "yKey": "nonregular-job-change-wish-rate",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/nonregular-continuation-wish-rate/values.json × r2:app/ranking/nonregular-job-change-wish-rate/values.json",
+  "label": "非正規雇用者の継続就業希望割合と非正規雇用者の転職希望割合",
+  "pearsonR": -0.7613152785612424,
+  "axes": {
+    "x": {
+      "metricKey": "nonregular-continuation-wish-rate",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nonregular-job-change-wish-rate",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

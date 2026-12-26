@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disaster-recovery-expenditure-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "災害復旧費割合",
+  "source": "r2:app/ranking/disaster-recovery-expenditure-ratio-pref-finance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disaster-recovery-expenses-prefecture-rank-shift-prefecture-gap --keys disaster-recovery-expenditure-ratio-pref-finance --year 2022"
+}

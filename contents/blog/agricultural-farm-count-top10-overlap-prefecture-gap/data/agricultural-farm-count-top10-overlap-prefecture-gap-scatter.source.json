@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "agricultural-farm-count",
+  "yKey": "agricultural-output",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "戸 × 百万円",
+  "source": "r2:app/ranking/agricultural-farm-count/values.json × r2:app/ranking/agricultural-output/values.json",
+  "label": "農家数と農業産出額",
+  "pearsonR": 0.3884000494994668,
+  "axes": {
+    "x": {
+      "metricKey": "agricultural-farm-count",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "agricultural-output",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

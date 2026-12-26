@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nonregular-job-change-wish-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "非正規雇用者の転職希望割合",
+  "source": "r2:app/ranking/nonregular-job-change-wish-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nonregular-continuation-wish-rate-four-groups-basics --keys nonregular-job-change-wish-rate --year 2022"
+}

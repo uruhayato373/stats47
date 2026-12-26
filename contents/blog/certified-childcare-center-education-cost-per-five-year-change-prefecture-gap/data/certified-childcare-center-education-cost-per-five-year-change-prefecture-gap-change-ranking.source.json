@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "certified-childcare-center-education-cost-per-student",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "certified-childcare-center-education-cost-per-student",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "label": "幼保連携型認定こども園教育費の増減",
+  "unit": "円",
+  "year": "2022"
+}

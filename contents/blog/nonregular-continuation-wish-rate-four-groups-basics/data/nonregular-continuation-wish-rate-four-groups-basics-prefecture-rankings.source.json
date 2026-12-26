@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nonregular-continuation-wish-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "非正規雇用者の継続就業希望割合",
+  "source": "r2:app/ranking/nonregular-continuation-wish-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nonregular-continuation-wish-rate-four-groups-basics --keys nonregular-continuation-wish-rate --year 2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fulltime-physicians-general-hospital-per-100beds",
+  "yKey": "nurses-general-hospital-per-100beds",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/fulltime-physicians-general-hospital-per-100beds/values.json × r2:app/ranking/nurses-general-hospital-per-100beds/values.json",
+  "label": "一般病院常勤医師数と一般病院看護師・准看護師数",
+  "pearsonR": 0.6067062874628198,
+  "axes": {
+    "x": {
+      "metricKey": "fulltime-physicians-general-hospital-per-100beds",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nurses-general-hospital-per-100beds",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

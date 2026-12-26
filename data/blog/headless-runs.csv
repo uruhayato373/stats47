@@ -1059,3 +1059,15 @@ b500-g04-a3-12261059,2026-12-26,regional-household-car-final-energy-consumption-
 b500-g04-a3-12261059,2026-12-26,births-mother-age25to29-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36759,10645,0.2535,pass,PASS,76
 b500-g04-a3-12261059,2026-12-26,employment-mobility-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37070,22146,0.3697,pass,PASS,166
 b500-g04-a3-12261059,2026-12-26,private-life-insurance-contracts-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57205,29595,0.5247,pass,PASS,212
+b500-g04-a4-12261108,2026-12-26,high-school-students-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37087,15297,0.3013,pass,PASS,108
+b500-g04-a4-12261108,2026-12-26,propane-gas-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58346,15327,0.3866,pass,PASS,109
+b500-g04-a4-12261108,2026-12-26,furusato-return-gift-procurement-cost-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58926,33054,0.5662,pass,PASS,239
+b500-g04-a4-12261108,2026-12-26,pharmacy-count-per-100k-top10-overlap-how-to,claude-sonnet,claude-sonnet,low,3,2,50371,20600,0.4075,pass,REVISE,144
+b500-g04-a4-12261108,2026-12-26,rented-housing-ratio-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57645,24580,0.4764,pass,PASS,177
+b500-g04-a4-12261108,2026-12-26,movers-in-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35134,9541,0.2359,pass,REVISE,72
+b500-g04-a4-12261108,2026-12-26,nonprimary-enterprises-under5-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52046,13779,0.3460,pass,REVISE,98
+b500-g04-a4-12261108,2026-12-26,agricultural-farm-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37884,14403,0.2955,pass,PASS,99
+b500-g04-a4-12261108,2026-12-26,disaster-recovery-expenses-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36568,10904,0.2553,pass,PASS,76
+b500-g04-a4-12261108,2026-12-26,nonregular-continuation-wish-rate-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,39017,18900,0.3451,pass,PASS,141
+b500-g04-a4-12261108,2026-12-26,certified-childcare-center-education-cost-per-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,60404,19821,0.4398,pass,PASS,141
+b500-g04-a4-12261108,2026-12-26,fulltime-physicians-general-hospital-per-100beds-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,74482,23114,0.5290,pass,PASS,164

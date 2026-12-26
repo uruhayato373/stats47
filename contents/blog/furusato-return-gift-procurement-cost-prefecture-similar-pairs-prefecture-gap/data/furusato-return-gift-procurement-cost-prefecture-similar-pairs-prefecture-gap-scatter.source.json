@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "furusato-return-gift-procurement-cost-prefecture",
+  "yKey": "furusato-return-gift-shipping-cost-prefecture",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/furusato-return-gift-procurement-cost-prefecture/values.json × r2:app/ranking/furusato-return-gift-shipping-cost-prefecture/values.json",
+  "label": "ふるさと納税返礼品調達費とふるさと納税返礼品送付費",
+  "pearsonR": 0.8469981897493903,
+  "axes": {
+    "x": {
+      "metricKey": "furusato-return-gift-procurement-cost-prefecture",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "furusato-return-gift-shipping-cost-prefecture",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}
