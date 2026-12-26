@@ -188,6 +188,12 @@
       "action": "save",
       "note": "再審査112本 (growth-a round2.txt) 実行中。A4は指摘処置済み (growth-b beb980a333) で再審査待ち。C3は growth-d (codex/growth-d-1226) で先行着手",
       "at": "2026-12-26T06:07:31.813Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "124本を取り込み済み (growth-a)。再審査 PASS96、REVISE16は親が処置。短い3本に答えを追加し全件gate合格。直した約19本の差分審査だけ残る→done",
+      "at": "2026-12-26T06:19:51.891Z"
     }
   ]
 }
