@@ -1384,7 +1384,7 @@
       "fetch": {
         "type": "skip",
         "reason": "web-only",
-        "note": "2026-11-14 確認: https://www.data.jma.go.jp/risk/obsdl/index.php と /risk/obsdl/web/dist/top.bundle.js をcurlで確認。観測地点・項目・期間を送る show/table へのPOSTでCSVを生成しており、静的な本体リンクなし。現行recipeはGETのみでPOSTに未対応。全国全地点・全期間を取得しない。"
+        "note": "2026-11-14 確認: https://www.data.jma.go.jp/risk/obsdl/index.php と /risk/obsdl/web/dist/top.bundle.js をcurlで確認。観測地点・項目・期間を送る show/table へのPOSTでCSVを生成しており、静的な本体リンクなし。現行recipeはGETのみでPOSTに未対応。全国全地点・全期間を取得しない。2026-12-26 確認: 同じ POST は csvFlag=false で JSON を返す。酷暑日の日数は packages/ops/src/open-data/ingest-jma-hot-days.mjs が取り込む。"
       },
       "version": "initial"
     },
