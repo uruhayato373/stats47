@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "starting-salary-highschool",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "starting-salary-university",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "高卒初任給から大卒初任給を引いた差",
+  "unit": "千円",
+  "year": "2023"
+}

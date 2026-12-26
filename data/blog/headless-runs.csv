@@ -1579,3 +1579,8 @@ b500-final-c1,2026-12-26,occupational-accident-frequency-rate-five-year-change-p
 b500-final-c1,2026-12-26,commerce-industry-expenses-prefecture-rank-shift-basics,claude-sonnet,claude-sonnet,high,3,1,52700,44939,0.6602,pass,PASS,304
 b500-final-c1,2026-12-26,establishment-ratio-100-299-employees-private-difference-how-to,claude-sonnet,claude-sonnet,high,3,3,65280,65907,0.9202,pass,PASS,470
 b500-final-c2,2026-12-26,furusato-return-gift-procurement-cost-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,high,2,2,44760,49806,0.6771,pass,PASS,358
+b1000-pilot,2026-12-26,nhi-insured-persons-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52079,13868,0.3470,pass,REVISE,95
+b1000-pilot,2026-12-26,food-self-sufficiency-rate-calorie-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,2,54618,16551,0.3840,pass,PASS,113
+b1000-pilot,2026-12-26,starting-salary-highschool-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56472,19378,0.4196,pass,PASS,140
+b1000-pilot,2026-12-26,bread-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36459,18818,0.3340,pass,PASS,138
+b1000-pilot,2026-12-26,dual-income-household-ratio-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36307,25741,0.4026,pass,PASS,186
