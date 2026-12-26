@@ -479,7 +479,7 @@
       "analysis": "analysis:D02-min-wage-employment",
       "template": "grouped-bar",
       "title": "引き上げ率の区分と雇用の増減",
-      "reads": "上げ率が大きい区分ほど被保険者の増減率の中央値が低い。因果は読まない",
+      "reads": "上げ率が大きい区分ほど被保険者の増減率の中央値が低いが、もとの賃金の差を含む",
       "scope": "prefecture",
       "metrics": [
         {

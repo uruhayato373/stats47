@@ -1,5 +1,5 @@
 import { DEFS } from "./defs";
-import { at, median, round } from "./lib";
+import { at, median, partial, pearson, round, spearman } from "./lib";
 import { n } from "./md";
 import { relationAnalysis } from "./relation";
 
@@ -16,7 +16,12 @@ export default relationAnalysis({
     const landlocked = [...size.keys()].filter((code) => at(data.get("port")!, code, 2022) === null);
     const values = landlocked.map((code) => ({ name: ship.get(code)!.name, y: (at(ship, code, 2022)! / at(data.get("pop")!, code, 2022)!) * 100 }));
     const coastal = [...data.get("port")!.keys()].map((code) => (at(ship, code, 2022)! / at(data.get("pop")!, code, 2022)!) * 100);
+    const codes = [...data.get("port")!.keys()].filter((code) => at(data.get("port")!, code, 2022)! > 0 && at(ship, code, 2022)! > 0);
+    const totalPort = codes.map((code) => at(data.get("port")!, code, 2022)!), totalShip = codes.map((code) => at(ship, code, 2022)!);
     return {
+      totalCorrelation: round(pearson(totalPort, totalShip), 2),
+      totalRank: round(spearman(totalPort, totalShip), 2),
+      totalLogPartial: round(partial(totalPort.map(Math.log), totalShip.map(Math.log), codes.map((code) => Math.log(at(data.get("pop")!, code, 2022)!))), 2),
       landlockedCount: values.length,
       landlockedMedian: round(median(values.map((v) => v.y)), 2),
       coastalMedian: round(median(coastal), 2),
@@ -24,13 +29,15 @@ export default relationAnalysis({
       landlocked: values.sort((a, b) => b.y - a.y).map((v) => ({ name: v.name, y: round(v.y, 2) })),
     };
   },
+  alt: (r: any) => `1人当たりにせず県の総量で比べると、貨物量と出荷額の相関は${n(r.totalCorrelation, 2)}（順位の相関${n(r.totalRank, 2)}）です。大きい県は港の貨物も出荷も多くなるためで、両方を対数にして人口の影響を引くと${n(r.totalLogPartial, 2)}まで下がります。`,
+  claims: (r: any) => [[`総量の相関は${n(r.totalCorrelation, 2)}。`, "totalCorrelation"], [`人口を引くと${n(r.totalLogPartial, 2)}。`, "totalLogPartial"]],
   links: [["/themes/local-economy", "地域経済のテーマ"], ["/ranking/manufacturing-shipment-amount", "製造品出荷額のランキング"]],
   sourceLinks: [["/ranking/port-cargo-total", "港の貨物量を県別に見る"], ["/ranking/manufacturing-shipment-amount", "製造品出荷額を県別に見る"]],
-  title: "港が大きい県は製造業も強い？海の無い県も並べる", seoTitle: "港の貨物量が多い県は製造業も強いか｜2022年の都道府県比較",
-  description: () => "海のある39県で1人当たりの港湾貨物量と製造品出荷額を比べました。はっきりした関係は見えず、海の無い8県の出荷額の中央値は海のある県を上回ります。",
-  finding: (r: any) => `港の貨物量が多い県ほど製造業が強いとは言えない (39県の相関係数${n(r.correlation, 2)}、95%の幅${n(r.interval.low, 2)}〜${n(r.interval.high, 2)})。海の無い8県の1人当たり出荷額の中央値は${n(r.landlockedMedian, 2)}万円で、海のある県の${n(r.coastalMedian, 2)}万円を上回る。`,
+  title: "港が大きい県は、製造業の出荷も多いのか", seoTitle: "港の貨物量が多い県は製造業も強いか｜2022年の都道府県を総量と1人当たりで比較",
+  description: () => "海のある39県で港の貨物量と製造品出荷額を比べました。県の総量では大きい港の県ほど出荷も多いものの、人口の規模でほぼ説明でき、1人当たりでは関係が弱くなります。",
+  finding: (r: any) => `大きい港の県ほど製造業の出荷も多い (39県の総量の相関${n(r.totalCorrelation, 2)}) が、人口の規模でほぼ説明でき、1人当たりでは港の貨物量が多い県ほど製造業が強いとは言えない (相関係数${n(r.correlation, 2)}、95%の幅${n(r.interval.low, 2)}〜${n(r.interval.high, 2)})。`,
   caveats: ["貨物量はトンで数えるため、原料や燃料など重い荷物の多い県が大きくなる。", "港の貨物がある県と無い県では、そもそも港の指標が定義できない。"],
-  lead: (r: any) => `**港が大きいからといって、製造業が強いとは言えません。** 海のある39県で、人口1人当たりの港の貨物量と製造品出荷額を比べると、相関係数は${n(r.correlation, 2)}でした。幅をとると${n(r.interval.low, 2)}から${n(r.interval.high, 2)}で、ゼロをまたぎます。
+  lead: (r: any) => `**港の大きい県は製造品の出荷も多いものの、その関係は人口の多さでほぼ説明できます。** 海のある39県の総量では、港の貨物量と製造品出荷額の相関係数は${n(r.totalCorrelation, 2)}ですが、対数にして人口の影響を引くと${n(r.totalLogPartial, 2)}です。人口1人当たりで比べると${n(r.correlation, 2)}で、幅をとると${n(r.interval.low, 2)}から${n(r.interval.high, 2)}となりゼロをまたぎます。
 
 さらに、港の無い内陸の8県を並べると、1人当たり出荷額の中央値は${n(r.landlockedMedian, 2)}万円です。海のある県の中央値${n(r.coastalMedian, 2)}万円を上回り、8県のうち${n(r.landlockedAboveCoastal)}県が海のある県の中央値を超えました。`,
   reading: (r: any) => `港の貨物量の小さい区分でも出荷額の中央値は${n(r.groups[0].medianY, 2)}万円あり、大きい区分の${n(r.groups[2].medianY, 2)}万円との差は大きくありません。

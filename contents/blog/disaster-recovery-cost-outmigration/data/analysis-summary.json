@@ -10562,5 +10562,28 @@
     }
   ],
   "total": 1741,
-  "dropped": 3
+  "dropped": 3,
+  "topCount": 20,
+  "topMedian": -0.43,
+  "allMedian": -0.11,
+  "topNames": [
+    {
+      "name": "奈良県 野迫川村",
+      "y": -4.33
+    },
+    {
+      "name": "岩手県 大槌町",
+      "y": 0.02
+    },
+    {
+      "name": "長野県 栄村",
+      "y": -1.34
+    },
+    {
+      "name": "福島県 川内村",
+      "y": 2.09
+    }
+  ],
+  "popRank": -0.51,
+  "accelRank": 0.05
 }

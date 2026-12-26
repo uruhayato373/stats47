@@ -9404,5 +9404,48 @@
     }
   ],
   "total": 1741,
-  "dropped": 196
+  "dropped": 196,
+  "perCapitaMain": 0.11,
+  "cuts": [
+    {
+      "cut": 1,
+      "r": 0.5,
+      "perCapita": 0.03
+    },
+    {
+      "cut": 5,
+      "r": 0.52,
+      "perCapita": 0.03
+    },
+    {
+      "cut": 10,
+      "r": 0.54,
+      "perCapita": 0.05
+    },
+    {
+      "cut": 20,
+      "r": 0.61,
+      "perCapita": 0.11
+    },
+    {
+      "cut": 30,
+      "r": 0.63,
+      "perCapita": 0.13
+    },
+    {
+      "cut": 50,
+      "r": 0.67,
+      "perCapita": 0.15
+    }
+  ],
+  "cutMin": 1,
+  "cutMax": 50,
+  "storeRange": {
+    "low": 0.5,
+    "high": 0.67
+  },
+  "perCapitaRange": {
+    "low": 0.03,
+    "high": 0.15
+  }
 }
