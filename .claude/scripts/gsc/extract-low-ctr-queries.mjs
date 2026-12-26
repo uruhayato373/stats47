@@ -19,6 +19,7 @@ import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -123,7 +124,7 @@ function splitCsvLine(line) {
 function main() {
   const inputPath = resolveInput();
   const weekLabel = path.basename(path.dirname(inputPath));
-  const text = readFileSync(inputPath, "utf8");
+  const text = readCsvParts(inputPath);
   const { rows } = parseCsv(text);
 
   const candidates = [];

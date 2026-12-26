@@ -37,6 +37,7 @@ import { DEFAULT_THRESHOLDS } from "../effect-verdict/thresholds.mjs";
 import { isoWeekOf, isoWeekEnd, weekDiff, weekLt } from "../effect-verdict/iso-week.mjs";
 import { upsertSection } from "../effect-verdict/section-upsert.mjs";
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
+import { readCsvParts } from "../metrics/lib/csv-parts.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -88,7 +89,7 @@ function loadPages(week) {
     pagesCache.set(week, []);
     return [];
   }
-  const lines = fs.readFileSync(p, "utf8").trim().split("\n").slice(1);
+  const lines = readCsvParts(p).trim().split("\n").slice(1);
   const rows = lines.map((l) => {
     const parts = l.split(",");
     const position = parseFloat(parts[parts.length - 1]);

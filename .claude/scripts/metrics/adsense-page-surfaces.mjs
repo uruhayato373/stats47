@@ -4,7 +4,7 @@
  *
  * Usage: npm run adsense:surfaces -- [--weeks 4] [--json]
  */
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 import { datasetDir } from "../../../config/datasets.mjs";
@@ -12,6 +12,7 @@ import { PROJECT_ROOT } from "../../../packages/ops/src/metrics/lib/auth.mjs";
 import { readSurfaceWindow } from "../../../packages/ops/src/metrics/decision-report.mjs";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
 import { attachSearchToPageSurfaces, PAGE_SURFACES_HISTORY_FILE } from "../../../packages/ops/src/metrics/lib/adsense-page-types.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const args = process.argv.slice(2);
 const weekCount = Number(args[args.indexOf("--weeks") + 1]) > 0 && args.includes("--weeks") ? Number(args[args.indexOf("--weeks") + 1]) : 4;
@@ -20,7 +21,7 @@ if (!existsSync(path)) {
   console.error(`[adsense:surfaces] 履歴が無い (${path})。未取得で、0 円ではない`);
   process.exit(1);
 }
-const base = readSurfaceWindow(file => readFileSync(join(PROJECT_ROOT,file),"utf8"), weekCount);
+const base = readSurfaceWindow(file => readCsvParts(join(PROJECT_ROOT,file)), weekCount);
 if (!base) {
   console.error("[adsense:surfaces] 履歴に行が無い (未取得)");
   process.exit(1);
@@ -28,7 +29,7 @@ if (!base) {
 const pagesByWeek = {};
 for (const w of base.weeks) {
   const p = join(PROJECT_ROOT, datasetDir("gsc.snapshots"), w, "pages-finalized7d.csv");
-  if (existsSync(p)) pagesByWeek[w] = parseCsv(readFileSync(p, "utf8"));
+  if (existsSync(p)) pagesByWeek[w] = parseCsv(readCsvParts(p));
 }
 const sum = attachSearchToPageSurfaces(base, pagesByWeek);
 if (args.includes("--json")) {

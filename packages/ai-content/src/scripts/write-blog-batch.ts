@@ -47,6 +47,7 @@ import {
 // @stats47/types を依存に持たないため、サイト識別子の正本 JSON を直接読む
 import SITE from "../../../types/src/site.json";
 import { datasetDir } from "../../../../config/datasets.mjs";
+import { readCsvParts } from "../../../ops/src/metrics/lib/csv-parts.cjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(__dirname, "..", "..", "..", "..");
@@ -109,7 +110,7 @@ function loadDemand(): Map<string, number> {
   const weeks = fs.readdirSync(GSC_SNAPSHOTS).filter((w) => /^\d{4}-W\d{2}$/.test(w)).sort().slice(-DEMAND_WEEKS);
   for (const week of weeks) {
     const csv = path.join(GSC_SNAPSHOTS, week, "pages.csv");
-    if (fs.existsSync(csv)) addRankingImpressions(fs.readFileSync(csv, "utf8"), demand);
+    if (fs.existsSync(csv)) addRankingImpressions(readCsvParts(csv), demand);
   }
   return demand;
 }
