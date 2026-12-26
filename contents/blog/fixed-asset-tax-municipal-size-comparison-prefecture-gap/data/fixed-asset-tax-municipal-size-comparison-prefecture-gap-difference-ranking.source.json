@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "fixed-asset-tax-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "municipal-resident-tax",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "固定資産税から市町村民税を引いた差",
+  "unit": "千円",
+  "year": "2022"
+}

@@ -929,3 +929,9 @@ b500-g02-a4-12260851,2026-12-25,bed-utilization-rate-similar-pairs-prefecture-ga
 b500-g02-a4-12260851,2026-12-25,independent-revenue-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36591,26103,0.4074,pass,PASS,200
 b500-g02-a4-12260851,2026-12-25,pots-kettles-consumption-quantity-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37082,15847,0.3068,pass,PASS,119
 b500-g02-a4-12260851,2026-12-25,national-assessment-junior-high-japanese-correct-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38863,17869,0.3341,pass,PASS,130
+b500-g02-a5-12260856,2026-12-26,residential-building-starts-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35457,9715,0.2390,pass,REVISE,75
+b500-g02-a5-12260856,2026-12-26,autolock-apartment-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55906,18187,0.4055,pass,PASS,129
+b500-g02-a5-12260856,2026-12-26,vegetable-intake-female-age-adjusted-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,57349,18028,0.4097,pass,PASS,133
+b500-g02-a5-12260856,2026-12-26,fixed-asset-tax-municipal-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38395,18048,0.3340,pass,PASS,135
+b500-g02-a5-12260856,2026-12-26,meal-avg-time-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57431,22973,0.4594,pass,PASS,171
+b500-g02-a5-12260856,2026-12-26,futon-consumption-quantity-three-year-average-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61904,29346,0.5411,pass,PASS,212

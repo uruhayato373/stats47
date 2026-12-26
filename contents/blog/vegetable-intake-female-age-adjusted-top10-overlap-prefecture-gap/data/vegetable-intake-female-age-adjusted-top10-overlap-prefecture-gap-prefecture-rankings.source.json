@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vegetable-intake-female-age-adjusted",
+  "year": "2024",
+  "unit": "g/日",
+  "label": "女性の野菜摂取量（年齢調整値）",
+  "source": "r2:app/ranking/vegetable-intake-female-age-adjusted/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug vegetable-intake-female-age-adjusted-top10-overlap-prefecture-gap --keys vegetable-intake-female-age-adjusted --year 2024"
+}

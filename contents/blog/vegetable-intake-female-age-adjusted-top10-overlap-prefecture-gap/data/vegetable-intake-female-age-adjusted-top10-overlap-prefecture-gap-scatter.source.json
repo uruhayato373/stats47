@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "vegetable-intake-female-age-adjusted",
+  "yKey": "vegetable-intake-male-age-adjusted",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "g/日 × g/日",
+  "source": "r2:app/ranking/vegetable-intake-female-age-adjusted/values.json × r2:app/ranking/vegetable-intake-male-age-adjusted/values.json",
+  "label": "女性の野菜摂取量（年齢調整値）と男性の野菜摂取量（年齢調整値）",
+  "pearsonR": 0.7517141449541535,
+  "axes": {
+    "x": {
+      "metricKey": "vegetable-intake-female-age-adjusted",
+      "year": "2024年10〜11月",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vegetable-intake-male-age-adjusted",
+      "year": "2024年10〜11月",
+      "proof": "values"
+    }
+  }
+}

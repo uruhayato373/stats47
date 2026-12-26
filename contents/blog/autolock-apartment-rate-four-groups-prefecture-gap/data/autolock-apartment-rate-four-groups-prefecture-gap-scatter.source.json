@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "autolock-apartment-rate",
+  "yKey": "apartment-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/autolock-apartment-rate/values.json × r2:app/ranking/apartment-ratio/values.json",
+  "label": "オートロック付共同住宅率と共同住宅比率",
+  "pearsonR": 0.7772377360707484,
+  "axes": {
+    "x": {
+      "metricKey": "autolock-apartment-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "apartment-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
