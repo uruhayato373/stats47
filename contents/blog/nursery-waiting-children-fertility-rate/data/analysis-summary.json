@@ -416,5 +416,18 @@
     }
   ],
   "total": 47,
-  "dropped": 0
+  "dropped": 0,
+  "refutation": {
+    "source": "data/reviews/analyses/2026-12-26-growth-analysis.md の反証の結果 (この工程では再計算していない)",
+    "rankCorrelationExcludingOkinawa": -0.33,
+    "otherYearsExcludingOkinawa": {
+      "years": [
+        2015,
+        2018,
+        2021
+      ],
+      "from": -0.3,
+      "to": -0.4
+    }
+  }
 }
