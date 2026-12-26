@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "school-lunch-monthly-fee-elementary",
+  "year": "2025",
+  "unit": "円",
+  "label": "学校給食費（食材費相当額）の平均月額（公立小学校）",
+  "source": "r2:app/ranking/school-lunch-monthly-fee-elementary/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug school-lunch-monthly-fee-elementary-difference-prefecture-gap --keys school-lunch-monthly-fee-elementary --year 2025"
+}

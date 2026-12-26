@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "high-school-new-graduates-employed",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "high-school-new-graduates-job-openings",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "新規学卒者就職者数と新規学卒者求人数",
+  "unit": "人",
+  "year": "2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "seafood-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "fresh-seafood-group-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "魚介類消費支出額と生鮮魚介消費支出額",
+  "unit": "円",
+  "year": "2025"
+}

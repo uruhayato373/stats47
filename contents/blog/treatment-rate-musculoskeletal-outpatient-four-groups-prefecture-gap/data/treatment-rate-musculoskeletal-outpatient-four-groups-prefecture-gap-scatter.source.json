@@ -1,0 +1,40 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "treatment-rate-musculoskeletal-outpatient",
+      "year": "2023",
+      "sourceName": "患者調査",
+      "unit": "人（人口10万対）"
+    },
+    {
+      "rankingKey": "treatment-rate-musculoskeletal-inpatient",
+      "year": "2023",
+      "sourceName": "患者調査",
+      "unit": "人（人口10万対）"
+    }
+  ],
+  "formula": "同じ年の2指標を地域ごとに対応させた散布図",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "displaySources": [
+    {
+      "label": "患者調査"
+    }
+  ],
+  "label": "筋骨格系疾患で外来受診する人の割合と筋骨格系疾患で入院治療を受ける人の割合",
+  "pearsonR": 0.251982236167619,
+  "axes": {
+    "x": {
+      "metricKey": "treatment-rate-musculoskeletal-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "treatment-rate-musculoskeletal-inpatient",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

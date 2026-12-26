@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rooms-per-main-household-owner",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    },
+    {
+      "rankingKey": "rooms-per-main-household-rented",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    }
+  ],
+  "formula": "A − B",
+  "label": "1世帯当たり居住室数（持ち家・主世帯）から1世帯当たり居住室数（借家・主世帯）を引いた差",
+  "unit": "室",
+  "year": "2023"
+}

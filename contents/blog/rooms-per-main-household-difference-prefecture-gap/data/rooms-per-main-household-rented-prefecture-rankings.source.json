@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rooms-per-main-household-rented",
+  "year": "2023",
+  "unit": "室",
+  "label": "1世帯当たり居住室数（借家・主世帯）",
+  "source": "r2:app/ranking/rooms-per-main-household-rented/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rooms-per-main-household-difference-prefecture-gap --keys rooms-per-main-household-rented --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "treatment-rate-musculoskeletal-inpatient",
+  "year": "2023",
+  "unit": "人（人口10万対）",
+  "label": "筋骨格系及び結合組織の疾患の受療率（入院）",
+  "source": "r2:app/ranking/treatment-rate-musculoskeletal-inpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug treatment-rate-musculoskeletal-outpatient-four-groups-prefecture-gap --keys treatment-rate-musculoskeletal-inpatient --year 2023"
+}

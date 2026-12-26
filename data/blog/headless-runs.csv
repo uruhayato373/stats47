@@ -1777,3 +1777,15 @@ b1000-g04-a2-12262200,2026-12-26,reinforced-concrete-dwellings-size-comparison-p
 b1000-g04-a2-12262200,2026-12-26,exclusive-residential-district-area-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36562,22544,0.3717,pass,PASS,165
 b1000-g04-a2-12262200,2026-12-26,deaths-cerebrovascular-disease-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38265,17839,0.3314,pass,PASS,125
 b1000-g04-a2-12262200,2026-12-26,municipal-bonds-outstanding-difference-basics,claude-sonnet,claude-sonnet,low,2,2,36972,27536,0.4232,pass,PASS,209
+b1000-g04-a3-12262210,2026-12-26,automobile-purchases-group-consumption-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38326,9156,0.2448,pass,REVISE,68
+b1000-g04-a3-12262210,2026-12-26,elderly-public-assistance-recipients-age-65plus-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38308,14145,0.2947,pass,PASS,97
+b1000-g04-a3-12262210,2026-12-26,high-school-new-graduates-job-openings-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36199,14221,0.2870,pass,PASS,105
+b1000-g04-a3-12262210,2026-12-26,high-school-new-graduates-employed-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59126,21552,0.4520,pass,PASS,152
+b1000-g04-a3-12262210,2026-12-26,seafood-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59481,39253,0.6304,pass,PASS,274
+b1000-g04-a3-12262210,2026-12-26,in-prefecture-graduates-entering-in-prefecture-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38954,14918,0.3050,pass,PASS,112
+b1000-g04-a3-12262210,2026-12-26,rooms-per-main-household-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55465,14420,0.3660,pass,PASS,103
+b1000-g04-a3-12262210,2026-12-26,public-nursery-facility-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35056,9028,0.2305,pass,REVISE,67
+b1000-g04-a3-12262210,2026-12-26,rooms-per-main-household-owner-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57947,17624,0.4080,pass,PASS,127
+b1000-g04-a3-12262210,2026-12-26,school-lunch-monthly-fee-elementary-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38179,13523,0.2879,pass,PASS,97
+b1000-g04-a3-12262210,2026-12-26,treatment-rate-musculoskeletal-outpatient-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61326,18378,0.4291,pass,PASS,130
+b1000-g04-a3-12262210,2026-12-26,chicken-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59038,20215,0.4383,pass,PASS,142

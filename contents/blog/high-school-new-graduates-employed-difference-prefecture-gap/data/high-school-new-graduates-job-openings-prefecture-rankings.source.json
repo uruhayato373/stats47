@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-new-graduates-job-openings",
+  "year": "2023",
+  "unit": "人",
+  "label": "新規学卒者求人数",
+  "source": "r2:app/ranking/high-school-new-graduates-job-openings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-new-graduates-employed-difference-prefecture-gap --keys high-school-new-graduates-job-openings --year 2023"
+}
