@@ -10,7 +10,9 @@
  * exceljs はネイティブチャート/塗り分け地図を書き出せない (Phase 0 判定) ため、
  * 地図・グラフは「使い方」シートで Excel 側の挿入手順を案内する。
  */
+import { writeFileSync } from "node:fs";
 import ExcelJS from "exceljs";
+import JSZip from "jszip";
 import { getCategoryName } from "@stats47/data-configs/categories";
 import type { Dataset } from "../data/dataset";
 import { sourceOrigin } from "../data/sources";
@@ -53,8 +55,26 @@ function colLetter(n: number): string {
   return s;
 }
 
-export async function buildDatabookXlsx(title: string, datasets: readonly Dataset[], outPath: string): Promise<void> {
+export interface DatabookXlsxOptions {
+  /** 指定すると文書内と ZIP 内の日時を固定し、同じ入力から同じ SHA を作る。 */
+  readonly fileDate?: Date;
+  /** 「使い方」の題の直後に足す行 */
+  readonly notice?: readonly string[];
+}
+
+/** ZIP の項目の日時をそろえて書き直す (exceljs は書き出した時刻を入れる) */
+async function writeWithFixedDate(wb: ExcelJS.Workbook, outPath: string, date: Date): Promise<void> {
+  const zip = await JSZip.loadAsync(Buffer.from(await wb.xlsx.writeBuffer()));
+  for (const entry of Object.values(zip.files)) entry.date = date;
+  writeFileSync(outPath, await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE" }));
+}
+
+export async function buildDatabookXlsx(title: string, datasets: readonly Dataset[], outPath: string, options: DatabookXlsxOptions = {}): Promise<void> {
   const wb = new ExcelJS.Workbook();
+  if (options.fileDate) {
+    wb.created = options.fileDate;
+    wb.modified = options.fileDate;
+  }
   wb.creator = "stats47";
   wb.company = "stats47";
   wb.title = title;
@@ -76,6 +96,7 @@ export async function buildDatabookXlsx(title: string, datasets: readonly Datase
   const lines: string[] = [
     title,
     "",
+    ...(options.notice ?? []),
     `本データブックは 47 都道府県 × ${datasets.length} 指標の実データ集です。`,
     "1.「一覧」シートに全指標を横並びで収録しています（都道府県コード 5 桁で結合・並べ替え自由）。",
     "2. カテゴリ別のシートでは、各指標に「値（黄色・編集可）」と「順位」列があり、値を書き換えると順位（RANK）が自動再計算されます。",
@@ -194,5 +215,6 @@ export async function buildDatabookXlsx(title: string, datasets: readonly Datase
     sources.addRow({});
   }
 
-  await wb.xlsx.writeFile(outPath);
+  if (options.fileDate) await writeWithFixedDate(wb, outPath, options.fileDate);
+  else await wb.xlsx.writeFile(outPath);
 }
