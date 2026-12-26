@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ratio-of-general-households-to-national",
+  "yKey": "ratio-of-total-population",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/ratio-of-general-households-to-national/values.json × r2:app/ranking/ratio-of-total-population/values.json",
+  "label": "全国一般世帯に占める一般世帯割合と全国総人口に占める割合",
+  "pearsonR": 0.9961999497109372,
+  "axes": {
+    "x": {
+      "metricKey": "ratio-of-general-households-to-national",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ratio-of-total-population",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

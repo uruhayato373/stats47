@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "prefectural-auto-environment-tax-online-application-count",
+  "yKey": "prefectural-auto-environment-tax-online-application-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × %",
+  "source": "r2:app/ranking/prefectural-auto-environment-tax-online-application-count/values.json × r2:app/ranking/prefectural-auto-environment-tax-online-application-rate/values.json",
+  "label": "自動車税環境性能割の申告納付のオンライン申請件数と自動車税環境性能割の申告納付のオンライン申請率",
+  "pearsonR": 0.36463207702537254,
+  "axes": {
+    "x": {
+      "metricKey": "prefectural-auto-environment-tax-online-application-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "prefectural-auto-environment-tax-online-application-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "building-fire-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "建物火災出火件数",
+  "source": "r2:app/ranking/building-fire-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug building-fire-count-similar-pairs-prefecture-gap --keys building-fire-count --year 2023"
+}

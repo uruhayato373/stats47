@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-class-lecture-count-per-million",
+  "year": "2020",
+  "unit": "学級･講座",
+  "label": "高齢者学級・講座数",
+  "source": "r2:app/ranking/elderly-class-lecture-count-per-million/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug youth-class-lecture-count-per-million-difference-prefecture-gap --keys elderly-class-lecture-count-per-million --year 2020"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nursery-utilization-rate",
+  "yKey": "nursery-children-per-nursery-teacher",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × 人",
+  "source": "r2:app/ranking/nursery-utilization-rate/values.json × r2:app/ranking/nursery-children-per-nursery-teacher/values.json",
+  "label": "保育所等利用率と保育所等在所児数",
+  "pearsonR": 0.008188716794534973,
+  "axes": {
+    "x": {
+      "metricKey": "nursery-utilization-rate",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursery-children-per-nursery-teacher",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

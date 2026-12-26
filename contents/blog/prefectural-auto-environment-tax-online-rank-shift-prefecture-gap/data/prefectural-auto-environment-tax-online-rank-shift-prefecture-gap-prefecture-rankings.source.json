@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prefectural-auto-environment-tax-online-application-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "自動車税環境性能割の申告納付のオンライン申請件数",
+  "source": "r2:app/ranking/prefectural-auto-environment-tax-online-application-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefectural-auto-environment-tax-online-rank-shift-prefecture-gap --keys prefectural-auto-environment-tax-online-application-count --year 2023"
+}
