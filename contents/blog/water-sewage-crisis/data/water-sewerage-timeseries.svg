@@ -1,0 +1,41 @@
+<svg width="780" height="380" viewBox="0 0 780 380" xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans JP',sans-serif" role="img" aria-label="上水道給水人口比率・下水道普及率の推移">
+  <rect width="780" height="380" fill="#fafafa" rx="8"/>
+  <text x="390" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">上水道給水人口比率・下水道普及率の推移（全国）</text>
+  <rect x="65" y="60" width="685" height="270" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="65" y1="330" x2="750" y2="330" stroke="#e5e7eb" stroke-width="0.5"/>
+  <text x="59" y="333.5" text-anchor="end" font-size="9" fill="#6b7280">70%</text>
+  <line x1="65" y1="285" x2="750" y2="285" stroke="#e5e7eb" stroke-width="0.5"/>
+  <text x="59" y="288.5" text-anchor="end" font-size="9" fill="#6b7280">75%</text>
+  <line x1="65" y1="240" x2="750" y2="240" stroke="#e5e7eb" stroke-width="0.5"/>
+  <text x="59" y="243.5" text-anchor="end" font-size="9" fill="#6b7280">80%</text>
+  <line x1="65" y1="195" x2="750" y2="195" stroke="#e5e7eb" stroke-width="0.5"/>
+  <text x="59" y="198.5" text-anchor="end" font-size="9" fill="#6b7280">85%</text>
+  <line x1="65" y1="150" x2="750" y2="150" stroke="#e5e7eb" stroke-width="0.5"/>
+  <text x="59" y="153.5" text-anchor="end" font-size="9" fill="#6b7280">90%</text>
+  <line x1="65" y1="105" x2="750" y2="105" stroke="#e5e7eb" stroke-width="0.5"/>
+  <text x="59" y="108.5" text-anchor="end" font-size="9" fill="#6b7280">95%</text>
+  <line x1="65" y1="60" x2="750" y2="60" stroke="#e5e7eb" stroke-width="0.5"/>
+  <text x="59" y="63.5" text-anchor="end" font-size="9" fill="#6b7280">100%</text>
+  <text x="65" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2012</text>
+  <text x="127.27272727272728" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2013</text>
+  <text x="189.54545454545456" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2014</text>
+  <text x="251.8181818181818" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2015</text>
+  <text x="314.0909090909091" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2016</text>
+  <text x="376.3636363636364" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2017</text>
+  <text x="438.6363636363636" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2018</text>
+  <text x="500.9090909090909" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2019</text>
+  <text x="563.1818181818182" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2020</text>
+  <text x="625.4545454545455" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2021</text>
+  <text x="687.7272727272727" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2022</text>
+  <text x="750" y="346" text-anchor="middle" font-size="8.5" fill="#6b7280">2023</text>
+  <polyline points="65.0,87.0 127.3,88.8 189.5,87.9 251.8,86.1 314.1,85.2 376.4,85.2 438.6,84.3 500.9,83.4 563.2,83.4 625.5,81.6 687.7,80.7 750.0,80.7" fill="none" stroke="#1565c0" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="750.0" cy="80.7" r="3.5" fill="#fff" stroke="#1565c0" stroke-width="2"/>
+  <text x="750.0" y="70.7" text-anchor="middle" font-size="9" font-weight="600" fill="#0d47a1">97.7%</text>
+  <polyline points="314.1,256.2 376.4,251.7 438.6,247.2 500.9,241.8 563.2,239.1 625.5,235.5" fill="none" stroke="#e65100" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="625.5" cy="235.5" r="3.5" fill="#fff" stroke="#e65100" stroke-width="2"/>
+  <text x="625.5" y="253.5" text-anchor="middle" font-size="9" font-weight="600" fill="#bf360c">80.5%</text>
+  <line x1="560" y1="75" x2="585" y2="75" stroke="#1565c0" stroke-width="2.5"/>
+  <text x="590" y="79" font-size="11" fill="#0d47a1">上水道給水人口比率</text>
+  <line x1="560" y1="95" x2="585" y2="95" stroke="#e65100" stroke-width="2.5"/>
+  <text x="590" y="99" font-size="11" fill="#bf360c">下水道普及率</text>
+</svg>

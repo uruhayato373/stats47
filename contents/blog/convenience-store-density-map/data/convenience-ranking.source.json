@@ -1,0 +1,13 @@
+{
+  "kind": "ranking",
+  "rankingKey": "convenience-store-count-per-100k",
+  "year": "2014",
+  "unit": "所",
+  "label": "コンビニエンスストア数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/convenience-store-count-per-100k/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug convenience-store-density-map --keys convenience-store-count-per-100k --data-name convenience-ranking",
+  "fetchedAt": "2026-06-23T05:16:11.823Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

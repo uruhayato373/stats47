@@ -1,0 +1,13 @@
+{
+  "kind": "ranking",
+  "rankingKey": "abortion-rate",
+  "year": "2020",
+  "unit": "‰",
+  "label": "人工妊娠中絶実施率",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/abortion-rate/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug abortion-rate-prefecture-gap --keys abortion-rate --data-name abortion-rate-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-06-23T05:15:17.290Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
