@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fixed-asset-tax-municipal",
+  "year": "2017",
+  "unit": "千円",
+  "label": "固定資産税",
+  "source": "r2:app/ranking/fixed-asset-tax-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fixed-asset-tax-municipal-five-year-change-prefecture-gap --keys fixed-asset-tax-municipal --year 2017"
+}
