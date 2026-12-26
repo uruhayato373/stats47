@@ -1589,6 +1589,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 2026-12-25 解説の公開 (publish-ai-content.yml) は ISR の保存版を消さず、201 件の公開で一部のページが旧い解説のまま残った。ISR の消去は足した。ブログと同じ 31 分後の 2 回目の消去は actions: write の追加が要るので入れていない (権限の変更はオーナーの判断)
 - **観測 (2026-12-25)** 2026-12-25 公開前の新しい記事の URL を開くと、410 が s-maxage=604800 で Cloudflare に 7 日残る。main のデプロイの後に、新しく一覧に載った記事の URL を CDN から消す手順が要る
 - **観測 (2026-12-26)** 成長キュー (worktreeでの実行): node_modules を symlink にした worktree で npm run dev が Turbopack の root エラーになり next dev --webpack が要る。apps/web/tsconfig の相対 typeRoots は依存の無い worktree の型検査を失敗させる。survey-prominence.generated.ts は再生成のたびに無関係な行が並び替わる
+- **観測 (2026-12-26)** 成長キューB2: 公開データの categories/all.json が2026-10-08生成のままで、読み込み時に30日超の鮮度警告が出る。生成の担当jobが動いているかを確かめる
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
