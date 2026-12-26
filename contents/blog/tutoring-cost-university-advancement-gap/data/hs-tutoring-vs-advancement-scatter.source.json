@@ -2,10 +2,10 @@
   "kind": "derived",
   "base": "high-school-tutoring-consumption-expenditure",
   "pair": "high-school-advancement-rate",
-  "pearsonR": 0.489,
+  "pearsonR": 0.394,
   "unit": "円 x ％",
   "label": "高校補習教育・予備校消費支出額と高等学校卒業者の進学率の関係",
-  "transform": "areaCode de join (47ken), x=高校補習教育・予備校消費支出額(2024) / y=高等学校卒業者の進学率(2023). Pearson r calculated",
+  "transform": "areaCode de join (47ken), x=高校補習教育・予備校消費支出額(2025) / y=高等学校卒業者の進学率(2023). Pearson r calculated",
   "source": [
     "r2:app/ranking/high-school-tutoring-consumption-expenditure/values.json",
     "r2:app/ranking/high-school-advancement-rate/values.json"
@@ -15,7 +15,7 @@
   "axes": {
     "x": {
       "metricKey": "high-school-tutoring-consumption-expenditure",
-      "year": "2024年",
+      "year": "2025年",
       "proof": "values"
     },
     "y": {
