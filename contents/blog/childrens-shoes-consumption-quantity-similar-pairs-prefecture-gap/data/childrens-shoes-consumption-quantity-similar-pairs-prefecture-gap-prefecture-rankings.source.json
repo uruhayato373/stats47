@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "childrens-shoes-consumption-quantity",
+  "year": "2025",
+  "unit": "足",
+  "label": "子供用靴・サンダル購入数量",
+  "source": "r2:app/ranking/childrens-shoes-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug childrens-shoes-consumption-quantity-similar-pairs-prefecture-gap --keys childrens-shoes-consumption-quantity --year 2025"
+}

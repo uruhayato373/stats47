@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "commission-fees-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "手数料",
+  "source": "r2:app/ranking/commission-fees-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug usage-fees-prefecture-rank-shift-prefecture-gap --keys commission-fees-prefecture --year 2022"
+}

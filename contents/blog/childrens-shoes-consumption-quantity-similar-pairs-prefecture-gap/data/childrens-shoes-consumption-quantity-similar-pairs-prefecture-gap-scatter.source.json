@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "childrens-shoes-consumption-quantity",
+  "yKey": "childrens-shoes-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "足 × 円",
+  "source": "r2:app/ranking/childrens-shoes-consumption-quantity/values.json × r2:app/ranking/childrens-shoes-consumption-expenditure/values.json",
+  "label": "子供用靴・サンダル購入数量と子供用靴・サンダルへの支出",
+  "pearsonR": 0.8954343100582969,
+  "axes": {
+    "x": {
+      "metricKey": "childrens-shoes-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "childrens-shoes-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

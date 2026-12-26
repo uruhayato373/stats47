@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "moving-in-excess-rate",
+  "yKey": "moving-in-excess-rate-japanese",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/moving-in-excess-rate/values.json × r2:app/ranking/moving-in-excess-rate-japanese/values.json",
+  "label": "転入超過率（外国人移動者を含む）と転入超過率（日本人移動者）",
+  "pearsonR": 0.9707650335419936,
+  "axes": {
+    "x": {
+      "metricKey": "moving-in-excess-rate",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "moving-in-excess-rate-japanese",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}
