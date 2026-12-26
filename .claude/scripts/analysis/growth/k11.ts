@@ -29,7 +29,7 @@ export default custom<R>({
     const cityOf = (name: string) => CITY[Number(codes.find((c) => c.name === name)!.code.slice(0, 2)) - 1];
     const before = measure(BEFORE), after = measure(AFTER), early = measure(EARLY);
     const periods = [[2007, 2008, 2009], [2010, 2011, 2012], [2013, 2014, 2015], [2017, 2018, 2019], [2022, 2023, 2024], [2023, 2024, 2025]];
-    const timeline = periods.map((y) => ({ label: `${y[0]}〜${y[2]}年`, d: round(measure(y).meanDistance, 2) }));
+    const timeline = periods.map((y) => ({ label: `${String(y[0]).slice(2)}〜${String(y[2]).slice(2)}年`, d: round(measure(y).meanDistance, 2) }));
     const noOut = FOOD.map((_, i) => i).filter((i) => !["外食", "酒類"].includes(FOOD[i][1]));
     const b2 = measure(BEFORE, noOut), a2 = measure(AFTER, noOut);
     const idx = (name: string) => FOOD.findIndex((f) => f[1] === name);
@@ -60,7 +60,7 @@ export default custom<R>({
   caveats: ["支出の金額の構成で、食べた量や栄養の構成ではない。", "家計調査の県庁所在市の値は世帯の標本が小さく、年ごとの揺れがある。"],
   claims: (r) => [[`平均の構成からの隔たりは${n(r.distTo, 2)}ポイントに縮んだ。`, "distTo"], [`魚介類の割合は${n(r.seafood.to, 1)}%に下がった。`, "seafood.to"], [`調理食品の割合は${n(r.prepared.to, 1)}%に上がった。`, "prepared.to"]],
   figure: { name: "food-category-variation-bars", template: "grouped-bar", title: "費目ごとの都市の間の差", reads: "多くの費目で都市の間の差は2007〜2009年より2023〜2025年が小さい", scope: "prefecture", supports: ["distTo"], alt: "食料費12区分の構成比の都市間の変動係数の2時点", meta: "都市の間のばらつき（%）・47県庁所在市", source: "家計調査", rows: "rows", category: "short", series: [{ label: "2007〜2009年", field: "from" }, { label: "2023〜2025年", field: "to" }], unit: "%", transform: "食料費の12区分の構成比を都市ごとに3年平均し、区分ごとに47市の標準偏差を平均で割る", displaySources: [{ label: "家計調査", surveyId: "kakei-chousa" }] },
-  moreFigures: [{ name: "food-distance-timeline-bars", template: "grouped-bar", scope: "prefecture", title: "平均からの隔たりはいつ縮んだか", reads: "2013〜2015年まではほぼ横ばいで、縮んだのはその後", supports: ["distTo"], alt: "47の県庁所在市の食料費の構成が平均から離れている幅の、3年平均6区間の推移", meta: "平均の構成からの隔たり（ポイント）・47市の平均", source: "家計調査", rows: "timeline", category: "label", series: [{ label: "隔たり", field: "d" }], unit: "ポイント", transform: "3年平均の構成比について、47市の平均との差の絶対値を費目で足して2で割り、47市で平均する", displaySources: [{ label: "家計調査", surveyId: "kakei-chousa" }] }],
+  moreFigures: [{ name: "food-distance-timeline-bars", template: "grouped-bar", scope: "prefecture", title: "平均からの隔たりはいつ縮んだか", reads: "2013〜2015年まではほぼ横ばいで、縮んだのはその後", supports: ["distTo"], alt: "47の県庁所在市の食料費の構成が平均から離れている幅の、3年平均6区間の推移", meta: "平均の構成からの隔たり（ポイント）・47市の平均・横軸は西暦の下2桁", source: "家計調査", rows: "timeline", category: "label", series: [{ label: "隔たり", field: "d" }], unit: "ポイント", transform: "3年平均の構成比について、47市の平均との差の絶対値を費目で足して2で割り、47市で平均する", displaySources: [{ label: "家計調査", surveyId: "kakei-chousa" }] }],
   views: (r) => ({
     question: `都市の隔たりは${n(r.distFrom, 2)}から${n(r.distTo, 2)}ポイント。`,
     data: "家計調査の県庁所在市 (東京は区部) の食料費12区分、二人以上の世帯。",
