@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursery-count-per-100k-0-5",
+  "year": "2020",
+  "unit": "所",
+  "label": "保育所等数",
+  "source": "r2:app/ranking/nursery-count-per-100k-0-5/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursery-children-per-nursery-teacher-four-groups-prefecture-gap --keys nursery-count-per-100k-0-5 --year 2020"
+}
