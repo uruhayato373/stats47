@@ -1687,3 +1687,10 @@ b1000-g02-a4-12262042,2026-12-26,disabled-employment-rate-rank-shift-prefecture-
 b1000-g02-a4-12262042,2026-12-26,consumption-expenditure-total-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36955,12675,0.2746,pass,PASS,87
 b1000-g02-a5-12262050,2026-12-26,final-disposal-site-remaining-capacity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,23909,7246,0.1681,reject,,48
 b1000-g02-a5-12262050,2026-12-26,train-fare-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38715,16136,0.3162,pass,PASS,118
+b1000-g02-b1-12262052,2026-12-26,annual-sunshine-duration-rank-shift-basics,claude-sonnet,claude-sonnet,medium,1,1,22160,15826,0.2469,pass,PASS,116
+b1000-g02-b1-12262052,2026-12-26,births-third-child-plus-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42349,23486,0.4042,pass,PASS,168
+b1000-g02-b1-12262052,2026-12-26,local-allocation-tax-ratio-pref-finance-difference-basics,claude-sonnet,claude-sonnet,medium,2,2,41160,25216,0.4168,pass,PASS,180
+b1000-g02-b1-12262052,2026-12-26,subsistence-farm-households-change-direction-basics,claude-sonnet,claude-sonnet,medium,2,2,38783,20337,0.3585,pass,PASS,142
+b1000-g02-b1-12262052,2026-12-26,manufacturing-industry-annual-income-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42599,18550,0.3559,pass,PASS,131
+b1000-g02-b1-12262052,2026-12-26,ambulance-transported-deaths-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,56888,32155,0.5491,pass,PASS,228
+b1000-g02-b1-12262052,2026-12-26,ambulance-transported-severe-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38650,26868,0.4233,pass,PASS,199

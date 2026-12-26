@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "local-allocation-tax-ratio-pref-finance",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "local-tax-ratio-pref-finance",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "地方交付税割合から地方税割合を引いた差",
+  "unit": "ポイント",
+  "year": "2022"
+}

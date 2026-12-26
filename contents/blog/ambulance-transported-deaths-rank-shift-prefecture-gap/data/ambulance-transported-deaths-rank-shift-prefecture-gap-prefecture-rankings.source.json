@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ambulance-transported-deaths",
+  "year": "2024",
+  "unit": "人",
+  "label": "救急搬送人員（初診時死亡）",
+  "source": "r2:app/ranking/ambulance-transported-deaths/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ambulance-transported-deaths-rank-shift-prefecture-gap --keys ambulance-transported-deaths --year 2024"
+}

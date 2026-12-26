@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "annual-sunshine-duration",
+  "year": "2024",
+  "unit": "時間",
+  "label": "年間日照時間",
+  "source": "r2:app/ranking/annual-sunshine-duration/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug annual-sunshine-duration-rank-shift-basics --keys annual-sunshine-duration --year 2024"
+}
