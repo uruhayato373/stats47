@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "outpatients-treated-outside-prefecture-rate",
+      "year": "2023",
+      "sourceName": "患者調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "inpatients-from-outside-prefecture-rate",
+      "year": "2023",
+      "sourceName": "患者調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "県外の病院や診療所に通っている患者の割合と県外から入院している患者の割合",
+  "unit": "％",
+  "year": "2023"
+}

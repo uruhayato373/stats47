@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "population-age-70-74",
+  "yKey": "population-age-0-4",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/population-age-70-74/values.json × r2:app/ranking/population-age-0-4/values.json",
+  "label": "70～74歳人口と0～4歳人口",
+  "pearsonR": 0.9768407088592739,
+  "axes": {
+    "x": {
+      "metricKey": "population-age-70-74",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-age-0-4",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

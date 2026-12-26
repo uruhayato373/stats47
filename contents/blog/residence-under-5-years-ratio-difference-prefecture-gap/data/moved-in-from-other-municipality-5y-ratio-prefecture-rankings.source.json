@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "moved-in-from-other-municipality-5y-ratio",
+  "year": "2025",
+  "unit": "％",
+  "label": "5年前に別の市区町村に住んでいた人の割合",
+  "source": "r2:app/ranking/moved-in-from-other-municipality-5y-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residence-under-5-years-ratio-difference-prefecture-gap --keys moved-in-from-other-municipality-5y-ratio --year 2025"
+}

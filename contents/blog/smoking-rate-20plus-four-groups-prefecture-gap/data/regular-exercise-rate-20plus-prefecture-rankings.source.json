@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "regular-exercise-rate-20plus",
+  "year": "2022",
+  "unit": "％",
+  "label": "適度に運動をしている人の割合",
+  "source": "r2:app/ranking/regular-exercise-rate-20plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug smoking-rate-20plus-four-groups-prefecture-gap --keys regular-exercise-rate-20plus --year 2022"
+}

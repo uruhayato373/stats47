@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "residence-under-5-years-ratio",
+      "year": "2025",
+      "sourceName": "国勢調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "moved-in-from-other-municipality-5y-ratio",
+      "year": "2025",
+      "sourceName": "国勢調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "今の場所に住んで5年未満の人の割合から5年前に別の市区町村に住んでいた人の割合を引いた差",
+  "unit": "ポイント",
+  "year": "2025"
+}

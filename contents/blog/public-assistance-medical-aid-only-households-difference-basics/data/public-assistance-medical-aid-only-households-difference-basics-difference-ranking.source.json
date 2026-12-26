@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-assistance-medical-aid-only-households",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "public-assistance-aided-households-medical",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "A − B",
+  "label": "現に保護を受けた医療扶助単給世帯数から生活保護扶助世帯数を引いた差",
+  "unit": "世帯",
+  "year": "2023"
+}

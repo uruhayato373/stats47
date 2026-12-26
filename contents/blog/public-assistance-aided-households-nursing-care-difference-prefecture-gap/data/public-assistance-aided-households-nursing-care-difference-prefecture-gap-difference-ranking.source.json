@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-assistance-aided-households-nursing-care",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "households-on-public-assistance",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "A − B",
+  "label": "生活保護扶助世帯数から生活保護被保護実世帯数を引いた差",
+  "unit": "世帯",
+  "year": "2023"
+}

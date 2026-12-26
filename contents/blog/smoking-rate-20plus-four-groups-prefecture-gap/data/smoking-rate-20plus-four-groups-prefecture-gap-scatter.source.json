@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "smoking-rate-20plus",
+  "yKey": "regular-exercise-rate-20plus",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/smoking-rate-20plus/values.json × r2:app/ranking/regular-exercise-rate-20plus/values.json",
+  "label": "たばこを吸う人の割合と適度に運動をしている人の割合",
+  "pearsonR": -0.5693084802311548,
+  "axes": {
+    "x": {
+      "metricKey": "smoking-rate-20plus",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "regular-exercise-rate-20plus",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

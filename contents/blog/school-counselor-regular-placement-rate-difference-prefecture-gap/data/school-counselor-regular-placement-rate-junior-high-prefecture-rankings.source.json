@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "school-counselor-regular-placement-rate-junior-high",
+  "year": "2025",
+  "unit": "％",
+  "label": "スクールカウンセラーを定期配置する学校の割合（中学校）",
+  "source": "r2:app/ranking/school-counselor-regular-placement-rate-junior-high/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug school-counselor-regular-placement-rate-difference-prefecture-gap --keys school-counselor-regular-placement-rate-junior-high --year 2025"
+}

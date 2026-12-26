@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-assistance-aided-households-medical",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "生活保護扶助世帯数",
+  "source": "r2:app/ranking/public-assistance-aided-households-medical/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-assistance-medical-aid-only-households-difference-basics --keys public-assistance-aided-households-medical --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-assistance-medical-aid-only-households",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "現に保護を受けた医療扶助単給世帯数",
+  "source": "r2:app/ranking/public-assistance-medical-aid-only-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-assistance-medical-aid-only-households-difference-basics --keys public-assistance-medical-aid-only-households --year 2023"
+}

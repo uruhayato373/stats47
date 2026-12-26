@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sanitation-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "衛生費",
+  "source": "r2:app/ranking/sanitation-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-health-expense-municipal-difference-basics --keys sanitation-expense-municipal --year 2022"
+}
