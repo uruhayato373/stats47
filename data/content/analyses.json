@@ -5542,6 +5542,249 @@
           "value": "riceSun"
         }
       ]
+    },
+    {
+      "id": "analysis:A05-nursery-waiting-fertility",
+      "issue": "issue:A05",
+      "status": "draft",
+      "stage": "figures",
+      "question": "保育所に入りやすい市ほど、出生率は高いか",
+      "spec": ".claude/scripts/analysis/growth/specs/nursery-waiting-fertility.json",
+      "script": ".claude/scripts/analysis/growth/a05.ts",
+      "finding": "県の比較では、保育所に入りやすい県ほど出生率が高いという単純な関係は見られない。待機児童の割合と出生率の相関係数は0.01で、順位の相関は-0.25と弱い負になる。市の単位では確かめていない。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "市区町村の待機児童の値が無いため、県の合計で比べた。問いの「市」には答えていない。",
+        "待機児童が少ないのは、子どもが減って定員に余裕が出た結果でもある。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "nursery-waiting-children-fertility-rate",
+        "titleHint": "保育所に入りやすい県ほど、出生率は高いのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/ranking/nursery-waiting-children-count",
+            "label": "待機児童数の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/nursery-waiting-children-count",
+            "label": "待機児童数を県別に見る"
+          },
+          {
+            "href": "/ranking/total-fertility-rate",
+            "label": "合計特殊出生率を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "保育所に入りやすい",
+        "出生率"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "保育所の待機児童の割合で3区分した合計特殊出生率の中央値は1.5、1.46、1.4。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "待機児童数と在所児数はこども家庭庁 (当時は厚生労働省) の調査、出生率は人口動態統計をもとにした社会・人口統計体系の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.01、東京都を除く0.08、平均から標準偏差の3倍を超える地域を除く-0.37、順位の相関-0.25、人口の対数の影響を引く0.25。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "保育所への入りやすさは待機児童の割合で代わりに測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は保育所の待機児童の割合0.26%、合計特殊出生率1.46。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に10、小さい側に8ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "市の単位の待機児童は、こども家庭庁の公表資料にありますが、ここでは取り込んでいません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "区分ごとの出生率の中央値の差は小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.01。",
+          "value": "correlation"
+        },
+        {
+          "text": "「待機がほぼない」の中央値は1.5。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「待機が多い」の中央値は1.4。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:D09-1-public-assistance-household-types",
+      "issue": "issue:D09-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "生活保護を受ける人が多い地域で、受ける理由は何か",
+      "spec": ".claude/scripts/analysis/growth/specs/public-assistance-household-types.json",
+      "script": ".claude/scripts/analysis/growth/d091.ts",
+      "finding": "生活保護を受ける理由の県別の値は無いが、受けている世帯を見ると、保護率の高い県でも低い県でも高齢者世帯が中心で内訳は似ている (上位10県の高齢者世帯の割合の中央値は56.8%、下位は58.5%)。違いが見えるのは母子世帯で、4.2%と2.5%だった。",
+      "caveats": [
+        "受給の開始理由ではなく、受けている世帯の類型を比べている。",
+        "世帯類型は1世帯を1つに分けるため、高齢で病気の人は高齢者世帯に入る。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "public-assistance-rate-household-types",
+        "titleHint": "生活保護が多い県では、どんな世帯が受けているのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/public-assistance",
+            "label": "生活保護のテーマ"
+          },
+          {
+            "href": "/ranking/persons-on-public-assistance-per-1000",
+            "label": "保護率の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/persons-on-public-assistance-per-1000",
+            "label": "生活保護の保護率を県別に見る"
+          },
+          {
+            "href": "/ranking/households-on-public-assistance",
+            "label": "保護を受ける世帯数を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "生活保護",
+        "理由"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "高齢者世帯の割合は上位56.8%、下位58.5%。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "被保護世帯の類型別の数 (2022年度・2012年度) と保護率 (人口千人当たり)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県。保護率の上位10県と下位10県を比べる。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではないため"
+        },
+        {
+          "layer": "robustness",
+          "result": "保護率と高齢者世帯の割合の相関は2022年度0.08、2012年度-0.08。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "理由ではなく世帯の類型で代わりに測った。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全国の高齢者世帯の割合は55.6%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "保護率が中央値より高く高齢者世帯が半数未満の県が0ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "開始の理由、年齢の内訳、地域の雇用は扱わない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "2つの群の内訳の形を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "上位10県の高齢者世帯の割合は56.8%。",
+          "value": "topElderly"
+        },
+        {
+          "text": "下位10県は58.5%。",
+          "value": "bottomElderly"
+        },
+        {
+          "text": "保護率と母子世帯の割合の相関は0.41。",
+          "value": "corrSingle"
+        }
+      ]
     }
   ]
 }

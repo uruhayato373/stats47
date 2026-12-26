@@ -116,6 +116,9 @@ export async function prepareCityMigration() {
 }
 
 export const DEFS: Record<string, Def> = {
+  "nursery": { level: "prefecture", metrics: [m("wait", "nursery-waiting-children-count", 2019), m("in", "nursery-enrolled-children", 2019), m("tfr", "total-fertility-rate", 2019)],
+    x: (v) => { const w = v("wait", 2019), e = v("in", 2019); return w !== null && e ? (w / (w + e)) * 100 : null; },
+    y: (v) => v("tfr", 2019) },
   "lodging": { level: "prefecture", prepare: prepareMigration20s, metrics: [m("stay", "total-overnight-guests", 2014, 2019), m("pop", "total-population", 2015)],
     x: (v) => { const a = v("stay", 2014), b = v("stay", 2019); return a && b ? (b / a - 1) * 100 : null; },
     y: (v, code) => { const mg = prefMigration20s.get(code), p = v("pop", 2015); const a = mg?.get(2014), b = mg?.get(2019); return a !== undefined && b !== undefined && p ? ((b - a) / p) * 1000 : null; } },

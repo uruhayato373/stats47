@@ -1,0 +1,64 @@
+{
+  "n": 47,
+  "year": 2022,
+  "early": 2012,
+  "half": 50,
+  "groupSize": 10,
+  "rateTop": 23.2,
+  "rateBottom": 6.9,
+  "corrElderly": 0.08,
+  "corrSick": -0.23,
+  "corrSingle": 0.41,
+  "corrOther": -0.06,
+  "nationalElderly": 56,
+  "topElderly": 56.8,
+  "bottomElderly": 58.5,
+  "topOther": 16.1,
+  "bottomOther": 14.6,
+  "spreadElderly": 1.7,
+  "spreadOther": 1.5,
+  "singleTop": 4.2,
+  "singleBottom": 2.5,
+  "rows": [
+    {
+      "label": "高齢者世帯",
+      "top": 56.8,
+      "bottom": 58.5
+    },
+    {
+      "label": "傷病・障害者世帯",
+      "top": 23,
+      "bottom": 25.4
+    },
+    {
+      "label": "母子世帯",
+      "top": 4.2,
+      "bottom": 2.5
+    },
+    {
+      "label": "その他の世帯",
+      "top": 16.1,
+      "bottom": 14.6
+    }
+  ],
+  "baseline": {
+    "nationalElderly": 55.6,
+    "nationalSick": 24.9,
+    "nationalSingle": 4.1
+  },
+  "robustness": [
+    {
+      "case": "2022年の高齢者世帯の割合との相関",
+      "value": 0.08
+    },
+    {
+      "case": "2012年の高齢者世帯の割合との相関",
+      "value": -0.08
+    },
+    {
+      "case": "2022年の順位の相関",
+      "value": 0.03
+    }
+  ],
+  "counter": []
+}

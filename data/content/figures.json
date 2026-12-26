@@ -3825,6 +3825,112 @@
           }
         ]
       }
+    },
+    {
+      "id": "figure:A05-nursery-waiting-fertility-bars",
+      "analysis": "analysis:A05-nursery-waiting-fertility",
+      "template": "grouped-bar",
+      "title": "待機児童の割合と出生率",
+      "reads": "区分ごとの出生率の中央値の差は小さい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "nursery-waiting-children-count",
+          "year": 2019
+        },
+        {
+          "key": "nursery-enrolled-children",
+          "year": 2019
+        },
+        {
+          "key": "total-fertility-rate",
+          "year": 2019
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "nursery-waiting-children-fertility-rate",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "nursery-waiting-fertility-bars",
+        "meta": "合計特殊出生率の中央値・2019年・47都道府県",
+        "source": "保育所等関連状況取りまとめ・人口動態統計",
+        "transform": "待機児童数を在所児数と待機児童数の合計で割った割合で47都道府県を3区分し、区分ごとの合計特殊出生率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "保育所等関連状況取りまとめ"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ],
+        "alt": "待機児童の割合と出生率",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "合計特殊出生率",
+            "field": "medianY"
+          }
+        ],
+        "unit": ""
+      }
+    },
+    {
+      "id": "figure:D09-1-assistance-household-type-share-bars",
+      "analysis": "analysis:D09-1-public-assistance-household-types",
+      "template": "grouped-bar",
+      "title": "保護率の高い県と低い県の世帯の内訳",
+      "reads": "どちらの群も高齢者世帯が最も大きく内訳は似ていて、母子世帯の割合は上位の県が高い",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "persons-on-public-assistance-per-1000",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "topElderly"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "public-assistance-rate-household-types",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "assistance-household-type-share-bars",
+        "alt": "保護率の上位10県と下位10県の被保護世帯の類型別の割合",
+        "meta": "世帯類型の割合の中央値（%）・2022年度",
+        "source": "被保護者調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "保護率の上位10県",
+            "field": "top"
+          },
+          {
+            "label": "下位10県",
+            "field": "bottom"
+          }
+        ],
+        "unit": "%",
+        "transform": "保護率の上位10県と下位10県で、被保護世帯に占める高齢者、傷病・障害者、母子、その他の世帯の割合の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "被保護者調査"
+          }
+        ]
+      }
     }
   ]
 }
