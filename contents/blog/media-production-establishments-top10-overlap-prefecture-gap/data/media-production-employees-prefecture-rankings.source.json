@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "media-production-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "映像・音声・文字情報制作業の従業者数",
+  "source": "r2:app/ranking/media-production-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug media-production-establishments-top10-overlap-prefecture-gap --keys media-production-employees --year 2021"
+}

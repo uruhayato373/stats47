@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "sports-participation-rate-soccer",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "sports-participation-rate-baseball",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "サッカーの行動者率と野球の行動者率",
+  "unit": "％",
+  "year": "2021"
+}

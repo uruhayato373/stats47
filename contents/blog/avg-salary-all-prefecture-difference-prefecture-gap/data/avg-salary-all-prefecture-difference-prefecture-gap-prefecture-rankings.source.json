@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "avg-salary-all-prefecture",
+  "year": "2024",
+  "unit": "円",
+  "label": "全職種 平均給与月額",
+  "source": "r2:app/ranking/avg-salary-all-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug avg-salary-all-prefecture-difference-prefecture-gap --keys avg-salary-all-prefecture --year 2024"
+}
