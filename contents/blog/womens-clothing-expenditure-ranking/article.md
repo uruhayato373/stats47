@@ -64,6 +64,8 @@ ogImage: /blog/womens-clothing-expenditure-ranking/og.png
 
 傾向から婦人服が多い側に大きく外れるのは、愛知県と京都府です。愛知県は婦人用が37,303円で男性用が16,663円、京都府は婦人用が29,422円で男性用が12,111円でした。反対に山梨県は男性用が17,981円なのに婦人用は16,688円で、男性服の比重が大きい形です。
 
+<source-link href="/ranking/mens-clothing-consumption-expenditure">男子用洋服消費支出額のランキングを見る</source-link>
+
 > [!TIP]
 > 単年の順位は標本のぶれを含みます。特定の年の順位だけで地域の傾向を断定せず、複数の年を並べて見ると、より実態に近い見方ができます。
 
