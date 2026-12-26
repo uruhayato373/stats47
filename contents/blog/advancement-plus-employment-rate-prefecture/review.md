@@ -2,20 +2,19 @@
 slug: advancement-plus-employment-rate-prefecture
 reviewer: blog-critic
 mode: expert
-verdict: REVISE
-articleSha256: dfdd49c0f2211eb9fc7fe34d54f3eaaec446030ad159c4c24a2289d6ccab30df
+verdict: PASS
+articleSha256: ea2a722bc2fb6b61ec1c1cfce0f6b0fd9023e25fb4f4621ee4d38c381fc69c21
 date: 2026-12-26
 ---
 
 ## 評価サマリ
 
-REVISE。前回の8件は直っている。相関係数 -0.87、残りの進路の平均、倍率は data と一致する。ただし直しで文が1か所壊れた。
+PASS。前回の2件は直っている。壊れた文は閉じられ、NOTE の「単純平均」は本文にある語と対応する。同じ値の順位に直した図の値と、本文の順位 (福井と京都の同率1位、秋田17位、山口20位と佐賀21位) は一致する。
 
 ## 指摘
 
-- [BLOCK][型:style] 「6位の徳島県でも20.6％にとどまりにとどまります。」は語が重複して文が壊れている。修正案: 「20.6％にとどまります」にする。
-- [MINOR][型:structure] NOTE が「本文中の「全国平均」」を説明しているが、本文に「全国平均」は残っていない。修正案: その一文を外す。
+- 指摘なし。
 
 ## 判定理由
 
-壊れた文が1件あるため REVISE。 照合の範囲は本文の値・順位・年と data の JSON・SVG、必要に応じて data/metrics の定義と公開ランキングの値である。原典の再取得と本番ページの表示は確認していない。内部リンクは公開ページで応答を確認した。
+公開を止める指摘は無い。 照合の範囲は本文の値・順位・年と data の JSON・図の SVG、必要に応じて data/metrics の定義と公開R2の観測値である。内部リンクは公開ページの応答を確認した。原典の再取得、図の画像化しての目視、本番ページの表示は確認していない。
