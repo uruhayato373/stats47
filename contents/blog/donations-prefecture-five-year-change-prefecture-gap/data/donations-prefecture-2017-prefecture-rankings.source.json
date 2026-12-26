@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "donations-prefecture",
+  "year": "2017",
+  "unit": "千円",
+  "label": "寄附金",
+  "source": "r2:app/ranking/donations-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug donations-prefecture-five-year-change-prefecture-gap --keys donations-prefecture --year 2017"
+}

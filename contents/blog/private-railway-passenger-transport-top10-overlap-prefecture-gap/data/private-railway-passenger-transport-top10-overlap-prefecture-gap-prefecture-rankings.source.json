@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-railway-passenger-transport",
+  "year": "2023",
+  "unit": "千人",
+  "label": "民鉄輸送人員",
+  "source": "r2:app/ranking/private-railway-passenger-transport/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-railway-passenger-transport-top10-overlap-prefecture-gap --keys private-railway-passenger-transport --year 2023"
+}

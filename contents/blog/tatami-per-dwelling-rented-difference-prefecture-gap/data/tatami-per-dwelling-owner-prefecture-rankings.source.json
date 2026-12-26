@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tatami-per-dwelling-owner",
+  "year": "2023",
+  "unit": "畳",
+  "label": "持ち家住宅の居住室の畳数",
+  "source": "r2:app/ranking/tatami-per-dwelling-owner/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tatami-per-dwelling-rented-difference-prefecture-gap --keys tatami-per-dwelling-owner --year 2023"
+}

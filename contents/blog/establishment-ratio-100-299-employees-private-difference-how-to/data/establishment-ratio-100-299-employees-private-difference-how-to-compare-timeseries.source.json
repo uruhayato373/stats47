@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "establishment-ratio-100-299-employees-private",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "employee-ratio-100-299-employee-establishments-private",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "100〜299人の事業所割合と100〜299人事業所の従業者割合",
+  "unit": "％",
+  "year": "2021"
+}

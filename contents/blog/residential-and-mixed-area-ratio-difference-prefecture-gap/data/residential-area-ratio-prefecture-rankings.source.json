@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residential-area-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "住居専用地域面積比率",
+  "source": "r2:app/ranking/residential-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-and-mixed-area-ratio-difference-prefecture-gap --keys residential-area-ratio --year 2023"
+}
