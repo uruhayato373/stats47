@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "school-education-cost-per-pupil-junior-high",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "school-education-cost-per-pupil-elementary",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "在学者1人当たり学校教育費（中学校）から在学者1人当たり学校教育費（小学校）を引いた差",
+  "unit": "円",
+  "year": "2022"
+}

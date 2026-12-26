@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "school-education-cost-per-pupil-elementary",
+  "year": "2022",
+  "unit": "円",
+  "label": "在学者1人当たり学校教育費（小学校）",
+  "source": "r2:app/ranking/school-education-cost-per-pupil-elementary/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug school-education-cost-per-pupil-junior-high-difference-prefecture-gap --keys school-education-cost-per-pupil-elementary --year 2022"
+}

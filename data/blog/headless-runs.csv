@@ -2416,3 +2416,15 @@ b1000-g15-a2-12270712,2026-12-26,psychiatric-outpatients-per-fulltime-physician-
 b1000-g15-a2-12270712,2026-12-26,public-assistance-aided-households-nursing-care-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37138,9035,0.2389,pass,REVISE,65
 b1000-g15-a2-12270712,2026-12-26,public-assistance-medical-aid-only-households-difference-basics,claude-sonnet,claude-sonnet,low,2,2,38431,15722,0.3109,pass,REVISE,110
 b1000-g15-a2-12270712,2026-12-26,public-health-expense-municipal-difference-basics,claude-sonnet,claude-sonnet,low,2,2,37558,14407,0.2943,pass,REVISE,105
+b1000-g15-a3-12270719,2026-12-26,recreation-services-expenditure-multi-person-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36416,12990,0.2755,pass,PASS,93
+b1000-g15-a3-12270719,2026-12-26,public-ur-corporation-rented-dwellings-difference-basics,claude-sonnet,claude-sonnet,low,2,2,35273,12445,0.2655,pass,PASS,93
+b1000-g15-a3-12270719,2026-12-26,regular-income-worker-households-kakei-difference-basics,claude-sonnet,claude-sonnet,low,2,2,36986,13888,0.2868,pass,REVISE,97
+b1000-g15-a3-12270719,2026-12-26,residence-under-5-years-ratio-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38171,10814,0.2608,pass,REVISE,78
+b1000-g15-a3-12270719,2026-12-26,rent-per-tatami-public-rented-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36622,12774,0.2742,pass,PASS,94
+b1000-g15-a3-12270719,2026-12-26,rent-per-tatami-private-rented-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61687,20939,0.4561,pass,PASS,147
+b1000-g15-a3-12270719,2026-12-26,rice-staple-food-planted-area-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,52720,24037,0.4512,pass,PASS,174
+b1000-g15-a3-12270719,2026-12-26,road-traffic-act-violation-clearance-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50095,24014,0.4405,pass,PASS,171
+b1000-g15-a3-12270719,2026-12-26,school-counselor-regular-placement-rate-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37500,8827,0.2383,pass,REVISE,65
+b1000-g15-a3-12270719,2026-12-26,rooms-per-household-sharing-households-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71910,27113,0.5587,pass,PASS,188
+b1000-g15-a3-12270719,2026-12-26,rooms-per-owner-occupied-dwelling-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37461,12806,0.2779,pass,PASS,89
+b1000-g15-a3-12270719,2026-12-26,school-education-cost-per-pupil-junior-high-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37428,19025,0.3399,pass,PASS,140

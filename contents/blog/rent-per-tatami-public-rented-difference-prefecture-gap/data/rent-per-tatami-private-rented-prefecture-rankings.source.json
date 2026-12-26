@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rent-per-tatami-private-rented",
+  "year": "2023",
+  "unit": "円",
+  "label": "専用住宅の1畳当たり家賃（民営借家）",
+  "source": "r2:app/ranking/rent-per-tatami-private-rented/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rent-per-tatami-public-rented-difference-prefecture-gap --keys rent-per-tatami-private-rented --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rice-staple-food-planted-area",
+  "year": "2025",
+  "unit": "ha",
+  "label": "主食用米の作付面積",
+  "source": "r2:app/ranking/rice-staple-food-planted-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rice-staple-food-planted-area-five-year-change-prefecture-gap --keys rice-staple-food-planted-area --year 2025"
+}
