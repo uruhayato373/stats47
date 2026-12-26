@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "senility-death-count",
+  "year": "2024",
+  "unit": "人",
+  "label": "老衰による死亡者数",
+  "source": "r2:app/ranking/senility-death-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug senility-death-count-difference-prefecture-gap --keys senility-death-count --year 2024"
+}

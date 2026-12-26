@@ -1710,3 +1710,15 @@ b1000-g03-a1-12262105,2026-12-26,waste-generated-group-collection-difference-bas
 b1000-g03-a1-12262105,2026-12-26,population-density-per-km2-total-area-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36254,14473,0.2897,pass,PASS,103
 b1000-g03-a1-12262105,2026-12-26,elderly-welfare-expense-municipal-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,38221,16116,0.3140,pass,PASS,110
 b1000-g03-a1-12262105,2026-12-26,traffic-accident-injuries-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36028,12923,0.2733,pass,PASS,94
+b1000-g03-a2-12262113,2026-12-26,floor-area-per-dwelling-owner-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50457,17655,0.3784,pass,PASS,125
+b1000-g03-a2-12262113,2026-12-26,social-increase-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36296,19828,0.3434,pass,REVISE,147
+b1000-g03-a2-12262113,2026-12-26,elementary5-fitness-score-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,69318,25053,0.5278,pass,PASS,178
+b1000-g03-a2-12262113,2026-12-26,census-population-change-rate-5y-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16383,7589,0.1414,pass,PASS,56
+b1000-g03-a2-12262113,2026-12-26,psychiatric-hospital-avg-length-of-stay-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16837,6442,0.1318,pass,PASS,49
+b1000-g03-a2-12262113,2026-12-26,travel-leisure-annual-participation-rate-10plus-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37569,15563,0.3059,pass,PASS,108
+b1000-g03-a2-12262113,2026-12-26,resident-foreigner-china-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51856,16680,0.3742,pass,PASS,112
+b1000-g03-a2-12262113,2026-12-26,dried-udon-soba-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58624,17109,0.4056,pass,PASS,120
+b1000-g03-a2-12262113,2026-12-26,cabbage-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40833,20397,0.3673,pass,PASS,152
+b1000-g03-a2-12262113,2026-12-26,regional-business-co2-emissions-estimate-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,41245,12321,0.2882,pass,PASS,85
+b1000-g03-a2-12262113,2026-12-26,senility-death-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35379,12013,0.2616,pass,PASS,85
+b1000-g03-a2-12262113,2026-12-26,bread-group-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49182,25732,0.4540,pass,PASS,193

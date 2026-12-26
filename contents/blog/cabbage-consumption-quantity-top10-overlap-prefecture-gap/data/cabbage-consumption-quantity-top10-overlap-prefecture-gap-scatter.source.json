@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cabbage-consumption-quantity",
+  "yKey": "cabbage-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/cabbage-consumption-quantity/values.json × r2:app/ranking/cabbage-consumption-expenditure/values.json",
+  "label": "キャベツ消費量とキャベツへの支出",
+  "pearsonR": 0.5509839723750329,
+  "axes": {
+    "x": {
+      "metricKey": "cabbage-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cabbage-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

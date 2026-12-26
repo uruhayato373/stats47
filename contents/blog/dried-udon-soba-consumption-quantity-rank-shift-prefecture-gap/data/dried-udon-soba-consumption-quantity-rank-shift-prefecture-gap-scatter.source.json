@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dried-udon-soba-consumption-quantity",
+  "yKey": "fresh-udon-soba-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/dried-udon-soba-consumption-quantity/values.json × r2:app/ranking/fresh-udon-soba-consumption-quantity/values.json",
+  "label": "乾うどん・そば消費量と生うどん・そば消費量",
+  "pearsonR": 0.29330273548008984,
+  "axes": {
+    "x": {
+      "metricKey": "dried-udon-soba-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fresh-udon-soba-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

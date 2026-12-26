@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "psychiatric-hospital-avg-length-of-stay",
+  "year": "2023",
+  "unit": "日",
+  "label": "精神科病院平均在院日数",
+  "source": "r2:app/ranking/psychiatric-hospital-avg-length-of-stay/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug psychiatric-hospital-avg-length-of-stay-four-groups-prefecture-gap --keys psychiatric-hospital-avg-length-of-stay --year 2023"
+}

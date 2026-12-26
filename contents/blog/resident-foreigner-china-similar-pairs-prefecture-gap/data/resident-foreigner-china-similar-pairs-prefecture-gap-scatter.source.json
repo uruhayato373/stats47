@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "resident-foreigner-china",
+  "yKey": "resident-foreigner-south-america",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/resident-foreigner-china/values.json × r2:app/ranking/resident-foreigner-south-america/values.json",
+  "label": "在留外国人数（中国）と在留外国人数（南アメリカ）",
+  "pearsonR": 0.20729133320077245,
+  "axes": {
+    "x": {
+      "metricKey": "resident-foreigner-china",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "resident-foreigner-south-america",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

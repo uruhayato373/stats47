@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ2"
+    },
+    {
+      "rankingKey": "floor-area-new-owner-dwelling",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ2"
+    }
+  ],
+  "formula": "A − B",
+  "label": "持ち家住宅の延べ面積から着工新設持ち家住宅の床面積を引いた差",
+  "unit": "ｍ2",
+  "year": "2023"
+}

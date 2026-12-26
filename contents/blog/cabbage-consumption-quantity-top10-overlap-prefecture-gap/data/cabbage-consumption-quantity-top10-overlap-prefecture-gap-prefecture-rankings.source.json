@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cabbage-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "キャベツ消費量",
+  "source": "r2:app/ranking/cabbage-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cabbage-consumption-quantity-top10-overlap-prefecture-gap --keys cabbage-consumption-quantity --year 2025"
+}

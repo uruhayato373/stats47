@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "travel-leisure-annual-participation-rate-10plus",
+  "yKey": "room-utilization-rate",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/travel-leisure-annual-participation-rate-10plus/values.json × r2:app/ranking/room-utilization-rate/values.json",
+  "label": "旅行・行楽をした人の割合と客室稼働率",
+  "pearsonR": -0.2550037648939153,
+  "axes": {
+    "x": {
+      "metricKey": "travel-leisure-annual-participation-rate-10plus",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "room-utilization-rate",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "senility-death-count",
+      "year": "2024",
+      "sourceName": "",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "pneumonia-death-count",
+      "year": "2024",
+      "sourceName": "",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "老衰による死亡者数から肺炎による死亡者数を引いた差",
+  "unit": "人",
+  "year": "2024"
+}

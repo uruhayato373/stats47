@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "psychiatric-hospital-avg-length-of-stay",
+  "yKey": "avg-daily-inpatients-psychiatric-hospital-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "日 × 人",
+  "source": "r2:app/ranking/psychiatric-hospital-avg-length-of-stay/values.json × r2:app/ranking/avg-daily-inpatients-psychiatric-hospital-per-100k/values.json",
+  "label": "精神科病院平均在院日数と精神科病院の1日平均在院患者数",
+  "pearsonR": 0.5205138710320228,
+  "axes": {
+    "x": {
+      "metricKey": "psychiatric-hospital-avg-length-of-stay",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "avg-daily-inpatients-psychiatric-hospital-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
