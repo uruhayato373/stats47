@@ -1,5 +1,5 @@
 import { DEFS } from "./defs";
-import { at, load, partial, pearson, round, type Obs, type Pair } from "./lib";
+import { at, load, median, partial, pearson, round, type Obs, type Pair } from "./lib";
 import { n, signed } from "./md";
 import { relationAnalysis } from "./relation";
 
@@ -14,14 +14,20 @@ export default relationAnalysis({
     const w = (code: string, y: number) => at(wage, code, y)!, j = (code: string, y: number) => at(jobs, code, y)!;
     const yen = pairs.map((p) => w(p.code, 2023) - w(p.code, 2018));
     const before = pairs.map((p) => w(p.code, 2019) - w(p.code, 2014));
+    // もとの額 (2018年度) で3つに分け、引き上げ率と雇用の増減がどちらもこの差に沿うかを見る
+    const byWage = [...pairs].sort((a, b) => w(a.code, 2018) - w(b.code, 2018) || a.code.localeCompare(b.code));
+    const levelRows = ([["もとが低い", byWage.slice(0, 16)], ["中くらい", byWage.slice(16, 31)], ["もとが高い", byWage.slice(31)]] as const).map(([label, list]) => ({
+      label, count: list.length, wageLow: w(list[0].code, 2018), wageHigh: w(list[list.length - 1].code, 2018), rate: round(median(list.map((p) => p.x)), 2), jobs: round(median(list.map((p) => p.y)), 2),
+    }));
     return {
-      wageControlled: round(partial(pairs.map((p) => p.x), pairs.map((p) => p.y), pairs.map((p) => w(p.code, 2018))), 2),
+      levelRows, rateWageCorr: round(pearson(pairs.map((p) => p.x), pairs.map((p) => w(p.code, 2018))), 2), wageControlled: round(partial(pairs.map((p) => p.x), pairs.map((p) => p.y), pairs.map((p) => w(p.code, 2018))), 2),
       yenLow: Math.min(...yen), yenHigh: Math.max(...yen),
       beforeByYen: round(pearson(before, pairs.map((p) => (j(p.code, 2019) / j(p.code, 2014) - 1) * 100)), 2),
     };
   },
   alt: (r: any) => `引き上げ率の差は、主にもとの額の差から生まれます。2018年度から2023年度の上げ幅は、どの県も${n(r.yenLow)}円から${n(r.yenHigh)}円の範囲でした。2018年度の最低賃金の影響を引くと、引き上げ率と被保険者の増減率の相関は${n(r.correlation, 2)}から${n(r.wageControlled, 2)}になり、関係は消えます。\n\n期間と測り方を変えて、2014年度から2019年度を上げ幅（円）で比べると、相関は${n(r.beforeByYen, 2)}で、上げ幅の大きい県ほど被保険者が伸びる逆の向きでした。`,
-  claims: (r: any) => [[`2018年度の最低賃金を引いた相関は${n(r.wageControlled, 2)}。`, "wageControlled"], [`2014〜2019年度の上げ幅との相関は${n(r.beforeByYen, 2)}。`, "beforeByYen"]],
+  claims: (r: any) => [[`2018年度の最低賃金を引いた相関は${n(r.wageControlled, 2)}。`, "wageControlled"], [`もとが低い区分の引き上げ率の中央値は${n(r.levelRows[0].rate, 2)}%。`, "levelRows.0.rate"], [`2014〜2019年度の上げ幅との相関は${n(r.beforeByYen, 2)}。`, "beforeByYen"]],
+  moreFigures: [{ name: "wage-level-raise-insured-change-bars", template: "grouped-bar", scope: "prefecture", title: "もとの賃金が低い県ほど率は高く雇用は弱い", reads: "2018年度の最低賃金が低い県の区分ほど、引き上げ率の中央値は高く、被保険者数の増減率の中央値は低い", supports: ["levelRows.0.rate"], alt: "2018年度の最低賃金で3つに分けた県の、引き上げ率と雇用保険の被保険者数の増減率の中央値", meta: "2018年度の最低賃金で3区分した中央値（%）", source: "地域別最低賃金・雇用保険事業年報", rows: "levelRows", category: "label", series: [{ label: "引き上げ率", field: "rate" }, { label: "被保険者数の増減率", field: "jobs" }], unit: "%", transform: "2018年度の最低賃金で47都道府県を3区分し、区分ごとの引き上げ率と雇用保険の被保険者数の増減率の中央値を計算する", displaySources: [{ label: "地域別最低賃金" }, { label: "雇用保険事業年報" }] }],
   key: "min-wage-employment", issue: "issue:D02", slug: "minimum-wage-raise-employment-change",
   question: "最低賃金を上げた県で、雇用は減ったか",
   typeReason: "問いの台帳 D02 に答える。引き上げ率と雇用保険の被保険者数の変化を県で比べる",

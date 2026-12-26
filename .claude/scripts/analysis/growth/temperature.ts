@@ -42,6 +42,8 @@ export default custom<R>({
       tokyo: { d: round(tokyo.d, 2), normalOld, normalNew, shift: round(normalOld - normalNew, 1), adjusted: round(tokyo.d + normalOld - normalNew, 1) },
       gapCount: new Set(missing).size,
       rows: REGIONS.map(([label]) => { const xs = rest.filter((i) => regionOf(i.code) === label); return { label, from: round(mean(xs.map((x) => x.a)), 1), to: round(mean(xs.map((x) => x.b)), 1) }; }),
+      diffRows: REGIONS.map(([label]) => { const xs = rest.filter((i) => regionOf(i.code) === label); return { label, d: round(mean(xs.map((x) => x.b)) - mean(xs.map((x) => x.a)), 2) }; }),
+      prefs: items.map((i) => ({ name: i.name, from: round(i.a, 1), to: round(i.b, 1), d: round(i.d, 2), gap: missing.includes(i.code) })).sort((a, b) => 0),
       baseline: { medianDiff: round(median(items.map((i) => i.d)), 2), meanDiff: round(mean(items.map((i) => i.d)), 2) },
       robustness: [
         { case: "10年平均 1975-1984 と 2015-2024", value: round(diffMid(span(1975), span(2015)), 2) },
@@ -54,7 +56,7 @@ export default custom<R>({
   finding: (r) => `県を代表する観測地点の年平均気温は、${n(r.n)}都道府県すべてで上がった。${r.firstFrom}〜${r.firstTo}年と${r.lastFrom}〜${r.lastTo}年の10年平均の差の中央値は${signed(r.medianDiff, 2)}℃で、起点を1985年にすると${signed(r.robustness[1].value, 2)}℃になる。観測地点の移転を確かめていないため、県の順位は述べない。`,
   caveats: ["値は各県の代表の観測地点の年平均気温で、県全体の平均ではない。", "都市化の影響や観測地点の移転を分けていない。"],
   claims: (r) => [[`中央値は${n(r.medianDiff, 2)}℃の上昇。`, "medianDiff"], [`気温が上がった県は${n(r.up)}。`, "up"]],
-  figure: { name: "region-temperature-rise-bars", template: "grouped-bar", title: "地方ごとの10年平均の気温", reads: "どの地方でも2015〜2024年の平均は1975〜1984年より高い。移転のあった東京は除いている", scope: "prefecture", supports: ["medianDiff"], alt: "地方ごとの1975〜1984年と2015〜2024年の年平均気温", meta: "地方内の県の10年平均の気温（℃）・東京都を除く", source: "気象庁の観測をもとにした社会・人口統計体系", rows: "rows", category: "label", series: [{ label: "1975〜1984年", field: "from" }, { label: "2015〜2024年", field: "to" }], unit: "℃", transform: "県ごとに各期間の年平均気温を10年平均し、東京都を除いて地方内の県で平均する", displaySources: [{ label: "社会・人口統計体系" }] },
+  figure: { name: "region-temperature-rise-bars", template: "grouped-bar", title: "地方ごとの気温の上がり幅", reads: "どの地方でも10年平均の気温は上がった。移転のあった東京は除いている", scope: "prefecture", supports: ["medianDiff"], alt: "地方ごとの、1975〜1984年から2015〜2024年への年平均気温の上がり幅", meta: "10年平均の上昇幅（℃）・東京都を除く", source: "気象庁の観測をもとにした社会・人口統計体系", rows: "diffRows", category: "label", series: [{ label: "1975〜1984年から2015〜2024年の上昇", field: "d" }], unit: "℃", transform: "県ごとに各期間の年平均気温を10年平均し、東京都を除いて地方内の県で平均する", displaySources: [{ label: "社会・人口統計体系" }] },
   views: (r) => ({
     question: `上がった県は${n(r.up)}、中央値は${n(r.medianDiff, 2)}℃。`,
     data: "県の年平均気温 (1975〜1984年と2015〜2024年)。",

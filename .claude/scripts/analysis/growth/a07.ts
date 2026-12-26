@@ -20,16 +20,21 @@ export default relationAnalysis({
     const byX = [...rows].sort((a, b) => a.x - b.x || a.code.localeCompare(b.code));
     const third = Math.round(byX.length / 3);
     const groups = [byX.slice(0, third), byX.slice(third, byX.length - third), byX.slice(byX.length - third)].map((g) => round(median(g.map((r) => r.alt)), 2));
-    return { altCorrelation: round(pearson(rows.map((r) => r.x), rows.map((r) => r.alt)), 2), altLow: groups[0], altMid: groups[1], altHigh: groups[2], countCorrelation: round(pearson(rows.map((r) => r.x), rows.map((r) => r.count)), 2) };
+    const thirds = [byX.slice(0, third), byX.slice(third, byX.length - third), byX.slice(byX.length - third)];
+    const baseY = new Map(pairs.map((p) => [p.code, p.y]));
+    const bothRows = thirds.map((g, i) => ({ label: ["大きく減った", "中くらい", "減っていない"][i], wide: round(median(g.map((r) => baseY.get(r.code)!)), 2), young: groups[i], count: round(median(g.map((r) => r.count)), 2) }));
+    return { minWomen: 500, minBirths: 20, countRows: bothRows.map((r) => ({ label: r.label, count: r.count })), bothRows, altCorrelation: round(pearson(rows.map((r) => r.x), rows.map((r) => r.alt)), 2), altLow: groups[0], altMid: groups[1], altHigh: groups[2], countCorrelation: round(pearson(rows.map((r) => r.x), rows.map((r) => r.count)), 2) };
   },
   alt: (r: any) => `分母を15〜49歳から20〜39歳に替えると、相関は${n(r.correlation, 2)}から${n(r.altCorrelation, 2)}になり、区分の中央値は${signed(r.altLow, 2)}%、${signed(r.altMid, 2)}%、${signed(r.altHigh, 2)}%で差がなくなります。出生率の差は、分母に含める年齢の取り方で消える大きさです。\n\n一方、出生「数」の変化との相関は${n(r.countCorrelation, 2)}あります。若い女性が減った町で子どもの数が大きく減るのは、主に母親になる年代の人数が減るためで、1人当たりの出生率とは区別して読む必要があります。`,
-  claims: (r: any) => [[`分母を20〜39歳にした相関は${n(r.altCorrelation, 2)}。`, "altCorrelation"], [`出生数の変化との相関は${n(r.countCorrelation, 2)}。`, "countCorrelation"]],
+  claims: (r: any) => [[`分母を20〜39歳にした相関は${n(r.altCorrelation, 2)}。`, "altCorrelation"], [`出生数の変化との相関は${n(r.countCorrelation, 2)}。`, "countCorrelation"], [`20〜39歳で割った大きく減った区分の中央値は${signed(r.bothRows[0].young, 2)}%。`, "bothRows.0.young"], [`大きく減った区分の出生数の増減の中央値は${signed(r.countRows[0].count, 2)}%。`, "countRows.0.count"]],
   key: "young-women-outflow-fertility", issue: "issue:A07", slug: "young-women-outflow-birth-rate-change",
   question: "若い女性が出ていく町ほど、出生率は下がるか",
   typeReason: "問いの台帳 A07 に答える。若い女性の人数の増減と女性当たりの出生数の変化を町で比べる",
   questionTerms: ["若い女性が出ていく町", "出生率"],
   words: { area: "市区町村", x: "同じ世代の女性の人数の増減率", y: "出生率の変化", xUnit: "%", yUnit: "%", high: "若い女性が残った町", low: "若い女性が減った町" },
   groupLabels: ["大きく減った", "中くらい", "減っていない"], digits: 2,
+  chart: { title: "割る年齢で出生率の差が変わる", reads: "15〜49歳で割ると大きく減った町ほど下がり方が大きく見えるが、20〜39歳で割ると差はほぼ無い", rows: "bothRows", series: [{ label: "15〜49歳で割る", field: "wide" }, { label: "20〜39歳で割る", field: "young" }], supports: ["bothRows.0.young"], meta: "女性当たり出生数の変化の中央値（%）・2015年から2020年" },
+  moreFigures: [{ name: "young-women-change-birth-count-bars", template: "grouped-bar", scope: "municipality", title: "出生数は若い女性が減った町ほど減った", reads: "若い女性が大きく減った町ほど出生数の減り方が大きい", supports: ["countRows.0.count"], alt: "同じ世代の女性の増減で3つに分けた市区町村の、出生数の増減率の中央値", meta: "出生数の増減率の中央値（%）・2014〜2016年と2019〜2021年", source: "国勢調査・人口動態調査", rows: "countRows", category: "label", series: [{ label: "出生数の増減率", field: "count" }], unit: "%", transform: "同じ世代の女性の人数の増減率で市区町村を3区分し、区分ごとの出生数 (3年平均) の増減率の中央値を計算する", displaySources: [{ label: "国勢調査", surveyId: "census" }, { label: "人口動態調査" }] }],
   links: [["/themes/population-dynamics", "人口の動きのテーマ"], ["/ranking/total-fertility-rate", "合計特殊出生率のランキング"]],
   sourceLinks: [["/municipalities/ranking/births", "出生数を市区町村で見る"], ["/municipalities/ranking/net-migration-aged-20s-female", "20代女性の転入超過を市区町村で見る"]],
   title: "若い女性が出ていく町では、出生率も下がるのか", seoTitle: "若い女性が出ていく町は出生率も下がる？2015〜2020年の市区町村",

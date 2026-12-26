@@ -21,6 +21,8 @@
       "count": 508,
       "medianX": 2.96,
       "medianY": 93.63,
+      "minX": 0.58,
+      "maxX": 4.39,
       "shareAbove": 53
     },
     {
@@ -28,6 +30,8 @@
       "count": 507,
       "medianX": 6.29,
       "medianY": 91.87,
+      "minX": 4.4,
+      "maxX": 8.65,
       "shareAbove": 46.5
     },
     {
@@ -35,6 +39,8 @@
       "count": 508,
       "medianX": 12.35,
       "medianY": 92.77,
+      "minX": 8.66,
+      "maxX": 29.22,
       "shareAbove": 50.4
     }
   ],
@@ -9272,5 +9278,6 @@
     }
   ],
   "total": 1741,
-  "dropped": 218
+  "dropped": 218,
+  "minWomen": 500
 }

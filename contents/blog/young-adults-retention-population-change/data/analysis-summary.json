@@ -21,6 +21,8 @@
       "count": 490,
       "medianX": -4.22,
       "medianY": -9.39,
+      "minX": -21.25,
+      "maxX": -3.08,
       "shareAbove": 19.4
     },
     {
@@ -28,6 +30,8 @@
       "count": 490,
       "medianX": -2.18,
       "medianY": -6.38,
+      "minX": -3.08,
+      "maxX": -1.21,
       "shareAbove": 47.3
     },
     {
@@ -35,6 +39,8 @@
       "count": 490,
       "medianX": 0.07,
       "medianY": -2.1,
+      "minX": -1.21,
+      "maxX": 14.11,
       "shareAbove": 83.3
     }
   ],
@@ -8955,6 +8961,7 @@
   ],
   "total": 1741,
   "dropped": 271,
+  "minPop": 5000,
   "prevN": 1470,
   "prevFrom": 2005,
   "prevTo": 2010,

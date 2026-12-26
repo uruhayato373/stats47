@@ -20,6 +20,7 @@ export interface CustomConfig<R extends CustomResult> {
   metrics: Array<{ alias: string; key: string; years: number[] }>;
   sources?: string;
   parked?: string;
+  moreFigures?: Figure[];
   links: Array<[string, string]>;
   sourceLinks: Array<[string, string]>;
   run(): Promise<R>;
@@ -59,7 +60,7 @@ export function custom<R extends CustomResult>(c: CustomConfig<R>): Analysis<R> 
         counterexample: done(v.counterexample, "counter"), limits: done(v.limits, "n"), figures: done(v.figures, c.figure.rows),
       };
     },
-    figures: () => [c.figure],
+    figures: () => [c.figure, ...(c.moreFigures ?? [])],
     article: (r) => page({
       title: c.title, seoTitle: c.seoTitle, description: c.description(r), slug: c.slug,
       body: `${c.lead(r)}

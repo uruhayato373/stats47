@@ -1,5 +1,5 @@
 import { custom, type CustomResult } from "./custom";
-import { median, pearson, round, sum } from "./lib";
+import { load, median, pearson, round, sum } from "./lib";
 import { n, signed } from "./md";
 import { obstetricAreas, type Area } from "./obstetric-areas";
 
@@ -23,6 +23,8 @@ export default custom<R>({
   links: [["/themes/healthcare", "医療のテーマ"], ["/ranking/births", "出生数の県別ランキング"]],
   sourceLinks: [["/municipalities/ranking/births", "出生数を市区町村で見る"], ["/ranking/births", "出生数を県別に見る"]],
   async run() {
+    const prefs = await load("total-population");
+    const prefName = (code: string) => prefs.get(`${code.slice(0, 2)}000`)!.name;
     const d = await obstetricAreas();
     const a = d.areas;
     const decreased = a.filter((x) => x.f1 < x.f0), same = a.filter((x) => x.f1 === x.f0), up = a.filter((x) => x.f1 > x.f0);
@@ -43,6 +45,8 @@ export default custom<R>({
       facilityCorr: round(pearson(a.filter((x) => x.f0 > 0).map((x) => x.f1 / x.f0 - 1), a.filter((x) => x.f0 > 0).map((x) => x.b1 / x.b0 - 1)), 2),
       decreased: decreased.length, kept: same.length, increased: up.length,
       groups, rows: groups.map((g) => ({ label: g.label, value: g.value })),
+      smallRows: [{ label: `無くなった ${smallLost.length}圏`, value: med(smallLost) }, { label: `残った ${smallKept.length}圏`, value: med(smallKept) }],
+      lostAreas: [...lost].sort((x, y) => x.code.localeCompare(y.code)).map((x) => ({ pref: prefName(x.code), name: x.name, from: x.b0, to: x.b1, change: round(change(x), 1) })),
       baseline: { allMedian: med(a) },
       robustness: [
         { case: "出生数1,000人未満の圏で、施設が無くなった圏", value: med(smallLost) },
@@ -57,6 +61,7 @@ export default custom<R>({
   caveats: ["出生数は母の住所地の数で、どこで産んだかではない。", "出生数が減ったために施設が分娩をやめる向きも、施設が無くなって人が移る向きもありうる。"],
   claims: (r) => [[`無くなった圏全体の出生数の中央値は${signed(r.groups[0].value, 1)}%。`, "groups.0.value"], [`分娩を扱う施設は全国で${n(r.national0)}から${n(r.national1)}へ。`, "national1"], [`施設が無くなった圏は${n(r.lost)}。`, "lost"], [`小さい圏どうしでは無くなった圏が${signed(r.smallLostMedian, 1)}%。`, "smallLostMedian"], [`残った圏は${signed(r.smallKeptMedian, 1)}%。`, "smallKeptMedian"]],
   figure: { name: "obstetric-facility-births-change-bars", template: "grouped-bar", scope: "prefecture", title: "分娩を扱う施設の増減と出生数の変化", reads: "施設が無くなった圏の減り方は大きく見えるが、施設が減っただけの圏では同じだった圏と変わらない", supports: ["groups.0.value"], alt: "分娩を扱う施設の増減で分けた二次医療圏の、出生数の増減率の中央値", meta: "出生数の増減率の中央値（%）・二次医療圏・2014年から2023年", source: "医療施設調査・人口動態調査", rows: "rows", category: "label", series: [{ label: "出生数の増減率", field: "value" }], unit: "%", transform: "分娩を取り扱う病院と診療所の数の増減で二次医療圏を分け、圏の市区町村の出生数を合計した増減率の中央値を計算する", displaySources: [{ label: "医療施設調査" }, { label: "人口動態調査" }] },
+  moreFigures: [{ name: "obstetric-small-area-births-change-bars", template: "grouped-bar", scope: "prefecture", title: "出生数の少ない圏どうしで比べる", reads: "出生数1,000人未満の圏では、施設が無くなった圏と残った圏の出生数の減り方がほぼ同じ", supports: ["smallLostMedian"], alt: "出生数1,000人未満の二次医療圏で、分娩を扱う施設が無くなった圏と残った圏の出生数の増減率の中央値", meta: "2014年の出生数1,000人未満の圏の増減率の中央値（%）", source: "医療施設調査・人口動態調査", rows: "smallRows", category: "label", series: [{ label: "出生数の増減率（2014→2023年）", field: "value" }], unit: "%", transform: "2014年の出生数が1,000人未満の二次医療圏を、2023年に分娩を扱う施設が無いか残るかで分け、出生数の増減率の中央値を計算する", displaySources: [{ label: "医療施設調査" }, { label: "人口動態調査" }] }],
   views: (r) => ({
     question: `施設が無くなった圏の出生数の中央値は${signed(r.groups[0].value, 1)}%、全体は${signed(r.baseline.allMedian, 1)}%。`,
     data: "医療施設調査の分娩取扱施設数 (二次医療圏、2014年と2023年) と人口動態調査の市区町村の出生数。",

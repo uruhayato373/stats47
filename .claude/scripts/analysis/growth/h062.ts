@@ -49,7 +49,8 @@ export default custom<R>({
       sapporoShare: round((h.bc / h.pc) * 100, 1),
       rank: rankOf(h.ratio, now.prefs.map((p) => p.ratio)), restRank: rankOf(h.rest, now.prefs.map((p) => p.rest)),
       nationalRest: round(now.nationalRest, 1),
-      restGap: round(Math.abs(round(h.rest, 1) - round(now.nationalRest, 1)), 1),
+      restGap: round(Math.abs(h.rest - now.nationalRest), 1), lowFloor: 5000,
+      lowTowns: [...cOwn.values()].filter((c) => c.code.startsWith("01") && c.code !== "01100" && c.code !== "01000" && (at(cOcc, c.code, 2023) ?? 0) >= 5000).map((c) => ({ name: c.name, ratio: round((at(cOwn, c.code, 2023)! / at(cOcc, c.code, 2023)!) * 100, 1) })).sort((a, b) => a.ratio - b.ratio).slice(0, 5),
       rows: [
         { label: "全国", value: round(now.national, 1) }, { label: "北海道", value: round(h.ratio, 1) },
         { label: "札幌市", value: round((h.bo / h.bc) * 100, 1) }, { label: "他の道内", value: round(h.rest, 1) },

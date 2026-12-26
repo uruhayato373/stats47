@@ -32,7 +32,13 @@ export interface RelationConfig {
   figure: { name: string; title: string; reads: string; unit?: string; meta: string; source: string; transform: string; displaySources: Array<{ label: string; surveyId?: string }> };
   measurement: string;
   parked?: string;
-  /** 指標の外の表 (e-Stat) を先に読む */
+  /** 指標の外の表を読んで作る図の出典 */
+  sources?: string;
+  /** 答えを示す図を先頭に足す */
+  moreFigures?: Figure[];
+  /** 主の図の差し替え (系列など) */
+  chart?: Partial<Figure>;
+  /** 指標の外の表 (e-Stat) (e-Stat) を先に読む */
   prepare?(): Promise<void>;
   /** 関係の計算の外で本文に使う値 (海の無い県など) */
   extra?(data: Map<string, Map<string, Obs>>, size: Map<string, Obs>, pairs: Pair[]): Record<string, unknown>;
@@ -52,10 +58,11 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
     series: [{ label: c.words.y, field: "medianY" }],
     unit: c.words.yUnit || c.figure.unit || "指数",
     supports: ["groups.0.medianY", "groups.2.medianY"],
+    ...c.chart,
   });
   return {
     parked: c.parked, key: c.key, issue: c.issue, slug: c.slug, question: c.question, titleHint: c.title, typeReason: c.typeReason,
-    questionTerms: c.questionTerms, metrics: c.metrics, links: c.links, sourceLinks: c.sourceLinks,
+    questionTerms: c.questionTerms, metrics: c.metrics, links: c.links, sourceLinks: c.sourceLinks, sources: c.sources,
     async run() {
       await c.prepare?.();
       const data = new Map<string, Map<string, Obs>>();
@@ -92,7 +99,7 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
       limits: c.limits[0],
       figures: c.figure.reads,
     }),
-    figures: () => [figure()],
+    figures: () => [figure(), ...(c.moreFigures ?? [])],
     article: (r) => relationArticle({
       title: c.title, seoTitle: c.seoTitle, description: c.description(r), slug: c.slug, words: c.words, r, figure: figure(),
       sourceLinks: c.sourceLinks, alt: c.alt?.(r), lead: c.lead(r), reading: c.reading(r), method: c.method, limits: c.limits, data: c.data,

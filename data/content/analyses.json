@@ -530,6 +530,10 @@
           "value": "wageControlled"
         },
         {
+          "text": "もとが低い区分の引き上げ率の中央値は17.85%。",
+          "value": "levelRows.0.rate"
+        },
+        {
           "text": "2014〜2019年度の上げ幅との相関は0.56。",
           "value": "beforeByYen"
         }
@@ -767,7 +771,7 @@
         },
         {
           "layer": "figures",
-          "result": "貨物量の区分で出荷額の中央値は大きく変わらない",
+          "result": "中くらいの区分が最も低く、貨物量の順には並ばない",
           "evidence": "groups",
           "status": "done"
         }
@@ -796,6 +800,10 @@
         {
           "text": "人口を引くと0.17。",
           "value": "totalLogPartial"
+        },
+        {
+          "text": "総量で多い区分の出荷額の中央値は10.69兆円。",
+          "value": "totalRows.2.ship"
         }
       ]
     },
@@ -1563,6 +1571,10 @@
         {
           "text": "人口1人当たりの店の増減との相関は0.11。",
           "value": "perCapitaMain"
+        },
+        {
+          "text": "大きく減った区分の1人当たりの店の増減の中央値は−30.1%。",
+          "value": "bothRows.0.perCapita"
         }
       ]
     },
@@ -1698,7 +1710,7 @@
       "question": "人口が減る町は道路や橋の維持費を払い続けられるのか",
       "spec": ".claude/scripts/analysis/growth/specs/road-maintenance-population.json",
       "script": ".claude/scripts/analysis/growth/i15.ts",
-      "finding": "人口が減る町ほど道路や橋の負担は重い (1人当たり支出の区分の中央値は46.77千円と10.91千円、歳出に占める割合は4.56%と2.49%)。ただし収入の側は見ていないため、払い続けられるかは判定していない。",
+      "finding": "人口が減る町ほど道路や橋の負担は重い (1人当たり支出の区分の中央値は4.68万円と1.09万円、歳出に占める割合は4.56%と2.49%)。ただし収入の側は見ていないため、払い続けられるかは判定していない。",
       "caveats": [
         "対象は1,740地域で、値がそろわない1地域は含みません。",
         "道路橋りょう費は新設と改良も含み、維持補修だけの支出ではない。",
@@ -1737,7 +1749,7 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "2010〜2020年の人口の増減率で3区分した1人当たりの道路橋りょう費の中央値は46.77千円、21.69千円、10.91千円。",
+          "result": "2010〜2020年の人口の増減率で3区分した1人当たりの道路橋りょう費の中央値は4.68万円、2.17万円、1.09万円。",
           "evidence": "groups",
           "status": "done"
         },
@@ -1772,7 +1784,7 @@
         },
         {
           "layer": "baseline",
-          "result": "全市区町村の中央値は2010〜2020年の人口の増減率-9.61%、1人当たりの道路橋りょう費22.02千円。",
+          "result": "全市区町村の中央値は2010〜2020年の人口の増減率-9.61%、1人当たりの道路橋りょう費2.2万円。",
           "evidence": "medianX",
           "status": "done"
         },
@@ -1805,11 +1817,11 @@
           "value": "correlation"
         },
         {
-          "text": "「大きく減った」の中央値は46.77千円。",
+          "text": "「大きく減った」の中央値は4.68万円。",
           "value": "groups.0.medianY"
         },
         {
-          "text": "「保たれた」の中央値は10.91千円。",
+          "text": "「保たれた」の中央値は1.09万円。",
           "value": "groups.2.medianY"
         },
         {
@@ -1904,7 +1916,7 @@
         },
         {
           "layer": "baseline",
-          "result": "全市区町村の中央値は1人当たりの災害復旧費6.52千円、転入超過率の変化-0.11ポイント。",
+          "result": "全市区町村の中央値は1人当たりの災害復旧費0.65万円、転入超過率の変化-0.11ポイント。",
           "evidence": "medianX",
           "status": "done"
         },
@@ -2079,6 +2091,14 @@
         {
           "text": "出生数の変化との相関は0.57。",
           "value": "countCorrelation"
+        },
+        {
+          "text": "20〜39歳で割った大きく減った区分の中央値は−9.29%。",
+          "value": "bothRows.0.young"
+        },
+        {
+          "text": "大きく減った区分の出生数の増減の中央値は−26.90%。",
+          "value": "countRows.0.count"
         }
       ]
     },
@@ -2291,7 +2311,7 @@
         },
         {
           "layer": "counterexample",
-          "result": "傾きの逆側にある市区町村が大きい側に288、小さい側に289ある。",
+          "result": "傾きの逆側にある市区町村が大きい側に152、小さい側に151ある。",
           "evidence": "counterHigh",
           "status": "done"
         },
@@ -2556,7 +2576,7 @@
         },
         {
           "layer": "counterexample",
-          "result": "自給率が100%以上でも国産熱量の割合が4%未満の県が5ある。",
+          "result": "自給率が100%以上でも国産熱量の割合が4%未満の県が4ある。",
           "evidence": "counter",
           "status": "done"
         },
@@ -2676,7 +2696,7 @@
         },
         {
           "layer": "counterexample",
-          "result": "85歳以上の事故件数は2005年の1,871件から3,971件に増えた。",
+          "result": "85歳以上の事故件数は2008年の2,295件から3,971件に増えた。",
           "evidence": "counter",
           "status": "done"
         },
@@ -3569,6 +3589,10 @@
         }
       ],
       "claims": [
+        {
+          "text": "高齢化がゆるい区分の人口当たりの出動の増減率の中央値は+31.8%。",
+          "value": "speedRows.0.per"
+        },
         {
           "text": "件数の増減率との相関は-0.10。",
           "value": "counts"
@@ -4476,7 +4500,7 @@
         {
           "layer": "question",
           "result": "上がった県は47、中央値は1.69℃。",
-          "evidence": "rows",
+          "evidence": "diffRows",
           "status": "done"
         },
         {
@@ -4529,7 +4553,7 @@
         {
           "layer": "figures",
           "result": "地方ごとの2期間の平均を読む。",
-          "evidence": "rows",
+          "evidence": "diffRows",
           "status": "done"
         }
       ],

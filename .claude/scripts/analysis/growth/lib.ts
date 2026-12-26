@@ -131,10 +131,12 @@ export function relation(pairs: Pair[], o: RelationOptions) {
     count: g.length,
     medianX: round(median(g.map((p) => p.x)), d),
     medianY: round(median(g.map((p) => p.y)), d),
+    minX: round(g[0].x, d), maxX: round(g[g.length - 1].x, d),
     shareAbove: round((g.filter((p) => p.y > (o.yLine ?? median(y))).length / g.length) * 100, 1),
   }));
   const yMed = median(y);
-  const pos = r(pairs) >= 0 ? 1 : -1;
+  // 反例の向きは本文が使う順位の相関の符号で決める (通常の相関と符号が割れると、多数派を反例にしてしまう)
+  const pos = spearman(x, y) >= 0 ? 1 : -1;
   // 反例: x が大きい側の 3 分の 1 なのに、全体の傾きと逆側の y を持つ地域
   const counter = (part: Pair[], sign: number) =>
     [...part].filter((p) => (p.y - yMed) * sign < 0).sort((a, b) => (a.y - b.y) * sign);

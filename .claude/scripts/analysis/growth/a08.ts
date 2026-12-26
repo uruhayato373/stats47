@@ -4,6 +4,8 @@ import { relationAnalysis } from "./relation";
 
 export default relationAnalysis({
   ...DEFS.a08,
+  sources: "国勢調査の表 (0003445162、0003445080)",
+  extra: () => ({ minWomen: 500 }),
   key: "three-generation-children", issue: "issue:A08", slug: "three-generation-households-children-municipalities",
   question: "三世代同居が多い地域ほど、子どもは多いか",
   typeReason: "問いの台帳 A08 に答える。市区町村の三世代世帯の割合と女性当たりの乳幼児の数を比べる",

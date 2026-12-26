@@ -28,7 +28,7 @@ export default relationAnalysis({
   groupLabels: ["働き先が少ない", "中くらい", "働き先が多い"], digits: 2,
   extra(_data, _size, pairs) {
     const both = pairs.map((p) => ({ x: p.x, y: p.y, v: at(income, p.code, 2020) })).filter((o): o is { x: number; y: number; v: number } => o.v !== null);
-    return { rank: round(spearman(pairs.map((p) => p.x), pairs.map((p) => p.y)), 2), incomeRank: round(spearman(both.map((o) => o.x), both.map((o) => o.v)), 2), incomeMoveRank: round(spearman(both.map((o) => o.y), both.map((o) => o.v)), 2), incomeN: both.length };
+    return { minTwenties: 200, rank: round(spearman(pairs.map((p) => p.x), pairs.map((p) => p.y)), 2), incomeRank: round(spearman(both.map((o) => o.x), both.map((o) => o.v)), 2), incomeMoveRank: round(spearman(both.map((o) => o.y), both.map((o) => o.v)), 2), incomeN: both.length };
   },
   alt: (r: any) => `働く場所の数のかわりに所得で比べると、並び方は大きく変わります。納税義務者1人当たりの課税対象所得が高い町ほど、20代女性の転入超過率は高い側にありました (順位の相関係数${n(r.incomeMoveRank, 2)}、${n(r.incomeN)}市区町村)。町で働く人の比と所得の順位の相関係数は${n(r.incomeRank, 2)}です。所得の高い町は大都市の近くに多く、所得が移動を動かしたのか、場所の違いが両方に出たのかは、この比較では分けられません。`,
   claims: () => [["所得と20代女性の転入超過率の順位の相関係数。", "incomeMoveRank"], ["働き先の比と所得の順位の相関係数。", "incomeRank"]],

@@ -21,6 +21,8 @@
       "count": 16,
       "medianX": 14.81,
       "medianY": 1.79,
+      "minX": 12.99,
+      "maxX": 15.47,
       "shareAbove": 87.5
     },
     {
@@ -28,6 +30,8 @@
       "count": 15,
       "medianX": 15.71,
       "medianY": -0.32,
+      "minX": 15.47,
+      "maxX": 16.58,
       "shareAbove": 40
     },
     {
@@ -35,6 +39,8 @@
       "count": 16,
       "medianX": 17.85,
       "medianY": -1.58,
+      "minX": 16.97,
+      "maxX": 18.32,
       "shareAbove": 18.8
     }
   ],
@@ -387,6 +393,33 @@
   ],
   "total": 47,
   "dropped": 0,
+  "levelRows": [
+    {
+      "label": "もとが低い",
+      "count": 16,
+      "wageLow": 761,
+      "wageHigh": 766,
+      "rate": 17.85,
+      "jobs": -1.58
+    },
+    {
+      "label": "中くらい",
+      "count": 15,
+      "wageLow": 772,
+      "wageHigh": 821,
+      "rate": 15.69,
+      "jobs": -0.34
+    },
+    {
+      "label": "もとが高い",
+      "count": 16,
+      "wageLow": 822,
+      "wageHigh": 985,
+      "rate": 14.81,
+      "jobs": 2.27
+    }
+  ],
+  "rateWageCorr": -0.92,
   "wageControlled": 0.02,
   "yenLow": 125,
   "yenHigh": 140,

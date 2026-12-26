@@ -1,5 +1,5 @@
 import { DEFS } from "./defs";
-import { at, pearson, round, type Pair } from "./lib";
+import { at, median, pearson, round, type Pair } from "./lib";
 import { n, signed } from "./md";
 import { relationAnalysis } from "./relation";
 
@@ -22,10 +22,13 @@ export default relationAnalysis({
       return { cut, r: round(pearson(codes.map(change), storeChange), 2), perCapita: round(pearson(codes.map(change), codes.map(perCapita)), 2) };
     });
     const range = (v: number[]) => ({ low: Math.min(...v), high: Math.max(...v) });
-    return { perCapitaMain: round(pearson(pairs.map((p) => p.x), pairs.map((p) => perCapita(p.code))), 2), cuts, cutMin: 1, cutMax: 50, storeRange: range(cuts.map((c) => c.r)), perCapitaRange: range(cuts.map((c) => c.perCapita)) };
+    const byX = [...pairs].sort((a, b) => a.x - b.x || a.code.localeCompare(b.code)), third = Math.round(byX.length / 3);
+    const bothRows = [byX.slice(0, third), byX.slice(third, byX.length - third), byX.slice(byX.length - third)].map((g, i) => ({ label: ["大きく減った", "中くらい", "保たれた"][i], stores: round(median(g.map((p) => p.y)), 1), perCapita: round(median(g.map((p) => perCapita(p.code))), 1), pop: round(median(g.map((p) => p.x)), 1) }));
+    return { bothRows, perCapitaAll: round(median(pairs.map((p) => perCapita(p.code))), 1), perCapitaMain: round(pearson(pairs.map((p) => p.x), pairs.map((p) => perCapita(p.code))), 2), cuts, cutMin: 1, cutMax: 50, storeRange: range(cuts.map((c) => c.r)), perCapitaRange: range(cuts.map((c) => c.perCapita)) };
   },
   alt: (r: any) => `店の数の代わりに人口1人当たりの店の数の増減を見ると、人口の増減との相関は${n(r.perCapitaMain, 2)}しかありません。除く町の線を2009年の${n(r.cutMin)}店から${n(r.cutMax)}店まで変えると、店の数の増減との相関は${n(r.storeRange.low, 2)}〜${n(r.storeRange.high, 2)}、1人当たりの店の増減との相関は${n(r.perCapitaRange.low, 2)}〜${n(r.perCapitaRange.high, 2)}です。人口が減った町で店が大きく減ったのは、住む人が減った分とおおむね対応していて、減った町だけが1人当たりの店を大きく失ったとは言えません。`,
-  claims: (r: any) => [[`人口1人当たりの店の増減との相関は${n(r.perCapitaMain, 2)}。`, "perCapitaMain"]],
+  claims: (r: any) => [[`人口1人当たりの店の増減との相関は${n(r.perCapitaMain, 2)}。`, "perCapitaMain"], [`大きく減った区分の1人当たりの店の増減の中央値は${signed(r.bothRows[0].perCapita, 1)}%。`, "bothRows.0.perCapita"]],
+  chart: { title: "店の数と1人当たりの店の増減", reads: "店の数は人口が大きく減った区分ほど減ったが、人口1人当たりの店はどの区分も同じくらい減った", rows: "bothRows", series: [{ label: "店の数", field: "stores" }, { label: "人口1人当たりの店", field: "perCapita" }], supports: ["bothRows.0.perCapita"], meta: "増減率の中央値（%）・2009年から2021年" },
   links: [["/themes/geographic-access", "身近な施設への行きやすさのテーマ"], ["/themes/population-dynamics", "人口の動きのテーマ"]],
   sourceLinks: [["/municipalities/ranking/food-store-count", "食料品の店の数を市区町村で見る"], ["/municipalities/ranking/total-population", "人口を市区町村で見る"]],
   title: "人口が減った町ほど、1人当たりの食料品の店も減ったのか", seoTitle: "人口が減った町ほど食料品店は減る？2009〜2021年の市区町村",

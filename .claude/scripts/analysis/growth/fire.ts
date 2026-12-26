@@ -41,6 +41,7 @@ export default custom<R>({
       indexBase: 100, bigPrefecture: 100, n: items.length, from: YEARS[0], to: YEARS[4],
       incidentShare: round(incidentShare, 0), severityShare: round(100 - incidentShare, 0), nationalRate: round(nat.rate, 2),
       rows: groups.map(([label, xs]) => ({ label, incidents: round((median(xs.map((x) => x.incidents)) / nat.incidents) * 100, 0), severity: round((median(xs.map((x) => x.severity)) / nat.severity) * 100, 0) })),
+      medianRate: round(medRate, 2), medianIncidents: round(medInc, 1),
       top: items.slice(-5).reverse().map((x) => ({ name: x.name, rate: round(x.rate, 2), incidents: round(x.incidents, 1), severity: round(x.severity, 1) })),
       shares: { "出火の多さ": round(incidentShare, 1), "1件当たりの死者の多さ": round(100 - round(incidentShare, 1), 1) },
       baseline: { nationalRate: round(nat.rate, 2), nationalIncidents: round(nat.incidents, 1), nationalSeverity: round(nat.severity, 2) },

@@ -52,7 +52,7 @@ export default custom<R>({
     const own_ = corr(items.map((i) => i.own), level), np_ = corr(items.map((i) => i.pension), level);
     return {
       n: codes.length,
-      rows: groups.map(([label, idx]) => ({ label, all: round(median(idx.map((i) => a0[i])), 2), elderly: round(median(idx.map((i) => e0[i])), 2) })),
+      rows: groups.map(([label, idx]) => ({ label, count: idx.length, riseLow: round(x0[idx[0]], 1), riseHigh: round(x0[idx[idx.length - 1]], 1), all: round(median(idx.map((i) => a0[i])), 2), elderly: round(median(idx.map((i) => e0[i])), 2) })),
       speed0522: corr(x0, a0), speed1222: corr(x1, change(assist, 2012)), speedElderly0522: corr(x0, e0), speedElderly1222: corr(x1, change(elderly, 2012)),
       ownCorr: own_, nationalPensionCorr: np_, employeePensionCorr: corr(items.map((i) => i.employee), level), savingsCorr: corr(items.map((i) => i.saving), level),
       trend: [2005, 2012, 2019, 2022].map((year) => ({

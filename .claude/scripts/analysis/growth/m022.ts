@@ -51,7 +51,7 @@ export default custom<R>({
         { case: "2019年度", value: round(before.national, 1) },
         { case: "北海道を除く2023年度", value: round(sum(now.items.filter((i) => i.code !== "01000").map((i) => i.rate * i.pop)) / sum(now.items.filter((i) => i.code !== "01000").map((i) => i.pop)), 1) },
       ],
-      counter: bySupply.filter((i) => i.rate >= 100 && i.supply < 4).map((i) => ({ name: i.name, rate: i.rate, supply: round(i.supply, 1) })),
+      counter: bySupply.filter((i) => i.rate >= 100 && !top5.some((t) => t.code === i.code)).map((i) => ({ name: i.name, rate: i.rate, supply: round(i.supply, 1) })),
     };
   },
   finding: (r) => `日本の食料自給率を県で見ると、国産の熱量の${n(r.hokkaidoSupply, 1)}%は北海道が支えている。自給率10%未満の${n(r.lowCount)}都府県には人口の${n(r.lowPop, 1)}%が住み、県の値を人口で重み付けた全体は${n(r.national, 1)}%である。これは熱量の内訳で、全体がなぜ低いかには答えていない。`,

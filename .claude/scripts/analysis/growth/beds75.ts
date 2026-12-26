@@ -15,7 +15,7 @@ export default relationAnalysis({
   title: "特養の定員は75歳以上の増加に追いついたのか", seoTitle: "特養の定員は足りる？75歳以上の増加と定員の増え方を県別比較",
   description: () => "2018年から2023年の75歳以上の人口の増え方と、特別養護老人ホームの定員の増え方を47都道府県で比べました。多くの県で定員の伸びは高齢者の伸びを下回っています。",
   /** 介護保険法第8条の定員の区切り */
-  extra: () => ({ capacityFloor: 30, smallCapacityMax: 29 }),
+  extra: (_data, _size, pairs) => ({ capacityFloor: 30, smallCapacityMax: 29, behind: pairs.filter((p) => p.y < p.x).length }),
   finding: (r) => `定員の伸びは75歳以上の増加に追いついていない。定員の増減率の中央値は${signed(r.medianY, 2)}%で、75歳以上の${signed(r.medianX, 2)}%を下回る。75歳以上が急増した県ほど定員も増えた (相関係数${n(r.correlation, 2)}) が、人口の規模の影響を引くと${n(r.partialLogSize, 2)}になる。`,
   caveats: ["定員は定員30人以上の特別養護老人ホームだけで、29人以下の地域密着型や他の介護の受け皿は含まない。", "定員の必要量は要介護の割合や在宅の支援で変わる。"],
   lead: (r) => `**特養の定員は、75歳以上の人口ほどには増えていません。** 2018年から2023年の5年間の増減率を47都道府県で比べると、75歳以上の人口の中央値は${signed(r.medianX, 2)}%、特別養護老人ホームの定員の中央値は${signed(r.medianY, 2)}%でした。

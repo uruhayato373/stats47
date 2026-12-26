@@ -32,7 +32,10 @@ export default custom<R>({
     const ci = (xs: T) => { const c = bootstrapCorrelation(xs.map((p) => p.x), xs.map((p) => p.per)); return { low: round(c.low, 2), high: round(c.high, 2) }; };
     const noTokyo = (xs: T) => xs.filter((p) => p.code !== "13000");
     const v = { counts: corr(r23, "count"), perCapita2019: corr(r19, "per"), perCapita2023: corr(r23, "per"), perCapitaExTokyo2019: corr(noTokyo(r19), "per"), perCapitaExTokyo2023: corr(noTokyo(r23), "per") };
+    const byAging = [...r23].sort((a, b) => a.x - b.x || a.code.localeCompare(b.code));
+    const speedRows = ([["ゆるい", byAging.slice(0, 16)], ["中くらい", byAging.slice(16, 31)], ["急", byAging.slice(31)]] as const).map(([label, xs]) => ({ label, count: round(median(xs.map((x) => x.count)), 1), per: round(median(xs.map((x) => x.per)), 1), aging: round(median(xs.map((x) => x.x)), 2) }));
     return {
+      speedRows, minCount: round(Math.min(...r23.map((p) => p.count)), 1), medianCount2023: round(median(r23.map((p) => p.count)), 1),
       confidenceLevel: 95, n: r23.length, ...v, interval2019: ci(r19), interval2023: ci(r23),
       gap: [...r23].sort((a, b) => b.per - b.count - (a.per - a.count)).slice(0, 3).map((p) => ({ name: p.name, count: round(p.count, 1), per: round(p.per, 1), pop: round((at(pop, p.code, 2023)! / at(pop, p.code, 2013)! - 1) * 100, 1) })),
       minChange: round(Math.min(...r23.map((p) => p.per)), 1), medianChange2019: round(median(r19.map((p) => p.per)), 2), medianChange2023: round(median(r23.map((p) => p.per)), 2),
@@ -53,7 +56,8 @@ export default custom<R>({
   },
   finding: (r) => `救急出動の増え方と高齢化の速さの関係は、測り方で消える。人口当たりで2023年まで比べると相関係数は${n(r.perCapita2023, 2)}だが、件数で比べると${n(r.counts, 2)}、感染症の流行前の2019年までにすると${n(r.perCapita2019, 2)} (95%の幅${n(r.interval2019.low, 2)}〜${n(r.interval2019.high, 2)}) になる。`,
   caveats: ["2023年は感染症の流行や暑さの影響で出動が多かった年を含む。", "出動件数は同じ人の複数回の利用を含む。"],
-  claims: (r) => [[`件数の増減率との相関は${n(r.counts, 2)}。`, "counts"], [`人口当たり2019年までの相関は${n(r.perCapita2019, 2)}。`, "perCapita2019"], [`人口当たり2023年までの相関は${n(r.perCapita2023, 2)}。`, "perCapita2023"]],
+  claims: (r) => [[`高齢化がゆるい区分の人口当たりの出動の増減率の中央値は${signed(r.speedRows[0].per, 1)}%。`, "speedRows.0.per"], [`件数の増減率との相関は${n(r.counts, 2)}。`, "counts"], [`人口当たり2019年までの相関は${n(r.perCapita2019, 2)}。`, "perCapita2019"], [`人口当たり2023年までの相関は${n(r.perCapita2023, 2)}。`, "perCapita2023"]],
+  moreFigures: [{ name: "aging-speed-ambulance-change-bars", template: "grouped-bar", scope: "prefecture", title: "高齢化の速さ別の救急出動の増え方", reads: "65歳以上の割合の上がり方がゆるい県でも急な県でも、救急出動は大きく増えた", supports: ["speedRows.0.per"], alt: "65歳以上の割合の上がり方で3つに分けた県の、救急出動の件数と人口当たりの増減率の中央値", meta: "増減率の中央値（%）・2013年から2023年", source: "救急・救助の現況・人口推計", rows: "speedRows", category: "label", series: [{ label: "件数", field: "count" }, { label: "人口当たり", field: "per" }], unit: "%", transform: "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの救急出動の件数と人口当たり件数の増減率の中央値を計算する", displaySources: [{ label: "救急・救助の現況" }, { label: "人口推計" }] }],
   figure: { name: "aging-ambulance-change-bars", template: "grouped-bar", scope: "prefecture", title: "測り方ごとの高齢化との相関係数", reads: "人口当たりで2023年まで測ると正の相関があるが、件数や2019年までにすると弱くなる", supports: ["perCapita2023"], alt: "高齢化の速さと救急出動の増え方の相関係数を、測り方ごとに比べた図", meta: "65歳以上の割合の上昇との相関係数・47都道府県・2013年から", source: "救急・救助の現況・人口推計", rows: "rows", category: "label", series: [{ label: "相関係数", field: "value" }], unit: "r", transform: "2013年から終点の年までの65歳以上の割合の上昇と、件数または人口当たり件数の増減率の相関係数を47都道府県で計算する", displaySources: [{ label: "救急・救助の現況" }, { label: "人口推計" }] },
   views: (r) => ({
     question: `相関係数は人口当たり2023年まで${n(r.perCapita2023, 2)}、2019年まで${n(r.perCapita2019, 2)}、件数${n(r.counts, 2)}。`,

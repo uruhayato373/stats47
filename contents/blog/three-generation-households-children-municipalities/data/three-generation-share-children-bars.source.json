@@ -1,6 +1,6 @@
 {
   "kind": "derived",
-  "source": "r2:app/stats/births/cities.json",
+  "source": "国勢調査の表 (0003445162、0003445080)",
   "transform": "一般世帯に占める三世代世帯の割合で市区町村を3区分し、区分ごとの15〜49歳女性千人当たり0〜4歳女児数の中央値を計算する",
   "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
   "areaScope": {

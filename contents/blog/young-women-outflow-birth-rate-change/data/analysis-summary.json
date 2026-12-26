@@ -21,6 +21,8 @@
       "count": 503,
       "medianX": -14.81,
       "medianY": -14.53,
+      "minX": -40.29,
+      "maxX": -10.65,
       "shareAbove": 40.6
     },
     {
@@ -28,6 +30,8 @@
       "count": 504,
       "medianX": -7.22,
       "medianY": -12.02,
+      "minX": -10.62,
+      "maxX": -3.2,
       "shareAbove": 50.8
     },
     {
@@ -35,6 +39,8 @@
       "count": 503,
       "medianX": 1.93,
       "medianY": -10.9,
+      "minX": -3.19,
+      "maxX": 53.66,
       "shareAbove": 58.6
     }
   ],
@@ -9195,6 +9201,42 @@
   ],
   "total": 1741,
   "dropped": 231,
+  "minWomen": 500,
+  "minBirths": 20,
+  "countRows": [
+    {
+      "label": "大きく減った",
+      "count": -26.9
+    },
+    {
+      "label": "中くらい",
+      "count": -20.16
+    },
+    {
+      "label": "減っていない",
+      "count": -13.76
+    }
+  ],
+  "bothRows": [
+    {
+      "label": "大きく減った",
+      "wide": -14.53,
+      "young": -9.29,
+      "count": -26.9
+    },
+    {
+      "label": "中くらい",
+      "wide": -12.02,
+      "young": -7.41,
+      "count": -20.16
+    },
+    {
+      "label": "減っていない",
+      "wide": -10.9,
+      "young": -7.94,
+      "count": -13.76
+    }
+  ],
   "altCorrelation": 0.03,
   "altLow": -9.29,
   "altMid": -7.41,

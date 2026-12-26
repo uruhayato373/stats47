@@ -5,10 +5,10 @@
  *   npx tsx .claude/scripts/analysis/growth/build.ts c06-elderly-drivers [...]   # 名前はこのディレクトリのモジュール名
  *
  * e-Stat を読むモジュールは `npx tsx --env-file=<鍵のある env> ...` で実行する (控えは .local/analysis/growth/cache)。
- * 公開も R2 への書き込みもしない。下書きは published: false。
+ * 公開も R2 への書き込みもしない。下書きは published: false。既にある article.md (手で書いた本文) は上書きしない。
  */
 import { spawnSync } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { datasetPath } from "../../../../config/datasets.mjs";
@@ -78,7 +78,9 @@ async function build(name: string) {
     const p = `contents/blog/${a.slug}/data/${f.name}.source.json`;
     write(p, { ...read(p), source: a.sources });
   }
-  writeFileSync(join(dir, "article.md"), a.article(result));
+  // 本文は記事ごとに書いた文が正。型から組み立てた下書きは、記事がまだ無いときだけ置く (値と図は毎回作り直す)
+  const articlePath = join(dir, "article.md");
+  if (!existsSync(articlePath)) writeFileSync(articlePath, a.article(result));
   console.log(`✓ ${name} → ${id} / ${a.slug}`);
 }
 

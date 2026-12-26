@@ -25,12 +25,18 @@ export default relationAnalysis({
       landlockedCount: values.length,
       landlockedMedian: round(median(values.map((v) => v.y)), 2),
       coastalMedian: round(median(coastal), 2),
+      totalRows: (() => {
+        const order = codes.map((code) => ({ port: at(data.get("port")!, code, 2022)!, ship: at(ship, code, 2022)! })).sort((a, b) => a.port - b.port);
+        // 出荷額の指標は百万円。兆円にそろえる
+        return ["少ない", "中くらい", "多い"].map((label, i) => ({ label, count: 13, ship: round(median(order.slice(i * 13, i * 13 + 13).map((v) => v.ship)) / 1e6, 2) }));
+      })(),
       landlockedAboveCoastal: values.filter((v) => v.y > median(coastal)).length,
       landlocked: values.sort((a, b) => b.y - a.y).map((v) => ({ name: v.name, y: round(v.y, 2) })),
     };
   },
   alt: (r: any) => `1人当たりにせず県の総量で比べると、貨物量と出荷額の相関は${n(r.totalCorrelation, 2)}（順位の相関${n(r.totalRank, 2)}）です。大きい県は港の貨物も出荷も多くなるためで、両方を対数にして人口の影響を引くと${n(r.totalLogPartial, 2)}まで下がります。`,
-  claims: (r: any) => [[`総量の相関は${n(r.totalCorrelation, 2)}。`, "totalCorrelation"], [`人口を引くと${n(r.totalLogPartial, 2)}。`, "totalLogPartial"]],
+  claims: (r: any) => [[`総量の相関は${n(r.totalCorrelation, 2)}。`, "totalCorrelation"], [`人口を引くと${n(r.totalLogPartial, 2)}。`, "totalLogPartial"], [`総量で多い区分の出荷額の中央値は${n(r.totalRows[2].ship, 2)}兆円。`, "totalRows.2.ship"]],
+  moreFigures: [{ name: "port-cargo-total-shipment-bars", template: "grouped-bar", scope: "prefecture", title: "県の総量で見た港と出荷額", reads: "港の貨物量が多い区分ほど、県全体の製造品出荷額の中央値が大きい", supports: ["totalRows.2.ship"], alt: "港の貨物量の総量で39県を3つに分けた、製造品出荷額の中央値", meta: "県全体の製造品出荷額の中央値（兆円）・2022年", source: "港湾統計・経済構造実態調査", rows: "totalRows", category: "label", series: [{ label: "製造品出荷額", field: "ship" }], unit: "兆円", transform: "港湾貨物量の総量で39県を13県ずつ3区分し、区分ごとの製造品出荷額の中央値を計算する", displaySources: [{ label: "港湾統計" }, { label: "経済構造実態調査" }] }],
   links: [["/themes/local-economy", "地域経済のテーマ"], ["/ranking/manufacturing-shipment-amount", "製造品出荷額のランキング"]],
   sourceLinks: [["/ranking/port-cargo-total", "港の貨物量を県別に見る"], ["/ranking/manufacturing-shipment-amount", "製造品出荷額を県別に見る"]],
   title: "港が大きい県は、製造業の出荷も多いのか", seoTitle: "港の貨物量が多い県は製造業も強いか｜2022年の都道府県を総量と1人当たりで比較",
@@ -52,5 +58,5 @@ ${r.landlocked.slice(0, 4).map((v: any) => `- ${v.name}は1人当たり${n(v.y, 
   data: `貨物量は国土交通省の港湾統計、出荷額は経済構造実態調査などの工業統計の系列の値です。港湾統計の貨物量が登録されているのは39都道府県で、残る8県には海がありません。`,
   closing: "県ごとの出荷額と港の貨物は次のページで確かめられます。",
   measurement: "港の大きさは取扱貨物の重さ、製造業の強さは1人当たり出荷額で測った。",
-  figure: { name: "port-cargo-shipment-bars", title: "港の貨物量の区分と出荷額", reads: "貨物量の区分で出荷額の中央値は大きく変わらない", meta: "海のある39県の1人当たり出荷額の中央値（万円）・2022年", source: "港湾統計・経済構造実態調査", transform: "1人当たり港湾貨物量で39県を3区分し、区分ごとの1人当たり製造品出荷額の中央値を計算する", displaySources: [{ label: "港湾統計" }, { label: "経済構造実態調査" }] },
+  figure: { name: "port-cargo-shipment-bars", title: "1人当たりでは順に並ばない", reads: "中くらいの区分が最も低く、貨物量の順には並ばない", meta: "海のある39県の1人当たり出荷額の中央値（万円）・2022年", source: "港湾統計・経済構造実態調査", transform: "1人当たり港湾貨物量で39県を3区分し、区分ごとの1人当たり製造品出荷額の中央値を計算する", displaySources: [{ label: "港湾統計" }, { label: "経済構造実態調査" }] },
 });

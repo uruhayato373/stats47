@@ -45,7 +45,7 @@ export default custom<R>({
       n: years.length, years, fromYear: from, toYear: to, oldAge: 75, teenLow: 16, teenHigh: 19,
       old: { ...old, shareFrom: round(share("360", from), 1), shareTo: round(oldest, 1), holdersFrom: round((old.countFrom / old.rateFrom) * 10, 0), holdersTo: round((old.countTo / old.rateTo) * 10, 0) },
       all,
-      veryOld: { countFrom: pick(countRows, "310", years[0]), countTo: pick(countRows, "310", to), firstYear: years[0] },
+      veryOld: { countFrom: pick(countRows, "310", from), countTo: pick(countRows, "310", to), firstYear: from },
       teen: { rateTo: pick(rateRows, "170", to) },
       rows: AGES.map(([code, label]) => {
         const a = pick(rateRows, code, from), b = pick(rateRows, code, to);
@@ -59,7 +59,7 @@ export default custom<R>({
         { case: "75歳以上の事故率の変化率 2008→2018", value: old.rateChange },
         { case: "75歳以上の事故率の変化率 2013→2018", value: round((pick(rateRows, "360", 2018) / pick(rateRows, "360", 2013) - 1) * 100, 1) },
       ],
-      counter: [{ age: "85歳以上", from: years[0], fromCount: pick(countRows, "310", years[0]), to, toCount: pick(countRows, "310", to) }],
+      counter: [{ age: "85歳以上", from, fromCount: pick(countRows, "310", from), to, toCount: pick(countRows, "310", to) }],
     };
   },
   finding: (r) => `${r.fromYear}〜${r.toYear}年を比べると、高齢ドライバーの事故は、免許を持つ人当たりでは減り、全体に占める割合では増えている。75歳以上の事故率は${n(r.old.rateFrom, 1)}件から${n(r.old.rateTo, 1)}件に下がった一方、事故全体に占める割合は${n(r.old.shareFrom, 1)}%から${n(r.old.shareTo, 1)}%に上がった。${r.toYear}年より後は含まない。`,

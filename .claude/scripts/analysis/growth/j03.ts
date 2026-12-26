@@ -15,7 +15,13 @@ export default relationAnalysis({
       const a = pop(p.code, 2005), b = pop(p.code, 2010), c = pop(p.code, 2015);
       return a && b && c ? [{ x: p.x, after: (c / b - 1) * 100, accel: (c / b - 1) * 100 - (b / a - 1) * 100 }] : [];
     });
+    const outside = pairs.filter((p) => !["03", "04", "07"].includes(p.code.slice(0, 2)));
+    const top20 = new Set(top.map((p) => p.code));
     return {
+      outsideN: outside.length, outsideRank: round(spearman(outside.map((p) => p.x), outside.map((p) => p.y)), 2),
+      outsideTopMedian: round(median([...outside].sort((a, b) => b.x - a.x).slice(0, 20).map((p) => p.y)), 2),
+      topIn3: pairs.filter((p) => top20.has(p.code) && ["03", "04", "07"].includes(p.code.slice(0, 2))).length,
+      topDown: top.filter((p) => p.y < 0).length, topAmount: round(median(top.map((p) => p.x)), 2),
       topCount: 20, topMedian: round(median(top.map((p) => p.y)), 2), allMedian: round(median(pairs.map((p) => p.y)), 2),
       topNames: top.slice(0, 4).map((p) => ({ name: p.name, y: round(p.y, 2) })),
       popRank: round(spearman(rows.map((r) => r.x), rows.map((r) => r.after)), 2),
@@ -28,7 +34,7 @@ export default relationAnalysis({
   question: "災害が多い地域から、人は出ていくか",
   typeReason: "問いの台帳 J03 に答える。災害復旧費の多い町と少ない町で転入超過率の変化を比べる",
   questionTerms: ["災害", "出ていく"],
-  words: { area: "市区町村", x: "1人当たりの災害復旧費", y: "転入超過率の変化", xUnit: "千円", yUnit: "ポイント", high: "災害復旧費が多い町", low: "少ない町" },
+  words: { area: "市区町村", x: "1人当たりの災害復旧費", y: "転入超過率の変化", xUnit: "万円", yUnit: "ポイント", high: "災害復旧費が多い町", low: "少ない町" },
   groupLabels: ["少ない", "中くらい", "多い"], digits: 2,
   links: [["/themes/safety", "安全のテーマ"], ["/themes/population-dynamics", "人口の動きのテーマ"]],
   sourceLinks: [["/municipalities/ranking/disaster-recovery-expense-municipal", "災害復旧費を市区町村で見る"], ["/municipalities/ranking/moving-in-excess-rate-japanese", "転入超過率を市区町村で見る"]],

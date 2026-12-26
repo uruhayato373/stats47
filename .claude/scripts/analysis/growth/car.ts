@@ -31,6 +31,8 @@ export default custom<R>({
       up: items.filter((i) => i.b > i.a).length,
       medianFrom: round(median(items.map((i) => i.a)), 1), medianTo: round(median(items.map((i) => i.b)), 1), medianDiff: round(median(items.map((i) => i.b - i.a)), 1),
       rows: groups.map(([label, xs]) => ({ label, from: round(median(xs.map((x) => x.a)), 1), to: round(median(xs.map((x) => x.b)), 1) })),
+      largest: [...items].sort((x, y) => y.b - y.a - (x.b - x.a)).slice(0, 5).map((i) => ({ name: i.name, from: round(i.a, 1), to: round(i.b, 1), diff: round(i.b - i.a, 1) })),
+      smallest: [...items].sort((x, y) => x.b - x.a - (y.b - y.a)).slice(0, 5).map((i) => ({ name: i.name, from: round(i.a, 1), to: round(i.b, 1), diff: round(i.b - i.a, 1) })),
       baseline: { national2010: round(national(2010), 1), national2020: round(national(2020), 1) },
       robustness: [
         { case: "6つの手段で割る", value: items.filter((i) => i.b > i.a).length },

@@ -22,7 +22,7 @@ export default relationAnalysis({
       const k = z.reduce((s, a, i) => s + (a - mz) * (v[i] - mv), 0) / z.reduce((s, a) => s + (a - mz) ** 2, 0);
       return v.map((a, i) => a - mv - k * (z[i] - mz));
     };
-    return {
+    return { minPop: 5000,
       prevN: rows.length, prevFrom: 2005, prevTo: 2010,
       prevControlled: round(partial(x, y, prev), 2),
       bothControlled: round(partial(residual(x, size), residual(y, size), residual(prev, size)), 2),

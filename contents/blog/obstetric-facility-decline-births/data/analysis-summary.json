@@ -60,6 +60,116 @@
       "value": -27.9
     }
   ],
+  "smallRows": [
+    {
+      "label": "無くなった 14圏",
+      "value": -41.8
+    },
+    {
+      "label": "残った 93圏",
+      "value": -41.2
+    }
+  ],
+  "lostAreas": [
+    {
+      "pref": "北海道",
+      "name": "南檜山",
+      "from": 134,
+      "to": 63,
+      "change": -53
+    },
+    {
+      "pref": "北海道",
+      "name": "北空知",
+      "from": 188,
+      "to": 101,
+      "change": -46.3
+    },
+    {
+      "pref": "岩手県",
+      "name": "胆江",
+      "from": 898,
+      "to": 541,
+      "change": -39.8
+    },
+    {
+      "pref": "岩手県",
+      "name": "釜石",
+      "from": 287,
+      "to": 155,
+      "change": -46
+    },
+    {
+      "pref": "山形県",
+      "name": "最上",
+      "from": 546,
+      "to": 277,
+      "change": -49.3
+    },
+    {
+      "pref": "群馬県",
+      "name": "吾妻",
+      "from": 284,
+      "to": 175,
+      "change": -38.4
+    },
+    {
+      "pref": "長野県",
+      "name": "大北",
+      "from": 369,
+      "to": 227,
+      "change": -38.5
+    },
+    {
+      "pref": "奈良県",
+      "name": "南和",
+      "from": 368,
+      "to": 151,
+      "change": -59
+    },
+    {
+      "pref": "和歌山県",
+      "name": "那賀",
+      "from": 941,
+      "to": 637,
+      "change": -32.3
+    },
+    {
+      "pref": "和歌山県",
+      "name": "有田",
+      "from": 549,
+      "to": 349,
+      "change": -36.4
+    },
+    {
+      "pref": "熊本県",
+      "name": "鹿本",
+      "from": 369,
+      "to": 250,
+      "change": -32.2
+    },
+    {
+      "pref": "熊本県",
+      "name": "阿蘇",
+      "from": 453,
+      "to": 272,
+      "change": -40
+    },
+    {
+      "pref": "大分県",
+      "name": "豊肥",
+      "from": 353,
+      "to": 174,
+      "change": -50.7
+    },
+    {
+      "pref": "宮崎県",
+      "name": "西諸",
+      "from": 578,
+      "to": 326,
+      "change": -43.6
+    }
+  ],
   "baseline": {
     "allMedian": -33.4
   },
