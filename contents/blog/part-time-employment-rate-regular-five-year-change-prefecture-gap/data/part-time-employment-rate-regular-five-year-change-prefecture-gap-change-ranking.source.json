@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "part-time-employment-rate-regular",
+      "year": "2016",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "part-time-employment-rate-regular",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2021 − 2016",
+  "label": "パートタイム就職率の増減",
+  "unit": "ポイント",
+  "year": "2021"
+}

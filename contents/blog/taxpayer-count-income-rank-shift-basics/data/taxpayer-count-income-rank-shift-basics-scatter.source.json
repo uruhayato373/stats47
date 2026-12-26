@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "taxpayer-count-income",
+  "yKey": "per-taxpayer-taxable-income",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 千円",
+  "source": "r2:app/ranking/taxpayer-count-income/values.json × r2:app/ranking/per-taxpayer-taxable-income/values.json",
+  "label": "納税義務者数と課税対象所得",
+  "pearsonR": 0.8914745637553115,
+  "axes": {
+    "x": {
+      "metricKey": "taxpayer-count-income",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "per-taxpayer-taxable-income",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

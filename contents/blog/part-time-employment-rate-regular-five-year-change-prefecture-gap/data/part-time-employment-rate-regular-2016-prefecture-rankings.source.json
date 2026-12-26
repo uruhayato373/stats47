@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "part-time-employment-rate-regular",
+  "year": "2016",
+  "unit": "％",
+  "label": "パートタイム就職率",
+  "source": "r2:app/ranking/part-time-employment-rate-regular/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug part-time-employment-rate-regular-five-year-change-prefecture-gap --keys part-time-employment-rate-regular --year 2016"
+}
