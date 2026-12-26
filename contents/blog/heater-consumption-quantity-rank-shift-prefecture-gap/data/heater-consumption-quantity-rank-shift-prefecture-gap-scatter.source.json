@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "heater-consumption-quantity",
+  "yKey": "heater-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "台 × 円",
+  "source": "r2:app/ranking/heater-consumption-quantity/values.json × r2:app/ranking/heater-consumption-expenditure/values.json",
+  "label": "ストーブ・温風ヒーター購入数量とストーブ・温風ヒーターへの支出",
+  "pearsonR": 0.6029529684892787,
+  "axes": {
+    "x": {
+      "metricKey": "heater-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "heater-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commute-by-motorcycle",
+  "yKey": "commute-by-bicycle",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/commute-by-motorcycle/values.json × r2:app/ranking/commute-by-bicycle/values.json",
+  "label": "自宅外通勤・通学者数（オートバイ）と自宅外通勤・通学者数（自転車）",
+  "pearsonR": 0.8541240216613664,
+  "axes": {
+    "x": {
+      "metricKey": "commute-by-motorcycle",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "commute-by-bicycle",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

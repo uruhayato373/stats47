@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "junior-high-club-per100-basketball",
+      "year": "2025",
+      "sourceName": "(公財)日本中学校体育連盟",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "junior-high-club-per100-volleyball",
+      "year": "2025",
+      "sourceName": "(公財)日本中学校体育連盟",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "中学部活動 100人あたり部員数（バスケットボール部）と中学部活動 100人あたり部員数（バレーボール部）",
+  "unit": "人",
+  "year": "2025"
+}

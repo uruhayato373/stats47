@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "baseball-field-public",
+  "year": "2021",
+  "unit": "施設",
+  "label": "野球場・ソフトボール場数",
+  "source": "r2:app/ranking/baseball-field-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug baseball-field-public-change-since-2015-prefecture-gap --keys baseball-field-public --year 2021"
+}

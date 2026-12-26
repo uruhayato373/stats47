@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-count",
+  "year": "2024",
+  "unit": "校",
+  "label": "高等学校数",
+  "source": "r2:app/ranking/high-school-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-count-change-direction-basics --keys high-school-count --year 2024"
+}

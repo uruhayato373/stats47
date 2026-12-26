@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-water-renewed-pipe-length",
+  "yKey": "public-water-pipe-renewal-rate",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "km × %",
+  "source": "r2:app/ranking/public-water-renewed-pipe-length/values.json × r2:app/ranking/public-water-pipe-renewal-rate/values.json",
+  "label": "年度内に更新した水道管路延長と水道管路の更新率",
+  "pearsonR": 0.7306325161490383,
+  "axes": {
+    "x": {
+      "metricKey": "public-water-renewed-pipe-length",
+      "year": "2024年度（2025年3月31日末）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-water-pipe-renewal-rate",
+      "year": "2024年度（2025年3月31日末）",
+      "proof": "values"
+    }
+  }
+}
