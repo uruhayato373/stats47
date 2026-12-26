@@ -23,6 +23,8 @@ updatedAt: "2026-12-26"
 
 ## 上位と下位の内訳
 
+図の単位は万円です。本文の120.2千円は、図の12.0万円にあたります。
+
 ![固定資産税の上位と下位](data/per-capita-fixed-asset-tax-pref-municipal-prefecture-gap-prefecture-rankings.svg)
 
 <source-link href="/ranking/per-capita-fixed-asset-tax-pref-municipal">固定資産税ランキングをもっと見る</source-link>
