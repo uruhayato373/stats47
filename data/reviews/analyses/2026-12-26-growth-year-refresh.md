@@ -507,3 +507,82 @@ tasks: [GROWTH-QUEUE-01]
 |`washing-machine-consumption-quantity-prefecture-gap`|-|節1|-|1334|
 |`western-food-dining-consumption-expenditure-prefecture-gap`|-|節2|-|1189|
 |`womens-clothing-expenditure-ranking`|リンク1|-|本文|-|
+
+## 本文が下限の1,600字を割っていた下書き61本に足した答え
+
+61本すべてが下限を超えた (quality-gate の blocker 0、`published: false` のまま)。足した答えの型は、変わらず強い29本、今年だけ22本、上位が毎年入れ替わる10本。型は足した文から付けた。効果は測っていない。blog-critic は通していない。
+
+- 問い: 今年の1位は、続けて見ても多い県なのか、今年だけなのか。
+- 計算: `node packages/ops/src/blog/multiyear-position.mjs <指標キー>` (R2 の `app/stats/<指標キー>/values.json`、観測日 2026-12-26)。下の「計算の出力」はその要約で、末尾の `steady`・`this-year-only`・`rotating` は道具の機械判定 (今年の1位が8割以上の年で5位以内か) なので、足した文の型と一致しない行がある。
+- 値は単純平均。家計調査の品目は県庁所在市の二人以上の世帯の標本調査で、小さい順位差は意味のある差として書いていない。
+- 単純な5年平均を使わなかった指標:
+  - 乳児死亡数: 人数は出生数を反映するため、2019〜2023年の死亡数の合計を出生数の合計で割った (`--per births --scale 1000 --latest 2023`)。出生数は2023年まで。
+  - 水害の公共土木施設被害額: 年の振れが大きいため5年の合計と、人口で割った値 (合計は `--mode sum`、人口あたりは `--per total-population --scale 1000000`)。水害の被災河川: 5年の合計 (`--mode sum`)。
+  - 消費者物価の変化率: 各年の変化率を掛け合わせた累計 (`--mode compound`)。
+  - 等価可処分所得のジニ係数: 全国家計構造調査は5年ごとで、比べられるのは2019年と2024年の2回。
+  - 女性の所定内給与: 値がそろう2020〜2023年の4年。
+- ほかに直したもの: `tutoring-cost-university-advancement-gap` の散布図の出典記録が2024年・相関0.489のままだったので、図の点と本文に合わせて2025年・0.394にした。
+
+|slug|本文の字数 (前→後)|型|計算の出力|足した答え|
+|---|---:|---|---|---|
+|`accommodation-expenditure-ranking`|1430→1953|変わらず強い|`accommodation-consumption-expenditure` (円) 2021〜2025: 今年1位 東京都 75,693 (5位以内5回)、平均1位 東京都 48,201、steady|東京都の首位は今年だけのものではありません。2021年から2025年の5年すべてで5位以内に入り、5年の平均でも最も多くなります。|
+|`aomori-food-culture`|1595→2024|変わらず強い|`apple-consumption-expenditure` (円) 2021〜2025: 今年1位 岩手県 7,463 (5位以内5回)、平均1位 青森県 8,387、steady<br>`cup-noodles-consumption-expenditure` (円) 2021〜2025: 今年1位 青森県 8,216 (5位以内5回)、平均1位 青森県 7,821、steady<br>`scallop-consumption-expenditure` (円) 2021〜2025: 今年1位 青森県 1,673 (5位以内5回)、平均1位 青森県 3,165、steady|5年で見ると、ほたて貝の首位は毎年のもので、りんごも2025年は3位ながら5年の平均では青森市が全国で最も多くなります。|
+|`avg-savings-rate-worker-households-prefecture-gap`|1327→1813|変わらず強い|`avg-savings-rate-worker-households` (％) 2021〜2025: 今年1位 福井県 48 (5位以内3回)、平均1位 福井県 42.9、rotating|福井県の貯蓄率は2023年から3年続けて1位か2位で、5年の平均でも最も高くなります。ただし2021年と2022年の順位は6位以下でした。|
+|`blanket-consumption-expenditure-prefecture-gap`|1200→1707|上位が毎年入れ替わる|`blanket-consumption-expenditure` (円) 2021〜2025: 今年1位 富山県 958 (5位以内2回)、平均1位 山形県 617、rotating|ただし、毛布は上位が年ごとに入れ替わる品目です。2025年に最下位の徳島県は、2023年には1位でした。|
+|`cake-consumption-expenditure-prefecture-gap`|1029→1616|変わらず強い|`cake-consumption-expenditure` (円) 2021〜2025: 今年1位 埼玉県 9,554 (5位以内5回)、平均1位 埼玉県 9,402、steady|ケーキへの支出で、埼玉県は2021年から一度も5位以内を外していません。5年の平均でも最も多くなりました。|
+|`childrens-clothes-consumption-expenditure-prefecture-gap`|1153→1621|上位が毎年入れ替わる|`childrens-clothes-consumption-expenditure` (円) 2021〜2025: 今年1位 鹿児島県 9,542 (5位以内3回)、平均1位 埼玉県 7,797、rotating|鹿児島県の首位は、この5年で初めてです。子供服の首位は毎年入れ替わっており、5年の平均で最も多いのは埼玉県の7,797円でした。|
+|`chinese-noodles-consumption-expenditure-prefecture-gap`|1475→1897|今年だけ|`chinese-noodles-consumption-expenditure` (円) 2021〜2025: 今年1位 秋田県 6,940 (5位以内4回)、平均1位 岩手県 6,506、steady|秋田県はもともと多い県ですが、首位は今年が初めてです。5年の平均では、2024年まで4年続けて首位だった岩手県が上回ります。|
+|`clothing-footwear-expenditure-total-prefecture-gap`|1143→1631|変わらず強い|`clothing-footwear-expenditure-total` (円) 2021〜2025: 今年1位 埼玉県 162,698 (5位以内4回)、平均1位 埼玉県 159,596、steady|衣類と履物への支出で埼玉県が首位を逃したのは、この5年では2022年だけです。5年の平均でも最も多くなります。|
+|`cocoa-consumption-expenditure-prefecture-gap`|1204→1637|変わらず強い|`cocoa-consumption-expenditure` (円) 2021〜2025: 今年1位 沖縄県 1,022 (5位以内5回)、平均1位 沖縄県 695、steady|ココアへの支出の多さは沖縄県で定着しています。5年すべてで5位以内に入り、5年の平均でもほかの県を大きく離しています。|
+|`coffee-drink-consumption-expenditure-prefecture-gap`|1194→1676|変わらず強い|`coffee-drink-consumption-expenditure` (円) 2021〜2025: 今年1位 青森県 8,282 (5位以内4回)、平均1位 富山県 6,862、steady|続けて見ても青森県は多い県で、5年のうち4年が5位以内でした。ただし5年の平均では、富山県がわずかに上回ります。|
+|`cooking-oil-consumption-quantity-prefecture-gap`|1459→1936|上位が毎年入れ替わる|`cooking-oil-consumption-quantity` (g) 2021〜2025: 今年1位 佐賀県 8,620 (5位以内2回)、平均1位 長野県 9,093、rotating|食用油を買う量は首位が2021年から5年とも違う県で、佐賀県の首位も今年が初めてです。5年の平均で最も多いのは長野県の9,093gでした。|
+|`cpi-change-rate-culture-recreation-prefecture-gap`|1375→1844|今年だけ|`cpi-change-rate-culture-recreation` (％) 2021〜2025: 今年1位 宮崎県 3.8 (5位以内1回)、累計1位 神奈川県 19.5、this-year-only|宮崎県の教養娯楽の値上がりが目立つのは2025年だけです。2024年までの順位は27位から41位の間で、5年分の上昇を重ねると中位に下がります。|
+|`cpi-change-rate-food-prefecture-gap`|1098→1637|今年だけ|`cpi-change-rate-food` (％) 2021〜2025: 今年1位 長崎県 8.3 (5位以内1回)、累計1位 奈良県 31.6、this-year-only|食料の値上がりで長崎県が先頭に立ったのは、この5年では2025年だけです。2024年までは16位から29位の間で、5年分を重ねると値上がりが最も大きいのは奈良県になります。|
+|`cpi-change-regional-pattern`|1558→2029|今年だけ|`cpi-change-rate-food` (％) 2021〜2025: 今年1位 長崎県 8.3 (5位以内1回)、累計1位 奈良県 31.6、this-year-only<br>`cpi-change-rate-total` (％) 2021〜2025: 今年1位 佐賀県 3.8 (5位以内2回)、累計1位 宮城県 14.5、rotating<br>`cpi-change-rate-utilities` (％) 2021〜2025: 今年1位 新潟県 8.1 (5位以内1回)、累計1位 青森県 26.5、this-year-only|佐賀県の首位は今年が初めてで、2021年から2025年の上昇を重ねると、値上がりが大きいのは宮城県と沖縄県です。|
+|`cut-flowers-consumption-expenditure-prefecture-gap`|1289→1720|変わらず強い|`cut-flowers-consumption-expenditure` (円) 2021〜2025: 今年1位 福島県 14,035 (5位以内5回)、平均1位 福島県 12,942、steady|切り花への支出で、福島県は2021年から3位以内を一度も外していません。5年の平均でも最も多くなります。|
+|`delivery-fee-consumption-expenditure-prefecture-gap`|1268→1729|今年だけ|`delivery-fee-consumption-expenditure` (円) 2021〜2025: 今年1位 鹿児島県 11,541 (5位以内1回)、平均1位 山形県 7,338、this-year-only|運送料の支出で鹿児島県が上位に出たのは、この5年では2025年だけです。2024年までは5位以内に入った年がなく、5年の平均で最も多いのは山形県でした。|
+|`dried-udon-soba-consumption-expenditure-prefecture-gap`|1332→1788|変わらず強い|`dried-udon-soba-consumption-expenditure` (円) 2021〜2025: 今年1位 秋田県 4,288 (5位以内5回)、平均1位 秋田県 4,255、steady|乾うどん・そばでは秋田県の多さが続いています。5年とも1位か2位で、5年の平均でも最も多くなります。|
+|`electricity-bill-hike-impact`|1595→2067|変わらず強い|`consumer-price-difference-index-utilities` (（全国=100）) 2021〜2025: 今年1位 北海道 117.8 (5位以内5回)、平均1位 北海道 117.6、steady<br>`cpi-change-rate-utilities` (％) 2021〜2025: 今年1位 新潟県 8.1 (5位以内1回)、累計1位 青森県 26.5、this-year-only<br>`utilities-expenditure-ratio-multi-person-households` (％) 2021〜2025: 今年1位 青森県 11.8 (5位以内5回)、平均1位 青森県 11.9、steady|割合の青森県と物価の水準の北海道は5年続けて1位ですが、上昇率の新潟県の首位は今年だけです。|
+|`eyeglasses-consumption-expenditure-prefecture-gap`|1486→2000|今年だけ|`eyeglasses-consumption-expenditure` (円) 2021〜2025: 今年1位 鳥取県 12,137 (5位以内1回)、平均1位 東京都 9,224、this-year-only|眼鏡への支出で鳥取県が先頭に出たのは、2025年の1年に限った動きです。2021年から2024年の順位は11位から43位で、5年の平均では13位でした。|
+|`fabric-softener-consumption-expenditure-prefecture-gap`|1159→1624|変わらず強い|`fabric-softener-consumption-expenditure` (円) 2021〜2025: 今年1位 栃木県 4,210 (5位以内4回)、平均1位 栃木県 3,846、steady|続けて見ても栃木県は多い県です。2022年以降は4年とも5位以内で、5年の平均でも最も多くなります。|
+|`female-scheduled-earnings-prefecture-gap`|1150→1646|変わらず強い|`female-scheduled-earnings` (千円) 2020〜2023: 今年1位 東京都 299.2 (5位以内4回)、平均1位 東京都 303.9、steady|東京都の首位は今年だけのものではありません。値がそろう2020年から2023年の4年間、上位3つは東京都、神奈川県、大阪府の順で動きませんでした。|
+|`fish-canned-consumption-expenditure-prefecture-gap`|1435→1892|変わらず強い|`fish-canned-consumption-expenditure` (円) 2021〜2025: 今年1位 沖縄県 5,505 (5位以内5回)、平均1位 沖縄県 5,368、steady|缶詰への支出では、沖縄県が2021年から首位を一度も譲っていません。|
+|`flavor-seasoning-consumption-expenditure-prefecture-gap`|1172→1608|変わらず強い|`flavor-seasoning-consumption-expenditure` (円) 2021〜2025: 今年1位 福岡県 3,335 (5位以内5回)、平均1位 福岡県 3,427、steady|風味調味料への支出で福岡県が首位を逃した年は2024年だけで、その年も4位でした。|
+|`flood-affected-rivers-prefecture-gap`|1428→1903|変わらず強い|`flood-affected-rivers` (延数) 2019〜2023: 今年1位 秋田県 66 (5位以内4回)、合計1位 静岡県 288、steady|秋田県は2020年から4年続けて5位以内で、今年だけの多さではありません。ただし5年の合計で最も多いのは静岡県の288延数です。|
+|`flood-damage-public-infrastructure-prefecture-gap`|1182→1763|今年だけ|`flood-damage-public-infrastructure` (百万円) 2019〜2023: 今年1位 静岡県 50,906 (5位以内2回)、合計1位 熊本県 166,796、rotating<br>`flood-damage-public-infrastructure` (円) 2019〜2023・total-populationあたり: 今年1位 鳥取県 42,439 (5位以内2回)、期間の比1位 熊本県 19,300、rotating|静岡県が1位なのは2023年の話です。2019年から2023年は毎年違う県が1位で、5年の合計では熊本県が約1,668億円で最も多くなります。|
+|`fresh-fruit-consumption-quantity-prefecture-gap`|1318→1750|上位が毎年入れ替わる|`fresh-fruit-consumption-quantity` (g) 2021〜2025: 今年1位 奈良県 79,459 (5位以内2回)、平均1位 山形県 74,320、rotating|生鮮果物の量は首位が2021年から毎年違う県で、奈良県の首位も今年が初めてです。5年の平均では山形県が奈良県をわずかに上回ります。|
+|`frozen-food-consumption-expenditure-prefecture-gap`|1378→1827|今年だけ|`frozen-food-consumption-expenditure` (円) 2021〜2025: 今年1位 福島県 16,498 (5位以内1回)、平均1位 富山県 14,598、this-year-only|冷凍食品で福島県が最も多くなったのはこの5年で初めてです。2021年から2024年の順位は7位から22位の間で、5年の平均で最も多いのは富山県でした。|
+|`game-console-consumption-expenditure-prefecture-gap`|1360→1796|今年だけ|`game-console-consumption-expenditure` (円) 2021〜2025: 今年1位 香川県 5,392 (5位以内1回)、平均1位 熊本県 1,812、this-year-only|香川県の首位は今年だけのもので、2023年は支出が0円でした。|
+|`game-software-consumption-expenditure-prefecture-gap`|1322→1799|今年だけ|`game-software-consumption-expenditure` (円) 2021〜2025: 今年1位 埼玉県 7,595 (5位以内1回)、平均1位 埼玉県 3,780、this-year-only|埼玉県の首位は今年が初めてで、2024年までは7位から9位でした。5年の平均でも最も多くなりますが、これは2025年の急な増加が押し上げた分を含みます。|
+|`gasoline-expenditure-ranking`|1423→1913|変わらず強い|`gasoline-consumption-quantity` (l) 2021〜2025: 今年1位 山口県 708.7 (5位以内4回)、平均1位 山口県 637.9、steady<br>`gasoline-consumption-expenditure` (円) 2021〜2025: 今年1位 山口県 117,626 (5位以内4回)、平均1位 山口県 102,603、steady|山口県の首位は今年だけではありません。5年のうち4年が3位以内で、支出額も消費量も5年の平均で最も多くなります。|
+|`gini-coefficient-disposable-income-prefecture-gap`|1280→1630|変わらず強い|`gini-coefficient-disposable-income` (指数) 2019〜2024年の2回: 今年1位 沖縄県 0.314 (5位以内2回)、平均1位 沖縄県 0.323、steady|沖縄県の首位は今回だけのものではなく、前回の2019年の調査でも1位でした。|
+|`grilled-eel-consumption-expenditure-prefecture-gap`|1208→1658|今年だけ|`grilled-eel-consumption-expenditure` (円) 2021〜2025: 今年1位 島根県 4,045 (5位以内2回)、平均1位 京都府 4,197、rotating|島根県の首位は今年が初めてで、5年の平均では5番目です。5年を通じて支出が多いのは京都府でした。|
+|`infant-deaths-prefecture-gap`|818→1636|変わらず強い|`infant-deaths` (人) 2020〜2024: 今年1位 東京都 113 (5位以内5回)、平均1位 東京都 138、steady<br>`infant-deaths` (人 (出生千対)) 2019〜2023・birthsあたり: 今年1位 鳥取県 3.06 (5位以内2回)、期間の比1位 茨城県 2.5、rotating|人数の1位は、5年続けて東京都です。ところが出生数で割ると、東京都は上位に入りません。2019年から2023年の合計では、47都道府県で40位でした。|
+|`ketchup-consumption-expenditure-prefecture-gap`|1328→1781|上位が毎年入れ替わる|`ketchup-consumption-expenditure` (円) 2021〜2025: 今年1位 宮城県 966 (5位以内1回)、平均1位 新潟県 815、this-year-only|ケチャップは首位が毎年入れ替わる品目で、宮城県の2025年の1位もその1回です。2024年までの順位は17位から37位の間でした。|
+|`lipstick-consumption-expenditure-prefecture-gap`|1071→1619|今年だけ|`lipstick-consumption-expenditure` (円) 2021〜2025: 今年1位 広島県 2,349 (5位以内1回)、平均1位 高知県 1,167、this-year-only|口紅の支出が広島県で最も多くなったのは、この5年で初めてです。それまでの4年は5位以内がなく、5年の平均で最も多いのは高知県でした。|
+|`mens-clothing-consumption-expenditure-prefecture-gap`|1163→1658|今年だけ|`mens-clothing-consumption-expenditure` (円) 2021〜2025: 今年1位 千葉県 26,242 (5位以内1回)、平均1位 埼玉県 23,652、this-year-only|男性の洋服への支出で続けて多いのは、今年1位の千葉県ではなく埼玉県で、毎年5位以内に入っています。|
+|`notebooks-paper-consumption-expenditure-prefecture-gap`|1223→1677|上位が毎年入れ替わる|`notebooks-paper-consumption-expenditure` (円) 2021〜2025: 今年1位 山形県 4,318 (5位以内2回)、平均1位 東京都 3,244、rotating|上位は年で入れ替わり、山形県の首位は2024年からの2年です。2021年から2023年は21位から35位でした。5年を通じてはっきりしているのは、青森県の少なさです。|
+|`other-fresh-fish-consumption-quantity-prefecture-gap`|1365→1793|上位が毎年入れ替わる|`other-fresh-fish-consumption-quantity` (g) 2021〜2025: 今年1位 長崎県 7,527 (5位以内3回)、平均1位 青森県 6,495、rotating|長崎県は5年のうち2回首位ですが、順位は年で大きく動きます。5年の平均で最も多いのは青森県です。|
+|`other-fresh-fruit-consumption-quantity-prefecture-gap`|1407→1857|上位が毎年入れ替わる|`other-fresh-fruit-consumption-quantity` (g) 2021〜2025: 今年1位 東京都 7,203 (5位以内2回)、平均1位 神奈川県 7,263、rotating|その他の果物を最も多く買う県は毎年違い、東京都が首位になったのは2025年が初めてです。5年の平均で最も多いのは神奈川県でした。|
+|`other-processed-meat-consumption-expenditure-prefecture-gap`|1456→1838|変わらず強い|`other-processed-meat-consumption-expenditure` (円) 2021〜2025: 今年1位 沖縄県 6,483 (5位以内5回)、平均1位 沖縄県 6,270、steady|他の加工肉への支出は、首位の沖縄県が2021年から動いていません。|
+|`other-stationery-consumption-expenditure-prefecture-gap`|1181→1674|上位が毎年入れ替わる|`other-stationery-consumption-expenditure` (円) 2021〜2025: 今年1位 山口県 1,431 (5位以内2回)、平均1位 佐賀県 1,150、rotating|その他の文房具の首位は5年とも違う県で、2025年の山口県も2023年は45位でした。|
+|`other-vegetable-pickles-consumption-expenditure-prefecture`|1264→1692|今年だけ|`other-vegetable-pickles-consumption-expenditure` (円) 2021〜2025: 今年1位 千葉県 6,605 (5位以内3回)、平均1位 京都府 7,556、rotating|千葉県の首位は今年が初めてです。続けて多いのは京都府で、5年とも1位か2位に入り、5年の平均でも最も多くなります。|
+|`peach-consumption-expenditure-prefecture-gap`|1073→1603|変わらず強い|`peach-consumption-expenditure` (円) 2021〜2025: 今年1位 福島県 7,041 (5位以内5回)、平均1位 福島県 7,203、steady|桃への支出で福島県に並ぶ県はありません。2021年から5年すべて1位で、5年の平均でも2位の2倍を超えます。|
+|`pear-consumption-expenditure-prefecture-gap`|1365→1762|変わらず強い|`pear-consumption-expenditure` (円) 2021〜2025: 今年1位 鳥取県 6,856 (5位以内5回)、平均1位 鳥取県 7,478、steady|梨の支出が鳥取県に集まる形は、5年分を見ても変わりません。2021年から毎年1位で、5年の平均でも2位を大きく引き離します。|
+|`persimmon-consumption-expenditure-prefecture-gap`|1478→1879|変わらず強い|`persimmon-consumption-expenditure` (円) 2021〜2025: 今年1位 岐阜県 2,029 (5位以内5回)、平均1位 岐阜県 2,034、steady|柿への支出が多い県は、今年に限らず岐阜県です。5年すべて5位以内で、5年の平均でも最も多くなります。|
+|`pickled-plum-consumption-expenditure-prefecture-gap`|1347→1703|変わらず強い|`pickled-plum-consumption-expenditure` (円) 2021〜2025: 今年1位 和歌山県 2,756 (5位以内5回)、平均1位 和歌山県 2,855、steady|梅干しへの支出は、2021年から2025年のどの年も和歌山県が最も多くなりました。|
+|`pickled-plum-consumption-quantity-prefecture-gap`|1185→1644|今年だけ|`pickled-plum-consumption-quantity` (g) 2021〜2025: 今年1位 北海道 947 (5位以内4回)、平均1位 和歌山県 1,467、steady|梅干しを買った量で北海道が首位になったのはこの5年で初めてで、2021年から2024年は和歌山県が首位を続けていました。5年の平均でも和歌山県が大きく先頭に立ちます。|
+|`pneumonia-death-rate-prefecture-gap`|1262→1720|変わらず強い|`pneumonia-death-rate` (人) 2020〜2024: 今年1位 山口県 117.9 (5位以内5回)、平均1位 山口県 109.1、steady|山口県は2020年から2024年まで毎年2位以内に入り、5年の平均でも最も高くなります。|
+|`regular-cash-salary-male-prefecture-gap`|1240→1720|変わらず強い|`regular-cash-salary-male` (千円) 2020〜2024: 今年1位 東京都 475.2 (5位以内5回)、平均1位 東京都 445.2、steady|男性の現金給与は上の2つが固定しています。2020年から2024年まで毎年、東京都が1位、神奈川県が2番手でした。|
+|`savory-bread-consumption-expenditure-prefecture-gap`|1141→1616|変わらず強い|`savory-bread-consumption-expenditure` (円) 2021〜2025: 今年1位 東京都 10,269 (5位以内4回)、平均1位 東京都 9,470、steady|調理パンの支出で東京都が首位を外したのは、この5年では2022年の1回だけです。5年の平均でも最も多くなります。|
+|`table-salt-consumption-quantity-prefecture-gap`|1251→1736|変わらず強い|`table-salt-consumption-quantity` (g) 2021〜2025: 今年1位 新潟県 2,964 (5位以内4回)、平均1位 新潟県 2,643、steady|塩をたくさん買う県としての新潟県の位置は、2023年から固まっています。3年続けて1位で、5年の平均でも最も多くなります。|
+|`taxi-fare-consumption-expenditure-prefecture-gap`|1229→1685|今年だけ|`taxi-fare-consumption-expenditure` (円) 2021〜2025: 今年1位 奈良県 12,800 (5位以内2回)、平均1位 東京都 10,152、rotating|奈良県の多さは直近2年に限ったもので、2023年までは19位以下でした。5年を通じて多いのは東京都です。|
+|`toilet-paper-consumption-expenditure-prefecture-gap`|1157→1627|変わらず強い|`toilet-paper-consumption-expenditure` (円) 2021〜2025: 今年1位 沖縄県 5,656 (5位以内4回)、平均1位 沖縄県 5,225、steady|トイレットペーパーの支出は沖縄県の多さが続いています。2022年から4年続けて1位か2位で、5年の平均でも最も多くなります。|
+|`toothbrush-consumption-expenditure-prefecture-gap`|1173→1619|今年だけ|`toothbrush-consumption-expenditure` (円) 2021〜2025: 今年1位 山口県 3,048 (5位以内1回)、平均1位 新潟県 2,537、this-year-only|歯ブラシの支出で山口県が先頭に立ったのは今年の1回限りで、2021年は37位でした。5年の平均で最も多いのは新潟県です。|
+|`toothpaste-consumption-expenditure-prefecture-gap`|1235→1667|今年だけ|`toothpaste-consumption-expenditure` (円) 2021〜2025: 今年1位 山口県 5,081 (5位以内2回)、平均1位 埼玉県 4,488、rotating|山口県の首位は今年が初めてで、2021年は32位でした。5年を通じて多いのは埼玉県で、毎年5位以内に入っています。|
+|`tutoring-cost-university-advancement-gap`|1519→2012|今年だけ|`high-school-advancement-rate` (％) 2019〜2023: 今年1位 東京都 74.1 (5位以内5回)、平均1位 京都府 71.2、steady<br>`high-school-tutoring-consumption-expenditure` (円) 2021〜2025: 今年1位 千葉県 32,262 (5位以内1回)、平均1位 神奈川県 23,078、this-year-only|千葉県の塾代1位は今年だけのもので、5年の平均では神奈川県が最も多くなります。進学率のほうは、上位の顔ぶれが5年でほとんど動きません。|
+|`umbrella-consumption-quantity-prefecture-gap`|1404→1801|今年だけ|`umbrella-consumption-quantity` (本) 2021〜2025: 今年1位 広島県 0.891 (5位以内2回)、平均1位 大阪府 0.906、rotating|広島県の首位は今年の急上昇で、2024年は44位でした。5年を通じて多いのは大阪府と埼玉県です。|
+|`vacuum-cleaner-consumption-quantity-prefecture-gap`|1265→1732|変わらず強い|`vacuum-cleaner-consumption-quantity` (台) 2021〜2025: 今年1位 埼玉県 0.201 (5位以内3回)、平均1位 埼玉県 0.168、rotating|埼玉県の首位は今年だけではなく、5年のうち3回を占めます。ただし2023年は28位で、順位は年で大きく振れます。|
+|`vinegar-consumption-quantity-prefecture-gap`|1277→1781|上位が毎年入れ替わる|`vinegar-consumption-quantity` (ml) 2021〜2025: 今年1位 鹿児島県 2,447 (5位以内2回)、平均1位 鹿児島県 2,209、rotating|首位は年ごとに入れ替わり、鹿児島県の首位は2021年以来です。5年の平均では、鹿児島県が長野県をわずかに上回って最も多くなります。|
+|`washing-machine-consumption-quantity-prefecture-gap`|1334→1749|今年だけ|`washing-machine-consumption-quantity` (台) 2021〜2025: 今年1位 岩手県 0.105 (5位以内1回)、平均1位 愛媛県 0.089、this-year-only|洗濯機を買った台数で岩手県が先頭に立ったのはこの5年で初めてで、それまでの4年は19位以下でした。|
+|`western-food-dining-consumption-expenditure-prefecture-gap`|1189→1625|今年だけ|`western-food-dining-consumption-expenditure` (円) 2021〜2025: 今年1位 京都府 26,463 (5位以内2回)、平均1位 栃木県 19,019、rotating|京都府の首位は今年が初めてで、2021年から2023年は20位以下でした。5年を通じて多いのは栃木県です。|
