@@ -200,6 +200,9 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHeadl
                       <ValueTable
                         scrollRegion
                         ariaLabel={section.title}
+                        // 補足 (年・単位・分母) は下の行。値より右の列は、広い幅では値の横に並べる。
+                        // 分母は狭い幅だけ下の行へ回す (1 行のままだと 375px で「全国」列が画面の外に出る。UI-FIX-MUNICIPALITY-20261206)
+                        className="[&_small]:block sm:[&_td_small]:inline sm:[&_td:nth-child(2)_small]:ml-0.5"
                         columns={[
                           { key: 'metric', header: '指標', rowHeader: true, className: 'min-w-28 sm:min-w-40' },
                           { key: 'value', header: '値' },
@@ -215,20 +218,19 @@ export function CityDatabookView({ databook, cityShortName, prefName, afterHeadl
                                 <Link href={metricHref(metric)} data-nav-label={key}>
                                   {metric.label}
                                 </Link>
-                                <small className="block">{metric.yearName}</small>
+                                <small>{metric.yearName}</small>
                               </>,
                               <>
                                 {formatValue(metric.value)}
-                                <small className="block sm:ml-0.5 sm:inline">{formatUnitForDisplay(metric.unit)}</small>
+                                <small>{formatUnitForDisplay(metric.unit)}</small>
                               </>,
                               <>
                                 {`${metric.prefectureRank}位`}
-                                {/* 分母は狭い幅だけ下の行へ回す。1 行のままだと 375px で「全国」列が画面の外に出る (UI-FIX-MUNICIPALITY-20261206) */}
-                                <small className="block sm:inline">{`/${metric.prefectureCount}`}</small>
+                                <small>{`/${metric.prefectureCount}`}</small>
                               </>,
                               <>
                                 {`${metric.nationalRank.toLocaleString("ja-JP")}位`}
-                                <small className="block sm:inline">{`/${metric.nationalCount.toLocaleString("ja-JP")}`}</small>
+                                <small>{`/${metric.nationalCount.toLocaleString("ja-JP")}`}</small>
                               </>,
                             ],
                           };

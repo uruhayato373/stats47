@@ -1,7 +1,13 @@
 import { fireEvent, render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 
 import { CategoryRankingTable } from "../CategoryRankingListClient";
+
+const { trackUiInteraction } = vi.hoisted(() => ({ trackUiInteraction: vi.fn() }));
+vi.mock("@/lib/analytics/events", async (original) => ({
+  ...(await original<typeof import("@/lib/analytics/events")>()),
+  trackUiInteraction,
+}));
 
 describe("CategoryRankingTable", () => {
   it("ヘッダー検索と重複する絞り込み欄を表示しない", () => {
@@ -66,11 +72,14 @@ describe("CategoryRankingTable", () => {
       />,
     );
     fireEvent.click(screen.getByText(">", { exact: true }));
+    expect(trackUiInteraction.mock.calls).toEqual([[{ action: "page_change", target: "table" }]]);
     expect(screen.queryByRole("link", { name: "納豆消費支出額" })).not.toBeInTheDocument();
     fireEvent.change(screen.getByPlaceholderText("ランキング名で探す"), {
       target: { value: "納豆" },
     });
     expect(screen.getByRole("link", { name: "納豆消費支出額" })).toBeInTheDocument();
     expect(screen.getByText("ページ 1 / 1")).toBeInTheDocument();
+    // 検索で 1 ページ目へ戻る動きはページ送りではない
+    expect(trackUiInteraction).toHaveBeenCalledTimes(1);
   });
 });
