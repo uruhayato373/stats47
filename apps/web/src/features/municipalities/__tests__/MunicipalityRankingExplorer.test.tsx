@@ -310,6 +310,35 @@ describe('MunicipalityRankingExplorer', () => {
     expect(window.history.state).toMatchObject({ municipalityExplorer: { pageIndex: 1, showAll: true, scrollY: 1500 } });
   });
 
+  it('表のページ送りは 1 回の操作につき 1 件だけ数える。絞り込みで 1 ページ目へ戻る動きは数えない', async () => {
+    renderExplorer();
+    fireEvent.click(screen.getByRole('button', { name: 'すべての自治体を表示（120件）' }));
+    await dataRows();
+    trackUiInteraction.mockClear();
+
+    const user = userEvent.setup();
+    await user.click(screen.getByRole('button', { name: /次のページに移動/ }));
+    expect(trackUiInteraction.mock.calls).toEqual([[{ action: 'page_change', target: 'table' }]]);
+
+    // 押せないボタンと絞り込みは、ページ送りとして数えない
+    trackUiInteraction.mockClear();
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: '自治体11' } });
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/^11件$/));
+    expect(trackUiInteraction.mock.calls).toEqual([[{ action: 'filter', target: 'table' }]]);
+  });
+
+  it('押すと消えるボタンを使っても、フォーカスは件数の行に残る (本文の先頭へ戻らない)', async () => {
+    renderExplorer();
+    const user = userEvent.setup();
+    screen.getByRole('button', { name: 'すべての自治体を表示（120件）' }).focus();
+    await user.keyboard('{Enter}');
+    expect(document.activeElement).toBe(screen.getByRole('status'));
+    await dataRows();
+    screen.getByRole('button', { name: '上位だけを表示' }).focus();
+    await user.keyboard('{Enter}');
+    expect(document.activeElement).toBe(screen.getByRole('status'));
+  });
+
   it('別の指標の条件や、形の違う履歴の値は使わない', () => {
     window.history.replaceState({ municipalityExplorer: { rankingKey: 'other', query: '自治体1' } }, '');
     renderExplorer();

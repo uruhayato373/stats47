@@ -191,7 +191,6 @@ export function RankingVisualizationSection({
             {/* 地図・表とも各 1 インスタンスに保つ (地図を 2 つマウントすると Leaflet が二重に動く)。
                 並べ方 (広い幅は横並び、狭い幅はタブ) は市区町村のランキングと共用の MapTableSplit が決める。 */}
             <MapTableSplit
-                onTabChange={(next) => trackUiInteraction({ action: "tab_switch", target: next })}
                 overlay={isPending && (
                     <div className="absolute inset-0 z-10 flex items-center justify-center bg-background/50 backdrop-blur-[1px]">
                         <Skeleton className="h-full w-full opacity-50" />

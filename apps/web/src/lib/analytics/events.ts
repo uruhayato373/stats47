@@ -138,6 +138,8 @@ export const UI_ACTIONS = [
   'filter',
   // ランキングの地図・表で県を押して詳細パネルを開く (2026-10-28 値追加。登録済み dimension の値追加)
   'detail_open',
+  // 表のページ送りのボタン (2026-12-26 値追加。登録済み dimension の値追加)
+  'page_change',
 ] as const;
 export type UiAction = (typeof UI_ACTIONS)[number];
 

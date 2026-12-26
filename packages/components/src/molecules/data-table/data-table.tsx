@@ -45,6 +45,7 @@ export function DataTable<TData>({
     showPagination = true,
     initialPageIndex,
     onPageIndexChange,
+    onPageButtonClick,
     ariaLabel,
     caption,
 }: DataTableProps<TData> & { className?: string }) {
@@ -116,7 +117,7 @@ export function DataTable<TData>({
                     </TablePrimitive>
                 )}
             </div>
-            {!shouldVirtualize && showPagination && <DataTablePagination table={table} showRowCount={showRowCount} />}
+            {!shouldVirtualize && showPagination && <DataTablePagination table={table} showRowCount={showRowCount} onPageButtonClick={onPageButtonClick} />}
         </div>
     );
 }

@@ -6,7 +6,7 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 
 import Link from "@/components/atoms/SiteLink";
 
-import { navSurfaceProps, type NavSurface } from "@/lib/analytics/events";
+import { navSurfaceProps, trackUiInteraction, type NavSurface } from "@/lib/analytics/events";
 
 import { CATEGORY_RANKING_TABLE_PAGE_SIZE } from "./page-size";
 
@@ -117,6 +117,7 @@ export function CategoryRankingTable({ items, topicOptions, trackingSurface = "c
       data={items}
       emptyMessage="該当するランキングがありません"
       maxRows={CATEGORY_RANKING_TABLE_PAGE_SIZE}
+      onPageButtonClick={() => trackUiInteraction({ action: "page_change", target: "table" })}
       enableFiltering={searchable}
       showIndex={false}
       getRowId={(row) => `${row.rankingKey}-${row.areaType}`}

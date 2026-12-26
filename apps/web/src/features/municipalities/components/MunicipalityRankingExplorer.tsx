@@ -247,6 +247,10 @@ export function MunicipalityRankingExplorer({
     load();
   };
 
+  // 「すべて表示」「条件を解除」は押すと消えるボタンなので、フォーカスが本文の先頭へ戻らないよう件数の行へ移す
+  const statusRef = useRef<HTMLParagraphElement>(null);
+  const focusStatus = () => statusRef.current?.focus({ preventScroll: true });
+
   let status: string;
   if (!active) {
     // 表は 10 件だけ見せて畳んでいるので「上位50件」と書くと見えている行と合わない (#1364)。開くと出る件数はボタンに書く
@@ -276,7 +280,7 @@ export function MunicipalityRankingExplorer({
           type="search"
           value={query}
           aria-label="自治体名で絞り込む"
-          placeholder="自治体名（例：神戸市）"
+          placeholder="自治体名"
           onChange={(event) => {
             const next = event.target.value;
             touched.current = true;
@@ -318,7 +322,7 @@ export function MunicipalityRankingExplorer({
       </div>
 
       <div className="mt-2 flex items-end justify-between gap-4">
-        <p className="text-sm text-muted-foreground" role="status">
+        <p ref={statusRef} tabIndex={-1} className="text-sm text-muted-foreground" role="status">
           {status}
         </p>
         <div className="flex items-center gap-2">
@@ -339,6 +343,7 @@ export function MunicipalityRankingExplorer({
                 setKind('');
                 setShowAll(false);
                 setPageIndex(0);
+                focusStatus();
               }}
             >
               {filtering ? '条件を解除' : '上位だけを表示'}
@@ -385,6 +390,7 @@ export function MunicipalityRankingExplorer({
               getRowId={(row) => row.areaCode}
               ariaLabel="市区町村の順位"
               initialPageIndex={pageIndex}
+              onPageButtonClick={() => trackUiInteraction({ action: 'page_change', target: 'table' })}
               onPageIndexChange={(next) => {
                 touched.current = true;
                 setPageIndex(next);
@@ -412,6 +418,7 @@ export function MunicipalityRankingExplorer({
             setShowAll(true);
             trackUiInteraction({ action: 'expand', target: 'table' });
             load();
+            focusStatus();
           }}
         >
           {`すべての自治体を表示（${total.toLocaleString('ja-JP')}件）`}
