@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-bond-balance-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "地方債現在高",
+  "source": "r2:app/ranking/local-bond-balance-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-bond-balance-municipal-similar-pairs-prefecture-gap --keys local-bond-balance-municipal --year 2022"
+}

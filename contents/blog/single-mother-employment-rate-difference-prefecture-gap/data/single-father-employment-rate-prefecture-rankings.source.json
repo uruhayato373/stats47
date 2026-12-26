@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-father-employment-rate",
+  "year": "2020",
+  "unit": "％",
+  "label": "父子世帯の父の就業割合",
+  "source": "r2:app/ranking/single-father-employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-mother-employment-rate-difference-prefecture-gap --keys single-father-employment-rate --year 2020"
+}

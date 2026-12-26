@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "young-population-index",
+  "yKey": "old-population-index",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "指数 × 指数",
+  "source": "r2:app/ranking/young-population-index/values.json × r2:app/ranking/old-population-index/values.json",
+  "label": "年少人口指数と老年人口指数",
+  "pearsonR": 0.1259275343440237,
+  "axes": {
+    "x": {
+      "metricKey": "young-population-index",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "old-population-index",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

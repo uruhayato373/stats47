@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-mother-employment-rate",
+  "year": "2020",
+  "unit": "％",
+  "label": "母子世帯の母の就業割合",
+  "source": "r2:app/ranking/single-mother-employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-mother-employment-rate-difference-prefecture-gap --keys single-mother-employment-rate --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-nursery-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "公営保育所等割合",
+  "source": "r2:app/ranking/public-nursery-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-nursery-ratio-difference-prefecture-gap --keys public-nursery-ratio --year 2020"
+}

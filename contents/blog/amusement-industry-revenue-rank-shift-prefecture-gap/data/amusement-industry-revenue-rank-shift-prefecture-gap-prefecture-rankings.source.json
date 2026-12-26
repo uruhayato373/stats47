@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "amusement-industry-revenue",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "娯楽業の企業売上高",
+  "source": "r2:app/ranking/amusement-industry-revenue/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug amusement-industry-revenue-rank-shift-prefecture-gap --keys amusement-industry-revenue --year 2020"
+}

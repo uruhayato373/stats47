@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "urban-parks",
+  "yKey": "urban-parks-area",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "箇所 × ｈａ",
+  "source": "r2:app/ranking/urban-parks/values.json × r2:app/ranking/urban-parks-area/values.json",
+  "label": "都市公園数と都市公園面積",
+  "pearsonR": 0.821352464270541,
+  "axes": {
+    "x": {
+      "metricKey": "urban-parks",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "urban-parks-area",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

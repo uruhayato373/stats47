@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "industrial-and-semi-industrial-area-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "工業・準工業地域面積比率",
+  "source": "r2:app/ranking/industrial-and-semi-industrial-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug industrial-and-semi-industrial-area-ratio-rank-shift-basics --keys industrial-and-semi-industrial-area-ratio --year 2023"
+}

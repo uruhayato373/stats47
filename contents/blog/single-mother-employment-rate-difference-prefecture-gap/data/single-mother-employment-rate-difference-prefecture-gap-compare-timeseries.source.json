@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "single-mother-employment-rate",
+      "year": "2020",
+      "sourceName": "総務省「令和2年国勢調査」就業状態等基本集計 第31-3表",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "single-father-employment-rate",
+      "year": "2020",
+      "sourceName": "総務省「令和2年国勢調査」就業状態等基本集計 第34-3表",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "母子世帯の母の就業割合と父子世帯の父の就業割合",
+  "unit": "％",
+  "year": "2020"
+}
