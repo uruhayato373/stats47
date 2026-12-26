@@ -307,6 +307,22 @@ node .claude/scripts/note/update-published-hashtags.mjs --slugs <slug1,slug2> --
 - 有料記事は既存境界が選択済みであることを検証し、`/tmp/stats47-note-hashtag-boundaries/` に screenshot を保存する
 - 更新前後で価格・有料境界・note が送信した無料本文を照合し、更新後の公開タグの集合が承認済みと一致しなければ失敗とする
 
+### 保存済みの下書きを 1 本だけ公開する（無料の一般記事・browser-use 不要）
+
+note に下書きがあり、原稿が公開 R2 に保存済みの無料記事は、次の 1 本で公開・照合・台帳の記録まで行う。公開はオーナーの依頼があった記事だけにする。
+
+```bash
+node .claude/scripts/note/launch-note-cdp.mjs --port 9333   # 別の端末で開いたままにする。終わったら Ctrl+C
+export NOTE_BU_CDP=http://127.0.0.1:9333
+node .claude/scripts/note/publish-draft.mjs --key <記事キー> --note <下書きの番号>            # 確認だけ
+node .claude/scripts/note/publish-draft.mjs --key <記事キー> --note <下書きの番号> --commit   # 公開
+```
+
+- 題名・本文・リンクカード・画像の数・表紙・無料・タグ 99 個のどれかが R2 の原稿と違えば、公開せずに止まる。note 側で直した下書きは、同じ直しを原稿に入れて `npm run note:article -- save <記事キー>` してからやり直す
+- 「投稿する」は 1 回しか押さない。公開を確認できずに止まったら、note の記事一覧で状態を見てから同じコマンドをやり直す（公開済みなら、押さずに照合と記録だけを行う）
+- 記事台帳と表紙台帳への記録は道具が行う。このあとは下の手順 3 と 5 だけを行い、手順 5 には `data/note/cover-assets.json` も渡す
+- 専用プロファイル（`.local/playwright-note-profile`）の無い worktree では、起動だけ元の checkout の `launch-note-cdp.mjs` を使う
+
 ### Phase 8 後: 公開記録を記事台帳に書く（★真実源への書き込み）
 
 記事を公開（即時公開 or 予約投稿）したら、**記事台帳 `data/note/articles.json` の該当レコードに
