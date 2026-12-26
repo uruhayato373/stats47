@@ -1,0 +1,27 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "mens-coat-consumption-quantity",
+      "year": "2023",
+      "sourceName": "家計調査",
+      "unit": "着"
+    },
+    {
+      "rankingKey": "mens-coat-consumption-quantity",
+      "year": "2024",
+      "sourceName": "家計調査",
+      "unit": "着"
+    },
+    {
+      "rankingKey": "mens-coat-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "着"
+    }
+  ],
+  "formula": "(2023 + 2024 + 2025) / 3",
+  "label": "男子用コート購入数量 3年平均",
+  "unit": "着",
+  "year": "2025"
+}

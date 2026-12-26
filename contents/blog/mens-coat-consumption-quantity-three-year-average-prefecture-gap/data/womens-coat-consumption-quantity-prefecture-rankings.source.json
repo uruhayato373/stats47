@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "womens-coat-consumption-quantity",
+  "year": "2025",
+  "unit": "着",
+  "label": "婦人用コート購入数量",
+  "source": "r2:app/ranking/womens-coat-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mens-coat-consumption-quantity-three-year-average-prefecture-gap --keys womens-coat-consumption-quantity --year 2025"
+}

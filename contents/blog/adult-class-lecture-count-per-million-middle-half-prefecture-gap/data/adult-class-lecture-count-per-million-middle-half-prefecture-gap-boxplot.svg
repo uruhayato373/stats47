@@ -1,0 +1,24 @@
+<!-- data-source: adult-class-lecture-count-per-million-middle-half-prefecture-gap-boxplot.json | generated: 2026-12-25T22:30:44.498Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="中央50%の幅の比較" data-theme="light" data-image-template="boxplot" data-groups="2">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="72" font-weight="700">中央50%の幅の比較</text>
+      <text x="64" y="184" font-size="32" fill="#475569">2020年度 · 単位：中央値=100</text>
+      
+      <g data-group="成人一般学級・講座数" data-median="100"><rect x="64" y="266" width="952" height="180" fill="#ecf0f9"/>
+      <text x="84" y="308" font-size="30" font-weight="700">成人一般学級・講座数</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 100.0</text>
+      <line x1="84.0" y1="384" x2="996.0" y2="384" stroke="#304BC6" stroke-width="3"/>
+      <line x1="84.0" y1="368" x2="84.0" y2="400" stroke="#304BC6" stroke-width="3"/>
+      <line x1="996.0" y1="368" x2="996.0" y2="400" stroke="#304BC6" stroke-width="3"/>
+      <rect x="112.7" y="356" width="64.7" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="127.0" y1="356" x2="127.0" y2="412" stroke="#304BC6" stroke-width="7"/></g><g data-group="青少年学級・講座数" data-median="100">
+      <text x="84" y="488" font-size="30" font-weight="700">青少年学級・講座数</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 100.0</text>
+      <line x1="85.5" y1="564" x2="456.5" y2="564" stroke="#304BC6" stroke-width="3"/>
+      <line x1="85.5" y1="548" x2="85.5" y2="580" stroke="#304BC6" stroke-width="3"/>
+      <line x1="456.5" y1="548" x2="456.5" y2="580" stroke="#304BC6" stroke-width="3"/>
+      <rect x="106.9" y="536" width="62.7" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="127.0" y1="536" x2="127.0" y2="592" stroke="#304BC6" stroke-width="7"/></g><line x1="84" y1="662" x2="996" y2="662" stroke="#CBD5E1" stroke-width="2"/><text x="314.0" y="696" text-anchor="middle" font-size="30" fill="#475569">500</text><text x="547.7" y="696" text-anchor="middle" font-size="30" fill="#475569">1,000</text><text x="781.4" y="696" text-anchor="middle" font-size="30" fill="#475569">1,500</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+    </g></svg>

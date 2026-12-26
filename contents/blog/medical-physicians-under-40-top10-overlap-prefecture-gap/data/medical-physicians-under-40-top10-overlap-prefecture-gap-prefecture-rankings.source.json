@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "medical-physicians-under-40",
+  "year": "2024",
+  "unit": "人",
+  "label": "40歳未満の医療施設従事医師数",
+  "source": "r2:app/ranking/medical-physicians-under-40/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-physicians-under-40-top10-overlap-prefecture-gap --keys medical-physicians-under-40 --year 2024"
+}

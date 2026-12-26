@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "traffic-accident-count",
+  "yKey": "traffic-accident-injuries",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "件 × 人",
+  "source": "r2:app/ranking/traffic-accident-count/values.json × r2:app/ranking/traffic-accident-injuries/values.json",
+  "label": "交通事故発生件数と交通事故負傷者数",
+  "pearsonR": 0.9983871298919252,
+  "axes": {
+    "x": {
+      "metricKey": "traffic-accident-count",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "traffic-accident-injuries",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

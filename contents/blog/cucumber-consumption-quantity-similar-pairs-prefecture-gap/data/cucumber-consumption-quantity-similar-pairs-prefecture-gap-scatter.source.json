@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cucumber-consumption-quantity",
+  "yKey": "tomato-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/cucumber-consumption-quantity/values.json × r2:app/ranking/tomato-consumption-quantity/values.json",
+  "label": "きゅうり消費量とトマト消費量",
+  "pearsonR": 0.3936956723734134,
+  "axes": {
+    "x": {
+      "metricKey": "cucumber-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tomato-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

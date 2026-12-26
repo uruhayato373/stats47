@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tomato-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "トマト消費量",
+  "source": "r2:app/ranking/tomato-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cucumber-consumption-quantity-similar-pairs-prefecture-gap --keys tomato-consumption-quantity --year 2025"
+}
