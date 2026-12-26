@@ -8,9 +8,12 @@
       "statName": "指標から見た茨城",
       "indicatorCandidate": "海外渡航者数（千人当たり）",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある"
+      "overlappingMetricKeys": [
+        "emigrants-japanese",
+        "passport-issuance-count-per-thousand"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある。2026-12-26 見送り。出国者数 (日本人) の10万人当たり表示と一般旅券発行件数の千人当たりで比べられる"
     },
     {
       "id": "08-specific-health-checkup-rate",
@@ -20,9 +23,11 @@
       "statName": "指標から見た茨城",
       "indicatorCandidate": "特定健康診査受診率",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く"
+      "overlappingMetricKeys": [
+        "specific-health-checkup-participation-rate"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く。2026-12-26 見送り。全保険者の受診率を公開済みで、市町村国保だけの率は対象違いの内訳になる"
     },
     {
       "id": "21-specific-health-checkup-rate",
@@ -32,9 +37,11 @@
       "statName": "100の指標",
       "indicatorCandidate": "国保特定健康診査受診率",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く"
+      "overlappingMetricKeys": [
+        "specific-health-checkup-participation-rate"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く。2026-12-26 見送り。全保険者の受診率を公開済みで、市町村国保だけの率は対象違いの内訳になる"
     },
     {
       "id": "21-voluntary-disaster-organization-rate",
@@ -45,8 +52,8 @@
       "indicatorCandidate": "自主防災組織活動カバー率",
       "hasPrefectureGranularity": true,
       "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある"
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある。2026-12-26 保留。消防白書の表は画像・Excel・CSVだけで、ファイルの取得が要る"
     },
     {
       "id": "22-childcare-support-base",
@@ -57,8 +64,8 @@
       "indicatorCandidate": "地域子育て支援拠点事業実施箇所数",
       "hasPrefectureGranularity": true,
       "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典はこども家庭庁「地域子育て支援拠点事業実施状況」。香川県の表に乳幼児人口千人当たりの47県の値がある"
+      "verifiedAt": "2026-12-26",
+      "notes": "原典はこども家庭庁「地域子育て支援拠点事業実施状況」。香川県の表に乳幼児人口千人当たりの47県の値がある。2026-12-26 保留。こども家庭庁の資料はPDFだけで、ファイルの取得が要る"
     },
     {
       "id": "22-felt-earthquake-count",
@@ -68,9 +75,11 @@
       "statName": "静岡県の100の指標",
       "indicatorCandidate": "有感地震回数",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は気象庁の震度データベース。震度の下限と観測の範囲が県の資料ごとに違う (静岡県の資料は県庁所在地の1地点で震度1以上、岡山県は震度4以上)。作るときに1つに決める"
+      "overlappingMetricKeys": [
+        "earthquake-count-seismic-intensity-1-plus"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は気象庁の震度データベース。震度の下限と観測の範囲が県の資料ごとに違う (静岡県の資料は県庁所在地の1地点で震度1以上、岡山県は震度4以上)。作るときに1つに決める。2026-12-26 採用。気象庁の震度データベースから震度1以上・県内の全観測点で定義した"
     },
     {
       "id": "22-overseas-travelers",
@@ -80,9 +89,12 @@
       "statName": "静岡県の100の指標",
       "indicatorCandidate": "海外渡航者（出国日本人）数",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある"
+      "overlappingMetricKeys": [
+        "emigrants-japanese",
+        "passport-issuance-count-per-thousand"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある。2026-12-26 見送り。出国者数 (日本人) の10万人当たり表示と一般旅券発行件数の千人当たりで比べられる"
     },
     {
       "id": "22-voluntary-disaster-organization-rate",
@@ -93,8 +105,8 @@
       "indicatorCandidate": "地域の自主防災組織の活動カバー率",
       "hasPrefectureGranularity": true,
       "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある"
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある。2026-12-26 保留。消防白書の表は画像・Excel・CSVだけで、ファイルの取得が要る"
     },
     {
       "id": "33-blood-donation",
@@ -104,9 +116,11 @@
       "statName": "１０１の指標からみた岡山県",
       "indicatorCandidate": "献血者数（人口千人当たり）",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は日本赤十字社の血液事業の集計 (香川県の表の出所欄)。香川県の表に47県の値がある"
+      "overlappingMetricKeys": [
+        "blood-donation-donors-count"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は日本赤十字社の血液事業の集計 (香川県の表の出所欄)。香川県の表に47県の値がある。2026-12-26 見送り。献血者数を公開済みで10万人当たりに切り替えられる。献血量は日本赤十字社のPDFの取得が要る"
     },
     {
       "id": "33-felt-earthquake-count",
@@ -116,9 +130,11 @@
       "statName": "１０１の指標からみた岡山県",
       "indicatorCandidate": "地震観測回数（震度４以上）",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は気象庁の震度データベース。震度の下限と観測の範囲が県の資料ごとに違う (静岡県の資料は県庁所在地の1地点で震度1以上、岡山県は震度4以上)。作るときに1つに決める"
+      "overlappingMetricKeys": [
+        "earthquake-count-seismic-intensity-1-plus"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は気象庁の震度データベース。震度の下限と観測の範囲が県の資料ごとに違う (静岡県の資料は県庁所在地の1地点で震度1以上、岡山県は震度4以上)。作るときに1つに決める。2026-12-26 採用。気象庁の震度データベースから震度1以上・県内の全観測点で定義した"
     },
     {
       "id": "33-long-term-care-certification-rate",
@@ -129,10 +145,11 @@
       "indicatorCandidate": "高齢者人口に占める要介護者比率",
       "hasPrefectureGranularity": true,
       "overlappingMetricKeys": [
-        "long-term-care-certified-persons"
+        "long-term-care-certified-persons",
+        "long-term-care-certification-rate"
       ],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は厚生労働省「介護保険事業状況報告年報」。公開中の認定者数は第2号被保険者を含むので、同じ原典から第1号の認定者数と被保険者数を取り直して率にする"
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は厚生労働省「介護保険事業状況報告年報」。公開中の認定者数は第2号被保険者を含むので、同じ原典から第1号の認定者数と被保険者数を取り直して率にする。2026-12-26 見送り。第1号被保険者の認定率を 2026-12-24 に定義済み"
     },
     {
       "id": "33-voluntary-disaster-organization-rate",
@@ -143,8 +160,8 @@
       "indicatorCandidate": "自主防災組織率",
       "hasPrefectureGranularity": true,
       "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある"
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は消防庁の集計。岡山県と静岡県の表に47県の順位がある。2026-12-26 保留。消防白書の表は画像・Excel・CSVだけで、ファイルの取得が要る"
     },
     {
       "id": "37-blood-donation",
@@ -154,9 +171,11 @@
       "statName": "100の指標からみた香川（令和８年版）",
       "indicatorCandidate": "献血量",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は日本赤十字社の血液事業の集計 (香川県の表の出所欄)。香川県の表に47県の値がある"
+      "overlappingMetricKeys": [
+        "blood-donation-donors-count"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は日本赤十字社の血液事業の集計 (香川県の表の出所欄)。香川県の表に47県の値がある。2026-12-26 見送り。献血者数を公開済みで10万人当たりに切り替えられる。献血量は日本赤十字社のPDFの取得が要る"
     },
     {
       "id": "37-childcare-support-base",
@@ -167,8 +186,8 @@
       "indicatorCandidate": "地域子育て支援拠点設置か所数",
       "hasPrefectureGranularity": true,
       "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典はこども家庭庁「地域子育て支援拠点事業実施状況」。香川県の表に乳幼児人口千人当たりの47県の値がある"
+      "verifiedAt": "2026-12-26",
+      "notes": "原典はこども家庭庁「地域子育て支援拠点事業実施状況」。香川県の表に乳幼児人口千人当たりの47県の値がある。2026-12-26 保留。こども家庭庁の資料はPDFだけで、ファイルの取得が要る"
     },
     {
       "id": "37-long-term-care-certification-rate",
@@ -179,10 +198,11 @@
       "indicatorCandidate": "高齢者人口に占める要介護等認定率",
       "hasPrefectureGranularity": true,
       "overlappingMetricKeys": [
-        "long-term-care-certified-persons"
+        "long-term-care-certified-persons",
+        "long-term-care-certification-rate"
       ],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は厚生労働省「介護保険事業状況報告年報」。公開中の認定者数は第2号被保険者を含むので、同じ原典から第1号の認定者数と被保険者数を取り直して率にする"
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は厚生労働省「介護保険事業状況報告年報」。公開中の認定者数は第2号被保険者を含むので、同じ原典から第1号の認定者数と被保険者数を取り直して率にする。2026-12-26 見送り。第1号被保険者の認定率を 2026-12-24 に定義済み"
     },
     {
       "id": "37-overseas-travelers",
@@ -192,9 +212,12 @@
       "statName": "100の指標からみた香川（令和８年版）",
       "indicatorCandidate": "海外渡航者数",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある"
+      "overlappingMetricKeys": [
+        "emigrants-japanese",
+        "passport-issuance-count-per-thousand"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は出入国在留管理庁「出入国管理統計」。香川県と茨城県の表に47県の値がある。2026-12-26 見送り。出国者数 (日本人) の10万人当たり表示と一般旅券発行件数の千人当たりで比べられる"
     },
     {
       "id": "37-specific-health-checkup-rate",
@@ -204,9 +227,11 @@
       "statName": "100の指標からみた香川（令和８年版）",
       "indicatorCandidate": "特定健康診査実施率",
       "hasPrefectureGranularity": true,
-      "overlappingMetricKeys": [],
-      "verifiedAt": "2026-12-17",
-      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く"
+      "overlappingMetricKeys": [
+        "specific-health-checkup-participation-rate"
+      ],
+      "verifiedAt": "2026-12-26",
+      "notes": "原典は国民健康保険中央会の集計 (香川県の表の出所欄)。市町村国保の加入者だけの率なので、題に対象を書く。2026-12-26 見送り。全保険者の受診率を公開済みで、市町村国保だけの率は対象違いの内訳になる"
     }
   ]
 }

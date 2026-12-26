@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/port-cargo-total/values.json + r2:app/stats/manufacturing-shipment-amount/values.json + r2:app/stats/total-population/values.json",
+  "transform": "港湾貨物量の総量で39県を13県ずつ3区分し、区分ごとの製造品出荷額の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "港湾統計"
+    },
+    {
+      "label": "経済構造実態調査"
+    }
+  ]
+}

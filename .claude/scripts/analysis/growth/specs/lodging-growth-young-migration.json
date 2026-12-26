@@ -1,0 +1,20 @@
+{
+  "question": "B10-1 宿泊客が増えた地域で、若い人は残るようになったか",
+  "metrics": [
+    {
+      "alias": "stay",
+      "key": "total-overnight-guests",
+      "years": [
+        2014,
+        2019
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2015
+      ]
+    }
+  ]
+}

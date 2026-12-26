@@ -4,7 +4,7 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 import { LayoutGrid } from "lucide-react";
 
 
-import { RailLinksCard, RailRowKindIcon } from "@/components/rail";
+import { RailLinksCard } from "@/components/rail";
 
 import { RailAdSlot } from "@/features/ads";
 import type { AreaType } from "@/features/area";
@@ -16,16 +16,11 @@ import {
 } from "@/lib/google-adsense";
 
 import { PortStatisticsMapCard } from "../RankingSidebar/PortStatisticsMapCard";
+import { RankingThemeRail } from "../RankingSidebar/RankingThemeLinks";
 import { RelatedArticlesCard } from "../RankingSidebar/RelatedArticlesCard";
 import { SurveyCard } from "../RankingSidebar/SurveyCard";
 
 import type { RankingItem } from "@stats47/ranking";
-
-/** テーマの行の左端に、種類 (テーマ) の色付きの四角を置く (調査・ランキングの行と見分ける) */
-function themeRowIcon() {
-  return <RailRowKindIcon kind="theme" />;
-}
-
 
 interface RankingPageSidebarSectionProps {
   rankingKey: string;
@@ -60,17 +55,7 @@ export function RankingPageSidebarSection({
       <div className="hidden rail:contents">
         <RelatedArticlesCard rankingKey={rankingKey} areaType={areaType} placement="rail" />
       </div>
-      {areaType === "prefecture" && (
-        <RelatedContentNavigation
-          title="関連するテーマ"
-          icon={<LayoutGrid />}
-          itemIcon={themeRowIcon}
-          sourceId={`ranking:${rankingKey}`}
-          kinds={['theme']}
-          limit={3}
-          surface="ranking_theme"
-        />
-      )}
+      {areaType === "prefecture" && <RankingThemeRail rankingKey={rankingKey} />}
       {areaType === "prefecture" && (
         <RelatedContentNavigation
           title="この指標の地域分析"

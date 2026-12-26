@@ -1,0 +1,22 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/births/cities.json",
+  "transform": "2015年に15〜34歳の女性が2020年に20〜39歳になった人数の増減率で市区町村を3区分し、区分ごとの15〜49歳女性当たり出生数の変化の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    },
+    {
+      "label": "人口動態調査"
+    }
+  ]
+}

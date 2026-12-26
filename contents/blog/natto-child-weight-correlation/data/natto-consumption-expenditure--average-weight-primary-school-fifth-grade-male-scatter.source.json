@@ -1,0 +1,27 @@
+{
+  "kind": "correlation",
+  "base": "natto-consumption-expenditure",
+  "pair": "average-weight-primary-school-fifth-grade-male",
+  "pearsonR": 0.5831633667370701,
+  "partialRPopulation": 0.6372753372488281,
+  "unit": "円 × kg",
+  "label": "納豆消費支出額 と 平均体重 の関係",
+  "source": "r2:app/correlation/by-ranking-key/natto-consumption-expenditure.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug natto-child-weight-correlation --base natto-consumption-expenditure --pair average-weight-primary-school-fifth-grade-male --data-name natto-consumption-expenditure--average-weight-primary-school-fifth-grade-male",
+  "axes": {
+    "x": {
+      "metricKey": "natto-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "average-weight-primary-school-fifth-grade-male",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  },
+  "year": "x:2025/y:2023",
+  "pointCount": 47,
+  "fetchedAt": "2026-12-26T03:12:32.625Z",
+  "refreshedFromYear": "x:2024/y:2023"
+}

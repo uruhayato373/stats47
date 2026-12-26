@@ -1,0 +1,11 @@
+{
+  "kind": "derived",
+  "source": "警察庁の道路の交通に関する統計 (e-Stat 0003281511・0003281512)",
+  "transform": "原付以上の第1当事者の事故件数を同じ年齢層の免許保有者10万人当たりにした公表値を、2008年と2018年で比べる",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "道路の交通に関する統計"
+    }
+  ]
+}

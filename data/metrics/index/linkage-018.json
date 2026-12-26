@@ -1419,6 +1419,30 @@
       "themes": []
     },
     {
+      "metricKey": "day-count-max-temperature-40c-plus",
+      "pageId": null,
+      "title": "酷暑日を観測した日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.data.jma.go.jp/risk/obsdl/show/table"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1b0e3aafcd61f57a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:day-count-max-temperature-40c-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-digestive-diseases",
       "pageId": "ranking:deaths-digestive-diseases",
       "title": "消化器系の疾患による死亡者数",
@@ -4776,6 +4800,43 @@
       "themes": []
     },
     {
+      "metricKey": "junior-high-school-students-per-school-city",
+      "pageId": null,
+      "title": "中学校生徒数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "junior-high-school-students-count",
+            "denominatorKey": "junior-high-school-count",
+            "scaleFactor": 1,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "4e6218b38b3bd910"
+      },
+      "dependencies": [
+        "junior-high-school-count",
+        "junior-high-school-students-count"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:junior-high-school-students-per-school-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:junior-high-school-students-per-school-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-high-school-teachers-female",
       "pageId": null,
       "title": "中学校教員数",
@@ -4837,6 +4898,43 @@
       "consumers": [
         {
           "pageId": "ranking:kindergarten-enrolled-children-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "local-allocation-tax-ratio-municipal",
+      "pageId": null,
+      "title": "歳入に占める地方交付税の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "local-allocation-tax-municipal",
+            "denominatorKey": "total-revenue-municipal",
+            "scaleFactor": 100,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "ba8e2a63d915f830"
+      },
+      "dependencies": [
+        "local-allocation-tax-municipal",
+        "total-revenue-municipal"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:local-allocation-tax-ratio-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:local-allocation-tax-ratio-municipal",
           "kind": "ranking"
         }
       ],

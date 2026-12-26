@@ -1,0 +1,26 @@
+{
+  "question": "A05 保育所に入りやすい市ほど、出生率は高いか",
+  "metrics": [
+    {
+      "alias": "wait",
+      "key": "nursery-waiting-children-count",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "alias": "in",
+      "key": "nursery-enrolled-children",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "alias": "tfr",
+      "key": "total-fertility-rate",
+      "years": [
+        2019
+      ]
+    }
+  ]
+}

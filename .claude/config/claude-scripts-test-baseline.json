@@ -135,6 +135,7 @@
     ".claude/scripts/lib/__tests__/workflow-node-version.test.cjs": "workflow の YAML の契約のテスト",
     ".claude/scripts/lib/__tests__/workspace-ci-matrix-contract.test.cjs": "CI の検査の配線と範囲の契約のテスト",
     ".claude/scripts/lib/__tests__/x-catalog-rule-contract.test.cjs": "規則の文言が台帳の id を指すことの検査のテスト",
+    ".claude/scripts/management/__tests__/growth-queue.test.mjs": "成長キューが週次・月次レビューの配線 (.claude/config/review-wiring.json) と手順書から呼ばれることを確かめるテスト",
     ".claude/scripts/management/__tests__/review-cadence.test.mjs": "週次・月次・年次のレビューの配線 (.claude/config/review-wiring.json) と .claude/todo・backlog-loop の台帳を確かめるテスト",
     ".claude/scripts/management/__tests__/weekly-audits.test.mjs": "週次の監査が .claude/todo/backlog.md へ起票する仕組みのテスト",
     ".claude/scripts/model-usage/__tests__/model-usage.test.mjs": "agent のモデルと effort の利用量の集計と canary のテスト (.claude/agents・.claude/state/metrics を読む)"

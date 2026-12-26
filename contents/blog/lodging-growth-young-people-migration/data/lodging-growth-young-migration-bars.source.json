@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/total-overnight-guests/values.json + r2:app/stats/total-population/values.json",
+  "transform": "延べ宿泊者数の増減率で47都道府県を3区分し、区分ごとの20代の転入超過の人口比の変化の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "宿泊旅行統計調査"
+    },
+    {
+      "label": "住民基本台帳人口移動報告"
+    }
+  ]
+}

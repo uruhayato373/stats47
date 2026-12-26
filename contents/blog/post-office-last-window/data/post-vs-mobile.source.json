@@ -1,0 +1,22 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "post-office-count-per-100km2",
+    "mobile-phone-contract-count-per-1000"
+  ],
+  "source": "r2:app/ranking/post-office-count-per-100km2/values.json",
+  "lineageEvidence": "公開article.mdのランキング参照・保存済みSVGの題名・指標定義を2026-09-07に突合して復元",
+  "generatedBy": "/tmp/backfill-survey-lineage.mjs",
+  "axes": {
+    "x": {
+      "metricKey": "post-office-count-per-100km2",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mobile-phone-contract-count-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

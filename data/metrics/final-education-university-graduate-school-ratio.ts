@@ -14,8 +14,21 @@ export const finalEducationUniversityGraduateSchoolRatio: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  // 社会・人口統計体系の市区町村の割合の表には最終学歴の割合が無いので、都道府県の #E09504 と同じ分子・分母（大学・大学院卒 ÷ 卒業者総数）を同じ基礎データから割る
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0000020205",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": ["E9106"],
+      "denominatorCodes": ["E9101"],
+    },
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city",
   ],
   "years": {
     "years": [

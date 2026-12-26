@@ -2050,6 +2050,14 @@
       "published": true
     },
     {
+      "id": "ranking:own-source-revenue-ratio-municipal",
+      "kind": "ranking",
+      "key": "own-source-revenue-ratio-municipal",
+      "title": "自主財源比率",
+      "href": "/ranking/own-source-revenue-ratio-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:owned-housing-other-than-current-residence-for-rent",
       "kind": "ranking",
       "key": "owned-housing-other-than-current-residence-for-rent",
@@ -3567,6 +3575,14 @@
       "key": "physicians-in-medical-facilities-per-100k",
       "title": "医師数",
       "href": "/ranking/physicians-in-medical-facilities-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:physicians-in-medical-facilities-per-100k-city",
+      "kind": "ranking",
+      "key": "physicians-in-medical-facilities-per-100k-city",
+      "title": "医師数",
+      "href": "/ranking/physicians-in-medical-facilities-per-100k-city",
       "published": false
     },
     {
@@ -6786,6 +6802,14 @@
       "published": false
     },
     {
+      "id": "ranking:projected-population-index-2050-city",
+      "kind": "ranking",
+      "key": "projected-population-index-2050-city",
+      "title": "将来推計人口の指数",
+      "href": "/ranking/projected-population-index-2050-city",
+      "published": false
+    },
+    {
       "id": "ranking:propane-gas-consumption-expenditure",
       "kind": "ranking",
       "key": "propane-gas-consumption-expenditure",
@@ -7296,6 +7320,14 @@
       "title": "扶助費",
       "href": "/ranking/public-assistance-expense-municipal",
       "published": true
+    },
+    {
+      "id": "ranking:public-assistance-expense-ratio-municipal",
+      "kind": "ranking",
+      "key": "public-assistance-expense-ratio-municipal",
+      "title": "歳出に占める生活保護費の割合",
+      "href": "/ranking/public-assistance-expense-ratio-municipal",
+      "published": false
     },
     {
       "id": "ranking:public-assistance-expenses-prefecture",

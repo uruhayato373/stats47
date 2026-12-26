@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="宿泊者の増え方と20代の移動の変化" data-theme="light" data-image-template="grouped-bar">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="58" font-weight="700">宿泊者の増え方と20代の移動の変化</text>
+      <text x="64" y="184" font-size="32" fill="#475569">20代の転入超過の変化の中央値（‰）・2014年と2019年</text>
+      
+      <rect x="64" y="230" width="26" height="26" rx="4" fill="#1e88e5"/><text x="102" y="252" font-size="30" fill="#18283C">20代の転入超過の変化</text><line x1="64" y1="292.0" x2="1016" y2="292.0" stroke="#CBD5E1" stroke-width="2.5"/><g data-group="増え方が小さい"><rect data-value="-0.55" x="69.0" y="292.0" width="306.3" height="876.0" fill="#1e88e5"/><text data-label="value" x="222.2" y="1197.6" text-anchor="middle" font-size="30" fill="#18283C">-0.55</text><text x="222.7" y="1250" text-anchor="middle" font-size="30" fill="#475569">増え方が小さい</text></g><g data-group="中くらい"><rect data-value="-0.39" x="386.3" y="292.0" width="306.3" height="621.2" fill="#1e88e5"/><text data-label="value" x="539.5" y="942.8" text-anchor="middle" font-size="30" fill="#18283C">-0.39</text><text x="540.0" y="1250" text-anchor="middle" font-size="30" fill="#475569">中くらい</text></g><g data-group="大きく増えた"><rect data-value="-0.16" x="703.7" y="292.0" width="306.3" height="254.8" fill="#1e88e5"/><text data-label="value" x="856.8" y="576.4" text-anchor="middle" font-size="30" fill="#18283C">-0.16</text><text x="857.3" y="1250" text-anchor="middle" font-size="30" fill="#475569">大きく増えた</text></g>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：宿泊旅行統計調査・住民基本台帳人口移動報告</text>
+    </g></svg>

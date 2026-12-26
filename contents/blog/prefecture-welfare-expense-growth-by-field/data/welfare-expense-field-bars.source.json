@@ -1,0 +1,11 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/welfare-expenses-prefecture/values.json + r2:app/stats/social-welfare-expenses-prefecture/values.json + r2:app/stats/elderly-welfare-expenses-prefecture/values.json + r2:app/stats/child-welfare-expenses-prefecture/values.json + r2:app/stats/public-assistance-expenses-prefecture/values.json + r2:app/stats/disaster-relief-expenses-prefecture/values.json",
+  "transform": "47都道府県の民生費の内訳を分野ごとに合計し、2012年度と2022年度を比べる",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "地方財政状況調査"
+    }
+  ]
+}

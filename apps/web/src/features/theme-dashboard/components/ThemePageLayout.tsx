@@ -43,6 +43,7 @@ import { packIndicatorDataMap } from '../lib/indicator-transport';
 import { loadInitialThemeData } from '../lib/initial-theme-data';
 import { KAKEI_RANKING_DIRECTORY } from '../lib/kakei-ranking-directory.generated';
 import { prefectureCityOptions } from '../lib/prefecture-city-options';
+import { DEFAULT_THEME_PREFECTURE } from '../lib/theme-prefecture-preference';
 import {
   buildAreaThemeFaqItems,
   buildFaqStructuredData,
@@ -243,6 +244,7 @@ export async function ThemePageLayout({
     <ThemePrefectureProvider
       initialAreaCode={providerPrefecture?.areaCode ?? null}
       initialAreaName={providerPrefecture?.areaName ?? null}
+      rememberInitial={providerPrefecture !== DEFAULT_THEME_PREFECTURE}
     >
       <PageShell>
         <PanelGrid className="text-foreground">

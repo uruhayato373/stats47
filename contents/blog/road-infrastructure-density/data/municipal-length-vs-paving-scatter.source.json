@@ -1,0 +1,34 @@
+{
+  "kind": "calculated",
+  "chartType": "scatter",
+  "pearsonR": -0.5668184727954446,
+  "n": 47,
+  "year": "2023",
+  "label": "市町村道の長さと舗装率（2023年度）",
+  "formula": "x=road-municipal-length ÷ 10000, y=municipal-road-paving-rate",
+  "inputs": [
+    {
+      "rankingKey": "road-municipal-length",
+      "year": "2023"
+    },
+    {
+      "rankingKey": "municipal-road-paving-rate",
+      "year": "2023"
+    }
+  ],
+  "source": "総務省統計局「社会・人口統計体系」",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)",
+  "axes": {
+    "x": {
+      "metricKey": "road-municipal-length",
+      "year": "2023年度",
+      "scale": 10000,
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "municipal-road-paving-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/minimum-wage-by-region/values.json + r2:app/stats/employment-insurance-insured-count/values.json",
+  "transform": "2018年度の最低賃金で47都道府県を3区分し、区分ごとの引き上げ率と雇用保険の被保険者数の増減率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "地域別最低賃金"
+    },
+    {
+      "label": "雇用保険事業年報"
+    }
+  ]
+}

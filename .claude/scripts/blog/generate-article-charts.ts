@@ -68,7 +68,7 @@ import { renderTileMapChart } from '../../../apps/admin/lib/template-ranking-til
 import { renderLineChart } from '../../../apps/admin/lib/template-trend-line';
 import { renderRelationshipScatterChart, unitLabel, type ScatterChart } from '../../../apps/admin/lib/template-relationship-scatter';
 import { CHART_THEMES } from '../../../apps/remotion/src/features/data-cards/chart-theme';
-import { chartSourceName, groupedBarChartFromArticleData, hasCyclicAxis, itemBarChartFromArticleData, lineChartFromArticleData, matchScatterAxis, metricKeysInSource, prefecturesNamedNear, radarChartFromArticleData, type ChartAxisRecord, rankingChartFromArticleData, scatterChartFromArticleData, sourceAxisYear, sourceNamesOf, stackedAreaChartFromArticleData, stackedChartFromArticleData, stackedFormOf } from '../../../apps/admin/lib/type-chart-input';
+import { axisSourceName, chartSourceName, groupedBarChartFromArticleData, hasCyclicAxis, itemBarChartFromArticleData, lineChartFromArticleData, matchScatterAxis, metricKeysInSource, prefecturesNamedNear, radarChartFromArticleData, type ChartAxisRecord, rankingChartFromArticleData, scatterChartFromArticleData, sourceAxisYear, sourceNamesOf, stackedAreaChartFromArticleData, stackedChartFromArticleData, stackedFormOf } from '../../../apps/admin/lib/type-chart-input';
 
 const __filename = fileURLToPath(import.meta.url);
 const TEMPLATE_IDS = new Set(
@@ -588,17 +588,16 @@ function metricVisualizationOf(baseName: string, parsed: unknown) {
   return metric && metricPresentation(metric);
 }
 
-const metricSourceOf = (key: string) => {
-  const source = getMetricConfig(key)?.source;
-  return source && 'displayName' in source ? source.displayName : undefined;
-};
 const manifestOf = (baseName: string) => {
   const file = path.join(DATA_DIR, `${baseName}.source.json`);
   return (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {}) as Record<string, unknown>;
 };
 type ChartTheme = (typeof CHART_THEMES)['light'];
-const withSource = <T extends { source: string }>(chart: T, parsed: unknown, baseName: string): T =>
-  ({ ...chart, source: chartSourceName(parsed, manifestOf(baseName), metricSourceOf) || chart.source });
+const withSource = <T extends { source: string }>(chart: T, parsed: unknown, baseName: string): T => {
+  const manifest = manifestOf(baseName);
+  const year = String((parsed as { year?: unknown } | null)?.year ?? manifest.year ?? '');
+  return { ...chart, source: chartSourceName(parsed, manifest, (key) => axisSourceName(getMetricConfig(key) ?? undefined, year)) || chart.source };
+};
 
 /** What a kind of chart draws with: the template's renderer, or the reason its data cannot give the template. */
 function typeRendererOf(baseName: string, type: string, parsed: unknown): ((theme: ChartTheme) => string) | { skip: string } {

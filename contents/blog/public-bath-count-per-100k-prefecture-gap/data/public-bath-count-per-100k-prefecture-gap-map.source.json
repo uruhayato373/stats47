@@ -1,0 +1,15 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-bath-count-per-100k",
+  "year": "2023",
+  "unit": "所",
+  "label": "一般公衆浴場数",
+  "readerLabel": "一般公衆浴場数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/public-bath-count-per-100k/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-bath-count-per-100k-prefecture-gap --keys public-bath-count-per-100k --with-map",
+  "fetchedAt": "2026-10-28T12:28:51.358Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "note": "指標名は「公衆浴場数」だが、中身は一般公衆浴場。総数 public-bath-count の47県合計 (2021年度3,120・2022年度3,000・2023年度2,847) が厚生労働省 令和5年度衛生行政報告例の概況 表4 の一般公衆浴場と一致 (2026-11-29確認)。"
+}

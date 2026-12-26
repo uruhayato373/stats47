@@ -16,6 +16,8 @@ import { ValueTable } from '@/components/surface';
 
 import { useThemePrefecture } from '@/features/theme-dashboard';
 
+import { trackUiInteraction } from '@/lib/analytics/events';
+
 import { selectCulturalHeritageView } from '../lib/cultural-heritage-view';
 
 import type {
@@ -127,6 +129,10 @@ function HeritageView({
   );
   const pages = Math.max(1, Math.ceil(located.length / 20));
   const currentPage = Math.min(page, pages - 1);
+  const movePage = (next: number) => {
+    setPage(next);
+    trackUiInteraction({ action: 'page_change', target: 'table' });
+  };
   return (
     <div
       className="min-w-0"
@@ -185,7 +191,7 @@ function HeritageView({
                   size="sm"
                   variant="outline"
                   disabled={currentPage === 0}
-                  onClick={() => setPage(currentPage - 1)}
+                  onClick={() => movePage(currentPage - 1)}
                 >
                   前へ
                 </Button>
@@ -196,7 +202,7 @@ function HeritageView({
                   size="sm"
                   variant="outline"
                   disabled={currentPage + 1 === pages}
-                  onClick={() => setPage(currentPage + 1)}
+                  onClick={() => movePage(currentPage + 1)}
                 >
                   次へ
                 </Button>

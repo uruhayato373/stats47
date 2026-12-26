@@ -1,0 +1,12 @@
+{
+  "kind": "ranking",
+  "rankingKey": "consumer-price-difference-index-overall",
+  "year": "2025",
+  "unit": "（全国=100）",
+  "source": "r2:app/ranking/consumer-price-difference-index-overall/values.json",
+  "verifiedMatchRate": 100,
+  "schemeSource": "item.json",
+  "note": "SSOTから取得。既存地図の表示値と照合し metric+年を確定 (SVGから逆復元しない)",
+  "fetchedAt": "2026-12-26T03:55:47.530Z",
+  "refreshedFromYear": "2024"
+}

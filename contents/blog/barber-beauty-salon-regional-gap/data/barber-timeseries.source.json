@@ -6,7 +6,7 @@
   "source": "r2:app/stats/barber-beauty-salon-count-per-100k/values.json",
   "year": "1975-2023",
   "unit": "所/10万人",
-  "formula": "各年の47都道府県の値の単純平均（小数1桁）",
+  "formula": "各年の47都道府県の値の単純平均（小数1桁）。宮城県の系列は同じ値の 04000 を取り出す",
   "chartType": "line",
   "dataFile": "barber-timeseries.json"
 }

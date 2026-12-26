@@ -1,0 +1,11 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/average-temperature/values.json",
+  "transform": "県ごとに各期間の年平均気温を10年平均し、東京都を除いて地方内の県で平均する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ]
+}

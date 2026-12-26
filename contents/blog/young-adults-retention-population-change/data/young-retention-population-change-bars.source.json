@@ -1,0 +1,22 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/total-population/cities.json",
+  "transform": "2014年の20代の転入超過を2015年の人口で割って市区町村を3区分し、区分ごとの2020年から2025年の人口の増減率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "住民基本台帳人口移動報告"
+    },
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    }
+  ]
+}

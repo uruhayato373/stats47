@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-treasury-disbursement-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "国庫支出金割合 都道府県ランキング（2022年）",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/national-treasury-disbursement-ratio-pref-finance/values.json",
+  "upstream": "metric config → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-tax-revenue-gap --keys national-treasury-disbursement-ratio-pref-finance --data-name national-treasury-disbursement-ratio-pref-finance-prefecture-rankings",
+  "verifiedMatchRate": 100,
+  "generatedBy": "backfill-source.mjs",
+  "note": "source-backfill: 既存jsonの値をSSOTと照合しrankingKey+年を確定(SVGから逆復元しない)"
+}

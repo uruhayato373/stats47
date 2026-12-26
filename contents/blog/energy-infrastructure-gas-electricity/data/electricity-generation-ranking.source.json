@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2023",
+  "unit": "万MWh",
+  "label": "発電電力量",
+  "formula": "electricity-generation-capacity ÷ 10000",
+  "inputs": [
+    {
+      "rankingKey": "electricity-generation-capacity",
+      "year": "2023"
+    }
+  ],
+  "source": "社会・人口統計体系",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

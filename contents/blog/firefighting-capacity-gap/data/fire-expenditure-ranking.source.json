@@ -1,0 +1,21 @@
+{
+  "kind": "ranking",
+  "rankingKey": "firefighting-expenditure-ratio-pref-municipal",
+  "year": "2022",
+  "unit": "％",
+  "label": "消防費割合",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/firefighting-expenditure-ratio-pref-municipal/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug firefighting-capacity-gap --keys firefighting-expenditure-ratio-pref-municipal --data-name fire-expenditure-ranking",
+  "fetchedAt": "2026-06-20T21:49:32.691Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "verifiedMatchRate": 100,
+  "restoredFrom": "restore-ranking-from-svg.mjs",
+  "svgVerification": {
+    "matchedPrefs": 10,
+    "scale": 1,
+    "method": "raw",
+    "note": "旧SVG表示値とSSOT再取得値を相対2%で自己照合し確定 (捏造なし)"
+  }
+}

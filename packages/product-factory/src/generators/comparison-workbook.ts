@@ -335,7 +335,7 @@ function cachedValues(spec: ComparisonSpec, defaults: readonly string[], ref: st
   return Array.from({ length: k }, (_, i) => expectedRow(spec, defaults, i).metrics[j].chart);
 }
 
-interface ChartPart {
+export interface ChartPart {
   title: string;
   sheetFile: string;
   catRef: string;
@@ -345,6 +345,10 @@ interface ChartPart {
   valCaches: readonly (number | null)[][];
   seriesNames: readonly string[];
   stacked: boolean;
+  /** 値の軸の表示形式 (既定は整数)。小数や負の値を持つグラフで指定する */
+  valueFormat?: string;
+  /** 負の値の棒と項目名が重ならないよう、項目名を軸の端へ置く */
+  labelsAtEdge?: boolean;
 }
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -369,8 +373,8 @@ function chartXml(c: ChartPart): string {
       <c:barChart><c:barDir val="bar"/><c:grouping val="${c.stacked ? "percentStacked" : "clustered"}"/><c:varyColors val="0"/>${series}
         ${c.stacked ? '<c:overlap val="100"/>' : ""}<c:gapWidth val="60"/><c:axId val="5001"/><c:axId val="5002"/>
       </c:barChart>
-      <c:catAx><c:axId val="5001"/><c:scaling><c:orientation val="maxMin"/></c:scaling><c:delete val="0"/><c:axPos val="l"/><c:numFmt formatCode="General" sourceLinked="0"/><c:tickLblPos val="nextTo"/><c:crossAx val="5002"/><c:crosses val="autoZero"/><c:auto val="1"/><c:lblAlgn val="ctr"/><c:lblOffset val="100"/></c:catAx>
-      <c:valAx><c:axId val="5002"/><c:scaling><c:orientation val="minMax"/></c:scaling><c:delete val="0"/><c:axPos val="b"/><c:majorGridlines/><c:numFmt formatCode="${c.stacked ? "0%" : "#,##0"}" sourceLinked="0"/><c:tickLblPos val="nextTo"/><c:crossAx val="5001"/><c:crosses val="max"/><c:crossBetween val="between"/></c:valAx>
+      <c:catAx><c:axId val="5001"/><c:scaling><c:orientation val="maxMin"/></c:scaling><c:delete val="0"/><c:axPos val="l"/><c:numFmt formatCode="General" sourceLinked="0"/><c:tickLblPos val="${c.labelsAtEdge ? "low" : "nextTo"}"/><c:crossAx val="5002"/><c:crosses val="autoZero"/><c:auto val="1"/><c:lblAlgn val="ctr"/><c:lblOffset val="100"/></c:catAx>
+      <c:valAx><c:axId val="5002"/><c:scaling><c:orientation val="minMax"/></c:scaling><c:delete val="0"/><c:axPos val="b"/><c:majorGridlines/><c:numFmt formatCode="${c.valueFormat ?? (c.stacked ? "0%" : "#,##0")}" sourceLinked="0"/><c:tickLblPos val="nextTo"/><c:crossAx val="5001"/><c:crosses val="max"/><c:crossBetween val="between"/></c:valAx>
     </c:plotArea>
     ${c.stacked ? '<c:legend><c:legendPos val="b"/><c:overlay val="0"/></c:legend>' : ""}
     <c:plotVisOnly val="1"/><c:dispBlanksAs val="gap"/>
@@ -391,7 +395,7 @@ const anchorXml = (c: ChartPart, i: number) => `
 /** 子要素の順序 (CT_Worksheet) で drawing より後に来る要素 */
 const AFTER_DRAWING = ["<legacyDrawing", "<legacyDrawingHF", "<drawingHF", "<picture", "<oleObjects", "<controls", "<webPublishItems", "<tableParts", "<extLst"];
 
-async function injectCharts(xlsx: Buffer, charts: ChartPart[]): Promise<Buffer> {
+export async function injectCharts(xlsx: Buffer, charts: ChartPart[]): Promise<Buffer> {
   const zip = await JSZip.loadAsync(xlsx);
   const bySheet = new Map<string, { chart: ChartPart; n: number }[]>();
   charts.forEach((chart, i) => {

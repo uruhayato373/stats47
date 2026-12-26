@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="出生数の少ない圏どうしで比べる" data-theme="light" data-image-template="grouped-bar">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="63" font-weight="700">出生数の少ない圏どうしで比べる</text>
+      <text x="64" y="184" font-size="32" fill="#475569">2014年の出生数1,000人未満の圏の増減率の中央値（%）</text>
+      
+      <rect x="64" y="230" width="26" height="26" rx="4" fill="#1e88e5"/><text x="102" y="252" font-size="30" fill="#18283C">出生数の増減率（2014年から2023年）</text><line x1="64" y1="292.0" x2="1016" y2="292.0" stroke="#CBD5E1" stroke-width="2.5"/><g data-group="無くなった 14圏"><rect data-value="-41.8" x="69.0" y="292.0" width="465.0" height="876.0" fill="#1e88e5"/><text data-label="value" x="301.5" y="1197.6" text-anchor="middle" font-size="30" fill="#18283C">-41.8</text><text x="302.0" y="1250" text-anchor="middle" font-size="30" fill="#475569">無くなった 14圏</text></g><g data-group="残った 93圏"><rect data-value="-41.2" x="545.0" y="292.0" width="465.0" height="863.4" fill="#1e88e5"/><text data-label="value" x="777.5" y="1185.0" text-anchor="middle" font-size="30" fill="#18283C">-41.2</text><text x="778.0" y="1250" text-anchor="middle" font-size="30" fill="#475569">残った 93圏</text></g>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：医療施設調査・人口動態調査</text>
+    </g></svg>

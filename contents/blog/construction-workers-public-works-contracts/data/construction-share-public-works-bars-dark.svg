@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="建設業の割合と公共工事" data-theme="dark" data-image-template="grouped-bar">
+    <rect width="1080" height="1350" fill="#262626"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
+      <text x="64" y="120" font-size="72" font-weight="700">建設業の割合と公共工事</text>
+      <text x="64" y="184" font-size="32" fill="#B5B5B5">1人当たり請負額の中央値（万円）・2020年</text>
+      
+      <rect x="64" y="230" width="26" height="26" rx="4" fill="#1e88e5"/><text x="102" y="252" font-size="30" fill="#F5F5F5">1人当たりの公共工事の請負額</text><line x1="64" y1="1206.0" x2="1016" y2="1206.0" stroke="#525252" stroke-width="2.5"/><g data-group="少ない"><rect data-value="10.29" x="69.0" y="744.2" width="306.3" height="461.8" fill="#1e88e5"/><text data-label="value" x="222.2" y="736.2" text-anchor="middle" font-size="30" fill="#F5F5F5">10.29</text><text x="222.7" y="1250" text-anchor="middle" font-size="30" fill="#B5B5B5">少ない</text></g><g data-group="中くらい"><rect data-value="19.52" x="386.3" y="330.0" width="306.3" height="876.0" fill="#1e88e5"/><text data-label="value" x="539.5" y="322.0" text-anchor="middle" font-size="30" fill="#F5F5F5">19.52</text><text x="540.0" y="1250" text-anchor="middle" font-size="30" fill="#B5B5B5">中くらい</text></g><g data-group="多い"><rect data-value="19.2" x="703.7" y="344.4" width="306.3" height="861.6" fill="#1e88e5"/><text data-label="value" x="856.8" y="336.4" text-anchor="middle" font-size="30" fill="#F5F5F5">19.20</text><text x="857.3" y="1250" text-anchor="middle" font-size="30" fill="#B5B5B5">多い</text></g>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：国勢調査・公共工事前払金保証統計</text>
+    </g></svg>

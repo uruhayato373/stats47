@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/population-aged-75-plus/values.json + r2:app/stats/special-nursing-home-capacity/values.json",
+  "transform": "75歳以上の人口の増減率で47都道府県を3区分し、区分ごとの特養の定員の増減率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "介護サービス施設・事業所調査"
+    },
+    {
+      "label": "人口推計"
+    }
+  ]
+}

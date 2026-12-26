@@ -1,0 +1,15 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/construction-employed-residents/values.json + r2:app/stats/public-construction-contract-amount/values.json + r2:app/stats/total-population/values.json",
+  "transform": "人口千人当たりの建設業就業者で3区分し、区分ごとの1人当たり公共工事請負額の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    },
+    {
+      "label": "公共工事前払金保証統計"
+    }
+  ]
+}

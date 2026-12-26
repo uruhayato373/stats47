@@ -3204,6 +3204,58 @@
         "prefecture-filter",
         "municipality-search"
       ]
+    },
+    "population-density-per-km2-total-area": {
+      "status": "candidate",
+      "reason": "国勢調査の2025年・1,741市区町村の値を e-Stat で確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "single-person-household-ratio": {
+      "status": "candidate",
+      "reason": "国勢調査の2025年・1,741市区町村の値を e-Stat で確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "final-education-university-graduate-school-ratio": {
+      "status": "candidate",
+      "reason": "国勢調査の2020年・1,740市区町村の値を e-Stat で確認済み (双葉町は分母が0で値なし) (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "own-source-revenue-ratio-municipal": {
+      "status": "candidate",
+      "reason": "2022年度・1,741市区町村の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "local-allocation-tax-ratio-municipal": {
+      "status": "candidate",
+      "reason": "2022年度・1,741市区町村の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "public-assistance-expense-ratio-municipal": {
+      "status": "candidate",
+      "reason": "2022年度の値を計算して確認済み。福祉事務所を置かない町村の0は順位から外す (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない。公開時は valuePolicy に minExclusive 0 を付ける"
+    },
+    "local-bond-balance-per-capita-municipal": {
+      "status": "candidate",
+      "reason": "2022年度の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "crude-birth-rate-city": {
+      "status": "candidate",
+      "reason": "2023年の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "crude-death-rate-city": {
+      "status": "candidate",
+      "reason": "2023年の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "physicians-in-medical-facilities-per-100k-city": {
+      "status": "candidate",
+      "reason": "2022年の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "projected-population-index-2050-city": {
+      "status": "candidate",
+      "reason": "令和5年推計の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "elementary-school-students-per-school-city": {
+      "status": "candidate",
+      "reason": "2024年度の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "junior-high-school-students-per-school-city": {
+      "status": "candidate",
+      "reason": "2024年度の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
     }
   },
   "batches": [

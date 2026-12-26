@@ -1,0 +1,23 @@
+{
+  "kind": "calculated",
+  "year": "2025",
+  "unit": "％",
+  "label": "ひとり暮らしに占める65歳以上の割合",
+  "formula": "elderly-single-households ÷ (general-households × single-person-household-ratio) × 100 (小数第1位に丸め)",
+  "inputs": [
+    {
+      "rankingKey": "elderly-single-households",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "general-households",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "single-person-household-ratio",
+      "year": "2025"
+    }
+  ],
+  "source": "国勢調査 2025 (総務省統計局・社会・人口統計体系)",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

@@ -13,6 +13,12 @@ import type { AreaTile } from "../utils";
  */
 export const TILE_FONT_SIZE_CLASS = "text-[length:clamp(9px,3.4cqw,11px)]";
 
+/**
+ * タイル 1 行の高さの下限 (px)。正方形のままだと幅 320px で 19.6px、375px で 23.6px になり、指で押す目安の 24px に届かない。
+ * 幅の狭い端末では行だけを 24px にする (列は 14 のままなので、横幅は 320px で 19.6px にとどまる)。
+ */
+const TILE_MIN_HEIGHT_PX = 24;
+
 const FOCUS_RING =
   "focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2";
 
@@ -62,7 +68,7 @@ export function AreaTileMap({
         className="grid w-full gap-px @sm:gap-1"
         style={{
           gridTemplateColumns: `repeat(${gridCols}, minmax(0, 1fr))`,
-          gridTemplateRows: `repeat(${gridRows}, minmax(0, 1fr))`,
+          gridTemplateRows: `repeat(${gridRows}, minmax(${TILE_MIN_HEIGHT_PX}px, 1fr))`,
           aspectRatio: `${gridCols} / ${gridRows}`,
         }}
       >

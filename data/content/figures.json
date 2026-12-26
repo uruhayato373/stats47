@@ -473,6 +473,4059 @@
         "unit": "％",
         "correlationField": "correlationRental2023"
       }
+    },
+    {
+      "id": "figure:D02-wage-raise-insured-change-bars",
+      "analysis": "analysis:D02-min-wage-employment",
+      "template": "grouped-bar",
+      "title": "引き上げ率の区分と雇用の増減",
+      "reads": "上げ率が大きい区分ほど被保険者の増減率の中央値が低いが、もとの賃金の差を含む",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "minimum-wage-by-region",
+          "year": 2018
+        },
+        {
+          "key": "minimum-wage-by-region",
+          "year": 2023
+        },
+        {
+          "key": "employment-insurance-insured-count",
+          "year": 2018
+        },
+        {
+          "key": "employment-insurance-insured-count",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "minimum-wage-raise-employment-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "wage-raise-insured-change-bars",
+        "meta": "被保険者数の増減率の中央値（%）・2018年から2023年",
+        "source": "地域別最低賃金・雇用保険事業年報",
+        "transform": "最低賃金の引き上げ率で47都道府県を3区分し、区分ごとの雇用保険被保険者数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地域別最低賃金"
+          },
+          {
+            "label": "雇用保険事業年報"
+          }
+        ],
+        "alt": "引き上げ率の区分と雇用の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "雇用保険の被保険者数の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:M03-construction-share-public-works-bars",
+      "analysis": "analysis:M03-construction-workers-public-works",
+      "template": "grouped-bar",
+      "title": "建設業の割合と公共工事",
+      "reads": "建設業の就業者が多い区分ほど1人当たりの請負額の中央値が大きい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "construction-employed-residents",
+          "year": 2020
+        },
+        {
+          "key": "public-construction-contract-amount",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "construction-workers-public-works-contracts",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "construction-share-public-works-bars",
+        "meta": "1人当たり請負額の中央値（万円）・2020年",
+        "source": "国勢調査・公共工事前払金保証統計",
+        "transform": "人口千人当たりの建設業就業者で3区分し、区分ごとの1人当たり公共工事請負額の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "公共工事前払金保証統計"
+          }
+        ],
+        "alt": "建設業の割合と公共工事",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "1人当たりの公共工事の請負額",
+            "field": "medianY"
+          }
+        ],
+        "unit": "万円"
+      }
+    },
+    {
+      "id": "figure:M04-port-cargo-shipment-bars",
+      "analysis": "analysis:M04-port-manufacturing",
+      "template": "grouped-bar",
+      "title": "1人当たりでは順に並ばない",
+      "reads": "中くらいの区分が最も低く、貨物量の順には並ばない",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "port-cargo-total",
+          "year": 2022
+        },
+        {
+          "key": "manufacturing-shipment-amount",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "port-cargo-manufacturing-shipment-coastal",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "port-cargo-shipment-bars",
+        "meta": "海のある39県の1人当たり出荷額の中央値（万円）・2022年",
+        "source": "港湾統計・経済構造実態調査",
+        "transform": "1人当たり港湾貨物量で39県を3区分し、区分ごとの1人当たり製造品出荷額の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "港湾統計"
+          },
+          {
+            "label": "経済構造実態調査"
+          }
+        ],
+        "alt": "1人当たりでは順に並ばない",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "1人当たりの製造品出荷額",
+            "field": "medianY"
+          }
+        ],
+        "unit": "万円"
+      }
+    },
+    {
+      "id": "figure:G09-aging-speed-assistance-change-bars",
+      "analysis": "analysis:G09-aging-public-assistance",
+      "template": "grouped-bar",
+      "title": "高齢化の速さと生活保護の変化",
+      "reads": "高齢化の進みの区分で、保護の変化の中央値は大きく変わらない",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "ratio-65-plus",
+          "year": 2005
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2012
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2019
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2022
+        },
+        {
+          "key": "persons-on-public-assistance-per-1000",
+          "year": 2005
+        },
+        {
+          "key": "persons-on-public-assistance-per-1000",
+          "year": 2012
+        },
+        {
+          "key": "persons-on-public-assistance-per-1000",
+          "year": 2019
+        },
+        {
+          "key": "persons-on-public-assistance-per-1000",
+          "year": 2022
+        },
+        {
+          "key": "elderly-on-public-assistance-per-1000-65plus",
+          "year": 2005
+        },
+        {
+          "key": "elderly-on-public-assistance-per-1000-65plus",
+          "year": 2012
+        },
+        {
+          "key": "elderly-on-public-assistance-per-1000-65plus",
+          "year": 2019
+        },
+        {
+          "key": "elderly-on-public-assistance-per-1000-65plus",
+          "year": 2022
+        },
+        {
+          "key": "public-assistance-actual-households-elderly",
+          "year": 2005
+        },
+        {
+          "key": "public-assistance-actual-households-elderly",
+          "year": 2012
+        },
+        {
+          "key": "public-assistance-actual-households-elderly",
+          "year": 2019
+        },
+        {
+          "key": "public-assistance-actual-households-elderly",
+          "year": 2022
+        },
+        {
+          "key": "public-assistance-actual-households-receiving",
+          "year": 2005
+        },
+        {
+          "key": "public-assistance-actual-households-receiving",
+          "year": 2012
+        },
+        {
+          "key": "public-assistance-actual-households-receiving",
+          "year": 2019
+        },
+        {
+          "key": "public-assistance-actual-households-receiving",
+          "year": 2022
+        },
+        {
+          "key": "national-pension-average-monthly-amount",
+          "year": 2026
+        },
+        {
+          "key": "employees-pension-average-monthly-amount",
+          "year": 2026
+        },
+        {
+          "key": "owner-occupied-housing-ratio",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "rows.2.all"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "aging-public-assistance-change-prefectures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-speed-assistance-change-bars",
+        "alt": "高齢化の速さで分けた、全年齢と65歳以上の被保護者の割合の変化の中央値",
+        "meta": "千人当たり被保護者の変化の中央値（人）・2005年から2022年",
+        "source": "人口推計・被保護者調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "全年齢",
+            "field": "all"
+          },
+          {
+            "label": "65歳以上",
+            "field": "elderly"
+          }
+        ],
+        "unit": "人",
+        "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの千人当たり被保護者の変化の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "人口推計・国勢調査"
+          },
+          {
+            "label": "被保護者調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:H08-1-furusato-income-change-bars",
+      "analysis": "analysis:H08-1-furusato-resident-income",
+      "template": "grouped-bar",
+      "title": "受入額の区分と所得の伸び",
+      "reads": "受入の区分で所得の伸びの中央値はほぼ同じ",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "furusato-donation-amount-city",
+          "year": 2018
+        },
+        {
+          "key": "furusato-donation-amount-city",
+          "year": 2019
+        },
+        {
+          "key": "furusato-donation-amount-city",
+          "year": 2020
+        },
+        {
+          "key": "per-taxpayer-taxable-income",
+          "year": 2017
+        },
+        {
+          "key": "per-taxpayer-taxable-income",
+          "year": 2024
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "furusato-donation-resident-income-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "furusato-income-change-bars",
+        "meta": "所得の増減率の中央値（%）・{n}市区町村",
+        "source": "ふるさと納税の現況調査・市町村税課税状況等の調",
+        "transform": "1人当たりの受入額 (2018〜2020年度の平均) で市区町村を3区分し、区分ごとの納税者1人当たり所得の増減率 (2017→2024年度) の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "ふるさと納税の現況調査"
+          },
+          {
+            "label": "市町村税課税状況等の調"
+          }
+        ],
+        "alt": "受入額の区分と所得の伸び",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "納税者1人当たり所得の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:I13-assistance-share-fiscal-strength-bars",
+      "analysis": "analysis:I13-public-assistance-city-finance",
+      "template": "grouped-bar",
+      "title": "生活保護の扶助費の割合と財政力指数",
+      "reads": "割合の高い区分のほうが指数の中央値が高いが、都市の規模が重なっている",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "total-expenditure-municipal",
+          "year": 2018
+        },
+        {
+          "key": "fiscal-strength-index",
+          "year": 2018
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "public-assistance-share-city-finance",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "assistance-share-fiscal-strength-bars",
+        "meta": "財政力指数の中央値・2018年度",
+        "source": "地方財政状況調査",
+        "transform": "歳出に占める生活保護の扶助費の割合で市を3区分し、区分ごとの財政力指数の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          }
+        ],
+        "alt": "生活保護の扶助費の割合と財政力指数",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "財政力指数",
+            "field": "medianY"
+          }
+        ],
+        "unit": "指数"
+      }
+    },
+    {
+      "id": "figure:B08-child-spending-family-migration-bars",
+      "analysis": "analysis:B08-child-spending-inflow",
+      "template": "grouped-bar",
+      "title": "児童福祉費の区分と転入超過",
+      "reads": "支出の多い区分ほど子育て世代の転入超過率の中央値が低い",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "child-welfare-expense-municipal",
+          "year": 2017
+        },
+        {
+          "key": "child-welfare-expense-municipal",
+          "year": 2018
+        },
+        {
+          "key": "child-welfare-expense-municipal",
+          "year": 2019
+        },
+        {
+          "key": "population-aged-0-15",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2022
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "child-welfare-spending-family-migration",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "child-spending-family-migration-bars",
+        "meta": "子育て世代の転入超過率の中央値（‰）・{n}市区町村",
+        "source": "地方財政状況調査・住民基本台帳人口移動報告",
+        "transform": "子ども1人当たりの児童福祉費で市区町村を3区分し、区分ごとの30代と0〜14歳の転入超過率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "児童福祉費の区分と転入超過",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "子育て世代の転入超過率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "‰"
+      }
+    },
+    {
+      "id": "figure:F02-doctors-male-life-expectancy-bars",
+      "analysis": "analysis:F02-doctors-life-expectancy",
+      "template": "grouped-bar",
+      "title": "医師数の区分と男性の平均寿命",
+      "reads": "医師の区分で平均寿命の中央値の差はごく小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "physicians-in-medical-facilities",
+          "year": 2020
+        },
+        {
+          "key": "life-expectancy-at-birth-male",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "physicians-per-capita-life-expectancy-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "doctors-male-life-expectancy-bars",
+        "meta": "男性の平均寿命の中央値（年）・2020年",
+        "source": "医師・歯科医師・薬剤師統計・市区町村別生命表",
+        "transform": "人口10万人当たりの医師数で市区町村を3区分し、区分ごとの男性の平均寿命の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "医師・歯科医師・薬剤師統計"
+          },
+          {
+            "label": "市区町村別生命表"
+          }
+        ],
+        "alt": "医師数の区分と男性の平均寿命",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "男性の平均寿命",
+            "field": "medianY"
+          }
+        ],
+        "unit": "年"
+      }
+    },
+    {
+      "id": "figure:H09-2-population-change-food-store-change-bars",
+      "analysis": "analysis:H09-2-population-food-stores",
+      "template": "grouped-bar",
+      "title": "店の数と1人当たりの店の増減",
+      "reads": "店の数は人口が大きく減った区分ほど減ったが、人口1人当たりの店はどの区分も同じくらい減った",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "total-population",
+          "year": 2010
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "food-store-count",
+          "year": 2009
+        },
+        {
+          "key": "food-store-count",
+          "year": 2021
+        }
+      ],
+      "supports": [
+        "bothRows.0.perCapita"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "population-decline-food-store-closures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "population-change-food-store-change-bars",
+        "meta": "増減率の中央値（%）・2009年から2021年",
+        "source": "経済センサス・国勢調査",
+        "transform": "人口の増減率で市区町村を3区分し、区分ごとの飲食料品小売業の事業所数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "経済センサス"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "人口の増減と食料品の店の増減",
+        "rows": "bothRows",
+        "category": "label",
+        "series": [
+          {
+            "label": "店の数",
+            "field": "stores"
+          },
+          {
+            "label": "人口1人当たりの店",
+            "field": "perCapita"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:M02-4-farm-decline-output-change-bars",
+      "analysis": "analysis:M02-4-farm-households-output",
+      "template": "grouped-bar",
+      "title": "農家の減り方と産出額の変化",
+      "reads": "農家が大きく減った区分でも産出額の中央値は増えている",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "commercial-farm-households",
+          "year": 2009
+        },
+        {
+          "key": "commercial-farm-households",
+          "year": 2019
+        },
+        {
+          "key": "agricultural-output",
+          "year": 2009
+        },
+        {
+          "key": "agricultural-output",
+          "year": 2019
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "farm-households-decline-agricultural-output",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "farm-decline-output-change-bars",
+        "meta": "農業産出額の増減率の中央値（%）・2009年から2019年",
+        "source": "農林業センサス・生産農業所得統計",
+        "transform": "販売農家の増減率で47都道府県を3区分し、区分ごとの農業産出額の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "農林業センサス"
+          },
+          {
+            "label": "生産農業所得統計"
+          }
+        ],
+        "alt": "農家の減り方と産出額の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "農業産出額の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:I15-population-change-road-spending-bars",
+      "analysis": "analysis:I15-road-maintenance-population",
+      "template": "grouped-bar",
+      "title": "人口の増減と道路橋りょう費",
+      "reads": "人口が大きく減った区分ほど1人当たりの支出の中央値が大きい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "total-population",
+          "year": 2010
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2018
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2019
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2020
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2021
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2022
+        },
+        {
+          "key": "projected-population-2050-city",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "population-decline-road-bridge-spending",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "population-change-road-spending-bars",
+        "meta": "1人当たり道路橋りょう費の中央値（万円）・2018〜2022年度",
+        "source": "地方財政状況調査・国勢調査",
+        "transform": "2010〜2020年の人口の増減率で市区町村を3区分し、区分ごとの1人当たり道路橋りょう費 (2018〜2022年度の平均) の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "人口の増減と道路橋りょう費",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "1人当たりの道路橋りょう費",
+            "field": "medianY"
+          }
+        ],
+        "unit": "万円"
+      }
+    },
+    {
+      "id": "figure:J03-disaster-cost-migration-change-bars",
+      "analysis": "analysis:J03-disaster-migration",
+      "template": "grouped-bar",
+      "title": "災害復旧費と転入超過率の変化",
+      "reads": "復旧費の区分で転入超過率の変化の中央値の差は小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2011
+        },
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2012
+        },
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2013
+        },
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2014
+        },
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2015
+        },
+        {
+          "key": "moving-in-excess-rate-japanese",
+          "year": 2010
+        },
+        {
+          "key": "moving-in-excess-rate-japanese",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2010
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "disaster-recovery-cost-outmigration",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "disaster-cost-migration-change-bars",
+        "meta": "転入超過率の変化の中央値（ポイント）・{n}市区町村",
+        "source": "地方財政状況調査・住民基本台帳人口移動報告",
+        "transform": "1人当たりの災害復旧費 (2011〜2015年度) で市区町村を3区分し、区分ごとの転入超過率の変化 (2010→2020年) の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "災害復旧費と転入超過率の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "転入超過率の変化",
+            "field": "medianY"
+          }
+        ],
+        "unit": "ポイント"
+      }
+    },
+    {
+      "id": "figure:A07-young-women-change-birth-rate-bars",
+      "analysis": "analysis:A07-young-women-outflow-fertility",
+      "template": "grouped-bar",
+      "title": "割る年齢で出生率の差が変わる",
+      "reads": "15〜49歳で割ると大きく減った町ほど下がり方が大きく見えるが、20〜39歳で割ると差はほぼ無い",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2014
+        },
+        {
+          "key": "births",
+          "year": 2015
+        },
+        {
+          "key": "births",
+          "year": 2016
+        },
+        {
+          "key": "births",
+          "year": 2019
+        },
+        {
+          "key": "births",
+          "year": 2020
+        },
+        {
+          "key": "births",
+          "year": 2021
+        }
+      ],
+      "supports": [
+        "bothRows.0.young"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "young-women-outflow-birth-rate-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "young-women-change-birth-rate-bars",
+        "meta": "女性当たり出生数の変化の中央値（%）・2015年から2020年",
+        "source": "国勢調査・人口動態調査",
+        "transform": "2015年に15〜34歳の女性が2020年に20〜39歳になった人数の増減率で市区町村を3区分し、区分ごとの15〜49歳女性当たり出生数の変化の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ],
+        "alt": "若い女性の増減と出生率の変化",
+        "rows": "bothRows",
+        "category": "label",
+        "series": [
+          {
+            "label": "15〜49歳で割る",
+            "field": "wide"
+          },
+          {
+            "label": "20〜39歳で割る",
+            "field": "young"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:A08-three-generation-share-children-bars",
+      "analysis": "analysis:A08-three-generation-children",
+      "template": "grouped-bar",
+      "title": "三世代世帯の割合と子どもの数",
+      "reads": "三世代世帯の区分で女性当たりの子どもの中央値はほぼ同じ",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "three-generation-households-children-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "three-generation-share-children-bars",
+        "meta": "女性千人当たり0〜4歳の女児の中央値（人）・2020年",
+        "source": "国勢調査",
+        "transform": "一般世帯に占める三世代世帯の割合で市区町村を3区分し、区分ごとの15〜49歳女性千人当たり0〜4歳女児数の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "三世代世帯の割合と子どもの数",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "女性千人当たりの0〜4歳の女の子",
+            "field": "medianY"
+          }
+        ],
+        "unit": "人"
+      }
+    },
+    {
+      "id": "figure:B06-1-daytime-ratio-young-women-migration-bars",
+      "analysis": "analysis:B06-1-young-women-jobs",
+      "template": "grouped-bar",
+      "title": "町の働き先の多さと20代女性の移動",
+      "reads": "働き先が多い区分ほど20代女性の転入超過率の中央値は低い",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "population-aged-15-64",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-20s-female",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-20s-female",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-20s-female",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "young-women-outflow-local-jobs-daytime",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "daytime-ratio-young-women-migration-bars",
+        "meta": "20代女性の転入超過率の中央値（%）・2020〜2022年",
+        "source": "国勢調査・住民基本台帳人口移動報告",
+        "transform": "従業地の就業者数を15〜64歳の人口で割った値で市区町村を3区分し、区分ごとの20代女性の3年の転入超過率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "町の働き先の多さと20代女性の移動",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "20代女性の転入超過率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:F08-car-commute-male-bmi-bars",
+      "analysis": "analysis:F08-obesity-car-society",
+      "template": "grouped-bar",
+      "title": "車の割合とBMI25以上の人の割合",
+      "reads": "車の割合の区分でBMI25以上の割合の中央値の差は小さい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "commute-by-car",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-train",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-bus",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-bicycle",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-motorcycle",
+          "year": 2020
+        },
+        {
+          "key": "commute-on-foot",
+          "year": 2020
+        },
+        {
+          "key": "bmi-male-20to69-age-adjusted",
+          "year": 2024
+        },
+        {
+          "key": "health-checkup-bmi-25-plus-rate",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "bmi-car-commute-prefectures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "car-commute-male-bmi-bars",
+        "meta": "BMI25以上の割合の中央値（%）・2023年度の特定健診（40〜74歳）",
+        "source": "NDBオープンデータ・国勢調査",
+        "transform": "通勤・通学の車の割合で47都道府県を3区分し、区分ごとのBMI25以上の割合の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "NDBオープンデータ"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "車の割合とBMI25以上の人の割合",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "BMI25以上の人の割合",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:M02-2-region-food-supply-population-share-bars",
+      "analysis": "analysis:M02-2-food-self-sufficiency-support",
+      "template": "grouped-bar",
+      "title": "国産の熱量と人口の地方の割合",
+      "reads": "国産の熱量は北海道と東北の割合が人口の割合を大きく上回り、関東は下回る",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "food-self-sufficiency-rate-calorie",
+          "year": 2019
+        },
+        {
+          "key": "food-self-sufficiency-rate-calorie",
+          "year": 2023
+        },
+        {
+          "key": "total-population",
+          "year": 2019
+        },
+        {
+          "key": "total-population",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "hokkaidoSupply"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "food-self-sufficiency-which-prefectures-support",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "region-food-supply-population-share-bars",
+        "alt": "地方ごとの国産の熱量の割合と人口の割合",
+        "meta": "全国に占める割合（%）・2023年度",
+        "source": "都道府県別食料自給率・人口推計",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "国産の熱量",
+            "field": "supplyShare"
+          },
+          {
+            "label": "人口",
+            "field": "popShare"
+          }
+        ],
+        "unit": "%",
+        "transform": "県の自給率×人口を全国の合計で割って県の国産熱量の割合とし、地方ごとに合計する",
+        "displaySources": [
+          {
+            "label": "都道府県別食料自給率"
+          },
+          {
+            "label": "人口推計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:C06-age-group-accident-rate-bars",
+      "analysis": "analysis:C06-elderly-driver-accidents",
+      "template": "grouped-bar",
+      "title": "年齢層ごとの事故率",
+      "reads": "すべての年齢層で免許保有者当たりの事故は2008年より2018年が少ない",
+      "scope": "prefecture",
+      "metrics": [],
+      "supports": [
+        "old.rateTo"
+      ],
+      "estatTables": [
+        "0003281511",
+        "0003281512"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "elderly-driver-accident-rate-and-share",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "age-group-accident-rate-bars",
+        "alt": "年齢層ごとの免許保有者10万人当たり事故件数の2008年と2018年",
+        "meta": "免許保有者10万人当たりの事故件数・全国・主な年齢層（歳）",
+        "source": "道路の交通に関する統計",
+        "rows": "rows",
+        "category": "short",
+        "series": [
+          {
+            "label": "2008年",
+            "field": "from"
+          },
+          {
+            "label": "2018年",
+            "field": "to"
+          }
+        ],
+        "unit": "件",
+        "transform": "原付以上の第1当事者の事故件数を同じ年齢層の免許保有者10万人当たりにした公表値を、2008年と2018年で比べる",
+        "displaySources": [
+          {
+            "label": "道路の交通に関する統計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:K11-food-category-variation-bars",
+      "analysis": "analysis:K11-city-food-convergence",
+      "template": "grouped-bar",
+      "title": "費目ごとの都市の間の差",
+      "reads": "多くの費目で都市の間の差は2007〜2009年より2023〜2025年が小さい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2000
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2001
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2002
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2007
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2008
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2009
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2023
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2024
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2025
+        }
+      ],
+      "supports": [
+        "distTo"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "city-food-spending-convergence",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "food-category-variation-bars",
+        "alt": "食料費12区分の構成比の都市間の変動係数の2時点",
+        "meta": "都市の間のばらつき（%）・47県庁所在市",
+        "source": "家計調査",
+        "rows": "rows",
+        "category": "short",
+        "series": [
+          {
+            "label": "2007〜2009年",
+            "field": "from"
+          },
+          {
+            "label": "2023〜2025年",
+            "field": "to"
+          }
+        ],
+        "unit": "%",
+        "transform": "食料費の12区分の構成比を都市ごとに3年平均し、区分ごとに47市の標準偏差を平均で割る",
+        "displaySources": [
+          {
+            "label": "家計調査",
+            "surveyId": "kakei-chousa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:B08-2-thirties-children-migration-bars",
+      "analysis": "analysis:B08-2-family-moves-together",
+      "template": "grouped-bar",
+      "title": "30代の移動と子どもの移動",
+      "reads": "30代が入る区分ほど子どもの転入超過率の中央値が高い",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2022
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "thirties-children-migration-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "thirties-children-migration-bars",
+        "meta": "0〜14歳の転入超過率の中央値（‰）・2020〜2022年",
+        "source": "住民基本台帳人口移動報告",
+        "transform": "30代の転入超過率で市区町村を3区分し、区分ごとの0〜14歳の転入超過率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "30代の移動と子どもの移動",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "0〜14歳の転入超過率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "‰"
+      }
+    },
+    {
+      "id": "figure:G06-1-nursing-capacity-elderly-migration-bars",
+      "analysis": "analysis:G06-1-elderly-migration-care-beds",
+      "template": "grouped-bar",
+      "title": "特養の定員と高齢者の移動",
+      "reads": "定員の区分で65歳以上の転入超過率の中央値はほとんど変わらない",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "special-nursing-home-capacity",
+          "year": 2020
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-65-plus",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-65-plus",
+          "year": 2022
+        },
+        {
+          "key": "net-migration-aged-65-plus",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "elderly-migration-nursing-home-capacity",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "nursing-capacity-elderly-migration-bars",
+        "meta": "65歳以上の転入超過率の中央値（‰）・2021〜2023年",
+        "source": "介護サービス施設・事業所調査・住民基本台帳人口移動報告",
+        "transform": "65歳以上千人当たりの特養の定員で市区町村を3区分し、区分ごとの65歳以上の転入超過率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "介護サービス施設・事業所調査"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "特養の定員と高齢者の移動",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "65歳以上の転入超過率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "‰"
+      }
+    },
+    {
+      "id": "figure:F02-1-aging-doctor-change-bars",
+      "analysis": "analysis:F02-1-doctors-follow-aging",
+      "template": "grouped-bar",
+      "title": "75歳以上の増え方と医師数の増減",
+      "reads": "急増した区分ほど医師の増減率の中央値は高いが、高齢者の伸びより小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "population-aged-75-plus",
+          "year": 2015
+        },
+        {
+          "key": "population-aged-75-plus",
+          "year": 2020
+        },
+        {
+          "key": "physicians-in-medical-facilities",
+          "year": 2014
+        },
+        {
+          "key": "physicians-in-medical-facilities",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "doctors-increase-population-75-plus",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-doctor-change-bars",
+        "meta": "医師数の増減率の中央値（%）・2014年から2020年",
+        "source": "医師・歯科医師・薬剤師統計・国勢調査",
+        "transform": "75歳以上の人口の増減率 (2015→2020年) で市区町村を3区分し、区分ごとの医師数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "医師・歯科医師・薬剤師統計"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "75歳以上の増え方と医師数の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "医師数の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:G06-2-aging-nursing-capacity-change-bars",
+      "analysis": "analysis:G06-2-care-beds-keep-up",
+      "template": "grouped-bar",
+      "title": "75歳以上の増え方と特養の定員",
+      "reads": "どの区分も定員の伸びは75歳以上の伸びより小さいが、急増した県ほど大きい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "population-aged-75-plus",
+          "year": 2018
+        },
+        {
+          "key": "population-aged-75-plus",
+          "year": 2023
+        },
+        {
+          "key": "special-nursing-home-capacity",
+          "year": 2018
+        },
+        {
+          "key": "special-nursing-home-capacity",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "nursing-home-capacity-population-75-growth",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-nursing-capacity-change-bars",
+        "meta": "特養の定員の増減率の中央値（%）・2018年から2023年",
+        "source": "介護サービス施設・事業所調査・人口推計",
+        "transform": "75歳以上の人口の増減率で47都道府県を3区分し、区分ごとの特養の定員の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "介護サービス施設・事業所調査"
+          },
+          {
+            "label": "人口推計"
+          }
+        ],
+        "alt": "75歳以上の増え方と特養の定員",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "特養の定員の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:C12-2-working-age-volunteer-change-bars",
+      "analysis": "analysis:C12-2-volunteer-firefighters-working-age",
+      "template": "grouped-bar",
+      "title": "働き手の増減と消防団員の増減",
+      "reads": "働き手が大きく減った区分の団員の減り方がやや大きいが区分の差は小さい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "volunteer-firefighters",
+          "year": 2010
+        },
+        {
+          "key": "volunteer-firefighters",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "volunteer-firefighters-working-age-decline",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "working-age-volunteer-change-bars",
+        "meta": "消防団員の増減率の中央値（%）・2010年から2020年",
+        "source": "消防の統計・国勢調査",
+        "transform": "15〜64歳人口の増減率で47都道府県を3区分し、区分ごとの消防団員の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "消防防災の統計"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "働き手の増減と消防団員の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "消防団員の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:F10-1-aging-ambulance-change-bars",
+      "analysis": "analysis:F10-1-ambulance-calls-aging",
+      "template": "grouped-bar",
+      "title": "測り方ごとの高齢化との相関係数",
+      "reads": "人口当たりで2023年まで測ると正の相関があるが、件数や2019年までにすると弱くなる",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "ambulance-dispatch-count",
+          "year": 2013
+        },
+        {
+          "key": "ambulance-dispatch-count",
+          "year": 2019
+        },
+        {
+          "key": "ambulance-dispatch-count",
+          "year": 2023
+        },
+        {
+          "key": "total-population",
+          "year": 2013
+        },
+        {
+          "key": "total-population",
+          "year": 2019
+        },
+        {
+          "key": "total-population",
+          "year": 2023
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2013
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2019
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "perCapita2023"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "ambulance-calls-increase-aging",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-ambulance-change-bars",
+        "alt": "高齢化の速さと救急出動の増え方の相関係数を、測り方ごとに比べた図",
+        "meta": "65歳以上の割合の上昇との相関係数・47都道府県・2013年から",
+        "source": "救急・救助の現況・人口推計",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "相関係数",
+            "field": "value"
+          }
+        ],
+        "unit": "r",
+        "transform": "2013年から終点の年までの65歳以上の割合の上昇と、件数または人口当たり件数の増減率の相関係数を47都道府県で計算する",
+        "displaySources": [
+          {
+            "label": "救急・救助の現況"
+          },
+          {
+            "label": "人口推計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:H06-2-hokkaido-owner-occupancy-area-bars",
+      "analysis": "analysis:H06-2-hokkaido-owner-occupancy",
+      "template": "grouped-bar",
+      "title": "北海道と全国の持ち家率",
+      "reads": "札幌市は大都市の平均並みで、札幌市以外の道内が全国の大都市以外より低い",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "owner-occupied-dwellings",
+          "year": 2018
+        },
+        {
+          "key": "owner-occupied-dwellings",
+          "year": 2023
+        },
+        {
+          "key": "occupied-dwellings",
+          "year": 2018
+        },
+        {
+          "key": "occupied-dwellings",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "rest"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "hokkaido-owner-occupancy-sapporo",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "hokkaido-owner-occupancy-area-bars",
+        "alt": "全国、北海道、札幌市、札幌市以外、大都市を除く全国、大都市平均の持ち家率",
+        "meta": "持ち家比率（%）・2023年・全国の他は政令市と特別区を除く分",
+        "source": "住宅・土地統計調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "持ち家比率",
+            "field": "value"
+          }
+        ],
+        "unit": "%",
+        "transform": "持ち家の数を居住世帯のある住宅の数で割る。札幌市以外は道の値から札幌市を引き、政令市と特別区を除く全国は県の値から該当の市区を引く",
+        "displaySources": [
+          {
+            "label": "住宅・土地統計調査",
+            "surveyId": "housing-land-survey"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:H08-furusato-loser-share-population-bars",
+      "analysis": "analysis:H08-furusato-net-by-town",
+      "template": "grouped-bar",
+      "title": "人口の規模と受入が税収の減りを下回る町の割合",
+      "reads": "どの人口の区分でも、交付税の埋め合わせを入れると下回る町の割合が下がる",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "furusato-donation-amount-city",
+          "year": 2025
+        },
+        {
+          "key": "furusato-tax-deduction-city",
+          "year": 2026
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "standard-fiscal-revenue-municipality",
+          "year": 2022
+        },
+        {
+          "key": "standard-fiscal-demand-municipality",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "rows.3.value"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "furusato-donation-deduction-balance-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "furusato-loser-share-population-bars",
+        "alt": "人口の規模ごとの、受入額が税収の減りを下回る町の割合。交付税の埋め合わせを入れた場合と入れない場合",
+        "meta": "下回る市区町村の割合（%）・2025年度",
+        "source": "ふるさと納税に関する現況調査・地方財政状況調査・国勢調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "埋め合わせを入れる",
+            "field": "value"
+          },
+          {
+            "label": "埋め合わせを入れない",
+            "field": "gross"
+          }
+        ],
+        "unit": "%",
+        "transform": "市区町村ごとに受入額から市町村民税の控除額を引く。埋め合わせを入れる場合は交付団体の控除額を4分の1にする。負の町の割合を2020年の人口の区分ごとに計算する",
+        "displaySources": [
+          {
+            "label": "ふるさと納税に関する現況調査"
+          },
+          {
+            "label": "地方財政状況調査"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:C12-1-fire-rate-severity-bars",
+      "analysis": "analysis:C12-1-fire-deaths-decomposition",
+      "template": "grouped-bar",
+      "title": "火災の死亡率の区分と出火・1件当たりの死者",
+      "reads": "死亡率の高い区分は1件当たりの死者が目立って多く、出火の率もやや高い",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "fire-incident-count",
+          "year": 2019
+        },
+        {
+          "key": "fire-incident-count",
+          "year": 2020
+        },
+        {
+          "key": "fire-incident-count",
+          "year": 2021
+        },
+        {
+          "key": "fire-incident-count",
+          "year": 2022
+        },
+        {
+          "key": "fire-incident-count",
+          "year": 2023
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2019
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2020
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2021
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2022
+        },
+        {
+          "key": "fire-deaths-per-100k",
+          "year": 2023
+        },
+        {
+          "key": "total-population",
+          "year": 2019
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2021
+        },
+        {
+          "key": "total-population",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "rows.2.severity"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "fire-death-rate-incidents-or-severity",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "fire-rate-severity-bars",
+        "alt": "死亡率で分けた県の区分ごとの出火率と出火1件当たりの死者数",
+        "meta": "全国を100とした区分の中央値・2019〜2023年",
+        "source": "消防の統計・人口推計",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "出火の率",
+            "field": "incidents"
+          },
+          {
+            "label": "1件当たりの死者",
+            "field": "severity"
+          }
+        ],
+        "unit": "指数",
+        "transform": "火災死亡率で47都道府県を3区分し、区分ごとの人口当たり出火件数と出火100件当たり死者数の中央値を全国の値で割って100を掛ける",
+        "displaySources": [
+          {
+            "label": "消防防災の統計"
+          },
+          {
+            "label": "人口推計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:A03-1-births-decline-split-bars",
+      "analysis": "analysis:A03-1-births-decline-decomposition",
+      "template": "grouped-bar",
+      "title": "出生数の減少の内訳",
+      "reads": "5つの年齢で分けると半々に近く、年齢をまとめるほど女性の人数の寄与が小さく出る",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2015
+        },
+        {
+          "key": "births",
+          "year": 2016
+        },
+        {
+          "key": "births",
+          "year": 2019
+        },
+        {
+          "key": "births",
+          "year": 2020
+        },
+        {
+          "key": "births",
+          "year": 2021
+        },
+        {
+          "key": "births-mother-under25",
+          "year": 2015
+        },
+        {
+          "key": "births-mother-under25",
+          "year": 2016
+        },
+        {
+          "key": "births-mother-under25",
+          "year": 2019
+        },
+        {
+          "key": "births-mother-under25",
+          "year": 2020
+        },
+        {
+          "key": "births-mother-under25",
+          "year": 2021
+        },
+        {
+          "key": "births-mother-age25to29",
+          "year": 2015
+        },
+        {
+          "key": "births-mother-age25to29",
+          "year": 2016
+        },
+        {
+          "key": "births-mother-age25to29",
+          "year": 2019
+        },
+        {
+          "key": "births-mother-age25to29",
+          "year": 2020
+        },
+        {
+          "key": "births-mother-age25to29",
+          "year": 2021
+        },
+        {
+          "key": "births-mother-age30to34",
+          "year": 2015
+        },
+        {
+          "key": "births-mother-age30to34",
+          "year": 2016
+        },
+        {
+          "key": "births-mother-age30to34",
+          "year": 2019
+        },
+        {
+          "key": "births-mother-age30to34",
+          "year": 2020
+        },
+        {
+          "key": "births-mother-age30to34",
+          "year": 2021
+        },
+        {
+          "key": "births-mother-age35to39",
+          "year": 2015
+        },
+        {
+          "key": "births-mother-age35to39",
+          "year": 2016
+        },
+        {
+          "key": "births-mother-age35to39",
+          "year": 2019
+        },
+        {
+          "key": "births-mother-age35to39",
+          "year": 2020
+        },
+        {
+          "key": "births-mother-age35to39",
+          "year": 2021
+        },
+        {
+          "key": "births-mother-age40plus",
+          "year": 2015
+        },
+        {
+          "key": "births-mother-age40plus",
+          "year": 2016
+        },
+        {
+          "key": "births-mother-age40plus",
+          "year": 2019
+        },
+        {
+          "key": "births-mother-age40plus",
+          "year": 2020
+        },
+        {
+          "key": "births-mother-age40plus",
+          "year": 2021
+        }
+      ],
+      "supports": [
+        "womenShare"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "births-decline-women-or-rate",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "births-decline-split-bars",
+        "alt": "出生数の減少を女性の人数と年齢構成、年齢ごとの出生率に分けた割合",
+        "meta": "出生数の減少に占める割合（%）・2015〜16年から2019〜21年",
+        "source": "国勢調査・人口動態調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "女性の人数と年齢構成",
+            "field": "women"
+          },
+          {
+            "label": "年齢ごとの出生率",
+            "field": "rate"
+          }
+        ],
+        "unit": "%",
+        "transform": "母の年齢5区分ごとに、女性の人数の変化と出生率の変化の寄与を平均の値で分けて合計する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:B11-1-natural-social-change-bars",
+      "analysis": "analysis:B11-1-population-decline-natural-social",
+      "template": "grouped-bar",
+      "title": "減り方が大きい県の内訳",
+      "reads": "人口の減り方が大きい県でも、自然減の割合が移動などの減少より大きい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "total-population",
+          "year": 2015
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "births",
+          "year": 2016
+        },
+        {
+          "key": "births",
+          "year": 2017
+        },
+        {
+          "key": "births",
+          "year": 2018
+        },
+        {
+          "key": "births",
+          "year": 2019
+        },
+        {
+          "key": "births",
+          "year": 2020
+        },
+        {
+          "key": "death-count",
+          "year": 2016
+        },
+        {
+          "key": "death-count",
+          "year": 2017
+        },
+        {
+          "key": "death-count",
+          "year": 2018
+        },
+        {
+          "key": "death-count",
+          "year": 2019
+        },
+        {
+          "key": "death-count",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "naturalShare"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "population-decline-natural-or-migration",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "natural-social-change-bars",
+        "alt": "人口の減り方が大きい8県の自然増減と移動などの増減の割合",
+        "meta": "2015年の人口に対する割合（%）・2015〜2020年",
+        "source": "国勢調査・人口動態調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "自然増減",
+            "field": "natural"
+          },
+          {
+            "label": "移動などの増減",
+            "field": "social"
+          }
+        ],
+        "unit": "%",
+        "transform": "2020年と2015年の人口の差から、2016〜2020年の出生数と死亡数の差を引いて移動などの増減とし、それぞれ2015年の人口で割る",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:I13-1-welfare-expense-field-bars",
+      "analysis": "analysis:I13-1-welfare-expense-growth",
+      "template": "grouped-bar",
+      "title": "民生費の分野ごとの推移",
+      "reads": "老人福祉費と児童福祉費と社会福祉費が増え、生活保護費と災害救助費は減った",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "welfare-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "welfare-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "social-welfare-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "social-welfare-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "elderly-welfare-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "elderly-welfare-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "child-welfare-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "child-welfare-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "public-assistance-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "public-assistance-expenses-prefecture",
+          "year": 2022
+        },
+        {
+          "key": "disaster-relief-expenses-prefecture",
+          "year": 2012
+        },
+        {
+          "key": "disaster-relief-expenses-prefecture",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "totalTo"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "prefecture-welfare-expense-growth-by-field",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "welfare-expense-field-bars",
+        "alt": "都道府県の民生費の分野別の2012年度と2022年度の額",
+        "meta": "全国の都道府県の合計（兆円）・年度",
+        "source": "地方財政状況調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "2012年度",
+            "field": "from"
+          },
+          {
+            "label": "2022年度",
+            "field": "to"
+          }
+        ],
+        "unit": "兆円",
+        "transform": "47都道府県の民生費の内訳を分野ごとに合計し、2012年度と2022年度を比べる",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:H13-1-car-commute-share-change-bars",
+      "analysis": "analysis:H13-1-car-commute-change",
+      "template": "grouped-bar",
+      "title": "車の割合の10年の変化",
+      "reads": "車の割合が少ない県でも多い県でも、2010年より2020年の中央値が高いか同じ",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "commute-by-car",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-car",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-train",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-train",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-bus",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-bus",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-bicycle",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-bicycle",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-motorcycle",
+          "year": 2010
+        },
+        {
+          "key": "commute-by-motorcycle",
+          "year": 2020
+        },
+        {
+          "key": "commute-on-foot",
+          "year": 2010
+        },
+        {
+          "key": "commute-on-foot",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "medianTo"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "car-commute-share-change-prefectures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "car-commute-share-change-bars",
+        "alt": "車の割合の区分ごとの2010年と2020年の中央値",
+        "meta": "通勤・通学で車を使う割合の中央値（%）・国勢調査",
+        "source": "国勢調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "2010年",
+            "field": "from"
+          },
+          {
+            "label": "2020年",
+            "field": "to"
+          }
+        ],
+        "unit": "%",
+        "transform": "自家用車の人数を6つの交通手段の人数の合計で割り、2010年の割合で47都道府県を3区分して各年の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:J01-1-region-temperature-rise-bars",
+      "analysis": "analysis:J01-1-temperature-rise-by-prefecture",
+      "template": "grouped-bar",
+      "title": "地方ごとの気温の上がり幅",
+      "reads": "どの地方でも10年平均の気温は上がった。移転のあった東京は除いている",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "average-temperature",
+          "year": 1975
+        },
+        {
+          "key": "average-temperature",
+          "year": 1976
+        },
+        {
+          "key": "average-temperature",
+          "year": 1977
+        },
+        {
+          "key": "average-temperature",
+          "year": 1978
+        },
+        {
+          "key": "average-temperature",
+          "year": 1979
+        },
+        {
+          "key": "average-temperature",
+          "year": 1980
+        },
+        {
+          "key": "average-temperature",
+          "year": 1981
+        },
+        {
+          "key": "average-temperature",
+          "year": 1982
+        },
+        {
+          "key": "average-temperature",
+          "year": 1983
+        },
+        {
+          "key": "average-temperature",
+          "year": 1984
+        },
+        {
+          "key": "average-temperature",
+          "year": 2015
+        },
+        {
+          "key": "average-temperature",
+          "year": 2016
+        },
+        {
+          "key": "average-temperature",
+          "year": 2017
+        },
+        {
+          "key": "average-temperature",
+          "year": 2018
+        },
+        {
+          "key": "average-temperature",
+          "year": 2019
+        },
+        {
+          "key": "average-temperature",
+          "year": 2020
+        },
+        {
+          "key": "average-temperature",
+          "year": 2021
+        },
+        {
+          "key": "average-temperature",
+          "year": 2022
+        },
+        {
+          "key": "average-temperature",
+          "year": 2023
+        },
+        {
+          "key": "average-temperature",
+          "year": 2024
+        }
+      ],
+      "supports": [
+        "medianDiff"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "prefecture-average-temperature-rise",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "region-temperature-rise-bars",
+        "alt": "地方ごとの、1975〜1984年から2015〜2024年への年平均気温の上がり幅",
+        "meta": "10年平均の上昇幅（℃）・東京都を除く",
+        "source": "気象庁の観測をもとにした社会・人口統計体系",
+        "rows": "diffRows",
+        "category": "label",
+        "series": [
+          {
+            "label": "1975〜1984年から2015〜2024年の上昇",
+            "field": "d"
+          }
+        ],
+        "unit": "℃",
+        "transform": "県ごとに各期間の年平均気温を10年平均し、東京都を除いて地方内の県で平均する",
+        "displaySources": [
+          {
+            "label": "社会・人口統計体系"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:B10-1-lodging-growth-young-migration-bars",
+      "analysis": "analysis:B10-1-lodging-growth-young-migration",
+      "template": "grouped-bar",
+      "title": "宿泊者の増え方と20代の移動の変化",
+      "reads": "どの区分でも20代の転入超過の変化の中央値はマイナス",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "total-overnight-guests",
+          "year": 2014
+        },
+        {
+          "key": "total-overnight-guests",
+          "year": 2019
+        },
+        {
+          "key": "total-population",
+          "year": 2015
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "lodging-growth-young-people-migration",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "lodging-growth-young-migration-bars",
+        "meta": "20代の転入超過の変化の中央値（‰）・2014年と2019年",
+        "source": "宿泊旅行統計調査・住民基本台帳人口移動報告",
+        "transform": "延べ宿泊者数の増減率で47都道府県を3区分し、区分ごとの20代の転入超過の人口比の変化の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "宿泊旅行統計調査"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "宿泊者の増え方と20代の移動の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "20代の転入超過の変化",
+            "field": "medianY"
+          }
+        ],
+        "unit": "‰"
+      }
+    },
+    {
+      "id": "figure:F11-obstetric-facility-births-change-bars",
+      "analysis": "analysis:F11-obstetric-facilities-births",
+      "template": "grouped-bar",
+      "title": "分娩を扱う施設の増減と出生数の変化",
+      "reads": "施設が無くなった圏の減り方は大きく見えるが、施設が減っただけの圏では同じだった圏と変わらない",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2014
+        },
+        {
+          "key": "births",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.value"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "obstetric-facility-decline-births",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "obstetric-facility-births-change-bars",
+        "alt": "分娩を扱う施設の増減で分けた二次医療圏の、出生数の増減率の中央値",
+        "meta": "出生数の増減率の中央値（%）・二次医療圏・2014年から2023年",
+        "source": "医療施設調査・人口動態調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "出生数の増減率",
+            "field": "value"
+          }
+        ],
+        "unit": "%",
+        "transform": "分娩を取り扱う病院と診療所の数の増減で二次医療圏を分け、圏の市区町村の出生数を合計した増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "医療施設調査"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:B11-young-retention-population-change-bars",
+      "analysis": "analysis:B11-young-stayers-population",
+      "template": "grouped-bar",
+      "title": "20代の移動と後の人口の増減",
+      "reads": "20代が残る区分ほど後の人口の減り方が小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "total-population",
+          "year": 2015
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2025
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "young-adults-retention-population-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "young-retention-population-change-bars",
+        "meta": "2020〜2025年の人口の増減率の中央値（%）・市区町村",
+        "source": "住民基本台帳人口移動報告・国勢調査",
+        "transform": "2014年の20代の転入超過を2015年の人口で割って市区町村を3区分し、区分ごとの2020年から2025年の人口の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "住民基本台帳人口移動報告"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "20代の移動と後の人口の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "2020〜2025年の人口の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:D13-1-income-quintile-savings-debt-bars",
+      "analysis": "analysis:D13-1-income-quintile-savings-debt",
+      "template": "grouped-bar",
+      "title": "年収の階級ごとの貯蓄と負債",
+      "reads": "負債は年収の順に増えるが、貯蓄は中ほどの階級でほぼ横ばいで、最も高い階級だけ大きい",
+      "scope": "prefecture",
+      "metrics": [],
+      "supports": [
+        "high.savings"
+      ],
+      "estatTables": [
+        "0002210012"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "income-quintile-savings-and-debt",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "income-quintile-savings-debt-bars",
+        "alt": "年間収入の5階級ごとの貯蓄と負債の現在高",
+        "meta": "横軸は階級の平均年収。二人以上の世帯・2025年（万円）",
+        "source": "家計調査（貯蓄・負債編）",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "貯蓄",
+            "field": "savings"
+          },
+          {
+            "label": "負債",
+            "field": "debt"
+          }
+        ],
+        "unit": "万円",
+        "transform": "年間収入五分位ごとの1世帯当たりの貯蓄現在高と負債現在高の公表値を並べる",
+        "displaySources": [
+          {
+            "label": "家計調査（貯蓄・負債編）",
+            "surveyId": "kakei-chousa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:B11-2-tokyo-inflow-age-group-bars",
+      "analysis": "analysis:B11-2-tokyo-area-inflow-age",
+      "template": "grouped-bar",
+      "title": "東京圏の転入超過の年齢の内訳",
+      "reads": "20〜24歳と25〜29歳が転入超過の中心で、子どもは転出超過になっている",
+      "scope": "prefecture",
+      "metrics": [],
+      "supports": [
+        "net"
+      ],
+      "estatTables": [
+        "0003420482"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "tokyo-area-net-inflow-by-age",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "tokyo-inflow-age-group-bars",
+        "alt": "東京圏の年齢区分ごとの転入超過数の2019年と2025年",
+        "meta": "日本人の転入超過数（人）・東京圏の4都県",
+        "source": "住民基本台帳人口移動報告",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "2019年",
+            "field": "before"
+          },
+          {
+            "label": "2025年",
+            "field": "now"
+          }
+        ],
+        "unit": "人",
+        "transform": "埼玉、千葉、東京、神奈川の年齢階級ごとの転入超過数を足して比べる",
+        "displaySources": [
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:K11-food-distance-timeline-bars",
+      "analysis": "analysis:K11-city-food-convergence",
+      "template": "grouped-bar",
+      "title": "平均からの隔たりはいつ縮んだか",
+      "reads": "2013〜2015年まではほぼ横ばいで、縮んだのはその後",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2000
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2001
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2002
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2007
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2008
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2009
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2023
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2024
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2025
+        }
+      ],
+      "supports": [
+        "distTo"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "city-food-spending-convergence",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "food-distance-timeline-bars",
+        "alt": "47の県庁所在市の食料費の構成が平均から離れている幅の、3年平均6区間の推移",
+        "meta": "平均の構成からの隔たり（ポイント）・47市の平均・横軸は西暦の下2桁",
+        "source": "家計調査",
+        "rows": "timeline",
+        "category": "label",
+        "series": [
+          {
+            "label": "隔たり",
+            "field": "d"
+          }
+        ],
+        "unit": "ポイント",
+        "transform": "3年平均の構成比について、47市の平均との差の絶対値を費目で足して2で割り、47市で平均する",
+        "displaySources": [
+          {
+            "label": "家計調査",
+            "surveyId": "kakei-chousa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:A07-young-women-change-birth-count-bars",
+      "analysis": "analysis:A07-young-women-outflow-fertility",
+      "template": "grouped-bar",
+      "title": "出生数は若い女性が減った町ほど減った",
+      "reads": "若い女性が大きく減った町ほど出生数の減り方が大きい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2014
+        },
+        {
+          "key": "births",
+          "year": 2015
+        },
+        {
+          "key": "births",
+          "year": 2016
+        },
+        {
+          "key": "births",
+          "year": 2019
+        },
+        {
+          "key": "births",
+          "year": 2020
+        },
+        {
+          "key": "births",
+          "year": 2021
+        }
+      ],
+      "supports": [
+        "countRows.0.count"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "young-women-outflow-birth-rate-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "young-women-change-birth-count-bars",
+        "alt": "同じ世代の女性の増減で3つに分けた市区町村の、出生数の増減率の中央値",
+        "meta": "出生数の増減率の中央値（%）・2014〜2016年と2019〜2021年",
+        "source": "国勢調査・人口動態調査",
+        "rows": "countRows",
+        "category": "label",
+        "series": [
+          {
+            "label": "出生数の増減率",
+            "field": "count"
+          }
+        ],
+        "unit": "%",
+        "transform": "同じ世代の女性の人数の増減率で市区町村を3区分し、区分ごとの出生数 (3年平均) の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:F11-obstetric-small-area-births-change-bars",
+      "analysis": "analysis:F11-obstetric-facilities-births",
+      "template": "grouped-bar",
+      "title": "出生数の少ない圏どうしで比べる",
+      "reads": "出生数1,000人未満の圏では、施設が無くなった圏と残った圏の出生数の減り方がほぼ同じ",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2014
+        },
+        {
+          "key": "births",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "smallLostMedian"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "obstetric-facility-decline-births",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "obstetric-small-area-births-change-bars",
+        "alt": "出生数1,000人未満の二次医療圏で、分娩を扱う施設が無くなった圏と残った圏の出生数の増減率の中央値",
+        "meta": "2014年の出生数1,000人未満の圏の増減率の中央値（%）",
+        "source": "医療施設調査・人口動態調査",
+        "rows": "smallRows",
+        "category": "label",
+        "series": [
+          {
+            "label": "出生数の増減率（2014年から2023年）",
+            "field": "value"
+          }
+        ],
+        "unit": "%",
+        "transform": "2014年の出生数が1,000人未満の二次医療圏を、2023年に分娩を扱う施設が無いか残るかで分け、出生数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "医療施設調査"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:M04-port-cargo-total-shipment-bars",
+      "analysis": "analysis:M04-port-manufacturing",
+      "template": "grouped-bar",
+      "title": "県の総量で見た港と出荷額",
+      "reads": "港の貨物量が多い区分ほど、県全体の製造品出荷額の中央値が大きい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "port-cargo-total",
+          "year": 2022
+        },
+        {
+          "key": "manufacturing-shipment-amount",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "totalRows.2.ship"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "port-cargo-manufacturing-shipment-coastal",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "port-cargo-total-shipment-bars",
+        "alt": "港の貨物量の総量で39県を3つに分けた、製造品出荷額の中央値",
+        "meta": "県全体の製造品出荷額の中央値（兆円）・2022年",
+        "source": "港湾統計・経済構造実態調査",
+        "rows": "totalRows",
+        "category": "label",
+        "series": [
+          {
+            "label": "製造品出荷額",
+            "field": "ship"
+          }
+        ],
+        "unit": "兆円",
+        "transform": "港湾貨物量の総量で39県を13県ずつ3区分し、区分ごとの製造品出荷額の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "港湾統計"
+          },
+          {
+            "label": "経済構造実態調査"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:F10-1-aging-speed-ambulance-change-bars",
+      "analysis": "analysis:F10-1-ambulance-calls-aging",
+      "template": "grouped-bar",
+      "title": "高齢化の速さ別の救急出動の増え方",
+      "reads": "65歳以上の割合の上がり方がゆるい県でも急な県でも、救急出動は大きく増えた",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "ambulance-dispatch-count",
+          "year": 2013
+        },
+        {
+          "key": "ambulance-dispatch-count",
+          "year": 2019
+        },
+        {
+          "key": "ambulance-dispatch-count",
+          "year": 2023
+        },
+        {
+          "key": "total-population",
+          "year": 2013
+        },
+        {
+          "key": "total-population",
+          "year": 2019
+        },
+        {
+          "key": "total-population",
+          "year": 2023
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2013
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2019
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "speedRows.0.per"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "ambulance-calls-increase-aging",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-speed-ambulance-change-bars",
+        "alt": "65歳以上の割合の上がり方で3つに分けた県の、救急出動の件数と人口当たりの増減率の中央値",
+        "meta": "増減率の中央値（%）・2013年から2023年",
+        "source": "救急・救助の現況・人口推計",
+        "rows": "speedRows",
+        "category": "label",
+        "series": [
+          {
+            "label": "件数",
+            "field": "count"
+          },
+          {
+            "label": "人口当たり",
+            "field": "per"
+          }
+        ],
+        "unit": "%",
+        "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの救急出動の件数と人口当たり件数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "救急・救助の現況"
+          },
+          {
+            "label": "人口推計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:D02-wage-level-raise-insured-change-bars",
+      "analysis": "analysis:D02-min-wage-employment",
+      "template": "grouped-bar",
+      "title": "もとの賃金が低い県ほど率は高く雇用は弱い",
+      "reads": "2018年度の最低賃金が低い県の区分ほど、引き上げ率の中央値は高く、被保険者数の増減率の中央値は低い",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "minimum-wage-by-region",
+          "year": 2018
+        },
+        {
+          "key": "minimum-wage-by-region",
+          "year": 2023
+        },
+        {
+          "key": "employment-insurance-insured-count",
+          "year": 2018
+        },
+        {
+          "key": "employment-insurance-insured-count",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "levelRows.0.rate"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "minimum-wage-raise-employment-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "wage-level-raise-insured-change-bars",
+        "alt": "2018年度の最低賃金で3つに分けた県の、引き上げ率と雇用保険の被保険者数の増減率の中央値",
+        "meta": "2018年度の最低賃金で3区分した中央値（%）",
+        "source": "地域別最低賃金・雇用保険事業年報",
+        "rows": "levelRows",
+        "category": "label",
+        "series": [
+          {
+            "label": "引き上げ率",
+            "field": "rate"
+          },
+          {
+            "label": "被保険者数の増減率",
+            "field": "jobs"
+          }
+        ],
+        "unit": "%",
+        "transform": "2018年度の最低賃金で47都道府県を3区分し、区分ごとの引き上げ率と雇用保険の被保険者数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地域別最低賃金"
+          },
+          {
+            "label": "雇用保険事業年報"
+          }
+        ]
+      }
     }
   ]
 }

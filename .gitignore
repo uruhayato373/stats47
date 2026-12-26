@@ -172,6 +172,8 @@ inspect-knip.js
 # 履歴も意味を持たない。session-locks と同じランタイム状態として扱う。
 .claude/state/cadence/
 # 台帳の記録コマンドが書く間だけ置くロックと一時ファイル (落ちたプロセスの残りを追跡しない)
+.claude/state/growth-queue/ledger.json.lock
+.claude/state/growth-queue/ledger.json.*.tmp
 .claude/state/backlog-loop/ledger.json.lock
 .claude/state/backlog-loop/ledger.json.*.tmp
 

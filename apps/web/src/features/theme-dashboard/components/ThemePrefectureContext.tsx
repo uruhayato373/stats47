@@ -57,11 +57,14 @@ const ThemePrefectureContext = createContext<
 export function ThemePrefectureProvider({
   initialAreaCode = null,
   initialAreaName = null,
+  rememberInitial = true,
   children,
 }: {
   /** サーバーで解決済みの初期エリア。null は明示的な 47都道府県表示。 */
   initialAreaCode?: string | null;
   initialAreaName?: string | null;
+  /** false = 利用者が選んでいない既定の県。表示はするが覚えない (ほかのページへ持ち込まない) */
+  rememberInitial?: boolean;
   children: ReactNode;
 }) {
   const [selectedPrefectureCode, setCode] = useState<string | null>(
@@ -87,8 +90,8 @@ export function ThemePrefectureProvider({
   // URL / Cookie / 初回既定値からサーバーが解決した県を、次回アクセス用に保存する。
   // 全国のページ (initialAreaCode = null) を開いただけでは消さない。全国へ戻るのは地域の Sheet で「全国」を選んだときだけ
   useEffect(() => {
-    if (initialAreaCode) writeThemePrefecturePreference(initialAreaCode);
-  }, [initialAreaCode]);
+    if (initialAreaCode && rememberInitial) writeThemePrefecturePreference(initialAreaCode);
+  }, [initialAreaCode, rememberInitial]);
 
   // Provider をサーバー初期値なしで使う既存画面向けの後方互換。
   useEffect(() => {

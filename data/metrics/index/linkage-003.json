@@ -477,6 +477,30 @@
       "themes": []
     },
     {
+      "metricKey": "earthquake-count-seismic-intensity-1-plus",
+      "pageId": null,
+      "title": "震度1以上の地震が観測された回数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.data.jma.go.jp/eqdb/data/shindo/api/"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bff31c13213770de"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:earthquake-count-seismic-intensity-1-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-education-learning-support-upto2005",
       "pageId": "ranking:employed-persons-education-learning-support-upto2005",
       "title": "就業者数（教育、学習支援業）",

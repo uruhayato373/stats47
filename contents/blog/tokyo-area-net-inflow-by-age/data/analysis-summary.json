@@ -1,0 +1,108 @@
+{
+  "inShare": 47.2,
+  "outShare": 40.7,
+  "base2018": 2018,
+  "olderShare2018": 100,
+  "n": 4,
+  "prefectures": 4,
+  "year": 2025,
+  "before": 2019,
+  "net": 112738,
+  "netBefore": 145576,
+  "change": 32838,
+  "olderShare": 78,
+  "children": 2149,
+  "fortyPlus": 13626,
+  "twenties": 103989,
+  "twentiesShare": 92,
+  "childrenNet": -2149,
+  "thirtiesNet": 3056,
+  "wide": 15,
+  "hundred": 100,
+  "rows": [
+    {
+      "label": "0〜14歳",
+      "before": 1952,
+      "now": -2149
+    },
+    {
+      "label": "15〜19歳",
+      "before": 25371,
+      "now": 21469
+    },
+    {
+      "label": "20〜24歳",
+      "before": 80985,
+      "now": 80443
+    },
+    {
+      "label": "25〜29歳",
+      "before": 26192,
+      "now": 23546
+    },
+    {
+      "label": "30〜39歳",
+      "before": 10872,
+      "now": 3056
+    },
+    {
+      "label": "40歳以上",
+      "before": 204,
+      "now": -13626
+    }
+  ],
+  "shares": {
+    "0〜14歳": -1.9,
+    "15〜19歳": 19,
+    "20〜24歳": 71.4,
+    "25〜29歳": 20.9,
+    "30〜39歳": 2.7,
+    "40歳以上": -12.1
+  },
+  "baseline": {
+    "netBefore": 145576,
+    "twentiesShareBefore": 73.6
+  },
+  "robustness": [
+    {
+      "case": "2025年の20代の割合",
+      "value": 92.2
+    },
+    {
+      "case": "2019年の20代の割合",
+      "value": 73.6
+    },
+    {
+      "case": "2025年の15〜29歳の割合",
+      "value": 111.3
+    }
+  ],
+  "counter": [
+    {
+      "label": "0〜14歳",
+      "outflow": 2149
+    },
+    {
+      "label": "40歳以上",
+      "outflow": 13626
+    }
+  ],
+  "childByPref": [
+    {
+      "name": "埼玉県",
+      "net": 858
+    },
+    {
+      "name": "千葉県",
+      "net": 1506
+    },
+    {
+      "name": "東京都",
+      "net": -2288
+    },
+    {
+      "name": "神奈川県",
+      "net": -2225
+    }
+  ]
+}

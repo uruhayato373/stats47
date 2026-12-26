@@ -1,0 +1,16 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cpi-change-rate-utilities",
+  "year": "2025",
+  "unit": "",
+  "label": "",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/cpi-change-rate-utilities/values.json",
+  "upstream": "metric config → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug electricity-bill-hike-impact --keys cpi-change-rate-utilities --data-name cpi-change-rate-utilities-prefecture-rankings",
+  "verifiedMatchRate": 100,
+  "generatedBy": "backfill-source.mjs",
+  "note": "source-backfill: 既存jsonの値をSSOTと照合しrankingKey+年を確定(SVGから逆復元しない)",
+  "refreshedFromYear": "2025",
+  "fetchedAt": "2026-12-26T00:00:00.000Z"
+}

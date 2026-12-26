@@ -69,7 +69,7 @@ node .claude/scripts/blog/build-remediation-queue.mjs --next 5   # pending 上�
    - `data-refresh` レーン、または entry に `staleData` (図の年が指標の最新年より古い) がある → focus `最新データ更新` (下のフロー)。must-fix の記事でも `staleData` があれば同じ回で取り直す
    - opportunity レーン (blocker 無し・CTR 改善余地) → `CTR-reframe`
 3. **記事アーキタイプを 1 つ選び frontmatter `archetype: A|B|C|D|E` を宣言** (正典「記事アーキタイプ」)。型の章構成・必須分析視点に従う。
-4. **quality-gate を通す**: `node .claude/scripts/blog/quality-gate.mjs <draft path>`。`prose/図` blocker を含め blocker 0 になるまで直す。
+4. **quality-gate を通す**: `node .claude/scripts/blog/quality-gate.mjs <draft path>`。`prose/図` blocker を含め blocker 0 になるまで直す。 続けて `npm run blog:compare-published -- <slug>` で公開版から消えた節とリンクを確かめ、理由を言えないものは戻す。
 5. **blog-critic を別 agent で起動** → `contents/blog/<slug>/review.md` verdict: PASS まで反復 (★自己採点禁止)。
 6. **done に印 + wave_id**: `node .claude/scripts/blog/build-remediation-queue.mjs --mark-done <slug> --wave-id YYYY-MM-DD-manual`
 
