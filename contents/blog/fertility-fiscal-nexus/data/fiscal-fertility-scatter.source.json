@@ -1,0 +1,30 @@
+{
+  "kind": "scatter",
+  "xKey": "fiscal-strength-index-prefecture",
+  "yKey": "total-fertility-rate",
+  "year": "2024",
+  "source": [
+    "r2:app/ranking/fiscal-strength-index-prefecture/values.json",
+    "r2:app/ranking/total-fertility-rate/values.json"
+  ],
+  "upstream": "metric config → e-Stat → R2 app/ranking (x軸/y軸の2指標)",
+  "verifiedMatchRate": 100,
+  "generatedBy": "resolve-scatter-axes.mjs",
+  "note": "scatter軸不足: axisラベルから候補keyを名前検索しSSOT値照合で確定",
+  "axes": {
+    "x": {
+      "metricKey": "fiscal-strength-index-prefecture",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-fertility-rate",
+      "year": "2024年",
+      "proof": "values"
+    }
+  },
+  "pearsonR": -0.5520145262062242,
+  "pointCount": 47,
+  "fetchedAt": "2026-12-26T03:20:44.624Z",
+  "refreshedFromYear": "x:2022/y:2023"
+}
