@@ -6,6 +6,7 @@ const TYPES: Array<[string, string]> = [["J110203", "高齢者世帯"], ["J11020
 const OTHER = "その他の世帯";
 
 interface R extends CustomResult {
+  singleLowButHighRate: Array<{ name: string; single: number }>; singleHighButLowRate: Array<{ name: string; single: number }>; singleExtremes: Array<{ name: string; single: number; rate: number }>;
   year: number; early: number; half: number; groupSize: number; singleTop: number; singleBottom: number; rateTop: number; rateBottom: number; spreadElderly: number; spreadOther: number; corrElderly: number; corrSick: number; corrOther: number; corrSingle: number;
   nationalElderly: number; topElderly: number; bottomElderly: number; topOther: number; bottomOther: number;
   rows: Array<{ label: string; top: number; bottom: number }>;
@@ -61,6 +62,9 @@ export default custom<R>({
         { case: `${early}年の高齢者世帯の割合との相関`, value: corr(earlyItems, "高齢者世帯") },
         { case: `${year}年の順位の相関`, value: round(spearman(items.map((i) => i.rate), items.map((i) => i.share["高齢者世帯"])), 2) },
       ],
+      singleLowButHighRate: sorted.slice(0, 10).filter((i) => i.share["母子世帯"] < med(bottom, "母子世帯")).map((i) => ({ name: i.name, single: round(i.share["母子世帯"], 1) })),
+      singleHighButLowRate: sorted.slice(-10).filter((i) => i.share["母子世帯"] > med(top, "母子世帯")).map((i) => ({ name: i.name, single: round(i.share["母子世帯"], 1) })),
+      singleExtremes: [...items].sort((a, b) => b.share["母子世帯"] - a.share["母子世帯"]).slice(0, 3).map((i) => ({ name: i.name, single: round(i.share["母子世帯"], 1), rate: round(i.rate, 1) })),
       counter: sorted.filter((i) => i.rate > median(items.map((x) => x.rate)) && i.share["高齢者世帯"] < 50).slice(0, 4).map((i) => ({ name: i.name, rate: round(i.rate, 1), elderly: round(i.share["高齢者世帯"], 0) })),
     };
   },
@@ -91,9 +95,11 @@ export default custom<R>({
 保護率と各類型の割合の相関係数は、高齢者世帯が${n(r.corrElderly, 2)}、傷病・障害者世帯が${n(r.corrSick, 2)}、母子世帯が${n(r.corrSingle, 2)}、その他の世帯が${n(r.corrOther, 2)}でした。高齢者世帯の割合では、保護率の高さを説明できません。一方で母子世帯は、割合は小さいものの、保護率の上位の県で${n(r.singleTop, 1)}%と下位の${n(r.singleBottom, 1)}%より高く、相関もプラスです。ひとり親の世帯が経済的に苦しくなりやすい地域の事情がある可能性がありますが、割合が小さいため、保護率の差の大部分は母子世帯の多さでは説明できません。ここから先の理由、たとえば年金の水準や仕事の状況は、この値では分かりません。`,
   method: (r) => `社会・人口統計体系の被保護実世帯数を使い、全体に占める高齢者、傷病・障害者、母子の世帯の割合を計算しました。残りをその他の世帯にしています。その他の世帯には、働ける年齢の人がいる世帯が多く含まれます。高齢者世帯は、65歳以上の人だけか、65歳以上の人と18歳未満の人で構成される世帯です。保護率は人口千人当たりの被保護実人員で、上位と下位の10県は${r.year}年度の値で並べて選びました。`,
   robust: (r) => `${r.early}年度の値でも、保護率と高齢者世帯の割合の相関は${n(r.robustness[1].value, 2)}でした。順位の相関では${n(r.robustness[2].value, 2)}です。年度や計算の方法を変えても、保護率の高さを高齢者世帯の割合で説明することはできません。`,
-  counter: (r) => r.counter.length ? `保護率が高い県でも、高齢者世帯が半数に届かない県があります。
+  counter: (r) => `母子世帯の割合との関係にも例外があります。割合が大きいのは${r.singleExtremes.map((c: any) => `${c.name}の${n(c.single, 1)}%`).join("、")}です。この3道府県の保護率は千人当たり${r.singleExtremes.map((c: any) => `${n(c.rate, 1)}人`).join("、")}と大きく違います。${r.singleLowButHighRate.length ? `反対に、保護率の上位でも母子世帯の割合が小さい県に${r.singleLowButHighRate.map((c: any) => c.name).join("、")}があります。` : ""}${r.singleHighButLowRate.length ? `保護率の下位でも母子世帯の割合が大きい県に${r.singleHighButLowRate.map((c: any) => c.name).join("、")}があります。` : ""}
 
-${r.counter.map((c: any) => `- ${c.name}は保護率が千人当たり${n(c.rate, 1)}人で、高齢者世帯は${n(c.elderly)}%です`).join("\n")}` : `保護率が中央値より高い県では、どこも高齢者世帯が半数以上でした。高齢者世帯が中心という形は、保護率の高低で変わりません。`,
+` + (r.counter.length ? `保護率が高い県でも、高齢者世帯が半数に届かない県があります。
+
+${r.counter.map((c: any) => `- ${c.name}は保護率が千人当たり${n(c.rate, 1)}人で、高齢者世帯は${n(c.elderly)}%です`).join("\n")}` : `保護率が中央値より高い県では、どこも高齢者世帯が半数以上でした。高齢者世帯が中心という形は、保護率の高低で変わりません。`),
   limits: ["受け始めた理由 (病気、失業、収入の減少など) の県別の値は使っていません。", "世帯の類型は世帯の中の1つの特徴で決まるため、複数の事情を持つ世帯の内訳は分かりません。", "保護率の差には、物価に応じた保護の基準、働く場の多さ、年金の受給の状況、頼れる家族の有無なども関係すると考えられますが、ここでは比べていません。", "保護を受けられるのに申請していない世帯は、この値に含まれません。"],
   data: `厚生労働省の被保護者調査をもとにした社会・人口統計体系の値です。`,
   closing: "県ごとの保護率と世帯数は次のランキングで確かめられます。生活に困っているときは、住んでいる市町村の福祉の窓口や福祉事務所に相談できます。保護の申請は、誰でもできる権利です。年金や手当を受けていても、収入が基準より少なければ、不足する分の保護を受けられる場合があります。受けられるかどうかは、世帯の収入や資産の状況を福祉事務所が確かめて決めます。県の保護率が高いか低いかは、個々の世帯が保護を受けられるかどうかとは関係ありません。世帯の内訳の値は年度ごとに公表されるので、高齢化が進むなかで内訳がどう変わるかを続けて見ることもできます。",

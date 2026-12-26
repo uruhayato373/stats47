@@ -1,11 +1,12 @@
 import { custom, type CustomResult } from "./custom";
 import { estat, round } from "./lib";
-import { n } from "./md";
+import { n, signed } from "./md";
 
 const AREA = ["11000", "12000", "13000", "14000"];
 const GROUPS: Array<[string, string[]]> = [["0〜14歳", ["201", "202", "203"]], ["15〜19歳", ["204"]], ["20〜24歳", ["205"]], ["25〜29歳", ["206"]], ["30〜39歳", ["207", "208"]], ["40歳以上", ["209", "210", "211", "212", "213", "214", "215", "216", "217", "218", "402"]]];
 
 interface R extends CustomResult {
+  childByPref: Array<{ name: string; net: number }>;
   year: number; before: number; change: number; olderShare: number; children: number; fortyPlus: number; net: number; netBefore: number; twenties: number; twentiesShare: number; childrenNet: number; thirtiesNet: number; prefectures: number; wide: number; hundred: number;
   rows: Array<{ label: string; before: number; now: number }>;
 }
@@ -50,6 +51,7 @@ export default custom<R>({
         { case: `${year}年の15〜29歳の割合`, value: round((net(["204", "205", "206"], year) / all(year)) * 100, 1) },
       ],
       counter: GROUPS.filter(([, ages]) => net(ages, year) < 0).map(([label, ages]) => ({ label, outflow: Math.abs(net(ages, year)) })),
+      childByPref: AREA.map((a, i) => ({ name: ["埼玉県", "千葉県", "東京都", "神奈川県"][i], net: GROUPS[0][1].reduce((t, g) => t + value(a, g, year), 0) })),
     };
   },
   finding: (r) => `東京圏に入ってくるのは何歳の人かを見ると、${r.year}年の転入超過${n(r.net)}人の大半は20代で${n(r.twenties)}人にのぼる。2019年からの超過の減少のうち${n(r.olderShare)}%は、30代以上と子どもの年代の減りによる。`,
@@ -81,7 +83,9 @@ export default custom<R>({
 
 2019年は感染症の流行の前、${r.year}年は流行の後の値として比べています。転入超過は、ある地域に入ってきた人の数から出ていった人の数を引いたものです。超過が小さくても、出入りする人の数が少ないとは限りません。`,
   robust: (r) => `20代の割合は${r.year}年が${n(r.robustness[0].value, 1)}%、感染症の前の2019年が${n(r.robustness[1].value, 1)}%でした。15〜29歳まで広げると100%を超えます。ほかの年代が転出超過で、合計を下げているためです。年や年齢の区切りを変えても、若い世代が中心という結果は変わりません。`,
-  counter: (r) => r.counter.length ? `すべての年齢で東京圏が入る側とは限りません。${r.year}年は次の年齢区分が転出超過でした。
+  counter: (r) => r.counter.length ? `4都県の中でも動きは同じではありません。${r.year}年の0〜14歳の転入超過は、${r.childByPref.map((c: any) => `${c.name}が${signed(c.net)}人`).join("、")}でした。東京圏の合計が転出超過でも、県ごとには向きが違います。
+
+また、すべての年齢で東京圏が入る側とは限りません。${r.year}年は次の年齢区分が転出超過でした。
 
 ${r.counter.map((c: any) => `- ${c.label}は${n(c.outflow)}人の転出超過`).join("\n")}
 

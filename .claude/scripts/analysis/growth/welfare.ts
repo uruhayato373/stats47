@@ -4,6 +4,7 @@ import { n, signed } from "./md";
 
 const PARTS: Array<[string, string]> = [["social-welfare-expenses-prefecture", "社会福祉費"], ["elderly-welfare-expenses-prefecture", "老人福祉費"], ["child-welfare-expenses-prefecture", "児童福祉費"], ["public-assistance-expenses-prefecture", "生活保護費"], ["disaster-relief-expenses-prefecture", "災害救助費"]];
 interface R extends CustomResult {
+  slowest: Array<{ name: string; change: number }>; assistUpCount: number; assistUp: Array<{ name: string; change: number }>;
   fromYear: number; toYear: number; totalFrom: number; totalTo: number; change: number; prefUp: number; parts: number; percentBase: number;
   rows: Array<{ label: string; from: number; to: number }>;
   elderlyShare: number; childShare: number; socialShare: number;
@@ -33,7 +34,12 @@ export default custom<R>({
     const shares = decompose(2012, 2022);
     const trillion = (v: number) => round(v / 1e9, 2);
     const up = codes.filter((c) => at(total, c, 2022)! > at(total, c, 2012)!).length;
+    const assist = parts[PARTS.findIndex(([, label]) => label.includes("生活保護"))];
+    const nameOf = (c: string) => total.get(c)!.name;
+    const growth = codes.map((c) => ({ name: nameOf(c), change: round((at(total, c, 2022)! / at(total, c, 2012)! - 1) * 100, 1) })).sort((a, b) => a.change - b.change);
+    const assistUp = codes.map((c) => ({ name: nameOf(c), change: round((at(assist, c, 2022)! - at(assist, c, 2012)!) / 1e5, 0) })).filter((x) => x.change > 0).sort((a, b) => b.change - a.change);
     return {
+      slowest: growth.slice(0, 3), assistUpCount: assistUp.length, assistUp: assistUp.slice(0, 3),
       n: codes.length, fromYear: 2012, toYear: 2022, parts: PARTS.length,
       totalFrom: trillion(sumOf(total, 2012)), totalTo: trillion(sumOf(total, 2022)),
       change: round((sumOf(total, 2022) / sumOf(total, 2012) - 1) * 100, 1), prefUp: up, percentBase: 100,
@@ -80,7 +86,9 @@ export default custom<R>({
 
 金額は名目の値で、物価の上昇分は差し引いていません。市区町村の会計の支出は含まないため、住民が受け取る福祉の総額とは違います。`,
   robust: (r) => `2019年度までで比べると老人福祉費の寄与は${n(r.robustness[1].value, 1)}%、東京都を除くと${n(r.robustness[2].value, 1)}%でした。2022年度には感染症の対策の支出も含まれますが、老人福祉費と児童福祉費が増加の中心という読み方は変わりません。`,
-  counter: (r) => `すべての分野が増えたわけではありません。次の分野は2012年度より減っています。
+  counter: (r) => `県ごとに見ると向きが違います。民生費の減り方が大きいのは${r.slowest.map((x: any) => `${x.name}の${signed(x.change, 1)}%`).join("、")}で、2012年度に東日本大震災の災害救助の支出が大きかったことが影響していると考えられます。${r.assistUpCount > 0 ? `生活保護費は合計では減りましたが、${n(r.assistUpCount)}の都道府県では増えました (増えた額が大きいのは${r.assistUp.map((x: any) => x.name).join("、")})。` : "生活保護費が増えた都道府県はありませんでした。"}
+
+すべての分野が増えたわけではありません。次の分野は2012年度より減っています。
 
 ${r.counter.map((c: any) => `- ${c.label}は${signed(c.change, 2)}兆円`).join("\n")}
 

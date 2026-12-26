@@ -60,5 +60,34 @@
       "value": 0.03
     }
   ],
+  "singleLowButHighRate": [
+    {
+      "name": "青森県",
+      "single": 2
+    }
+  ],
+  "singleHighButLowRate": [
+    {
+      "name": "滋賀県",
+      "single": 5.6
+    }
+  ],
+  "singleExtremes": [
+    {
+      "name": "京都府",
+      "single": 6.2,
+      "rate": 21.1
+    },
+    {
+      "name": "滋賀県",
+      "single": 5.6,
+      "rate": 7.8
+    },
+    {
+      "name": "北海道",
+      "single": 5.4,
+      "rate": 29.5
+    }
+  ],
   "counter": []
 }

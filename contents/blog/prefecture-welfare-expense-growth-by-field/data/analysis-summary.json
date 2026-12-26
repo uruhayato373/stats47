@@ -1,4 +1,33 @@
 {
+  "slowest": [
+    {
+      "name": "宮城県",
+      "change": -59.2
+    },
+    {
+      "name": "福島県",
+      "change": -17.6
+    },
+    {
+      "name": "岩手県",
+      "change": -17
+    }
+  ],
+  "assistUpCount": 11,
+  "assistUp": [
+    {
+      "name": "沖縄県",
+      "change": 10
+    },
+    {
+      "name": "宮城県",
+      "change": 9
+    },
+    {
+      "name": "茨城県",
+      "change": 9
+    }
+  ],
   "n": 47,
   "fromYear": 2012,
   "toYear": 2022,
