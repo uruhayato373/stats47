@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "municipal-resident-tax",
+  "yKey": "local-allocation-tax-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/municipal-resident-tax/values.json × r2:app/ranking/local-allocation-tax-municipal/values.json",
+  "label": "市町村民税と地方交付税",
+  "pearsonR": 0.11755271770689975,
+  "axes": {
+    "x": {
+      "metricKey": "municipal-resident-tax",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "local-allocation-tax-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1596,3 +1596,15 @@ b1000-g01-a1-12261925,2026-12-26,local-allocation-tax-prefecture-four-groups-pre
 b1000-g01-a1-12261925,2026-12-26,pork-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58752,32452,0.5595,pass,PASS,230
 b1000-g01-a1-12261925,2026-12-26,certified-childcare-center-count-per-100k-0-5-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36527,15673,0.3028,pass,PASS,114
 b1000-g01-a1-12261925,2026-12-26,local-bonds-prefecture-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47836,16617,0.3575,pass,PASS,122
+b1000-g01-a2-12261934,2026-12-26,specific-health-checkup-participation-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38514,14055,0.2946,pass,PASS,99
+b1000-g01-a2-12261934,2026-12-26,rice-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37222,20446,0.3533,pass,REVISE,157
+b1000-g01-a2-12261934,2026-12-26,apartment-ratio-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37828,12444,0.2757,pass,PASS,85
+b1000-g01-a2-12261934,2026-12-26,museum-count-per-million-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34890,24656,0.3861,pass,PASS,185
+b1000-g01-a2-12261934,2026-12-26,workers-by-place-of-work-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,0,22507,6148,0.1515,reject,,44
+b1000-g01-a2-12261934,2026-12-26,avg-salary-police-prefecture-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55136,16764,0.3882,pass,PASS,119
+b1000-g01-a2-12261934,2026-12-26,elderly-single-households-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,2,49133,19743,0.3939,pass,PASS,143
+b1000-g01-a2-12261934,2026-12-26,workers-in-own-municipality-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,37346,14327,0.2926,pass,PASS,100
+b1000-g01-a2-12261934,2026-12-26,beef-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49258,23563,0.4326,pass,PASS,171
+b1000-g01-a2-12261934,2026-12-26,late-elderly-medical-expense-per-insured-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35270,18938,0.3304,pass,PASS,132
+b1000-g01-a2-12261934,2026-12-26,municipal-resident-tax-four-groups-basics,claude-sonnet,claude-sonnet,low,3,3,56922,23547,0.4631,pass,PASS,164
+b1000-g01-a2-12261934,2026-12-26,local-tax-revenue-municipal-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,54829,34251,0.5618,pass,PASS,246

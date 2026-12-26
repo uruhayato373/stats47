@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-allocation-tax-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "地方交付税",
+  "source": "r2:app/ranking/local-allocation-tax-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-tax-revenue-municipal-four-groups-prefecture-gap --keys local-allocation-tax-municipal --year 2022"
+}

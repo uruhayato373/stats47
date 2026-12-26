@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "apartment-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "共同住宅比率",
+  "source": "r2:app/ranking/apartment-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug apartment-ratio-top10-overlap-prefecture-gap --keys apartment-ratio --year 2023"
+}

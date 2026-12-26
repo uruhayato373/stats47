@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "specific-health-checkup-participation-rate",
+  "year": "2024",
+  "unit": "％",
+  "label": "特定健診受診率",
+  "source": "r2:app/ranking/specific-health-checkup-participation-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug specific-health-checkup-participation-rate-rank-shift-prefecture-gap --keys specific-health-checkup-participation-rate --year 2024"
+}

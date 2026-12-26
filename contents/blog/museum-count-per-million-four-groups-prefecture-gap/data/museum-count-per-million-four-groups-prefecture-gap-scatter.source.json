@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "museum-count-per-million",
+  "yKey": "library-count-per-million",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "館 × 館",
+  "source": "r2:app/ranking/museum-count-per-million/values.json × r2:app/ranking/library-count-per-million/values.json",
+  "label": "博物館数と図書館数",
+  "pearsonR": 0.7673694453268137,
+  "axes": {
+    "x": {
+      "metricKey": "museum-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
