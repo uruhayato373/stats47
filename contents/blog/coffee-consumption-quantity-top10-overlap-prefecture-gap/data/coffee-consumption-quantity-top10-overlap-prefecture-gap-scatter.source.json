@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "coffee-consumption-quantity",
+  "yKey": "black-tea-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/coffee-consumption-quantity/values.json × r2:app/ranking/black-tea-consumption-quantity/values.json",
+  "label": "コーヒー消費量と紅茶消費量",
+  "pearsonR": 0.20178086609660434,
+  "axes": {
+    "x": {
+      "metricKey": "coffee-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "black-tea-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

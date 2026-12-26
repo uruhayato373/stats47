@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "individual-evacuation-plan-coverage-rate",
+  "year": "2026",
+  "unit": "％",
+  "label": "個別避難計画の作成率",
+  "source": "r2:app/ranking/individual-evacuation-plan-coverage-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug individual-evacuation-plan-covered-persons-rank-shift-prefecture-gap --keys individual-evacuation-plan-coverage-rate --year 2026"
+}
