@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-survey-transport-communication-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "交通・通信支出",
+  "source": "r2:app/ranking/household-survey-transport-communication-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-survey-transport-communication-top10-overlap-prefecture-gap --keys household-survey-transport-communication-expenditure --year 2024"
+}

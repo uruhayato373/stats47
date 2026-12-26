@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-workers-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "高齢就業者割合",
+  "source": "r2:app/ranking/elderly-workers-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-people-ratio-tertiary-four-groups-prefecture-gap --keys elderly-workers-ratio --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-survey-education-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "教育支出",
+  "source": "r2:app/ranking/household-survey-education-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-survey-culture-recreation-expenditure-four-groups-prefecture-gap --keys household-survey-education-expenditure --year 2024"
+}

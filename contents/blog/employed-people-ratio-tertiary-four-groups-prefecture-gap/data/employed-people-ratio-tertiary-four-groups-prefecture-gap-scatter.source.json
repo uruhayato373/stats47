@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employed-people-ratio-tertiary",
+  "yKey": "elderly-workers-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/employed-people-ratio-tertiary/values.json × r2:app/ranking/elderly-workers-ratio/values.json",
+  "label": "第3次産業就業者比率と高齢就業者割合",
+  "pearsonR": -0.6563630101489598,
+  "axes": {
+    "x": {
+      "metricKey": "employed-people-ratio-tertiary",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-workers-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

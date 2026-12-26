@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "treatment-rate-hypertension-outpatient",
+  "year": "2023",
+  "unit": "人（人口10万対）",
+  "label": "高血圧性疾患の受療率（外来）",
+  "source": "r2:app/ranking/treatment-rate-hypertension-outpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug treatment-rate-hypertension-outpatient-top10-overlap-prefecture-gap --keys treatment-rate-hypertension-outpatient --year 2023"
+}

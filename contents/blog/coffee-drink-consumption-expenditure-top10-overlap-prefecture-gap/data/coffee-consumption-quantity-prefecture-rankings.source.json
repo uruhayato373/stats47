@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "coffee-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "コーヒー消費量",
+  "source": "r2:app/ranking/coffee-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug coffee-drink-consumption-expenditure-top10-overlap-prefecture-gap --keys coffee-consumption-quantity --year 2025"
+}

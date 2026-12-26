@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-survey-culture-recreation-expenditure",
+  "yKey": "household-survey-education-expenditure",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/household-survey-culture-recreation-expenditure/values.json × r2:app/ranking/household-survey-education-expenditure/values.json",
+  "label": "教養娯楽支出と教育支出",
+  "pearsonR": 0.6221512959343586,
+  "axes": {
+    "x": {
+      "metricKey": "household-survey-culture-recreation-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "household-survey-education-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}
