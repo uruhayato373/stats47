@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-high-school-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "私立高校消費支出額",
+  "source": "r2:app/ranking/private-high-school-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-high-school-consumption-expenditure-top10-overlap-prefecture-gap --keys private-high-school-consumption-expenditure --year 2025"
+}

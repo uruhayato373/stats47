@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "criminal-arrest-rate",
+  "yKey": "penal-code-offense-clearance-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × 件",
+  "source": "r2:app/ranking/criminal-arrest-rate/values.json × r2:app/ranking/penal-code-offense-clearance-count/values.json",
+  "label": "刑法犯検挙率と刑法犯検挙件数",
+  "pearsonR": -0.5931944517249549,
+  "axes": {
+    "x": {
+      "metricKey": "criminal-arrest-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "penal-code-offense-clearance-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

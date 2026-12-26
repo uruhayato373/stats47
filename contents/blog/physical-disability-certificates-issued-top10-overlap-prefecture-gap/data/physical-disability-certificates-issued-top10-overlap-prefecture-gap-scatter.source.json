@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "physical-disability-certificates-issued",
+  "yKey": "physical-disability-rehabilitation-center-cases",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/physical-disability-certificates-issued/values.json × r2:app/ranking/physical-disability-rehabilitation-center-cases/values.json",
+  "label": "身体障害者手帳交付数と身体障害者更生相談所取扱実人員",
+  "pearsonR": 0.8045741860572535,
+  "axes": {
+    "x": {
+      "metricKey": "physical-disability-certificates-issued",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "physical-disability-rehabilitation-center-cases",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

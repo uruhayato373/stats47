@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "package-tours-group-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "domestic-package-tour-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "パック旅行費消費支出額から国内パック旅行費消費支出額を引いた差",
+  "unit": "円",
+  "year": "2025"
+}

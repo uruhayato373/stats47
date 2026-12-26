@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "preschool-fee-consumption-expenditure",
+  "yKey": "childcare-fee-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/preschool-fee-consumption-expenditure/values.json × r2:app/ranking/childcare-fee-consumption-expenditure/values.json",
+  "label": "幼児教育費用への支出と保育費用への支出",
+  "pearsonR": 0.4774378098220218,
+  "axes": {
+    "x": {
+      "metricKey": "preschool-fee-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "childcare-fee-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

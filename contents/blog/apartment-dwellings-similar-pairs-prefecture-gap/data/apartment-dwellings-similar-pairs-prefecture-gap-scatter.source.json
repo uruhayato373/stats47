@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "apartment-dwellings",
+  "yKey": "apartment-dwellings-wooden",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/apartment-dwellings/values.json × r2:app/ranking/apartment-dwellings-wooden/values.json",
+  "label": "共同住宅数（総数）と共同住宅数（木造）",
+  "pearsonR": 0.8800760262160965,
+  "axes": {
+    "x": {
+      "metricKey": "apartment-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "apartment-dwellings-wooden",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

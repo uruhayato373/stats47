@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "saury-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "さんま消費支出額",
+  "source": "r2:app/ranking/saury-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug saury-consumption-expenditure-rank-shift-prefecture-gap --keys saury-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "whisky-consumption-quantity",
+  "yKey": "whisky-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "ml × 円",
+  "source": "r2:app/ranking/whisky-consumption-quantity/values.json × r2:app/ranking/whisky-consumption-expenditure/values.json",
+  "label": "ウイスキー消費量とウイスキーへの支出",
+  "pearsonR": 0.8207662996402736,
+  "axes": {
+    "x": {
+      "metricKey": "whisky-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "whisky-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

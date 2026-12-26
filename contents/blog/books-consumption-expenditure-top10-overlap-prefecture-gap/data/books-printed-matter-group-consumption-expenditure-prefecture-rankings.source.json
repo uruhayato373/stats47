@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "books-printed-matter-group-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "書籍・他の印刷物消費支出額",
+  "source": "r2:app/ranking/books-printed-matter-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug books-consumption-expenditure-top10-overlap-prefecture-gap --keys books-printed-matter-group-consumption-expenditure --year 2025"
+}

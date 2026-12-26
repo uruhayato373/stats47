@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "active-job-opening-ratio",
+  "yKey": "disabled-employment-rate",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "倍 × ％",
+  "source": "r2:app/ranking/active-job-opening-ratio/values.json × r2:app/ranking/disabled-employment-rate/values.json",
+  "label": "有効求人倍率と障害者就職率",
+  "pearsonR": 0.4813527369240346,
+  "axes": {
+    "x": {
+      "metricKey": "active-job-opening-ratio",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "disabled-employment-rate",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
