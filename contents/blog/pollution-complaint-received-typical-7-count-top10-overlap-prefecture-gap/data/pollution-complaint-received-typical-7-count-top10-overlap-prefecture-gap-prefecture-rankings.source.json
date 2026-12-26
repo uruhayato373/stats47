@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pollution-complaint-received-typical-7-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "公害苦情受付件数（典型7公害）",
+  "source": "r2:app/ranking/pollution-complaint-received-typical-7-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pollution-complaint-received-typical-7-count-top10-overlap-prefecture-gap --keys pollution-complaint-received-typical-7-count --year 2023"
+}

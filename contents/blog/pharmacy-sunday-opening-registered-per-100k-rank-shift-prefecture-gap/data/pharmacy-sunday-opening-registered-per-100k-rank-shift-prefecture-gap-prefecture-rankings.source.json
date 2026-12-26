@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pharmacy-sunday-opening-registered-per-100k",
+  "year": "2026",
+  "unit": "施設",
+  "label": "日曜に開店時間を登録している薬局数",
+  "source": "r2:app/ranking/pharmacy-sunday-opening-registered-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pharmacy-sunday-opening-registered-per-100k-rank-shift-prefecture-gap --keys pharmacy-sunday-opening-registered-per-100k --year 2026"
+}

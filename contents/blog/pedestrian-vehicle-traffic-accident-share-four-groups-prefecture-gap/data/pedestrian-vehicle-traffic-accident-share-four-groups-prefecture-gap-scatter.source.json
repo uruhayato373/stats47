@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pedestrian-vehicle-traffic-accident-share",
+  "yKey": "night-traffic-accident-share",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/pedestrian-vehicle-traffic-accident-share/values.json × r2:app/ranking/night-traffic-accident-share/values.json",
+  "label": "人対車両の交通事故の割合と夜間に起きた交通事故の割合",
+  "pearsonR": 0.42405249846728094,
+  "axes": {
+    "x": {
+      "metricKey": "pedestrian-vehicle-traffic-accident-share",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "night-traffic-accident-share",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

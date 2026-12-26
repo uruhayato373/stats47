@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "persons-with-subjective-symptoms",
+  "yKey": "complainant-count",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "千人 × 人口千対",
+  "source": "r2:app/ranking/persons-with-subjective-symptoms/values.json × r2:app/ranking/complainant-count/values.json",
+  "label": "有訴者数と有訴者率",
+  "pearsonR": -0.5532747552363108,
+  "axes": {
+    "x": {
+      "metricKey": "persons-with-subjective-symptoms",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "complainant-count",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

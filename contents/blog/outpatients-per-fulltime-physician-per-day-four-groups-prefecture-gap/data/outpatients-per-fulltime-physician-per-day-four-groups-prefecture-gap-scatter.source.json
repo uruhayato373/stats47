@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "outpatients-per-fulltime-physician-per-day",
+  "yKey": "inpatients-per-fulltime-physician-per-day",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/outpatients-per-fulltime-physician-per-day/values.json × r2:app/ranking/inpatients-per-fulltime-physician-per-day/values.json",
+  "label": "一般病院外来患者数と一般病院在院患者数",
+  "pearsonR": 0.4696381627139541,
+  "axes": {
+    "x": {
+      "metricKey": "outpatients-per-fulltime-physician-per-day",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inpatients-per-fulltime-physician-per-day",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

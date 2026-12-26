@@ -2392,3 +2392,15 @@ b1000-g14-b1-12270654,2026-12-26,nursery-enrolled-children-four-groups-prefectur
 b1000-g14-c1-12270659,2026-12-26,health-checkup-heart-disease-history-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38632,20444,0.3145,pass,PASS,142
 b1000-g14-c1-12270659,2026-12-26,japan-health-insurance-society-dependents-count-rank-shift-basics,claude-sonnet,claude-sonnet,medium,3,3,58668,28836,0.4791,pass,PASS,205
 b1000-g14-c1-12270659,2026-12-26,net-migration-aged-65-plus-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,3,71133,39585,0.6368,pass,PASS,284
+b1000-g15-a1-12270704,2026-12-26,outpatients-per-fulltime-physician-per-day-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16571,6281,0.1291,pass,PASS,46
+b1000-g15-a1-12270704,2026-12-26,outpatients-treated-outside-prefecture-rate-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38915,14754,0.3032,pass,REVISE,110
+b1000-g15-a1-12270704,2026-12-26,parttime-monthly-active-job-seekers-regular-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36516,13346,0.2795,pass,PASS,97
+b1000-g15-a1-12270704,2026-12-26,parttime-job-placements-regular-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56008,22971,0.4537,pass,PASS,169
+b1000-g15-a1-12270704,2026-12-26,patient-survey-inpatients-cerebrovascular-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39825,10223,0.2615,pass,REVISE,74
+b1000-g15-a1-12270704,2026-12-26,parttime-new-job-applications-regular-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37549,14980,0.3000,pass,PASS,107
+b1000-g15-a1-12270704,2026-12-26,patient-survey-inpatients-total-patient-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36203,11329,0.2581,pass,REVISE,82
+b1000-g15-a1-12270704,2026-12-26,pedestrian-vehicle-traffic-accident-share-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36881,12545,0.2730,pass,PASS,86
+b1000-g15-a1-12270704,2026-12-26,patient-survey-outpatients-diabetes-facility-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,48858,13241,0.3278,reject,REVISE,96
+b1000-g15-a1-12270704,2026-12-26,persons-with-subjective-symptoms-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55975,16331,0.3872,pass,PASS,117
+b1000-g15-a1-12270704,2026-12-26,pharmacy-sunday-opening-registered-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38896,19914,0.3547,pass,PASS,141
+b1000-g15-a1-12270704,2026-12-26,pollution-complaint-received-typical-7-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38355,18373,0.3371,pass,PASS,138

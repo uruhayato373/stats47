@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "persons-with-subjective-symptoms",
+  "year": "2022",
+  "unit": "千人",
+  "label": "有訴者数",
+  "source": "r2:app/ranking/persons-with-subjective-symptoms/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug persons-with-subjective-symptoms-rank-shift-prefecture-gap --keys persons-with-subjective-symptoms --year 2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pollution-complaint-received-typical-7-count",
+  "yKey": "pollution-complaints-received-per-100k",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/pollution-complaint-received-typical-7-count/values.json × r2:app/ranking/pollution-complaints-received-per-100k/values.json",
+  "label": "公害苦情受付件数（典型7公害）と公害苦情受付件数（人口10万人当たり）",
+  "pearsonR": 0.42291556605708774,
+  "axes": {
+    "x": {
+      "metricKey": "pollution-complaint-received-typical-7-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "pollution-complaints-received-per-100k",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}
