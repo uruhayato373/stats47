@@ -1564,6 +1564,8 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キュー: 公開中の図のうち133記事214枚で年・年度の書き方か出典が指標の定義と違う (一覧 data/blog/chart-axes-queue.json の definition)。改稿中の20記事は差し替え稿で直る。残り113記事が未着手。quality-gate は改稿で消えた /ranking/ リンクを止めない (blog:compare-published で見る)
 - **観測 (2026-12-26)** 成長キューA5: 公開中の誤り。precipitation-snow-regional-gap の降雪量 (青森567cm等) が出所の maximum-snow-depth と一致しない。pachinko-shop-density-per-10k-vs-high-school-education-cost は行政の高校教育費を通学費等を含む支出として説明。water-sewage-crisis の「更新に130年」「山梨県で約30%値上げ」は出典なし。public-phone-prefecture-vanishing の「19,894台→2,045台」は県平均。いずれも統合案の対象 (2026-12-26-growth-duplicates.md)
 - **観測 (2026-12-26)** 公開中の図の定義違い (残り113記事): 91本を機械で直し差し替え稿にした (align-figure-definition.mjs、審査は未実施)。18本は統合案・差別化の対象で別に扱う。年と年度の違いを本文で説明する agriculture-output-employment-productivity-gap・sixth-industry-direct-sales と、取り出しに失敗する pollution-complaints-regional-map は人が読んで直す
+- **観測 (2026-12-26)** quality-gate の順位の照合は、同じ値の県を連番で数えるため「4位タイ」「28位タイ」のような正しい順位を不整合と警告する (パチンコの記事の宮崎県・大阪府で観測)
+- **観測 (2026-12-26)** barber-beauty-salon-count-per-100k の宮城県は2010年度だけ114.2 (2009年度315.4、2011年度310.5)。公開R2の値で確認。原因は未確認で、この年の順位と全国の並びに影響する。元の統計の注記を確かめる
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
