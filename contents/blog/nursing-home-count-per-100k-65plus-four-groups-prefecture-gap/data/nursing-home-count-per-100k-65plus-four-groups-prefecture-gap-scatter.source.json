@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nursing-home-count-per-100k-65plus",
+  "yKey": "nursing-welfare-facility-count-per-100k-65plus",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/nursing-home-count-per-100k-65plus/values.json × r2:app/ranking/nursing-welfare-facility-count-per-100k-65plus/values.json",
+  "label": "老人ホーム数と介護老人福祉施設数",
+  "pearsonR": 0.04684630847566083,
+  "axes": {
+    "x": {
+      "metricKey": "nursing-home-count-per-100k-65plus",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursing-welfare-facility-count-per-100k-65plus",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

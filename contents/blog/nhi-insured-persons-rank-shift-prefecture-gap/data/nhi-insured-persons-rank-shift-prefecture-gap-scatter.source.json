@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nhi-insured-persons",
+  "yKey": "national-health-insurance-treatment-cost-per-insured",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 円",
+  "source": "r2:app/ranking/nhi-insured-persons/values.json × r2:app/ranking/national-health-insurance-treatment-cost-per-insured/values.json",
+  "label": "国民健康保険被保険者数と国民健康保険被保険者1人当たり診療費",
+  "pearsonR": -0.5306833982641934,
+  "axes": {
+    "x": {
+      "metricKey": "nhi-insured-persons",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-health-insurance-treatment-cost-per-insured",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}
