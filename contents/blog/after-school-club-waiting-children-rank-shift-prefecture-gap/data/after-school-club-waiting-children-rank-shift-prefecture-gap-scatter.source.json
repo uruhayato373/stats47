@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "after-school-club-waiting-children",
+  "yKey": "after-school-club-waiting-children-per-100-registered",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/after-school-club-waiting-children/values.json × r2:app/ranking/after-school-club-waiting-children-per-100-registered/values.json",
+  "label": "放課後児童クラブの待機児童数（総数）と放課後児童クラブの待機児童数（登録児童100人当たり）",
+  "pearsonR": 0.5729432626290695,
+  "axes": {
+    "x": {
+      "metricKey": "after-school-club-waiting-children",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "after-school-club-waiting-children-per-100-registered",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

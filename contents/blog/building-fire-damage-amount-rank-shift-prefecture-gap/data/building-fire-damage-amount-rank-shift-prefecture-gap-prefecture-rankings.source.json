@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "building-fire-damage-amount",
+  "year": "2023",
+  "unit": "千円",
+  "label": "建物火災損害額（総数）",
+  "source": "r2:app/ranking/building-fire-damage-amount/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug building-fire-damage-amount-rank-shift-prefecture-gap --keys building-fire-damage-amount --year 2023"
+}

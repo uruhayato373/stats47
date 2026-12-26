@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary-long-term-absent-students",
+  "year": "2023",
+  "unit": "人",
+  "label": "小学校長期欠席児童数",
+  "source": "r2:app/ranking/elementary-long-term-absent-students/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary-school-children-count-similar-pairs-prefecture-gap --keys elementary-long-term-absent-students --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ambulance-dispatch-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "救急出動件数",
+  "source": "r2:app/ranking/ambulance-dispatch-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ambulance-dispatch-count-top10-overlap-prefecture-gap --keys ambulance-dispatch-count --year 2023"
+}

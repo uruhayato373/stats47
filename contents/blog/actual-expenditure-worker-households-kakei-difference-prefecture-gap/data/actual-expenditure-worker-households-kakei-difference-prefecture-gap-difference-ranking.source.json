@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "actual-expenditure-worker-households-kakei",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "regular-income-worker-households-kakei",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "実支出から経常収入を引いた差",
+  "unit": "円",
+  "year": "2025"
+}

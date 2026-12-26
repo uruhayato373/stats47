@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-lesson-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "スポーツ月謝消費支出額",
+  "source": "r2:app/ranking/sports-lesson-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-lesson-consumption-expenditure-four-groups-prefecture-gap --keys sports-lesson-consumption-expenditure --year 2025"
+}

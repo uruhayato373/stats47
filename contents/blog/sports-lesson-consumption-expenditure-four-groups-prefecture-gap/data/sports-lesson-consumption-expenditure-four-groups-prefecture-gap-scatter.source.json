@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-lesson-consumption-expenditure",
+  "yKey": "sports-club-fee-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/sports-lesson-consumption-expenditure/values.json × r2:app/ranking/sports-club-fee-consumption-expenditure/values.json",
+  "label": "スポーツ月謝への支出とスポーツクラブ使用料への支出",
+  "pearsonR": 0.47456844482100097,
+  "axes": {
+    "x": {
+      "metricKey": "sports-lesson-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sports-club-fee-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
