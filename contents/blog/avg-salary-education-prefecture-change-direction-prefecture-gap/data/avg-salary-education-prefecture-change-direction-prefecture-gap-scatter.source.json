@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "avg-salary-education-prefecture",
+      "year": "2019",
+      "sourceName": "地方公務員給与実態調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "avg-salary-education-prefecture",
+      "year": "2024",
+      "sourceName": "地方公務員給与実態調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "avg-salary-police-prefecture",
+      "year": "2019",
+      "sourceName": "地方公務員給与実態調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "avg-salary-police-prefecture",
+      "year": "2024",
+      "sourceName": "地方公務員給与実態調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "displaySources": [
+    {
+      "label": "地方公務員給与実態調査"
+    }
+  ],
+  "label": "教育公務員平均給与月額の増減と警察職平均給与月額の増減",
+  "pearsonR": 0.2146243109350187,
+  "axes": {
+    "x": {
+      "year": "2024年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2024年",
+      "proof": "manifest"
+    }
+  }
+}

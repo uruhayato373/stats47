@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "gymnasium-count-public",
+  "year": "2021",
+  "unit": "施設",
+  "label": "体育館数",
+  "source": "r2:app/ranking/gymnasium-count-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tennis-court-public-size-comparison-prefecture-gap --keys gymnasium-count-public --year 2021"
+}

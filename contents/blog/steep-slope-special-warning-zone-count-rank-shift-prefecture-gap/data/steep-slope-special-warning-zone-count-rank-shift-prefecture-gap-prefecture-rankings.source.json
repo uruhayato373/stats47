@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "steep-slope-special-warning-zone-count",
+  "year": "2026",
+  "unit": "区域",
+  "label": "急傾斜地崩壊の特別警戒区域数",
+  "source": "r2:app/ranking/steep-slope-special-warning-zone-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug steep-slope-special-warning-zone-count-rank-shift-prefecture-gap --keys steep-slope-special-warning-zone-count --year 2026"
+}

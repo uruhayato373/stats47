@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vacant-houses-city",
+  "year": "2023",
+  "unit": "戸",
+  "label": "空き家数",
+  "source": "r2:app/ranking/vacant-houses-city/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug seismic-retrofit-owner-houses-since-2019-four-groups-prefecture-gap --keys vacant-houses-city --year 2023"
+}

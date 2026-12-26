@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-school-stationery-consumption-expenditure",
+  "yKey": "stationery-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/other-school-stationery-consumption-expenditure/values.json × r2:app/ranking/stationery-group-consumption-expenditure/values.json",
+  "label": "他の学習用文房具への支出と文房具への支出",
+  "pearsonR": 0.7144279368573474,
+  "axes": {
+    "x": {
+      "metricKey": "other-school-stationery-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "stationery-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

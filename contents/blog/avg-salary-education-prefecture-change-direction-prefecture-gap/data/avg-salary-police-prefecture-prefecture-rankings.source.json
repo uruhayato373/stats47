@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "avg-salary-police-prefecture",
+  "year": "2024",
+  "unit": "円",
+  "label": "警察職 平均給与月額",
+  "source": "r2:app/ranking/avg-salary-police-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug avg-salary-education-prefecture-change-direction-prefecture-gap --keys avg-salary-police-prefecture --year 2024"
+}

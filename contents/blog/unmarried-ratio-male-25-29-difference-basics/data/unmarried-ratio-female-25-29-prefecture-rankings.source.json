@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "unmarried-ratio-female-25-29",
+  "year": "2025",
+  "unit": "％",
+  "label": "未婚者割合（女性 25〜29歳）",
+  "source": "r2:app/ranking/unmarried-ratio-female-25-29/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug unmarried-ratio-male-25-29-difference-basics --keys unmarried-ratio-female-25-29 --year 2025"
+}
