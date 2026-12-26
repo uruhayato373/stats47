@@ -20,4 +20,5 @@ test("同じ値の県に違う順位を付けた文を止め、値が違う並�
   assert.equal(lintFigureCount("4位は三重県の3.54%、5位は岐阜県の3.54%でした。三重県と岐阜県の差はごくわずかです。", svg).blockers.length, 0);
   assert.equal(lintFigureCount("下位は43位の千葉県と44位の奈良県がともに127人です。", svg).blockers.length, 1);
   assert.equal(lintFigureCount("46位の徳島県と47位の高知県はどちらも四国にあります。", svg).blockers.length, 0);
+  assert.equal(lintFigureCount("6位の長野県は98.3％、7位の大阪府も98.3％、8位の富山県は97.8％です。", svg).blockers.length, 1);
 });

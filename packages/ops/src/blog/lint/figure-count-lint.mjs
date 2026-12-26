@@ -34,5 +34,11 @@ export function lintFigureCount(content, readFigure) {
       blockers.push(`TIED_RANK: ${areaA}と${areaB}は同じ値と書いているのに、${rankA}位と${rankB}位と書いています。同じ値なら同じ順位にしてください`);
     }
   }
+  // 「6位の長野県は98.3％、7位の大阪府も98.3％」
+  for (const [, rankA, areaA, valueA, rankB, areaB, valueB] of content.matchAll(/(\d+)位の([^、。\d]{2,6}?)[はがも](\d[\d,.]*[^\d、。]{0,8})、(?=(\d+)位の([^、。\d]{2,6}?)[はがも](\d[\d,.]*[^\d、。]{0,8}))/g)) {
+    if (rankA !== rankB && valueA === valueB && !content.includes(`${areaA}と${areaB}の差`)) {
+      blockers.push(`TIED_RANK: ${areaA}と${areaB}はどちらも${valueA}なのに、${rankA}位と${rankB}位と書いています。同じ値なら同じ順位にしてください`);
+    }
+  }
   return { blockers };
 }
