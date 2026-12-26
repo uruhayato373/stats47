@@ -1,4 +1,4 @@
-<!-- data-source: fiscal-fertility-scatter.json | generated: 2026-12-26T03:23:18.020Z -->
+<!-- data-source: fiscal-fertility-scatter.json | generated: 2026-12-26T06:16:36.710Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="財政力指数と合計特殊出生率・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
@@ -13,5 +13,5 @@
       <text x="944.1818181818182" y="1101.2068965517242" text-anchor="end" font-size="32" font-weight="700">東京都</text><text x="308.66666666666663" y="328.79310344827593" text-anchor="start" font-size="32" font-weight="700">沖縄県</text><text x="698.9696969696969" y="941.3971462544589" text-anchor="start" font-size="32" font-weight="700">神奈川県</text><text x="675.090909090909" y="754.9524375743163" text-anchor="end" font-size="32" font-weight="700">愛知県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">財政力指数（指数）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">合計特殊出生率</text>
-      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系・人口動態統計</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：総務省「都道府県決算カード」・人口動態調査</text>
     </g></svg>

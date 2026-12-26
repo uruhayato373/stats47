@@ -1,8 +1,8 @@
-<!-- data-source: passport-issuance-count-per-thousand-prefecture-rankings.json | generated: 2026-12-01T12:44:21.449Z -->
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="一般旅券発行件数ランキング" data-theme="dark" data-image-template="bar" data-domain-min="10.3" data-domain-max="50.9">
+<!-- data-source: passport-issuance-count-per-thousand-prefecture-rankings.json | generated: 2026-12-26T05:40:42.496Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="一般旅券発行件数（人口千人当たり）ランキング" data-theme="dark" data-image-template="bar" data-domain-min="10.3" data-domain-max="50.9">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
-      <text x="64" y="120" font-size="72" font-weight="700">一般旅券発行件数ランキング</text>
+      <text x="64" y="120" font-size="43" font-weight="700">一般旅券発行件数（人口千人当たり）ランキング</text>
       <text x="64" y="184" font-size="32" fill="#B5B5B5">2024年 · 単位：件 · 範囲：10.3–50.9</text>
       <text x="64" y="230" font-size="30" fill="#B5B5B5">人口千人当たり</text>
       

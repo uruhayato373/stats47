@@ -1,0 +1,18 @@
+{
+  "kind": "derived-table",
+  "rankingKeys": [
+    "earthquake-renovation-rate"
+  ],
+  "year": "2023",
+  "unit": "％",
+  "transform": "2019年以降に耐震改修工事をした持ち家の割合",
+  "source": [
+    "r2:app/ranking/earthquake-renovation-rate/values.json"
+  ],
+  "displaySources": [
+    {
+      "label": "総務省「住宅・土地統計調査」",
+      "url": "https://www.stat.go.jp/data/jyutaku/"
+    }
+  ]
+}
