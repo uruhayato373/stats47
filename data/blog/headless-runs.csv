@@ -1685,3 +1685,5 @@ b1000-g02-a4-12262042,2026-12-26,ambulance-transported-severe-top10-overlap-pref
 b1000-g02-a4-12262042,2026-12-26,coffee-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38344,30527,0.4586,pass,PASS,232
 b1000-g02-a4-12262042,2026-12-26,disabled-employment-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55932,17700,0.4007,pass,PASS,128
 b1000-g02-a4-12262042,2026-12-26,consumption-expenditure-total-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36955,12675,0.2746,pass,PASS,87
+b1000-g02-a5-12262050,2026-12-26,final-disposal-site-remaining-capacity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,23909,7246,0.1681,reject,,48
+b1000-g02-a5-12262050,2026-12-26,train-fare-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38715,16136,0.3162,pass,PASS,118
