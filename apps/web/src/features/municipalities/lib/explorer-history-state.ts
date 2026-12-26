@@ -1,3 +1,5 @@
+import { isMunicipalityKind, type MunicipalityKind } from './filter-municipality-ranking';
+
 /**
  * 全国版の絞り込みを「履歴の 1 件」に覚える。市区町村のページから戻ったときと再読み込みで、同じ条件・ページ・位置に戻す。
  *
@@ -10,6 +12,8 @@ export interface ExplorerHistoryState {
   rankingKey: string;
   query: string;
   prefectureCode: string;
+  /** 種別 (市・区・町・村)。空文字は絞り込みなし */
+  kind: MunicipalityKind | '';
   showAll: boolean;
   pageIndex: number;
   /** 表から市区町村のページへ進んだときの縦の位置 */
@@ -24,12 +28,14 @@ export function readExplorerHistoryState(rankingKey: string): ExplorerHistorySta
   if (!saved || saved.rankingKey !== rankingKey) return null;
   const query = typeof saved.query === 'string' ? saved.query : '';
   const prefectureCode = typeof saved.prefectureCode === 'string' ? saved.prefectureCode : '';
+  const kind = isMunicipalityKind(saved.kind) ? saved.kind : '';
   const showAll = saved.showAll === true;
-  if (!query.trim() && !prefectureCode && !showAll) return null;
+  if (!query.trim() && !prefectureCode && !kind && !showAll) return null;
   return {
     rankingKey,
     query,
     prefectureCode,
+    kind,
     showAll,
     pageIndex: Number.isInteger(saved.pageIndex) && (saved.pageIndex as number) > 0 ? (saved.pageIndex as number) : 0,
     scrollY: typeof saved.scrollY === 'number' ? saved.scrollY : null,

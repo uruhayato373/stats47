@@ -1541,6 +1541,43 @@
       "themes": []
     },
     {
+      "metricKey": "crude-death-rate-city",
+      "pageId": null,
+      "title": "粗死亡率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "death-count",
+            "denominatorKey": "resident-registry-population-japanese",
+            "scaleFactor": 1000,
+            "decimalPlaces": 2
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "eaade351e7754e5a"
+      },
+      "dependencies": [
+        "death-count",
+        "resident-registry-population-japanese"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:crude-death-rate-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:crude-death-rate-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cucumber-harvest-volume",
       "pageId": "ranking:cucumber-harvest-volume",
       "title": "きゅうりの収穫量",

@@ -149,6 +149,30 @@ describe('MunicipalityRankingExplorer', () => {
     expect(window.location.search).toBe('');
   }, 20000);
 
+  it('種別を選ぶと、同じ種別の中の順位を主に出し、全国順位を添える。戻ったときも同じ種別に戻す', async () => {
+    // 市と町を交互に並べる。全国 2 位と 4 位は町の 1 位と 2 位
+    const mixed = values.map((value, index) => ({ ...value, areaName: `北海道 自治体${index}${index % 2 ? '町' : '市'}` }));
+    fetchMock.mockImplementation(async () => Response.json({ rankingKey: 'population', yearCode: '2020', values: mixed }));
+    const first = renderExplorer();
+    const user = userEvent.setup();
+    await user.click(screen.getByRole('combobox', { name: '市・区・町・村で絞り込む' }));
+    await user.click(await screen.findByRole('option', { name: '町だけ' }, { timeout: 10000 }));
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/^60件$/));
+    const rows = await dataRows();
+    expect(rows[0]).toHaveTextContent('1位 全国2位');
+    expect(rows[1]).toHaveTextContent('2位 全国4位');
+    expect(screen.getByRole('columnheader', { name: '町の中の順位' })).toBeInTheDocument();
+    expect(trackUiInteraction).toHaveBeenCalledWith({ action: 'filter', target: 'table' });
+    expect(window.location.search).toBe('');
+    first.unmount();
+
+    renderExplorer();
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/^60件$/));
+    expect((await dataRows())[0]).toHaveTextContent('1位 全国2位');
+    fireEvent.click(screen.getByRole('button', { name: '条件を解除' }));
+    expect(screen.getByTestId('server-top')).toBeInTheDocument();
+  }, 20000);
+
   it('絞り込み中に読めなかったときは全国上位を出さず、エラーと再読み込みだけを出す', async () => {
     fetchMock.mockImplementationOnce(async () => new Response('', { status: 503 }));
     renderExplorer();
