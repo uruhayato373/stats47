@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-teachers",
+  "year": "2024",
+  "unit": "人",
+  "label": "中学校教員数",
+  "source": "r2:app/ranking/junior-high-school-teachers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-classes-similar-pairs-how-to --keys junior-high-school-teachers --year 2024"
+}

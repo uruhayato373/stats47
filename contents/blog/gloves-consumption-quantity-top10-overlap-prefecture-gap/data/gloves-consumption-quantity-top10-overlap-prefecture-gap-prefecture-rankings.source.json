@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "gloves-consumption-quantity",
+  "year": "2025",
+  "unit": "組",
+  "label": "手袋購入数量",
+  "source": "r2:app/ranking/gloves-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug gloves-consumption-quantity-top10-overlap-prefecture-gap --keys gloves-consumption-quantity --year 2025"
+}

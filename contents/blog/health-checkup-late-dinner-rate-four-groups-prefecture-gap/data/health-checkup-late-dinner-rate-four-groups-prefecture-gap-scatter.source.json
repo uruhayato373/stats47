@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-late-dinner-rate",
+  "yKey": "health-checkup-breakfast-skipping-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-late-dinner-rate/values.json × r2:app/ranking/health-checkup-breakfast-skipping-rate/values.json",
+  "label": "就寝前2時間以内の夕食が週3回以上の割合と朝食欠食が週3回以上の割合",
+  "pearsonR": 0.6152729607288685,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-late-dinner-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-breakfast-skipping-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

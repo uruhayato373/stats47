@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-high-school-classes",
+  "yKey": "junior-high-school-teachers",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "学級 × 人",
+  "source": "r2:app/ranking/junior-high-school-classes/values.json × r2:app/ranking/junior-high-school-teachers/values.json",
+  "label": "中学校学級数と中学校教員数",
+  "pearsonR": 0.9989091782707998,
+  "axes": {
+    "x": {
+      "metricKey": "junior-high-school-classes",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-school-teachers",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "amusement-industry-establishments",
+  "yKey": "amusement-industry-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/amusement-industry-establishments/values.json × r2:app/ranking/amusement-industry-employees/values.json",
+  "label": "娯楽業の事業所数と娯楽業の従業者数",
+  "pearsonR": 0.9769493236631928,
+  "axes": {
+    "x": {
+      "metricKey": "amusement-industry-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "amusement-industry-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

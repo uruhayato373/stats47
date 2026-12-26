@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-camping",
+  "year": "2021",
+  "unit": "％",
+  "label": "キャンプの行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-camping/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-fishing-top10-overlap-prefecture-gap --keys hobby-participation-rate-camping --year 2021"
+}

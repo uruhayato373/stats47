@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-survey-food-expenditure",
+  "yKey": "food-expenditure-ratio-multi-person-households",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × ％",
+  "source": "r2:app/ranking/household-survey-food-expenditure/values.json × r2:app/ranking/food-expenditure-ratio-multi-person-households/values.json",
+  "label": "食料支出と食料費割合",
+  "pearsonR": 0.030399760488846357,
+  "axes": {
+    "x": {
+      "metricKey": "household-survey-food-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "food-expenditure-ratio-multi-person-households",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

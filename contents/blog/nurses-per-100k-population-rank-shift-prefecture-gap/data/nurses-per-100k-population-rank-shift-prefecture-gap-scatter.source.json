@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nurses-per-100k-population",
+  "yKey": "nurse-count",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/nurses-per-100k-population/values.json × r2:app/ranking/nurse-count/values.json",
+  "label": "人口10万対看護師数と看護師数",
+  "pearsonR": -0.47044024606181994,
+  "axes": {
+    "x": {
+      "metricKey": "nurses-per-100k-population",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nurse-count",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}
