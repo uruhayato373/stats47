@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ambulance-vehicle-count",
+  "year": "2024",
+  "unit": "台",
+  "label": "救急自動車数（総数）",
+  "source": "r2:app/ranking/ambulance-vehicle-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-department-emergency-car-count-per-100k-rank-shift-prefecture-gap --keys ambulance-vehicle-count --year 2024"
+}

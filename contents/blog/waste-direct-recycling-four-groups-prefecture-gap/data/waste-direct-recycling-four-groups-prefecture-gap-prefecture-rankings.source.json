@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "waste-direct-recycling",
+  "year": "2023",
+  "unit": "t",
+  "label": "ごみ処理量（直接資源化）",
+  "source": "r2:app/ranking/waste-direct-recycling/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-direct-recycling-four-groups-prefecture-gap --keys waste-direct-recycling --year 2023"
+}

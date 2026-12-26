@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disabled-job-placement-count",
+  "year": "2024",
+  "unit": "件",
+  "label": "障害者就職件数",
+  "source": "r2:app/ranking/disabled-job-placement-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disabled-employment-rate-rank-shift-prefecture-gap --keys disabled-job-placement-count --year 2024"
+}

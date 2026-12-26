@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manufacturing-shipment-amount",
+  "year": "2024",
+  "unit": "百万円",
+  "label": "製造品出荷額等",
+  "source": "r2:app/ranking/manufacturing-shipment-amount/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug manufacturing-industry-added-value-difference-basics --keys manufacturing-shipment-amount --year 2024"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "manufacturing-industry-added-value",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "製造業付加価値額から製造品出荷額等を引いた差",
+  "unit": "百万円",
+  "year": "2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "future-burden-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "将来負担比率",
+  "source": "r2:app/ranking/future-burden-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug real-public-debt-service-ratio-four-groups-basics --keys future-burden-ratio --year 2024"
+}

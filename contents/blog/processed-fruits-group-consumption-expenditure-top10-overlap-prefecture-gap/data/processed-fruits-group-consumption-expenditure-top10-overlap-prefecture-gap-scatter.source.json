@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "processed-fruits-group-consumption-expenditure",
+  "yKey": "fruits-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/processed-fruits-group-consumption-expenditure/values.json × r2:app/ranking/fruits-group-consumption-expenditure/values.json",
+  "label": "果物加工品への支出と果物への支出",
+  "pearsonR": 0.6458203462711799,
+  "axes": {
+    "x": {
+      "metricKey": "processed-fruits-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fruits-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
