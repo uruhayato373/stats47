@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rooms-per-dwelling-owner",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    },
+    {
+      "rankingKey": "rooms-per-dwelling-rented",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "居住室数（持ち家）と居住室数（借家）",
+  "unit": "室",
+  "year": "2023"
+}

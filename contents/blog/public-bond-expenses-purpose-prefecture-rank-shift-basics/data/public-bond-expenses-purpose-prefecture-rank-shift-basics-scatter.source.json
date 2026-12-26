@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-bond-expenses-purpose-prefecture",
+  "yKey": "real-public-debt-service-ratio",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/public-bond-expenses-purpose-prefecture/values.json × r2:app/ranking/real-public-debt-service-ratio/values.json",
+  "label": "公債費と実質公債費比率",
+  "pearsonR": 0.12187480759653917,
+  "axes": {
+    "x": {
+      "metricKey": "public-bond-expenses-purpose-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "real-public-debt-service-ratio",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
