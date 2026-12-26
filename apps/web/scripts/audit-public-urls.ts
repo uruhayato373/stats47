@@ -42,12 +42,12 @@ import { MUNICIPALITY_THEME_FOR_PREFECTURE_THEME } from "@stats47/data-configs/g
 import { publishedGeoQuestionPaths } from "@stats47/gis/geo-questions";
 import { INFRA_NETWORKS } from "@stats47/gis/infra-history";
 import { buildMunicipalityPrefectureRanking } from "@stats47/ranking";
-import { readActiveKeysForSitemapFromR2, readRankingItemsByCategoryFromR2, readRankingItemsBySurveyFromR2, readSurveysFromR2 } from "@stats47/ranking/server";
+import { readActiveKeysForSitemapFromR2, readRankingItemsByCategoryFromR2, readRankingItemFromR2, readRankingItemsBySurveyFromR2, readSurveysFromR2 } from "@stats47/ranking/server";
 import { municipalityRankingsForSurvey } from "@stats47/ranking/survey";
 import { isOk } from "@stats47/types";
 
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
-import { comparePopulation, followRedirects, groupByWave, judgeUrl, keepsRegion, measureReach, REASONS, summarizeUrls } from "../../../packages/ops/src/audit/public-url-audit-core.mjs";
+import { comparePopulation, countNextComparisons, countPeerInbound, followRedirects, groupByWave, judgeUrl, keepsRegion, linkProblem, measureReach, REASONS, summarizeUrls } from "../../../packages/ops/src/audit/public-url-audit-core.mjs";
 import { inspectPageHtml, LIVE_REPRESENTATIVES } from "../../../packages/ops/src/audit/public-url-live.mjs";
 import { readCatalogPages } from "../../../packages/ops/src/content-types/content-types-io.mjs";
 import { parseCsv } from "../../../packages/ops/src/search-growth/lib/sources.mjs";
@@ -64,9 +64,10 @@ import { MUNICIPALITY_RANKING_SLUG_REDIRECTS } from "../src/config/municipality-
 import { SITEMAP_HELD_KINDS, SITEMAP_SEGMENTS } from "../src/config/sitemap-segments";
 import { UNPUBLISHED_BLOG_SLUGS } from "../src/config/unpublished-blog-slugs";
 import { listPublishableCitiesInPrefecture, PUBLISHABLE_CITIES } from "../src/features/area-profile/constants/publishable-cities";
+import { linkedBlogSlugs, selectBlogRelated } from "../src/features/content-navigation/select-blog-related";
 import { getSpecialWardCodes } from "../src/features/municipalities/services/special-ward-codes";
 import { STOREFRONT_PRODUCTS } from "../src/features/products";
-import { selectRelatedRankings } from "../src/features/ranking/components/RelatedRankingsGrid/select-related-rankings";
+import { selectGridRankings } from "../src/features/ranking/components/RelatedRankingsGrid/select-related-rankings";
 import { AREA_THEME_SLUGS } from "../src/features/theme-dashboard/config/area-theme-slugs";
 import { MIN_INDEXABLE_TAG_ARTICLES } from "../src/lib/url-policy";
 import middleware from "../src/middleware";
@@ -103,6 +104,10 @@ type Row = {
   inboundTypes: string[];
   registration: string;
   search: { impressions: number; clicks: number } | null;
+  next: number | null;
+  listed: boolean | null;
+  peerInbound: number | null;
+  repeated: number;
   verdict?: string;
   reason?: string | null;
   reasons?: string[];
@@ -247,7 +252,7 @@ async function main() {
 
   const blogSnapshot = JSON.parse((await fetchText(`${R2}/app/blog/all.json`)) ?? "null");
   if (!blogSnapshot) throw new Error("ブログの索引 (app/blog/all.json) を読めない");
-  const articles = (blogSnapshot.articles as { slug: string; published: boolean; publishedAt: string; tags: { tagKey: string }[]; surveyIds?: string[]; rankingRefs?: { rankingKey: string }[] }[])
+  const articles = (blogSnapshot.articles as { slug: string; title: string; published: boolean; publishedAt: string; tags: { tagKey: string }[]; surveyIds?: string[]; rankingRefs?: { rankingKey: string }[] }[])
     .filter((a) => a.published)
     .sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? "") || a.slug.localeCompare(b.slug));
   const bodies = new Map<string, string | null>();
@@ -319,6 +324,13 @@ async function main() {
   const databookKeys = collectTemplateMetricKeys(AREA_DATABOOK_TEMPLATE);
   const rankingCategory = new Map<string, string>();
   for (const [category, items] of categoryItems) for (const i of items) if (!rankingCategory.has(i.rankingKey)) rankingCategory.set(i.rankingKey, category);
+  // 分野の一覧にまだ載っていないランキングも、ページは自分の分野の一覧から関連を出す
+  const unlistedCategory = new Map<string, string>();
+  const unlisted = [...index].filter((u) => typeOf(u) === "ranking").map((u) => u.split("/")[2]).filter((key) => !rankingCategory.has(key));
+  await pool(unlisted, CONCURRENCY, async (key) => {
+    const item = await readRankingItemFromR2(key, "prefecture");
+    if (isOk(item) && item.data?.categoryKey) unlistedCategory.set(key, item.data.categoryKey);
+  });
 
   // 関連記事 (ランキング 3 本・記事 5 本)。選び方は公開アプリと同じ関数
   const articlePages = articles.map((a) => ({
@@ -334,6 +346,37 @@ async function main() {
     return selectContentRecommendations(rankingPage ? [rankingPage, ...articlePages] : articlePages, contentLinks, {
       sourceId, kinds: ["blog"], limit, ...(own ? { rankingKeys: own.rankingKeys, tagIds: own.tagIds } : {}),
     } as never).map((item: { href: string }) => item.href);
+  };
+
+  const articleBySlug = new Map(articles.map((a) => [a.slug, a]));
+  const linkedOf = (slug: string) => linkedBlogSlugs(bodies.get(slug) ?? "", slug);
+  const related = new Map<string, string[]>();
+  const blogRelated = (slug: string): string[] => {
+    let hit = related.get(slug);
+    if (!hit) {
+      const own = articlePageById.get(`blog:${slug}`)!;
+      const linkedSlugs = linkedOf(slug);
+      const candidates = selectContentRecommendations(articlePages, contentLinks, {
+        sourceId: own.id, kinds: ["blog"], rankingKeys: own.rankingKeys, tagIds: own.tagIds, limit: 5 + linkedSlugs.length,
+      } as never);
+      hit = selectBlogRelated({ slug, candidates, linkedSlugs, articles, surveyIds: articleBySlug.get(slug)!.surveyIds ?? [], hrefOf: (target) => hrefFor("blog", { slug: target }), limit: 5 }).map((item) => item.href);
+      related.set(slug, hit);
+    }
+    return hit;
+  };
+  // 記事の「この記事のデータを確かめる」(app/blog/[slug]/page.tsx と同じ呼び方)
+  const catalogPages = catalog as unknown as ContentPage[];
+  const dataNavigation = (slug: string): string[] =>
+    selectContentRecommendations([...catalogPages, ...articlePages], contentLinks, {
+      sourceId: `blog:${slug}`, kinds: ["ranking", "municipality-ranking", "geo", "theme"], rankingKeys: articlePageById.get(`blog:${slug}`)!.rankingKeys, limit: 3,
+    } as never).map((item: { href: string }) => toPath(SITE_ORIGIN + item.href));
+  const bodyLinks = (slug: string): string[] => extractInternalLinks(bodies.get(slug) ?? "").map((l: { href: string }) => toPath(SITE_ORIGIN + l.href));
+  /** 本文が既にリンクしている記事を、関連記事がもう一度出している数 */
+  const repeatedNextLinks = (url: string): number => {
+    const [, kind, slug] = url.split("/");
+    if (kind !== "blog" || !articleBySlug.has(slug)) return 0;
+    const inBody = new Set(bodyLinks(slug).map((u) => u.split(/[?#]/)[0]));
+    return blogRelated(slug).filter((u) => inBody.has(u)).length;
   };
 
   // 全ページの共通の枠 (ヘッダー・左の一覧・フッター)。/about の HTML と一致することを --live で確かめる
@@ -421,13 +464,13 @@ async function main() {
       case "municipality-pref-ranking":
         return [muni(s[2]), ...prefSiblings.get(s[2])!, ...neighbors.get(s[2])!.filter((k) => isMunicipalityPrefectureRankingPage(k, s[3])).map((k) => muniPref(k, s[3]))];
       case "ranking": {
-        const category = rankingCategory.get(s[1]);
-        const items = category ? categoryItems.get(category)! : [];
-        return [...selectRelatedRankings(items, s[1], 9).map((i) => ranking(i.rankingKey)), ...relatedArticles(`ranking:${s[1]}`, 3), ...PREFECTURE_AREA_CODES.map(area), ...(KNOWN_MUNICIPALITY_RANKING_KEYS.has(s[1]) ? [muni(s[1])] : [])];
+        const category = rankingCategory.get(s[1]) ?? unlistedCategory.get(s[1]);
+        const items = category ? (categoryItems.get(category) ?? []) : [];
+        return [...selectGridRankings(items, s[1], 9).map((i) => ranking(i.rankingKey)), ...relatedArticles(`ranking:${s[1]}`, 3), ...PREFECTURE_AREA_CODES.map(area), ...(KNOWN_MUNICIPALITY_RANKING_KEYS.has(s[1]) ? [muni(s[1])] : [])];
       }
       case "blog": {
         const article = articles.find((a) => a.slug === s[1]);
-        return [...extractInternalLinks(bodies.get(s[1]) ?? "").map((l: { href: string }) => toPath(SITE_ORIGIN + l.href)), ...(article?.tags ?? []).slice(0, 5).map((t) => tag(t.tagKey)), ...relatedArticles(`blog:${s[1]}`, 5)];
+        return [...bodyLinks(s[1]), ...(article?.tags ?? []).slice(0, 5).map((t) => tag(t.tagKey)), ...(article ? [...blogRelated(s[1]), ...dataNavigation(s[1])] : [])];
       }
       case "tag":
         return [...(tagArticles.get(s[1]) ?? []).slice(0, 50).map(blog), ...indexableTags.map(tag)];
@@ -439,17 +482,19 @@ async function main() {
   const passThrough = blogPages.slice(1);
   const pages = [...index, ...noindex];
   const globalSet = new Set(GLOBAL);
+  const published = new Set(pages);
   const mark = (label: string) => has("--timing") && console.error(`${label}: ${((Date.now() - started) / 1000).toFixed(1)} 秒`);
   mark("取得まで");
   const unknownLinks: [string, string][] = [];
   const types = new Map<string, string>();
   const cachedTypeOf = (u: string) => types.get(u) ?? (types.set(u, typeOf(u)), types.get(u)!);
-  const { depth, inbound } = measureReach([...pages, ...passThrough], (url) => [...GLOBAL, ...outlinksOf(url)], {
+  const { depth, inbound, next } = measureReach([...pages, ...passThrough], (url) => [...GLOBAL, ...outlinksOf(url)], {
     typeOf: cachedTypeOf,
     onUnknown: (from: string, to: string) => unknownLinks.push([from, to]),
   });
 
   mark("到達距離まで");
+  const peerInbound = countPeerInbound(next, cachedTypeOf, "ranking");
   // ---------------------------------------------------------------- 判定
   const rows: Row[] = [];
   const add = (url: string, type: string, intent: Row["intent"], route: Row["route"]) => {
@@ -467,6 +512,10 @@ async function main() {
       inboundTypes: link ? [...link.types].sort() : [],
       registration: registrationOf(url),
       search: search.get(url) ?? null,
+      next: next.has(url) ? countNextComparisons(url, outlinksOf(url).filter((u) => published.has(u)), cachedTypeOf) : null,
+      listed: type === "ranking" && intent === "index" ? rankingCategory.has(url.split("/")[2]) : null,
+      peerInbound: type === "ranking" && next.has(url) ? (peerInbound.get(url) ?? 0) : null,
+      repeated: intent === "index" ? repeatedNextLinks(url) : 0,
     };
     rows.push(Object.assign(row, judgeUrl(row as never)));
   };
@@ -512,12 +561,12 @@ async function main() {
   mark("判定まで");
   // ---------------------------------------------------------------- リンク切れ (公開ページが、転送・410 の URL を指している)
   const linkIssues = new Map<string, { target: string; result: string; final: string; owner: "A" | "B"; from: string[] }>();
-  const published = new Set(pages);
   const checkLink = (from: string, target: string, owner: "A" | "B") => {
     if (published.has(target)) return;
     const route = followRedirects(target, resolveOnce) as Row["route"];
-    if (route.kind === "page" && typeOf(target) !== "unknown") return;
-    const hit = linkIssues.get(`${owner}${target}`) ?? { target, owner, from: [], final: route.final ?? target, result: route.kind === "redirect" ? (route.finalKind === "page" ? "転送" : "転送先が無い") : "410" };
+    const result = linkProblem(target, { published, route, type: typeOf(target) });
+    if (!result) return;
+    const hit = linkIssues.get(`${owner}${target}`) ?? { target, owner, from: [], final: route.final ?? target, result };
     if (!hit.from.includes(from)) hit.from.push(from);
     linkIssues.set(`${owner}${target}`, hit);
   };
@@ -554,7 +603,7 @@ async function main() {
   const titles = new Map<string, string[]>();
   const addTitle = (title: string | null | undefined, url: string) => title && titles.set(title, [...(titles.get(title) ?? []), url]);
   for (const items of categoryItems.values()) for (const i of items as { seoTitle?: string; rankingKey: string }[]) addTitle(i.seoTitle, ranking(i.rankingKey));
-  for (const a of articles as unknown as { title: string; slug: string }[]) addTitle(a.title, blog(a.slug));
+  for (const a of articles) addTitle(a.title, blog(a.slug));
   const duplicateTitles = [...titles].map(([title, urls]) => ({ title, urls: [...new Set(urls)].filter((u) => index.has(u)) })).filter((d) => d.urls.length > 1);
 
   mark("リンクまで");
@@ -612,6 +661,19 @@ async function main() {
   const held = Object.entries(SITEMAP_HELD_KINDS).map(([type, reason]) => ({ type, count: rows.filter((r) => r.type === type && r.intent === "index" && !r.inSitemap).length, reason }));
   const liveExtra = [...liveAll].filter((u) => !inSitemap.has(u));
   const issues = [...linkIssues.values()].sort((a, b) => b.from.length - a.from.length || a.target.localeCompare(b.target));
+  // 種別ごとの処置。リンク切れ・転送経由は、そのリンクを出しているページの種別で数える
+  const linkCounts = new Map<string, { broken: number; redirected: number }>();
+  for (const issue of issues) {
+    for (const from of issue.from) {
+      const t = linkCounts.get(cachedTypeOf(from)) ?? { broken: 0, redirected: 0 };
+      t[issue.result === "転送" ? "redirected" : "broken"]++;
+      linkCounts.set(cachedTypeOf(from), t);
+    }
+  }
+  const linkTable = Object.fromEntries(Object.entries(summary.byType).map(([type, value]) => {
+    const t = value as { total: number; orphan: number; repeated: number; next: { has: number; none: number; notCompared: number } };
+    return [type, { total: t.total, orphan: t.orphan, ...(linkCounts.get(type) ?? { broken: 0, redirected: 0 }), repeated: t.repeated, nextHas: t.next.has, nextNone: t.next.none, notCompared: t.next.notCompared }];
+  }));
   // 指標ごとの表は 1 行に 1 指標で書き、差分で読めるようにする
   const report = {
     generatedAt: new Date().toISOString(),
@@ -626,14 +688,18 @@ async function main() {
     links: { broken: issues.filter((i) => i.result !== "転送"), redirected: issues.filter((i) => i.result === "転送") },
     unregistered,
     duplicateTitles,
+    linkTable,
     reach: { depthByType, singleSource, singleSourceArticles: rows.filter((r) => r.type === "blog" && r.inbound === 1).map((r) => r.url) },
     prefectureRankingWaves: waves,
     availability,
     live,
   };
 
+  console.log("種別ごとのリンク:");
+  console.table(linkTable);
   console.log(`対象 ${summary.totals.total} URL = 正常 ${summary.totals.ok} + 是正 ${summary.totals.fix} + 未検証 ${summary.totals.unverified} (${((Date.now() - started) / 1000).toFixed(0)} 秒)`);
-  console.table(Object.fromEntries(Object.entries(summary.byType)));
+  const columns = ["total", "ok", "fix", "unverified", "index", "noindex", "sitemap", "maxDepth", "unreachable"];
+  console.table(summary.byType, columns);
   console.log("基準との差:", JSON.stringify(report.baseline.rows));
   console.log("サイトマップ:", JSON.stringify(report.sitemap));
   for (const [reason, f] of Object.entries(fixes)) console.log(`- [担当${f.owner}] ${f.label} (${reason}): ${f.count} 件 ${JSON.stringify(f.byType)}`);
