@@ -7,7 +7,7 @@ type Named = { name: string; v: number };
 
 export default relationAnalysis({
   ...DEFS.f08,
-  key: "obesity-car-society", issue: "issue:F08", slug: "male-bmi-car-commute-prefectures",
+  key: "obesity-car-society", issue: "issue:F08", slug: "bmi-car-commute-prefectures",
   question: "肥満が多い県はどこで、車社会と関係するか",
   typeReason: "問いの台帳 F08 に答える。特定健診のBMI25以上の割合と通勤の車の割合を県で比べる",
   questionTerms: ["肥満", "車社会"],

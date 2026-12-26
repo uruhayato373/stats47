@@ -2,7 +2,7 @@
 title: "肥満が多い県はどこで、車社会と関係するのか"
 seoTitle: "肥満が多い県は車社会？健診のBMI25以上の割合と車通勤を47都道府県で比較"
 description: "2023年度の特定健診のBMI25以上の人の割合と、2020年の車通勤・通学の割合を47都道府県で比べました。関係は弱く、沖縄県や青森県の高さは車の割合では説明できません。"
-slug: male-bmi-car-commute-prefectures
+slug: bmi-car-commute-prefectures
 publishedAt: 未定
 published: false
 tags: ["健康", "通勤", "自動車", "都道府県比較", "相関分析"]
