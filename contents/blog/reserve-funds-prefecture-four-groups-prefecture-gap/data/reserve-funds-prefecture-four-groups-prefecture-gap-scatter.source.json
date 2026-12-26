@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "reserve-funds-prefecture",
+  "yKey": "carryover-income-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/reserve-funds-prefecture/values.json × r2:app/ranking/carryover-income-prefecture/values.json",
+  "label": "積立金と繰入金",
+  "pearsonR": 0.9840896349088877,
+  "axes": {
+    "x": {
+      "metricKey": "reserve-funds-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "carryover-income-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

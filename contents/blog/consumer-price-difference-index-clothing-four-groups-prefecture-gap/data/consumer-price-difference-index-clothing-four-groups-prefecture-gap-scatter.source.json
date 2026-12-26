@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "consumer-price-difference-index-clothing-footwear",
+  "yKey": "cpi-change-rate-clothing",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": " × ％",
+  "source": "r2:app/ranking/consumer-price-difference-index-clothing-footwear/values.json × r2:app/ranking/cpi-change-rate-clothing/values.json",
+  "label": "消費者物価地域差指数と消費者物価指数変化率",
+  "pearsonR": 0.08027086981845297,
+  "axes": {
+    "x": {
+      "metricKey": "consumer-price-difference-index-clothing-footwear",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cpi-change-rate-clothing",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

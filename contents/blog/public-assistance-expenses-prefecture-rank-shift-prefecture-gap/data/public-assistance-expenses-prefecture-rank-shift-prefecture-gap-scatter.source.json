@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-assistance-expenses-prefecture",
+  "yKey": "public-assistance-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/public-assistance-expenses-prefecture/values.json × r2:app/ranking/public-assistance-expenditure-ratio-pref-finance/values.json",
+  "label": "生活保護費と生活保護費割合",
+  "pearsonR": 0.6889479246926014,
+  "axes": {
+    "x": {
+      "metricKey": "public-assistance-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-assistance-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

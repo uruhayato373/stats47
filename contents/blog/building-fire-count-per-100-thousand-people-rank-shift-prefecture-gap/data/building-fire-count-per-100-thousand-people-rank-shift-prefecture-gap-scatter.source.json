@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "building-fire-count-per-100-thousand-people",
+  "yKey": "fire-damage-amount",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "件 × 千円",
+  "source": "r2:app/ranking/building-fire-count-per-100-thousand-people/values.json × r2:app/ranking/fire-damage-amount/values.json",
+  "label": "火災出火件数と火災損害額",
+  "pearsonR": -0.2034254167776683,
+  "axes": {
+    "x": {
+      "metricKey": "building-fire-count-per-100-thousand-people",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-damage-amount",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

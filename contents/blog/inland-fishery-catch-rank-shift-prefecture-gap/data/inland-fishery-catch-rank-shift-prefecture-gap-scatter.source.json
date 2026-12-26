@@ -1,0 +1,32 @@
+{
+  "kind": "scatter",
+  "xKey": "inland-fishery-catch",
+  "yKey": "inland-aquaculture-harvest",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "トン × トン",
+  "source": "r2:app/ranking/inland-fishery-catch/values.json × r2:app/ranking/inland-aquaculture-harvest/values.json",
+  "label": "内水面漁業漁獲量と内水面養殖業収獲量",
+  "pearsonR": -0.10817518880535695,
+  "excludedAreas": [
+    "滋賀県",
+    "京都府",
+    "大阪府",
+    "兵庫県"
+  ],
+  "exclusionReason": "原典に数値の掲載が無い都道府県",
+  "expectedPointCount": 43,
+  "axes": {
+    "x": {
+      "metricKey": "inland-fishery-catch",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inland-aquaculture-harvest",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

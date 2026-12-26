@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "work-avg-time-employed-male",
+  "year": "2021",
+  "unit": "分",
+  "label": "仕事の平均時間（男性・有業者）",
+  "source": "r2:app/ranking/work-avg-time-employed-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug work-avg-time-employed-female-difference-prefecture-gap --keys work-avg-time-employed-male --year 2021"
+}

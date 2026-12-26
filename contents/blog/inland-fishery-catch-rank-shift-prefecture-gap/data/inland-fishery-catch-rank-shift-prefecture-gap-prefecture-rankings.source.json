@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inland-fishery-catch",
+  "year": "2023",
+  "unit": "トン",
+  "label": "内水面漁業漁獲量",
+  "source": "r2:app/ranking/inland-fishery-catch/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inland-fishery-catch-rank-shift-prefecture-gap --keys inland-fishery-catch --year 2023"
+}

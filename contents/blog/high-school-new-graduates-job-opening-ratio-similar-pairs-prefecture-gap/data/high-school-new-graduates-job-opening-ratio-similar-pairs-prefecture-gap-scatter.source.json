@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-new-graduates-job-opening-ratio",
+  "yKey": "high-school-new-graduates-employment-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "倍 × ％",
+  "source": "r2:app/ranking/high-school-new-graduates-job-opening-ratio/values.json × r2:app/ranking/high-school-new-graduates-employment-rate/values.json",
+  "label": "高等学校新規卒業者の求人倍率と高等学校新規卒業者の就職率",
+  "pearsonR": 0.008308297182777032,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-new-graduates-job-opening-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-new-graduates-employment-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1176,3 +1176,15 @@ b500-g06-a3-12261237,2026-12-26,physicians-in-medical-facilities-top10-overlap-p
 b500-g06-a3-12261237,2026-12-26,elderly-living-alone-rate-rank-shift-basics,claude-sonnet,claude-sonnet,low,1,1,17867,8694,0.1584,pass,PASS,64
 b500-g06-a3-12261237,2026-12-26,library-count-city-rank-shift-how-to,claude-sonnet,claude-sonnet,low,2,2,36144,30121,0.4458,pass,PASS,233
 b500-g06-a3-12261237,2026-12-26,industrial-land-price-change-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33386,9574,0.2293,pass,REVISE,72
+b500-g06-a4-12261245,2026-12-26,new-inpatients-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35633,8903,0.2315,pass,REVISE,67
+b500-g06-a4-12261245,2026-12-26,mens-suit-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39108,13738,0.2938,pass,PASS,98
+b500-g06-a4-12261245,2026-12-26,consumer-price-difference-index-clothing-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,47009,16113,0.3492,pass,PASS,116
+b500-g06-a4-12261245,2026-12-26,information-communication-industry-annual-income-change-since-2020-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,44711,11457,0.2934,reject,REVISE,76
+b500-g06-a4-12261245,2026-12-26,high-school-new-graduates-job-opening-ratio-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38009,11059,0.2626,pass,PASS,79
+b500-g06-a4-12261245,2026-12-26,building-fire-count-per-100-thousand-people-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55580,21608,0.4384,pass,PASS,154
+b500-g06-a4-12261245,2026-12-26,reserve-funds-prefecture-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57681,21407,0.4448,pass,PASS,150
+b500-g06-a4-12261245,2026-12-26,junior-high-school-long-absence-ratio-middle-half-basics,claude-sonnet,claude-sonnet,low,2,2,37705,27134,0.4221,pass,REVISE,202
+b500-g06-a4-12261245,2026-12-26,work-avg-time-employed-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35342,11679,0.2581,pass,PASS,87
+b500-g06-a4-12261245,2026-12-26,inland-fishery-catch-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36519,17998,0.3260,pass,PASS,139
+b500-g06-a4-12261245,2026-12-26,public-assistance-expenses-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,68042,36306,0.6352,pass,PASS,262
+b500-g06-a4-12261245,2026-12-26,fixed-asset-tax-municipal-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33861,17202,0.3074,pass,REVISE,128
