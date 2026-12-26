@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "final-education-highschool-old-junior-high-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "最終学歴が高校・旧中卒の者の割合",
+  "source": "r2:app/ranking/final-education-highschool-old-junior-high-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug final-education-university-graduate-school-ratio-four-groups-prefecture-gap --keys final-education-highschool-old-junior-high-ratio --year 2020"
+}

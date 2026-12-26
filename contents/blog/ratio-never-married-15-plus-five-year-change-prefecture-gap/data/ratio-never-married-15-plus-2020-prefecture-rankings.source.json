@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ratio-never-married-15-plus",
+  "year": "2020",
+  "unit": "％",
+  "label": "未婚者割合",
+  "source": "r2:app/ranking/ratio-never-married-15-plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ratio-never-married-15-plus-five-year-change-prefecture-gap --keys ratio-never-married-15-plus --year 2020"
+}
