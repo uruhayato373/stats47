@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-ct-clinic-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "歯科用CTがある歯科診療所の割合",
+  "source": "r2:app/ranking/dental-ct-clinic-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-ct-clinic-rate-four-groups-prefecture-gap --keys dental-ct-clinic-rate --year 2023"
+}

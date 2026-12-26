@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-home-visit-clinic-count",
+  "yKey": "home-visit-medical-clinic-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/dental-home-visit-clinic-count/values.json × r2:app/ranking/home-visit-medical-clinic-count/values.json",
+  "label": "自宅への訪問診療をする歯科診療所数と訪問診療をする診療所数",
+  "pearsonR": 0.9578861978435725,
+  "axes": {
+    "x": {
+      "metricKey": "dental-home-visit-clinic-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "home-visit-medical-clinic-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

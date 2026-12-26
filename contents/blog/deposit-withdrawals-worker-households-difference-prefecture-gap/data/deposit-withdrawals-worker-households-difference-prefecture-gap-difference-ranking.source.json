@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "deposit-withdrawals-worker-households",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "deposits-worker-households-household-survey",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "預貯金引出から預貯金を引いた差",
+  "unit": "円",
+  "year": "2025"
+}

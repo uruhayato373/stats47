@@ -2276,3 +2276,15 @@ b1000-g12-b1-12270514,2026-12-26,culture-recreation-expenditure-multi-person-ran
 b1000-g12-b1-12270514,2026-12-26,dental-clinic-sunday-hours-registered-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43454,19026,0.3641,pass,PASS,135
 b1000-g12-b1-12270514,2026-12-26,culture-recreation-worker-households-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,57879,49480,0.7263,pass,PASS,351
 b1000-g12-c1-12270525,2026-12-26,forestry-management-entities-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,57181,31027,0.4958,pass,PASS,221
+b1000-g13-a1-12270528,2026-12-26,dental-fee-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37935,12064,0.2724,pass,PASS,85
+b1000-g13-a1-12270528,2026-12-26,dental-ct-clinic-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39314,13874,0.2960,pass,PASS,101
+b1000-g13-a1-12270528,2026-12-26,dental-home-visit-clinic-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,70528,20214,0.4842,pass,PASS,143
+b1000-g13-a1-12270528,2026-12-26,departures-abroad-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36229,12855,0.2735,pass,PASS,95
+b1000-g13-a1-12270528,2026-12-26,deposits-worker-households-household-survey-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35643,8812,0.2307,pass,REVISE,63
+b1000-g13-a1-12270528,2026-12-26,deposit-withdrawals-worker-households-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35263,14903,0.2901,pass,PASS,113
+b1000-g13-a1-12270528,2026-12-26,domestic-violence-consultations-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58969,15401,0.3899,pass,PASS,109
+b1000-g13-a1-12270528,2026-12-26,driver-license-holders-class1-ordinary-under-3-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39520,12544,0.2835,pass,PASS,86
+b1000-g13-a1-12270528,2026-12-26,elderly-single-households-male-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57894,15625,0.3878,pass,PASS,111
+b1000-g13-a1-12270528,2026-12-26,edamame-harvest-volume-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37135,27663,0.4252,pass,PASS,199
+b1000-g13-a1-12270528,2026-12-26,education-expenditure-multi-person-households-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37585,21940,0.3697,pass,PASS,160
+b1000-g13-a1-12270528,2026-12-26,elementary-school-long-term-absence-school-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51267,15665,0.3617,pass,REVISE,116

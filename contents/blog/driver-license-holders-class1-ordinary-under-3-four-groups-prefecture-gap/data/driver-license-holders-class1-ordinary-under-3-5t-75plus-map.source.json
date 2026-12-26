@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "driver-license-holders-class1-ordinary-under-3-5t-75plus",
+  "year": "2024",
+  "unit": "人",
+  "label": "運転免許保有者数（第一種免許・普通・車両総重量3.5t未満・75歳以上）",
+  "source": "r2:app/ranking/driver-license-holders-class1-ordinary-under-3-5t-75plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug driver-license-holders-class1-ordinary-under-3-four-groups-prefecture-gap --keys driver-license-holders-class1-ordinary-under-3-5t-75plus --year 2024"
+}

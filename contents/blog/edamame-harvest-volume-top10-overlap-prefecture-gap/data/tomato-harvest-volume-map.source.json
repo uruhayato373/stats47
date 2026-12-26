@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tomato-harvest-volume",
+  "year": "2022",
+  "unit": "t",
+  "label": "トマトの収穫量",
+  "source": "r2:app/ranking/tomato-harvest-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug edamame-harvest-volume-top10-overlap-prefecture-gap --keys tomato-harvest-volume --year 2022"
+}

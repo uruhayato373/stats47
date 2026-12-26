@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-fee-consumption-expenditure",
+  "yKey": "medical-fee-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/dental-fee-consumption-expenditure/values.json × r2:app/ranking/medical-fee-consumption-expenditure/values.json",
+  "label": "歯科診療代への支出と医科診療代への支出",
+  "pearsonR": 0.10044744987911497,
+  "axes": {
+    "x": {
+      "metricKey": "dental-fee-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "medical-fee-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

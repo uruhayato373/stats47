@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "arrivals-from-abroad",
+  "year": "2025",
+  "unit": "人",
+  "label": "国外からの転入者数",
+  "source": "r2:app/ranking/arrivals-from-abroad/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug departures-abroad-difference-prefecture-gap --keys arrivals-from-abroad --year 2025"
+}

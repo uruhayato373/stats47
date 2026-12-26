@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "deposit-withdrawals-worker-households",
+  "year": "2025",
+  "unit": "円",
+  "label": "預貯金引出",
+  "source": "r2:app/ranking/deposit-withdrawals-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug deposit-withdrawals-worker-households-difference-prefecture-gap --keys deposit-withdrawals-worker-households --year 2025"
+}
