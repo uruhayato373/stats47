@@ -62,7 +62,7 @@ export default custom<R>({
       counter: [{ age: "85歳以上", from: years[0], fromCount: pick(countRows, "310", years[0]), to, toCount: pick(countRows, "310", to) }],
     };
   },
-  finding: (r) => `高齢ドライバーの事故は、免許を持つ人当たりでは減り、全体に占める割合では増えている。75歳以上の事故率は${n(r.old.rateFrom, 1)}件から${n(r.old.rateTo, 1)}件に下がった一方、事故全体に占める割合は${n(r.old.shareFrom, 1)}%から${n(r.old.shareTo, 1)}%に上がった。`,
+  finding: (r) => `${r.fromYear}〜${r.toYear}年を比べると、高齢ドライバーの事故は、免許を持つ人当たりでは減り、全体に占める割合では増えている。75歳以上の事故率は${n(r.old.rateFrom, 1)}件から${n(r.old.rateTo, 1)}件に下がった一方、事故全体に占める割合は${n(r.old.shareFrom, 1)}%から${n(r.old.shareTo, 1)}%に上がった。${r.toYear}年より後は含まない。`,
   caveats: ["値は原付以上の運転者が第1当事者の事故で、走行距離当たりではない。", "e-Stat に登録された系列は2018年までで、その後の変化は含まない。"],
   claims: (r) => [[`75歳以上の免許保有者10万人当たりの事故は${r.toYear}年に${n(r.old.rateTo, 1)}件。`, "old.rateTo"], [`75歳以上が事故全体に占める割合は${n(r.old.shareTo, 1)}%。`, "old.shareTo"], [`全年齢の事故件数は${signed(r.all.countChange, 1)}%。`, "all.countChange"]],
   figure: { name: "age-group-accident-rate-bars", template: "grouped-bar", title: "年齢層ごとの事故率", reads: "すべての年齢層で免許保有者当たりの事故は2008年より2018年が少ない", scope: "prefecture", supports: ["old.rateTo"], alt: "年齢層ごとの免許保有者10万人当たり事故件数の2008年と2018年", meta: "免許保有者10万人当たりの事故件数・全国・主な年齢層（歳）", source: "道路の交通に関する統計", rows: "rows", category: "short", series: [{ label: "2008年", field: "from" }, { label: "2018年", field: "to" }], unit: "件", transform: "原付以上の第1当事者の事故件数を同じ年齢層の免許保有者10万人当たりにした公表値を、2008年と2018年で比べる", displaySources: [{ label: "道路の交通に関する統計" }] },
@@ -78,9 +78,9 @@ export default custom<R>({
     limits: "走行距離当たりの危険や、2019年以降の動きは分からない。",
     figures: "年齢層ごとの事故率の2008年と2018年を読む。",
   }),
-  title: "高齢ドライバーの事故は本当に増えているのか", seoTitle: "高齢者の運転事故は増えている？年齢別の事故率と件数で確かめる",
-  description: (r) => `75歳以上の免許保有者当たりの事故は${r.fromYear}年から${r.toYear}年にかけて大きく減りました。一方で免許を持つ高齢者が増え、事故全体に占める割合はほぼ倍になっています。`,
-  lead: (r) => `**高齢ドライバーの事故は、1人当たりで見ると減り、全体に占める割合で見ると増えています。** 75歳以上の免許保有者10万人当たりの事故は、${r.fromYear}年の${n(r.old.rateFrom, 1)}件から${r.toYear}年の${n(r.old.rateTo, 1)}件に下がりました。同じ期間に、すべての事故のうち75歳以上が第1当事者のものは${n(r.old.shareFrom, 1)}%から${n(r.old.shareTo, 1)}%に上がりました。
+  title: "2008〜2018年、高齢ドライバーの事故は増えていたのか", seoTitle: "高齢者の運転事故は増えている？2008〜2018年の年齢別の事故率と件数",
+  description: (r) => `${r.fromYear}〜${r.toYear}年の公表値で見ると、75歳以上の免許保有者当たりの事故は${r.fromYear}年から${r.toYear}年にかけて大きく減りました。一方で免許を持つ高齢者が増え、事故全体に占める割合はほぼ倍になっています。`,
+  lead: (r) => `**${r.fromYear}〜${r.toYear}年を比べると、高齢ドライバーの事故は、1人当たりで見ると減り、全体に占める割合で見ると増えています。** 使った公表の系列は${r.toYear}年までで、その後は分かりません。 75歳以上の免許保有者10万人当たりの事故は、${r.fromYear}年の${n(r.old.rateFrom, 1)}件から${r.toYear}年の${n(r.old.rateTo, 1)}件に下がりました。同じ期間に、すべての事故のうち75歳以上が第1当事者のものは${n(r.old.shareFrom, 1)}%から${n(r.old.shareTo, 1)}%に上がりました。
 
 「増えた」か「減った」かは、何を数えるかで答えが変わります。件数、1人当たりの率、全体に占める割合の3つを分けて見ます。第1当事者は、事故に関わった人のうち過失が最も大きい人のことです。`,
   figureHeading: "年齢層ごとの事故率を比べる",

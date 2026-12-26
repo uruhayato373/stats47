@@ -6,7 +6,7 @@ import { n, signed } from "./md";
 const BEFORE = [2007, 2008, 2009], AFTER = [2023, 2024, 2025], EARLY = [2000, 2001, 2002];
 
 interface R extends CustomResult {
-  fromYear: number; toYear: number; categories: number; distFrom: number; distTo: number; distChange: number; cvDown: number; cvUp: number; upNames: string; citiesFarther: number;
+  fromYear: number; toYear: number; categories: number; timeline: Array<{ label: string; d: number }>; laterShare: number; distFrom: number; distTo: number; distChange: number; cvDown: number; cvUp: number; upNames: string; citiesFarther: number;
   seafood: { from: number; to: number }; prepared: { from: number; to: number };
   rows: Array<{ label: string; from: number; to: number }>;
   outliers: Array<{ name: string; d: number }>;
@@ -25,6 +25,8 @@ export default custom<R>({
   async run() {
     const { measure } = await k11Compute();
     const before = measure(BEFORE), after = measure(AFTER), early = measure(EARLY);
+    const periods = [[2007, 2008, 2009], [2010, 2011, 2012], [2013, 2014, 2015], [2017, 2018, 2019], [2022, 2023, 2024], [2023, 2024, 2025]];
+    const timeline = periods.map((y) => ({ label: `${y[0]}〜${y[2]}年`, d: round(measure(y).meanDistance, 2) }));
     const noOut = FOOD.map((_, i) => i).filter((i) => !["外食", "酒類"].includes(FOOD[i][1]));
     const b2 = measure(BEFORE, noOut), a2 = measure(AFTER, noOut);
     const idx = (name: string) => FOOD.findIndex((f) => f[1] === name);
@@ -32,6 +34,8 @@ export default custom<R>({
     const up = FOOD.filter((_, j) => after.cv[j] > before.cv[j]).map((f) => f[1]);
     const change = (a: number, b: number) => round((b / a - 1) * 100, 1);
     return {
+      timeline,
+      laterShare: round(((timeline[3].d - timeline[5].d) / (timeline[0].d - timeline[5].d)) * 100, 0),
       n: after.distances.length, fromYear: BEFORE[0], toYear: AFTER[2], categories: FOOD.length,
       distFrom: round(before.meanDistance, 2), distTo: round(after.meanDistance, 2), distChange: change(before.meanDistance, after.meanDistance),
       cvDown: FOOD.length - up.length, cvUp: up.length, upNames: up.join("と"), citiesFarther: farther.length,
@@ -49,7 +53,7 @@ export default custom<R>({
       counter: farther.sort((a, b) => b.d - a.d).slice(0, 5).map((d) => ({ name: d.name, to: round(d.d, 1), from: round(before.distances.find((x) => x.name === d.name)!.d, 1) })),
     };
   },
-  finding: (r) => `47の県庁所在市の食卓は、支出の構成で見ると少し似てきた。都市ごとの平均的な構成からの隔たりの平均は${n(r.distFrom, 2)}ポイントから${n(r.distTo, 2)}ポイントに縮み (${signed(r.distChange, 1)}%)、12区分のうち${n(r.cvDown)}区分で都市の間の差が小さくなった。`,
+  finding: (r) => `47の県庁所在市の食卓は、支出の構成で見ると少し似てきた (平均の隔たり${n(r.distFrom, 2)}→${n(r.distTo, 2)}ポイント)。ただし縮みの約${n(r.laterShare)}%は2017〜2019年より後に起きていて、この19年を通じて一様に似てきたわけではない。`,
   caveats: ["支出の金額の構成で、食べた量や栄養の構成ではない。", "家計調査の県庁所在市の値は世帯の標本が小さく、年ごとの揺れがある。"],
   claims: (r) => [[`平均の構成からの隔たりは${n(r.distTo, 2)}ポイントに縮んだ。`, "distTo"], [`魚介類の割合は${n(r.seafood.to, 1)}%に下がった。`, "seafood.to"], [`調理食品の割合は${n(r.prepared.to, 1)}%に上がった。`, "prepared.to"]],
   figure: { name: "food-category-variation-bars", template: "grouped-bar", title: "費目ごとの都市の間の差", reads: "多くの費目で都市の間の差は2007〜2009年より2023〜2025年が小さい", scope: "prefecture", supports: ["distTo"], alt: "食料費12区分の構成比の都市間の変動係数の2時点", meta: "構成比の都市間のばらつき (変動係数、%)・47県庁所在市", source: "家計調査", rows: "rows", category: "short", series: [{ label: "2007〜2009年", field: "from" }, { label: "2023〜2025年", field: "to" }], unit: "%", transform: "食料費の12区分の構成比を都市ごとに3年平均し、区分ごとに47市の標準偏差を平均で割る", displaySources: [{ label: "家計調査", surveyId: "kakei-chousa" }] },
@@ -67,7 +71,7 @@ export default custom<R>({
   }),
   title: "47の県庁所在市の食卓は、この19年で似てきたのか", seoTitle: "食卓の地域差は縮んだ？家計調査の食料費の構成を都市で比較",
   description: (r) => `家計調査の食料費を${n(r.categories)}区分に分け、47の県庁所在市の構成の違いを2007〜2009年と2023〜2025年で比べました。違いは少し小さくなりましたが、外食と酒類は差が広がっています。`,
-  lead: (r) => `**47の県庁所在市の食卓は、支出の構成で見ると少しだけ似てきました。** 食料費を${n(r.categories)}の費目に分け、各都市の構成が47市の平均からどれだけ離れているかを計算すると、平均の隔たりは2007〜2009年の${n(r.distFrom, 2)}ポイントから2023〜2025年の${n(r.distTo, 2)}ポイントに縮みました。
+  lead: (r) => `**47の県庁所在市の食卓は、支出の構成で見ると少し似てきましたが、その変化は後半に偏っています。** 食料費を${n(r.categories)}の費目に分け、各都市の構成が47市の平均からどれだけ離れているかを計算すると、平均の隔たりは2007〜2009年の${n(r.distFrom, 2)}ポイントから2023〜2025年の${n(r.distTo, 2)}ポイントに縮みました。縮みの約${n(r.laterShare)}%は2017〜2019年より後に起きていて、この時期は感染症の流行を含みます。
 
 隔たりの値は、ある都市の支出を平均の構成に合わせるために、費目の間で移し替える必要がある割合を表します。縮み方は${signed(r.distChange, 1)}%で、地域差が消えたと言える大きさではありません。`,
   figureHeading: "費目ごとの都市の差を比べる",
@@ -81,7 +85,7 @@ export default custom<R>({
 都市の隔たりは、都市の割合と47市の平均の割合の差の絶対値を区分ごとに足して2で割った値です。費目ごとのばらつきは、47市の割合の標準偏差を平均で割った値 (変動係数) です。
 
 構成比を使うのは、世帯の収入や物価の水準が都市で違っても、食料費の中の配分を比べられるようにするためです。3年の平均にするのは、家計調査の都市ごとの値が年によって大きく動くためです。`,
-  robust: (r) => `隔たりの中央値で比べると${signed(r.robustness[0].value, 1)}%、起点を2000〜2002年にすると${signed(r.robustness[1].value, 1)}%でした。外食と酒類を除いた10区分では${signed(r.robustness[2].value, 1)}%です。比べ方や起点を変えても、違いが少し縮んだという結果は同じ向きです。`,
+  robust: (r) => `3年ずつの平均で並べると、隔たりは${r.timeline.map((t) => `${t.label}が${n(t.d, 2)}`).join("、")}ポイントです。2013〜2015年まではほぼ横ばいで、下がったのはその後です。\n\n隔たりの中央値で比べると${signed(r.robustness[0].value, 1)}%、起点を2000〜2002年にすると${signed(r.robustness[1].value, 1)}%でした。外食と酒類を除いた10区分では${signed(r.robustness[2].value, 1)}%です。比べ方や起点を変えても、違いが少し縮んだという向きは同じですが、時期の偏りがあるため、同じ速さで似てきたとは読めません。`,
   counter: (r) => `すべての都市が平均に近づいたわけではありません。47市のうち${n(r.citiesFarther)}市は、2007〜2009年より平均の構成から遠くなりました。
 
 ${r.counter.slice(0, 3).map((c: any) => `- ${c.name}は隔たりが${n(c.from, 1)}ポイントから${n(c.to, 1)}ポイントになりました`).join("\n")}

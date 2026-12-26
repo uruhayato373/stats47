@@ -5,8 +5,14 @@
   "total": -95,
   "natural": -221,
   "social": 126,
-  "naturalShare": 98,
-  "socialShare": 2,
+  "naturalShare": 73,
+  "socialShare": 27,
+  "domesticTotal": 65.8,
+  "domesticShare": 73.4,
+  "offset": 61.3,
+  "residual": 4.5,
+  "domesticInflow": 1,
+  "domesticOverNatural": 0,
   "socialUp": 21,
   "rows": [
     {
@@ -51,8 +57,8 @@
     }
   ],
   "shares": {
-    "自然減": 97.6,
-    "移動などの差": 2.4
+    "自然減": 73.4,
+    "日本人の国内の転出超過": 26.6
   },
   "baseline": {
     "medianNaturalPct": -2.3,
@@ -61,15 +67,15 @@
   "robustness": [
     {
       "case": "人口が減った全県の合計",
-      "value": 97.6
+      "value": 73.4
     },
     {
       "case": "減り方の大きい8県",
-      "value": 72.4
+      "value": 66.8
     },
     {
       "case": "減り方の小さい8県",
-      "value": 165.7
+      "value": 85.4
     }
   ],
   "counter": [

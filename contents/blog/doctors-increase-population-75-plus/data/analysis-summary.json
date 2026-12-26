@@ -7352,5 +7352,12 @@
     }
   ],
   "total": 1741,
-  "dropped": 538
+  "dropped": 538,
+  "cutMin": 10,
+  "cutMax": 100,
+  "rankLow": 0.35,
+  "rankHigh": 0.37,
+  "surgeOld": 22.59,
+  "surgeDoc": 10.37,
+  "caughtUp": 15
 }

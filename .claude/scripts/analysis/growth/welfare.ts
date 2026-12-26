@@ -7,7 +7,7 @@ interface R extends CustomResult {
   slowest: Array<{ name: string; change: number }>; assistUpCount: number; assistUp: Array<{ name: string; change: number }>;
   fromYear: number; toYear: number; totalFrom: number; totalTo: number; change: number; prefUp: number; parts: number; percentBase: number;
   rows: Array<{ label: string; from: number; to: number }>;
-  elderlyShare: number; childShare: number; socialShare: number;
+  elderlyShare: number; childShare: number; socialShare: number; until2019: { elderly: number; child: number; social: number };
 }
 
 export default custom<R>({
@@ -44,6 +44,7 @@ export default custom<R>({
       totalFrom: trillion(sumOf(total, 2012)), totalTo: trillion(sumOf(total, 2022)),
       change: round((sumOf(total, 2022) / sumOf(total, 2012) - 1) * 100, 1), prefUp: up, percentBase: 100,
       rows: PARTS.map(([, label], i) => ({ label, from: trillion(sumOf(parts[i], 2012)), to: trillion(sumOf(parts[i], 2022)) })),
+      until2019: (([social, elderly, child]) => ({ elderly: round(elderly, 1), child: round(child, 1), social: round(social, 1) }))(decompose(2012, 2019)),
       socialShare: round(shares[0], 0), elderlyShare: round(shares[1], 0), childShare: round(shares[2], 0),
       shares: Object.fromEntries(PARTS.map(([, label], i) => [label, round(shares[i], 1)])),
       baseline: { total2012: trillion(sumOf(total, 2012)), change2019: round((sumOf(total, 2019) / sumOf(total, 2012) - 1) * 100, 1) },
@@ -55,7 +56,7 @@ export default custom<R>({
       counter: PARTS.map(([, label], i) => ({ label, change: trillion(sumOf(parts[i], 2022) - sumOf(parts[i], 2012)) })).filter((x) => x.change < 0),
     };
   },
-  finding: (r) => `都道府県の民生費は${r.fromYear}年度から${r.toYear}年度に${signed(r.change, 1)}%増えた。増えた分は老人福祉費が${n(r.elderlyShare)}%、児童福祉費が${n(r.childShare)}%、社会福祉費が${n(r.socialShare)}%を占め、生活保護費と災害救助費は減った。`,
+  finding: (r) => `都道府県の民生費は${r.fromYear}年度から${r.toYear}年度に${signed(r.change, 1)}%増えた。増えた分の中心は老人福祉費・児童福祉費・社会福祉費の3分野で、生活保護費と災害救助費は減った。2022年度までの寄与は老人${n(r.elderlyShare)}%・児童${n(r.childShare)}%・社会${n(r.socialShare)}%だが、2019年度までは児童${n(r.until2019.child, 1)}%・老人${n(r.until2019.elderly, 1)}%・社会${n(r.until2019.social, 1)}%と順番が入れ替わる。`,
   caveats: ["都道府県の会計の値で、市区町村が使う民生費は含まない。", "国の制度の変更で、都道府県の負担の範囲が変わった支出がある。"],
   claims: (r) => [[`民生費は${n(r.totalTo, 2)}兆円。`, "totalTo"], [`増加の${n(r.elderlyShare)}%が老人福祉費。`, "elderlyShare"], [`児童福祉費は${n(r.childShare)}%。`, "childShare"]],
   figure: { name: "welfare-expense-field-bars", template: "grouped-bar", title: "民生費の分野ごとの推移", reads: "老人福祉費と児童福祉費と社会福祉費が増え、生活保護費と災害救助費は減った", scope: "prefecture", supports: ["totalTo"], alt: "都道府県の民生費の分野別の2012年度と2022年度の額", meta: "全国の都道府県の合計（兆円）・年度", source: "地方財政状況調査", rows: "rows", category: "label", series: [{ label: "2012年度", field: "from" }, { label: "2022年度", field: "to" }], unit: "兆円", transform: "47都道府県の民生費の内訳を分野ごとに合計し、2012年度と2022年度を比べる", displaySources: [{ label: "地方財政状況調査" }] },
@@ -72,10 +73,10 @@ export default custom<R>({
     figures: "分野ごとの2時点の金額を読む。",
   }),
   title: "都道府県の民生費は、何の分野で増えたのか", seoTitle: "民生費が増えた理由は？老人福祉・児童福祉など分野別に分解",
-  description: (r) => `2012年度から2022年度の都道府県の民生費の増加を分野に分けると、老人福祉費が${n(r.elderlyShare)}%、児童福祉費が${n(r.childShare)}%を占めます。生活保護費は減っています。`,
+  description: (r) => `2012年度から2022年度の都道府県の民生費の増加を分野に分けました。老人福祉費・児童福祉費・社会福祉費が中心で、2019年度までで区切ると分野の順番が入れ替わります。`,
   lead: (r) => `**都道府県の民生費が増えた主な分野は、高齢者と子どもと障害者などの福祉です。** 47都道府県の民生費の合計は、${r.fromYear}年度の${n(r.totalFrom, 2)}兆円から${r.toYear}年度の${n(r.totalTo, 2)}兆円へ、${signed(r.change, 1)}%増えました。民生費は、福祉に使う歳出の区分です。
 
-増えた分を分野に分けると、老人福祉費が${n(r.elderlyShare)}%、児童福祉費が${n(r.childShare)}%、社会福祉費が${n(r.socialShare)}%でした。社会福祉費には障害者の支援などが含まれます。減った分野があるため、この3つの割合の合計は100%を超えます。`,
+増えた分を分野に分けると、${r.fromYear}〜${r.toYear}年度は老人福祉費が${n(r.elderlyShare)}%、児童福祉費が${n(r.childShare)}%、社会福祉費が${n(r.socialShare)}%でした。ただし2019年度までで区切ると、児童福祉費が${n(r.until2019.child, 1)}%、老人福祉費が${n(r.until2019.elderly, 1)}%、社会福祉費が${n(r.until2019.social, 1)}%で、順番が入れ替わります。どの分野がいちばん大きいかは期間によるため、順位は結論にしません。社会福祉費には障害者の支援などが含まれます。減った分野があるため、この3つの割合の合計は100%を超えます。`,
   figureHeading: "分野ごとに2時点を比べる",
   reading: (r) => `老人福祉費は後期高齢者の医療の負担金や介護の負担金が中心で、高齢者の増加に合わせて増えます。児童福祉費は、保育や子ども向けの手当などの制度の拡充で大きく伸びました。
 
@@ -85,7 +86,7 @@ export default custom<R>({
   method: `総務省の地方財政状況調査の都道府県の目的別歳出から、民生費とその内訳の社会福祉費、老人福祉費、児童福祉費、生活保護費、災害救助費を使いました。内訳の合計が民生費と一致することを確かめた上で、2012年度と2022年度の差を分野ごとに割り振りました。
 
 金額は名目の値で、物価の上昇分は差し引いていません。市区町村の会計の支出は含まないため、住民が受け取る福祉の総額とは違います。`,
-  robust: (r) => `2019年度までで比べると老人福祉費の寄与は${n(r.robustness[1].value, 1)}%、東京都を除くと${n(r.robustness[2].value, 1)}%でした。2022年度には感染症の対策の支出も含まれますが、老人福祉費と児童福祉費が増加の中心という読み方は変わりません。`,
+  robust: (r) => `2019年度までで比べると老人福祉費の寄与は${n(r.robustness[1].value, 1)}%、東京都を除くと${n(r.robustness[2].value, 1)}%でした。2022年度には感染症の対策の支出も含まれます。2019年度までで見ても3分野が中心という読み方は同じですが、分野の順番は入れ替わります。`,
   counter: (r) => `県ごとに見ると向きが違います。民生費の減り方が大きいのは${r.slowest.map((x: any) => `${x.name}の${signed(x.change, 1)}%`).join("、")}で、2012年度に東日本大震災の災害救助の支出が大きかったことが影響していると考えられます。${r.assistUpCount > 0 ? `生活保護費は合計では減りましたが、${n(r.assistUpCount)}の都道府県では増えました (増えた額が大きいのは${r.assistUp.map((x: any) => x.name).join("、")})。` : "生活保護費が増えた都道府県はありませんでした。"}
 
 すべての分野が増えたわけではありません。次の分野は2012年度より減っています。

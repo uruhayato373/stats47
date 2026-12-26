@@ -410,5 +410,9 @@
     }
   ],
   "total": 47,
-  "dropped": 0
+  "dropped": 0,
+  "restInterval": {
+    "low": 0.06,
+    "high": 0.65
+  }
 }
