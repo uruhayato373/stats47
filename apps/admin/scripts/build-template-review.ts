@@ -19,6 +19,7 @@ import { areasOf, resolveAreaChart, type AreaScope } from '../lib/template-area-
 import { renderTreemapChart } from '../lib/template-composition-treemap';
 import { renderFilePreview, type FilePreview } from '../lib/template-file-preview';
 import { renderCompositionHeatmap, renderCompositionPie } from '../lib/template-minor-charts';
+import { renderPairedBarsChart } from '../lib/template-paired-bars';
 import { rankingRows, renderAreaBarsChart, renderItemBarsChart, renderRankingBarsChart } from '../lib/template-ranking-bars';
 import { rankingInputFromStats, sampleRankingChart } from '../lib/template-ranking-data';
 import { renderRankingTable } from '../lib/template-ranking-table';
@@ -89,6 +90,21 @@ async function groupedSample(id: string, label: string, slug: string, base: stri
   if ('skip' in chart) throw Error(`${base}: ${chart.skip}`);
   chart.source = chartSourceName(data, await json(blog(slug, base, 'source.json')), metricSource) || chart.source;
   return both(id, label, (theme) => renderGroupedBarsChart(chart, theme));
+}
+const PAIRED_YEAR = '2024';
+/** 2023年度以降は社会・人口統計体系に無く、補完元 (都道府県決算カード) の値が入っている。 */
+const pairedSource = () => getMetricConfig('fiscal-strength-index-prefecture')?.supplementalSources?.find((item) => item.years.includes(Number(PAIRED_YEAR)))?.source.displayName ?? metricSource('fiscal-strength-index-prefecture') ?? '';
+/** Two metrics whose units cannot share an axis, for the same three prefectures. */
+async function pairedSample(id: string, label: string) {
+  const areas = [['28', '兵庫県'], ['08', '茨城県'], ['32', '島根県']] as const;
+  const panels = await Promise.all((['fiscal-strength-index-prefecture', 'real-public-debt-service-ratio'] as const).map(async (key) => {
+    const rows = parseStatsValuesPayload(await json(statsR2Key(key, 'prefecture'))).rows.filter((row) => row.yearCode === PAIRED_YEAR);
+    const values = areas.map(([code]) => Number(rows.find((row) => row.areaCode === `${code}000`)?.value));
+    const metric = getMetricConfig(key)!;
+    return { label: metric.title, period: `${PAIRED_YEAR}年度`, unit: metric.unit, values, decimals: key === 'real-public-debt-service-ratio' ? 1 : 3 };
+  }));
+  const chart = { title: '財政力指数と実質公債費比率', meta: `都道府県財政・${PAIRED_YEAR}年度`, source: pairedSource(), areas: areas.map(([, name]) => name), panels };
+  return both(id, label, (theme) => renderPairedBarsChart(chart, theme));
 }
 async function stackedSample(id: string, label: string, slug: string, base: string, normalized?: boolean) {
   const data = await json(blog(slug, base));
@@ -224,6 +240,7 @@ async function main() {
         await stackedSample('stacked-value', '実数・棒が少ない', 'alcohol-prefecture-map', 'liquor-type-breakdown', false),
     ],
     'grouped-bar': [await groupedSample('grouped-month', '12 か月 × 3 年', 'beer-peak-month-july-to-december', 'beer-months-by-year-timeseries')],
+    'paired-bar': [await pairedSample('paired', '3 県 × 2 指標')],
     chord: [
         both('chord-region', '地方別', (theme) => renderChordChart({ title: '地方のあいだの人の移動', ...chordHead, ...regionChordNodes(pairs) }, theme)),
         both('chord-pref', '都道府県別', (theme) => renderChordChart({ title: '都道府県のあいだの人の移動', ...chordHead, ...prefectureChordNodes(pairs, fetchPrefectures().map((prefecture) => prefecture.prefName)) }, theme)),

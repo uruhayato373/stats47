@@ -37,6 +37,34 @@ const population = writeCsv("population.csv", "全国・都道府県コード,�
   "32000,島根県,千人,50,",
 ]);
 
+// 社会・人口統計体系の形: 先頭の「観測値コード」も 5 桁で、全行 00001
+const SSDS_HEADER = "観測値コード,観測値,Ｊ　福祉・社会保障コード,Ｊ　福祉・社会保障,地域コード,地域,調査年コード,調査年,単位,値,注記";
+const ssds = (name: string, item: string, unit: string, values: number[]) => writeCsv(name, SSDS_HEADER,
+  ["08000,茨城県", "13000,東京都", "32000,島根県"].map((area, i) => `00001,観測値,${item},${area},2023100000,2023年度,${unit},${values[i]},`));
+const facilities = ssds("ssds-facilities.csv", "J230127,施設数", "所", [30, 60, 20]);
+const people = ssds("ssds-people.csv", "A1101,総人口", "人", [300, 1200, 50]);
+
+describe("社会・人口統計体系の表", () => {
+  it("観測値コードを地域と取り違えず、割り算と順位が最後まで動く", () => {
+    const out = path.join(dir, "ssds-rate.csv");
+    const divided = run("calc.mjs", ["--divide", facilities, people, "--scale", "100", "--out", out]);
+    expect(divided.err).toBe("");
+    expect(divided.code).toBe(0);
+    const rows = fs.readFileSync(out, "utf8").replace(/^﻿/, "").trim().split(/\r?\n/).slice(1).map((l) => l.split(","));
+    expect(Object.fromEntries(rows.map((c) => [c[1], c[3]]))).toEqual({ 茨城県: "10", 東京都: "5", 島根県: "40" });
+    const ranked = run("rank.mjs", [facilities]);
+    expect(ranked.code).toBe(0);
+    expect(ranked.out.indexOf("東京都")).toBeLessThan(ranked.out.indexOf("茨城県"));
+  });
+
+  it("年を絞っていない表は、地域の重複として止める", () => {
+    const twoYears = writeCsv("ssds-two-years.csv", SSDS_HEADER, ["2022", "2023"].map((y) => `00001,観測値,J230127,施設数,08000,茨城県,${y}100000,${y}年度,所,30,`));
+    const r = run("rank.mjs", [twoYears]);
+    expect(r.code).toBe(1);
+    expect(r.err).toContain("地域が重複しています");
+  });
+});
+
 describe("calc.mjs の式", () => {
   it("浮動小数の端数を消して、式と一緒に出す", () => {
     expect(run("calc.mjs", ["35.2 - 29.3"]).out.trim()).toBe("35.2 - 29.3 = 5.9");

@@ -9230,6 +9230,363 @@
         },
         "verifiedAt": "2026-12-21T05:51:21.606Z"
       }
+    },
+    {
+      "key": "h-practice-p-01",
+      "vertical": "stats47-note",
+      "title": "高齢化率の地図から、高齢者の多い県を探せる？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-01",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/ratio-65-plus",
+        "/ranking/total-population"
+      ]
+    },
+    {
+      "key": "h-practice-p-02",
+      "vertical": "stats47-note",
+      "title": "有効求人倍率が上がっても、求人が増えたとは限らないのはなぜ？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-02",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/active-job-opening-ratio",
+        "/ranking/monthly-active-job-openings-general-annual-total",
+        "/ranking/monthly-active-job-seekers-general-annual-total"
+      ]
+    },
+    {
+      "key": "h-practice-p-03",
+      "vertical": "stats47-note",
+      "title": "宿泊者が多い県ほど、空いている部屋は少ない？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-03",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/total-overnight-guests",
+        "/ranking/room-utilization-rate"
+      ]
+    },
+    {
+      "key": "h-practice-p-04",
+      "vertical": "stats47-note",
+      "title": "財政力指数を見たあと、借入返済の重さはどの表で確かめる？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-04",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/fiscal-strength-index-prefecture",
+        "/ranking/real-public-debt-service-ratio"
+      ]
+    },
+    {
+      "key": "h-practice-p-05",
+      "vertical": "stats47-note",
+      "title": "人口当たりの施設数、隣の列と分母は同じ？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-05",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/nursing-welfare-facility-count-per-100k-65plus",
+        "/ranking/special-nursing-home-count",
+        "/ranking/physicians-in-medical-facilities"
+      ]
+    },
+    {
+      "key": "h-practice-p-06",
+      "vertical": "stats47-note",
+      "title": "教員1人当たりの児童数と、教室の子どもの数が違う理由",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-06",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/elementary-school-children-count",
+        "/ranking/elementary-school-classes",
+        "/ranking/elementary-school-teachers"
+      ]
+    },
+    {
+      "key": "h-practice-p-07",
+      "vertical": "stats47-note",
+      "title": "全国を100とする物価の指数、去年と比べて高いという意味？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-07",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/consumer-price-difference-index-overall",
+        "/ranking/consumer-price-difference-index-housing"
+      ]
+    },
+    {
+      "key": "h-practice-p-08",
+      "vertical": "stats47-note",
+      "title": "商業の年間販売額を事業所数で割ると、何が見える？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-08",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/annual-sales-amount",
+        "/ranking/commercial-establishments"
+      ]
+    },
+    {
+      "key": "h-practice-p-09",
+      "vertical": "stats47-note",
+      "title": "製造業の規模を紹介するなら、出荷額と働く人の数のどちらを使う？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-09",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/manufacturing-shipment-amount",
+        "/ranking/manufacturing-employees"
+      ]
+    },
+    {
+      "key": "h-practice-p-10",
+      "vertical": "stats47-note",
+      "title": "整備率と過去の被害額、2つの図をどう説明する？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-10",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/sewerage-penetration-rate-2012on",
+        "/ranking/disaster-damage-amount"
+      ]
+    },
+    {
+      "key": "h-practice-p-11",
+      "vertical": "stats47-note",
+      "title": "会議で白黒印刷しても読める地図を作るには？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-11",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/active-job-opening-ratio"
+      ]
+    },
+    {
+      "key": "h-practice-p-12",
+      "vertical": "stats47-note",
+      "title": "異動初日の県勢説明、年が違う図をどう並べる？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-12",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/total-population",
+        "/ranking/total-overnight-guests",
+        "/ranking/manufacturing-shipment-amount"
+      ]
+    },
+    {
+      "key": "h-practice-p-14",
+      "vertical": "stats47-note",
+      "title": "牛肉に多くのお金を使う街は、買う量も多い？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-p-14",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/beef-consumption-expenditure",
+        "/ranking/beef-consumption-quantity"
+      ]
+    },
+    {
+      "key": "h-practice-sunshine-rank",
+      "vertical": "stats47-note",
+      "title": "日照時間1位の県を資料に書く前に。1年だけの順位は、どれくらい入れ替わる？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-practice-sunshine-rank",
+      "body": {
+        "store": "r2-public",
+        "manifest": null
+      },
+      "stats47Targets": [
+        "/ranking/annual-sunshine-duration"
+      ]
+    },
+    {
+      "key": "h-startup-sales-evidence",
+      "vertical": "stats47-note",
+      "title": "創業計画書の「売上の根拠」を家計調査で作る ── 最初に、世帯の種類をそろえる",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-startup-sales-evidence",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
+    },
+    {
+      "key": "membership-estat-02-setup",
+      "vertical": "membership",
+      "title": "準備は3つだけ。その前に、使う端末を決める ── e-StatのID、Node.js、Claude Code",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-02-setup",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
+    },
+    {
+      "key": "membership-estat-03-first-table",
+      "vertical": "membership",
+      "title": "設定フォルダを置いて、最初の1表を出典つきで仕上げる ── 都道府県別の人口",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-03-first-table",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
+    },
+    {
+      "key": "membership-estat-04-search",
+      "vertical": "membership",
+      "title": "似た名前の統計表から、使う1つを選ぶ ── 選ばなかった理由を残す選定表",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-04-search",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
+    },
+    {
+      "key": "membership-estat-05-csv",
+      "vertical": "membership",
+      "title": "CSVの地域コードと集計行を点検する ── 並べ替えの前と後で照らす検算票",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-05-csv",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
+    },
+    {
+      "key": "membership-estat-06-source",
+      "vertical": "membership",
+      "title": "出典と加工の書き方 ── 転載、並べ替え、割合の計算で一行を変える",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-06-source",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
+    },
+    {
+      "key": "membership-estat-07-prompts",
+      "vertical": "membership",
+      "title": "頼み方10本 ── 入力例、断らせる条件、人が検算する列をセットにする",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-07-prompts",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
+    },
+    {
+      "key": "membership-estat-08-rules",
+      "vertical": "membership",
+      "title": "次の担当者が一人で作れる集計手順を残す ── 決まり、更新の点検、やめるときの戻し方",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-08-rules",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
+    },
+    {
+      "key": "membership-practice-p-04",
+      "vertical": "membership",
+      "title": "財政の説明文を一文ずつ赤入れする ── AIの下書きと、根拠の列の照合表",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-04",
+      "body": {
+        "store": "r2-private",
+        "manifest": null
+      }
     }
   ]
 }

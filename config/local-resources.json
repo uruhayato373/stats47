@@ -474,6 +474,11 @@
   ],
   "localRegistry": [
     {
+      "pattern": "note-membership",
+      "kind": "product",
+      "why": "公務員AIノートの会員向け原稿・掲示板の文・表紙・配布 ZIP の作業控え。公開 Git に置けず、private R2 への保存はオーナーの承認が要る。R2 へ保存して読み戻しを照合したら、対応するフォルダを削除する。"
+    },
+    {
       "pattern": "estat-tables",
       "kind": "state",
       "why": "e-Stat の版付き切片と manifest の取得・private R2 転送待ち作業領域。未転送の固定版は API 更新後に再現できないため年齢だけでは消さない。R2 転送後に manifest と全切片の SHA を照合し、台帳が pushed になった表のローカル写しは削除する。正本は private R2 と git の table-snapshots 台帳。"

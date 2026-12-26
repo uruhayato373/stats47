@@ -34,6 +34,8 @@ const EXPLAINER_KEYS = new Set([
   'recovered-n023501038bd5', 'recovered-nded2d34fc978',
   // 2026-10-12: older D/C-series explainers (not datasets) published from drafts
   'c-tokyo-vs-osaka-fiscal', 'd-education-income-gap', 'd-engel-coefficient-income', 'd-kakei-spending-personality',
+  // 2026-12-26: 読者は創業予定者。表紙に「自治体実務」と出さない
+  'h-startup-sales-evidence',
 ]);
 
 export function noteCoverCategory(article) {
@@ -42,8 +44,8 @@ export function noteCoverCategory(article) {
   if (article.key.startsWith('b-') || EXPLAINER_KEYS.has(article.key)) return 'explainer';
   if (article.key.startsWith('d-') || article.key === 'paid-n92b846280d1a' || article.vertical === 'product-sales') return 'dataset-geo';
   if (PALETTE_KEYS.has(article.key)) return 'palette';
-  // 操作手順の連載 (H シリーズ・2026-10-17): KML 記事と同じく、本文に即した資料・作業道具を描く
-  if (article.vertical.startsWith('koumuin') || PRACTITIONER_KEYS.has(article.key) || article.key.startsWith('h-howto-')) return 'practitioner';
+  // 操作手順の連載 (H シリーズ・2026-10-17) と資料作成の実践記事 (2026-12-26): KML 記事と同じく、本文に即した資料・作業道具を描く
+  if (article.vertical.startsWith('koumuin') || PRACTITIONER_KEYS.has(article.key) || /^h-(howto|practice)-/.test(article.key)) return 'practitioner';
   // 公務員AIノートの限定記事は紺×緑のシリーズの方針 (NCP-009)。上の個別指定 (PRACTITIONER_KEYS) が先に効く
   if (article.vertical === 'membership') return 'membership';
   if (/[？?]\s*1位は/.test(article.title)) return 'ranking-question';
