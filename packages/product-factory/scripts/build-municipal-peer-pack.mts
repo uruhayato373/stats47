@@ -124,7 +124,7 @@ const sourceRows: SourceRow[] = peerSources.map((s) => ({
   retrievedAt: s.retrievedAt,
   unit: "人",
   transform: s.label.startsWith("人口")
-    ? "人口区分と率の分母に使う。stats47 が公開 R2 (app/stats/total-population) の市区町村の値から抽出。"
+    ? "人口区分と率の分母に使う。stats47 が公開中の市区町村の「総人口」の値から抽出。"
     : `${PEER_YEARS.join("・")}年の転入超過数の年平均を 2020年の総人口千人当たりにした。stats47 が公開 R2 の市区町村の値から抽出し、順位と中央値を計算。`,
   notes: "出典の表を基に stats47 が加工・作成。国・府省・自治体の公認や推奨を示すものではありません。",
 }));
