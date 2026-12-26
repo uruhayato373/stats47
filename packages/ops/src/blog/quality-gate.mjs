@@ -36,6 +36,7 @@ import { lintConsecutiveCallouts, lintSourceLinkPlacement } from './lint/article
 import { lintParenNumbers } from './lint/paren-number-lint.mjs';
 import { lintStatsTableIds } from './lint/stats-table-id-lint.mjs';
 import { lintRelatedLinkNames } from './lint/related-link-lint.mjs';
+import { lintFigureDefinition } from './lint/figure-definition-lint.mjs';
 import { lintBodyYearSuffix, lintFigureYearMention } from './lint/figure-year-lint.mjs';
 import { lintUnregisteredTags } from './lint/blog-tag-lint.mjs';
 import { lintInternalLinks, extractInternalLinks, isGoneBlogSlug } from '../../../../apps/web/scripts/lib/internal-link-lint.mjs';
@@ -779,6 +780,10 @@ blockers.push(...figureYear.blockers);
 const yearSuffix = lintBodyYearSuffix(content, articleCharts);
 checks.yearSuffixMismatch = yearSuffix.hits.length;
 warnings.push(...yearSuffix.warnings);
+// 図の年の書き方 (年・年度) と出典が指標の定義と違う (2026-12-26 追加、figure-definition-lint.mjs)。上の検査は図を正とするので別に見る
+const figureDefinition = lintFigureDefinition(articleCharts);
+checks.figureDefinition = figureDefinition.hits.length;
+blockers.push(...figureDefinition.blockers);
 const hypernym = lintHypernymMetricNames(content, articleCharts);
 checks.hypernymMetricNames = hypernym.warnings.length;
 warnings.push(...hypernym.warnings);
