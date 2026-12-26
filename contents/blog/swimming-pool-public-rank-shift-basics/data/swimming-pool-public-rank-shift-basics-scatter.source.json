@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "swimming-pool-public",
+  "yKey": "public-swimming-pool-count-per-million",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/swimming-pool-public/values.json × r2:app/ranking/public-swimming-pool-count-per-million/values.json",
+  "label": "水泳プール数（公共）と水泳プール数",
+  "pearsonR": -0.15610284782799835,
+  "axes": {
+    "x": {
+      "metricKey": "swimming-pool-public",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-swimming-pool-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

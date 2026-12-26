@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "barbershop-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "理髪料消費支出額",
+  "source": "r2:app/ranking/barbershop-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug barbershop-consumption-quantity-top10-overlap-prefecture-gap --keys barbershop-consumption-expenditure --year 2025"
+}

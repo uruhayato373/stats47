@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-assessment-elementary-japanese-correct-rate",
+  "yKey": "national-assessment-elementary-mathematics-correct-rate",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/national-assessment-elementary-japanese-correct-rate/values.json × r2:app/ranking/national-assessment-elementary-mathematics-correct-rate/values.json",
+  "label": "小学生の国語平均正答率と小学生の算数平均正答率",
+  "pearsonR": 0.7763332758423798,
+  "axes": {
+    "x": {
+      "metricKey": "national-assessment-elementary-japanese-correct-rate",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-assessment-elementary-mathematics-correct-rate",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

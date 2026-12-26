@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "agriculture-forestry-fisheries-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "農林水産業費",
+  "source": "r2:app/ranking/agriculture-forestry-fisheries-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug agriculture-forestry-fisheries-expenses-rank-shift-basics --keys agriculture-forestry-fisheries-expenses-prefecture --year 2022"
+}

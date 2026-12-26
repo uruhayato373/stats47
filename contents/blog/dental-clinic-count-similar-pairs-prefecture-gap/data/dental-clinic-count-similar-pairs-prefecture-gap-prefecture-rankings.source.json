@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-clinic-count",
+  "year": "2022",
+  "unit": "施設",
+  "label": "歯科診療所数",
+  "source": "r2:app/ranking/dental-clinic-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-clinic-count-similar-pairs-prefecture-gap --keys dental-clinic-count --year 2022"
+}

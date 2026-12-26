@@ -1229,3 +1229,15 @@ b500-g07-a2-12261324,2026-12-26,ordinary-tax-local-top10-overlap-prefecture-gap,
 b500-g07-a2-12261324,2026-12-26,sewage-flush-toilet-population-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,2,53560,20037,0.4146,pass,REVISE,148
 b500-g07-a2-12261324,2026-12-26,household-survey-utilities-expenditure-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,30864,13020,0.2536,pass,PASS,95
 b500-g07-a2-12261324,2026-12-26,unmarried-ratio-female-25-29-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37727,29458,0.4455,pass,PASS,211
+b500-g07-a3-12261336,2026-12-26,nurses-in-medical-facilities-per-100k-rank-shift-basics,claude-sonnet,claude-sonnet,low,1,1,15815,7339,0.1366,pass,PASS,56
+b500-g07-a3-12261336,2026-12-26,oils-fats-group-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58517,18900,0.4230,pass,PASS,142
+b500-g07-a3-12261336,2026-12-26,national-assessment-elementary-japanese-correct-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,72002,26075,0.5487,pass,PASS,192
+b500-g07-a3-12261336,2026-12-26,leafy-vegetables-group-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58212,22855,0.4614,pass,PASS,162
+b500-g07-a3-12261336,2026-12-26,junior-high-school-advancement-rate-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37779,10993,0.2610,pass,REVISE,83
+b500-g07-a3-12261336,2026-12-26,agriculture-forestry-fisheries-expenses-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37150,13816,0.2867,pass,PASS,120
+b500-g07-a3-12261336,2026-12-26,swimming-pool-public-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,36326,13184,0.2771,pass,PASS,101
+b500-g07-a3-12261336,2026-12-26,public-assistance-expense-municipal-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,0,22739,6950,0.1604,reject,,66
+b500-g07-a3-12261336,2026-12-26,new-graduate-scheduled-salary-highschool-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37853,16463,0.3160,pass,PASS,153
+b500-g07-a3-12261336,2026-12-26,cpi-change-rate-excl-food-energy-difference-basics,claude-sonnet,claude-sonnet,low,2,2,39177,9548,0.2522,pass,REVISE,73
+b500-g07-a3-12261336,2026-12-26,dental-clinic-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36141,17205,0.3166,pass,PASS,135
+b500-g07-a3-12261336,2026-12-26,barbershop-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37072,11493,0.2632,pass,PASS,84

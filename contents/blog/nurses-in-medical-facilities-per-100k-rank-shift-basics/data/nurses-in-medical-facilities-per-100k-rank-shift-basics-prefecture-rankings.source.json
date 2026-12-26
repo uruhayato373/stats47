@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nurses-in-medical-facilities-per-100k",
+  "year": "2022",
+  "unit": "人",
+  "label": "看護師・准看護師数",
+  "source": "r2:app/ranking/nurses-in-medical-facilities-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nurses-in-medical-facilities-per-100k-rank-shift-basics --keys nurses-in-medical-facilities-per-100k --year 2022"
+}

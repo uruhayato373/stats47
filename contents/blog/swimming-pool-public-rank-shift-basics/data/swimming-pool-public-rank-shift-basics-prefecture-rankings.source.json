@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "swimming-pool-public",
+  "year": "2021",
+  "unit": "施設",
+  "label": "水泳プール数（公共）",
+  "source": "r2:app/ranking/swimming-pool-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug swimming-pool-public-rank-shift-basics --keys swimming-pool-public --year 2021"
+}

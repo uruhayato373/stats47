@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nurses-in-medical-facilities-per-100k",
+  "yKey": "nurse-count",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/nurses-in-medical-facilities-per-100k/values.json × r2:app/ranking/nurse-count/values.json",
+  "label": "看護師・准看護師数と看護師数",
+  "pearsonR": -0.4397897019501103,
+  "axes": {
+    "x": {
+      "metricKey": "nurses-in-medical-facilities-per-100k",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nurse-count",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}
