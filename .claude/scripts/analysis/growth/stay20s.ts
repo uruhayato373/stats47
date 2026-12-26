@@ -1,9 +1,36 @@
 import { DEFS } from "./defs";
+import { at, load, partial, pearson, round, type Obs, type Pair } from "./lib";
 import { n, signed } from "./md";
 import { relationAnalysis } from "./relation";
 
+let past: Map<string, Obs>;
+const basePrepare = DEFS.stay20s.prepare!;
+
 export default relationAnalysis({
   ...DEFS.stay20s,
+  async prepare() { await basePrepare(); past = await load("total-population", "city"); },
+  /** 移動より前 (2005→2010年) の人口の増減の影響を引いた相関 */
+  extra(_data, _size, pairs: Pair[]) {
+    const rows = pairs.flatMap((p) => {
+      const a = at(past, p.code, 2005), b = at(past, p.code, 2010);
+      return a && b ? [{ ...p, prev: (b / a - 1) * 100 }] : [];
+    });
+    const x = rows.map((r) => r.x), y = rows.map((r) => r.y), prev = rows.map((r) => r.prev), size = rows.map((r) => Math.log(r.size));
+    // 2 つの影響を引くときは、先に人口の対数を引いた残り同士の偏相関を取る
+    const residual = (v: number[], z: number[]) => {
+      const mz = z.reduce((s, a) => s + a, 0) / z.length, mv = v.reduce((s, a) => s + a, 0) / v.length;
+      const k = z.reduce((s, a, i) => s + (a - mz) * (v[i] - mv), 0) / z.reduce((s, a) => s + (a - mz) ** 2, 0);
+      return v.map((a, i) => a - mv - k * (z[i] - mz));
+    };
+    return {
+      prevN: rows.length, prevFrom: 2005, prevTo: 2010,
+      prevControlled: round(partial(x, y, prev), 2),
+      bothControlled: round(partial(residual(x, size), residual(y, size), residual(prev, size)), 2),
+      prevAlone: round(pearson(prev, y), 2),
+    };
+  },
+  alt: (r: any) => `移動より前の${n(r.prevFrom)}年から${n(r.prevTo)}年の人口の増減の影響を引くと、相関は${n(r.correlation, 2)}から${n(r.prevControlled, 2)}になります（人口の規模も引くと${n(r.bothControlled, 2)}）。一方、以前の人口の増減と後の増減の相関はそれだけで${n(r.prevAlone, 2)}あります。20代の動きが示していた差の多くは、もともとの人口の傾向と重なっていて、20代の移動が上乗せで示す分は小さいと考えられます。`,
+  claims: (r: any) => [[`以前の増減を引いた相関は${n(r.prevControlled, 2)}。`, "prevControlled"], [`以前の増減だけの相関は${n(r.prevAlone, 2)}。`, "prevAlone"]],
   key: "young-stayers-population", issue: "issue:B11", slug: "young-adults-retention-population-change",
   question: "20代が地元に残る町は将来も人口が減りにくいのか",
   typeReason: "問いの台帳 B11 に答える。2014年の20代の移動とその後の2020〜2025年の人口の増減を町で比べる",
@@ -13,10 +40,10 @@ export default relationAnalysis({
   links: [["/themes/population-dynamics", "人口の動きのテーマ"], ["/municipalities/ranking/census-population-change-rate-5y", "人口の増減率の市区町村ランキング"]],
   sourceLinks: [["/municipalities/ranking/total-population", "人口を市区町村で見る"], ["/municipalities/ranking/net-migration-aged-20s-female", "20代女性の転入超過を市区町村で見る"]],
   title: "20代が残る町は、その後も人口が減りにくいのか", seoTitle: "若者が残る町は人口が減りにくい？市区町村の移動と人口で確認",
-  description: () => "2014年の20代の転入超過と、その後の2020〜2025年の人口の増減を市区町村で比べました。20代が残った町ほど、その後の人口の減り方は小さい傾向があります。",
-  finding: (r) => `20代が地元に残る・集まる町は、後の時期でも人口が減りにくい傾向がある。2014年に20代が大きく出ていった町の2020〜2025年の人口の増減の中央値は${signed(r.groups[0].medianY, 2)}%で、残る町の${signed(r.groups[2].medianY, 2)}%より減り方が大きい (相関係数${n(r.correlation, 2)})。`,
+  description: () => "2014年の20代の転入超過と、その後の2020〜2025年の人口の増減を市区町村で比べました。20代が残った町ほど減り方は小さいものの、以前からの人口の傾向を除くと上乗せは小さくなります。",
+  finding: (r: any) => `20代が地元に残る町は後の時期も人口が減りにくいが、以前からの傾向を除くと20代の動きの上乗せは小さい (相関係数${n(r.correlation, 2)}、2005〜2010年の人口の増減を引くと${n(r.prevControlled, 2)})。`,
   caveats: ["2014年の移動と後の人口の増減は、町の立地や住宅などの同じ条件から生まれている可能性がある。", "20代の転入超過は1年の値で、年による揺れがある。"],
-  lead: (r) => `**20代が地元に残る町は、その後も人口が減りにくい傾向がありました。** 2014年の20代の転入超過を2015年の人口で割り、その後の2020年から2025年の国勢調査の人口の増減率と比べると、相関係数は${n(r.correlation, 2)}でした。
+  lead: (r: any) => `**20代が地元に残る町は、その後も人口が減りにくい傾向があります。ただし、以前から人口が減っていた町ほど20代が出ていくため、その傾向を除くと20代の移動が加える分は小さくなります。** 2014年の20代の転入超過を2015年の人口で割り、2020年から2025年の人口の増減率と比べると相関係数は${n(r.correlation, 2)}で、2005〜2010年の人口の増減の影響を引くと${n(r.prevControlled, 2)}でした。
 
 後の時期の人口と比べるのは、20代の移動がそのまま同じ時期の人口の増減に含まれてしまうのを避けるためです。移動の年から6年以上後の変化を使っています。`,
   reading: (r) => `20代が大きく出ていく区分の後の人口の増減率は${signed(r.groups[0].medianY, 2)}%、中くらいの区分は${signed(r.groups[1].medianY, 2)}%、残る・集まる区分は${signed(r.groups[2].medianY, 2)}%でした。区分の順に、人口の減り方が小さくなっています。

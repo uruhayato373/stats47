@@ -7,7 +7,7 @@ const GROUPS: Array<[string, string[]]> = [["0〜14歳", ["201", "202", "203"]],
 
 interface R extends CustomResult {
   childByPref: Array<{ name: string; net: number }>;
-  year: number; before: number; change: number; olderShare: number; children: number; fortyPlus: number; net: number; netBefore: number; twenties: number; twentiesShare: number; childrenNet: number; thirtiesNet: number; prefectures: number; wide: number; hundred: number;
+  year: number; before: number; change: number; olderShare: number; children: number; fortyPlus: number; net: number; netBefore: number; twenties: number; twentiesShare: number; inShare: number; outShare: number; olderShare2018: number; base2018: number; childrenNet: number; thirtiesNet: number; prefectures: number; wide: number; hundred: number;
   rows: Array<{ label: string; before: number; now: number }>;
 }
 
@@ -27,6 +27,11 @@ export default custom<R>({
       return row && Number.isFinite(Number(row.$)) ? Number(row.$) : 0;
     };
     const [before, year] = [2019, 2025];
+    const flows = await estat({ statsDataId: "0003420482", cdCat02: "0", cdCat03: "61000", cdTab: "02,03" });
+    const flowShare = (tab: string) => {
+      const sumOf = (ages: string[]) => flows.filter((r) => AREA.includes(r["@area"]) && ages.includes(r["@cat01"]) && r["@tab"] === tab && r["@time"].startsWith("2025")).reduce((t, r) => t + Number(r.$), 0);
+      return (sumOf(["205", "206"]) / sumOf(["000"])) * 100;
+    };
     const net = (ages: string[], y: number) => AREA.reduce((s, a) => s + ages.reduce((t, g) => t + value(a, g, y), 0), 0);
     const all = (y: number) => net(["000"], y);
     for (const y of [before, year]) {
@@ -37,6 +42,8 @@ export default custom<R>({
     const twenties = net(["205", "206"], year);
     const twentiesShareOf = (y: number) => (net(["205", "206"], y) / all(y)) * 100;
     return {
+      inShare: round(flowShare("02"), 1), outShare: round(flowShare("03"), 1), base2018: 2018,
+      olderShare2018: round((((net(GROUPS[0][1], 2018) - net(GROUPS[0][1], year)) + (net(GROUPS[4][1], 2018) - net(GROUPS[4][1], year)) + (net(GROUPS[5][1], 2018) - net(GROUPS[5][1], year))) / (all(2018) - all(year))) * 100, 0),
       n: AREA.length, prefectures: AREA.length, year, before, net: all(year), netBefore: all(before),
       change: all(before) - all(year),
       olderShare: round((((net(GROUPS[0][1], before) - net(GROUPS[0][1], year)) + (net(GROUPS[4][1], before) - net(GROUPS[4][1], year)) + (net(GROUPS[5][1], before) - net(GROUPS[5][1], year))) / (all(before) - all(year))) * 100, 0),
@@ -54,8 +61,8 @@ export default custom<R>({
       childByPref: AREA.map((a, i) => ({ name: ["埼玉県", "千葉県", "東京都", "神奈川県"][i], net: GROUPS[0][1].reduce((t, g) => t + value(a, g, year), 0) })),
     };
   },
-  finding: (r) => `東京圏に入ってくるのは何歳の人かを見ると、${r.year}年の転入超過${n(r.net)}人の大半は20代で${n(r.twenties)}人にのぼる。2019年からの超過の減少のうち${n(r.olderShare)}%は、30代以上と子どもの年代の減りによる。`,
-  caveats: ["日本人の移動で、外国人の移動は含まない。", "東京圏は埼玉、千葉、東京、神奈川の4都県の合計で、圏内の移動は相殺される。"],
+  finding: (r) => `東京圏で差し引きで増える人は何歳かを見ると、${r.year}年の転入超過${n(r.net)}人の大半は20代で${n(r.twenties)}人にのぼる。転入者そのものに占める20代は${n(r.inShare, 1)}%で、転出者でも${n(r.outShare, 1)}%を占める。`,
+  caveats: ["日本人の移動で、外国人の移動は含まない。", "転入超過は差し引きの数で、入ってくる人の数ではない。転入者と転出者の構成には、東京圏の中の移動も含まれる。", "東京圏は埼玉、千葉、東京、神奈川の4都県の合計で、圏内の移動は相殺される。"],
   claims: (r) => [[`超過の減少のうち30代以上と子どもが${n(r.olderShare)}%。`, "olderShare"], [`東京圏の転入超過は${n(r.net)}人。`, "net"], [`20代は${n(r.twentiesShare)}%。`, "twentiesShare"], [`30代は${n(r.thirtiesNet)}人。`, "thirtiesNet"]],
   figure: { name: "tokyo-inflow-age-group-bars", template: "grouped-bar", title: "東京圏の転入超過の年齢の内訳", reads: "20〜24歳と25〜29歳が転入超過の中心で、子どもは転出超過になっている", scope: "prefecture", supports: ["net"], alt: "東京圏の年齢区分ごとの転入超過数の2019年と2025年", meta: "日本人の転入超過数（人）・東京圏の4都県", source: "住民基本台帳人口移動報告", rows: "rows", category: "label", series: [{ label: "2019年", field: "before" }, { label: "2025年", field: "now" }], unit: "人", transform: "埼玉、千葉、東京、神奈川の年齢階級ごとの転入超過数を足して比べる", displaySources: [{ label: "住民基本台帳人口移動報告" }] },
   views: (r) => ({
@@ -70,11 +77,11 @@ export default custom<R>({
     limits: "移動の理由や職業は分からない。",
     figures: "年齢区分ごとの2時点の超過数を読む。",
   }),
-  title: "東京圏に入ってくるのは何歳の人なのか", seoTitle: "東京一極集中は何歳が中心？転入超過を年齢別に分解",
-  description: (r) => `${r.year}年の東京圏の日本人の転入超過を年齢で分けると、20代が大半を占めます。2019年からの超過の減少は、主に30代以上と子どもの年代で起きています。`,
-  lead: (r) => `**東京圏に入ってくる人の中心は20代です。** ${r.year}年の住民基本台帳人口移動報告で、埼玉、千葉、東京、神奈川の4都県を合わせた日本人の転入超過は${n(r.net)}人で、そのうち20代が${n(r.twenties)}人でした。
+  title: "東京圏で差し引き増える人は、何歳が中心なのか", seoTitle: "東京一極集中は何歳が中心？転入超過を年齢別に分解",
+  description: (r) => `${r.year}年の東京圏の日本人の転入超過を年齢で分けると、差し引きで増える人の大半は20代です。転入者そのものに占める20代は${n(r.inShare, 1)}%です。`,
+  lead: (r) => `**東京圏で差し引きで増える人の中心は20代です。** ${r.year}年の住民基本台帳人口移動報告で、埼玉、千葉、東京、神奈川の4都県を合わせた日本人の転入超過は${n(r.net)}人で、そのうち20代が${n(r.twenties)}人でした。これは入ってくる人の数ではなく、入った人から出た人を引いた数です。転入者そのものに占める20代は${n(r.inShare, 1)}%、転出者では${n(r.outShare, 1)}%です（どちらも4都県の中の移動を含みます）。
 
-2019年の超過は${n(r.netBefore)}人でした。減った${n(r.change)}人の${n(r.olderShare)}%は、30代以上と子どもの年代で起きています。20代の超過はほとんど変わっていません。子どもと40歳以上は転出超過に変わりました。4都県の中の移動は、合計すると相殺されます。`,
+2019年の超過は${n(r.netBefore)}人でした。減った${n(r.change)}人の${n(r.olderShare)}%は、30代以上と子どもの年代で起きています。基準を${n(r.base2018)}年にするとこの割合は${n(r.olderShare2018)}%になり、基準の年で変わります。20代の超過はほとんど変わっていません。子どもと40歳以上は転出超過に変わりました。4都県の中の移動は、合計すると相殺されます。`,
   figureHeading: "年齢の区分ごとに2時点を比べる",
   reading: (r) => `図は2019年と${r.year}年の年齢区分ごとの超過数です。20〜24歳の超過が最も大きく、次が25〜29歳です。進学や就職の時期に東京圏へ移る人が多いことを示しています。この2つの年代の超過は、2019年と大きく変わりませんでした。
 
@@ -82,7 +89,7 @@ export default custom<R>({
   method: (r) => `住民基本台帳人口移動報告の日本人の転入超過数を、年齢階級ごとに4都県で足しました。年齢の区分の合計が総数と一致することを確かめています。20代は20〜24歳と25〜29歳の合計です。
 
 2019年は感染症の流行の前、${r.year}年は流行の後の値として比べています。転入超過は、ある地域に入ってきた人の数から出ていった人の数を引いたものです。超過が小さくても、出入りする人の数が少ないとは限りません。`,
-  robust: (r) => `20代の割合は${r.year}年が${n(r.robustness[0].value, 1)}%、感染症の前の2019年が${n(r.robustness[1].value, 1)}%でした。15〜29歳まで広げると100%を超えます。ほかの年代が転出超過で、合計を下げているためです。年や年齢の区切りを変えても、若い世代が中心という結果は変わりません。`,
+  robust: (r) => `20代の割合は${r.year}年が${n(r.robustness[0].value, 1)}%、感染症の前の2019年が${n(r.robustness[1].value, 1)}%でした。15〜29歳まで広げると100%を超えます。ほかの年代が転出超過で、合計を下げているためです。年や年齢の区切りを変えても、若い世代が中心という結果は変わりません。一方、超過の減少のうち30代以上と子どもの割合は、基準を2019年にすると${n(r.olderShare)}%、${n(r.base2018)}年にすると${n(r.olderShare2018)}%で、年の選び方に左右されます。`,
   counter: (r) => r.counter.length ? `4都県の中でも動きは同じではありません。${r.year}年の0〜14歳の転入超過は、${r.childByPref.map((c: any) => `${c.name}が${signed(c.net)}人`).join("、")}でした。東京圏の合計が転出超過でも、県ごとには向きが違います。
 
 また、すべての年齢で東京圏が入る側とは限りません。${r.year}年は次の年齢区分が転出超過でした。

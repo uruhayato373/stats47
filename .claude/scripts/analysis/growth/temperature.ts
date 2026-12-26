@@ -5,10 +5,10 @@ import { REGIONS, regionOf } from "./regions";
 
 const span = (from: number) => Array.from({ length: 10 }, (_, k) => from + k);
 interface R extends CustomResult {
-  firstFrom: number; firstTo: number; lastFrom: number; lastTo: number; up: number; medianDiff: number; max: { name: string; d: number }; min: { name: string; d: number }; years: number;
+  firstFrom: number; firstTo: number; lastFrom: number; lastTo: number; up: number; medianDiff: number; years: number; minRise: number;
+  tokyo: { d: number; normalOld: number; normalNew: number; shift: number; adjusted: number };
   rows: Array<{ label: string; from: number; to: number }>;
   gapCount: number;
-  top: Array<{ name: string; d: number }>; bottom: Array<{ name: string; d: number }>;
 }
 
 export default custom<R>({
@@ -30,29 +30,31 @@ export default custom<R>({
       return mean(present);
     };
     const items = [...t.keys()].map((code) => ({ code, name: t.get(code)!.name, a: avg(code, span(1975)), b: avg(code, span(2015)) })).map((i) => ({ ...i, d: i.b - i.a }));
-    const by = [...items].sort((x, y) => y.d - x.d);
+    // 東京の観測地点は 2014 年 12 月に移り、年平年値が 16.3℃ から 15.4℃ に変わった (気象庁の発表)。順位と地方の平均には使わない
+    const rest = items.filter((i) => i.code !== "13000");
+    const tokyo = items.find((i) => i.code === "13000")!;
+    const [normalOld, normalNew] = [16.3, 15.4];
     const diffMid = (yearsA: number[], yearsB: number[]) => median(items.map((i) => avg(i.code, yearsB) - avg(i.code, yearsA)));
-    const show = (xs: typeof items) => xs.map((x) => ({ name: x.name, d: round(x.d, 2) }));
     return {
       n: items.length, firstFrom: 1975, firstTo: 1984, lastFrom: 2015, lastTo: 2024, years: 10,
       up: items.filter((i) => i.d > 0).length, medianDiff: round(median(items.map((i) => i.d)), 2),
-      max: show(by.slice(0, 1))[0], min: show(by.slice(-1))[0],
+      minRise: round(Math.min(...rest.map((i) => i.d)), 2),
+      tokyo: { d: round(tokyo.d, 2), normalOld, normalNew, shift: round(normalOld - normalNew, 1), adjusted: round(tokyo.d + normalOld - normalNew, 1) },
       gapCount: new Set(missing).size,
-      top: show(by.slice(0, 5)), bottom: show(by.slice(-5).reverse()),
-      rows: REGIONS.map(([label]) => { const xs = items.filter((i) => regionOf(i.code) === label); return { label, from: round(mean(xs.map((x) => x.a)), 1), to: round(mean(xs.map((x) => x.b)), 1) }; }),
+      rows: REGIONS.map(([label]) => { const xs = rest.filter((i) => regionOf(i.code) === label); return { label, from: round(mean(xs.map((x) => x.a)), 1), to: round(mean(xs.map((x) => x.b)), 1) }; }),
       baseline: { medianDiff: round(median(items.map((i) => i.d)), 2), meanDiff: round(mean(items.map((i) => i.d)), 2) },
       robustness: [
         { case: "10年平均 1975-1984 と 2015-2024", value: round(diffMid(span(1975), span(2015)), 2) },
         { case: "10年平均 1985-1994 と 2015-2024", value: round(diffMid(span(1985), span(2015)), 2) },
         { case: "5年平均 1975-1979 と 2020-2024", value: round(diffMid(span(1975).slice(0, 5), span(2015).slice(5)), 2) },
       ],
-      counter: show(by.slice(-3).reverse()),
+      counter: [{ name: tokyo.name, d: round(tokyo.d, 2) }],
     };
   },
-  finding: (r) => `${n(r.n)}都道府県すべてで気温は上がった。1975〜1984年と2015〜2024年の10年平均の差の中央値は${signed(r.medianDiff, 2)}℃で、最も大きい${r.max.name}は${signed(r.max.d, 2)}℃、小さい${r.min.name}でも${signed(r.min.d, 2)}℃だった。`,
+  finding: (r) => `県を代表する観測地点の年平均気温は、${n(r.n)}都道府県すべてで上がった。${r.firstFrom}〜${r.firstTo}年と${r.lastFrom}〜${r.lastTo}年の10年平均の差の中央値は${signed(r.medianDiff, 2)}℃で、起点を1985年にすると${signed(r.robustness[1].value, 2)}℃になる。観測地点の移転を確かめていないため、県の順位は述べない。`,
   caveats: ["値は各県の代表の観測地点の年平均気温で、県全体の平均ではない。", "都市化の影響や観測地点の移転を分けていない。"],
   claims: (r) => [[`中央値は${n(r.medianDiff, 2)}℃の上昇。`, "medianDiff"], [`気温が上がった県は${n(r.up)}。`, "up"]],
-  figure: { name: "region-temperature-rise-bars", template: "grouped-bar", title: "地方ごとの10年平均の気温", reads: "どの地方でも2015〜2024年の平均は1975〜1984年より高い", scope: "prefecture", supports: ["medianDiff"], alt: "地方ごとの1975〜1984年と2015〜2024年の年平均気温", meta: "地方内の県の10年平均の気温（℃）", source: "気象庁の観測をもとにした社会・人口統計体系", rows: "rows", category: "label", series: [{ label: "1975〜1984年", field: "from" }, { label: "2015〜2024年", field: "to" }], unit: "℃", transform: "県ごとに各期間の年平均気温を10年平均し、地方内の県で平均する", displaySources: [{ label: "社会・人口統計体系" }] },
+  figure: { name: "region-temperature-rise-bars", template: "grouped-bar", title: "地方ごとの10年平均の気温", reads: "どの地方でも2015〜2024年の平均は1975〜1984年より高い。移転のあった東京は除いている", scope: "prefecture", supports: ["medianDiff"], alt: "地方ごとの1975〜1984年と2015〜2024年の年平均気温", meta: "地方内の県の10年平均の気温（℃）・東京都を除く", source: "気象庁の観測をもとにした社会・人口統計体系", rows: "rows", category: "label", series: [{ label: "1975〜1984年", field: "from" }, { label: "2015〜2024年", field: "to" }], unit: "℃", transform: "県ごとに各期間の年平均気温を10年平均し、東京都を除いて地方内の県で平均する", displaySources: [{ label: "社会・人口統計体系" }] },
   views: (r) => ({
     question: `上がった県は${n(r.up)}、中央値は${n(r.medianDiff, 2)}℃。`,
     data: "県の年平均気温 (1975〜1984年と2015〜2024年)。",
@@ -60,35 +62,35 @@ export default custom<R>({
     robustness: `10年平均で${n(r.robustness[0].value, 2)}℃、起点を1985年にすると${n(r.robustness[1].value, 2)}℃、5年平均では${n(r.robustness[2].value, 2)}℃。`,
     measurement: "代表地点の観測値。",
     baseline: `中央値${n(r.baseline.medianDiff, 2)}℃、平均${n(r.baseline.meanDiff, 2)}℃。`,
-    counterexample: `上昇が最も小さい県でも${n(r.min.d, 2)}℃上がった。下がった県はない。`,
-    limits: "都市化の影響と気候の変化の影響は分けていない。",
+    counterexample: `10年平均の差が下がった県はない。観測地点が移った東京は${signed(r.tokyo.d, 2)}℃だが、移転の影響を含む。`,
+    limits: "観測地点の移転は東京以外を確かめていない。都市化と気候の変化の影響は分けていない。",
     figures: "地方ごとの2期間の平均を読む。",
   }),
   title: "どの県の気温が上がったのか｜40年の10年平均で比べる", seoTitle: "気温が上昇した都道府県は？1975〜84年と直近10年の平均で比較",
-  description: (r) => `1975〜1984年と2015〜2024年の年平均気温の10年平均を47都道府県で比べました。すべての県で上がり、中央値は${signed(r.medianDiff, 2)}℃です。`,
-  lead: (r) => `**すべての県で、気温は上がっていました。** 1975〜1984年の10年平均と2015〜2024年の10年平均を比べると、${n(r.n)}都道府県の上昇の中央値は${signed(r.medianDiff, 2)}℃でした。
+  description: (r) => `1975〜1984年と2015〜2024年の年平均気温の10年平均を47都道府県で比べました。すべての県で上がり、中央値は${signed(r.medianDiff, 2)}℃です。観測地点の移転があるため、県の順位は扱いません。`,
+  lead: (r) => `**比べた${n(r.n)}都道府県すべてで、代表の観測地点の気温は上がっていました。** 1975〜1984年の10年平均と2015〜2024年の10年平均を比べると、上昇の中央値は${signed(r.medianDiff, 2)}℃でした。起点を1985〜1994年にすると${signed(r.robustness[1].value, 2)}℃で、起点の年によって上昇の大きさは変わります。
 
 1年の気温は天候で大きく揺れるため、10年の平均どうしを比べます。差は40年の間に気温の水準がどれだけ移ったかを表します。
 
-10年の区切りで比べると、たまたま暑い年や寒い年があっても、結果は大きく動きにくくなります。ここでは県の代表の観測値を使い、同じ計算を全県に当てはめました。上昇の大きさを県の順位として読むだけでなく、すべての県で同じ向きだったことに注目してください。`,
+10年の区切りで比べると、たまたま暑い年や寒い年があっても、結果は大きく動きにくくなります。ここでは県の代表の観測値を使い、同じ計算を全県に当てはめました。ただし、観測地点が移った県では、移転の影響が差に混じります。このページでは県の順位を述べません。`,
   figureHeading: "地方ごとに2つの期間を比べる",
-  reading: (r) => `図は地方ごとの10年平均です。どの地方も2015〜2024年が高くなっています。県ごとに見ると、上昇が大きいのは${r.top.slice(0, 3).map((x) => `${x.name}の${signed(x.d, 2)}℃`).join("、")}です。反対に小さいのは${r.bottom.slice(0, 3).map((x) => `${x.name}の${signed(x.d, 2)}℃`).join("、")}です。
+  reading: (r) => `図は地方ごとの10年平均です。どの地方も2015〜2024年が高くなっています。移転のあった東京都は、関東の平均から除いています。
 
-県の間の差は、観測地点のまわりの都市化や、地点の移転の影響を受けます。上昇の大きい県が、気候の変化をより強く受けたとは限りません。
+地方で見ると、気温の低い北海道や東北でも、気温の高い九州・沖縄でも、同じように水準が上がりました。寒い地域では雪の降り方や暖房の使い方に、暑い地域では冷房の使い方や熱中症の危険に影響が出やすくなります。気温の上昇の受け止め方は、もともとの気候と暮らし方で違います。
 
-地方で見ると、気温の低い北海道や東北でも、気温の高い九州・沖縄でも、同じように水準が上がりました。寒い地域では雪の降り方や暖房の使い方に、暑い地域では冷房の使い方や熱中症の危険に影響が出やすくなります。気温の上昇の受け止め方は、もともとの気候と暮らし方で違います。`,
+県の間の差は、観測地点のまわりの都市化や、地点の移転の影響を受けます。差の大小を、気候の変化を受ける強さの違いとして読むことはできません。`,
   method: (r) => `社会・人口統計体系の県の年平均気温を使い、1975〜1984年と2015〜2024年のそれぞれで平均して差を出しました。県の値は、県を代表する観測地点の記録をもとにしています。地方の値は、地方の県の10年平均を単純に平均しました。期間の中に値の無い年がある県が${n(r.gapCount)}あり、その県は残りの年で平均しています。
 
 気温の上昇は、農作物の育ち方や熱中症の危険、冷房と暖房の使い方に関わります。県ごとの値は、地域の備えを考えるときの出発点になります。
 
-順位よりも、どの県でも同じ向きに変わったという事実が、この比較のいちばんの結果です。上昇の幅は、次の10年の平均を出すときにも同じ方法で確かめ直せます。`,
+どの県でも同じ向きに変わったという事実が、この比較のいちばんの結果です。上昇の幅は、次の10年の平均を出すときにも同じ方法で確かめ直せます。`,
   robust: (r) => `比べる起点を1985〜1994年にすると中央値は${signed(r.robustness[1].value, 2)}℃、5年平均の1975〜1979年と2020〜2024年では${signed(r.robustness[2].value, 2)}℃でした。期間の取り方で上昇の大きさは変わりますが、気温が上がったという向きは同じです。`,
-  counter: (r) => `気温が下がった県はありませんでした。上昇が小さい県でも次のとおり上がっています。
+  counter: (r) => `10年平均の差がマイナスになった県はありませんでした。東京都を除くと、差が最も小さい県でも${signed(r.minRise, 2)}℃です。
 
-${r.counter.map((c: any) => `- ${c.name}は${signed(c.d, 2)}℃`).join("\n")}
+東京都の値は、そのまま他の県と比べられません。気象庁の観測地点「東京」は2014年12月に大手町から北の丸公園へ移り、年の平年値が${n(r.tokyo.normalOld, 1)}℃から${n(r.tokyo.normalNew, 1)}℃に下がりました（[気象庁の発表](https://www.jma.go.jp/jma/press/1410/03b/20141003_tokyo_rojo.pdf)）。今回の計算で東京都の差は${signed(r.tokyo.d, 2)}℃ですが、移転で下がった${n(r.tokyo.shift, 1)}℃分を単純に足すと約${n(r.tokyo.adjusted, 1)}℃になります。この値は目安で、気象庁の補正値を使った計算ではありません。
 
-順位の下の県が、暑さの影響を受けにくいという意味ではありません。もともとの気温が高い県では、小さい上昇でも暑い日が増えます。`,
-  limits: ["代表の地点の値で、県内の山間部や沿岸部の違いは分かりません。", "都市化による気温の上昇と、地球全体の気候の変化を分けていません。", "年平均の値なので、猛暑の日や熱帯夜の増え方は分かりません。"],
+東京都のほかの県についても、観測地点が移ったかどうかは、ここでは一次資料で確かめていません。`,
+  limits: ["観測地点の移転がある県は、差に移転の影響が含まれます。移転の有無を確かめたのは東京都だけです。", "代表の地点の値で、県内の山間部や沿岸部の違いは分かりません。", "都市化による気温の上昇と、地球全体の気候の変化を分けていません。", "年平均の値なので、猛暑の日や熱帯夜の増え方は分かりません。"],
   data: `社会・人口統計体系の年平均気温の値です。`,
   closing: "県ごとの気温と降水量は次のランキングで確かめられます。暑さへの備えを考えるときは、年の平均だけでなく、夏の猛暑の日の数もあわせて確かめてください。高齢者のいる家庭では、室内の温度を測って冷房を早めに使うことが、身近な備えになります。自治体の公表する熱中症の注意の情報も、夏の間は確かめてください。農業や観光の計画を考えるときも、直近の年だけでなく長い期間の平均を合わせて見ると、変化の向きをつかみやすくなります。",
 });

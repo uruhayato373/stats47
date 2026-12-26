@@ -3277,7 +3277,7 @@
       "analysis": "analysis:J01-1-temperature-rise-by-prefecture",
       "template": "grouped-bar",
       "title": "地方ごとの10年平均の気温",
-      "reads": "どの地方でも2015〜2024年の平均は1975〜1984年より高い",
+      "reads": "どの地方でも2015〜2024年の平均は1975〜1984年より高い。移転のあった東京は除いている",
       "scope": "prefecture",
       "metrics": [
         {
@@ -3374,7 +3374,7 @@
       "chart": {
         "name": "region-temperature-rise-bars",
         "alt": "地方ごとの1975〜1984年と2015〜2024年の年平均気温",
-        "meta": "地方内の県の10年平均の気温（℃）",
+        "meta": "地方内の県の10年平均の気温（℃）・東京都を除く",
         "source": "気象庁の観測をもとにした社会・人口統計体系",
         "rows": "rows",
         "category": "label",
@@ -3389,7 +3389,7 @@
           }
         ],
         "unit": "℃",
-        "transform": "県ごとに各期間の年平均気温を10年平均し、地方内の県で平均する",
+        "transform": "県ごとに各期間の年平均気温を10年平均し、東京都を除いて地方内の県で平均する",
         "displaySources": [
           {
             "label": "社会・人口統計体系"
