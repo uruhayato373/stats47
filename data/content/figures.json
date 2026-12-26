@@ -2687,6 +2687,121 @@
         ],
         "unit": "%"
       }
+    },
+    {
+      "id": "figure:H06-2-hokkaido-owner-occupancy-area-bars",
+      "analysis": "analysis:H06-2-hokkaido-owner-occupancy",
+      "template": "grouped-bar",
+      "title": "北海道の中の持ち家率",
+      "reads": "札幌市が北海道の持ち家率を下げていて、札幌市以外は全国の政令市以外に近づく",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "owner-occupied-dwellings",
+          "year": 2018
+        },
+        {
+          "key": "owner-occupied-dwellings",
+          "year": 2023
+        },
+        {
+          "key": "occupied-dwellings",
+          "year": 2018
+        },
+        {
+          "key": "occupied-dwellings",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "rest"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "hokkaido-owner-occupancy-sapporo",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "hokkaido-owner-occupancy-area-bars",
+        "alt": "全国、北海道、札幌市、札幌市以外の持ち家率",
+        "meta": "持ち家比率（%）・2023年",
+        "source": "住宅・土地統計調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "持ち家比率",
+            "field": "value"
+          }
+        ],
+        "unit": "%",
+        "transform": "持ち家の数を居住世帯のある住宅の数で割る。札幌市以外は道の値から札幌市を引き、政令市と特別区を除く全国は県の値から該当の市区を引く",
+        "displaySources": [
+          {
+            "label": "住宅・土地統計調査",
+            "surveyId": "housing-land-survey"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:H08-furusato-loser-share-population-bars",
+      "analysis": "analysis:H08-furusato-net-by-town",
+      "template": "grouped-bar",
+      "title": "人口の規模と受入が控除を下回る町の割合",
+      "reads": "人口が多い区分ほど、受入額が控除額を下回る町の割合が高い",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "furusato-donation-amount-city",
+          "year": 2025
+        },
+        {
+          "key": "furusato-tax-deduction-city",
+          "year": 2026
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "rows.3.value"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "furusato-donation-deduction-balance-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "furusato-loser-share-population-bars",
+        "alt": "人口の規模ごとの、受入額が控除額を下回る町の割合",
+        "meta": "受入額が控除額を下回る市区町村の割合（%）・2025年度と2025年分",
+        "source": "ふるさと納税に関する現況調査・国勢調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "下回る町の割合",
+            "field": "value"
+          }
+        ],
+        "unit": "%",
+        "transform": "市区町村ごとに受入額から市町村民税の控除額を引き、負の町の割合を2020年の人口の区分ごとに計算する",
+        "displaySources": [
+          {
+            "label": "ふるさと納税に関する現況調査"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ]
+      }
     }
   ]
 }

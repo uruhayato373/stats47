@@ -66,11 +66,6 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
         const name = data.get(c.metrics[0].alias)!.get(code)!.name;
         pairs.push({ code, name, x, y, size: s });
       }
-      if (c.level === "city") {
-        const pref = await load("total-population");
-        const names = new Map([...pref].map(([code, o]) => [code.slice(0, 2), o.name]));
-        for (const p of pairs) p.name = `${names.get(p.code.slice(0, 2))}${p.name}`;
-      }
       const total = c.level === "city" ? [...size.keys()].length : 47;
       const exclude = c.exclude ?? (c.level === "city"
         ? { label: "東京23区を除く", test: (p: Pair) => p.code >= "13101" && p.code <= "13123" }

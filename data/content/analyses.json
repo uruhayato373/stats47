@@ -3863,6 +3863,245 @@
           "value": "groups.2.medianY"
         }
       ]
+    },
+    {
+      "id": "analysis:H06-2-hokkaido-owner-occupancy",
+      "issue": "issue:H06-2",
+      "status": "draft",
+      "stage": "figures",
+      "question": "北海道の持ち家率はなぜ低いのか",
+      "spec": ".claude/scripts/analysis/growth/specs/hokkaido-owner-occupancy.json",
+      "script": ".claude/scripts/analysis/growth/h062.ts",
+      "finding": "北海道の持ち家率は57.0%で全国の60.9%より低い。住宅の39.9%を占める札幌市の持ち家率が49.4%と低いことが大きく、札幌市を除くと62.0%になる。",
+      "caveats": [
+        "住宅・土地統計調査は標本調査で、市の値には誤差がある。",
+        "札幌市以外にも持ち家率の低い市がある。理由は住宅の形や転勤の多さなど、この値の外にある。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "hokkaido-owner-occupancy-sapporo",
+        "titleHint": "北海道の持ち家率はなぜ低いのか｜札幌市とそれ以外に分ける",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/living-housing",
+            "label": "暮らし・住まいのテーマ"
+          },
+          {
+            "href": "/ranking/owner-occupied-housing-ratio",
+            "label": "持ち家比率の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/owner-occupied-housing-ratio",
+            "label": "持ち家比率を県別に見る"
+          },
+          {
+            "href": "/municipalities/ranking/owner-occupied-housing-ratio",
+            "label": "持ち家比率を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "北海道",
+        "持ち家率"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "北海道の持ち家率は57.0%、札幌市以外は62.0%。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "住宅・土地統計調査の持ち家数と居住世帯のある住宅数 (2018年と2023年)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県と政令市。北海道は低いほうから5番目。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "北海道の住宅は札幌市が39.9%、それ以外が残り。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "全国との差は2023年−3.9、2018年−4.9ポイント。大都市を除くと−1.6ポイント。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "持ち家率は居住世帯のある住宅に占める持ち家の割合。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全国60.9%、県の中央値67.8%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "政令市の住宅が多くても北海道より持ち家率が高い県が9ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "札幌市の持ち家率がなぜ低いかは、この値だけでは分からない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "札幌市とそれ以外の持ち家率の差を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "北海道の持ち家率は57.0%。",
+          "value": "hokkaido"
+        },
+        {
+          "text": "札幌市は49.4%。",
+          "value": "sapporo"
+        },
+        {
+          "text": "札幌市以外の北海道は62.0%。",
+          "value": "rest"
+        }
+      ]
+    },
+    {
+      "id": "analysis:H08-furusato-net-by-town",
+      "issue": "issue:H08",
+      "status": "draft",
+      "stage": "figures",
+      "question": "ふるさと納税で得をしている町・損をしている町はどこか",
+      "spec": ".claude/scripts/analysis/growth/specs/furusato-net-by-town.json",
+      "script": ".claude/scripts/analysis/growth/h08.ts",
+      "finding": "ふるさと納税の受入額が住民税の控除額を下回る町は356市区町村 (20.5%)。大きな市ほどその割合が高く、政令指定都市は20市のうち18市が下回る。",
+      "caveats": [
+        "控除額は市町村民税の分だけで、地方交付税による埋め合わせと返礼品の経費を含まない。",
+        "受入額は2025年度、控除額は2025年の寄附に対する2026年度の課税で、期間が少しずれる。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "furusato-donation-deduction-balance-municipalities",
+        "titleHint": "ふるさと納税で得をしている町、損をしている町",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/local-finance",
+            "label": "地方財政のテーマ"
+          },
+          {
+            "href": "/municipalities/ranking/furusato-donation-amount-city",
+            "label": "受入額の市区町村ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/furusato-donation-amount-city",
+            "label": "ふるさと納税の受入額を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/total-population",
+            "label": "人口を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "ふるさと納税",
+        "町"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "受入が控除を下回る町は356、上回る町は1,384。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "ふるさと納税に関する現況調査の受入額 (2025年度) と市町村民税の控除額 (2026年度課税)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "値のそろう1,740市区町村。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではないため"
+        },
+        {
+          "layer": "robustness",
+          "result": "控除を引くと下回る町は356、受入の半分を経費とすると513、23区を除くと333。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "受入額と控除額の差は自治体の収支の一部で、交付税の調整と経費を含まない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "市区町村の差の中央値は1.34億円。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "人口20万人以上でも受入が控除を上回る市が5以上ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "地方交付税の埋め合わせ後の実質の損得は、この値からは出せない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "人口の区分ごとの下回る町の割合を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "受入額が控除額を下回る町は356。",
+          "value": "losers"
+        },
+        {
+          "text": "受入の上位1割の町が受入額の56.4%を集める。",
+          "value": "top10Share"
+        },
+        {
+          "text": "人口20万人以上では76.9%が受入より控除が大きい。",
+          "value": "rows.3.value"
+        }
+      ]
     }
   ]
 }

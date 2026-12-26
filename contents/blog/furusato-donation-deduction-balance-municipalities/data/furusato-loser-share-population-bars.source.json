@@ -1,0 +1,22 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/furusato-donation-amount-city/cities.json + r2:app/stats/furusato-tax-deduction-city/cities.json + r2:app/stats/total-population/cities.json",
+  "transform": "市区町村ごとに受入額から市町村民税の控除額を引き、負の町の割合を2020年の人口の区分ごとに計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "ふるさと納税に関する現況調査"
+    },
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    }
+  ]
+}
