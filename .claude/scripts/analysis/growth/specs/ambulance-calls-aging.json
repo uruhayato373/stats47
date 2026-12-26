@@ -1,0 +1,29 @@
+{
+  "question": "F09-1 救急出動が大きく増えた県は、高齢化が急に進んだ県なのか",
+  "metrics": [
+    {
+      "alias": "calls",
+      "key": "ambulance-dispatch-count",
+      "years": [
+        2013,
+        2023
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2013,
+        2023
+      ]
+    },
+    {
+      "alias": "old",
+      "key": "ratio-65-plus",
+      "years": [
+        2013,
+        2023
+      ]
+    }
+  ]
+}

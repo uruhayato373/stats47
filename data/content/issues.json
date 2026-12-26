@@ -12027,6 +12027,78 @@
       "pitfall": "産出額は価格の影響を含み、法人化した経営は農家数から外れる",
       "sensitive": false,
       "status": "active"
+    },
+    {
+      "id": "issue:J01-2",
+      "level": "minor",
+      "question": "働き手の世代が大きく減った県ほど、消防団員も減ったのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:safety",
+      "dataNote": "消防の統計・国勢調査",
+      "pitfall": "団員数は出動できる人数と一致しない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:B08-2",
+      "level": "minor",
+      "question": "30代が転入する町には、子どもも一緒に転入しているのか",
+      "unit": "municipality",
+      "answerability": "relation",
+      "primaryTheme": "theme:population-dynamics",
+      "dataNote": "住民基本台帳人口移動報告",
+      "pitfall": "同じ世帯の移動かは分からない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:G06-1",
+      "level": "minor",
+      "question": "高齢者は、介護施設の多い町へ移っているのか",
+      "unit": "municipality",
+      "answerability": "relation",
+      "primaryTheme": "theme:long-term-care",
+      "dataNote": "社会福祉施設等調査・住民基本台帳人口移動報告",
+      "pitfall": "特養の定員は入りやすさを表さない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:F02-1",
+      "level": "minor",
+      "question": "75歳以上が急増した町で、医師は同じように増えたのか",
+      "unit": "municipality",
+      "answerability": "relation",
+      "primaryTheme": "theme:healthcare",
+      "dataNote": "医師・歯科医師・薬剤師統計・国勢調査",
+      "pitfall": "医師は勤務地で数える",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:G06-2",
+      "level": "minor",
+      "question": "特養の定員は、75歳以上の増加に追いついたのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:long-term-care",
+      "dataNote": "社会福祉施設等調査・人口推計",
+      "pitfall": "特養以外の受け皿を含まない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:F09-1",
+      "level": "minor",
+      "question": "救急出動が大きく増えた県は、高齢化が急に進んだ県なのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:healthcare",
+      "dataNote": "救急・救助の現況・人口推計",
+      "pitfall": "感染症と暑さの影響を含む",
+      "sensitive": false,
+      "status": "active"
     }
   ]
 }

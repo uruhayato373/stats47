@@ -1,5 +1,5 @@
 /** 関係の問いの値の作り方。単位と年はここに固定し、本文は結果の値だけを使う */
-import { estat } from "./lib";
+import { estat, load } from "./lib";
 import { pct, type RelationConfig } from "./relation";
 
 export type Def = Pick<RelationConfig, "level" | "metrics" | "x" | "y"> & { prepare?: () => Promise<void> };
@@ -59,7 +59,38 @@ export async function prepareHouseholds() {
   }
 }
 
+export const working = new Map<string, { a: number; b: number }>();
+export async function prepareWorking() {
+  if (working.size) return;
+  const city = await load("population-aged-15-64", "city");
+  for (const [code, o] of city) {
+    const pref = `${code.slice(0, 2)}000`;
+    const a = o.byYear["2010"], b = o.byYear["2020"];
+    if (a === undefined || b === undefined) continue;
+    const cur = working.get(pref) ?? { a: 0, b: 0 };
+    working.set(pref, { a: cur.a + a, b: cur.b + b });
+  }
+}
+
 export const DEFS: Record<string, Def> = {
+  "brigade": { level: "prefecture", prepare: prepareWorking, metrics: [m("vol", "volunteer-firefighters", 2010, 2020)],
+    x: (_v, code) => { const w = working.get(code); return w ? (w.b / w.a - 1) * 100 : null; },
+    y: (v) => { const a = v("vol", 2010), b = v("vol", 2020); return a && b ? (b / a - 1) * 100 : null; } },
+  "family": { level: "city", metrics: [m("thirty", "net-migration-aged-30s", 2020, 2021, 2022), m("child", "net-migration-aged-0-14", 2020, 2021, 2022), m("pop", "total-population", 2020)],
+    x: (v) => { const t = total(v, "thirty", [2020, 2021, 2022]), p = v("pop", 2020); return t !== null && p && p >= 5000 ? (t / p) * 1000 : null; },
+    y: (v) => { const t = total(v, "child", [2020, 2021, 2022]), p = v("pop", 2020); return t !== null && p && p >= 5000 ? (t / p) * 1000 : null; } },
+  "senior": { level: "city", metrics: [m("beds", "special-nursing-home-capacity", 2020), m("old", "ratio-65-plus", 2020), m("pop", "total-population", 2020), m("move", "net-migration-aged-65-plus", 2021, 2022, 2023)],
+    x: (v) => { const b = v("beds", 2020), o = v("old", 2020), p = v("pop", 2020); return b !== null && o && p && p >= 5000 ? (b / (p * o / 100)) * 1000 : null; },
+    y: (v) => { const t = total(v, "move", [2021, 2022, 2023]), o = v("old", 2020), p = v("pop", 2020); return t !== null && o && p && p >= 5000 ? (t / (p * o / 100)) * 1000 : null; } },
+  "doctor75": { level: "city", metrics: [m("old", "population-aged-75-plus", 2015, 2020), m("doc", "physicians-in-medical-facilities", 2014, 2020)],
+    x: (v) => { const a = v("old", 2015), b = v("old", 2020); return a && b ? (b / a - 1) * 100 : null; },
+    y: (v) => { const a = v("doc", 2014), b = v("doc", 2020); return a !== null && b !== null && a >= 10 ? (b / a - 1) * 100 : null; } },
+  "beds75": { level: "prefecture", metrics: [m("old", "population-aged-75-plus", 2018, 2023), m("beds", "special-nursing-home-capacity", 2018, 2023)],
+    x: (v) => { const a = v("old", 2018), b = v("old", 2023); return a && b ? (b / a - 1) * 100 : null; },
+    y: (v) => { const a = v("beds", 2018), b = v("beds", 2023); return a && b ? (b / a - 1) * 100 : null; } },
+  "ambulance": { level: "prefecture", metrics: [m("calls", "ambulance-dispatch-count", 2013, 2023), m("pop", "total-population", 2013, 2023), m("old", "ratio-65-plus", 2013, 2023)],
+    x: (v) => { const a = v("old", 2013), b = v("old", 2023); return a === null || b === null ? null : b - a; },
+    y: (v) => { const a = div(v("calls", 2013), v("pop", 2013)), b = div(v("calls", 2023), v("pop", 2023)); return a && b ? (b / a - 1) * 100 : null; } },
   "d02": { level: "prefecture", metrics: [m("wage", "minimum-wage-by-region", 2018, 2023), m("jobs", "employment-insurance-insured-count", 2018, 2023)],
     x: (v) => pct(v("wage", 2023), v("wage", 2018)), y: (v) => pct(v("jobs", 2023), v("jobs", 2018)) },
   "m03": { level: "prefecture", metrics: [m("workers", "construction-employed-residents", 2020), m("orders", "public-construction-contract-amount", 2020), m("pop", "total-population", 2020)],

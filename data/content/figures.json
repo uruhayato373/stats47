@@ -2302,6 +2302,391 @@
           }
         ]
       }
+    },
+    {
+      "id": "figure:J01-2-working-age-volunteer-change-bars",
+      "analysis": "analysis:J01-2-volunteer-firefighters-working-age",
+      "template": "grouped-bar",
+      "title": "働き手の増減と消防団員の増減",
+      "reads": "働き手が大きく減った区分の団員の減り方がやや大きいが差は小さい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "volunteer-firefighters",
+          "year": 2010
+        },
+        {
+          "key": "volunteer-firefighters",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "volunteer-firefighters-working-age-decline",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "working-age-volunteer-change-bars",
+        "meta": "消防団員の増減率の中央値（%）・2010年から2020年",
+        "source": "消防の統計・国勢調査",
+        "transform": "15〜64歳人口の増減率で47都道府県を3区分し、区分ごとの消防団員の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "消防防災の統計"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "働き手の増減と消防団員の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "消防団員の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:B08-2-thirties-children-migration-bars",
+      "analysis": "analysis:B08-2-family-moves-together",
+      "template": "grouped-bar",
+      "title": "30代の移動と子どもの移動",
+      "reads": "30代が入る区分ほど子どもの転入超過率の中央値が高い",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2022
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "thirties-children-migration-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "thirties-children-migration-bars",
+        "meta": "0〜14歳の転入超過率の中央値（‰）・2020〜2022年",
+        "source": "住民基本台帳人口移動報告",
+        "transform": "30代の転入超過率で市区町村を3区分し、区分ごとの0〜14歳の転入超過率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "30代の移動と子どもの移動",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "0〜14歳の転入超過率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "‰"
+      }
+    },
+    {
+      "id": "figure:G06-1-nursing-capacity-elderly-migration-bars",
+      "analysis": "analysis:G06-1-elderly-migration-care-beds",
+      "template": "grouped-bar",
+      "title": "特養の定員と高齢者の移動",
+      "reads": "定員の区分で65歳以上の転入超過率の中央値はほとんど変わらない",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "special-nursing-home-capacity",
+          "year": 2020
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-65-plus",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-65-plus",
+          "year": 2022
+        },
+        {
+          "key": "net-migration-aged-65-plus",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "elderly-migration-nursing-home-capacity",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "nursing-capacity-elderly-migration-bars",
+        "meta": "65歳以上の転入超過率の中央値（‰）・2021〜2023年",
+        "source": "社会福祉施設等調査・住民基本台帳人口移動報告",
+        "transform": "65歳以上千人当たりの特養の定員で市区町村を3区分し、区分ごとの65歳以上の転入超過率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "社会福祉施設等調査"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "特養の定員と高齢者の移動",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "65歳以上の転入超過率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "‰"
+      }
+    },
+    {
+      "id": "figure:F02-1-aging-doctor-change-bars",
+      "analysis": "analysis:F02-1-doctors-follow-aging",
+      "template": "grouped-bar",
+      "title": "75歳以上の増え方と医師数の増減",
+      "reads": "急増した区分ほど医師の増減率の中央値は高いが、高齢者の伸びより小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "population-aged-75-plus",
+          "year": 2015
+        },
+        {
+          "key": "population-aged-75-plus",
+          "year": 2020
+        },
+        {
+          "key": "physicians-in-medical-facilities",
+          "year": 2014
+        },
+        {
+          "key": "physicians-in-medical-facilities",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "doctors-increase-population-75-plus",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-doctor-change-bars",
+        "meta": "医師数の増減率の中央値（%）・2014年から2020年",
+        "source": "医師・歯科医師・薬剤師統計・国勢調査",
+        "transform": "75歳以上の人口の増減率 (2015→2020年) で市区町村を3区分し、区分ごとの医師数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "医師・歯科医師・薬剤師統計"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "75歳以上の増え方と医師数の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "医師数の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:G06-2-aging-nursing-capacity-change-bars",
+      "analysis": "analysis:G06-2-care-beds-keep-up",
+      "template": "grouped-bar",
+      "title": "75歳以上の増え方と特養の定員",
+      "reads": "どの区分も定員の伸びは75歳以上の伸びより小さいが、急増した県ほど大きい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "population-aged-75-plus",
+          "year": 2018
+        },
+        {
+          "key": "population-aged-75-plus",
+          "year": 2023
+        },
+        {
+          "key": "special-nursing-home-capacity",
+          "year": 2018
+        },
+        {
+          "key": "special-nursing-home-capacity",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "nursing-home-capacity-population-75-growth",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-nursing-capacity-change-bars",
+        "meta": "特養の定員の増減率の中央値（%）・2018年から2023年",
+        "source": "社会福祉施設等調査・人口推計",
+        "transform": "75歳以上の人口の増減率で47都道府県を3区分し、区分ごとの特養の定員の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "社会福祉施設等調査"
+          },
+          {
+            "label": "人口推計"
+          }
+        ],
+        "alt": "75歳以上の増え方と特養の定員",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "特養の定員の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:F09-1-aging-ambulance-change-bars",
+      "analysis": "analysis:F09-1-ambulance-calls-aging",
+      "template": "grouped-bar",
+      "title": "高齢化の速さと救急出動の増え方",
+      "reads": "高齢化が急な区分ほど出動の増減率の中央値が高く、ゆるい区分でも大きく増えている",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "ambulance-dispatch-count",
+          "year": 2013
+        },
+        {
+          "key": "ambulance-dispatch-count",
+          "year": 2023
+        },
+        {
+          "key": "total-population",
+          "year": 2013
+        },
+        {
+          "key": "total-population",
+          "year": 2023
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2013
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "ambulance-calls-increase-aging",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-ambulance-change-bars",
+        "meta": "人口当たり救急出動の増減率の中央値（%）・2013年から2023年",
+        "source": "救急・救助の現況・人口推計",
+        "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの人口当たり救急出動の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "救急・救助の現況"
+          },
+          {
+            "label": "人口推計"
+          }
+        ],
+        "alt": "高齢化の速さと救急出動の増え方",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "人口当たり救急出動の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
     }
   ]
 }

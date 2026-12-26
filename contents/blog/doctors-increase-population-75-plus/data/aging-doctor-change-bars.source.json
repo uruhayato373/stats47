@@ -1,0 +1,22 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/population-aged-75-plus/cities.json + r2:app/stats/physicians-in-medical-facilities/cities.json",
+  "transform": "75歳以上の人口の増減率 (2015→2020年) で市区町村を3区分し、区分ごとの医師数の増減率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "医師・歯科医師・薬剤師統計"
+    },
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    }
+  ]
+}

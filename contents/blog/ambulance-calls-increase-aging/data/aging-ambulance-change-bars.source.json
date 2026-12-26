@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/ambulance-dispatch-count/values.json + r2:app/stats/total-population/values.json + r2:app/stats/ratio-65-plus/values.json",
+  "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの人口当たり救急出動の増減率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "救急・救助の現況"
+    },
+    {
+      "label": "人口推計"
+    }
+  ]
+}

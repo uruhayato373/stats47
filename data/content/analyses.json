@@ -3119,6 +3119,750 @@
           "value": "prepared.to"
         }
       ]
+    },
+    {
+      "id": "analysis:J01-2-volunteer-firefighters-working-age",
+      "issue": "issue:J01-2",
+      "status": "draft",
+      "stage": "figures",
+      "question": "働き手の世代が大きく減った県ほど、消防団員も減ったのか",
+      "spec": ".claude/scripts/analysis/growth/specs/volunteer-firefighters-working-age.json",
+      "script": ".claude/scripts/analysis/growth/brigade.ts",
+      "finding": "働き手の世代が大きく減った県ほど消防団員が大きく減った、とははっきり言えない (相関係数0.28、95%の幅-0.07〜0.63)。団員の増減率の中央値は−6.20%で、15〜64歳人口の−13.65%より小さい減り方だった。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "消防団員の数には機能別団員などの制度の違いが含まれる。",
+        "15〜64歳の人口は市区町村の国勢調査の値を県に合計した値である。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "volunteer-firefighters-working-age-decline",
+        "titleHint": "働き手が大きく減った県ほど、消防団員も減ったのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/safety",
+            "label": "安全のテーマ"
+          },
+          {
+            "href": "/ranking/volunteer-firefighters",
+            "label": "消防団員数のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/volunteer-firefighters",
+            "label": "消防団員数を県別に見る"
+          },
+          {
+            "href": "/ranking/total-population",
+            "label": "人口を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "消防団員",
+        "減った"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "15〜64歳人口の増減率で3区分した消防団員の増減率の中央値は-8.04%、-6.14%、-5.18%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "消防団員は総務省消防庁の統計、人口は総務省の国勢調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.28、東京都を除く0.40、平均から標準偏差の3倍を超える地域を除く0.27、順位の相関0.24、人口の対数の影響を引く0.47。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "担い手の供給は15〜64歳の人口で、地域の消防の体制は団員数で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は15〜64歳人口の増減率-13.65%、消防団員の増減率-6.2%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に5、小さい側に4ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "団員の数は、実際に出動できる人数とは一致しません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "働き手が大きく減った区分の団員の減り方がやや大きいが差は小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.28。",
+          "value": "correlation"
+        },
+        {
+          "text": "「大きく減った」の中央値は-8.04%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「減り方が小さい」の中央値は-5.18%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:B08-2-family-moves-together",
+      "issue": "issue:B08-2",
+      "status": "draft",
+      "stage": "figures",
+      "question": "30代が転入する町には、子どもも一緒に転入しているのか",
+      "spec": ".claude/scripts/analysis/growth/specs/family-moves-together.json",
+      "script": ".claude/scripts/analysis/growth/family.ts",
+      "finding": "30代が転入超過の町では、子どもも転入超過になる傾向が強い (相関係数0.67、区分の中央値は−1.15‰と+3.09‰)。",
+      "caveats": [
+        "対象は1,450地域で、値がそろわない291地域は含みません。",
+        "30代と0〜14歳が同じ世帯で移ったかは統計からは分からない。",
+        "2020〜2022年は感染症の影響で移動の向きが変わった時期である。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "thirties-children-migration-municipalities",
+        "titleHint": "30代が移る町に、子どもも移っているのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/municipalities/ranking/net-migration-aged-30s",
+            "label": "30代の転入超過の市区町村ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/net-migration-aged-30s",
+            "label": "30代の転入超過を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/net-migration-aged-0-14",
+            "label": "0〜14歳の転入超過を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "30代",
+        "子ども"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "30代の転入超過率で3区分した0〜14歳の転入超過率の中央値は-1.15‰、0.19‰、3.09‰。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "移動は総務省の住民基本台帳人口移動報告、人口は国勢調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,450地域を使い、291地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.67、東京23区を除く0.66、平均から標準偏差の3倍を超える地域を除く0.68、順位の相関0.65、人口の対数の影響を引く0.68。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "家族の移動は30代と0〜14歳の転入超過で代わりに測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は30代の転入超過率-0.25‰、0〜14歳の転入超過率0.45‰。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に75、小さい側に112ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "同じ世帯の移動かは分かりません。親子が別の年に移る場合もあります。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "30代が入る区分ほど子どもの転入超過率の中央値が高い",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,450地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.67。",
+          "value": "correlation"
+        },
+        {
+          "text": "「出ていく」の中央値は-1.15‰。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「入ってくる」の中央値は3.09‰。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:G06-1-elderly-migration-care-beds",
+      "issue": "issue:G06-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "高齢者は、介護施設の多い町へ移っているのか",
+      "spec": ".claude/scripts/analysis/growth/specs/elderly-migration-care-beds.json",
+      "script": ".claude/scripts/analysis/growth/senior.ts",
+      "finding": "高齢者が介護施設の多い町へ移る傾向は見えない。特別養護老人ホームの定員が多い区分と少ない区分で、65歳以上の転入超過率の中央値はほとんど変わらず (−0.57‰と−0.91‰)、順位の相関は0.01だった。",
+      "caveats": [
+        "対象は1,450地域で、値がそろわない291地域は含みません。",
+        "定員は特別養護老人ホームだけで、有料老人ホームやサービス付き高齢者向け住宅は含まない。",
+        "施設に入る人は住所を移さない場合がある。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "elderly-migration-nursing-home-capacity",
+        "titleHint": "高齢者は介護施設の多い町へ移っているのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/long-term-care",
+            "label": "介護のテーマ"
+          },
+          {
+            "href": "/municipalities/ranking/special-nursing-home-capacity",
+            "label": "特養の定員の市区町村ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/special-nursing-home-capacity",
+            "label": "特養の定員を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/net-migration-aged-65-plus",
+            "label": "65歳以上の転入超過を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "高齢者",
+        "介護施設"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "65歳以上千人当たりの特養の定員で3区分した65歳以上の転入超過率の中央値は-0.57‰、-0.15‰、-0.91‰。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "定員は厚生労働省の社会福祉施設等調査、移動は総務省の住民基本台帳人口移動報告の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,450地域を使い、291地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.20、東京23区を除く0.19、平均から標準偏差の3倍を超える地域を除く0.01、順位の相関0.01、人口の対数の影響を引く0.26。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "介護の受け皿は特別養護老人ホームの定員で代わりに測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は65歳以上千人当たりの特養の定員17.44人、65歳以上の転入超過率-0.42‰。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に252、小さい側に237ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "施設の定員は空きの有無や入りやすさを表しません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "定員の区分で65歳以上の転入超過率の中央値はほとんど変わらない",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,450地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.20。",
+          "value": "correlation"
+        },
+        {
+          "text": "「少ない」の中央値は-0.57‰。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「多い」の中央値は-0.91‰。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:F02-1-doctors-follow-aging",
+      "issue": "issue:F02-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "75歳以上が急増した町で、医師は同じように増えたのか",
+      "spec": ".claude/scripts/analysis/growth/specs/doctors-follow-aging.json",
+      "script": ".claude/scripts/analysis/growth/doctor75.ts",
+      "finding": "75歳以上が急増した町ほど医師の増え方はやや大きいが、対応は弱い (相関係数0.16、区分の中央値は0.00%と+10.37%)。",
+      "caveats": [
+        "対象は1,203地域で、値がそろわない538地域は含みません。",
+        "対象は2014年の医師が10人以上の町で、医師の少ない町村の多くは含まれない。",
+        "医師の数は勤務地で数え、住民の受診先とは一致しない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "doctors-increase-population-75-plus",
+        "titleHint": "75歳以上が急増した町で、医師も増えたのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/healthcare",
+            "label": "医療のテーマ"
+          },
+          {
+            "href": "/municipalities/ranking/physicians-in-medical-facilities",
+            "label": "医師数の市区町村ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/physicians-in-medical-facilities",
+            "label": "医師の数を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/population-aged-75-plus",
+            "label": "75歳以上の人口を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "75歳以上",
+        "医師"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "75歳以上の人口の増減率で3区分した医師数の増減率の中央値は0%、5.07%、10.37%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "医師数は厚生労働省の医師・歯科医師・薬剤師統計、人口は総務省の国勢調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,203地域を使い、538地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.16、東京23区を除く0.16、平均から標準偏差の3倍を超える地域を除く0.32、順位の相関0.37、人口の対数の影響を引く0.14。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "医療の供給は医療施設の医師数で、需要は75歳以上の人口で代わりに測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は75歳以上の人口の増減率8.49%、医師数の増減率5.42%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に120、小さい側に124ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "医師の数は診療科を区別しません。高齢者の医療に必要な内科などの医師だけを見たものではありません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "急増した区分ほど医師の増減率の中央値は高いが、高齢者の伸びより小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,203地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.16。",
+          "value": "correlation"
+        },
+        {
+          "text": "「増え方が小さい」の中央値は0%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「急増した」の中央値は10.37%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:G06-2-care-beds-keep-up",
+      "issue": "issue:G06-2",
+      "status": "draft",
+      "stage": "figures",
+      "question": "特養の定員は、75歳以上の増加に追いついたのか",
+      "spec": ".claude/scripts/analysis/growth/specs/care-beds-keep-up.json",
+      "script": ".claude/scripts/analysis/growth/beds75.ts",
+      "finding": "定員の伸びは75歳以上の増加に追いついていない。定員の増減率の中央値は+4.80%で、75歳以上の+7.50%を下回る。75歳以上が急増した県ほど定員も増えた (相関係数0.50) が、人口の規模の影響を引くと0.12になる。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "定員は特別養護老人ホームだけで、他の介護の受け皿は含まない。",
+        "定員の必要量は要介護の割合や在宅の支援で変わる。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "nursing-home-capacity-population-75-growth",
+        "titleHint": "特養の定員は75歳以上の増加に追いついたのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/long-term-care",
+            "label": "介護のテーマ"
+          },
+          {
+            "href": "/ranking/special-nursing-home-capacity",
+            "label": "特養の定員の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/special-nursing-home-capacity",
+            "label": "特養の定員を県別に見る"
+          },
+          {
+            "href": "/ranking/population-aged-75-plus",
+            "label": "75歳以上の人口を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "定員",
+        "75歳以上"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "75歳以上の人口の増減率で3区分した特養の定員の増減率の中央値は1.5%、2.96%、7.73%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "人口は総務省の人口推計、定員は厚生労働省の社会福祉施設等調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.50、東京都を除く0.50、平均から標準偏差の3倍を超える地域を除く0.50、順位の相関0.47、人口の対数の影響を引く0.12。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "介護の受け皿は特養の定員で、需要は75歳以上の人口で代わりに測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は75歳以上の人口の増減率7.5%、特養の定員の増減率4.8%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に2、小さい側に4ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "定員は空きや入所待ちの人数を表しません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "どの区分も定員の伸びは75歳以上の伸びより小さいが、急増した県ほど大きい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.50。",
+          "value": "correlation"
+        },
+        {
+          "text": "「増え方が小さい」の中央値は1.5%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「急増した」の中央値は7.73%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:F09-1-ambulance-calls-aging",
+      "issue": "issue:F09-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "救急出動が大きく増えた県は、高齢化が急に進んだ県なのか",
+      "spec": ".claude/scripts/analysis/growth/specs/ambulance-calls-aging.json",
+      "script": ".claude/scripts/analysis/growth/ambulance.ts",
+      "finding": "高齢化が急に進んだ県ほど救急出動の増え方が大きい傾向がある (相関係数0.53、東京都を除くと0.39)。ただし高齢化がゆるい県でも出動は+31.84%増えていた。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "2023年は感染症の流行や暑さの影響で出動が多かった年を含む。",
+        "出動件数は同じ人の複数回の利用を含む。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "ambulance-calls-increase-aging",
+        "titleHint": "救急出動が増えた県は高齢化が進んだ県なのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/healthcare",
+            "label": "医療のテーマ"
+          },
+          {
+            "href": "/ranking/ambulance-dispatch-count",
+            "label": "救急出動件数の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/ambulance-dispatch-count",
+            "label": "救急出動の件数を県別に見る"
+          },
+          {
+            "href": "/ranking/ratio-65-plus",
+            "label": "65歳以上の割合を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "救急出動",
+        "高齢化"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "65歳以上の割合の上昇で3区分した人口当たり救急出動の増減率の中央値は31.84%、33.68%、38.83%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "救急出動は総務省消防庁の救急・救助の現況、人口は総務省の人口推計の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.53、東京都を除く0.39、平均から標準偏差の3倍を超える地域を除く0.39、順位の相関0.42、人口の対数の影響を引く0.45。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "救急の需要は人口当たりの出動件数で、高齢化は65歳以上の割合の変化で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は65歳以上の割合の上昇5.1ポイント、人口当たり救急出動の増減率34.56%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に3、小さい側に6ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "出動の理由 (急病、けが、転院など) は分けていません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "高齢化が急な区分ほど出動の増減率の中央値が高く、ゆるい区分でも大きく増えている",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.53。",
+          "value": "correlation"
+        },
+        {
+          "text": "「ゆるい」の中央値は31.84%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「急」の中央値は38.83%。",
+          "value": "groups.2.medianY"
+        }
+      ]
     }
   ]
 }

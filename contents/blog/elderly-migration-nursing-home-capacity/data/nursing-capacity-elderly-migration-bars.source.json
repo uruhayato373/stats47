@@ -1,0 +1,21 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/special-nursing-home-capacity/cities.json + r2:app/stats/ratio-65-plus/cities.json + r2:app/stats/total-population/cities.json + r2:app/stats/net-migration-aged-65-plus/cities.json",
+  "transform": "65歳以上千人当たりの特養の定員で市区町村を3区分し、区分ごとの65歳以上の転入超過率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "社会福祉施設等調査"
+    },
+    {
+      "label": "住民基本台帳人口移動報告"
+    }
+  ]
+}
