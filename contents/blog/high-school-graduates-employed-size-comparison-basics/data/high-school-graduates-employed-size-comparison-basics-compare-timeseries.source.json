@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "high-school-graduates-employed",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "high-school-graduates-employed-in-prefecture",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "高等学校卒業者のうち就職者数と高等学校卒業者の就職者のうち県内就職者数",
+  "unit": "人",
+  "year": "2023"
+}

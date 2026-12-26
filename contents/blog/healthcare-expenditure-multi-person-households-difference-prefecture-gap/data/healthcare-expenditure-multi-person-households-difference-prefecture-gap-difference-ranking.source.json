@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "healthcare-expenditure-multi-person-households-kakei",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "consumption-expenditure-multi-person-households-kakei",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "保健医療費から消費支出を引いた差",
+  "unit": "円",
+  "year": "2025"
+}

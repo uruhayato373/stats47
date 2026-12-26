@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-part-time-course-education-cost-per-student",
+  "year": "2022",
+  "unit": "円",
+  "label": "在学者1人当たり学校教育費（高等学校・定時制）",
+  "source": "r2:app/ranking/high-school-part-time-course-education-cost-per-student/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-part-time-course-education-cost-per-rank-shift-prefecture-gap --keys high-school-part-time-course-education-cost-per-student --year 2022"
+}

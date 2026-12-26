@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-teachers",
+  "yKey": "high-school-students-public",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/high-school-teachers/values.json × r2:app/ranking/high-school-students-public/values.json",
+  "label": "高等学校教員数と高等学校生徒数",
+  "pearsonR": 0.9715123572985691,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-teachers",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-students-public",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

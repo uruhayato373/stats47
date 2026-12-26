@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "home-helper-users-per-office",
+  "year": "2023",
+  "unit": "人",
+  "label": "訪問介護利用者数",
+  "source": "r2:app/ranking/home-helper-users-per-office/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug home-helper-users-per-office-four-groups-prefecture-gap --keys home-helper-users-per-office --year 2023"
+}

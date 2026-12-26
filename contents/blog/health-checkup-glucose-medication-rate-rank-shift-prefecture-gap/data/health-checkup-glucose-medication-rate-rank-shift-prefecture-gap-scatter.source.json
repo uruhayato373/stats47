@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-glucose-medication-rate",
+  "yKey": "health-checkup-blood-pressure-medication-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-glucose-medication-rate/values.json × r2:app/ranking/health-checkup-blood-pressure-medication-rate/values.json",
+  "label": "血糖を下げる薬やインスリン注射を使っている人の割合と血圧を下げる薬を使っている人の割合",
+  "pearsonR": 0.8663458416472914,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-glucose-medication-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-blood-pressure-medication-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

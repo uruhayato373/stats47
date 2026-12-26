@@ -2334,3 +2334,15 @@ b1000-g13-b1-12270607,2026-12-26,fire-insurance-claims-paid-amount-similar-pairs
 b1000-g13-b1-12270607,2026-12-26,foreign-guest-nights-taiwan-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,2,73824,36331,0.6586,pass,PASS,255
 b1000-g13-b1-12270607,2026-12-26,gas-station-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40582,43264,0.5950,pass,PASS,307
 b1000-g13-b1-12270607,2026-12-26,general-clinic-count-neurological-medicine-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,62811,33155,0.5828,pass,PASS,230
+b1000-g14-a1-12270619,2026-12-26,health-checkup-heart-disease-history-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,23779,6155,0.1567,reject,,41
+b1000-g14-a1-12270619,2026-12-26,health-checkup-glucose-medication-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37317,12137,0.2706,pass,PASS,87
+b1000-g14-a1-12270619,2026-12-26,health-checkup-kidney-disease-history-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39686,14355,0.3023,pass,REVISE,100
+b1000-g14-a1-12270619,2026-12-26,healthcare-expenditure-multi-person-households-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55952,16466,0.3884,pass,PASS,121
+b1000-g14-a1-12270619,2026-12-26,high-school-graduates-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35438,13045,0.2722,pass,PASS,91
+b1000-g14-a1-12270619,2026-12-26,high-school-graduates-advancing-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35681,12963,0.2723,pass,PASS,94
+b1000-g14-a1-12270619,2026-12-26,high-school-graduates-advancing-to-junior-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35801,11411,0.2573,pass,PASS,81
+b1000-g14-a1-12270619,2026-12-26,high-school-graduates-employed-size-comparison-basics,claude-sonnet,claude-sonnet,low,2,2,35913,18735,0.3310,pass,PASS,139
+b1000-g14-a1-12270619,2026-12-26,high-school-part-time-course-education-cost-per-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58550,26792,0.5021,pass,PASS,194
+b1000-g14-a1-12270619,2026-12-26,high-school-teachers-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,5,3,79791,21591,0.5350,pass,PASS,147
+b1000-g14-a1-12270619,2026-12-26,home-care-support-clinic-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51799,21527,0.4224,pass,PASS,150
+b1000-g14-a1-12270619,2026-12-26,home-helper-users-per-office-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57416,24045,0.4701,pass,PASS,172

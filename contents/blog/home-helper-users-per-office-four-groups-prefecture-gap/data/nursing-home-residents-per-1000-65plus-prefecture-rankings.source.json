@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursing-home-residents-per-1000-65plus",
+  "year": "2023",
+  "unit": "人",
+  "label": "老人ホーム在所者数",
+  "source": "r2:app/ranking/nursing-home-residents-per-1000-65plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug home-helper-users-per-office-four-groups-prefecture-gap --keys nursing-home-residents-per-1000-65plus --year 2023"
+}
