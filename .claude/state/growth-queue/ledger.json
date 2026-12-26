@@ -164,6 +164,12 @@
       "action": "save",
       "note": "審査中: 115本 (blog-critic、growth-a)。並行して A4 の66本 (A2と重複なし) を growth-b で先行。対象一覧 .local/growth-review/a4-targets.json。A2 の done 後に A4 を start して検収する",
       "at": "2026-12-26T05:22:51.477Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "審査115本完了 (PASS72 REVISE43)。growth-a で blog-editor が指摘92本と図の定義31本を処置中。その後 delta 再審査50本→取り込み",
+      "at": "2026-12-26T05:34:09.553Z"
     }
   ]
 }
