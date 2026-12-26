@@ -49,6 +49,7 @@ export function readMetricDefinition(rankingKey, dir = METRICS_DIR) {
  * @returns {{blockers: string[], hits: {base: string, kind: "year" | "source", found: string, expected: string}[]}}
  */
 export function lintFigureDefinition(charts, definitionOf = readMetricDefinition) {
+  /** @type {{base: string, kind: "year" | "source", found: string, expected: string}[]} */
   const hits = [];
   for (const { base, json, source } of charts) {
     const keys = new Set([json?.rankingKey, source?.rankingKey].filter((key) => typeof key === "string"));
