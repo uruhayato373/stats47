@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elementary-school-education-cost-per-student",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "high-school-education-cost-fulltime-per-student",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "小学校教育費から高等学校教育費を引いた差",
+  "unit": "円",
+  "year": "2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "specialized-school-count",
+  "yKey": "junior-college-count",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "校 × 校",
+  "source": "r2:app/ranking/specialized-school-count/values.json × r2:app/ranking/junior-college-count/values.json",
+  "label": "専修学校数と短期大学数",
+  "pearsonR": 0.9344928980608341,
+  "axes": {
+    "x": {
+      "metricKey": "specialized-school-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-college-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

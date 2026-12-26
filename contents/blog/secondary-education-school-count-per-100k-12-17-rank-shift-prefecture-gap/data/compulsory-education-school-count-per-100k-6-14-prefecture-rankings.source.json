@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "compulsory-education-school-count-per-100k-6-14",
+  "year": "2024",
+  "unit": "校",
+  "label": "義務教育学校数",
+  "source": "r2:app/ranking/compulsory-education-school-count-per-100k-6-14/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug secondary-education-school-count-per-100k-12-17-rank-shift-prefecture-gap --keys compulsory-education-school-count-per-100k-6-14 --year 2024"
+}

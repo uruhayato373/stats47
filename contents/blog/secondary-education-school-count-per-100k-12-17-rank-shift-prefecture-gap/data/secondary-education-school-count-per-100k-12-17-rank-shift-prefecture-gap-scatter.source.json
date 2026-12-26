@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "secondary-education-school-count-per-100k-12-17",
+  "yKey": "compulsory-education-school-count-per-100k-6-14",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "校 × 校",
+  "source": "r2:app/ranking/secondary-education-school-count-per-100k-12-17/values.json × r2:app/ranking/compulsory-education-school-count-per-100k-6-14/values.json",
+  "label": "中等教育学校数と義務教育学校数",
+  "pearsonR": -0.15180475419420586,
+  "axes": {
+    "x": {
+      "metricKey": "secondary-education-school-count-per-100k-12-17",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "compulsory-education-school-count-per-100k-6-14",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

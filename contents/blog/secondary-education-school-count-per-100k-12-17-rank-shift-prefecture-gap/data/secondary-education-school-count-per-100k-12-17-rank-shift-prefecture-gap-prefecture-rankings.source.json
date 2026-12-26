@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "secondary-education-school-count-per-100k-12-17",
+  "year": "2024",
+  "unit": "校",
+  "label": "中等教育学校数",
+  "source": "r2:app/ranking/secondary-education-school-count-per-100k-12-17/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug secondary-education-school-count-per-100k-12-17-rank-shift-prefecture-gap --keys secondary-education-school-count-per-100k-12-17 --year 2024"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "densely-populated-area",
+  "yKey": "densely-inhabited-district-population",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "ｋｍ2 × 人",
+  "source": "r2:app/ranking/densely-populated-area/values.json × r2:app/ranking/densely-inhabited-district-population/values.json",
+  "label": "人口集中地区面積と人口集中地区人口",
+  "pearsonR": 0.9399555979740707,
+  "axes": {
+    "x": {
+      "metricKey": "densely-populated-area",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "densely-inhabited-district-population",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}
