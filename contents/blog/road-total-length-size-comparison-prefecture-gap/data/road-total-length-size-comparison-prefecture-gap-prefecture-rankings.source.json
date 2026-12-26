@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-total-length",
+  "year": "2023",
+  "unit": "km",
+  "label": "道路実延長",
+  "source": "r2:app/ranking/road-total-length/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-total-length-size-comparison-prefecture-gap --keys road-total-length --year 2023"
+}

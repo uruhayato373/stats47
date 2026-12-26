@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "single-mother-households-3plus-children",
+  "yKey": "households-with-elderly-members",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/single-mother-households-3plus-children/values.json × r2:app/ranking/households-with-elderly-members/values.json",
+  "label": "子供が3人以上の母子世帯数と65歳以上の世帯員のいる世帯数",
+  "pearsonR": 0.8876022547624833,
+  "axes": {
+    "x": {
+      "metricKey": "single-mother-households-3plus-children",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "households-with-elderly-members",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

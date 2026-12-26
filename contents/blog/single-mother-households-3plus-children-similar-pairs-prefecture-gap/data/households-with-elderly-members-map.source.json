@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "households-with-elderly-members",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "65歳以上の世帯員のいる世帯数",
+  "source": "r2:app/ranking/households-with-elderly-members/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-mother-households-3plus-children-similar-pairs-prefecture-gap --keys households-with-elderly-members --year 2020"
+}

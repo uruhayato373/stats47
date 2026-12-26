@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "toilet-paper-consumption-expenditure",
+  "yKey": "tissue-paper-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/toilet-paper-consumption-expenditure/values.json × r2:app/ranking/tissue-paper-consumption-expenditure/values.json",
+  "label": "トイレットペーパーへの支出とティッシュペーパーへの支出",
+  "pearsonR": 0.47659725323850693,
+  "axes": {
+    "x": {
+      "metricKey": "toilet-paper-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tissue-paper-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

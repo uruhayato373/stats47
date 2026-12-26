@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "regional-waste-co2-emissions-estimate",
+  "year": "2023",
+  "unit": "千t-CO₂",
+  "label": "一般廃棄物焼却のCO₂排出量推計",
+  "source": "r2:app/ranking/regional-waste-co2-emissions-estimate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug regional-waste-co2-emissions-estimate-rank-shift-prefecture-gap --keys regional-waste-co2-emissions-estimate --year 2023"
+}

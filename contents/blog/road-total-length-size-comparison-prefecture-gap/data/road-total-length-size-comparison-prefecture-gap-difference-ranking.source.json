@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "road-total-length",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "km"
+    },
+    {
+      "rankingKey": "paved-road-municipal-length",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "km"
+    }
+  ],
+  "formula": "A − B",
+  "label": "道路実延長から舗装道路実延長（市町村道）を引いた差",
+  "unit": "km",
+  "year": "2023"
+}
