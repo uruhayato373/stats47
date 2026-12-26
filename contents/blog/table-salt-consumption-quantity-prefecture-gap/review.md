@@ -3,20 +3,12 @@ slug: table-salt-consumption-quantity-prefecture-gap
 reviewer: blog-critic
 mode: expert
 verdict: PASS
-articleSha256: 7a6788925e474f3eb1964f8b946b5c05bf70ae7a86312f0b601111d8511ae7bf
+articleSha256: 3debc8e24bc524c3a720fbe898c9fa88588ae576105e38799ac909f01df60703
 date: 2026-12-26
 ---
-
 ## 評価サマリ
-
-2025年の値、倍率、単純平均と上回る県数、直近5年の順位・回数・平均は観測値から別計算して一致しました。新潟が3年続けて首位という節は冒頭と合います。
-
+前回の指摘(図の下の source-link が消えていた)は、ランキングへのリンクを戻して直っています。差分はこの追加だけで、新しい誤りはありません。
 ## 指摘
-
-- [MAJOR][型:related-link] 公開版の図の下にあった source-link (/ranking/table-salt-consumption-quantity) が消え、本文にこのランキングへのリンクが1本も無くなりました。図の下に戻してください。
-- [MINOR][型:definition] 家計調査の「食塩」は調味塩も含みます (収支項目分類 322)。NOTE に書いてください。
-- [MINOR][型:reader-value] 「量の大きさ」の「一袋1kgの塩にすると」は、世帯平均の話で袋数の比較にする必要がありません。
-
+- 直しを求める指摘はありません。
 ## 判定理由
-
-値の誤りは無く PASS です。内部リンクは公開前に戻してください。
+前回指摘は解消し、直しによる新しい誤りはないため PASS とします。審査済みの本文と数値は見直していません。食塩消費量ランキングへの導線は本文の図の直下に戻っており、読者が全47県の値を確かめられる状態になっています。

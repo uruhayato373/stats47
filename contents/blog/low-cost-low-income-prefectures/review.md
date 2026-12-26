@@ -2,21 +2,14 @@
 slug: low-cost-low-income-prefectures
 reviewer: blog-critic
 mode: expert
-verdict: PASS
-articleSha256: 60ace7a3e39502300ea05f2dfe67694f4fee27a0c975ba04318801f4a261d793
+verdict: REVISE
+articleSha256: 0b1cd0a609f48ea6bacfa27d5b825db433948ded1dffa714eeefe7fd7f5bb828
 date: 2026-12-26
 ---
-
 ## 評価サマリ
-
-2025年の可処分所得・物価地域差指数、相関 0.26、4区分の県数と県名、兵庫と広島の値は R2 の観測値と一致し、2024年の値の残りはありません。最初の段落で問いに答えています。
-
+前回の指摘(費目で見る記事への内部リンクの欠落)は戻っています。図の出典の名前が、2025年の物価の値の取得元と合っていません。
 ## 指摘
-
-- [MAJOR][型:related-link] 公開版にあった内部リンク /blog/price-index-high-low-prefecture が消えています。物価の節に「物価の差を費目で見る」として戻してください (消えた段落の山形の順位は古いので文は書き直す)。
-- [MINOR][型:value] 「指数の差が8ポイントということは…年間の支出が数％変わる程度」は、96.2と104.2の比では8％ほどです。「8％ほど」にしてください。
-- [MINOR][型:definition] 物価の指数は県庁所在市だけでなく県全体の調査市の価格から作る都道府県の値で、所得の県庁所在市の値とは対象が違います。注意の節に一文で書いてください。
-
+- [BLOCK] 地図 low-cost-low-income-prefectures-tile-grid.svg の下端が「出典：社会・人口統計体系」ですが、2025年の消費者物価地域差指数は総務省「小売物価統計調査(構造編)」(表0003441258)の値です(指標の定義の supplementalSources、years 2025)。出典をそちらにしてください。
+- [BLOCK] 散布図 low-cost-low-income-prefectures-scatter.svg も「出典：社会・人口統計体系」だけです。縦軸の物価指数は小売物価統計調査なので「社会・人口統計体系・小売物価統計調査(構造編)」にしてください。散布図の生成の修正は codex/growth-queue-1226 の 6f2f9212c8 にあります。
 ## 判定理由
-
-値と区分に誤りが無いため PASS です。
+審査の範囲は、前の指摘が直ったかと、直しで新しい誤りや答えの欠落が出なかったかの2点です。内部リンクは直っていますが、図の出典の誤りがあるためREVISEです。
