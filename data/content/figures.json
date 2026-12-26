@@ -2622,7 +2622,7 @@
       "id": "figure:H06-2-hokkaido-owner-occupancy-area-bars",
       "analysis": "analysis:H06-2-hokkaido-owner-occupancy",
       "template": "grouped-bar",
-      "title": "北海道の中の持ち家率",
+      "title": "北海道と全国の持ち家率",
       "reads": "札幌市は大都市の平均並みで、札幌市以外の道内が全国の大都市以外より低い",
       "scope": "prefecture",
       "metrics": [
@@ -2656,7 +2656,7 @@
       "chart": {
         "name": "hokkaido-owner-occupancy-area-bars",
         "alt": "全国、北海道、札幌市、札幌市以外、大都市を除く全国、大都市平均の持ち家率",
-        "meta": "持ち家比率（%）・2023年",
+        "meta": "持ち家比率（%）・2023年・全国の他は政令市と特別区を除く分",
         "source": "住宅・土地統計調査",
         "rows": "rows",
         "category": "label",

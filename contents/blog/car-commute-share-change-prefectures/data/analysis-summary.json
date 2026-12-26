@@ -1,4 +1,31 @@
 {
+  "modeChanges": [
+    {
+      "label": "鉄道",
+      "median": 0.1,
+      "down": 21
+    },
+    {
+      "label": "バス",
+      "median": -0.2,
+      "down": 41
+    },
+    {
+      "label": "自転車",
+      "median": -2.2,
+      "down": 47
+    },
+    {
+      "label": "オートバイ",
+      "median": -1.1,
+      "down": 47
+    },
+    {
+      "label": "徒歩",
+      "median": -0.1,
+      "down": 27
+    }
+  ],
   "threshold": 1,
   "n": 47,
   "fromYear": 2010,

@@ -4,6 +4,7 @@ import { n, signed } from "./md";
 
 interface R extends CustomResult {
   rows: Array<{ label: string; value: number }>;
+  fastSmall: Array<{ name: string; aging: number; count: number; per: number }>;
   speedRows: Array<{ label: string; count: number; per: number; aging: number }>;
   counts: number; perCapita2019: number; perCapita2023: number; perCapitaExTokyo2019: number; perCapitaExTokyo2023: number;
   interval2019: { low: number; high: number }; interval2023: { low: number; high: number };
@@ -35,7 +36,10 @@ export default custom<R>({
     const v = { counts: corr(r23, "count"), perCapita2019: corr(r19, "per"), perCapita2023: corr(r23, "per"), perCapitaExTokyo2019: corr(noTokyo(r19), "per"), perCapitaExTokyo2023: corr(noTokyo(r23), "per") };
     const byAging = [...r23].sort((a, b) => a.x - b.x || a.code.localeCompare(b.code));
     const speedRows = ([["ゆるい", byAging.slice(0, 16)], ["中くらい", byAging.slice(16, 31)], ["急", byAging.slice(31)]] as const).map(([label, xs]) => ({ label, count: round(median(xs.map((x) => x.count)), 1), per: round(median(xs.map((x) => x.per)), 1), aging: round(median(xs.map((x) => x.x)), 2) }));
+    // 高齢化が急な区分で、件数の増え方が小さい県
+    const fastSmall = [...byAging.slice(31)].sort((a, b) => a.count - b.count).slice(0, 2).map((x) => ({ name: x.name, aging: round(x.x, 1), count: round(x.count, 1), per: round(x.per, 1) }));
     return {
+      fastSmall,
       speedRows, minCount: round(Math.min(...r23.map((p) => p.count)), 1), medianCount2023: round(median(r23.map((p) => p.count)), 1),
       confidenceLevel: 95, n: r23.length, ...v, interval2019: ci(r19), interval2023: ci(r23),
       gap: [...r23].sort((a, b) => b.per - b.count - (a.per - a.count)).slice(0, 3).map((p) => ({ name: p.name, count: round(p.count, 1), per: round(p.per, 1), pop: round((at(pop, p.code, 2023)! / at(pop, p.code, 2013)! - 1) * 100, 1) })),

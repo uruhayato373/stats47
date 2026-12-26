@@ -8,6 +8,7 @@ const BIG = ["01100", "04100", "11100", "12100", "14100", "14130", "14150", "151
 interface R extends CustomResult {
   year: number; national: number; hokkaido: number; sapporo: number; rest: number; sapporoShare: number; rank: number; restRank: number; nationalRest: number;
   rows: Array<{ label: string; value: number }>;
+  otherCities: Array<{ name: string; value: number }>;
   restGap: number; gap: number; bigAverage: number; effects: { rest: number; share: number; sapporo: number }; nationalShare: number;
 }
 
@@ -41,7 +42,13 @@ export default custom<R>({
     const effects = { rest: (1 - sh) * (h.rest - now.nationalRest), share: (sh - sn) * (now.bigAverage - now.nationalRest), sapporo: sh * (sapporo - now.bigAverage) };
     if (Math.abs(effects.rest + effects.share + effects.sapporo - (h.ratio - now.national)) > 0.01) throw new Error("差の分解が合わない");
     const rankOf = (value: number, values: number[]) => values.filter((v) => v < value).length + 1;
+    const otherCities = [["01204", "旭川市"], ["01202", "函館市"], ["01207", "帯広市"], ["01206", "釧路市"], ["01213", "苫小牧市"], ["01208", "北見市"], ["01203", "小樽市"], ["01217", "江別市"]].map(([code, name]) => {
+      const o = at(cOwn, code, 2023), c = at(cOcc, code, 2023);
+      if (o === null || !c) throw new Error(`住宅数がない ${name}`);
+      return { name, value: round((o / c) * 100, 1) };
+    });
     return {
+      otherCities,
       n: now.prefs.length, year: 2023,
       gap: round(h.ratio - now.national, 2), bigAverage: round(now.bigAverage, 1), nationalShare: round(sn * 100, 1),
       effects: { rest: round(effects.rest, 2), share: round(effects.share, 2), sapporo: round(effects.sapporo, 2) },
@@ -54,8 +61,8 @@ export default custom<R>({
       rows: [
         { label: "全国", value: round(now.national, 1) }, { label: "北海道", value: round(h.ratio, 1) },
         { label: "札幌市", value: round((h.bo / h.bc) * 100, 1) }, { label: "他の道内", value: round(h.rest, 1) },
-        { label: "大都市以外", value: round(now.nationalRest, 1) },
-        { label: "大都市平均", value: round(now.bigAverage, 1) },
+        { label: "全国の他", value: round(now.nationalRest, 1) },
+        { label: "全国大都市", value: round(now.bigAverage, 1) },
       ],
       shares: { "札幌市の住宅": round((h.bc / h.pc) * 100, 1), "札幌市以外の住宅": round(100 - (h.bc / h.pc) * 100, 1) },
       baseline: { national: round(now.national, 1), nationalRest: round(now.nationalRest, 1), medianPref: round(median(now.prefs.map((p) => p.ratio)), 1) },
@@ -70,7 +77,7 @@ export default custom<R>({
   finding: (r) => `北海道の持ち家率は${n(r.hokkaido, 1)}%で全国の${n(r.national, 1)}%より低い。差の${signed(r.gap, 2)}ポイントのうち${signed(r.effects.rest, 2)}は札幌市以外の道内が全国の大都市以外より低いこと、${signed(r.effects.share, 2)}は大都市の住宅の比率が高いことで、札幌市の持ち家率 (${n(r.sapporo, 1)}%) は大都市の平均 (${n(r.bigAverage, 1)}%) 並みである (${signed(r.effects.sapporo, 2)})。`,
   caveats: ["住宅・土地統計調査は標本調査で、市の値には誤差がある。", "札幌市以外にも持ち家率の低い市がある。理由は住宅の形や転勤の多さなど、この値の外にある。"],
   claims: (r) => [[`北海道の持ち家率は${n(r.hokkaido, 1)}%。`, "hokkaido"], [`札幌市は${n(r.sapporo, 1)}%。`, "sapporo"], [`札幌市以外の北海道は${n(r.rest, 1)}%。`, "rest"], [`全国との差のうち札幌市以外の道内の分は${signed(r.effects.rest, 2)}ポイント。`, "effects.rest"]],
-  figure: { name: "hokkaido-owner-occupancy-area-bars", template: "grouped-bar", title: "北海道の中の持ち家率", reads: "札幌市は大都市の平均並みで、札幌市以外の道内が全国の大都市以外より低い", scope: "prefecture", supports: ["rest"], alt: "全国、北海道、札幌市、札幌市以外、大都市を除く全国、大都市平均の持ち家率", meta: "持ち家比率（%）・2023年", source: "住宅・土地統計調査", rows: "rows", category: "label", series: [{ label: "持ち家比率", field: "value" }], unit: "%", transform: "持ち家の数を居住世帯のある住宅の数で割る。札幌市以外は道の値から札幌市を引き、政令市と特別区を除く全国は県の値から該当の市区を引く", displaySources: [{ label: "住宅・土地統計調査", surveyId: "housing-land-survey" }] },
+  figure: { name: "hokkaido-owner-occupancy-area-bars", template: "grouped-bar", title: "北海道と全国の持ち家率", reads: "札幌市は大都市の平均並みで、札幌市以外の道内が全国の大都市以外より低い", scope: "prefecture", supports: ["rest"], alt: "全国、北海道、札幌市、札幌市以外、大都市を除く全国、大都市平均の持ち家率", meta: "持ち家比率（%）・2023年・全国の他は政令市と特別区を除く分", source: "住宅・土地統計調査", rows: "rows", category: "label", series: [{ label: "持ち家比率", field: "value" }], unit: "%", transform: "持ち家の数を居住世帯のある住宅の数で割る。札幌市以外は道の値から札幌市を引き、政令市と特別区を除く全国は県の値から該当の市区を引く", displaySources: [{ label: "住宅・土地統計調査", surveyId: "housing-land-survey" }] },
   views: (r) => ({
     question: `全国との差は${signed(r.gap, 2)}ポイントで、道内の札幌市以外の分が${signed(r.effects.rest, 2)}。`,
     data: "住宅・土地統計調査の持ち家数と居住世帯のある住宅数 (2018年と2023年)。",

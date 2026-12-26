@@ -27,9 +27,8 @@ export default custom<R>({
     { alias: "hh", key: "public-assistance-actual-households-receiving", years: [2005, 2012, 2019, 2022] }, { alias: "np", key: "national-pension-average-monthly-amount", years: [2026] },
     { alias: "ep", key: "employees-pension-average-monthly-amount", years: [2026] }, { alias: "own", key: "owner-occupied-housing-ratio", years: [2023] },
   ],
-  sources: "全国家計構造調査 (2019年) の高齢者のいる世帯の貯蓄現在高",
   links: [["/themes/public-assistance", "生活保護のテーマ"], ["/themes/aging-society", "高齢社会のテーマ"]],
-  sourceLinks: [["/ranking/elderly-on-public-assistance-per-1000-65plus", "65歳以上の被保護者の割合を県別に見る"], ["/ranking/persons-on-public-assistance-per-1000", "生活保護の人員を県別に見る"]],
+  sourceLinks: [["/ranking/elderly-on-public-assistance-per-1000-65plus", "65歳以上の被保護者の割合を県別に見る"], ["/ranking/persons-on-public-assistance?norm=per_population", "生活保護の人員を県別に見る"]],
   async run() {
     const old = await load("ratio-65-plus"), assist = await load("persons-on-public-assistance-per-1000"), elderly = await load("elderly-on-public-assistance-per-1000-65plus");
     const eh = await load("public-assistance-actual-households-elderly"), hh = await load("public-assistance-actual-households-receiving");

@@ -14,7 +14,8 @@ export default relationAnalysis({
   /** 東京都を除いた相関と、その 95% の幅 */
   extra(_data, _size, pairs: Pair[]) {
     const rest = pairs.filter((p) => p.code !== "13000");
-    return { restInterval: bootstrapCorrelation(rest.map((p) => p.x), rest.map((p) => p.y)) };
+    const moreDown = pairs.filter((p) => p.y < p.x).map((p) => ({ name: p.name, working: Number(p.x.toFixed(2)), members: Number(p.y.toFixed(2)) }));
+    return { moreDownCount: moreDown.length, moreDown, restInterval: bootstrapCorrelation(rest.map((p) => p.x), rest.map((p) => p.y)) };
   },
   alt: (r: any) => `全都道府県の相関は${n(r.correlation, 2)}（95%の幅${n(r.interval.low, 2)}〜${n(r.interval.high, 2)}）ですが、東京都の1件を除くと${n(r.correlationExcluded, 2)}（${n(r.restInterval.low, 2)}〜${n(r.restInterval.high, 2)}）になり、幅がゼロをまたがなくなります。人口の規模の影響を引くと${n(r.partialLogSize, 2)}です。「はっきり言えない」という答えは東京都の1件に左右されます。東京都を外してよい理由はこの比較からは決められないため、両方の値を示します。`,
   claims: (r: any) => [[`東京都を除いた相関は${n(r.correlationExcluded, 2)}。`, "correlationExcluded"], [`人口を引いた相関は${n(r.partialLogSize, 2)}。`, "partialLogSize"]],

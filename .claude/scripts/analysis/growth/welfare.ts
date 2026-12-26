@@ -4,6 +4,7 @@ import { n, signed } from "./md";
 
 const PARTS: Array<[string, string]> = [["social-welfare-expenses-prefecture", "社会福祉費"], ["elderly-welfare-expenses-prefecture", "老人福祉費"], ["child-welfare-expenses-prefecture", "児童福祉費"], ["public-assistance-expenses-prefecture", "生活保護費"], ["disaster-relief-expenses-prefecture", "災害救助費"]];
 interface R extends CustomResult {
+  topPart: { elderly: number; social: number; child: number };
   slowest: Array<{ name: string; change: number }>; assistUpCount: number; assistUp: Array<{ name: string; change: number }>;
   fromYear: number; toYear: number; totalFrom: number; totalTo: number; change: number; prefUp: number; parts: number; percentBase: number;
   rows: Array<{ label: string; from: number; to: number }>;
@@ -38,7 +39,11 @@ export default custom<R>({
     const nameOf = (c: string) => total.get(c)!.name;
     const growth = codes.map((c) => ({ name: nameOf(c), change: round((at(total, c, 2022)! / at(total, c, 2012)! - 1) * 100, 1) })).sort((a, b) => a.change - b.change);
     const assistUp = codes.map((c) => ({ name: nameOf(c), change: round((at(assist, c, 2022)! - at(assist, c, 2012)!) / 1e5, 0) })).filter((x) => x.change > 0).sort((a, b) => b.change - a.change);
+    // 2012→2022年度に増えた額が最も大きい分野が、その分野だった都道府県の数
+    const top = codes.map((c) => parts.map((p, i) => ({ label: PARTS[i][1], d: at(p, c, 2022)! - at(p, c, 2012)! })).sort((a, b) => b.d - a.d)[0].label);
+    const topCount = (label: string) => top.filter((t) => t === label).length;
     return {
+      topPart: { elderly: topCount("老人福祉費"), social: topCount("社会福祉費"), child: topCount("児童福祉費") },
       slowest: growth.slice(0, 3), assistUpCount: assistUp.length, assistUp: assistUp.slice(0, 3),
       n: codes.length, fromYear: 2012, toYear: 2022, parts: PARTS.length,
       totalFrom: trillion(sumOf(total, 2012)), totalTo: trillion(sumOf(total, 2022)),

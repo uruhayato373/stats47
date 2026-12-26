@@ -7,6 +7,7 @@ interface R extends CustomResult {
   fromYear: number; toYear: number; up: number; medianFrom: number; medianTo: number; medianDiff: number; modes: number;
   rows: Array<{ label: string; from: number; to: number }>;
   threshold: number;
+  modeChanges: Array<{ label: string; median: number; down: number }>;
 }
 
 export default custom<R>({
@@ -25,7 +26,13 @@ export default custom<R>({
     const national = (y: number) => (codes.reduce((s, c) => s + at(data[0], c, y)!, 0) / codes.reduce((s, c) => s + data.reduce((t, m) => t + at(m, c, y)!, 0), 0)) * 100;
     const sorted = [...items].sort((x, y) => x.a - y.a);
     const groups = [["車が少ない県", sorted.slice(0, 16)], ["中くらい", sorted.slice(16, 31)], ["車が多い県", sorted.slice(31)]] as const;
+    const otherModes = [["鉄道", 1], ["バス", 2], ["自転車", 3], ["オートバイ", 4], ["徒歩", 5]] as const;
+    const shareOf = (code: string, y: number, i: number) => (at(data[i], code, y)! / data.reduce((s, m) => s + at(m, code, y)!, 0)) * 100;
     return {
+      modeChanges: otherModes.map(([label, i]) => {
+        const d = codes.map((c) => shareOf(c, 2020, i) - shareOf(c, 2010, i));
+        return { label, median: round(median(d), 1), down: d.filter((v) => v < 0).length };
+      }),
       threshold: 1,
       n: items.length, fromYear: 2010, toYear: 2020, modes: MODES.length,
       up: items.filter((i) => i.b > i.a).length,
@@ -57,7 +64,7 @@ export default custom<R>({
     limits: "2020年の一時的な影響と長期の傾向は分けていない。",
     figures: "車の割合の区分ごとの2時点の中央値を読む。",
   }),
-  title: "車で通勤する人の割合は、2010年から2020年で減ったのか", seoTitle: "車通勤の割合は減った？2010年と2020年の都道府県を比較",
+  title: "車で通勤・通学する人の割合は、2010年から2020年で減ったのか", seoTitle: "車通勤の割合は減った？2010年と2020年の都道府県を比較",
   description: (r) => `2010年と2020年の国勢調査で、通勤・通学に車を使う割合を47都道府県で比べました。${n(r.up)}県で増え、減ったのは一部の大都市を含むわずかな県です。`,
   lead: (r) => `**車で通勤・通学する人の割合は、多くの県で減っていません。** 2010年と2020年の国勢調査を比べると、${n(r.n)}都道府県のうち${n(r.up)}県で車の割合が増えました。県の中央値は${n(r.medianFrom, 1)}%から${n(r.medianTo, 1)}%になっています。
 

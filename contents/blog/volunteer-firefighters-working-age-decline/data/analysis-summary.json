@@ -417,6 +417,29 @@
   ],
   "total": 47,
   "dropped": 0,
+  "moreDownCount": 4,
+  "moreDown": [
+    {
+      "name": "宮城県",
+      "working": -10.31,
+      "members": -13.91
+    },
+    {
+      "name": "千葉県",
+      "working": -7.32,
+      "members": -9.73
+    },
+    {
+      "name": "東京都",
+      "working": 1.06,
+      "members": -10.25
+    },
+    {
+      "name": "静岡県",
+      "working": -11.48,
+      "members": -12.54
+    }
+  ],
   "restInterval": {
     "low": 0.06,
     "high": 0.65

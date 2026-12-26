@@ -4,6 +4,8 @@ import { at, estat, load, mean, median, round } from "./lib";
 import { n, signed } from "./md";
 
 interface R extends CustomResult {
+  decline: { births: number; women20: number; women49: number };
+  womenDown: Array<{ name: string; adult: number; y2039: number }>;
   birthsFromMan: number; birthsToMan: number; birthsFrom: number; birthsTo: number; change: number; women20: number; women49: number; womenShare: number; rateShare: number; ageGroups: number;
   coarse49: number; coarse39: number; womenMajor: number; tokyoShare: number; prefMedian: number;
   rows: Array<{ label: string; women: number; rate: number }>;
@@ -90,7 +92,12 @@ export default custom<R>({
     const change = (age: "adult" | "y2039") => round((items.reduce((s, x) => s + x.b[age], 0) / items.reduce((s, x) => s + x.a[age], 0) - 1) * 100, 1);
     const groups = bandSum(items).map((t, i) => ({ label: AGE[i].label, women: round(t.W1 / 1e4, 1), womenChange: round((t.W1 / t.W0 - 1) * 100, 1), rateChange: round(((t.B1 / t.W1) / (t.B0 / t.W0) - 1) * 100, 1) }));
     const womenShare = round(main, 0);
+    // 15〜49歳の女性の減り方が大きい 5 県
+    const womenDown = items.map((x) => ({ name: x.name, adult: round((x.b.adult / x.a.adult - 1) * 100, 1), y2039: round((x.b.y2039 / x.a.y2039 - 1) * 100, 1) })).sort((a, b) => a.adult - b.adult).slice(0, 5);
     return {
+      womenDown,
+      // 本文の「〜%減った」の表記に使う減少幅 (正の値)
+      decline: { births: round((1 - sumQ / sumP) * 100, 1), women20: -change("y2039"), women49: -change("adult") },
       n: items.length, birthsFromMan: round(sumP / 1e4, 1), birthsToMan: round(sumQ / 1e4, 1), birthsFrom: Math.round(sumP), birthsTo: Math.round(sumQ), change: round((sumQ / sumP - 1) * 100, 1),
       women20: change("y2039"), women49: change("adult"), womenShare, rateShare: 100 - womenShare, ageGroups: AGE.length,
       coarse49: round(coarse("adult"), 0), coarse39: round(coarse("y2039"), 0),

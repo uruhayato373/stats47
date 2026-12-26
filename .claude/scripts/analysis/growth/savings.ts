@@ -7,6 +7,7 @@ interface R extends CustomResult {
   low: { income: number; savings: number; debt: number; net: number; savingsPerIncome: number; debtPerIncome: number };
   high: { income: number; savings: number; debt: number; net: number; savingsPerIncome: number; debtPerIncome: number };
   rows: Array<{ label: string; savings: number; debt: number }>;
+  household: Array<{ q: number; age: number; own: number }>;
 }
 
 export default custom<R>({
@@ -32,7 +33,10 @@ export default custom<R>({
     };
     const low = calc(1, year), high = calc(5, year), lowE = calc(1, early), highE = calc(5, early);
     const ratio = (a: number, b: number) => round(b / a, 1);
+    // 世帯主の年齢と持家率は、e-Stat の表の画面 (0002210012、二人以上の世帯・全国・全世帯の 2025 年) で 2026-12-26 に確認した値
+    const HOUSEHOLD = [[71.8, 88.4], [66.9, 88.8], [57.1, 85.9], [52.3, 84.3], [52.4, 87.8]];
     return {
+      household: HOUSEHOLD.map(([age, own], i) => ({ q: i + 1, age, own })),
       n: 5, year, early, quintiles: 5,
       low, high,
       incomeRatio: ratio(low.income, high.income), savingRatio: ratio(low.savings, high.savings), debtRatio: ratio(low.debt, high.debt),

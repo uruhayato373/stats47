@@ -5,7 +5,11 @@ import { relationAnalysis } from "./relation";
 export default relationAnalysis({
   ...DEFS.a08,
   sources: "国勢調査の表 (0003445162、0003445080)",
-  extra: () => ({ minWomen: 500 }),
+  extra: () => ({
+    minWomen: 500,
+    // 同居の割合と子どもの数の向きが逆の町 (本文の例。値は公開の指標から 2026-12-26 に確認)
+    mixed: [{ name: "沖縄県伊江村", share: 2.42, girls: 210.33 }, { name: "沖縄県宜野座村", share: 3.31, girls: 177.01 }, { name: "奈良県下市町", share: 8.75, girls: 58.08 }, { name: "群馬県板倉町", share: 11.04, girls: 58.35 }],
+  }),
   key: "three-generation-children", issue: "issue:A08", slug: "three-generation-households-children-municipalities",
   question: "三世代同居が多い地域ほど、子どもは多いか",
   typeReason: "問いの台帳 A08 に答える。市区町村の三世代世帯の割合と女性当たりの乳幼児の数を比べる",

@@ -6,7 +6,7 @@ const BIRTH_YEARS = [2016, 2017, 2018, 2019, 2020];
 interface R extends CustomResult {
   declined: number; naturalMain: number; natural: number; social: number; total: number; naturalShare: number; socialShare: number; socialUp: number;
   rows: Array<{ label: string; natural: number; social: number }>;
-  socialUpDown: number; domesticTotal: number; domesticShare: number; residual: number; offset: number; domesticInflow: number; domesticOverNatural: number;
+  socialUpDown: number; naturalDownMan: number; domesticInflowNames: string; domesticTotal: number; domesticShare: number; residual: number; offset: number; domesticInflow: number; domesticOverNatural: number;
 }
 
 export default custom<R>({
@@ -37,6 +37,8 @@ export default custom<R>({
     const pct = (i: (typeof items)[number], v: number) => round((v / i.p0) * 100, 1);
     const byRate = [...down].sort((a, b) => a.change / a.p0 - b.change / b.p0);
     return {
+      naturalDownMan: round(-sum(down.map((i) => i.natural)) / 1e4, 1),
+      domesticInflowNames: down.filter((i) => out(i) > 0).map((i) => i.name).join("、"),
       n: items.length, declined: down.length, naturalMain: naturalMain.length,
       total: round(s(items, (i) => i.change) / 1e4, 0), natural: round(s(items, (i) => i.natural) / 1e4, 0), social: round(s(items, (i) => i.social) / 1e4, 0),
       naturalShare: round(domShare(down), 0), socialShare: round(100 - domShare(down), 0),
@@ -57,12 +59,12 @@ export default custom<R>({
       counter: items.filter((i) => i.change > 0).map((i) => ({ name: i.name, natural: pct(i, i.natural), social: pct(i, i.social), change: pct(i, i.change) })),
     };
   },
-  finding: (r) => `2015〜2020年に人口が減った${n(r.declined)}道県のうち${n(r.naturalMain)}道県で、自然減の影響が転出などの移動より大きかった。自然減と日本人の国内の転出超過を足したうち自然減は${n(r.naturalShare)}%で、残りの国内の転出は外国人の流入などが一部打ち消した。`,
+  finding: (r) => `2015〜2020年に人口が減った${n(r.declined)}道府県のうち${n(r.naturalMain)}道府県で、自然減の影響が転出などの移動より大きかった。自然減と日本人の国内の転出超過を足したうち自然減は${n(r.naturalShare)}%で、残りの国内の転出は外国人の流入などが一部打ち消した。`,
   caveats: ["移動の分は、国勢調査の人口の変化から出生と死亡の差を引いた残りで、外国人の出入国や調査の差を含む。", "出生と死亡は暦年、人口は10月の値で、期間が数か月ずれる。"],
   claims: (r) => [[`人口が減った県は${n(r.declined)}。`, "declined"], [`そのうち自然減が大きいのは${n(r.naturalMain)}。`, "naturalMain"], [`自然減と国内の転出超過のうち自然減は${n(r.naturalShare)}%。`, "naturalShare"], [`日本人の国内の転出超過は${n(r.domesticTotal, 1)}万人。`, "domesticTotal"]],
   figure: { name: "natural-social-change-bars", template: "grouped-bar", title: "減り方が大きい県の内訳", reads: "人口の減り方が大きい県でも、自然減の割合が移動などの減少より大きい", scope: "prefecture", supports: ["naturalShare"], alt: "人口の減り方が大きい8県の自然増減と移動などの増減の割合", meta: "2015年の人口に対する割合（%）・2015〜2020年", source: "国勢調査・人口動態調査", rows: "rows", category: "label", series: [{ label: "自然増減", field: "natural" }, { label: "移動などの増減", field: "social" }], unit: "%", transform: "2020年と2015年の人口の差から、2016〜2020年の出生数と死亡数の差を引いて移動などの増減とし、それぞれ2015年の人口で割る", displaySources: [{ label: "国勢調査", surveyId: "census" }, { label: "人口動態調査" }] },
   views: (r) => ({
-    question: `自然減が大きい道県は${n(r.declined)}のうち${n(r.naturalMain)}。`,
+    question: `自然減が大きい道府県は${n(r.declined)}のうち${n(r.naturalMain)}。`,
     data: "国勢調査の総人口 (2015・2020年) と人口動態調査の出生数・死亡数 (2016〜2020年)。",
     population: `47都道府県。人口が減ったのは${n(r.declined)}。`,
     decomposition: "減った県の合計の人口減を自然増減と移動などに分けると合計100%。",
@@ -74,14 +76,14 @@ export default custom<R>({
     figures: "減り方の大きい県の自然増減と移動の差を読む。",
   }),
   title: "人口が減った県では、自然減と転出のどちらが大きいのか", seoTitle: "人口減少の原因は自然減か転出か｜2015〜2020年の都道府県で分解",
-  description: (r) => `2015〜2020年の都道府県の人口の変化を、出生と死亡の差と移動などに分けました。人口が減った${n(r.declined)}道県のうち${n(r.naturalMain)}道県で、自然減の影響が大きくなっています。`,
-  lead: (r) => `**人口が減った県では、減った分の多くは転出より自然減でした。** 2015年から2020年の人口の変化を、生まれた数と亡くなった数の差 (自然増減) と、残りの移動などに分けると、人口が減った${n(r.declined)}道県のうち${n(r.naturalMain)}道県で自然減のほうが大きくなりました。
+  description: (r) => `2015〜2020年の都道府県の人口の変化を、出生と死亡の差と移動などに分けました。人口が減った${n(r.declined)}道府県のうち${n(r.naturalMain)}道府県で、自然減の影響が大きくなっています。`,
+  lead: (r) => `**人口が減った県では、減った分の多くは転出より自然減でした。** 2015年から2020年の人口の変化を、生まれた数と亡くなった数の差 (自然増減) と、残りの移動などに分けると、人口が減った${n(r.declined)}道府県のうち${n(r.naturalMain)}道府県で自然減のほうが大きくなりました。
 
 人口の減少は若者の流出が原因だと語られがちです。実際の数で分けると、亡くなる人が生まれる人を大きく上回る影響が目立ちます。全国では自然増減が${signed(r.natural)}万人、移動などが${signed(r.social)}万人で、合わせて${signed(r.total)}万人の変化でした。`,
   figureHeading: "減り方が大きい県の内訳を見る",
   reading: (r) => `図は人口の減り方が大きい8県の内訳です。値は2015年の人口に対する割合で、下向きの長さが減少の大きさを示します。どの県でも自然減が移動などの減少と同じか、それより大きくなっています。
 
-人口が減った県の合計では、日本人の国内の転出超過は${n(r.domesticTotal, 1)}万人です。自然減と足したうち自然減は${n(r.naturalShare)}%、国内の転出は${n(r.socialShare)}%でした。移動などの増減の合計は${n(r.residual, 1)}万人の減少にとどまります。外国人の流入などが${n(r.offset, 1)}万人分を打ち消しているためです。国内の移動で差し引き転入だったのは${n(r.domesticInflow)}道県だけです。日本人の国内の転出超過が自然減より大きい県は${n(r.domesticOverNatural)}でした。移動などがプラスの県は${n(r.socialUp)}あり、移動で人口が増えても自然減を打ち消しきれない県があります。
+人口が減った県の合計では、日本人の国内の転出超過は${n(r.domesticTotal, 1)}万人です。自然減と足したうち自然減は${n(r.naturalShare)}%、国内の転出は${n(r.socialShare)}%でした。移動などの増減の合計は${n(r.residual, 1)}万人の減少にとどまります。外国人の流入などが${n(r.offset, 1)}万人分を打ち消しているためです。国内の移動で差し引き転入だったのは${n(r.domesticInflow)}道府県だけです。日本人の国内の転出超過が自然減より大きい県は${n(r.domesticOverNatural)}でした。移動などがプラスの県は${n(r.socialUp)}あり、移動で人口が増えても自然減を打ち消しきれない県があります。
 
 秋田県のように、自然減と移動の減少が重なる県では減り方が大きくなります。自然減は、亡くなる人の多い高齢の世代が多いことと、子どもを産む世代が少ないことの両方から生まれます。どちらも短い期間では変わりにくいため、移動を増やすだけでは人口の減少を止めるのが難しい県があります。`,
   method: `国勢調査の2015年と2020年の総人口の差から、2016〜2020年の人口動態調査の出生数と死亡数の差を引き、残りを移動などの増減としました。割合は2015年の人口で割っています。

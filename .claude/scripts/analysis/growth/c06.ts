@@ -21,8 +21,8 @@ export default custom<R>({
   questionTerms: ["高齢ドライバー", "増えている"],
   metrics: [],
   sources: "警察庁の道路の交通に関する統計 (e-Stat 0003281511・0003281512)",
-  links: [["/themes/safety", "安全のテーマ"], ["/ranking/traffic-accident-count-per-population", "交通事故の発生件数の県別ランキング"]],
-  sourceLinks: [["/ranking/traffic-accident-count-per-population", "交通事故の発生件数を県別に見る"], ["/ranking/ratio-65-plus", "65歳以上の人口の割合を県別に見る"]],
+  links: [["/themes/safety", "安全のテーマ"], ["/ranking/traffic-accident-count?norm=per_population", "交通事故の発生件数の県別ランキング"]],
+  sourceLinks: [["/ranking/traffic-accident-count?norm=per_population", "交通事故の発生件数を県別に見る"], ["/ranking/ratio-65-plus", "65歳以上の人口の割合を県別に見る"]],
   async run() {
     const rateRows = await estat({ statsDataId: "0003281511" });
     const countRows = await estat({ statsDataId: "0003281512" });

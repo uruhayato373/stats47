@@ -28,7 +28,7 @@ export default custom<R>({
     // 家計調査の値は県庁所在市の世帯のもの。県名で書かない
     const cityOf = (name: string) => CITY[Number(codes.find((c) => c.name === name)!.code.slice(0, 2)) - 1];
     const before = measure(BEFORE), after = measure(AFTER), early = measure(EARLY);
-    const periods = [[2007, 2008, 2009], [2010, 2011, 2012], [2013, 2014, 2015], [2017, 2018, 2019], [2022, 2023, 2024], [2023, 2024, 2025]];
+    const periods = [[2007, 2008, 2009], [2010, 2011, 2012], [2013, 2014, 2015], [2016, 2017, 2018], [2019, 2020, 2021], [2022, 2023, 2024]];
     const timeline = periods.map((y) => ({ label: `${String(y[0]).slice(2)}〜${String(y[2]).slice(2)}年`, d: round(measure(y).meanDistance, 2) }));
     const noOut = FOOD.map((_, i) => i).filter((i) => !["外食", "酒類"].includes(FOOD[i][1]));
     const b2 = measure(BEFORE, noOut), a2 = measure(AFTER, noOut);
@@ -38,7 +38,7 @@ export default custom<R>({
     const change = (a: number, b: number) => round((b / a - 1) * 100, 1);
     return {
       timeline,
-      laterShare: round(((timeline[3].d - timeline[5].d) / (timeline[0].d - timeline[5].d)) * 100, 0),
+      laterShare: round(((timeline[3].d - after.meanDistance) / (timeline[0].d - after.meanDistance)) * 100, 0),
       n: after.distances.length, fromYear: BEFORE[0], toYear: AFTER[2], categories: FOOD.length,
       distFrom: round(before.meanDistance, 2), distTo: round(after.meanDistance, 2), distChange: change(before.meanDistance, after.meanDistance),
       cvDown: FOOD.length - up.length, cvUp: up.length, upNames: up.join("と"), citiesFarther: farther.length,
@@ -56,7 +56,7 @@ export default custom<R>({
       counter: farther.sort((a, b) => b.d - a.d).slice(0, 5).map((d) => ({ name: cityOf(d.name), to: round(d.d, 1), from: round(before.distances.find((x) => x.name === d.name)!.d, 1) })),
     };
   },
-  finding: (r) => `47の県庁所在市の食卓は、支出の構成で見ると少し似てきた (平均の隔たり${n(r.distFrom, 2)}→${n(r.distTo, 2)}ポイント)。ただし縮みの約${n(r.laterShare)}%は2017〜2019年より後に起きていて、この19年を通じて一様に似てきたわけではない。`,
+  finding: (r) => `47の県庁所在市の食卓は、支出の構成で見ると少し似てきた (平均の隔たり${n(r.distFrom, 2)}→${n(r.distTo, 2)}ポイント)。ただし縮みの約${n(r.laterShare)}%は2016〜2018年より後の分で、この19年を通じて一様に似てきたわけではない。`,
   caveats: ["支出の金額の構成で、食べた量や栄養の構成ではない。", "家計調査の県庁所在市の値は世帯の標本が小さく、年ごとの揺れがある。"],
   claims: (r) => [[`平均の構成からの隔たりは${n(r.distTo, 2)}ポイントに縮んだ。`, "distTo"], [`魚介類の割合は${n(r.seafood.to, 1)}%に下がった。`, "seafood.to"], [`調理食品の割合は${n(r.prepared.to, 1)}%に上がった。`, "prepared.to"]],
   figure: { name: "food-category-variation-bars", template: "grouped-bar", title: "費目ごとの都市の間の差", reads: "多くの費目で都市の間の差は2007〜2009年より2023〜2025年が小さい", scope: "prefecture", supports: ["distTo"], alt: "食料費12区分の構成比の都市間の変動係数の2時点", meta: "都市の間のばらつき（%）・47県庁所在市", source: "家計調査", rows: "rows", category: "short", series: [{ label: "2007〜2009年", field: "from" }, { label: "2023〜2025年", field: "to" }], unit: "%", transform: "食料費の12区分の構成比を都市ごとに3年平均し、区分ごとに47市の標準偏差を平均で割る", displaySources: [{ label: "家計調査", surveyId: "kakei-chousa" }] },

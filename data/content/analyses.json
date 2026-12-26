@@ -841,7 +841,7 @@
             "label": "65歳以上の被保護者の割合を県別に見る"
           },
           {
-            "href": "/ranking/persons-on-public-assistance-per-1000",
+            "href": "/ranking/persons-on-public-assistance?norm=per_population",
             "label": "生活保護の人員を県別に見る"
           }
         ]
@@ -2632,13 +2632,13 @@
             "label": "安全のテーマ"
           },
           {
-            "href": "/ranking/traffic-accident-count-per-population",
+            "href": "/ranking/traffic-accident-count?norm=per_population",
             "label": "交通事故の発生件数の県別ランキング"
           }
         ],
         "sourceLinks": [
           {
-            "href": "/ranking/traffic-accident-count-per-population",
+            "href": "/ranking/traffic-accident-count?norm=per_population",
             "label": "交通事故の発生件数を県別に見る"
           },
           {
@@ -2736,7 +2736,7 @@
       "question": "この 19 年で、47 の県庁所在市の食卓は似てきたのか",
       "spec": ".claude/scripts/analysis/growth/specs/city-food-convergence.json",
       "script": ".claude/scripts/analysis/growth/k11.ts",
-      "finding": "47の県庁所在市の食卓は、支出の構成で見ると少し似てきた (平均の隔たり3.46→3.04ポイント)。ただし縮みの約79%は2017〜2019年より後に起きていて、この19年を通じて一様に似てきたわけではない。",
+      "finding": "47の県庁所在市の食卓は、支出の構成で見ると少し似てきた (平均の隔たり3.46→3.04ポイント)。ただし縮みの約57%は2016〜2018年より後の分で、この19年を通じて一様に似てきたわけではない。",
       "caveats": [
         "支出の金額の構成で、食べた量や栄養の構成ではない。",
         "家計調査の県庁所在市の値は世帯の標本が小さく、年ごとの揺れがある。"
@@ -4102,7 +4102,7 @@
       "question": "人口が減った県では、自然減と転出のどちらが大きいのか",
       "spec": ".claude/scripts/analysis/growth/specs/population-decline-natural-social.json",
       "script": ".claude/scripts/analysis/growth/natural.ts",
-      "finding": "2015〜2020年に人口が減った39道県のうち39道県で、自然減の影響が転出などの移動より大きかった。自然減と日本人の国内の転出超過を足したうち自然減は73%で、残りの国内の転出は外国人の流入などが一部打ち消した。",
+      "finding": "2015〜2020年に人口が減った39道府県のうち39道府県で、自然減の影響が転出などの移動より大きかった。自然減と日本人の国内の転出超過を足したうち自然減は73%で、残りの国内の転出は外国人の流入などが一部打ち消した。",
       "caveats": [
         "移動の分は、国勢調査の人口の変化から出生と死亡の差を引いた残りで、外国人の出入国や調査の差を含む。",
         "出生と死亡は暦年、人口は10月の値で、期間が数か月ずれる。"
@@ -4140,7 +4140,7 @@
       "viewpoints": [
         {
           "layer": "question",
-          "result": "自然減が大きい道県は39のうち39。",
+          "result": "自然減が大きい道府県は39のうち39。",
           "evidence": "rows",
           "status": "done"
         },
@@ -4354,7 +4354,7 @@
       "observedAt": "2026-12-26",
       "article": {
         "slug": "car-commute-share-change-prefectures",
-        "titleHint": "車で通勤する人の割合は、2010年から2020年で減ったのか",
+        "titleHint": "車で通勤・通学する人の割合は、2010年から2020年で減ったのか",
         "chars": "1600-3200",
         "links": [
           {

@@ -16,7 +16,7 @@ tags: ["交通事故", "交通安全", "高齢者", "高齢化"]
 
 ![年齢層ごとの免許保有者10万人当たり事故件数の2008年と2018年](data/age-group-accident-rate-bars.svg)
 
-<source-link href="/ranking/traffic-accident-count-per-population">交通事故の発生件数を県別に見る</source-link>
+<source-link href="/ranking/traffic-accident-count?norm=per_population">交通事故の発生件数を県別に見る</source-link>
 
 あわせて見る: [65歳以上の人口の割合を県別に見る](/ranking/ratio-65-plus)
 
@@ -51,4 +51,4 @@ tags: ["交通事故", "交通安全", "高齢者", "高齢化"]
 県ごとの交通事故と高齢化の状況は次のページで確かめられます。
 
 - [安全のテーマ](/themes/safety)
-- [交通事故の発生件数の県別ランキング](/ranking/traffic-accident-count-per-population)
+- [交通事故の発生件数の県別ランキング](/ranking/traffic-accident-count?norm=per_population)
