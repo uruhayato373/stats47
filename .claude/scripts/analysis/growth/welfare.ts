@@ -49,7 +49,7 @@ export default custom<R>({
       counter: PARTS.map(([, label], i) => ({ label, change: trillion(sumOf(parts[i], 2022) - sumOf(parts[i], 2012)) })).filter((x) => x.change < 0),
     };
   },
-  finding: (r) => `都道府県の民生費は${n(r.fromYear)}年度から${n(r.toYear)}年度に${signed(r.change, 1)}%増えた。増えた分は老人福祉費が${n(r.elderlyShare)}%、児童福祉費が${n(r.childShare)}%、社会福祉費が${n(r.socialShare)}%を占め、生活保護費と災害救助費は減った。`,
+  finding: (r) => `都道府県の民生費は${r.fromYear}年度から${r.toYear}年度に${signed(r.change, 1)}%増えた。増えた分は老人福祉費が${n(r.elderlyShare)}%、児童福祉費が${n(r.childShare)}%、社会福祉費が${n(r.socialShare)}%を占め、生活保護費と災害救助費は減った。`,
   caveats: ["都道府県の会計の値で、市区町村が使う民生費は含まない。", "国の制度の変更で、都道府県の負担の範囲が変わった支出がある。"],
   claims: (r) => [[`民生費は${n(r.totalTo, 2)}兆円。`, "totalTo"], [`増加の${n(r.elderlyShare)}%が老人福祉費。`, "elderlyShare"], [`児童福祉費は${n(r.childShare)}%。`, "childShare"]],
   figure: { name: "welfare-expense-field-bars", template: "grouped-bar", title: "民生費の分野ごとの推移", reads: "老人福祉費と児童福祉費と社会福祉費が増え、生活保護費と災害救助費は減った", scope: "prefecture", supports: ["totalTo"], alt: "都道府県の民生費の分野別の2012年度と2022年度の額", meta: "全国の都道府県の合計（兆円）・年度", source: "地方財政状況調査", rows: "rows", category: "label", series: [{ label: "2012年度", field: "from" }, { label: "2022年度", field: "to" }], unit: "兆円", transform: "47都道府県の民生費の内訳を分野ごとに合計し、2012年度と2022年度を比べる", displaySources: [{ label: "地方財政状況調査" }] },
@@ -67,7 +67,7 @@ export default custom<R>({
   }),
   title: "都道府県の民生費は、何の分野で増えたのか", seoTitle: "民生費が増えた理由は？老人福祉・児童福祉など分野別に分解",
   description: (r) => `2012年度から2022年度の都道府県の民生費の増加を分野に分けると、老人福祉費が${n(r.elderlyShare)}%、児童福祉費が${n(r.childShare)}%を占めます。生活保護費は減っています。`,
-  lead: (r) => `**都道府県の民生費が増えた主な分野は、高齢者と子どもと障害者などの福祉です。** 47都道府県の民生費の合計は、${n(r.fromYear)}年度の${n(r.totalFrom, 2)}兆円から${n(r.toYear)}年度の${n(r.totalTo, 2)}兆円へ、${signed(r.change, 1)}%増えました。民生費は、福祉に使う歳出の区分です。
+  lead: (r) => `**都道府県の民生費が増えた主な分野は、高齢者と子どもと障害者などの福祉です。** 47都道府県の民生費の合計は、${r.fromYear}年度の${n(r.totalFrom, 2)}兆円から${r.toYear}年度の${n(r.totalTo, 2)}兆円へ、${signed(r.change, 1)}%増えました。民生費は、福祉に使う歳出の区分です。
 
 増えた分を分野に分けると、老人福祉費が${n(r.elderlyShare)}%、児童福祉費が${n(r.childShare)}%、社会福祉費が${n(r.socialShare)}%でした。社会福祉費には障害者の支援などが含まれます。減った分野があるため、この3つの割合の合計は100%を超えます。`,
   figureHeading: "分野ごとに2時点を比べる",
