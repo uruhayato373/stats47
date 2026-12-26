@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-hospital-count-rehabilitation",
+  "year": "2023",
+  "unit": "施設",
+  "label": "診療科目別一般病院数",
+  "source": "r2:app/ranking/general-hospital-count-rehabilitation/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-clinic-count-rehabilitation-size-comparison-prefecture-gap --keys general-hospital-count-rehabilitation --year 2023"
+}

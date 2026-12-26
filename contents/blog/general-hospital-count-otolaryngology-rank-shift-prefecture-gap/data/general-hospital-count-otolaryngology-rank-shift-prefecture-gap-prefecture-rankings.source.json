@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-hospital-count-otolaryngology",
+  "year": "2023",
+  "unit": "施設",
+  "label": "診療科目別一般病院数",
+  "source": "r2:app/ranking/general-hospital-count-otolaryngology/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-hospital-count-otolaryngology-rank-shift-prefecture-gap --keys general-hospital-count-otolaryngology --year 2023"
+}

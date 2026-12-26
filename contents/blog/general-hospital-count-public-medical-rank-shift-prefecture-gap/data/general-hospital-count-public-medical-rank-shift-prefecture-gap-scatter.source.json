@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "general-hospital-count-public-medical-institutions",
+  "yKey": "general-hospital-bed-count-public-medical-institutions",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 床",
+  "source": "r2:app/ranking/general-hospital-count-public-medical-institutions/values.json × r2:app/ranking/general-hospital-bed-count-public-medical-institutions/values.json",
+  "label": "一般病院数と一般病院病床数",
+  "pearsonR": 0.8526057127371567,
+  "axes": {
+    "x": {
+      "metricKey": "general-hospital-count-public-medical-institutions",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-hospital-bed-count-public-medical-institutions",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -2312,3 +2312,15 @@ b1000-g13-a3-12270546,2026-12-26,general-clinic-count-nephrology-difference-pref
 b1000-g13-a3-12270546,2026-12-26,general-clinic-count-neurological-medicine-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37981,11262,0.2645,pass,REVISE,78
 b1000-g13-a3-12270546,2026-12-26,general-clinic-count-neurosurgery-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36138,14986,0.2944,pass,PASS,116
 b1000-g13-a3-12270546,2026-12-26,general-clinic-count-obstetrics-gynecology-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71628,20785,0.4943,pass,PASS,142
+b1000-g13-a4-12270556,2026-12-26,general-clinic-count-orthopedics-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35238,11695,0.2579,pass,PASS,86
+b1000-g13-a4-12270556,2026-12-26,general-clinic-count-psychiatry-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36563,14739,0.2936,pass,PASS,107
+b1000-g13-a4-12270556,2026-12-26,general-clinic-count-pediatrics-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56174,22980,0.4545,pass,PASS,168
+b1000-g13-a4-12270556,2026-12-26,general-clinic-count-rehabilitation-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,54694,14164,0.3604,pass,PASS,102
+b1000-g13-a4-12270556,2026-12-26,general-clinic-count-urology-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35465,13669,0.2785,pass,PASS,102
+b1000-g13-a4-12270556,2026-12-26,general-hospital-count-otolaryngology-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16197,6179,0.1266,pass,PASS,48
+b1000-g13-a4-12270556,2026-12-26,general-clinic-nurse-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35779,12281,0.2659,pass,PASS,89
+b1000-g13-a4-12270556,2026-12-26,general-clinic-physician-count-fulltime-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34607,13230,0.2707,pass,PASS,101
+b1000-g13-a4-12270556,2026-12-26,general-hospital-count-public-medical-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47098,14593,0.3343,pass,PASS,105
+b1000-g13-a4-12270556,2026-12-26,general-ward-bed-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34716,12124,0.2601,pass,PASS,87
+b1000-g13-a4-12270556,2026-12-26,general-hospital-count-public-interest-medical-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36810,19416,0.3414,pass,PASS,134
+b1000-g13-a4-12270556,2026-12-26,geriatric-health-facility-residents-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49328,19424,0.3915,pass,PASS,144

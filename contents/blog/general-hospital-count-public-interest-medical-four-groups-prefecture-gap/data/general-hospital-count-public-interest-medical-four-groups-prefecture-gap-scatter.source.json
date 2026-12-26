@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "general-hospital-count-public-interest-medical-institutions",
+  "yKey": "general-hospital-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/general-hospital-count-public-interest-medical-institutions/values.json × r2:app/ranking/general-hospital-count/values.json",
+  "label": "一般病院数（公的医療機関）と一般病院数（総数）",
+  "pearsonR": 0.7186307292778633,
+  "axes": {
+    "x": {
+      "metricKey": "general-hospital-count-public-interest-medical-institutions",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-hospital-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

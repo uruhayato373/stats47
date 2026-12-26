@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-clinic-physician-count-fulltime",
+  "year": "2023",
+  "unit": "人",
+  "label": "一般診療所医師数",
+  "source": "r2:app/ranking/general-clinic-physician-count-fulltime/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-clinic-nurse-count-difference-prefecture-gap --keys general-clinic-physician-count-fulltime --year 2023"
+}
