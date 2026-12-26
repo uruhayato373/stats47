@@ -294,7 +294,7 @@ gh issue list --label muse-weekly --state open --json number,title,body
 - GSC証拠がfreshで候補がある場合、approve/dismissが最低1件記録されている。
 - 保存先が`data/reviews/weekly/YYYY-Www.md`である。
 - `check-review-cadence.mjs` が error 0 (必須見出し・申し送りの振り分けを含む)。
-- `npm run weekly:audits` の要約表 (11 本の結果) をレビュー本文に載せ、❌ / ⏱ の監査に行き先 (Blockers・カード ID) がある。
+- `npm run weekly:audits` の要約表 (全監査の結果) をレビュー本文に載せ、❌ / ⏱ の監査に行き先 (Blockers・カード ID) がある。
 
 ## Output Contract
 

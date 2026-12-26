@@ -43,6 +43,7 @@ import {
   readMunicipalityRanking,
 } from '@/features/municipalities/server';
 import { findDataProductForMunicipalityRanking, RankingDataProduct } from '@/features/products';
+import { RememberViewedPrefecture } from '@/features/theme-dashboard/region-memory';
 
 import { generateOGMetadata } from '@/lib/metadata/og-generator';
 
@@ -143,6 +144,7 @@ export default async function MunicipalityPrefectureRankingPage({
 
   return (
     <PageShell>
+      <RememberViewedPrefecture areaCode={prefecture.prefCode} />
       <MunicipalityRankingViewTracker
         rankingKey={item.rankingKey}
         title={item.title}

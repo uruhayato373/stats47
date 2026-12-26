@@ -7644,6 +7644,43 @@
       ]
     },
     {
+      "metricKey": "own-source-revenue-ratio-municipal",
+      "pageId": null,
+      "title": "自主財源比率",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "own-source-revenue-municipal",
+            "denominatorKey": "total-revenue-municipal",
+            "scaleFactor": 100,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "9e135af6f6e50765"
+      },
+      "dependencies": [
+        "own-source-revenue-municipal",
+        "total-revenue-municipal"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:own-source-revenue-ratio-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:own-source-revenue-ratio-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "owner-occupied-housing-ratio",
       "pageId": "ranking:owner-occupied-housing-ratio",
       "title": "持ち家比率",

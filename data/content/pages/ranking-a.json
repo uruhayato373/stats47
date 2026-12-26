@@ -6234,12 +6234,28 @@
       "published": true
     },
     {
+      "id": "ranking:crude-birth-rate-city",
+      "kind": "ranking",
+      "key": "crude-birth-rate-city",
+      "title": "粗出生率",
+      "href": "/ranking/crude-birth-rate-city",
+      "published": false
+    },
+    {
       "id": "ranking:crude-death-rate",
       "kind": "ranking",
       "key": "crude-death-rate",
       "title": "粗死亡率",
       "href": "/ranking/crude-death-rate",
       "published": true
+    },
+    {
+      "id": "ranking:crude-death-rate-city",
+      "kind": "ranking",
+      "key": "crude-death-rate-city",
+      "title": "粗死亡率",
+      "href": "/ranking/crude-death-rate-city",
+      "published": false
     },
     {
       "id": "ranking:crude-death-rate-female",
@@ -10416,6 +10432,14 @@
       "title": "小学校帰国児童数",
       "href": "/ranking/elementary-school-returnee-pupils",
       "published": true
+    },
+    {
+      "id": "ranking:elementary-school-students-per-school-city",
+      "kind": "ranking",
+      "key": "elementary-school-students-per-school-city",
+      "title": "小学校児童数",
+      "href": "/ranking/elementary-school-students-per-school-city",
+      "published": false
     },
     {
       "id": "ranking:elementary-school-students-per-teacher",

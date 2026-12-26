@@ -4,7 +4,6 @@ import { ChartLegend, StatTile, StatTileGrid } from '@stats47/components';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   MUNICIPALITY_THEME_CATALOGS,
-  isMunicipalityPrefectureRankingPage,
   forMunicipalityTheme,
   municipalityMetricGroupsForPrefectureTheme,
   municipalityMetricKeysForPrefectureTheme,
@@ -24,6 +23,7 @@ import { getSpecialWardCodes, readCityFinanceTrend, readMunicipalityRanking } fr
 import { ThemeRegionNav } from '@/features/theme-dashboard';
 import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/region.server';
 
+import { municipalityMetricHref } from '@/lib/municipality-scope-href';
 import { UrlPolicy } from '@/lib/url-policy';
 
 import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
@@ -149,6 +149,14 @@ export default async function CityThemePage({ params }: PageProps) {
           prefectureCities={prefectureCities}
         />
         <PageHeader title={`${context.pref.areaName}${context.cityShortName}の${theme.title}`} />
+        {/* この市区町村の全分野 (データブック) へ戻る入口。地域の Sheet は市区町村×テーマにしか移れない */}
+        {UrlPolicy.city.isIndexable(areaCode, cityCode) && (
+          <p className="px-4 text-sm">
+            <Link href={hrefFor('city', { areaCode, cityCode })} className="text-primary hover:underline">
+              {context.cityShortName}の全分野の指標を見る ›
+            </Link>
+          </p>
+        )}
 
         {metrics.length === 0 ? (
           <p role="status" className="p-4 text-sm text-muted-foreground">
@@ -196,14 +204,7 @@ export default async function CityThemePage({ params }: PageProps) {
                     <StatTile
                       key={rankingKey}
                       label={
-                        <Link
-                          href={
-                            isMunicipalityPrefectureRankingPage(rankingKey, areaCode)
-                              ? hrefFor('municipality-pref-ranking', { rankingKey, prefCode: areaCode })
-                              : hrefFor('municipality-ranking', { rankingKey })
-                          }
-                          className="hover:underline"
-                        >
+                        <Link href={municipalityMetricHref(rankingKey, areaCode)} className="hover:underline">
                           {municipalityRankingDisplayTitle(item)}
                         </Link>
                       }
