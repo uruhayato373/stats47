@@ -864,6 +864,7 @@ export const DATASETS = [
   }),
   d("sns.drafts", "data/sns/{name}-drafts.md", "state", "channel", "data", "SNS シリーズの下書き"),
   d("gsc.index-watch", "data/gsc/coverage-remediation/index-watch.json", "evidence", "site", "data", "未登録の固定URLと登録状況の推移、公開ページの検査記録", { schema: "config/schema/gsc.index-watch.schema.json" }),
+  d("gsc.growth-pages", "data/gsc/growth-pages.json", "ledger", "site", "data", "成長キューで直したページと変更前の検索実績 (npm run growth:pages が公開後28日と比べる)", { schema: "config/schema/gsc.growth-pages.schema.json" }),
   d("gsc.coverage-queue", "data/gsc/coverage-remediation/coverage-remediation-queue.json", "state", "site", "data", "GSC カバレッジ是正キュー", { schema: "config/schema/gsc.coverage-queue.schema.json" }),
   d("gsc.coverage-queue-latest", "data/gsc/coverage-remediation/LATEST.md", "report", "site", "data", "是正キューの要約"),
   d("gsc.coverage-backlog-batches", "data/gsc/coverage-remediation/backlog-batches/{**}", "state", "site", "data", "是正キューを backlog カードへ束ねた URL の一覧"),
