@@ -15,7 +15,12 @@ import Link from '@/components/atoms/SiteLink';
 import { navSurfaceProps, trackUiInteraction } from '@/lib/analytics/events';
 
 import { readExplorerHistoryState, writeExplorerHistoryState } from '../lib/explorer-history-state';
-import { matchMunicipalityRanking } from '../lib/filter-municipality-ranking';
+import {
+  isMunicipalityKind,
+  matchMunicipalityRanking,
+  rankWithinMunicipalityKind,
+  type MunicipalityKind,
+} from '../lib/filter-municipality-ranking';
 
 import { MunicipalityValueText } from './MunicipalityValueText';
 
@@ -30,6 +35,16 @@ const DataTable = dynamic(
 ) as unknown as typeof DataTableComponent;
 
 const ALL_PREFECTURES = 'all';
+const ALL_KINDS = 'all';
+/** 市と町村では規模が大きく違うので、同じ種別どうしで比べられるようにする */
+const KIND_ITEMS = [
+  { value: ALL_KINDS, label: '市区町村' },
+  { value: '市', label: '市だけ' },
+  { value: '区', label: '東京23区' },
+  { value: '町', label: '町だけ' },
+  { value: '村', label: '村だけ' },
+];
+const KIND_LABELS: Record<MunicipalityKind, string> = { 市: '市', 区: '東京23区', 町: '町', 村: '村' };
 const PAGE_SIZE = 50;
 
 interface Props {
@@ -53,7 +68,7 @@ interface Props {
 type LoadState = 'idle' | 'loading' | 'ready' | 'error';
 
 /**
- * 全国版の市区町村ランキングの 51 位以下と、自治体名・都道府県の絞り込み。
+ * 全国版の市区町村ランキングの 51 位以下と、自治体名・種別・都道府県の絞り込み。
  * 全行は利用者が操作したときに初めて同一オリジンの JSON (指標ごとに 1 URL) から読み、
  * 絞り込みの条件は URL に載せない (?pref= / ?page= をクローラーが総なめにし、そのたびにページを描画していた)。
  * 代わりに履歴の 1 件へ覚え、市区町村のページから戻ったときに同じ条件・ページ・位置へ戻す。
@@ -71,6 +86,7 @@ export function MunicipalityRankingExplorer({
 }: Props) {
   const [query, setQuery] = useState('');
   const [prefectureCode, setPrefectureCode] = useState('');
+  const [kind, setKind] = useState<MunicipalityKind | ''>('');
   const [showAll, setShowAll] = useState(false);
   const [rows, setRows] = useState<MunicipalityRankingValue[] | null>(null);
   const [loadState, setLoadState] = useState<LoadState>('idle');
@@ -109,6 +125,7 @@ export function MunicipalityRankingExplorer({
       // eslint-disable-next-line react-hooks/set-state-in-effect -- 履歴の値はサーバーに無いので、描画の後に読む
       setQuery(saved.query);
       setPrefectureCode(saved.prefectureCode);
+      setKind(saved.kind);
       setShowAll(saved.showAll);
       setPageIndex(saved.pageIndex);
       restoreScrollY.current = saved.scrollY;
@@ -117,8 +134,8 @@ export function MunicipalityRankingExplorer({
   }, [rankingKey, load]);
 
   const remember = useCallback(
-    (scrollY: number | null) => writeExplorerHistoryState({ rankingKey, query, prefectureCode, showAll, pageIndex, scrollY }),
-    [rankingKey, query, prefectureCode, showAll, pageIndex]
+    (scrollY: number | null) => writeExplorerHistoryState({ rankingKey, query, prefectureCode, kind, showAll, pageIndex, scrollY }),
+    [rankingKey, query, prefectureCode, kind, showAll, pageIndex]
   );
 
   // 条件が変わるたびに今の履歴へ書く。一度も操作していないページの履歴には書かない
@@ -139,14 +156,15 @@ export function MunicipalityRankingExplorer({
     observer.observe(node);
   }, []);
 
-  const filtering = query.trim() !== '' || prefectureCode !== '';
+  const filtering = query.trim() !== '' || prefectureCode !== '' || kind !== '';
   const active = showAll || filtering;
   const failed = active && loadState === 'error';
 
   const filtered = useMemo(
-    () => (rows ? matchMunicipalityRanking(rows, { query, prefectureCode }) : []),
-    [rows, query, prefectureCode]
+    () => (rows ? matchMunicipalityRanking(rows, { query, prefectureCode, kind: kind || undefined }) : []),
+    [rows, query, prefectureCode, kind]
   );
+  const kindRanks = useMemo(() => (rows && kind ? rankWithinMunicipalityKind(rows, kind) : null), [rows, kind]);
 
   const columns = useMemo<ColumnDef<MunicipalityRankingValue>[]>(() => {
     // 県名はどの行にも小さく添える (上位の表と同じ規則)
@@ -154,9 +172,18 @@ export function MunicipalityRankingExplorer({
     return [
       {
         accessorKey: 'rank',
-        header: '順位',
-        meta: { width: '5rem' },
-        cell: ({ row }) => `${row.original.rank}位`,
+        header: kind ? `${KIND_LABELS[kind]}の中の順位` : '順位',
+        meta: { width: kind ? '8rem' : '5rem' },
+        // 種別で絞ったときは種別の中の順位を主に出し、全国順位を小さく添える
+        cell: ({ row }) =>
+          kindRanks ? (
+            <>
+              {kindRanks.get(row.original.areaCode)}位{' '}
+              <small className="text-[11px] font-normal text-muted-foreground">全国{row.original.rank}位</small>
+            </>
+          ) : (
+            `${row.original.rank}位`
+          ),
       },
       {
         accessorKey: 'areaName',
@@ -185,7 +212,7 @@ export function MunicipalityRankingExplorer({
         ),
       },
     ];
-  }, [prefectures, unit, precision]);
+  }, [prefectures, unit, precision, kind, kindRanks]);
 
   const prefectureItems = useMemo(
     () => [
@@ -225,7 +252,7 @@ export function MunicipalityRankingExplorer({
     >
       {/* 絞り込みは 1 行 (2026-11-26 オーナー判断)。ラベルと入力欄の 2 段・上下の線と余白で 147px を使い、表を下へ押していた。
           名前は欄の中の文字と読み上げ用の名前で示す */}
-      <div className="grid grid-cols-[minmax(0,1fr)_9rem] gap-2">
+      <div className="grid grid-cols-[minmax(0,1fr)_5.75rem_6.75rem] gap-2">
         <Input
           id="municipality-query"
           type="search"
@@ -245,6 +272,21 @@ export function MunicipalityRankingExplorer({
               queryTracked.current = true;
               trackUiInteraction({ action: 'filter', target: 'table' });
             }
+            load();
+          }}
+        />
+        <LazySelect
+          value={kind || ALL_KINDS}
+          items={KIND_ITEMS}
+          aria-label="市・区・町・村で絞り込む"
+          triggerClassName="w-full"
+          onValueChange={(next) => {
+            const nextKind = isMunicipalityKind(next) ? next : '';
+            touched.current = true;
+            setKind(nextKind);
+            setPageIndex(0);
+            if (!nextKind) return;
+            trackUiInteraction({ action: 'filter', target: 'table' });
             load();
           }}
         />
@@ -284,6 +326,7 @@ export function MunicipalityRankingExplorer({
                 queryTracked.current = false;
                 setQuery('');
                 setPrefectureCode('');
+                setKind('');
                 setShowAll(false);
                 setPageIndex(0);
               }}
@@ -312,7 +355,7 @@ export function MunicipalityRankingExplorer({
           <div ref={restoreScroll}>
             <DataTable
               // 条件が変わったら 1 ページ目から見せる (DataTable はページ位置を自動で戻さない)
-              key={`${query}\u0000${prefectureCode}`}
+              key={`${query}\u0000${prefectureCode}\u0000${kind}`}
               className="mt-2"
               columns={columns}
               data={filtered}

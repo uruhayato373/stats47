@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import {
   filterMunicipalityRanking,
   matchMunicipalityRanking,
+  rankWithinMunicipalityKind,
 } from '../filter-municipality-ranking';
 
 const values = Array.from({ length: 120 }, (_, index) => ({
@@ -57,5 +58,45 @@ describe('matchMunicipalityRanking', () => {
 
   it('形の違う県コードは絞り込みに使わない (クエリの値をそのまま信じない)', () => {
     expect(matchMunicipalityRanking(values, { prefectureCode: '1' })).toHaveLength(120);
+  });
+});
+
+/** 守る意図: 市・区・町・村を分けて比べるとき、種別の取り違えと、同率・県の絞り込みによる順位のずれを出さない */
+describe('種別 (市・区・町・村)', () => {
+  const row = (areaCode: string, areaName: string, rank: number) => ({
+    areaCode,
+    areaName,
+    prefectureCode: `${areaCode.slice(0, 2)}000`,
+    value: 100 - rank,
+    rank,
+  });
+  // 四日市市・十日町市は「市」、余市町は「町」、村山市は「市」。名前の途中の字で種別を決めない
+  const mixed = [
+    row('24202', '三重県 四日市市', 1),
+    row('13101', '東京都 千代田区', 2),
+    row('01408', '北海道 余市町', 3),
+    row('15210', '新潟県 十日町市', 4),
+    row('06208', '山形県 村山市', 4),
+    row('20211', '長野県 中野市', 6),
+    row('13401', '東京都 八丈町', 7),
+    row('13421', '東京都 小笠原村', 8),
+  ];
+
+  it('自治体名の最後の字だけで種別を決める', () => {
+    const names = (kind: '市' | '区' | '町' | '村') =>
+      matchMunicipalityRanking(mixed, { kind }).map((value) => value.areaName.split(' ')[1]);
+    expect(names('市')).toEqual(['四日市市', '十日町市', '村山市', '中野市']);
+    expect(names('区')).toEqual(['千代田区']);
+    expect(names('町')).toEqual(['余市町', '八丈町']);
+    expect(names('村')).toEqual(['小笠原村']);
+  });
+
+  it('全国で同率の自治体は種別の中でも同率にし、次の順位を人数分だけ飛ばす', () => {
+    expect([...rankWithinMunicipalityKind(mixed, '市').entries()]).toEqual([
+      ['24202', 1],
+      ['15210', 2],
+      ['06208', 2],
+      ['20211', 4],
+    ]);
   });
 });
