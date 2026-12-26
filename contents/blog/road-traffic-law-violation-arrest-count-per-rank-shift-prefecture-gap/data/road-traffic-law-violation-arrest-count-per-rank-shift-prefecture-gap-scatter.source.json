@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "road-traffic-law-violation-arrest-count-per-population",
+  "yKey": "annual-emergency-dispatches-per-1000",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/road-traffic-law-violation-arrest-count-per-population/values.json × r2:app/ranking/annual-emergency-dispatches-per-1000/values.json",
+  "label": "道路交通法違反検挙件数と年間救急出動件数",
+  "pearsonR": 0.13005101516383327,
+  "axes": {
+    "x": {
+      "metricKey": "road-traffic-law-violation-arrest-count-per-population",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "annual-emergency-dispatches-per-1000",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

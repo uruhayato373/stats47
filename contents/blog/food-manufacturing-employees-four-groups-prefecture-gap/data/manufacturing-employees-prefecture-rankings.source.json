@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manufacturing-employees",
+  "year": "2024",
+  "unit": "人",
+  "label": "製造業従業者数",
+  "source": "r2:app/ranking/manufacturing-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug food-manufacturing-employees-four-groups-prefecture-gap --keys manufacturing-employees --year 2024"
+}

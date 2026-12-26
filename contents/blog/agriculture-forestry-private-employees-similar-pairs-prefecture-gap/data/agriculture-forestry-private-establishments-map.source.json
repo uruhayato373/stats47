@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "agriculture-forestry-private-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "事業所数",
+  "source": "r2:app/ranking/agriculture-forestry-private-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug agriculture-forestry-private-employees-similar-pairs-prefecture-gap --keys agriculture-forestry-private-establishments --year 2021"
+}

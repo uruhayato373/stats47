@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inflow-population-from-other-prefectures",
+  "year": "2020",
+  "unit": "人",
+  "label": "流入人口",
+  "source": "r2:app/ranking/inflow-population-from-other-prefectures/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inflow-population-from-other-prefectures-top10-overlap-basics --keys inflow-population-from-other-prefectures --year 2020"
+}

@@ -2490,3 +2490,15 @@ b1000-g16-a3-12270813,2026-12-26,hobby-participation-rate-camping-rank-shift-pre
 b1000-g16-a3-12270813,2026-12-26,main-households-with-65plus-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38181,11506,0.2678,pass,PASS,80
 b1000-g16-a3-12270813,2026-12-26,pharmacist-count-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35339,11824,0.2596,pass,PASS,86
 b1000-g16-a3-12270813,2026-12-26,lowest-temperature-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57612,30923,0.5397,pass,PASS,217
+b1000-g16-a4-12270823,2026-12-26,physicians-medical-facilities-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,21992,6430,0.1523,reject,,47
+b1000-g16-a4-12270823,2026-12-26,total-assessed-land-area-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,24086,3181,0.1281,reject,,24
+b1000-g16-a4-12270823,2026-12-26,private-employees-non-company-corporation-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37322,14329,0.2926,pass,PASS,107
+b1000-g16-a4-12270823,2026-12-26,subsidies-expense-municipal-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57238,17854,0.4075,pass,PASS,123
+b1000-g16-a4-12270823,2026-12-26,household-survey-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37233,15189,0.3008,pass,PASS,112
+b1000-g16-a4-12270823,2026-12-26,roundwood-production-volume-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48667,14793,0.3426,pass,PASS,106
+b1000-g16-a4-12270823,2026-12-26,road-municipal-length-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36941,19854,0.3463,pass,PASS,145
+b1000-g16-a4-12270823,2026-12-26,road-traffic-law-violation-arrest-count-per-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47254,13805,0.3270,pass,PASS,96
+b1000-g16-a4-12270823,2026-12-26,mineral-water-consumption-expenditure-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36663,18355,0.3302,pass,PASS,129
+b1000-g16-a4-12270823,2026-12-26,agriculture-forestry-private-employees-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,46995,16820,0.3562,pass,PASS,122
+b1000-g16-a4-12270823,2026-12-26,inflow-population-from-other-prefectures-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,34652,11312,0.2517,pass,PASS,81
+b1000-g16-a4-12270823,2026-12-26,food-manufacturing-employees-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37743,20308,0.3540,pass,PASS,144

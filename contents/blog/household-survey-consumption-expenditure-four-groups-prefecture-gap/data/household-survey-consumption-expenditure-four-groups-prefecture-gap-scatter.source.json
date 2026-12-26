@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-survey-consumption-expenditure",
+  "yKey": "household-survey-housing-expenditure",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/household-survey-consumption-expenditure/values.json × r2:app/ranking/household-survey-housing-expenditure/values.json",
+  "label": "全国家計構造調査の消費支出と住居支出",
+  "pearsonR": 0.49958129994732864,
+  "axes": {
+    "x": {
+      "metricKey": "household-survey-consumption-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "household-survey-housing-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

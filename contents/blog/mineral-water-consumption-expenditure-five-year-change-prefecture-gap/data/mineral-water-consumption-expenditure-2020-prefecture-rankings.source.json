@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mineral-water-consumption-expenditure",
+  "year": "2020",
+  "unit": "円",
+  "label": "ミネラルウォーター消費支出額",
+  "source": "r2:app/ranking/mineral-water-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mineral-water-consumption-expenditure-five-year-change-prefecture-gap --keys mineral-water-consumption-expenditure --year 2020"
+}
