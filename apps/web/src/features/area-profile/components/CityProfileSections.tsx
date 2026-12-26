@@ -1,5 +1,4 @@
 import { ChartPanel } from "@stats47/components";
-import { hrefFor } from "@stats47/data-configs/content/href";
 import { getReferenceDataSource } from "@stats47/data-configs/data-source";
 import { cityIndustryLead, cityPopulationLead, type CityProfileSnapshot } from "@stats47/ranking";
 
@@ -11,12 +10,15 @@ import { HorizontalDivergingBarChartClient } from "@/components/stat-charts/comp
 import { ValueTable } from "@/components/surface";
 
 import { navSurfaceProps } from "@/lib/analytics/events";
+import { municipalityMetricHref } from "@/lib/municipality-scope-href";
 
 import { CityPopulationOutlookChart } from "./CityPopulationOutlookChart";
 
 interface Props {
   profile: CityProfileSnapshot;
   cityShortName: string;
+  /** 見ている市区町村の県 (5 桁)。指標の行き先を県内の比較にする */
+  prefectureCode: string;
 }
 
 /** 全国との差の図に出す産業の数 (差の大きい順)。全産業は横の表で読める。 */
@@ -35,7 +37,7 @@ const oneDecimal = (value: number) => value.toLocaleString("ja-JP", { minimumFra
  * 市区町村ページの「人口のこれまでとこれから」「どんな仕事が集まるか」 (REGION-PROFILE-ROLLOUT-01)。
  * 頭の文と図・表は profile.json の値だけから作る。値の無い節は出さない。
  */
-export function CityProfileSections({ profile, cityShortName }: Props) {
+export function CityProfileSections({ profile, cityShortName, prefectureCode }: Props) {
   const { population, industry } = profile;
   return (
     <>
@@ -58,7 +60,7 @@ export function CityProfileSections({ profile, cityShortName }: Props) {
                   "過去の人口は、現在の市区町村の区域に合わせた値です。",
                 ]}
                 rankingLinks={[
-                  { label: "2050年の将来推計人口", url: hrefFor("municipality-ranking", { rankingKey: "projected-population-2050-city" }) },
+                  { label: "2050年の将来推計人口", url: municipalityMetricHref("projected-population-2050-city", prefectureCode) },
                 ]}
               />
             }
@@ -119,7 +121,7 @@ export function CityProfileSections({ profile, cityShortName }: Props) {
                   rows={industry.industries.map((row) => ({
                     key: row.industryCode,
                     cells: [
-                      <Link key="name" href={hrefFor("municipality-ranking", { rankingKey: row.rankingKey })} data-nav-label={row.rankingKey}>
+                      <Link key="name" href={municipalityMetricHref(row.rankingKey, prefectureCode)} data-nav-label={row.rankingKey}>
                         {row.name}
                       </Link>,
                       integer(row.employees),

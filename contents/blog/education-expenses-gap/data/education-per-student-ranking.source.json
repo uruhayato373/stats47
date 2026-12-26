@@ -1,0 +1,22 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary-school-education-cost-per-student",
+  "year": "2022",
+  "unit": "円",
+  "label": "小学校教育費",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/elementary-school-education-cost-per-student/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-expenses-gap --keys elementary-school-education-cost-per-student --data-name education-per-student-ranking",
+  "fetchedAt": "2026-06-23T05:56:47.477Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "verifiedMatchRate": 100,
+  "restoredFrom": "restore-ranking-from-svg.mjs",
+  "svgVerification": {
+    "matchedPrefs": 19,
+    "scale": 10000,
+    "method": "scale",
+    "note": "旧SVG表示値とSSOT再取得値を相対2%で自己照合し確定 (捏造なし)"
+  },
+  "scale": 10000
+}

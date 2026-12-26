@@ -6840,6 +6840,43 @@
       "themes": []
     },
     {
+      "metricKey": "projected-population-index-2050-city",
+      "pageId": null,
+      "title": "将来推計人口の指数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "projected-population-2050-city",
+            "denominatorKey": "projected-population-2025-city",
+            "scaleFactor": 100,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "5a3d1d42c1ec2871"
+      },
+      "dependencies": [
+        "projected-population-2025-city",
+        "projected-population-2050-city"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:projected-population-index-2050-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:projected-population-index-2050-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "public-high-school-building-floor-area",
       "pageId": "ranking:public-high-school-building-floor-area",
       "title": "高等学校校舎面積",

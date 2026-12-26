@@ -7,7 +7,7 @@
 import { prefectureShortName } from '../../../packages/area/src/utils/prefecture-short-name';
 import { DEFAULT_SEQUENTIAL_SCHEME, colorSchemeTypeOf, normalizeColorScheme } from '../../../packages/types/src/color-scheme';
 import { metricPresentation } from '../../../packages/data-configs/src/color-policy';
-import type { VisualizationConfig } from '../../../packages/data-configs/src/types';
+import type { SupplementalSource, VisualizationConfig } from '../../../packages/data-configs/src/types';
 import { applyColorPolicy } from '../../../packages/types/src/color-policy';
 import type { MetricPresentation } from '../../../packages/types/src/metric-presentation';
 import { chartValueLabels, type ItemBarChart, type RankingChart, type RankingChartRow } from './template-ranking-data';
@@ -120,7 +120,8 @@ export function rankingChartFromArticleData(
   const yearLabel = subtitleYear ?? (/^\d{4}$/.test(text(data.year)) ? `${text(data.year)}年` : TITLE_YEAR.exec(written)?.[1] ?? text(data.subtitle));
   if (!title) return { skip: '図の名前がデータに無い' };
   // Image text takes no arrow (lintSvgContent): a period written 「2020年→2025年」 reads 「2020年から2025年」.
-  const subtitle = text(opts.metric?.subtitle).replace(/→/g, 'から');
+  // 「（社会・人口統計体系の指標）」は同名の指標を見分ける書き方。出典は画像の下に、その年の調査名で出る
+  const subtitle = text(opts.metric?.subtitle).replace(/→/g, 'から').replace(/（[^（）]*の指標）/g, '');
   // A subtitle that already names the capital cities is enough; otherwise the scope is added in one word.
   const scope = isCapitalCityScope(opts.metric) && !subtitle.includes(CAPITAL_CITY_SCOPE) ? CAPITAL_CITY_SCOPE : '';
   return {
@@ -213,6 +214,12 @@ export function chartSourceName(data: unknown, manifest: Record<string, unknown>
   if (text(manifest.statsName)) return shortSurveyName(text(manifest.statsName));
   const key = text(manifest.rankingKey) || text(manifest.metricKey) || /^r2:app\/(?:ranking|stats)\/([^/]+)\//.exec(text(manifest.source))?.[1];
   return (key && metricSource(key)) || '';
+}
+
+/** The survey a year's values came from: a year another survey fills in names that survey, not the metric's main one. */
+export function axisSourceName(metric: ScatterMetric | undefined, year: string | null) {
+  const filled = metric?.supplementalSources?.find((s) => s.years.includes(Number(year?.slice(0, 4))));
+  return text(filled?.source.displayName) || text(metric?.source?.displayName);
 }
 
 /** A trailing （…） of a title reads as a condition: it moves to the line under the title. */
@@ -380,7 +387,7 @@ export function stackedAreaChartFromArticleData(parsed: unknown): StackedChart |
   return { ...chart, meta: [period, unit && `単位：${unit}`].filter(Boolean).join(' · ') };
 }
 
-type ScatterMetric = ArticleMetric & { source?: { kind?: string; displayName?: string } };
+type ScatterMetric = ArticleMetric & { source?: { kind?: string; displayName?: string }; supplementalSources?: readonly SupplementalSource[] };
 type ValuesRow = { areaCode: string; yearCode: string; yearName?: string; value: number | null };
 
 const decimalsOf = (v: number) => (String(v).split('.')[1] ?? '').length;
@@ -551,7 +558,9 @@ export function scatterChartFromArticleData(
     return unit.length <= 8 && !/\d{4}|当たり|あたり|に占める/.test(unit) ? unit : '';
   };
   // Large quantities read in 万・億 on the axis too (one display unit per axis, from the unit canon).
-  const axis = (name: string, unit: string, values: number[], scope: string, asWritten?: boolean, metric?: ArticleMetric) => {
+  const axis = (name: string, rawUnit: string, values: number[], scope: string, asWritten?: boolean, metric?: ArticleMetric) => {
+    // 指数の単位は e-Stat で「‐」と書かれる。読者には意味が無いので出さない
+    const unit = /^[-‐－―]$/.test(rawUnit) ? '' : rawUnit;
     if (asWritten) {
       const detail = [unit && opts.unitLabel(unit), scope].filter(Boolean).join('・');
       return { label: detail && !name.includes(detail) ? `${name}（${detail}）` : name, format: undefined };
@@ -566,7 +575,7 @@ export function scatterChartFromArticleData(
   };
   const xAxis = axis(xName, text(data.xUnit).split('・')[0] || (opts.x.asWritten ? labelUnit(xRaw) : text(opts.x.metric?.unit)), points.map((p) => p.x), basis(opts.x.metric, xRaw), opts.x.asWritten, opts.x.metric);
   const yAxis = axis(yName, text(data.yUnit).split('・')[0] || (opts.y.asWritten ? labelUnit(yRaw) : text(opts.y.metric?.unit)), points.map((p) => p.y), basis(opts.y.metric, yRaw), opts.y.asWritten, opts.y.metric);
-  const metricSources = [opts.x.metric?.source?.displayName, opts.y.metric?.source?.displayName].map(text).filter(Boolean);
+  const metricSources = [opts.x, opts.y].map(({ metric, year }) => axisSourceName(metric, year)).filter(Boolean);
   const sources = [...new Set(metricSources.length ? metricSources : opts.sourceNames ?? [])];
   if (!sources.length) return { skip: '出典が無い' };
   const colorMetric = opts.y.metric ?? opts.x.metric ?? opts.colorMetric;

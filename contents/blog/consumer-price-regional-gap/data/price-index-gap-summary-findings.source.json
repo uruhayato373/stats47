@@ -1,0 +1,68 @@
+{
+  "kind": "calculated",
+  "label": "消費者物価地域差指数 費目別の最高と最低の差（2025年）",
+  "unit": "ポイント",
+  "formula": "各指標の2025年の47都道府県の値から、最大値と最小値の差を求める (差 = 最大値 - 最小値)。住居 129.8 - 79.1 = 50.7、教育 124.7 - 78.1 = 46.6、光熱・水道 117.8 - 90.6 = 27.2、被服及び履物 107.3 - 88.7 = 18.6、諸雑費 105.6 - 89.3 = 16.3、教養娯楽 107.3 - 91.9 = 15.4、家具・家事用品 104.7 - 92.3 = 12.4、食料 106.6 - 95.0 = 11.6、総合 104.2 - 96.2 = 8.0、交通・通信 103.5 - 97.2 = 6.3、保健医療 101.7 - 97.1 = 4.6",
+  "inputs": [
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-education",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-clothing-footwear",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-culture-recreation",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-miscellaneous",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-furniture-household",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-transport-communication",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-healthcare",
+      "year": "2025"
+    }
+  ],
+  "inputFiles": [
+    "overall-prefecture-rankings.json",
+    "education-prefecture-values.json",
+    "housing-prefecture-rankings.json",
+    "utilities-prefecture-rankings.json",
+    "clothing-footwear-prefecture-values.json",
+    "culture-recreation-prefecture-values.json",
+    "miscellaneous-prefecture-values.json",
+    "furniture-household-prefecture-values.json",
+    "food-prefecture-rankings.json",
+    "transport-communication-prefecture-values.json",
+    "healthcare-prefecture-values.json"
+  ],
+  "year": "2025",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug consumer-price-regional-gap --keys consumer-price-difference-index-overall,consumer-price-difference-index-education,consumer-price-difference-index-housing,consumer-price-difference-index-utilities,consumer-price-difference-index-clothing-footwear,consumer-price-difference-index-culture-recreation,consumer-price-difference-index-miscellaneous,consumer-price-difference-index-furniture-household,consumer-price-difference-index-food,consumer-price-difference-index-transport-communication,consumer-price-difference-index-healthcare --base docs/21_ブログ記事原稿 (取得後、指標ごとに最大値と最小値の差を算出し、差の大きい順に並べる)",
+  "generatedBy": "article-writer (2026-10-07・総合と10費目すべての差に作り直し)"
+}

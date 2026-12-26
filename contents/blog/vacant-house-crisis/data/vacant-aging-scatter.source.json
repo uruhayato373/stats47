@@ -1,0 +1,34 @@
+{
+  "kind": "scatter",
+  "xKey": "ratio-65-plus",
+  "yKey": "vacant-housing-ratio",
+  "year": "x:2025/y:2023",
+  "xLabel": "65歳以上人口割合",
+  "yLabel": "空き家率",
+  "xUnit": "％",
+  "yUnit": "％",
+  "source": [
+    "r2:app/ranking/ratio-65-plus/values.json",
+    "r2:app/ranking/vacant-housing-ratio/values.json"
+  ],
+  "upstream": "metric config → e-Stat → R2 app/ranking (x軸/y軸の2指標)",
+  "verifiedMatchRate": 100,
+  "generatedBy": "backfill-source.mjs",
+  "note": "source-backfill(scatter): x/y値をSSOTと照合しxKey/yKeyを確定",
+  "axes": {
+    "x": {
+      "metricKey": "ratio-65-plus",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vacant-housing-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  },
+  "pearsonR": 0.7357895721739204,
+  "pointCount": 47,
+  "fetchedAt": "2026-12-26T03:56:21.801Z",
+  "refreshedFromYear": "x:2024/y:2023"
+}

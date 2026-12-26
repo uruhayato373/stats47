@@ -1,0 +1,35 @@
+{
+  "question": "B11-1 人口が減った県では、自然減と転出のどちらが大きいのか",
+  "metrics": [
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2015,
+        2020
+      ]
+    },
+    {
+      "alias": "births",
+      "key": "births",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    },
+    {
+      "alias": "deaths",
+      "key": "death-count",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020
+      ]
+    }
+  ]
+}

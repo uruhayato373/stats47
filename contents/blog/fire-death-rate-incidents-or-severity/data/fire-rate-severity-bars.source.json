@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/fire-incident-count/values.json + r2:app/stats/fire-deaths-per-100k/values.json + r2:app/stats/total-population/values.json",
+  "transform": "火災死亡率で47都道府県を3区分し、区分ごとの人口当たり出火件数と出火100件当たり死者数の中央値を全国の値で割って100を掛ける",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "消防防災の統計"
+    },
+    {
+      "label": "人口推計"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/foreign-resident-count-per-100k/cities.json + r2:app/stats/vacant-housing-ratio/cities.json",
+  "transform": "人口千人当たりの外国人数で市区町村を3区分し、区分ごとの空き家率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    },
+    {
+      "label": "住宅・土地統計調査",
+      "surveyId": "housing-land-survey"
+    }
+  ]
+}

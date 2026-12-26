@@ -33,6 +33,8 @@ export interface DataTableProps<TData> {
   initialPageIndex?: number;
   /** ページ送りで開いたページ (0 始まり) を知らせる */
   onPageIndexChange?: (pageIndex: number) => void;
+  /** ページ送りのボタンを 1 回押すごとに 1 回呼ぶ (計測用)。絞り込みや履歴の復元でページが変わっても呼ばない */
+  onPageButtonClick?: () => void;
   /** テーブルのアクセシブル名 (aria-label) — スクリーンリーダー向け */
   ariaLabel?: string;
   /** テーブルの caption (sr-only で SEO + a11y、視覚的には非表示) */

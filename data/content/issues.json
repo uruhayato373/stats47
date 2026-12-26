@@ -12003,6 +12003,171 @@
           ]
         }
       }
+    },
+    {
+      "id": "issue:H09-2",
+      "level": "minor",
+      "question": "人口が減った町ほど、食料品の店も大きく減ったのか",
+      "unit": "municipality",
+      "answerability": "relation",
+      "dataNote": "経済センサス・国勢調査",
+      "pitfall": "事業所の数は店の大きさや距離を表さない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:M02-4",
+      "level": "minor",
+      "question": "販売農家が大きく減った県で、農業産出額も減ったのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "農林業センサス・生産農業所得統計",
+      "pitfall": "産出額は価格の影響を含み、法人化した経営は農家数から外れる",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:C12-2",
+      "level": "minor",
+      "question": "働き手の世代が大きく減った県ほど、消防団員も減ったのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "消防の統計・国勢調査",
+      "pitfall": "団員数は出動できる人数と一致しない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:B08-2",
+      "level": "minor",
+      "question": "30代が転入する町には、子どもも一緒に転入しているのか",
+      "unit": "municipality",
+      "answerability": "relation",
+      "dataNote": "住民基本台帳人口移動報告",
+      "pitfall": "同じ世帯の移動かは分からない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:G06-1",
+      "level": "minor",
+      "question": "高齢者は、介護施設の多い町へ移っているのか",
+      "unit": "municipality",
+      "answerability": "relation",
+      "dataNote": "社会福祉施設等調査・住民基本台帳人口移動報告",
+      "pitfall": "特養の定員は入りやすさを表さない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:F02-1",
+      "level": "minor",
+      "question": "75歳以上が急増した町で、医師は同じように増えたのか",
+      "unit": "municipality",
+      "answerability": "relation",
+      "dataNote": "医師・歯科医師・薬剤師統計・国勢調査",
+      "pitfall": "医師は勤務地で数える",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:G06-2",
+      "level": "minor",
+      "question": "特養の定員は、75歳以上の増加に追いついたのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "社会福祉施設等調査・人口推計",
+      "pitfall": "特養以外の受け皿を含まない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:F10-1",
+      "level": "minor",
+      "question": "救急出動が大きく増えた県は、高齢化が急に進んだ県なのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "救急・救助の現況・人口推計",
+      "pitfall": "感染症と暑さの影響を含む",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:C12-1",
+      "level": "minor",
+      "question": "火事で亡くなる率が高い県は、出火が多いのか、1件の火事で亡くなる人が多いのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "消防の統計",
+      "pitfall": "死者数の少ない県は年ごとの揺れが大きい",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:A03-1",
+      "level": "minor",
+      "question": "出生数が減ったのは、母親になる世代が減ったからか、1人当たりの出生が減ったからか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "国勢調査・人口動態調査",
+      "pitfall": "女性の年齢の範囲で内訳が変わる",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:B11-1",
+      "level": "minor",
+      "question": "人口が減った県では、自然減と転出のどちらが大きいのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "国勢調査・人口動態調査",
+      "pitfall": "移動は差の残りで外国人の出入国を含む",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:I13-1",
+      "level": "minor",
+      "question": "都道府県の民生費は、何の分野で増えたのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "地方財政状況調査",
+      "pitfall": "市区町村の支出を含まない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:H13-1",
+      "level": "minor",
+      "question": "車で通勤する人の割合は、この10年で減ったのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "国勢調査",
+      "pitfall": "2020年は感染症の時期",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:J01-1",
+      "level": "minor",
+      "question": "どの県で気温は上がったのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "社会・人口統計体系",
+      "pitfall": "代表地点の値で都市化を含む",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:B11-2",
+      "level": "minor",
+      "question": "東京圏に入ってくるのは、何歳の人なのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "dataNote": "住民基本台帳人口移動報告",
+      "pitfall": "日本人の移動で、外国人を含まない",
+      "sensitive": false,
+      "status": "active"
     }
   ]
 }

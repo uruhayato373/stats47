@@ -1,0 +1,19 @@
+{
+  "question": "C03 所得が低い地域ほど、犯罪は多いか",
+  "metrics": [
+    {
+      "alias": "income",
+      "key": "per-taxpayer-taxable-income",
+      "years": [
+        2023
+      ]
+    },
+    {
+      "alias": "crime",
+      "key": "penal-code-offenses-recognized-per-1000",
+      "years": [
+        2023
+      ]
+    }
+  ]
+}

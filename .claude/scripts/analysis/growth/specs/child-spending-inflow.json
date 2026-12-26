@@ -1,0 +1,46 @@
+{
+  "question": "B08 転入が多い町は、子育て支援が手厚い町か",
+  "metrics": [
+    {
+      "alias": "welfare",
+      "key": "child-welfare-expense-municipal",
+      "years": [
+        2017,
+        2018,
+        2019
+      ]
+    },
+    {
+      "alias": "kids",
+      "key": "population-aged-0-15",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "kmove",
+      "key": "net-migration-aged-0-14",
+      "years": [
+        2020,
+        2021,
+        2022
+      ]
+    },
+    {
+      "alias": "amove",
+      "key": "net-migration-aged-30s",
+      "years": [
+        2020,
+        2021,
+        2022
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2020
+      ]
+    }
+  ]
+}

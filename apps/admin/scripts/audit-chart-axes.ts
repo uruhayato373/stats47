@@ -12,6 +12,8 @@ import { statsR2Key } from '../../../packages/r2-storage/mirror/r2-keys.mjs';
  *   - 図が共通の型の画像になっている / 暗い版がある
  *   - ランキングと地図の図は記事の点データが、折れ線は県名・47 県の平均などの線が、指標の今の値と同じか (stale-value)。指標を直しても記事の図は
  *     公開時の写しのままなので、ここで見つけて是正キューの data-refresh へ入れる
+ *   - 県庁所在市の世帯の値・県の会計だけの値を、断りなく県全体の値として書いていないか (scope)
+ *   - 見出しの「年」「年度」と出典が、指標の定義と同じか (definition。公開前は quality-gate が同じ関数で止める)
  *
  * Usage:
  *   npx tsx apps/admin/scripts/audit-chart-axes.ts                       # 公開 R2 全件 → data/blog/chart-axes-*
@@ -27,6 +29,8 @@ import { datasetDir } from '../../../config/datasets.mjs';
 import { PREFECTURE_COUNT, isNationalAreaCode, to2DigitPrefCode } from '../../../packages/area/src/utils/area-code';
 import { prefectureShortName } from '../../../packages/area/src/utils/prefecture-short-name';
 import { R2_PUBLIC_BASE_URL } from '../../../packages/types/mirror/site-config.cjs';
+import { lintFigureDefinition } from '../../../packages/ops/src/blog/lint/figure-definition-lint.mjs';
+import { lintMetricScope } from '../../../packages/ops/src/blog/lint/metric-scope-lint.mjs';
 import { chartSourceShapeErrors } from '../../../packages/svg-builder/src/lint/chart-source-schema.mjs';
 import { PREF_NAMES } from '../../../packages/area/mirror/prefectures.cjs';
 import { matchScatterAxis, type ChartAxisRecord } from '../lib/type-chart-input';
@@ -37,7 +41,7 @@ const args = process.argv.slice(2);
 const flag = (name: string) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
 const BASE = flag('--base');
 const NO_WRITE = args.includes('--no-write');
-const CONCURRENCY = 6;
+const CONCURRENCY = 16;
 
 export type ChartAxesIssue = 'no-data' | 'no-source' | 'bad-shape' | 'no-axes' | 'axis-mismatch' | 'not-type' | 'no-dark' | 'broken-label';
 /** 記事の図の値が指標の今の値と違う。year は図の年 (折れ線は値の違う線の名前) */
@@ -137,20 +141,20 @@ export function staleLinesOf(series: { label?: string; data?: unknown }[], rows:
   });
 }
 
+type ChartJson = Record<string, unknown>;
+
 /** ランキング・地図の点データが、書かれた年の指標の値を今も再現するか。照らせない図は null */
-async function staleChart(slug: string, base: string): Promise<StaleChart | null> {
-  const sourceText = await blogFile(slug, `data/${base}.source.json`);
-  const dataText = await blogFile(slug, `data/${base}.json`);
-  if (!sourceText || !dataText) return null;
-  const source = JSON.parse(sourceText), data = JSON.parse(dataText);
+async function staleChart(slug: string, base: string, data: ChartJson | ChartJson[] | null, source: ChartJson | null): Promise<StaleChart | null> {
+  if (!source || !data) return null;
   const rankingKey = source.rankingKey ?? source.metricKey;
-  if (Array.isArray(data?.series) && typeof rankingKey === 'string' && !/[+|]/.test(rankingKey)) {
-    const lines = staleLinesOf(data.series, ((await valuesOf(rankingKey)) ?? []) as ObservedRow[]);
+  const { series, data: nested, rows: table } = (Array.isArray(data) ? {} : data) as ChartJson;
+  if (Array.isArray(series) && typeof rankingKey === 'string' && !/[+|]/.test(rankingKey)) {
+    const lines = staleLinesOf(series, ((await valuesOf(rankingKey)) ?? []) as ObservedRow[]);
     return lines.length ? { slug, base, rankingKey, year: lines.join('・') } : null;
   }
   const year = String(source.year ?? '');
-  if (!['ranking', 'metric'].includes(source.kind) || typeof rankingKey !== 'string' || /[+|]/.test(rankingKey) || !/^\d{4}$/.test(year)) return null;
-  const raw = (Array.isArray(data) ? data : Array.isArray(data?.data) ? data.data : Array.isArray(data?.rows) ? data.rows : []) as Record<string, unknown>[];
+  if (!['ranking', 'metric'].includes(String(source.kind)) || typeof rankingKey !== 'string' || /[+|]/.test(rankingKey) || !/^\d{4}$/.test(year)) return null;
+  const raw = (Array.isArray(data) ? data : Array.isArray(nested) ? nested : Array.isArray(table) ? table : []) as Record<string, unknown>[];
   const points = raw.filter((p) => typeof p.value === 'number').map((p) => ({ value: p.value as number, code: p.areaCode ? String(p.areaCode).slice(0, 2) : shortToCode.get(String(p.areaName ?? p.label ?? p.pref ?? p.name ?? '').replace(/\uFFFD/g, '')) }));
   // 県の 1 年分の図だけを照らす。市区町村の図 (47 県より多い) や時系列の図は別の形
   if (points.length < 5 || points.length > 47 || points.some((p) => !p.code) || new Set(points.map((p) => p.code)).size !== points.length) return null;
@@ -196,6 +200,9 @@ export async function main() {
     : (BASE ? fs.readdirSync(BASE) : ((JSON.parse((await fetchText(`${R2}/app/blog/all.json`)) ?? '{}').articles ?? []) as { slug: string }[]).map((a) => a.slug));
   const targets: { slug: string; base: string }[] = [];
   const ranked: { slug: string; base: string }[] = [];
+  const bodies = new Map<string, string>();
+  const chartsOf = new Map<string, { json: unknown; source: unknown }[]>();
+  const keepChart = (slug: string, json: unknown, source: unknown) => chartsOf.set(slug, [...(chartsOf.get(slug) ?? []), { json, source }]);
   let i = 0;
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
     while (i < slugs.length) {
@@ -203,6 +210,7 @@ export async function main() {
       const md = await blogFile(slug, 'article.md');
       // 非公開の記事 (サイトでは 410) の図は読者に出ない
       if (!md || !/^published:\s*true/m.test(md)) continue;
+      bodies.set(slug, md);
       for (const base of scatterChartsOf(md)) targets.push({ slug, base });
       for (const base of rankedChartsOf(md)) ranked.push({ slug, base });
     }
@@ -213,18 +221,31 @@ export async function main() {
     while (j < targets.length) {
       const t = targets[j++];
       results.push(await inspectChart(t.slug, t.base));
+      const sourceText = await blogFile(t.slug, `data/${t.base}.source.json`);
+      if (sourceText) keepChart(t.slug, null, JSON.parse(sourceText));
     }
   }));
   results.sort((a, b) => `${a.slug}/${a.base}`.localeCompare(`${b.slug}/${b.base}`));
   const stale: StaleChart[] = [];
+  const definition: { slug: string; base: string; kind: string; written: string; expected: string }[] = [];
   let k = 0;
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
     while (k < ranked.length) {
       const t = ranked[k++];
-      const found = await staleChart(t.slug, t.base);
+      const [dataText, sourceText] = await Promise.all([blogFile(t.slug, `data/${t.base}.json`), blogFile(t.slug, `data/${t.base}.source.json`)]);
+      const data = dataText ? JSON.parse(dataText) : null, source = sourceText ? JSON.parse(sourceText) : null;
+      keepChart(t.slug, data, source);
+      const found = await staleChart(t.slug, t.base, data, source);
       if (found) stale.push(found);
+      for (const { kind, found: written, expected } of lintFigureDefinition([{ base: t.base, json: data, source }]).hits) definition.push({ ...t, kind, written, expected });
     }
   }));
+  // 県庁所在市の世帯の値・県の会計だけの値を、県全体や市町村込みの値として書いた記事
+  const scope = [...bodies].flatMap(([slug, md]) => {
+    const { blockers, warnings } = lintMetricScope(md, chartsOf.get(slug) ?? []);
+    return [...blockers, ...warnings].map((message: string) => ({ slug, message }));
+  }).sort((a, b) => a.slug.localeCompare(b.slug));
+  definition.sort((a, b) => `${a.slug}/${a.base}/${a.kind}`.localeCompare(`${b.slug}/${b.base}/${b.kind}`));
   stale.sort((a, b) => `${a.slug}/${a.base}`.localeCompare(`${b.slug}/${b.base}`));
   const byIssue: Record<string, number> = {};
   for (const r of results) for (const issue of r.issues) byIssue[issue] = (byIssue[issue] ?? 0) + 1;
@@ -237,20 +258,29 @@ export async function main() {
     byIssue,
     rankedCharts: ranked.length,
     staleValues: stale.length,
+    // 年の書き方か出典が指標の定義と違う図と、その記事の数
+    definitionMismatches: definition.length,
+    definitionArticles: new Set(definition.map((d) => d.slug)).size,
+    // 値の範囲 (県庁所在市の世帯・県の会計だけ) を取り違えた記事の数
+    scopeArticles: new Set(scope.map((s) => s.slug)).size,
   };
   console.log(JSON.stringify(summary));
   if (NO_WRITE) {
     for (const r of results.filter((x) => x.issues.length)) console.log(`${r.slug}/${r.base}: ${r.issues.join(' ')}`);
     for (const s of stale) console.log(`${s.slug}/${s.base}: stale-value ${s.rankingKey} ${s.year}`);
+    for (const d of definition) console.log(`${d.slug}/${d.base}: definition ${d.kind} ${d.written} → ${d.expected}`);
+    for (const s of scope) console.log(`${s.slug}: ${s.message}`);
     return;
   }
   const dir = path.join(PROJECT_ROOT, datasetDir('blog.operations'));
   const items = results.filter((r) => r.issues.length);
-  fs.writeFileSync(path.join(dir, 'chart-axes-queue.json'), `${JSON.stringify({ summary, items, stale }, null, 2)}\n`);
+  fs.writeFileSync(path.join(dir, 'chart-axes-queue.json'), `${JSON.stringify({ summary, items, stale, definition, scope }, null, 2)}\n`);
   fs.writeFileSync(path.join(dir, 'chart-axes-LATEST.md'), [
     '# 公開中の散布図の検査', '', `表示中 ${summary.charts} 枚 / 型の画像 ${summary.typed} 枚 / 型でない ${summary.notTyped} 枚 / 値で確かめられない ${summary.unproved} 枚`, '',
     ...Object.entries(byIssue).map(([name, n]) => `- ${name}: ${n}`), '', ...items.map((r) => `- ${r.slug}/${r.base}: ${r.issues.join(' ')}`), '',
     `## 指標の今の値と違う図 (${stale.length} / ${ranked.length} 枚)`, '', ...stale.map((s) => `- ${s.slug}/${s.base}: ${s.rankingKey} ${s.year}`), '',
+    `## 年の書き方か出典が指標の定義と違う図 (${definition.length} 枚・${summary.definitionArticles} 記事)`, '', ...definition.map((d) => `- ${d.slug}/${d.base}: 「${d.written}」→「${d.expected}」`), '',
+    `## 値の範囲を取り違えた記事 (${summary.scopeArticles} 記事)`, '', ...scope.map((s) => `- ${s.slug}: ${s.message}`), '',
   ].join('\n'));
 }
 

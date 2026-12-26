@@ -1,0 +1,40 @@
+{
+  "question": "H08 ふるさと納税で得をしている町・損をしている町はどこか",
+  "metrics": [
+    {
+      "alias": "gift",
+      "key": "furusato-donation-amount-city",
+      "years": [
+        2025
+      ]
+    },
+    {
+      "alias": "cut",
+      "key": "furusato-tax-deduction-city",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "rev",
+      "key": "standard-fiscal-revenue-municipality",
+      "years": [
+        2022
+      ]
+    },
+    {
+      "alias": "dem",
+      "key": "standard-fiscal-demand-municipality",
+      "years": [
+        2022
+      ]
+    }
+  ]
+}

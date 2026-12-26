@@ -1,0 +1,17 @@
+{
+  "kind": "calculated",
+  "year": "2024",
+  "unit": "店",
+  "label": "人口10万人当たりのコンビニ店舗数",
+  "formula": "convenience-store-count-commercial (2024) / total-population (2024) * 100000、小数第1位に四捨五入",
+  "inputs": [
+    {
+      "rankingKey": "convenience-store-count-commercial",
+      "year": "2024"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2024"
+    }
+  ]
+}

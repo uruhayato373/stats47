@@ -1,0 +1,53 @@
+{
+  "question": "H13-1 車で通勤する人の割合は、この10年で減ったのか",
+  "metrics": [
+    {
+      "alias": "car",
+      "key": "commute-by-car",
+      "years": [
+        2010,
+        2020
+      ]
+    },
+    {
+      "alias": "train",
+      "key": "commute-by-train",
+      "years": [
+        2010,
+        2020
+      ]
+    },
+    {
+      "alias": "bus",
+      "key": "commute-by-bus",
+      "years": [
+        2010,
+        2020
+      ]
+    },
+    {
+      "alias": "bike",
+      "key": "commute-by-bicycle",
+      "years": [
+        2010,
+        2020
+      ]
+    },
+    {
+      "alias": "moto",
+      "key": "commute-by-motorcycle",
+      "years": [
+        2010,
+        2020
+      ]
+    },
+    {
+      "alias": "foot",
+      "key": "commute-on-foot",
+      "years": [
+        2010,
+        2020
+      ]
+    }
+  ]
+}

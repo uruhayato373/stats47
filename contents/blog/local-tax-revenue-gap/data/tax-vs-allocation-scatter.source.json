@@ -1,0 +1,51 @@
+{
+  "kind": "scatter",
+  "xKey": "local-tax-ratio-pref-finance",
+  "yKey": "local-allocation-tax-ratio-pref-finance",
+  "year": "x:2022/y:2022",
+  "xSource": "r2:app/ranking/local-tax-ratio-pref-finance/values.json",
+  "ySource": "r2:app/ranking/local-allocation-tax-ratio-pref-finance/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        10,
+        60
+      ],
+      "ssotRange": [
+        15.46,
+        63.42
+      ],
+      "scale": 1,
+      "cov": 1
+    },
+    "y": {
+      "svgRange": [
+        5,
+        35
+      ],
+      "ssotRange": [
+        0,
+        37.42
+      ],
+      "scale": 1,
+      "cov": 0.802
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base local-tax-revenue-gap/tax-vs-allocation-scatter --apply",
+  "fetchedAt": "2026-06-20T22:22:28.765Z",
+  "axes": {
+    "x": {
+      "metricKey": "local-tax-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "local-allocation-tax-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

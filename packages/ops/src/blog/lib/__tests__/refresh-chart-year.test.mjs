@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 
-import { NATIONAL_AREA_CODE } from "../../../../../area/mirror/prefectures.cjs";
+import { NATIONAL_AREA_CODE, to5DigitPrefCode } from "../../../../../area/mirror/prefectures.cjs";
 
 import {
+  alignBodyYear,
+  alignWithDefinition,
   compareWithYear,
   findStaleSourceFields,
   findYearMentions,
@@ -11,6 +13,7 @@ import {
   pearsonR,
   planChartRefresh,
   planScatterRefresh,
+  planUnitScale,
   rebuildChartData,
   rebuildScatterData,
   rebuildScatterSource,
@@ -170,7 +173,7 @@ const part = (year, rows) => ({
 });
 const vacancy = {
   partitions: [
-    part("2018", [["01000", "北海道", 13.51], ["02000", "青森県", 15.02], ["13000", "東京都", 10.63], ["00000", "全国", 13.6]]),
+    part("2018", [["01000", "北海道", 13.51], ["02000", "青森県", 15.02], ["13000", "東京都", 10.63], [NATIONAL_AREA_CODE, "全国", 13.6]]),
     part("2023", [["01000", "北海道", 15.64], ["02000", "青森県", 16.72], ["13000", "東京都", 10.92]]),
   ],
 };
@@ -451,5 +454,127 @@ describe("compareWithYear", () => {
   it("どちらかの年が R2 に無ければ null", () => {
     assert.equal(compareWithYear(values, "2023", "2025"), null);
     assert.equal(compareWithYear(null, "2024", "2025"), null);
+  });
+});
+
+// 図の単位と R2 の単位が違うと、数字だけを写すと桁のずれた図になる (2026-12-26 に dual-income-reversal で、
+// 図は千円・R2 は円のまま 1,000 倍の値が入った)。換算できれば換算し、できなければその図を作らないことを固定する。
+describe("planUnitScale (図と R2 の単位)", () => {
+  const chart = (unit, values) => ({
+    unit,
+    data: values.map(([areaName, value], i) => ({ rank: i + 1, areaName, value, areaCode: to5DigitPrefCode(i + 1) })),
+  });
+  const part = (yearCode, unit, values) => ({
+    yearCode,
+    values: values.map(([areaName, value], i) => ({ areaName, value, unit, areaCode: to5DigitPrefCode(i + 1) })),
+  });
+
+  it("千円の図に円の値を入れるときは 1/1000 に換算し、順位は換算前の値で付ける", () => {
+    const data = chart("千円", [["甲県", 500], ["乙県", 400]]);
+    const from = part("2024", "円", [["甲県", 500000], ["乙県", 400000]]);
+    const to = part("2025", "円", [["甲県", 610400], ["乙県", 610300]]);
+    const scale = planUnitScale({ data, fromPartition: from, toPartition: to });
+    assert.deepEqual(scale, { ok: true, from: 0.001, to: 0.001 });
+    const next = rebuildChartData(data, to, { fromYear: "2024", toYear: "2025", factor: scale.to }).data;
+    assert.deepEqual(next.data.map((r) => [r.rank, r.value]), [[1, 610], [2, 610]]);
+    assert.equal(next.unit, "千円");
+  });
+
+  it("換算できない単位の組み合わせは失敗にする", () => {
+    const data = chart("人", [["甲県", 500], ["乙県", 400]]);
+    const from = part("2024", "件", [["甲県", 500], ["乙県", 400]]);
+    const to = part("2025", "人口千対", [["甲県", 5], ["乙県", 4]]);
+    const scale = planUnitScale({ data, fromPartition: from, toPartition: to });
+    assert.equal(scale.ok, false);
+    assert.match(scale.reason, /単位/);
+  });
+
+  it("表記だけの違いで値が一致する図は、そのまま取り直す", () => {
+    const data = chart("（人）", [["甲県", 1.6], ["乙県", 1.5]]);
+    const from = part("2023", "", [["甲県", 1.6], ["乙県", 1.5]]);
+    const to = part("2024", "", [["甲県", 1.54], ["乙県", 1.46]]);
+    assert.deepEqual(planUnitScale({ data, fromPartition: from, toPartition: to }), { ok: true, from: 1, to: 1 });
+  });
+
+  it("単位の表記が同じでも、図の値が R2 の値と桁で合わなければ失敗にする", () => {
+    const data = chart("円", [["甲県", 500], ["乙県", 400]]);
+    const from = part("2024", "円", [["甲県", 500000], ["乙県", 400000]]);
+    const to = part("2025", "円", [["甲県", 510000], ["乙県", 410000]]);
+    assert.equal(planUnitScale({ data, fromPartition: from, toPartition: to }).ok, false);
+  });
+
+  it("比較表も図の単位で返す", () => {
+    const values = { partitions: [part("2024", "円", [["甲県", 500000]]), part("2025", "円", [["甲県", 610000]])] };
+    const rows = compareWithYear(values, "2024", "2025", { from: 0.001, to: 0.001 }).rows;
+    assert.deepEqual([rows[0].previousValue, rows[0].value], [500, 610]);
+  });
+});
+
+describe("散布図の軸の単位が年で変わるとき", () => {
+  const values = (unit2025, v2025) => ({
+    partitions: [
+      { yearCode: "2024", values: [1, 2, 3].map((i) => ({ areaCode: to5DigitPrefCode(i), areaName: `県${i}県`, value: i * 1000, unit: "円" })) },
+      { yearCode: "2025", values: [1, 2, 3].map((i) => ({ areaCode: to5DigitPrefCode(i), areaName: `県${i}県`, value: v2025(i), unit: unit2025 })) },
+    ],
+  });
+  const other = {
+    partitions: ["2024", "2025"].map((yearCode) => ({
+      yearCode,
+      values: [1, 2, 3].map((i) => ({ areaCode: to5DigitPrefCode(i), areaName: `県${i}県`, value: i + Number(yearCode === "2025"), unit: "人" })),
+    })),
+  };
+  const data = { title: "甲と乙（2024年）", points: [1, 2, 3].map((i) => ({ label: `県${i}県`, x: i * 1000, y: i })) };
+  const source = { kind: "scatter", xKey: "a-metric", yKey: "b-metric" };
+
+  it("換算できれば元の図の単位へそろえる", () => {
+    const valuesByKey = { "a-metric": values("千円", (i) => i * 2), "b-metric": other };
+    const plan = planScatterRefresh({ source, data, valuesByKey });
+    assert.equal(plan.status, "refresh");
+    assert.deepEqual(rebuildScatterData(data, plan, valuesByKey).data.points.map((p) => p.x), [2000, 4000, 6000]);
+  });
+
+  it("換算できなければ失敗にする", () => {
+    const valuesByKey = { "a-metric": values("人", (i) => i * 2), "b-metric": other };
+    const plan = planScatterRefresh({ source, data, valuesByKey });
+    assert.equal(plan.status, "unit-mismatch");
+  });
+});
+
+describe("取り直した図を指標の定義にそろえる", () => {
+  const supplement = { years: [2025], statsDataId: "0004065933", name: "国勢調査" };
+  const data = { title: "従属人口指数", subtitle: "2025年度", source: "社会・人口統計体系" };
+
+  it("年の区切りと、年を限って別の表から取る出典を直す", () => {
+    const next = alignWithDefinition(data, { yearFormat: "calendar", supplements: [supplement] }, "2025");
+    assert.equal(next.subtitle, "2025年");
+    assert.equal(next.source, "国勢調査");
+  });
+
+  it("補う表を使わない年の出典は変えない", () => {
+    const next = alignWithDefinition({ ...data, subtitle: "2023年" }, { yearFormat: "fiscal", supplements: [supplement] }, "2023");
+    assert.equal(next.subtitle, "2023年度");
+    assert.equal(next.source, "社会・人口統計体系");
+  });
+
+  it("e-Stat に載らない決算カードの年は、e-Stat の総称も直す", () => {
+    const card = { years: [2024], statsDataId: null, name: "総務省「都道府県決算カード」" };
+    const next = alignWithDefinition({ ...data, source: "e-Stat（政府統計の総合窓口）" }, { yearFormat: "fiscal", supplements: [card] }, "2024");
+    assert.equal(next.source, "総務省「都道府県決算カード」");
+  });
+});
+
+// 図の年の書き方を定義に合わせたとき、本文だけが元の書き方で残ると、読者には図と本文が別の年に見える。
+describe("alignBodyYear", () => {
+  const fiscal = { year: "2023", yearFormat: "fiscal" };
+  it("図の年だけをそろえ、ほかの年・月日・調査の名前・パス・タグは変えない", () => {
+    assert.equal(alignBodyYear("2023年の値と2022年の値", fiscal), "2023年度の値と2022年の値");
+    for (const kept of ["2023年度の値", "2023年10月1日", "2023年経済センサス", "(data/a-2023年.svg)", "  - 2023年"]) {
+      assert.equal(alignBodyYear(kept, fiscal), kept);
+    }
+    assert.equal(alignBodyYear("2023年度の値、2023年度末", { year: "2023", yearFormat: "calendar" }), "2023年の値、2023年度末");
+  });
+  it("base を渡すと、その図のある節だけを直す", () => {
+    const body = "## A\n![x](data/a.svg)\n2023年\n## B\n![x](data/b.svg)\n2023年\n";
+    assert.equal(alignBodyYear(body, { ...fiscal, base: "a" }), body.replace("2023年", "2023年度"));
   });
 });

@@ -44,7 +44,35 @@ export function resolveInitialThemePrefecture({
   return DEFAULT_THEME_PREFECTURE;
 }
 
+/** ブラウザが覚えている県 (`document.cookie`)。覚えていない・全国を選んだときは null */
+export function readThemePrefecturePreference(cookie: string): ThemePrefectureSelection | null {
+  const entry = cookie.split("; ").find((pair) => pair.startsWith(`${THEME_PREFECTURE_COOKIE_NAME}=`));
+  return resolveThemePrefectureCode(entry?.slice(THEME_PREFECTURE_COOKIE_NAME.length + 1));
+}
+
 export function writeThemePrefecturePreference(areaCode: string | null): void {
   const value = areaCode ?? THEME_PREFECTURE_SET_VALUE;
   document.cookie = `${THEME_PREFECTURE_COOKIE_NAME}=${encodeURIComponent(value)};path=/;max-age=${COOKIE_MAX_AGE_SECONDS};SameSite=Lax`;
+  // 選び直した県 (または全国) を、前に見ていた県より優先する
+  writeViewedPrefecture(null);
+}
+
+const VIEWED_PREFECTURE_KEY = "viewed-prefecture";
+
+/** このタブで最後に見た県。保存を拒むブラウザでは null */
+export function readViewedPrefecture(): ThemePrefectureSelection | null {
+  try {
+    return resolveThemePrefectureCode(window.sessionStorage.getItem(VIEWED_PREFECTURE_KEY) ?? undefined);
+  } catch {
+    return null;
+  }
+}
+
+export function writeViewedPrefecture(areaCode: string | null): void {
+  try {
+    if (areaCode) window.sessionStorage.setItem(VIEWED_PREFECTURE_KEY, areaCode);
+    else window.sessionStorage.removeItem(VIEWED_PREFECTURE_KEY);
+  } catch {
+    // 保存を拒むブラウザでは覚えない
+  }
 }

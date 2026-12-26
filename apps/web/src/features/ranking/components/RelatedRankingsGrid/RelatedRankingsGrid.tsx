@@ -14,7 +14,7 @@ import { yearCodeOf } from "@/features/survey";
 import { navSurfaceProps } from "@/lib/analytics/events";
 
 import { RelatedRankingMapLoader } from "./RelatedRankingMapLoader";
-import { selectRelatedRankings, SINGLE_COLUMN_LIMIT } from "./select-related-rankings";
+import { selectGridRankings, SINGLE_COLUMN_LIMIT } from "./select-related-rankings";
 
 interface RelatedRankingsGridProps {
   /** 現在表示中の rankingKey (除外用) */
@@ -43,12 +43,7 @@ export async function RelatedRankingsGrid({
   const result = await readRankingItemsByCategory(categoryKey);
   if (!isOk(result)) return null;
 
-  // 最新年の無い指標は地図を作れないので出さない (今のランキングは、近い指標を選ぶ基準なので渡す)
-  const items = selectRelatedRankings(
-    result.data.filter((item) => item.rankingKey === rankingKey || yearCodeOf(item.latestYear)),
-    rankingKey,
-    limit,
-  );
+  const items = selectGridRankings(result.data, rankingKey, limit);
 
   if (items.length === 0) return null;
 

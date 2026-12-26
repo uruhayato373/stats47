@@ -32,8 +32,8 @@ model: sonnet
 
 ## デプロイフロー
 
-1. `/run-tests` — 型チェック + ユニットテスト + E2E
-2. テスト通過確認
+1. `/run-tests` — 差分と先行結果から必要な追加検査を選ぶ
+2. 対象検査の通過と後続CIで検証する範囲を確認
 3. feature → develop へマージ。本番への反映はオーナーの指示で `/deploy`
 4. Cloudflare Pages の自動デプロイを待機
 

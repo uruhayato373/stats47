@@ -1,0 +1,15 @@
+{
+  "kind": "ranking",
+  "rankingKey": "lettuce-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "レタス消費量",
+  "readerLabel": "レタス消費量",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/lettuce-consumption-quantity/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug lettuce-consumption-quantity-prefecture-gap --keys lettuce-consumption-quantity --data-name lettuce-consumption-quantity-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-26T03:04:13.536Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "refreshedFromYear": "2024"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/nursery-waiting-children-count/values.json + r2:app/stats/nursery-enrolled-children/values.json + r2:app/stats/total-fertility-rate/values.json",
+  "transform": "待機児童数を在所児数と待機児童数の合計で割った割合で47都道府県を3区分し、区分ごとの合計特殊出生率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "保育所等関連状況取りまとめ"
+    },
+    {
+      "label": "人口動態調査"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disposable-income-worker-households",
+  "year": "2025",
+  "unit": "円",
+  "label": "可処分所得（二人以上の世帯のうち勤労者世帯）",
+  "readerLabel": "勤労者世帯の可処分所得",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/disposable-income-worker-households/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug real-disposable-income-reversal --keys disposable-income-worker-households --data-name disposable-income-worker-households-prefecture-rankings",
+  "fetchedAt": "2026-12-26T03:50:23.112Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "refreshedFromYear": "2024"
+}

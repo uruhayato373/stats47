@@ -99,6 +99,7 @@ export const IMAGE_EXT = /\.(?:png|jpe?g|webp|gif|avif|svg|ico)$/i;
  * `.claude/state/` を指す台帳の行がここに無いと check-datasets が止める。足すときは理由を書く。
  */
 export const AGENT_STATE = {
+  "agent.growth-queue": "成長施策の担当・中断点・検収コミットを復元する実行履歴",
   "agent.backlog-loop": "バックログ自動処理の completion gate の証拠",
   "agent.consistency": "Stop hook が読む整合性監査の印",
   "agent.triggers": "RemoteTrigger の登録記録",
@@ -863,6 +864,7 @@ export const DATASETS = [
   }),
   d("sns.drafts", "data/sns/{name}-drafts.md", "state", "channel", "data", "SNS シリーズの下書き"),
   d("gsc.index-watch", "data/gsc/coverage-remediation/index-watch.json", "evidence", "site", "data", "未登録の固定URLと登録状況の推移、公開ページの検査記録", { schema: "config/schema/gsc.index-watch.schema.json" }),
+  d("gsc.growth-pages", "data/gsc/growth-pages.json", "ledger", "site", "data", "成長キューで直したページと変更前の検索実績 (npm run growth:pages が公開後28日と比べる)", { schema: "config/schema/gsc.growth-pages.schema.json" }),
   d("gsc.coverage-queue", "data/gsc/coverage-remediation/coverage-remediation-queue.json", "state", "site", "data", "GSC カバレッジ是正キュー", { schema: "config/schema/gsc.coverage-queue.schema.json" }),
   d("gsc.coverage-queue-latest", "data/gsc/coverage-remediation/LATEST.md", "report", "site", "data", "是正キューの要約"),
   d("gsc.coverage-backlog-batches", "data/gsc/coverage-remediation/backlog-batches/{**}", "state", "site", "data", "是正キューを backlog カードへ束ねた URL の一覧"),
@@ -1382,6 +1384,7 @@ export const DATASETS = [
   d("themes.live-audit", "data/themes/charts/live-audit.json", "state", "data", "data", "テーマのチャートの本番監査 (全チャートの依存を R2 の配信値で実測した結果。theme-chart-live-audit.mjs が週次で書く)"),
 
   // ── .claude/state : エージェント運用の状態 (エージェントの運用をやめたら不要になるものだけ) ──
+  d("agent.growth-queue", ".claude/state/growth-queue/ledger.json", "ledger", "ops", "state", "成長施策の再開と検収に使う実行履歴", { schema: "config/schema/agent.growth-queue.schema.json" }),
   d("agent.backlog-loop", ".claude/state/backlog-loop/ledger.json", "ledger", "ops", "state", "バックログ自動処理の実行台帳 (gate の証拠)", { schema: "config/schema/agent.backlog-loop.schema.json" }),
   d("agent.consistency", ".claude/state/consistency/audited.json", "state", "ops", "state", "整合性監査の印 (Stop hook が読む)"),
   d("agent.triggers", ".claude/state/triggers.json", "state", "ops", "state", "RemoteTrigger の記録"),

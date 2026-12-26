@@ -1,0 +1,22 @@
+{
+  "kind": "ranking-join",
+  "expectedPointCount": 47,
+  "xRankingKey": "urban-park-area-per-person",
+  "xYear": "2023",
+  "yRankingKey": "urban-park-count-per-100km2",
+  "yYear": "2023",
+  "formula": "x=1人当たり都市公園面積(2023); y=面積100km²当たり都市公園数(2023); areaCodeで結合",
+  "restore": "npx tsx .claude/scripts/blog/rerender-scatter-canonical.mts --base urban-parks-green-infrastructure/park-area-vs-count-scatter",
+  "axes": {
+    "x": {
+      "metricKey": "urban-park-area-per-person",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "urban-park-count-per-100km2",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

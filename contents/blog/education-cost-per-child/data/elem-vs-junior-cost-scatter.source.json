@@ -1,0 +1,51 @@
+{
+  "kind": "scatter",
+  "xKey": "per-child-public-elementary-school-expenditure-pref-municipal",
+  "yKey": "per-student-public-junior-high-school-expenditure-pref-municipal",
+  "year": "x:2022/y:2022",
+  "xSource": "r2:app/ranking/per-child-public-elementary-school-expenditure-pref-municipal/values.json",
+  "ySource": "r2:app/ranking/per-student-public-junior-high-school-expenditure-pref-municipal/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        600,
+        1100
+      ],
+      "ssotRange": [
+        644.3,
+        1095.3
+      ],
+      "scale": 1,
+      "cov": 1
+    },
+    "y": {
+      "svgRange": [
+        700,
+        1500
+      ],
+      "ssotRange": [
+        743.2,
+        1482.9
+      ],
+      "scale": 1,
+      "cov": 1
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base education-cost-per-child/elem-vs-junior-cost-scatter --apply",
+  "fetchedAt": "2026-06-20T22:22:13.747Z",
+  "axes": {
+    "x": {
+      "metricKey": "per-child-public-elementary-school-expenditure-pref-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "per-student-public-junior-high-school-expenditure-pref-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

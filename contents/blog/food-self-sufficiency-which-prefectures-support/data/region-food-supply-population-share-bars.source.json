@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/food-self-sufficiency-rate-calorie/values.json + r2:app/stats/total-population/values.json",
+  "transform": "県の自給率×人口を全国の合計で割って県の国産熱量の割合とし、地方ごとに合計する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "都道府県別食料自給率"
+    },
+    {
+      "label": "人口推計"
+    }
+  ]
+}

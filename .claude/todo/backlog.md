@@ -1692,7 +1692,25 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 2026-12-25 順位の図は、表示する値から順位を付ける。値を丸めて持たせた図は、丸めて同じになった県が同順位になり、本文の順位と食い違う (semiconductor-electronics-regional-map の大阪府と静岡県)。図のデータは丸める前の値で持たせる。あわせて data/metrics/manufacturing-shipment-amount.ts の「2021年以降は全事業所」は、個人経営を除く点と合わない
 - **観測 (2026-12-25)** 2026-12-25 妻の平均初婚年齢 (average-age-of-first-marriage-wife) は 2023 年で止まっている。厚生労働省は 2024 年と 2025 年の都道府県別の値を公表しているので、取り込みを検討する
 - **観測 (2026-12-25)** 2026-12-25 品質ゲートは、県を除いて計算した相関係数を散布図全体の値と照らして CORRELATION_MISMATCH を出す (出生率の記事で 3 件の誤検知)。図のデータを先に 2 桁へ丸めると、描画の丸めと重なって値がずれる (高知県 0.6487 が 0.7 と表示)
+- **観測 (2026-12-26)** 成長キューA1・A3 (data/reviews/analyses/2026-12-26-growth-ctr.md、同 growth-search-loss.md): seo-hand-written-fact が「47都道府県2023」形の手書き年を通す。2指標を扱う記事の順位照合が指標を取り違え、国宝の記事が quality-gate を通らない。ランキングの題と説明の型が全国の総数・平均を持たない。見出しで始まる公開記事がある。sales-amount-private は副題を「民営」へ直したので公開中のAI解説の作り直しが要る。指標の表示名と出典の区分名を突き合わせる検査が無い
+- **観測 (2026-12-26)** 成長キューA2 (data/reviews/analyses/2026-12-26-growth-year-refresh.md): 図の描き直しは、ファイル名から型を判定できない図を黙って飛ばし成功扱いにする。物価の1本は本文2025年・図2024年でも quality-gate を通った。小数0桁の指標は1未満の購入数量が図で0に丸まる。出典が複数の指標は、図の下端が年と合わない最初の出典名になる。cc-estat-07-birthrate-line は API キーの無い環境で STATS_TABLE_UNVERIFIED になる
+- **観測 (2026-12-26)** 成長キューA2の審査: tutoring-cost-university-advancement-gap は issue:E02 と E02-1 の答えに配線されているが、本文に学力も国公立の値も無い。vacant-house-crisis などの data/*.source.json に無関係な世帯数の注記 (314,330 を含む) が混入している。inflation-rate-prefecture-gap と cpi-change-regional-pattern は題材がほぼ重なる (統合は成長キューA5で判断)
+- **観測 (2026-12-26)** 成長キューC2: 棒の図の型は区分名が重なって読めなくても検査で止まらない。4枚が重なったまま通り、名前を短くして個別に直した (62f2769658)
+- **観測 (2026-12-26)** 成長キューA2: 公開中の誤り2件。tuna-medical-expense は沖縄県を「高齢化率が全国で最も低い」とするが、最も低いのは東京都。cpi-change-regional-pattern は月額と年額の負担の計算が違う。どちらも直した下書きが codex/growth-a-1226 にあり、次の公開で差し替える。相関の出典JSONの partialRPopulation は総人口を統制した再計算と合わない (納豆 0.637 と 0.582、まぐろ -0.619 と -0.553)
+- **観測 (2026-12-26)** 成長キューB4・C2: 子育て記事の関連記事4件目に図の作り方の記事 (47本ラインの罠) が出る。平均気温の指標は東京の観測点移転 (2014年12月) の注記が無く、移転をまたいで比べている。ファイル形式の統計表は DB API の検索に出ないので「県別の値は無い」と書く前に e-Gov とファイル一覧も見る
+- **観測 (2026-12-26)** 成長キューA4: 公開中の abortion-rate-prefecture-gap は inline-chart-1 の json が無く括弧の併記30件、water-sewage-crisis は water-sewerage-timeseries の json が無く viewBox も正規でないため quality-gate で落ちる。図のデータを作り直してから改稿する
+- **観測 (2026-12-26)** 成長キュー: 公開中の図のうち133記事214枚で年・年度の書き方か出典が指標の定義と違う (一覧 data/blog/chart-axes-queue.json の definition)。改稿中の20記事は差し替え稿で直る。残り113記事が未着手。quality-gate は改稿で消えた /ranking/ リンクを止めない (blog:compare-published で見る)
+- **観測 (2026-12-26)** 成長キューA5: 公開中の誤り。precipitation-snow-regional-gap の降雪量 (青森567cm等) が出所の maximum-snow-depth と一致しない。pachinko-shop-density-per-10k-vs-high-school-education-cost は行政の高校教育費を通学費等を含む支出として説明。water-sewage-crisis の「更新に130年」「山梨県で約30%値上げ」は出典なし。public-phone-prefecture-vanishing の「19,894台→2,045台」は県平均。いずれも統合案の対象 (2026-12-26-growth-duplicates.md)
+- **観測 (2026-12-26)** 公開中の図の定義違い (残り113記事): 91本を機械で直し差し替え稿にした (align-figure-definition.mjs、審査は未実施)。18本は統合案・差別化の対象で別に扱う。年と年度の違いを本文で説明する agriculture-output-employment-productivity-gap・sixth-industry-direct-sales と、取り出しに失敗する pollution-complaints-regional-map は人が読んで直す
+- **観測 (2026-12-26)** quality-gate の順位の照合は、同じ値の県を連番で数えるため「4位タイ」「28位タイ」のような正しい順位を不整合と警告する (パチンコの記事の宮崎県・大阪府で観測)
+- **観測 (2026-12-26)** barber-beauty-salon-count-per-100k の宮城県は2010年度だけ114.2 (2009年度315.4、2011年度310.5)。公開R2の値で確認。原因は未確認で、この年の順位と全国の並びに影響する。元の統計の注記を確かめる
+- **観測 (2026-12-26)** quality-gate の VALUE_MISMATCH は、単位が「人（人口10万対）」の正しい値を10000倍の乖離と警告する。highway-japan-58years の動画と国土数値情報の集計は1962年度の約3.3kmを最初の区間とし、公式の1963年7月開通と違う (本文に注記済み)
+- **観測 (2026-12-26)** clam-consumption-quantity の兵庫県は2025年が0g (2024年は189g)。公開R2の値で確認。購入世帯が無かったのか欠測を0にしたのかを、家計調査の原表で確かめる
+- **観測 (2026-12-26)** 地方のくくりの検査 (region-claim-lint) が、宮崎県を含む5県を「東北の県」と書いた文を通した (bread-consumption-expenditure-vs-final-education-university の公開版)
 - **観測 (2026-12-26)** 2026-12-26 TRAFFIC-3D-01 から引き継ぎ: 単位「普通世帯千世帯対」を%と取り違える誤りは、読めた公開記事 1,070 本では long-commute-telework-potential だけだった (訂正済み)。読めなかった 20 本は未確認。R2 の article.md を読み直し、同じ単位の指標を%と書いていないかを見る
+- **観測 (2026-12-26)** 成長キュー: あさりの兵庫県2025年は支出額223円に対し数量が0gで、取り込みか原表の値が誤っている疑いがある (公開R2で確認)。work-accident-severity の単位「（日/時間）」は e-Stat の定義 (1,000延べ実労働時間あたり) と合わず、ランキングと図に出る。quality-gate は、割り算の図で分子と同じ年の分母があるのに別の年を使っても通し、代替テキストの「上位10」と図の上位5の食い違いも止めない
+- **観測 (2026-12-26)** 成長キュー: 品質検査に、図の件数と代替テキストの食い違い・同じ値の県の順位違いを足した (figure-count-lint.mjs)。地図で最も濃い区分の県の一部だけを「特に濃い」と書く誤り (3本で観測) は、まだ検査に無い
+- **観測 (2026-12-26)** 2026-12-26: data/metrics/suicides-per-100k.ts の題が「自殺者数」のため、率の図が件数の題で作られる。population-migration の未使用 social-vs-natural-scatter.json は縦軸が人口増減率なのに自然増減率と表示。overnight-guests-inbound-recovery に本文で使わない accommodation-type-trend.svg が残る
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1726,9 +1744,16 @@ updated: 2026-12-15
 - **観測 (2026-12-24)** 12/24 デプロイ後の自動取り込み (plan-metric-ingest.mjs) が、単引用符で書いた external の指標 73 件を除外できていなかったのを直した (run 51484233888 の失敗)。定義を別ファイルから読む 3 件 (agricultural-output・healthy-life-expectancy-male/female) は文字の照合では判定できず残る。また、手動の dispatch は r2-write で待っている run を取り消す (r2-isr-gc の 51484243366 を取り消したので手で流し直した)
 - **観測 (2026-12-25)** 2026-12-25 解説の公開 (publish-ai-content.yml) は ISR の保存版を消さず、201 件の公開で一部のページが旧い解説のまま残った。ISR の消去は足した。ブログと同じ 31 分後の 2 回目の消去は actions: write の追加が要るので入れていない (権限の変更はオーナーの判断)
 - **観測 (2026-12-25)** 2026-12-25 公開前の新しい記事の URL を開くと、410 が s-maxage=604800 で Cloudflare に 7 日残る。main のデプロイの後に、新しく一覧に載った記事の URL を CDN から消す手順が要る
+- **観測 (2026-12-26)** 成長キュー (worktreeでの実行): node_modules を symlink にした worktree で npm run dev が Turbopack の root エラーになり next dev --webpack が要る。apps/web/tsconfig の相対 typeRoots は依存の無い worktree の型検査を失敗させる。survey-prominence.generated.ts は再生成のたびに無関係な行が並び替わる
+- **観測 (2026-12-26)** 成長キューB2: 公開データの categories/all.json が2026-10-08生成のままで、読み込み時に30日超の鮮度警告が出る。生成の担当jobが動いているかを確かめる
+- **観測 (2026-12-26)** 成長キューB4: next dev --webpack の起動中に globals.css を編集すると tailwind.config.ts で require is not defined になりサーバーが落ちる (2回)
+- **観測 (2026-12-26)** 成長キューA2: 散布図の出典は generate-article-charts.ts が指標の定義の displayName から作るため、supplementalSources で取った年でも社会・人口統計体系と出る (household-spending、vacant-house 系4記事)。図の定義の検査も散布図は見ない
+- **観測 (2026-12-26)** 成長キューC3: build-expansion-queue.mjs は --help でも本処理が走り expansion-queue.json を書き換える。metrics:regen-derived は指標1件の追加でも data/products/landing-evidence の取得日時とハッシュを書き換える
+- **観測 (2026-12-26)** r2-overlay-server は観測値と県の values.json を手元から返さず、公開前の新しい指標の画面を確かめられない (metric-release-paths.mjs の METRIC_RELEASE_KINDS)。metrics:regen-derived は指標を足すだけでも data/products/landing-evidence の日時と data/surveys/portfolio.json の R2 の状態を書き換える
 - **観測 (2026-12-26)** 2026-12-26 週次レビューの振り分け先になっている improvements の行は、判定を終えて削除すると DG084 が error になる。完了を実行台帳に記録してから消す手順が improvement-triage に無い。KAKEI-REFLECT-EFFECT-01 (期日 2027-01-16) が要る 20 URL 指定の最終クロール日も、週次の url-inspection が集計しか残さないので取れない
 - **観測 (2026-12-26)** 2026-12-26 上限を超えた W50 の related-articles.csv は分冊にして例外から外した (METRICS-SNAPSHOT-SIZE-01)。残る恒久の直しは color-policies/policies.json。別件: develop の Visualization Render Golden が checkout だけで 10 分の制限を使い切り取り消しになった (run 51853555714・再実行で合格)
 - **観測 (2026-12-26)** 2026-12-26 seo-keyword-cycle-daily.yml の run 51874305505 が失敗。AI の提案の method と、実際に変えた項目が食い違い、packages/ops/src/search-growth/keyword-review.mjs:47 の検査が公開前に止めた (サイトへの変更なし)。直前の5回は成功4・skip1。次も同じ理由で落ちたら、json-schema で method と property の対応を縛るか、1回だけ再提案させる
+- **観測 (2026-12-26)** 2026-12-26: quality-gate の警告の誤検知。単位「人（人口10万対）」を10000倍の乖離と出し、偏相関を単純相関との不一致と出す (treatment-rate-diabetes、psychiatric-bed-count-vs-elementary-school-count)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -1742,6 +1767,7 @@ updated: 2026-12-15
 - **観測 (2026-12-21)** 2026-12-21 実行計画は MUNI の主な購入者を「受託調査の担当者が顧客へ出す資料」と置くが、MUNI の licenseId=single-corporate は clientWork:false (data/products/packs/licenses.json)。用途の文言・LP・noteの利用範囲を照合するまで受託用途を訴求しない (非公開原稿は社内資料の用途に限定)
 - **観測 (2026-12-22)** 2026-12-22 照合: 販売中 13 件の data.csv は、今の収録データにある指標では全県の値が一致。SOURCES は調査名・URL・加工式・注意事項が古い行があり、v5-20261222-boundary-r2 で直した (今の収録データに無い指標の行は販売中のまま: P-12 789 行・P-14 832 行ほか。うち調査名が指標名のままなのは「指定難病受給者証所持者数」「コンビニエンスストア販売額」の 2 種類)。許諾範囲は、P-06 (教育機関内に限定) と P-07 (購入者本人のみ) が添付・PDF・note 本文 (無料部分と有料部分の 2 か所ずつ) とも旧いまま。候補の添付は 1 法人に直したので、差し替えと同時に note 本文 2 本も直す (公開・ログインが要る)。P-11 は台帳どおりクライアントワーク可で本文も一致。画像の説明 (PNG と SVG が各 1 点・Excel なし) も実物と一致。MUNI は本文・LP・非公開原稿に受託用途の記述なし。有料部分は保存原稿で確かめ、公開中の有料部分は未確認。QGIS 4.4 (画面を使わない実行) で MUNI の候補を開き、秘匿 57 自治体の値が文字の NaN になり泊村が最も濃く塗られる不具合を見つけて直した (candidate-20261221T2222Z。結合 1,662 件・値なし 57 件)。販売中の版の CSV は空欄で正しい。同梱の境界 (販売中も同じ) は 19 自治体の図形に自己交差があり、描画と結合はできるがディゾルブなどの処理は未確認。Excel・PowerPoint は未確認
 - **観測 (2026-12-22)** 2026-12-22 オーナー承認 (会話で「同じ日に直す」): P-06 と P-07 の note 本文の許諾範囲を、添付の差し替えと同じ日に「1 法人」へ直す。添付の差し替え自体は PowerPoint の実機確認のあとに別に承認を取る。直すのは 2 本とも 2 か所 (無料部分と有料部分)。無料部分: P-06「授業・配布範囲を教育機関内に限定」・P-07「購入者本人のみ利用可」→「- 利用範囲は「購入した 1 法人内での業務利用可」です（LICENSE-ja.txt）。」。有料部分: →「- ライセンスは「1 法人ライセンス」、利用範囲は「購入した 1 法人内での業務利用可」です。色・数値・レイアウトの改変は可能です。」。ほかの文・価格・有料の境目は変えない。順番は、添付を替えてから本文を直し、保存原稿も同じ文にして R2 へ保存し、公開中の無料部分を読み直して確かめる。記事: P-06 n9f0be14ecc0c・P-07 n323af74c09cc
+- **観測 (2026-12-26)** データパックのExcelは、分野シートの指標名が隣の列と重なり、順位の数式に計算済みの値が無いため再計算しない表示では順位が空に見える (Quick Look で確認、Excel 実機は未確認。databook-xlsx.ts)。購入前のお試し版を出す前に実機で確かめる
 
 ### [NOTE-READINESS-20261024] note記事台帳の未公開レコード60件を整理する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-10-24] [領域:チャネル] [待ち:承認]
@@ -2112,6 +2138,19 @@ updated: 2026-12-15
 - **観測 (2026-12-23)** 12/22〜23 に本番へ出した (#1480、main は 36b91c6cc。地図の #1477 を先に出した)。取り込み 655 件 (新設 571・都道府県版を足した既存 84) はすべて R2 にある。新しいページ 195 件は本番で 200・題名の年と 1 位が R2 の値と一致、内訳 460 件は元の指標へ 301、転送先 116 ページとテーマも 200。**残り**: 健診の 4 件 (health-checkup-bmi-25-plus-rate・health-checkup-glucose-medication-rate・health-checkup-hba1c-65-plus-rate・health-checkup-lipid-medication-rate) と pharmacy-sunday-opening-registered-per-100k は、値を R2 に入れ (run 51119116013・51119646743、各 47 県)、develop で isActive: true にした。公開の一覧に載せるには R2 の item.json が要り、それは main のコードからしか作れないので、定例の反映が 2 回要る。(1) 次の定例の反映でデプロイが item.json を作る → (2) sync-snapshots の ranking-items と ranking-values を順に走らせ、公開の一覧と OGP 画像を作る → (3) 健診の 4 件を health-checkups、薬局を healthcare のテーマと県ページの education-facility へ置く (先に置くと 410 のページへリンクする) → (4) その次の定例の反映で公開し、本番で 200 を確かめる。健診などの割合は公式報告書の公表値とまだ照合していない
 - **観測 (2026-12-23)** 上の 5 件も公開した (#1485・main aa7b73ae4・deploy run 51226143904)。本番で 5 ページとも 200、年と 1 位の県が R2 の値と一致。テーマ health-checkups・healthcare と 47 県のページにも表示を確認した。県ページは、テンプレに指標を足したあと sync-snapshots (only=area-profile・run 51230563370) と、先に保存されていた 14 県のページの消去 (purge-cdn の isr_routes・run 51232171664) が要った。ISR を消しても配信拠点の写しが古い版を返し続けたので、奥の版が替わったのを確かめてから CDN だけ 2 回消し直した (run 51240065074・51240553703)。テンプレを変えるときは、デプロイの直後、ページが開かれる前に area-profile を作り直す。**残り**: 健診 4 件などの割合を公式報告書の公表値と照合する
 - **観測 (2026-12-23)** 2026-12-23: 健診の割合を公表値と照合した。第11回NDBの原本から計算し直した値は、本番 R2 の5指標 (BMI・HbA1c・血糖/脂質/血圧の薬) と47県すべて一致。薬の3指標は、別に集計された厚労省「2023年度 特定健診・保健指導実施状況（都道府県別）」(content/12400000/001491845.xlsx、該当の薬を使う人÷服薬状況の全区分の合計) と47県で比べ、差は最大 血糖0.32・脂質0.21・血圧0.29ポイント、全国は6.09/6.08%・16.05/16.02%・21.97/21.94%、相関は0.989以上。1位は血糖 (青森)・脂質 (秋田) が一致し、血圧だけ鹿児島と秋田が入れ替わる (NDB 29.33/29.31、公表 29.15/29.29)。BMI と HbA1c はこの公表資料に項目が無く、別の公表値は見つかっていない。代わりに NDB の二次医療圏の表を足し上げ、割合の差は BMI 0.04・HbA1c 0.14ポイント以内。階層の人数が10未満の秘匿だけで説明できない所が18か所あり、すべて秘匿セルを含む (解説編1-5は、秘匿が1つだけのとき10以上の最小値も隠すと定める)。注意: HbA1c の値がある人は受診者の78.5%で、県では青森56.4%から石川88.1%まで違う (県の順位に影響しうるが、大きさは未確認)。この県差は HbA1c のページの注記に書いた (本番には次の定例の反映で出る)
+- **観測 (2026-12-26)** 成長キューC1 (data/reviews/analyses/2026-12-26-growth-municipalities.md): 国勢調査の「-」(0) が欠測になり父子・母子世帯の2025年を出せない。人口集中地区など6指標は市区町村だけ2025年で都道府県の2025年が未追加。新13指標は candidate で、main反映後に sync-snapshots only=calculated-stats、published化とテーマ追加、metrics:regen-derived の順で公開する。12-25追加の32指標はリリース後に sync-snapshots only=master と audit-public-urls で一覧の外れ32件が消えたかを見る
+- **観測 (2026-12-26)** 成長キューA2: R2の観測値の欠け。2025年のあさりは兵庫県が支出223円に対し数量0g、2024年の早期新生児死亡数は秋田県の行が無い。原表と照合して取り直す
+- **観測 (2026-12-26)** 成長キューC2: 指標 fire-deaths-per-100k はキー名が10万人当たりだが値は死者の実数 (unit は人、cdCat01 は K2110)。名前か値のどちらかを直す
+- **観測 (2026-12-26)** 成長キューA4: 消防庁が2025年の病院収容所要時間を2026-12-23に公表。ambulance-hospital-arrival-time の最新は2024年
+- **観測 (2026-12-26)** 成長キューA2審査: railway-station-count は駅でなく路線ごとの駅の記録を数えている (47県計10,235件、駅のまとまりは9,048件)。ランキングページも同じ値。名称か数え方を直す
+- **観測 (2026-12-26)** 成長キューA4審査: avg-salary-police-prefecture の長野県が2021年度433,991円から2022年度369,580円へ急落 (出典との照合が要る)。convenience-store-count-per-100k は2014年止まりで、2022〜2024年は convenience-store-count-commercial にある
+- **観測 (2026-12-26)** 成長キューA4: flush-toilet-population-ratio (水洗化人口比率) は下水道区域内の接続率で、環境省の水洗化率と別物 (和歌山県2021年度は76.5%対84.4%)。指標名か副題で区別する。R2の convenience-store-count-commercial は暦年の指標なのに yearName が2024年度
+- **観測 (2026-12-26)** 成長キューC3: ファイル取得が要る候補は、自主防災組織の活動カバー率 (消防白書 資料4-1)、地域子育て支援拠点 (こども家庭庁)、献血量 (日本赤十字社の年報PDF)。SSDSの拡充キューに、別の出典で公開済みの重要文化財・消防職員数が検査前の候補として残る。food-expenditure-ratio-multi-person-households の副題は社会・人口統計体系だが2025年の値は家計調査
+- **観測 (2026-12-26)** retail-sales-amount-by-prefecture は経済センサス活動調査 (2021) の値だが yearFormat が fiscal。暦年の売上か、定義と一次資料を照合する (公開中の記事の図の表記もこれに連動)
+- **観測 (2026-12-26)** 成長キューC3: stillbirth-rate は2023年までだが表0003411801に2024年がある。早期新生児死亡の率を探す検索語がある (表示27回、件数の指標だけ公開)。輸送用機械の出荷額 (関連語の表示557回) と酷暑日 (2,083回) はファイル取得が要るため保留。記録 2026-12-26-growth-new-indicators.md
+- **観測 (2026-12-26)** minimum-wage-by-region は2024年度まで。厚生労働省の全国一覧に2026年度の額 (東京1,280円・宮崎1,085円、2026-12-26 に確認) があり、2025・2026年度の値を足せば今の額にできる (このページの28日の表示は67回・平均36位)。年次の作業は MINIMUM-WAGE-2026-01
+- **観測 (2026-12-26)** 成長キューC5: 20のデータ源を審査し採用1 (気象庁の酷暑日)・保留7・不採用12。保留はファイル取得が要るもの: 風力ほか再エネ (FIT公表サイト、県・市町村、2026年6月末。wind-power-capacity は2017年まで)、下水道処理人口普及率 (令和7年度末。今は2023年度だけ)、空港一覧 (airport-count は2007年の値)、衆院選の県別投票率 (第50・51回。今は2021年まで)、市区町村別の自殺者数 (令和8年分まで)、普通交付税の不交付団体、救急の現場到着時間。定義の一致は未確認。記録 2026-12-26-growth-data-sources.md
+- **観測 (2026-12-26)** 酷暑日 (day-count-max-temperature-40c-plus) の公開手順: main → external-metric-ingest.yml の jma-hot-days (dry run → 値) → isActive:true と派生物 → main → sync-snapshots の ranking-items・ranking-values → 既知キーと sitemap・デプロイ。気象庁の画面は自動化ツールによる過度のアクセスを控えるよう求めており、1回の取得は125要求・1.5秒間隔・約14分。年1回の取得にとどめるかを公開前に決める
 
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される

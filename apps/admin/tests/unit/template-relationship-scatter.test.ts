@@ -4,7 +4,7 @@ import { renderRelationshipScatter, renderRelationshipScatterChart, type Scatter
 import { CHART_THEMES, TEMPLATE_MIN_FONT_SIZE } from '../../../remotion/src/features/data-cards/chart-theme';
 import { textWidth } from '@/lib/template-sample-frame';
 import { matchScatterAxis, matchScatterYear, metricKeysInSource, prefecturesNamedNear, scatterChartFromArticleData, sourceAxisYear, sourceNamesOf } from '../../lib/type-chart-input';
-import { PREFECTURE_COUNT, to2DigitPrefCode, to5DigitPrefCode } from '@stats47/area';
+import { fetchPrefectures, PREFECTURE_COUNT, to2DigitPrefCode, to5DigitPrefCode } from '@stats47/area';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 
 // Synthetic values check the join and frame; live data stays in the SHA-verified R2 snapshots.
@@ -93,6 +93,19 @@ describe('blog scatter as the shared type', () => {
     expect(svg).toContain('data-theme="dark"');
     expect(svg.match(/<circle data-pref=/g)).toHaveLength(47);
     expect(() => assertMinimalChartCopy(svg)).not.toThrow();
+  });
+  it('names the survey a year was filled in from, not the metric main one', () => {
+    const points = Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({ code: to2DigitPrefCode(i + 1), label: `県${i + 1}`, x: i, y: i * 2 }));
+    const metric = { source: { displayName: '社会・人口統計体系' }, supplementalSources: [{ years: [2025], reason: '国勢調査の年', source: { kind: 'estat' as const, statsDataId: '0000000000', displayName: '国勢調査' } }] };
+    const sourceIn = (year: string) => scatterChartFromArticleData({ xLabel: '空き家率', yLabel: '高齢化率', points }, { x: { metric, year }, y: { metric, year }, prefCodeOf: () => '', unitLabel: (u) => u });
+    expect(sourceIn('2025年')).toMatchObject({ source: '国勢調査' });
+    expect(sourceIn('2020年')).toMatchObject({ source: '社会・人口統計体系' });
+  });
+  it('leaves out the dash e-Stat writes as the unit of an index', () => {
+    const points = Array.from({ length: PREFECTURE_COUNT }, (_, i) => ({ code: to2DigitPrefCode(i + 1), label: `県${i + 1}`, x: i, y: i * 2 }));
+    const metric = { title: '老年人口指数', subtitle: '15～64歳人口100人当たり', unit: '‐', source: { displayName: '国勢調査' } };
+    const chart = scatterChartFromArticleData({ points }, { x: { metric, year: '2025年' }, y: { metric: { ...metric, title: '従属人口指数' }, year: '2025年' }, prefCodeOf: () => '', unitLabel: (u) => u });
+    expect(chart).toMatchObject({ xLabel: '老年人口指数（15～64歳人口100人当たり）' });
   });
   it('names axes from the metric and leaves out subtitles that do not change the reading', () => {
     const chart = scatterChartFromArticleData({ ...articleData(), xLabel: '年間降水量 (mm) →', xUnit: 'mm', yLabel: '単独世帯割合（65歳以上人口に占める・％）' }, {
@@ -231,14 +244,13 @@ describe('blog scatter as the shared type', () => {
 
 // The published university-advancement-capacity chart: 京都府 sits beside 東京都 at the right edge and 香川県 inside the
 // left cluster, so the side facing the middle is taken for both.
-const CAPACITY: [string, number, number][] = [
-  ['北海道', 109.1, 52.7], ['青森県', 72.1, 54.2], ['岩手県', 58.9, 49.9], ['宮城県', 131.7, 55.6], ['秋田県', 68.5, 49.4], ['山形県', 73.4, 51], ['福島県', 47.8, 50.9], ['茨城県', 51.7, 57.4],
-  ['栃木県', 58.6, 56.9], ['群馬県', 84.1, 57.4], ['埼玉県', 84.3, 65.8], ['千葉県', 100.3, 64.7], ['東京都', 226.5, 74.1], ['神奈川県', 116.1, 69.4], ['新潟県', 80.7, 53.7], ['富山県', 62.3, 58.4],
-  ['石川県', 127.6, 62.7], ['福井県', 61.2, 61.2], ['山梨県', 105.9, 62.4], ['長野県', 50.2, 55.3], ['岐阜県', 50.7, 61.1], ['静岡県', 51.9, 58.1], ['愛知県', 121.3, 64], ['三重県', 46.7, 55.4],
-  ['滋賀県', 116.4, 61.7], ['京都府', 238.3, 74], ['大阪府', 139.6, 68.9], ['兵庫県', 105.1, 68.5], ['奈良県', 70.5, 65.2], ['和歌山県', 54.4, 57.1], ['鳥取県', 80.7, 51.4], ['島根県', 71.5, 50.1],
-  ['岡山県', 107.4, 56.8], ['広島県', 93.9, 65.7], ['山口県', 112.6, 48.5], ['徳島県', 83.6, 59.7], ['香川県', 49.2, 58.4], ['愛媛県', 72.8, 57.7], ['高知県', 86.5, 57.7], ['福岡県', 131.7, 58.7],
-  ['佐賀県', 59.4, 48.4], ['長崎県', 80.1, 49.7], ['熊本県', 92.5, 50.4], ['大分県', 85.2, 52.1], ['宮崎県', 56.4, 48], ['鹿児島県', 71.6, 48.1], ['沖縄県', 77, 46.7],
-];
+// One [capacity, advancement rate] pair per prefecture, in prefecture-code order.
+const CAPACITY = ([
+  [109.1, 52.7], [72.1, 54.2], [58.9, 49.9], [131.7, 55.6], [68.5, 49.4], [73.4, 51], [47.8, 50.9], [51.7, 57.4], [58.6, 56.9], [84.1, 57.4], [84.3, 65.8], [100.3, 64.7],
+  [226.5, 74.1], [116.1, 69.4], [80.7, 53.7], [62.3, 58.4], [127.6, 62.7], [61.2, 61.2], [105.9, 62.4], [50.2, 55.3], [50.7, 61.1], [51.9, 58.1], [121.3, 64], [46.7, 55.4],
+  [116.4, 61.7], [238.3, 74], [139.6, 68.9], [105.1, 68.5], [70.5, 65.2], [54.4, 57.1], [80.7, 51.4], [71.5, 50.1], [107.4, 56.8], [93.9, 65.7], [112.6, 48.5], [83.6, 59.7],
+  [49.2, 58.4], [72.8, 57.7], [86.5, 57.7], [131.7, 58.7], [59.4, 48.4], [80.1, 49.7], [92.5, 50.4], [85.2, 52.1], [56.4, 48], [71.6, 48.1], [77, 46.7],
+] as [number, number][]).map(([x, y], i): [string, number, number] => [fetchPrefectures()[i].prefName, x, y]);
 const scatterOf = (rows: [string, number, number][], labelNames: string[]) => renderRelationshipScatterChart({
   title: '大学収容力指数と進学率', meta: '2024年度', source: '学校基本調査', xLabel: '大学収容力指数', yLabel: '進学率（%）', labelNames,
   points: rows.map(([name, x, y], i) => ({ code: to5DigitPrefCode(i + 1), name, x, y })),

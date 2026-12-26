@@ -188,7 +188,7 @@ export default async function CityPage({ params }: PageProps) {
             prefName={context.pref.areaName}
             afterHeadline={
               <>
-                {profile && <CityProfileSections profile={profile} cityShortName={context.cityShortName} />}
+                {profile && <CityProfileSections profile={profile} cityShortName={context.cityShortName} prefectureCode={areaCode} />}
                 {flow && <CityFlowSection flow={flow} cityShortName={context.cityShortName} prefectureCode={areaCode} />}
                 {producers && <CityProducersSection producers={producers} cityShortName={context.cityShortName} prefName={context.pref.areaName} />}
               </>

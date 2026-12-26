@@ -1,0 +1,43 @@
+<!-- data-source: gasoline-summary-findings.json | generated: 2026-12-26T07:44:52.511Z -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="この記事でわかったこと">
+  <style>
+    .svg-bg{fill:#ffffff}
+    .svg-plot{fill:#f9fafb}
+    .svg-plot-border{stroke:#d1d5db}
+    .svg-title{fill:#1f2937}
+    .svg-axis{fill:#374151}
+    .svg-tick{fill:#6b7280}
+    .svg-grid{stroke:#e5e7eb}
+    @media (prefers-color-scheme:dark){
+    .svg-bg{fill:#0f172a}
+    .svg-plot{fill:#1e293b}
+    .svg-plot-border{stroke:#334155}
+    .svg-title{fill:#e2e8f0}
+    .svg-axis{fill:#cbd5e1}
+    .svg-tick{fill:#94a3b8}
+    .svg-grid{stroke:#334155}
+    }
+  </style>
+  <rect width="960" height="416" class="svg-bg"/>
+  <text x="480" y="46" text-anchor="middle" font-size="26" font-weight="bold" class="svg-title">この記事でわかったこと</text>
+  <rect x="40" y="72" width="880" height="72" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="108" r="18" fill="#dc2626"/>
+  <text x="58" y="114" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">1</text>
+  <text x="90" y="103.6" font-size="18" class="svg-title"><tspan x="90" dy="0">ガソリン販売量は1位 東京都 424万kl・47位 島根県 25万klで、約17倍の差が</tspan><tspan x="90" dy="22">ある</tspan></text>
+  <rect x="40" y="154" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="179" r="18" fill="#dc2626"/>
+  <text x="58" y="185" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">2</text>
+  <text x="90" y="185.6" font-size="18" class="svg-title"><tspan x="90" dy="0">販売量の上位は大都市圏の都府県で、北海道も5位に入る</tspan></text>
+  <rect x="40" y="214" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="239" r="18" fill="#dc2626"/>
+  <text x="58" y="245" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">3</text>
+  <text x="90" y="245.6" font-size="18" class="svg-title"><tspan x="90" dy="0">道路100kmあたりの給油所密度は岩手1.4が47位、島根1.6も下位</tspan></text>
+  <rect x="40" y="274" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="299" r="18" fill="#dc2626"/>
+  <text x="58" y="305" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">4</text>
+  <text x="90" y="305.6" font-size="18" class="svg-title"><tspan x="90" dy="0">ガソリンと都市ガスの販売量は正の相関（約0.88）。北海道はガソリン5位・都市ガス12位</tspan></text>
+  <rect x="40" y="334" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="359" r="18" fill="#dc2626"/>
+  <text x="58" y="365" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">5</text>
+  <text x="90" y="365.6" font-size="18" class="svg-title"><tspan x="90" dy="0">都市ガス供給区域内の世帯は東京約689万戸、島根約7万戸（2016年度）</tspan></text>
+</svg>

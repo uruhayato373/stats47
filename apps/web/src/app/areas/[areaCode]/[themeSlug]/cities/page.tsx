@@ -27,6 +27,7 @@ import { ThemeRegionNav } from '@/features/theme-dashboard';
 import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/region.server';
 
 import { generateOGMetadata } from '@/lib/metadata/og-generator';
+import { municipalityMetricHref } from '@/lib/municipality-scope-href';
 
 import { DEFAULT_OGP_IMAGE_PATH } from '@/config/site';
 
@@ -131,9 +132,7 @@ export default async function AreaThemeCitiesPage({ params }: { params: Promise<
               const unit = formatUnitForDisplay(values.unit);
               // 県別の独立ページがある指標はそこへ、無い指標はクエリなしの全国の市区町村ランキングへ (?pref= は付けない)
               const hasPrefectureRanking = isMunicipalityPrefectureRankingPage(rankingKey, prefecture.prefCode);
-              const href = hasPrefectureRanking
-                ? hrefFor('municipality-pref-ranking', { rankingKey, prefCode: prefecture.prefCode })
-                : hrefFor('municipality-ranking', { rankingKey });
+              const href = municipalityMetricHref(rankingKey, prefecture.prefCode);
               return (
                 <ChartPanel
                   key={rankingKey}

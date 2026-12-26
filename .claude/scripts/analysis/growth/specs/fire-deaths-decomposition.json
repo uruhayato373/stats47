@@ -1,0 +1,38 @@
+{
+  "question": "C12-1 火事で亡くなる率が高い県は、出火が多いのか、1件の火事で亡くなる人が多いのか",
+  "metrics": [
+    {
+      "alias": "inc",
+      "key": "fire-incident-count",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "alias": "dead",
+      "key": "fire-deaths-per-100k",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    }
+  ]
+}

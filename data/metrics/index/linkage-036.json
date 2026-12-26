@@ -2408,6 +2408,40 @@
       "themes": []
     },
     {
+      "metricKey": "induced-stillbirth-rate",
+      "pageId": null,
+      "title": "人工死産率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411801",
+          "filters": {
+            "cdTab": "10230",
+            "cdCat01": "00120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411801",
+          "cdCat01": "00120",
+          "cdTab": "10230"
+        },
+        "derived": false,
+        "configHash": "1f5b6d2e6f8b89f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:induced-stillbirth-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "information-communication-expenditure",
       "pageId": "ranking:information-communication-expenditure",
       "title": "情報通信関係費",

@@ -1,0 +1,21 @@
+{
+  "question": "H09-2 人口が減った町ほど、食料品の店も大きく減ったのか",
+  "metrics": [
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2010,
+        2020
+      ]
+    },
+    {
+      "alias": "stores",
+      "key": "food-store-count",
+      "years": [
+        2009,
+        2021
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "correlation",
+  "base": "bread-consumption-expenditure",
+  "pair": "final-education-university-graduate-school-ratio",
+  "pearsonR": 0.6670259240108692,
+  "unit": "円 × ％",
+  "label": "パン消費支出額 と 最終学歴が大学・大学院卒の者の割合 の関係",
+  "source": "r2:app/stats/bread-consumption-expenditure/values.json",
+  "restore": "x は app/stats/bread-consumption-expenditure の 2025年、y は app/stats/final-education-university-graduate-school-ratio の 2020年を点に入れ直し、generate-article-charts.ts で描き直す",
+  "axes": {
+    "x": {
+      "metricKey": "bread-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "final-education-university-graduate-school-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

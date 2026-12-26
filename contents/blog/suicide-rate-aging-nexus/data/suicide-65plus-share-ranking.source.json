@@ -1,0 +1,13 @@
+{
+  "kind": "derived",
+  "chartType": "ranking",
+  "dataFile": "suicide-65plus-share-ranking.json",
+  "rankingKeys": [
+    "suicide-count-65plus",
+    "suicide-count"
+  ],
+  "source": "r2:app/stats/suicide-count-65plus/values.json, r2:app/stats/suicide-count/values.json",
+  "formula": "65歳以上の自殺者数÷自殺者数×100（2023年、小数第1位に丸める）",
+  "year": "2023",
+  "generatedBy": "generate-article-charts.ts"
+}

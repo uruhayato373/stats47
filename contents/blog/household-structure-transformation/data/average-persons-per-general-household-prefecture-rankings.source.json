@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "average-persons-per-general-household",
+  "year": "2025",
+  "unit": "人",
+  "label": "一般世帯の平均人員",
+  "readerLabel": "一般世帯の平均人員",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/average-persons-per-general-household/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-structure-transformation --keys average-persons-per-general-household --data-name average-persons-per-general-household-prefecture-rankings",
+  "fetchedAt": "2026-12-25T03:37:17.234Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

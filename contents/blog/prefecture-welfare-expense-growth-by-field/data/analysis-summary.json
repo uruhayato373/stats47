@@ -1,0 +1,115 @@
+{
+  "topPart": {
+    "elderly": 25,
+    "social": 12,
+    "child": 10
+  },
+  "slowest": [
+    {
+      "name": "宮城県",
+      "change": -59.2
+    },
+    {
+      "name": "福島県",
+      "change": -17.6
+    },
+    {
+      "name": "岩手県",
+      "change": -17
+    }
+  ],
+  "assistUpCount": 11,
+  "assistUp": [
+    {
+      "name": "沖縄県",
+      "change": 10
+    },
+    {
+      "name": "宮城県",
+      "change": 9
+    },
+    {
+      "name": "茨城県",
+      "change": 9
+    }
+  ],
+  "n": 47,
+  "fromYear": 2012,
+  "toYear": 2022,
+  "parts": 5,
+  "totalFrom": 7.3,
+  "totalTo": 9.28,
+  "change": 27.1,
+  "prefUp": 44,
+  "percentBase": 100,
+  "rows": [
+    {
+      "label": "社会福祉費",
+      "from": 2.24,
+      "to": 2.97
+    },
+    {
+      "label": "老人福祉費",
+      "from": 3,
+      "to": 3.84
+    },
+    {
+      "label": "児童福祉費",
+      "from": 1.45,
+      "to": 2.22
+    },
+    {
+      "label": "生活保護費",
+      "from": 0.27,
+      "to": 0.23
+    },
+    {
+      "label": "災害救助費",
+      "from": 0.35,
+      "to": 0.02
+    }
+  ],
+  "until2019": {
+    "elderly": 37.7,
+    "child": 50.7,
+    "social": 34.1
+  },
+  "socialShare": 37,
+  "elderlyShare": 43,
+  "childShare": 39,
+  "shares": {
+    "社会福祉費": 36.7,
+    "老人福祉費": 42.6,
+    "児童福祉費": 38.8,
+    "生活保護費": -1.9,
+    "災害救助費": -16.3
+  },
+  "baseline": {
+    "total2012": 7.3,
+    "change2019": 12.1
+  },
+  "robustness": [
+    {
+      "case": "2012年度から2022年度の老人福祉費の寄与",
+      "value": 42.6
+    },
+    {
+      "case": "2012年度から2019年度の老人福祉費の寄与",
+      "value": 37.7
+    },
+    {
+      "case": "東京都を除く2012年度から2022年度の老人福祉費の寄与",
+      "value": 48.6
+    }
+  ],
+  "counter": [
+    {
+      "label": "生活保護費",
+      "change": -0.04
+    },
+    {
+      "label": "災害救助費",
+      "change": -0.32
+    }
+  ]
+}
