@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "butter-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "バター消費支出額",
+  "source": "r2:app/ranking/butter-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug butter-consumption-expenditure-rank-shift-prefecture-gap --keys butter-consumption-expenditure --year 2025"
+}

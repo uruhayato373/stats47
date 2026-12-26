@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "detached-houses",
+  "year": "2023",
+  "unit": "戸",
+  "label": "一戸建住宅数",
+  "source": "r2:app/ranking/detached-houses/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug detached-houses-size-comparison-prefecture-gap --keys detached-houses --year 2023"
+}

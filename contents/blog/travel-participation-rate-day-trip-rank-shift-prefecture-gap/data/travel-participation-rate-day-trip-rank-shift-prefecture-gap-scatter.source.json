@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "travel-participation-rate-day-trip",
+  "yKey": "travel-participation-rate-domestic-tourism",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/travel-participation-rate-day-trip/values.json × r2:app/ranking/travel-participation-rate-domestic-tourism/values.json",
+  "label": "行楽（日帰り）をした人の割合と国内観光旅行をした人の割合",
+  "pearsonR": 0.8658483473709838,
+  "axes": {
+    "x": {
+      "metricKey": "travel-participation-rate-day-trip",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "travel-participation-rate-domestic-tourism",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

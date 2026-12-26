@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "owner-and-for-sale-housing-starts",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "new-owner-occupied-starts",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "着工新設持家・分譲住宅数と着工新設持家数",
+  "unit": "戸",
+  "year": "2024"
+}

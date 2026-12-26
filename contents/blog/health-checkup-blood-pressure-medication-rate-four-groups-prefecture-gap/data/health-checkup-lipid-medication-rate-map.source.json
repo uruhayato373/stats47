@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-lipid-medication-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "コレステロールや中性脂肪を下げる薬を使っている人の割合",
+  "source": "r2:app/ranking/health-checkup-lipid-medication-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-blood-pressure-medication-rate-four-groups-prefecture-gap --keys health-checkup-lipid-medication-rate --year 2023"
+}

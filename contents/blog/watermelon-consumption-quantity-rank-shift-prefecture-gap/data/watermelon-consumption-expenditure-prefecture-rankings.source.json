@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "watermelon-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "すいか消費支出額",
+  "source": "r2:app/ranking/watermelon-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug watermelon-consumption-quantity-rank-shift-prefecture-gap --keys watermelon-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "owner-and-for-sale-housing-starts",
+  "year": "2024",
+  "unit": "戸",
+  "label": "着工新設持家・分譲住宅数",
+  "source": "r2:app/ranking/owner-and-for-sale-housing-starts/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug owner-and-for-sale-housing-starts-size-comparison-prefecture-gap --keys owner-and-for-sale-housing-starts --year 2024"
+}
