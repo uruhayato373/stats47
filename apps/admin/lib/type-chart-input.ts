@@ -120,7 +120,8 @@ export function rankingChartFromArticleData(
   const yearLabel = subtitleYear ?? (/^\d{4}$/.test(text(data.year)) ? `${text(data.year)}年` : TITLE_YEAR.exec(written)?.[1] ?? text(data.subtitle));
   if (!title) return { skip: '図の名前がデータに無い' };
   // Image text takes no arrow (lintSvgContent): a period written 「2020年→2025年」 reads 「2020年から2025年」.
-  const subtitle = text(opts.metric?.subtitle).replace(/→/g, 'から');
+  // 「（社会・人口統計体系の指標）」は同名の指標を見分ける書き方。出典は画像の下に、その年の調査名で出る
+  const subtitle = text(opts.metric?.subtitle).replace(/→/g, 'から').replace(/（[^（）]*の指標）/g, '');
   // A subtitle that already names the capital cities is enough; otherwise the scope is added in one word.
   const scope = isCapitalCityScope(opts.metric) && !subtitle.includes(CAPITAL_CITY_SCOPE) ? CAPITAL_CITY_SCOPE : '';
   return {
