@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ambulance-transported-moderate",
+  "year": "2024",
+  "unit": "人",
+  "label": "救急搬送人員（中等症）",
+  "source": "r2:app/ranking/ambulance-transported-moderate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ambulance-transported-moderate-size-comparison-basics --keys ambulance-transported-moderate --year 2024"
+}

@@ -1164,3 +1164,15 @@ b500-g06-a2-12261229,2026-12-26,residential-building-construction-cost-four-grou
 b500-g06-a2-12261229,2026-12-26,medical-welfare-industry-annual-income-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37479,11458,0.2645,pass,PASS,83
 b500-g06-a2-12261229,2026-12-26,floor-area-per-dwelling-rented-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40528,17011,0.3322,pass,REVISE,116
 b500-g06-a2-12261229,2026-12-26,prefectural-eltax-online-application-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51796,21660,0.4238,pass,PASS,166
+b500-g06-a3-12261237,2026-12-26,nursing-welfare-facility-count-per-100k-65plus-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37021,11748,0.2655,pass,PASS,81
+b500-g06-a3-12261237,2026-12-26,ambulance-transported-moderate-size-comparison-basics,claude-sonnet,claude-sonnet,low,3,3,57879,17015,0.4016,pass,PASS,120
+b500-g06-a3-12261237,2026-12-26,womens-dress-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38913,16468,0.3203,pass,REVISE,121
+b500-g06-a3-12261237,2026-12-26,row-house-ratio-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49122,12806,0.3245,pass,REVISE,103
+b500-g06-a3-12261237,2026-12-26,bank-loan-balance-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35698,9971,0.2425,pass,REVISE,80
+b500-g06-a3-12261237,2026-12-26,employees-weekly-hours-60plus-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61017,18653,0.4306,pass,PASS,137
+b500-g06-a3-12261237,2026-12-26,womens-socks-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49105,14913,0.3455,pass,PASS,120
+b500-g06-a3-12261237,2026-12-26,number-of-simple-lodging-facilities-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32429,11396,0.2437,pass,PASS,86
+b500-g06-a3-12261237,2026-12-26,physicians-in-medical-facilities-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34294,10048,0.2376,pass,PASS,74
+b500-g06-a3-12261237,2026-12-26,elderly-living-alone-rate-rank-shift-basics,claude-sonnet,claude-sonnet,low,1,1,17867,8694,0.1584,pass,PASS,64
+b500-g06-a3-12261237,2026-12-26,library-count-city-rank-shift-how-to,claude-sonnet,claude-sonnet,low,2,2,36144,30121,0.4458,pass,PASS,233
+b500-g06-a3-12261237,2026-12-26,industrial-land-price-change-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33386,9574,0.2293,pass,REVISE,72

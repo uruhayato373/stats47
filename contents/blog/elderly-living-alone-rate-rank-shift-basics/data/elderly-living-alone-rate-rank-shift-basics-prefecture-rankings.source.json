@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-living-alone-rate",
+  "year": "2020",
+  "unit": "％",
+  "label": "65歳以上人口に占める一人暮らしの割合",
+  "source": "r2:app/ranking/elderly-living-alone-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-living-alone-rate-rank-shift-basics --keys elderly-living-alone-rate --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursing-welfare-facility-count-per-100k-65plus",
+  "year": "2023",
+  "unit": "所",
+  "label": "介護老人福祉施設数（65歳以上人口10万人当たり）",
+  "source": "r2:app/ranking/nursing-welfare-facility-count-per-100k-65plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursing-welfare-facility-count-per-100k-65plus-rank-shift-prefecture-gap --keys nursing-welfare-facility-count-per-100k-65plus --year 2023"
+}
