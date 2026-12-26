@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "reserve-fund-expense-municipal",
+  "yKey": "loans-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/reserve-fund-expense-municipal/values.json × r2:app/ranking/loans-expense-municipal/values.json",
+  "label": "積立金と貸付金",
+  "pearsonR": 0.3067807304031142,
+  "axes": {
+    "x": {
+      "metricKey": "reserve-fund-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "loans-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

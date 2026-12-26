@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "reserve-fund-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "積立金",
+  "source": "r2:app/ranking/reserve-fund-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug reserve-fund-expense-municipal-rank-shift-prefecture-gap --keys reserve-fund-expense-municipal --year 2022"
+}
