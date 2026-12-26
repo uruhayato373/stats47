@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-assistance-purpose-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "生活保護費",
+  "source": "r2:app/ranking/public-assistance-purpose-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-assistance-expense-municipal-rank-shift-basics --keys public-assistance-purpose-expense-municipal --year 2022"
+}
