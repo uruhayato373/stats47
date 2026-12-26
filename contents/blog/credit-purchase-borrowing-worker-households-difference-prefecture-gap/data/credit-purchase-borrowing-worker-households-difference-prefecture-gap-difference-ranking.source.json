@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "credit-purchase-borrowing-worker-households",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "credit-purchase-repayment-worker-households",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "クレジット購入借入金からクレジット購入借入金返済を引いた差",
+  "unit": "円",
+  "year": "2025"
+}

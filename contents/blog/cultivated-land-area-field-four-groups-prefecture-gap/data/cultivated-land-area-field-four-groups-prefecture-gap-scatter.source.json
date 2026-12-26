@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cultivated-land-area-field",
+  "yKey": "cultivated-land-area-paddy",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "ha × ha",
+  "source": "r2:app/ranking/cultivated-land-area-field/values.json × r2:app/ranking/cultivated-land-area-paddy/values.json",
+  "label": "耕地面積（畑）と耕地面積（田）",
+  "pearsonR": 0.6348431167566124,
+  "axes": {
+    "x": {
+      "metricKey": "cultivated-land-area-field",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cultivated-land-area-paddy",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

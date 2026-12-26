@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "credit-purchase-repayment-worker-households",
+  "year": "2025",
+  "unit": "円",
+  "label": "クレジット購入借入金返済",
+  "source": "r2:app/ranking/credit-purchase-repayment-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug credit-purchase-borrowing-worker-households-difference-prefecture-gap --keys credit-purchase-repayment-worker-households --year 2025"
+}

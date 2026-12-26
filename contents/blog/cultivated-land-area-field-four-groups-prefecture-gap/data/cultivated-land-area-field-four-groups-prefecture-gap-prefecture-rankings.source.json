@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cultivated-land-area-field",
+  "year": "2024",
+  "unit": "ha",
+  "label": "耕地面積（畑）",
+  "source": "r2:app/ranking/cultivated-land-area-field/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cultivated-land-area-field-four-groups-prefecture-gap --keys cultivated-land-area-field --year 2024"
+}

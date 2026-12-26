@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "cervical-cancer-screening-rate-20plus-female",
+      "year": "2022",
+      "sourceName": "国民生活基礎調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "breast-cancer-screening-rate-40plus-female",
+      "year": "2022",
+      "sourceName": "国民生活基礎調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "子宮頸がん検診を受けた人の割合から乳がん検診を受けた人の割合を引いた差",
+  "unit": "ポイント",
+  "year": "2022"
+}

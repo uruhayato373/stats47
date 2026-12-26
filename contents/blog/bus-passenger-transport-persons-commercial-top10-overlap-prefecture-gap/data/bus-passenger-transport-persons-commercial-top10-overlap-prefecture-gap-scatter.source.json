@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bus-passenger-transport-persons-commercial",
+  "yKey": "passenger-car-transport-persons-commercial",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千人 × 千人",
+  "source": "r2:app/ranking/bus-passenger-transport-persons-commercial/values.json × r2:app/ranking/passenger-car-transport-persons-commercial/values.json",
+  "label": "旅客輸送人員（営業用・バス）と旅客輸送人員（営業用・乗用車）",
+  "pearsonR": 0.8612494422874563,
+  "axes": {
+    "x": {
+      "metricKey": "bus-passenger-transport-persons-commercial",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "passenger-car-transport-persons-commercial",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

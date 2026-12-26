@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cervical-cancer-screening-rate-20plus-female",
+  "year": "2022",
+  "unit": "％",
+  "label": "子宮頸がん検診を受けた人の割合",
+  "source": "r2:app/ranking/cervical-cancer-screening-rate-20plus-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cervical-cancer-screening-rate-20plus-female-difference-prefecture-gap --keys cervical-cancer-screening-rate-20plus-female --year 2022"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cultivated-land-area-paddy",
+  "year": "2024",
+  "unit": "ha",
+  "label": "耕地面積（田）",
+  "source": "r2:app/ranking/cultivated-land-area-paddy/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cultivated-land-area-field-four-groups-prefecture-gap --keys cultivated-land-area-paddy --year 2024"
+}
