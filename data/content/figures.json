@@ -1001,7 +1001,7 @@
             "field": "medianY"
           }
         ],
-        "unit": ""
+        "unit": "指数"
       }
     },
     {
@@ -1755,6 +1755,10 @@
       "metrics": [],
       "supports": [
         "old.rateTo"
+      ],
+      "estatTables": [
+        "0003281511",
+        "0003281512"
       ],
       "destinations": [
         {
@@ -2899,7 +2903,7 @@
             "field": "severity"
           }
         ],
-        "unit": "",
+        "unit": "指数",
         "transform": "火災死亡率で47都道府県を3区分し、区分ごとの人口当たり出火件数と出火100件当たり死者数の中央値を全国の値で割って100を掛ける",
         "displaySources": [
           {
@@ -3572,6 +3576,9 @@
       "supports": [
         "high.savings"
       ],
+      "estatTables": [
+        "0002210012"
+      ],
       "destinations": [
         {
           "channel": "site",
@@ -3616,6 +3623,9 @@
       "metrics": [],
       "supports": [
         "net"
+      ],
+      "estatTables": [
+        "0003420482"
       ],
       "destinations": [
         {
@@ -3814,7 +3824,7 @@
             "field": "climate"
           }
         ],
-        "unit": "",
+        "unit": "相関係数",
         "transform": "県ごとの品目の産出額の割合と、耕地に占める田の割合、10年平均の気温・日照時間・降水量との相関係数の絶対値を計算する",
         "displaySources": [
           {
@@ -3859,6 +3869,7 @@
         }
       ],
       "chart": {
+        "unit": "人",
         "name": "nursery-waiting-fertility-bars",
         "meta": "合計特殊出生率の中央値・2019年・47都道府県",
         "source": "保育所等関連状況取りまとめ・人口動態統計",
@@ -3879,8 +3890,7 @@
             "label": "合計特殊出生率",
             "field": "medianY"
           }
-        ],
-        "unit": ""
+        ]
       }
     },
     {

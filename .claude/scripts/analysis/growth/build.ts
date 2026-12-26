@@ -11,6 +11,8 @@ import { spawnSync } from "node:child_process";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+import { datasetPath } from "../../../../config/datasets.mjs";
+
 import { ROOT } from "./lib";
 import type { Analysis } from "./types";
 
@@ -39,16 +41,16 @@ async function build(name: string) {
     const v = a.views(result)[layer];
     return Array.isArray(v) ? { layer, result: v[0], evidence: v[1], status: "done" } : { layer, status: "na", reason: v.na };
   });
-  const ledger = read("data/content/analyses.json");
+  const ledger = read(datasetPath("content.analyses"));
   upsert(ledger.analyses, {
     id, issue: a.issue, status: "draft", stage: "figures", question: a.question, spec, script,
     finding: a.finding(result), caveats: a.caveats(result), observedAt: "2026-12-26",
     article: { slug: a.slug, titleHint: a.titleHint, chars: "1600-3200", links: a.links.map(([href, label]) => ({ href, label })), sourceLinks: a.sourceLinks.map(([href, label]) => ({ href, label })) },
     questionTerms: a.questionTerms, viewpoints, claims: a.claims(result).map(([text, value]) => ({ text, value })),
   });
-  write("data/content/analyses.json", ledger);
+  write(datasetPath("content.analyses"), ledger);
 
-  const figures = read("data/content/figures.json");
+  const figures = read(datasetPath("content.figures"));
   for (const f of a.figures(result)) {
     const figureId = `figure:${a.issue.slice(6)}-${f.name}`;
     const { template, title, reads, scope, metrics, supports, ...chart } = f;
@@ -56,15 +58,17 @@ async function build(name: string) {
       id: figureId, analysis: id, template, title, reads, scope,
       metrics: metrics ?? a.metrics.flatMap((m) => (m.years ?? []).map((year) => ({ key: m.key, year }))),
       ...(supports ? { supports } : {}),
+      // 指標を使わず e-Stat の表から直接描く図は、表の番号で出どころを持つ
+      ...(a.metrics.length === 0 ? { estatTables: a.sources?.match(/\b\d{10}\b/g) ?? [] } : {}),
       destinations: [{ channel: "site", slug: a.slug, status: "draft" }],
       chart,
     });
   }
-  write("data/content/figures.json", figures);
+  write(datasetPath("content.figures"), figures);
 
-  const types = read("data/content/content-types.json");
+  const types = read(datasetPath("content.types"));
   upsert(types.assignments, { id: `blog:${a.slug}`, type: "type:paper", reason: a.typeReason });
-  write("data/content/content-types.json", types);
+  write(datasetPath("content.types"), types);
 
   const drawn = spawnSync(process.execPath, ["--import", "tsx", ".claude/scripts/analysis/analysis-draft.ts", "--analysis", id, "--result", join(outDir, "result.json"), "--figures-only"], { cwd: ROOT, encoding: "utf8" });
   if (drawn.status !== 0) throw new Error(`${name}: 図を描けない\n${drawn.stdout}\n${drawn.stderr}`);

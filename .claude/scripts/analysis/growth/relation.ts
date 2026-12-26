@@ -29,7 +29,7 @@ export interface RelationConfig {
   limits: string[];
   data: string;
   closing: string;
-  figure: { name: string; title: string; reads: string; meta: string; source: string; transform: string; displaySources: Array<{ label: string; surveyId?: string }> };
+  figure: { name: string; title: string; reads: string; unit?: string; meta: string; source: string; transform: string; displaySources: Array<{ label: string; surveyId?: string }> };
   measurement: string;
   /** 指標の外の表 (e-Stat) を先に読む */
   prepare?(): Promise<void>;
@@ -46,7 +46,7 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
     rows: "groups",
     category: "label",
     series: [{ label: c.words.y, field: "medianY" }],
-    unit: c.words.yUnit,
+    unit: c.words.yUnit || c.figure.unit || "指数",
     supports: ["groups.0.medianY", "groups.2.medianY"],
   });
   return {

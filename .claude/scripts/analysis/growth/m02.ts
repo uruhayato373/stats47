@@ -63,7 +63,7 @@ export default custom<R>({
   finding: (r) => `米の産地は気候より土地の条件との結びつきが強い。米の産出額の割合は田の割合との相関係数が${n(r.riceLand, 2)}で、気候の3要素で最も強い日照時間との${n(r.riceSun, 2)}より大きい。野菜・果実・畜産は、どちらとの対応も米より弱い。`,
   caveats: ["土地の条件は耕地に占める田の割合だけで、傾斜や土壌は含まない。", "漁業の産地は扱っていない。"],
   claims: (r) => [[`米の割合と田の割合の相関は${n(r.riceLand, 2)}。`, "riceLand"], [`米の割合と日照時間の相関は${n(r.riceSun, 2)}。`, "riceSun"]],
-  figure: { name: "product-land-climate-correlation-bars", template: "grouped-bar", title: "品目ごとの土地と気候との対応", reads: "米だけは田の割合との対応が目立って強く、他の品目はどちらとも弱い", scope: "prefecture", supports: ["riceLand"], alt: "米、野菜、果実、畜産の産出額の割合と、田の割合や気候との相関の強さ", meta: "相関係数の絶対値（気候は3つのうち最大）・47都道府県・2017年", source: "生産農業所得統計・耕地面積統計・気象観測", rows: "rows", category: "label", series: [{ label: "土地（田の割合）", field: "land" }, { label: "気候（最も強い要素）", field: "climate" }], unit: "", transform: "県ごとの品目の産出額の割合と、耕地に占める田の割合、10年平均の気温・日照時間・降水量との相関係数の絶対値を計算する", displaySources: [{ label: "生産農業所得統計" }, { label: "耕地及び作付面積統計" }] },
+  figure: { name: "product-land-climate-correlation-bars", template: "grouped-bar", title: "品目ごとの土地と気候との対応", reads: "米だけは田の割合との対応が目立って強く、他の品目はどちらとも弱い", scope: "prefecture", supports: ["riceLand"], alt: "米、野菜、果実、畜産の産出額の割合と、田の割合や気候との相関の強さ", meta: "相関係数の絶対値（気候は3つのうち最大）・47都道府県・2017年", source: "生産農業所得統計・耕地面積統計・気象観測", rows: "rows", category: "label", series: [{ label: "土地（田の割合）", field: "land" }, { label: "気候（最も強い要素）", field: "climate" }], unit: "相関係数", transform: "県ごとの品目の産出額の割合と、耕地に占める田の割合、10年平均の気温・日照時間・降水量との相関係数の絶対値を計算する", displaySources: [{ label: "生産農業所得統計" }, { label: "耕地及び作付面積統計" }] },
   views: (r) => ({
     question: `米の割合と田の割合の相関は${n(r.riceLand, 2)}。`,
     data: "品目別の産出額の構成比 (2017年)、耕地に占める田の割合 (2017年)、気温・日照・降水量の10年平均。",

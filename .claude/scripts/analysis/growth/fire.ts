@@ -52,7 +52,7 @@ export default custom<R>({
   finding: (r) => `火事で亡くなる率の県の差は、出火の多さより、出火1件当たりに亡くなる人の多さで多くが説明できる。差の${n(r.severityShare)}%が1件当たりの死者の多さ、${n(r.incidentShare)}%が出火の多さによる。`,
   caveats: ["死者数は県の人口が少ないと年ごとの揺れが大きいため、5年の合計を使った。", "1件当たりの死者の多さの理由 (住宅の古さ、年齢、夜間の火災など) はこの値では分けられない。"],
   claims: (r) => [[`1件当たりの死者の寄与は${n(r.severityShare)}%。`, "severityShare"], [`死亡率が高い区分の1件当たりの死者は${n(r.rows[2].severity)}。`, "rows.2.severity"], [`全国の死亡率は人口10万人当たり${n(r.nationalRate, 2)}人。`, "nationalRate"]],
-  figure: { name: "fire-rate-severity-bars", template: "grouped-bar", title: "火災の死亡率の区分と出火・1件当たりの死者", reads: "死亡率の高い区分は1件当たりの死者が目立って多く、出火の率もやや高い", scope: "prefecture", supports: ["rows.2.severity"], alt: "死亡率で分けた県の区分ごとの出火率と出火1件当たりの死者数", meta: "全国を100とした区分の中央値・2019〜2023年", source: "消防の統計・人口推計", rows: "rows", category: "label", series: [{ label: "出火の率", field: "incidents" }, { label: "1件当たりの死者", field: "severity" }], unit: "", transform: "火災死亡率で47都道府県を3区分し、区分ごとの人口当たり出火件数と出火100件当たり死者数の中央値を全国の値で割って100を掛ける", displaySources: [{ label: "消防防災の統計" }, { label: "人口推計" }] },
+  figure: { name: "fire-rate-severity-bars", template: "grouped-bar", title: "火災の死亡率の区分と出火・1件当たりの死者", reads: "死亡率の高い区分は1件当たりの死者が目立って多く、出火の率もやや高い", scope: "prefecture", supports: ["rows.2.severity"], alt: "死亡率で分けた県の区分ごとの出火率と出火1件当たりの死者数", meta: "全国を100とした区分の中央値・2019〜2023年", source: "消防の統計・人口推計", rows: "rows", category: "label", series: [{ label: "出火の率", field: "incidents" }, { label: "1件当たりの死者", field: "severity" }], unit: "指数", transform: "火災死亡率で47都道府県を3区分し、区分ごとの人口当たり出火件数と出火100件当たり死者数の中央値を全国の値で割って100を掛ける", displaySources: [{ label: "消防防災の統計" }, { label: "人口推計" }] },
   views: (r) => ({
     question: `死亡率の差のうち1件当たりの死者で説明できる割合は${n(r.severityShare)}%。`,
     data: "出火件数と火災死亡者数 (2019〜2023年の平均) と総人口。",
