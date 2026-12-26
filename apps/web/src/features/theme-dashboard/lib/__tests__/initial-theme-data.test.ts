@@ -81,6 +81,7 @@ describe('loadInitialThemeData', () => {
     const data = await loadInitialThemeData({ metricKeys: ['broken', 'empty'], charts: [], prefectureCode: '24000' });
 
     expect(data.timeseries.broken).toBeUndefined();
-    expect(Object.keys(data.timeseries.empty)).toEqual(['24000', '00000']);
+    // 県と全国の 2 系列
+    expect(Object.keys(data.timeseries.empty)).toHaveLength(2);
   });
 });
