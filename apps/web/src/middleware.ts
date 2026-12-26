@@ -353,11 +353,10 @@ function checkAreasPolicy(pathname: string, req: NextRequest): Response | null {
   // themeSlug と誤認すると streamed notFound が HTTP 200 になるためここで廃止を返す。
   if (seg.length === 3 && seg[2] === 'opengraph-image') return gone();
 
-  // /areas/{無効5桁コード}: cities セグメント以外は 410
-  if (seg.length >= 2 && seg[1] !== 'cities') {
-    if (/^\d{5}$/.test(seg[1]) && !UrlPolicy.area.isValidPrefCode(seg[1])) {
-      return gone();
-    }
+  // /areas/{都道府県コード以外} (99000・13・tokyo など): cities セグメント以外は 410。
+  // page の notFound() に渡すと loading.tsx の内側で投げられ、200 の soft-404 になりうる
+  if (seg.length >= 2 && seg[1] !== 'cities' && !UrlPolicy.area.isValidPrefCode(seg[1])) {
+    return gone();
   }
 
   // /areas/{prefCode}/{5桁数字} → 410（cityCode が areaCode 直下にきた異常パターン）
@@ -469,6 +468,27 @@ function checkAreasPolicy(pathname: string, req: NextRequest): Response | null {
 // Middleware Entry Point
 // ============================================================================
 
+/** 旧 ranking slug の転送先 (query は残す)。転送表に無ければ null */
+function legacyRankingUrl(pathname: string, req: NextRequest): URL | null {
+  const match = pathname.match(/^\/ranking\/(?:prefecture\/)?([^/]+)$/);
+  return match ? rankingRedirectUrl(match[1], new URL(req.url), req.nextUrl.search) : null;
+}
+
+/** 旧 `/areas/{県}?category={key}` の最終の着地。行き先の無い値は null */
+function areaCategoryDestination(areaCode: string, categoryKey: string): string | null {
+  // administrativefinancial は対応表に載せず tryLegacyRedirect が地方財政のテーマへ送る
+  const themeSlug =
+    categoryKey === 'administrativefinancial'
+      ? 'local-finance'
+      : Object.prototype.hasOwnProperty.call(AREA_CATEGORY_TO_THEME, categoryKey)
+        ? AREA_CATEGORY_TO_THEME[categoryKey]
+        : TYPE_A_THEME_SLUGS.has(categoryKey)
+          ? categoryKey
+          : null;
+  if (themeSlug === null) return null;
+  return themeSlug ? hrefFor('area-theme', { areaCode, themeSlug }) : hrefFor('area', { areaCode });
+}
+
 export default function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
@@ -481,9 +501,11 @@ export default function middleware(req: NextRequest) {
   }
 
   // --- Trailing slash 正規化（301）---
-  // 廃止ページ (/ports/ など) は正規化後の path で転送先を引き、301 を 1 回で着地させる。
+  // 廃止ページ (/ports/ など) と旧 ranking slug は正規化後の path で転送先を引き、301 を 1 回で着地させる。
   if (pathname !== '/' && pathname.endsWith('/')) {
     const normalized = pathname.slice(0, -1);
+    const rankingUrl = legacyRankingUrl(normalized, req);
+    if (rankingUrl) return NextResponse.redirect(rankingUrl, 301);
     const url = new URL(resolveLegacyThemePathRedirect(normalized) ?? normalized, req.url);
     url.search = req.nextUrl.search;
     return NextResponse.redirect(url, { status: 301 });
@@ -491,11 +513,8 @@ export default function middleware(req: NextRequest) {
 
   // 公開済みX投稿などに残る旧 ranking slug を、同義の現行ページへ恒久転送する。
   // GONE / unknown 判定より前に処理し、UTM query は保持する。
-  const legacyRankingMatch = pathname.match(/^\/ranking\/(?:prefecture\/)?([^/]+)$/);
-  if (legacyRankingMatch) {
-    const url = rankingRedirectUrl(legacyRankingMatch[1], new URL(req.url), req.nextUrl.search);
-    if (url) return NextResponse.redirect(url, 301);
-  }
+  const legacyRankingDestination = legacyRankingUrl(pathname, req);
+  if (legacyRankingDestination) return NextResponse.redirect(legacyRankingDestination, 301);
 
   // 単一指標のコロプレスはGeo空間分析ではないため、指標ハブへ恒久統合する。
   // 公開済み・予約済みX投稿のUTM queryは保持する。
@@ -625,16 +644,18 @@ export default function middleware(req: NextRequest) {
     }
   }
 
-  // /areas/{areaCode}?category={key} → /areas/{areaCode}/{key}
+  // /areas/{areaCode}?category={key} → 対応するテーマ (無ければ県のページ) へ 1 回で着地。未知の値は 410
   if (
     pathname.startsWith('/areas/') &&
     req.nextUrl.searchParams.has('category')
   ) {
     const pathSegments = pathname.split('/').filter(Boolean);
-    if (pathSegments.length >= 2) {
+    if (pathSegments.length === 2) {
       const categoryKey = req.nextUrl.searchParams.get('category');
       if (categoryKey) {
-        const newUrl = new URL(`${pathname}/${categoryKey}`, req.url);
+        const destination = areaCategoryDestination(pathSegments[1], categoryKey);
+        if (!destination) return gone();
+        const newUrl = new URL(destination, req.url);
         const ranking = req.nextUrl.searchParams.get('ranking');
         if (ranking) newUrl.searchParams.set('ranking', ranking);
         return NextResponse.redirect(newUrl, { status: 301 });
@@ -654,6 +675,7 @@ export default function middleware(req: NextRequest) {
     const compareMatch = pathname.match(/^\/compare(?:\/([^/]+))?\/?$/);
     if (compareMatch) {
       const categoryKey = compareMatch[1] ?? 'population';
+      if (!OLD_CATEGORY_KEYS.has(categoryKey)) return gone();
       const search = req.nextUrl.search;
       return NextResponse.redirect(
         new URL(`${hrefFor('category-compare', { categoryKey })}${search}`, req.url),

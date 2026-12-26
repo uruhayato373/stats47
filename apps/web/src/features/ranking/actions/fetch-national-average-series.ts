@@ -24,7 +24,7 @@ import type { AreaType } from "@stats47/area";
  * サーバーで作った系列は総数ベースのままなので、そのままだと数値と線の単位がズレる。
  * それを防ぐため正規化版の全年データからも系列を組み直す。
  *
- * 正規化版スナップショットが存在しない指標 (R2 で 404) は空配列を返し、
+ * 読み取りの失敗は失敗のまま返す。正規化版スナップショットが存在しない指標 (R2 で 404) は空配列を返し、
  * 呼び出し側は推移を非表示にする。総数の推移を出し続けて別単位の線を見せない。
  * series (別の指標の公表値を出す見方) は、その指標の全年の値から組み直す。
  */
@@ -37,10 +37,11 @@ export async function fetchNationalAverageSeriesAction(
     const safeNormalizationType = sanitizeNormalizationType(normalizationType);
     if (!safeNormalizationType && normalizationType) {
       const itemResult = await readRankingItemFromR2(rankingKey, areaType);
-      const seriesOption = isOk(itemResult) && itemResult.data ? findSeriesOption(itemResult.data, normalizationType) : undefined;
+      if (!isOk(itemResult)) return itemResult;
+      const seriesOption = itemResult.data ? findSeriesOption(itemResult.data, normalizationType) : undefined;
       if (!seriesOption) return ok([]);
       const result = await readAllYearsRankingValuesFromR2(seriesOption.metric, areaType);
-      if (!isOk(result)) return ok([]);
+      if (!isOk(result)) return result;
       return ok(buildNationalAverageSeries(result.data));
     }
     if (!safeNormalizationType) {
@@ -53,7 +54,7 @@ export async function fetchNationalAverageSeriesAction(
       areaType,
       safeNormalizationType,
     );
-    if (!isOk(result)) return ok([]);
+    if (!isOk(result)) return result;
 
     return ok(buildNationalAverageSeries(result.data));
   } catch (error) {

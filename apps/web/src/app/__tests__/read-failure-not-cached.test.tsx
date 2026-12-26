@@ -8,12 +8,17 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { FeaturedRankings } from '@/features/ranking/featured.server';
 
 import AreaThemeCitiesPage from '../areas/[areaCode]/[themeSlug]/cities/page';
+import AreaThemePage from '../areas/[areaCode]/[themeSlug]/page';
 import CityThemePage from '../areas/[areaCode]/cities/[cityCode]/[themeSlug]/page';
 import BlogIndexPage from '../blog/page';
 import TagsIndexPage from '../blog/tags/page';
+import GeoComparePage from '../geo/compare/page';
+import GeoDataPage from '../geo/data/[analysisSlug]/[prefCode]/page';
 import GeoLayerPage from '../geo/layers/[layerSlug]/page';
+import { generateMetadata as municipalityRankingMetadata } from '../municipalities/ranking/[rankingKey]/page';
 import HomePage from '../page';
 import SurveyIndexPage from '../survey/page';
+import ThemePage from '../themes/[themeSlug]/page';
 
 
 /**
@@ -32,6 +37,7 @@ const reads = vi.hoisted(() => ({
   surveyItems: vi.fn(),
   featured: vi.fn(),
   municipality: vi.fn(),
+  theme: vi.fn(),
 }));
 
 vi.mock('next/navigation', () => ({
@@ -67,6 +73,14 @@ vi.mock('@/features/geo-analysis', async (original) => ({
   ...(await original<object>()),
   loadGeoAnalysisPrefBundle: vi.fn(async () => null),
   loadGeoAnalysisSnapshot: vi.fn(async () => null),
+}));
+
+vi.mock('next/headers', () => ({ cookies: async () => ({ get: () => undefined }) }));
+vi.mock('@/features/theme-dashboard/server', async (original) => ({
+  ...(await original<object>()),
+  loadThemeData: reads.theme,
+  readAreaThemeCommentary: vi.fn(async () => null),
+  ThemePageLayout: () => <main>テーマ</main>,
 }));
 
 const MARKER = 'data-page-unavailable=';
@@ -124,5 +138,33 @@ describe('読み取り失敗で欠けた画面を保存しない', () => {
     await expect(page()).resolves.toBeTruthy();
     reads.municipality.mockRejectedValue(failure);
     await expect(page()).rejects.toThrow('R2 timeout');
+  });
+
+  it.each([
+    ['県を4つの問いで比較', () => GeoComparePage({ searchParams: Promise.resolve({}) })],
+    ['県別の検算データ', () => GeoDataPage({ params: Promise.resolve({ analysisSlug: 'population-land-price', prefCode: '13' }) })],
+  ])('%s: 公開中のデータを読めないとき「見つかりません」にせず投げる', async (_name, page) => {
+    await expect(page()).rejects.toThrow('地域分析のデータを読めませんでした');
+  });
+
+  it('市区町村ランキング: 配信ファイルがまだ無い間は検索結果に出さない', async () => {
+    const params = Promise.resolve({ rankingKey: 'total-population' });
+    expect((await municipalityRankingMetadata({ params })).robots).toMatchObject({ index: false });
+  });
+
+  it('テーマ: 一部の指標を読めなかったときだけ印を出す', async () => {
+    const page = () => ThemePage({ params: Promise.resolve({ themeSlug: 'population-dynamics' }), searchParams: Promise.resolve({}) });
+    reads.theme.mockResolvedValue({ indicatorDataMap: {} });
+    expect(await html(await page())).not.toContain(MARKER);
+    reads.theme.mockResolvedValue({ indicatorDataMap: {}, hasFailedReads: true });
+    expect(await html(await page())).toContain(MARKER);
+  });
+
+  it('県のテーマ: 一部の指標でも読めなければ投げ、そろっていれば描く', async () => {
+    const page = () => AreaThemePage({ params: Promise.resolve({ areaCode: '28000', themeSlug: 'labor-wages' }) });
+    reads.theme.mockResolvedValue({ indicatorDataMap: {} });
+    await expect(page()).resolves.toBeTruthy();
+    reads.theme.mockResolvedValue({ indicatorDataMap: {}, hasFailedReads: true });
+    await expect(page()).rejects.toThrow('area theme data unavailable');
   });
 });

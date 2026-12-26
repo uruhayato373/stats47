@@ -56,6 +56,10 @@ function temporarilyUnavailable(): NextResponse {
 }
 
 /** CSV の作成日を日本時間の暦日で書くためのずれ */
+/** Shift_JIS に無く iconv が例外なしに「?」へ変える文字の置き換え (面積100km²あたり → 面積100km2あたり) */
+const SJIS_SUBSTITUTES: Readonly<Record<string, string>> = { "²": "2", "³": "3", "〜": "～", "−": "－" };
+const SJIS_UNMAPPABLE = new RegExp(`[${Object.keys(SJIS_SUBSTITUTES).join("")}]`, "g");
+
 const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
 
 type Format = "csv" | "json" | "kml" | "geojson";
@@ -219,7 +223,12 @@ export async function GET(
     try {
       const iconv = (await import("iconv-lite")).default;
       // BOM は UTF-8 の Excel 対策で、Shift_JIS には表せず先頭が「?」になるので外す
-      responseBody = new Uint8Array(iconv.encode(bodyText.replace(/^\uFEFF/, ""), "Shift_JIS"));
+      responseBody = new Uint8Array(
+        iconv.encode(
+          bodyText.replace(/^\uFEFF/, "").replace(SJIS_UNMAPPABLE, (char) => SJIS_SUBSTITUTES[char]),
+          "Shift_JIS",
+        ),
+      );
     } catch {
       responseBody = bodyText; // fallback: UTF-8 文字列
       safeEncoding = "utf8"; // Content-Type / filename を UTF-8 に合わせる

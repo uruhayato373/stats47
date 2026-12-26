@@ -72,4 +72,15 @@ describe('loadInitialThemeData', () => {
 
     expect(data.timeseries).toEqual({});
   });
+
+  it('読めなかった時系列は渡さない (カードが自分で取りに行く)。データ無しは渡す', async () => {
+    batchAction.mockImplementation(async (requests: { rankingKey: string }[]) =>
+      requests.map((r) => ({ points: [], source: 'none', ...(r.rankingKey === 'broken' ? { unavailable: true } : {}) }))
+    );
+
+    const data = await loadInitialThemeData({ metricKeys: ['broken', 'empty'], charts: [], prefectureCode: '24000' });
+
+    expect(data.timeseries.broken).toBeUndefined();
+    expect(Object.keys(data.timeseries.empty)).toEqual(['24000', '00000']);
+  });
 });

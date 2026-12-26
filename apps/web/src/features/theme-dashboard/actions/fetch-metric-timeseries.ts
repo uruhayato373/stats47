@@ -10,6 +10,7 @@ import {
   EMPTY_TIMESERIES as EMPTY_RESULT,
   type MetricTimeseriesResult,
   type TimeseriesSourceRow,
+  UNAVAILABLE_TIMESERIES,
 } from '@/lib/aggregate-metric-timeseries';
 
 import { themeYearLabel } from '../lib/theme-year-label';
@@ -79,8 +80,10 @@ async function loadTimeseriesForAreas(
   areaCodes: string[]
 ): Promise<MetricTimeseriesResult[]> {
   const empty = () => areaCodes.map(() => EMPTY_RESULT);
+  const unavailable = () => areaCodes.map(() => UNAVAILABLE_TIMESERIES);
   const result = await readRankingItemFromR2(rankingKey, 'prefecture');
-  if (!result || !isOk(result) || !result.data) return empty();
+  if (result && !isOk(result)) return unavailable();
+  if (!result?.data) return empty();
 
   /**
    * 全MetricConfigは投入時に取得・派生・単位換算を完了し、Web runtime は
@@ -104,6 +107,6 @@ async function loadTimeseriesForAreas(
       };
     });
   } catch {
-    return empty();
+    return unavailable();
   }
 }

@@ -34,6 +34,26 @@ async function readCompleteHtml(response: Response): Promise<Uint8Array<ArrayBuf
   }
 }
 
+/**
+ * 失敗したページ (5xx と HTML の 404) を共有キャッシュへ入れない。middleware は描画の前にエッジ用の指示を付け、
+ * OpenNext は 404/500 で Cache-Control しか直さないので、エッジ用の指示が失敗の応答に残る。
+ * middleware が意図して付ける 410 と 3xx の指示は変えない。
+ */
+function withoutSharedCacheOnFailure(response: Response): Response {
+  const isHtml = response.headers.get("Content-Type")?.toLowerCase().startsWith("text/html");
+  const isFailure = response.status >= 500 || (response.status === 404 && isHtml);
+  if (!isFailure || !response.headers.has("Cloudflare-CDN-Cache-Control")) return response;
+  const headers = new Headers(response.headers);
+  excludeFromSharedCache(headers);
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
+function excludeFromSharedCache(headers: Headers): void {
+  headers.set("Cache-Control", PRIVATE_PAGE_CACHE_CONTROL);
+  headers.delete("Cloudflare-CDN-Cache-Control");
+  headers.delete("Cache-Tag");
+}
+
 /** Validate GET HTML before returning cacheable headers; RSC/assets/HEAD retain streaming. */
 export async function fetchCompletePageResponse(
   request: Request,
@@ -42,16 +62,12 @@ export async function fetchCompletePageResponse(
   for (let attempt = 1; attempt <= MAX_RENDER_ATTEMPTS; attempt++) {
     const response = await fetchPage();
     if (request.method !== "GET" || response.status !== 200
-      || !response.headers.get("Content-Type")?.toLowerCase().startsWith("text/html")) return response;
+      || !response.headers.get("Content-Type")?.toLowerCase().startsWith("text/html")) return withoutSharedCacheOnFailure(response);
     try {
       const body = await readCompleteHtml(response);
       const headers = new Headers(response.headers);
       headers.set("X-HTML-Integrity", "complete");
-      if (new TextDecoder().decode(body).includes(UNAVAILABLE_MARKER)) {
-        headers.set("Cache-Control", PRIVATE_PAGE_CACHE_CONTROL);
-        headers.delete("Cloudflare-CDN-Cache-Control");
-        headers.delete("Cache-Tag");
-      }
+      if (new TextDecoder().decode(body).includes(UNAVAILABLE_MARKER)) excludeFromSharedCache(headers);
       return new Response(body, { status: response.status, statusText: response.statusText, headers });
     } catch {
       // Do not expose upstream errors or payloads. This event can be joined to the request trace.

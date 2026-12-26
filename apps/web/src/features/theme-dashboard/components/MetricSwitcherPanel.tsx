@@ -96,7 +96,7 @@ type ChartState =
       notices: string[];
     }
   | { kind: 'single-year'; yearName: string }
-  | { kind: 'none' };
+  | { kind: 'none'; unavailable?: boolean };
 
 
 /**
@@ -187,7 +187,9 @@ function emptyMessage(state: ChartState): string {
   if (state.kind === 'single-year') {
     return `${state.yearName}の単年データのため、推移グラフはありません`;
   }
-  return '推移データがありません';
+  return state.kind === 'none' && state.unavailable
+    ? '推移データを読み込めませんでした。時間をおいて開き直してください。'
+    : '推移データがありません';
 }
 
 /**
@@ -374,6 +376,7 @@ export function MetricSwitcherPanel({
     const notices: string[] = [];
     const single = checkedMetrics.length === 1 ? checkedMetrics[0] : null;
     let maxPoints = 0;
+    let hasFailedRead = false;
     const singleYears = new Set<string>();
 
     for (const metric of checkedMetrics) {
@@ -424,7 +427,10 @@ export function MetricSwitcherPanel({
       }
 
       if (points.length === 0) {
-        if (!trendCode || areaResult) notices.push(`${label}の推移データはありません。`);
+        if (areaResult?.unavailable) {
+          hasFailedRead = true;
+          notices.push(`${label}の推移データを読み込めませんでした。`);
+        } else if (!trendCode || areaResult) notices.push(`${label}の推移データはありません。`);
         continue;
       }
       for (const p of points) put(p.year, p.yearName, key, p.value);
@@ -439,7 +445,7 @@ export function MetricSwitcherPanel({
       });
     }
 
-    if (lines.length === 0) return { kind: 'none' };
+    if (lines.length === 0) return { kind: 'none', unavailable: hasFailedRead };
 
     // 全国比較の破線。チェック 1 本 + 県選択のときだけ出す。
     // 2 本以上に足すと系列が倍になって読めない (GSC も比較線は出さない)。

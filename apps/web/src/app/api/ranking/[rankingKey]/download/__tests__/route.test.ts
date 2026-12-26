@@ -24,7 +24,7 @@ vi.mock("@stats47/visualization/server", () => ({
 }));
 
 const { GET } = await import("../route");
-const { getRankingDownloadSeries, readRankingItemFromR2 } = await import("@stats47/ranking/server");
+const { buildSingleSeriesCsv, getRankingDownloadSeries, readRankingItemFromR2 } = await import("@stats47/ranking/server");
 
 // テスト用の NextRequest (vitest.shims.ts) は nextUrl を持たないので、既存の route テストと同じく足す
 const call = (query: string) => {
@@ -137,5 +137,13 @@ describe("GET /api/ranking/[rankingKey]/download", () => {
       expect(res.status).toBe(200);
       expect(res.headers.get("Cloudflare-CDN-Cache-Control")).toContain("max-age=2592000");
     });
+  });
+
+  it("Shift_JIS に無い文字を「?」にせず、読める文字へ置き換える", async () => {
+    vi.mocked(buildSingleSeriesCsv).mockReturnValueOnce("都道府県コード,面積100km²あたり,㎡,2〜4,−5,𠮷");
+    const res = await call("format=csv&basis=original&encoding=sjis");
+    const iconv = (await import("iconv-lite")).default;
+    const text = iconv.decode(Buffer.from(await res.arrayBuffer()), "Shift_JIS");
+    expect(text).toBe("都道府県コード,面積100km2あたり,㎡,2～4,－5,?");
   });
 });
