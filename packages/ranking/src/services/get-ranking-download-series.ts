@@ -1,7 +1,7 @@
 import "server-only";
 
-import { isOk } from "@stats47/types";
-import type { AreaType } from "@stats47/types";
+import { isOk, ok } from "@stats47/types";
+import type { AreaType, Result } from "@stats47/types";
 
 import { readRankingItemFromR2 } from "../repositories/ranking-item";
 import {
@@ -29,16 +29,11 @@ const NORM_TYPES = ["per_population", "per_area"] as const;
  * 1 指標の全年の値。ランキングページと同じ snapshot を読む。順位から外した参考値 (推計の人数が下限未満) は、
  * 順位を null にし reference の印を付けて同じ並びに入れる (観測値の順位の欠けを 0 にすると、通常の順位と区別できない)。
  */
-async function readMetricRows(rankingKey: string, areaType: AreaType): Promise<RankingDownloadRow[]> {
+async function readMetricRows(rankingKey: string, areaType: AreaType): Promise<Result<RankingDownloadRow[], Error>> {
   const result = await readAllYearsRankingValuesWithReferencesFromR2(rankingKey, areaType);
-  if (!isOk(result)) return [];
+  if (!isOk(result)) return result;
   const { values, referenceValues } = result.data;
-  return [...values, ...referenceValues.map((row) => ({ ...row, rank: null, reference: true as const }))];
-}
-
-async function readNormalizedRows(rankingKey: string, areaType: AreaType, basis: string): Promise<RankingDownloadRow[]> {
-  const result = await readAllYearsNormalizedRankingValuesFromR2(rankingKey, areaType, basis);
-  return isOk(result) ? result.data : [];
+  return ok([...values, ...referenceValues.map((row) => ({ ...row, rank: null, reference: true as const }))]);
 }
 
 /**
@@ -51,44 +46,57 @@ async function readNormalizedRows(rankingKey: string, areaType: AreaType, basis:
  * - `all-bases`          : original + 存在する正規化系列 + 登録した series を横並び
  *
  * 値が 1 件も無い場合は空配列を返す (route 側で 404)。総数で代用しない。
+ * 1 系列でも**読み取りに失敗**したら全体を失敗にする。データの無い系列と同じように省くと、
+ * 列の欠けたファイルが完全なものとして edge に長く残る。
  * Route Handler `/api/ranking/[key]/download` から呼ばれる。
  */
 export async function getRankingDownloadSeries(
   rankingKey: string,
   areaType: AreaType,
   basis: string,
-): Promise<RankingDownloadSeries[]> {
+): Promise<Result<RankingDownloadSeries[], Error>> {
   const readBasis = async (
     basisKey: string,
     basisLabel: string,
-    values: Promise<RankingDownloadRow[]>,
+    values: Promise<Result<RankingDownloadRow[], Error>>,
     sourceMetricKey?: string,
-  ): Promise<RankingDownloadSeries[]> => {
+  ): Promise<Result<RankingDownloadSeries[], Error>> => {
     const rows = await values;
-    if (rows.length === 0) return [];
-    return [{ basisKey, basisLabel, ...(sourceMetricKey ? { sourceMetricKey } : {}), values: rows }];
+    if (!isOk(rows)) return rows;
+    if (rows.data.length === 0) return ok([]);
+    return ok([{ basisKey, basisLabel, ...(sourceMetricKey ? { sourceMetricKey } : {}), values: rows.data }]);
   };
   const readOriginal = () => readBasis("original", BASIS_LABELS.original, readMetricRows(rankingKey, areaType));
   if (basis === "original") return readOriginal();
 
   const readNormalized = (normType: string) =>
-    readBasis(normType, BASIS_LABELS[normType] ?? normType, readNormalizedRows(rankingKey, areaType, normType));
+    readBasis(
+      normType,
+      BASIS_LABELS[normType] ?? normType,
+      readAllYearsNormalizedRankingValuesFromR2(rankingKey, areaType, normType),
+    );
   if ((NORM_TYPES as readonly string[]).includes(basis)) return readNormalized(basis);
 
   const itemResult = await readRankingItemFromR2(rankingKey, areaType);
-  const seriesOptions = (isOk(itemResult) ? itemResult.data?.calculation?.normalizationOptions ?? [] : []).flatMap(
-    (option) => (option.type === "series" ? [option] : []),
+  if (!isOk(itemResult)) return itemResult;
+  const seriesOptions = (itemResult.data?.calculation?.normalizationOptions ?? []).flatMap((option) =>
+    option.type === "series" ? [option] : [],
   );
   const readSeries = (option: (typeof seriesOptions)[number]) =>
     readBasis(option.metric, option.label, readMetricRows(option.metric, areaType), option.metric);
 
   if (basis === "all-bases") {
     const original = await readOriginal();
-    if (original.length === 0) return [];
+    if (!isOk(original) || original.data.length === 0) return original;
     const others = await Promise.all([...NORM_TYPES.map(readNormalized), ...seriesOptions.map(readSeries)]);
-    return [...original, ...others.flat()];
+    const series = [...original.data];
+    for (const other of others) {
+      if (!isOk(other)) return other;
+      series.push(...other.data);
+    }
+    return ok(series);
   }
 
   const option = seriesOptions.find((candidate) => candidate.metric === basis);
-  return option ? readSeries(option) : [];
+  return option ? readSeries(option) : ok([]);
 }
