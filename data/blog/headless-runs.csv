@@ -1335,3 +1335,15 @@ b500-g09-a1-12261459,2026-12-26,daikon-consumption-quantity-rank-shift-prefectur
 b500-g09-a1-12261459,2026-12-26,fit-fip-installed-capacity-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,3,64011,25138,0.5074,pass,PASS,180
 b500-g09-a1-12261459,2026-12-26,single-person-households-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47408,17913,0.3687,pass,PASS,126
 b500-g09-a1-12261459,2026-12-26,air-conditioner-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38164,14328,0.2959,pass,PASS,101
+b500-g09-a2-12261507,2026-12-26,detached-house-ratio-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22259,6630,0.1553,reject,,45
+b500-g09-a2-12261507,2026-12-26,sports-participation-rate-walking-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37982,10032,0.2522,pass,REVISE,72
+b500-g09-a2-12261507,2026-12-26,households-on-public-assistance-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,36459,11345,0.2593,pass,PASS,85
+b500-g09-a2-12261507,2026-12-26,governor-salary-prefecture-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32203,11259,0.2414,pass,PASS,85
+b500-g09-a2-12261507,2026-12-26,ordinary-construction-expenses-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36992,10419,0.2521,pass,PASS,77
+b500-g09-a2-12261507,2026-12-26,sales-clerk-annual-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37293,15322,0.3024,pass,PASS,108
+b500-g09-a2-12261507,2026-12-26,elementary-school-classes-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36714,13263,0.2795,pass,PASS,91
+b500-g09-a2-12261507,2026-12-26,passenger-ship-transport-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,51078,23419,0.4385,pass,PASS,177
+b500-g09-a2-12261507,2026-12-26,treatment-rate-cancer-inpatient-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38473,11183,0.2657,pass,REVISE,79
+b500-g09-a2-12261507,2026-12-26,general-funds-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,45814,13828,0.3215,pass,PASS,104
+b500-g09-a2-12261507,2026-12-26,home-nursing-visit-cases-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71118,30000,0.5844,pass,PASS,208
+b500-g09-a2-12261507,2026-12-26,hobby-participation-rate-go-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51736,44785,0.6548,pass,PASS,329

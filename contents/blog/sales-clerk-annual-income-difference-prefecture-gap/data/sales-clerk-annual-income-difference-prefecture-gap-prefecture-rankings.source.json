@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sales-clerk-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "販売店員の平均年収",
+  "source": "r2:app/ranking/sales-clerk-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sales-clerk-annual-income-difference-prefecture-gap --keys sales-clerk-annual-income --year 2023"
+}

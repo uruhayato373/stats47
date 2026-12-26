@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "passenger-ship-transport",
+  "year": "2023",
+  "unit": "千人",
+  "label": "旅客船輸送人員",
+  "source": "r2:app/ranking/passenger-ship-transport/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug passenger-ship-transport-five-year-change-prefecture-gap --keys passenger-ship-transport --year 2023"
+}

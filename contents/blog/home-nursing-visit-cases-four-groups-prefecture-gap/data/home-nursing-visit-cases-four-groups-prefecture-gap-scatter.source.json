@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "home-nursing-visit-cases",
+  "yKey": "home-medical-visit-cases",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/home-nursing-visit-cases/values.json × r2:app/ranking/home-medical-visit-cases/values.json",
+  "label": "訪問看護・指導の実施件数と訪問診療の実施件数",
+  "pearsonR": 0.9187239181657407,
+  "axes": {
+    "x": {
+      "metricKey": "home-nursing-visit-cases",
+      "year": "2023年9月",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "home-medical-visit-cases",
+      "year": "2023年9月",
+      "proof": "values"
+    }
+  }
+}

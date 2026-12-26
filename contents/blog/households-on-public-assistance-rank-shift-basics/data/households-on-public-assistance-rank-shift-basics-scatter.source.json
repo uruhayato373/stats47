@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "households-on-public-assistance",
+  "yKey": "persons-on-public-assistance",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "世帯 × 人",
+  "source": "r2:app/ranking/households-on-public-assistance/values.json × r2:app/ranking/persons-on-public-assistance/values.json",
+  "label": "生活保護被保護実世帯数と生活保護被保護実人員",
+  "pearsonR": 0.9997573621023583,
+  "axes": {
+    "x": {
+      "metricKey": "households-on-public-assistance",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "persons-on-public-assistance",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-shogi",
+  "year": "2021",
+  "unit": "％",
+  "label": "将棋の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-shogi/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-go-top10-overlap-prefecture-gap --keys hobby-participation-rate-shogi --year 2021"
+}

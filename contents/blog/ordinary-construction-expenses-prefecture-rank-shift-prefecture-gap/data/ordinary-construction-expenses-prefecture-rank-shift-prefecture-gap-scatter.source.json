@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ordinary-construction-expenses-prefecture",
+  "yKey": "ordinary-construction-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/ordinary-construction-expenses-prefecture/values.json × r2:app/ranking/ordinary-construction-expenditure-ratio-pref-finance/values.json",
+  "label": "普通建設事業費と普通建設事業費割合",
+  "pearsonR": -0.26097428988841137,
+  "axes": {
+    "x": {
+      "metricKey": "ordinary-construction-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ordinary-construction-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "passenger-ship-transport",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千人"
+    },
+    {
+      "rankingKey": "passenger-ship-transport",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千人"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "旅客船輸送人員の増減",
+  "unit": "千人",
+  "year": "2023"
+}

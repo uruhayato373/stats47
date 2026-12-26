@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "governor-salary-prefecture",
+  "year": "2024",
+  "unit": "円",
+  "label": "知事 給料月額",
+  "source": "r2:app/ranking/governor-salary-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug governor-salary-prefecture-five-year-change-prefecture-gap --keys governor-salary-prefecture --year 2024"
+}
