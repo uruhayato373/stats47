@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "housing-expenditure-total",
+  "yKey": "utilities-expenditure-total",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/housing-expenditure-total/values.json × r2:app/ranking/utilities-expenditure-total/values.json",
+  "label": "住居費と光熱・水道費",
+  "pearsonR": -0.16504652490548558,
+  "axes": {
+    "x": {
+      "metricKey": "housing-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "utilities-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

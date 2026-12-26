@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "car-purchase-consumption-quantity",
+  "yKey": "car-purchase-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "台 × 円",
+  "source": "r2:app/ranking/car-purchase-consumption-quantity/values.json × r2:app/ranking/car-purchase-consumption-expenditure/values.json",
+  "label": "自動車購入購入数量と自動車購入への支出",
+  "pearsonR": 0.8909050033426056,
+  "axes": {
+    "x": {
+      "metricKey": "car-purchase-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "car-purchase-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

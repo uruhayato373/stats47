@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "home-medical-visit-cases",
+  "yKey": "emergency-hospital-general-clinic-count-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "件 × 施設",
+  "source": "r2:app/ranking/home-medical-visit-cases/values.json × r2:app/ranking/emergency-hospital-general-clinic-count-per-100k/values.json",
+  "label": "訪問診療の実施件数と救急告示病院・一般診療所数",
+  "pearsonR": -0.4329436598057014,
+  "axes": {
+    "x": {
+      "metricKey": "home-medical-visit-cases",
+      "year": "2023年9月",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "emergency-hospital-general-clinic-count-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

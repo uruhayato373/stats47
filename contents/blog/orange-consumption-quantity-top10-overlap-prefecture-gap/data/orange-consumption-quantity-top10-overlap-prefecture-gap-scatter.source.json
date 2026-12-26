@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "orange-consumption-quantity",
+  "yKey": "orange-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/orange-consumption-quantity/values.json × r2:app/ranking/orange-consumption-expenditure/values.json",
+  "label": "オレンジ消費量とオレンジへの支出",
+  "pearsonR": 0.9572258754864547,
+  "axes": {
+    "x": {
+      "metricKey": "orange-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "orange-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

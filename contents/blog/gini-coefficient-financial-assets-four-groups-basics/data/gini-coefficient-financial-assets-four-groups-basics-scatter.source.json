@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "gini-coefficient-financial-assets",
+  "yKey": "financial-assets-per-household",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "指数 × 千円",
+  "source": "r2:app/ranking/gini-coefficient-financial-assets/values.json × r2:app/ranking/financial-assets-per-household/values.json",
+  "label": "等価金融資産残高ジニ係数と金融資産残高",
+  "pearsonR": -0.4461533117598495,
+  "axes": {
+    "x": {
+      "metricKey": "gini-coefficient-financial-assets",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "financial-assets-per-household",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}
