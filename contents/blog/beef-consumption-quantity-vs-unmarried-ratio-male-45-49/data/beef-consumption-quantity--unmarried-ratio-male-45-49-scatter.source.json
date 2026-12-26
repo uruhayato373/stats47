@@ -1,0 +1,24 @@
+{
+  "kind": "correlation",
+  "base": "beef-consumption-quantity",
+  "pair": "unmarried-ratio-male-45-49",
+  "pearsonR": -0.6777878030782221,
+  "partialRPopulation": -0.6755146189588723,
+  "unit": "g × ％",
+  "label": "牛肉消費量 と 未婚者割合 の関係",
+  "source": "r2:app/correlation/by-ranking-key/beef-consumption-quantity.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug beef-consumption-quantity-vs-unmarried-ratio-male-45-49 --base beef-consumption-quantity --pair unmarried-ratio-male-45-49 --data-name beef-consumption-quantity--unmarried-ratio-male-45-49",
+  "axes": {
+    "x": {
+      "metricKey": "beef-consumption-quantity",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "unmarried-ratio-male-45-49",
+      "year": "2020年",
+      "proof": "values"
+    }
+  },
+  "fetchedAt": "2026-12-26T00:00:00.000Z"
+}
