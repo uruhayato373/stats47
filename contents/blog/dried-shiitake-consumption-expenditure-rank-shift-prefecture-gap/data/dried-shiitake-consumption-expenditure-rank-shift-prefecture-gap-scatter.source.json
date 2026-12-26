@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dried-shiitake-consumption-expenditure",
+  "yKey": "dried-shiitake-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/dried-shiitake-consumption-expenditure/values.json × r2:app/ranking/dried-shiitake-consumption-quantity/values.json",
+  "label": "干ししいたけへの支出と干ししいたけ消費量",
+  "pearsonR": 0.640519686947114,
+  "axes": {
+    "x": {
+      "metricKey": "dried-shiitake-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dried-shiitake-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

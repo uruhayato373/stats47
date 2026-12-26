@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "katsuobushi-consumption-quantity",
+  "yKey": "katsuobushi-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/katsuobushi-consumption-quantity/values.json × r2:app/ranking/katsuobushi-consumption-expenditure/values.json",
+  "label": "かつお節・削り節消費量とかつお節・削り節への支出",
+  "pearsonR": 0.8559553694621762,
+  "axes": {
+    "x": {
+      "metricKey": "katsuobushi-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "katsuobushi-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

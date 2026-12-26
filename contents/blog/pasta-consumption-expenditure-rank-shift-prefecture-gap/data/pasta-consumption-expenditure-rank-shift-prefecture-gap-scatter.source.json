@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pasta-consumption-expenditure",
+  "yKey": "pasta-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/pasta-consumption-expenditure/values.json × r2:app/ranking/pasta-consumption-quantity/values.json",
+  "label": "パスタへの支出とパスタ消費量",
+  "pearsonR": 0.7531459072229167,
+  "axes": {
+    "x": {
+      "metricKey": "pasta-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "pasta-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

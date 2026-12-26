@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "konbu-tsukudani-consumption-quantity",
+  "yKey": "konbu-tsukudani-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/konbu-tsukudani-consumption-quantity/values.json × r2:app/ranking/konbu-tsukudani-consumption-expenditure/values.json",
+  "label": "こんぶつくだ煮消費量とこんぶつくだ煮への支出",
+  "pearsonR": 0.9046892891900457,
+  "axes": {
+    "x": {
+      "metricKey": "konbu-tsukudani-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "konbu-tsukudani-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

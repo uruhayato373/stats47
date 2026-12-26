@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fish-pickled-consumption-expenditure",
+  "yKey": "salted-dried-seafood-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/fish-pickled-consumption-expenditure/values.json × r2:app/ranking/salted-dried-seafood-group-consumption-expenditure/values.json",
+  "label": "魚介の漬物への支出と塩干魚介への支出",
+  "pearsonR": 0.6649782777860906,
+  "axes": {
+    "x": {
+      "metricKey": "fish-pickled-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "salted-dried-seafood-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

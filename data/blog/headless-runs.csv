@@ -1923,3 +1923,15 @@ b1000-g06-b1-12270003,2026-12-26,moving-in-excess-rate-japanese-change-direction
 b1000-g06-b1-12270003,2026-12-26,local-assigned-tax-prefecture-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41996,19116,0.3591,pass,PASS,138
 b1000-g06-b1-12270003,2026-12-26,subcontractor-completed-construction-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42030,20828,0.3764,pass,PASS,146
 b1000-g06-c1-12270012,2026-12-26,nursery-teacher-annual-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39507,29167,0.4054,pass,PASS,221
+b1000-g07-a1-12270015,2026-12-26,dried-mackerel-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36592,9473,0.2411,pass,REVISE,71
+b1000-g07-a1-12270015,2026-12-26,fish-pickled-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37926,13082,0.2825,pass,PASS,94
+b1000-g07-a1-12270015,2026-12-26,sports-participation-rate-badminton-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36533,14059,0.2867,pass,PASS,102
+b1000-g07-a1-12270015,2026-12-26,flounder-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38100,11938,0.2718,pass,REVISE,89
+b1000-g07-a1-12270015,2026-12-26,jam-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37651,15195,0.3025,pass,PASS,114
+b1000-g07-a1-12270015,2026-12-26,pasta-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36488,21825,0.3642,pass,PASS,160
+b1000-g07-a1-12270015,2026-12-26,katsuobushi-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48873,16196,0.3574,pass,PASS,124
+b1000-g07-a1-12270015,2026-12-26,konbu-tsukudani-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,54787,34278,0.5619,pass,PASS,256
+b1000-g07-a1-12270015,2026-12-26,beer-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39176,12532,0.2820,pass,REVISE,94
+b1000-g07-a1-12270015,2026-12-26,shrimp-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36675,11917,0.2659,pass,PASS,87
+b1000-g07-a1-12270015,2026-12-26,dried-shiitake-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37787,15958,0.3107,pass,PASS,124
+b1000-g07-a1-12270015,2026-12-26,wholesale-retail-private-sales-similar-pairs-basics,claude-sonnet,claude-sonnet,low,3,2,49678,18518,0.3839,pass,PASS,140
