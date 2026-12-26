@@ -1,4 +1,26 @@
 {
+  "speedRows": [
+    {
+      "label": "ゆるい",
+      "count": 29.2,
+      "per": 31.8,
+      "aging": 4
+    },
+    {
+      "label": "中くらい",
+      "count": 26.5,
+      "per": 33.7,
+      "aging": 5.1
+    },
+    {
+      "label": "急",
+      "count": 27.3,
+      "per": 38.8,
+      "aging": 6.05
+    }
+  ],
+  "minCount": 15.8,
+  "medianCount2023": 27.4,
   "confidenceLevel": 95,
   "n": 47,
   "counts": -0.1,

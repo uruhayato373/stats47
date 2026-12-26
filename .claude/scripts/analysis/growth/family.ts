@@ -18,7 +18,7 @@ export default relationAnalysis({
   /** 30代と子どもの向きが分かれる町。30代の移動が大きい順 */
   extra(_data, _size, pairs: Pair[]) {
     const pick = (test: (p: Pair) => boolean) => [...pairs].filter(test).sort((a, b) => Math.abs(b.x * b.y) - Math.abs(a.x * a.y)).slice(0, 3).map((p) => ({ name: p.name, thirty: Number(p.x.toFixed(2)), child: Number(p.y.toFixed(2)) }));
-    return { onlyThirty: pick((p) => p.x > 0 && p.y < 0 && p.size >= 10000), onlyChild: pick((p) => p.x < 0 && p.y > 0 && p.size >= 10000) };
+    return { minPop: 5000, onlyThirty: pick((p) => p.x > 0 && p.y < 0 && p.size >= 10000), onlyChild: pick((p) => p.x < 0 && p.y > 0 && p.size >= 10000) };
   },
   finding: (r) => `30代が転入超過の町では、子どもも転入超過になる傾向が強い (相関係数${n(r.correlation, 2)}、区分の中央値は${signed(r.groups[0].medianY, 2)}‰と${signed(r.groups[2].medianY, 2)}‰)。`,
   caveats: ["30代と0〜14歳が同じ世帯で移ったかは統計からは分からない。", "2020〜2022年は感染症の影響で移動の向きが変わった時期である。"],

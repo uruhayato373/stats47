@@ -4,7 +4,7 @@ import { at, estat, load, mean, median, round } from "./lib";
 import { n, signed } from "./md";
 
 interface R extends CustomResult {
-  birthsFrom: number; birthsTo: number; change: number; women20: number; women49: number; womenShare: number; rateShare: number; ageGroups: number;
+  birthsFromMan: number; birthsToMan: number; birthsFrom: number; birthsTo: number; change: number; women20: number; women49: number; womenShare: number; rateShare: number; ageGroups: number;
   coarse49: number; coarse39: number; womenMajor: number; tokyoShare: number; prefMedian: number;
   rows: Array<{ label: string; women: number; rate: number }>;
   groups: Array<{ label: string; women: number; womenChange: number; rateChange: number }>;
@@ -91,7 +91,7 @@ export default custom<R>({
     const groups = bandSum(items).map((t, i) => ({ label: AGE[i].label, women: round(t.W1 / 1e4, 1), womenChange: round((t.W1 / t.W0 - 1) * 100, 1), rateChange: round(((t.B1 / t.W1) / (t.B0 / t.W0) - 1) * 100, 1) }));
     const womenShare = round(main, 0);
     return {
-      n: items.length, birthsFrom: Math.round(sumP), birthsTo: Math.round(sumQ), change: round((sumQ / sumP - 1) * 100, 1),
+      n: items.length, birthsFromMan: round(sumP / 1e4, 1), birthsToMan: round(sumQ / 1e4, 1), birthsFrom: Math.round(sumP), birthsTo: Math.round(sumQ), change: round((sumQ / sumP - 1) * 100, 1),
       women20: change("y2039"), women49: change("adult"), womenShare, rateShare: 100 - womenShare, ageGroups: AGE.length,
       coarse49: round(coarse("adult"), 0), coarse39: round(coarse("y2039"), 0),
       womenMajor: perPref.filter((x) => x.share > 50).length, prefMedian: round(median(perPref.map((x) => x.share)), 1),

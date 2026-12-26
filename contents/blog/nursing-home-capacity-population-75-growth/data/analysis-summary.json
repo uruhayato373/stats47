@@ -21,6 +21,8 @@
       "count": 16,
       "medianX": 4.28,
       "medianY": 1.5,
+      "minX": 0.52,
+      "maxX": 6.35,
       "shareAbove": 25
     },
     {
@@ -28,6 +30,8 @@
       "count": 15,
       "medianX": 7.5,
       "medianY": 2.96,
+      "minX": 6.41,
+      "maxX": 11.3,
       "shareAbove": 33.3
     },
     {
@@ -35,6 +39,8 @@
       "count": 16,
       "medianX": 14.64,
       "medianY": 7.73,
+      "minX": 11.54,
+      "maxX": 21.04,
       "shareAbove": 87.5
     }
   ],
@@ -394,5 +400,6 @@
   "total": 47,
   "dropped": 0,
   "capacityFloor": 30,
-  "smallCapacityMax": 29
+  "smallCapacityMax": 29,
+  "behind": 39
 }

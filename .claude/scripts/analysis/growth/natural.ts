@@ -6,7 +6,7 @@ const BIRTH_YEARS = [2016, 2017, 2018, 2019, 2020];
 interface R extends CustomResult {
   declined: number; naturalMain: number; natural: number; social: number; total: number; naturalShare: number; socialShare: number; socialUp: number;
   rows: Array<{ label: string; natural: number; social: number }>;
-  domesticTotal: number; domesticShare: number; residual: number; offset: number; domesticInflow: number; domesticOverNatural: number;
+  socialUpDown: number; domesticTotal: number; domesticShare: number; residual: number; offset: number; domesticInflow: number; domesticOverNatural: number;
 }
 
 export default custom<R>({
@@ -45,7 +45,7 @@ export default custom<R>({
       residual: round(-sum(down.map((i) => i.change - i.natural)) / 1e4, 1),
       domesticInflow: down.filter((i) => out(i) > 0).length,
       domesticOverNatural: down.filter((i) => -out(i) > -i.natural).length,
-      socialUp: items.filter((i) => i.social > 0).length,
+      socialUp: items.filter((i) => i.social > 0).length, socialUpDown: down.filter((i) => i.social > 0).length,
       rows: byRate.slice(0, 8).map((i) => ({ label: i.name, natural: pct(i, i.natural), social: pct(i, i.social) })),
       shares: { "自然減": round(domShare(down), 1), "日本人の国内の転出超過": round(100 - round(domShare(down), 1), 1) },
       baseline: { medianNaturalPct: round(median(items.map((i) => (i.natural / i.p0) * 100)), 1), medianSocialPct: round(median(items.map((i) => (i.social / i.p0) * 100)), 1) },

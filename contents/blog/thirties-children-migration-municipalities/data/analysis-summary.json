@@ -21,6 +21,8 @@
       "count": 483,
       "medianX": -3.11,
       "medianY": -1.15,
+      "minX": -27.2,
+      "maxX": -1.48,
       "shareAbove": 23.2
     },
     {
@@ -28,6 +30,8 @@
       "count": 484,
       "medianX": -0.25,
       "medianY": 0.19,
+      "minX": -1.48,
+      "maxX": 1.09,
       "shareAbove": 42.4
     },
     {
@@ -35,6 +39,8 @@
       "count": 483,
       "medianX": 3.21,
       "medianY": 3.09,
+      "minX": 1.1,
+      "maxX": 20.7,
       "shareAbove": 84.5
     }
   ],
@@ -8835,6 +8841,7 @@
   ],
   "total": 1741,
   "dropped": 291,
+  "minPop": 5000,
   "onlyThirty": [
     {
       "name": "沖縄県 宮古島市",
