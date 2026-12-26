@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "barber-beauty-salon-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "理容・美容所数",
+  "source": "r2:app/ranking/barber-beauty-salon-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug barber-beauty-salon-count-five-year-change-prefecture-gap --keys barber-beauty-salon-count --year 2023"
+}
