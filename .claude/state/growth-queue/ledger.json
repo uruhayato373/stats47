@@ -291,6 +291,13 @@
       "action": "start",
       "note": "統合の検査と記録",
       "at": "2026-12-26T07:36:21.392Z"
+    },
+    {
+      "id": "Z0",
+      "action": "done",
+      "note": "14施策を統合。原稿312本のうち300本が審査と品質検査に合格し公開待ち、12本は保留。preflight 73件・型・blog:test・growth:test・docs・check-datasets 合格。効果は公開後28日に週次で判定",
+      "commit": "65efa37c51a98ce70c35371b490cd3f396ddcdf2",
+      "at": "2026-12-26T08:46:51.943Z"
     }
   ]
 }
