@@ -12171,6 +12171,18 @@
       "pitfall": "代表地点の値で都市化を含む",
       "sensitive": false,
       "status": "active"
+    },
+    {
+      "id": "issue:B11-2",
+      "level": "minor",
+      "question": "東京圏に入ってくるのは、何歳の人なのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:population-dynamics",
+      "dataNote": "住民基本台帳人口移動報告",
+      "pitfall": "日本人の移動で、外国人を含まない",
+      "sensitive": false,
+      "status": "active"
     }
   ]
 }

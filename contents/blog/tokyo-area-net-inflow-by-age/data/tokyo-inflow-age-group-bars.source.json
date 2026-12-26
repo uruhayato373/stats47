@@ -1,0 +1,11 @@
+{
+  "kind": "derived",
+  "source": "総務省の住民基本台帳人口移動報告の年齢階級別の表 (e-Stat 0003420482)",
+  "transform": "埼玉、千葉、東京、神奈川の年齢階級ごとの転入超過数を足して比べる",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "住民基本台帳人口移動報告"
+    }
+  ]
+}

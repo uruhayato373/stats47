@@ -4812,6 +4812,621 @@
           "value": "up"
         }
       ]
+    },
+    {
+      "id": "analysis:B10-1-lodging-growth-young-migration",
+      "issue": "issue:B10-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "宿泊客が増えた地域で、若い人は残るようになったか",
+      "spec": ".claude/scripts/analysis/growth/specs/lodging-growth-young-migration.json",
+      "script": ".claude/scripts/analysis/growth/lodging.ts",
+      "finding": "宿泊客が大きく増えた県でも若い人の流出が止まったとは言えない。20代の転入超過の変化の中央値はどの区分もマイナスで (−0.55‰と−0.16‰)、増え方との相関係数は0.47だが、人口の規模の影響を引くと0.24に弱まる。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "宿泊者数の増加は観光の仕事の増加そのものではない。",
+        "20代の転入超過は日本人の移動で、進学や就職の全国的な動きを含む。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "lodging-growth-young-people-migration",
+        "titleHint": "宿泊客が増えた県で、若い人は残るようになったのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/tourism",
+            "label": "観光のテーマ"
+          },
+          {
+            "href": "/ranking/total-overnight-guests",
+            "label": "延べ宿泊者数の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/total-overnight-guests",
+            "label": "延べ宿泊者数を県別に見る"
+          },
+          {
+            "href": "/ranking/net-migration-aged-20s",
+            "label": "20代の転入超過を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "宿泊客",
+        "若い人"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "延べ宿泊者数の増減率で3区分した20代の転入超過の変化の中央値は-0.55‰、-0.39‰、-0.16‰。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "宿泊者数は観光庁の宿泊旅行統計調査、移動は総務省の住民基本台帳人口移動報告の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.47、東京都を除く0.40、平均から標準偏差の3倍を超える地域を除く0.53、順位の相関0.38、人口の対数の影響を引く0.24。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "観光の伸びは延べ宿泊者数で、若い人の定着は20代の転入超過の人口比の変化で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は延べ宿泊者数の増減率13.62%、20代の転入超過の変化-0.5‰。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に6、小さい側に4ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "宿泊の仕事は季節や非正規の雇用が多く、宿泊者の増加が定住につながる仕事の増加とは限りません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "どの区分でも20代の転入超過の変化の中央値はマイナス",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.47。",
+          "value": "correlation"
+        },
+        {
+          "text": "「増え方が小さい」の中央値は-0.55‰。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「大きく増えた」の中央値は-0.16‰。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:F11-obstetric-facilities-births",
+      "issue": "issue:F11",
+      "status": "draft",
+      "stage": "figures",
+      "question": "産婦人科が減った地域で、出産はどうなったか",
+      "spec": ".claude/scripts/analysis/growth/specs/obstetric-facilities-births.json",
+      "script": ".claude/scripts/analysis/growth/obstetric.ts",
+      "finding": "産婦人科が大きく減った県ほど出産の数の減り方もやや大きいが、どの区分でも出生数は約3割減った (中央値−32.00%と−27.70%、相関係数0.39)。どちらが先かはこの比較では分からない。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "施設の数は診療科として掲げる病院と診療所で、実際に分娩を扱う施設の数ではない。",
+        "出生数が減ったために施設が閉じる向きと、施設が減って出産の場所が変わる向きの両方がありうる。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "obstetric-facility-decline-births",
+        "titleHint": "産婦人科が減った県で、出産はどうなったのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/healthcare",
+            "label": "医療のテーマ"
+          },
+          {
+            "href": "/ranking/births",
+            "label": "出生数の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/births",
+            "label": "出生数を県別に見る"
+          },
+          {
+            "href": "/ranking/total-population",
+            "label": "総人口を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "産婦人科",
+        "出産"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "産婦人科・産科を掲げる施設の増減率で3区分した出生数の増減率の中央値は-32%、-29.8%、-27.7%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "施設の数は厚生労働省の医療施設調査をもとにした社会・人口統計体系の値、出生数は人口動態調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.39、東京都を除く0.34、平均から標準偏差の3倍を超える地域を除く0.39、順位の相関0.39、人口の対数の影響を引く0.26。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "出産の体制は産婦人科・産科を掲げる施設の数で代わりに測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は産婦人科・産科を掲げる施設の増減率-14.75%、出生数の増減率-29.84%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に6、小さい側に5ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "診療科を掲げていても分娩を扱わない施設があります。分娩を扱う施設の数の推移は、この値では分かりません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "どの区分も出生数は大きく減り、施設が大きく減った区分の減り方がやや大きい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.39。",
+          "value": "correlation"
+        },
+        {
+          "text": "「大きく減った」の中央値は-32%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「減り方が小さい」の中央値は-27.7%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:B11-young-stayers-population",
+      "issue": "issue:B11",
+      "status": "draft",
+      "stage": "figures",
+      "question": "20代が地元に残る町は将来も人口が減りにくいのか",
+      "spec": ".claude/scripts/analysis/growth/specs/young-stayers-population.json",
+      "script": ".claude/scripts/analysis/growth/stay20s.ts",
+      "finding": "20代が地元に残る・集まる町は、後の時期でも人口が減りにくい傾向がある。2014年に20代が大きく出ていった町の2020〜2025年の人口の増減の中央値は−9.39%で、残る町の−2.10%より減り方が大きい (相関係数0.56)。",
+      "caveats": [
+        "対象は1,470地域で、値がそろわない271地域は含みません。",
+        "2014年の移動と後の人口の増減は、町の立地や住宅などの同じ条件から生まれている可能性がある。",
+        "20代の転入超過は1年の値で、年による揺れがある。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "young-adults-retention-population-change",
+        "titleHint": "20代が残る町は、その後も人口が減りにくいのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/municipalities/ranking/census-population-change-rate-5y",
+            "label": "人口の増減率の市区町村ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/total-population",
+            "label": "人口を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/net-migration-aged-20s-female",
+            "label": "20代女性の転入超過を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "20代",
+        "人口が減りにくい"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "2014年の20代の転入超過率で3区分した2020〜2025年の人口の増減率の中央値は-9.39%、-6.38%、-2.1%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "移動は総務省の住民基本台帳人口移動報告、人口は国勢調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,470地域を使い、271地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.56、東京23区を除く0.53、平均から標準偏差の3倍を超える地域を除く0.56、順位の相関0.59、人口の対数の影響を引く0.42。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "若者の定着は20代の転入超過の人口比で、将来の人口は後の5年間の国勢調査の増減で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は2014年の20代の転入超過率-2.18‰、2020〜2025年の人口の増減率-6.2%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に82、小さい側に95ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "移動の年は1年だけです。複数の年で平均すると、町の順番は変わる可能性があります。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "20代が残る区分ほど後の人口の減り方が小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,470地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.56。",
+          "value": "correlation"
+        },
+        {
+          "text": "「大きく出ていく」の中央値は-9.39%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「残る・集まる」の中央値は-2.1%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:D13-1-income-quintile-savings-debt",
+      "issue": "issue:D13-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "年収が高い世帯ほど、貯金も借金も多いのか",
+      "spec": ".claude/scripts/analysis/growth/specs/income-quintile-savings-debt.json",
+      "script": ".claude/scripts/analysis/growth/savings.ts",
+      "finding": "年収が高い世帯ほど借金は多いが、貯蓄は階級の順には増えない。最も高い階級は最も低い階級に比べて借金が17.3倍、貯蓄は1.9倍で、中ほどの階級の貯蓄はほぼ同じだった。",
+      "caveats": [
+        "二人以上の世帯の全国平均で、年齢の違いを調整していない。",
+        "階級の平均値で、中央値ではないため、少数の大きな資産が値を引き上げる。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "income-quintile-savings-and-debt",
+        "titleHint": "年収が高い世帯ほど、貯金も借金も多いのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/household-assets-debt",
+            "label": "家計の資産と負債のテーマ"
+          },
+          {
+            "href": "/ranking/savings-balance-multi-person-households",
+            "label": "貯蓄の現在高の県庁所在市ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/savings-balance-multi-person-households",
+            "label": "貯蓄の現在高を都市別に見る"
+          },
+          {
+            "href": "/ranking/liabilities-balance-multi-person-households",
+            "label": "負債の現在高を都市別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "年収が高い",
+        "借金"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "最上位の貯蓄は1.9倍、負債は17.3倍。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "家計調査の年間収入五分位ごとの貯蓄と負債の現在高 (二人以上の世帯)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "全国の二人以上の世帯を年間収入で5つに分けた階級。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではないため"
+        },
+        {
+          "layer": "robustness",
+          "result": "貯蓄の倍率は2025年1.9、2015年2.0、2015年の負債の倍率は10.2。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "現在高の平均で、住宅や土地の価値は含まない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "2015年の最上位は2,717万円。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "貯蓄から負債を引いた額は第4階級が最も小さい902万円。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "年齢や持ち家の有無の違いは分けていない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "階級ごとの貯蓄と負債の差を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "最も高い階級の貯蓄は2,878万円。",
+          "value": "high.savings"
+        },
+        {
+          "text": "最も高い階級の負債は1,335万円。",
+          "value": "high.debt"
+        },
+        {
+          "text": "負債の倍率は17.3倍。",
+          "value": "debtRatio"
+        }
+      ]
+    },
+    {
+      "id": "analysis:B11-2-tokyo-area-inflow-age",
+      "issue": "issue:B11-2",
+      "status": "draft",
+      "stage": "figures",
+      "question": "東京圏に入ってくるのは、何歳の人なのか",
+      "spec": ".claude/scripts/analysis/growth/specs/tokyo-area-inflow-age.json",
+      "script": ".claude/scripts/analysis/growth/tokyo.ts",
+      "finding": "東京圏に入ってくるのは何歳の人かを見ると、2,025年の転入超過112,738人の大半は20代で103,989人にのぼる。2019年からの超過の減少のうち78%は、30代以上と子どもの年代の減りによる。",
+      "caveats": [
+        "日本人の移動で、外国人の移動は含まない。",
+        "東京圏は埼玉、千葉、東京、神奈川の4都県の合計で、圏内の移動は相殺される。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "tokyo-area-net-inflow-by-age",
+        "titleHint": "東京圏に入ってくるのは何歳の人なのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/ranking/net-migration-aged-20s",
+            "label": "20代の転入超過の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/net-migration-aged-20s",
+            "label": "20代の転入超過を県別に見る"
+          },
+          {
+            "href": "/ranking/net-migration-aged-30s",
+            "label": "30代の転入超過を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "東京圏",
+        "何歳"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "2,025年の超過は112,738人、20代が92%。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "住民基本台帳人口移動報告の年齢階級別の日本人の転入超過数 (2019年・2025年)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "東京圏の4都県の合計。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "年齢区分の転入超過の合計は総数と一致し、割合の合計は100%。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "20代の割合は2,025年92.2%、2019年73.6%、15〜29歳では111.3%。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "転入超過は出入りの差で、出入りの総数ではない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "2019年の超過は145,576人で、20代の割合は73.6%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "2,025年に転出超過の年齢区分が2ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "移動の理由や職業は分からない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "年齢区分ごとの2時点の超過数を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "超過の減少のうち30代以上と子どもが78%。",
+          "value": "olderShare"
+        },
+        {
+          "text": "東京圏の転入超過は112,738人。",
+          "value": "net"
+        },
+        {
+          "text": "20代は92%。",
+          "value": "twentiesShare"
+        },
+        {
+          "text": "30代は3,056人。",
+          "value": "thirtiesNet"
+        }
+      ]
     }
   ]
 }

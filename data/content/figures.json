@@ -3392,6 +3392,263 @@
           }
         ]
       }
+    },
+    {
+      "id": "figure:B10-1-lodging-growth-young-migration-bars",
+      "analysis": "analysis:B10-1-lodging-growth-young-migration",
+      "template": "grouped-bar",
+      "title": "宿泊者の増え方と20代の移動の変化",
+      "reads": "どの区分でも20代の転入超過の変化の中央値はマイナス",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "total-overnight-guests",
+          "year": 2014
+        },
+        {
+          "key": "total-overnight-guests",
+          "year": 2019
+        },
+        {
+          "key": "total-population",
+          "year": 2015
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "lodging-growth-young-people-migration",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "lodging-growth-young-migration-bars",
+        "meta": "20代の転入超過の変化の中央値（‰）・2014年と2019年",
+        "source": "宿泊旅行統計調査・住民基本台帳人口移動報告",
+        "transform": "延べ宿泊者数の増減率で47都道府県を3区分し、区分ごとの20代の転入超過の人口比の変化の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "宿泊旅行統計調査"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "宿泊者の増え方と20代の移動の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "20代の転入超過の変化",
+            "field": "medianY"
+          }
+        ],
+        "unit": "‰"
+      }
+    },
+    {
+      "id": "figure:F11-obstetric-facility-births-change-bars",
+      "analysis": "analysis:F11-obstetric-facilities-births",
+      "template": "grouped-bar",
+      "title": "産婦人科の減り方と出生数の変化",
+      "reads": "どの区分も出生数は大きく減り、施設が大きく減った区分の減り方がやや大きい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2014
+        },
+        {
+          "key": "births",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "obstetric-facility-decline-births",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "obstetric-facility-births-change-bars",
+        "meta": "出生数の増減率の中央値（%）・2014年から2023年",
+        "source": "医療施設調査・人口動態調査",
+        "transform": "産婦人科と産科を掲げる一般病院と診療所の数の増減率で47都道府県を3区分し、区分ごとの出生数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "医療施設調査"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ],
+        "alt": "産婦人科の減り方と出生数の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "出生数の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:B11-young-retention-population-change-bars",
+      "analysis": "analysis:B11-young-stayers-population",
+      "template": "grouped-bar",
+      "title": "20代の移動と後の人口の増減",
+      "reads": "20代が残る区分ほど後の人口の減り方が小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "total-population",
+          "year": 2015
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2025
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "young-adults-retention-population-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "young-retention-population-change-bars",
+        "meta": "2020〜2025年の人口の増減率の中央値（%）・市区町村",
+        "source": "住民基本台帳人口移動報告・国勢調査",
+        "transform": "2014年の20代の転入超過を2015年の人口で割って市区町村を3区分し、区分ごとの2020年から2025年の人口の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "住民基本台帳人口移動報告"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "20代の移動と後の人口の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "2020〜2025年の人口の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:D13-1-income-quintile-savings-debt-bars",
+      "analysis": "analysis:D13-1-income-quintile-savings-debt",
+      "template": "grouped-bar",
+      "title": "年収の階級ごとの貯蓄と負債",
+      "reads": "負債は年収の順に増えるが、貯蓄は中ほどの階級でほぼ横ばいで、最も高い階級だけ大きい",
+      "scope": "prefecture",
+      "metrics": [],
+      "supports": [
+        "high.savings"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "income-quintile-savings-and-debt",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "income-quintile-savings-debt-bars",
+        "alt": "年間収入の5階級ごとの貯蓄と負債の現在高",
+        "meta": "1世帯当たりの平均（万円）・二人以上の世帯・2025年",
+        "source": "家計調査（貯蓄・負債編）",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "貯蓄",
+            "field": "savings"
+          },
+          {
+            "label": "負債",
+            "field": "debt"
+          }
+        ],
+        "unit": "万円",
+        "transform": "年間収入五分位ごとの1世帯当たりの貯蓄現在高と負債現在高の公表値を並べる",
+        "displaySources": [
+          {
+            "label": "家計調査（貯蓄・負債編）",
+            "surveyId": "kakei-chousa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:B11-2-tokyo-inflow-age-group-bars",
+      "analysis": "analysis:B11-2-tokyo-area-inflow-age",
+      "template": "grouped-bar",
+      "title": "東京圏の転入超過の年齢の内訳",
+      "reads": "20〜24歳と25〜29歳が転入超過の中心で、子どもは転出超過になっている",
+      "scope": "prefecture",
+      "metrics": [],
+      "supports": [
+        "net"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "tokyo-area-net-inflow-by-age",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "tokyo-inflow-age-group-bars",
+        "alt": "東京圏の年齢区分ごとの転入超過数の2019年と2025年",
+        "meta": "日本人の転入超過数（人）・東京圏の4都県",
+        "source": "住民基本台帳人口移動報告",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "2019年",
+            "field": "before"
+          },
+          {
+            "label": "2025年",
+            "field": "now"
+          }
+        ],
+        "unit": "人",
+        "transform": "埼玉、千葉、東京、神奈川の年齢階級ごとの転入超過数を足して比べる",
+        "displaySources": [
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ]
+      }
     }
   ]
 }

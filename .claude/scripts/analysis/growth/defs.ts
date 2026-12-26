@@ -72,7 +72,59 @@ export async function prepareWorking() {
   }
 }
 
+export const prefMigration20s = new Map<string, Map<number, number>>();
+export async function prepareMigration20s() {
+  if (prefMigration20s.size) return;
+  const rows = await estat({ statsDataId: "0003420482", cdCat02: "0", cdCat03: "61000", cdTab: "04" });
+  for (const r of rows) {
+    if (r["@cat01"] !== "205" && r["@cat01"] !== "206") continue;
+    const v = Number(r.$);
+    if (!Number.isFinite(v)) continue;
+    const byYear = prefMigration20s.get(r["@area"]) ?? new Map<number, number>();
+    const year = Number(r["@time"].slice(0, 4));
+    byYear.set(year, (byYear.get(year) ?? 0) + v);
+    prefMigration20s.set(r["@area"], byYear);
+  }
+}
+
+export const obstetricFacilities = new Map<string, Map<number, number>>();
+export async function prepareObstetrics() {
+  if (obstetricFacilities.size) return;
+  const rows = await estat({ statsDataId: "0000010109", cdCat01: "I530120,I530121,I530216,I530217" });
+  const seen = new Map<string, number>();
+  for (const r of rows) {
+    const v = Number(r.$);
+    if (!Number.isFinite(v)) continue;
+    const year = Number(r["@time"].slice(0, 4));
+    const byYear = obstetricFacilities.get(r["@area"]) ?? new Map<number, number>();
+    byYear.set(year, (byYear.get(year) ?? 0) + v);
+    obstetricFacilities.set(r["@area"], byYear);
+    seen.set(`${r["@area"]}-${year}`, (seen.get(`${r["@area"]}-${year}`) ?? 0) + 1);
+  }
+  for (const [key, count] of seen) if (/-(2014|2023)$/.test(key) && count !== 4) throw new Error(`産科の施設の区分が欠ける ${key}`);
+}
+
+export const cityMigration20s = new Map<string, number>();
+export async function prepareCityMigration() {
+  if (cityMigration20s.size) return;
+  const rows = await estat({ statsDataId: "0003103152", cdCat01: "0", cdCat03: "003" });
+  for (const r of rows) {
+    if (r["@cat02"] !== "205" && r["@cat02"] !== "206") continue;
+    const v = Number(r.$);
+    if (Number.isFinite(v)) cityMigration20s.set(r["@area"], (cityMigration20s.get(r["@area"]) ?? 0) + v);
+  }
+}
+
 export const DEFS: Record<string, Def> = {
+  "lodging": { level: "prefecture", prepare: prepareMigration20s, metrics: [m("stay", "total-overnight-guests", 2014, 2019), m("pop", "total-population", 2015)],
+    x: (v) => { const a = v("stay", 2014), b = v("stay", 2019); return a && b ? (b / a - 1) * 100 : null; },
+    y: (v, code) => { const mg = prefMigration20s.get(code), p = v("pop", 2015); const a = mg?.get(2014), b = mg?.get(2019); return a !== undefined && b !== undefined && p ? ((b - a) / p) * 1000 : null; } },
+  "obstetric": { level: "prefecture", prepare: prepareObstetrics, metrics: [m("births", "births", 2014, 2023)],
+    x: (_v, code) => { const o = obstetricFacilities.get(code); const a = o?.get(2014), b = o?.get(2023); return a && b ? (b / a - 1) * 100 : null; },
+    y: (v) => { const a = v("births", 2014), b = v("births", 2023); return a && b ? (b / a - 1) * 100 : null; } },
+  "stay20s": { level: "city", prepare: prepareCityMigration, metrics: [m("pop", "total-population", 2015, 2020, 2025)],
+    x: (v, code) => { const g = cityMigration20s.get(code), p = v("pop", 2015); return g !== undefined && p && p >= 5000 ? (g / p) * 1000 : null; },
+    y: (v) => { const a = v("pop", 2020), b = v("pop", 2025), p = v("pop", 2015); return a && b && p && p >= 5000 ? (b / a - 1) * 100 : null; } },
   "brigade": { level: "prefecture", prepare: prepareWorking, metrics: [m("vol", "volunteer-firefighters", 2010, 2020)],
     x: (_v, code) => { const w = working.get(code); return w ? (w.b / w.a - 1) * 100 : null; },
     y: (v) => { const a = v("vol", 2010), b = v("vol", 2020); return a && b ? (b / a - 1) * 100 : null; } },
