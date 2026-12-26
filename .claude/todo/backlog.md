@@ -1599,6 +1599,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キューB2: 公開データの categories/all.json が2026-10-08生成のままで、読み込み時に30日超の鮮度警告が出る。生成の担当jobが動いているかを確かめる
 - **観測 (2026-12-26)** 成長キューB4: next dev --webpack の起動中に globals.css を編集すると tailwind.config.ts で require is not defined になりサーバーが落ちる (2回)
 - **観測 (2026-12-26)** 成長キューA2: 散布図の出典は generate-article-charts.ts が指標の定義の displayName から作るため、supplementalSources で取った年でも社会・人口統計体系と出る (household-spending、vacant-house 系4記事)。図の定義の検査も散布図は見ない
+- **観測 (2026-12-26)** 成長キューC3: build-expansion-queue.mjs は --help でも本処理が走り expansion-queue.json を書き換える。metrics:regen-derived は指標1件の追加でも data/products/landing-evidence の取得日時とハッシュを書き換える
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -1988,6 +1989,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キューA2審査: railway-station-count は駅でなく路線ごとの駅の記録を数えている (47県計10,235件、駅のまとまりは9,048件)。ランキングページも同じ値。名称か数え方を直す
 - **観測 (2026-12-26)** 成長キューA4審査: avg-salary-police-prefecture の長野県が2021年度433,991円から2022年度369,580円へ急落 (出典との照合が要る)。convenience-store-count-per-100k は2014年止まりで、2022〜2024年は convenience-store-count-commercial にある
 - **観測 (2026-12-26)** 成長キューA4: flush-toilet-population-ratio (水洗化人口比率) は下水道区域内の接続率で、環境省の水洗化率と別物 (和歌山県2021年度は76.5%対84.4%)。指標名か副題で区別する。R2の convenience-store-count-commercial は暦年の指標なのに yearName が2024年度
+- **観測 (2026-12-26)** 成長キューC3: ファイル取得が要る候補は、自主防災組織の活動カバー率 (消防白書 資料4-1)、地域子育て支援拠点 (こども家庭庁)、献血量 (日本赤十字社の年報PDF)。SSDSの拡充キューに、別の出典で公開済みの重要文化財・消防職員数が検査前の候補として残る。food-expenditure-ratio-multi-person-households の副題は社会・人口統計体系だが2025年の値は家計調査
 
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
