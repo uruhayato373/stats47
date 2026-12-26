@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "paved-road-main-length",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "km"
+    },
+    {
+      "rankingKey": "paved-road-municipal-length",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "km"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "舗装道路実延長（主要道路）と舗装道路実延長（市町村道）",
+  "unit": "km",
+  "year": "2023"
+}

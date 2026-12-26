@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "trademark-application-count",
+  "yKey": "trademark-registration-count",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/trademark-application-count/values.json × r2:app/ranking/trademark-registration-count/values.json",
+  "label": "商標出願件数と商標登録件数",
+  "pearsonR": 0.9999552183928498,
+  "axes": {
+    "x": {
+      "metricKey": "trademark-application-count",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "trademark-registration-count",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

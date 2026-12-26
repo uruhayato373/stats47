@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-assessment-junior-high-future-goal-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "将来の夢や目標を持つ中学生の割合",
+  "source": "r2:app/ranking/national-assessment-junior-high-future-goal-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-assessment-junior-high-future-goal-rate-middle-half-prefecture-gap --keys national-assessment-junior-high-future-goal-rate --year 2025"
+}

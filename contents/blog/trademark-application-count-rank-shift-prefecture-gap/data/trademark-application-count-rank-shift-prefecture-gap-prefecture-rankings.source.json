@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "trademark-application-count",
+  "year": "2024",
+  "unit": "件",
+  "label": "商標出願件数",
+  "source": "r2:app/ranking/trademark-application-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug trademark-application-count-rank-shift-prefecture-gap --keys trademark-application-count --year 2024"
+}

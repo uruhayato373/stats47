@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-care-employment-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "介護をしている人の就業率",
+  "source": "r2:app/ranking/elderly-care-employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-care-employment-rate-top10-overlap-prefecture-gap --keys elderly-care-employment-rate --year 2022"
+}

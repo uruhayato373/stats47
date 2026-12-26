@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-college-count",
+  "year": "2024",
+  "unit": "校",
+  "label": "短期大学数",
+  "source": "r2:app/ranking/junior-college-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-college-capacity-index-four-groups-prefecture-gap --keys junior-college-count --year 2024"
+}

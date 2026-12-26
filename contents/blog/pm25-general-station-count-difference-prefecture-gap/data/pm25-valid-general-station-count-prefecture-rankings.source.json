@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pm25-valid-general-station-count",
+  "year": "2024",
+  "unit": "局",
+  "label": "PM2.5の有効な一般環境大気測定局数",
+  "source": "r2:app/ranking/pm25-valid-general-station-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pm25-general-station-count-difference-prefecture-gap --keys pm25-valid-general-station-count --year 2024"
+}

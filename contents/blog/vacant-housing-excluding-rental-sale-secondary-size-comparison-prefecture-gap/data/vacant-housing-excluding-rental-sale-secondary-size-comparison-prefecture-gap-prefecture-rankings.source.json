@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vacant-housing-excluding-rental-sale-secondary",
+  "year": "2023",
+  "unit": "戸",
+  "label": "賃貸・売却用及び二次的住宅を除く空き家",
+  "source": "r2:app/ranking/vacant-housing-excluding-rental-sale-secondary/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug vacant-housing-excluding-rental-sale-secondary-size-comparison-prefecture-gap --keys vacant-housing-excluding-rental-sale-secondary --year 2023"
+}
