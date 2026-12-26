@@ -1,0 +1,31 @@
+import { DEFS } from "./defs";
+import { n, signed } from "./md";
+import { relationAnalysis } from "./relation";
+
+export default relationAnalysis({
+  ...DEFS.stores,
+  key: "population-food-stores", issue: "issue:H09-2", slug: "population-decline-food-store-closures",
+  question: "人口が減った町ほど、食料品の店も大きく減ったのか",
+  typeReason: "市区町村の人口の増減と飲食料品の店の増減を比べる",
+  questionTerms: ["人口が減った町", "食料品の店"],
+  words: { area: "市区町村", x: "人口の増減率", y: "食料品の店の増減率", xUnit: "%", yUnit: "%", high: "人口が保たれた町", low: "人口が大きく減った町" },
+  groupLabels: ["大きく減った", "中くらい", "保たれた"], digits: 2,
+  links: [["/themes/geographic-access", "身近な施設への行きやすさのテーマ"], ["/themes/population-dynamics", "人口の動きのテーマ"]],
+  sourceLinks: [["/municipalities/ranking/food-store-count", "食料品の店の数を市区町村で見る"], ["/municipalities/ranking/total-population", "人口を市区町村で見る"]],
+  title: "人口が減った町で食料品の店はどれだけ減ったか", seoTitle: "人口が減った町ほど食料品店は減る？2009〜2021年の市区町村",
+  description: () => "市区町村の人口の増減と飲食料品の店の数の増減を比べました。人口が保たれた町でも店は減り、人口が大きく減った町ではさらに大きく減っています。",
+  finding: (r) => `人口が減った町ほど食料品の店は大きく減っていた (相関係数${n(r.correlation, 2)}、区分の中央値は${signed(r.groups[0].medianY, 2)}%と${signed(r.groups[2].medianY, 2)}%)。人口が保たれた区分でも店は減っている。`,
+  caveats: ["店の数は事業所の数で、大型店に置き換わって床面積が増えた町も数は減る。", "調査の名称と方法は2009年と2021年で一部違う。"],
+  lead: (r) => `**人口が減った町ほど、食料品の店は大きく減っていました。** 2009年と2021年の飲食料品の店の数を比べると、全国の市区町村の中央値は${signed(r.medianY, 2)}%でした。人口の増減率との相関係数は${n(r.correlation, 2)}です。
+
+ただし、人口が保たれた町でも店は減っています。店が減る理由は人口だけではなく、大型のスーパーやドラッグストアへの集約、後継者のいない店の廃業、通信販売の広がりもあります。`,
+  reading: (r) => `人口が大きく減った区分では店が${signed(r.groups[0].medianY, 2)}%、人口が保たれた区分では${signed(r.groups[2].medianY, 2)}%でした。人口の区分の人口の増減の中央値はそれぞれ${signed(r.groups[0].medianX, 2)}%と${signed(r.groups[2].medianX, 2)}%で、店の減り方は人口の減り方よりずっと大きくなっています。
+
+熊本県南小国町や北海道富良野市のように、人口が減っても店があまり減らなかった町もあります。観光客の需要がある町では、住民の人口だけでは店の数が決まりません。`,
+  method: `人口は2010年と2020年の国勢調査の総人口、店の数は経済センサスの飲食料品小売業の事業所数で、2009年と2021年を比べました。2009年の店が20未満の町は、1店の増減で割合が大きく動くので除いています。`,
+  limits: ["事業所の数は店の大きさや品ぞろえを表しません。買い物のしやすさは別の分析が必要です。", "人口と店の調査の年は少しずれています。", "店が減ったから人口が減った、という逆の向きもあり得ます。"],
+  data: `人口は総務省の国勢調査、事業所数は総務省・経済産業省の経済センサスの値です。政令指定都市は市の合計で数えています。`,
+  closing: "町ごとの店の数と人口は次のランキングで確かめられます。",
+  measurement: "買い物の場は飲食料品小売業の事業所数で測った。距離や売り場の広さは含まない。",
+  figure: { name: "population-change-food-store-change-bars", title: "人口の増減と食料品の店の増減", reads: "人口が大きく減った区分ほど店の増減率の中央値が低く、保たれた区分でも減っている", meta: "食料品の店の増減率の中央値（%）・2009年から2021年", source: "経済センサス・国勢調査", transform: "人口の増減率で市区町村を3区分し、区分ごとの飲食料品小売業の事業所数の増減率の中央値を計算する", displaySources: [{ label: "経済センサス" }, { label: "国勢調査", surveyId: "census" }] },
+});

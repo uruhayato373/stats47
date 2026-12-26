@@ -402,6 +402,1618 @@
           }
         ]
       }
+    },
+    {
+      "id": "analysis:D02-min-wage-employment",
+      "issue": "issue:D02",
+      "status": "draft",
+      "stage": "figures",
+      "question": "最低賃金を上げた県で、雇用は減ったか",
+      "spec": ".claude/scripts/analysis/growth/specs/min-wage-employment.json",
+      "script": ".claude/scripts/analysis/growth/d02.ts",
+      "finding": "最低賃金の引き上げ率が大きい県ほど、雇用保険の被保険者数の伸びは小さかった (相関係数-0.64)。ただし人口の規模の影響を引くと-0.23まで弱まるため、最低賃金が雇用を減らしたとは言えない。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "最低賃金の引き上げ率は、もとの額が低い県ほど大きくなる。低い額の県は人口の減少も大きい。",
+        "雇用保険の被保険者は雇用者の一部で、制度の改正でも数が動く。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "minimum-wage-raise-employment-change",
+        "titleHint": "最低賃金を大きく上げた県で雇用は減った？",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/labor-wages",
+            "label": "労働と賃金のテーマ"
+          },
+          {
+            "href": "/ranking/minimum-wage-by-region",
+            "label": "地域別最低賃金のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/minimum-wage-by-region",
+            "label": "最低賃金を県別に見る"
+          },
+          {
+            "href": "/ranking/employment-insurance-insured-count",
+            "label": "雇用保険の被保険者数を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "最低賃金",
+        "雇用"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "最低賃金の引き上げ率で3区分した雇用保険の被保険者数の増減率の中央値は1.79%、-0.32%、-1.58%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "最低賃金は厚生労働省の地域別最低賃金、被保険者数は雇用保険事業年報の値を使っています。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体-0.64、東京都を除く-0.60、平均から標準偏差の3倍を超える地域を除く-0.64、順位の相関-0.65、人口の対数の影響を引く-0.23。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "雇用は雇用保険の被保険者数で代わりに測った。短時間の働き手や労働時間の調整は含まない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は最低賃金の引き上げ率15.71%、雇用保険の被保険者数の増減率0.58%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に3、小さい側に2ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "2018年から2023年は新型コロナの影響を含み、県によって産業の打撃が違いました。引き上げの効果とは分けられません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "上げ率が大きい区分ほど被保険者の増減率の中央値が低い。因果は読まない",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は-0.64。",
+          "value": "correlation"
+        },
+        {
+          "text": "「上げ率が小さい」の中央値は1.79%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「上げ率が大きい」の中央値は-1.58%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:M03-construction-workers-public-works",
+      "issue": "issue:M03",
+      "status": "draft",
+      "stage": "figures",
+      "question": "建設業で働く人が多い県は公共工事も多いのか",
+      "spec": ".claude/scripts/analysis/growth/specs/construction-workers-public-works.json",
+      "script": ".claude/scripts/analysis/growth/m03.ts",
+      "finding": "建設業で働く人の割合が大きい県ほど、1人当たりの公共工事の請負額も多い (相関係数0.66、区分の中央値は10.29万円と19.20万円)。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "同じ年の比較なので、工事が多いから建設業の人が増えたのか、建設業の会社が多い県に工事が回るのかは分からない。",
+        "公共工事の請負額は大型工事の有無で年ごとに大きく動く。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "construction-workers-public-works-contracts",
+        "titleHint": "建設業で働く人が多い県は、公共工事も多いのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/local-economy",
+            "label": "地域経済のテーマ"
+          },
+          {
+            "href": "/ranking/construction-employed-residents",
+            "label": "建設業の就業者のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/public-construction-contract-amount",
+            "label": "公共工事の請負額を県別に見る"
+          },
+          {
+            "href": "/ranking/construction-employed-residents",
+            "label": "建設業の就業者を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "建設業で働く人",
+        "公共工事"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "人口千人当たりの建設業で働く人で3区分した1人当たりの公共工事の請負額の中央値は10.29万円、19.52万円、19.2万円。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "建設業の就業者は総務省の国勢調査、公共工事の請負額は公共工事前払金保証統計の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.66、東京都を除く0.67、平均から標準偏差の3倍を超える地域を除く0.65、順位の相関0.71、人口の対数の影響を引く0.54。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "建設業の多さは住所地の就業者数、公共工事は前払金保証の請負額で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は人口千人当たりの建設業で働く人36.23人、1人当たりの公共工事の請負額17.38万円。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に3、小さい側に2ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "就業者は住んでいる県、工事は工事の場所で数えます。県をまたぐ現場があると一致しません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "建設業の就業者が多い区分ほど1人当たりの請負額の中央値が大きい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.66。",
+          "value": "correlation"
+        },
+        {
+          "text": "「少ない」の中央値は10.29万円。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「多い」の中央値は19.2万円。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:M04-port-manufacturing",
+      "issue": "issue:M04",
+      "status": "draft",
+      "stage": "figures",
+      "question": "港が大きい県は製造業も強いのか",
+      "spec": ".claude/scripts/analysis/growth/specs/port-manufacturing.json",
+      "script": ".claude/scripts/analysis/growth/m04.ts",
+      "finding": "港の貨物量が多い県ほど製造業が強いとは言えない (39県の相関係数0.33、95%の幅-0.02〜0.56)。海の無い8県の1人当たり出荷額の中央値は357.81万円で、海のある県の263.54万円を上回る。",
+      "caveats": [
+        "対象は39地域で、値がそろわない8地域は含みません。",
+        "貨物量はトンで数えるため、原料や燃料など重い荷物の多い県が大きくなる。",
+        "港の貨物がある県と無い県では、そもそも港の指標が定義できない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "port-cargo-manufacturing-shipment-coastal",
+        "titleHint": "港が大きい県は製造業も強い？海の無い県も並べる",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/local-economy",
+            "label": "地域経済のテーマ"
+          },
+          {
+            "href": "/ranking/manufacturing-shipment-amount",
+            "label": "製造品出荷額のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/port-cargo-total",
+            "label": "港の貨物量を県別に見る"
+          },
+          {
+            "href": "/ranking/manufacturing-shipment-amount",
+            "label": "製造品出荷額を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "港",
+        "製造業"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "1人当たりの港の貨物量で3区分した1人当たりの製造品出荷額の中央値は263.54万円、240.48万円、387.4万円。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "貨物量は国土交通省の港湾統計、出荷額は経済構造実態調査などの工業統計の系列の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち39地域を使い、8地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.33、東京都を除く0.31、平均から標準偏差の3倍を超える地域を除く0.26、順位の相関0.22、人口の対数の影響を引く0.33。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "港の大きさは取扱貨物の重さ、製造業の強さは1人当たり出荷額で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は1人当たりの港の貨物量24.22トン、1人当たりの製造品出荷額263.54万円。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に4、小さい側に6ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "出荷額の大きい工場が港の近くにあるかは、県の合計では分かりません。県内の工場の立地は市区町村のデータが必要です。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "貨物量の区分で出荷額の中央値は大きく変わらない",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は39地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.33。",
+          "value": "correlation"
+        },
+        {
+          "text": "「少ない」の中央値は263.54万円。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「多い」の中央値は387.4万円。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:B01-foreign-residents-crime",
+      "issue": "issue:B01",
+      "status": "draft",
+      "stage": "figures",
+      "question": "外国人が増えた地域で、犯罪は増えたか",
+      "spec": ".claude/scripts/analysis/growth/specs/foreign-residents-crime.json",
+      "script": ".claude/scripts/analysis/growth/b01.ts",
+      "finding": "外国人が大きく増えた県でも犯罪は増えていない。人口千人当たりの刑法犯認知件数はどの区分でも減り (中央値−62.03%〜−59.63%)、外国人の増え方との相関は-0.01だった。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "刑法犯認知件数は警察が把握した件数で、通報や取締りの仕方でも変わる。",
+        "問いは市区町村の単位だが、市区町村の認知件数は2008年までしか無いため、都道府県で比べた。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "foreign-residents-increase-crime-change",
+        "titleHint": "外国人が増えた県で犯罪は増えた？2010年と2020年",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/foreign-residents",
+            "label": "外国人住民のテーマ"
+          },
+          {
+            "href": "/themes/safety",
+            "label": "安全のテーマ"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/foreign-resident-count-per-100k",
+            "label": "外国人の人口を県別に見る"
+          },
+          {
+            "href": "/ranking/penal-code-offenses-recognized-per-1000",
+            "label": "刑法犯認知件数を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "外国人",
+        "犯罪"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "人口千人当たりの外国人の増加数で3区分した千人当たりの刑法犯認知件数の増減率の中央値は-62.03%、-58.63%、-59.63%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "外国人数は総務省の国勢調査、刑法犯認知件数は警察庁の統計を人口千人当たりにした値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体-0.01、東京都を除く0.00、平均から標準偏差の3倍を超える地域を除く-0.06、順位の相関0.02、人口の対数の影響を引く0.19。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "犯罪は認知件数の人口比で測った。通報や把握の変化を含む。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は人口千人当たりの外国人の増加数3.73人、千人当たりの刑法犯認知件数の増減率-59.95%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に9、小さい側に10ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "2020年は外出が減った年で、街頭の犯罪がとくに少なくなりました。10年の減り方には、その影響も含まれます。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "増え方の区分にかかわらず認知件数は大きく減っている",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は-0.01。",
+          "value": "correlation"
+        },
+        {
+          "text": "「増え方が小さい」の中央値は-62.03%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「増え方が大きい」の中央値は-59.63%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:B13-foreign-residents-vacancy",
+      "issue": "issue:B13",
+      "status": "draft",
+      "stage": "figures",
+      "question": "外国人が多い町は空き家が少なくなるのか",
+      "spec": ".claude/scripts/analysis/growth/specs/foreign-residents-vacancy.json",
+      "script": ".claude/scripts/analysis/growth/b13.ts",
+      "finding": "外国人が多い町は空き家率がやや低い (区分の中央値は15.82%と12.76%) が、相関係数は-0.18と弱く、外国人が空き家を減らすとは言えない。",
+      "caveats": [
+        "対象は1,059地域で、値がそろわない682地域は含みません。",
+        "空き家率の調査は人口の少ない町村の多くが対象外で、値のある町は市部に偏る。",
+        "外国人が多い町は仕事のある町や都市部で、住宅の需要がもともと強い。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "foreign-residents-vacant-housing-municipalities",
+        "titleHint": "外国人が多い町は空き家が少ないのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/foreign-residents",
+            "label": "外国人住民のテーマ"
+          },
+          {
+            "href": "/blog/vacant-houses-population-decline",
+            "label": "人口が減った町と空き家の分析"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/vacant-housing-ratio",
+            "label": "空き家率を市区町村で見る"
+          },
+          {
+            "href": "/ranking/foreign-resident-count-per-100k",
+            "label": "外国人の人口を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "外国人",
+        "空き家"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "人口千人当たりの外国人で3区分した空き家率の中央値は15.82%、15.15%、12.76%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "外国人数は総務省の国勢調査、空き家率は総務省の住宅・土地統計調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,059地域を使い、682地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体-0.18、東京23区を除く-0.16、平均から標準偏差の3倍を超える地域を除く-0.20、順位の相関-0.24、人口の対数の影響を引く-0.11。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "空き家率は賃貸用・売却用・二次的住宅を含む総住宅数に対する割合で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は人口千人当たりの外国人11.29人、空き家率14.32%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に120、小さい側に139ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "2時点の変化ではなく、ある時点の町と町の違いを比べています。外国人が増えた町で空き家が減ったかは分かりません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "外国人の多い区分は空き家率の中央値がやや低いが差は小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,059地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は-0.18。",
+          "value": "correlation"
+        },
+        {
+          "text": "「少ない」の中央値は15.82%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「多い」の中央値は12.76%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:C03-income-crime",
+      "issue": "issue:C03",
+      "status": "draft",
+      "stage": "figures",
+      "question": "所得が低い地域ほど、犯罪は多いか",
+      "spec": ".claude/scripts/analysis/growth/specs/income-crime.json",
+      "script": ".claude/scripts/analysis/growth/c03.ts",
+      "finding": "所得が低い地域ほど犯罪が多いとは言えない。2023年はむしろ所得の高い県ほど人口当たりの犯罪が多く (相関係数0.55)、人口の規模の影響を引くと0.14に弱まる。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "犯罪の認知件数は人が集まる都市で多くなり、住民の人口で割ると都市の値が大きく出る。",
+        "所得は住んでいる場所、犯罪は起きた場所で数える。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "taxable-income-crime-rate-prefectures",
+        "titleHint": "所得が低い県ほど犯罪は多いのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/safety",
+            "label": "安全のテーマ"
+          },
+          {
+            "href": "/blog/penal-code-offenses-recognized-per-1000-prefecture-gap",
+            "label": "犯罪は増えているのかの記事"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/per-taxpayer-taxable-income",
+            "label": "課税対象所得を県別に見る"
+          },
+          {
+            "href": "/ranking/penal-code-offenses-recognized-per-1000",
+            "label": "刑法犯認知件数を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "所得が低い地域",
+        "犯罪"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "納税者1人当たりの課税対象所得で3区分した人口千人当たりの刑法犯認知件数の中央値は3.98件、4.47件、6.13件。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "課税対象所得は総務省の市町村税課税状況等の調をもとにした値、刑法犯認知件数は警察庁の統計の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.55、東京都を除く0.61、平均から標準偏差の3倍を超える地域を除く0.58、順位の相関0.70、人口の対数の影響を引く0.14。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "犯罪は人口当たりの認知件数、所得は納税者1人当たりの課税対象所得で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は納税者1人当たりの課税対象所得322.31万円、人口千人当たりの刑法犯認知件数4.53件。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に2、小さい側に3ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "課税対象所得は納税者の平均で、世帯の貧しさや所得の格差は表しません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "所得の高い区分ほど人口当たりの認知件数の中央値が多い",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.55。",
+          "value": "correlation"
+        },
+        {
+          "text": "「所得が低い」の中央値は3.98件。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「所得が高い」の中央値は6.13件。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:G09-aging-public-assistance",
+      "issue": "issue:G09",
+      "status": "draft",
+      "stage": "figures",
+      "question": "高齢化が進むと生活保護は増えるのか",
+      "spec": ".claude/scripts/analysis/growth/specs/aging-public-assistance.json",
+      "script": ".claude/scripts/analysis/growth/g09.ts",
+      "finding": "生活保護の人員は多くの県で増えたが、高齢化の進み方が大きい県ほど多く増えたわけではない (相関係数-0.05、区分の中央値は千人当たり+4.20人と+4.41人)。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "高齢化は全国で進んでおり、県の間の進み方の違いを比べた結果である。全国の保護の増加と高齢化の関係を否定するものではない。",
+        "保護の受け方は申請の窓口や制度の運用にも左右される。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "aging-public-assistance-change-prefectures",
+        "titleHint": "高齢化が進んだ県ほど生活保護は増えたのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/public-assistance",
+            "label": "生活保護のテーマ"
+          },
+          {
+            "href": "/themes/aging-society",
+            "label": "高齢社会のテーマ"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/ratio-65-plus",
+            "label": "65歳以上の割合を県別に見る"
+          },
+          {
+            "href": "/ranking/persons-on-public-assistance-per-1000",
+            "label": "生活保護の人員を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "高齢化",
+        "生活保護"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "65歳以上の割合の上昇で3区分した人口千人当たりの被保護人員の変化の中央値は4.2人、3.88人、4.41人。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "65歳以上の割合は総務省の人口推計や国勢調査、被保護人員は厚生労働省の被保護者調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体-0.05、東京都を除く-0.02、平均から標準偏差の3倍を超える地域を除く0.30、順位の相関0.12、人口の対数の影響を引く0.01。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "生活保護は被保護実人員の人口千人当たりで測った。世帯数や扶助費は使っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は65歳以上の割合の上昇9.6ポイント、人口千人当たりの被保護人員の変化4.1人。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に8、小さい側に7ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "2時点だけの差で、途中の景気や制度の変更の影響は分けられません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "高齢化の進みの区分で保護人員の変化の中央値はほぼ同じ",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は-0.05。",
+          "value": "correlation"
+        },
+        {
+          "text": "「高齢化の進みが小さい」の中央値は4.2人。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「進みが大きい」の中央値は4.41人。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:H08-1-furusato-resident-income",
+      "issue": "issue:H08-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "ふるさと納税が多い町は住民の所得も増えるのか",
+      "spec": ".claude/scripts/analysis/growth/specs/furusato-resident-income.json",
+      "script": ".claude/scripts/analysis/growth/h081.ts",
+      "finding": "ふるさと納税が多い町ほど住民の所得が大きく増えた、とは言えない (相関係数0.02、区分の中央値は+14.57%と+15.98%)。",
+      "caveats": [
+        "対象は1,740地域で、値がそろわない1地域は含みません。",
+        "受入額は自治体の収入で、住民の所得には直接入らない。返礼品の事業者の所得は住民の平均に一部しか現れない。",
+        "所得の伸びは全国の賃金の上昇や年金の増減でも動く。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "furusato-donation-resident-income-change",
+        "titleHint": "ふるさと納税が多い町は、住民の所得も増えたのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/local-finance",
+            "label": "地方財政のテーマ"
+          },
+          {
+            "href": "/municipalities/ranking/per-taxpayer-taxable-income",
+            "label": "課税対象所得の市区町村ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/furusato-donation-amount-city",
+            "label": "ふるさと納税の受入額を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/per-taxpayer-taxable-income",
+            "label": "課税対象所得を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "ふるさと納税",
+        "所得"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "1人当たりのふるさと納税の受入額で3区分した納税者1人当たり所得の増減率の中央値は14.57%、15.63%、15.98%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "受入額は総務省、課税対象所得は市町村税課税状況等の調をもとにした値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,740地域を使い、1地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.02、東京23区を除く0.02、平均から標準偏差の3倍を超える地域を除く0.09、順位の相関0.16、人口の対数の影響を引く0.01。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "町の経済への効果は住民の所得で代わりに測った。事業者の売上や雇用は測っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は1人当たりのふるさと納税の受入額0.38万円、納税者1人当たり所得の増減率15.36%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に236、小さい側に217ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "受入が多くても、返礼品の事業者が町の外の会社なら住民の所得には現れにくくなります。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "受入の区分で所得の伸びの中央値はほぼ同じ",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,740地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.02。",
+          "value": "correlation"
+        },
+        {
+          "text": "「受入が少ない」の中央値は14.57%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「受入が多い」の中央値は15.98%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:I13-public-assistance-city-finance",
+      "issue": "issue:I13",
+      "status": "draft",
+      "stage": "figures",
+      "question": "生活保護が多い市町村の財政はどうなっているか",
+      "spec": ".claude/scripts/analysis/growth/specs/public-assistance-city-finance.json",
+      "script": ".claude/scripts/analysis/growth/i13.ts",
+      "finding": "生活保護費の割合が高い市の財政力が弱いとは言えない。割合が高い区分の財政力指数の中央値は0.73で低い区分の0.45を上回るが、人口の規模の影響を引くと相関は-0.07になる。",
+      "caveats": [
+        "対象は861地域で、値がそろわない880地域は含みません。",
+        "町村の多くは生活保護費を都道府県が負担するため、対象は生活保護費を持つ市区に限る。",
+        "保護費の4分の3は国が負担し、残りも地方交付税の計算に入るため、歳出の割合は市の持ち出しの割合ではない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "public-assistance-share-city-finance",
+        "titleHint": "生活保護費の割合が高い市の財政は弱いのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/public-assistance",
+            "label": "生活保護のテーマ"
+          },
+          {
+            "href": "/themes/local-finance",
+            "label": "地方財政のテーマ"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/public-assistance-purpose-expense-municipal",
+            "label": "生活保護費を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/fiscal-strength-index",
+            "label": "財政力指数を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "生活保護",
+        "財政"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "歳出に占める生活保護費の割合で3区分した財政力指数の中央値は0.45、0.56、0.73。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "歳出と財政力指数は総務省の地方財政状況調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち861地域を使い、880地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.32、東京23区を除く0.32、平均から標準偏差の3倍を超える地域を除く0.36、順位の相関0.39、人口の対数の影響を引く-0.07。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "財政の強さは財政力指数で測った。経常収支比率や基金の残高は使っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区の中央値は歳出に占める生活保護費の割合3.09%、財政力指数0.59。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区が大きい側に68、小さい側に96ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "国の負担や地方交付税があるため、保護費の割合はそのまま市の負担の重さではありません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "割合の高い区分のほうが指数の中央値が高いが、都市の規模が重なっている",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は861地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.32。",
+          "value": "correlation"
+        },
+        {
+          "text": "「割合が低い」の中央値は0.45。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「割合が高い」の中央値は0.73。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:B08-child-spending-inflow",
+      "issue": "issue:B08",
+      "status": "draft",
+      "stage": "figures",
+      "question": "転入が多い町は、子育て支援が手厚い町か",
+      "spec": ".claude/scripts/analysis/growth/specs/child-spending-inflow.json",
+      "script": ".claude/scripts/analysis/growth/b08.ts",
+      "finding": "転入が多い町が子育て支援の支出が多い町だとは言えない。子ども1人当たりの児童福祉費が多い区分ほど子育て世代の転入超過率は低かった (中央値+2.28‰と−1.71‰、相関係数-0.31)。",
+      "caveats": [
+        "対象は1,450地域で、値がそろわない291地域は含みません。",
+        "児童福祉費は支援の手厚さそのものではなく、保育の施設や子どもの数、国の制度の支出を含む。",
+        "子どもが減った町では1人当たりの支出が大きくなり、逆向きの関係が出やすい。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "child-welfare-spending-family-migration",
+        "titleHint": "子育ての支出が多い町に、子育て世代は移るのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/themes/childcare-services",
+            "label": "子育てのテーマ"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/child-welfare-expense-municipal",
+            "label": "児童福祉費を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/net-migration-aged-30s",
+            "label": "30代の転入超過を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "転入",
+        "子育て支援"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "子ども1人当たりの児童福祉費で3区分した子育て世代の転入超過率の中央値は2.28‰、0.24‰、-1.71‰。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "児童福祉費は総務省の地方財政状況調査、移動は総務省の住民基本台帳人口移動報告の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,450地域を使い、291地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体-0.31、東京23区を除く-0.26、平均から標準偏差の3倍を超える地域を除く-0.29、順位の相関-0.30、人口の対数の影響を引く-0.31。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "支援の手厚さは児童福祉費の子ども1人当たりで代わりに測った。制度の中身は見ていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は子ども1人当たりの児童福祉費49.04万円、子育て世代の転入超過率0.02‰。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に165、小さい側に175ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "医療費の助成や独自の手当は児童福祉費以外の費目に入ることがあり、支援の手厚さを1つの費目では測れません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "支出の多い区分ほど子育て世代の転入超過率の中央値が低い",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,450地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は-0.31。",
+          "value": "correlation"
+        },
+        {
+          "text": "「支出が少ない」の中央値は2.28‰。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「支出が多い」の中央値は-1.71‰。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:F02-doctors-life-expectancy",
+      "issue": "issue:F02",
+      "status": "draft",
+      "stage": "figures",
+      "question": "医者が多い地域ほど、長生きか",
+      "spec": ".claude/scripts/analysis/growth/specs/doctors-life-expectancy.json",
+      "script": ".claude/scripts/analysis/growth/f02.ts",
+      "finding": "医者が多い町ほど長生きとは言いにくい。男性の平均寿命の中央値は医師が少ない区分で81.20年、多い区分で81.50年と差は小さく、相関係数は0.15だった。",
+      "caveats": [
+        "対象は1,732地域で、値がそろわない9地域は含みません。",
+        "医師は勤務先の市区町村で数えるため、病院の無い町の住民は隣の町の医師を使っている。",
+        "平均寿命は男性の値で、女性や健康寿命では別の結果になり得る。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "physicians-per-capita-life-expectancy-municipalities",
+        "titleHint": "医者が多い町の人は長生きなのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/healthcare",
+            "label": "医療のテーマ"
+          },
+          {
+            "href": "/ranking/life-expectancy-at-birth-male",
+            "label": "平均寿命のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/physicians-in-medical-facilities",
+            "label": "医師の数を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/life-expectancy-at-birth-male",
+            "label": "平均寿命を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "医者",
+        "長生き"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "人口10万人当たりの医師数で3区分した男性の平均寿命の中央値は81.2年、81.4年、81.5年。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "医師数は厚生労働省の医師・歯科医師・薬剤師統計、平均寿命は厚生労働省の市区町村別生命表の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,732地域を使い、9地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.15、東京23区を除く0.13、平均から標準偏差の3倍を超える地域を除く0.13、順位の相関0.15、人口の対数の影響を引く0.10。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "長生きは男性の0歳の平均余命で測った。健康寿命や女性の値は使っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は人口10万人当たりの医師数140.91人、男性の平均寿命81.3年。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に231、小さい側に243ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "医師の数は勤務地、寿命は住んでいる場所で数えます。町をまたぐ受診が多いと対応がずれます。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "医師の区分で平均寿命の中央値の差はごく小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,732地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.15。",
+          "value": "correlation"
+        },
+        {
+          "text": "「医師が少ない」の中央値は81.2年。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「医師が多い」の中央値は81.5年。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:H09-2-population-food-stores",
+      "issue": "issue:H09-2",
+      "status": "draft",
+      "stage": "figures",
+      "question": "人口が減った町ほど、食料品の店も大きく減ったのか",
+      "spec": ".claude/scripts/analysis/growth/specs/population-food-stores.json",
+      "script": ".claude/scripts/analysis/growth/stores.ts",
+      "finding": "人口が減った町ほど食料品の店は大きく減っていた (相関係数0.61、区分の中央値は−42.38%と−27.27%)。人口が保たれた区分でも店は減っている。",
+      "caveats": [
+        "対象は1,545地域で、値がそろわない196地域は含みません。",
+        "店の数は事業所の数で、大型店に置き換わって床面積が増えた町も数は減る。",
+        "調査の名称と方法は2009年と2021年で一部違う。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "population-decline-food-store-closures",
+        "titleHint": "人口が減った町で食料品の店はどれだけ減ったか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/geographic-access",
+            "label": "身近な施設への行きやすさのテーマ"
+          },
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/food-store-count",
+            "label": "食料品の店の数を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/total-population",
+            "label": "人口を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "人口が減った町",
+        "食料品の店"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "人口の増減率で3区分した食料品の店の増減率の中央値は-42.38%、-36.13%、-27.27%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "人口は総務省の国勢調査、事業所数は総務省・経済産業省の経済センサスの値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,545地域を使い、196地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.61、東京23区を除く0.60、平均から標準偏差の3倍を超える地域を除く0.55、順位の相関0.57、人口の対数の影響を引く0.56。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "買い物の場は飲食料品小売業の事業所数で測った。距離や売り場の広さは含まない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は人口の増減率-8.75%、食料品の店の増減率-34.69%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に101、小さい側に131ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "事業所の数は店の大きさや品ぞろえを表しません。買い物のしやすさは別の分析が必要です。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "人口が大きく減った区分ほど店の増減率の中央値が低く、保たれた区分でも減っている",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,545地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.61。",
+          "value": "correlation"
+        },
+        {
+          "text": "「大きく減った」の中央値は-42.38%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「保たれた」の中央値は-27.27%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:M02-4-farm-households-output",
+      "issue": "issue:M02-4",
+      "status": "draft",
+      "stage": "figures",
+      "question": "販売農家が大きく減った県で、農業産出額も減ったのか",
+      "spec": ".claude/scripts/analysis/growth/specs/farm-households-output.json",
+      "script": ".claude/scripts/analysis/growth/farm.ts",
+      "finding": "販売農家が大きく減った県ほど農業産出額が減った、とは言えない (相関係数0.21、95%の幅-0.06〜0.47)。減り方が大きい区分でも産出額の中央値は+4.94%だった。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "産出額は金額なので、価格の上昇で増えることがある。量の変化ではない。",
+        "販売農家は一定の規模以上の農家で、法人の経営体は含まない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "farm-households-decline-agricultural-output",
+        "titleHint": "農家が大きく減った県で、農業の産出額も減ったのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/agriculture-production",
+            "label": "農業生産のテーマ"
+          },
+          {
+            "href": "/ranking/agricultural-output",
+            "label": "農業産出額のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/agricultural-output",
+            "label": "農業産出額を県別に見る"
+          },
+          {
+            "href": "/ranking/commercial-farm-households",
+            "label": "販売農家数を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "販売農家",
+        "農業産出額"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "販売農家の増減率で3区分した農業産出額の増減率の中央値は4.94%、3.17%、10.2%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "販売農家数は農林水産省の農林業センサス、産出額は農林水産省の生産農業所得統計の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.21、東京都を除く0.24、平均から標準偏差の3倍を超える地域を除く0.21、順位の相関0.20、人口の対数の影響を引く0.29。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "生産の規模は産出額 (金額) で測った。数量や耕地面積は使っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は販売農家の増減率-36.14%、農業産出額の増減率5.34%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に6、小さい側に7ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "産出額は価格の影響を含みます。2009年と2019年では米や畜産の価格が違います。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "農家が大きく減った区分でも産出額の中央値は増えている",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.21。",
+          "value": "correlation"
+        },
+        {
+          "text": "「大きく減った」の中央値は4.94%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「減り方が小さい」の中央値は10.2%。",
+          "value": "groups.2.medianY"
+        }
+      ]
     }
   ]
 }

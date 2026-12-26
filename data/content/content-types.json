@@ -2114,6 +2114,71 @@
       "id": "blog:semiconductor-electronics-regional-map",
       "type": "type:reference",
       "reason": "電子部品の出荷額と割合を県別に確かめる。工場が集まった理由には答えない"
+    },
+    {
+      "id": "blog:minimum-wage-raise-employment-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 D02 に答える。引き上げ率と雇用保険の被保険者数の変化を県で比べる"
+    },
+    {
+      "id": "blog:construction-workers-public-works-contracts",
+      "type": "type:paper",
+      "reason": "問いの台帳 M03 に答える。建設業の就業者の割合と1人当たりの公共工事の請負額を県で比べる"
+    },
+    {
+      "id": "blog:port-cargo-manufacturing-shipment-coastal",
+      "type": "type:paper",
+      "reason": "問いの台帳 M04 に答える。海のある39県の港湾貨物と出荷額を比べ、海の無い8県を分けて示す"
+    },
+    {
+      "id": "blog:foreign-residents-increase-crime-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 B01 に答える。外国人の増え方と刑法犯認知件数の変化を都道府県で比べる"
+    },
+    {
+      "id": "blog:foreign-residents-vacant-housing-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 B13 に答える。市区町村の外国人の割合と空き家率を比べる"
+    },
+    {
+      "id": "blog:taxable-income-crime-rate-prefectures",
+      "type": "type:paper",
+      "reason": "問いの台帳 C03 に答える。県の課税対象所得と刑法犯認知件数を比べる"
+    },
+    {
+      "id": "blog:aging-public-assistance-change-prefectures",
+      "type": "type:paper",
+      "reason": "問いの台帳 G09 に答える。高齢化の進み方と保護人員の割合の変化を県で比べる"
+    },
+    {
+      "id": "blog:furusato-donation-resident-income-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 H08-1 に答える。受入額の多い町と少ない町で住民の課税対象所得の伸びを比べる"
+    },
+    {
+      "id": "blog:public-assistance-share-city-finance",
+      "type": "type:paper",
+      "reason": "問いの台帳 I13 に答える。生活保護費を負担する市区の歳出に占める割合と財政力を比べる"
+    },
+    {
+      "id": "blog:child-welfare-spending-family-migration",
+      "type": "type:paper",
+      "reason": "問いの台帳 B08 に答える。子ども1人当たりの児童福祉費と子育て世代の転入超過を比べる"
+    },
+    {
+      "id": "blog:physicians-per-capita-life-expectancy-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 F02 に答える。市区町村の医師数と男性の平均寿命を比べる"
+    },
+    {
+      "id": "blog:farm-households-decline-agricultural-output",
+      "type": "type:paper",
+      "reason": "農家の減少と産出額の変化を同じ期間で県ごとに比べる"
+    },
+    {
+      "id": "blog:population-decline-food-store-closures",
+      "type": "type:paper",
+      "reason": "市区町村の人口の増減と飲食料品の店の増減を比べる"
     }
   ]
 }

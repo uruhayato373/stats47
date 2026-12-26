@@ -473,6 +473,805 @@
         "unit": "％",
         "correlationField": "correlationRental2023"
       }
+    },
+    {
+      "id": "figure:D02-wage-raise-insured-change-bars",
+      "analysis": "analysis:D02-min-wage-employment",
+      "template": "grouped-bar",
+      "title": "引き上げ率の区分と雇用の増減",
+      "reads": "上げ率が大きい区分ほど被保険者の増減率の中央値が低い。因果は読まない",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "minimum-wage-by-region",
+          "year": 2018
+        },
+        {
+          "key": "minimum-wage-by-region",
+          "year": 2023
+        },
+        {
+          "key": "employment-insurance-insured-count",
+          "year": 2018
+        },
+        {
+          "key": "employment-insurance-insured-count",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "minimum-wage-raise-employment-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "wage-raise-insured-change-bars",
+        "meta": "被保険者数の増減率の中央値（%）・2018年から2023年",
+        "source": "地域別最低賃金・雇用保険事業年報",
+        "transform": "最低賃金の引き上げ率で47都道府県を3区分し、区分ごとの雇用保険被保険者数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地域別最低賃金"
+          },
+          {
+            "label": "雇用保険事業年報"
+          }
+        ],
+        "alt": "引き上げ率の区分と雇用の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "雇用保険の被保険者数の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:M03-construction-share-public-works-bars",
+      "analysis": "analysis:M03-construction-workers-public-works",
+      "template": "grouped-bar",
+      "title": "建設業の割合と公共工事",
+      "reads": "建設業の就業者が多い区分ほど1人当たりの請負額の中央値が大きい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "construction-employed-residents",
+          "year": 2020
+        },
+        {
+          "key": "public-construction-contract-amount",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "construction-workers-public-works-contracts",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "construction-share-public-works-bars",
+        "meta": "1人当たり請負額の中央値（万円）・2020年",
+        "source": "国勢調査・公共工事前払金保証統計",
+        "transform": "人口千人当たりの建設業就業者で3区分し、区分ごとの1人当たり公共工事請負額の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "公共工事前払金保証統計"
+          }
+        ],
+        "alt": "建設業の割合と公共工事",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "1人当たりの公共工事の請負額",
+            "field": "medianY"
+          }
+        ],
+        "unit": "万円"
+      }
+    },
+    {
+      "id": "figure:M04-port-cargo-shipment-bars",
+      "analysis": "analysis:M04-port-manufacturing",
+      "template": "grouped-bar",
+      "title": "港の貨物量の区分と出荷額",
+      "reads": "貨物量の区分で出荷額の中央値は大きく変わらない",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "port-cargo-total",
+          "year": 2022
+        },
+        {
+          "key": "manufacturing-shipment-amount",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "port-cargo-manufacturing-shipment-coastal",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "port-cargo-shipment-bars",
+        "meta": "海のある39県の1人当たり出荷額の中央値（万円）・2022年",
+        "source": "港湾統計・経済構造実態調査",
+        "transform": "1人当たり港湾貨物量で39県を3区分し、区分ごとの1人当たり製造品出荷額の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "港湾統計"
+          },
+          {
+            "label": "経済構造実態調査"
+          }
+        ],
+        "alt": "港の貨物量の区分と出荷額",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "1人当たりの製造品出荷額",
+            "field": "medianY"
+          }
+        ],
+        "unit": "万円"
+      }
+    },
+    {
+      "id": "figure:B01-foreign-increase-crime-change-bars",
+      "analysis": "analysis:B01-foreign-residents-crime",
+      "template": "grouped-bar",
+      "title": "外国人の増え方と犯罪の変化",
+      "reads": "増え方の区分にかかわらず認知件数は大きく減っている",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "foreign-resident-count-per-100k",
+          "year": 2010
+        },
+        {
+          "key": "foreign-resident-count-per-100k",
+          "year": 2020
+        },
+        {
+          "key": "penal-code-offenses-recognized-per-1000",
+          "year": 2010
+        },
+        {
+          "key": "penal-code-offenses-recognized-per-1000",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "foreign-residents-increase-crime-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "foreign-increase-crime-change-bars",
+        "meta": "千人当たり刑法犯の増減率の中央値（%）・2010年から2020年",
+        "source": "国勢調査・警察庁",
+        "transform": "外国人の千人当たりの増加数で3区分し、区分ごとの刑法犯認知件数（人口千人当たり）の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "警察庁の犯罪統計"
+          }
+        ],
+        "alt": "外国人の増え方と犯罪の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "千人当たりの刑法犯認知件数の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:B13-foreign-share-vacancy-bars",
+      "analysis": "analysis:B13-foreign-residents-vacancy",
+      "template": "grouped-bar",
+      "title": "外国人の割合と空き家率",
+      "reads": "外国人の多い区分は空き家率の中央値がやや低いが差は小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "foreign-resident-count-per-100k",
+          "year": 2020
+        },
+        {
+          "key": "vacant-housing-ratio",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "foreign-residents-vacant-housing-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "foreign-share-vacancy-bars",
+        "meta": "空き家率の中央値（%）・{n}市区町村",
+        "source": "国勢調査・住宅・土地統計調査",
+        "transform": "人口千人当たりの外国人数で市区町村を3区分し、区分ごとの空き家率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "住宅・土地統計調査",
+            "surveyId": "housing-land-survey"
+          }
+        ],
+        "alt": "外国人の割合と空き家率",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "空き家率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:C03-income-crime-rate-bars",
+      "analysis": "analysis:C03-income-crime",
+      "template": "grouped-bar",
+      "title": "所得の区分と犯罪の件数",
+      "reads": "所得の高い区分ほど人口当たりの認知件数の中央値が多い",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "per-taxpayer-taxable-income",
+          "year": 2023
+        },
+        {
+          "key": "penal-code-offenses-recognized-per-1000",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "taxable-income-crime-rate-prefectures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "income-crime-rate-bars",
+        "meta": "人口千人当たりの刑法犯の中央値（件）・2023年",
+        "source": "市町村税課税状況等の調・警察庁",
+        "transform": "納税者1人当たり課税対象所得で47都道府県を3区分し、区分ごとの千人当たり刑法犯認知件数の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "市町村税課税状況等の調"
+          },
+          {
+            "label": "警察庁の犯罪統計"
+          }
+        ],
+        "alt": "所得の区分と犯罪の件数",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "人口千人当たりの刑法犯認知件数",
+            "field": "medianY"
+          }
+        ],
+        "unit": "件"
+      }
+    },
+    {
+      "id": "figure:G09-aging-speed-assistance-change-bars",
+      "analysis": "analysis:G09-aging-public-assistance",
+      "template": "grouped-bar",
+      "title": "高齢化の速さと生活保護の変化",
+      "reads": "高齢化の進みの区分で保護人員の変化の中央値はほぼ同じ",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "ratio-65-plus",
+          "year": 2005
+        },
+        {
+          "key": "ratio-65-plus",
+          "year": 2022
+        },
+        {
+          "key": "persons-on-public-assistance-per-1000",
+          "year": 2005
+        },
+        {
+          "key": "persons-on-public-assistance-per-1000",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "aging-public-assistance-change-prefectures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "aging-speed-assistance-change-bars",
+        "meta": "千人当たり被保護人員の変化の中央値（人）・2005年から2022年",
+        "source": "人口推計・被保護者調査",
+        "transform": "65歳以上の割合の上昇幅で47都道府県を3区分し、区分ごとの千人当たり被保護人員の変化の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "人口推計・国勢調査"
+          },
+          {
+            "label": "被保護者調査"
+          }
+        ],
+        "alt": "高齢化の速さと生活保護の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "人口千人当たりの被保護人員の変化",
+            "field": "medianY"
+          }
+        ],
+        "unit": "人"
+      }
+    },
+    {
+      "id": "figure:H08-1-furusato-income-change-bars",
+      "analysis": "analysis:H08-1-furusato-resident-income",
+      "template": "grouped-bar",
+      "title": "受入額の区分と所得の伸び",
+      "reads": "受入の区分で所得の伸びの中央値はほぼ同じ",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "furusato-donation-amount-city",
+          "year": 2018
+        },
+        {
+          "key": "furusato-donation-amount-city",
+          "year": 2019
+        },
+        {
+          "key": "furusato-donation-amount-city",
+          "year": 2020
+        },
+        {
+          "key": "per-taxpayer-taxable-income",
+          "year": 2017
+        },
+        {
+          "key": "per-taxpayer-taxable-income",
+          "year": 2024
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "furusato-donation-resident-income-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "furusato-income-change-bars",
+        "meta": "所得の増減率の中央値（%）・{n}市区町村",
+        "source": "ふるさと納税の現況調査・市町村税課税状況等の調",
+        "transform": "1人当たりの受入額 (2018〜2020年度の平均) で市区町村を3区分し、区分ごとの納税者1人当たり所得の増減率 (2017→2024年度) の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "ふるさと納税の現況調査"
+          },
+          {
+            "label": "市町村税課税状況等の調"
+          }
+        ],
+        "alt": "受入額の区分と所得の伸び",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "納税者1人当たり所得の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:I13-assistance-share-fiscal-strength-bars",
+      "analysis": "analysis:I13-public-assistance-city-finance",
+      "template": "grouped-bar",
+      "title": "生活保護費の割合と財政力指数",
+      "reads": "割合の高い区分のほうが指数の中央値が高いが、都市の規模が重なっている",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "public-assistance-purpose-expense-municipal",
+          "year": 2022
+        },
+        {
+          "key": "total-expenditure-municipal",
+          "year": 2022
+        },
+        {
+          "key": "fiscal-strength-index",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "public-assistance-share-city-finance",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "assistance-share-fiscal-strength-bars",
+        "meta": "財政力指数の中央値・2022年度",
+        "source": "地方財政状況調査",
+        "transform": "歳出に占める生活保護費の割合で市区を3区分し、区分ごとの財政力指数の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          }
+        ],
+        "alt": "生活保護費の割合と財政力指数",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "財政力指数",
+            "field": "medianY"
+          }
+        ],
+        "unit": ""
+      }
+    },
+    {
+      "id": "figure:B08-child-spending-family-migration-bars",
+      "analysis": "analysis:B08-child-spending-inflow",
+      "template": "grouped-bar",
+      "title": "児童福祉費の区分と転入超過",
+      "reads": "支出の多い区分ほど子育て世代の転入超過率の中央値が低い",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "child-welfare-expense-municipal",
+          "year": 2017
+        },
+        {
+          "key": "child-welfare-expense-municipal",
+          "year": 2018
+        },
+        {
+          "key": "child-welfare-expense-municipal",
+          "year": 2019
+        },
+        {
+          "key": "population-aged-0-15",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-0-14",
+          "year": 2022
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-30s",
+          "year": 2022
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "child-welfare-spending-family-migration",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "child-spending-family-migration-bars",
+        "meta": "子育て世代の転入超過率の中央値（‰）・{n}市区町村",
+        "source": "地方財政状況調査・住民基本台帳人口移動報告",
+        "transform": "子ども1人当たりの児童福祉費で市区町村を3区分し、区分ごとの30代と0〜14歳の転入超過率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "児童福祉費の区分と転入超過",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "子育て世代の転入超過率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "‰"
+      }
+    },
+    {
+      "id": "figure:F02-doctors-male-life-expectancy-bars",
+      "analysis": "analysis:F02-doctors-life-expectancy",
+      "template": "grouped-bar",
+      "title": "医師数の区分と男性の平均寿命",
+      "reads": "医師の区分で平均寿命の中央値の差はごく小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "physicians-in-medical-facilities",
+          "year": 2020
+        },
+        {
+          "key": "life-expectancy-at-birth-male",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "physicians-per-capita-life-expectancy-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "doctors-male-life-expectancy-bars",
+        "meta": "男性の平均寿命の中央値（年）・2020年",
+        "source": "医師・歯科医師・薬剤師統計・市区町村別生命表",
+        "transform": "人口10万人当たりの医師数で市区町村を3区分し、区分ごとの男性の平均寿命の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "医師・歯科医師・薬剤師統計"
+          },
+          {
+            "label": "市区町村別生命表"
+          }
+        ],
+        "alt": "医師数の区分と男性の平均寿命",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "男性の平均寿命",
+            "field": "medianY"
+          }
+        ],
+        "unit": "年"
+      }
+    },
+    {
+      "id": "figure:H09-2-population-change-food-store-change-bars",
+      "analysis": "analysis:H09-2-population-food-stores",
+      "template": "grouped-bar",
+      "title": "人口の増減と食料品の店の増減",
+      "reads": "人口が大きく減った区分ほど店の増減率の中央値が低く、保たれた区分でも減っている",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "total-population",
+          "year": 2010
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "food-store-count",
+          "year": 2009
+        },
+        {
+          "key": "food-store-count",
+          "year": 2021
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "population-decline-food-store-closures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "population-change-food-store-change-bars",
+        "meta": "食料品の店の増減率の中央値（%）・2009年から2021年",
+        "source": "経済センサス・国勢調査",
+        "transform": "人口の増減率で市区町村を3区分し、区分ごとの飲食料品小売業の事業所数の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "経済センサス"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "人口の増減と食料品の店の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "食料品の店の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:M02-4-farm-decline-output-change-bars",
+      "analysis": "analysis:M02-4-farm-households-output",
+      "template": "grouped-bar",
+      "title": "農家の減り方と産出額の変化",
+      "reads": "農家が大きく減った区分でも産出額の中央値は増えている",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "commercial-farm-households",
+          "year": 2009
+        },
+        {
+          "key": "commercial-farm-households",
+          "year": 2019
+        },
+        {
+          "key": "agricultural-output",
+          "year": 2009
+        },
+        {
+          "key": "agricultural-output",
+          "year": 2019
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "farm-households-decline-agricultural-output",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "farm-decline-output-change-bars",
+        "meta": "農業産出額の増減率の中央値（%）・2009年から2019年",
+        "source": "農林業センサス・生産農業所得統計",
+        "transform": "販売農家の増減率で47都道府県を3区分し、区分ごとの農業産出額の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "農林業センサス"
+          },
+          {
+            "label": "生産農業所得統計"
+          }
+        ],
+        "alt": "農家の減り方と産出額の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "農業産出額の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "question": "G09 高齢化が進むと生活保護は増えるのか",
+  "metrics": [
+    {
+      "alias": "aged",
+      "key": "ratio-65-plus",
+      "years": [
+        2005,
+        2022
+      ]
+    },
+    {
+      "alias": "assist",
+      "key": "persons-on-public-assistance-per-1000",
+      "years": [
+        2005,
+        2022
+      ]
+    }
+  ]
+}

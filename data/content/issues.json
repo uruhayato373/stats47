@@ -12003,6 +12003,30 @@
           ]
         }
       }
+    },
+    {
+      "id": "issue:H09-2",
+      "level": "minor",
+      "question": "人口が減った町ほど、食料品の店も大きく減ったのか",
+      "unit": "municipality",
+      "answerability": "relation",
+      "primaryTheme": "theme:geographic-access",
+      "dataNote": "経済センサス・国勢調査",
+      "pitfall": "事業所の数は店の大きさや距離を表さない",
+      "sensitive": false,
+      "status": "active"
+    },
+    {
+      "id": "issue:M02-4",
+      "level": "minor",
+      "question": "販売農家が大きく減った県で、農業産出額も減ったのか",
+      "unit": "prefecture",
+      "answerability": "relation",
+      "primaryTheme": "theme:agriculture-production",
+      "dataNote": "農林業センサス・生産農業所得統計",
+      "pitfall": "産出額は価格の影響を含み、法人化した経営は農家数から外れる",
+      "sensitive": false,
+      "status": "active"
     }
   ]
 }

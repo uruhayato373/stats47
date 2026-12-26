@@ -1,0 +1,21 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/physicians-in-medical-facilities/cities.json + r2:app/stats/life-expectancy-at-birth-male/cities.json + r2:app/stats/total-population/cities.json",
+  "transform": "人口10万人当たりの医師数で市区町村を3区分し、区分ごとの男性の平均寿命の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "医師・歯科医師・薬剤師統計"
+    },
+    {
+      "label": "市区町村別生命表"
+    }
+  ]
+}

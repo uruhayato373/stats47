@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="高齢化の速さと生活保護の変化" data-theme="light" data-image-template="grouped-bar">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="68" font-weight="700">高齢化の速さと生活保護の変化</text>
+      <text x="64" y="184" font-size="32" fill="#475569">千人当たり被保護人員の変化の中央値（人）・2005年から2022年</text>
+      
+      <rect x="64" y="230" width="26" height="26" rx="4" fill="#1e88e5"/><text x="102" y="252" font-size="30" fill="#18283C">人口千人当たりの被保護人員の変化</text><line x1="64" y1="1206.0" x2="1016" y2="1206.0" stroke="#CBD5E1" stroke-width="2.5"/><g data-group="高齢化の進みが小さい"><rect data-value="4.2" x="69.0" y="371.7" width="306.3" height="834.3" fill="#1e88e5"/><text data-label="value" x="222.2" y="363.7" text-anchor="middle" font-size="30" fill="#18283C">4.20</text><text x="222.7" y="1250" text-anchor="middle" font-size="30" fill="#475569">高齢化の進みが小さい</text></g><g data-group="中くらい"><rect data-value="3.88" x="386.3" y="435.3" width="306.3" height="770.7" fill="#1e88e5"/><text data-label="value" x="539.5" y="427.3" text-anchor="middle" font-size="30" fill="#18283C">3.88</text><text x="540.0" y="1250" text-anchor="middle" font-size="30" fill="#475569">中くらい</text></g><g data-group="進みが大きい"><rect data-value="4.41" x="703.7" y="330.0" width="306.3" height="876.0" fill="#1e88e5"/><text data-label="value" x="856.8" y="322.0" text-anchor="middle" font-size="30" fill="#18283C">4.41</text><text x="857.3" y="1250" text-anchor="middle" font-size="30" fill="#475569">進みが大きい</text></g>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：人口推計・被保護者調査</text>
+    </g></svg>
