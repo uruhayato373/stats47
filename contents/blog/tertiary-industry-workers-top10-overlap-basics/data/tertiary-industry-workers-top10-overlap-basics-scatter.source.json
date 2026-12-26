@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tertiary-industry-workers",
+  "yKey": "employed-people-ratio-tertiary",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/tertiary-industry-workers/values.json × r2:app/ranking/employed-people-ratio-tertiary/values.json",
+  "label": "第3次産業就業者数と第3次産業就業者比率",
+  "pearsonR": 0.587410951424203,
+  "axes": {
+    "x": {
+      "metricKey": "tertiary-industry-workers",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employed-people-ratio-tertiary",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

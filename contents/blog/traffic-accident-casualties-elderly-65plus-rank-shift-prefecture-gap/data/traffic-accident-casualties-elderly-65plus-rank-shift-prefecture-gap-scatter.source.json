@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "traffic-accident-casualties-elderly-65plus",
+  "yKey": "elderly-driver-training-75plus",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/traffic-accident-casualties-elderly-65plus/values.json × r2:app/ranking/elderly-driver-training-75plus/values.json",
+  "label": "交通事故死傷者数（高齢者）と高齢者講習の受講者数",
+  "pearsonR": 0.8582337697980011,
+  "axes": {
+    "x": {
+      "metricKey": "traffic-accident-casualties-elderly-65plus",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-driver-training-75plus",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

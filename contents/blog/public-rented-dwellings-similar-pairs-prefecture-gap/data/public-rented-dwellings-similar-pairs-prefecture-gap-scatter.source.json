@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-rented-dwellings",
+  "yKey": "vacant-houses-city",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/public-rented-dwellings/values.json × r2:app/ranking/vacant-houses-city/values.json",
+  "label": "公営の借家数と空き家数",
+  "pearsonR": 0.9388150409601546,
+  "axes": {
+    "x": {
+      "metricKey": "public-rented-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vacant-houses-city",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

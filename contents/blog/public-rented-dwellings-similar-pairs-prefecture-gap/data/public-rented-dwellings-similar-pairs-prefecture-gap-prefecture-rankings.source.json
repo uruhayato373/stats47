@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-rented-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "公営の借家数",
+  "source": "r2:app/ranking/public-rented-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-rented-dwellings-similar-pairs-prefecture-gap --keys public-rented-dwellings --year 2023"
+}

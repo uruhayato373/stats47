@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "unmarried-ratio-male-45-49",
+  "year": "2025",
+  "unit": "％",
+  "label": "未婚者割合（男性 45〜49歳）",
+  "source": "r2:app/ranking/unmarried-ratio-male-45-49/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug unmarried-ratio-female-45-49-difference-prefecture-gap --keys unmarried-ratio-male-45-49 --year 2025"
+}

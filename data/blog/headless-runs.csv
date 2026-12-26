@@ -2061,3 +2061,15 @@ b1000-g09-a2-12270201,2026-12-26,elderly-single-households-female-four-groups-pr
 b1000-g09-a2-12270201,2026-12-26,fire-dispatch-for-building-fire-count-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36665,19333,0.3400,pass,PASS,142
 b1000-g09-a2-12270201,2026-12-26,owner-housing-floor-area-starts-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35821,13807,0.2813,pass,PASS,100
 b1000-g09-a2-12270201,2026-12-26,household-survey-healthcare-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,70739,23844,0.5214,pass,PASS,167
+b1000-g09-a3-12270211,2026-12-26,public-rented-dwellings-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35825,14874,0.2920,pass,PASS,106
+b1000-g09-a3-12270211,2026-12-26,unmarried-ratio-female-45-49-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58390,18237,0.4159,pass,PASS,126
+b1000-g09-a3-12270211,2026-12-26,womens-jacket-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58086,28349,0.5158,pass,PASS,206
+b1000-g09-a3-12270211,2026-12-26,womens-sweater-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38768,14306,0.2981,pass,REVISE,102
+b1000-g09-a3-12270211,2026-12-26,tertiary-industry-workers-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,36611,12589,0.2723,pass,PASS,88
+b1000-g09-a3-12270211,2026-12-26,traffic-accident-casualties-elderly-65plus-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36101,13899,0.2834,pass,PASS,97
+b1000-g09-a3-12270211,2026-12-26,retail-sales-amount-by-prefecture-size-comparison-basics,claude-sonnet,claude-sonnet,low,2,2,38919,12787,0.2835,pass,REVISE,92
+b1000-g09-a3-12270211,2026-12-26,hobby-participation-rate-pachinko-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36763,17217,0.3192,pass,PASS,117
+b1000-g09-a3-12270211,2026-12-26,chuhai-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39746,16882,0.3278,pass,PASS,122
+b1000-g09-a3-12270211,2026-12-26,public-construction-contract-amount-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37885,17827,0.3298,pass,PASS,124
+b1000-g09-a3-12270211,2026-12-26,per-student-public-high-school-expenditure-pref-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,0,22917,7274,0.1644,reject,,51
+b1000-g09-a3-12270211,2026-12-26,frozen-food-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60610,24547,0.4879,pass,PASS,173

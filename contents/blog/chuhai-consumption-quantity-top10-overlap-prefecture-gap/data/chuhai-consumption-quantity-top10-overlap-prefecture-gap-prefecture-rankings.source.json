@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "chuhai-consumption-quantity",
+  "year": "2025",
+  "unit": "ml",
+  "label": "チューハイ・カクテル消費量",
+  "source": "r2:app/ranking/chuhai-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug chuhai-consumption-quantity-top10-overlap-prefecture-gap --keys chuhai-consumption-quantity --year 2025"
+}

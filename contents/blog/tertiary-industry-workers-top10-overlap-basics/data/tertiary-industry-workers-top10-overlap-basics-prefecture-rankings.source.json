@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tertiary-industry-workers",
+  "year": "2020",
+  "unit": "人",
+  "label": "第3次産業就業者数",
+  "source": "r2:app/ranking/tertiary-industry-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tertiary-industry-workers-top10-overlap-basics --keys tertiary-industry-workers --year 2020"
+}
