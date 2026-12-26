@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "road-heavy-vehicle-share",
+  "yKey": "road-traffic-congestion",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × 比",
+  "source": "r2:app/ranking/road-heavy-vehicle-share/values.json × r2:app/ranking/road-traffic-congestion/values.json",
+  "label": "一般道路の12時間大型車混入率と一般道路の混雑度",
+  "pearsonR": 0.47096504817372836,
+  "axes": {
+    "x": {
+      "metricKey": "road-heavy-vehicle-share",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "road-traffic-congestion",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

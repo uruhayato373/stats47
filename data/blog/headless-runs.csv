@@ -1205,3 +1205,15 @@ b500-g06-b1-12261257,2026-12-26,new-inpatients-size-comparison-prefecture-gap,cl
 b500-g06-b2-12261310,2026-12-26,fixed-asset-tax-municipal-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38560,20544,0.3597,pass,PASS,169
 b500-g06-b2-12261310,2026-12-26,junior-high-school-long-absence-ratio-middle-half-basics,claude-sonnet,claude-sonnet,medium,2,2,42964,28182,0.4537,pass,PASS,208
 b500-g06-c1-12261313,2026-12-26,information-communication-industry-annual-income-change-since-2020-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35109,26877,0.3718,pass,PASS,203
+b500-g07-a1-12261316,2026-12-26,garbage-total-output-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35989,13830,0.2822,pass,PASS,100
+b500-g07-a1-12261316,2026-12-26,inbound-visit-sample-by-destination-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,38288,16337,0.3165,pass,REVISE,118
+b500-g07-a1-12261316,2026-12-26,umbrella-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38356,18385,0.3373,pass,PASS,131
+b500-g07-a1-12261316,2026-12-26,moving-out-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51887,18696,0.3945,pass,PASS,134
+b500-g07-a1-12261316,2026-12-26,white-bread-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38189,15691,0.3096,pass,PASS,117
+b500-g07-a1-12261316,2026-12-26,regional-perinatal-center-count-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38346,20380,0.3572,pass,PASS,154
+b500-g07-a1-12261316,2026-12-26,avg-salary-admin-prefecture-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37830,11953,0.2708,pass,PASS,84
+b500-g07-a1-12261316,2026-12-26,convenience-store-count-commercial-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36230,15128,0.2962,pass,PASS,113
+b500-g07-a1-12261316,2026-12-26,sole-proprietor-sales-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55882,19166,0.4152,pass,PASS,140
+b500-g07-a1-12261316,2026-12-26,junior-high-school-students-count-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37831,9779,0.2491,pass,REVISE,72
+b500-g07-a1-12261316,2026-12-26,road-heavy-vehicle-share-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,37820,11915,0.2704,pass,PASS,84
+b500-g07-a1-12261316,2026-12-26,employed-people-ratio-primary-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38170,12069,0.2734,pass,PASS,83

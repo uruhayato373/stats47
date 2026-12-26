@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sole-proprietor-sales",
+  "yKey": "sole-proprietor-operating-profit",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/sole-proprietor-sales/values.json × r2:app/ranking/sole-proprietor-operating-profit/values.json",
+  "label": "個人企業の売上高と個人企業の営業利益",
+  "pearsonR": 0.6112804246724809,
+  "axes": {
+    "x": {
+      "metricKey": "sole-proprietor-sales",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sole-proprietor-operating-profit",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-heavy-vehicle-share",
+  "year": "2021",
+  "unit": "％",
+  "label": "一般道路の12時間大型車混入率",
+  "source": "r2:app/ranking/road-heavy-vehicle-share/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-heavy-vehicle-share-four-groups-basics --keys road-heavy-vehicle-share --year 2021"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "regional-perinatal-center-count",
+      "year": "2026",
+      "sourceName": "厚生労働省 周産期母子医療センター一覧",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "general-perinatal-center-count",
+      "year": "2026",
+      "sourceName": "厚生労働省 周産期母子医療センター一覧",
+      "unit": "施設"
+    }
+  ],
+  "formula": "A − B",
+  "label": "地域周産期母子医療センター数から総合周産期母子医療センター数を引いた差",
+  "unit": "施設",
+  "year": "2026"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "avg-salary-admin-prefecture",
+  "yKey": "bonus-admin-prefecture",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/avg-salary-admin-prefecture/values.json × r2:app/ranking/bonus-admin-prefecture/values.json",
+  "label": "一般行政職平均給与月額と一般行政職期末・勤勉手当（ボーナス）",
+  "pearsonR": 0.8287905760775995,
+  "axes": {
+    "x": {
+      "metricKey": "avg-salary-admin-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bonus-admin-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

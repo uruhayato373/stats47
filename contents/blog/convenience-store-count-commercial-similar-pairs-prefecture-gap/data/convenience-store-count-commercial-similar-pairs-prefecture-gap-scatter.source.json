@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "convenience-store-count-commercial",
+  "yKey": "convenience-store-sales",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "店 × 百万円",
+  "source": "r2:app/ranking/convenience-store-count-commercial/values.json × r2:app/ranking/convenience-store-sales/values.json",
+  "label": "コンビニエンスストア店舗数とコンビニエンスストア販売額",
+  "pearsonR": 0.9955084727482582,
+  "axes": {
+    "x": {
+      "metricKey": "convenience-store-count-commercial",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "convenience-store-sales",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
