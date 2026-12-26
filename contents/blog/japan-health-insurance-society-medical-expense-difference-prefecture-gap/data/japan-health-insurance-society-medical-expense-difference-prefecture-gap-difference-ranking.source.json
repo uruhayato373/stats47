@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "japan-health-insurance-society-medical-expense-insured-per-person",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "japan-health-insurance-society-medical-expense-dependents-per-person",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "全国保険協会管掌健康保険医療費（被保険者1人当たり）から全国保険協会管掌健康保険医療費（被扶養者1人当たり）を引いた差",
+  "unit": "円",
+  "year": "2023"
+}

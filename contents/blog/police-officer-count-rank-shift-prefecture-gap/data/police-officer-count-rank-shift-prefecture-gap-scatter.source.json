@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "police-officer-count",
+  "yKey": "disaster-damage-amount",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 円",
+  "source": "r2:app/ranking/police-officer-count/values.json × r2:app/ranking/disaster-damage-amount/values.json",
+  "label": "警察官数と災害被害額",
+  "pearsonR": -0.17756843187655516,
+  "axes": {
+    "x": {
+      "metricKey": "police-officer-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "disaster-damage-amount",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

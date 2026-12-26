@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "lettuce-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "レタス消費量",
+  "source": "r2:app/ranking/lettuce-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug lettuce-consumption-quantity-top10-overlap-prefecture-gap --keys lettuce-consumption-quantity --year 2025"
+}

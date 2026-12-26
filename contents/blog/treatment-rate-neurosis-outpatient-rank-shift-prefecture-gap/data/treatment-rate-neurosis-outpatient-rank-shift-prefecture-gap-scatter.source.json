@@ -1,0 +1,40 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "treatment-rate-neurosis-outpatient",
+      "year": "2023",
+      "sourceName": "患者調査",
+      "unit": "人（人口10万対）"
+    },
+    {
+      "rankingKey": "treatment-rate-mood-disorder-outpatient",
+      "year": "2023",
+      "sourceName": "患者調査",
+      "unit": "人（人口10万対）"
+    }
+  ],
+  "formula": "同じ年の2指標を地域ごとに対応させた散布図",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "displaySources": [
+    {
+      "label": "患者調査"
+    }
+  ],
+  "label": "神経症等で外来受診する人の割合と気分障害（うつ病を含む）の受療率（外来）",
+  "pearsonR": 0.7316471190688661,
+  "axes": {
+    "x": {
+      "metricKey": "treatment-rate-neurosis-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "treatment-rate-mood-disorder-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

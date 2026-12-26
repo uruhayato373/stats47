@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "treatment-rate-neurosis-outpatient",
+  "year": "2023",
+  "unit": "人（人口10万対）",
+  "label": "神経症性障害・ストレス関連障害の受療率（外来）",
+  "source": "r2:app/ranking/treatment-rate-neurosis-outpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug treatment-rate-neurosis-outpatient-rank-shift-prefecture-gap --keys treatment-rate-neurosis-outpatient --year 2023"
+}

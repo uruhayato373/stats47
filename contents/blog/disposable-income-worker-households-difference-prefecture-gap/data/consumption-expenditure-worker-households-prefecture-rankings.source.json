@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "consumption-expenditure-worker-households",
+  "year": "2024",
+  "unit": "円",
+  "label": "消費支出",
+  "source": "r2:app/ranking/consumption-expenditure-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disposable-income-worker-households-difference-prefecture-gap --keys consumption-expenditure-worker-households --year 2024"
+}

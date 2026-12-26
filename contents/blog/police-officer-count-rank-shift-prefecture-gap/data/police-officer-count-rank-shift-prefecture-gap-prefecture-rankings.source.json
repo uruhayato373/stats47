@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "police-officer-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "警察官数",
+  "source": "r2:app/ranking/police-officer-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug police-officer-count-rank-shift-prefecture-gap --keys police-officer-count --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "lettuce-consumption-quantity",
+  "yKey": "lettuce-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/lettuce-consumption-quantity/values.json × r2:app/ranking/lettuce-consumption-expenditure/values.json",
+  "label": "レタス消費量とレタスへの支出",
+  "pearsonR": 0.7064909587644834,
+  "axes": {
+    "x": {
+      "metricKey": "lettuce-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "lettuce-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
