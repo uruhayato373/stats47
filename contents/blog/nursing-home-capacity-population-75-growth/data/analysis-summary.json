@@ -392,5 +392,7 @@
     }
   ],
   "total": 47,
-  "dropped": 0
+  "dropped": 0,
+  "capacityFloor": 30,
+  "smallCapacityMax": 29
 }

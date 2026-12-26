@@ -4,6 +4,7 @@ import { n } from "./md";
 
 const YEARS = [2019, 2020, 2021, 2022, 2023];
 interface R extends CustomResult {
+  whitepaperDeaths: number; whitepaperArson: number;
   indexBase: number; bigPrefecture: number; from: number; to: number; incidentShare: number; severityShare: number; nationalRate: number;
   rows: Array<{ label: string; incidents: number; severity: number }>;
   top: Array<{ name: string; rate: number; incidents: number; severity: number }>;
@@ -35,6 +36,8 @@ export default custom<R>({
     const small = items.filter((x) => x.code !== "13000");
     const medRate = median(items.map((x) => x.rate)), medInc = median(items.map((x) => x.incidents));
     return {
+      // 令和6年版 消防白書の 2023 年の値 (死者の総数と、放火自殺者等)
+      whitepaperDeaths: 1503, whitepaperArson: 275,
       indexBase: 100, bigPrefecture: 100, n: items.length, from: YEARS[0], to: YEARS[4],
       incidentShare: round(incidentShare, 0), severityShare: round(100 - incidentShare, 0), nationalRate: round(nat.rate, 2),
       rows: groups.map(([label, xs]) => ({ label, incidents: round((median(xs.map((x) => x.incidents)) / nat.incidents) * 100, 0), severity: round((median(xs.map((x) => x.severity)) / nat.severity) * 100, 0) })),
@@ -49,7 +52,7 @@ export default custom<R>({
       counter: items.filter((x) => x.incidents > medInc && x.rate < medRate).sort((a, b) => b.incidents - a.incidents).slice(0, 5).map((x) => ({ name: x.name, rate: round(x.rate, 2), incidents: round(x.incidents, 1) })),
     };
   },
-  finding: (r) => `火事で亡くなる率の県の差は、出火の多さより、出火1件当たりに亡くなる人の多さで多くが説明できる。差の${n(r.severityShare)}%が1件当たりの死者の多さ、${n(r.incidentShare)}%が出火の多さによる。`,
+  finding: (r) => `火事で亡くなる率の県の差は、出火の多さより、出火1件当たりに亡くなる人の多さで多くが説明できる。${r.from}〜${r.to}年の差の${n(r.severityShare)}%が1件当たりの死者の多さ、${n(r.incidentShare)}%が出火の多さによる。`,
   caveats: ["死者数は県の人口が少ないと年ごとの揺れが大きいため、5年の合計を使った。", "1件当たりの死者の多さの理由 (住宅の古さ、年齢、夜間の火災など) はこの値では分けられない。"],
   claims: (r) => [[`1件当たりの死者の寄与は${n(r.severityShare)}%。`, "severityShare"], [`死亡率が高い区分の1件当たりの死者は${n(r.rows[2].severity)}。`, "rows.2.severity"], [`全国の死亡率は人口10万人当たり${n(r.nationalRate, 2)}人。`, "nationalRate"]],
   figure: { name: "fire-rate-severity-bars", template: "grouped-bar", title: "火災の死亡率の区分と出火・1件当たりの死者", reads: "死亡率の高い区分は1件当たりの死者が目立って多く、出火の率もやや高い", scope: "prefecture", supports: ["rows.2.severity"], alt: "死亡率で分けた県の区分ごとの出火率と出火1件当たりの死者数", meta: "全国を100とした区分の中央値・2019〜2023年", source: "消防の統計・人口推計", rows: "rows", category: "label", series: [{ label: "出火の率", field: "incidents" }, { label: "1件当たりの死者", field: "severity" }], unit: "指数", transform: "火災死亡率で47都道府県を3区分し、区分ごとの人口当たり出火件数と出火100件当たり死者数の中央値を全国の値で割って100を掛ける", displaySources: [{ label: "消防防災の統計" }, { label: "人口推計" }] },
@@ -66,7 +69,7 @@ export default custom<R>({
     figures: "区分ごとの出火率と1件当たりの死者の差を読む。高い区分は両方が高い。",
   }),
   title: "火事で亡くなる率が高い県は、火事が多い県なのか", seoTitle: "火災の死亡率が高い県の特徴は？出火率と1件当たりの死者に分解",
-  description: (r) => `火災の死亡率を、火事の起きやすさと1件当たりの亡くなる人の多さに分けて47都道府県を比べました。県の差の${n(r.severityShare)}%は、1件当たりの死者の多さで説明できます。`,
+  description: (r) => `${r.from}〜${r.to}年の火災の死亡率を、火事の起きやすさと1件当たりの亡くなる人の多さに分けて47都道府県を比べました。この期間の県の差の${n(r.severityShare)}%は、1件当たりの死者の多さで説明できます。`,
   lead: (r) => `**火事で亡くなる率が高い県は、火事が多いというより、1件の火事で人が亡くなりやすい県です。** ${r.from}〜${r.to}年の5年間を平均し、人口当たりの火災の死亡率の県の差を2つの要素に分けると、出火の起きやすさの寄与は${n(r.incidentShare)}%、出火1件当たりの死者の寄与は${n(r.severityShare)}%でした。
 
 全国の死亡率は人口10万人当たり${n(r.nationalRate, 2)}人です。死亡率は、火事がどれだけ起きるかと、起きた火事で人がどれだけ亡くなるかの掛け算で決まります。火事を減らす対策と、火事から逃げ遅れないための対策は、分けて考える必要があります。`,
@@ -83,7 +86,7 @@ export default custom<R>({
   counter: (r) => `出火の率が高いのに死亡率が低い県もあります。火事が起きても、逃げ遅れや延焼が少ない条件があると考えられます。九州や四国の県が多く、暖房の使い方や気候の違いが関わる可能性がありますが、この分析では確かめていません。
 
 ${r.counter.slice(0, 3).map((c: any) => `- ${c.name}は出火率が10万人当たり${n(c.incidents, 1)}件で、死亡率は${n(c.rate, 2)}人です`).join("\n")}`,
-  limits: ["寄与の割合は県の間のばらつきを分けたもので、1件当たりの死者を減らせば同じ割合で死亡率が下がることを意味しません。", "火災の死者には放火自殺なども含まれます。住宅火災の逃げ遅れだけを見たものではありません。", "1件当たりの死者の多さの理由は、住宅の構造、住む人の年齢、火事の起きた時間など多くあります。", "県の中の市町村の差は扱っていません。"],
+  limits: ["寄与の割合は県の間のばらつきを分けたもので、1件当たりの死者を減らせば同じ割合で死亡率が下がることを意味しません。", "火災の死者には、放火自殺者とその巻き添え、放火殺人で亡くなった人も含まれます。消防白書によると2023年は死者1,503人のうち275人がこれにあたります（[令和6年版 消防白書](https://www.fdma.go.jp/publication/hakusho/r6/chapter1/section1/para1/67986.html)）。住宅火災の逃げ遅れだけを見た値ではありません。県ごとにこの分を除いた比較はしていません。", "1件当たりの死者の多さの理由は、住宅の構造、住む人の年齢、火事の起きた時間など多くあります。", "県の中の市町村の差は扱っていません。"],
   data: `総務省消防庁の火災の統計と人口推計をもとにした値です。県の人口の少ない県は死者数の年ごとの揺れが大きいため、5年の平均を使っています。`,
   closing: "県ごとの出火件数と亡くなった人数は次のランキングで確かめられます。住宅用火災警報器の点検は、逃げ遅れを防ぐための身近な対策です。地域の消防署の公表する火災の原因の内訳も、あわせて確かめると対策を選びやすくなります。高齢の家族がいる場合は、寝室の近くに警報器があるかどうかを確かめてください。",
 });

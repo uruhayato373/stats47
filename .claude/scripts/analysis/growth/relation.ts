@@ -34,7 +34,10 @@ export interface RelationConfig {
   /** 指標の外の表 (e-Stat) を先に読む */
   prepare?(): Promise<void>;
   /** 関係の計算の外で本文に使う値 (海の無い県など) */
-  extra?(data: Map<string, Map<string, Obs>>, size: Map<string, Obs>): Record<string, unknown>;
+  extra?(data: Map<string, Map<string, Obs>>, size: Map<string, Obs>, pairs: Pair[]): Record<string, unknown>;
+  alt?(r: R): string;
+  /** 台帳の claims に足す値 (本文に出る追加の数値) */
+  claims?(r: R): Array<[string, string]>;
 }
 
 export function relationAnalysis(c: RelationConfig): Analysis<R> {
@@ -70,7 +73,7 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
       const exclude = c.exclude ?? (c.level === "city"
         ? { label: "東京23区を除く", test: (p: Pair) => p.code >= "13101" && p.code <= "13123" }
         : { label: "東京都を除く", test: (p: Pair) => p.code === "13000" });
-      return { ...relation(pairs, { groupLabels: c.groupLabels, digits: c.digits, exclude }), total, dropped: total - pairs.length, ...(c.extra ? c.extra(data, size) : {}) } as R;
+      return { ...relation(pairs, { groupLabels: c.groupLabels, digits: c.digits, exclude }), total, dropped: total - pairs.length, ...(c.extra ? c.extra(data, size, pairs) : {}) } as R;
     },
     finding: c.finding,
     caveats: (r) => [`対象は${n(r.n)}地域で、値がそろわない${n(r.dropped)}地域は含みません。`, ...c.caveats],
@@ -79,6 +82,7 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
       [`相関係数は${n(r.correlation, 2)}。`, "correlation"],
       [`「${r.groups[0].label}」の中央値は${n(r.groups[0].medianY)}${c.words.yUnit}。`, "groups.0.medianY"],
       [`「${r.groups[2].label}」の中央値は${n(r.groups[2].medianY)}${c.words.yUnit}。`, "groups.2.medianY"],
+      ...(c.claims?.(r) ?? []),
     ],
     views: (r) => relationViews(r, c.words, {
       data: c.data.split("。")[0] + "。",
@@ -90,7 +94,7 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
     figures: () => [figure()],
     article: (r) => relationArticle({
       title: c.title, seoTitle: c.seoTitle, description: c.description(r), slug: c.slug, words: c.words, r, figure: figure(),
-      sourceLinks: c.sourceLinks, lead: c.lead(r), reading: c.reading(r), method: c.method, limits: c.limits, data: c.data,
+      sourceLinks: c.sourceLinks, alt: c.alt?.(r), lead: c.lead(r), reading: c.reading(r), method: c.method, limits: c.limits, data: c.data,
       closing: `${c.closing}\n\n${c.links.map(([href, label]) => `- [${label}](${href})`).join("\n")}`,
     }),
   };

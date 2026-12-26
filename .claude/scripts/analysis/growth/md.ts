@@ -66,6 +66,8 @@ export function relationArticle(o: {
   title: string; seoTitle: string; description: string; slug: string;
   words: Words; r: Relation; figure: Figure; sourceLinks: Array<[string, string]>;
   lead: string; reading: string; method: string; limits: string[]; data: string; closing: string;
+  /** 測り方を変えると答えがどうなるか (反証で確かめた計算) */
+  alt?: string;
 }) {
   const w = o.words;
   return page({
@@ -89,6 +91,8 @@ ${o.method}
 ## 条件を変えても同じ結果か
 
 ${robustnessText(o.r, w)}
+
+${o.alt ? `## 測り方を変えるとどうなるか\n\n${o.alt}` : ""}
 
 ## 当てはまらない${w.area}
 

@@ -1,9 +1,26 @@
 import { DEFS } from "./defs";
+import { at, load, partial, round, type Obs, type Pair } from "./lib";
 import { n } from "./md";
 import { relationAnalysis } from "./relation";
 
+let extraData: { area: Map<string, Obs>; orders: Map<string, Obs>; pop: Map<string, Obs> };
+
 export default relationAnalysis({
   ...DEFS.m03,
+  async prepare() {
+    extraData = { area: await load("habitable-area"), orders: await load("public-construction-contract-amount"), pop: await load("total-population") };
+  },
+  /** 可住地の人口密度 (人口÷可住地面積) の影響を引いた相関。請負額の年を 2020 と 2022 で比べる */
+  extra(_data, _size, pairs: Pair[]) {
+    const { area, orders, pop } = extraData;
+    const year = Math.max(...Object.keys(area.get("13000")!.byYear).map(Number).filter((y) => y <= 2022));
+    const density = pairs.map((p) => Math.log(at(pop, p.code, 2020)! / at(area, p.code, year)!));
+    const y2022 = pairs.map((p) => (at(orders, p.code, 2022)! / at(pop, p.code, 2022)!) * 100);
+    const x = pairs.map((p) => p.x);
+    return { densityPartial2020: round(partial(x, pairs.map((p) => p.y), density), 2), densityPartial2022: round(partial(x, y2022, density), 2) };
+  },
+  alt: (r: any) => `請負額は人がまばらな県ほど1人当たりで大きくなります。可住地の人口密度の影響を引くと、2020年の相関は${n(r.densityPartial2020, 2)}に下がります。請負額を2022年の値に替えて同じように引くと${n(r.densityPartial2022, 2)}で、関係は弱くなります。`,
+  claims: (r: any) => [[`可住地の人口密度を引いた相関は${n(r.densityPartial2020, 2)}。`, "densityPartial2020"], [`2022年の請負額では${n(r.densityPartial2022, 2)}。`, "densityPartial2022"]],
   key: "construction-workers-public-works", issue: "issue:M03", slug: "construction-workers-public-works-contracts",
   question: "建設業で働く人が多い県は公共工事も多いのか",
   typeReason: "問いの台帳 M03 に答える。建設業の就業者の割合と1人当たりの公共工事の請負額を県で比べる",
@@ -19,7 +36,7 @@ export default relationAnalysis({
   lead: (r) => `**建設業で働く人が多い県は、公共工事も多い傾向があります。** 2020年の47都道府県で、人口千人当たりの建設業就業者と、人口1人当たりの公共工事の請負額を比べると、相関係数は${n(r.correlation, 2)}でした。東京都を除いても${n(r.correlationExcluded, 2)}で、ほぼ変わりません。
 
 公共工事は道路や河川、公共の建物などを国や自治体が発注するもので、請負額は面積や災害の有無、過去に整備した施設の量で変わります。人口の少ない県は、1人当たりで見ると大きくなりやすい指標です。建設業の就業者も人口の少ない県で割合が高い傾向があるため、両方が同じ理由で大きくなっている可能性を確かめる必要があります。`,
-  reading: (r) => `建設業の就業者が少ない区分の請負額の中央値は${n(r.groups[0].medianY, 2)}万円、多い区分は${n(r.groups[2].medianY, 2)}万円でした。人口の規模の影響を引いた相関は${n(r.partialLogSize, 2)}で、規模をそろえても傾向は残ります。
+  reading: (r) => `建設業の就業者が少ない区分の請負額の中央値は${n(r.groups[0].medianY, 2)}万円、多い区分は${n(r.groups[2].medianY, 2)}万円でした。人口の規模の影響を引いた相関は${n(r.partialLogSize, 2)}で、規模をそろえても傾向は残りますが、人の住む密度をそろえると弱まります（次の節）。
 
 ただし、建設業で働く人が多い割に請負額が多くない県もあります。山口県や石川県は就業者の割合が高い側ですが、請負額は中央値を下回りました。建設業の仕事には民間の住宅や工場の工事も含まれます。公共工事の量だけで建設業の雇用を説明できるわけではありません。`,
   method: `建設業で働く人は国勢調査の就業者のうち建設業の人数を、住んでいる県で数えた値です。公共工事は公共工事前払金保証統計の請負額で、工事の場所で数えます。どちらも2020年の値で、人口で割って千人当たりと1人当たりにしました。`,
