@@ -13,6 +13,7 @@ import { RelatedContentNavigation } from '../features/content-navigation/Related
 import { RankingVisualizationSection } from '../features/ranking/components/RankingKeyPage/RankingVisualizationSection';
 import { RankingThemeLinks } from '../features/ranking/components/RankingSidebar/RankingThemeLinks';
 import { ThemePrefectureProvider } from '../features/theme-dashboard/components/ThemePrefectureContext';
+import { writeThemePrefecturePreference } from '../features/theme-dashboard/lib/theme-prefecture-preference';
 import { RememberViewedPrefecture } from '../features/theme-dashboard/region-memory';
 import { municipalityMetricHref, municipalityThemeHrefInPrefecture } from '../lib/municipality-scope-href';
 
@@ -35,9 +36,11 @@ vi.mock('../features/content-navigation/server', () => ({
 }));
 
 const COOKIE = 'preferred-prefecture';
+const VIEWED = 'viewed-prefecture';
 const hrefs = (container: HTMLElement) => [...container.querySelectorAll('a')].map((a) => a.getAttribute('href') ?? '');
 
 afterEach(() => {
+  window.sessionStorage.clear();
   document.cookie = `${COOKIE}=;max-age=0;path=/`;
   window.history.replaceState(null, '', '/');
 });
@@ -103,14 +106,28 @@ describe('市区町村のページ', () => {
 describe('見ていた県を覚える', () => {
   it('県のページを開くと覚える。県でないコードは覚えない', () => {
     render(<RememberViewedPrefecture areaCode="13000" />);
-    expect(document.cookie).toContain(`${COOKIE}=13000`);
+    expect(window.sessionStorage.getItem(VIEWED)).toBe('13000');
     render(<RememberViewedPrefecture areaCode="13101" />);
-    expect(document.cookie).toContain(`${COOKIE}=13000`);
+    expect(window.sessionStorage.getItem(VIEWED)).toBe('13000');
+  });
+
+  it('見ただけでは、テーマのページを転送する Cookie を書かず、選んだ県も上書きしない', () => {
+    render(<RememberViewedPrefecture areaCode="13000" />);
+    expect(document.cookie).not.toContain(COOKIE);
+    document.cookie = `${COOKIE}=28000;path=/`;
+    render(<RememberViewedPrefecture areaCode="01000" />);
+    expect(document.cookie).toContain(`${COOKIE}=28000`);
+  });
+
+  it('テーマで県か全国を選び直すと、前に見ていた県は使わない', () => {
+    render(<RememberViewedPrefecture areaCode="13000" />);
+    writeThemePrefecturePreference(null);
+    expect(window.sessionStorage.getItem(VIEWED)).toBeNull();
   });
 
   it('県の下のページは layout が覚える。県内ランキングのページも覚える', async () => {
     render(await AreaCodeLayout({ children: null, params: Promise.resolve({ areaCode: '01000' }) }));
-    expect(document.cookie).toContain(`${COOKIE}=01000`);
+    expect(window.sessionStorage.getItem(VIEWED)).toBe('01000');
     const source = fs.readFileSync(path.resolve(__dirname, '../app/municipalities/ranking/[rankingKey]/[prefCode]/page.tsx'), 'utf8');
     expect(source).toContain('<RememberViewedPrefecture areaCode={prefecture.prefCode} />');
   });
@@ -163,6 +180,13 @@ describe('ランキングのページ', () => {
     expect(screen.getByTestId('map').getAttribute('data-selected')).toBe('28000');
     fireEvent.click(screen.getByRole('button', { name: '兵庫県は2位。詳細を開く' }));
     expect(window.location.search).toBe('?pref=28');
+  });
+
+  it('このタブで見た県を、テーマで選んだ県より先に使う', () => {
+    document.cookie = `${COOKIE}=28000;path=/`;
+    window.sessionStorage.setItem(VIEWED, '13000');
+    renderSection();
+    expect(screen.getByTestId('map').getAttribute('data-selected')).toBe('13000');
   });
 
   it('覚えていなければ何も足さない', () => {

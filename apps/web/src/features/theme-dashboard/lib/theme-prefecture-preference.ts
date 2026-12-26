@@ -53,4 +53,26 @@ export function readThemePrefecturePreference(cookie: string): ThemePrefectureSe
 export function writeThemePrefecturePreference(areaCode: string | null): void {
   const value = areaCode ?? THEME_PREFECTURE_SET_VALUE;
   document.cookie = `${THEME_PREFECTURE_COOKIE_NAME}=${encodeURIComponent(value)};path=/;max-age=${COOKIE_MAX_AGE_SECONDS};SameSite=Lax`;
+  // 選び直した県 (または全国) を、前に見ていた県より優先する
+  writeViewedPrefecture(null);
+}
+
+const VIEWED_PREFECTURE_KEY = "viewed-prefecture";
+
+/** このタブで最後に見た県。保存を拒むブラウザでは null */
+export function readViewedPrefecture(): ThemePrefectureSelection | null {
+  try {
+    return resolveThemePrefectureCode(window.sessionStorage.getItem(VIEWED_PREFECTURE_KEY) ?? undefined);
+  } catch {
+    return null;
+  }
+}
+
+export function writeViewedPrefecture(areaCode: string | null): void {
+  try {
+    if (areaCode) window.sessionStorage.setItem(VIEWED_PREFECTURE_KEY, areaCode);
+    else window.sessionStorage.removeItem(VIEWED_PREFECTURE_KEY);
+  } catch {
+    // 保存を拒むブラウザでは覚えない
+  }
 }
