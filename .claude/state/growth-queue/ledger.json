@@ -170,6 +170,18 @@
       "action": "save",
       "note": "審査115本完了 (PASS72 REVISE43)。growth-a で blog-editor が指摘92本と図の定義31本を処置中。その後 delta 再審査50本→取り込み",
       "at": "2026-12-26T05:34:09.553Z"
+    },
+    {
+      "id": "C2",
+      "action": "save",
+      "note": "採用38・要確認6 (growth-c bd95b8eb1c)。blog-critic が38本を審査中。REVISE を直して取り込む",
+      "at": "2026-12-26T05:39:41.065Z"
+    },
+    {
+      "id": "C2",
+      "action": "save",
+      "note": "審査38本 PASS18 REVISE20。growth-c で定型文の除去と指摘の処置中。その後 20本+変更分の再審査→取り込み",
+      "at": "2026-12-26T05:53:09.515Z"
     }
   ]
 }
