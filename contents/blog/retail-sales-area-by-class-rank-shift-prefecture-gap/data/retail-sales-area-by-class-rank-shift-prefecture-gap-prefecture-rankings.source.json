@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "retail-sales-area-by-class",
+  "year": "2021",
+  "unit": "m2",
+  "label": "小売業売場面積（経済センサス活動調査・小売計）",
+  "source": "r2:app/ranking/retail-sales-area-by-class/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug retail-sales-area-by-class-rank-shift-prefecture-gap --keys retail-sales-area-by-class --year 2021"
+}

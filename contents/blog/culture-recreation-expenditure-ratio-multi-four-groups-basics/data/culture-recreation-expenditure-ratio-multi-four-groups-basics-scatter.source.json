@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "culture-recreation-expenditure-ratio-multi-person-households",
+  "yKey": "culture-recreation-expenditure-multi-person-households-kakei",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × 円",
+  "source": "r2:app/ranking/culture-recreation-expenditure-ratio-multi-person-households/values.json × r2:app/ranking/culture-recreation-expenditure-multi-person-households-kakei/values.json",
+  "label": "教養娯楽費割合と教養娯楽費",
+  "pearsonR": 0.9013813672283938,
+  "axes": {
+    "x": {
+      "metricKey": "culture-recreation-expenditure-ratio-multi-person-households",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "culture-recreation-expenditure-multi-person-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
