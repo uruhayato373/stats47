@@ -2083,6 +2083,11 @@
           "filters": {
             "cdCat01": "#E09504"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0000020205",
+          "filters": {}
         }
       ],
       "recipe": {
@@ -2292,6 +2297,10 @@
         {
           "pageId": "blog:university-advancement-capacity",
           "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:final-education-university-graduate-school-ratio",
+          "kind": "municipality-ranking"
         },
         {
           "pageId": "ranking:final-education-university-graduate-school-ratio",

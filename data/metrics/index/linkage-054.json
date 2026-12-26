@@ -2258,6 +2258,43 @@
       "themes": []
     },
     {
+      "metricKey": "local-bond-balance-per-capita-municipal",
+      "pageId": null,
+      "title": "地方債現在高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "local-bond-balance-municipal",
+            "denominatorKey": "resident-registry-population-total",
+            "scaleFactor": 1,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "cfb05d729a26b159"
+      },
+      "dependencies": [
+        "local-bond-balance-municipal",
+        "resident-registry-population-total"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:local-bond-balance-per-capita-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:local-bond-balance-per-capita-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mandarin-consumption-quantity",
       "pageId": "ranking:mandarin-consumption-quantity",
       "title": "みかん消費量",

@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 
 import { PREFECTURE_LIST_2DIGIT } from '@stats47/area';
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { isGeoAnalysisPublished } from '@stats47/data-configs/geo';
 import {
   DISTRICT_CHANGE_CLASS_LABELS,
   geoAnalysisManifestKey,
@@ -173,7 +174,11 @@ export default async function GeoArticleDataPage({ params }: PageProps) {
     notFound();
   }
   const bundle = await loadGeoAnalysisPrefBundle(analysisSlug, prefCode);
-  if (!bundle) notFound();
+  if (!bundle) {
+    // 公開中の分析が読めないのは一時的な失敗。「見つかりません」にせず投げる
+    if (!isGeoAnalysisPublished(analysisSlug)) notFound();
+    throw new Error(`地域分析のデータを読めませんでした: ${analysisSlug}/${prefCode}`);
+  }
   const { manifest, detail } = bundle;
   const config = GEO_CROSS_ANALYSIS_CONFIGS[analysisSlug];
   const previews = previewRows(detail);

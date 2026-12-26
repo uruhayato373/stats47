@@ -1,0 +1,12 @@
+{
+  "kind": "ranking",
+  "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+  "year": "2025",
+  "unit": "％",
+  "source": "r2:app/ranking/transport-communication-expenditure-ratio-multi-person-households/values.json",
+  "verifiedMatchRate": 100,
+  "schemeSource": "item.json",
+  "note": "SSOTから取得。既存地図の表示値と照合し metric+年を確定 (SVGから逆復元しない)",
+  "fetchedAt": "2026-12-26T03:04:05.627Z",
+  "refreshedFromYear": "2024"
+}

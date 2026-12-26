@@ -1,0 +1,29 @@
+{
+  "kind": "scatter",
+  "xKey": "elementary-school-education-cost-per-student",
+  "yKey": "junior-high-school-education-cost-per-student",
+  "year": "x:2022/y:2022",
+  "xSource": "r2:app/ranking/elementary-school-education-cost-per-student/values.json",
+  "ySource": "r2:app/ranking/junior-high-school-education-cost-per-student/values.json",
+  "fetchedAt": "2026-08-11T23:17:35.529Z",
+  "restoredFrom": "scatter-restore-from-ssot (session 2026-08-12)",
+  "verifiedBy": "article-title-value-match",
+  "verifiedMatchRate": {
+    "x": 1,
+    "y": 1
+  },
+  "note": "元SVGに点別ラベルなし。14県のラベル位置(cx,cy)をピクセル換算しSSOTと照合(誤差3%許容で14/14一致)。全47県はSSOTから再構成。",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-expenses-gap --keys elementary-school-education-cost-per-student,junior-high-school-education-cost-per-student --data-name elem-vs-junior-scatter",
+  "axes": {
+    "x": {
+      "metricKey": "elementary-school-education-cost-per-student",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-school-education-cost-per-student",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

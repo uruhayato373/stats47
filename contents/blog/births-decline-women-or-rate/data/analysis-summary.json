@@ -1,0 +1,135 @@
+{
+  "womenDown": [
+    {
+      "name": "青森県",
+      "adult": -12.3,
+      "y2039": -15.8
+    },
+    {
+      "name": "秋田県",
+      "adult": -11.5,
+      "y2039": -17
+    },
+    {
+      "name": "徳島県",
+      "adult": -10.9,
+      "y2039": -15.8
+    },
+    {
+      "name": "岩手県",
+      "adult": -10.4,
+      "y2039": -15.6
+    },
+    {
+      "name": "和歌山県",
+      "adult": -10.4,
+      "y2039": -12.1
+    }
+  ],
+  "decline": {
+    "births": 15.4,
+    "women20": 7.6,
+    "women49": 5.1
+  },
+  "n": 47,
+  "birthsFromMan": 99.1,
+  "birthsToMan": 83.9,
+  "birthsFrom": 991423,
+  "birthsTo": 839210,
+  "change": -15.4,
+  "women20": -7.6,
+  "women49": -5.1,
+  "womenShare": 53,
+  "rateShare": 47,
+  "ageGroups": 5,
+  "coarse49": 32,
+  "coarse39": 47,
+  "womenMajor": 40,
+  "prefMedian": 68.7,
+  "tokyoShare": 8,
+  "groups": [
+    {
+      "label": "15〜24歳",
+      "women": 577.3,
+      "womenChange": -2.7,
+      "rateChange": -20.9
+    },
+    {
+      "label": "25〜29歳",
+      "women": 302.3,
+      "womenChange": -5.9,
+      "rateChange": -10.4
+    },
+    {
+      "label": "30〜34歳",
+      "women": 325.7,
+      "womenChange": -10.9,
+      "rateChange": -5.6
+    },
+    {
+      "label": "35〜39歳",
+      "women": 369.3,
+      "womenChange": -11.1,
+      "rateChange": -1.9
+    },
+    {
+      "label": "40歳以上",
+      "women": 908,
+      "womenChange": -1.4,
+      "rateChange": -6.4
+    }
+  ],
+  "rows": [
+    {
+      "label": "5つの年齢で分ける",
+      "women": 53,
+      "rate": 47
+    },
+    {
+      "label": "20〜39歳をまとめる",
+      "women": 47,
+      "rate": 53
+    },
+    {
+      "label": "15〜49歳をまとめる",
+      "women": 32,
+      "rate": 68
+    }
+  ],
+  "shares": {
+    "女性の人数と年齢構成": 52.7,
+    "年齢ごとの出生率の低下": 47.3
+  },
+  "baseline": {
+    "womenShare": 52.7,
+    "medianPref": 68.7
+  },
+  "robustness": [
+    {
+      "case": "5つの年齢で分ける",
+      "value": 52.7
+    },
+    {
+      "case": "20〜39歳をまとめる",
+      "value": 47.1
+    },
+    {
+      "case": "東京都を除いて5つの年齢で分ける",
+      "value": 58.8
+    }
+  ],
+  "counter": [
+    {
+      "name": "東京都",
+      "share": 8
+    },
+    {
+      "name": "埼玉県",
+      "share": 39
+    },
+    {
+      "name": "沖縄県",
+      "share": 41
+    }
+  ]
+}

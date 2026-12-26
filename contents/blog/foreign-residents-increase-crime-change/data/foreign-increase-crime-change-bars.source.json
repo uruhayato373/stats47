@@ -1,0 +1,15 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/foreign-resident-count-per-100k/values.json + r2:app/stats/penal-code-offenses-recognized-per-1000/values.json",
+  "transform": "外国人の千人当たりの増加数で3区分し、区分ごとの刑法犯認知件数（人口千人当たり）の増減率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    },
+    {
+      "label": "警察庁の犯罪統計"
+    }
+  ]
+}

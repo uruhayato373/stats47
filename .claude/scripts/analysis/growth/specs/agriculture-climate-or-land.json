@@ -1,0 +1,67 @@
+{
+  "question": "M02 農業・漁業の産地は、気候と土地のどちらで決まるのか",
+  "metrics": [
+    {
+      "alias": "paddy",
+      "key": "cultivated-land-area-paddy",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "alias": "farm",
+      "key": "cultivated-area",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "alias": "temp",
+      "key": "average-temperature",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ]
+    },
+    {
+      "alias": "sun",
+      "key": "annual-sunshine-duration",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ]
+    },
+    {
+      "alias": "rain",
+      "key": "annual-precipitation",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ]
+    }
+  ]
+}

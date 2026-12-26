@@ -374,6 +374,13 @@ Geo証拠階段の`stage-population` / `stage-overlap` / `stage-audit`、公共�
 > 右レールの目次が読まれているかを比べるため。本文の上の目次は同じ日に、見出し 5 件以上の記事で最初の 3 件だけを見せる形に変えたので、
 > 反映日の前後で `blog_toc` の件数を単純比較しない。登録済み `nav_surface` の**値追加**で新しい custom dimension は無い。
 >
+> **ui_interaction の値と送信の追加 (2026-12-26・表のページ送りと地図・表の切り替え、未デプロイ)**: 表のページ送りのボタンを
+> `ui_action=page_change` / `ui_target=table` で数える (全国版の市区町村ランキングの全件の表・カテゴリと調査のランキング一覧・
+> テーマの文化財の一覧。ボタン 1 回で 1 件。絞り込みで 1 ページ目へ戻る動きと戻る操作の復元では送らない)。地図・表の切り替え
+> (`tab_switch`) は共用の `MapTableSplit` が送るように移し、送っていなかった市区町村ランキングも数える。登録済み
+> `ui_action` / `ui_target` の値追加で新しい custom dimension は無い。**デプロイ日を境に** `tab_switch` の `content_group=municipality_ranking`
+> と `page_change` が現れる (それ以前の 0 件は未計測で、使われていないという意味ではない)。
+
 > **nav_surface の値追加 (2026-09-01・市区町村可視化)**: 市区町村ランキングの県内コロプレス
 > 地図で自治体をクリックして市区町村ページへ遷移する導線に `municipalities_map`、
 > 市区町村テーマ一覧 (`/municipalities/themes/*`) のカードクリックに `municipalities_theme` を

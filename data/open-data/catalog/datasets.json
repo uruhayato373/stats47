@@ -4139,7 +4139,7 @@
         "termsUrl": "https://www.jma.go.jp/jma/kishou/info/coment.html"
       },
       "stats47Uses": [
-        "research-only"
+        "ranking"
       ],
       "suggestedCategories": [
         "landweather"
@@ -4153,18 +4153,19 @@
         "annual-sunshine-duration",
         "maximum-snow-depth",
         "annual-snow-days",
-        "average-relative-humidity"
+        "average-relative-humidity",
+        "day-count-max-temperature-40c-plus"
       ],
       "existingGisDataIds": [],
       "candidateMetricConcepts": [],
       "verification": {
         "status": "partially-verified",
-        "verifiedAt": "2026-11-13",
+        "verifiedAt": "2026-12-26",
         "verifiedFromUrls": [
           "https://www.data.jma.go.jp/risk/obsdl/index.php",
           "https://www.jma.go.jp/jma/kishou/info/coment.html"
         ],
-        "notes": "ページ本文(形式・期間)は取得できずタイトルのみ確認。csvは未確認の推定ではなく既知の仕様だが本回では未検証。 既存との重なり: 社会・人口統計体系の気象指標は気象庁の観測値が元。同じ観測の別経路。 2026-12-24 外部資料の判定: 収録済み。同じ観測値は社会・人口統計体系の気象指標にある。画面取得は対象外。収録している指標: average-temperature, annual-precipitation, maximum-snow-depth。利用条件: 商用利用可 (https://www.jma.go.jp/jma/kishou/info/coment.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版))。"
+        "notes": "2026-12-26 確認: 画面が送る POST https://www.data.jma.go.jp/risk/obsdl/show/table (csvFlag=false) は、地点ごとの値を JSON で返す。酷暑日 (日最高気温40℃以上) は28日間の集計でしきい値40を指定し、日別値と突き合わせて県の日数にする (packages/ops/src/open-data/ingest-jma-hot-days.mjs)。画面の表示には、自動化ツール等による過度のアクセスを控えるよう求める注意がある。取り込みは要求の間隔を1.5秒空ける。公開の API ではないので形が変わりうる。 既存との重なり: 社会・人口統計体系の気象指標は気象庁の観測値が元。同じ観測の別経路。 2026-12-24 外部資料の判定: 収録済み。同じ観測値は社会・人口統計体系の気象指標にある。画面取得は対象外。収録している指標: average-temperature, annual-precipitation, maximum-snow-depth。利用条件: 商用利用可 (https://www.jma.go.jp/jma/kishou/info/coment.html、確認日 2026-11-13、台帳の確認を引用（今回は再確認していない）。公共データ利用規約 (第1.0版))。"
       }
     },
     {

@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/owner-occupied-dwellings/values.json + r2:app/stats/occupied-dwellings/values.json",
+  "transform": "持ち家の数を居住世帯のある住宅の数で割る。札幌市以外は道の値から札幌市を引き、政令市と特別区を除く全国は県の値から該当の市区を引く",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "住宅・土地統計調査",
+      "surveyId": "housing-land-survey"
+    }
+  ]
+}

@@ -36,6 +36,9 @@ import { lintConsecutiveCallouts, lintSourceLinkPlacement } from './lint/article
 import { lintParenNumbers } from './lint/paren-number-lint.mjs';
 import { lintStatsTableIds } from './lint/stats-table-id-lint.mjs';
 import { lintRelatedLinkNames } from './lint/related-link-lint.mjs';
+import { lintFigureCount } from './lint/figure-count-lint.mjs';
+import { lintFigureDefinition } from './lint/figure-definition-lint.mjs';
+import { lintMetricScope } from './lint/metric-scope-lint.mjs';
 import { lintBodyYearSuffix, lintFigureYearMention } from './lint/figure-year-lint.mjs';
 import { lintUnregisteredTags } from './lint/blog-tag-lint.mjs';
 import { lintInternalLinks, extractInternalLinks, isGoneBlogSlug } from '../../../../apps/web/scripts/lib/internal-link-lint.mjs';
@@ -125,6 +128,8 @@ function readDataNumbers(dir) {
 // agent が機械的に curiosity gap を作ったときに陥りやすいパターン。
 // これらの phrase は本質的価値を伴わない sensationalism の典型。
 const NG_PATTERNS = [
+  // 道具で組み立てた本文が年に桁区切りを付けた (2026-12-26 独自分析の記事)。「2,000年前」「2,000年以上」は年数なので通す
+  { pattern: /(?<![\d,])(?:1,9|2,0)\d{2}年(?!前|以上|間|もの|の歴史)/, name: '年の桁区切り (2,018年 → 2018年)' },
   // 数値倍率の sensationalism (X倍格差、X倍差 単独)
   { pattern: /\d+,?\d*\s*倍格差/, name: 'X倍格差 (sensationalism)' },
   {
@@ -779,6 +784,21 @@ blockers.push(...figureYear.blockers);
 const yearSuffix = lintBodyYearSuffix(content, articleCharts);
 checks.yearSuffixMismatch = yearSuffix.hits.length;
 warnings.push(...yearSuffix.warnings);
+// 図の年の書き方 (年・年度) と出典が指標の定義と違う (2026-12-26 追加、figure-definition-lint.mjs)。上の検査は図を正とするので別に見る
+const figureDefinition = lintFigureDefinition(articleCharts);
+checks.figureDefinition = figureDefinition.hits.length;
+blockers.push(...figureDefinition.blockers);
+// 県庁所在市の世帯の値・県の会計だけの値を、県全体や市町村込みの値として書いていないか (2026-12-26 追加)
+const metricScope = lintMetricScope(content, articleCharts);
+blockers.push(...metricScope.blockers);
+warnings.push(...metricScope.warnings);
+// 図に出ていない件数の代替テキストと、同じ値の県に違う順位を付けた文 (2026-12-26 追加、figure-count-lint.mjs)
+const figureCount = lintFigureCount(content, (file) => {
+  const target = path.join(path.dirname(articlePath), file);
+  return fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : null;
+});
+checks.figureCount = figureCount.blockers.length;
+blockers.push(...figureCount.blockers);
 const hypernym = lintHypernymMetricNames(content, articleCharts);
 checks.hypernymMetricNames = hypernym.warnings.length;
 warnings.push(...hypernym.warnings);

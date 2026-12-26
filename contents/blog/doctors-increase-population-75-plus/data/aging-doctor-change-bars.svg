@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="75歳以上の増え方と医師数の増減" data-theme="light" data-image-template="grouped-bar">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="62" font-weight="700">75歳以上の増え方と医師数の増減</text>
+      <text x="64" y="184" font-size="32" fill="#475569">医師数の増減率の中央値（%）・2014年から2020年</text>
+      
+      <rect x="64" y="230" width="26" height="26" rx="4" fill="#1e88e5"/><text x="102" y="252" font-size="30" fill="#18283C">医師数の増減率</text><line x1="64" y1="1206.0" x2="1016" y2="1206.0" stroke="#CBD5E1" stroke-width="2.5"/><g data-group="増え方が小さい"><rect data-value="0" x="69.0" y="1206.0" width="306.3" height="0.0" fill="#1e88e5"/><text data-label="value" x="222.2" y="1198.0" text-anchor="middle" font-size="30" fill="#18283C">0.00</text><text x="222.7" y="1250" text-anchor="middle" font-size="30" fill="#475569">増え方が小さい</text></g><g data-group="中くらい"><rect data-value="5.07" x="386.3" y="777.7" width="306.3" height="428.3" fill="#1e88e5"/><text data-label="value" x="539.5" y="769.7" text-anchor="middle" font-size="30" fill="#18283C">5.07</text><text x="540.0" y="1250" text-anchor="middle" font-size="30" fill="#475569">中くらい</text></g><g data-group="急増した"><rect data-value="10.37" x="703.7" y="330.0" width="306.3" height="876.0" fill="#1e88e5"/><text data-label="value" x="856.8" y="322.0" text-anchor="middle" font-size="30" fill="#18283C">10.37</text><text x="857.3" y="1250" text-anchor="middle" font-size="30" fill="#475569">急増した</text></g>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：医師・歯科医師・薬剤師統計・国勢調査</text>
+    </g></svg>

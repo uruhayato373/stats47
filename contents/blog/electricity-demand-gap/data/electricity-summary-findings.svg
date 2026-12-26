@@ -1,0 +1,43 @@
+<!-- data-source: electricity-summary-findings.json | generated: 2026-12-26T06:43:31.095Z -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif" role="img" aria-label="この記事でわかったこと">
+  <style>
+    .svg-bg{fill:#ffffff}
+    .svg-plot{fill:#f9fafb}
+    .svg-plot-border{stroke:#d1d5db}
+    .svg-title{fill:#1f2937}
+    .svg-axis{fill:#374151}
+    .svg-tick{fill:#6b7280}
+    .svg-grid{stroke:#e5e7eb}
+    @media (prefers-color-scheme:dark){
+    .svg-bg{fill:#0f172a}
+    .svg-plot{fill:#1e293b}
+    .svg-plot-border{stroke:#334155}
+    .svg-title{fill:#e2e8f0}
+    .svg-axis{fill:#cbd5e1}
+    .svg-tick{fill:#94a3b8}
+    .svg-grid{stroke:#334155}
+    }
+  </style>
+  <rect width="960" height="460" class="svg-bg"/>
+  <text x="480" y="46" text-anchor="middle" font-size="26" font-weight="bold" class="svg-title">この記事でわかったこと</text>
+  <rect x="40" y="72" width="880" height="72" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="108" r="18" fill="#dc2626"/>
+  <text x="58" y="114" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">1</text>
+  <text x="90" y="103.6" font-size="18" class="svg-title"><tspan x="90" dy="0">電力需要量1位は東京都75,521,853MWh、最下位の鳥取県3,416,535MWh</tspan><tspan x="90" dy="22">とは22.1倍の開きがある</tspan></text>
+  <rect x="40" y="154" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="179" r="18" fill="#dc2626"/>
+  <text x="58" y="185" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">2</text>
+  <text x="90" y="185.6" font-size="18" class="svg-title"><tspan x="90" dy="0">1人当たり最終エネルギー消費量では大分・山口・岡山など重厚長大型の工業県が上位を占める</tspan></text>
+  <rect x="40" y="214" width="880" height="50" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="239" r="18" fill="#dc2626"/>
+  <text x="58" y="245" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">3</text>
+  <text x="90" y="245.6" font-size="18" class="svg-title"><tspan x="90" dy="0">最下位は埼玉県63.32GJで、1位の大分県308.84GJとは約4.9倍の差がつく</tspan></text>
+  <rect x="40" y="274" width="880" height="72" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="310" r="18" fill="#dc2626"/>
+  <text x="58" y="316" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">4</text>
+  <text x="90" y="305.6" font-size="18" class="svg-title"><tspan x="90" dy="0">発電電力量1位は千葉県80,635,294MWhで、需要量34,532,289MWhの約</tspan><tspan x="90" dy="22">2.3倍を発電する電力輸出県</tspan></text>
+  <rect x="40" y="356" width="880" height="72" class="svg-plot" rx="8"/>
+  <circle cx="58" cy="392" r="18" fill="#dc2626"/>
+  <text x="58" y="398" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">5</text>
+  <text x="90" y="387.6" font-size="18" class="svg-title"><tspan x="90" dy="0">東京都は需要1位ながら発電は5,734,852MWh(需要の約8%)にとどまり、域外供給</tspan><tspan x="90" dy="22">に大きく依存する</tspan></text>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cpi-change-rate-total",
+  "year": "2025",
+  "unit": "％",
+  "label": "消費者物価指数変化率",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/cpi-change-rate-total/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cpi-change-regional-pattern --keys cpi-change-rate-total --data-name cpi-change-ranking",
+  "fetchedAt": "2026-12-26T03:56:13.823Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "refreshedFromYear": "2024"
+}

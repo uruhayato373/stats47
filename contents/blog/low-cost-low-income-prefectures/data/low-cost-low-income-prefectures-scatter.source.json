@@ -1,0 +1,19 @@
+{
+  "kind": "derived",
+  "derived": "R2 app/ranking/disposable-income-worker-households/values.json (勤労者世帯の可処分所得・名目・2025年) と app/ranking/consumer-price-difference-index-overall/values.json (消費者物価地域差指数・全国=100・2025年) を都道府県で結合。ピアソン相関 r=0.255。",
+  "source": "r2:app/ranking/{disposable-income-worker-households,consumer-price-difference-index-overall}/values.json",
+  "fetchedAt": "2026-12-26T12:00:00.000Z",
+  "generatedBy": "manual aggregation (年の更新の見直し)",
+  "axes": {
+    "x": {
+      "metricKey": "disposable-income-worker-households",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumer-price-difference-index-overall",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

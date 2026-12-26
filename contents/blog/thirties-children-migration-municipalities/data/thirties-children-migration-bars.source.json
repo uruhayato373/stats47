@@ -1,0 +1,18 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/net-migration-aged-30s/cities.json + r2:app/stats/net-migration-aged-0-14/cities.json + r2:app/stats/total-population/cities.json",
+  "transform": "30代の転入超過率で市区町村を3区分し、区分ごとの0〜14歳の転入超過率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "住民基本台帳人口移動報告"
+    }
+  ]
+}

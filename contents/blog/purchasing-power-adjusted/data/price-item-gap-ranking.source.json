@@ -1,0 +1,30 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "consumer-price-difference-index-housing",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-education",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-utilities",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "year": "2025"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-overall",
+      "year": "2025"
+    }
+  ],
+  "formula": "費目ごとに47都道府県の指数の最大値 ÷ 最小値（小数2桁）",
+  "year": "2025",
+  "unit": "倍",
+  "chartType": "bar",
+  "dataFile": "price-item-gap-ranking.json"
+}

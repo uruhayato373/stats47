@@ -6265,6 +6265,11 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0000020201",
+          "filters": {}
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0004065865",
           "filters": {
@@ -6704,6 +6709,10 @@
         {
           "pageId": "blog:household-structure-transformation",
           "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:single-person-household-ratio",
+          "kind": "municipality-ranking"
         },
         {
           "pageId": "ranking:single-person-household-ratio",

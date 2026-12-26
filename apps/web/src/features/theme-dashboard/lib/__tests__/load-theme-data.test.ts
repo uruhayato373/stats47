@@ -129,4 +129,16 @@ describe('R2 の取得の同時数と取り直し', () => {
     expect(callsFor(readItem, 'metric-7')).toBe(1);
     expect(callsFor(readValues, 'metric-9')).toBe(1);
   });
+
+  it('読めなかった指標があることを呼び出し側へ伝え、R2 に無いだけの指標は数えない', async () => {
+    readItem.mockImplementation((key: string) => Promise.resolve(key === 'metric-1' ? { success: true, data: null } : okItem));
+    expect((await loadThemeData(many))?.hasFailedReads).toBeUndefined();
+
+    readItem.mockReset().mockImplementation(flaky('metric-7', 99, okItem, () => Promise.resolve(failed)));
+    expect((await loadThemeData(many))?.hasFailedReads).toBe(true);
+
+    readItem.mockReset().mockResolvedValue(okItem);
+    readValues.mockReset().mockImplementation(flaky('metric-7', 99, okValues, () => Promise.resolve(failed)));
+    expect((await loadThemeData(many))?.hasFailedReads).toBe(true);
+  });
 });

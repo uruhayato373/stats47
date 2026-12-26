@@ -2442,6 +2442,43 @@
       "themes": []
     },
     {
+      "metricKey": "elementary-school-students-per-school-city",
+      "pageId": null,
+      "title": "小学校児童数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "elementary-school-children-count",
+            "denominatorKey": "elementary-school-count",
+            "scaleFactor": 1,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "48c840a4973058e7"
+      },
+      "dependencies": [
+        "elementary-school-children-count",
+        "elementary-school-count"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:elementary-school-students-per-school-city",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:elementary-school-students-per-school-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-age-80-84",
       "pageId": null,
       "title": "就業者数",
@@ -7979,6 +8016,43 @@
       "consumers": [
         {
           "pageId": "ranking:psychiatric-hospital-physician-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "public-assistance-expense-ratio-municipal",
+      "pageId": null,
+      "title": "歳出に占める生活保護費の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "ops": {
+          "calc": {
+            "type": "ratio",
+            "numeratorKey": "public-assistance-purpose-expense-municipal",
+            "denominatorKey": "total-expenditure-municipal",
+            "scaleFactor": 100,
+            "decimalPlaces": 1
+          }
+        },
+        "derived": true,
+        "fetcherKey": "calculated",
+        "configHash": "feb81194f7b27db7"
+      },
+      "dependencies": [
+        "public-assistance-purpose-expense-municipal",
+        "total-expenditure-municipal"
+      ],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:public-assistance-expense-ratio-municipal",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:public-assistance-expense-ratio-municipal",
           "kind": "ranking"
         }
       ],

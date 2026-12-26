@@ -1626,6 +1626,18 @@
           "filters": {
             "cdCat01": "A1801"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065863",
+          "filters": {
+            "cdTab": "2025_01",
+            "cdCat01": "0000A",
+            "cdCat02": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -1634,8 +1646,26 @@
           "statsDataId": "0000010101",
           "cdCat01": "A1801"
         },
-        "derived": false,
-        "configHash": "3099041397540698"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065863",
+                "cdCat01": "0000A",
+                "cdCat02": "0",
+                "cdTab": "2025_01"
+              },
+              "entities": [
+                "city"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3b2193bf55fdb706"
       },
       "dependencies": [],
       "normalizationDependencies": [

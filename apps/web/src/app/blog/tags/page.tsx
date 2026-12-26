@@ -44,7 +44,7 @@ export const metadata: Metadata = {
 };
 
 export default async function TagsIndexPage() {
-    const tags = await listAllTagsWithCount().catch(() => []);
+    const tags = await listAllTagsWithCount().catch(() => null);
 
     // 広告の段: ページの最後に AdSense 1 つを本文の幅いっぱい (上限 580px) に出す (2026-11-12 オーナー決定でアフィリエイトを止め、PR を外した)
     const [indexRow] = composeAdRows([['adsense']], [CONTENT_FOOTER], []);
@@ -68,7 +68,11 @@ export default async function TagsIndexPage() {
 
             <PageHeader title="タグ一覧" />
 
-            {tags.length === 0 ? (
+            {tags === null ? (
+                <p role="alert" data-page-unavailable="blog-tags" className="py-12 text-center text-muted-foreground">
+                    タグの一覧を読み込めませんでした。時間をおいて再読み込みしてください。
+                </p>
+            ) : tags.length === 0 ? (
                 <p className="py-12 text-center text-muted-foreground">
                     タグはまだありません
                 </p>

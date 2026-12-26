@@ -44,7 +44,8 @@ import {
     resolveArticleDataSources,
     resolveArticleSurveyTaxonomy,
 } from "@/features/blog/server";
-import { readContentRecommendations } from '@/features/content-navigation/server';
+import { linkedBlogSlugs } from '@/features/content-navigation/select-blog-related';
+import { readBlogRelatedArticles, readContentRecommendations } from '@/features/content-navigation/server';
 import { BlogProductCta, findKindleProductForBlog } from "@/features/products";
 import { SurveyTaxonomyCard } from "@/features/survey";
 
@@ -137,10 +138,7 @@ export default async function BlogPostPage({ params }: PageProps) {
     };
 
     // 記事本文中の /blog/{slug} リンクからスラッグを抽出し、DB からタイトルを取得
-    const blogLinkSlugs = [...article.content.matchAll(/\]\(\/blog\/([a-z0-9-]+)\)/g)]
-        .map((m) => m[1])
-        .filter((s) => s !== slug);
-    const uniqueSlugs = [...new Set(blogLinkSlugs)];
+    const uniqueSlugs = linkedBlogSlugs(article.content, slug);
 
     // tagKeys / 本文リンクのタイトル / 出典調査は互いに独立 → 並列取得 (waterfall 解消)
     const [articleTagData, relatedArticleTitles, articleSurveys] =
@@ -179,7 +177,7 @@ export default async function BlogPostPage({ params }: PageProps) {
     // relatedArticles は tagKeys に依存するため、上段の並列取得後に解決する。
     const articleRankingKeys = await getRankingKeysForArticle(slug);
     // 関連記事は 5 件 (2026-11-12 オーナー決定。PC の右レールの下が空いていたため 3 件から増やした)
-    const relatedArticles = await readContentRecommendations({sourceId: 'blog:' + slug, kinds: ['blog'], rankingKeys: articleRankingKeys, tagIds: contentTagIds(tagKeys), limit: 5});
+    const relatedArticles = await readBlogRelatedArticles({slug, rankingKeys: articleRankingKeys, tagIds: contentTagIds(tagKeys), surveyIds: article.surveyIds ?? [], linkedSlugs: uniqueSlugs, limit: 5});
     // よく読まれている記事 (GA4 の直近 28 日の閲覧数・週次。自分と関連記事に出した記事を除いて 5 件)
     const popularArticles = (await readPopularArticlesFromR2(slug, 10))
         .filter((article) => !relatedArticles.some((item) => item.id === `blog:${article.slug}`))

@@ -262,11 +262,17 @@ const REDIRECTED_BLOG_SLUGS: ReadonlySet<string> = new Set(Object.keys(BLOG_SLUG
 
 /**
  * sitemap に載せるブログ slug か (301 の転送元と 410 を除く)。
+ * R2 で公開済みでも、このビルドの公開一覧に無い記事は次のデプロイまで middleware が 410 を返すので載せない。
  * 通常経路・R2 が空のときの git 定数・例外時のフォールバックの 3 経路で同じ条件を使う
  * (2026-10-26 まで例外時だけ 301 元を除いていなかった)。
  */
 function isSitemapBlogSlug(slug: string): boolean {
-  return !REDIRECTED_BLOG_SLUGS.has(slug) && !UrlPolicy.blog.isGone(slug);
+  return (
+    UrlPolicy.blog.isKnownPublished(slug) &&
+    !UrlPolicy.blog.isUnpublished(slug) &&
+    !REDIRECTED_BLOG_SLUGS.has(slug) &&
+    !UrlPolicy.blog.isGone(slug)
+  );
 }
 
 function blogSitemapEntries(
@@ -374,7 +380,10 @@ async function getTagPages(): Promise<MetadataRoute.Sitemap> {
     });
     return tagPagesFromGit();
   }
-  const eligible = tagMeta.filter((t) => t.count >= MIN_INDEXABLE_TAG_ARTICLES);
+  // このビルドの known 集合に無いタグは次のデプロイまで middleware が 410 を返すので載せない (blog と同じ)
+  const eligible = tagMeta.filter(
+    (t) => t.count >= MIN_INDEXABLE_TAG_ARTICLES && UrlPolicy.tag.isKnown(t.tagKey) && !UrlPolicy.tag.isGone(t.tagKey),
+  );
   if (eligible.length === 0) {
     // eslint-disable-next-line no-console -- sitemap.ts は logger 未設定、空 0 検出のため console を使用
     console.warn('[sitemap/getTagPages] no eligible tags', {

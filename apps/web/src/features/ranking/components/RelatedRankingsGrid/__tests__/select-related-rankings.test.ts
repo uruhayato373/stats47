@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 
-import { selectRelatedRankings, type RelatedRankingCandidate } from "../select-related-rankings";
+import { selectGridRankings, selectRelatedRankings, type RelatedRankingCandidate } from "../select-related-rankings";
 
 const item = (rankingKey: string, overrides: Partial<RelatedRankingCandidate> = {}): RelatedRankingCandidate => ({
   rankingKey,
@@ -44,6 +44,30 @@ describe("selectRelatedRankings", () => {
       for (const key of keys(selectRelatedRankings(items, page.rankingKey, 9))) inbound.set(key, inbound.get(key)! + 1);
     }
     expect(Math.min(...inbound.values())).toBeGreaterThanOrEqual(6);
+  });
+
+  it("大きいまとまりが枠を使い切っても、どの指標にもほかのランキングからリンクが届く", () => {
+    // 注目順の 0〜19 が同じまとまり。まとまりの後ろの指標は、直前の指標が必ず出すことで届く
+    const items = Array.from({ length: 40 }, (_, i) => item(`k${i}`, i < 20 || (i >= 25 && i < 35) ? { groupKey: i < 20 ? "a" : "b" } : {}));
+    const inbound = new Set(items.flatMap((page) => keys(selectRelatedRankings(items, page.rankingKey, 9))));
+    expect(items.filter((i) => !inbound.has(i.rankingKey))).toEqual([]);
+    for (const [index, page] of items.entries()) {
+      const result = keys(selectRelatedRankings(items, page.rankingKey, 9));
+      expect(result).toContain(items[(index + 1) % items.length].rankingKey);
+      expect(result).toHaveLength(9);
+      expect(new Set(result).size).toBe(9);
+    }
+  });
+
+  it("格子には最新年の無い指標を出さない (今のランキングは選ぶ基準に使う)", () => {
+    const latestYear = { yearCode: "2024" };
+    const items = [
+      { ...item("a", { groupKey: "g" }), latestYear: null },
+      { ...item("b"), latestYear: null },
+      { ...item("c"), latestYear },
+      { ...item("d", { groupKey: "g" }), latestYear: JSON.stringify(latestYear) },
+    ];
+    expect(keys(selectGridRankings(items, "a", 9))).toEqual(["d", "c"]);
   });
 
   it("空の一覧と、一覧に無いキーでも落ちない", () => {

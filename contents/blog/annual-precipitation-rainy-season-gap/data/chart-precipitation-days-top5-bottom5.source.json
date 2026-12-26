@@ -1,0 +1,21 @@
+{
+  "kind": "ranking",
+  "rankingKey": "annual-precipitation-days",
+  "year": "2024",
+  "unit": "日",
+  "label": "年間降水日数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/annual-precipitation-days/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug annual-precipitation-rainy-season-gap --keys annual-precipitation-days --data-name chart-precipitation-days-top5-bottom5",
+  "fetchedAt": "2026-06-20T21:49:16.582Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "verifiedMatchRate": 100,
+  "restoredFrom": "restore-ranking-from-svg.mjs",
+  "svgVerification": {
+    "matchedPrefs": 10,
+    "scale": 1,
+    "method": "raw",
+    "note": "旧SVG表示値とSSOT再取得値を相対2%で自己照合し確定 (捏造なし)"
+  }
+}

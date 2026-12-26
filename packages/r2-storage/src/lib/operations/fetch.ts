@@ -88,7 +88,8 @@ const PUBLIC_READ_MAX_WAIT_MS = 30_000;
 // Keep Node-only private transport dependencies out of this public/Workers reader.
 async function fetchPublicWithRetry(url: URL): Promise<Response> {
   for (let attempt = 0; ; attempt++) {
-    const response = await fetch(url, { redirect: "error" });
+    // Workers の fetch は redirect: "error" を受け付けず必ず例外になる。manual なら転送先を追わず、3xx は呼び出し側の !res.ok で失敗になる
+    const response = await fetch(url, { redirect: "manual" });
     if (![429, 503].includes(response.status) || attempt === PUBLIC_READ_MAX_RETRIES) {
       return response;
     }

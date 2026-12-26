@@ -134,6 +134,7 @@ RDB の考え方で読む。
 
 | データ | 置き場 | 台帳 id |
 |---|---|---|
+| 成長施策の作業再開用の履歴 (効果測定は含めない) | `.claude/state/growth-queue/ledger.json` | `agent.growth-queue` |
 | バックログ自動処理の実行台帳 (completion gate の証拠) | `.claude/state/backlog-loop/ledger.json` | `agent.backlog-loop` |
 | 整合性監査の印 (Stop hook が読む) | `.claude/state/consistency/audited.json` | `agent.consistency` |
 | RemoteTrigger の記録 | `.claude/state/triggers.json` | `agent.triggers` |

@@ -104,7 +104,8 @@ export async function generateMetadata({
   const { rankingKey } = await params;
   if (!KNOWN_MUNICIPALITY_RANKING_KEYS.has(rankingKey)) return {};
   const { item, values } = await readMunicipalityRanking(rankingKey);
-  if (!item || !values) return {};
+  // 配信ファイルがまだ無い間は「準備しています」の画面になるので、検索結果に出さない
+  if (!item || !values) return { robots: { index: false, follow: true } };
   const { title, description } = buildMunicipalityRankingMeta(item, values);
   return {
     title,

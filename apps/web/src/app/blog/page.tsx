@@ -148,13 +148,19 @@ export default async function BlogIndexPage({ searchParams }: PageProps) {
       {/* 記事検索と人気のタグは一覧の上に 1 回だけ置く (狭い幅でレールが一覧の後ろへ積まれても届く) */}
       <BlogNavigationCards variant="toolbar" tags={blogTags} />
       {/* 一覧が 1 列のとき (スマホ) 6 件目と 14 件目の後にインフィード広告 (2026-11-13 オーナー決定)。一覧は約 8,000px 続き、広告が最後にしか無かった */}
-      <BlogArticleGrid
-        articles={articles}
-        insertAfter={[
-          { index: 6, node: <InFeedAdSlot slot={BLOG_INDEX_INFEED_1} /> },
-          { index: 14, node: <InFeedAdSlot slot={BLOG_INDEX_INFEED_2} /> },
-        ]}
-      />
+      {!indexPage ? (
+        <p role="alert" data-page-unavailable="blog-index" className="p-4 text-sm text-muted-foreground">
+          記事の一覧を読み込めませんでした。時間をおいて再読み込みしてください。
+        </p>
+      ) : (
+        <BlogArticleGrid
+          articles={articles}
+          insertAfter={[
+            { index: 6, node: <InFeedAdSlot slot={BLOG_INDEX_INFEED_1} /> },
+            { index: 14, node: <InFeedAdSlot slot={BLOG_INDEX_INFEED_2} /> },
+          ]}
+        />
+      )}
 
       {(hasPrevPage || hasNextPage) && (
         <Pagination className="mt-8" aria-label="ページネーション">

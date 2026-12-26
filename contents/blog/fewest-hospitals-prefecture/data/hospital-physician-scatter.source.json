@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "general-hospital-count-per-100k",
+  "yKey": "physicians-in-medical-facilities-per-100k",
+  "year": "x:2023/y:2022",
+  "source": "r2:app/stats/{general-hospital-count-per-100k,physicians-in-medical-facilities-per-100k}/values.json",
+  "pearsonR": 0.6,
+  "formula": "ピアソンの積率相関係数。47都道府県の点で計算した",
+  "fetchedAt": "2026-12-17",
+  "upstream": "metric config → 医療施設調査・医師・歯科医師・薬剤師統計 → R2 app/stats",
+  "axes": {
+    "x": {
+      "metricKey": "general-hospital-count-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "physicians-in-medical-facilities-per-100k",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

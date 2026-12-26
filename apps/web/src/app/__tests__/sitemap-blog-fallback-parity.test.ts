@@ -6,7 +6,7 @@
  */
 import { describe, expect, it, vi } from "vitest";
 
-import { SITEMAP_BLOG_ENTRIES } from "@/config/sitemap-blog-entries";
+import { SITEMAP_BLOG_ENTRIES, SITEMAP_TAG_ENTRIES } from "@/config/sitemap-blog-entries";
 import { SITEMAP_SEGMENTS } from "@/config/sitemap-segments";
 
 import sitemap from "../sitemap";
@@ -20,13 +20,15 @@ vi.mock("@/config/blog-redirects", async () => {
 });
 
 const listLatestArticles = vi.fn();
+const listAllTagsWithCount = vi.fn();
 vi.mock("@/features/blog/server", () => ({
   listLatestArticles: (...args: unknown[]) => listLatestArticles(...args),
-  listAllTagsWithCount: vi.fn(async () => []),
+  listAllTagsWithCount: (...args: unknown[]) => listAllTagsWithCount(...args),
 }));
 
 const BLOG_ID = SITEMAP_SEGMENTS.indexOf("blog");
 const redirectedSlug = SITEMAP_BLOG_ENTRIES[0]!.slug;
+const publishedSlug = SITEMAP_BLOG_ENTRIES[1]!.slug;
 const hasRedirected = (urls: string[]) => urls.some((url) => url.endsWith(`/blog/${redirectedSlug}`));
 
 describe("ブログ sitemap の除外条件 (3 経路で共通)", () => {
@@ -53,10 +55,32 @@ describe("ブログ sitemap の除外条件 (3 経路で共通)", () => {
   it("R2 の記事でも 301 の転送元を除く", async () => {
     listLatestArticles.mockResolvedValueOnce([
       { slug: redirectedSlug, publishedAt: "2026-01-01" },
-      { slug: "live-article", publishedAt: "2026-01-02" },
+      { slug: publishedSlug, publishedAt: "2026-01-02" },
     ]);
     const urls = (await sitemap({ id: BLOG_ID })).map((e) => e.url);
     expect(hasRedirected(urls)).toBe(false);
-    expect(urls.some((url) => url.endsWith("/blog/live-article"))).toBe(true);
+    expect(urls.some((url) => url.endsWith(`/blog/${publishedSlug}`))).toBe(true);
+  });
+
+  it("R2 では公開済みでも、配信中のビルドの公開一覧に無い記事は載せない (middleware が 410 を返す)", async () => {
+    listLatestArticles.mockResolvedValueOnce([
+      { slug: "published-after-this-deploy", publishedAt: "2026-01-03" },
+      { slug: publishedSlug, publishedAt: "2026-01-02" },
+    ]);
+    const urls = (await sitemap({ id: BLOG_ID })).map((e) => e.url);
+    expect(urls).toEqual(["https://stats47.jp/blog", `https://stats47.jp/blog/${publishedSlug}`]);
+  });
+});
+
+describe("タグ sitemap の対象", () => {
+  it("配信中のビルドの known 集合に無いタグは、記事が 5 本以上でも載せない (middleware が 410 を返す)", async () => {
+    const known = SITEMAP_TAG_ENTRIES[0]!.tagKey;
+    listAllTagsWithCount.mockResolvedValueOnce([
+      { tagKey: "このビルドに無いタグ", count: 9 },
+      { tagKey: known, count: 9 },
+    ]);
+    listLatestArticles.mockResolvedValueOnce([]);
+    const urls = (await sitemap({ id: SITEMAP_SEGMENTS.indexOf("tags") })).map((e) => decodeURIComponent(e.url));
+    expect(urls).toEqual([`https://stats47.jp/tag/${known}`]);
   });
 });

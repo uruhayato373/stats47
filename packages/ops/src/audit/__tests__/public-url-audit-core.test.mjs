@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { comparePopulation, followRedirects, groupByWave, judgeUrl, keepsRegion, measureReach, regionOf, summarizeUrls } from "../public-url-audit-core.mjs";
+import { comparePopulation, countNextComparisons, countPeerInbound, followRedirects, groupByWave, judgeUrl, keepsRegion, linkProblem, measureReach, regionOf, summarizeUrls } from "../public-url-audit-core.mjs";
 import { inspectPageHtml } from "../public-url-live.mjs";
 
 const page = (over = {}) => ({ url: "/a", type: "ranking", intent: "index", route: { kind: "page" }, inSitemap: true, inLiveSitemap: true, inbound: 3, data: "ok", depth: 2, ...over });
@@ -94,4 +94,51 @@ test("代表ページ: 実行前の HTML のリンクだけを数え、正規 UR
   assert.equal(result.canonical, "https://e.jp/a?x=1&y=2");
   assert.equal(result.noindex, true);
   assert.match(result.structuredDataProblems[0], /正規 URL と違う/);
+});
+
+const typeByPrefix = (url) =>
+  /^\/municipalities\/ranking\/[^/]+\/\d/.test(url) ? "municipality-pref-ranking"
+  : /^\/municipalities\/ranking\//.test(url) ? "municipality-ranking"
+  : /^\/areas\/\d+\/cities\/\d+$/.test(url) ? "city"
+  : /^\/areas\/\d+\/[a-z-]+$/.test(url) ? "area-theme"
+  : /^\/ranking\//.test(url) ? "ranking"
+  : /^\/blog\//.test(url) ? "blog"
+  : "page";
+
+test("次の比較は、同じ地域か同じ指標を保つ行き先だけを数え、比較のページでない種別は 0 と分ける", () => {
+  const from = "/municipalities/ranking/households/23000";
+  const targets = [from, "/municipalities/ranking/households/13000", "/municipalities/ranking/total-population/23000", "/municipalities/ranking/total-population/13000", "/municipalities/ranking/households", "/blog/a"];
+  assert.equal(countNextComparisons(from, targets, typeByPrefix), 2);
+  assert.equal(countNextComparisons("/areas/23000/economy", ["/areas/13000/tourism", "/ranking/x"], typeByPrefix), 0);
+  assert.equal(countNextComparisons("/areas/23000/economy", ["/areas/13000/economy", "/areas/23000/tourism"], typeByPrefix), 2);
+  assert.equal(countNextComparisons("/about", ["/ranking/x"], typeByPrefix), null);
+});
+
+test("ランキング同士のリンクが無いページは、ほかの入口があっても比較の連なりから外れたと分かる", () => {
+  const next = new Map([["/category", new Set(["/ranking/a", "/ranking/b"])], ["/ranking/a", new Set(["/ranking/b"])], ["/ranking/b", new Set()]]);
+  const counts = countPeerInbound(next, (u) => (u.startsWith("/ranking/") ? "ranking" : "category"), "ranking");
+  assert.equal(counts.get("/ranking/b"), 1);
+  assert.equal(counts.get("/ranking/a"), undefined);
+  assert.equal(judged({ peerInbound: 0 }).reason, "no-peer-inbound");
+});
+
+test("次の比較が無い・同じ行き先を重ねる・分野の一覧に無いページは是正にし、件数を種別ごとに母数と合わせる", () => {
+  const rows = [judged({ url: "/a", next: 2 }), judged({ url: "/b", next: 0 }), judged({ url: "/c", next: null }), judged({ url: "/d", next: 1, repeated: 1 }), judged({ url: "/e", listed: false })];
+  assert.deepEqual(rows.map((r) => r.reason), [null, "no-next-comparison", null, "repeated-next-link", "not-in-category-list"]);
+  const t = summarizeUrls(rows).byType.ranking;
+  assert.deepEqual(t.next, { has: 2, none: 1, notCompared: 2 });
+  assert.equal(t.next.has + t.next.none + t.next.notCompared, t.total);
+  assert.equal(t.repeated, 1);
+});
+
+test("リンク先: 公開の一覧に無い指標や記事は、middleware が通しても未公開として扱う", () => {
+  const published = new Set(["/ranking/a", "/search"]);
+  const pageRoute = { kind: "page" };
+  assert.equal(linkProblem("/ranking/a?norm=per-capita", { published, route: pageRoute, type: "ranking" }), null);
+  assert.equal(linkProblem("/ranking/not-yet", { published, route: pageRoute, type: "ranking" }), "未公開");
+  assert.equal(linkProblem("/blog/draft", { published, route: pageRoute, type: "blog" }), "未公開");
+  assert.equal(linkProblem("/api/x", { published, route: pageRoute, type: "api" }), null);
+  assert.equal(linkProblem("/nowhere", { published, route: pageRoute, type: "unknown" }), "ルートに無い");
+  assert.equal(linkProblem("/ranking/old", { published, route: { kind: "gone" }, type: "ranking" }), "410");
+  assert.equal(linkProblem("/ranking/old", { published, route: { kind: "redirect", finalKind: "page" }, type: "ranking" }), "転送");
 });

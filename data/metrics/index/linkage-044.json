@@ -5159,6 +5159,23 @@
           "filters": {
             "cdCat01": "#A01201"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004065882",
+          "filters": {
+            "cdTab": "2025_48"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003445099",
+          "filters": {
+            "cdTab": "2020_48"
+          },
+          "years": [
+            2020
+          ]
         }
       ],
       "recipe": {
@@ -5167,8 +5184,24 @@
           "statsDataId": "0000010201",
           "cdCat01": "#A01201"
         },
-        "derived": false,
-        "configHash": "697b482121e6c9f2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0003445099",
+                "cdTab": "2020_48"
+              },
+              "entities": [
+                "city"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "787cb51e05ef4ffd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5380,6 +5413,10 @@
         {
           "pageId": "blog:population-density-urbanization",
           "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:population-density-per-km2-total-area",
+          "kind": "municipality-ranking"
         },
         {
           "pageId": "ranking:population-density-per-km2-total-area",

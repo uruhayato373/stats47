@@ -84,12 +84,13 @@ export function useRankingPageState({
     { syncSeries }: { syncSeries: boolean }
   ) => {
     const request = ++latestRequest.current;
-    const [valuesResult, series] = await Promise.all([
+    // 通信が切れると Server Action 自体が例外になる。transition の外へ出すとページ全体がエラー画面に替わる
+    const loaded = await Promise.all([
       fetchRankingValuesAction(rankingKey, areaType, year, norm),
       syncSeries ? resolveSeries(norm) : Promise.resolve(null),
-    ]);
+    ]).catch(() => null);
     if (request !== latestRequest.current) return;
-    if (!isOk(valuesResult)) {
+    if (!loaded || !isOk(loaded[0])) {
       window.history.replaceState(
         null,
         '',
@@ -97,6 +98,7 @@ export function useRankingPageState({
       );
       return;
     }
+    const [valuesResult, series] = [loaded[0], loaded[1]];
     // 別の指標の見方 (series) は、選んだ年の値が無いとその系列の直近の年を返す。表示する年を値の年に合わせる
     const valuesYear = valuesResult.data[0]?.yearCode;
     const shownYear = norm && valuesYear && valuesYear.slice(0, 4) !== year.slice(0, 4) ? valuesYear : year;

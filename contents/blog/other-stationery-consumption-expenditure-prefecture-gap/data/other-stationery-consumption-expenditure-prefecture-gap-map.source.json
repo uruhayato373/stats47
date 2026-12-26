@@ -1,0 +1,15 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-stationery-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "他の文房具消費支出額",
+  "readerLabel": "他の文房具への支出",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/other-stationery-consumption-expenditure/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-stationery-consumption-expenditure-prefecture-gap --keys other-stationery-consumption-expenditure --with-map",
+  "fetchedAt": "2026-12-26T03:35:05.986Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs",
+  "refreshedFromYear": "2024"
+}

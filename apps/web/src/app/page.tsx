@@ -110,14 +110,20 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function HomePage() {
-  const latestArticles = await listLatestArticles(8).catch(() => []);
+  // 記事が読めないときは節を省いて描き、欠けた画面は共有キャッシュに残さない (complete-page-response.ts の印)
+  const [latestResult, popularResult] = await Promise.all([
+    listLatestArticles(8).catch(() => null),
+    readPopularArticlesFromR2('', 13).catch(() => null),
+  ]);
+  const isIncomplete = !latestResult || !popularResult;
+  const latestArticles = latestResult ?? [];
   const prefectures = fetchPrefectures();
   // 広告の段 (2026-11-12 オーナー決定): アフィリエイトを止め、用途から探す節の後とページの最後に AdSense 1 つを本文の幅いっぱい
   // (上限 580px) に出す。ユニットはホーム専用 (同日に作成。それまでは一覧ページと共用で、ホームの分を測れなかった)。
   // 右レールの AdSense (RAIL_RECT) とは別のユニット
   const [homeRow1, homeRow2] = composeAdRows([['adsense'], ['adsense']], [HOME_ROW_1, HOME_ROW_2], []);
   // よく読まれている記事 (GA4 の直近 28 日の閲覧数・週次。ブログの右レールと同じ台帳)。本文の新着の記事の一覧に出した記事は除く
-  const popularArticles = (await readPopularArticlesFromR2('', 13).catch(() => []))
+  const popularArticles = (popularResult ?? [])
     .filter((article) => !latestArticles.some((latest) => latest.slug === article.slug))
     .slice(0, 5);
   // サイト全体のカテゴリ一覧はサイドバー (AppSidebar) が持つので、ここでは重複させない。
@@ -156,7 +162,7 @@ export default async function HomePage() {
   );
 
   return (
-    <div className="w-full">
+    <div className="w-full" data-page-unavailable={isIncomplete ? 'home-articles' : undefined}>
       <PageShell rightRail={rightRail} header={header}>
         {/* 節はカードの見出しに題名を置き、カード同士を線の格子で接ぐ (テンプレートの lyra のダッシュボード。点線の帯は 2026-11-16 に廃止)。
             カード列は区切り線のセルにする (テンプレートの KPI 行) */}

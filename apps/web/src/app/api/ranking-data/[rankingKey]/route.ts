@@ -27,8 +27,9 @@ export async function GET(
     let yearCode = year;
     if (!yearCode) {
       const itemResult = await readRankingItemFromR2(rankingKey, "prefecture");
-      const item = isOk(itemResult) ? itemResult.data : null;
-      yearCode = item?.latestYear?.yearCode ?? "2024";
+      yearCode = (isOk(itemResult) ? itemResult.data?.latestYear?.yearCode : null) ?? null;
+      // 最新年が分からないまま決まった年の値を返すと、古い年を最新として配ってしまう
+      if (!yearCode) return NextResponse.json([], { status: 200, headers: NO_STORE_CACHE_HEADERS });
     }
 
     const valuesResult = await readRankingValuesFromR2(rankingKey, "prefecture", yearCode);

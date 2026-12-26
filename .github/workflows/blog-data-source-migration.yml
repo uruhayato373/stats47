@@ -116,6 +116,20 @@ jobs:
           fi
           npx tsx .claude/scripts/blog/push-article-md-r2.ts "${ARGS[@]}" 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
 
+      # 記事ページの題と説明文は索引 app/blog/all.json から読む。fix-internal-links の textFixes は seoTitle も変えるので、
+      # 索引を作り直してから控えを消す (2026-12-26: 索引が古いまま消し、本文だけ新しく題が旧いページが残った)
+      - name: 🧮 Restore published article metadata after syntax repair
+        if: ((inputs.mode == 'repair-published-frontmatter' || inputs.mode == 'fix-internal-links') && inputs.dry_run == 'false') || inputs.mode == 'rebuild-blog-index'
+        env:
+          NODE_OPTIONS: '--conditions react-server'
+          # Read the just-verified authoritative S3 bytes rather than the old public CDN response.
+          R2_PUBLIC_FETCH_URL: ''
+        run: npx tsx apps/web/scripts/export-blog-snapshot.ts
+
+      - name: 📤 Publish only the rebuilt blog index
+        if: (inputs.mode == 'repair-published-frontmatter' || inputs.mode == 'fix-internal-links' || inputs.mode == 'rebuild-blog-index') && inputs.dry_run == 'false'
+        run: npx tsx packages/r2-storage/src/scripts/push-exact-r2-assets.ts --key app/blog/all.json
+
       # 記事の ISR のエントリを消してから CDN を消す (blog-auto-publish.yml と同じ順。逆だと旧版が戻る)
       - name: 🧹 Purge rewritten articles
         if: inputs.mode == 'fix-internal-links' && inputs.dry_run == 'false'
@@ -135,18 +149,6 @@ jobs:
           npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
           gh workflow run purge-cdn.yml --repo "$GITHUB_REPOSITORY" --ref develop -f urls="${URLS[*]}" -f delay_minutes=31 \
             || echo "::warning::2 回目の消去を起動できなかった。31 分後に purge-cdn.yml を urls 指定で手動実行する"
-
-      - name: 🧮 Restore published article metadata after syntax repair
-        if: (inputs.mode == 'repair-published-frontmatter' && inputs.dry_run == 'false') || inputs.mode == 'rebuild-blog-index'
-        env:
-          NODE_OPTIONS: '--conditions react-server'
-          # Read the just-verified authoritative S3 bytes rather than the old public CDN response.
-          R2_PUBLIC_FETCH_URL: ''
-        run: npx tsx apps/web/scripts/export-blog-snapshot.ts
-
-      - name: 📤 Publish only the rebuilt blog index
-        if: (inputs.mode == 'repair-published-frontmatter' || inputs.mode == 'rebuild-blog-index') && inputs.dry_run == 'false'
-        run: npx tsx packages/r2-storage/src/scripts/push-exact-r2-assets.ts --key app/blog/all.json
 
       - name: 🗂️ Keep originals and report
         if: always()

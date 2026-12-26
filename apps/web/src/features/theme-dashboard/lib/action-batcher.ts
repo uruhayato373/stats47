@@ -21,6 +21,8 @@ interface Pending<Req, Res> {
 export function createActionBatcher<Req, Res>(
   runBatch: (requests: Req[]) => Promise<Res[]>,
   keyOf: (request: Req) => string,
+  /** 1 件ごとの失敗を表す結果か。その要求だけを失敗にし、覚えておかない */
+  isFailure: (result: Res) => boolean = () => false,
 ): (request: Req) => Promise<Res> {
   let queue: Pending<Req, Res>[] = [];
   let scheduled = false;
@@ -34,7 +36,10 @@ export function createActionBatcher<Req, Res>(
       const chunk = pending.slice(start, start + MAX_BATCH_SIZE);
       try {
         const results = await runBatch(chunk.map((p) => p.request));
-        chunk.forEach((p, i) => p.resolve(results[i]));
+        chunk.forEach((p, i) => {
+          if (isFailure(results[i])) p.reject(new Error("サーバーでの読み取りに失敗"));
+          else p.resolve(results[i]);
+        });
       } catch (error) {
         chunk.forEach((p) => p.reject(error));
       }

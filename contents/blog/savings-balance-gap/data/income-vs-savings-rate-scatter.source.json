@@ -1,0 +1,32 @@
+{
+  "kind": "scatter",
+  "xKey": "household-head-income-worker-households-per-month",
+  "yKey": "avg-savings-rate-worker-households",
+  "year": "2025",
+  "xSource": "r2:app/ranking/household-head-income-worker-households-per-month/values.json",
+  "ySource": "r2:app/ranking/avg-savings-rate-worker-households/values.json",
+  "fetchedAt": "2026-12-26T03:50:58.329Z",
+  "restoredFrom": "scatter-restore-from-ssot (session 2026-08-12)",
+  "verifiedBy": "article-title-value-match",
+  "verifiedMatchRate": {
+    "x": 1,
+    "y": 1
+  },
+  "note": "元SVGに点別数値テキストなし。circle+title(県名のみ)をピクセル換算しSSOTと照合(3%/5%許容で46/46一致)。",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug savings-balance-gap --keys household-head-income-worker-households-per-month,avg-savings-rate-worker-households --data-name income-vs-savings-rate-scatter",
+  "axes": {
+    "x": {
+      "metricKey": "household-head-income-worker-households-per-month",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "avg-savings-rate-worker-households",
+      "year": "2025年",
+      "proof": "values"
+    }
+  },
+  "pearsonR": 0.26053699371960426,
+  "pointCount": 47,
+  "refreshedFromYear": "2024"
+}

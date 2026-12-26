@@ -107,11 +107,15 @@ export default async function ThemeDynamicPage({ params, searchParams }: PagePro
   // PageShell は ThemePageLayout が持つ (左レール = ThemeSideNav を
   // ThemePrefectureProvider の内側に置く必要があるため)。ここで重ねない。
   return (
-    <ThemePageLayout
-      theme={theme}
-      data={data}
-      initialPrefecture={initialPrefecture}
-      commentary={commentary}
-    />
+    <>
+      {/* 一部の指標が読めずに落ちた画面は共有キャッシュへ入れない (complete-page-response.ts) */}
+      {data.hasFailedReads && <span hidden data-page-unavailable="theme-metrics" />}
+      <ThemePageLayout
+        theme={theme}
+        data={data}
+        initialPrefecture={initialPrefecture}
+        commentary={commentary}
+      />
+    </>
   );
 }

@@ -81,7 +81,7 @@ export default async function GeoLayerPage({ params, searchParams }: Props) {
         />
       ) : (
         <SurfaceCard>
-          <p role="alert">
+          <p role="alert" data-page-unavailable="geo-layer">
             データの整合性を確認できませんでした。時間をおいて再読み込みしてください。
           </p>
         </SurfaceCard>

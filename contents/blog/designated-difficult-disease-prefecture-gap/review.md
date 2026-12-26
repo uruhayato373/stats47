@@ -1,0 +1,21 @@
+---
+slug: designated-difficult-disease-prefecture-gap
+reviewer: blog-critic
+mode: expert
+verdict: PASS
+articleSha256: 1508dc6ec0b90f252dc1e546d4de1380bd5995af1a5dbe78a6f12c1f745a5048
+date: 2026-12-26
+---
+
+## 評価サマリ
+
+PASS。図と本文の年・出典の書き方を指標の定義にそろえた差し替え稿を、公開版 4fcaf8c3ae からの差分、図の JSON の値と順位、指標の定義に照らして審査した。事実の誤りにあたる指摘 (BLOCK) は 0 件、読みやすさや出典の体裁の指摘 (MINOR) は 0 件。
+
+## 指摘
+
+- 指摘なし。
+
+## 判定理由
+
+読者が事実を誤って受け取る指摘は見つからなかったため、差し替え稿として公開できる。MINOR は公開を止めない。 上位10位、下位5位、31位と32位の値と順位を47県の JSON と照らして一致した。背景は仮説と明記されている。
+照合の範囲は本文の値・順位・年と data の JSON、および data/metrics の定義である。原典の再取得、図の画像の目視、本番ページの表示は確認していない。

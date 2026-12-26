@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "year": "2024",
+  "unit": "%",
+  "label": "将来負担比率",
+  "formula": "future-burden-ratio",
+  "inputs": [
+    {
+      "rankingKey": "future-burden-ratio",
+      "year": "2024"
+    }
+  ],
+  "source": "総務省「都道府県決算状況調」（社会・人口統計体系）",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

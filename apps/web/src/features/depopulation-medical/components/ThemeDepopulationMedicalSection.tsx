@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
+import { ChartErrorState } from "@/components/charts/ChartState";
+
 import {
   fetchDepopulationMedicalBase,
   type DepopulationMedicalBase,
@@ -21,6 +23,7 @@ import { DepopulationMedicalMapClient } from "./DepopulationMedicalMapClient";
 export function ThemeDepopulationMedicalSection() {
   const [visible, setVisible] = useState(false);
   const [data, setData] = useState<DepopulationMedicalBase | null>(null);
+  const [hasFailed, setHasFailed] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -42,9 +45,13 @@ export function ThemeDepopulationMedicalSection() {
   useEffect(() => {
     if (!visible || data) return;
     let cancelled = false;
-    fetchDepopulationMedicalBase().then((res) => {
-      if (!cancelled) setData(res);
-    });
+    fetchDepopulationMedicalBase()
+      .then((res) => {
+        if (!cancelled) setData(res);
+      })
+      .catch(() => {
+        if (!cancelled) setHasFailed(true);
+      });
     return () => {
       cancelled = true;
     };
@@ -62,6 +69,11 @@ export function ThemeDepopulationMedicalSection() {
 
       {data ? (
         <DepopulationMedicalMapClient summary={data.summary} />
+      ) : hasFailed ? (
+        <ChartErrorState
+          bordered={false}
+          message="データを読み込めませんでした。時間をおいて開き直してください。"
+        />
       ) : (
         <div
           className="w-full rounded-md border bg-muted"

@@ -1,0 +1,29 @@
+{
+  "question": "H08-1 ふるさと納税が多い町は住民の所得も増えるのか",
+  "metrics": [
+    {
+      "alias": "gift",
+      "key": "furusato-donation-amount-city",
+      "years": [
+        2018,
+        2019,
+        2020
+      ]
+    },
+    {
+      "alias": "income",
+      "key": "per-taxpayer-taxable-income",
+      "years": [
+        2017,
+        2024
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2020
+      ]
+    }
+  ]
+}

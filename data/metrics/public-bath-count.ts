@@ -6,6 +6,8 @@ export const publicBathCount: MetricConfig = {
   "title": "一般公衆浴場数",
   "subtitle": "総数",
   "unit": "所",
+  "note": "銭湯などの一般公衆浴場の総数を示す。人口あたりの順位は、人口10万人当たりの一般公衆浴場数のランキングで確認できる。",
+  "seoNote": "銭湯などの施設の総数です。人口比の順位は人口10万人当たりのランキングで確認できます。",
   "category": "commercial",
   "source": {
     "kind": "estat",

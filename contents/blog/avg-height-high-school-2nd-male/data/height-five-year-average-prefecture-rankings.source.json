@@ -1,0 +1,31 @@
+{
+  "kind": "calculated",
+  "year": "2019–2023",
+  "unit": "cm",
+  "label": "高校2年男子の平均身長（5年間の平均）",
+  "formula": "avg-height-high-school-2nd-male の2019〜2023年度の5つの値の単純平均 (小数第2位に丸め)",
+  "inputs": [
+    {
+      "rankingKey": "avg-height-high-school-2nd-male",
+      "year": "2019"
+    },
+    {
+      "rankingKey": "avg-height-high-school-2nd-male",
+      "year": "2020"
+    },
+    {
+      "rankingKey": "avg-height-high-school-2nd-male",
+      "year": "2021"
+    },
+    {
+      "rankingKey": "avg-height-high-school-2nd-male",
+      "year": "2022"
+    },
+    {
+      "rankingKey": "avg-height-high-school-2nd-male",
+      "year": "2023"
+    }
+  ],
+  "source": "学校保健統計調査 2019〜2023年度 (文部科学省・社会・人口統計体系)",
+  "restore": "R2 app/ranking/<inputs の rankingKey>/values.json の値を formula で割り直す (県ごと)"
+}

@@ -1,11 +1,11 @@
 ---
 name: verification-loop
 domain: ops
-description: 6段階品質ゲートを順次実行する（ビルド→型→lint→テスト→セキュリティ→diff）。Use when user says "品質チェック", "verification-loop", "検証ループ". デプロイ前の最終チェック.
+description: 変更範囲から必要な品質ゲートを選ぶ（ビルド→型→lint→テスト→セキュリティ→diff）。Use when user says "品質チェック", "verification-loop", "検証ループ". デプロイ前の最終チェック.
 primary_agent: devops-runner
 ---
 
-コード変更後の 6 段階品質ゲートを順次実行する。各フェーズの結果をマークダウンテーブルで報告する。
+変更範囲に応じて6項目から必要な検査を実行する。複数工程では `npm run check:plan -- 開始SHA` と先行検査の記録を参照する。各フェーズの結果をマークダウンテーブルで報告する。
 
 ## 用途
 
@@ -106,8 +106,8 @@ git diff --numstat HEAD | awk '{added+=$1; deleted+=$2} END {print "+" added " /
 | 6 | Diff | INFO | +N / -N, Nファイル |
 
 ### PR Ready: YES / NO
-- YES: Phase 1-5 すべて PASS
-- NO: FAIL または CRITICAL WARN がある場合
+- YES: 今回必要なローカル検査がすべて PASS。対象外・後続CIの項目は SKIP と理由を明示する。
+- NO: 必要な検査の未実行・FAIL・CRITICAL WARN がある場合。CIの合否は別に報告する。
 ```
 
 ## 関連スキル

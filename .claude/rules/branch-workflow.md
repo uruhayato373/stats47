@@ -94,6 +94,10 @@ develop→main の PR を開く / 既に開いていると、その commit を h
 
 **2026-12-03 に見張り役の `pull_request_target` の job を外した (カード CI-PR-TARGET-BLOCKED-01)**: GitHub が公開リポジトリで `pull_request_target` を既定で止める方針を 2026-12-02 から強制し ([Securely using pull_request_target](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target)、2026-12-03 確認)、PR #1323 の見張りの run は 3 回とも startup_failure になった。代わりに、リポジトリの squash の設定を「件名 = PR の題名・本文 = PR の説明」(`squash_merge_commit_title=PR_TITLE`・`squash_merge_commit_message=PR_BODY`) に変え、取り込んだコミットの件名がマージコミットに入らないようにした (2026-12-03 オーナー指示)。そのうえで、動かなくなった 2 job (先頭が skip 指定のときの品質チェックの起動し直し・マージコミットの skip 指定でのデプロイの起動) と、見張りが起動したデプロイのあとだけ Post-Deploy Smoke を起動していた `deploy-workers.yml` の job `post-deploy-smoke` を外した (オーナー指示)。残る見張り役は `workflow_run` の承認待ちの起動し直しだけ。**develop→main の PR の題名と説明に skip 指定を書かない。** 書くとマージコミットが push の run を止め、デプロイが起動しない。先頭が skip 指定で PR に必須チェックが付かないときは、上の「見張り役が効かないときの対処」のとおり後続の実コミットを push する。マージ後に `gh run list --workflow deploy-workers.yml --branch main --limit 3` でデプロイの run ができたかを確かめる手順は残す。
 
+#### 3,000 ファイルを超える取り込みでは `paths` の workflow が動かないことがある
+
+GitHub の `paths` は差分の先頭 3,000 ファイルだけを見る。2026-12-26 の PR #1508 (5,637 ファイル) では `data/metrics` の変更で動くはずの `ingest-new-metrics.yml` が起動しなかった。これを超える差分を develop・main へ入れたら、`paths` を持つ workflow の run ができたかを確かめ、無いものは手で起動する。PR の検査の範囲とデプロイの要否は `git diff` で決めるので影響を受けない。
+
 #### commit 件名にトークンを書かない
 
 GitHub は **commit メッセージ内のどこにあっても** skip トークン (`[skip ci]` / `[ci skip]` /

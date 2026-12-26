@@ -8,6 +8,8 @@ import { to2DigitPrefCode } from "@stats47/area";
 import { ChartLegend } from "@stats47/components";
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
 
+import { ChartErrorState } from "@/components/charts/ChartState";
+
 import { LEAFLET_MAP_COLORS } from "@/features/map-visualization/client";
 import { useThemePrefecture } from "@/features/theme-dashboard";
 
@@ -46,6 +48,7 @@ export function DepopulationMedicalMapClient({ summary }: Props) {
   const { selectedPrefectureCode } = useThemePrefecture();
   const [prefDetail, setPrefDetail] =
     useState<DepopulationMedicalPrefDetail | null>(null);
+  const [failedPrefCode, setFailedPrefCode] = useState<string | null>(null);
   const [isPending, startTransition] = useTransition();
   const detailCache = useRef<Map<string, DepopulationMedicalPrefDetail>>(
     new Map(),
@@ -74,11 +77,12 @@ export function DepopulationMedicalMapClient({ summary }: Props) {
     }
     setPrefDetail(null);
     startTransition(async () => {
-      const detail = await fetchPrefDetail(code2);
+      const detail = await fetchPrefDetail(code2).catch(() => null);
       if (detail) {
         detailCache.current.set(code2, detail);
         setPrefDetail(detail);
       }
+      setFailedPrefCode(detail ? null : selectedPrefectureCode);
     });
   }, [selectedPrefectureCode]);
 
@@ -114,7 +118,12 @@ export function DepopulationMedicalMapClient({ summary }: Props) {
         </span>
       </div>
       {selectedSummary ? (
-        isPending || !prefDetail ? (
+        !isPending && !prefDetail && failedPrefCode === selectedPrefectureCode ? (
+          <ChartErrorState
+            bordered={false}
+            message="地図データを読み込めませんでした。時間をおいて開き直してください。"
+          />
+        ) : isPending || !prefDetail ? (
           <Skeleton className="h-[420px] lg:h-[520px] w-full" />
         ) : (
           <>

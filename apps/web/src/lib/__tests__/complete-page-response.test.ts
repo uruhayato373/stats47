@@ -82,4 +82,25 @@ describe("complete HTML before Workers Cache", () => {
     expect(response.bodyUsed).toBe(false);
     expect(fetchPage).toHaveBeenCalledTimes(1);
   });
+
+  // middleware は描画の前に Cloudflare-CDN-Cache-Control を付け、OpenNext は 404/500 で Cache-Control しか直さない
+  it.each([["text/html", 500], ["text/plain", 503], ["text/html; charset=utf-8", 404]])(
+    "keeps a failed page (%s %s) out of the shared cache",
+    async (type, status) => {
+      const failed = new Response("failed", { status, headers: {
+        "Content-Type": type, "Cloudflare-CDN-Cache-Control": "public, max-age=86400", "Cache-Tag": "page",
+      } });
+      const response = await fetchCompletePageResponse(request, vi.fn().mockResolvedValue(failed));
+      expect(response.status).toBe(status);
+      expect(response.headers.get("Cache-Control")).toBe("private, no-store");
+      expect(response.headers.has("Cloudflare-CDN-Cache-Control")).toBe(false);
+      expect(response.headers.has("Cache-Tag")).toBe(false);
+      expect(await response.text()).toBe("failed");
+    },
+  );
+
+  it.each([301, 410])("keeps the intended cache headers of a %s", async (status) => {
+    const intended = new Response(null, { status, headers: { "Content-Type": "text/html", "Cloudflare-CDN-Cache-Control": "public, max-age=86400" } });
+    expect(await fetchCompletePageResponse(request, vi.fn().mockResolvedValue(intended))).toBe(intended);
+  });
 });

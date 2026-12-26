@@ -1,10 +1,10 @@
-<!-- data-source: suicide-ranking.json | generated: 2026-12-01T13:07:59.734Z -->
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="自殺者数ランキング" data-theme="dark" data-image-template="bar" data-domain-min="13.6" data-domain-max="21.8">
+<!-- data-source: suicide-ranking.json | generated: 2026-12-26T08:40:09.439Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="自殺率（日本人人口10万人当たり）ランキング" data-theme="dark" data-image-template="bar" data-domain-min="13.6" data-domain-max="21.8">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
-      <text x="64" y="120" font-size="72" font-weight="700">自殺者数ランキング</text>
+      <text x="64" y="120" font-size="44" font-weight="700">自殺率（日本人人口10万人当たり）ランキング</text>
       <text x="64" y="184" font-size="32" fill="#B5B5B5">2023年 · 単位：人 · 範囲：13.6–21.8</text>
-      <text x="64" y="230" font-size="30" fill="#B5B5B5">日本人人口10万人当たり</text>
+      <text x="64" y="222" font-size="30" fill="#B5B5B5">日本人人口10万人当たり</text><text x="64" y="260" font-size="30" fill="#B5B5B5">5位は2県が同点（図は1県）、42位は2県が同点（図は1県）</text>
       
     <rect x="64" y="280" width="952" height="60" rx="14" fill="#0f579f"/>
     <text x="92" y="321" font-size="32" font-weight="700" fill="#FFFFFF">上位5県</text>

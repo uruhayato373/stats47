@@ -1,0 +1,129 @@
+{
+  "fastSmall": [
+    {
+      "name": "山形県",
+      "aging": 6.1,
+      "count": 17.7,
+      "per": 31.2
+    },
+    {
+      "name": "福島県",
+      "aging": 6.3,
+      "count": 18,
+      "per": 29.5
+    }
+  ],
+  "speedRows": [
+    {
+      "label": "ゆるい",
+      "count": 29.2,
+      "per": 31.8,
+      "aging": 4
+    },
+    {
+      "label": "中くらい",
+      "count": 26.5,
+      "per": 33.7,
+      "aging": 5.1
+    },
+    {
+      "label": "急",
+      "count": 27.3,
+      "per": 38.8,
+      "aging": 6.05
+    }
+  ],
+  "minCount": 15.8,
+  "medianCount2023": 27.4,
+  "confidenceLevel": 95,
+  "n": 47,
+  "counts": -0.1,
+  "perCapita2019": 0.34,
+  "perCapita2023": 0.53,
+  "perCapitaExTokyo2019": 0.19,
+  "perCapitaExTokyo2023": 0.39,
+  "interval2019": {
+    "low": -0.01,
+    "high": 0.6
+  },
+  "interval2023": {
+    "low": 0.21,
+    "high": 0.76
+  },
+  "gap": [
+    {
+      "name": "秋田県",
+      "count": 21,
+      "per": 39,
+      "pop": -13
+    },
+    {
+      "name": "青森県",
+      "count": 27.5,
+      "per": 43.9,
+      "pop": -11.4
+    },
+    {
+      "name": "岩手県",
+      "count": 28.5,
+      "per": 43.5,
+      "pop": -10.5
+    }
+  ],
+  "minChange": 15.8,
+  "medianChange2019": 14.28,
+  "medianChange2023": 34.56,
+  "rows": [
+    {
+      "label": "人口比 2023まで",
+      "value": 0.53
+    },
+    {
+      "label": "人口比 2019まで",
+      "value": 0.34
+    },
+    {
+      "label": "件数 2023まで",
+      "value": -0.1
+    }
+  ],
+  "baseline": {
+    "perCapita2023": 0.53,
+    "medianChange2023": 34.56
+  },
+  "robustness": [
+    {
+      "case": "件数の増減率 (2013→2023年)",
+      "value": -0.1
+    },
+    {
+      "case": "人口当たり (2013→2019年)",
+      "value": 0.34
+    },
+    {
+      "case": "人口当たり (2013→2019年、東京都を除く)",
+      "value": 0.19
+    },
+    {
+      "case": "人口当たり (2013→2023年、東京都を除く)",
+      "value": 0.39
+    }
+  ],
+  "counter": [
+    {
+      "name": "石川県",
+      "change": 48,
+      "aging": 4.4
+    },
+    {
+      "name": "富山県",
+      "change": 47.4,
+      "aging": 4.4
+    },
+    {
+      "name": "島根県",
+      "change": 39.2,
+      "aging": 4.1
+    }
+  ]
+}

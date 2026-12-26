@@ -2,5 +2,17 @@
   "kind": "scatter",
   "xKey": "barber-beauty-salon-count-per-100k",
   "yKey": "cleaning-shop-count-per-100k",
-  "year": "x:2023/y:2023"
+  "year": "x:2023/y:2023",
+  "axes": {
+    "x": {
+      "metricKey": "barber-beauty-salon-count-per-100k",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cleaning-shop-count-per-100k",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
 }

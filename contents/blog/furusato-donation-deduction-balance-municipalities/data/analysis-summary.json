@@ -1,0 +1,150 @@
+{
+  "wards": 23,
+  "compensationRate": 75,
+  "costShare": 50,
+  "gapYear": 2022,
+  "n": 1740,
+  "losers": 171,
+  "grossLosers": 356,
+  "winners": 1569,
+  "nonGrant": 89,
+  "donationTotal": 13088,
+  "deductionTotal": 6233,
+  "loserShare": 9.8,
+  "grossShare": 20.5,
+  "top10Share": 56.4,
+  "rows": [
+    {
+      "label": "1万人未満",
+      "value": 1.1,
+      "gross": 5.1
+    },
+    {
+      "label": "1万〜5万人",
+      "value": 4.8,
+      "gross": 12.6
+    },
+    {
+      "label": "5万〜20万人",
+      "value": 18.5,
+      "gross": 36.2
+    },
+    {
+      "label": "20万人以上",
+      "value": 45.4,
+      "gross": 76.9
+    }
+  ],
+  "topWin": [
+    {
+      "name": "大阪府 泉佐野市",
+      "net": 229.4
+    },
+    {
+      "name": "北海道 白糠町",
+      "net": 223.3
+    },
+    {
+      "name": "宮崎県 都城市",
+      "net": 215.7
+    },
+    {
+      "name": "北海道 別海町",
+      "net": 211.4
+    },
+    {
+      "name": "宮崎県 宮崎市",
+      "net": 140.3
+    }
+  ],
+  "topLose": [
+    {
+      "name": "神奈川県 川崎市",
+      "net": -126.7
+    },
+    {
+      "name": "東京都 世田谷区",
+      "net": -126.4
+    },
+    {
+      "name": "東京都 港区",
+      "net": -88.4
+    },
+    {
+      "name": "東京都 大田区",
+      "net": -69
+    },
+    {
+      "name": "東京都 江東区",
+      "net": -61
+    }
+  ],
+  "designated": {
+    "losers": 7,
+    "total": 20
+  },
+  "designatedGross": 18,
+  "nagoya": {
+    "before": -40.9,
+    "after": 120.6
+  },
+  "baseline": {
+    "loserShare": 9.8,
+    "medianNet": 2.07
+  },
+  "robustness": [
+    {
+      "case": "交付税の埋め合わせを入れる",
+      "value": 171
+    },
+    {
+      "case": "埋め合わせを入れない",
+      "value": 356
+    },
+    {
+      "case": "受入額の半分を経費として引く",
+      "value": 259
+    },
+    {
+      "case": "東京23区を除く",
+      "value": 148
+    }
+  ],
+  "counter": [
+    {
+      "name": "神奈川県 川崎市",
+      "net": -126.7,
+      "grant": false
+    },
+    {
+      "name": "神奈川県 横浜市",
+      "net": -51.6,
+      "grant": true
+    },
+    {
+      "name": "大阪府 大阪市",
+      "net": -35.9,
+      "grant": true
+    },
+    {
+      "name": "埼玉県 さいたま市",
+      "net": -22,
+      "grant": true
+    },
+    {
+      "name": "広島県 広島市",
+      "net": -15.2,
+      "grant": true
+    },
+    {
+      "name": "岡山県 岡山市",
+      "net": -2,
+      "grant": true
+    },
+    {
+      "name": "神奈川県 相模原市",
+      "net": -2,
+      "grant": true
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import 'server-only';
 import { findGeoSourcePage } from '@stats47/data-configs/geo';
 import { GIS_DATASETS_BY_ID, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
+import { logger } from '@stats47/logger/server';
 import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 import {
@@ -27,7 +28,8 @@ export async function loadGeoSourceCatalog() {
         return [{...item,assetCount:files?.length??item.assetCount}];
       }),
     };
-  } catch {
+  } catch (error) {
+    logger.error({ error, key: GEO_SOURCE_CATALOG_KEY }, 'GISデータ一覧を読めませんでした');
     return null;
   }
 }
@@ -46,7 +48,8 @@ export async function loadGeoSourceItem(dataId: string) {
     return item?.dataId === dataId && item.version === meta.latestVersion
       ? approvedAssets(withReadableGeoSourceLabels(item), meta, findGeoSourcePage(dataId,item.version))
       : null;
-  } catch {
+  } catch (error) {
+    logger.error({ error, dataId }, 'GISデータの項目を読めませんでした');
     return null;
   }
 }

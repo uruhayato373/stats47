@@ -1,0 +1,21 @@
+{
+  "question": "M02-4 販売農家が大きく減った県で、農業産出額も減ったのか",
+  "metrics": [
+    {
+      "alias": "farms",
+      "key": "commercial-farm-households",
+      "years": [
+        2009,
+        2019
+      ]
+    },
+    {
+      "alias": "output",
+      "key": "agricultural-output",
+      "years": [
+        2009,
+        2019
+      ]
+    }
+  ]
+}

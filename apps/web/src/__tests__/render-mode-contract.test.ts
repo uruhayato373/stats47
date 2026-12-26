@@ -33,7 +33,7 @@ const KEYED_STATIC_PARAMS_PAGES: ReadonlyArray<{ file: string; reason: string }>
 const REVALIDATE_WITHOUT_STATIC_PARAMS_PAGES: ReadonlyArray<{ file: string; reason: string }> = [
   { file: "geo/[analysisSlug]/[prefCode]/[stage]/page.tsx", reason: "searchParams (?group=) を読むので ISR にならない。URL-QUERY-INVENTORY-01 で移行判断。" },
   { file: "geo/[analysisSlug]/page.tsx", reason: "searchParams (?pref= ほか) を読むので ISR にならない。URL-QUERY-INVENTORY-01 で移行判断。" },
-  { file: "geo/data/[analysisSlug]/[prefCode]/page.tsx", reason: "未対応。読み取り失敗時に notFound を保存しないかを確かめてから空配列を足す (Geo は CPU の約 2%)。" },
+  { file: "geo/data/[analysisSlug]/[prefCode]/page.tsx", reason: "未対応。読み取り失敗は投げるようにしたので、空配列を足せる (Geo は CPU の約 2%)。" },
   { file: "geo/layers/[layerSlug]/page.tsx", reason: "searchParams (?pref=) を読むので ISR にならない。URL-QUERY-INVENTORY-01 で移行判断。" },
   { file: "geo/population-station-access/[prefCode]/[stage]/page.tsx", reason: "未対応。読み取り失敗時に notFound を保存しないかを確かめてから空配列を足す (Geo は CPU の約 2%)。" },
 ];

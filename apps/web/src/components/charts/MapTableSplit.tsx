@@ -6,6 +6,8 @@ import { cn } from "@stats47/components";
 import { Tabs, TabsList, TabsTrigger } from "@stats47/components/atoms/ui/tabs";
 import { Map as MapIcon, Table as TableIcon } from "lucide-react";
 
+import { trackUiInteraction } from "@/lib/analytics/events";
+
 export type MapTableTab = "map" | "table";
 
 interface MapTableSplitProps {
@@ -15,8 +17,6 @@ interface MapTableSplitProps {
   table: ReactNode;
   /** 狭い幅で最初に見せる側 (既定は地図) */
   defaultTab?: MapTableTab;
-  /** 狭い幅でタブを切り替えたとき (計測用) */
-  onTabChange?: (tab: MapTableTab) => void;
   /** 2 つのパネルの上に重ねるもの (読み込み中の幕など) */
   overlay?: ReactNode;
 }
@@ -39,7 +39,7 @@ function panelClassName(isActive: boolean, className: string) {
  * Tailwind はソースの文字列からクラスを作るので、境界の @min-[640px]/viz は組み立てずに書く。
  * 地図は表と同じ高さに伸び、表の左には線を 1 本だけ引く (カードどうしの余白を置かない)。
  */
-export function MapTableSplit({ map, table, defaultTab = "map", onTabChange, overlay }: MapTableSplitProps) {
+export function MapTableSplit({ map, table, defaultTab = "map", overlay }: MapTableSplitProps) {
   const [activeTab, setActiveTab] = useState<MapTableTab>(defaultTab);
 
   return (
@@ -50,7 +50,8 @@ export function MapTableSplit({ map, table, defaultTab = "map", onTabChange, ove
         onValueChange={(value) => {
           const next: MapTableTab = value === "table" ? "table" : "map";
           setActiveTab(next);
-          onTabChange?.(next);
+          // 計測はこの部品だけが送る (呼び出し側に任せると、市区町村のランキングのように送り忘れるページが出る)
+          trackUiInteraction({ action: "tab_switch", target: next });
         }}
       >
         <TabsList aria-label="地図と表の切り替え" className="grid min-h-[52px] w-full grid-cols-2">

@@ -157,4 +157,29 @@ describe("fetchRankingValuesAction", () => {
       expect(result.error.message).toBe("string error");
     }
   });
+
+  it("計算値を読めず代替計算も空なら、空の成功ではなく失敗を返す", async () => {
+    mockReadRankingItem.mockResolvedValue({ success: true, data: mockRankingItem });
+    mockReadNormalizedRankingValues.mockResolvedValue({ success: false, error: new Error("R2 timeout") });
+    mockComputeNormalization.mockResolvedValue([]);
+    expect((await fetchRankingValuesAction("population", "prefecture", "2024", "per_population")).success).toBe(false);
+
+    // 代替計算で値が出れば、読めなかったことは結果に影響しない
+    mockComputeNormalization.mockResolvedValue(mockValues);
+    expect((await fetchRankingValuesAction("population", "prefecture", "2024", "per_population")).success).toBe(true);
+  });
+
+  it("別の指標の系列で、代わりの年の値を読めなければ失敗を返す", async () => {
+    const seriesItem = {
+      ...mockRankingItem,
+      availableYears: [{ yearCode: "2023", yearName: "2023年" }],
+      calculation: { normalizationOptions: [{ type: "series", metric: "per-employee", label: "1人当たり" }] },
+    } as unknown as RankingItem;
+    mockReadRankingItem.mockResolvedValue({ success: true, data: seriesItem });
+    mockReadRankingValues
+      .mockResolvedValueOnce({ success: true, data: [] })
+      .mockResolvedValueOnce({ success: false, error: new Error("R2 timeout") });
+    expect((await fetchRankingValuesAction("population", "prefecture", "2024", "per-employee")).success).toBe(false);
+    expect(mockReadRankingValues).toHaveBeenLastCalledWith("per-employee", "prefecture", "2023");
+  });
 });

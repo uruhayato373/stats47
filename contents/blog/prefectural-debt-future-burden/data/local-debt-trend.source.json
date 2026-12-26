@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "local-debt-current"
+  ],
+  "year": "1975-2022",
+  "unit": "兆円",
+  "label": "都道府県の地方債現在高の推移",
+  "source": "r2:app/ranking/local-debt-current/values.json",
+  "transform": "47都道府県の値の合計",
+  "upstream": "metric config (data/metrics) → e-Stat → R2 app/ranking"
+}

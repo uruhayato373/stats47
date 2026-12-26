@@ -1,0 +1,13 @@
+{
+  "kind": "ranking",
+  "rankingKey": "minimum-wage-by-region",
+  "year": "2024",
+  "unit": "円",
+  "label": "地域別最低賃金",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/minimum-wage-by-region/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug minimum-wage-1000yen-breakthrough --keys minimum-wage-by-region --data-name minimum-wage-top5-bottom5",
+  "fetchedAt": "2026-06-23T05:18:00.334Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

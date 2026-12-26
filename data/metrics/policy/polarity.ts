@@ -39,6 +39,9 @@ export interface PolarityEntry {
 
 /** 明示的に極性が確定した metric のみ。未収載 = 未割当 (推測しない)。 */
 export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
+  // 2026-12-26 震度観測の回数。
+  "day-count-max-temperature-40c-plus": { polarity: "neutral", evidence: "気候の特徴で、良し悪しではない。" },
+  "earthquake-count-seismic-intensity-1-plus": { polarity: "higher-is-worse", evidence: "地震の揺れを観測した回数で、多いほど揺れを受ける機会が多い" },
   // 2026-12-24 旅行消費単価 2 指標。
   "domestic-travel-spending-per-visitor-by-destination": { polarity: "neutral", evidence: "旅行者1人当たりの消費額は旅行の日数や目的の構成でも変わる量で、高いことの良し悪しは決まらない" },
   "inbound-travel-spending-per-visitor-by-destination": { polarity: "neutral", evidence: "旅行者1人当たりの消費額は旅行の日数や目的の構成でも変わる量で、高いことの良し悪しは決まらない" },
@@ -434,6 +437,16 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   "chestnut-harvest-volume": { polarity: "neutral", evidence: "気候と農地の広さで決まる産地の規模で、多いほど望ましいとは言えない。" },
   "kiwifruit-harvest-volume": { polarity: "neutral", evidence: "気候と農地の広さで決まる産地の規模で、多いほど望ましいとは言えない。" },
   "standard-financial-scale-municipal": { polarity: "neutral", evidence: "人口の多い市区町村ほど大きくなる財政の規模で、財政の良し悪しを表さない。" },
+  "own-source-revenue-ratio-municipal": { polarity: "neutral", evidence: "自主財源比率は税源の立地・ふるさと納税の寄附金・基金の取り崩しで動き、行政の水準や財政運営の良否をそのまま示さない。 (2026-12-26 追加)" },
+  "local-allocation-tax-ratio-municipal": { polarity: "neutral", evidence: "地方交付税の割合は税収と行政需要の差を国が補う制度の結果で、財政運営の良否を示さない。 (2026-12-26 追加)" },
+  "public-assistance-expense-ratio-municipal": { polarity: "neutral", evidence: "生活保護費の割合は受給世帯・医療費・福祉事務所の設置の有無で決まり、地域や受給者の良否を示さない。 (2026-12-26 追加)" },
+  "local-bond-balance-per-capita-municipal": { polarity: "neutral", evidence: "1人当たり地方債現在高は施設整備の時期・地方交付税で補われる額・人口規模で変わり、額だけで財政運営の良否を判断できない。 (2026-12-26 追加)" },
+  "crude-birth-rate-city": { polarity: "neutral", evidence: "粗出生率は年齢構成に左右され、高低を地域や個人の良否へ結び付けない。 (2026-12-26 追加)" },
+  "crude-death-rate-city": { polarity: "neutral", evidence: "粗死亡率は高齢化の度合いに左右され、年齢を調整していないため健康状態や医療の良否を示さない。 (2026-12-26 追加)" },
+  "physicians-in-medical-facilities-per-100k-city": { polarity: "neutral", evidence: "医師は従業地で数えるため、大病院の立地で大きく変わり、住民が受けられる医療の良否を示さない。 (2026-12-26 追加)" },
+  "projected-population-index-2050-city": { polarity: "neutral", evidence: "推計人口の指数は現在の年齢構成と人口移動の仮定による将来の見通しで、地域の良否を示さない。 (2026-12-26 追加)" },
+  "elementary-school-students-per-school-city": { polarity: "neutral", evidence: "1校当たり児童数は学校の規模で、大小のどちらが教育に望ましいかを示さない。 (2026-12-26 追加)" },
+  "junior-high-school-students-per-school-city": { polarity: "neutral", evidence: "1校当たり生徒数は学校の規模で、大小のどちらが教育に望ましいかを示さない。 (2026-12-26 追加)" },
   "manufacturing-shipment-amount-per-establishment-city": { polarity: "neutral", evidence: "1事業所当たりの製造品出荷額等は大規模工場の立地と業種構成で決まり、生産性・賃金・地域の豊かさの良否を示さない (2026-11-30 追加)" },
   "food-manufacturing-shipment-amount": { polarity: "neutral", evidence: "食料品製造品出荷総額は生産量・価格・事業所規模で変わり、純利益や一人当たり生産性とは異なる。" },
   "foreign-employing-establishment-count": { polarity: "neutral", evidence: "外国人雇用の届出事業所数は産業規模と雇用の広がりを示すが、待遇・権利保障・定着の成果を示さない。" },
@@ -3933,6 +3946,8 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
  * 後から根拠が出れば METRIC_POLARITY へ移す。ここに残すのは同じ議論の再演を防ぐため。
  */
 export const EXCLUDED_FROM_SEED: ReadonlyArray<{ key: string; reason: string }> = [
+  // 人工死産率
+  { key: "induced-stillbirth-rate", reason: "母体保護法による中絶を含み、価値判断が分かれる指標で、良し悪しを機械が決めるべきでない" },
   // 人工妊娠中絶実施率
   { key: "abortion-rate", reason: "価値判断が分かれる指標で、良し悪しを機械が決めるべきでない" },
   // 労働者災害補償保険給付平均支給額

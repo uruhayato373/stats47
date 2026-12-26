@@ -101,10 +101,13 @@ export async function POST(request: Request): Promise<NextResponse> {
     return jsonResponse({ error: "Unauthorized" }, 401);
   }
 
-  let body: PurgeRequestBody;
+  let body: PurgeRequestBody | null;
   try {
-    body = (await request.json()) as PurgeRequestBody;
+    body = (await request.json()) as PurgeRequestBody | null;
   } catch {
+    return jsonResponse({ error: "Invalid JSON body" }, 400);
+  }
+  if (typeof body !== "object" || body === null) {
     return jsonResponse({ error: "Invalid JSON body" }, 400);
   }
 

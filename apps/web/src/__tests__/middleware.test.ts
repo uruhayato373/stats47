@@ -497,6 +497,25 @@ describe('動的コンテンツの soft-404 防止', () => {
     return nextRequest;
   }
 
+  // 県コードの正しい旧ダッシュボードは県ページへ。/dashboard の一括 410 が先に走ると転送に届かない
+  test.each(['/dashboard/13000', '/dashboard/13000/population', '/administrativefinancial/expenditure/dashboard/13000'])(
+    '旧ダッシュボード %s は県ページへ 301', (pathname) => {
+      const response = middleware(request(pathname));
+      expect(response.status).toBe(301);
+      expect(response.headers.get('location')).toBe('https://stats47.jp/areas/13000');
+    }
+  );
+
+  test.each(['/dashboard', '/dashboard/99000', '/dashboard/tokyo', '/unknown/x/dashboard/13000'])(
+    '転送先の決まらない旧ダッシュボード %s は 410', (pathname) => {
+      expect(middleware(request(pathname)).status).toBe(410);
+    }
+  );
+
+  test.each(['/tag/%E3%81', '/tag/%'])('復号できないタグ URL %s は 500 にせず 410', (pathname) => {
+    expect(middleware(request(pathname)).status).toBe(410);
+  });
+
   test('未登録 ranking key は page の notFound に委譲せず 410', () => {
     expect(
       middleware(request('/ranking/food-consumption-expenditure')).status

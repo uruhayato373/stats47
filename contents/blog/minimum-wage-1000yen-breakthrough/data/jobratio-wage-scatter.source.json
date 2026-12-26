@@ -1,0 +1,51 @@
+{
+  "kind": "scatter",
+  "xKey": "active-job-opening-ratio",
+  "yKey": "minimum-wage-by-region",
+  "year": "x:2022/y:2024",
+  "xSource": "r2:app/ranking/active-job-opening-ratio/values.json",
+  "ySource": "r2:app/ranking/minimum-wage-by-region/values.json",
+  "verifiedBy": "article-link+axis-range",
+  "note": "記事 /ranking/ リンク key を SSOT値域で x/y 軸に割当 (著者由来=信頼)。x/y は元SVGの軸目盛レンジ適合で決定。点値照合不可のため verifiedMatchRate なし。",
+  "rangeVerification": {
+    "x": {
+      "svgRange": [
+        0.8,
+        2
+      ],
+      "ssotRange": [
+        0.88,
+        1.94
+      ],
+      "scale": 1,
+      "cov": 1
+    },
+    "y": {
+      "svgRange": [
+        960,
+        1160
+      ],
+      "ssotRange": [
+        951,
+        1163
+      ],
+      "scale": 1,
+      "cov": 0.943
+    }
+  },
+  "restoredFrom": "restore-scatter-from-svg.mjs",
+  "restore": "node .claude/scripts/blog/restore-scatter-from-svg.mjs --base minimum-wage-1000yen-breakthrough/jobratio-wage-scatter --apply",
+  "fetchedAt": "2026-06-20T22:22:29.654Z",
+  "axes": {
+    "x": {
+      "metricKey": "active-job-opening-ratio",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "minimum-wage-by-region",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -4,7 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const salesAmountPrivate: MetricConfig = {
   "key": "sales-amount-private",
   "title": "売上金額",
-  "subtitle": "個人事業所（商業統計）",
+  "subtitle": "民営",
+  "note": "民営事業所の売上（収入）金額の合計。個人経営の事業所だけの値ではない。",
   "unit": "百万円",
   "category": "economy",
   "source": {

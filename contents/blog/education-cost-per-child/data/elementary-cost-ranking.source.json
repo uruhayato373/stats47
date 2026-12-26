@@ -1,0 +1,13 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-child-public-elementary-school-expenditure-pref-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "公立小学校費",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/per-child-public-elementary-school-expenditure-pref-municipal/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-cost-per-child --keys per-child-public-elementary-school-expenditure-pref-municipal --data-name elementary-cost-ranking",
+  "fetchedAt": "2026-06-23T05:16:30.208Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

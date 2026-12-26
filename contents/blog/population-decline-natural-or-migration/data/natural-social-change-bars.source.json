@@ -1,0 +1,15 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/total-population/values.json + r2:app/stats/births/values.json + r2:app/stats/death-count/values.json",
+  "transform": "2020年と2015年の人口の差から、2016〜2020年の出生数と死亡数の差を引いて移動などの増減とし、それぞれ2015年の人口で割る",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    },
+    {
+      "label": "人口動態調査"
+    }
+  ]
+}

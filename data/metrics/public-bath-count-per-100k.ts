@@ -7,6 +7,7 @@ export const publicBathCountPer100k: MetricConfig = {
   "subtitle": "人口10万人当たり",
   "denominator": { "kind": "population", "per": 100000 },
   "unit": "所",
+  "seoNote": "一般公衆浴場には銭湯が含まれます。人口比の順位です。",
   "category": "commercial",
   "source": {
     "kind": "estat",

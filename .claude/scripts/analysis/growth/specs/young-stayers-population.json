@@ -1,0 +1,14 @@
+{
+  "question": "B11 20代が地元に残る町は将来も人口が減りにくいのか",
+  "metrics": [
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2015,
+        2020,
+        2025
+      ]
+    }
+  ]
+}

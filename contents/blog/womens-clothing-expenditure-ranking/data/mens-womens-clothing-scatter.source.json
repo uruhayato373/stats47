@@ -1,0 +1,30 @@
+{
+  "kind": "derived",
+  "description": "婦人用洋服消費支出額 × 男性用洋服消費支出額の都道府県別散布図。2つのランキングデータを areaCode で JOIN したもの。",
+  "sources": [
+    {
+      "kind": "ranking",
+      "rankingKey": "womens-clothing-consumption-expenditure",
+      "year": "2025"
+    },
+    {
+      "kind": "ranking",
+      "rankingKey": "mens-clothing-consumption-expenditure",
+      "year": "2025"
+    }
+  ],
+  "transform": "areaCode で JOIN、x=男性用洋服支出額、y=婦人用洋服支出額",
+  "restore": "R2 app/ranking/womens-clothing-consumption-expenditure/values.json と app/ranking/mens-clothing-consumption-expenditure/values.json の2025年の値を areaCode で join し points を再構築",
+  "axes": {
+    "x": {
+      "metricKey": "mens-clothing-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "womens-clothing-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

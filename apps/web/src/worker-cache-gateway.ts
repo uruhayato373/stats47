@@ -34,7 +34,7 @@ export class CachedApp extends WorkerEntrypoint<CloudflareEnv> {
 }
 
 /**
- * 認証・preview・RSC を Worker 実行前キャッシュから除外する gateway。
+ * 認証・preview・RSC・覚えている県で変わるテーマページを Worker 実行前キャッシュから除外する gateway。
  * default entrypoint 自体は wrangler.toml で cache.enabled=false に固定する。
  *
  * ここは **flight ヘッダーが残っている唯一の層**。Next.js の middleware adapter は
@@ -47,7 +47,7 @@ export default {
     env: CloudflareEnv,
     ctx: WorkerExecutionContext,
   ): Promise<Response> {
-    const response = shouldBypassPageCache(request)
+    const response = shouldBypassPageCache(request, new URL(request.url).pathname)
       ? await openNextWorker.fetch(request, env, ctx)
       : await (ctx.exports.CachedApp as CachedAppBinding).fetch(request);
 

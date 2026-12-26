@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "農林水産省の生産農業所得統計の品目別の産出額構成比 (e-Stat 0003273643)、耕地面積統計、気象の観測値",
+  "transform": "県ごとの品目の産出額の割合と、耕地に占める田の割合、10年平均の気温・日照時間・降水量との相関係数の絶対値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "生産農業所得統計"
+    },
+    {
+      "label": "耕地及び作付面積統計"
+    }
+  ]
+}

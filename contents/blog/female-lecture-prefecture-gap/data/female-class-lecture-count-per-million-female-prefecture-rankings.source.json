@@ -1,0 +1,13 @@
+{
+  "kind": "ranking",
+  "rankingKey": "female-class-lecture-count-per-million-female",
+  "year": "2020",
+  "unit": "学級･講座",
+  "label": "女性学級・講座数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/female-class-lecture-count-per-million-female/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug female-lecture-prefecture-gap --keys female-class-lecture-count-per-million-female --data-name female-class-lecture-count-per-million-female-prefecture-rankings",
+  "fetchedAt": "2026-06-23T05:16:45.975Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "correlation",
+  "base": "sex-ratio-age-20-39",
+  "pair": "unmarried-ratio-male-30-34",
+  "xKey": "sex-ratio-age-20-39",
+  "yKey": "unmarried-ratio-male-30-34",
+  "pearsonR": 0.4304443427571846,
+  "partialRPopulation": null,
+  "unit": " × ％",
+  "label": "sex-ratio-age-20-39 と 未婚者割合 の関係",
+  "source": "r2:app/ranking/sex-ratio-age-20-39/values.json (2020) × r2:app/ranking/unmarried-ratio-male-30-34/values.json (2020)",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug sex-ratio-age-20-39-vs-unmarried-ratio-male-30-34 --base sex-ratio-age-20-39 --pair unmarried-ratio-male-30-34 --data-name sex-ratio-age-20-39--unmarried-ratio-male-30-34",
+  "axes": {
+    "x": {
+      "metricKey": "sex-ratio-age-20-39",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "unmarried-ratio-male-30-34",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/furusato-donation-amount-city/cities.json + r2:app/stats/per-taxpayer-taxable-income/cities.json + r2:app/stats/total-population/cities.json",
+  "transform": "1人当たりの受入額 (2018〜2020年度の平均) で市区町村を3区分し、区分ごとの納税者1人当たり所得の増減率 (2017→2024年度) の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "ふるさと納税の現況調査"
+    },
+    {
+      "label": "市町村税課税状況等の調"
+    }
+  ]
+}

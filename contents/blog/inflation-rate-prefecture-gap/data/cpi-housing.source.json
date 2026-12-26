@@ -1,0 +1,16 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cpi-change-rate-housing",
+  "year": "2025",
+  "unit": "",
+  "label": "",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/cpi-change-rate-housing/values.json",
+  "upstream": "metric config → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inflation-rate-prefecture-gap --keys cpi-change-rate-housing --data-name cpi-housing",
+  "verifiedMatchRate": 100,
+  "generatedBy": "backfill-source.mjs",
+  "note": "source-backfill: jsonの値をSSOTと照合しrankingKey+年を確定",
+  "refreshedFromYear": "2025",
+  "fetchedAt": "2026-12-26T00:00:00.000Z"
+}

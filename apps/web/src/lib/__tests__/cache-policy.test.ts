@@ -1,6 +1,8 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 
+import { THEME_PREFECTURE_COOKIE_NAME } from "@/features/theme-dashboard/lib/theme-prefecture-preference";
+
 import {
   createPageCachePurgeTags,
   enforcePageCacheBypass,
@@ -16,6 +18,7 @@ import {
   resolvePageCacheHeaders,
   shouldBypassPageCache,
 } from "../cache-policy";
+
 
 function request(method = "GET", headers: HeadersInit = {}): Pick<Request, "headers" | "method"> {
   return { method, headers: new Headers(headers) };
@@ -106,13 +109,38 @@ describe("shouldBypassPageCache: ISR の再描画要求", () => {
   // memory queue (open-next.config.ts) は x-prerender-revalidate 付きの HEAD を自分自身へ投げる。
   // Workers Cache が答えると Next.js に届かず、期限切れの描画が作り直されない
   it("x-prerender-revalidate 付きの HEAD は Workers Cache を通さない", () => {
-    expect(shouldBypassPageCache(request("HEAD", { [ISR_REVALIDATE_REQUEST_HEADER]: "preview-id" }))).toBe(true);
+    expect(shouldBypassPageCache(request("HEAD", { [ISR_REVALIDATE_REQUEST_HEADER]: "preview-id" }), "/")).toBe(true);
   });
 
   it("ヘッダーの無い HEAD / GET は従来どおり Workers Cache を通す", () => {
-    expect(shouldBypassPageCache(request("HEAD"))).toBe(false);
-    expect(shouldBypassPageCache(request("GET"))).toBe(false);
+    expect(shouldBypassPageCache(request("HEAD"), "/")).toBe(false);
+    expect(shouldBypassPageCache(request("GET"), "/")).toBe(false);
   });
+});
+
+describe("shouldBypassPageCache: 覚えている県で内容が変わるテーマページ", () => {
+  // /themes/<テーマ> は Cookie の県で転送先と初期表示を変える。共有キャッシュに入ると、別の読者の県が配られ、
+  // 受け取った人の覚えている県まで上書きされる
+  const remembered = { cookie: `_ga=abc; ${THEME_PREFECTURE_COOKIE_NAME}=13000` };
+
+  it.each(["/themes/ports", "/themes/aging-society"])("県を覚えている読者の %s は共有しない", (pathname) => {
+    expect(shouldBypassPageCache(request("GET", remembered), pathname)).toBe(true);
+    const headers = resolvePageCacheHeaders(request("GET", remembered), pathname);
+    expect(headers.cacheControl).toBe(PRIVATE_PAGE_CACHE_CONTROL);
+    expect(headers.cloudflareCdnCacheControl).toBeUndefined();
+    expect(headers.cacheTag).toBeUndefined();
+  });
+
+  it("県を覚えていない読者のテーマページは共有キャッシュを維持する", () => {
+    expect(shouldBypassPageCache(request("GET", { cookie: "_ga=abc" }), "/themes/ports")).toBe(false);
+  });
+
+  it.each(["/", "/themes", "/ranking/total-population", "/areas/13000/aging-society"])(
+    "Cookie の県を読まない %s は、県を覚えていても共有キャッシュを維持する",
+    (pathname) => {
+      expect(shouldBypassPageCache(request("GET", remembered), pathname)).toBe(false);
+    },
+  );
 });
 
 describe("middleware は flight ヘッダーを観測できない (Next.js の仕様)", () => {
