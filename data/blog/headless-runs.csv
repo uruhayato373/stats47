@@ -1396,3 +1396,15 @@ b500-g10-a1-12261547,2026-12-26,avg-propensity-to-consume-worker-households-shar
 b500-g10-a1-12261547,2026-12-26,motorcycle-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56651,24555,0.4721,pass,PASS,179
 b500-g10-a1-12261547,2026-12-26,adult-sneakers-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52188,28687,0.4956,pass,PASS,212
 b500-g10-a1-12261547,2026-12-26,fresh-fruits-group-consumption-fresh-vegetables-consumption-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39080,31145,0.4678,pass,PASS,226
+b500-g10-a2-12261558,2026-12-26,densely-inhabited-district-population-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37409,13355,0.2832,pass,PASS,97
+b500-g10-a2-12261558,2026-12-26,marine-fishery-catch-top10-overlap-basics,claude-sonnet,claude-sonnet,low,3,2,50055,18254,0.3827,pass,PASS,129
+b500-g10-a2-12261558,2026-12-26,elementary5-weekly-exercise-420min-rate-male-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37774,10920,0.2603,pass,PASS,77
+b500-g10-a2-12261558,2026-12-26,hobby-participation-rate-tea-ceremony-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,39935,25762,0.4173,pass,PASS,194
+b500-g10-a2-12261558,2026-12-26,treatment-rate-circulatory-inpatient-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58953,15369,0.3895,pass,PASS,111
+b500-g10-a2-12261558,2026-12-26,general-hospital-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33481,10652,0.2404,pass,PASS,79
+b500-g10-a2-12261558,2026-12-26,road-bridge-condition-iii-count-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,38896,14804,0.3036,pass,PASS,108
+b500-g10-a2-12261558,2026-12-26,university-count-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,1,28150,9420,0.2068,pass,PASS,69
+b500-g10-a2-12261558,2026-12-26,wooden-dwellings-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,36642,17610,0.3227,pass,PASS,125
+b500-g10-a2-12261558,2026-12-26,sanitation-expenses-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22515,6401,0.1541,reject,,46
+b500-g10-a2-12261558,2026-12-26,row-house-ratio-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,43798,16161,0.3368,pass,REVISE,119
+b500-g10-a2-12261558,2026-12-26,public-assistance-facility-residents-per-1000-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36291,13704,0.2822,pass,REVISE,104

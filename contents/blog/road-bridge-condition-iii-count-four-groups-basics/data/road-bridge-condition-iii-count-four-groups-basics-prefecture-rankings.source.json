@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-bridge-condition-iii-count",
+  "year": "2025",
+  "unit": "橋",
+  "label": "道路橋の判定区分Ⅲの施設数",
+  "source": "r2:app/ranking/road-bridge-condition-iii-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-bridge-condition-iii-count-four-groups-basics --keys road-bridge-condition-iii-count --year 2025"
+}

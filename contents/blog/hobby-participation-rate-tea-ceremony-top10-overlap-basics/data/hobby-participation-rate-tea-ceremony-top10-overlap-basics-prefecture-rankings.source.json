@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-tea-ceremony",
+  "year": "2021",
+  "unit": "％",
+  "label": "茶道の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-tea-ceremony/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-tea-ceremony-top10-overlap-basics --keys hobby-participation-rate-tea-ceremony --year 2021"
+}

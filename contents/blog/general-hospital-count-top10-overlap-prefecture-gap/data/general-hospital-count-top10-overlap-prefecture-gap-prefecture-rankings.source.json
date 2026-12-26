@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-hospital-count",
+  "year": "2024",
+  "unit": "施設",
+  "label": "一般病院数",
+  "source": "r2:app/ranking/general-hospital-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-hospital-count-top10-overlap-prefecture-gap --keys general-hospital-count --year 2024"
+}

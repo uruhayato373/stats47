@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-bridge-diagnosed-count",
+  "year": "2025",
+  "unit": "橋",
+  "label": "道路橋の診断済総数",
+  "source": "r2:app/ranking/road-bridge-diagnosed-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-bridge-condition-iii-count-four-groups-basics --keys road-bridge-diagnosed-count --year 2025"
+}

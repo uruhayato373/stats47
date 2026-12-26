@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elementary5-weekly-exercise-420min-rate-male",
+  "yKey": "elementary5-fitness-score-male",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "％ × 点",
+  "source": "r2:app/ranking/elementary5-weekly-exercise-420min-rate-male/values.json × r2:app/ranking/elementary5-fitness-score-male/values.json",
+  "label": "小学5年男子の週420分以上運動割合と小学5年男子の体力合計点",
+  "pearsonR": 0.2440602643436768,
+  "axes": {
+    "x": {
+      "metricKey": "elementary5-weekly-exercise-420min-rate-male",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary5-fitness-score-male",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}
