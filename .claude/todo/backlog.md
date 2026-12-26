@@ -1556,6 +1556,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 2026-12-25 品質ゲートは、県を除いて計算した相関係数を散布図全体の値と照らして CORRELATION_MISMATCH を出す (出生率の記事で 3 件の誤検知)。図のデータを先に 2 桁へ丸めると、描画の丸めと重なって値がずれる (高知県 0.6487 が 0.7 と表示)
 - **観測 (2026-12-26)** 成長キューA1・A3 (data/reviews/analyses/2026-12-26-growth-ctr.md、同 growth-search-loss.md): seo-hand-written-fact が「47都道府県2023」形の手書き年を通す。2指標を扱う記事の順位照合が指標を取り違え、国宝の記事が quality-gate を通らない。ランキングの題と説明の型が全国の総数・平均を持たない。見出しで始まる公開記事がある。sales-amount-private は副題を「民営」へ直したので公開中のAI解説の作り直しが要る。指標の表示名と出典の区分名を突き合わせる検査が無い
 - **観測 (2026-12-26)** 成長キューA2 (data/reviews/analyses/2026-12-26-growth-year-refresh.md): 図の描き直しは、ファイル名から型を判定できない図を黙って飛ばし成功扱いにする。物価の1本は本文2025年・図2024年でも quality-gate を通った。小数0桁の指標は1未満の購入数量が図で0に丸まる。出典が複数の指標は、図の下端が年と合わない最初の出典名になる。cc-estat-07-birthrate-line は API キーの無い環境で STATS_TABLE_UNVERIFIED になる
+- **観測 (2026-12-26)** 成長キューA2の審査: tutoring-cost-university-advancement-gap は issue:E02 と E02-1 の答えに配線されているが、本文に学力も国公立の値も無い。vacant-house-crisis などの data/*.source.json に無関係な世帯数の注記 (314,330 を含む) が混入している。inflation-rate-prefecture-gap と cpi-change-regional-pattern は題材がほぼ重なる (統合は成長キューA5で判断)
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
