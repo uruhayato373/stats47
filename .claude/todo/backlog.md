@@ -1754,6 +1754,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 2026-12-26 上限を超えた W50 の related-articles.csv は分冊にして例外から外した (METRICS-SNAPSHOT-SIZE-01)。残る恒久の直しは color-policies/policies.json。別件: develop の Visualization Render Golden が checkout だけで 10 分の制限を使い切り取り消しになった (run 51853555714・再実行で合格)
 - **観測 (2026-12-26)** 2026-12-26 seo-keyword-cycle-daily.yml の run 51874305505 が失敗。AI の提案の method と、実際に変えた項目が食い違い、packages/ops/src/search-growth/keyword-review.mjs:47 の検査が公開前に止めた (サイトへの変更なし)。直前の5回は成功4・skip1。次も同じ理由で落ちたら、json-schema で method と property の対応を縛るか、1回だけ再提案させる
 - **観測 (2026-12-26)** 2026-12-26: quality-gate の警告の誤検知。単位「人（人口10万対）」を10000倍の乖離と出し、偏相関を単純相関との不一致と出す (treatment-rate-diabetes、psychiatric-bed-count-vs-elementary-school-count)
+- **観測 (2026-12-26)** 2026-12-26: PR #1508 (5,637ファイル) で2件。(1) generate-article-charts.yml の validate は記事を1本ずつ見るため、312本では10分の制限で取り消しになった (49本まで)。手元の8並列では77秒で全件終わったので、並列化で収まる。(2) GitHub の paths は差分の先頭3,000ファイルだけを見るため、data/metrics の変更で動くはずの ingest-new-metrics.yml が起動しなかった。大きい取り込みの後は手で起動する
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
