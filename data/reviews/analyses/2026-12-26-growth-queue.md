@@ -43,3 +43,29 @@ tasks: [GROWTH-QUEUE-01, BLOG-GROWTH-2026-01, PV-100K-LEVERS-01, DATA-PACK-ROLLO
 ## 変えないもの
 
 公開・R2 書込み・価格・URL の転送は行わない。観測中のページも直すが、変更前の数値と重なる施策を記録し、単独の効果とは扱わない。
+
+## 統合の結果
+
+A〜Cの14施策はすべて専用の枝 `codex/growth-queue-1226` に入り、公開はしていない。工程ごとの成果SHAと件数は `npm run growth:queue -- status`、詳しい採否は同じ日付の `2026-12-26-growth-*.md` にある。効果はまだ測っていない。
+
+## 8項目の自動化
+
+|項目|動かすもの|今回足したもの|読む場面|
+|---|---|---|---|
+|SEOの改善候補|`growth-levers.mjs`、`extract-low-ctr-ranking-pages.mjs`、`npm run growth:queue -- review <週か月>`|未判断のCTR候補など6種類の残り件数を1画面に出す|週次・月次|
+|内部リンク|`weekly:audits` の internal-links|公開URL全体の切れ・転送・重複・比較の連なり (`npm run audit:public-urls`) と、関連記事の内訳 (`audit-ranking-related-articles.ts`)|週次|
+|データ更新|`weekly:audits` の blog-remediation と estat-year-coverage|公表済みの新しい年がある記事の抽出、図を最新年で取り直す `refresh-chart-year.mjs`|週次|
+|記事・図表の監査|`quality-gate.mjs` と blog-remediation|図の年と出典の照合、家計調査と県の会計の対象の断り、図の定義をそろえる `align-figure-definition.mjs`|記事ごとと週次|
+|重複の検出|`npm run gsc:query-overlap`|同じ検索語で重なるページの組|週次|
+|新しい指標の発掘|`npm run gsc:unanswered`|検索されているのにページの無い語の一覧|週次|
+|効果の測定|`npm run growth:pages` と `npm run effect-verdict`|公開日の翌日から28日を、直していない同じ種類のページと比べる|週次|
+|モデル消費の分析|`npm run model-usage:collect`、`model-usage:report`|変更なし。既存のものが動くことを確認した|週次|
+
+2026-12-26 に8項目を実行し、すべて終了コード0だった。定期的な外部実行は足していない。
+
+## 効果の測り方
+
+- 対象のURL、変更前の期間 (2026-11-20〜12-17) と数字は `data/gsc/growth-pages.json` にある。
+- 記事の公開日は原稿が git から消えた日を自動で使う。ランキングの題は、本番へ出した日を `rankingReleasedAt` に人が書く。
+- 判定は公開日の翌日から28日の数字がそろった週の週次レビューで、`npm run growth:pages` を使う。担当は strategy-advisor、効果のラベルは improvement-triage。
+- ランキングの題、関連記事、内部リンク、本文の更新が同じページに重なる。このため施策ごとの単独の効果は分けられない。
