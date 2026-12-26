@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-high-school-long-absence-ratio-over-30days-per-1000",
+  "yKey": "long-absence-middle-school-illness-per-1000",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "生徒千対 × 生徒千対",
+  "source": "r2:app/ranking/junior-high-school-long-absence-ratio-over-30days-per-1000/values.json × r2:app/ranking/long-absence-middle-school-illness-per-1000/values.json",
+  "label": "中学校長期欠席生徒比率と病気による中学校長期欠席生徒比率",
+  "pearsonR": 0.6195623003694736,
+  "axes": {
+    "x": {
+      "metricKey": "junior-high-school-long-absence-ratio-over-30days-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "long-absence-middle-school-illness-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}
