@@ -2,8 +2,8 @@
   "kind": "correlation",
   "base": "beef-consumption-quantity",
   "pair": "unmarried-ratio-male-45-49",
-  "pearsonR": -0.6777878030782221,
-  "partialRPopulation": -0.6755146189588723,
+  "pearsonR": -0.4741,
+  "partialRPopulation": -0.5358,
   "unit": "g × ％",
   "label": "牛肉消費量 と 未婚者割合 の関係",
   "source": "r2:app/correlation/by-ranking-key/beef-consumption-quantity.json",
@@ -11,7 +11,7 @@
   "axes": {
     "x": {
       "metricKey": "beef-consumption-quantity",
-      "year": "2024年",
+      "year": "2025年",
       "proof": "values"
     },
     "y": {
@@ -20,5 +20,6 @@
       "proof": "values"
     }
   },
-  "fetchedAt": "2026-12-26T00:00:00.000Z"
+  "fetchedAt": "2026-12-26T00:00:00.000Z",
+  "note": "散布図の点 (x は2025年) から計算し直した相関。偏相関は total-population (2024年) を統制した値"
 }
