@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-survey-furniture-household-goods-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "家具・家事用品支出",
+  "source": "r2:app/ranking/household-survey-furniture-household-goods-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-survey-furniture-household-goods-five-year-change-prefecture-gap --keys household-survey-furniture-household-goods-expenditure --year 2024"
+}

@@ -993,3 +993,15 @@ b500-g03-a2-12260949,2026-12-26,commuters-total-similar-pairs-prefecture-gap,cla
 b500-g03-a2-12260949,2026-12-26,interprefecture-net-migration-age15to24-plus-minus-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48053,19255,0.3847,pass,PASS,137
 b500-g03-a2-12260949,2026-12-26,prefectural-assembly-members-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36747,13581,0.2828,pass,PASS,95
 b500-g03-a2-12260949,2026-12-26,tableware-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59957,16965,0.4095,pass,PASS,121
+b500-g03-a3-12260958,2026-12-26,fulfillment-rate-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37816,16884,0.3201,pass,PASS,127
+b500-g03-a3-12260958,2026-12-26,new-housing-starts-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,39223,18972,0.3466,pass,PASS,146
+b500-g03-a3-12260958,2026-12-26,household-survey-furniture-household-goods-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,40656,21823,0.3808,pass,PASS,166
+b500-g03-a3-12260958,2026-12-26,hobby-participation-rate-sewing-middle-half-basics,claude-sonnet,claude-sonnet,low,2,2,36885,11245,0.2600,pass,PASS,77
+b500-g03-a3-12260958,2026-12-26,nursing-home-staff-per-100k-65plus-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37728,18859,0.3395,pass,PASS,134
+b500-g03-a3-12260958,2026-12-26,national-pension-enrollees-type1-per-1000-20-59-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50113,10457,0.3050,pass,REVISE,76
+b500-g03-a3-12260958,2026-12-26,nature-park-area-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36850,22915,0.3765,pass,PASS,167
+b500-g03-a3-12260958,2026-12-26,middle-school-teachers-ratio-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48374,14229,0.3358,pass,REVISE,105
+b500-g03-a3-12260958,2026-12-26,mobile-phone-contract-count-per-1000-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,36109,10623,0.2506,pass,REVISE,81
+b500-g03-a3-12260958,2026-12-26,regular-cash-salary-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36175,13006,0.2747,pass,PASS,92
+b500-g03-a3-12260958,2026-12-26,inflow-population-ratio-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36278,12888,0.2740,pass,PASS,97
+b500-g03-a3-12260958,2026-12-26,public-assistance-purpose-expense-municipal-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,65120,30630,0.5668,pass,PASS,220

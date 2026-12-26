@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fulfillment-rate",
+  "year": "2021",
+  "unit": "％",
+  "label": "充足率",
+  "source": "r2:app/ranking/fulfillment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fulfillment-rate-rank-shift-basics --keys fulfillment-rate --year 2021"
+}

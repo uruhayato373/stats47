@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nursing-home-staff-per-100k-65plus",
+  "yKey": "nursing-home-count-per-100k-65plus",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 所",
+  "source": "r2:app/ranking/nursing-home-staff-per-100k-65plus/values.json × r2:app/ranking/nursing-home-count-per-100k-65plus/values.json",
+  "label": "老人ホーム従事者数と老人ホーム数",
+  "pearsonR": 0.8528848992944724,
+  "axes": {
+    "x": {
+      "metricKey": "nursing-home-staff-per-100k-65plus",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursing-home-count-per-100k-65plus",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "new-housing-starts",
+  "yKey": "new-housing-construction-ratio",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "戸 × ％",
+  "source": "r2:app/ranking/new-housing-starts/values.json × r2:app/ranking/new-housing-construction-ratio/values.json",
+  "label": "着工新設住宅戸数と着工新設住宅比率",
+  "pearsonR": 0.5733836218648486,
+  "axes": {
+    "x": {
+      "metricKey": "new-housing-starts",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "new-housing-construction-ratio",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

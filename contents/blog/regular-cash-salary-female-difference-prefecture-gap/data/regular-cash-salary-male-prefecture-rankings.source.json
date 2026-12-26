@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "regular-cash-salary-male",
+  "year": "2024",
+  "unit": "千円",
+  "label": "きまって支給する現金給与月額（男性）",
+  "source": "r2:app/ranking/regular-cash-salary-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug regular-cash-salary-female-difference-prefecture-gap --keys regular-cash-salary-male --year 2024"
+}
