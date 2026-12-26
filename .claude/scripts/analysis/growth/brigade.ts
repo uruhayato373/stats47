@@ -4,7 +4,7 @@ import { relationAnalysis } from "./relation";
 
 export default relationAnalysis({
   ...DEFS.brigade,
-  key: "volunteer-firefighters-working-age", issue: "issue:J01-2", slug: "volunteer-firefighters-working-age-decline",
+  key: "volunteer-firefighters-working-age", issue: "issue:C12-2", slug: "volunteer-firefighters-working-age-decline",
   question: "働き手の世代が大きく減った県ほど、消防団員も減ったのか",
   typeReason: "消防団の担い手の減少を、15〜64歳人口の減少と県ごとに並べて比べる",
   questionTerms: ["消防団員", "減った"],

@@ -4,7 +4,7 @@ import { relationAnalysis } from "./relation";
 
 export default relationAnalysis({
   ...DEFS.ambulance,
-  key: "ambulance-calls-aging", issue: "issue:F09-1", slug: "ambulance-calls-increase-aging",
+  key: "ambulance-calls-aging", issue: "issue:F10-1", slug: "ambulance-calls-increase-aging",
   question: "救急出動が大きく増えた県は、高齢化が急に進んだ県なのか",
   typeReason: "救急出動の増え方と65歳以上の割合の上がり方を県ごとに比べる",
   questionTerms: ["救急出動", "高齢化"],

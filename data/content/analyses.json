@@ -3121,130 +3121,6 @@
       ]
     },
     {
-      "id": "analysis:J01-2-volunteer-firefighters-working-age",
-      "issue": "issue:J01-2",
-      "status": "draft",
-      "stage": "figures",
-      "question": "働き手の世代が大きく減った県ほど、消防団員も減ったのか",
-      "spec": ".claude/scripts/analysis/growth/specs/volunteer-firefighters-working-age.json",
-      "script": ".claude/scripts/analysis/growth/brigade.ts",
-      "finding": "働き手の世代が大きく減った県ほど消防団員が大きく減った、とははっきり言えない (相関係数0.28、95%の幅-0.07〜0.63)。団員の増減率の中央値は−6.20%で、15〜64歳人口の−13.65%より小さい減り方だった。",
-      "caveats": [
-        "対象は47地域で、値がそろわない0地域は含みません。",
-        "消防団員の数には機能別団員などの制度の違いが含まれる。",
-        "15〜64歳の人口は市区町村の国勢調査の値を県に合計した値である。"
-      ],
-      "observedAt": "2026-12-26",
-      "article": {
-        "slug": "volunteer-firefighters-working-age-decline",
-        "titleHint": "働き手が大きく減った県ほど、消防団員も減ったのか",
-        "chars": "1600-3200",
-        "links": [
-          {
-            "href": "/themes/safety",
-            "label": "安全のテーマ"
-          },
-          {
-            "href": "/ranking/volunteer-firefighters",
-            "label": "消防団員数のランキング"
-          }
-        ],
-        "sourceLinks": [
-          {
-            "href": "/ranking/volunteer-firefighters",
-            "label": "消防団員数を県別に見る"
-          },
-          {
-            "href": "/ranking/total-population",
-            "label": "人口を県別に見る"
-          }
-        ]
-      },
-      "questionTerms": [
-        "消防団員",
-        "減った"
-      ],
-      "viewpoints": [
-        {
-          "layer": "question",
-          "result": "15〜64歳人口の増減率で3区分した消防団員の増減率の中央値は-8.04%、-6.14%、-5.18%。",
-          "evidence": "groups",
-          "status": "done"
-        },
-        {
-          "layer": "data",
-          "result": "消防団員は総務省消防庁の統計、人口は総務省の国勢調査の値です。",
-          "evidence": "n",
-          "status": "done"
-        },
-        {
-          "layer": "population",
-          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
-          "evidence": "n",
-          "status": "done"
-        },
-        {
-          "layer": "decomposition",
-          "status": "na",
-          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
-        },
-        {
-          "layer": "robustness",
-          "result": "全体0.28、東京都を除く0.40、平均から標準偏差の3倍を超える地域を除く0.27、順位の相関0.24、人口の対数の影響を引く0.47。",
-          "evidence": "robustness",
-          "status": "done"
-        },
-        {
-          "layer": "measurement",
-          "result": "担い手の供給は15〜64歳の人口で、地域の消防の体制は団員数で測った。",
-          "evidence": "medianY",
-          "status": "done"
-        },
-        {
-          "layer": "baseline",
-          "result": "全都道府県の中央値は15〜64歳人口の増減率-13.65%、消防団員の増減率-6.2%。",
-          "evidence": "medianX",
-          "status": "done"
-        },
-        {
-          "layer": "counterexample",
-          "result": "傾きの逆側にある都道府県が大きい側に5、小さい側に4ある。",
-          "evidence": "counterHigh",
-          "status": "done"
-        },
-        {
-          "layer": "limits",
-          "result": "団員の数は、実際に出動できる人数とは一致しません。",
-          "evidence": "interval",
-          "status": "done"
-        },
-        {
-          "layer": "figures",
-          "result": "働き手が大きく減った区分の団員の減り方がやや大きいが差は小さい",
-          "evidence": "groups",
-          "status": "done"
-        }
-      ],
-      "claims": [
-        {
-          "text": "対象は47地域。",
-          "value": "n"
-        },
-        {
-          "text": "相関係数は0.28。",
-          "value": "correlation"
-        },
-        {
-          "text": "「大きく減った」の中央値は-8.04%。",
-          "value": "groups.0.medianY"
-        },
-        {
-          "text": "「減り方が小さい」の中央値は-5.18%。",
-          "value": "groups.2.medianY"
-        }
-      ]
-    },
-    {
       "id": "analysis:B08-2-family-moves-together",
       "issue": "issue:B08-2",
       "status": "draft",
@@ -3741,8 +3617,132 @@
       ]
     },
     {
-      "id": "analysis:F09-1-ambulance-calls-aging",
-      "issue": "issue:F09-1",
+      "id": "analysis:C12-2-volunteer-firefighters-working-age",
+      "issue": "issue:C12-2",
+      "status": "draft",
+      "stage": "figures",
+      "question": "働き手の世代が大きく減った県ほど、消防団員も減ったのか",
+      "spec": ".claude/scripts/analysis/growth/specs/volunteer-firefighters-working-age.json",
+      "script": ".claude/scripts/analysis/growth/brigade.ts",
+      "finding": "働き手の世代が大きく減った県ほど消防団員が大きく減った、とははっきり言えない (相関係数0.28、95%の幅-0.07〜0.63)。団員の増減率の中央値は−6.20%で、15〜64歳人口の−13.65%より小さい減り方だった。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "消防団員の数には機能別団員などの制度の違いが含まれる。",
+        "15〜64歳の人口は市区町村の国勢調査の値を県に合計した値である。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "volunteer-firefighters-working-age-decline",
+        "titleHint": "働き手が大きく減った県ほど、消防団員も減ったのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/safety",
+            "label": "安全のテーマ"
+          },
+          {
+            "href": "/ranking/volunteer-firefighters",
+            "label": "消防団員数のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/volunteer-firefighters",
+            "label": "消防団員数を県別に見る"
+          },
+          {
+            "href": "/ranking/total-population",
+            "label": "人口を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "消防団員",
+        "減った"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "15〜64歳人口の増減率で3区分した消防団員の増減率の中央値は-8.04%、-6.14%、-5.18%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "消防団員は総務省消防庁の統計、人口は総務省の国勢調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.28、東京都を除く0.40、平均から標準偏差の3倍を超える地域を除く0.27、順位の相関0.24、人口の対数の影響を引く0.47。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "担い手の供給は15〜64歳の人口で、地域の消防の体制は団員数で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は15〜64歳人口の増減率-13.65%、消防団員の増減率-6.2%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に5、小さい側に4ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "団員の数は、実際に出動できる人数とは一致しません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "働き手が大きく減った区分の団員の減り方がやや大きいが差は小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.28。",
+          "value": "correlation"
+        },
+        {
+          "text": "「大きく減った」の中央値は-8.04%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「減り方が小さい」の中央値は-5.18%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:F10-1-ambulance-calls-aging",
+      "issue": "issue:F10-1",
       "status": "draft",
       "stage": "figures",
       "question": "救急出動が大きく増えた県は、高齢化が急に進んだ県なのか",

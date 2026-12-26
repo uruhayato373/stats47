@@ -2304,60 +2304,6 @@
       }
     },
     {
-      "id": "figure:J01-2-working-age-volunteer-change-bars",
-      "analysis": "analysis:J01-2-volunteer-firefighters-working-age",
-      "template": "grouped-bar",
-      "title": "働き手の増減と消防団員の増減",
-      "reads": "働き手が大きく減った区分の団員の減り方がやや大きいが差は小さい",
-      "scope": "prefecture",
-      "metrics": [
-        {
-          "key": "volunteer-firefighters",
-          "year": 2010
-        },
-        {
-          "key": "volunteer-firefighters",
-          "year": 2020
-        }
-      ],
-      "supports": [
-        "groups.0.medianY",
-        "groups.2.medianY"
-      ],
-      "destinations": [
-        {
-          "channel": "site",
-          "slug": "volunteer-firefighters-working-age-decline",
-          "status": "draft"
-        }
-      ],
-      "chart": {
-        "name": "working-age-volunteer-change-bars",
-        "meta": "消防団員の増減率の中央値（%）・2010年から2020年",
-        "source": "消防の統計・国勢調査",
-        "transform": "15〜64歳人口の増減率で47都道府県を3区分し、区分ごとの消防団員の増減率の中央値を計算する",
-        "displaySources": [
-          {
-            "label": "消防防災の統計"
-          },
-          {
-            "label": "国勢調査",
-            "surveyId": "census"
-          }
-        ],
-        "alt": "働き手の増減と消防団員の増減",
-        "rows": "groups",
-        "category": "label",
-        "series": [
-          {
-            "label": "消防団員の増減率",
-            "field": "medianY"
-          }
-        ],
-        "unit": "%"
-      }
-    },
-    {
       "id": "figure:B08-2-thirties-children-migration-bars",
       "analysis": "analysis:B08-2-family-moves-together",
       "template": "grouped-bar",
@@ -2620,8 +2566,62 @@
       }
     },
     {
-      "id": "figure:F09-1-aging-ambulance-change-bars",
-      "analysis": "analysis:F09-1-ambulance-calls-aging",
+      "id": "figure:C12-2-working-age-volunteer-change-bars",
+      "analysis": "analysis:C12-2-volunteer-firefighters-working-age",
+      "template": "grouped-bar",
+      "title": "働き手の増減と消防団員の増減",
+      "reads": "働き手が大きく減った区分の団員の減り方がやや大きいが差は小さい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "volunteer-firefighters",
+          "year": 2010
+        },
+        {
+          "key": "volunteer-firefighters",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "volunteer-firefighters-working-age-decline",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "working-age-volunteer-change-bars",
+        "meta": "消防団員の増減率の中央値（%）・2010年から2020年",
+        "source": "消防の統計・国勢調査",
+        "transform": "15〜64歳人口の増減率で47都道府県を3区分し、区分ごとの消防団員の増減率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "消防防災の統計"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "働き手の増減と消防団員の増減",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "消防団員の増減率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:F10-1-aging-ambulance-change-bars",
+      "analysis": "analysis:F10-1-ambulance-calls-aging",
       "template": "grouped-bar",
       "title": "高齢化の速さと救急出動の増え方",
       "reads": "高齢化が急な区分ほど出動の増減率の中央値が高く、ゆるい区分でも大きく増えている",
