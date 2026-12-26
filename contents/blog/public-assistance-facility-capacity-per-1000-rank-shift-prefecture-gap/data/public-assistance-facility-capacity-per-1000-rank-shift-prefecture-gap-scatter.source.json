@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-assistance-facility-capacity-per-1000",
+  "yKey": "public-assistance-medical-beneficiaries-per-1000",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/public-assistance-facility-capacity-per-1000/values.json × r2:app/ranking/public-assistance-medical-beneficiaries-per-1000/values.json",
+  "label": "生活保護施設定員数と生活保護医療扶助人員",
+  "pearsonR": -0.6306422412961954,
+  "axes": {
+    "x": {
+      "metricKey": "public-assistance-facility-capacity-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-assistance-medical-beneficiaries-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

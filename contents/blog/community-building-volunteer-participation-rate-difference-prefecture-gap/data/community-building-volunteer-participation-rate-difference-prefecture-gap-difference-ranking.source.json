@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-15plus",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "まちづくり活動の年間行動者率からボランティア活動の年間行動者率を引いた差",
+  "unit": "ポイント",
+  "year": "2021"
+}

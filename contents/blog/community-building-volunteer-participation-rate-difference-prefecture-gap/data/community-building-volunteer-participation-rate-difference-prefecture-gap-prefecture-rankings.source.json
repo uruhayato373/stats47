@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "community-building-volunteer-participation-rate-10plus",
+  "year": "2021",
+  "unit": "％",
+  "label": "まちづくり活動の年間行動者率",
+  "source": "r2:app/ranking/community-building-volunteer-participation-rate-10plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug community-building-volunteer-participation-rate-difference-prefecture-gap --keys community-building-volunteer-participation-rate-10plus --year 2021"
+}

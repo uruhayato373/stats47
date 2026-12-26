@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-department-count-per-100-km2",
+  "yKey": "fire-department-branch-count-per-100-km2",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "署 × 団",
+  "source": "r2:app/ranking/fire-department-count-per-100-km2/values.json × r2:app/ranking/fire-department-branch-count-per-100-km2/values.json",
+  "label": "消防署数と消防団・分団数",
+  "pearsonR": 0.6833571096097979,
+  "axes": {
+    "x": {
+      "metricKey": "fire-department-count-per-100-km2",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-department-branch-count-per-100-km2",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
