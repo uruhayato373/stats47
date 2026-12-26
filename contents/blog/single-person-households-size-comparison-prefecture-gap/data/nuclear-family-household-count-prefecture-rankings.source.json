@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nuclear-family-household-count",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "核家族世帯数",
+  "source": "r2:app/ranking/nuclear-family-household-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-person-households-size-comparison-prefecture-gap --keys nuclear-family-household-count --year 2020"
+}

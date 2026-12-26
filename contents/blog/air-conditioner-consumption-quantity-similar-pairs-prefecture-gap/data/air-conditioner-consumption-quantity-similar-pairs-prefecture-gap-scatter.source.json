@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "air-conditioner-consumption-quantity",
+  "yKey": "air-conditioner-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "台 × 円",
+  "source": "r2:app/ranking/air-conditioner-consumption-quantity/values.json × r2:app/ranking/air-conditioner-consumption-expenditure/values.json",
+  "label": "エアコン購入数量とエアコンへの支出",
+  "pearsonR": 0.9073846627355543,
+  "axes": {
+    "x": {
+      "metricKey": "air-conditioner-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "air-conditioner-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

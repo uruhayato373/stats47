@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "single-person-households",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "nuclear-family-household-count",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "A − B",
+  "label": "単独世帯数から核家族世帯数を引いた差",
+  "unit": "世帯",
+  "year": "2020"
+}

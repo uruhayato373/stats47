@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-person-households",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "単独世帯数",
+  "source": "r2:app/ranking/single-person-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-person-households-size-comparison-prefecture-gap --keys single-person-households --year 2020"
+}

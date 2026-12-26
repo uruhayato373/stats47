@@ -1323,3 +1323,15 @@ b500-g08-b1-12261450,2026-12-26,elementary-school-education-cost-per-student-dif
 b500-g08-b1-12261450,2026-12-26,production-age-population-ratio-rank-shift-basics,claude-sonnet,claude-sonnet,medium,2,2,42467,25728,0.4271,pass,REVISE,202
 b500-g08-b1-12261450,2026-12-26,prefectural-dx-applicable-procedure-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43736,30490,0.4798,pass,REVISE,225
 b500-g08-b1-12261450,2026-12-26,secondary-education-school-count-per-100k-12-17-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42156,25485,0.4235,pass,PASS,191
+b500-g09-a1-12261459,2026-12-26,pumpkin-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39327,12173,0.2790,pass,REVISE,82
+b500-g09-a1-12261459,2026-12-26,business-tax-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36227,12775,0.2726,pass,REVISE,92
+b500-g09-a1-12261459,2026-12-26,sole-proprietor-sales-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22914,5892,0.1506,reject,,42
+b500-g09-a1-12261459,2026-12-26,roundwood-sugi-production-volume-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52378,20475,0.4142,pass,PASS,144
+b500-g09-a1-12261459,2026-12-26,specialized-school-count-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34549,12023,0.2584,pass,PASS,89
+b500-g09-a1-12261459,2026-12-26,jr-freight-shipment-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34180,13081,0.2675,pass,PASS,96
+b500-g09-a1-12261459,2026-12-26,propane-gas-consumption-quantity-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,3,56894,17992,0.4075,pass,PASS,130
+b500-g09-a1-12261459,2026-12-26,game-console-consumption-quantity-three-year-average-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39268,9504,0.2521,pass,REVISE,71
+b500-g09-a1-12261459,2026-12-26,daikon-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38892,13859,0.2941,pass,PASS,103
+b500-g09-a1-12261459,2026-12-26,fit-fip-installed-capacity-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,3,64011,25138,0.5074,pass,PASS,180
+b500-g09-a1-12261459,2026-12-26,single-person-households-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47408,17913,0.3687,pass,PASS,126
+b500-g09-a1-12261459,2026-12-26,air-conditioner-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38164,14328,0.2959,pass,PASS,101

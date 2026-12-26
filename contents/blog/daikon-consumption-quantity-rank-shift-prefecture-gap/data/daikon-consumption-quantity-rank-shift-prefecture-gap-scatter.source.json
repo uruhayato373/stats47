@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "daikon-consumption-quantity",
+  "yKey": "pickled-daikon-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/daikon-consumption-quantity/values.json × r2:app/ranking/pickled-daikon-consumption-quantity/values.json",
+  "label": "だいこん消費量とだいこん漬消費量",
+  "pearsonR": 0.07440324153409011,
+  "axes": {
+    "x": {
+      "metricKey": "daikon-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "pickled-daikon-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

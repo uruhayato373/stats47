@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "jr-freight-shipment",
+  "year": "2023",
+  "unit": "トン",
+  "label": "ＪＲ貨物発送量",
+  "source": "r2:app/ranking/jr-freight-shipment/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug jr-freight-shipment-five-year-change-prefecture-gap --keys jr-freight-shipment --year 2023"
+}
