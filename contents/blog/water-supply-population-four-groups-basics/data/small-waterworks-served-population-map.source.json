@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "small-waterworks-served-population",
+  "year": "2023",
+  "unit": "人",
+  "label": "簡易水道給水人口",
+  "source": "r2:app/ranking/small-waterworks-served-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug water-supply-population-four-groups-basics --keys small-waterworks-served-population --year 2023"
+}

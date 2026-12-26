@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "confectionery-consumption-expenditure",
+  "yKey": "icecream-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/confectionery-consumption-expenditure/values.json × r2:app/ranking/icecream-consumption-expenditure/values.json",
+  "label": "菓子類への支出とアイスクリーム・シャーベットへの支出",
+  "pearsonR": 0.6668911678811008,
+  "axes": {
+    "x": {
+      "metricKey": "confectionery-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "icecream-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

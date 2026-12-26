@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "stillbirths",
+  "yKey": "stillbirth-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "胎 × 出産千対",
+  "source": "r2:app/ranking/stillbirths/values.json × r2:app/ranking/stillbirth-rate/values.json",
+  "label": "死産数と死産率",
+  "pearsonR": 0.16295431510734093,
+  "axes": {
+    "x": {
+      "metricKey": "stillbirths",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "stillbirth-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "secondary-employed-people-ratio-tertiary",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "employed-people-ratio-tertiary",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "第2次・第3次産業就業者比率と第3次産業就業者比率",
+  "unit": "％",
+  "year": "2020"
+}

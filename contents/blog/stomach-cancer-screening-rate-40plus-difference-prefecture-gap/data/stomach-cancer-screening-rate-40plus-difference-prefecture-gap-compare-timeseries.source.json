@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "stomach-cancer-screening-rate-40plus",
+      "year": "2022",
+      "sourceName": "国民生活基礎調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "colorectal-cancer-screening-rate-40plus",
+      "year": "2022",
+      "sourceName": "国民生活基礎調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "胃がん検診を受けた人の割合と大腸がん検診を受けた人の割合",
+  "unit": "％",
+  "year": "2022"
+}

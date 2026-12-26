@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sixth-industry-sales-farm-direct-sales-outlets",
+  "year": "2022",
+  "unit": "百万円",
+  "label": "6次産業農業生産関連事業体年間販売金額",
+  "source": "r2:app/ranking/sixth-industry-sales-farm-direct-sales-outlets/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sixth-industry-entities-farm-direct-sales-four-groups-prefecture-gap --keys sixth-industry-sales-farm-direct-sales-outlets --year 2022"
+}

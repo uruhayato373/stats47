@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "campsite-public",
+  "yKey": "gymnasium-count-public",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/campsite-public/values.json × r2:app/ranking/gymnasium-count-public/values.json",
+  "label": "キャンプ場数と体育館数",
+  "pearsonR": 0.6499107397754187,
+  "axes": {
+    "x": {
+      "metricKey": "campsite-public",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "gymnasium-count-public",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "colorectal-cancer-screening-rate-40plus",
+  "year": "2022",
+  "unit": "％",
+  "label": "大腸がん検診を受けた人の割合",
+  "source": "r2:app/ranking/colorectal-cancer-screening-rate-40plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug stomach-cancer-screening-rate-40plus-difference-prefecture-gap --keys colorectal-cancer-screening-rate-40plus --year 2022"
+}

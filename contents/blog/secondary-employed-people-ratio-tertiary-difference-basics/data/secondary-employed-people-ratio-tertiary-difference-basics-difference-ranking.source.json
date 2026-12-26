@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "secondary-employed-people-ratio-tertiary",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "employed-people-ratio-tertiary",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "第2次・第3次産業就業者比率から第3次産業就業者比率を引いた差",
+  "unit": "ポイント",
+  "year": "2020"
+}

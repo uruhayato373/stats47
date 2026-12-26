@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "standard-land-price-commercial",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円/m²"
+    },
+    {
+      "rankingKey": "standard-land-price-residential",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円/m²"
+    }
+  ],
+  "formula": "A − B",
+  "label": "標準価格（平均価格・商業地）から標準価格（平均価格・住宅地）を引いた差",
+  "unit": "円/m²",
+  "year": "2024"
+}
