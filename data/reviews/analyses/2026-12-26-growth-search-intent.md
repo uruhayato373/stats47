@@ -14,9 +14,10 @@ tasks: [GROWTH-QUEUE-01]
 
 - 対象と検索語は `.local/growth-review/a4-targets.json` (git の対象外)。`data/gsc/snapshots/2026-W51` の1週分で、表の表示とクリックもこの値。表に無い検索語がありうる。
 - 公開版は R2 の `app/blog/<slug>/article.md`。照合は題・seoTitle・説明・冒頭を読み、不足がありそうな記事は本文の該当節も読んだ。66本すべての全文は読んでいない。
-- 直し方は冒頭への数文の追加が中心。図は描き直していない。
+- 1回目の直し方は冒頭への数文の追加が中心。審査 (blog-critic) の後の2回目で、定義・年度・値・因果の断定を直し、直した図は描き直した。
 - 足した県の値は R2 の指標の値と突き合わせた。指標に無い全国値などは、本文に書いた一次資料のURLを出典にした。
-- blog-critic のレビューは通していない (`review.md` が無い)。公開の前に必要。
+- 直した28本は blog-critic の審査を受けた (各 `review.md`)。指摘を直した後の再審査は未実施で、公開の前に必要。
+- 表の「直したこと」は1回目の内容。審査後の直しは下の「審査後の直し」に書く。
 
 ## 判定
 
@@ -88,6 +89,26 @@ tasks: [GROWTH-QUEUE-01]
 |`taxi-driver-income-prefecture-gap`|タクシー年収 都道府県|32|0|変更なし|題と冒頭が首位と値を答えている|
 |`junior-high-school-students-count-prefecture-gap`|日本 一 生徒数が多い中学校 2026|31|3|直した|冒頭に首位と最下位と、学校ごとの順位は無いことを足した|
 |`library-museum-cultural-capital`|図書館がしょぼい県|31|0|変更なし|冒頭と図が図書館の少ない県を答えている|
+
+## 審査後の直し
+
+題や結論が変わった記事は次のとおり。ほかの記事は重複の整理、定義と注記の修正にとどまる。
+
+- `annual-sunshine-duration-prefecture-gap`: 首位は高知、最下位は山形という題にし、地形の因果の断定を仮説にした。
+- `avg-salary-police-prefecture-prefecture-gap`: 長野県の2022年の段差は県の公表資料の値と一致した。最下位を題の答えにせず、地域手当で説明する文を削った。
+- `convenience-store-density-map`: 2014年の指標と2006年の小売店との散布図をやめ、2024年の商業動態統計の店舗数を2024年の総人口で割った値に差し替えた。
+- `households-on-public-assistance-per-1000-prefecture-gap`: 分母を一般世帯1,000世帯に直し、「なぜ」の題をやめて2013・2018・2023年度の推移を足した。
+- `per-capita-fixed-asset-tax-pref-municipal-prefecture-gap`: 「なぜ」の題をやめ、都道府県と市町村の合計であることと23区の扱いを直した。
+- `sewage-treatment-coverage-rate-vs-flush-toilet-population`: 社会・人口統計体系の水洗化人口比率は下水道の区域内の接続率だと分かった (47県すべてで `sewage-flush-toilet-population` ÷ `sewerage-treatment-area-population` と一致)。全国の答えは環境省の水洗化率95.9%と汚水処理人口普及率93.3%にした。
+- `voluntary-car-insurance-rate-bodily-injury-prefecture-gap`: 人の加入率ではなく車の台数の普及率だと直し、損害保険料率算出機構の全国値と共済込みの値を足した。
+- `sewerage-coverage-rate-prefecture-gap`、`tokyo-food-culture`、`squid-consumption-quantity`: 確かめていない理由の断定を削るか仮説にし、定義の誤りを直した。
+- `tissue-paper-consumption-expenditure-prefecture-gap`: 東北と近畿の偏りを2000年からの26年分に広げた。
+
+直さなかった指摘:
+
+- `architect-annual-income-prefecture-gap`、`associate-professor-annual-income-prefecture-gap`: 賃金構造基本統計調査の職種別の全国値は確かめられず、足していない。
+- `energy-infrastructure-gas-electricity`: 都市ガスの普及率の公式値は確かめていない。
+- `fertility-rate-prefecture-gap`: 2025年の公式値は確かめていない。
 
 ## 公開後に見ること
 

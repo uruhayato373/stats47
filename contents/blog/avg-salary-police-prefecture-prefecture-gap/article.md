@@ -9,7 +9,7 @@ tags: []
 updatedAt: "2026-12-26"
 ---
 
-2024年の警察職の平均給与月額は、1位の東京都が520,847円、最下位の長野県が371,845円です。差は149,002円です。都道府県平均は475,875円で、[長野県の給与・定員管理の公表資料](https://www.pref.nagano.lg.jp/jinji/kensei/soshiki/soshiki/kencho/jinji/kyuyo/documents/r6kohyo.pdf)（2024年4月1日現在）に載っています。
+2024年の警察職の平均給与月額は、1位の東京都が520,847円、最下位の長野県が371,845円です。差は149,002円です。東京都はおよそ52万円、長野県はおよそ37万円という水準です。都道府県平均は475,875円で、[長野県の給与・定員管理の公表資料](https://www.pref.nagano.lg.jp/jinji/kensei/soshiki/soshiki/kencho/jinji/kyuyo/documents/r6kohyo.pdf)（2024年4月1日現在）に載っています。
 
 これは月額で、年収ではありません。期末手当や勤勉手当（ボーナス）は入りません。全47都道府県の順位は[警察職の平均給与月額ランキング](/ranking/avg-salary-police-prefecture)で確認できます。
 
