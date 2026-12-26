@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "standard-fiscal-demand-municipality",
+  "yKey": "standard-fiscal-revenue-municipality",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/standard-fiscal-demand-municipality/values.json × r2:app/ranking/standard-fiscal-revenue-municipality/values.json",
+  "label": "基準財政需要額と基準財政収入額",
+  "pearsonR": 0.9332378193747727,
+  "axes": {
+    "x": {
+      "metricKey": "standard-fiscal-demand-municipality",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "standard-fiscal-revenue-municipality",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
