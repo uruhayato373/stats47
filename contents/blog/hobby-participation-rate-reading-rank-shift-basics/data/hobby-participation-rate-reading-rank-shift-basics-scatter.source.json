@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-reading",
+  "yKey": "hobby-participation-rate-manga",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-reading/values.json × r2:app/ranking/hobby-participation-rate-manga/values.json",
+  "label": "趣味としての読書をした人の割合とマンガを読んだ人の割合",
+  "pearsonR": 0.8613660921243083,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-reading",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-manga",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

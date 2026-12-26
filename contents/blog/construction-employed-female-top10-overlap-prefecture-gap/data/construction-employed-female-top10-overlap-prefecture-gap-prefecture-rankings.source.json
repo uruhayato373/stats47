@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "construction-employed-female",
+  "year": "2020",
+  "unit": "人",
+  "label": "建設業の女性就業者数",
+  "source": "r2:app/ranking/construction-employed-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug construction-employed-female-top10-overlap-prefecture-gap --keys construction-employed-female --year 2020"
+}

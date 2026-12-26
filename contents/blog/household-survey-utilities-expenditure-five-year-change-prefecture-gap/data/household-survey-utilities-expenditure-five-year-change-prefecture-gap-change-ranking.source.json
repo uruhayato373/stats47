@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "household-survey-utilities-expenditure",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系（原典：全国家計構造調査）",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "household-survey-utilities-expenditure",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系（原典：全国家計構造調査）",
+      "unit": "円"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "光熱・水道支出の増減",
+  "unit": "円",
+  "year": "2024"
+}

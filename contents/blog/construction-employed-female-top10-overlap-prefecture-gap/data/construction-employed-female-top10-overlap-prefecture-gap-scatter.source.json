@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "construction-employed-female",
+  "yKey": "construction-employed-residents",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/construction-employed-female/values.json × r2:app/ranking/construction-employed-residents/values.json",
+  "label": "建設業の女性就業者数と建設業就業者数（常住地）",
+  "pearsonR": 0.9922849033284097,
+  "axes": {
+    "x": {
+      "metricKey": "construction-employed-female",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "construction-employed-residents",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

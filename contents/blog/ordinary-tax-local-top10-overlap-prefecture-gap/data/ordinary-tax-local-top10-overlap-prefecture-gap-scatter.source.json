@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ordinary-tax-local",
+  "yKey": "earmarked-tax-local",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/ordinary-tax-local/values.json × r2:app/ranking/earmarked-tax-local/values.json",
+  "label": "普通税と目的税",
+  "pearsonR": 0.9927611891687529,
+  "axes": {
+    "x": {
+      "metricKey": "ordinary-tax-local",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "earmarked-tax-local",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "root-vegetables-group-consumption-quantity",
+  "yKey": "root-vegetables-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/root-vegetables-group-consumption-quantity/values.json × r2:app/ranking/root-vegetables-group-consumption-expenditure/values.json",
+  "label": "根菜消費量と根菜への支出",
+  "pearsonR": 0.8220185167960959,
+  "axes": {
+    "x": {
+      "metricKey": "root-vegetables-group-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "root-vegetables-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
