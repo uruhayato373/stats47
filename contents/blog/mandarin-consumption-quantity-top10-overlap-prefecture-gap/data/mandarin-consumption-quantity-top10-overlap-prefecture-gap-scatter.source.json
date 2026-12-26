@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mandarin-consumption-quantity",
+  "yKey": "mandarin-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/mandarin-consumption-quantity/values.json × r2:app/ranking/mandarin-consumption-expenditure/values.json",
+  "label": "みかん消費量とみかんへの支出",
+  "pearsonR": 0.43162673262482254,
+  "axes": {
+    "x": {
+      "metricKey": "mandarin-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mandarin-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

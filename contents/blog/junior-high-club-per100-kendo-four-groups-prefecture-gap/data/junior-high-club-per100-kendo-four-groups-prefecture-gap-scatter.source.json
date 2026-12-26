@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-high-club-per100-kendo",
+  "yKey": "junior-high-club-per100-table-tennis",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/junior-high-club-per100-kendo/values.json × r2:app/ranking/junior-high-club-per100-table-tennis/values.json",
+  "label": "中学部活動 100人あたり部員数（剣道部）と中学部活動 100人あたり部員数（卓球部）",
+  "pearsonR": 0.6109846137134715,
+  "axes": {
+    "x": {
+      "metricKey": "junior-high-club-per100-kendo",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-club-per100-table-tennis",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

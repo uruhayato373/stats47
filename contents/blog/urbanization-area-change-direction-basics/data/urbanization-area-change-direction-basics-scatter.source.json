@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "urbanization-area",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    },
+    {
+      "rankingKey": "urbanization-area",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    },
+    {
+      "rankingKey": "urbanization-control-area-city",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    },
+    {
+      "rankingKey": "urbanization-control-area-city",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "市街化区域面積の増減と市街化調整区域面積の増減",
+  "pearsonR": 0.2503588996783431,
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}

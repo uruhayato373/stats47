@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-education-cost-per-student",
+  "year": "2022",
+  "unit": "円",
+  "label": "中学校教育費",
+  "source": "r2:app/ranking/junior-high-school-education-cost-per-student/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-education-cost-fulltime-per-student-difference-prefecture-gap --keys junior-high-school-education-cost-per-student --year 2022"
+}

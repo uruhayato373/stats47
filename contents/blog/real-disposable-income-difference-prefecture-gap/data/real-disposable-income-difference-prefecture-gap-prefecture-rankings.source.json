@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "real-disposable-income",
+  "year": "2025",
+  "unit": "円",
+  "label": "実質可処分所得（物価補正後）",
+  "source": "r2:app/ranking/real-disposable-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug real-disposable-income-difference-prefecture-gap --keys real-disposable-income --year 2025"
+}

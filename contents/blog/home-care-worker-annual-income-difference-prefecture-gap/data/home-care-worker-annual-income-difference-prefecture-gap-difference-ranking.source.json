@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "home-care-worker-annual-income",
+      "year": "2023",
+      "sourceName": "",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "nursing-assistant-annual-income",
+      "year": "2023",
+      "sourceName": "",
+      "unit": "万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "訪問介護従事者の平均年収から看護助手の平均年収を引いた差",
+  "unit": "万円",
+  "year": "2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "real-disposable-income",
+      "year": "2025",
+      "sourceName": "",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "実質可処分所得（物価補正後）と可処分所得",
+  "unit": "円",
+  "year": "2025"
+}

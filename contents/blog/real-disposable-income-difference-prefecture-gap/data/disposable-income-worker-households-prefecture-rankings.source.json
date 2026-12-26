@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disposable-income-worker-households",
+  "year": "2025",
+  "unit": "円",
+  "label": "可処分所得",
+  "source": "r2:app/ranking/disposable-income-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug real-disposable-income-difference-prefecture-gap --keys disposable-income-worker-households --year 2025"
+}

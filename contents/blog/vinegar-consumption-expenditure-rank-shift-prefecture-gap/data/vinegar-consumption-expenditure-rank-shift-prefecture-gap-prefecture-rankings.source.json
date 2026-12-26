@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vinegar-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "酢消費支出額",
+  "source": "r2:app/ranking/vinegar-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug vinegar-consumption-expenditure-rank-shift-prefecture-gap --keys vinegar-consumption-expenditure --year 2025"
+}
