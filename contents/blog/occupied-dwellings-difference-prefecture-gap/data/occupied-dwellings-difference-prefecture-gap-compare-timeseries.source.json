@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "occupied-dwellings",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "unoccupied-dwellings",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "居住世帯あり住宅数と居住世帯なし住宅数",
+  "unit": "戸",
+  "year": "2023"
+}

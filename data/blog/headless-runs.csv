@@ -2454,3 +2454,15 @@ b1000-g15-b1-12270740,2026-12-26,residence-under-5-years-ratio-difference-prefec
 b1000-g15-b1-12270740,2026-12-26,school-counselor-regular-placement-rate-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,62219,32984,0.5787,pass,PASS,235
 b1000-g15-b1-12270740,2026-12-26,smoking-rate-20plus-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42587,25588,0.4262,pass,PASS,184
 b1000-g15-c1-12270752,2026-12-26,patient-survey-outpatients-diabetes-facility-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,62011,30399,0.5079,pass,PASS,216
+b1000-g16-a1-12270755,2026-12-26,population-aged-14-19-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,49215,16120,0.3580,pass,PASS,119
+b1000-g16-a1-12270755,2026-12-26,paid-nursing-home-count-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35777,16497,0.3081,pass,PASS,121
+b1000-g16-a1-12270755,2026-12-26,construction-private-employees-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58652,21228,0.4469,pass,PASS,152
+b1000-g16-a1-12270755,2026-12-26,sports-park-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37379,10834,0.2578,pass,REVISE,79
+b1000-g16-a1-12270755,2026-12-26,sports-participation-rate-jogging-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38541,11854,0.2727,pass,PASS,84
+b1000-g16-a1-12270755,2026-12-26,avg-savings-rate-worker-households-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37090,16009,0.3084,pass,PASS,116
+b1000-g16-a1-12270755,2026-12-26,air-conditioner-consumption-expenditure-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35283,14105,0.2822,pass,PASS,104
+b1000-g16-a1-12270755,2026-12-26,dwellings-built-2016-2020-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36808,13148,0.2787,pass,PASS,99
+b1000-g16-a1-12270755,2026-12-26,pension-benefit-total-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,2,64528,25330,0.5114,pass,REVISE,184
+b1000-g16-a1-12270755,2026-12-26,occupied-dwellings-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37027,12928,0.2774,pass,PASS,92
+b1000-g16-a1-12270755,2026-12-26,education-attainment-junior-college-four-groups-basics,claude-sonnet,claude-sonnet,low,3,2,48178,24060,0.4333,pass,PASS,172
+b1000-g16-a1-12270755,2026-12-26,non-store-retailer-count-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57576,25773,0.4880,pass,PASS,180

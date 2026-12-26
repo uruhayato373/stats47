@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "construction-private-employees",
+  "yKey": "construction-industry-count",
+  "xYear": "2021年",
+  "yYear": "2021年度",
+  "year": "2021",
+  "unit": "人 × 業者",
+  "source": "r2:app/ranking/construction-private-employees/values.json × r2:app/ranking/construction-industry-count/values.json",
+  "label": "建設業従業者数（民営）と建設業者数",
+  "pearsonR": 0.9709123068982789,
+  "axes": {
+    "x": {
+      "metricKey": "construction-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "construction-industry-count",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}
