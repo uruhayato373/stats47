@@ -1,0 +1,31 @@
+{
+  "question": "I15 人口が減る町は道路や橋の維持費を払い続けられるのか",
+  "metrics": [
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2010,
+        2020
+      ]
+    },
+    {
+      "alias": "road",
+      "key": "road-bridge-expense-municipal",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ]
+    },
+    {
+      "alias": "future",
+      "key": "projected-population-2050-city",
+      "years": [
+        2023
+      ]
+    }
+  ]
+}

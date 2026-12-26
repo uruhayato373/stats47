@@ -1,0 +1,144 @@
+{
+  "n": 47,
+  "rows": [
+    {
+      "label": "高齢化の進みが小さい",
+      "count": 16,
+      "riseLow": 4.5,
+      "riseHigh": 9,
+      "all": 4.2,
+      "elderly": 5.3
+    },
+    {
+      "label": "中くらい",
+      "count": 15,
+      "riseLow": 9,
+      "riseHigh": 10,
+      "all": 3.88,
+      "elderly": 5
+    },
+    {
+      "label": "進みが大きい",
+      "count": 16,
+      "riseLow": 10,
+      "riseHigh": 12.5,
+      "all": 4.41,
+      "elderly": 6.4
+    }
+  ],
+  "speed0522": -0.05,
+  "speed1222": 0.24,
+  "speedElderly0522": -0.15,
+  "speedElderly1222": 0,
+  "ownCorr": -0.77,
+  "nationalPensionCorr": -0.9,
+  "employeePensionCorr": 0,
+  "savingsCorr": -0.22,
+  "trend": [
+    {
+      "year": 2005,
+      "all": 8.52,
+      "elderly": 14.5,
+      "households": 44.3
+    },
+    {
+      "year": 2012,
+      "all": 12.45,
+      "elderly": 18.2,
+      "households": 43.8
+    },
+    {
+      "year": 2019,
+      "all": 13.03,
+      "elderly": 20.8,
+      "households": 55.1
+    },
+    {
+      "year": 2022,
+      "all": 13.22,
+      "elderly": 21.5,
+      "households": 56.6
+    }
+  ],
+  "top": [
+    {
+      "name": "沖縄県",
+      "elderly": 61.8,
+      "pension": 56276,
+      "own": 42.6
+    },
+    {
+      "name": "大阪府",
+      "elderly": 58.6,
+      "pension": 59573,
+      "own": 54.5
+    },
+    {
+      "name": "北海道",
+      "elderly": 45.3,
+      "pension": 60976,
+      "own": 57
+    }
+  ],
+  "bottom": [
+    {
+      "name": "富山県",
+      "elderly": 6.8,
+      "pension": 65587,
+      "own": 74.9
+    },
+    {
+      "name": "長野県",
+      "elderly": 8.4,
+      "pension": 64630,
+      "own": 71.7
+    },
+    {
+      "name": "福井県",
+      "elderly": 9.8,
+      "pension": 64872,
+      "own": 73.5
+    }
+  ],
+  "baseline": {
+    "speed0522": -0.05
+  },
+  "robustness": [
+    {
+      "case": "全年齢の保護、2005→2022年",
+      "value": -0.05
+    },
+    {
+      "case": "全年齢の保護、2012→2022年",
+      "value": 0.24
+    },
+    {
+      "case": "65歳以上の保護、2005→2022年",
+      "value": -0.15
+    },
+    {
+      "case": "65歳以上の保護、2012→2022年",
+      "value": 0
+    }
+  ],
+  "counter": [
+    {
+      "name": "沖縄県",
+      "elderly": 61.8,
+      "pension": 56276,
+      "own": 42.6
+    },
+    {
+      "name": "大阪府",
+      "elderly": 58.6,
+      "pension": 59573,
+      "own": 54.5
+    },
+    {
+      "name": "北海道",
+      "elderly": 45.3,
+      "pension": 60976,
+      "own": 57
+    }
+  ]
+}

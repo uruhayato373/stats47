@@ -2116,6 +2116,226 @@
       "reason": "電子部品の出荷額と割合を県別に確かめる。工場が集まった理由には答えない"
     },
     {
+      "id": "blog:minimum-wage-raise-employment-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 D02 に答える。引き上げ率と雇用保険の被保険者数の変化を県で比べる"
+    },
+    {
+      "id": "blog:construction-workers-public-works-contracts",
+      "type": "type:paper",
+      "reason": "問いの台帳 M03 に答える。建設業の就業者の割合と1人当たりの公共工事の請負額を県で比べる"
+    },
+    {
+      "id": "blog:port-cargo-manufacturing-shipment-coastal",
+      "type": "type:paper",
+      "reason": "問いの台帳 M04 に答える。海のある39県の港湾貨物と出荷額を比べ、海の無い8県を分けて示す"
+    },
+    {
+      "id": "blog:foreign-residents-increase-crime-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 B01 に答える。外国人の増え方と刑法犯認知件数の変化を都道府県で比べる"
+    },
+    {
+      "id": "blog:foreign-residents-vacant-housing-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 B13 に答える。市区町村の外国人の割合と空き家率を比べる"
+    },
+    {
+      "id": "blog:taxable-income-crime-rate-prefectures",
+      "type": "type:paper",
+      "reason": "問いの台帳 C03 に答える。県の課税対象所得と刑法犯認知件数を比べる"
+    },
+    {
+      "id": "blog:aging-public-assistance-change-prefectures",
+      "type": "type:paper",
+      "reason": "問いの台帳 G09 に答える。高齢化の速さと保護の変化を2つの期間で比べ、65歳以上の保護の割合と年金・持ち家・貯蓄の差を並べる"
+    },
+    {
+      "id": "blog:furusato-donation-resident-income-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 H08-1 に答える。受入額の多い町と少ない町で住民の課税対象所得の伸びを比べる"
+    },
+    {
+      "id": "blog:public-assistance-share-city-finance",
+      "type": "type:paper",
+      "reason": "問いの台帳 I13 に答える。生活保護の扶助費の歳出に占める割合と財政力、国の負担と市の一般財源を比べる"
+    },
+    {
+      "id": "blog:child-welfare-spending-family-migration",
+      "type": "type:paper",
+      "reason": "問いの台帳 B08 に答える。子ども1人当たりの児童福祉費と子育て世代の転入超過を比べる"
+    },
+    {
+      "id": "blog:physicians-per-capita-life-expectancy-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 F02 に答える。市区町村の医師数と男性の平均寿命を比べる"
+    },
+    {
+      "id": "blog:farm-households-decline-agricultural-output",
+      "type": "type:paper",
+      "reason": "農家の減少と産出額の変化を同じ期間で県ごとに比べる"
+    },
+    {
+      "id": "blog:population-decline-food-store-closures",
+      "type": "type:paper",
+      "reason": "市区町村の人口の増減と飲食料品の店の増減を比べる"
+    },
+    {
+      "id": "blog:population-decline-road-bridge-spending",
+      "type": "type:paper",
+      "reason": "問いの台帳 I15 に答える。人口の増減と1人当たりの道路橋りょう費を比べ、2050年の人口で割り直す"
+    },
+    {
+      "id": "blog:disaster-recovery-cost-outmigration",
+      "type": "type:paper",
+      "reason": "問いの台帳 J03 に答える。災害復旧費の多い町と少ない町で転入超過率の変化を比べる"
+    },
+    {
+      "id": "blog:young-women-outflow-birth-rate-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 A07 に答える。若い女性の人数の増減と女性当たりの出生数の変化を町で比べる"
+    },
+    {
+      "id": "blog:three-generation-households-children-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 A08 に答える。市区町村の三世代世帯の割合と女性当たりの乳幼児の数を比べる"
+    },
+    {
+      "id": "blog:young-women-outflow-local-jobs-daytime",
+      "type": "type:paper",
+      "reason": "問いの台帳 B06-1 に答える。町で働く人の多さと20代女性の転入超過率を比べる"
+    },
+    {
+      "id": "blog:bmi-car-commute-prefectures",
+      "type": "type:paper",
+      "reason": "問いの台帳 F08 に答える。特定健診のBMI25以上の割合と通勤の車の割合を県で比べる"
+    },
+    {
+      "id": "blog:food-self-sufficiency-which-prefectures-support",
+      "type": "type:paper",
+      "reason": "問いの台帳 M02-2 に答える。県の自給率を人口で重み付け、国産の熱量をどの地域が担うかを出す"
+    },
+    {
+      "id": "blog:elderly-driver-accident-rate-and-share",
+      "type": "type:paper",
+      "reason": "問いの台帳 C06 に答える。年齢層ごとの免許保有者当たりの事故件数と件数の構成を10年で比べる"
+    },
+    {
+      "id": "blog:city-food-spending-convergence",
+      "type": "type:paper",
+      "reason": "問いの台帳 K11 に答える。食料費の12区分の構成比が都市の間でどれだけ違うかを2時点で比べる"
+    },
+    {
+      "id": "blog:volunteer-firefighters-working-age-decline",
+      "type": "type:paper",
+      "reason": "消防団の担い手の減少を、15〜64歳人口の減少と県ごとに並べて比べる"
+    },
+    {
+      "id": "blog:thirties-children-migration-municipalities",
+      "type": "type:paper",
+      "reason": "子育て世代の移動が家族で起きているかを町ごとの30代と0〜14歳の移動で確かめる"
+    },
+    {
+      "id": "blog:elderly-migration-nursing-home-capacity",
+      "type": "type:paper",
+      "reason": "高齢者の移動と特別養護老人ホームの定員を町ごとに比べる"
+    },
+    {
+      "id": "blog:doctors-increase-population-75-plus",
+      "type": "type:paper",
+      "reason": "医療の需要の増え方と医師の増え方を町ごとに比べる"
+    },
+    {
+      "id": "blog:nursing-home-capacity-population-75-growth",
+      "type": "type:paper",
+      "reason": "75歳以上の増え方と特別養護老人ホームの定員の増え方を県ごとに比べる"
+    },
+    {
+      "id": "blog:ambulance-calls-increase-aging",
+      "type": "type:paper",
+      "reason": "救急出動の増え方と65歳以上の割合の上がり方の関係を、件数と人口当たり、終点の年を変えて比べる"
+    },
+    {
+      "id": "blog:hokkaido-owner-occupancy-sapporo",
+      "type": "type:paper",
+      "reason": "問いの台帳 H06-2 に答える。札幌市とそれ以外、大都市の比率に分けて持ち家率の低さがどこから来るかを出す"
+    },
+    {
+      "id": "blog:furusato-donation-deduction-balance-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 H08 に答える。受入額と住民税の控除額を市区町村ごとに差し引いて比べる"
+    },
+    {
+      "id": "blog:fire-death-rate-incidents-or-severity",
+      "type": "type:paper",
+      "reason": "火災の死亡率を出火率と出火1件当たりの死者数に分けて県の差を説明する"
+    },
+    {
+      "id": "blog:births-decline-women-or-rate",
+      "type": "type:paper",
+      "reason": "出生数の減少を女性の人数の変化と女性1人当たりの出生の変化に分ける"
+    },
+    {
+      "id": "blog:population-decline-natural-or-migration",
+      "type": "type:paper",
+      "reason": "2015〜2020年の人口の変化を出生と死亡の差と、それ以外の移動に分ける"
+    },
+    {
+      "id": "blog:prefecture-welfare-expense-growth-by-field",
+      "type": "type:paper",
+      "reason": "都道府県の民生費の増加を分野ごとに分ける"
+    },
+    {
+      "id": "blog:car-commute-share-change-prefectures",
+      "type": "type:paper",
+      "reason": "2010年と2020年の通勤・通学手段の構成を県ごとに比べる"
+    },
+    {
+      "id": "blog:prefecture-average-temperature-rise",
+      "type": "type:paper",
+      "reason": "10年平均の気温の変化を県ごとに比べる"
+    },
+    {
+      "id": "blog:lodging-growth-young-people-migration",
+      "type": "type:paper",
+      "reason": "問いの台帳 B10-1 に答える。感染症の前の宿泊者の増加と20代の転入超過の変化を県で比べる"
+    },
+    {
+      "id": "blog:obstetric-facility-decline-births",
+      "type": "type:paper",
+      "reason": "問いの台帳 F11 に答える。二次医療圏の分娩を扱う施設の増減で分けて、住所地の出生数の増減を比べる"
+    },
+    {
+      "id": "blog:young-adults-retention-population-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 B11 に答える。2014年の20代の移動とその後の2020〜2025年の人口の増減を町で比べる"
+    },
+    {
+      "id": "blog:income-quintile-savings-and-debt",
+      "type": "type:paper",
+      "reason": "問いの台帳 D13-1 に答える。年間収入の5区分ごとの貯蓄と負債を比べる"
+    },
+    {
+      "id": "blog:tokyo-area-net-inflow-by-age",
+      "type": "type:paper",
+      "reason": "東京圏の転入超過を年齢の区分に分け、感染症の前後で比べる"
+    },
+    {
+      "id": "blog:agriculture-output-climate-or-land",
+      "type": "type:paper",
+      "reason": "問いの台帳 M02 のうち農業を扱う。品目ごとの産出額の割合が田の割合と気候のどちらに対応するかを比べる"
+    },
+    {
+      "id": "blog:nursery-waiting-children-fertility-rate",
+      "type": "type:paper",
+      "reason": "問いの台帳 A05 に答える。市の待機児童の値が無いため、県の待機児童の割合と合計特殊出生率を比べる"
+    },
+    {
+      "id": "blog:public-assistance-rate-household-types",
+      "type": "type:paper",
+      "reason": "問いの台帳 D09-1 に答える。受給の理由の県別の表を取り込んでいないため、受けている世帯の類型の違いを保護率の高い県と低い県で比べる"
+    },
+    {
       "id": "blog:tutoring-cost-university-advancement-gap",
       "type": "type:paper",
       "reason": "高校生の塾代と進学率の相関を調べる。学力と国公立大学の値は無く、問いの台帳の E02・E02-1 は根拠として扱う"

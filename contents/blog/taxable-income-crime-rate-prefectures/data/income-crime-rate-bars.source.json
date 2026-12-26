@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/per-taxpayer-taxable-income/values.json + r2:app/stats/penal-code-offenses-recognized-per-1000/values.json",
+  "transform": "納税者1人当たり課税対象所得で47都道府県を3区分し、区分ごとの千人当たり刑法犯認知件数の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "市町村税課税状況等の調"
+    },
+    {
+      "label": "警察庁の犯罪統計"
+    }
+  ]
+}

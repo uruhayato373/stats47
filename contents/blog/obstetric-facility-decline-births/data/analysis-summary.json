@@ -1,0 +1,208 @@
+{
+  "n": 319,
+  "areaCount": 335,
+  "changedMembers": 14,
+  "missingBirths": 2,
+  "national0": 2363,
+  "national1": 1858,
+  "nationalChange": -21.4,
+  "lost": 14,
+  "zeroNow": 19,
+  "small": 1000,
+  "smallLost": 14,
+  "smallKept": 93,
+  "smallLostMedian": -41.8,
+  "smallKeptMedian": -41.2,
+  "births0": 884609,
+  "births1": 639469,
+  "birthsChange": -27.7,
+  "facilityCorr": 0.21,
+  "decreased": 202,
+  "kept": 93,
+  "increased": 24,
+  "groups": [
+    {
+      "label": "無くなった",
+      "count": 14,
+      "value": -41.8
+    },
+    {
+      "label": "減った (残る)",
+      "count": 188,
+      "value": -32.2
+    },
+    {
+      "label": "同じ",
+      "count": 93,
+      "value": -37.5
+    },
+    {
+      "label": "増えた",
+      "count": 24,
+      "value": -27.9
+    }
+  ],
+  "rows": [
+    {
+      "label": "無くなった",
+      "value": -41.8
+    },
+    {
+      "label": "減った (残る)",
+      "value": -32.2
+    },
+    {
+      "label": "同じ",
+      "value": -37.5
+    },
+    {
+      "label": "増えた",
+      "value": -27.9
+    }
+  ],
+  "smallRows": [
+    {
+      "label": "無くなった 14圏",
+      "value": -41.8
+    },
+    {
+      "label": "残った 93圏",
+      "value": -41.2
+    }
+  ],
+  "lostAreas": [
+    {
+      "pref": "北海道",
+      "name": "南檜山",
+      "from": 134,
+      "to": 63,
+      "change": -53
+    },
+    {
+      "pref": "北海道",
+      "name": "北空知",
+      "from": 188,
+      "to": 101,
+      "change": -46.3
+    },
+    {
+      "pref": "岩手県",
+      "name": "胆江",
+      "from": 898,
+      "to": 541,
+      "change": -39.8
+    },
+    {
+      "pref": "岩手県",
+      "name": "釜石",
+      "from": 287,
+      "to": 155,
+      "change": -46
+    },
+    {
+      "pref": "山形県",
+      "name": "最上",
+      "from": 546,
+      "to": 277,
+      "change": -49.3
+    },
+    {
+      "pref": "群馬県",
+      "name": "吾妻",
+      "from": 284,
+      "to": 175,
+      "change": -38.4
+    },
+    {
+      "pref": "長野県",
+      "name": "大北",
+      "from": 369,
+      "to": 227,
+      "change": -38.5
+    },
+    {
+      "pref": "奈良県",
+      "name": "南和",
+      "from": 368,
+      "to": 151,
+      "change": -59
+    },
+    {
+      "pref": "和歌山県",
+      "name": "那賀",
+      "from": 941,
+      "to": 637,
+      "change": -32.3
+    },
+    {
+      "pref": "和歌山県",
+      "name": "有田",
+      "from": 549,
+      "to": 349,
+      "change": -36.4
+    },
+    {
+      "pref": "熊本県",
+      "name": "鹿本",
+      "from": 369,
+      "to": 250,
+      "change": -32.2
+    },
+    {
+      "pref": "熊本県",
+      "name": "阿蘇",
+      "from": 453,
+      "to": 272,
+      "change": -40
+    },
+    {
+      "pref": "大分県",
+      "name": "豊肥",
+      "from": 353,
+      "to": 174,
+      "change": -50.7
+    },
+    {
+      "pref": "宮崎県",
+      "name": "西諸",
+      "from": 578,
+      "to": 326,
+      "change": -43.6
+    }
+  ],
+  "baseline": {
+    "allMedian": -33.4
+  },
+  "robustness": [
+    {
+      "case": "出生数1,000人未満の圏で、施設が無くなった圏",
+      "value": -41.8
+    },
+    {
+      "case": "出生数1,000人未満の圏で、施設が残った圏",
+      "value": -41.2
+    },
+    {
+      "case": "施設が減った圏 (無くなった圏を含む)",
+      "value": -32.7
+    },
+    {
+      "case": "施設の数が同じだった圏",
+      "value": -37.5
+    }
+  ],
+  "counter": [
+    {
+      "name": "鹿本",
+      "change": -32.2
+    },
+    {
+      "name": "那賀",
+      "change": -32.3
+    },
+    {
+      "name": "有田",
+      "change": -36.4
+    }
+  ]
+}

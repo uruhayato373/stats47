@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/births/values.json",
+  "transform": "分娩を取り扱う病院と診療所の数の増減で二次医療圏を分け、圏の市区町村の出生数を合計した増減率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "医療施設調査"
+    },
+    {
+      "label": "人口動態調査"
+    }
+  ]
+}

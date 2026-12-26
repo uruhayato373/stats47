@@ -1,0 +1,30 @@
+{
+  "question": "B08-2 30代が転入する町には、子どもも一緒に転入しているのか",
+  "metrics": [
+    {
+      "alias": "thirty",
+      "key": "net-migration-aged-30s",
+      "years": [
+        2020,
+        2021,
+        2022
+      ]
+    },
+    {
+      "alias": "child",
+      "key": "net-migration-aged-0-14",
+      "years": [
+        2020,
+        2021,
+        2022
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2020
+      ]
+    }
+  ]
+}

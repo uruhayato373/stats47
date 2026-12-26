@@ -1,0 +1,21 @@
+{
+  "question": "D02 最低賃金を上げた県で、雇用は減ったか",
+  "metrics": [
+    {
+      "alias": "wage",
+      "key": "minimum-wage-by-region",
+      "years": [
+        2018,
+        2023
+      ]
+    },
+    {
+      "alias": "jobs",
+      "key": "employment-insurance-insured-count",
+      "years": [
+        2018,
+        2023
+      ]
+    }
+  ]
+}

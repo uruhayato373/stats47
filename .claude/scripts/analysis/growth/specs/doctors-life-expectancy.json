@@ -1,0 +1,26 @@
+{
+  "question": "F02 医者が多い地域ほど、長生きか",
+  "metrics": [
+    {
+      "alias": "doctors",
+      "key": "physicians-in-medical-facilities",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "life",
+      "key": "life-expectancy-at-birth-male",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2020
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/total-population/cities.json + r2:app/stats/road-bridge-expense-municipal/cities.json + r2:app/stats/projected-population-2050-city/cities.json",
+  "transform": "2010〜2020年の人口の増減率で市区町村を3区分し、区分ごとの1人当たり道路橋りょう費 (2018〜2022年度の平均) の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "地方財政状況調査"
+    },
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    }
+  ]
+}

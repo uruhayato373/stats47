@@ -1,0 +1,21 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/disaster-recovery-expense-municipal/cities.json + r2:app/stats/moving-in-excess-rate-japanese/cities.json + r2:app/stats/total-population/cities.json",
+  "transform": "1人当たりの災害復旧費 (2011〜2015年度) で市区町村を3区分し、区分ごとの転入超過率の変化 (2010→2020年) の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "地方財政状況調査"
+    },
+    {
+      "label": "住民基本台帳人口移動報告"
+    }
+  ]
+}

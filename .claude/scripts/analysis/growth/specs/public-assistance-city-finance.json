@@ -1,0 +1,19 @@
+{
+  "question": "I13 生活保護が多い市町村の財政はどうなっているか",
+  "metrics": [
+    {
+      "alias": "spend",
+      "key": "total-expenditure-municipal",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "alias": "fiscal",
+      "key": "fiscal-strength-index",
+      "years": [
+        2018
+      ]
+    }
+  ]
+}

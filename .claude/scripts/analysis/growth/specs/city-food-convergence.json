@@ -1,0 +1,200 @@
+{
+  "question": "K11 この 19 年で、47 の県庁所在市の食卓は似てきたのか",
+  "metrics": [
+    {
+      "alias": "f1",
+      "key": "cereals-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f2",
+      "key": "seafood-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f3",
+      "key": "meat-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f4",
+      "key": "dairy-eggs-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f5",
+      "key": "vegetables-seaweed-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f6",
+      "key": "fruits-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f7",
+      "key": "oils-seasonings-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f8",
+      "key": "confectionery-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f9",
+      "key": "prepared-foods-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f10",
+      "key": "beverages-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f11",
+      "key": "alcoholic-beverages-group-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "f12",
+      "key": "dining-out-consumption-expenditure",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    {
+      "alias": "total",
+      "key": "food-expenditure-total",
+      "years": [
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "otherCities": [
+    {
+      "name": "旭川市",
+      "value": 59.3
+    },
+    {
+      "name": "函館市",
+      "value": 58.2
+    },
+    {
+      "name": "帯広市",
+      "value": 53.7
+    },
+    {
+      "name": "釧路市",
+      "value": 55.1
+    },
+    {
+      "name": "苫小牧市",
+      "value": 56.1
+    },
+    {
+      "name": "北見市",
+      "value": 59.6
+    },
+    {
+      "name": "小樽市",
+      "value": 66.3
+    },
+    {
+      "name": "江別市",
+      "value": 67.5
+    }
+  ],
+  "n": 47,
+  "year": 2023,
+  "gap": -3.86,
+  "bigAverage": 48.9,
+  "nationalShare": 33.3,
+  "effects": {
+    "rest": -2.91,
+    "share": -1.18,
+    "sapporo": 0.23
+  },
+  "national": 60.9,
+  "hokkaido": 57,
+  "sapporo": 49.4,
+  "rest": 62,
+  "sapporoShare": 39.9,
+  "rank": 5,
+  "restRank": 3,
+  "nationalRest": 66.9,
+  "restGap": 4.8,
+  "lowFloor": 5000,
+  "lowTowns": [
+    {
+      "name": "北海道 倶知安町",
+      "ratio": 39.4
+    },
+    {
+      "name": "北海道 網走市",
+      "ratio": 51.3
+    },
+    {
+      "name": "北海道 千歳市",
+      "ratio": 51.9
+    },
+    {
+      "name": "北海道 留萌市",
+      "ratio": 53.2
+    },
+    {
+      "name": "北海道 帯広市",
+      "ratio": 53.7
+    }
+  ],
+  "rows": [
+    {
+      "label": "全国",
+      "value": 60.9
+    },
+    {
+      "label": "北海道",
+      "value": 57
+    },
+    {
+      "label": "札幌市",
+      "value": 49.4
+    },
+    {
+      "label": "他の道内",
+      "value": 62
+    },
+    {
+      "label": "全国の他",
+      "value": 66.9
+    },
+    {
+      "label": "全国大都市",
+      "value": 48.9
+    }
+  ],
+  "shares": {
+    "札幌市の住宅": 39.9,
+    "札幌市以外の住宅": 60.1
+  },
+  "baseline": {
+    "national": 60.9,
+    "nationalRest": 66.9,
+    "medianPref": 67.8
+  },
+  "robustness": [
+    {
+      "case": "2023年の北海道と全国の差",
+      "value": -3.9
+    },
+    {
+      "case": "2018年の北海道と全国の差",
+      "value": -4.9
+    },
+    {
+      "case": "2023年の札幌市以外と政令市を除く全国の差",
+      "value": -4.8
+    }
+  ],
+  "counter": [
+    {
+      "name": "宮城県",
+      "bigShare": 54,
+      "ratio": 60
+    },
+    {
+      "name": "神奈川県",
+      "bigShare": 67,
+      "ratio": 58.7
+    },
+    {
+      "name": "新潟県",
+      "bigShare": 39,
+      "ratio": 74
+    },
+    {
+      "name": "静岡県",
+      "bigShare": 42,
+      "ratio": 67.4
+    },
+    {
+      "name": "愛知県",
+      "bigShare": 35,
+      "ratio": 59.6
+    },
+    {
+      "name": "京都府",
+      "bigShare": 62,
+      "ratio": 60.7
+    },
+    {
+      "name": "岡山県",
+      "bigShare": 42,
+      "ratio": 65.6
+    },
+    {
+      "name": "広島県",
+      "bigShare": 45,
+      "ratio": 61.9
+    },
+    {
+      "name": "熊本県",
+      "bigShare": 46,
+      "ratio": 62.9
+    }
+  ]
+}
