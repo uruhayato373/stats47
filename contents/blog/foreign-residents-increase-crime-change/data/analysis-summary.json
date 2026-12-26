@@ -416,5 +416,13 @@
     }
   ],
   "total": 47,
-  "dropped": 0
+  "dropped": 0,
+  "refutation": {
+    "source": "data/reviews/analyses/2026-12-26-growth-analysis.md の反証の結果 (この工程では再計算していない)",
+    "correlation2010To2019": 0.17,
+    "interval2010To2019": {
+      "low": -0.09,
+      "high": 0.41
+    }
+  }
 }
