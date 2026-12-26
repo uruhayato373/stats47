@@ -126,6 +126,8 @@ function readDataNumbers(dir) {
 // agent が機械的に curiosity gap を作ったときに陥りやすいパターン。
 // これらの phrase は本質的価値を伴わない sensationalism の典型。
 const NG_PATTERNS = [
+  // 道具で組み立てた本文が年に桁区切りを付けた (2026-12-26 独自分析の記事)。「2,000年前」「2,000年以上」は年数なので通す
+  { pattern: /(?<![\d,])(?:1,9|2,0)\d{2}年(?!前|以上|間|もの|の歴史)/, name: '年の桁区切り (2,018年 → 2018年)' },
   // 数値倍率の sensationalism (X倍格差、X倍差 単独)
   { pattern: /\d+,?\d*\s*倍格差/, name: 'X倍格差 (sensationalism)' },
   {

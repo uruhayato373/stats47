@@ -19,12 +19,12 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const GATE = path.resolve(__dirname, '../quality-gate.mjs');
 const NG_NAME = 'NG_PATTERN: title 「N位」だけで終わる';
 
-function titleBlocked(title) {
+function titleBlocked(title, body = '検査用の本文です。', ng = NG_NAME) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'qg-title-'));
   try {
     fs.writeFileSync(
       path.join(dir, 'article.md'),
-      `---\ntitle: ${title}\nseoTitle: "検査用の題"\npublished: false\n---\n\n## 本文\n\n検査用の本文です。\n`
+      `---\ntitle: ${title}\nseoTitle: "検査用の題"\npublished: false\n---\n\n## 本文\n\n${body}\n`
     );
     let stdout;
     try {
@@ -32,7 +32,7 @@ function titleBlocked(title) {
     } catch (e) {
       stdout = e.stdout; // blocker があると exit 1。JSON は stdout に出ている
     }
-    return JSON.parse(stdout).blockers.some((b) => b.startsWith(NG_NAME));
+    return JSON.parse(stdout).blockers.some((b) => b.startsWith(ng));
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }
@@ -66,4 +66,11 @@ test('★引用符なしの題でも、gap の要素があるか N位で終わ�
 test('gap の要素 (なぜ・？・倍) を含む題は、N位で終わっても止めない', () => {
   assert.equal(titleBlocked('"なぜ山梨が1位なのか、そして47位は"'), false);
   assert.equal(titleBlocked('"1位と47位は約3.8倍"'), false);
+});
+
+test('年に桁区切りを付けた本文は止め、年数の「2,000年前」や金額は止めない', () => {
+  const blocked = (body) => titleBlocked('検査用の題', body, 'NG_PATTERN: 年の桁区切り');
+  assert.equal(blocked('2,018年から2025年までの変化です。'), true);
+  assert.equal(blocked('約2,000年前の遺跡です。'), false);
+  assert.equal(blocked('2018年の支出は12,018円でした。'), false);
 });
