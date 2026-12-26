@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "road-length-per-km2",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "km"
+    },
+    {
+      "rankingKey": "main-road-length-per-km2",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "km"
+    }
+  ],
+  "formula": "A − B",
+  "label": "道路実延長から主要道路実延長を引いた差",
+  "unit": "km",
+  "year": "2023"
+}

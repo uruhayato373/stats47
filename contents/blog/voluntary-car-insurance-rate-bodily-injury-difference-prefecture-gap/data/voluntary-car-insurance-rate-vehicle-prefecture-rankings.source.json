@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "voluntary-car-insurance-rate-vehicle",
+  "year": "2023",
+  "unit": "％",
+  "label": "任意自動車保険普及率（車両）",
+  "source": "r2:app/ranking/voluntary-car-insurance-rate-vehicle/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug voluntary-car-insurance-rate-bodily-injury-difference-prefecture-gap --keys voluntary-car-insurance-rate-vehicle --year 2023"
+}

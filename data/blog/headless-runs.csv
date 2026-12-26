@@ -2005,3 +2005,15 @@ b1000-g08-a2-12270114,2026-12-26,death-accident-similar-pairs-basics,claude-sonn
 b1000-g08-a2-12270114,2026-12-26,enoki-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17141,9101,0.1596,pass,PASS,70
 b1000-g08-a2-12270114,2026-12-26,chinese-cabbage-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58327,17705,0.4103,pass,PASS,125
 b1000-g08-a2-12270114,2026-12-26,fruits-group-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38022,13739,0.2895,pass,PASS,98
+b1000-g08-a3-12270121,2026-12-26,property-income-municipal-size-comparison-basics,claude-sonnet,claude-sonnet,low,3,3,58520,17328,0.4073,pass,PASS,121
+b1000-g08-a3-12270121,2026-12-26,spinach-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38044,17783,0.3300,pass,PASS,135
+b1000-g08-a3-12270121,2026-12-26,emergency-hospital-general-clinic-count-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37124,17996,0.3284,pass,REVISE,138
+b1000-g08-a3-12270121,2026-12-26,voluntary-car-insurance-rate-bodily-injury-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35826,13563,0.2789,pass,PASS,102
+b1000-g08-a3-12270121,2026-12-26,road-length-per-km2-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35576,17534,0.3176,pass,PASS,125
+b1000-g08-a3-12270121,2026-12-26,high-school-teacher-annual-income-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37907,17905,0.3307,pass,PASS,130
+b1000-g08-a3-12270121,2026-12-26,resident-registry-population-total-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,37486,13908,0.2890,pass,REVISE,99
+b1000-g08-a3-12270121,2026-12-26,care-home-yogo-capacity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36288,13411,0.2792,pass,PASS,96
+b1000-g08-a3-12270121,2026-12-26,japan-health-insurance-society-visit-rate-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38092,15360,0.3060,pass,PASS,111
+b1000-g08-a3-12270121,2026-12-26,mens-shirts-sweaters-group-consumption-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37379,10038,0.2499,pass,PASS,71
+b1000-g08-a3-12270121,2026-12-26,nursing-home-residents-per-1000-65plus-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36447,13597,0.2817,pass,PASS,96
+b1000-g08-a3-12270121,2026-12-26,movers-out-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,66017,24421,0.5082,pass,PASS,180

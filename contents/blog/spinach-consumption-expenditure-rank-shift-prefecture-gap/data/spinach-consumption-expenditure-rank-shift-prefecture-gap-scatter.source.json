@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "spinach-consumption-expenditure",
+  "yKey": "spinach-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/spinach-consumption-expenditure/values.json × r2:app/ranking/spinach-consumption-quantity/values.json",
+  "label": "ほうれんそうへの支出とほうれんそう消費量",
+  "pearsonR": 0.9012253275081473,
+  "axes": {
+    "x": {
+      "metricKey": "spinach-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "spinach-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

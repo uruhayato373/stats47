@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "care-home-yogo-capacity",
+  "yKey": "paid-nursing-home-capacity",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/care-home-yogo-capacity/values.json × r2:app/ranking/paid-nursing-home-capacity/values.json",
+  "label": "養護老人ホーム定員数と有料老人ホーム定員数",
+  "pearsonR": 0.6239271491748282,
+  "axes": {
+    "x": {
+      "metricKey": "care-home-yogo-capacity",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "paid-nursing-home-capacity",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

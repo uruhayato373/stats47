@@ -1,0 +1,29 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-teacher-annual-income",
+  "yKey": "kindergarten-teacher-annual-income",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/high-school-teacher-annual-income/values.json × r2:app/ranking/kindergarten-teacher-annual-income/values.json",
+  "displaySources": [
+    {
+      "label": "賃金構造基本統計調査"
+    }
+  ],
+  "label": "高等学校教員の平均年収と幼稚園教員・保育教諭の平均年収",
+  "pearsonR": 0.6765268145652369,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-teacher-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kindergarten-teacher-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

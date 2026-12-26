@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "property-income-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "財産収入（市町村財政）",
+  "source": "r2:app/ranking/property-income-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug property-income-municipal-size-comparison-basics --keys property-income-municipal --year 2022"
+}
