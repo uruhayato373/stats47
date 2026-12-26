@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "motorcycle-count",
+  "yKey": "moped-count",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "台 × 台",
+  "source": "r2:app/ranking/motorcycle-count/values.json × r2:app/ranking/moped-count/values.json",
+  "label": "二輪の小型自動車台数と原動機付自転車台数",
+  "pearsonR": 0.865033429496813,
+  "axes": {
+    "x": {
+      "metricKey": "motorcycle-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "moped-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

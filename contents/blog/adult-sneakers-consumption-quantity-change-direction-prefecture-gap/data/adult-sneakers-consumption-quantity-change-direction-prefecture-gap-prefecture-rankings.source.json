@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "adult-sneakers-consumption-quantity",
+  "year": "2025",
+  "unit": "足",
+  "label": "大人用運動靴購入数量",
+  "source": "r2:app/ranking/adult-sneakers-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug adult-sneakers-consumption-quantity-change-direction-prefecture-gap --keys adult-sneakers-consumption-quantity --year 2025"
+}

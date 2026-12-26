@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "avg-propensity-to-consume-worker-households",
+  "year": "2024",
+  "unit": "％",
+  "label": "平均消費性向",
+  "source": "r2:app/ranking/avg-propensity-to-consume-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug avg-propensity-to-consume-worker-households-share-check-basics --keys avg-propensity-to-consume-worker-households --year 2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "motorcycle-count",
+  "year": "2024",
+  "unit": "台",
+  "label": "二輪の小型自動車台数",
+  "source": "r2:app/ranking/motorcycle-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug motorcycle-count-rank-shift-prefecture-gap --keys motorcycle-count --year 2024"
+}

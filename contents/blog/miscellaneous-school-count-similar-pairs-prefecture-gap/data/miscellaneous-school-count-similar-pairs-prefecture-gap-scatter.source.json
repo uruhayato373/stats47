@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "miscellaneous-school-count",
+  "yKey": "miscellaneous-school-students",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "校 × 人",
+  "source": "r2:app/ranking/miscellaneous-school-count/values.json × r2:app/ranking/miscellaneous-school-students/values.json",
+  "label": "各種学校数と各種学校生徒数",
+  "pearsonR": 0.9198266319136812,
+  "axes": {
+    "x": {
+      "metricKey": "miscellaneous-school-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "miscellaneous-school-students",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

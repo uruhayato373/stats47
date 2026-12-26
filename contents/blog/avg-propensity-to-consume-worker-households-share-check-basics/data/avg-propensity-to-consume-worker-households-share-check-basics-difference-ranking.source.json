@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "avg-propensity-to-consume-worker-households",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "avg-savings-rate-worker-households",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A + B − 100",
+  "label": "合計と100の差",
+  "unit": "ポイント",
+  "year": "2024"
+}

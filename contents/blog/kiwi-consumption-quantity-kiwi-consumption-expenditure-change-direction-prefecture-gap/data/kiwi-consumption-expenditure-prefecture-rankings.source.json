@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "kiwi-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "キウイフルーツ消費支出額",
+  "source": "r2:app/ranking/kiwi-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kiwi-consumption-quantity-kiwi-consumption-expenditure-change-direction-prefecture-gap --keys kiwi-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "miscellaneous-school-students",
+  "year": "2024",
+  "unit": "人",
+  "label": "各種学校生徒数",
+  "source": "r2:app/ranking/miscellaneous-school-students/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug miscellaneous-school-count-similar-pairs-prefecture-gap --keys miscellaneous-school-students --year 2024"
+}

@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "eggs-group-consumption-quantity",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "g"
+    },
+    {
+      "rankingKey": "eggs-group-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "g"
+    },
+    {
+      "rankingKey": "tofu-consumption-quantity",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "丁"
+    },
+    {
+      "rankingKey": "tofu-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "丁"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "displaySources": [
+    {
+      "label": "家計調査"
+    }
+  ],
+  "label": "卵消費量の増減と豆腐消費量の増減",
+  "pearsonR": -0.19551729384519317,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

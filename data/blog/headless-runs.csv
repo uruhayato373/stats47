@@ -1384,3 +1384,15 @@ b500-g09-b1-12261537,2026-12-26,public-university-student-ratio-difference-prefe
 b500-g09-c1-12261544,2026-12-26,detached-house-ratio-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,22259,7521,0.0803,reject,,50
 b500-g09-c1-12261544,2026-12-26,sole-proprietor-sales-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36612,20803,0.3114,pass,PASS,151
 b500-g09-c1-12261544,2026-12-26,primary-activity-avg-time-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,49601,26318,0.3730,pass,PASS,192
+b500-g10-a1-12261547,2026-12-26,regional-co2-emissions-estimate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60905,17442,0.4180,pass,PASS,115
+b500-g10-a1-12261547,2026-12-26,potato-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61406,19296,0.4386,pass,PASS,134
+b500-g10-a1-12261547,2026-12-26,library-staff-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36773,18958,0.3367,pass,PASS,136
+b500-g10-a1-12261547,2026-12-26,ketchup-consumption-quantity-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37051,9724,0.2454,pass,REVISE,70
+b500-g10-a1-12261547,2026-12-26,kiwi-consumption-quantity-kiwi-consumption-expenditure-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38883,13508,0.2906,pass,PASS,96
+b500-g10-a1-12261547,2026-12-26,miscellaneous-school-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35604,11465,0.2571,pass,PASS,85
+b500-g10-a1-12261547,2026-12-26,eggs-group-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59549,24254,0.4807,pass,PASS,175
+b500-g10-a1-12261547,2026-12-26,local-tax-prefecture-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,46795,18809,0.3753,reject,REVISE,122
+b500-g10-a1-12261547,2026-12-26,avg-propensity-to-consume-worker-households-share-check-basics,claude-sonnet,claude-sonnet,low,2,2,36019,12130,0.2654,pass,PASS,86
+b500-g10-a1-12261547,2026-12-26,motorcycle-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56651,24555,0.4721,pass,PASS,179
+b500-g10-a1-12261547,2026-12-26,adult-sneakers-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52188,28687,0.4956,pass,PASS,212
+b500-g10-a1-12261547,2026-12-26,fresh-fruits-group-consumption-fresh-vegetables-consumption-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39080,31145,0.4678,pass,PASS,226
