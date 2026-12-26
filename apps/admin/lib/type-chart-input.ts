@@ -215,8 +215,8 @@ export function chartSourceName(data: unknown, manifest: Record<string, unknown>
   return (key && metricSource(key)) || '';
 }
 
-/** The survey an axis's year came from: a year another survey fills in names that survey, not the metric's main one. */
-function axisSourceName(metric: ScatterMetric | undefined, year: string | null) {
+/** The survey a year's values came from: a year another survey fills in names that survey, not the metric's main one. */
+export function axisSourceName(metric: ScatterMetric | undefined, year: string | null) {
   const filled = metric?.supplementalSources?.find((s) => s.years.includes(Number(year?.slice(0, 4))));
   return text(filled?.source.displayName) || text(metric?.source?.displayName);
 }
