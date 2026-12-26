@@ -206,6 +206,52 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [WEB-RELIABILITY-AUDIT-02] apps/web の監査で見つけた、影響が中以下の 28 件を確かめて直す
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-26] [領域:サイト]
+
+2026-12-26 の `apps/web` 監査のうち、`WEB-RELIABILITY-AUDIT-01` に載せていない 28 件。[#n] は監査の通し番号。パスは特記なければ `apps/web/src/` から、行番号は監査した版 `ca2cb82204` のもの。最新の develop では確認し直していないので、着手時に該当コードが残っているかを先に見る。
+
+**先に見る 2 件 (影響 中)**
+- [#19] `app/sitemap.ts:249` 本番に未反映の新記事を載せ、その URL は middleware が 410 を返す。
+- [#42・未確定] `lib/complete-page-response.ts:44` 500・404 にも 24 時間の共有キャッシュ指示が付いたまま返る。Workers Cache が実際に保存するかは未観測。
+
+**読み取り失敗を「データなし」や別の値として見せる**
+- [#4] `app/api/blog-data/[...path]/route.ts:30` 通信失敗と壊れた JSON も 404。
+- [#7] `app/api/ranking-data/[rankingKey]/route.ts:31` item が読めないと年を 2024 に決め打ち。
+- [#15] `app/category/[categoryKey]/page.tsx:161` 分野・調査の詳細で、読めない節を黙って省き ISR に保存。
+- [#16] `app/geo/compare/page.tsx:44` 比較と県別データのページが 404 になる。
+- [#18] `app/municipalities/ranking/[rankingKey]/page.tsx:126` 公開済み指標のファイルが無いと「準備しています」を index 可能な 200 で 24 時間保存。
+- [#24] `components/stat-charts/components/charts/RadarChartDashboard/RadarChartDashboard.tsx:70` 読めない軸が 0 点 (最下位相当)。
+- [#26] `features/depopulation-medical/components/DepopulationMedicalMapClient.tsx:117` 県別の詳細に失敗すると読み込み中のまま。
+- [#27] `features/depopulation-medical/components/ThemeDepopulationMedicalSection.tsx:45` 最初の取得に失敗すると空の枠 (日照地図の節も同じ)。
+- [#29] `features/geo-analysis/lib/load-geo-source-catalog.ts:30` Geo と問いの読み込みが、解析・検証の例外を記録せず null にする。
+- [#30] `features/geo-questions/components/QuestionMap.tsx:70` 地形が読めないと説明のない空白の地図。
+- [#32] `features/ranking/actions/fetch-national-average-series.ts:56` 全国平均の推移の失敗を「系列なし」の成功で返す。
+- [#33] `features/ranking/actions/fetch-ranking-values.ts:75` 正規化値と代替計算の両方に失敗すると、空の表と地図に替わる。
+- [#36] `features/theme-dashboard/actions/fetch-metric-timeseries.ts:106` 時系列の失敗と系列なしが同じ空の結果。
+- [#37] `features/theme-dashboard/components/SingleMetricCard.tsx:91` 一度失敗すると開き直すまで再取得しない。
+- [#40] `features/theme-dashboard/lib/load-theme-data.ts:203` 県のテーマページが、指標の欠けたまま ISR に保存される (全国側は THEME-R2-FETCH-FANOUT-01)。
+
+**消去しても古い内容が残る**
+- [#2] `.github/workflows/publish-blog.yml:171` 記事の載る `/sitemap/4.xml` を消さない。改稿日の反映が遅れる。
+- [#5] `app/api/flow/[feature]/[code]/route.ts:36` フロー・テーマ推移・県境の API が force-cache で、次のデプロイまで旧データを返す。
+- [#25] `features/commute-flow/components/ThemeCommuteFlowSection.tsx:22` 通勤・財政・移動の初期データが 24 時間の fetch キャッシュを通る。
+
+**URL と転送**
+- [#20] `app/sitemap.ts:374` 410 のタグ URL を載せうる。
+- [#46・未確定] `middleware.ts:358` `/areas/13` のような値が通り抜け、200 の soft 404 になりうる。
+- [#47] `middleware.ts:484` 末尾スラッシュ付きの旧ランキング URL が 301 の 2 段。
+- [#48] `middleware.ts:629` `/areas/<県>?category=` が 301 の 2 段か、301 から 410。
+- [#49] `middleware.ts:654` `/compare/<未知の分野>` が 404 のページへ 301。
+
+**ダウンロードの表記・入力検査**
+- [#9] `app/api/ranking/[rankingKey]/download/route.ts:209` Shift_JIS で「²」が「?」になる。
+- [#52] `packages/ranking/src/utils/build-download-csv.ts:103` 全系列 CSV で暦年の指標の列名が「年度」になる。
+- [#6] `app/api/internal/worker-cache/purge/route.ts:111` 本文が JSON の null だと 400 でなく未処理の例外。
+
+- **完了条件**: 28 件それぞれに、直した記録・直さない理由・最新版では解消済みのどれかが書いてある。
+- **似たカードとの違い** AUDIT-01 は優先して直す 4 件。こちらは未記録だった残りの一覧
+
 ### [KNIP-OOM-01] knip がメモリ不足で落ち、未使用コードの検査が動かない
 タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-26] [領域:管理]
 
