@@ -27,6 +27,8 @@ ogImage: /blog/gasoline-expenditure-ranking/og.png
 
 ![ガソリン消費支出額 上位5・下位5](data/gasoline-expenditure-amount-ranking.svg)
 
+<source-link href="/ranking/gasoline-consumption-expenditure">ガソリン消費支出額ランキングをもっと見る</source-link>
+
 1位の山口県が117,626円、2位の鳥取県が111,760円、3位の茨城県が106,846円、4位の群馬県が103,867円、5位の栃木県が102,920円です。
 
 下位は47位の東京都が21,433円、46位の大阪府が27,756円、45位の兵庫県が36,764円、44位の神奈川県が39,866円、43位の埼玉県が41,494円です。
@@ -36,6 +38,8 @@ ogImage: /blog/gasoline-expenditure-ranking/og.png
 ## ガソリン消費量でも同じ顔ぶれ
 
 ![ガソリン消費量 上位5・下位5](data/gasoline-consumption-quantity-ranking.svg)
+
+<source-link href="/ranking/gasoline-consumption-quantity">ガソリン消費量ランキングをもっと見る</source-link>
 
 消費量は1位の山口県が708.668l、2位の鳥取県が656.686l、3位の茨城県が647.485l、4位の群馬県が640.033l、5位の栃木県が630.013lです。
 
