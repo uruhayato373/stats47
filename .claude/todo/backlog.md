@@ -1987,6 +1987,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キューA4: 消防庁が2025年の病院収容所要時間を2026-12-23に公表。ambulance-hospital-arrival-time の最新は2024年
 - **観測 (2026-12-26)** 成長キューA2審査: railway-station-count は駅でなく路線ごとの駅の記録を数えている (47県計10,235件、駅のまとまりは9,048件)。ランキングページも同じ値。名称か数え方を直す
 - **観測 (2026-12-26)** 成長キューA4審査: avg-salary-police-prefecture の長野県が2021年度433,991円から2022年度369,580円へ急落 (出典との照合が要る)。convenience-store-count-per-100k は2014年止まりで、2022〜2024年は convenience-store-count-commercial にある
+- **観測 (2026-12-26)** 成長キューA4: flush-toilet-population-ratio (水洗化人口比率) は下水道区域内の接続率で、環境省の水洗化率と別物 (和歌山県2021年度は76.5%対84.4%)。指標名か副題で区別する。R2の convenience-store-count-commercial は暦年の指標なのに yearName が2024年度
 
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
