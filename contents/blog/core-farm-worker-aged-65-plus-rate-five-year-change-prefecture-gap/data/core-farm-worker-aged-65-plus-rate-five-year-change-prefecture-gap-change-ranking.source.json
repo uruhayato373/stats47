@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "core-farm-worker-aged-65-plus-rate",
+      "year": "2020",
+      "sourceName": "農林水産省「2025年農林業センサス」",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "core-farm-worker-aged-65-plus-rate",
+      "year": "2025",
+      "sourceName": "農林水産省「2025年農林業センサス」",
+      "unit": "％"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "label": "基幹的農業従事者に占める65歳以上の割合の増減",
+  "unit": "ポイント",
+  "year": "2025"
+}

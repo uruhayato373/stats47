@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "total-households-housing-survey",
+  "yKey": "apartment-dwellings",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "世帯 × 戸",
+  "source": "r2:app/ranking/total-households-housing-survey/values.json × r2:app/ranking/apartment-dwellings/values.json",
+  "label": "総世帯数と共同住宅数",
+  "pearsonR": 0.9805461125105621,
+  "axes": {
+    "x": {
+      "metricKey": "total-households-housing-survey",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "apartment-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

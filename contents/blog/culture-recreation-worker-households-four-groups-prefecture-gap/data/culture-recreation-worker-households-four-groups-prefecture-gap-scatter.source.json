@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "culture-recreation-worker-households",
+  "yKey": "disposable-income-worker-households",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/culture-recreation-worker-households/values.json × r2:app/ranking/disposable-income-worker-households/values.json",
+  "label": "教養娯楽と勤労者世帯の可処分所得",
+  "pearsonR": 0.5105355219611402,
+  "axes": {
+    "x": {
+      "metricKey": "culture-recreation-worker-households",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "disposable-income-worker-households",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

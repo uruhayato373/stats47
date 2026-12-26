@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "education-expenditure-ratio-multi-person-households",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "education-expenditure-ratio-pref-finance",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "教育費割合（複数人世帯）と教育費割合（都道府県財政）",
+  "unit": "％",
+  "year": "2022"
+}
