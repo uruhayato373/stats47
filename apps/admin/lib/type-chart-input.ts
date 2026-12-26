@@ -557,7 +557,9 @@ export function scatterChartFromArticleData(
     return unit.length <= 8 && !/\d{4}|当たり|あたり|に占める/.test(unit) ? unit : '';
   };
   // Large quantities read in 万・億 on the axis too (one display unit per axis, from the unit canon).
-  const axis = (name: string, unit: string, values: number[], scope: string, asWritten?: boolean, metric?: ArticleMetric) => {
+  const axis = (name: string, rawUnit: string, values: number[], scope: string, asWritten?: boolean, metric?: ArticleMetric) => {
+    // 指数の単位は e-Stat で「‐」と書かれる。読者には意味が無いので出さない
+    const unit = /^[-‐－―]$/.test(rawUnit) ? '' : rawUnit;
     if (asWritten) {
       const detail = [unit && opts.unitLabel(unit), scope].filter(Boolean).join('・');
       return { label: detail && !name.includes(detail) ? `${name}（${detail}）` : name, format: undefined };
