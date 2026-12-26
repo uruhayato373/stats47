@@ -1,8 +1,8 @@
-# PSI Latest — 2026-12-18
+# PSI Latest — 2026-12-25
 
-生成時刻: 2026-12-18T20:41:09.473Z
+生成時刻: 2026-12-25T21:29:09.243Z
 
-**しきい値違反: error 23 / warning 13**
+**しきい値違反: error 21 / warning 24**
 
 矢印の見方: ▲ 改善 / ▼ 悪化 / · 変化なし（前回計測との比較）
 
@@ -10,49 +10,49 @@
 
 | URL | Perf | LCP | CLS | TBT | TTFB |
 |---|---|---|---|---|---|
-| / 🚨 | 83 ▲ (+8) | 3977ms ▼ | 0.000 · | 208ms ▼ | 10ms ▲ |
-| /ranking 🚨 | 78 ▲ (+13) | 4354ms ▼ | 0.000 · | 108ms ▼ | 9ms ▼ |
-| /areas | 99 ▲ (+25) | 1052ms ▼ | 0.000 · | 18ms ▲ | 5ms ▲ |
-| /themes | 98 ▲ (+33) | 2176ms ▼ | 0.000 · | 40ms ▲ | 7ms ▼ |
-| /search | 92 ▲ (+22) | 1051ms · | 0.000 · | 222ms ▼ | 5ms · |
-| /themes/population-dynamics | 99 ▲ (+28) | 1206ms · | 0.017 · | 50ms ▲ | 14ms ▼ |
-| /themes/local-economy 🚨 | 95 ▲ (+5) | 2701ms ▼ | 0.005 · | 65ms ▲ | 30ms ▲ |
-| /themes/labor-wages | 96 ▲ (+53) | 1055ms ▲ | 0.000 · | 138ms ▲ | 9ms ▼ |
-| /ranking/total-population ⚠️ | 91 ▲ (+62) | 1201ms ▲ | 0.034 · | 319ms ▲ | 10ms ▼ |
-| /ranking/annual-sunshine-duration 🚨 | 60 ▲ (+5) | 4219ms ▼ | 0.034 · | 841ms ▼ | 9ms ▼ |
-| /ranking/future-population-change-rate-2050 ⚠️ | 86 ▲ (+11) | 1202ms ▼ | 0.034 · | 412ms ▼ | 9ms ▲ |
-| /ranking/agricultural-output 🚨 | 66 ▲ (+4) | 4202ms ▼ | 0.034 · | 710ms ▼ | 65ms ▼ |
-| /areas/13000 🚨 | 53 ▼ (-6) | 4808ms ▲ | 0.000 · | 1563ms ▼ | 21ms ▲ |
-| /areas/27000 🚨 | 69 ▲ (+34) | 6001ms ▼ | 0.000 · | 301ms ▲ | 151ms ▼ |
-| /areas/01000 🚨 | 48 ▼ (-30) | 6001ms ▼ | 0.000 · | 939ms ▼ | 23ms ▲ |
-| /areas/47000 🚨 | 51 ▲ (+20) | 4351ms ▲ | 0.000 · | 1772ms ▼ | 55ms ▼ |
-| /blog 🚨 | 95 ▲ (+26) | 2777ms ▼ | 0.000 · | 91ms ▲ | 7ms ▲ |
-| /blog/telework-gap-tokyo-6x | 90 ▲ (+6) | 1207ms ▼ | 0.000 · | 190ms ▼ | 8ms ▼ |
-| /about | 96 ▲ (+22) | 1051ms · | 0.000 · | 28ms ▲ | 57ms ▼ |
+| / 🚨 | 79 ▼ (-4) | 3865ms ▲ | 0.000 · | 336ms ▼ | 60ms ▼ |
+| /ranking 🚨 | 89 ▲ (+11) | 3301ms ▲ | 0.000 · | 136ms ▼ | 1054ms ▼ |
+| /areas | 100 ▲ (+1) | 1201ms ▼ | 0.000 · | 36ms ▼ | 52ms ▼ |
+| /themes ⚠️ | 96 ▼ (-2) | 2176ms · | 0.000 · | 49ms ▼ | 1205ms ▼ |
+| /search | 93 ▲ (+1) | 1201ms ▼ | 0.000 · | 296ms ▼ | 54ms ▼ |
+| /themes/population-dynamics ⚠️ | 91 ▼ (-8) | 1206ms · | 0.006 · | 297ms ▼ | 1166ms ▼ |
+| /themes/local-economy ⚠️ | 87 ▼ (-8) | 2253ms ▲ | 0.000 · | 167ms ▼ | 4829ms ▼ |
+| /themes/labor-wages | 98 ▲ (+2) | 1085ms ▼ | 0.000 · | 101ms ▲ | 89ms ▼ |
+| /ranking/total-population 🚨 | 72 ▼ (-19) | 5401ms ▼ | 0.000 · | 219ms ▲ | 1529ms ▼ |
+| /ranking/annual-sunshine-duration | 97 ▲ (+37) | 1352ms ▲ | 0.000 · | 109ms ▲ | 551ms ▼ |
+| /ranking/future-population-change-rate-2050 🚨 | 71 ▼ (-15) | 4351ms ▼ | 0.000 · | 441ms ▼ | 869ms ▼ |
+| /ranking/agricultural-output ⚠️ | 90 ▲ (+24) | 1351ms ▲ | 0.000 · | 155ms ▲ | 1702ms ▼ |
+| /areas/13000 🚨 | 76 ▲ (+23) | 4051ms ▲ | 0.000 · | 229ms ▲ | 1913ms ▼ |
+| /areas/27000 🚨 | 69 · | 4501ms ▲ | 0.000 · | 325ms ▼ | 2328ms ▼ |
+| /areas/01000 🚨 | 77 ▲ (+29) | 4502ms ▲ | 0.000 · | 83ms ▲ | 1798ms ▼ |
+| /areas/47000 🚨 | 78 ▲ (+27) | 4501ms ▼ | 0.000 · | 130ms ▲ | 1433ms ▼ |
+| /blog 🚨 | 96 ▲ (+1) | 2650ms ▲ | 0.000 · | 33ms ▲ | 74ms ▼ |
+| /blog/telework-gap-tokyo-6x ⚠️ | 90 · | 1357ms ▼ | 0.000 · | 188ms ▲ | 2119ms ▼ |
+| /about | 88 ▼ (-8) | 1203ms ▼ | 0.000 · | 279ms ▼ | 44ms ▲ |
 
 ## 💻 Desktop
 
 | URL | Perf | LCP | CLS | TBT | TTFB |
 |---|---|---|---|---|---|
-| / | 98 ▲ (+1) | 884ms ▲ | 0.029 · | 29ms ▲ | 16ms ▼ |
-| /ranking | 98 · | 1103ms ▼ | 0.057 · | 27ms ▲ | 7ms ▼ |
-| /areas 🚨 | 88 ▲ (+5) | 761ms · | 0.032 · | 280ms ▲ | 9ms ▼ |
-| /themes | 100 ▲ (+8) | 454ms ▲ | 0.000 · | 36ms ▲ | 6ms ▼ |
-| /search | 100 · | 285ms ▼ | 0.002 · | 9ms ▲ | 5ms ▲ |
-| /themes/population-dynamics | 100 ▲ (+5) | 286ms ▼ | 0.009 · | 46ms ▲ | 13ms ▲ |
-| /themes/local-economy | 99 ▲ (+10) | 381ms ▼ | 0.001 · | 29ms ▲ | 15ms ▼ |
-| /themes/labor-wages | 93 ▼ (-2) | 1172ms ▲ | 0.000 · | 169ms ▼ | 11ms ▼ |
-| /ranking/total-population | 96 ▲ (+24) | 867ms ▲ | 0.013 · | 150ms ▲ | 10ms ▲ |
-| /ranking/annual-sunshine-duration | 99 ▲ (+4) | 908ms ▲ | 0.009 · | 76ms ▲ | 10ms ▲ |
-| /ranking/future-population-change-rate-2050 | 95 ▲ (+16) | 1002ms ▼ | 0.055 · | 134ms ▲ | 9ms ▼ |
-| /ranking/agricultural-output | 94 ▼ (-3) | 932ms ▲ | 0.014 · | 183ms ▼ | 10ms ▼ |
-| /areas/13000 | 99 ▲ (+18) | 361ms · | 0.000 · | 10ms ▲ | 23ms ▼ |
-| /areas/27000 🚨 | 76 ▼ (-5) | 801ms ▲ | 0.046 · | 568ms ▼ | 22ms ▼ |
-| /areas/01000 🚨 | 80 ▼ (-14) | 842ms ▲ | 0.046 · | 329ms ▼ | 24ms ▼ |
-| /areas/47000 🚨 | 82 ▼ (-18) | 803ms ▼ | 0.046 · | 393ms ▼ | 22ms ▲ |
-| /blog | 100 ▲ (+11) | 622ms ▲ | 0.000 · | 44ms ▲ | 6ms · |
-| /blog/telework-gap-tokyo-6x 🚨 | 80 ▲ (+11) | 883ms ▼ | 0.046 · | 434ms ▲ | 43ms ▼ |
-| /about | 100 ▲ (+3) | 541ms ▲ | 0.000 · | 0ms ▲ | 5ms ▼ |
+| / | 96 ▼ (-2) | 1096ms ▼ | 0.029 · | 7ms ▲ | 1019ms ▼ |
+| /ranking | 95 ▼ (-3) | 922ms ▲ | 0.057 · | 18ms ▲ | 1929ms ▼ |
+| /areas | 99 ▲ (+11) | 282ms ▲ | 0.000 · | 94ms ▲ | 60ms ▼ |
+| /themes | 93 ▼ (-7) | 510ms ▼ | 0.000 · | 184ms ▼ | 1692ms ▼ |
+| /search | 100 · | 281ms ▲ | 0.002 · | 40ms ▼ | 53ms ▼ |
+| /themes/population-dynamics | 99 ▼ (-1) | 326ms ▼ | 0.013 · | 55ms ▼ | 817ms ▼ |
+| /themes/local-economy | 99 · | 401ms ▼ | 0.001 · | 33ms ▼ | 943ms ▼ |
+| /themes/labor-wages | 98 ▲ (+5) | 1041ms ▲ | 0.000 · | 25ms ▲ | 48ms ▼ |
+| /ranking/total-population 🚨 | 74 ▼ (-22) | 951ms ▼ | 0.046 · | 592ms ▼ | 22ms ▼ |
+| /ranking/annual-sunshine-duration 🚨 | 83 ▼ (-16) | 921ms ▼ | 0.046 · | 311ms ▼ | 1256ms ▼ |
+| /ranking/future-population-change-rate-2050 🚨 | 79 ▼ (-16) | 964ms ▲ | 0.046 · | 424ms ▼ | 47ms ▼ |
+| /ranking/agricultural-output | 96 ▲ (+2) | 862ms ▲ | 0.013 · | 150ms ▲ | 45ms ▼ |
+| /areas/13000 | 97 ▼ (-2) | 1234ms ▼ | 0.050 · | 54ms ▼ | 33ms ▼ |
+| /areas/27000 | 100 ▲ (+24) | 361ms ▲ | 0.000 · | 42ms ▲ | 27ms ▼ |
+| /areas/01000 | 99 ▲ (+19) | 881ms ▼ | 0.046 · | 18ms ▲ | 95ms ▼ |
+| /areas/47000 🚨 | 79 ▼ (-3) | 879ms ▼ | 0.046 · | 447ms ▼ | 27ms ▼ |
+| /blog | 95 ▼ (-5) | 632ms ▼ | 0.000 · | 180ms ▼ | 30ms ▼ |
+| /blog/telework-gap-tokyo-6x | 100 ▲ (+20) | 326ms ▲ | 0.000 · | 0ms ▲ | 80ms ▼ |
+| /about 🚨 | 89 ▼ (-11) | 658ms ▼ | 0.000 · | 265ms ▼ | 71ms ▼ |
 
 ## 全履歴
 

@@ -5498,6 +5498,42 @@
       "themes": []
     },
     {
+      "metricKey": "standing-long-jump-elementary5-male",
+      "pageId": "ranking:standing-long-jump-elementary5-male",
+      "title": "立ち幅跳びの平均記録",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I431101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I431101"
+        },
+        "derived": false,
+        "configHash": "3d750d6d667b569a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "standing-long-jump-elementary5-female",
+        "standing-long-jump-junior-high2-female",
+        "standing-long-jump-junior-high2-male"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:standing-long-jump-elementary5-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "taro-consumption-quantity",
       "pageId": "ranking:taro-consumption-quantity",
       "title": "さといも消費量",

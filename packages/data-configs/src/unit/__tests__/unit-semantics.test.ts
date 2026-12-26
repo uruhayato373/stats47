@@ -56,6 +56,9 @@ describe("parseUnit — その他の次元", () => {
   it("人・世帯・件などの個数系", () => {
     expect(parseUnit("人").dimension).toBe("people");
     expect(parseUnit("千人")).toMatchObject({ dimension: "people", scaleExponent: 3 });
+    expect(parseUnit("10人")).toMatchObject({ dimension: "people", scaleExponent: 1 });
+    expect(parseUnit("１０人")).toMatchObject({ dimension: "people", scaleExponent: 1 });
+    expect(parseUnit("100人").dimension).toBeNull();
     expect(parseUnit("世帯").dimension).toBe("household");
     expect(parseUnit("件").dimension).toBe("count");
     expect(parseUnit("企業等").dimension).toBe("count");

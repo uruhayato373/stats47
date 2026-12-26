@@ -246,6 +246,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "broadcast-reception-contract-statistics": {
+    "categoryKey": "ict",
+    "representatives": [
+      {
+        "rankingKey": "satellite-broadcast-reception-contracts",
+        "title": "衛星放送受信契約数",
+        "readerLabel": "衛星放送受信契約数"
+      },
+      {
+        "rankingKey": "broadcast-reception-contracts",
+        "title": "テレビ放送受信契約数",
+        "readerLabel": "テレビ放送受信契約数"
+      }
+    ]
+  },
   "building-demolition-statistics": {
     "categoryKey": "infrastructure",
     "representatives": [
@@ -2154,14 +2169,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "tourism",
     "representatives": [
       {
-        "rankingKey": "onsen-annual-overnight-guest-count",
-        "title": "温泉地の年度延宿泊利用人員",
-        "readerLabel": "温泉地の年度延宿泊利用人員"
-      },
-      {
         "rankingKey": "onsen-flow-rate",
         "title": "温泉の湧出量",
         "readerLabel": "温泉の湧出量"
+      },
+      {
+        "rankingKey": "onsen-annual-overnight-guest-count",
+        "title": "温泉地の年度延宿泊利用人員",
+        "readerLabel": "温泉地の年度延宿泊利用人員"
       },
       {
         "rankingKey": "onsen-source-count",

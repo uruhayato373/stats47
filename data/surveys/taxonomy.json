@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-20T03:29:27.631Z",
   "masterSurveyCount": 180,
   "ranking": {
-    "metrics": 5986,
-    "activeMetrics": 5840,
-    "applicableMetrics": 5742,
-    "activeApplicableMetrics": 5599,
-    "notApplicable": 244,
-    "activeNotApplicable": 241,
-    "resolved": 5742,
+    "metrics": 6009,
+    "activeMetrics": 5863,
+    "applicableMetrics": 5762,
+    "activeApplicableMetrics": 5619,
+    "notApplicable": 247,
+    "activeNotApplicable": 244,
+    "resolved": 5762,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 5599,
+    "activeResolved": 5619,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -32,6 +32,8 @@
       "certified-childcare-center-count-per-100k-0-5",
       "church-count",
       "civil-case-count",
+      "crime-prevention-volunteer-group-count",
+      "crime-prevention-volunteer-member-count",
       "debris-flow-special-warning-zone-count",
       "debris-flow-warning-zone-count",
       "dental-clinic-sunday-hours-registered-per-100k",
@@ -124,6 +126,7 @@
       "health-checkup-stroke-history-rate",
       "health-checkup-sufficient-sleep-rate",
       "health-checkup-weight-gain-10kg-rate",
+      "health-insurance-association-medical-cost-gap",
       "healthy-life-expectancy-female",
       "healthy-life-expectancy-male",
       "heatstroke-emergency-transports",
@@ -271,6 +274,7 @@
       "air-pollution-control-law-status": 2,
       "area-survey": 6,
       "boj-statistics": 6,
+      "broadcast-reception-contract-statistics": 2,
       "building-demolition-statistics": 3,
       "buried-cultural-property-statistics": 1,
       "care-service-facility-survey": 46,
@@ -360,7 +364,7 @@
       "motor-vehicle-transport-survey": 2,
       "municipal-settlement-survey": 98,
       "national-cancer-registry": 1,
-      "national-child-fitness-survey": 4,
+      "national-child-fitness-survey": 12,
       "national-election-results": 4,
       "national-health-insurance-annual-report": 11,
       "national-health-nutrition-survey": 9,
@@ -407,7 +411,7 @@
       "sixth-industry-survey": 5,
       "social-education-survey": 105,
       "social-life-basic-survey": 274,
-      "social-welfare-facility-survey": 136,
+      "social-welfare-facility-survey": 141,
       "sole-proprietor-survey": 4,
       "special-forest-products-statistics": 5,
       "sports-facilities-survey": 3,
@@ -419,9 +423,9 @@
       "truck-operator-statistics": 1,
       "urban-park-survey": 28,
       "vehicle-registration-statistics": 1,
-      "vital-statistics": 80,
+      "vital-statistics": 82,
       "voter-registration-statistics": 1,
-      "wage-structure-survey": 89,
+      "wage-structure-survey": 92,
       "waste-management-survey": 21,
       "wastewater-treatment-coverage-report": 2,
       "water-pollution-control-law-status": 1,
@@ -2752,7 +2756,7 @@
     },
     {
       "surveyId": "broadcast-reception-contract-statistics",
-      "rankingCount": 0,
+      "rankingCount": 2,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -4422,7 +4426,7 @@
     },
     {
       "surveyId": "national-child-fitness-survey",
-      "rankingCount": 4,
+      "rankingCount": 12,
       "themeKeys": [
         "sports-participation"
       ],
@@ -5187,7 +5191,7 @@
     },
     {
       "surveyId": "social-welfare-facility-survey",
-      "rankingCount": 136,
+      "rankingCount": 141,
       "themeKeys": [
         "childcare-services",
         "disability-support",
@@ -5313,7 +5317,7 @@
     },
     {
       "surveyId": "vital-statistics",
-      "rankingCount": 80,
+      "rankingCount": 82,
       "themeKeys": [
         "aging-society",
         "healthcare",
@@ -5364,7 +5368,7 @@
     },
     {
       "surveyId": "wage-structure-survey",
-      "rankingCount": 89,
+      "rankingCount": 92,
       "themeKeys": [
         "childcare-services",
         "construction-industry",

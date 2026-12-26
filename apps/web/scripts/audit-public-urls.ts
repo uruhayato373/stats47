@@ -72,6 +72,7 @@ import { MIN_INDEXABLE_TAG_ARTICLES } from "../src/lib/url-policy";
 import middleware from "../src/middleware";
 
 import { extractInternalLinks } from "./lib/internal-link-lint.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "../../..");
 const argv = process.argv.slice(2);
@@ -277,7 +278,7 @@ async function main() {
   const snapshots = readdirSync(resolve(ROOT, gscDir)).filter((w) => existsSync(resolve(ROOT, gscDir, w, "pages.csv"))).sort();
   const gscWeek = snapshots.at(-1)!;
   const search = new Map<string, { impressions: number; clicks: number }>();
-  for (const row of parseCsv(readFileSync(resolve(ROOT, gscDir, gscWeek, "pages.csv"), "utf8")).rows) {
+  for (const row of parseCsv(readCsvParts(resolve(ROOT, gscDir, gscWeek, "pages.csv"))).rows) {
     search.set(toPath(row.page.split(/[?#]/)[0]), { impressions: Number(row.impressions), clicks: Number(row.clicks) });
   }
   const gscWindow = readRepoJson(`${gscDir}/${gscWeek}/summary.json`).rolling28d;

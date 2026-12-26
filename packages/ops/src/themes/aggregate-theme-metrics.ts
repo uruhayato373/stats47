@@ -31,6 +31,7 @@ import { readThemeQualityState } from "./theme-quality-state.mjs";
 import { datasetDir } from "../../../../config/datasets.mjs";
 import { themeOfPath } from "../metrics/page-type.mjs";
 import { themeStatePath } from "./theme-state-path.mjs";
+import { readCsvParts } from "../metrics/lib/csv-parts.cjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(__dirname, "../../../..");
@@ -42,14 +43,14 @@ const AGE_REVIEW_YEARS = 5; // 公表周期を確認する候補。年齢だけ�
 
 // Metadata is authoritative; missing or overlapping windows never become zero traffic.
 function readCsv(file: string): Record<string, string>[] {
-  return fs.existsSync(file) ? parse(fs.readFileSync(file, "utf8"), { columns: true, skip_empty_lines: true, bom: true }) : [];
+  return fs.existsSync(file) ? parse(readCsvParts(file), { columns: true, skip_empty_lines: true, bom: true }) : [];
 }
 function reportWindows(source: string, stem: string) {
   const dir = source === "gsc" ? GSC_SNAP : GA4_SNAP;
   const reports = (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((w) => /^\d{4}-W\d{2}$/.test(w)).flatMap((week) => {
     const file = path.join(dir, week, source === "gsc" ? "summary.json" : `${stem}.meta.json`);
     if (!fs.existsSync(file) || !fs.existsSync(path.join(dir, week, `${stem}.csv`))) return [];
-    const meta = JSON.parse(fs.readFileSync(file, "utf8"));
+    const meta = JSON.parse(readCsvParts(file));
     const period = source === "gsc" ? meta.rolling28d : isJapanPageReport(meta) ? meta : null;
     return period ? [{ week, periodStart: period.periodStart, periodEnd: period.periodEnd, windowDays: period.windowDays }] : [];
   });

@@ -5539,6 +5539,40 @@
       "themes": []
     },
     {
+      "metricKey": "nursery-capacity",
+      "pageId": "ranking:nursery-capacity",
+      "title": "保育所等の定員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2505"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2505"
+        },
+        "derived": false,
+        "configHash": "32d27302ff5ed3ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "public-nursery-capacity"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:nursery-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-citrus-consumption-quantity",
       "pageId": "ranking:other-citrus-consumption-quantity",
       "title": "他の柑きつ類消費量",
@@ -7967,6 +8001,40 @@
       "themes": [
         "safety"
       ]
+    },
+    {
+      "metricKey": "softball-throw-elementary5-male",
+      "pageId": "ranking:softball-throw-elementary5-male",
+      "title": "ソフトボール投げの平均記録",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I423101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I423101"
+        },
+        "derived": false,
+        "configHash": "6145ccfe2addebc1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "softball-throw-elementary5-female"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:softball-throw-elementary5-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "study-materials-consumption-expenditure",

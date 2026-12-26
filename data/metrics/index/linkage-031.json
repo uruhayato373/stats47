@@ -3209,6 +3209,38 @@
       ]
     },
     {
+      "metricKey": "full-time-workers-aged-45-plus",
+      "pageId": null,
+      "title": "一般労働者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F341204"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F341204"
+        },
+        "derived": false,
+        "configHash": "bfaf48f312a66898"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:full-time-workers-aged-45-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "grape-harvest-volume",
       "pageId": "ranking:grape-harvest-volume",
       "title": "ぶどうの収穫量",

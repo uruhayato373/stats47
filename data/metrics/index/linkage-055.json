@@ -3762,6 +3762,40 @@
       "themes": []
     },
     {
+      "metricKey": "handball-throw-junior-high2-male",
+      "pageId": "ranking:handball-throw-junior-high2-male",
+      "title": "ハンドボール投げの平均記録",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I423201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I423201"
+        },
+        "derived": false,
+        "configHash": "5fc28e852ca39036"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "handball-throw-junior-high2-female"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:handball-throw-junior-high2-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-checkup-recipients-lifestyle-diseases",
       "pageId": "ranking:health-checkup-recipients-lifestyle-diseases",
       "title": "健康診断受診者数（保健所及び市区町村実施分）",

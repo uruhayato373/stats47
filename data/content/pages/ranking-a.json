@@ -2687,7 +2687,7 @@
       "key": "broadcast-reception-contracts",
       "title": "テレビ放送受信契約数",
       "href": "/ranking/broadcast-reception-contracts",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:broadcasting-fees-group-consumption-expenditure",
@@ -3671,6 +3671,14 @@
       "key": "child-welfare-facility-count-per-100k",
       "title": "児童福祉施設等数",
       "href": "/ranking/child-welfare-facility-count-per-100k",
+      "published": true
+    },
+    {
+      "id": "ranking:child-welfare-facility-staff-count-excl-nursery",
+      "kind": "ranking",
+      "key": "child-welfare-facility-staff-count-excl-nursery",
+      "title": "児童福祉施設等の従事者数",
+      "href": "/ranking/child-welfare-facility-staff-count-excl-nursery",
       "published": true
     },
     {
@@ -6138,6 +6146,22 @@
       "published": true
     },
     {
+      "id": "ranking:crime-prevention-volunteer-group-count",
+      "kind": "ranking",
+      "key": "crime-prevention-volunteer-group-count",
+      "title": "防犯ボランティア団体数",
+      "href": "/ranking/crime-prevention-volunteer-group-count",
+      "published": true
+    },
+    {
+      "id": "ranking:crime-prevention-volunteer-member-count",
+      "kind": "ranking",
+      "key": "crime-prevention-volunteer-member-count",
+      "title": "防犯ボランティア構成員数",
+      "href": "/ranking/crime-prevention-volunteer-member-count",
+      "published": true
+    },
+    {
       "id": "ranking:crime-rate-per-1k",
       "kind": "ranking",
       "key": "crime-rate-per-1k",
@@ -6216,6 +6240,22 @@
       "title": "粗死亡率",
       "href": "/ranking/crude-death-rate",
       "published": true
+    },
+    {
+      "id": "ranking:crude-death-rate-female",
+      "kind": "ranking",
+      "key": "crude-death-rate-female",
+      "title": "粗死亡率",
+      "href": "/ranking/crude-death-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:crude-death-rate-male",
+      "kind": "ranking",
+      "key": "crude-death-rate-male",
+      "title": "粗死亡率",
+      "href": "/ranking/crude-death-rate-male",
+      "published": false
     },
     {
       "id": "ranking:cucumber-consumption-expenditure",

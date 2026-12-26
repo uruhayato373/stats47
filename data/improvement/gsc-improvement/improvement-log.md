@@ -1161,6 +1161,37 @@ node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-22 --end 2026-12-19 -
 node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-22 --end 2026-12-19 --dims landingPage --metrics sessions,screenPageViews --japan --limit 25000
 ```
 
+### 2026-12-26　28日分の照合 (週次 snapshot で代用。クリック・表示の増加は確認できず、原因は未確定。effect/* は付けない)
+
+`gsc-query.mjs`・`ga4-query.mjs` の鍵は CI だけにあり手元で動かないので、GSC の週次 snapshot の28日集計で代用した。850キーは固定し、`/ranking/<key>` を末尾の `?`・`#` 付きも含めて足した。
+
+| 対象 (都道府県ランキング) | W47 (10-23〜11-19) | W51 (11-20〜12-17) | 変化 |
+|---|---:|---:|---:|
+| 家計調査の850キー | 750 URL・3,187クリック・51,026表示 | 757 URL・2,010クリック・39,118表示 | クリック -36.9%・表示 -23.3% |
+| それ以外 | 1,355 URL・5,109クリック・133,034表示 | 1,420 URL・3,204クリック・127,483表示 | クリック -37.3%・表示 -4.2% |
+
+| ほかの対象 (クリック / 表示) | W47 | W51 |
+|---|---:|---:|
+| /survey/kakei-chousa | 6 / 122 | 2 / 79 |
+| /themes/real-income | 1 / 11 | 2 / 14 |
+| 記事 laundry-detergent | 行なし | 8 / 81 |
+| 記事 other-mushroom-quantity | 行なし | 4 / 112 |
+| 記事 rent-group | 行なし | 0 / 5 |
+
+- **予定の窓とのずれ**: 予定は公開前 10-25〜11-21、公開後 11-22〜12-19。W47 の窓は2日早い。W51 の窓には公開前の 11-20・11-21 が入り、最後の 12-18・12-19 が無い。12-20 の暫定値 (27日分で 1,890クリック・37,828表示) も、比較期間の 3,190・50,026 との差 1,300・12,198 が残り1日で埋まる量ではない。
+- **判定**: 850キーのクリックと表示は増えていない。effect/* は付けない (効果判定エンジン対象外で、下の交絡があり年値更新の寄与を分けられない)。
+- **原因**: 未確定。クリックの減り幅は家計調査とそれ以外でほぼ同じで、表示の減り幅は家計調査のほうが大きい。この差の理由は確かめていない。
+- **交絡**: サイト全体の表示の段差 (`SEARCH-IMPRESSIONS-STEP-1112-01`、原因未確定)。Google のコアアップデートが 12-16 に始まり窓の最後に重なる (`data/reviews/analyses/2026-12-22-growth-inventory.md`、status.search.google.com/incidents.json を 12-22 閲覧)。季節による需要の変化は分けていない。
+- **2ページ目到達率**: 訪問単位の記録が無いので判定不能。
+- **最終クロール日 (両方増えない場合の手順)**: 未取得。週次の `data/gsc/url-inspection/` は集計だけで URL 別の日付が無い。
+- **次の期日と判定**: 2027-01-16 に、下の20 URL の lastCrawlTime を URL Inspection API で取る (鍵のある環境が要る)。11-22 より前が11件以上なら [仮説] 再クロール待ちで2025年値が検索に反映されていない、を支持するので次の28日窓を取り直す。10件以下ならこの仮説を棄却し、原因未確定のまま行を閉じる。この日までに日付を取れなければ、原因は判定不能として行を閉じる。
+- **20 URL** (今回決めた選び方。850キーのうち W47 の表示が多い順、`/ranking/` を省略): natto-consumption-expenditure, bread-consumption-quantity, icecream-consumption-expenditure, rice-consumption-quantity, soba-udon-dining-consumption-expenditure, cup-noodles-consumption-expenditure, table-salt-consumption-quantity, pork-consumption-quantity, gasoline-consumption-quantity, beef-consumption-quantity, sugar-consumption-quantity, miso-consumption-quantity, tuna-consumption-quantity, tissue-paper-consumption-expenditure, fresh-seafood-consumption-quantity, dining-out-consumption-expenditure, cup-noodles-consumption-quantity, coffee-consumption-quantity, wedding-expense-consumption-expenditure, green-tea-consumption-quantity
+- **再現コマンド** (ランキングの表。リポジトリの root で実行):
+
+```sh
+node -e 'const fs=require("fs");const keys=new Set(require("./data/surveys/kakei-coverage.json").rows.map(r=>r.key));for(const w of ["2026-W47","2026-W51"]){const s={kakei:[0,0,0],other:[0,0,0]};for(const l of fs.readFileSync(`data/gsc/snapshots/${w}/pages.csv`,"utf8").trim().split("\n").slice(1)){const c=l.split(",");const m=c[0].match(/^https:\/\/stats47\.jp\/ranking\/([^\/?#]+)\/?([?#].*)?$/);if(!m)continue;const b=keys.has(m[1])?s.kakei:s.other;b[0]++;b[1]+=+c[1];b[2]+=+c[2]}console.log(w,JSON.stringify(s))}'
+```
+
 ## [BLOG-SEO-TYPES-01] 記事型のポートフォリオ (A・B・D2・F・G) の検索の表示とクリックの型別比較 (2026-11-23)
 
 - **対象**: topic-queue (`data/blog/topic-queue.json`) の done 81 本 (A 29・B 12・D2 23・F 7・G 10)。いずれも公開から 4 週以上 (done_at が 2026-10-26 より前)。

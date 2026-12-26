@@ -3151,6 +3151,38 @@
       "themes": []
     },
     {
+      "metricKey": "health-insurance-association-medical-cost-gap",
+      "pageId": "ranking:health-insurance-association-medical-cost-gap",
+      "title": "協会けんぽの1人当たり医療費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J4206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J4206"
+        },
+        "derived": false,
+        "configHash": "59e0bac00a17e01b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-insurance-association-medical-cost-gap",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "home-visit-nursing-station-count",
       "pageId": "ranking:home-visit-nursing-station-count",
       "title": "訪問看護ステーション数",

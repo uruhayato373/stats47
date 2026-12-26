@@ -1,7 +1,6 @@
 {
  "note": "市区町村だけの指標で、都道府県の表に同じ項目があるものの既知の一覧 (2026-12-08)。縮小専用: 都道府県版を作ったら check-ssds-level-coverage.mjs --shrink で消す。増やさない",
  "keys": [
-  "broadcast-reception-contracts",
   "crime-rate-per-1k",
   "elderly-population-ratio",
   "foreign-population-per-100k",
@@ -20,7 +19,6 @@
   "projected-population-2040-city",
   "projected-population-2045-city",
   "projected-population-2050-city",
-  "satellite-broadcast-reception-contracts",
   "total-population-female-city",
   "total-population-male-city",
   "traffic-accident-per-100k",

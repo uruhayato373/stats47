@@ -1306,6 +1306,40 @@
       "themes": []
     },
     {
+      "metricKey": "crime-prevention-volunteer-member-count",
+      "pageId": "ranking:crime-prevention-volunteer-member-count",
+      "title": "防犯ボランティア構成員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K8102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K8102"
+        },
+        "derived": false,
+        "configHash": "5e2f40c1e36ba492"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:crime-prevention-volunteer-member-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "criminal-recognition-count-of-theft-crime-rate",
       "pageId": "ranking:criminal-recognition-count-of-theft-crime-rate",
       "title": "刑法犯認知件数に占める窃盗犯の割合",

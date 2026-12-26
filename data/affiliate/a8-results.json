@@ -3095,9 +3095,69 @@
       "approved": 0,
       "revenueYen": 0,
       "note": "A8 レポート自動取込（【解除】環境構築不要！AIエージェント開発を非エンジニアでも即実践【AI Agent Camp】）"
+    },
+    {
+      "month": "2026-12",
+      "program": "af_neo_a8_002+af_neo_a8_text_002",
+      "programId": "s00000018427001",
+      "programRef": "a8:s00000018427001",
+      "scope": "account-wide",
+      "clicks": 66,
+      "conversions": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "note": "A8 レポート自動取込（第二/既卒/フリーター/中退/高卒の就職・転職支援【第二新卒エージェントneo】）"
+    },
+    {
+      "month": "2026-12",
+      "program": "af_s00000020062001_a8_001+af_s00000020062001_a8_text_001",
+      "programId": "s00000020062001",
+      "programRef": "a8:s00000020062001",
+      "scope": "account-wide",
+      "clicks": 0,
+      "conversions": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "note": "A8 レポート自動取込（施工管理技士資格試験の受験対策通信教育講座「独学サポート事務局」）"
+    },
+    {
+      "month": "2026-12",
+      "program": "af_agent-navi_a8_001+af_agent-navi_a8_text_001+af_tenshoku_agent_navi_laborwage_001",
+      "programId": "s00000024824001",
+      "programRef": "a8:s00000024824001",
+      "scope": "account-wide",
+      "clicks": 3,
+      "conversions": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "note": "A8 レポート自動取込（完全無料で転職のプロをパーソナルマッチング【転職AGENT Navi】）"
+    },
+    {
+      "month": "2026-12",
+      "program": "af_s00000026465002_a8_001+af_s00000026465002_a8_text_001",
+      "programId": "s00000026465002",
+      "programRef": "a8:s00000026465002",
+      "scope": "account-wide",
+      "clicks": 2,
+      "conversions": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "note": "A8 レポート自動取込（ワンキャリア転職｜次のキャリアが見える転職サービス）"
+    },
+    {
+      "month": "2026-12",
+      "program": "af_e_a8_001+af_e_a8_text_001",
+      "programId": "s00000027186001",
+      "programRef": "a8:s00000027186001",
+      "scope": "account-wide",
+      "clicks": 1,
+      "conversions": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "note": "A8 レポート自動取込（すべての人に最高の教材を【eラーニング現場系・国家資格】）"
     }
   ],
   "schemaVersion": 2,
-  "updatedAt": "2026-11-27T23:46:47.387Z",
+  "updatedAt": "2026-12-25T22:36:49.164Z",
   "source": "fetch-a8-ui-csv.mjs → normalize-a8-csv.mjs（自動取込。手入力は不要）"
 }

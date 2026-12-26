@@ -7153,6 +7153,38 @@
       "themes": []
     },
     {
+      "metricKey": "softball-throw-elementary5-female",
+      "pageId": null,
+      "title": "ソフトボール投げの平均記録",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I423102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I423102"
+        },
+        "derived": false,
+        "configHash": "4a850a0d01840f7e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:softball-throw-elementary5-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sole-proprietor-aged-70-plus-rate",
       "pageId": "ranking:sole-proprietor-aged-70-plus-rate",
       "title": "70歳以上の事業主の割合",

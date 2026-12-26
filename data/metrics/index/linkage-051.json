@@ -1675,6 +1675,40 @@
       ]
     },
     {
+      "metricKey": "crime-prevention-volunteer-group-count",
+      "pageId": "ranking:crime-prevention-volunteer-group-count",
+      "title": "防犯ボランティア団体数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010111",
+          "filters": {
+            "cdCat01": "K8101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010111",
+          "cdCat01": "K8101"
+        },
+        "derived": false,
+        "configHash": "a8e47c1a7fa1de69"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:crime-prevention-volunteer-group-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cup-noodles-consumption-expenditure",
       "pageId": "ranking:cup-noodles-consumption-expenditure",
       "title": "カップ麺消費支出額",

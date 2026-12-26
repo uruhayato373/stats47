@@ -4,9 +4,18 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const broadcastReceptionContracts: MetricConfig = {
   "key": "broadcast-reception-contracts",
   "title": "テレビ放送受信契約数",
+  "description": "テレビ放送の受信契約（地上・衛星・特別契約の合計）の数を都道府県別・市区町村別に比較する。",
+  "note": "日本放送協会の集計。年度末（3月31日）の契約数。2011年度は東日本大震災と長野県北部の地震、2016年度は熊本地震で受信料が免除された地域の契約が一部含まれない。",
   "unit": "件",
   "category": "ict",
   "source": {
+    "kind": "estat",
+    "statsDataId": "0000010108",
+    "cdCat01": "H7701",
+    "displayName": "社会・人口統計体系",
+    "url": "https://www.stat.go.jp/data/ssds/index.htm",
+  },
+  "citySource": {
     "kind": "estat",
     "statsDataId": "0000020208",
     "cdCat01": "H7701",
@@ -14,6 +23,7 @@ export const broadcastReceptionContracts: MetricConfig = {
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
   "entities": [
+    "prefecture",
     "city",
   ],
   "years": {
