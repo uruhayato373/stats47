@@ -4,7 +4,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
-import { advance, board, focusFrom, periodReport } from "../../../packages/ops/src/management/growth-queue.mjs";
+import { advance, board, focusFrom, growthChecks, periodReport } from "../../../packages/ops/src/management/growth-queue.mjs";
 import lock from "../../../packages/ops/src/management/file-lock.cjs";
 import { addDays, isoWeekOf, isoWeekRange, jstDateOf } from "../../../packages/ops/src/metrics/periods.mjs";
 
@@ -63,7 +63,29 @@ function show(events, focus) {
   console.log("再開", resume.join(" ") || "なし", "/ 着手可", next.join(" ") || "なし");
 }
 
+function showChecks(base) {
+  if (!/^[a-f0-9]{7,40}$/.test(base ?? "")) throw Error("checks に作業開始時のコミットSHAを指定");
+  const sha = git("rev-parse", "--verify", base + "^{commit}");
+  git("merge-base", "--is-ancestor", sha, "HEAD");
+  const names = (...args) => execFileSync("git", args, {
+    cwd: root, encoding: "utf8", maxBuffer: 16 * 1024 * 1024,
+  }).split("\0").filter(Boolean);
+  // 改名は旧名・新名の両方を見る。未コミットの変更や新規ファイルも対象。
+  const plan = growthChecks([
+    ...names("diff", "--name-only", "--no-renames", "-z", sha, "--"),
+    ...names("ls-files", "--others", "--exclude-standard", "-z"),
+  ]);
+  console.log("開始", sha, "→ 作業ツリー", plan.count, "ファイル（計画のみ・検査未実行）");
+  console.log("対象テスト・型・生成物の検証は担当結果と照合し、未確認分と統合で変わった範囲だけ実行");
+  console.log("Z0 追加候補", plan.local.join(" → ") || "なし");
+  console.log("PR差分分類の予測", plan.prFlags.join(" ") || "該当フラグなし", "（PRの実差分で再判定）");
+}
+
 function run([cmd = "status", id, arg, text, ...rest]) {
+  if (cmd === "checks") {
+    if (arg !== undefined) throw Error("checks 開始SHA");
+    return showChecks(id);
+  }
   const focus = [...new Set([...priorities("weekly"), ...priorities("monthly")])];
   if (["status", "review"].includes(cmd)) {
     if (arg || (cmd === "status" && id) || (cmd === "review" && !id)) throw Error("status または review YYYY-Www / YYYY-MM");
