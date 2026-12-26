@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "kindergarten-teacher-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "幼稚園教員・保育教諭の平均年収",
+  "source": "r2:app/ranking/kindergarten-teacher-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursing-assistant-annual-income-four-groups-prefecture-gap --keys kindergarten-teacher-annual-income --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prefecture-designated-cultural-property-count",
+  "year": "2025",
+  "unit": "件",
+  "label": "都道府県指定等文化財件数",
+  "source": "r2:app/ranking/prefecture-designated-cultural-property-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefecture-designated-cultural-property-count-top10-overlap-prefecture-gap --keys prefecture-designated-cultural-property-count --year 2025"
+}

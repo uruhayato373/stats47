@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "population-growth-rate",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "‰"
+    },
+    {
+      "rankingKey": "natural-increase-rate",
+      "year": "2024",
+      "sourceName": "人口推計",
+      "unit": "‰"
+    }
+  ],
+  "formula": "A − B",
+  "label": "人口増減率から自然増減率を引いた差",
+  "unit": "‰",
+  "year": "2024"
+}

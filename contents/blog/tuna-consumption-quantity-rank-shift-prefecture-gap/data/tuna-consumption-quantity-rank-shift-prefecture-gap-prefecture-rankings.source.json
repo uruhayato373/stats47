@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tuna-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "まぐろ消費量",
+  "source": "r2:app/ranking/tuna-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tuna-consumption-quantity-rank-shift-prefecture-gap --keys tuna-consumption-quantity --year 2025"
+}

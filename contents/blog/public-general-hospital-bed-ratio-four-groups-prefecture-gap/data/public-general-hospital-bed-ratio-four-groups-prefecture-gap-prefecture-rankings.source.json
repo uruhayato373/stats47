@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-general-hospital-bed-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "公立一般病院病床数の割合",
+  "source": "r2:app/ranking/public-general-hospital-bed-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-general-hospital-bed-ratio-four-groups-prefecture-gap --keys public-general-hospital-bed-ratio --year 2023"
+}

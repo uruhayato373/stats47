@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "buried-cultural-property-specialist-count",
+  "year": "2025",
+  "unit": "人",
+  "label": "埋蔵文化財専門職員数",
+  "source": "r2:app/ranking/buried-cultural-property-specialist-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefecture-designated-cultural-property-count-top10-overlap-prefecture-gap --keys buried-cultural-property-specialist-count --year 2025"
+}

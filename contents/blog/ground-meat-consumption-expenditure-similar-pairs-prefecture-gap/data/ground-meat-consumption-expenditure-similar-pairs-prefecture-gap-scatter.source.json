@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ground-meat-consumption-expenditure",
+  "yKey": "ground-meat-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/ground-meat-consumption-expenditure/values.json × r2:app/ranking/ground-meat-consumption-quantity/values.json",
+  "label": "合いびき肉への支出と合いびき肉消費量",
+  "pearsonR": 0.983381696070624,
+  "axes": {
+    "x": {
+      "metricKey": "ground-meat-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ground-meat-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

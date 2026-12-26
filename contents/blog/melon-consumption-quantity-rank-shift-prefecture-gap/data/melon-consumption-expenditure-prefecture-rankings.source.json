@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "melon-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "メロン消費支出額",
+  "source": "r2:app/ranking/melon-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug melon-consumption-quantity-rank-shift-prefecture-gap --keys melon-consumption-expenditure --year 2025"
+}

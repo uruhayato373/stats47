@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "prefecture-designated-cultural-property-count",
+  "yKey": "buried-cultural-property-specialist-count",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "件 × 人",
+  "source": "r2:app/ranking/prefecture-designated-cultural-property-count/values.json × r2:app/ranking/buried-cultural-property-specialist-count/values.json",
+  "label": "都道府県指定等文化財件数と埋蔵文化財専門職員数",
+  "pearsonR": 0.31883577672351754,
+  "axes": {
+    "x": {
+      "metricKey": "prefecture-designated-cultural-property-count",
+      "year": "2025-05-01時点",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "buried-cultural-property-specialist-count",
+      "year": "2025-05-01時点",
+      "proof": "values"
+    }
+  }
+}
