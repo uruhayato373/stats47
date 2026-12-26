@@ -2384,3 +2384,8 @@ b1000-g14-a4-12270644,2026-12-26,new-inpatients-general-hospital-rank-shift-pref
 b1000-g14-a4-12270644,2026-12-26,new-graduate-scheduled-salary-college-male-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59659,17481,0.4134,pass,PASS,121
 b1000-g14-a5-12270653,2026-12-26,new-job-applications-general-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35531,12367,0.2658,pass,PASS,91
 b1000-g14-a5-12270653,2026-12-26,nursery-enrolled-children-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51462,14708,0.3529,pass,REVISE,102
+b1000-g14-b1-12270654,2026-12-26,health-checkup-kidney-disease-history-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21825,8632,0.1736,pass,PASS,58
+b1000-g14-b1-12270654,2026-12-26,inpatients-from-outside-prefecture-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42817,15103,0.3223,pass,PASS,100
+b1000-g14-b1-12270654,2026-12-26,inn-hotel-rooms-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40964,22298,0.3868,pass,PASS,157
+b1000-g14-b1-12270654,2026-12-26,monthly-active-job-openings-general-annual-total-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41869,20603,0.3735,pass,PASS,146
+b1000-g14-b1-12270654,2026-12-26,nursery-enrolled-children-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40419,26371,0.4254,pass,PASS,196

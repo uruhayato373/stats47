@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "inpatients-from-outside-prefecture-rate",
+  "yKey": "inpatients-treated-outside-prefecture-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/inpatients-from-outside-prefecture-rate/values.json × r2:app/ranking/inpatients-treated-outside-prefecture-rate/values.json",
+  "label": "県外から入院している患者の割合と県外の病院や診療所に入院している患者の割合",
+  "pearsonR": 0.7010841518726296,
+  "axes": {
+    "x": {
+      "metricKey": "inpatients-from-outside-prefecture-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inpatients-treated-outside-prefecture-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

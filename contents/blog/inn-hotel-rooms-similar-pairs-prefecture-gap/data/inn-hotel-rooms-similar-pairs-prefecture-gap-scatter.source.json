@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "inn-hotel-rooms",
+  "yKey": "inns-hotels",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "室 × 施設",
+  "source": "r2:app/ranking/inn-hotel-rooms/values.json × r2:app/ranking/inns-hotels/values.json",
+  "label": "旅館営業施設客室数と旅館営業施設数",
+  "pearsonR": 0.8592537214398702,
+  "axes": {
+    "x": {
+      "metricKey": "inn-hotel-rooms",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inns-hotels",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

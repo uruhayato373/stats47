@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nursery-enrolled-children",
+  "yKey": "public-nursery-enrolled-children",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/nursery-enrolled-children/values.json × r2:app/ranking/public-nursery-enrolled-children/values.json",
+  "label": "保育所等在所児数と公営保育所等在所児数",
+  "pearsonR": 0.7538647767291236,
+  "axes": {
+    "x": {
+      "metricKey": "nursery-enrolled-children",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-nursery-enrolled-children",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
