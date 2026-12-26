@@ -33,6 +33,7 @@ import { PAGES_FINALIZED_FILE, QUERIES_FINALIZED_FILE, detailCoverage } from "..
 import { GSC_PROPERTY } from "../../../packages/types/mirror/site-config.cjs";
 import { createSearchConsoleClient } from "../../../packages/ops/src/google/google-client.cjs";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { writeCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const SITE_URL = GSC_PROPERTY;
 /** 全行だと週ごとに git が大きくなる。照合に使えない少数の行を落とす。 */
@@ -100,7 +101,7 @@ async function main() {
     const raw = await fetchAll(searchconsole, [job.dim], job.startDate, job.endDate);
     const normalized = normalize(raw, job.dim);
     const csv = toCsv(normalized, [job.dim, "clicks", "impressions", "ctr", "position"]);
-    writeFileSync(join(outDir, job.file), csv);
+    writeCsvParts(join(outDir, job.file), csv);
     summaryLines.push(`${job.file}: ${normalized.length} rows (${job.startDate}..${job.endDate})`);
     rowsByFile[job.file] = normalized;
   }
@@ -108,7 +109,7 @@ async function main() {
   const pageQueries = (await fetchAll(searchconsole, ["page", "query"], startDate, endDate))
     .filter((r) => r.impressions >= PAGE_QUERY_MIN_IMPRESSIONS)
     .map((r) => ({ ...normalize([r], "page")[0], query: r.keys[1] }));
-  writeFileSync(join(outDir, "page-queries.csv"), toCsv(pageQueries, ["page", "query", "clicks", "impressions", "ctr", "position"]));
+  writeCsvParts(join(outDir, "page-queries.csv"), toCsv(pageQueries, ["page", "query", "clicks", "impressions", "ctr", "position"]));
   summaryLines.push(`page-queries.csv: ${pageQueries.length} rows (${startDate}..${endDate})`);
 
   // 確定7日 KPI summary (finalized7d/previous7d/rolling28d + 期間 metadata)

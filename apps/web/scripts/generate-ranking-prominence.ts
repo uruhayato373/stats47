@@ -55,6 +55,7 @@ import {
 
 // server-only の barrel (@stats47/ranking/server) を通さず、指標→調査の紐付けの純関数だけを読む
 import { resolveSurveyLinkage } from "../../../packages/ranking/src/builders/build-ranking-item-from-metric";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 // 生成物は data-configs 側に置く。apps/web (索引・ヘッダー・カテゴリ) だけでなく
 // packages/ranking の exporter も読むため、apps/web に置くと参照方向が逆流する。
@@ -142,7 +143,7 @@ function findLatestGscPagesCsv(): { week: string; filePath: string } | null {
  */
 function readImpressionsByRankingKey(filePath: string): Map<string, number> {
   const impressions = new Map<string, number>();
-  const lines = fs.readFileSync(filePath, "utf8").trim().split("\n");
+  const lines = readCsvParts(filePath).trim().split("\n");
   for (let i = 1; i < lines.length; i++) {
     const columns = lines[i].split(",");
     const matched = (columns[0] ?? "").match(/\/ranking\/([^/?#]+)/);

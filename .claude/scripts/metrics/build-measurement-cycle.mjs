@@ -27,6 +27,7 @@ import { parseDimensionLedger } from "../../../packages/ops/src/google/dimension
 import { parseBacklog } from "../../../packages/ops/src/effect-verdict/scan-pending-improvements.mjs";
 import { summarizeWeeklyRevenue } from "../../../packages/ops/src/metrics/weekly-revenue.mjs";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const strategyLanes = createRequire(import.meta.url)("../../../packages/ops/src/management/strategy-lanes.cjs");
 
@@ -81,10 +82,10 @@ function readSlice(dir, name) {
   if (!existsSync(csvPath)) return { status: "missing", rows: null };
   const meta = existsSync(metaPath) ? JSON.parse(readFileSync(metaPath, "utf8")) : null;
   if (meta && meta.status !== "ok") return { status: meta.status, detail: meta.error, rows: null, meta };
-  return { status: "ok", rows: parseCsv(readFileSync(csvPath, "utf8")), meta };
+  return { status: "ok", rows: parseCsv(readCsvParts(csvPath)), meta };
 }
 
-const readCsvIfExists = (path) => (existsSync(path) ? parseCsv(readFileSync(path, "utf8")) : null);
+const readCsvIfExists = (path) => (existsSync(path) ? parseCsv(readCsvParts(path)) : null);
 const readJsonIfExists = (rel) => (existsSync(join(PROJECT_ROOT, rel)) ? JSON.parse(readFileSync(join(PROJECT_ROOT, rel), "utf8")) : null);
 /** 販売中と分かっている商品数 (KDP の S1 + 試行分。全体ではなく下限)。週次 Issue の NSM 節と同じ読み方 */
 const liveProductCountOf = (kdp) =>
@@ -156,9 +157,9 @@ function main() {
   const events = readSlice(snapshotDir, "event-volume");
   // NavClickTracker (2026-09-26) のデプロイ前の週は nav-click-surfaces.csv が無い。無ければ節を出さない
   const navClicksPath = join(snapshotDir, "nav-click-surfaces.csv");
-  const navClicks = existsSync(navClicksPath) ? parseCsv(readFileSync(navClicksPath, "utf8")) : null;
+  const navClicks = existsSync(navClicksPath) ? parseCsv(readCsvParts(navClicksPath)) : null;
   const pagesCleanPath = join(snapshotDir, "pages-clean.csv");
-  const pagesClean = existsSync(pagesCleanPath) ? parseCsv(readFileSync(pagesCleanPath, "utf8")) : null;
+  const pagesClean = existsSync(pagesCleanPath) ? parseCsv(readCsvParts(pagesCleanPath)) : null;
 
   const auditPath = arg("--admin-audit");
   let registeredParams = null;

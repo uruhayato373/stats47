@@ -20,6 +20,7 @@ import { indexDefinitions, buildRules, decideYearFormat } from "../../../package
 import { baseItemTwin, distinctTitleKey, hasBasisQualifier, indexAliasedExisting, stripIndicatorCode } from "../../../packages/ops/src/estat/base-item-duplicate.mjs";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
 import { toCsv } from "../../../packages/ops/src/products/lib/muni-data-product.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const option = name => process.argv.includes(name) && process.argv[process.argv.indexOf(name) + 1];
 const dir = option("--out");
@@ -88,7 +89,7 @@ const coverage = metrics.map(m => {
 
 const snapshots = datasetDir("gsc.snapshots");
 const week = fs.readdirSync(snapshots).filter(w => /^\d{4}-W\d{2}$/.test(w) && fs.existsSync(path.join(snapshots, w, "pages-finalized7d.csv"))).sort().at(-1);
-const traffic = new Map(parseCsv(fs.readFileSync(path.join(snapshots, week, "pages-finalized7d.csv"), "utf8")).map(x => [x.page, x]));
+const traffic = new Map(parseCsv(readCsvParts(path.join(snapshots, week, "pages-finalized7d.csv"))).map(x => [x.page, x]));
 const exceptions = data("estat.ssds-level-exceptions");
 const def = indexDefinitions(data("estat.ssds-definitions")), rules = buildRules(data("estat.ssds-year-format-decisions"));
 const observations = read(input).results;

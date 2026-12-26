@@ -3,10 +3,11 @@
 投稿済み全件。`posted_at` 降順。
 スクリプトで自動生成 — 手編集しない (`sns-posts-store.cjs` が `insert()`/`updateById()` のたびに再生成)。
 
-**767 件** (最終更新: 2026-12-24)
+**768 件** (最終更新: 2026-12-25)
 
 | 日付 | 媒体 | コンテンツ | キャプション | URL |
 |---|---|---|---|---|
+| 2026-12-25 | 📸 Instagram | ranking/yellowtail-consumption-quantity | ぶりの年間購入量。富山市を65g差で抜いたのは？  2024年の首位は富山市で3,040g。翌年は前年3位の街が2,31… | [🔗](https://www.instagram.com/reel/DhXine3w7CM/) |
 | 2026-12-24 | 📸 Instagram | ranking/cake-consumption-expenditure | ケーキにいちばんお金を使う街。金沢市を抜いて3年連続1位はどこ？  2022年は金沢市が9,484円で首位。2023年か… | [🔗](https://www.instagram.com/reel/DhU80GqFbF4/) |
 | 2026-12-22 | 𝕏 X | buzz-map/dec26-onsen-source-count | 大分県の温泉の源泉は5,094か所。2位の鹿児島と3位の北海道を足しても届きません。 未利用分も含めて1,000か所以上… | [🔗](https://x.com/stats47jp373/status/2135329518529208541) |
 | 2026-12-22 | 𝕏 X | buzz-map/dec26-detached-house-ratio | 住宅の4軒に3軒以上が一戸建て。該当する3県はすべて東北です。 秋田79.4%、山形76.1%、青森75.3%。4位の福… | [🔗](https://x.com/stats47jp373/status/2135212480070840431) |

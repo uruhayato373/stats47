@@ -14,6 +14,7 @@ import { fileURLToPath } from "node:url";
 
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { formatWaves, summarizeWaves } from "../../../packages/ops/src/ranking/municipality-prefecture-waves.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../..");
 
@@ -32,7 +33,7 @@ function latestGscWeek() {
   const weeks = fs.existsSync(dir) ? fs.readdirSync(dir).filter((name) => /^\d{4}-W\d{2}$/.test(name)).sort() : [];
   for (const week of weeks.reverse()) {
     const file = path.join(dir, week, "pages.csv");
-    if (fs.existsSync(file)) return { week, rows: parseCsv(fs.readFileSync(file, "utf8")) };
+    if (fs.existsSync(file)) return { week, rows: parseCsv(readCsvParts(file)) };
   }
   return { week: null, rows: [] };
 }

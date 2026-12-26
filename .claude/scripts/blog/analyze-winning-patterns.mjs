@@ -35,6 +35,7 @@ import { fileURLToPath } from "node:url";
 import { isAnchorRow } from "../../../packages/ops/src/gsc/analyze-ctr-seesaw.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -65,7 +66,7 @@ function loadGsc() {
   const snap = findLatestGscSnapshot();
   if (!snap) return { week: null, bySlug: new Map() };
   const bySlug = new Map();
-  const lines = fs.readFileSync(snap.path, "utf8").split("\n").slice(1);
+  const lines = readCsvParts(snap.path).split("\n").slice(1);
   for (const ln of lines) {
     const c = ln.split(",");
     if (c.length < 5) continue;

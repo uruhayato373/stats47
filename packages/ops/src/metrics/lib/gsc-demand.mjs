@@ -28,6 +28,7 @@ import { classifyPageType } from "../page-type.mjs";
 import { addDays, isoWeekOf, isoWeekRange } from "../periods.mjs";
 import { toCsv } from "./auth.mjs";
 import { SITE_ORIGIN } from "../../../../types/mirror/site-config.cjs";
+import { readCsvParts } from "./csv-parts.cjs";
 
 export const DEMAND_HISTORY_FILE = "demand-history.csv";
 export const DEMAND_WEEKLY_FILE = "demand-weekly.csv";
@@ -346,7 +347,7 @@ export function previousIsoWeek(week) {
 // ── snapshot の読み込み ─────────────────────────────────────
 
 function readRows(path) {
-  return existsSync(path) ? parseCsv(readFileSync(path, "utf8")) : null;
+  return existsSync(path) ? parseCsv(readCsvParts(path)) : null;
 }
 
 /** 1 週の snapshot を読む。daily.csv と pages.csv が無ければ null。 */

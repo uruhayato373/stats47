@@ -31,6 +31,7 @@ import {
 } from "../../../packages/ops/src/issues/issue-graph-core.mjs";
 import { readMetricGrains, readSeriesIds } from "../../../packages/ops/src/issues/issue-data-grains.mjs";
 import { readDraftStates } from "../../../packages/ops/src/issues/issue-draft-state.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const PROJECT_ROOT = resolve(fileURLToPath(import.meta.url), "../../../..");
 const readJson = (rel) => JSON.parse(readFileSync(join(PROJECT_ROOT, rel), "utf8"));
@@ -111,7 +112,7 @@ const readWeeks = (name) =>
   snapshotWeeks
     .map((w) => join(PROJECT_ROOT, SNAP_DIR, w, name))
     .filter((f) => existsSync(f))
-    .map((f) => parseCsv(readFileSync(f, "utf8")));
+    .map((f) => parseCsv(readCsvParts(f)));
 const period = snapshotWeeks.length ? `${snapshotWeeks[0]}〜${snapshotWeeks.at(-1)}` : "GSC の記録なし";
 
 if (flag("--candidates")) {

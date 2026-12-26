@@ -48,6 +48,7 @@ const {
   todayInTokyo,
   uniqueNormalizedUrls,
 } = require("../../../packages/ops/src/gsc/lib/url-inspection-core.cjs");
+const { readCsvParts } = require("../../../packages/ops/src/metrics/lib/csv-parts.cjs");
 
 const PROJECT_ROOT = path.resolve(__dirname, "..", "..", "..");
 const SITE_URL = GSC_PROPERTY;
@@ -104,7 +105,7 @@ function log(msg) {
 }
 
 function readCsv(filePath) {
-  return parse(fs.readFileSync(filePath, "utf8"), { bom: true, columns: true, skip_empty_lines: true });
+  return parse(readCsvParts(filePath), { bom: true, columns: true, skip_empty_lines: true });
 }
 
 function getLatestSnapshotDir() {

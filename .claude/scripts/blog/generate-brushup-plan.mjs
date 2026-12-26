@@ -25,6 +25,7 @@ import path from "node:path";
 import { execSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -72,7 +73,7 @@ const pagesCsv = path.join(
 
 // GSC pages → slug map
 const gscMap = {};
-const csv = fs.readFileSync(pagesCsv, "utf8").split(/\r?\n/).filter(Boolean);
+const csv = readCsvParts(pagesCsv).split(/\r?\n/).filter(Boolean);
 for (let i = 1; i < csv.length; i++) {
   const cols = csv[i].split(",");
   if (cols.length < 5) continue;
