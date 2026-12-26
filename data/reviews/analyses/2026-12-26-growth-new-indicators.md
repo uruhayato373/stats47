@@ -94,4 +94,3 @@ tasks: [INDICATOR-CANDIDATES-01]
 - 早期新生児死亡は件数だけがあり、率で探す語がある (27 回)。
 
 人工死産率の値は `npm run data:check -- --metric induced-stillbirth-rate` で 611 行 (47 県 × 13 年) を確かめた。同じ表の死産率は、公開中の `stillbirth-rate` の重なる 893 件と一致した。2024 年は 1 位が北海道の 15.2、47 位が石川県の 8.1 (出産千対)。
-
