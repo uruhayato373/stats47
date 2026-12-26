@@ -15,8 +15,8 @@
  * 更新タイミング: ranking item 追加/有効化 + CI generate-ranking-items 実行後。
  *                 必ず git commit してからデプロイ。
  *
- * 最終生成日: 2026-12-25
- * 件数: 5274
+ * 最終生成日: 2026-12-26
+ * 件数: 5275
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "abandoned-cultivated-land-area",
@@ -2355,6 +2355,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "individual-evacuation-plan-covered-persons",
   "individual-evacuation-plan-listed-persons",
   "induced-housing-standard-households",
+  "induced-stillbirth-rate",
   "industrial-and-quasi-industrial-area",
   "industrial-and-semi-industrial-area-ratio",
   "industrial-district-area",

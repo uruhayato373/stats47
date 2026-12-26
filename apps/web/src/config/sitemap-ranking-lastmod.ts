@@ -2345,6 +2345,7 @@ export const SITEMAP_RANKING_LASTMOD: ReadonlyMap<string, string> = new Map<stri
   ["individual-evacuation-plan-covered-persons", "2026-09-10"],
   ["individual-evacuation-plan-listed-persons", "2026-09-10"],
   ["induced-housing-standard-households", "2026-12-18"],
+  ["induced-stillbirth-rate", "2026-12-26"],
   ["industrial-and-quasi-industrial-area", "2026-12-18"],
   ["industrial-and-semi-industrial-area-ratio", "2026-11-05"],
   ["industrial-district-area", "2026-12-18"],
