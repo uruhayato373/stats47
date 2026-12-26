@@ -1,0 +1,341 @@
+{
+  "title": "BMIが25以上の人の割合",
+  "subtitle": "2023年度",
+  "label": "BMIが25以上の人の割合",
+  "readerLabel": "BMIが25以上の人の割合",
+  "unit": "％",
+  "year": "2023",
+  "rankingKey": "health-checkup-bmi-25-plus-rate",
+  "source": "厚生労働省「第11回NDBオープンデータ」特定健診の検査項目",
+  "data": [
+    {
+      "rank": 1,
+      "areaName": "沖縄県",
+      "areaCode": "47000",
+      "value": 39.13656690746474,
+      "pref": "沖縄県"
+    },
+    {
+      "rank": 2,
+      "areaName": "青森県",
+      "areaCode": "02000",
+      "value": 33.68047385016707,
+      "pref": "青森県"
+    },
+    {
+      "rank": 3,
+      "areaName": "北海道",
+      "areaCode": "01000",
+      "value": 33.526573392285975,
+      "pref": "北海道"
+    },
+    {
+      "rank": 4,
+      "areaName": "福島県",
+      "areaCode": "07000",
+      "value": 33.25698122035773,
+      "pref": "福島県"
+    },
+    {
+      "rank": 5,
+      "areaName": "岩手県",
+      "areaCode": "03000",
+      "value": 32.94891109948726,
+      "pref": "岩手県"
+    },
+    {
+      "rank": 6,
+      "areaName": "秋田県",
+      "areaCode": "05000",
+      "value": 32.70973772746552,
+      "pref": "秋田県"
+    },
+    {
+      "rank": 7,
+      "areaName": "宮城県",
+      "areaCode": "04000",
+      "value": 32.28345544678964,
+      "pref": "宮城県"
+    },
+    {
+      "rank": 8,
+      "areaName": "鹿児島県",
+      "areaCode": "46000",
+      "value": 32.24413209997311,
+      "pref": "鹿児島県"
+    },
+    {
+      "rank": 9,
+      "areaName": "茨城県",
+      "areaCode": "08000",
+      "value": 31.978255731505556,
+      "pref": "茨城県"
+    },
+    {
+      "rank": 10,
+      "areaName": "栃木県",
+      "areaCode": "09000",
+      "value": 31.935283745836873,
+      "pref": "栃木県"
+    },
+    {
+      "rank": 11,
+      "areaName": "大分県",
+      "areaCode": "44000",
+      "value": 31.675294151062637,
+      "pref": "大分県"
+    },
+    {
+      "rank": 12,
+      "areaName": "宮崎県",
+      "areaCode": "45000",
+      "value": 31.469029095939042,
+      "pref": "宮崎県"
+    },
+    {
+      "rank": 13,
+      "areaName": "徳島県",
+      "areaCode": "36000",
+      "value": 31.23886717115566,
+      "pref": "徳島県"
+    },
+    {
+      "rank": 14,
+      "areaName": "熊本県",
+      "areaCode": "43000",
+      "value": 31.181516406686054,
+      "pref": "熊本県"
+    },
+    {
+      "rank": 15,
+      "areaName": "山形県",
+      "areaCode": "06000",
+      "value": 31.141697636578897,
+      "pref": "山形県"
+    },
+    {
+      "rank": 16,
+      "areaName": "高知県",
+      "areaCode": "39000",
+      "value": 31.12941379395313,
+      "pref": "高知県"
+    },
+    {
+      "rank": 17,
+      "areaName": "愛媛県",
+      "areaCode": "38000",
+      "value": 30.93856589644295,
+      "pref": "愛媛県"
+    },
+    {
+      "rank": 18,
+      "areaName": "千葉県",
+      "areaCode": "12000",
+      "value": 30.919404194521743,
+      "pref": "千葉県"
+    },
+    {
+      "rank": 19,
+      "areaName": "長崎県",
+      "areaCode": "42000",
+      "value": 30.74260331350212,
+      "pref": "長崎県"
+    },
+    {
+      "rank": 20,
+      "areaName": "香川県",
+      "areaCode": "37000",
+      "value": 30.440281773475046,
+      "pref": "香川県"
+    },
+    {
+      "rank": 21,
+      "areaName": "群馬県",
+      "areaCode": "10000",
+      "value": 30.37968880562959,
+      "pref": "群馬県"
+    },
+    {
+      "rank": 22,
+      "areaName": "埼玉県",
+      "areaCode": "11000",
+      "value": 30.337048196853132,
+      "pref": "埼玉県"
+    },
+    {
+      "rank": 23,
+      "areaName": "佐賀県",
+      "areaCode": "41000",
+      "value": 29.522045512978597,
+      "pref": "佐賀県"
+    },
+    {
+      "rank": 24,
+      "areaName": "岡山県",
+      "areaCode": "33000",
+      "value": 29.21283180251547,
+      "pref": "岡山県"
+    },
+    {
+      "rank": 25,
+      "areaName": "三重県",
+      "areaCode": "24000",
+      "value": 28.994079018193563,
+      "pref": "三重県"
+    },
+    {
+      "rank": 26,
+      "areaName": "福岡県",
+      "areaCode": "40000",
+      "value": 28.947134121239525,
+      "pref": "福岡県"
+    },
+    {
+      "rank": 27,
+      "areaName": "愛知県",
+      "areaCode": "23000",
+      "value": 28.91836152461476,
+      "pref": "愛知県"
+    },
+    {
+      "rank": 28,
+      "areaName": "大阪府",
+      "areaCode": "27000",
+      "value": 28.863730024747454,
+      "pref": "大阪府"
+    },
+    {
+      "rank": 29,
+      "areaName": "和歌山県",
+      "areaCode": "30000",
+      "value": 28.859073331182245,
+      "pref": "和歌山県"
+    },
+    {
+      "rank": 30,
+      "areaName": "神奈川県",
+      "areaCode": "14000",
+      "value": 28.761214413467734,
+      "pref": "神奈川県"
+    },
+    {
+      "rank": 31,
+      "areaName": "広島県",
+      "areaCode": "34000",
+      "value": 28.688286460435336,
+      "pref": "広島県"
+    },
+    {
+      "rank": 32,
+      "areaName": "福井県",
+      "areaCode": "18000",
+      "value": 28.46197809666507,
+      "pref": "福井県"
+    },
+    {
+      "rank": 33,
+      "areaName": "静岡県",
+      "areaCode": "22000",
+      "value": 28.187221476222827,
+      "pref": "静岡県"
+    },
+    {
+      "rank": 34,
+      "areaName": "山梨県",
+      "areaCode": "19000",
+      "value": 28.053849299249144,
+      "pref": "山梨県"
+    },
+    {
+      "rank": 35,
+      "areaName": "富山県",
+      "areaCode": "16000",
+      "value": 28.00288195525275,
+      "pref": "富山県"
+    },
+    {
+      "rank": 36,
+      "areaName": "奈良県",
+      "areaCode": "29000",
+      "value": 27.825765765155186,
+      "pref": "奈良県"
+    },
+    {
+      "rank": 37,
+      "areaName": "東京都",
+      "areaCode": "13000",
+      "value": 27.80861751404618,
+      "pref": "東京都"
+    },
+    {
+      "rank": 38,
+      "areaName": "山口県",
+      "areaCode": "35000",
+      "value": 27.770674920933992,
+      "pref": "山口県"
+    },
+    {
+      "rank": 39,
+      "areaName": "石川県",
+      "areaCode": "17000",
+      "value": 27.770207887863425,
+      "pref": "石川県"
+    },
+    {
+      "rank": 40,
+      "areaName": "岐阜県",
+      "areaCode": "21000",
+      "value": 27.51903562244119,
+      "pref": "岐阜県"
+    },
+    {
+      "rank": 41,
+      "areaName": "滋賀県",
+      "areaCode": "25000",
+      "value": 27.507361760949838,
+      "pref": "滋賀県"
+    },
+    {
+      "rank": 42,
+      "areaName": "兵庫県",
+      "areaCode": "28000",
+      "value": 27.47594759666906,
+      "pref": "兵庫県"
+    },
+    {
+      "rank": 43,
+      "areaName": "鳥取県",
+      "areaCode": "31000",
+      "value": 26.977531184826663,
+      "pref": "鳥取県"
+    },
+    {
+      "rank": 44,
+      "areaName": "長野県",
+      "areaCode": "20000",
+      "value": 26.954698601040068,
+      "pref": "長野県"
+    },
+    {
+      "rank": 45,
+      "areaName": "新潟県",
+      "areaCode": "15000",
+      "value": 26.952434736669524,
+      "pref": "新潟県"
+    },
+    {
+      "rank": 46,
+      "areaName": "島根県",
+      "areaCode": "32000",
+      "value": 26.778751605679275,
+      "pref": "島根県"
+    },
+    {
+      "rank": 47,
+      "areaName": "京都府",
+      "areaCode": "26000",
+      "value": 25.95238425188121,
+      "pref": "京都府"
+    }
+  ]
+}

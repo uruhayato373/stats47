@@ -2117,3 +2117,15 @@ b1000-g10-a2-12270254,2026-12-26,public-health-nurse-count-top10-overlap-prefect
 b1000-g10-a2-12270254,2026-12-26,regional-industry-co2-emissions-estimate-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40853,12707,0.2905,pass,PASS,88
 b1000-g10-a2-12270254,2026-12-26,hobby-participation-rate-popular-music-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38954,17570,0.3315,pass,PASS,124
 b1000-g10-a2-12270254,2026-12-26,local-consumption-tax-grant-municipal-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35824,16092,0.3042,pass,PASS,119
+b1000-g10-a3-12270305,2026-12-26,number-of-commercial-employees-wholesale-retail-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36355,11026,0.2557,pass,PASS,82
+b1000-g10-a3-12270305,2026-12-26,convenience-store-sales-monthly-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37979,12274,0.2746,pass,PASS,86
+b1000-g10-a3-12270305,2026-12-26,elementary5-weekly-exercise-420min-rate-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38147,11933,0.2719,pass,PASS,87
+b1000-g10-a3-12270305,2026-12-26,blouse-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58903,31357,0.5492,pass,PASS,219
+b1000-g10-a3-12270305,2026-12-26,elderly-couple-households-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58182,25845,0.4912,pass,PASS,182
+b1000-g10-a3-12270305,2026-12-26,establishment-ratio-5-9-employees-private-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56230,15989,0.3848,pass,PASS,119
+b1000-g10-a3-12270305,2026-12-26,financial-debt-balance-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36814,20841,0.3557,pass,PASS,148
+b1000-g10-a3-12270305,2026-12-26,health-checkup-weight-gain-10kg-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60382,20569,0.4472,pass,PASS,142
+b1000-g10-a3-12270305,2026-12-26,low-cost-care-home-residents-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,68789,19845,0.4736,pass,PASS,140
+b1000-g10-a3-12270305,2026-12-26,mens-jacket-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38919,14819,0.3039,pass,PASS,107
+b1000-g10-a3-12270305,2026-12-26,population-aged-under-15-male-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,23649,6500,0.1596,reject,,46
+b1000-g10-a3-12270305,2026-12-26,other-salted-dried-fish-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38310,18250,0.3357,pass,REVISE,134

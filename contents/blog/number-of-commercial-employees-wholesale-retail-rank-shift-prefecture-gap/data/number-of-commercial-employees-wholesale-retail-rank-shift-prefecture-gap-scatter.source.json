@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "number-of-commercial-employees-wholesale-retail",
+  "yKey": "manufacturing-establishment-site-area",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 千ｍ2",
+  "source": "r2:app/ranking/number-of-commercial-employees-wholesale-retail/values.json × r2:app/ranking/manufacturing-establishment-site-area/values.json",
+  "label": "商業従業者数と製造業事業所敷地面積",
+  "pearsonR": 0.3117792114065278,
+  "axes": {
+    "x": {
+      "metricKey": "number-of-commercial-employees-wholesale-retail",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "manufacturing-establishment-site-area",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

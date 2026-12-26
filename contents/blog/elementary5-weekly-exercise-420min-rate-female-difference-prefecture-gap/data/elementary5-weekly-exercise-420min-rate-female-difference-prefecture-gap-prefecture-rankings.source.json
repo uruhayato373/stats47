@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary5-weekly-exercise-420min-rate-female",
+  "year": "2025",
+  "unit": "％",
+  "label": "小学5年女子の週420分以上運動割合",
+  "source": "r2:app/ranking/elementary5-weekly-exercise-420min-rate-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary5-weekly-exercise-420min-rate-female-difference-prefecture-gap --keys elementary5-weekly-exercise-420min-rate-female --year 2025"
+}

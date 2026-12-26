@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "paid-nursing-home-residents",
+  "year": "2023",
+  "unit": "人",
+  "label": "有料老人ホーム在所者数",
+  "source": "r2:app/ranking/paid-nursing-home-residents/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug low-cost-care-home-residents-rank-shift-prefecture-gap --keys paid-nursing-home-residents --year 2023"
+}

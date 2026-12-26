@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "convenience-store-sales-monthly",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "コンビニエンスストア販売額（都道府県別・年計）",
+  "source": "r2:app/ranking/convenience-store-sales-monthly/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug convenience-store-sales-monthly-top10-overlap-prefecture-gap --keys convenience-store-sales-monthly --year 2023"
+}

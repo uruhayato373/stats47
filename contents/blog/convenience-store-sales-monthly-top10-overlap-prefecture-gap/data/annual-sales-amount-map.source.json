@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "annual-sales-amount",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "商業年間商品販売額",
+  "source": "r2:app/ranking/annual-sales-amount/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug convenience-store-sales-monthly-top10-overlap-prefecture-gap --keys annual-sales-amount --year 2023"
+}

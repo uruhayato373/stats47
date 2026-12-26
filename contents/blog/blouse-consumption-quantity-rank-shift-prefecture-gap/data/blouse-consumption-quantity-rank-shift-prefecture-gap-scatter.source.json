@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "blouse-consumption-quantity",
+  "yKey": "blouse-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "枚 × 円",
+  "source": "r2:app/ranking/blouse-consumption-quantity/values.json × r2:app/ranking/blouse-consumption-expenditure/values.json",
+  "label": "ブラウス購入数量とブラウスへの支出",
+  "pearsonR": 0.7213277918443642,
+  "axes": {
+    "x": {
+      "metricKey": "blouse-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "blouse-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

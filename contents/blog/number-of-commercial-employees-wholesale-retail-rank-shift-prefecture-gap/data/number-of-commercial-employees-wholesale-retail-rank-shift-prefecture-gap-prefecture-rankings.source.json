@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "number-of-commercial-employees-wholesale-retail",
+  "year": "2021",
+  "unit": "人",
+  "label": "商業従業者数",
+  "source": "r2:app/ranking/number-of-commercial-employees-wholesale-retail/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug number-of-commercial-employees-wholesale-retail-rank-shift-prefecture-gap --keys number-of-commercial-employees-wholesale-retail --year 2021"
+}

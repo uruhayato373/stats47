@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elderly-couple-households",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "elderly-single-households",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "A − B",
+  "label": "高齢夫婦のみの世帯数から65歳以上世帯員の単独世帯数を引いた差",
+  "unit": "世帯",
+  "year": "2025"
+}

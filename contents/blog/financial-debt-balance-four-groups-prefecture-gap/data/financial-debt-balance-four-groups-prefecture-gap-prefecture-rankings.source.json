@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "financial-debt-balance",
+  "year": "2019",
+  "unit": "千円",
+  "label": "金融負債残高",
+  "source": "r2:app/ranking/financial-debt-balance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug financial-debt-balance-four-groups-prefecture-gap --keys financial-debt-balance --year 2019"
+}
