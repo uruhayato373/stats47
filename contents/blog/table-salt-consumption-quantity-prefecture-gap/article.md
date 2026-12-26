@@ -22,6 +22,8 @@ updatedAt: 2026-12-26
 
 ![食塩消費量の上位と下位](data/table-salt-consumption-quantity-prefecture-gap-prefecture-rankings.svg)
 
+<source-link href="/ranking/table-salt-consumption-quantity">食塩消費量ランキングをもっと見る</source-link>
+
 1位の新潟県が2,964g、2位の山形県が2,094g、3位の徳島県が1,873g、4位の鹿児島県が1,745g、5位の熊本県が1,742gです。
 
 下位は47位の福岡県が639g、46位の青森県が729g、45位の滋賀県が739g、44位の島根県が767g、43位の宮城県が806gです。
