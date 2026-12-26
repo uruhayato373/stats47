@@ -45,8 +45,8 @@ export default custom<R>({
       restGap: round(Math.abs(round(h.rest, 1) - round(now.nationalRest, 1)), 1),
       rows: [
         { label: "全国", value: round(now.national, 1) }, { label: "北海道", value: round(h.ratio, 1) },
-        { label: "札幌市", value: round((h.bo / h.bc) * 100, 1) }, { label: "札幌市以外の北海道", value: round(h.rest, 1) },
-        { label: "政令市と特別区を除く全国", value: round(now.nationalRest, 1) },
+        { label: "札幌市", value: round((h.bo / h.bc) * 100, 1) }, { label: "他の道内", value: round(h.rest, 1) },
+        { label: "大都市以外", value: round(now.nationalRest, 1) },
       ],
       shares: { "札幌市の住宅": round((h.bc / h.pc) * 100, 1), "札幌市以外の住宅": round(100 - (h.bc / h.pc) * 100, 1) },
       baseline: { national: round(now.national, 1), nationalRest: round(now.nationalRest, 1), medianPref: round(median(now.prefs.map((p) => p.ratio)), 1) },

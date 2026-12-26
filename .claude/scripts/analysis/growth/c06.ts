@@ -2,6 +2,7 @@ import { custom, type CustomResult } from "./custom";
 import { estat, round } from "./lib";
 import { n, signed } from "./md";
 
+const FIGURE_AGES = ["170", "180", "200", "240", "270", "280", "360"];
 const AGES: Array<[string, string]> = [["170", "16〜19歳"], ["180", "20〜24歳"], ["190", "25〜29歳"], ["200", "30〜34歳"], ["210", "35〜39歳"], ["220", "40〜44歳"], ["230", "45〜49歳"], ["240", "50〜54歳"], ["250", "55〜59歳"], ["260", "60〜64歳"], ["270", "65〜69歳"], ["280", "70〜74歳"], ["360", "75歳以上"]];
 
 interface R extends CustomResult {
@@ -46,7 +47,11 @@ export default custom<R>({
       all,
       veryOld: { countFrom: pick(countRows, "310", years[0]), countTo: pick(countRows, "310", to), firstYear: years[0] },
       teen: { rateTo: pick(rateRows, "170", to) },
-      rows: AGES.map(([code, label]) => ({ label, from: pick(rateRows, code, from), to: pick(rateRows, code, to) })),
+      rows: AGES.map(([code, label]) => {
+        const a = pick(rateRows, code, from), b = pick(rateRows, code, to);
+        if (b >= a) throw new Error(`事故率が下がっていない年齢層がある ${label}`);
+        return { code, label, short: label.replace("歳", "").replace("以上", "〜"), from: a, to: b };
+      }).filter((row) => FIGURE_AGES.includes(row.code)).map(({ code, ...row }) => row),
       shares: { "16〜24歳": round(young, 1), "25〜64歳": round(100 - young - older - share("150", to), 1), "65〜74歳": round(older - oldest, 1), "75歳以上": round(oldest, 1), "15歳以下": round(share("150", to), 1) },
       baseline: { allRateChange: all.rateChange, allCountChange: all.countChange },
       robustness: [
@@ -60,7 +65,7 @@ export default custom<R>({
   finding: (r) => `高齢ドライバーの事故は、免許を持つ人当たりでは減り、全体に占める割合では増えている。75歳以上の事故率は${n(r.old.rateFrom, 1)}件から${n(r.old.rateTo, 1)}件に下がった一方、事故全体に占める割合は${n(r.old.shareFrom, 1)}%から${n(r.old.shareTo, 1)}%に上がった。`,
   caveats: ["値は原付以上の運転者が第1当事者の事故で、走行距離当たりではない。", "e-Stat に登録された系列は2018年までで、その後の変化は含まない。"],
   claims: (r) => [[`75歳以上の免許保有者10万人当たりの事故は${r.toYear}年に${n(r.old.rateTo, 1)}件。`, "old.rateTo"], [`75歳以上が事故全体に占める割合は${n(r.old.shareTo, 1)}%。`, "old.shareTo"], [`全年齢の事故件数は${signed(r.all.countChange, 1)}%。`, "all.countChange"]],
-  figure: { name: "age-group-accident-rate-bars", template: "grouped-bar", title: "年齢層ごとの事故率", reads: "すべての年齢層で免許保有者当たりの事故は2008年より2018年が少ない", scope: "prefecture", supports: ["old.rateTo"], alt: "年齢層ごとの免許保有者10万人当たり事故件数の2008年と2018年", meta: "免許保有者10万人当たりの事故件数・全国", source: "道路の交通に関する統計", rows: "rows", category: "label", series: [{ label: "2008年", field: "from" }, { label: "2018年", field: "to" }], unit: "件", transform: "原付以上の第1当事者の事故件数を同じ年齢層の免許保有者10万人当たりにした公表値を、2008年と2018年で比べる", displaySources: [{ label: "道路の交通に関する統計" }] },
+  figure: { name: "age-group-accident-rate-bars", template: "grouped-bar", title: "年齢層ごとの事故率", reads: "すべての年齢層で免許保有者当たりの事故は2008年より2018年が少ない", scope: "prefecture", supports: ["old.rateTo"], alt: "年齢層ごとの免許保有者10万人当たり事故件数の2008年と2018年", meta: "免許保有者10万人当たりの事故件数・全国・主な年齢層（歳）", source: "道路の交通に関する統計", rows: "rows", category: "short", series: [{ label: "2008年", field: "from" }, { label: "2018年", field: "to" }], unit: "件", transform: "原付以上の第1当事者の事故件数を同じ年齢層の免許保有者10万人当たりにした公表値を、2008年と2018年で比べる", displaySources: [{ label: "道路の交通に関する統計" }] },
   views: (r) => ({
     question: `75歳以上の事故率は${n(r.old.rateTo, 1)}件、割合は${n(r.old.shareTo, 1)}%。`,
     data: "警察庁の年齢層別の事故件数と免許保有者10万人当たり件数 (全国)。",
@@ -79,7 +84,7 @@ export default custom<R>({
 
 「増えた」か「減った」かは、何を数えるかで答えが変わります。件数、1人当たりの率、全体に占める割合の3つを分けて見ます。第1当事者は、事故に関わった人のうち過失が最も大きい人のことです。`,
   figureHeading: "年齢層ごとの事故率を比べる",
-  reading: (r) => `図は免許保有者10万人当たりの事故件数です。すべての年齢層で、${r.toYear}年は${r.fromYear}年を下回っています。75歳以上の下がり方は${signed(r.old.rateChange, 1)}%で、全年齢の${signed(r.all.rateChange, 1)}%とほぼ同じ方向です。
+  reading: (r) => `図は主な年齢層の、免許保有者10万人当たりの事故件数です。図に出していない層を含むすべての年齢層で、${r.toYear}年は${r.fromYear}年を下回っています。75歳以上の下がり方は${signed(r.old.rateChange, 1)}%で、全年齢の${signed(r.all.rateChange, 1)}%とほぼ同じ方向です。
 
 それでも75歳以上の事故率は全年齢より高い水準です。一方、16〜19歳の${n(r.teen.rateTo, 1)}件と比べると、ずっと低くなっています。「高齢者が最も事故を起こしやすい」という理解は、この指標では当てはまりません。
 

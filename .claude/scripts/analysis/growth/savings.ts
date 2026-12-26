@@ -36,7 +36,7 @@ export default custom<R>({
       n: 5, year, early, quintiles: 5,
       low, high,
       incomeRatio: ratio(low.income, high.income), savingRatio: ratio(low.savings, high.savings), debtRatio: ratio(low.debt, high.debt),
-      rows: [1, 2, 3, 4, 5].map((q) => ({ label: `第${q}階級 (年収平均${calc(q, year).income}万円)`, savings: calc(q, year).savings, debt: calc(q, year).debt })),
+      rows: [1, 2, 3, 4, 5].map((q) => ({ label: `${calc(q, year).income}万円`, savings: calc(q, year).savings, debt: calc(q, year).debt })),
       baseline: { savingsEarlyHigh: highE.savings, savingsEarlyLow: lowE.savings },
       robustness: [
         { case: `${year}年の貯蓄の倍率`, value: ratio(low.savings, high.savings) },
@@ -49,7 +49,7 @@ export default custom<R>({
   finding: (r) => `年収が高い世帯ほど借金は多いが、貯蓄は階級の順には増えない。最も高い階級は最も低い階級に比べて借金が${n(r.debtRatio, 1)}倍、貯蓄は${n(r.savingRatio, 1)}倍で、中ほどの階級の貯蓄はほぼ同じだった。`,
   caveats: ["二人以上の世帯の全国平均で、年齢の違いを調整していない。", "階級の平均値で、中央値ではないため、少数の大きな資産が値を引き上げる。"],
   claims: (r) => [[`最も高い階級の貯蓄は${n(r.high.savings)}万円。`, "high.savings"], [`最も高い階級の負債は${n(r.high.debt)}万円。`, "high.debt"], [`負債の倍率は${n(r.debtRatio, 1)}倍。`, "debtRatio"]],
-  figure: { name: "income-quintile-savings-debt-bars", template: "grouped-bar", title: "年収の階級ごとの貯蓄と負債", reads: "負債は年収の順に増えるが、貯蓄は中ほどの階級でほぼ横ばいで、最も高い階級だけ大きい", scope: "prefecture", supports: ["high.savings"], alt: "年間収入の5階級ごとの貯蓄と負債の現在高", meta: "1世帯当たりの平均（万円）・二人以上の世帯・2025年", source: "家計調査（貯蓄・負債編）", rows: "rows", category: "label", series: [{ label: "貯蓄", field: "savings" }, { label: "負債", field: "debt" }], unit: "万円", transform: "年間収入五分位ごとの1世帯当たりの貯蓄現在高と負債現在高の公表値を並べる", displaySources: [{ label: "家計調査（貯蓄・負債編）", surveyId: "kakei-chousa" }] },
+  figure: { name: "income-quintile-savings-debt-bars", template: "grouped-bar", title: "年収の階級ごとの貯蓄と負債", reads: "負債は年収の順に増えるが、貯蓄は中ほどの階級でほぼ横ばいで、最も高い階級だけ大きい", scope: "prefecture", supports: ["high.savings"], alt: "年間収入の5階級ごとの貯蓄と負債の現在高", meta: "横軸は階級の平均年収。二人以上の世帯・2025年（万円）", source: "家計調査（貯蓄・負債編）", rows: "rows", category: "label", series: [{ label: "貯蓄", field: "savings" }, { label: "負債", field: "debt" }], unit: "万円", transform: "年間収入五分位ごとの1世帯当たりの貯蓄現在高と負債現在高の公表値を並べる", displaySources: [{ label: "家計調査（貯蓄・負債編）", surveyId: "kakei-chousa" }] },
   views: (r) => ({
     question: `最上位の貯蓄は${n(r.savingRatio, 1)}倍、負債は${n(r.debtRatio, 1)}倍。`,
     data: "家計調査の年間収入五分位ごとの貯蓄と負債の現在高 (二人以上の世帯)。",

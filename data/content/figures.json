@@ -1766,10 +1766,10 @@
       "chart": {
         "name": "age-group-accident-rate-bars",
         "alt": "年齢層ごとの免許保有者10万人当たり事故件数の2008年と2018年",
-        "meta": "免許保有者10万人当たりの事故件数・全国",
+        "meta": "免許保有者10万人当たりの事故件数・全国・主な年齢層（歳）",
         "source": "道路の交通に関する統計",
         "rows": "rows",
-        "category": "label",
+        "category": "short",
         "series": [
           {
             "label": "2008年",
@@ -2282,7 +2282,7 @@
         "meta": "構成比の都市間のばらつき (変動係数、%)・47県庁所在市",
         "source": "家計調査",
         "rows": "rows",
-        "category": "label",
+        "category": "short",
         "series": [
           {
             "label": "2007〜2009年",
@@ -3582,7 +3582,7 @@
       "chart": {
         "name": "income-quintile-savings-debt-bars",
         "alt": "年間収入の5階級ごとの貯蓄と負債の現在高",
-        "meta": "1世帯当たりの平均（万円）・二人以上の世帯・2025年",
+        "meta": "横軸は階級の平均年収。二人以上の世帯・2025年（万円）",
         "source": "家計調査（貯蓄・負債編）",
         "rows": "rows",
         "category": "label",
