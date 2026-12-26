@@ -240,7 +240,7 @@
     "kdp:listing-copy": "node .claude/scripts/kdp/kdp-listing-copy.mjs",
     "kdp:test": "node --test .claude/scripts/lib/__tests__/kdp-weekly-wiring.test.mjs packages/ops/src/kdp/lib/__tests__/*.test.mjs packages/product-factory/src/channels/kindle/__tests__/*.test.mjs",
     "growth:queue": "node .claude/scripts/management/growth-queue.mjs",
-    "growth:test": "node --test packages/ops/src/management/__tests__/growth-queue.test.mjs packages/ops/src/management/__tests__/growth-signals.test.mjs",
+    "growth:test": "node --test packages/ops/src/management/__tests__/growth-queue.test.mjs packages/ops/src/management/__tests__/growth-signals.test.mjs .claude/scripts/management/__tests__/growth-queue.test.mjs",
     "review-cadence:test": "node --test .claude/scripts/management/__tests__/*.test.mjs packages/ops/src/management/__tests__/alert-triage.test.mjs",
     "effect-verdict": "node .claude/scripts/lib/effect-verdict/cli.mjs",
     "effect-verdict:test": "node --test packages/ops/src/effect-verdict/__tests__/effect-verdict.test.mjs packages/ops/src/effect-verdict/__tests__/effect-verdict-cli.test.mjs packages/ops/src/effect-verdict/__tests__/write-past-effects.test.mjs .claude/scripts/lib/__tests__/effect-verdict-wiring.test.mjs",
