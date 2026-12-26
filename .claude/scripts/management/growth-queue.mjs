@@ -6,6 +6,8 @@ import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { showLocalPlan } from "../../../packages/ops/src/ci/plan-local-checks.mjs";
 import { advance, board, focusFrom, periodReport } from "../../../packages/ops/src/management/growth-queue.mjs";
+import { readSignals, summarizeVerdicts } from "../../../packages/ops/src/management/growth-signals.mjs";
+import { findOverlaps, latestWeek, readPageQueries } from "../../../packages/ops/src/gsc/query-overlap.mjs";
 import lock from "../../../packages/ops/src/management/file-lock.cjs";
 import { addDays, isoWeekOf, isoWeekRange, jstDateOf } from "../../../packages/ops/src/metrics/periods.mjs";
 
@@ -46,6 +48,21 @@ function metrics(source, week) {
   return [source, slice.periodStart, "〜", slice.periodEnd, values].join(" ");
 }
 
+// 次の優先工程を選ぶ材料。対象週までに確定した効果判定と、いま残っている件数。期間の実績とは分けて出す。
+function material(weeks) {
+  for (const week of weeks) {
+    const path = join(root, datasetDir("effect.verdicts"), "verdicts-" + week + ".json");
+    const verdicts = existsSync(path) ? summarizeVerdicts(JSON.parse(read(path))) : null;
+    console.log(week, "効果判定", verdicts ? verdicts.map(v => [v.label, v.count, ...v.ids].join(" ")).join(" / ") || "0件" : "未取得");
+  }
+  const rows = readSignals(({ dataset, file, source }) => {
+    if (source !== "query-overlap") return JSON.parse(read(join(root, datasetDir(dataset), file)));
+    const week = latestWeek();
+    return { ...findOverlaps(readPageQueries(week)), generatedAt: week };
+  });
+  for (const r of rows) console.log("残り", r.id, r.label, r.count === null ? "未取得" : r.count + "件 (" + r.at + ")");
+}
+
 function report(events, period) {
   const { weeks, changes, closed } = periodReport(events, period);
   console.log(period, "作業実績（JST、公開・効果判定は別）", "期間中の検収", closed.map(r => r.id).join(" ") || "なし");
@@ -54,6 +71,7 @@ function report(events, period) {
   }
   if (period.includes("W")) weeks.unshift(isoWeekOf(addDays(isoWeekRange(period).monday, -7)));
   for (const week of weeks) console.log(week, metrics("gsc", week), "|", metrics("ga4", week));
+  material(weeks);
 }
 
 function show(events, focus) {

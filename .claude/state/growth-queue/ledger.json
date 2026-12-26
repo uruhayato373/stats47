@@ -6,6 +6,31 @@
       "action": "start",
       "note": "開始SHA 3df7e1f0386e749a744a05aed0c3570fbc0411c4 先行施策の照合を開始",
       "at": "2026-12-26T02:36:14.947Z"
+    },
+    {
+      "id": "P0",
+      "action": "done",
+      "note": "14工程の残対象を照合。A1=100URL A3=32件 A2=187本を再抽出 A5=統合候補9組と製造業3本。根拠 data/reviews/analyses/2026-12-26-growth-queue.md、docs:check と check-datasets 合格",
+      "commit": "40315966c93d89dae5d17aa0ed2690f38d40c16d",
+      "at": "2026-12-26T02:37:33.863Z"
+    },
+    {
+      "id": "A1",
+      "action": "start",
+      "note": "担当 codex/growth-a-1226 起点40315966c93d89dae5d17aa0ed2690f38d40c16d 対象100URL",
+      "at": "2026-12-26T02:37:33.958Z"
+    },
+    {
+      "id": "B1",
+      "action": "start",
+      "note": "担当 codex/growth-b-1226 起点40315966c93d89dae5d17aa0ed2690f38d40c16d 全公開ページ種別",
+      "at": "2026-12-26T02:37:34.054Z"
+    },
+    {
+      "id": "C1",
+      "action": "start",
+      "note": "担当 codex/growth-c-1226 起点40315966c93d89dae5d17aa0ed2690f38d40c16d 100企画",
+      "at": "2026-12-26T02:37:34.150Z"
     }
   ]
 }
