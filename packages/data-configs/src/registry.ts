@@ -844,6 +844,7 @@ import { damCount } from "../../../data/metrics/dam-count";
 import { damagedVacantHousingRatio } from "../../../data/metrics/damaged-vacant-housing-ratio";
 import { danceHallCountPrivate } from "../../../data/metrics/dance-hall-count-private";
 import { danceHallCountPublic } from "../../../data/metrics/dance-hall-count-public";
+import { dayCountMaxTemperature40cPlus } from "../../../data/metrics/day-count-max-temperature-40c-plus";
 import { dayRehabilitationOfficeCountGeriatricHealthFacility } from "../../../data/metrics/day-rehabilitation-office-count-geriatric-health-facility";
 import { dayRehabilitationOfficeCountMedicalFacility } from "../../../data/metrics/day-rehabilitation-office-count-medical-facility";
 import { dayRehabilitationUsersGeriatricHealthFacility } from "../../../data/metrics/day-rehabilitation-users-geriatric-health-facility";
@@ -6941,6 +6942,7 @@ const METRICS: readonly MetricConfig[] = [
   damagedVacantHousingRatio,
   danceHallCountPrivate,
   danceHallCountPublic,
+  dayCountMaxTemperature40cPlus,
   dayRehabilitationOfficeCountGeriatricHealthFacility,
   dayRehabilitationOfficeCountMedicalFacility,
   dayRehabilitationUsersGeriatricHealthFacility,

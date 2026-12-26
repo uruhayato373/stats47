@@ -1419,6 +1419,30 @@
       "themes": []
     },
     {
+      "metricKey": "day-count-max-temperature-40c-plus",
+      "pageId": null,
+      "title": "酷暑日を観測した日数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.data.jma.go.jp/risk/obsdl/show/table"
+        },
+        "fetcherKey": "manual",
+        "configHash": "1b0e3aafcd61f57a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:day-count-max-temperature-40c-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-digestive-diseases",
       "pageId": "ranking:deaths-digestive-diseases",
       "title": "消化器系の疾患による死亡者数",
