@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dining-out-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "外食消費支出額",
+  "source": "r2:app/ranking/dining-out-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug coffee-shop-consumption-expenditure-rank-shift-prefecture-gap --keys dining-out-consumption-expenditure --year 2025"
+}
