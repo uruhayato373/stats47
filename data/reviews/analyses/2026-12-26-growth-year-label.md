@@ -45,3 +45,42 @@ tasks: [GROWTH-QUEUE-01]
 - highway-japan-58years の冒頭の動画と国土数値情報の集計は、1962年度の約3.3kmの区間から始まる。公式の最初の開通は1963年で、本文にはその違いを注記したが、動画は作り直していない。
 - 「政府が掲げた全国加重平均1,500円」の現在の扱いは確かめていない。本文は「2025年の政府方針で掲げられた」とした。
 - 直した本文は blog-critic の再審査を通していない。
+
+# 2回目の要修正34本の処置 (2026-12-26)
+
+再審査で REVISE になった34本 (slug は各ディレクトリの review.md が REVISE のもの) の指摘を処置し、本文を図の JSON と突き合わせて値で支えられない文を削った。34本とも `published: false` のまま置いた。直した後の blog-critic の再審査はしていない。
+
+## 検査
+
+- `node .claude/scripts/blog/quality-gate.mjs contents/blog/<slug>/article.md` を34本に1本ずつ (8並列) 実行し、34本とも exit 0。
+- `node .claude/scripts/blog/lint-article.cjs <34本の slug>` は指摘なし。
+- warning (図あたりの本文がやや薄い、相関係数の照合元の source.json が無い、など) は残っている。
+
+## 確かめたこと (2026-12-26 閲覧)
+
+| 記事 | 確かめたこと | 資料と値 |
+|---|---|---|
+| kei-car-density-prefecture-gap | 軽自動車等の範囲 | [e-Stat 項目定義 H](https://www.e-stat.go.jp/koumoku/koumoku_teigi/H): 原動機付自転車、軽自動車、小型特殊自動車、二輪の小型自動車 |
+| expenditure-structure-comparison | 目的別歳出の割合の順位 | stats47 の公開ランキング (衛生・商工・人件・教育の各割合、2022年度)。商工費の3位は長野20.33%、京都は4位 |
+| highway-japan-58years | 高速道路の供用延長 | 国土交通省の道路統計年報を検索結果で確認 (約9,203km、2023年度末)。PDF は取得していない |
+| local-allocation-tax の記事 | 普通交付税の農業行政費の測定単位 | [地方交付税法](https://laws.e-gov.go.jp/law/325AC0000000211): 農家数 |
+| inbound-overnight-guests-prefecture | 2019年の県別の値、2015年の上位3都府県のシェア | 公開 R2 の観測値: 2024年が2019年を下回るのは17県、2015年は49.8% |
+| library-museum-cultural-capital | 博物館数の範囲 | 平成27年度社会教育調査の登録・相当施設は1,256館 (検索結果で確認)。図の47県の合計と一致し、類似施設は含まない |
+| park-green-space-gap | 北海道の国立公園の数 | [環境省](https://www.env.go.jp/park/hidaka/index.html)と検索結果: 2024年6月25日の指定で道内7か所 |
+| park-green-space-gap | 都市公園数の分母 | `data/metrics/urban-park-count-per-100km2.ts`: 可住地面積100km²当たり。本文の「100km²当たり」を直した |
+| urban-parks-green-infrastructure | 国営公園が都市公園に入るか | 都市公園法第2条の説明 (国土交通省の掲載を検索結果で確認): 含まれる |
+| workplace-accident-regional-map | 度数率・強度率の定義と調査対象 | [e-Stat 項目定義 F](https://www.e-stat.go.jp/koumoku/koumoku_teigi/F)、[労働災害動向調査](https://www.mhlw.go.jp/toukei/itiran/roudou/saigai/23): 強度率は延べ1,000時間あたり、事業所調査は100人以上と総合工事業 (調査対象は検索結果で確認) |
+| workplace-accident-regional-map | 給付率の定義 | 公開 R2 の2023年度の給付件数÷適用労働者数が率と一致 (高知14.27%、東京3.04%)。給付件数の定義は[項目定義 J](https://www.e-stat.go.jp/koumoku/koumoku_teigi/J) |
+| paved-road-total-length | 総面積との相関と面積あたり延長 | 公開 R2 の総面積 (2023年度、北方地域と竹島を含む): 相関0.60、北海道を除くと0.37。沖縄約3.2km/km²、岩手約1.4、北海道約0.7 |
+
+## 直さなかった、または一部だけ直した指摘
+
+| 記事 | 指摘 | 理由 |
+|---|---|---|
+| prefectural-height-male-female-gap | 過去の年の推移の表 | 表は足さず、「半世紀続く」を題と本文から外した |
+| post-office-last-window | 人口あたりの順位 | 換算値は載せず、順位が上がるという主張を削った |
+| workplace-accident-regional-map | 死傷者数の年と出典 | 文を削った |
+| forest-coverage-woodland-economy | GDP に占める割合の確認 | 内閣府の公表値は確かめず、割合の記述を外した |
+| workplace-accident-regional-map | 強度率の図の単位 | この記事の図の JSON だけ「日/千時間」にした。指標の定義 `data/metrics/work-accident-severity.ts` の単位は「（日/時間）」のままである |
+
+散布図の相関係数や面積との相関は本文の計算で、一部の図には照合用の source.json (pearsonR) が無い。post-office-last-window の散布図は data の JSON が無かったため、記事の郵便局数と携帯電話契約数の公開値から作り直した。
