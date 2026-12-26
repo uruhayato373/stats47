@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "physicians-medical-facilities",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "nurse-count-medical-facilities",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "医療施設医師数から医療施設看護師数を引いた差",
+  "unit": "人",
+  "year": "2022"
+}
