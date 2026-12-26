@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sauce-consumption-quantity",
+  "year": "2025",
+  "unit": "ml",
+  "label": "ソース消費量",
+  "source": "r2:app/ranking/sauce-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ketchup-consumption-quantity-middle-half-prefecture-gap --keys sauce-consumption-quantity --year 2025"
+}

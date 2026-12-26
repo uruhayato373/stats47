@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "year": "2023",
+      "sourceName": "都道府県別エネルギー消費統計",
+      "unit": "TJ"
+    },
+    {
+      "rankingKey": "regional-industry-final-energy-consumption",
+      "year": "2023",
+      "sourceName": "都道府県別エネルギー消費統計",
+      "unit": "TJ"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "業務他部門の最終エネルギー消費量と産業部門の最終エネルギー消費量",
+  "unit": "TJ",
+  "year": "2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-assistance-facility-residents-per-1000",
+  "year": "2023",
+  "unit": "人",
+  "label": "生活保護施設在所者数",
+  "source": "r2:app/ranking/public-assistance-facility-residents-per-1000/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-assistance-facility-residents-per-1000-difference-prefecture-gap --keys public-assistance-facility-residents-per-1000 --year 2023"
+}

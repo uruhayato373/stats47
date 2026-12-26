@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "womens-shoes-consumption-quantity",
+  "yKey": "mens-shoes-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "足 × 足",
+  "source": "r2:app/ranking/womens-shoes-consumption-quantity/values.json × r2:app/ranking/mens-shoes-consumption-quantity/values.json",
+  "label": "婦人靴購入数量と男子靴購入数量",
+  "pearsonR": 0.5596834493414587,
+  "axes": {
+    "x": {
+      "metricKey": "womens-shoes-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mens-shoes-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

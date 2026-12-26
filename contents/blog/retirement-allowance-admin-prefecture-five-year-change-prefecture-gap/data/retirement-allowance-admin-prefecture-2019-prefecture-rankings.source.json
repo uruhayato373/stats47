@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "retirement-allowance-admin-prefecture",
+  "year": "2019",
+  "unit": "千円",
+  "label": "一般行政職 定年退職者 平均退職手当",
+  "source": "r2:app/ranking/retirement-allowance-admin-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug retirement-allowance-admin-prefecture-five-year-change-prefecture-gap --keys retirement-allowance-admin-prefecture --year 2019"
+}
