@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-daily-drinking-rate",
+  "yKey": "health-checkup-daily-snacking-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-daily-drinking-rate/values.json × r2:app/ranking/health-checkup-daily-snacking-rate/values.json",
+  "label": "お酒を毎日飲む人の割合と間食や甘い飲み物を毎日とる人の割合",
+  "pearsonR": -0.23132808693056248,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-daily-drinking-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-daily-snacking-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

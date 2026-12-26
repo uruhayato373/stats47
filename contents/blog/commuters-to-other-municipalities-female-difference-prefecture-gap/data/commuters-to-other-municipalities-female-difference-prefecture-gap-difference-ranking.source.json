@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "commuters-to-other-municipalities-female",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "workers-in-own-municipality-female",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "他市区町村への通勤者数から自市区町村で従業している就業者数を引いた差",
+  "unit": "人",
+  "year": "2020"
+}

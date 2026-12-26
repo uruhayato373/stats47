@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-daily-drinking-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "お酒を毎日飲む人の割合",
+  "source": "r2:app/ranking/health-checkup-daily-drinking-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-daily-drinking-rate-rank-shift-prefecture-gap --keys health-checkup-daily-drinking-rate --year 2023"
+}

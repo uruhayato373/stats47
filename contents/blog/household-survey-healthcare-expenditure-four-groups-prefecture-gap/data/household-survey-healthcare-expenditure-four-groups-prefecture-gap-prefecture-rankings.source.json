@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-survey-healthcare-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "保健医療支出",
+  "source": "r2:app/ranking/household-survey-healthcare-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-survey-healthcare-expenditure-four-groups-prefecture-gap --keys household-survey-healthcare-expenditure --year 2024"
+}

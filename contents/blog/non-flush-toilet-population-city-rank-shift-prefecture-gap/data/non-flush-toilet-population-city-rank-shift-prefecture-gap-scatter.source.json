@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "non-flush-toilet-population-city",
+  "yKey": "septic-tank-flush-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/non-flush-toilet-population-city/values.json × r2:app/ranking/septic-tank-flush-rate/values.json",
+  "label": "非水洗化人口と水洗化率",
+  "pearsonR": -0.06903539272011543,
+  "axes": {
+    "x": {
+      "metricKey": "non-flush-toilet-population-city",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "septic-tank-flush-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}
