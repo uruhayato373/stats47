@@ -37,6 +37,7 @@ import { lintParenNumbers } from './lint/paren-number-lint.mjs';
 import { lintStatsTableIds } from './lint/stats-table-id-lint.mjs';
 import { lintRelatedLinkNames } from './lint/related-link-lint.mjs';
 import { lintFigureDefinition } from './lint/figure-definition-lint.mjs';
+import { lintMetricScope } from './lint/metric-scope-lint.mjs';
 import { lintBodyYearSuffix, lintFigureYearMention } from './lint/figure-year-lint.mjs';
 import { lintUnregisteredTags } from './lint/blog-tag-lint.mjs';
 import { lintInternalLinks, extractInternalLinks, isGoneBlogSlug } from '../../../../apps/web/scripts/lib/internal-link-lint.mjs';
@@ -786,6 +787,10 @@ warnings.push(...yearSuffix.warnings);
 const figureDefinition = lintFigureDefinition(articleCharts);
 checks.figureDefinition = figureDefinition.hits.length;
 blockers.push(...figureDefinition.blockers);
+// 県庁所在市の世帯の値・県の会計だけの値を、県全体や市町村込みの値として書いていないか (2026-12-26 追加)
+const metricScope = lintMetricScope(content, articleCharts);
+blockers.push(...metricScope.blockers);
+warnings.push(...metricScope.warnings);
 const hypernym = lintHypernymMetricNames(content, articleCharts);
 checks.hypernymMetricNames = hypernym.warnings.length;
 warnings.push(...hypernym.warnings);
