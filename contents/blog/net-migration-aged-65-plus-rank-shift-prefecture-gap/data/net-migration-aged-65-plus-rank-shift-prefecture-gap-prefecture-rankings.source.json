@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "net-migration-aged-65-plus",
+  "year": "2025",
+  "unit": "人",
+  "label": "転入超過数（65歳以上）",
+  "source": "r2:app/ranking/net-migration-aged-65-plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug net-migration-aged-65-plus-rank-shift-prefecture-gap --keys net-migration-aged-65-plus --year 2025"
+}

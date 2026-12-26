@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-heart-disease-history-rate",
+  "yKey": "health-checkup-stroke-history-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-heart-disease-history-rate/values.json × r2:app/ranking/health-checkup-stroke-history-rate/values.json",
+  "label": "心臓病の既往がある人の割合と脳卒中の既往がある人の割合",
+  "pearsonR": 0.6485991758022176,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-heart-disease-history-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-stroke-history-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

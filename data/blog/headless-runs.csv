@@ -2389,3 +2389,6 @@ b1000-g14-b1-12270654,2026-12-26,inpatients-from-outside-prefecture-rate-top10-o
 b1000-g14-b1-12270654,2026-12-26,inn-hotel-rooms-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40964,22298,0.3868,pass,PASS,157
 b1000-g14-b1-12270654,2026-12-26,monthly-active-job-openings-general-annual-total-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41869,20603,0.3735,pass,PASS,146
 b1000-g14-b1-12270654,2026-12-26,nursery-enrolled-children-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40419,26371,0.4254,pass,PASS,196
+b1000-g14-c1-12270659,2026-12-26,health-checkup-heart-disease-history-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38632,20444,0.3145,pass,PASS,142
+b1000-g14-c1-12270659,2026-12-26,japan-health-insurance-society-dependents-count-rank-shift-basics,claude-sonnet,claude-sonnet,medium,3,3,58668,28836,0.4791,pass,PASS,205
+b1000-g14-c1-12270659,2026-12-26,net-migration-aged-65-plus-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,3,71133,39585,0.6368,pass,PASS,284
