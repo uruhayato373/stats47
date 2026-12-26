@@ -12,5 +12,51 @@
       "evidence": "docs/31_note記事原稿/membership/membership-practice-p-04/draft.md 本文確認2026-12-26。見出しと補足は本文が扱う作業だけを書き、数値と効果は載せない。"
     }
   },
-  "revisions": []
+  "revisions": [
+    {
+      "sha256": "c7650616b68c773dfc228edb12c4127e33d04b2a1390d18d5571a3c77bec20a2",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/membership-practice-p-04/revisions/c7650616b68c773dfc228edb12c4127e33d04b2a1390d18d5571a3c77bec20a2.png"
+      },
+      "bytes": 1883744,
+      "id": "c7650616b68c773dfc228edb12c4127e33d04b2a1390d18d5571a3c77bec20a2",
+      "kind": "candidate",
+      "version": "pop-NCP-009-v1-5fa806a5b062",
+      "createdAt": "2026-12-26T23:29:42.725Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "11104d05c9653ced1df8bdcd5ceec56cf19b04fc120a2d0f95f7db92f5cbc64a"
+      },
+      "review": {
+        "status": "pending",
+        "reason": null,
+        "reviewedAt": null
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "11104d05c9653ced1df8bdcd5ceec56cf19b04fc120a2d0f95f7db92f5cbc64a",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/membership-practice-p-04/inputs/11104d05c9653ced1df8bdcd5ceec56cf19b04fc120a2d0f95f7db92f5cbc64a.json"
+          },
+          "bytes": 10298
+        },
+        "production": {
+          "id": "NCI-00543",
+          "policyId": "NCP-009",
+          "policyVersion": 1,
+          "planSha256": "5fa806a5b0621ad876620be8e4d530c8e452b4592d6233514b9c79b71ab6eae7"
+        }
+      }
+    }
+  ]
 }

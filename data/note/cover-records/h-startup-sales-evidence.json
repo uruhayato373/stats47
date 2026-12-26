@@ -12,5 +12,51 @@
       "evidence": "docs/31_note記事原稿/stats47-note/h-startup-sales-evidence/draft.md 本文確認2026-12-26。見出しと補足は本文が扱う作業だけを書き、数値と効果は載せない。"
     }
   },
-  "revisions": []
+  "revisions": [
+    {
+      "sha256": "9fc385b359beed369bfd88984de7ff4ccce71102e9051a4bdae70388a56c90a1",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/h-startup-sales-evidence/revisions/9fc385b359beed369bfd88984de7ff4ccce71102e9051a4bdae70388a56c90a1.png"
+      },
+      "bytes": 1838340,
+      "id": "9fc385b359beed369bfd88984de7ff4ccce71102e9051a4bdae70388a56c90a1",
+      "kind": "candidate",
+      "version": "pop-NCP-005-v3-63bb70da8081",
+      "createdAt": "2026-12-26T23:28:46.313Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "776f3910303a54a51d2a47d19449e8d39a7b2233afdb595becdd68c93bf0d05e"
+      },
+      "review": {
+        "status": "pending",
+        "reason": null,
+        "reviewedAt": null
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "776f3910303a54a51d2a47d19449e8d39a7b2233afdb595becdd68c93bf0d05e",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/h-startup-sales-evidence/inputs/776f3910303a54a51d2a47d19449e8d39a7b2233afdb595becdd68c93bf0d05e.json"
+          },
+          "bytes": 8214
+        },
+        "production": {
+          "id": "NCI-00535",
+          "policyId": "NCP-005",
+          "policyVersion": 3,
+          "planSha256": "63bb70da8081b7c70d22877eb42bf0f3985b757a6f7824f86b16fc3fdce396c4"
+        }
+      }
+    }
+  ]
 }

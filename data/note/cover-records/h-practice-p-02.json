@@ -12,5 +12,51 @@
       "evidence": "docs/31_note記事原稿/stats47-note/h-practice-p-02/draft.md 本文確認2026-12-26。見出しと補足は本文が扱う作業だけを書き、数値と効果は載せない。"
     }
   },
-  "revisions": []
+  "revisions": [
+    {
+      "sha256": "730cfe27f31d156930b149e9334ccf634e1d1a230f09033c01ab6a476b41ff79",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/h-practice-p-02/revisions/730cfe27f31d156930b149e9334ccf634e1d1a230f09033c01ab6a476b41ff79.png"
+      },
+      "bytes": 1897081,
+      "id": "730cfe27f31d156930b149e9334ccf634e1d1a230f09033c01ab6a476b41ff79",
+      "kind": "candidate",
+      "version": "pop-NCP-007-v4-a36c9b889095",
+      "createdAt": "2026-12-26T23:27:16.769Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "75fb7dcfe5e4fa86e45666e6b40188913fd642b9401e983d3afdce11ea36c18e"
+      },
+      "review": {
+        "status": "pass",
+        "reason": "オーナーが2026-12-27に表紙つきの下書き作成を承認。原寸と幅320pxで文言・余白・題材を確認済み",
+        "reviewedAt": "2026-12-26T23:29:57.244Z"
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "75fb7dcfe5e4fa86e45666e6b40188913fd642b9401e983d3afdce11ea36c18e",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/h-practice-p-02/inputs/75fb7dcfe5e4fa86e45666e6b40188913fd642b9401e983d3afdce11ea36c18e.json"
+          },
+          "bytes": 8713
+        },
+        "production": {
+          "id": "NCI-00522",
+          "policyId": "NCP-007",
+          "policyVersion": 4,
+          "planSha256": "a36c9b88909525373d3b560c914ad81e62a9f167ea96782d2c58d76b43ec97f0"
+        }
+      }
+    }
+  ]
 }

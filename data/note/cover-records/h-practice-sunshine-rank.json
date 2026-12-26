@@ -12,5 +12,51 @@
       "evidence": "docs/31_note記事原稿/stats47-note/h-practice-sunshine-rank/draft.md 本文確認2026-12-26。見出しと補足は本文が扱う作業だけを書き、数値と効果は載せない。"
     }
   },
-  "revisions": []
+  "revisions": [
+    {
+      "sha256": "0f46311ffc5f4f88cb6c3c088cccb1234c961e113df0b9f85bc7b6207ea00d6b",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/h-practice-sunshine-rank/revisions/0f46311ffc5f4f88cb6c3c088cccb1234c961e113df0b9f85bc7b6207ea00d6b.png"
+      },
+      "bytes": 1841356,
+      "id": "0f46311ffc5f4f88cb6c3c088cccb1234c961e113df0b9f85bc7b6207ea00d6b",
+      "kind": "candidate",
+      "version": "pop-NCP-007-v4-4401cc9d3e6a",
+      "createdAt": "2026-12-26T23:28:40.506Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "571ea84887beab48966940df43f7182c88a64de9b2dee9b54ac8c8fc16e56784"
+      },
+      "review": {
+        "status": "pass",
+        "reason": "オーナーが2026-12-27に表紙つきの下書き作成を承認。原寸と幅320pxで文言・余白・題材を確認済み",
+        "reviewedAt": "2026-12-26T23:30:41.650Z"
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "571ea84887beab48966940df43f7182c88a64de9b2dee9b54ac8c8fc16e56784",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/h-practice-sunshine-rank/inputs/571ea84887beab48966940df43f7182c88a64de9b2dee9b54ac8c8fc16e56784.json"
+          },
+          "bytes": 8685
+        },
+        "production": {
+          "id": "NCI-00534",
+          "policyId": "NCP-007",
+          "policyVersion": 4,
+          "planSha256": "4401cc9d3e6a59feb4ac7109bcfd02b3f7f9463ef84f3ead0c3b168ac7a88b55"
+        }
+      }
+    }
+  ]
 }
