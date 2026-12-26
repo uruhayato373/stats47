@@ -28,5 +28,11 @@ export function lintFigureCount(content, readFigure) {
       blockers.push(`TIED_RANK: ${areaA}と${areaB}はどちらも${valueA}${unitA}なのに、${rankA}位と${rankB}位と書いています。同じ値なら同じ順位にし、丸める前の値が違うなら桁を増やしてください`);
     }
   }
+  // 「43位の千葉県と44位の奈良県がともに127人」
+  for (const [, rankA, areaA, rankB, areaB] of content.matchAll(/(\d+)位の([^、。\d]{2,6}?)と(\d+)位の([^、。\d]{2,6}?)(?:が|は)、?(?:ともに|どちらも|いずれも|同じ)\d/g)) {
+    if (rankA !== rankB && !content.includes(`${areaA}と${areaB}の差`)) {
+      blockers.push(`TIED_RANK: ${areaA}と${areaB}は同じ値と書いているのに、${rankA}位と${rankB}位と書いています。同じ値なら同じ順位にしてください`);
+    }
+  }
   return { blockers };
 }
