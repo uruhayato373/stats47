@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "information-communication-private-sales",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "売上金額（民営・情報通信業）",
+  "source": "r2:app/ranking/information-communication-private-sales/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug information-communication-private-sales-top10-overlap-prefecture-gap --keys information-communication-private-sales --year 2020"
+}

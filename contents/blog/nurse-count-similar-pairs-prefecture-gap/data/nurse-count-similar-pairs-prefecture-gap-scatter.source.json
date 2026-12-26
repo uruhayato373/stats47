@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nurse-count",
+  "yKey": "assistant-nurse-count",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/nurse-count/values.json × r2:app/ranking/assistant-nurse-count/values.json",
+  "label": "看護師数と准看護師数",
+  "pearsonR": 0.8239678148692425,
+  "axes": {
+    "x": {
+      "metricKey": "nurse-count",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "assistant-nurse-count",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

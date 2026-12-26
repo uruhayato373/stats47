@@ -1993,3 +1993,15 @@ b1000-g08-a1-12270104,2026-12-26,workers-in-other-municipality-same-prefecture-s
 b1000-g08-a1-12270104,2026-12-26,utilities-budget-share-kakei-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,39748,13508,0.2941,pass,PASS,96
 b1000-g08-a1-12270104,2026-12-26,densely-inhabited-district-population-density-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37296,19006,0.3392,pass,PASS,141
 b1000-g08-a1-12270104,2026-12-26,movie-theater-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61567,24112,0.4874,pass,PASS,171
+b1000-g08-a2-12270114,2026-12-26,regional-household-co2-emissions-estimate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40512,11532,0.2774,pass,PASS,81
+b1000-g08-a2-12270114,2026-12-26,resident-registry-population-japanese-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35717,11574,0.2586,pass,REVISE,82
+b1000-g08-a2-12270114,2026-12-26,horse-mackerel-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38177,13772,0.2904,pass,PASS,103
+b1000-g08-a2-12270114,2026-12-26,public-phone-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36664,14879,0.2954,pass,REVISE,112
+b1000-g08-a2-12270114,2026-12-26,scallop-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36985,17678,0.3247,pass,REVISE,134
+b1000-g08-a2-12270114,2026-12-26,white-bread-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,69930,24668,0.5264,pass,PASS,179
+b1000-g08-a2-12270114,2026-12-26,nurse-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34100,12647,0.2629,pass,PASS,94
+b1000-g08-a2-12270114,2026-12-26,information-communication-private-sales-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37949,11429,0.2661,pass,PASS,82
+b1000-g08-a2-12270114,2026-12-26,death-accident-similar-pairs-basics,claude-sonnet,claude-sonnet,low,3,2,52843,20434,0.4157,pass,PASS,138
+b1000-g08-a2-12270114,2026-12-26,enoki-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17141,9101,0.1596,pass,PASS,70
+b1000-g08-a2-12270114,2026-12-26,chinese-cabbage-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58327,17705,0.4103,pass,PASS,125
+b1000-g08-a2-12270114,2026-12-26,fruits-group-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38022,13739,0.2895,pass,PASS,98

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "white-bread-consumption-expenditure",
+  "yKey": "bread-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/white-bread-consumption-expenditure/values.json × r2:app/ranking/bread-consumption-expenditure/values.json",
+  "label": "食パンへの支出とパンへの支出",
+  "pearsonR": 0.7960056634873444,
+  "axes": {
+    "x": {
+      "metricKey": "white-bread-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bread-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

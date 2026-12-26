@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "enoki-consumption-expenditure",
+  "yKey": "enoki-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/enoki-consumption-expenditure/values.json × r2:app/ranking/enoki-consumption-quantity/values.json",
+  "label": "えのきたけへの支出とえのきたけ消費量",
+  "pearsonR": 0.8456905445988245,
+  "axes": {
+    "x": {
+      "metricKey": "enoki-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "enoki-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "agriculture-forestry-fisheries-private-sales",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "売上金額（民営・農林漁業）",
+  "source": "r2:app/ranking/agriculture-forestry-fisheries-private-sales/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug information-communication-private-sales-top10-overlap-prefecture-gap --keys agriculture-forestry-fisheries-private-sales --year 2020"
+}
