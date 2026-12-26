@@ -39,7 +39,7 @@ export default relationAnalysis({
   moreFigures: [{ name: "port-cargo-total-shipment-bars", template: "grouped-bar", scope: "prefecture", title: "県の総量で見た港と出荷額", reads: "港の貨物量が多い区分ほど、県全体の製造品出荷額の中央値が大きい", supports: ["totalRows.2.ship"], alt: "港の貨物量の総量で39県を3つに分けた、製造品出荷額の中央値", meta: "県全体の製造品出荷額の中央値（兆円）・2022年", source: "港湾統計・経済構造実態調査", rows: "totalRows", category: "label", series: [{ label: "製造品出荷額", field: "ship" }], unit: "兆円", transform: "港湾貨物量の総量で39県を13県ずつ3区分し、区分ごとの製造品出荷額の中央値を計算する", displaySources: [{ label: "港湾統計" }, { label: "経済構造実態調査" }] }],
   links: [["/themes/local-economy", "地域経済のテーマ"], ["/ranking/manufacturing-shipment-amount", "製造品出荷額のランキング"]],
   sourceLinks: [["/ranking/port-cargo-total", "港の貨物量を県別に見る"], ["/ranking/manufacturing-shipment-amount", "製造品出荷額を県別に見る"]],
-  title: "港が大きい県は、製造業の出荷も多いのか", seoTitle: "港の貨物量が多い県は製造業も強いか｜2022年の都道府県を総量と1人当たりで比較",
+  title: "港の貨物が多い県は製造品の出荷も多いのか｜人口の影響を分ける", seoTitle: "港の貨物量が多い県は製造業も強いか｜2022年の都道府県を総量と1人当たりで比較",
   description: () => "海のある39県で港の貨物量と製造品出荷額を比べました。県の総量では大きい港の県ほど出荷も多いものの、人口の規模でほぼ説明でき、1人当たりでは関係が弱くなります。",
   finding: (r: any) => `大きい港の県ほど製造業の出荷も多い (39県の総量の相関${n(r.totalCorrelation, 2)}) が、人口の規模でほぼ説明でき、1人当たりでは港の貨物量が多い県ほど製造業が強いとは言えない (相関係数${n(r.correlation, 2)}、95%の幅${n(r.interval.low, 2)}〜${n(r.interval.high, 2)})。`,
   caveats: ["貨物量はトンで数えるため、原料や燃料など重い荷物の多い県が大きくなる。", "港の貨物がある県と無い県では、そもそも港の指標が定義できない。"],

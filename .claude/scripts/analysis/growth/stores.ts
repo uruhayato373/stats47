@@ -31,7 +31,7 @@ export default relationAnalysis({
   chart: { title: "店の数と1人当たりの店の増減", reads: "店の数は人口が大きく減った区分ほど減ったが、人口1人当たりの店はどの区分も同じくらい減った", rows: "bothRows", series: [{ label: "店の数", field: "stores" }, { label: "人口1人当たりの店", field: "perCapita" }], supports: ["bothRows.0.perCapita"], meta: "増減率の中央値（%）・2009年から2021年" },
   links: [["/themes/geographic-access", "身近な施設への行きやすさのテーマ"], ["/themes/population-dynamics", "人口の動きのテーマ"]],
   sourceLinks: [["/municipalities/ranking/food-store-count", "食料品の店の数を市区町村で見る"], ["/municipalities/ranking/total-population", "人口を市区町村で見る"]],
-  title: "人口が減った町ほど、1人当たりの食料品の店も減ったのか", seoTitle: "人口が減った町ほど食料品店は減る？2009〜2021年の市区町村",
+  title: "人口が減る町ほど食料品の店は減ったのか｜1人当たりの店の数も比べる", seoTitle: "人口が減った町ほど食料品店は減る？2009〜2021年の市区町村",
   description: () => "市区町村の人口の増減と飲食料品の店の数の増減を比べました。人口が減った町ほど店の数は大きく減りましたが、人口1人当たりの店の数で見ると人口の増減とほとんど関係がありません。",
   finding: (r: any) => `人口が減った町ほど食料品の店の数は大きく減っていた (相関係数${n(r.correlation, 2)}、区分の中央値は${signed(r.groups[0].medianY, 2)}%と${signed(r.groups[2].medianY, 2)}%) が、人口1人当たりの店の増減は人口の増減とほとんど関係がなく (相関係数${n(r.perCapitaMain, 2)})、店が人口が減った町だけが人口の減り方以上に店を失ったわけではない。`,
   caveats: ["店の数は事業所の数で、大型店に置き換わって床面積が増えた町も数は減る。", "調査の名称と方法は2009年と2021年で一部違う。"],

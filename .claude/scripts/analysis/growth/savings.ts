@@ -16,8 +16,8 @@ export default custom<R>({
   questionTerms: ["年収が高い", "借金"],
   metrics: [],
   sources: "総務省の家計調査 貯蓄・負債編の年間収入五分位階級別の表 (e-Stat 0002210012)",
-  links: [["/themes/household-assets-debt", "家計の資産と負債のテーマ"], ["/ranking/savings-balance-multi-person-households", "貯蓄の現在高の県庁所在市ランキング"]],
-  sourceLinks: [["/ranking/savings-balance-multi-person-households", "貯蓄の現在高を都市別に見る"], ["/ranking/liabilities-balance-multi-person-households", "負債の現在高を都市別に見る"]],
+  links: [["/themes/household-assets-debt", "家計の資産と負債のテーマ"], ["/ranking/savings-balance-multi-person-households", "県別の貯蓄現在高 (2014年、別の調査)"]],
+  sourceLinks: [["/ranking/savings-balance-multi-person-households", "県別の貯蓄現在高 (2014年、別の調査) を見る"], ["/ranking/liabilities-balance-multi-person-households", "県別の負債現在高 (2014年、別の調査) を見る"]],
   async run() {
     const rows = await estat({ statsDataId: "0002210012", cdCat01: "011,012,028", cdCat02: "03", cdCat04: "01" });
     const val = (item: string, q: number, year: number) => {

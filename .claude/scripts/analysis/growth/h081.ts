@@ -12,7 +12,7 @@ export default relationAnalysis({
   groupLabels: ["受入が少ない", "中くらい", "受入が多い"], digits: 2,
   links: [["/themes/local-finance", "地方財政のテーマ"], ["/municipalities/ranking/per-taxpayer-taxable-income", "課税対象所得の市区町村ランキング"]],
   sourceLinks: [["/municipalities/ranking/furusato-donation-amount-city", "ふるさと納税の受入額を市区町村で見る"], ["/municipalities/ranking/per-taxpayer-taxable-income", "課税対象所得を市区町村で見る"]],
-  title: "ふるさと納税が多い町は、住民の所得も増えたのか", seoTitle: "ふるさと納税の多い町は住民の所得も増える？市区町村で比較",
+  title: "ふるさと納税の受入が多い町は住民の所得も伸びたのか｜1,740市区町村", seoTitle: "ふるさと納税の多い町は住民の所得も増える？市区町村で比較",
   description: () => "2018〜2020年度のふるさと納税の受入額と、2017年から2024年の住民の所得の伸びを市区町村で比べました。受入の多い町ほど所得が伸びた、という関係は見えません。",
   finding: (r) => `ふるさと納税が多い町ほど住民の所得が大きく増えた、とは言えない (相関係数${n(r.correlation, 2)}、区分の中央値は${signed(r.groups[0].medianY, 2)}%と${signed(r.groups[2].medianY, 2)}%)。`,
   caveats: ["受入額は自治体の収入で、住民の所得には直接入らない。返礼品の事業者の所得は住民の平均に一部しか現れない。", "所得の伸びは全国の賃金の上昇や年金の増減でも動く。"],
