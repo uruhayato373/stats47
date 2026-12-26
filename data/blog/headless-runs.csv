@@ -1765,3 +1765,15 @@ b1000-g04-a1-12262151,2026-12-26,instant-noodles-consumption-quantity-rank-shift
 b1000-g04-a1-12262151,2026-12-26,food-expenditure-total-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57449,15435,0.3841,pass,PASS,110
 b1000-g04-a1-12262151,2026-12-26,male-parttime-workers-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56347,21495,0.4403,pass,PASS,149
 b1000-g04-a1-12262151,2026-12-26,unmarried-ratio-female-40-44-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56617,27568,0.5021,pass,PASS,195
+b1000-g04-a2-12262200,2026-12-26,mackerel-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16603,6300,0.1294,pass,PASS,49
+b1000-g04-a2-12262200,2026-12-26,volunteer-activity-annual-participation-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,54261,14582,0.3628,pass,REVISE,99
+b1000-g04-a2-12262200,2026-12-26,national-park-area-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37554,20049,0.3507,pass,PASS,143
+b1000-g04-a2-12262200,2026-12-26,vacant-housing-ratio-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35973,15040,0.2943,pass,PASS,104
+b1000-g04-a2-12262200,2026-12-26,standard-fiscal-expenditure-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37259,11781,0.2668,pass,PASS,83
+b1000-g04-a2-12262200,2026-12-26,train-commuter-pass-consumption-expenditure-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38601,13286,0.2872,pass,PASS,95
+b1000-g04-a2-12262200,2026-12-26,shellfish-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59319,27734,0.5146,pass,PASS,202
+b1000-g04-a2-12262200,2026-12-26,treatment-rate-asthma-outpatient-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37929,12193,0.2736,pass,PASS,88
+b1000-g04-a2-12262200,2026-12-26,reinforced-concrete-dwellings-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36999,12629,0.2743,pass,PASS,87
+b1000-g04-a2-12262200,2026-12-26,exclusive-residential-district-area-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36562,22544,0.3717,pass,PASS,165
+b1000-g04-a2-12262200,2026-12-26,deaths-cerebrovascular-disease-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38265,17839,0.3314,pass,PASS,125
+b1000-g04-a2-12262200,2026-12-26,municipal-bonds-outstanding-difference-basics,claude-sonnet,claude-sonnet,low,2,2,36972,27536,0.4232,pass,PASS,209

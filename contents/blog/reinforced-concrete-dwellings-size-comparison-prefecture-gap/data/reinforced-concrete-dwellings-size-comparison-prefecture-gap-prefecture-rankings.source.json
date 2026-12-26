@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "reinforced-concrete-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "鉄筋・鉄骨コンクリート造住宅数",
+  "source": "r2:app/ranking/reinforced-concrete-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug reinforced-concrete-dwellings-size-comparison-prefecture-gap --keys reinforced-concrete-dwellings --year 2023"
+}

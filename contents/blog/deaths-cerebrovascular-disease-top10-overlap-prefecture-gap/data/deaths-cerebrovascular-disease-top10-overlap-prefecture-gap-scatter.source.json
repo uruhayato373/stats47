@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "deaths-cerebrovascular-disease",
+  "yKey": "deaths-cerebral-infarction-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/deaths-cerebrovascular-disease/values.json × r2:app/ranking/deaths-cerebral-infarction-per-100k/values.json",
+  "label": "脳血管疾患による死亡者数と脳梗塞による死亡者数",
+  "pearsonR": -0.4862147102138053,
+  "axes": {
+    "x": {
+      "metricKey": "deaths-cerebrovascular-disease",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "deaths-cerebral-infarction-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

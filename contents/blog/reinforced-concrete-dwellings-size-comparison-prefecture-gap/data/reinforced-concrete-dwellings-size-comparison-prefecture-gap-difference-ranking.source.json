@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "reinforced-concrete-dwellings",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "wooden-dwellings",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "A − B",
+  "label": "鉄筋・鉄骨コンクリート造住宅数から木造住宅数を引いた差",
+  "unit": "戸",
+  "year": "2023"
+}
