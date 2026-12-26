@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tomato-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "トマト消費支出額",
+  "source": "r2:app/ranking/tomato-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tomato-consumption-expenditure-similar-pairs-basics --keys tomato-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tomato-consumption-expenditure",
+  "yKey": "tomato-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/tomato-consumption-expenditure/values.json × r2:app/ranking/tomato-consumption-quantity/values.json",
+  "label": "トマトへの支出とトマト消費量",
+  "pearsonR": 0.8581944185911857,
+  "axes": {
+    "x": {
+      "metricKey": "tomato-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tomato-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "flounder-consumption-quantity",
+  "yKey": "flounder-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/flounder-consumption-quantity/values.json × r2:app/ranking/flounder-consumption-expenditure/values.json",
+  "label": "かれい消費量とかれいへの支出",
+  "pearsonR": 0.9023530414921128,
+  "axes": {
+    "x": {
+      "metricKey": "flounder-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "flounder-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

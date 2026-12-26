@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "inflow-population-within-prefecture",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "inflow-population-from-other-prefectures",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "流入人口（県内他市区町村に常住）と流入人口（他県に常住）",
+  "unit": "人",
+  "year": "2020"
+}

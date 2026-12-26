@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dried-mackerel-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "干しあじ消費量",
+  "source": "r2:app/ranking/dried-mackerel-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dried-mackerel-consumption-expenditure-top10-overlap-prefecture-gap --keys dried-mackerel-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inflow-population-within-prefecture",
+  "year": "2020",
+  "unit": "人",
+  "label": "流入人口（県内他市区町村に常住）",
+  "source": "r2:app/ranking/inflow-population-within-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inflow-population-within-prefecture-size-comparison-prefecture-gap --keys inflow-population-within-prefecture --year 2020"
+}

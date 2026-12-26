@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "beer-consumption-expenditure",
+  "yKey": "beer-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × l",
+  "source": "r2:app/ranking/beer-consumption-expenditure/values.json × r2:app/ranking/beer-consumption-quantity/values.json",
+  "label": "ビールへの支出とビール消費量",
+  "pearsonR": 0.9830306423577448,
+  "axes": {
+    "x": {
+      "metricKey": "beer-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "beer-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
