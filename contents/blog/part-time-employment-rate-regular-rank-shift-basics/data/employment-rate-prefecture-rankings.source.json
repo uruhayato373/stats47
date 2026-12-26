@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-rate",
+  "year": "2021",
+  "unit": "％",
+  "label": "就職率",
+  "source": "r2:app/ranking/employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug part-time-employment-rate-regular-rank-shift-basics --keys employment-rate --year 2021"
+}
