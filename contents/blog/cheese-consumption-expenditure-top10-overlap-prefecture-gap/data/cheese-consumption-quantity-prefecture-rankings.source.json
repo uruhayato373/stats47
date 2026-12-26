@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cheese-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "チーズ消費量",
+  "source": "r2:app/ranking/cheese-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cheese-consumption-expenditure-top10-overlap-prefecture-gap --keys cheese-consumption-quantity --year 2025"
+}

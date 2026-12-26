@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "outpatient-rate-per-100k",
+  "year": "2023",
+  "unit": "人",
+  "label": "外来受療率",
+  "source": "r2:app/ranking/outpatient-rate-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug outpatient-rate-per-100k-rank-shift-prefecture-gap --keys outpatient-rate-per-100k --year 2023"
+}

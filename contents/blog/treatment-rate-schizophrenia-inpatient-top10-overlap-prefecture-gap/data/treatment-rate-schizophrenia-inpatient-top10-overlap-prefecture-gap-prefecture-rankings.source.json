@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "treatment-rate-schizophrenia-inpatient",
+  "year": "2023",
+  "unit": "人（人口10万対）",
+  "label": "統合失調症の受療率（入院）",
+  "source": "r2:app/ranking/treatment-rate-schizophrenia-inpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug treatment-rate-schizophrenia-inpatient-top10-overlap-prefecture-gap --keys treatment-rate-schizophrenia-inpatient --year 2023"
+}

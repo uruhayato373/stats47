@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "certified-childcare-center-count-per-100k-0-5",
+  "yKey": "kindergarten-count-per-100k-3-5",
+  "xYear": "2024年",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "園 × 園",
+  "source": "r2:app/ranking/certified-childcare-center-count-per-100k-0-5/values.json × r2:app/ranking/kindergarten-count-per-100k-3-5/values.json",
+  "label": "認定こども園数と幼稚園数",
+  "pearsonR": -0.09630567594039965,
+  "axes": {
+    "x": {
+      "metricKey": "certified-childcare-center-count-per-100k-0-5",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kindergarten-count-per-100k-3-5",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

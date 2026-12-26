@@ -1584,3 +1584,15 @@ b1000-pilot,2026-12-26,food-self-sufficiency-rate-calorie-rank-shift-basics,clau
 b1000-pilot,2026-12-26,starting-salary-highschool-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56472,19378,0.4196,pass,PASS,140
 b1000-pilot,2026-12-26,bread-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36459,18818,0.3340,pass,PASS,138
 b1000-pilot,2026-12-26,dual-income-household-ratio-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36307,25741,0.4026,pass,PASS,186
+b1000-g01-a1-12261925,2026-12-26,treatment-rate-schizophrenia-inpatient-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39184,14269,0.2994,pass,PASS,105
+b1000-g01-a1-12261925,2026-12-26,births-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51032,19394,0.3980,pass,PASS,137
+b1000-g01-a1-12261925,2026-12-26,outpatient-rate-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,54718,20264,0.4215,pass,PASS,146
+b1000-g01-a1-12261925,2026-12-26,owner-occupied-dwellings-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36154,15879,0.3034,pass,PASS,115
+b1000-g01-a1-12261925,2026-12-26,nursing-home-count-per-100k-65plus-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38072,16095,0.3132,pass,REVISE,113
+b1000-g01-a1-12261925,2026-12-26,cheese-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36974,17005,0.3179,pass,PASS,128
+b1000-g01-a1-12261925,2026-12-26,public-water-aged-pipe-length-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,24942,6017,0.1599,reject,,42
+b1000-g01-a1-12261925,2026-12-26,treatment-rate-mental-disorder-outpatient-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,62037,18483,0.4330,pass,PASS,132
+b1000-g01-a1-12261925,2026-12-26,local-allocation-tax-prefecture-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36385,17013,0.3157,pass,PASS,127
+b1000-g01-a1-12261925,2026-12-26,pork-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58752,32452,0.5595,pass,PASS,230
+b1000-g01-a1-12261925,2026-12-26,certified-childcare-center-count-per-100k-0-5-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36527,15673,0.3028,pass,PASS,114
+b1000-g01-a1-12261925,2026-12-26,local-bonds-prefecture-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47836,16617,0.3575,pass,PASS,122
