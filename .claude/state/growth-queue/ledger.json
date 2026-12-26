@@ -83,6 +83,19 @@
       "action": "start",
       "note": "担当 codex/growth-c-1226 独自分析50企画。制作は制作担当、反証は analysis-critic を分ける",
       "at": "2026-12-26T03:08:10.408Z"
+    },
+    {
+      "id": "B2",
+      "action": "done",
+      "note": "全5,285指標: 合う1,051 薄い69 無い4,165。県の紹介387枠と制作手順19枠を外し、無い指標は狭い画面でテーマを出す。根拠 2026-12-26-growth-related-articles.md。統合後 vitest 318件・web型・docs・check-datasets 合格 (data/ 直書き1件は親で修正)。効果は公開後の週次で判定",
+      "commit": "b90c4d837214721dac74367076be05aa9964ad39",
+      "at": "2026-12-26T03:10:34.214Z"
+    },
+    {
+      "id": "B3",
+      "action": "start",
+      "note": "担当 codex/growth-b-1226 テーマ・県・市区町村の往復",
+      "at": "2026-12-26T03:10:34.314Z"
     }
   ]
 }
