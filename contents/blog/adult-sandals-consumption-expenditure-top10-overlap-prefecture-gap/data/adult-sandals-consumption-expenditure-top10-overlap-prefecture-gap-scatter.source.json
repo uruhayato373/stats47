@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "adult-sandals-consumption-expenditure",
+  "yKey": "adult-sandals-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 足",
+  "source": "r2:app/ranking/adult-sandals-consumption-expenditure/values.json × r2:app/ranking/adult-sandals-consumption-quantity/values.json",
+  "label": "大人用サンダルへの支出と大人用サンダル購入数量",
+  "pearsonR": 0.76256687641696,
+  "axes": {
+    "x": {
+      "metricKey": "adult-sandals-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "adult-sandals-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "car-parts-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "自動車等部品消費支出額",
+  "source": "r2:app/ranking/car-parts-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug car-parts-consumption-expenditure-four-groups-prefecture-gap --keys car-parts-consumption-expenditure --year 2025"
+}

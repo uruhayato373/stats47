@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "adult-sandals-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "大人用サンダル消費支出額",
+  "source": "r2:app/ranking/adult-sandals-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug adult-sandals-consumption-expenditure-top10-overlap-prefecture-gap --keys adult-sandals-consumption-expenditure --year 2025"
+}

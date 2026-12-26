@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "associate-professor-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "大学准教授の平均年収",
+  "source": "r2:app/ranking/associate-professor-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug researcher-annual-income-top10-overlap-prefecture-gap --keys associate-professor-annual-income --year 2023"
+}
