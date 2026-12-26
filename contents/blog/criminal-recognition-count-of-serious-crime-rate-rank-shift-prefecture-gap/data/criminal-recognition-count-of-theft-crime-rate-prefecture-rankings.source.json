@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "criminal-recognition-count-of-theft-crime-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "刑法犯認知件数に占める窃盗犯の割合",
+  "source": "r2:app/ranking/criminal-recognition-count-of-theft-crime-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug criminal-recognition-count-of-serious-crime-rate-rank-shift-prefecture-gap --keys criminal-recognition-count-of-theft-crime-rate --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "treatment-rate-cancer-outpatient",
+  "year": "2023",
+  "unit": "人（人口10万対）",
+  "label": "がん（悪性新生物）の受療率（外来）",
+  "source": "r2:app/ranking/treatment-rate-cancer-outpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug treatment-rate-cancer-inpatient-middle-half-prefecture-gap --keys treatment-rate-cancer-outpatient --year 2023"
+}

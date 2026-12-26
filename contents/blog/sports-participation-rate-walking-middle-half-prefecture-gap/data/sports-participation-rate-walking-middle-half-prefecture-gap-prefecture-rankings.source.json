@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-walking",
+  "year": "2021",
+  "unit": "％",
+  "label": "ウォーキング・軽い体操の行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-walking/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-walking-middle-half-prefecture-gap --keys sports-participation-rate-walking --year 2021"
+}

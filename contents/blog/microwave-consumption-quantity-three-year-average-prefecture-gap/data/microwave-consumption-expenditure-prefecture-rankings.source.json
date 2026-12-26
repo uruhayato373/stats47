@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "microwave-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "電子レンジ消費支出額",
+  "source": "r2:app/ranking/microwave-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug microwave-consumption-quantity-three-year-average-prefecture-gap --keys microwave-consumption-expenditure --year 2025"
+}

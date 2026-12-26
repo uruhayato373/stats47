@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pumpkin-consumption-quantity",
+  "yKey": "sweet-potato-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/pumpkin-consumption-quantity/values.json × r2:app/ranking/sweet-potato-consumption-quantity/values.json",
+  "label": "かぼちゃ消費量とさつまいも消費量",
+  "pearsonR": 0.346305265300485,
+  "axes": {
+    "x": {
+      "metricKey": "pumpkin-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sweet-potato-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
