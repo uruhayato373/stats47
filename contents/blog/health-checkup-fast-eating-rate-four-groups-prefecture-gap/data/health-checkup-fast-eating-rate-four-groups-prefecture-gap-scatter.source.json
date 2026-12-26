@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-fast-eating-rate",
+  "yKey": "health-checkup-smoking-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-fast-eating-rate/values.json × r2:app/ranking/health-checkup-smoking-rate/values.json",
+  "label": "食べる速度が速い人の割合と習慣的に喫煙している人の割合",
+  "pearsonR": -0.5603500193025697,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-fast-eating-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-smoking-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

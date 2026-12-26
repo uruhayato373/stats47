@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vacant-housing-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "空き家率",
+  "source": "r2:app/ranking/vacant-housing-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug wooden-housing-ratio-four-groups-prefecture-gap --keys vacant-housing-rate --year 2023"
+}
