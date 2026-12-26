@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "residential-district-area",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    },
+    {
+      "rankingKey": "commercial-district-area",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "A − B",
+  "label": "住居地域面積から商業地域面積を引いた差",
+  "unit": "ｈａ",
+  "year": "2023"
+}

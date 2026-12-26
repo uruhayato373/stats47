@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "commuters-to-other-municipalities-male",
+  "year": "2020",
+  "unit": "人",
+  "label": "他市区町村への通勤者数",
+  "source": "r2:app/ranking/commuters-to-other-municipalities-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug commuters-to-other-municipalities-male-similar-pairs-prefecture-gap --keys commuters-to-other-municipalities-male --year 2020"
+}

@@ -2514,3 +2514,15 @@ b1000-g16-b1-12270833,2026-12-26,private-establishments-corporate-difference-pre
 b1000-g16-b1-12270833,2026-12-26,other-soy-products-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,62798,35992,0.6111,pass,PASS,261
 b1000-g16-c1-12270842,2026-12-26,physicians-medical-facilities-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37083,28147,0.3886,pass,PASS,211
 b1000-g16-c1-12270842,2026-12-26,total-assessed-land-area-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,3,77114,34037,0.6037,pass,PASS,238
+b1000-g17-a1-12270846,2026-12-26,residential-district-area-size-comparison-basics,claude-sonnet,claude-sonnet,low,2,2,37681,13850,0.2892,pass,PASS,101
+b1000-g17-a1-12270846,2026-12-26,regional-household-final-energy-consumption-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52537,17022,0.3803,pass,PASS,117
+b1000-g17-a1-12270846,2026-12-26,professional-services-private-sales-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51381,20572,0.4112,pass,REVISE,147
+b1000-g17-a1-12270846,2026-12-26,national-assessment-elementary-reading-like-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17442,6556,0.1353,pass,PASS,48
+b1000-g17-a1-12270846,2026-12-26,national-assessment-elementary-breakfast-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51985,19528,0.4032,pass,REVISE,133
+b1000-g17-a1-12270846,2026-12-26,education-expenses-prefecture-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47435,19344,0.3832,pass,PASS,143
+b1000-g17-a1-12270846,2026-12-26,commuters-to-other-municipalities-male-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58794,25310,0.4883,pass,PASS,187
+b1000-g17-a1-12270846,2026-12-26,employed-persons-female-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50285,17886,0.3800,pass,PASS,124
+b1000-g17-a1-12270846,2026-12-26,paved-road-municipal-length-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48377,13120,0.3247,pass,PASS,96
+b1000-g17-a1-12270846,2026-12-26,staple-prepared-foods-group-consumption-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37542,16105,0.3112,pass,PASS,117
+b1000-g17-a1-12270846,2026-12-26,total-outpatients-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37818,16355,0.3148,pass,PASS,122
+b1000-g17-a1-12270846,2026-12-26,womens-dress-consumption-expenditure-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36933,16834,0.3161,pass,PASS,122

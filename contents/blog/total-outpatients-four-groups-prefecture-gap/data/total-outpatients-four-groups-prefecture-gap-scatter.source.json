@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "total-outpatients",
+  "yKey": "treatment-rate-hypertension-outpatient",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人（人口10万対）",
+  "source": "r2:app/ranking/total-outpatients/values.json × r2:app/ranking/treatment-rate-hypertension-outpatient/values.json",
+  "label": "外来患者延数と高血圧性疾患の受療率（外来）",
+  "pearsonR": -0.37939044588553256,
+  "axes": {
+    "x": {
+      "metricKey": "total-outpatients",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "treatment-rate-hypertension-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

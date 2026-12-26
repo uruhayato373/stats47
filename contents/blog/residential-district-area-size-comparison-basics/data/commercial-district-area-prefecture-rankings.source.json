@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "commercial-district-area",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "商業地域面積",
+  "source": "r2:app/ranking/commercial-district-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-district-area-size-comparison-basics --keys commercial-district-area --year 2023"
+}
