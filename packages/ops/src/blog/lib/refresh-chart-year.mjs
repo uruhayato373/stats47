@@ -243,6 +243,23 @@ export function alignWithDefinition(data, definition, year) {
   return next;
 }
 
+/**
+ * 本文で図の年を語る箇所を、指標の定義の区切り (年 / 年度) にそろえる。base を渡すと、その図のある節 (## まで) だけを直す。
+ * 月日・末・調査や版の名前が続く年と、リンク先・画像のパス・タグの行は触らない。
+ */
+export function alignBodyYear(markdown, { year, yearFormat, base = null }) {
+  const suffix = { fiscal: "年度", calendar: "年" }[yearFormat];
+  if (!suffix) return markdown;
+  const pattern = new RegExp(`(?<![\\d/_-])${year}年(?:度(?!末)|(?!度))(?!\\s*\\d{1,2}月|末|版|の?国勢調査|の?経済センサス|\\d)`, "g");
+  const isTag = (line) => /^\s+- ["']?\d{4}年度?["']?$/.test(line);
+  const align = (text) => text.split("\n").map((line) => (isTag(line) ? line : line.replace(pattern, `${year}${suffix}`))).join("\n");
+  if (!base) return align(markdown);
+  return markdown
+    .split(/^(?=## )/m)
+    .map((section) => (section.includes(`](data/${base}.svg)`) ? align(section) : section))
+    .join("");
+}
+
 /** source.json の年を新しい年にし、取り直した元の年を残す。 */
 export function rebuildSource(source, { fromYear, toYear }, fetchedAt) {
   return {
