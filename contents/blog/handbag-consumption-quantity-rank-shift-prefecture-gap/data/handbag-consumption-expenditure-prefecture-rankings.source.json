@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "handbag-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ハンドバッグ消費支出額",
+  "source": "r2:app/ranking/handbag-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug handbag-consumption-quantity-rank-shift-prefecture-gap --keys handbag-consumption-expenditure --year 2025"
+}

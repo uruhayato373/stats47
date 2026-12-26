@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "library-count-city",
+  "year": "2021",
+  "unit": "館",
+  "label": "図書館数",
+  "source": "r2:app/ranking/library-count-city/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug library-count-city-similar-pairs-prefecture-gap --keys library-count-city --year 2021"
+}

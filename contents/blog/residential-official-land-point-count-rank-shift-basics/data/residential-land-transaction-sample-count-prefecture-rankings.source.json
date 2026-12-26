@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residential-land-transaction-sample-count",
+  "year": "2025",
+  "unit": "件",
+  "label": "住宅地の取引価格標本数（100〜300㎡未満）",
+  "source": "r2:app/ranking/residential-land-transaction-sample-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-official-land-point-count-rank-shift-basics --keys residential-land-transaction-sample-count --year 2025"
+}

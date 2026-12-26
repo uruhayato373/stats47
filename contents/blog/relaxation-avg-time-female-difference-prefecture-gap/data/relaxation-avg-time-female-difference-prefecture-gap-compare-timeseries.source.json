@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "relaxation-avg-time-female",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    },
+    {
+      "rankingKey": "relaxation-avg-time-male",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "休養・くつろぎの平均時間（女性）と休養・くつろぎの平均時間（男性）",
+  "unit": "分",
+  "year": "2021"
+}

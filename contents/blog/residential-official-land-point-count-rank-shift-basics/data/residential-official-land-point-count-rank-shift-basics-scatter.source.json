@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "residential-official-land-point-count",
+  "yKey": "residential-land-transaction-sample-count",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "地点 × 件",
+  "source": "r2:app/ranking/residential-official-land-point-count/values.json × r2:app/ranking/residential-land-transaction-sample-count/values.json",
+  "label": "住宅地の公示標準地数（100〜300㎡未満）と住宅地の取引価格標本数（100〜300㎡未満）",
+  "pearsonR": 0.946945500927395,
+  "axes": {
+    "x": {
+      "metricKey": "residential-official-land-point-count",
+      "year": "2025年1月1日",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "residential-land-transaction-sample-count",
+      "year": "2025年中",
+      "proof": "values"
+    }
+  }
+}

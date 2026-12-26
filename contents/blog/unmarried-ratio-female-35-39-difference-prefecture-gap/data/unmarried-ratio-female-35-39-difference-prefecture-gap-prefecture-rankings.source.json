@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "unmarried-ratio-female-35-39",
+  "year": "2025",
+  "unit": "％",
+  "label": "未婚者割合（女性 35〜39歳）",
+  "source": "r2:app/ranking/unmarried-ratio-female-35-39/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug unmarried-ratio-female-35-39-difference-prefecture-gap --keys unmarried-ratio-female-35-39 --year 2025"
+}

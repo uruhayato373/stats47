@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residential-official-land-point-count",
+  "year": "2025",
+  "unit": "地点",
+  "label": "住宅地の公示標準地数（100〜300㎡未満）",
+  "source": "r2:app/ranking/residential-official-land-point-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-official-land-point-count-rank-shift-basics --keys residential-official-land-point-count --year 2025"
+}

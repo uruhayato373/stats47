@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "relaxation-avg-time-male",
+  "year": "2021",
+  "unit": "分",
+  "label": "休養・くつろぎの平均時間（男性）",
+  "source": "r2:app/ranking/relaxation-avg-time-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug relaxation-avg-time-female-difference-prefecture-gap --keys relaxation-avg-time-male --year 2021"
+}

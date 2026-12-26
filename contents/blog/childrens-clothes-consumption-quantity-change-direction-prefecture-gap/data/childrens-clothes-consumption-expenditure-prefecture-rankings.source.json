@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "childrens-clothes-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "子供服消費支出額",
+  "source": "r2:app/ranking/childrens-clothes-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug childrens-clothes-consumption-quantity-change-direction-prefecture-gap --keys childrens-clothes-consumption-expenditure --year 2025"
+}
