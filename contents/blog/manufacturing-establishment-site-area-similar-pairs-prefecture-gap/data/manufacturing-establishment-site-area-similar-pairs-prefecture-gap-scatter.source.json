@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "manufacturing-establishment-site-area",
+  "yKey": "manufacturing-establishments",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "千ｍ2 × 事業所",
+  "source": "r2:app/ranking/manufacturing-establishment-site-area/values.json × r2:app/ranking/manufacturing-establishments/values.json",
+  "label": "製造業事業所敷地面積と製造業事業所数",
+  "pearsonR": 0.6270218054378226,
+  "axes": {
+    "x": {
+      "metricKey": "manufacturing-establishment-site-area",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "manufacturing-establishments",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
