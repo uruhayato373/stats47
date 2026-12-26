@@ -30,8 +30,8 @@ import { datasetDir } from "../../../../../config/datasets.mjs";
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..", "..", "..");
 const META_DIR = datasetDir("estat.meta");
 
-/** e-Stat の統計表 ID は 10 桁で、現行の表はすべて 000 で始まる。 */
-const STATS_DATA_ID = /(?<!\d)000\d{7}(?!\d)/g;
+/** e-Stat の統計表 ID は 10 桁で、現行の表はすべて 000 で始まる。直前が英大文字の数字は法令番号 (e-Gov の 409AC0000000123 など)。 */
+const STATS_DATA_ID = /(?<![\dA-Z])000\d{7}(?!\d)/g;
 
 /** 「〇〇統計」「〇〇調査」の形の語。統計名でない一般語は GENERIC_NAMES で外す。 */
 const SURVEY_LIKE =

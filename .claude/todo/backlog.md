@@ -1561,6 +1561,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キューA2: 公開中の誤り2件。tuna-medical-expense は沖縄県を「高齢化率が全国で最も低い」とするが、最も低いのは東京都。cpi-change-regional-pattern は月額と年額の負担の計算が違う。どちらも直した下書きが codex/growth-a-1226 にあり、次の公開で差し替える。相関の出典JSONの partialRPopulation は総人口を統制した再計算と合わない (納豆 0.637 と 0.582、まぐろ -0.619 と -0.553)
 - **観測 (2026-12-26)** 成長キューB4・C2: 子育て記事の関連記事4件目に図の作り方の記事 (47本ラインの罠) が出る。平均気温の指標は東京の観測点移転 (2014年12月) の注記が無く、移転をまたいで比べている。ファイル形式の統計表は DB API の検索に出ないので「県別の値は無い」と書く前に e-Gov とファイル一覧も見る
 - **観測 (2026-12-26)** 成長キューA4: 公開中の abortion-rate-prefecture-gap は inline-chart-1 の json が無く括弧の併記30件、water-sewage-crisis は water-sewerage-timeseries の json が無く viewBox も正規でないため quality-gate で落ちる。図のデータを作り直してから改稿する
+- **観測 (2026-12-26)** 成長キュー: 公開中の図のうち133記事214枚で年・年度の書き方か出典が指標の定義と違う (一覧 data/blog/chart-axes-queue.json の definition)。改稿中の20記事は差し替え稿で直る。残り113記事が未着手。quality-gate は改稿で消えた /ranking/ リンクを止めない (blog:compare-published で見る)
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1597,6 +1598,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キュー (worktreeでの実行): node_modules を symlink にした worktree で npm run dev が Turbopack の root エラーになり next dev --webpack が要る。apps/web/tsconfig の相対 typeRoots は依存の無い worktree の型検査を失敗させる。survey-prominence.generated.ts は再生成のたびに無関係な行が並び替わる
 - **観測 (2026-12-26)** 成長キューB2: 公開データの categories/all.json が2026-10-08生成のままで、読み込み時に30日超の鮮度警告が出る。生成の担当jobが動いているかを確かめる
 - **観測 (2026-12-26)** 成長キューB4: next dev --webpack の起動中に globals.css を編集すると tailwind.config.ts で require is not defined になりサーバーが落ちる (2回)
+- **観測 (2026-12-26)** 成長キューA2: 散布図の出典は generate-article-charts.ts が指標の定義の displayName から作るため、supplementalSources で取った年でも社会・人口統計体系と出る (household-spending、vacant-house 系4記事)。図の定義の検査も散布図は見ない
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -1983,6 +1985,9 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キューA2: R2の観測値の欠け。2025年のあさりは兵庫県が支出223円に対し数量0g、2024年の早期新生児死亡数は秋田県の行が無い。原表と照合して取り直す
 - **観測 (2026-12-26)** 成長キューC2: 指標 fire-deaths-per-100k はキー名が10万人当たりだが値は死者の実数 (unit は人、cdCat01 は K2110)。名前か値のどちらかを直す
 - **観測 (2026-12-26)** 成長キューA4: 消防庁が2025年の病院収容所要時間を2026-12-23に公表。ambulance-hospital-arrival-time の最新は2024年
+- **観測 (2026-12-26)** 成長キューA2審査: railway-station-count は駅でなく路線ごとの駅の記録を数えている (47県計10,235件、駅のまとまりは9,048件)。ランキングページも同じ値。名称か数え方を直す
+- **観測 (2026-12-26)** 成長キューA4審査: avg-salary-police-prefecture の長野県が2021年度433,991円から2022年度369,580円へ急落 (出典との照合が要る)。convenience-store-count-per-100k は2014年止まりで、2022〜2024年は convenience-store-count-commercial にある
+- **観測 (2026-12-26)** 成長キューA4: flush-toilet-population-ratio (水洗化人口比率) は下水道区域内の接続率で、環境省の水洗化率と別物 (和歌山県2021年度は76.5%対84.4%)。指標名か副題で区別する。R2の convenience-store-count-commercial は暦年の指標なのに yearName が2024年度
 
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
