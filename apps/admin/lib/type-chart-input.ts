@@ -7,7 +7,7 @@
 import { prefectureShortName } from '../../../packages/area/src/utils/prefecture-short-name';
 import { DEFAULT_SEQUENTIAL_SCHEME, colorSchemeTypeOf, normalizeColorScheme } from '../../../packages/types/src/color-scheme';
 import { metricPresentation } from '../../../packages/data-configs/src/color-policy';
-import type { VisualizationConfig } from '../../../packages/data-configs/src/types';
+import type { SupplementalSource, VisualizationConfig } from '../../../packages/data-configs/src/types';
 import { applyColorPolicy } from '../../../packages/types/src/color-policy';
 import type { MetricPresentation } from '../../../packages/types/src/metric-presentation';
 import { chartValueLabels, type ItemBarChart, type RankingChart, type RankingChartRow } from './template-ranking-data';
@@ -215,6 +215,12 @@ export function chartSourceName(data: unknown, manifest: Record<string, unknown>
   return (key && metricSource(key)) || '';
 }
 
+/** The survey an axis's year came from: a year another survey fills in names that survey, not the metric's main one. */
+function axisSourceName(metric: ScatterMetric | undefined, year: string | null) {
+  const filled = metric?.supplementalSources?.find((s) => s.years.includes(Number(year?.slice(0, 4))));
+  return text(filled?.source.displayName) || text(metric?.source?.displayName);
+}
+
 /** A trailing （…） of a title reads as a condition: it moves to the line under the title. */
 export function splitTitle(title: string) {
   const m = /^(.+?)[\s　]*[（(]([^（()）]+)[)）]$/.exec(title.trim());
@@ -380,7 +386,7 @@ export function stackedAreaChartFromArticleData(parsed: unknown): StackedChart |
   return { ...chart, meta: [period, unit && `単位：${unit}`].filter(Boolean).join(' · ') };
 }
 
-type ScatterMetric = ArticleMetric & { source?: { kind?: string; displayName?: string } };
+type ScatterMetric = ArticleMetric & { source?: { kind?: string; displayName?: string }; supplementalSources?: readonly SupplementalSource[] };
 type ValuesRow = { areaCode: string; yearCode: string; yearName?: string; value: number | null };
 
 const decimalsOf = (v: number) => (String(v).split('.')[1] ?? '').length;
@@ -566,7 +572,7 @@ export function scatterChartFromArticleData(
   };
   const xAxis = axis(xName, text(data.xUnit).split('・')[0] || (opts.x.asWritten ? labelUnit(xRaw) : text(opts.x.metric?.unit)), points.map((p) => p.x), basis(opts.x.metric, xRaw), opts.x.asWritten, opts.x.metric);
   const yAxis = axis(yName, text(data.yUnit).split('・')[0] || (opts.y.asWritten ? labelUnit(yRaw) : text(opts.y.metric?.unit)), points.map((p) => p.y), basis(opts.y.metric, yRaw), opts.y.asWritten, opts.y.metric);
-  const metricSources = [opts.x.metric?.source?.displayName, opts.y.metric?.source?.displayName].map(text).filter(Boolean);
+  const metricSources = [opts.x, opts.y].map(({ metric, year }) => axisSourceName(metric, year)).filter(Boolean);
   const sources = [...new Set(metricSources.length ? metricSources : opts.sourceNames ?? [])];
   if (!sources.length) return { skip: '出典が無い' };
   const colorMetric = opts.y.metric ?? opts.x.metric ?? opts.colorMetric;

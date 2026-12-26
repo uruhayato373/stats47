@@ -94,6 +94,13 @@ describe('blog scatter as the shared type', () => {
     expect(svg.match(/<circle data-pref=/g)).toHaveLength(47);
     expect(() => assertMinimalChartCopy(svg)).not.toThrow();
   });
+  it('names the survey a year was filled in from, not the metric main one', () => {
+    const points = Array.from({ length: 47 }, (_, i) => ({ code: String(i + 1).padStart(2, '0'), label: `県${i + 1}`, x: i, y: i * 2 }));
+    const metric = { source: { displayName: '社会・人口統計体系' }, supplementalSources: [{ years: [2025], source: { kind: 'estat' as const, statsDataId: '0000000000', displayName: '国勢調査' } }] };
+    const sourceIn = (year: string) => scatterChartFromArticleData({ xLabel: '空き家率', yLabel: '高齢化率', points }, { x: { metric, year }, y: { metric, year }, prefCodeOf: () => '', unitLabel: (u) => u });
+    expect(sourceIn('2025年')).toMatchObject({ source: '国勢調査' });
+    expect(sourceIn('2020年')).toMatchObject({ source: '社会・人口統計体系' });
+  });
   it('names axes from the metric and leaves out subtitles that do not change the reading', () => {
     const chart = scatterChartFromArticleData({ ...articleData(), xLabel: '年間降水量 (mm) →', xUnit: 'mm', yLabel: '単独世帯割合（65歳以上人口に占める・％）' }, {
       x: { metric: { title: '年間降水量', subtitle: '総数', unit: 'mm' }, year: '2024年' },
