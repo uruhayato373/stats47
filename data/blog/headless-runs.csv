@@ -2404,3 +2404,15 @@ b1000-g15-a1-12270704,2026-12-26,patient-survey-outpatients-diabetes-facility-to
 b1000-g15-a1-12270704,2026-12-26,persons-with-subjective-symptoms-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55975,16331,0.3872,pass,PASS,117
 b1000-g15-a1-12270704,2026-12-26,pharmacy-sunday-opening-registered-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38896,19914,0.3547,pass,PASS,141
 b1000-g15-a1-12270704,2026-12-26,pollution-complaint-received-typical-7-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38355,18373,0.3371,pass,PASS,138
+b1000-g15-a2-12270712,2026-12-26,postal-savings-balance-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16344,5923,0.1246,pass,PASS,45
+b1000-g15-a2-12270712,2026-12-26,population-age-70-74-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37094,14348,0.2918,pass,REVISE,97
+b1000-g15-a2-12270712,2026-12-26,population-age-75-79-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35148,14747,0.2880,pass,PASS,104
+b1000-g15-a2-12270712,2026-12-26,precipitation-annual-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,36452,15061,0.2964,pass,PASS,103
+b1000-g15-a2-12270712,2026-12-26,precipitation-days-annual-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37989,17100,0.3229,pass,PASS,126
+b1000-g15-a2-12270712,2026-12-26,psychiatric-hospital-bed-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36751,15553,0.3025,pass,PASS,108
+b1000-g15-a2-12270712,2026-12-26,private-rent-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60098,26257,0.5029,pass,PASS,190
+b1000-g15-a2-12270712,2026-12-26,psychiatric-inpatients-per-fulltime-physician-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48062,16736,0.3596,pass,PASS,118
+b1000-g15-a2-12270712,2026-12-26,psychiatric-outpatients-per-fulltime-physician-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37096,14299,0.2914,pass,PASS,99
+b1000-g15-a2-12270712,2026-12-26,public-assistance-aided-households-nursing-care-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37138,9035,0.2389,pass,REVISE,65
+b1000-g15-a2-12270712,2026-12-26,public-assistance-medical-aid-only-households-difference-basics,claude-sonnet,claude-sonnet,low,2,2,38431,15722,0.3109,pass,REVISE,110
+b1000-g15-a2-12270712,2026-12-26,public-health-expense-municipal-difference-basics,claude-sonnet,claude-sonnet,low,2,2,37558,14407,0.2943,pass,REVISE,105

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "psychiatric-inpatients-per-fulltime-physician-per-day",
+  "yKey": "avg-daily-inpatients-psychiatric-hospital-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/psychiatric-inpatients-per-fulltime-physician-per-day/values.json × r2:app/ranking/avg-daily-inpatients-psychiatric-hospital-per-100k/values.json",
+  "label": "精神科病院在院患者数と精神科病院の1日平均在院患者数",
+  "pearsonR": 0.37132769384218595,
+  "axes": {
+    "x": {
+      "metricKey": "psychiatric-inpatients-per-fulltime-physician-per-day",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "avg-daily-inpatients-psychiatric-hospital-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

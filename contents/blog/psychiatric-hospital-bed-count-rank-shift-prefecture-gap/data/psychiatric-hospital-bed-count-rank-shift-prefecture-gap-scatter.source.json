@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "psychiatric-hospital-bed-count",
+  "yKey": "psychiatric-hospital-bed-occupancy-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "床 × ％",
+  "source": "r2:app/ranking/psychiatric-hospital-bed-count/values.json × r2:app/ranking/psychiatric-hospital-bed-occupancy-rate/values.json",
+  "label": "精神科病院病床数と精神科病院病床利用率",
+  "pearsonR": 0.11764667038369729,
+  "axes": {
+    "x": {
+      "metricKey": "psychiatric-hospital-bed-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "psychiatric-hospital-bed-occupancy-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

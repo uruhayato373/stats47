@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "precipitation-annual",
+  "year": "2024",
+  "unit": "mm",
+  "label": "降水量",
+  "source": "r2:app/ranking/precipitation-annual/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug precipitation-annual-four-groups-basics --keys precipitation-annual --year 2024"
+}

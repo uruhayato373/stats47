@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-rent-consumption-quantity",
+  "yKey": "private-rent-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "畳 × 円",
+  "source": "r2:app/ranking/private-rent-consumption-quantity/values.json × r2:app/ranking/private-rent-consumption-expenditure/values.json",
+  "label": "民営家賃消費量と民営家賃への支出",
+  "pearsonR": 0.9377987816670502,
+  "axes": {
+    "x": {
+      "metricKey": "private-rent-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-rent-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
