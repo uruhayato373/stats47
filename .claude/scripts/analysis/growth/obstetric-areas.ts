@@ -9,8 +9,9 @@ async function classes(statsDataId: string, dim: string): Promise<Cls[]> {
   const file = join(CACHE, `estatmeta_${statsDataId}_${dim}.json`);
   if (existsSync(file)) return JSON.parse(readFileSync(file, "utf8"));
   const { executeHttpRequest } = await import("../../../../packages/estat-api/src/core/client/http-client");
+  const { ESTAT_API } = await import("../../../../packages/estat-api/src/core/config");
   const { buildRequestParams } = await import("../../../../packages/estat-api/src/stats-data/repositories/api/build-request-params");
-  const res = (await executeHttpRequest("https://api.e-stat.go.jp/rest/3.0", "/app/json/getMetaInfo", buildRequestParams({ statsDataId } as never) as never, 120_000)) as never as { GET_META_INFO: { METADATA_INF?: { CLASS_INF: { CLASS_OBJ: Array<{ "@id": string; CLASS: Cls | Cls[] }> } } } };
+  const res = (await executeHttpRequest(ESTAT_API.BASE_URL, "/app/json/getMetaInfo", buildRequestParams({ statsDataId } as never) as never, 120_000)) as never as { GET_META_INFO: { METADATA_INF?: { CLASS_INF: { CLASS_OBJ: Array<{ "@id": string; CLASS: Cls | Cls[] }> } } } };
   const obj = res.GET_META_INFO.METADATA_INF?.CLASS_INF.CLASS_OBJ.find((c) => c["@id"] === dim);
   if (!obj) throw new Error(`e-Stat ${statsDataId}: 区分 ${dim} がない`);
   const out = [obj.CLASS].flat();

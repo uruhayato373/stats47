@@ -179,11 +179,12 @@ export async function estat(params: Record<string, string>): Promise<Array<Recor
   const file = join(CACHE, `estat_${name}.json`);
   if (existsSync(file)) return JSON.parse(readFileSync(file, "utf8"));
   const { executeHttpRequest } = await import("../../../../packages/estat-api/src/core/client/http-client");
+  const { ESTAT_API } = await import("../../../../packages/estat-api/src/core/config");
   const { buildRequestParams } = await import("../../../../packages/estat-api/src/stats-data/repositories/api/build-request-params");
   const values: Array<Record<string, string>> = [];
   let start = "1";
   for (;;) {
-    const res = (await executeHttpRequest("https://api.e-stat.go.jp/rest/3.0", "/app/json/getStatsData",
+    const res = (await executeHttpRequest(ESTAT_API.BASE_URL, "/app/json/getStatsData",
       buildRequestParams({ metaGetFlg: "N", startPosition: start, ...params } as never) as never, 120_000)) as never as { GET_STATS_DATA: { RESULT: { STATUS: number; ERROR_MSG: string }; STATISTICAL_DATA?: { RESULT_INF: { NEXT_KEY?: number }; DATA_INF: { VALUE: Array<Record<string, string>> } } } };
     const body = res.GET_STATS_DATA;
     if (!body.STATISTICAL_DATA) throw new Error(`e-Stat ${params.statsDataId}: ${body.RESULT.ERROR_MSG}`);
