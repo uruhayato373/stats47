@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "womens-stockings-consumption-quantity",
+  "yKey": "womens-stockings-consumption-expenditure",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "足 × 円",
+  "source": "r2:app/ranking/womens-stockings-consumption-quantity/values.json × r2:app/ranking/womens-stockings-consumption-expenditure/values.json",
+  "label": "婦人用ストッキング購入数量と婦人用ストッキングへの支出",
+  "pearsonR": 0.8534193696300282,
+  "axes": {
+    "x": {
+      "metricKey": "womens-stockings-consumption-quantity",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "womens-stockings-consumption-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

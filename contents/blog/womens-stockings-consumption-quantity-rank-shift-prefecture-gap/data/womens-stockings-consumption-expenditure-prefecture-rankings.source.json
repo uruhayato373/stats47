@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "womens-stockings-consumption-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "婦人用ストッキング消費支出額",
+  "source": "r2:app/ranking/womens-stockings-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug womens-stockings-consumption-quantity-rank-shift-prefecture-gap --keys womens-stockings-consumption-expenditure --year 2024"
+}
