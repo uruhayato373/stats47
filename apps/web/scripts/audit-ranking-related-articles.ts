@@ -20,6 +20,7 @@ import { CONTENT_NAVIGATION, contentTagIds, type ContentLink, type ContentPage }
 import { selectContentRecommendations } from "@stats47/data-configs/content/navigation";
 import { CONTENT_ENTITY_LINKS, CONTENT_PAGE_GROUPS, readContentPageGroup } from "@stats47/data-configs/content/pages";
 
+import { datasetDir } from "../../../config/datasets.mjs";
 import { parseCsv } from "../../../packages/ops/src/search-growth/lib/sources.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
 import { rankingArticleRejection, selectRankingRelated } from "../src/features/content-navigation/select-ranking-related";
@@ -84,7 +85,7 @@ async function main() {
 
 /** 2026-W51 の形式の related-articles.csv を日付で重ねずにまとめる */
 function readTraffic(rankings: Map<string, { fit: string; after: string[]; rejected: Record<string, string> }>) {
-  const directory = resolve(ROOT, "data/ga4/snapshots");
+  const directory = resolve(ROOT, datasetDir("ga4.snapshots"));
   const byDate = new Map<string, Record<string, string>[]>();
   for (const week of readdirSync(directory).sort()) {
     const file = resolve(directory, week, "related-articles.csv");
