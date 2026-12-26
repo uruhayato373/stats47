@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "interprefecture-net-migration-age15to24",
+  "year": "2025",
+  "unit": "人",
+  "label": "15〜24歳の県間転入超過数",
+  "source": "r2:app/ranking/interprefecture-net-migration-age15to24/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug interprefecture-net-migration-age15to24-plus-minus-prefecture-gap --keys interprefecture-net-migration-age15to24 --year 2025"
+}

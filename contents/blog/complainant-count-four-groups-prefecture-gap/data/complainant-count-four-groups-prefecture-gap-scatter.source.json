@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "complainant-count",
+  "yKey": "outpatient-count",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "人口千対 × 人口千対",
+  "source": "r2:app/ranking/complainant-count/values.json × r2:app/ranking/outpatient-count/values.json",
+  "label": "有訴者率と通院者率",
+  "pearsonR": 0.6471068279076178,
+  "axes": {
+    "x": {
+      "metricKey": "complainant-count",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "outpatient-count",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

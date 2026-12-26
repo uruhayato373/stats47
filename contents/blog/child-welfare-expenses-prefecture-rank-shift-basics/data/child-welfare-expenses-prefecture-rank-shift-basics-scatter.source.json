@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-welfare-expenses-prefecture",
+  "yKey": "child-welfare-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/child-welfare-expenses-prefecture/values.json × r2:app/ranking/child-welfare-expenditure-ratio-pref-finance/values.json",
+  "label": "児童福祉費と児童福祉費割合",
+  "pearsonR": 0.424998029483811,
+  "axes": {
+    "x": {
+      "metricKey": "child-welfare-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "child-welfare-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

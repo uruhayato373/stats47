@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "furusato-donation-amount-prefecture",
+  "yKey": "furusato-fundraising-cost-prefecture",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/furusato-donation-amount-prefecture/values.json × r2:app/ranking/furusato-fundraising-cost-prefecture/values.json",
+  "label": "ふるさと納税受入額とふるさと納税募集経費",
+  "pearsonR": 0.9918727889520624,
+  "axes": {
+    "x": {
+      "metricKey": "furusato-donation-amount-prefecture",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "furusato-fundraising-cost-prefecture",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

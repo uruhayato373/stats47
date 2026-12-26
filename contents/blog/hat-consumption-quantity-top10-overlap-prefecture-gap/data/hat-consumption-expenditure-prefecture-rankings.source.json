@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hat-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "帽子消費支出額",
+  "source": "r2:app/ranking/hat-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hat-consumption-quantity-top10-overlap-prefecture-gap --keys hat-consumption-expenditure --year 2025"
+}

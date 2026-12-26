@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "prefectural-assembly-members",
+  "yKey": "prefectural-assembly-female-share",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × %",
+  "source": "r2:app/ranking/prefectural-assembly-members/values.json × r2:app/ranking/prefectural-assembly-female-share/values.json",
+  "label": "都道府県議会議員数と都道府県議会議員に占める女性の割合",
+  "pearsonR": 0.43308318090393416,
+  "axes": {
+    "x": {
+      "metricKey": "prefectural-assembly-members",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "prefectural-assembly-female-share",
+      "year": "2024年12月31日現在",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prefectural-assembly-female-share",
+  "year": "2024",
+  "unit": "%",
+  "label": "都道府県議会議員に占める女性の割合",
+  "source": "r2:app/ranking/prefectural-assembly-female-share/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefectural-assembly-members-similar-pairs-prefecture-gap --keys prefectural-assembly-female-share --year 2024"
+}

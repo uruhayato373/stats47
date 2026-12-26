@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "floor-area-new-owner-dwelling",
+  "year": "2024",
+  "unit": "ｍ2",
+  "label": "着工新設持ち家住宅の床面積",
+  "source": "r2:app/ranking/floor-area-new-owner-dwelling/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug floor-area-new-owner-dwelling-difference-prefecture-gap --keys floor-area-new-owner-dwelling --year 2024"
+}

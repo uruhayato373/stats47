@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-instrument",
+  "yKey": "hobby-participation-rate-chorus",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-instrument/values.json × r2:app/ranking/hobby-participation-rate-chorus/values.json",
+  "label": "楽器の演奏をした人の割合とコーラス・声楽をした人の割合",
+  "pearsonR": 0.4552047847780374,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-instrument",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-chorus",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

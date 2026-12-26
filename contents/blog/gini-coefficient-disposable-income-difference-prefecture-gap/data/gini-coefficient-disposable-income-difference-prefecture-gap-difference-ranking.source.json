@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "gini-coefficient-disposable-income",
+      "year": "2019",
+      "sourceName": "2019年全国家計構造調査（年間収入・資産分布等、第7-6表）",
+      "unit": "指数"
+    },
+    {
+      "rankingKey": "gini-coefficient-financial-assets",
+      "year": "2019",
+      "sourceName": "2019年全国家計構造調査（年間収入・資産分布等、第7-26表）",
+      "unit": "指数"
+    }
+  ],
+  "formula": "A − B",
+  "label": "等価可処分所得ジニ係数から等価金融資産残高ジニ係数を引いた差",
+  "unit": "指数",
+  "year": "2019"
+}

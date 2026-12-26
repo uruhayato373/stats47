@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "outpatient-count",
+  "year": "2022",
+  "unit": "人口千対",
+  "label": "通院者率",
+  "source": "r2:app/ranking/outpatient-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug complainant-count-four-groups-prefecture-gap --keys outpatient-count --year 2022"
+}

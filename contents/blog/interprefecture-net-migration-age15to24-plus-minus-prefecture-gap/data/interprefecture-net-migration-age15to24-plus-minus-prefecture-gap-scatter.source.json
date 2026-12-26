@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "interprefecture-net-migration-age15to24",
+  "yKey": "interprefecture-net-migration-age25to34",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/interprefecture-net-migration-age15to24/values.json × r2:app/ranking/interprefecture-net-migration-age25to34/values.json",
+  "label": "15〜24歳の県間転入超過数と25〜34歳の県間転入超過数",
+  "pearsonR": 0.9625131508254335,
+  "axes": {
+    "x": {
+      "metricKey": "interprefecture-net-migration-age15to24",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "interprefecture-net-migration-age25to34",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
