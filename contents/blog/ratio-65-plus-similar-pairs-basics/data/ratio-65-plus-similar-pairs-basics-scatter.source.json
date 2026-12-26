@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ratio-65-plus",
+  "yKey": "household-ratio-with-65plus",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/ratio-65-plus/values.json × r2:app/ranking/household-ratio-with-65plus/values.json",
+  "label": "65歳以上人口割合と65歳以上の世帯員のいる世帯割合",
+  "pearsonR": 0.9054338966476817,
+  "axes": {
+    "x": {
+      "metricKey": "ratio-65-plus",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "household-ratio-with-65plus",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

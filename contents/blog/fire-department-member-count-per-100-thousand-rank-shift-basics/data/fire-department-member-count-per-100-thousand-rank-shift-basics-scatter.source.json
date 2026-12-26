@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-department-member-count-per-100-thousand-people",
+  "yKey": "fire-department-branch-count-per-100-km2",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "人 × 団",
+  "source": "r2:app/ranking/fire-department-member-count-per-100-thousand-people/values.json × r2:app/ranking/fire-department-branch-count-per-100-km2/values.json",
+  "label": "消防吏員数と消防団・分団数",
+  "pearsonR": -0.23938366175014106,
+  "axes": {
+    "x": {
+      "metricKey": "fire-department-member-count-per-100-thousand-people",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-department-branch-count-per-100-km2",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
