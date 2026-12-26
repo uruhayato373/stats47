@@ -5,9 +5,6 @@ export const localAllocationTaxPrefecture: MetricConfig = {
   "key": "local-allocation-tax-prefecture",
   "title": "地方交付税",
   "subtitle": "都道府県財政",
-  "description": "都道府県が1年度に国から受け取った地方交付税の決算額。",
-  "note": "都道府県の分だけで、市町村が受け取る分は含まない。財政がどれだけ交付税に頼っているかは、歳入に占める割合を示す指標「地方交付税割合」のランキングで確認できる。",
-  "seoNote": "受け取る金額の順位で、歳入に占める割合の順位とは異なります。",
   "unit": "千円",
   "category": "administrativefinancial",
   "source": {
