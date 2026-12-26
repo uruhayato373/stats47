@@ -1,0 +1,27 @@
+{
+  "kind": "correlation",
+  "base": "vacant-housing-rate",
+  "pair": "dependent-population-index",
+  "pearsonR": 0.7169976151655434,
+  "partialRPopulation": 0.5148496495657214,
+  "unit": "％ × 指数",
+  "label": "空き家率 と 従属人口指数 の関係",
+  "source": "r2:app/correlation/by-ranking-key/vacant-housing-rate.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug vacant-housing-rate-vs-dependent-population-index --base vacant-housing-rate --pair dependent-population-index --data-name vacant-housing-rate--dependent-population-index",
+  "axes": {
+    "x": {
+      "metricKey": "vacant-housing-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dependent-population-index",
+      "year": "2025年",
+      "proof": "values"
+    }
+  },
+  "year": "x:2023/y:2025",
+  "pointCount": 47,
+  "fetchedAt": "2026-12-26T03:12:50.375Z",
+  "refreshedFromYear": "x:2023/y:2022"
+}

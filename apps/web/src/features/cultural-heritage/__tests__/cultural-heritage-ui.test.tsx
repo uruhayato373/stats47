@@ -24,6 +24,11 @@ vi.mock(
     import('@/features/theme-dashboard/components/ThemePrefectureContext')
 );
 vi.mock('@stats47/r2-storage/server', () => ({ fetchFromR2AsJson: vi.fn() }));
+const { trackUiInteraction } = vi.hoisted(() => ({ trackUiInteraction: vi.fn() }));
+vi.mock('@/lib/analytics/events', async (original) => ({
+  ...(await original<typeof import('@/lib/analytics/events')>()),
+  trackUiInteraction,
+}));
 function SelectControls() {
   const { setSelected } = useThemePrefecture();
   return (
@@ -64,6 +69,7 @@ it('national view separates 14 unassigned records and pages located records with
   ).toHaveLength(21);
   fireEvent.click(screen.getByRole('button', { name: '次へ' }));
   expect(screen.getByText('2 / 8ページ（153件）')).toBeInTheDocument();
+  expect(trackUiInteraction.mock.calls).toEqual([[{ action: 'page_change', target: 'table' }]]);
 });
 it('county changes reset paging, include officially supplemented locations and preserve tourism links', () => {
   show();

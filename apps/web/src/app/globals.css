@@ -524,6 +524,69 @@
 }
 
 /**
+ * 静的な表 (ValueTable) の書式。要素ごとに class を書かず、ここで 1 回だけ指定する
+ * (市区町村ページは表のセルが 1,200 を超え、class の繰り返しで HTML が予算 900KB を超えた。2026-12-26)。
+ * 行とセルの値は表の部品 (atoms/ui/table.tsx) と同じ。components の層なので、列の class (幅・折り返し・文字色) はここより優先される。
+ * 行の見出しの下限幅 6 文字ぶんは、数値の列が多い表でスマホ幅の見出しが 2〜3 文字ごとに折り返すのを防ぐ (2026-11-14 の計測)。
+ */
+@layer components {
+  .value-table :where(tr) {
+    @apply border-b transition-colors hover:bg-muted/50;
+  }
+
+  .value-table :where(tr:has([aria-expanded='true'])) {
+    @apply bg-muted/50;
+  }
+
+  .value-table :where(th) {
+    @apply h-10 px-2 text-left align-middle font-medium text-foreground;
+  }
+
+  .value-table :where(thead th) {
+    @apply whitespace-nowrap;
+  }
+
+  .value-table :where(tbody th) {
+    @apply min-w-24 whitespace-normal;
+  }
+
+  .value-table :where(td) {
+    @apply p-2 align-middle whitespace-nowrap;
+  }
+}
+
+/* セルの中身の utility より優先させる指定 (右寄せ・桁そろえ・補足・リンク) と、最後の行の線は utilities の層に置く */
+@layer utilities {
+  .value-table td:not(:first-child) {
+    @apply text-right tabular-nums;
+  }
+
+  .value-table thead th:not(:first-child) {
+    @apply text-right;
+  }
+
+  .value-table small {
+    @apply text-[11px] text-muted-foreground;
+  }
+
+  .value-table th a {
+    @apply font-medium text-foreground;
+  }
+
+  .value-table td a {
+    @apply text-foreground;
+  }
+
+  .value-table :is(th, td) a:hover {
+    @apply text-primary underline;
+  }
+
+  .value-table tbody tr:last-child {
+    @apply border-0;
+  }
+}
+
+/**
  * 印刷 (資料・授業での配布)。操作と広告を除き、画面で畳んだ表の行とタブの裏の表を全部出す。
  * 値・年・単位・出典は本文にあるものをそのまま印刷する (印刷専用の文は足さない)。
  */

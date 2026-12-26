@@ -12,6 +12,8 @@ import { municipalityLeafName, resolveMunicipalityValueDisplay } from '@stats47/
 
 import Link from '@/components/atoms/SiteLink';
 
+import { useRememberedPrefectureCode } from '@/features/theme-dashboard/region-memory';
+
 import { navSurfaceProps, trackUiInteraction } from '@/lib/analytics/events';
 
 import { readExplorerHistoryState, writeExplorerHistoryState } from '../lib/explorer-history-state';
@@ -225,9 +227,29 @@ export function MunicipalityRankingExplorer({
     [prefectures]
   );
 
-  const prefecturePage = prefecturePageCodes.includes(prefectureCode)
-    ? prefectures.find(({ prefCode }) => prefCode === prefectureCode)
+  // 表で県を選んでいないときは、県のページで見ていた県 (Cookie) の県内ランキングへ案内する
+  const rememberedCode = useRememberedPrefectureCode();
+  const guideCode = prefectureCode || (rememberedCode ?? '');
+  const prefecturePage = prefecturePageCodes.includes(guideCode)
+    ? prefectures.find(({ prefCode }) => prefCode === guideCode)
     : undefined;
+  // 県内ランキングのページが無い指標は、この表を見ていた県に 1 回で絞れるようにする (勝手には絞らない)
+  const narrowTo = !prefectureCode && !prefecturePage
+    ? prefectures.find(({ prefCode }) => prefCode === rememberedCode)
+    : undefined;
+
+  const choosePrefecture = (code: string) => {
+    touched.current = true;
+    setPrefectureCode(code);
+    setPageIndex(0);
+    if (!code) return;
+    trackUiInteraction({ action: 'filter', target: 'table', areaCode: code });
+    load();
+  };
+
+  // 「すべて表示」「条件を解除」は押すと消えるボタンなので、フォーカスが本文の先頭へ戻らないよう件数の行へ移す
+  const statusRef = useRef<HTMLParagraphElement>(null);
+  const focusStatus = () => statusRef.current?.focus({ preventScroll: true });
 
   let status: string;
   if (!active) {
@@ -258,7 +280,7 @@ export function MunicipalityRankingExplorer({
           type="search"
           value={query}
           aria-label="自治体名で絞り込む"
-          placeholder="自治体名（例：神戸市）"
+          placeholder="自治体名"
           onChange={(event) => {
             const next = event.target.value;
             touched.current = true;
@@ -295,20 +317,12 @@ export function MunicipalityRankingExplorer({
           items={prefectureItems}
           aria-label="都道府県で絞り込む"
           triggerClassName="w-full"
-          onValueChange={(next) => {
-            const code = next === ALL_PREFECTURES ? '' : next;
-            touched.current = true;
-            setPrefectureCode(code);
-            setPageIndex(0);
-            if (!code) return;
-            trackUiInteraction({ action: 'filter', target: 'table', areaCode: code });
-            load();
-          }}
+          onValueChange={(next) => choosePrefecture(next === ALL_PREFECTURES ? '' : next)}
         />
       </div>
 
       <div className="mt-2 flex items-end justify-between gap-4">
-        <p className="text-sm text-muted-foreground" role="status">
+        <p ref={statusRef} tabIndex={-1} className="text-sm text-muted-foreground" role="status">
           {status}
         </p>
         <div className="flex items-center gap-2">
@@ -329,6 +343,7 @@ export function MunicipalityRankingExplorer({
                 setKind('');
                 setShowAll(false);
                 setPageIndex(0);
+                focusStatus();
               }}
             >
               {filtering ? '条件を解除' : '上位だけを表示'}
@@ -337,6 +352,13 @@ export function MunicipalityRankingExplorer({
         </div>
       </div>
 
+      {narrowTo && (
+        <p className="mt-2 text-sm">
+          <button type="button" className="min-h-9 text-primary hover:underline" onClick={() => choosePrefecture(narrowTo.prefCode)}>
+            {narrowTo.prefName}だけを表示
+          </button>
+        </p>
+      )}
       {/* 県を選んだ人を、地図・県内順位・共有できる URL のあるページへ案内する (この表の条件は URL に載せない) */}
       {prefecturePage && (
         <p className="mt-2 text-sm">
@@ -368,6 +390,7 @@ export function MunicipalityRankingExplorer({
               getRowId={(row) => row.areaCode}
               ariaLabel="市区町村の順位"
               initialPageIndex={pageIndex}
+              onPageButtonClick={() => trackUiInteraction({ action: 'page_change', target: 'table' })}
               onPageIndexChange={(next) => {
                 touched.current = true;
                 setPageIndex(next);
@@ -395,6 +418,7 @@ export function MunicipalityRankingExplorer({
             setShowAll(true);
             trackUiInteraction({ action: 'expand', target: 'table' });
             load();
+            focusStatus();
           }}
         >
           {`すべての自治体を表示（${total.toLocaleString('ja-JP')}件）`}

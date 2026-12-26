@@ -1,0 +1,27 @@
+{
+  "kind": "correlation",
+  "base": "tuna-consumption-quantity",
+  "pair": "national-medical-expense-per-person",
+  "pearsonR": -0.5873127484458746,
+  "partialRPopulation": -0.6187129539371173,
+  "unit": "g × 千円",
+  "label": "まぐろ消費量 と 1人当たりの国民医療費 の関係",
+  "source": "r2:app/correlation/by-ranking-key/tuna-consumption-quantity.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug tuna-consumption-quantity-vs-national-medical-expense-per --base tuna-consumption-quantity --pair national-medical-expense-per-person --data-name tuna-consumption-quantity--national-medical-expense-per-person",
+  "axes": {
+    "x": {
+      "metricKey": "tuna-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-medical-expense-per-person",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  },
+  "year": "x:2025/y:2022",
+  "pointCount": 47,
+  "fetchedAt": "2026-12-26T03:12:23.844Z",
+  "refreshedFromYear": "x:2024/y:2022"
+}

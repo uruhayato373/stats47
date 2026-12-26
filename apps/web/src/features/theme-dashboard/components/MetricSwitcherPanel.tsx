@@ -587,6 +587,7 @@ export function MetricSwitcherPanel({
       data-unit={contractUnits}
       data-year={contractYear}
       data-series-count={readyMetricCount}
+      className="scroll-mt-32"
     >
       {/* 見出し → 指標ごとの数値タイル → 推移のパネル を 1 本の線の格子に並べる */}
       <PanelGrid>

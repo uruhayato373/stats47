@@ -129,7 +129,8 @@ export function SingleMetricCard({
       data-unit={metric.unit}
       data-year={metric.yearName ?? ''}
       data-series-count={isReady ? 1 : 0}
-      className="h-full"
+      // ランキングのページから hash で着いたとき、見出しがヘッダーと章の帯に隠れない余白 (章の scroll-mt と同じ)
+      className="h-full scroll-mt-32"
     >
       <MetricStatTile
         metric={metric}

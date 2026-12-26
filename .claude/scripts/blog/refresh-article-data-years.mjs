@@ -28,7 +28,8 @@ import { rankingR2Key } from '../../../packages/r2-storage/mirror/r2-keys.mjs';
  *
  * オプション: --base <dir> (既定 contents/blog) / --pull (無いファイルを R2 公開 URL から取る) /
  *            --apply (書き込む) / --json <path> (結果を JSON で書く)
- * exit: 0 = 完了 / 1 = 引数不正・記事なし / 3 = R2 の取得に失敗
+ * - R2 の単位が図の単位と違うときは図の単位へ換算する。換算できない図は作り直さず「単位不一致」にする
+ * exit: 0 = 完了 / 1 = 引数不正・記事なし / 2 = 単位が合わず作り直せない図がある / 3 = R2 の取得に失敗
  */
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -37,12 +38,15 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
+import { readMetricDefinition } from "../../../packages/ops/src/blog/lint/figure-definition-lint.mjs";
 import {
+  alignWithDefinition,
   compareWithYear,
   findYearMentions,
   latestPartition,
   planChartRefresh,
   planScatterRefresh,
+  planUnitScale,
   rebuildChartData,
   rebuildScatterData,
   rebuildScatterSource,
@@ -171,9 +175,16 @@ async function main() {
       continue;
     }
     const key = source?.kind === "ranking" ? source.rankingKey : null;
-    const partition = key ? latestPartition(await loadValues(key)) : null;
-    const plan = planChartRefresh({ source, data, latestYear: partition?.yearCode ?? null });
-    charts.push({ base, rankingKey: source?.rankingKey ?? null, ...plan, partition, source, data });
+    const values = key ? await loadValues(key) : null;
+    const partition = key ? latestPartition(values) : null;
+    let plan = planChartRefresh({ source, data, latestYear: partition?.yearCode ?? null });
+    let scale;
+    if (plan.status === "refresh") {
+      const fromPartition = values.partitions.find((p) => String(p.yearCode).slice(0, 4) === plan.fromYear);
+      scale = planUnitScale({ data, fromPartition, toPartition: partition });
+      if (!scale.ok) plan = { ...plan, status: "unit-mismatch", reason: scale.reason };
+    }
+    charts.push({ base, rankingKey: source?.rankingKey ?? null, ...plan, partition, scale, source, data });
   }
 
   const refreshed = charts.filter((c) => c.status === "refresh");
@@ -203,9 +214,10 @@ async function main() {
         .filter((year) => !toYearsOf(chart).includes(year))
         .flatMap((year) => findStaleSourceFields(nextSource, year, REBUILT_SCATTER_SOURCE_FIELDS).map((field) => `${field} (${year}年)`));
     } else {
-      ({ data, notes } = rebuildChartData(chart.data, chart.partition, chart));
+      ({ data, notes } = rebuildChartData(chart.data, chart.partition, { ...chart, factor: chart.scale.to }));
+      data = alignWithDefinition(data, readMetricDefinition(chart.rankingKey), chart.toYear);
       // 元の年の値と順位は data JSON に残さず、R2 の全年の partition から比べる (BLOG-DATA-PRIOR-YEAR-KEEP-01)
-      chart.comparison = compareWithYear(valuesByKey.get(chart.rankingKey), chart.fromYear, chart.toYear);
+      chart.comparison = compareWithYear(valuesByKey.get(chart.rankingKey), chart.fromYear, chart.toYear, chart.scale);
       nextSource = rebuildSource(chart.source, chart, fetchedAt);
       staleFields = findStaleSourceFields(nextSource, chart.fromYear).map((field) => `${field} (${chart.fromYear}年)`);
     }
@@ -246,7 +258,7 @@ async function main() {
   };
   if (JSON_OUT) fs.writeFileSync(JSON_OUT, `${JSON.stringify(summary, null, 2)}\n`);
 
-  const LABEL = { refresh: APPLY ? "取り直した" : "取り直せる", current: "最新", pinned: "年を固定", unsupported: "手作業", "no-data": "R2 に値なし" };
+  const LABEL = { refresh: APPLY ? "取り直した" : "取り直せる", current: "最新", pinned: "年を固定", unsupported: "手作業", "no-data": "R2 に値なし", "unit-mismatch": "単位不一致 (失敗)" };
   console.log(`# ${SLUG} の図の年 (${APPLY ? "書き込み済み" : "確認のみ。--apply で書き込む"})\n`);
   console.log("| 図 | 指標 | 状態 | 年 | 補足 |\n|---|---|---|---|---|");
   for (const c of summary.charts) {
@@ -279,6 +291,7 @@ async function main() {
         "`quality-gate.mjs` → blog-critic を通す。",
     );
   }
+  if (summary.charts.some((c) => c.status === "unit-mismatch")) process.exitCode = 2;
 }
 
 main().catch((e) => {

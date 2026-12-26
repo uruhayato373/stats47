@@ -83,6 +83,149 @@
       "action": "start",
       "note": "担当 codex/growth-c-1226 独自分析50企画。制作は制作担当、反証は analysis-critic を分ける",
       "at": "2026-12-26T03:08:10.408Z"
+    },
+    {
+      "id": "B2",
+      "action": "done",
+      "note": "全5,285指標: 合う1,051 薄い69 無い4,165。県の紹介387枠と制作手順19枠を外し、無い指標は狭い画面でテーマを出す。根拠 2026-12-26-growth-related-articles.md。統合後 vitest 318件・web型・docs・check-datasets 合格 (data/ 直書き1件は親で修正)。効果は公開後の週次で判定",
+      "commit": "b90c4d837214721dac74367076be05aa9964ad39",
+      "at": "2026-12-26T03:10:34.214Z"
+    },
+    {
+      "id": "B3",
+      "action": "start",
+      "note": "担当 codex/growth-b-1226 テーマ・県・市区町村の往復",
+      "at": "2026-12-26T03:10:34.314Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "185本のうち更新35を取り込み済み (d7999d3569)。残る121本を同じ担当が継続中。記録 2026-12-26-growth-year-refresh.md。その後 A1・A3・A2 の記事を blog-critic で審査",
+      "at": "2026-12-26T03:24:48.215Z"
+    },
+    {
+      "id": "B3",
+      "action": "done",
+      "note": "34組を点検: 切れ0、改善10組、残りは既対応か見送り。見た県はタブ内だけ覚え、テーマの転送は選んだ県だけに親で修正。根拠 2026-12-26-growth-area-navigation.md。web 1441件・型・docs・check-datasets 合格。375pxの戻りが約330pxずれる件はB4で確認",
+      "commit": "fcbcc062291530e8f727b96c2a138d616b6442d8",
+      "at": "2026-12-26T03:53:45.253Z"
+    },
+    {
+      "id": "B4",
+      "action": "start",
+      "note": "担当 codex/growth-b-1226 主要ページのUIと計測、375pxの戻り位置",
+      "at": "2026-12-26T03:53:45.415Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "185本: 更新113 既対応4 見送り64 要確認4 (codex/growth-a-1226 d7bbdffac3、親へは35本分まで)。公開版と比べ55本で本文が4割以上減り、数字入りの節が消えた例があるため未検収。A1・A3を含む124本を5束に分けて blog-critic で審査し、消えた内容を戻してから取り込む",
+      "at": "2026-12-26T04:09:25.466Z"
+    },
+    {
+      "id": "C2",
+      "action": "save",
+      "note": "50件: 担当の判定は採用44 既対応2 要確認4 (codex/growth-c-1226 bd9dcc566a、記録 2026-12-26-growth-analysis.md)。見送り0は甘いとみて analysis-critic が44件を反証中。通ったものだけ blog-critic へ送り、sensitive 6件は台帳の必要資料を満たすまで止める",
+      "at": "2026-12-26T04:30:20.779Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "124本の修正済み (codex/growth-a-1226 d50497a344): 戻した15 消した65 文の修正9 変更なし35。推測を削ると61本が下限1,600字を割ったため、5年分の値から「今年の1位は続けて見ても強いか」を計算して足している。その後 blog-critic で残り99本と要修正12本を審査",
+      "at": "2026-12-26T04:38:28.014Z"
+    },
+    {
+      "id": "B4",
+      "action": "done",
+      "note": "改善7 (戻る位置のずれ0、地図表切替とページ送りの計測、県タイル24px、市区町村HTML 1.19MB→試算0.86MB ほか) 残り2 (390px未満のタイル幅、子育て記事の関連4件目)。根拠 2026-12-26-growth-ui-measurement.md。web全3522件・型3種・design・docs・check-datasets 合格。本番のHTMLとGA4送信は公開後に確認",
+      "commit": "82010f80c6364aae0b1fd810c155997aebff31ed",
+      "at": "2026-12-26T04:59:10.554Z"
+    },
+    {
+      "id": "C2",
+      "action": "save",
+      "note": "反証済み (growth-c の 2026-12-26-growth-analysis.md): 成り立つ12 条件付き17 崩れる9 台帳の条件不足6。直せるものを作り直し、残りは要確認へ移す。その後 blog-critic",
+      "at": "2026-12-26T04:59:10.661Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "61本に直近5年の答えを追記済み (growth-a)。blog-critic が54本+61本の計115本を審査中。残り9本は審査済みPASS。REVISEを直して取り込む",
+      "at": "2026-12-26T05:12:45.136Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "61本に直近5年の答えを追記済み (growth-a)。blog-critic が54本+61本の計115本を審査中。残り9本は審査済みPASS。REVISEを直して取り込む",
+      "at": "2026-12-26T05:12:55.633Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "審査中: 115本 (blog-critic、growth-a)。並行して A4 の66本 (A2と重複なし) を growth-b で先行。対象一覧 .local/growth-review/a4-targets.json。A2 の done 後に A4 を start して検収する",
+      "at": "2026-12-26T05:22:51.477Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "審査115本完了 (PASS72 REVISE43)。growth-a で blog-editor が指摘92本と図の定義31本を処置中。その後 delta 再審査50本→取り込み",
+      "at": "2026-12-26T05:34:09.553Z"
+    },
+    {
+      "id": "C2",
+      "action": "save",
+      "note": "採用38・要確認6 (growth-c bd95b8eb1c)。blog-critic が38本を審査中。REVISE を直して取り込む",
+      "at": "2026-12-26T05:39:41.065Z"
+    },
+    {
+      "id": "C2",
+      "action": "save",
+      "note": "審査38本 PASS18 REVISE20。growth-c で定型文の除去と指摘の処置中。その後 20本+変更分の再審査→取り込み",
+      "at": "2026-12-26T05:53:09.515Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "再審査112本 (growth-a round2.txt) 実行中。A4は指摘処置済み (growth-b beb980a333) で再審査待ち。C3は growth-d (codex/growth-d-1226) で先行着手",
+      "at": "2026-12-26T06:07:31.813Z"
+    },
+    {
+      "id": "A2",
+      "action": "save",
+      "note": "124本を取り込み済み (growth-a)。再審査 PASS96、REVISE16は親が処置。短い3本に答えを追加し全件gate合格。直した約19本の差分審査だけ残る→done",
+      "at": "2026-12-26T06:19:51.891Z"
+    },
+    {
+      "id": "C2",
+      "action": "save",
+      "note": "再審査 PASS33 REVISE5。growth-c で残りの指摘と短い10本の処置中。A4は取り込み済み (A2のdone後にstart→done)。次はA5をgrowth-bで",
+      "at": "2026-12-26T06:27:43.802Z"
+    },
+    {
+      "id": "A2",
+      "action": "done",
+      "note": "年を更新した124本。審査3回 (最終 PASS、REVISE3は親が処置)、全件quality-gate合格、図の年・出典の検査を恒久化",
+      "commit": "14a05652cf469686a1aa3befab18441e229ffa8a",
+      "at": "2026-12-26T06:30:25.538Z"
+    },
+    {
+      "id": "A4",
+      "action": "start",
+      "note": "先行着手分を検収",
+      "at": "2026-12-26T06:30:25.686Z"
+    },
+    {
+      "id": "A4",
+      "action": "done",
+      "note": "66本を照合し28本を差し替え稿に、33本は変更なし、見送り5。再審査 PASS27、REVISE1は環境省の最新値で処置、全件gate合格",
+      "commit": "14a05652cf469686a1aa3befab18441e229ffa8a",
+      "at": "2026-12-26T06:30:25.851Z"
+    },
+    {
+      "id": "A5",
+      "action": "start",
+      "note": "growth-b で重複と統合候補の差別化",
+      "at": "2026-12-26T06:30:25.992Z"
     }
   ]
 }

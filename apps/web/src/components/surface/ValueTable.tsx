@@ -1,15 +1,7 @@
 import type { HTMLAttributes, ReactNode } from 'react';
 
 import { cn } from '@stats47/components';
-import {
-  Table,
-  TableBody,
-  TableCaption,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from '@stats47/components/atoms/ui/table';
+import { Table, TableCaption } from '@stats47/components/atoms/ui/table';
 
 import { ValueTableFold } from './ValueTableFold';
 
@@ -85,19 +77,19 @@ interface ValueTableProps {
 }
 
 /**
- * 行の多いページの重さのため、行ごとの class を繰り返さず表に 1 回だけ書く
- * (市区町村ページは 200 行を超え、HTML と RSC の両方に class が載る。2026-10-22 に札幌市のページが予算 900KB を超えた)。
- * `<small>` は補足 (年・割合など)、行の見出しのリンクは指標名・地域名。
+ * 表の書式の class はこの 1 つだけ (中身は globals.css の `.value-table`)。行やセルに class を繰り返さず、表の class にも
+ * 長い指定を書かない (市区町村ページは表が 30 を超え、HTML と RSC の両方に class が載る。2026-10-22 と 2026-12-26 に予算を超えた)。
+ * `<small>` は補足 (年・割合など)、行の見出しのリンクは指標名・地域名。列の class (幅・折り返し・文字色) は行とセルの書式より優先される。
  */
-const VALUE_TABLE_CLASS =
-  '[&_td:not(:first-child)]:text-right [&_td:not(:first-child)]:tabular-nums ' +
-  '[&_thead_th:not(:first-child)]:text-right ' +
-  '[&_small]:text-[11px] [&_small]:text-muted-foreground ' +
-  '[&_th_a]:font-medium [&_th_a]:text-foreground [&_th_a:hover]:text-primary [&_th_a:hover]:underline ' +
-  '[&_td_a]:text-foreground [&_td_a:hover]:text-primary [&_td_a:hover]:underline';
+const VALUE_TABLE_CLASS = 'value-table';
 
 function isCellObject(cell: ValueTableCell): cell is ValueTableCellObject {
   return typeof cell === 'object' && cell !== null && !Array.isArray(cell) && 'content' in (cell as object);
+}
+
+/** 列の class。何も足さないセルには class 属性を書かない (空の属性もページの重さになる) */
+function columnClass(column: ValueTableColumn): string | undefined {
+  return cn(column.align === 'left' && 'text-left!', column.className) || undefined;
 }
 
 /**
@@ -117,24 +109,20 @@ export function ValueTable({ columns, rows, ariaLabel, caption, scrollRegion = f
       className={cn(VALUE_TABLE_CLASS, className)}
     >
       {caption && <TableCaption>{caption}</TableCaption>}
-      <TableHeader className={cn(hideHeader && 'sr-only')}>
-        <TableRow>
+      <thead className={hideHeader ? 'sr-only' : undefined}>
+        <tr>
           {columns.map((column) => (
-            <TableHead
-              key={column.key}
-              scope="col"
-              className={cn(column.align === 'left' && 'text-left!', column.className)}
-            >
+            <th key={column.key} scope="col" className={columnClass(column)}>
               {column.header}
-            </TableHead>
+            </th>
           ))}
-        </TableRow>
-      </TableHeader>
-      <TableBody>
+        </tr>
+      </thead>
+      <tbody>
         {rows.map((row) => (
-          <TableRow
+          <tr
             key={row.key}
-            className={cn(row.total && 'border-t-2 font-medium')}
+            className={row.total ? 'border-t-2 font-medium' : undefined}
             {...(folded?.has(row.key) ? { 'data-fold': true } : undefined)}
             {...row.attrs}
           >
@@ -142,23 +130,21 @@ export function ValueTable({ columns, rows, ariaLabel, caption, scrollRegion = f
               const cell = row.cells[index];
               const content: ReactNode = isCellObject(cell) ? cell.content : (cell as ReactNode);
               const attrs = isCellObject(cell) ? cell.attrs : undefined;
-              const className = cn(column.align === 'left' && 'text-left!', column.className);
-              return column.rowHeader ? (
-                // 行の見出しは折り返せるが、幅は 6 文字ぶんを下限にする。数値の列 (折り返さない) が多い表をスマホ幅に置くと、
-                // 下限が無い見出しの列だけが 40px ほどに潰れて 2〜3 文字ごとに折り返す (2026-11-14 の計測)。
-                // 収まらない分は表の外枠の横スクロールが受ける。列の className で上書きできる
-                <TableHead key={column.key} scope="row" className={cn('min-w-24 whitespace-normal!', className)} {...attrs}>
+              const Cell = column.rowHeader ? 'th' : 'td';
+              return (
+                <Cell
+                  key={column.key}
+                  scope={column.rowHeader ? 'row' : undefined}
+                  className={columnClass(column)}
+                  {...attrs}
+                >
                   {content}
-                </TableHead>
-              ) : (
-                <TableCell key={column.key} className={className} {...attrs}>
-                  {content}
-                </TableCell>
+                </Cell>
               );
             })}
-          </TableRow>
+          </tr>
         ))}
-      </TableBody>
+      </tbody>
     </Table>
   );
   return folded ? <ValueTableFold hiddenCount={folded.size} expandLabel={typeof fold === 'object' ? fold.expandLabel : undefined}>{table}</ValueTableFold> : table;

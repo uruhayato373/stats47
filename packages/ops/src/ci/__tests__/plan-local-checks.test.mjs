@@ -6,6 +6,7 @@ import { join } from "node:path";
 import test from "node:test";
 import { localDiff, planLocalChecks } from "../plan-local-checks.mjs";
 import { classifyPrQualityPaths } from "../plan-pr-quality.mjs";
+import { datasetPath } from "../../../../../config/datasets.mjs";
 
 test("空差分や文書の編集にビルド・全テストを足さない", () => {
   assert.deepEqual(planLocalChecks([]), { count: 0, scopes: [], hints: [], local: [], prFlags: [] });
@@ -27,7 +28,7 @@ test("変更したworkspaceと利用側を区別し、PR分類は既存の判定
 });
 
 test("複数担当の共通検査は1件に集約し、存在しない専用コマンドを提案しない", () => {
-  const paths = ["data/a.json", "data/b.json", "contents/blog/a/article.md", ".claude/config/review-wiring.json"];
+  const paths = ["data/a.json", "data/b.json", "contents/blog/a/article.md", datasetPath("agent.review-wiring")];
   const plan = planLocalChecks(paths);
   assert.deepEqual(plan.local, ["npm run docs:fix", "npm run docs:check", "npm run check-datasets", "npm run review-cadence:test"]);
   assert.ok(plan.hints.some(h => h.includes("出典")));

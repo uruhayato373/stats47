@@ -77,6 +77,41 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
+describe('MunicipalityRankingExplorer: 見ていた県を引き継ぐ', () => {
+  afterEach(() => {
+    document.cookie = 'preferred-prefecture=;max-age=0;path=/';
+  });
+
+  it('県のページで見ていた県があれば、URL を変えずに県内ランキングへの入口を出す', async () => {
+    document.cookie = 'preferred-prefecture=02000;path=/';
+    renderExplorer();
+    expect((await screen.findByRole('link', { name: '青森県の県内順位と地図を見る →' })).getAttribute('href')).toBe(
+      '/municipalities/ranking/population/02000'
+    );
+    expect(window.history.replaceState).not.toHaveBeenCalled();
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it('県内ランキングのページが無いときは、この表をその県に 1 回で絞れる (勝手には絞らない)', async () => {
+    document.cookie = 'preferred-prefecture=01000;path=/';
+    renderExplorer();
+    expect(screen.queryByRole('link', { name: /の県内順位と地図を見る/ })).toBeNull();
+    expect(fetchMock).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: '北海道だけを表示' }));
+    const rows = await dataRows();
+    expect(rows.length).toBeGreaterThan(0);
+    expect(rows.every((row) => row.textContent?.includes('北海道'))).toBe(true);
+    expect(screen.getByText('60件')).toBeTruthy();
+    expect(window.history.pushState).not.toHaveBeenCalled();
+  });
+
+  it('覚えていないときは何も足さない', () => {
+    renderExplorer();
+    expect(screen.queryByRole('link', { name: /の県内順位と地図を見る/ })).toBeNull();
+    expect(screen.queryByRole('button', { name: /だけを表示$/ })).toBeNull();
+  });
+});
+
 describe('MunicipalityRankingExplorer', () => {
   it('初期表示ではサーバーの上位の表だけを見せ、全行の JSON を読まない', () => {
     renderExplorer();
@@ -273,6 +308,35 @@ describe('MunicipalityRankingExplorer', () => {
     next.addEventListener('click', (event) => event.preventDefault());
     fireEvent.click(next);
     expect(window.history.state).toMatchObject({ municipalityExplorer: { pageIndex: 1, showAll: true, scrollY: 1500 } });
+  });
+
+  it('表のページ送りは 1 回の操作につき 1 件だけ数える。絞り込みで 1 ページ目へ戻る動きは数えない', async () => {
+    renderExplorer();
+    fireEvent.click(screen.getByRole('button', { name: 'すべての自治体を表示（120件）' }));
+    await dataRows();
+    trackUiInteraction.mockClear();
+
+    const user = userEvent.setup();
+    await user.click(screen.getByRole('button', { name: /次のページに移動/ }));
+    expect(trackUiInteraction.mock.calls).toEqual([[{ action: 'page_change', target: 'table' }]]);
+
+    // 押せないボタンと絞り込みは、ページ送りとして数えない
+    trackUiInteraction.mockClear();
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: '自治体11' } });
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(/^11件$/));
+    expect(trackUiInteraction.mock.calls).toEqual([[{ action: 'filter', target: 'table' }]]);
+  });
+
+  it('押すと消えるボタンを使っても、フォーカスは件数の行に残る (本文の先頭へ戻らない)', async () => {
+    renderExplorer();
+    const user = userEvent.setup();
+    screen.getByRole('button', { name: 'すべての自治体を表示（120件）' }).focus();
+    await user.keyboard('{Enter}');
+    expect(document.activeElement).toBe(screen.getByRole('status'));
+    await dataRows();
+    screen.getByRole('button', { name: '上位だけを表示' }).focus();
+    await user.keyboard('{Enter}');
+    expect(document.activeElement).toBe(screen.getByRole('status'));
   });
 
   it('別の指標の条件や、形の違う履歴の値は使わない', () => {
