@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "assistance-expenses-prefecture",
+  "yKey": "assistance-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/assistance-expenses-prefecture/values.json × r2:app/ranking/assistance-expenditure-ratio-pref-finance/values.json",
+  "label": "扶助費と扶助費割合",
+  "pearsonR": 0.16779911015969576,
+  "axes": {
+    "x": {
+      "metricKey": "assistance-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "assistance-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
