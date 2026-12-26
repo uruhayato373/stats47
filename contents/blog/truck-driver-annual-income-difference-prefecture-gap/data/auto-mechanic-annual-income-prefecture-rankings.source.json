@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "auto-mechanic-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "自動車整備・修理従事者の平均年収",
+  "source": "r2:app/ranking/auto-mechanic-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug truck-driver-annual-income-difference-prefecture-gap --keys auto-mechanic-annual-income --year 2023"
+}

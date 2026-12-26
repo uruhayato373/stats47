@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-art-appreciation",
+  "year": "2021",
+  "unit": "％",
+  "label": "美術鑑賞の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-art-appreciation/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-theater-top10-overlap-prefecture-gap --keys hobby-participation-rate-art-appreciation --year 2021"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "truck-driver-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "auto-mechanic-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "営業用大型貨物自動車運転者の平均年収と自動車整備・修理従事者の平均年収",
+  "unit": "万円",
+  "year": "2023"
+}

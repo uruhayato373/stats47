@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "crude-birth-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "人口千対"
+    },
+    {
+      "rankingKey": "crude-death-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "人口千対"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "粗出生率と粗死亡率",
+  "unit": "人口千対",
+  "year": "2023"
+}

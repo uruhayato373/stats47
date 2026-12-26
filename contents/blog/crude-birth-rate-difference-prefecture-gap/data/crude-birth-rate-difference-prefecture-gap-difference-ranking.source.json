@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "crude-birth-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "人口千対"
+    },
+    {
+      "rankingKey": "crude-death-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "人口千対"
+    }
+  ],
+  "formula": "A − B",
+  "label": "粗出生率から粗死亡率を引いた差",
+  "unit": "人口千対",
+  "year": "2023"
+}

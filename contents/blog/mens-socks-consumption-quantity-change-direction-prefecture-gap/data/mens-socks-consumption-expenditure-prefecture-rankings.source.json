@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mens-socks-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "男子用靴下消費支出額",
+  "source": "r2:app/ranking/mens-socks-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mens-socks-consumption-quantity-change-direction-prefecture-gap --keys mens-socks-consumption-expenditure --year 2025"
+}

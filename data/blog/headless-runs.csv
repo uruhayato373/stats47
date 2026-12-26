@@ -1408,3 +1408,15 @@ b500-g10-a2-12261558,2026-12-26,wooden-dwellings-rank-shift-basics,claude-sonnet
 b500-g10-a2-12261558,2026-12-26,sanitation-expenses-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22515,6401,0.1541,reject,,46
 b500-g10-a2-12261558,2026-12-26,row-house-ratio-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,43798,16161,0.3368,pass,REVISE,119
 b500-g10-a2-12261558,2026-12-26,public-assistance-facility-residents-per-1000-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36291,13704,0.2822,pass,REVISE,104
+b500-g10-a3-12261606,2026-12-26,occupational-accident-frequency-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22048,3396,0.1221,reject,,27
+b500-g10-a3-12261606,2026-12-26,regional-business-final-energy-consumption-size-comparison-basics,claude-sonnet,claude-sonnet,low,2,2,39723,10541,0.2643,pass,REVISE,73
+b500-g10-a3-12261606,2026-12-26,refrigerator-consumption-quantity-refrigerator-consumption-three-year-average-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39177,17384,0.3305,pass,PASS,129
+b500-g10-a3-12261606,2026-12-26,retirement-allowance-admin-prefecture-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49029,20380,0.3999,pass,REVISE,153
+b500-g10-a3-12261606,2026-12-26,womens-shoes-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,55619,18196,0.4044,pass,REVISE,127
+b500-g10-a3-12261606,2026-12-26,crude-birth-rate-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71893,29852,0.5861,pass,PASS,200
+b500-g10-a3-12261606,2026-12-26,employment-location-quotient-health-welfare-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,39376,16637,0.3239,pass,REVISE,119
+b500-g10-a3-12261606,2026-12-26,travel-bag-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38124,10878,0.2613,pass,PASS,80
+b500-g10-a3-12261606,2026-12-26,mens-socks-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38932,14741,0.3031,pass,PASS,104
+b500-g10-a3-12261606,2026-12-26,truck-driver-annual-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,4,2,66816,18607,0.4533,pass,PASS,124
+b500-g10-a3-12261606,2026-12-26,hobby-participation-rate-theater-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39245,13418,0.2911,pass,PASS,94
+b500-g10-a3-12261606,2026-12-26,girls-school-uniform-consumption-quantity-three-year-average-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39256,11294,0.2699,pass,PASS,79
