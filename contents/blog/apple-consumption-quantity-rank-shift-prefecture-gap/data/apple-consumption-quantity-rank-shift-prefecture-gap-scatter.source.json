@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "apple-consumption-quantity",
+  "yKey": "apple-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/apple-consumption-quantity/values.json × r2:app/ranking/apple-consumption-expenditure/values.json",
+  "label": "りんご消費量とりんごへの支出",
+  "pearsonR": 0.8888643306120672,
+  "axes": {
+    "x": {
+      "metricKey": "apple-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "apple-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

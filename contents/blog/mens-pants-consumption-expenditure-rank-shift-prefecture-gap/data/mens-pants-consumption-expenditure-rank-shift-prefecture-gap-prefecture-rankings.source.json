@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mens-pants-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "男子用ズボン消費支出額",
+  "source": "r2:app/ranking/mens-pants-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mens-pants-consumption-expenditure-rank-shift-prefecture-gap --keys mens-pants-consumption-expenditure --year 2025"
+}

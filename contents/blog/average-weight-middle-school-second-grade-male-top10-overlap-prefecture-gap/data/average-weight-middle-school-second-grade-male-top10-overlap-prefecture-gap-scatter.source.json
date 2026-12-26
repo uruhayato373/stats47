@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "average-weight-middle-school-second-grade-male",
+  "yKey": "average-weight-high-school-second-grade-male",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "kg × kg",
+  "source": "r2:app/ranking/average-weight-middle-school-second-grade-male/values.json × r2:app/ranking/average-weight-high-school-second-grade-male/values.json",
+  "label": "平均体重（中学2年・男子）と平均体重（高校2年・男子）",
+  "pearsonR": 0.6793571742687767,
+  "axes": {
+    "x": {
+      "metricKey": "average-weight-middle-school-second-grade-male",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "average-weight-high-school-second-grade-male",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

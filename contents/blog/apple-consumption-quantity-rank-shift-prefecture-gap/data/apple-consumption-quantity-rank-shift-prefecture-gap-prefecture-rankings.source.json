@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "apple-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "りんご消費量",
+  "source": "r2:app/ranking/apple-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug apple-consumption-quantity-rank-shift-prefecture-gap --keys apple-consumption-quantity --year 2025"
+}
