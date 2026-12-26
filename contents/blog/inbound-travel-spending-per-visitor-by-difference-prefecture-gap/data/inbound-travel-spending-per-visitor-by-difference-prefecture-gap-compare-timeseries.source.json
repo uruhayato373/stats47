@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "inbound-travel-spending-per-visitor-by-destination",
+      "year": "2025",
+      "sourceName": "観光庁「インバウンド消費動向調査」都道府県別集計",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "domestic-travel-spending-per-visitor-by-destination",
+      "year": "2025",
+      "sourceName": "観光庁「旅行・観光消費動向調査」都道府県別集計",
+      "unit": "万円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "訪日外国人1人の県内消費額と日本人旅行者1人の県内消費額",
+  "unit": "万円",
+  "year": "2025"
+}

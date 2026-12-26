@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-securities-balance",
+  "yKey": "household-debt-balance",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/household-securities-balance/values.json × r2:app/ranking/household-debt-balance/values.json",
+  "label": "有価証券の現在高と負債現在高",
+  "pearsonR": 0.33911180384176626,
+  "axes": {
+    "x": {
+      "metricKey": "household-securities-balance",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "household-debt-balance",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -2346,3 +2346,15 @@ b1000-g14-a1-12270619,2026-12-26,high-school-part-time-course-education-cost-per
 b1000-g14-a1-12270619,2026-12-26,high-school-teachers-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,5,3,79791,21591,0.5350,pass,PASS,147
 b1000-g14-a1-12270619,2026-12-26,home-care-support-clinic-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51799,21527,0.4224,pass,PASS,150
 b1000-g14-a1-12270619,2026-12-26,home-helper-users-per-office-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57416,24045,0.4701,pass,PASS,172
+b1000-g14-a2-12270628,2026-12-26,home-visit-care-users-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37819,11200,0.2633,pass,PASS,78
+b1000-g14-a2-12270628,2026-12-26,household-head-income-worker-households-national-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36751,12649,0.2735,pass,PASS,89
+b1000-g14-a2-12270628,2026-12-26,household-securities-balance-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36182,13139,0.2761,pass,PASS,92
+b1000-g14-a2-12270628,2026-12-26,inn-hotel-rooms-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37143,10766,0.2562,pass,REVISE,79
+b1000-g14-a2-12270628,2026-12-26,inpatients-from-outside-prefecture-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51054,15430,0.3585,pass,REVISE,109
+b1000-g14-a2-12270628,2026-12-26,inbound-travel-spending-per-visitor-by-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,72052,25283,0.5410,pass,PASS,175
+b1000-g14-a2-12270628,2026-12-26,japan-health-insurance-society-benefit-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37756,13814,0.2891,pass,PASS,97
+b1000-g14-a2-12270628,2026-12-26,japan-health-insurance-society-japan-health-insurance-society-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38337,13695,0.2903,pass,PASS,94
+b1000-g14-a2-12270628,2026-12-26,japan-health-insurance-society-benefit-count-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39270,12209,0.2792,pass,PASS,84
+b1000-g14-a2-12270628,2026-12-26,japan-health-insurance-society-dependents-count-rank-shift-basics,claude-sonnet,claude-sonnet,low,4,1,60371,16239,0.4039,reject,REVISE,106
+b1000-g14-a2-12270628,2026-12-26,japan-health-insurance-society-insured-count-four-groups-basics,claude-sonnet,claude-sonnet,low,4,3,71305,22828,0.5135,pass,PASS,155
+b1000-g14-a2-12270628,2026-12-26,job-placement-fulfilled-count-general-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55597,19914,0.4215,pass,PASS,141

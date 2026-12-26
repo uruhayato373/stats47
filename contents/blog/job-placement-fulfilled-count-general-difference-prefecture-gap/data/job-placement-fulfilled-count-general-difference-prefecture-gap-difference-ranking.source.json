@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "job-placement-fulfilled-count-general",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "other-prefecture-job-placements-general",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "A − B",
+  "label": "充足数から他県への就職件数を引いた差",
+  "unit": "件",
+  "year": "2024"
+}

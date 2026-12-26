@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "japan-health-insurance-society-insured-count",
+  "yKey": "japan-health-insurance-society-enrollees-per-1000",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/japan-health-insurance-society-insured-count/values.json × r2:app/ranking/japan-health-insurance-society-enrollees-per-1000/values.json",
+  "label": "全国健康保険協会管掌健康保険被保険者数と全国保険協会管掌健康保険加入者数",
+  "pearsonR": 0.14613915643687678,
+  "axes": {
+    "x": {
+      "metricKey": "japan-health-insurance-society-insured-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "japan-health-insurance-society-enrollees-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

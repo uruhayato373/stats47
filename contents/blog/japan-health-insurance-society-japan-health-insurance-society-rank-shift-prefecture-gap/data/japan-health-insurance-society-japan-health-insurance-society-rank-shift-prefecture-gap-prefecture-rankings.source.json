@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "japan-health-insurance-society-benefit-count-medical-fee-dependents",
+  "year": "2023",
+  "unit": "件",
+  "label": "全国健康保険協会管掌健康保険給付件数",
+  "source": "r2:app/ranking/japan-health-insurance-society-benefit-count-medical-fee-dependents/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug japan-health-insurance-society-japan-health-insurance-society-rank-shift-prefecture-gap --keys japan-health-insurance-society-benefit-count-medical-fee-dependents --year 2023"
+}

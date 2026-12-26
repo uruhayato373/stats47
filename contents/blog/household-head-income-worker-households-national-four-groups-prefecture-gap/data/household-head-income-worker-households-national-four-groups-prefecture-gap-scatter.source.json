@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-head-income-worker-households-national-household-survey",
+  "yKey": "other-household-members-income-worker-households-national-household-survey",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/household-head-income-worker-households-national-household-survey/values.json × r2:app/ranking/other-household-members-income-worker-households-national-household-survey/values.json",
+  "label": "世帯主収入と他の世帯員収入",
+  "pearsonR": -0.01821727832076346,
+  "axes": {
+    "x": {
+      "metricKey": "household-head-income-worker-households-national-household-survey",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-household-members-income-worker-households-national-household-survey",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}
