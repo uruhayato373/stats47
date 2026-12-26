@@ -1,5 +1,4 @@
 import { isPrefectureAreaCode } from '@stats47/area/area-code';
-
 import { municipalityLeafName } from '@stats47/ranking';
 
 import type { MunicipalityRankingValue } from '@stats47/ranking/types';
