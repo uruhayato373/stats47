@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "gas-consumption-expenditure",
+  "yKey": "propane-gas-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/gas-consumption-expenditure/values.json × r2:app/ranking/propane-gas-consumption-expenditure/values.json",
+  "label": "ガス代への支出とプロパンガスへの支出",
+  "pearsonR": -0.3714972243850872,
+  "axes": {
+    "x": {
+      "metricKey": "gas-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "propane-gas-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

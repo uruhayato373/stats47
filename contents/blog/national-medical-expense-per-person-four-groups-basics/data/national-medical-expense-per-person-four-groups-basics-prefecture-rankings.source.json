@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-medical-expense-per-person",
+  "year": "2022",
+  "unit": "千円",
+  "label": "1人当たりの国民医療費",
+  "source": "r2:app/ranking/national-medical-expense-per-person/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-medical-expense-per-person-four-groups-basics --keys national-medical-expense-per-person --year 2022"
+}

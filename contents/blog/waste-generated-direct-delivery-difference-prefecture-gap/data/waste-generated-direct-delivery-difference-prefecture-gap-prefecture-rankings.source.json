@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "waste-generated-direct-delivery",
+  "year": "2023",
+  "unit": "t",
+  "label": "ごみの直接搬入量",
+  "source": "r2:app/ranking/waste-generated-direct-delivery/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-generated-direct-delivery-difference-prefecture-gap --keys waste-generated-direct-delivery --year 2023"
+}

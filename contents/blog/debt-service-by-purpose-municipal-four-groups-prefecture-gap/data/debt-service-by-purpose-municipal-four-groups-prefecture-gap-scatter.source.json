@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "debt-service-by-purpose-municipal",
+  "yKey": "personnel-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/debt-service-by-purpose-municipal/values.json × r2:app/ranking/personnel-expense-municipal/values.json",
+  "label": "公債費と人件費",
+  "pearsonR": 0.8803434486352996,
+  "axes": {
+    "x": {
+      "metricKey": "debt-service-by-purpose-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "personnel-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

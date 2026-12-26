@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "kei-car-count",
+  "year": "2024",
+  "unit": "台",
+  "label": "軽自動車等台数",
+  "source": "r2:app/ranking/kei-car-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kei-car-count-size-comparison-prefecture-gap --keys kei-car-count --year 2024"
+}

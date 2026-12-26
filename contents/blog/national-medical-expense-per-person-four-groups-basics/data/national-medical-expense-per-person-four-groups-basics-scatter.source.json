@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-medical-expense-per-person",
+  "yKey": "national-health-insurance-medical-expense-per-person",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 円",
+  "source": "r2:app/ranking/national-medical-expense-per-person/values.json × r2:app/ranking/national-health-insurance-medical-expense-per-person/values.json",
+  "label": "1人当たりの国民医療費と国民健康保険診療費",
+  "pearsonR": 0.8223857135811499,
+  "axes": {
+    "x": {
+      "metricKey": "national-medical-expense-per-person",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-health-insurance-medical-expense-per-person",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

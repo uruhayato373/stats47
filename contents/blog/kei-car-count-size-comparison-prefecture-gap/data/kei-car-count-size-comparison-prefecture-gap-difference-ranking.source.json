@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "kei-car-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    },
+    {
+      "rankingKey": "moped-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    }
+  ],
+  "formula": "A − B",
+  "label": "軽自動車等台数から原動機付自転車台数を引いた差",
+  "unit": "台",
+  "year": "2024"
+}

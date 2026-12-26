@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "criminal-recognition-count-of-violent-crime-rate",
+  "yKey": "criminal-arrest-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/criminal-recognition-count-of-violent-crime-rate/values.json × r2:app/ranking/criminal-arrest-rate/values.json",
+  "label": "刑法犯認知件数に占める粗暴犯の割合と刑法犯検挙率",
+  "pearsonR": 0.43915845978353296,
+  "axes": {
+    "x": {
+      "metricKey": "criminal-recognition-count-of-violent-crime-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "criminal-arrest-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "kei-car-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    },
+    {
+      "rankingKey": "moped-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "軽自動車等台数と原動機付自転車台数",
+  "unit": "台",
+  "year": "2024"
+}
