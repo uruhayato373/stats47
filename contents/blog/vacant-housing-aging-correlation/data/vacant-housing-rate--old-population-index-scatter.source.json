@@ -1,0 +1,27 @@
+{
+  "kind": "correlation",
+  "base": "vacant-housing-rate",
+  "pair": "old-population-index",
+  "pearsonR": 0.7299988686581556,
+  "partialRPopulation": 0.561148541226605,
+  "unit": "％ × ‐",
+  "label": "空き家率 と 老年人口指数 の関係",
+  "source": "r2:app/correlation/by-ranking-key/vacant-housing-rate.json",
+  "restore": "node .claude/scripts/blog/fetch-correlation-scatter.mjs --slug vacant-housing-aging-correlation --base vacant-housing-rate --pair old-population-index --data-name vacant-housing-rate--old-population-index",
+  "axes": {
+    "x": {
+      "metricKey": "vacant-housing-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "old-population-index",
+      "year": "2025年",
+      "proof": "values"
+    }
+  },
+  "year": "x:2023/y:2025",
+  "pointCount": 47,
+  "fetchedAt": "2026-12-26T03:12:43.525Z",
+  "refreshedFromYear": "x:2023/y:2022"
+}
