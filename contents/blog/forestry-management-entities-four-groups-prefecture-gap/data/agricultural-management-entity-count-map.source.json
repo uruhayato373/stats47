@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "agricultural-management-entity-count",
+  "year": "2025",
+  "unit": "経営体",
+  "label": "農業経営体数",
+  "source": "r2:app/ranking/agricultural-management-entity-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug forestry-management-entities-four-groups-prefecture-gap --keys agricultural-management-entity-count --year 2025"
+}

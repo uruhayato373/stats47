@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "forestry-management-entities",
+  "yKey": "agricultural-management-entity-count",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "経営体 × 経営体",
+  "source": "r2:app/ranking/forestry-management-entities/values.json × r2:app/ranking/agricultural-management-entity-count/values.json",
+  "label": "林業経営体数と農業経営体数",
+  "pearsonR": 0.39383260386765706,
+  "axes": {
+    "x": {
+      "metricKey": "forestry-management-entities",
+      "year": "2025年2月1日調査",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "agricultural-management-entity-count",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
