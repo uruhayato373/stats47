@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "rankingKeys": [
+    "avg-height-high-school-2nd-male"
+  ],
+  "year": "1975-2023",
+  "unit": "cm",
+  "label": "高校2年男子の平均身長の推移",
+  "source": "r2:app/ranking/avg-height-high-school-2nd-male/values.json",
+  "transform": "福井県・兵庫県・沖縄県と47都道府県の中央値を抽出",
+  "upstream": "metric config (data/metrics) → e-Stat → R2 app/ranking"
+}
