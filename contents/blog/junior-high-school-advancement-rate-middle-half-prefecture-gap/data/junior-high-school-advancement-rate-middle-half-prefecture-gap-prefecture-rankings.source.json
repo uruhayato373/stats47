@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-advancement-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "中学校卒業者の進学率",
+  "source": "r2:app/ranking/junior-high-school-advancement-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-advancement-rate-middle-half-prefecture-gap --keys junior-high-school-advancement-rate --year 2023"
+}

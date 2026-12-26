@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "inbound-visit-sample-by-destination",
+  "yKey": "inbound-visitors-by-destination",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 万人",
+  "source": "r2:app/ranking/inbound-visit-sample-by-destination/values.json × r2:app/ranking/inbound-visitors-by-destination/values.json",
+  "label": "訪日外国人の県別訪問回答数と訪日外国人の都道府県別訪問者数",
+  "pearsonR": 0.9969282419926002,
+  "axes": {
+    "x": {
+      "metricKey": "inbound-visit-sample-by-destination",
+      "year": "2025年（暦年）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inbound-visitors-by-destination",
+      "year": "2025年（暦年）",
+      "proof": "values"
+    }
+  }
+}
