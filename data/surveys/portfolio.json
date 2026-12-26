@@ -3,8 +3,8 @@
   "generatedAt": "2026-12-26",
   "linkage": {
     "auditedAt": "2026-12-26",
-    "metrics": 6010,
-    "resolved": 5762,
+    "metrics": 6011,
+    "resolved": 5763,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -592,11 +592,11 @@
       "name": "放送受信契約数統計要覧",
       "organization": "日本放送協会",
       "lifecycleStatus": "observe",
-      "linkageStatus": "ok",
+      "linkageStatus": "r2-drift",
       "editorialStatus": "fallback",
       "itemCount": 2,
       "activeItemCount": 2,
-      "liveItemCount": 2,
+      "liveItemCount": null,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -5225,7 +5225,7 @@
       "editorialStatus": "implemented",
       "itemCount": 12,
       "activeItemCount": 12,
-      "liveItemCount": 7,
+      "liveItemCount": 4,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -7746,7 +7746,7 @@
       "evidenceRefs": [],
       "lastReviewedAt": null,
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 135
+      "liveItemCount": 132
     },
     {
       "surveyId": "sole-proprietor-survey",
@@ -8348,8 +8348,8 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 83,
-      "activeItemCount": 82,
+      "itemCount": 84,
+      "activeItemCount": 83,
       "latestDataYear": null,
       "unresolvedItemCount": null,
       "orphanStatus": false,
@@ -8505,7 +8505,7 @@
       ],
       "lastReviewedAt": "2026-07-11",
       "nextReviewAt": "2026-10-01",
-      "liveItemCount": 88
+      "liveItemCount": 87
     },
     {
       "surveyId": "waste-management-survey",

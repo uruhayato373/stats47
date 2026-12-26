@@ -3945,6 +3945,8 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
  * 後から根拠が出れば METRIC_POLARITY へ移す。ここに残すのは同じ議論の再演を防ぐため。
  */
 export const EXCLUDED_FROM_SEED: ReadonlyArray<{ key: string; reason: string }> = [
+  // 人工死産率
+  { key: "induced-stillbirth-rate", reason: "母体保護法による中絶を含み、価値判断が分かれる指標で、良し悪しを機械が決めるべきでない" },
   // 人工妊娠中絶実施率
   { key: "abortion-rate", reason: "価値判断が分かれる指標で、良し悪しを機械が決めるべきでない" },
   // 労働者災害補償保険給付平均支給額

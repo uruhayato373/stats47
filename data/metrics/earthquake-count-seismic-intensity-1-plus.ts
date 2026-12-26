@@ -8,7 +8,7 @@ export const earthquakeCountSeismicIntensity1Plus: MetricConfig = {
   "unit": "回",
   "category": "landweather",
   "description": "1年間に、都道府県内の震度観測点のどれかで震度1以上を観測した地震の回数。県内の複数の地点で観測した地震も1回と数え、震源が県の外にある地震も含む。",
-  "note": "震度観測点の数と置かれた場所は県ごとに違う。群発地震や大きな地震の後の余震がある年は回数が大きく増える（2016年の熊本県、2024年の石川県、2025年の鹿児島県のトカラ列島近海など）。回数は揺れの強さや被害の大きさ、これから起こる地震の確率を表さない。",
+  "note": "震度観測点の数と置かれた場所は県ごとに違う。群発地震や大きな地震の後の余震がある年は回数が大きく増える（2016年の熊本県、2024年の石川県、2025年の鹿児島県のトカラ列島近海など）。単年の順位はこうした地震で大きく入れ替わるので、傾向は10年の合計や年ごとの中央値で見る。2016〜2025年の年ごとの回数の中央値が最も多いのは福島県の236回、10年の合計が最も多いのは鹿児島県の5,718回。回数は揺れの強さや被害の大きさ、これから起こる地震の確率を表さない。",
   "source": {
     "kind": "external",
     "fetcherKey": "manual",
@@ -27,8 +27,8 @@ export const earthquakeCountSeismicIntensity1Plus: MetricConfig = {
         "dataYear": "2016〜2025年（暦年）",
         "accessedAt": "2026-12-26",
         "extraction": "検索画面と同じ条件（観測した都道府県1つ、震度1以上、年別の回数）を api/ に送り、年ごとの合計を読む。都道府県の番号は気象庁の画面の番号（山口県が70）で、JISの順に並べる。",
-        "verification": "47県すべての2016〜2025年を画面からの取得と復元コマンドの2回で取り、2025年の47県が一致した。香川県の2025年の6回は、同じ条件の地震一覧の6件と一致した。",
-        "restore": "node -e \"const codes='10,20,21,22,23,24,25,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,50,51,52,53,54,55,56,57,58,59,70,60,61,62,63,71,72,73,74,75,76,77,80'.split(',');(async()=>{for(const [i,c] of codes.entries()){const f=new FormData();for(const [k,v] of Object.entries({mode:'search','dateTimeF[]':['2016-01-01','00:00'],'dateTimeT[]':['2025-12-31','23:59'],'mag[]':['0.0','9.9'],'dep[]':['000','999'],'epi[]':['99'],'pref[]':[c],'city[]':['99'],'station[]':['99'],obsInt:'1',maxInt:'1',additionalC:'true',Sort:'S0',Comp:'C3',seisCount:'true',observed:'false'}))[].concat(v).forEach(x=>f.append(k,x));const r=await (await fetch('https://www.data.jma.go.jp/eqdb/data/shindo/api/',{method:'POST',body:f})).json();console.log([i+1,...r.res.filter(x=>x.lb!='合計').map(x=>x.SS)].join(','));await new Promise(s=>setTimeout(s,500))}})()\""
+        "verification": "47県×10年の470件が、取り込みスクリプトと、検索条件を別に組み立てた取得とで一致した。香川県の2025年の6回は、同じ条件の地震一覧の6件と一致した。",
+        "restore": "node --import tsx packages/ops/src/open-data/ingest-jma-seismic-count.mjs --write-local"
       }
     },
     "displayName": "気象庁「震度データベース」",
@@ -56,5 +56,5 @@ export const earthquakeCountSeismicIntensity1Plus: MetricConfig = {
   },
   "surveyScope": "not-applicable",
   "surveyScopeReason": "気象庁が地震の観測記録から震度を集めた業務の記録で、統計調査を原典としないため",
-  "isActive": true
+  "isActive": false
 };
