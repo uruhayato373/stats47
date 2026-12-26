@@ -1598,6 +1598,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キュー (worktreeでの実行): node_modules を symlink にした worktree で npm run dev が Turbopack の root エラーになり next dev --webpack が要る。apps/web/tsconfig の相対 typeRoots は依存の無い worktree の型検査を失敗させる。survey-prominence.generated.ts は再生成のたびに無関係な行が並び替わる
 - **観測 (2026-12-26)** 成長キューB2: 公開データの categories/all.json が2026-10-08生成のままで、読み込み時に30日超の鮮度警告が出る。生成の担当jobが動いているかを確かめる
 - **観測 (2026-12-26)** 成長キューB4: next dev --webpack の起動中に globals.css を編集すると tailwind.config.ts で require is not defined になりサーバーが落ちる (2回)
+- **観測 (2026-12-26)** 成長キューA2: 散布図の出典は generate-article-charts.ts が指標の定義の displayName から作るため、supplementalSources で取った年でも社会・人口統計体系と出る (household-spending、vacant-house 系4記事)。図の定義の検査も散布図は見ない
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
