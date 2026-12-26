@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "new-job-applications-general",
+  "yKey": "other-prefecture-job-placements-general",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/new-job-applications-general/values.json × r2:app/ranking/other-prefecture-job-placements-general/values.json",
+  "label": "新規求職申込件数と他県への就職件数",
+  "pearsonR": 0.8072282140669671,
+  "axes": {
+    "x": {
+      "metricKey": "new-job-applications-general",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-prefecture-job-placements-general",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
