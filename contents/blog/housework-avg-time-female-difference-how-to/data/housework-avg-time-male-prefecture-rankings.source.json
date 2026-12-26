@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "housework-avg-time-male",
+  "year": "2021",
+  "unit": "分",
+  "label": "家事の平均時間（男性・15歳以上の1日平均）",
+  "source": "r2:app/ranking/housework-avg-time-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug housework-avg-time-female-difference-how-to --keys housework-avg-time-male --year 2021"
+}

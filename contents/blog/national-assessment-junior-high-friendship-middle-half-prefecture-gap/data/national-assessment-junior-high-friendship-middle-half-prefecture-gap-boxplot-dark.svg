@@ -1,0 +1,24 @@
+<!-- data-source: national-assessment-junior-high-friendship-middle-half-prefecture-gap-boxplot.json | generated: 2026-12-25T22:33:32.323Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="中央50%の幅の比較" data-theme="dark" data-image-template="boxplot" data-groups="2">
+    <rect width="1080" height="1350" fill="#262626"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
+      <text x="64" y="120" font-size="72" font-weight="700">中央50%の幅の比較</text>
+      <text x="64" y="184" font-size="32" fill="#B5B5B5">2025年度 · 単位：％</text>
+      
+      <g data-group="友達関係に満足する中学生の割合" data-median="91.7"><rect x="64" y="266" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="308" font-size="30" font-weight="700">友達関係に満足する中学生の割合</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 91.70</text>
+      <line x1="84.0" y1="384" x2="743.7" y2="384" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="84.0" y1="368" x2="84.0" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="743.7" y1="368" x2="743.7" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="404.2" y="356" width="203.7" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="491.5" y1="356" x2="491.5" y2="412" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="友達関係に満足する小学生の割合" data-median="92.2">
+      <text x="84" y="488" font-size="30" font-weight="700">友達関係に満足する小学生の割合</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 92.20</text>
+      <line x1="181.0" y1="564" x2="996.0" y2="564" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="181.0" y1="548" x2="181.0" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="996.0" y1="548" x2="996.0" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="501.2" y="536" width="184.3" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="588.5" y1="536" x2="588.5" y2="592" stroke="#8d9ce0" stroke-width="7"/></g><line x1="84" y1="662" x2="996" y2="662" stroke="#525252" stroke-width="2"/><text x="161.6" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">90</text><text x="355.7" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">91</text><text x="549.7" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">92</text><text x="743.7" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">93</text><text x="937.8" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">94</text>
+      <text x="64" y="1292" font-size="30" fill="#B5B5B5">出典：全国学力・学習状況調査 </text><text x="64" y="1330" font-size="30" fill="#B5B5B5">児童生徒質問紙 (生活習慣・都道府県別)</text>
+    </g></svg>

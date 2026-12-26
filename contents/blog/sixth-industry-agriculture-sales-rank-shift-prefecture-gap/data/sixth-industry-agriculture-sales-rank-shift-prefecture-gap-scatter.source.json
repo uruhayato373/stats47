@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sixth-industry-agriculture-sales",
+  "yKey": "sixth-industry-agriculture-entities",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "百万円 × 事業体",
+  "source": "r2:app/ranking/sixth-industry-agriculture-sales/values.json × r2:app/ranking/sixth-industry-agriculture-entities/values.json",
+  "label": "6次産業農業生産関連事業体年間販売金額と6次産業農業生産関連事業体数",
+  "pearsonR": 0.3027203503520805,
+  "axes": {
+    "x": {
+      "metricKey": "sixth-industry-agriculture-sales",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sixth-industry-agriculture-entities",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

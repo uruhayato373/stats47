@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-hiking",
+  "year": "2021",
+  "unit": "％",
+  "label": "登山・ハイキングの行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-hiking/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-cycling-middle-half-basics --keys sports-participation-rate-hiking --year 2021"
+}

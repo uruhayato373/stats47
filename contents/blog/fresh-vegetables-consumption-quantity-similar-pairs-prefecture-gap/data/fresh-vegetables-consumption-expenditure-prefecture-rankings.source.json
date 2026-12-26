@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fresh-vegetables-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "生鮮野菜消費支出額",
+  "source": "r2:app/ranking/fresh-vegetables-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fresh-vegetables-consumption-quantity-similar-pairs-prefecture-gap --keys fresh-vegetables-consumption-expenditure --year 2025"
+}

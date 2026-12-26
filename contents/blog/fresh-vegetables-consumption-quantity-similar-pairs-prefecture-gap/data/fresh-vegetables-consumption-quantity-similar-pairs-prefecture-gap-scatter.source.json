@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fresh-vegetables-consumption-quantity",
+  "yKey": "fresh-vegetables-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/fresh-vegetables-consumption-quantity/values.json × r2:app/ranking/fresh-vegetables-consumption-expenditure/values.json",
+  "label": "生鮮野菜消費量と生鮮野菜への支出",
+  "pearsonR": 0.8596696358481021,
+  "axes": {
+    "x": {
+      "metricKey": "fresh-vegetables-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fresh-vegetables-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "new-housing-floor-area",
+  "year": "2024",
+  "unit": "m2",
+  "label": "着工新設住宅床面積",
+  "source": "r2:app/ranking/new-housing-floor-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug new-housing-floor-area-rank-shift-how-to --keys new-housing-floor-area --year 2024"
+}

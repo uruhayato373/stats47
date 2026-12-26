@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fit-transition-installed-capacity",
+  "year": "2026",
+  "unit": "kW",
+  "label": "再エネ導入設備容量（旧制度移行認定分）",
+  "source": "r2:app/ranking/fit-transition-installed-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fit-fip-new-approved-installed-capacity-size-comparison-prefecture-gap --keys fit-transition-installed-capacity --year 2026"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "vacant-housing-secondary-residences",
+  "yKey": "vacant-housing-excluding-rental-sale-secondary",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/vacant-housing-secondary-residences/values.json × r2:app/ranking/vacant-housing-excluding-rental-sale-secondary/values.json",
+  "label": "二次的住宅と賃貸・売却用及び二次的住宅を除く空き家",
+  "pearsonR": 0.3170382398239713,
+  "axes": {
+    "x": {
+      "metricKey": "vacant-housing-secondary-residences",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vacant-housing-excluding-rental-sale-secondary",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

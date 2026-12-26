@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "new-housing-floor-area",
+  "yKey": "new-housing-starts",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "m2 × 戸",
+  "source": "r2:app/ranking/new-housing-floor-area/values.json × r2:app/ranking/new-housing-starts/values.json",
+  "label": "着工新設住宅床面積と着工新設住宅戸数",
+  "pearsonR": 0.9953759764845298,
+  "axes": {
+    "x": {
+      "metricKey": "new-housing-floor-area",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "new-housing-starts",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
