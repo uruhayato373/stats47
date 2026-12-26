@@ -200,6 +200,32 @@
       "action": "save",
       "note": "再審査 PASS33 REVISE5。growth-c で残りの指摘と短い10本の処置中。A4は取り込み済み (A2のdone後にstart→done)。次はA5をgrowth-bで",
       "at": "2026-12-26T06:27:43.802Z"
+    },
+    {
+      "id": "A2",
+      "action": "done",
+      "note": "年を更新した124本。審査3回 (最終 PASS、REVISE3は親が処置)、全件quality-gate合格、図の年・出典の検査を恒久化",
+      "commit": "14a05652cf469686a1aa3befab18441e229ffa8a",
+      "at": "2026-12-26T06:30:25.538Z"
+    },
+    {
+      "id": "A4",
+      "action": "start",
+      "note": "先行着手分を検収",
+      "at": "2026-12-26T06:30:25.686Z"
+    },
+    {
+      "id": "A4",
+      "action": "done",
+      "note": "66本を照合し28本を差し替え稿に、33本は変更なし、見送り5。再審査 PASS27、REVISE1は環境省の最新値で処置、全件gate合格",
+      "commit": "14a05652cf469686a1aa3befab18441e229ffa8a",
+      "at": "2026-12-26T06:30:25.851Z"
+    },
+    {
+      "id": "A5",
+      "action": "start",
+      "note": "growth-b で重複と統合候補の差別化",
+      "at": "2026-12-26T06:30:25.992Z"
     }
   ]
 }
