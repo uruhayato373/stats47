@@ -2014,6 +2014,751 @@
           "value": "groups.2.medianY"
         }
       ]
+    },
+    {
+      "id": "analysis:I15-road-maintenance-population",
+      "issue": "issue:I15",
+      "status": "draft",
+      "stage": "figures",
+      "question": "人口が減る町は道路や橋の維持費を払い続けられるのか",
+      "spec": ".claude/scripts/analysis/growth/specs/road-maintenance-population.json",
+      "script": ".claude/scripts/analysis/growth/i15.ts",
+      "finding": "人口が減る町ほど道路や橋の1人当たりの支出は重い (区分の中央値は46.77千円と10.91千円、相関係数-0.55)。今の支出額のまま2050年の推計人口になると、町の中央値は21.87千円から34.89千円に増える。",
+      "caveats": [
+        "対象は1,740地域で、値がそろわない1地域は含みません。",
+        "道路橋りょう費は新設と改良も含み、維持補修だけの支出ではない。",
+        "2050年の値は支出額を今のまま固定した仮の計算で、予測ではない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "population-decline-road-bridge-spending",
+        "titleHint": "人口が減る町は、道路や橋を維持し続けられるのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/roads",
+            "label": "道路のテーマ"
+          },
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/road-bridge-expense-municipal",
+            "label": "道路橋りょう費を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/total-population",
+            "label": "人口を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "人口が減る町",
+        "道路や橋"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "2010〜2020年の人口の増減率で3区分した1人当たりの道路橋りょう費の中央値は46.77千円、21.69千円、10.91千円。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "歳出は総務省の地方財政状況調査、人口は国勢調査と日本の地域別将来推計人口の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,740地域を使い、1地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体-0.55、東京23区を除く-0.56、平均から標準偏差の3倍を超える地域を除く-0.53、順位の相関-0.67、人口の対数の影響を引く-0.32。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "維持の負担は道路橋りょう費の人口当たりで測った。延長当たりや橋の老朽度は使っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は2010〜2020年の人口の増減率-9.61%、1人当たりの道路橋りょう費22.02千円。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に87、小さい側に85ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "支出には国の補助を受けた事業も含まれ、すべてが町の負担ではありません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "人口が大きく減った区分ほど1人当たりの支出の中央値が大きい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,740地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は-0.55。",
+          "value": "correlation"
+        },
+        {
+          "text": "「大きく減った」の中央値は46.77千円。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「保たれた」の中央値は10.91千円。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:J03-disaster-migration",
+      "issue": "issue:J03",
+      "status": "draft",
+      "stage": "figures",
+      "question": "災害が多い地域から、人は出ていくか",
+      "spec": ".claude/scripts/analysis/growth/specs/disaster-migration.json",
+      "script": ".claude/scripts/analysis/growth/j03.ts",
+      "finding": "災害が多い地域ほど人が出ていく、とは全体では言えない。1人当たりの災害復旧費と転入超過率の変化の相関係数は-0.07で、区分の中央値も−0.06から−0.15ポイントと差が小さい。",
+      "caveats": [
+        "対象は1,738地域で、値がそろわない3地域は含みません。",
+        "災害の大きさは復旧にかけた費用で代わりに測っており、被害を受けた人の数ではない。",
+        "2011〜2015年度は東日本大震災の影響が大きく、沿岸の町の値が突出する。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "disaster-recovery-cost-outmigration",
+        "titleHint": "災害が多い町から、人は出ていくのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/safety",
+            "label": "安全のテーマ"
+          },
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/disaster-recovery-expense-municipal",
+            "label": "災害復旧費を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/moving-in-excess-rate-japanese",
+            "label": "転入超過率を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "災害",
+        "出ていく"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "1人当たりの災害復旧費で3区分した転入超過率の変化の中央値は-0.06ポイント、-0.13ポイント、-0.15ポイント。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "災害復旧費は総務省の地方財政状況調査、転入超過率は住民基本台帳人口移動報告をもとにした値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,738地域を使い、3地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体-0.07、東京23区を除く-0.07、平均から標準偏差の3倍を超える地域を除く0.02、順位の相関-0.07、人口の対数の影響を引く-0.05。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "災害は復旧費の1人当たりで代わりに測った。災害の回数や被害者数は使っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は1人当たりの災害復旧費6.52千円、転入超過率の変化-0.11ポイント。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に267、小さい側に257ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "復旧費は公共施設の復旧が中心で、住宅の被害や避難の大きさを表しません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "復旧費の区分で転入超過率の変化の中央値の差は小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,738地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は-0.07。",
+          "value": "correlation"
+        },
+        {
+          "text": "「少ない」の中央値は-0.06ポイント。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「多い」の中央値は-0.15ポイント。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:A07-young-women-outflow-fertility",
+      "issue": "issue:A07",
+      "status": "draft",
+      "stage": "figures",
+      "question": "若い女性が出ていく町ほど、出生率は下がるか",
+      "spec": ".claude/scripts/analysis/growth/specs/young-women-outflow-fertility.json",
+      "script": ".claude/scripts/analysis/growth/a07.ts",
+      "finding": "若い女性が出ていく町ほど出生率の下がり方がやや大きいが、差は小さい (相関係数0.13、区分の中央値は−14.53%と−10.90%)。若い女性が残った町でも出生率は下がった。",
+      "caveats": [
+        "対象は1,510地域で、値がそろわない231地域は含みません。",
+        "ここでの出生率は15〜49歳の女性当たりの出生数で、合計特殊出生率とは違う。",
+        "女性の人数の増減は同じ世代を5年後に数えた値で、死亡も含む (若い世代の死亡はごくわずか)。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "young-women-outflow-birth-rate-change",
+        "titleHint": "若い女性が出ていく町ほど、出生率は下がるのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/ranking/total-fertility-rate",
+            "label": "合計特殊出生率のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/births",
+            "label": "出生数を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/net-migration-aged-20s-female",
+            "label": "20代女性の転入超過を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "若い女性が出ていく町",
+        "出生率"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "同じ世代の女性の人数の増減率で3区分した出生率の変化の中央値は-14.53%、-12.02%、-10.9%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "女性の人数は総務省の国勢調査（市区町村の年齢5歳階級別人口）、出生数は厚生労働省の人口動態調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,510地域を使い、231地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.13、東京23区を除く0.13、平均から標準偏差の3倍を超える地域を除く0.14、順位の相関0.17、人口の対数の影響を引く0.13。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "出生率は15〜49歳の女性当たりの出生数で測った。合計特殊出生率は使っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は同じ世代の女性の人数の増減率-7.22%、出生率の変化-12.14%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に208、小さい側に204ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "女性の増減には、死亡のほか、国勢調査の調査漏れの違いも含まれます。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "女性の減り方の区分で出生率の変化の中央値の差は小さく、すべて低下",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,510地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.13。",
+          "value": "correlation"
+        },
+        {
+          "text": "「大きく減った」の中央値は-14.53%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「減っていない」の中央値は-10.9%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:A08-three-generation-children",
+      "issue": "issue:A08",
+      "status": "draft",
+      "stage": "figures",
+      "question": "三世代同居が多い地域ほど、子どもは多いか",
+      "spec": ".claude/scripts/analysis/growth/specs/three-generation-children.json",
+      "script": ".claude/scripts/analysis/growth/a08.ts",
+      "finding": "三世代同居が多い町ほど子どもが多い、とは言えない。女性千人当たりの子どもの中央値は三世代世帯が少ない区分で93.63人、多い区分で92.77人とほぼ同じで、相関係数は-0.04だった。",
+      "caveats": [
+        "対象は1,523地域で、値がそろわない218地域は含みません。",
+        "子どもの数は0〜4歳の人数を15〜49歳の女性の数で割った値で、出生率そのものではない。",
+        "三世代世帯は住んでいる世帯の形で、近くに住む祖父母の手助けは含まれない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "three-generation-households-children-municipalities",
+        "titleHint": "三世代同居の多い町は、子どもも多いのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/living-housing",
+            "label": "暮らし・住まいのテーマ"
+          },
+          {
+            "href": "/ranking/total-fertility-rate",
+            "label": "合計特殊出生率のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/births",
+            "label": "出生数を市区町村で見る"
+          },
+          {
+            "href": "/ranking/total-fertility-rate",
+            "label": "合計特殊出生率を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "三世代同居",
+        "子ども"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "三世代世帯の割合で3区分した女性千人当たりの0〜4歳の子どもの中央値は93.63人、91.87人、92.77人。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "世帯の型と年齢別の人口は総務省の2020年国勢調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,523地域を使い、218地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体-0.04、東京23区を除く-0.06、平均から標準偏差の3倍を超える地域を除く-0.03、順位の相関-0.03、人口の対数の影響を引く-0.09。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "子どもの多さは0〜4歳の女の子の数を15〜49歳の女性当たりで測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は三世代世帯の割合6.29%、女性千人当たりの0〜4歳の子ども92.73人。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に256、小さい側に239ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "0〜4歳の子どもの数は女性の子どもを数えた値で、男の子を含まない指標です。町の間の比較には使えますが、子どもの総数ではありません。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "三世代世帯の区分で女性当たりの子どもの中央値はほぼ同じ",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,523地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は-0.04。",
+          "value": "correlation"
+        },
+        {
+          "text": "「少ない」の中央値は93.63人。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「多い」の中央値は92.77人。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:B06-1-young-women-jobs",
+      "issue": "issue:B06-1",
+      "status": "draft",
+      "stage": "figures",
+      "question": "若い女性が大都市へ出ていくのは地元に仕事が少ないからか",
+      "spec": ".claude/scripts/analysis/growth/specs/young-women-jobs.json",
+      "script": ".claude/scripts/analysis/growth/b061.ts",
+      "finding": "若い女性の流出は、地元の仕事の少なさだけでは説明できない。昼に人が集まる町でも20代女性の転入超過率の中央値は−8.49%で、昼に人が出ていく町の−9.15%と大きくは変わらない (相関係数0.12)。",
+      "caveats": [
+        "対象は1,321地域で、値がそろわない420地域は含みません。",
+        "昼夜間人口比率は通勤と通学を合わせた人の集まり方で、女性向けの仕事の数ではない。",
+        "移動は2020〜2022年の3年で、感染症の影響を受けた時期を含む。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "young-women-outflow-local-jobs-daytime",
+        "titleHint": "若い女性の流出は、地元に仕事が少ないからなのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/population-dynamics",
+            "label": "人口の動きのテーマ"
+          },
+          {
+            "href": "/ranking/day-time-population-ratio",
+            "label": "昼夜間人口比率のランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/municipalities/ranking/net-migration-aged-20s-female",
+            "label": "20代女性の転入超過を市区町村で見る"
+          },
+          {
+            "href": "/municipalities/ranking/day-time-population-ratio",
+            "label": "昼夜間人口比率を市区町村で見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "若い女性",
+        "仕事"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "昼夜間人口比率で3区分した20代女性の転入超過率の中央値は-9.15%、-12.06%、-8.49%。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "昼夜間人口は総務省の国勢調査、移動は総務省の住民基本台帳人口移動報告の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "1,741地域のうち1,321地域を使い、420地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.12、東京23区を除く0.04、平均から標準偏差の3倍を超える地域を除く0.04、順位の相関0.02、人口の対数の影響を引く0.12。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "地元の仕事の多さは昼夜間人口比率で代わりに測った。求人数や業種は使っていない。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全市区町村の中央値は昼夜間人口比率96.2%、20代女性の転入超過率-9.49%。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある市区町村が大きい側に199、小さい側に228ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "昼間の人口には学生も含まれ、大学のある町は仕事が少なくても比率が高くなります。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "昼に人が集まる区分でも20代女性の流出は他の区分と同じ程度",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は1,321地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.12。",
+          "value": "correlation"
+        },
+        {
+          "text": "「昼に人が出ていく」の中央値は-9.15%。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「昼に人が集まる」の中央値は-8.49%。",
+          "value": "groups.2.medianY"
+        }
+      ]
+    },
+    {
+      "id": "analysis:F08-obesity-car-society",
+      "issue": "issue:F08",
+      "status": "draft",
+      "stage": "figures",
+      "question": "肥満が多い県はどこで、車社会と関係するか",
+      "spec": ".claude/scripts/analysis/growth/specs/obesity-car-society.json",
+      "script": ".claude/scripts/analysis/growth/f08.ts",
+      "finding": "肥満の指標の男性のBMIは岩手県、徳島県、高知県で高い。車社会の県との関係は弱く (相関係数0.23、95%の幅-0.01〜0.41)、人口の規模の影響を引くと-0.01になる。",
+      "caveats": [
+        "対象は47地域で、値がそろわない0地域は含みません。",
+        "国民健康・栄養調査は標本調査で、県ごとの平均の信頼区間は広い。",
+        "BMIは肥満の目安で、体脂肪や内臓脂肪を直接は測らない。",
+        "車の割合は通勤・通学の手段で、日常の運動量そのものではない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "male-bmi-car-commute-prefectures",
+        "titleHint": "肥満が多い県は車社会なのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/health-checkups",
+            "label": "健診・生活習慣のテーマ"
+          },
+          {
+            "href": "/blog/commute-car-train-share-prefecture-gap",
+            "label": "車通勤の割合の記事"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/bmi-male-20to69-age-adjusted",
+            "label": "男性のBMIを県別に見る"
+          },
+          {
+            "href": "/ranking/commute-by-car",
+            "label": "車で通勤・通学する人を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "肥満",
+        "車社会"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "通勤・通学の車の割合で3区分した男性の年齢調整BMIの中央値は23.7kg/m²、24.1kg/m²、24.05kg/m²。",
+          "evidence": "groups",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "BMIは厚生労働省の国民健康・栄養調査、車の割合は総務省の国勢調査の値です。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47地域のうち47地域を使い、0地域は値がそろわず除いた。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "status": "na",
+          "reason": "足して合計になる量の分解ではなく、2つの値の並びを比べる問いのため"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体0.23、東京都を除く0.20、平均から標準偏差の3倍を超える地域を除く0.20、順位の相関0.20、人口の対数の影響を引く-0.01。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "肥満はBMIの年齢調整値、車社会は通勤・通学の車の割合で測った。",
+          "evidence": "medianY",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全都道府県の中央値は通勤・通学の車の割合74.66%、男性の年齢調整BMI24kg/m²。",
+          "evidence": "medianX",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "傾きの逆側にある都道府県が大きい側に6、小さい側に5ある。",
+          "evidence": "counterHigh",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "国民健康・栄養調査は標本調査で、県ごとの値の幅は広く、小さな差は偶然の範囲に入ります。",
+          "evidence": "interval",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "車の割合の区分でBMIの中央値の差は小さい",
+          "evidence": "groups",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "対象は47地域。",
+          "value": "n"
+        },
+        {
+          "text": "相関係数は0.23。",
+          "value": "correlation"
+        },
+        {
+          "text": "「車が少ない」の中央値は23.7kg/m²。",
+          "value": "groups.0.medianY"
+        },
+        {
+          "text": "「車が多い」の中央値は24.05kg/m²。",
+          "value": "groups.2.medianY"
+        }
+      ]
     }
   ]
 }

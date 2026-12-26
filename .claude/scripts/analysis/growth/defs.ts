@@ -87,7 +87,7 @@ export const DEFS: Record<string, Def> = {
     x: (v) => pct(v("farms", 2019), v("farms", 2009)), y: (v) => pct(v("output", 2019), v("output", 2009)) },
   "stores": { level: "city", metrics: [m("pop", "total-population", 2010, 2020), m("stores", "food-store-count", 2009, 2021)],
     x: (v) => pct(v("pop", 2020), v("pop", 2010)), y: (v) => ((v("stores", 2009) ?? 0) >= 20 ? pct(v("stores", 2021), v("stores", 2009)) : null) },
-  "i15": { level: "city", metrics: [m("pop", "total-population", 2010, 2020), m("road", "road-bridge-expense-municipal", 2018, 2019, 2020, 2021, 2022)],
+  "i15": { level: "city", metrics: [m("pop", "total-population", 2010, 2020), m("road", "road-bridge-expense-municipal", 2018, 2019, 2020, 2021, 2022), m("future", "projected-population-2050-city", 2023)],
     x: (v) => pct(v("pop", 2020), v("pop", 2010)), y: (v) => div(avg(v, "road", [2018, 2019, 2020, 2021, 2022]), v("pop", 2020)) },
   "j03": { level: "city", metrics: [m("disaster", "disaster-recovery-expense-municipal", 2011, 2012, 2013, 2014, 2015), m("move", "moving-in-excess-rate-japanese", 2010, 2020), m("pop", "total-population", 2010)],
     x: (v) => div(total(v, "disaster", [2011, 2012, 2013, 2014, 2015]), v("pop", 2010)), y: (v) => { const a = v("move", 2020), b = v("move", 2010); return a === null || b === null ? null : a - b; } },

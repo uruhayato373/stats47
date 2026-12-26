@@ -1,0 +1,54 @@
+{
+  "question": "F08 肥満が多い県はどこで、車社会と関係するか",
+  "metrics": [
+    {
+      "alias": "car",
+      "key": "commute-by-car",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "train",
+      "key": "commute-by-train",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "bus",
+      "key": "commute-by-bus",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "bike",
+      "key": "commute-by-bicycle",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "moto",
+      "key": "commute-by-motorcycle",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "foot",
+      "key": "commute-on-foot",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "bmi",
+      "key": "bmi-male-20to69-age-adjusted",
+      "years": [
+        2024
+      ]
+    }
+  ]
+}

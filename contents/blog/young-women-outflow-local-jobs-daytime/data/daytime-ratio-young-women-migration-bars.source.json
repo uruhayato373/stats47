@@ -1,0 +1,22 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/day-time-population-ratio/cities.json + r2:app/stats/net-migration-aged-20s-female/cities.json",
+  "transform": "昼夜間人口比率で市区町村を3区分し、区分ごとの20代女性の3年の転入超過率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "areaScope": {
+    "level": "municipality",
+    "wardMode": "merged",
+    "within": {
+      "kind": "nation"
+    }
+  },
+  "displaySources": [
+    {
+      "label": "国勢調査",
+      "surveyId": "census"
+    },
+    {
+      "label": "住民基本台帳人口移動報告"
+    }
+  ]
+}

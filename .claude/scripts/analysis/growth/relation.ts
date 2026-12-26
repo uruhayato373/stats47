@@ -31,6 +31,8 @@ export interface RelationConfig {
   closing: string;
   figure: { name: string; title: string; reads: string; meta: string; source: string; transform: string; displaySources: Array<{ label: string; surveyId?: string }> };
   measurement: string;
+  /** 指標の外の表 (e-Stat) を先に読む */
+  prepare?(): Promise<void>;
   /** 関係の計算の外で本文に使う値 (海の無い県など) */
   extra?(data: Map<string, Map<string, Obs>>, size: Map<string, Obs>): Record<string, unknown>;
 }
@@ -51,6 +53,7 @@ export function relationAnalysis(c: RelationConfig): Analysis<R> {
     key: c.key, issue: c.issue, slug: c.slug, question: c.question, titleHint: c.title, typeReason: c.typeReason,
     questionTerms: c.questionTerms, metrics: c.metrics, links: c.links, sourceLinks: c.sourceLinks,
     async run() {
+      await c.prepare?.();
       const data = new Map<string, Map<string, Obs>>();
       for (const m of c.metrics) data.set(m.alias, await load(m.key, c.level));
       const size = await load("total-population", c.level);

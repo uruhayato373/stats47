@@ -1272,6 +1272,414 @@
         ],
         "unit": "%"
       }
+    },
+    {
+      "id": "figure:I15-population-change-road-spending-bars",
+      "analysis": "analysis:I15-road-maintenance-population",
+      "template": "grouped-bar",
+      "title": "人口の増減と道路橋りょう費",
+      "reads": "人口が大きく減った区分ほど1人当たりの支出の中央値が大きい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "total-population",
+          "year": 2010
+        },
+        {
+          "key": "total-population",
+          "year": 2020
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2018
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2019
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2020
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2021
+        },
+        {
+          "key": "road-bridge-expense-municipal",
+          "year": 2022
+        },
+        {
+          "key": "projected-population-2050-city",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "population-decline-road-bridge-spending",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "population-change-road-spending-bars",
+        "meta": "1人当たり道路橋りょう費の中央値（千円）・2018〜2022年度",
+        "source": "地方財政状況調査・国勢調査",
+        "transform": "2010〜2020年の人口の増減率で市区町村を3区分し、区分ごとの1人当たり道路橋りょう費 (2018〜2022年度の平均) の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "人口の増減と道路橋りょう費",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "1人当たりの道路橋りょう費",
+            "field": "medianY"
+          }
+        ],
+        "unit": "千円"
+      }
+    },
+    {
+      "id": "figure:J03-disaster-cost-migration-change-bars",
+      "analysis": "analysis:J03-disaster-migration",
+      "template": "grouped-bar",
+      "title": "災害復旧費と転入超過率の変化",
+      "reads": "復旧費の区分で転入超過率の変化の中央値の差は小さい",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2011
+        },
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2012
+        },
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2013
+        },
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2014
+        },
+        {
+          "key": "disaster-recovery-expense-municipal",
+          "year": 2015
+        },
+        {
+          "key": "moving-in-excess-rate-japanese",
+          "year": 2010
+        },
+        {
+          "key": "moving-in-excess-rate-japanese",
+          "year": 2020
+        },
+        {
+          "key": "total-population",
+          "year": 2010
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "disaster-recovery-cost-outmigration",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "disaster-cost-migration-change-bars",
+        "meta": "転入超過率の変化の中央値（ポイント）・{n}市区町村",
+        "source": "地方財政状況調査・住民基本台帳人口移動報告",
+        "transform": "1人当たりの災害復旧費 (2011〜2015年度) で市区町村を3区分し、区分ごとの転入超過率の変化 (2010→2020年) の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "地方財政状況調査"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "災害復旧費と転入超過率の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "転入超過率の変化",
+            "field": "medianY"
+          }
+        ],
+        "unit": "ポイント"
+      }
+    },
+    {
+      "id": "figure:A07-young-women-change-birth-rate-bars",
+      "analysis": "analysis:A07-young-women-outflow-fertility",
+      "template": "grouped-bar",
+      "title": "若い女性の増減と出生率の変化",
+      "reads": "女性の減り方の区分で出生率の変化の中央値の差は小さく、すべて低下",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2014
+        },
+        {
+          "key": "births",
+          "year": 2015
+        },
+        {
+          "key": "births",
+          "year": 2016
+        },
+        {
+          "key": "births",
+          "year": 2019
+        },
+        {
+          "key": "births",
+          "year": 2020
+        },
+        {
+          "key": "births",
+          "year": 2021
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "young-women-outflow-birth-rate-change",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "young-women-change-birth-rate-bars",
+        "meta": "女性当たり出生数の変化の中央値（%）・2015年から2020年",
+        "source": "国勢調査・人口動態調査",
+        "transform": "2015年に15〜34歳の女性が2020年に20〜39歳になった人数の増減率で市区町村を3区分し、区分ごとの15〜49歳女性当たり出生数の変化の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "人口動態調査"
+          }
+        ],
+        "alt": "若い女性の増減と出生率の変化",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "出生率の変化",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:A08-three-generation-share-children-bars",
+      "analysis": "analysis:A08-three-generation-children",
+      "template": "grouped-bar",
+      "title": "三世代世帯の割合と子どもの数",
+      "reads": "三世代世帯の区分で女性当たりの子どもの中央値はほぼ同じ",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "births",
+          "year": 2020
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "three-generation-households-children-municipalities",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "three-generation-share-children-bars",
+        "meta": "女性千人当たり0〜4歳の女児の中央値（人）・2020年",
+        "source": "国勢調査",
+        "transform": "一般世帯に占める三世代世帯の割合で市区町村を3区分し、区分ごとの15〜49歳女性千人当たり0〜4歳女児数の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "三世代世帯の割合と子どもの数",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "女性千人当たりの0〜4歳の子ども",
+            "field": "medianY"
+          }
+        ],
+        "unit": "人"
+      }
+    },
+    {
+      "id": "figure:B06-1-daytime-ratio-young-women-migration-bars",
+      "analysis": "analysis:B06-1-young-women-jobs",
+      "template": "grouped-bar",
+      "title": "昼夜間人口と20代女性の移動",
+      "reads": "昼に人が集まる区分でも20代女性の流出は他の区分と同じ程度",
+      "scope": "municipality",
+      "metrics": [
+        {
+          "key": "day-time-population-ratio",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-20s-female",
+          "year": 2020
+        },
+        {
+          "key": "net-migration-aged-20s-female",
+          "year": 2021
+        },
+        {
+          "key": "net-migration-aged-20s-female",
+          "year": 2022
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "young-women-outflow-local-jobs-daytime",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "daytime-ratio-young-women-migration-bars",
+        "meta": "20代女性の転入超過率の中央値（%）・2020〜2022年",
+        "source": "国勢調査・住民基本台帳人口移動報告",
+        "transform": "昼夜間人口比率で市区町村を3区分し、区分ごとの20代女性の3年の転入超過率の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          },
+          {
+            "label": "住民基本台帳人口移動報告"
+          }
+        ],
+        "alt": "昼夜間人口と20代女性の移動",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "20代女性の転入超過率",
+            "field": "medianY"
+          }
+        ],
+        "unit": "%"
+      }
+    },
+    {
+      "id": "figure:F08-car-commute-male-bmi-bars",
+      "analysis": "analysis:F08-obesity-car-society",
+      "template": "grouped-bar",
+      "title": "車の割合と男性のBMI",
+      "reads": "車の割合の区分でBMIの中央値の差は小さい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "commute-by-car",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-train",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-bus",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-bicycle",
+          "year": 2020
+        },
+        {
+          "key": "commute-by-motorcycle",
+          "year": 2020
+        },
+        {
+          "key": "commute-on-foot",
+          "year": 2020
+        },
+        {
+          "key": "bmi-male-20to69-age-adjusted",
+          "year": 2024
+        }
+      ],
+      "supports": [
+        "groups.0.medianY",
+        "groups.2.medianY"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "male-bmi-car-commute-prefectures",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "car-commute-male-bmi-bars",
+        "meta": "男性の年齢調整BMIの中央値・BMIは2024年",
+        "source": "国民健康・栄養調査・国勢調査",
+        "transform": "通勤・通学の車の割合で47都道府県を3区分し、区分ごとの男性BMI (年齢調整値) の中央値を計算する",
+        "displaySources": [
+          {
+            "label": "国民健康・栄養調査"
+          },
+          {
+            "label": "国勢調査",
+            "surveyId": "census"
+          }
+        ],
+        "alt": "車の割合と男性のBMI",
+        "rows": "groups",
+        "category": "label",
+        "series": [
+          {
+            "label": "男性の年齢調整BMI",
+            "field": "medianY"
+          }
+        ],
+        "unit": "kg/m²"
+      }
     }
   ]
 }
