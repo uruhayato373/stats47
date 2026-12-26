@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "traffic-accidents-party-a-age-75-plus-per-100k",
+  "year": "2025",
+  "unit": "件",
+  "label": "第1当事者が75歳以上の交通事故発生件数",
+  "source": "r2:app/ranking/traffic-accidents-party-a-age-75-plus-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug snow-weather-traffic-accidents-per-100k-top10-overlap-prefecture-gap --keys traffic-accidents-party-a-age-75-plus-per-100k --year 2025"
+}

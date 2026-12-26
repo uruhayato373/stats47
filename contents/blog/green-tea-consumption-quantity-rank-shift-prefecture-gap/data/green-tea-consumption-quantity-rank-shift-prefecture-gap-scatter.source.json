@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "green-tea-consumption-quantity",
+  "yKey": "green-tea-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/green-tea-consumption-quantity/values.json × r2:app/ranking/green-tea-consumption-expenditure/values.json",
+  "label": "緑茶消費量と緑茶への支出",
+  "pearsonR": 0.6797366984599205,
+  "axes": {
+    "x": {
+      "metricKey": "green-tea-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "green-tea-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

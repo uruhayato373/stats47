@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "commuters-to-other-prefecture",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "commuters-to-other-municipality-same-prefecture",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "他県への通勤・通学者数と県内他市区町村への通勤・通学者数",
+  "unit": "人",
+  "year": "2020"
+}

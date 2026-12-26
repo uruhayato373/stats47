@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-tax-collected",
+  "year": "2022",
+  "unit": "百万円",
+  "label": "国税収納済額",
+  "source": "r2:app/ranking/national-tax-collected/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-tax-collected-rank-shift-prefecture-gap --keys national-tax-collected --year 2022"
+}

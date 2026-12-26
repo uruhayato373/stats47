@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "practical-nurse-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "doctor-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "准看護師の平均年収から医師の平均年収を引いた差",
+  "unit": "万円",
+  "year": "2023"
+}

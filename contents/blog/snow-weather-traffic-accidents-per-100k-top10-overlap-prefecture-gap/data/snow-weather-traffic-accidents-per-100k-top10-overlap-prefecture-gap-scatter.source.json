@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "snow-weather-traffic-accidents-per-100k",
+  "yKey": "traffic-accidents-party-a-age-75-plus-per-100k",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/snow-weather-traffic-accidents-per-100k/values.json × r2:app/ranking/traffic-accidents-party-a-age-75-plus-per-100k/values.json",
+  "label": "降雪時（雪・みぞれ・ひょう）の交通事故発生件数と第1当事者が75歳以上の交通事故発生件数",
+  "pearsonR": -0.09737680394732522,
+  "axes": {
+    "x": {
+      "metricKey": "snow-weather-traffic-accidents-per-100k",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "traffic-accidents-party-a-age-75-plus-per-100k",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

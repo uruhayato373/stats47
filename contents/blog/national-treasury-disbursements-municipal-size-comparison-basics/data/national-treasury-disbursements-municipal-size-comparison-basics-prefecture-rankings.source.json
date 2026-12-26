@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-treasury-disbursements-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "国庫支出金",
+  "source": "r2:app/ranking/national-treasury-disbursements-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-treasury-disbursements-municipal-size-comparison-basics --keys national-treasury-disbursements-municipal --year 2022"
+}

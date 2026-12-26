@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "green-tea-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "緑茶消費量",
+  "source": "r2:app/ranking/green-tea-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug green-tea-consumption-quantity-rank-shift-prefecture-gap --keys green-tea-consumption-quantity --year 2025"
+}

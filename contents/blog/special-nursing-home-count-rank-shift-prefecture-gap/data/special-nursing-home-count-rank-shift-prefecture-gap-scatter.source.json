@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "special-nursing-home-count",
+  "yKey": "geriatric-health-facility-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/special-nursing-home-count/values.json × r2:app/ranking/geriatric-health-facility-count/values.json",
+  "label": "介護老人福祉施設数と介護老人保健施設数",
+  "pearsonR": 0.9567210002915061,
+  "axes": {
+    "x": {
+      "metricKey": "special-nursing-home-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "geriatric-health-facility-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
