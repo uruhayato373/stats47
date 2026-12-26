@@ -586,3 +586,23 @@ tasks: [GROWTH-QUEUE-01]
 |`vinegar-consumption-quantity-prefecture-gap`|1277→1781|上位が毎年入れ替わる|`vinegar-consumption-quantity` (ml) 2021〜2025: 今年1位 鹿児島県 2,447 (5位以内2回)、平均1位 鹿児島県 2,209、rotating|首位は年ごとに入れ替わり、鹿児島県の首位は2021年以来です。5年の平均では、鹿児島県が長野県をわずかに上回って最も多くなります。|
 |`washing-machine-consumption-quantity-prefecture-gap`|1334→1749|今年だけ|`washing-machine-consumption-quantity` (台) 2021〜2025: 今年1位 岩手県 0.105 (5位以内1回)、平均1位 愛媛県 0.089、this-year-only|洗濯機を買った台数で岩手県が先頭に立ったのはこの5年で初めてで、それまでの4年は19位以下でした。|
 |`western-food-dining-consumption-expenditure-prefecture-gap`|1189→1625|今年だけ|`western-food-dining-consumption-expenditure` (円) 2021〜2025: 今年1位 京都府 26,463 (5位以内2回)、平均1位 栃木県 19,019、rotating|京都府の首位は今年が初めてで、2021年から2023年は20位以下でした。5年を通じて多いのは栃木県です。|
+
+## 下書き審査の指摘の処置 (2026-12-26)
+
+blog-critic の指摘が付いた下書き (要修正 50本、合格でも重い指摘が残る 42本) と、図の年の書き方・出典の誤り 31本を直した。要修正のうち 3本 (`information-communication-coefficient-ranking`、`real-disposable-income-reversal`、`soba-udon-dining-consumption-expenditure-prefecture-gap`) は前の修正で指摘が解けていたので本文を変えていない。`review.md` は書き換えていないので、再審査はこれから。公開はしていない。
+
+### 直していないもの
+
+|slug|指摘|理由|
+|---|---|---|
+|`household-spending-prefecture-gap`|散布図の出典が「社会・人口統計体系」のまま|散布図の出典は指標の定義の出典名から作られ、図の JSON の指定が効かない|
+|`vacant-house-crisis`、`vacant-housing-rate-vs-dependent-population-index`、`vacant-housing-aging-correlation`|散布図の出典に「社会・人口統計体系」が残る (2025年の値は国勢調査)|同上|
+
+### 検査で止まるまま残るもの
+
+|slug|止まる理由|次に要る作業|
+|---|---|---|
+|`cc-estat-10-wage-box-plot`、`divorces-prefecture-gap`|`STATS_TABLE_UNVERIFIED`|`data/estat/meta/` の控えを `fetch-estat-meta.mjs --full --ids 0003426933,0003411861` で取り直す|
+|`municipality-count-prefecture-gap`、`pachinko-shop-density-per-10k-vs-dependent-population-index`、`railway-station-count-prefecture-gap`|本文が1,600字に届かない|問いに答える値を足せるまで字数合わせをしない|
+
+`pachinko-shop-density-per-10k-vs-high-school-students-per` は年の書き方と図だけを直した。本文は図の値 (教員1人当たりの生徒数) を「人口に占める高校生の比率」と読んでおり、公開の前に書き直しが要る。
