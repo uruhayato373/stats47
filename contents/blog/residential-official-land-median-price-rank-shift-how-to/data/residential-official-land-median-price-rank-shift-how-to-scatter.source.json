@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "residential-official-land-median-price",
+  "yKey": "residential-land-transaction-median-price",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円/m2 × 円/m2",
+  "source": "r2:app/ranking/residential-official-land-median-price/values.json × r2:app/ranking/residential-land-transaction-median-price/values.json",
+  "label": "住宅地の公示価格中央値（100〜300㎡未満）と住宅地の取引単価中央値（100〜300㎡未満）",
+  "pearsonR": 0.9845239349751583,
+  "axes": {
+    "x": {
+      "metricKey": "residential-official-land-median-price",
+      "year": "2025年1月1日",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "residential-land-transaction-median-price",
+      "year": "2025年中",
+      "proof": "values"
+    }
+  }
+}

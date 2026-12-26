@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "traffic-accident-count",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "traffic-accident-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "交通事故発生件数の増減",
+  "unit": "件",
+  "year": "2024"
+}

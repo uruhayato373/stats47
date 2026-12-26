@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "hobby-participation-rate-cinema",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "hobby-participation-rate-home-movie",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "中央50%の幅の比較",
+  "unit": "％",
+  "year": "2021"
+}

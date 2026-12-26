@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "traffic-accident-count",
+  "year": "2019",
+  "unit": "件",
+  "label": "交通事故発生件数",
+  "source": "r2:app/ranking/traffic-accident-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug traffic-accident-count-five-year-change-prefecture-gap --keys traffic-accident-count --year 2019"
+}

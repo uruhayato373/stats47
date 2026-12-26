@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "perm-consumption-quantity",
+  "year": "2025",
+  "unit": "回",
+  "label": "パーマネント代消費量",
+  "source": "r2:app/ranking/perm-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug perm-consumption-quantity-middle-half-prefecture-gap --keys perm-consumption-quantity --year 2025"
+}

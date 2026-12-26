@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "cooking-oil-consumption-quantity",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "g"
+    },
+    {
+      "rankingKey": "cooking-oil-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "g"
+    },
+    {
+      "rankingKey": "cooking-oil-consumption-expenditure",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "cooking-oil-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "displaySources": [
+    {
+      "label": "家計調査"
+    }
+  ],
+  "label": "食用油消費量の増減と食用油への支出の増減",
+  "pearsonR": 0.2945556744564047,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

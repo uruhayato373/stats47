@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "births-mother-age40plus",
+  "year": "2024",
+  "unit": "人",
+  "label": "母が40歳以上の出生数",
+  "source": "r2:app/ranking/births-mother-age40plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug births-mother-under25-size-comparison-prefecture-gap --keys births-mother-age40plus --year 2024"
+}
