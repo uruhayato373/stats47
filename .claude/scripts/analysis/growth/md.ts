@@ -37,7 +37,7 @@ export interface Words {
 
 export const robustnessText = (r: Relation, w: Words) => `全${w.area}の相関係数は${n(r.correlation, 2)}でした。${w.area}を取り直す計算を2,000回くり返すと、95%の幅は${n(r.interval.low, 2)}から${n(r.interval.high, 2)}です。条件を変えた結果は次のとおりです。
 
-${r.robustness.slice(1).map((c) => `- ${c.case}と、${n(c.n)}${w.area}で${n(c.r, 2)}です`).join("\n")}
+${r.robustness.slice(1).map((c) => `- 条件「${c.case}」では、${n(c.n)}${w.area}で${n(c.r, 2)}です`).join("\n")}
 
 ${Math.sign(r.robustness[0].r) !== 0 && r.robustness.every((c) => Math.sign(c.r) === Math.sign(r.correlation) && Math.abs(c.r) >= Math.max(0.2, Math.abs(r.correlation) * 0.6))
   ? "どの条件でも符号は変わらず、大きさも大きくは弱まりませんでした。"
