@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "new-rental-starts",
+  "yKey": "new-rented-housing-ratio",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "戸 × ％",
+  "source": "r2:app/ranking/new-rental-starts/values.json × r2:app/ranking/new-rented-housing-ratio/values.json",
+  "label": "着工新設貸家数と着工新設貸家比率",
+  "pearsonR": 0.559004201737915,
+  "axes": {
+    "x": {
+      "metricKey": "new-rental-starts",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "new-rented-housing-ratio",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "avg-salary-admin-prefecture",
+  "yKey": "overtime-pay-admin-prefecture",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/avg-salary-admin-prefecture/values.json × r2:app/ranking/overtime-pay-admin-prefecture/values.json",
+  "label": "一般行政職平均給与月額と一般行政職時間外勤務手当",
+  "pearsonR": 0.6533263460071878,
+  "axes": {
+    "x": {
+      "metricKey": "avg-salary-admin-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "overtime-pay-admin-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

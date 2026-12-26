@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "daily-steps-female-20to64-age-adjusted",
+  "year": "2024",
+  "unit": "歩/日",
+  "label": "女性の歩数（20〜64歳・年齢調整値）",
+  "source": "r2:app/ranking/daily-steps-female-20to64-age-adjusted/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug daily-steps-female-20to64-age-adjusted-middle-half-prefecture-gap --keys daily-steps-female-20to64-age-adjusted --year 2024"
+}

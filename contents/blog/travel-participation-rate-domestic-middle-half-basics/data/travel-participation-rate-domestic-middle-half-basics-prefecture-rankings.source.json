@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "travel-participation-rate-domestic",
+  "year": "2021",
+  "unit": "％",
+  "label": "国内旅行の行動者率",
+  "source": "r2:app/ranking/travel-participation-rate-domestic/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug travel-participation-rate-domestic-middle-half-basics --keys travel-participation-rate-domestic --year 2021"
+}

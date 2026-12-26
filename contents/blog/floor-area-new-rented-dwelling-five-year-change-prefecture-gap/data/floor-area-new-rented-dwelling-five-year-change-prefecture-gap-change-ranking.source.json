@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "floor-area-new-rented-dwelling",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ2"
+    },
+    {
+      "rankingKey": "floor-area-new-rented-dwelling",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ2"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "着工新設貸家住宅の床面積の増減",
+  "unit": "ｍ2",
+  "year": "2024"
+}

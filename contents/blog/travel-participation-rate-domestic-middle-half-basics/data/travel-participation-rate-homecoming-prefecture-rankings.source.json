@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "travel-participation-rate-homecoming",
+  "year": "2021",
+  "unit": "％",
+  "label": "帰省・訪問などの旅行の行動者率",
+  "source": "r2:app/ranking/travel-participation-rate-homecoming/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug travel-participation-rate-domestic-middle-half-basics --keys travel-participation-rate-homecoming --year 2021"
+}

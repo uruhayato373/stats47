@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "daily-steps-female-20to64-age-adjusted",
+      "year": "2024",
+      "sourceName": "国民健康・栄養調査",
+      "unit": "歩/日"
+    },
+    {
+      "rankingKey": "daily-steps-male-20to64-age-adjusted",
+      "year": "2024",
+      "sourceName": "国民健康・栄養調査",
+      "unit": "歩/日"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "中央50%の幅の比較",
+  "unit": "歩/日",
+  "year": "2024"
+}
