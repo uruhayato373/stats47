@@ -1864,3 +1864,15 @@ b1000-g05-b1-12262319,2026-12-26,drinking-out-consumption-expenditure-four-group
 b1000-g05-b1-12262319,2026-12-26,single-person-household-ratio-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44949,21644,0.3962,pass,PASS,146
 b1000-g05-b1-12262319,2026-12-26,health-checkup-fast-eating-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21091,7263,0.1570,pass,PASS,51
 b1000-g05-b1-12262319,2026-12-26,education-expenditure-total-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,62071,33526,0.5835,pass,PASS,240
+b1000-g06-a1-12262323,2026-12-26,wholesale-employees-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50779,15679,0.3599,pass,REVISE,107
+b1000-g06-a1-12262323,2026-12-26,workers-in-own-municipality-male-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,36344,20383,0.3492,pass,PASS,152
+b1000-g06-a1-12262323,2026-12-26,training-gym-public-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56623,21908,0.4455,pass,PASS,158
+b1000-g06-a1-12262323,2026-12-26,nursery-teacher-annual-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,23539,6077,0.1549,reject,,41
+b1000-g06-a1-12262323,2026-12-26,happoshu-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39376,14940,0.3069,pass,PASS,111
+b1000-g06-a1-12262323,2026-12-26,chinese-noodles-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16689,5658,0.1233,pass,PASS,43
+b1000-g06-a1-12262323,2026-12-26,gender-wage-gap-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37624,15394,0.3044,pass,PASS,108
+b1000-g06-a1-12262323,2026-12-26,psychiatric-bed-count-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,46082,19811,0.3824,pass,PASS,147
+b1000-g06-a1-12262323,2026-12-26,commuter-ratio-to-other-municipalities-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36509,17067,0.3167,pass,PASS,128
+b1000-g06-a1-12262323,2026-12-26,curry-roux-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,73234,29410,0.5870,pass,PASS,209
+b1000-g06-a1-12262323,2026-12-26,special-nursing-home-capacity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34631,11694,0.2554,pass,PASS,84
+b1000-g06-a1-12262323,2026-12-26,public-hall-count-per-million-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50408,21352,0.4151,pass,PASS,154

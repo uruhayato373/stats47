@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "gender-wage-gap",
+  "yKey": "female-scheduled-earnings",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "% × 千円",
+  "source": "r2:app/ranking/gender-wage-gap/values.json × r2:app/ranking/female-scheduled-earnings/values.json",
+  "label": "男女間賃金格差（女性/男性）と女性所定内給与額",
+  "pearsonR": -0.3364309012162214,
+  "axes": {
+    "x": {
+      "metricKey": "gender-wage-gap",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "female-scheduled-earnings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

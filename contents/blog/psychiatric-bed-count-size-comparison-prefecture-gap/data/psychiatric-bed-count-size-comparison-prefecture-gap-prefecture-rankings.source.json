@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "psychiatric-bed-count",
+  "year": "2023",
+  "unit": "床",
+  "label": "精神病床数",
+  "source": "r2:app/ranking/psychiatric-bed-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug psychiatric-bed-count-size-comparison-prefecture-gap --keys psychiatric-bed-count --year 2023"
+}

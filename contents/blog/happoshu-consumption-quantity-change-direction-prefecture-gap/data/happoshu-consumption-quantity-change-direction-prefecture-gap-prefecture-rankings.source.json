@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "happoshu-consumption-quantity",
+  "year": "2025",
+  "unit": "l",
+  "label": "発泡酒・ビール風アルコール飲料消費量",
+  "source": "r2:app/ranking/happoshu-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug happoshu-consumption-quantity-change-direction-prefecture-gap --keys happoshu-consumption-quantity --year 2025"
+}

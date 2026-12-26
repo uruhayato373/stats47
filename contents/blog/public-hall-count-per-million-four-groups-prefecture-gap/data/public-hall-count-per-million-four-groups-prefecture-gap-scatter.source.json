@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-hall-count-per-million",
+  "yKey": "library-count-per-million",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "館 × 館",
+  "source": "r2:app/ranking/public-hall-count-per-million/values.json × r2:app/ranking/library-count-per-million/values.json",
+  "label": "公民館数と図書館数",
+  "pearsonR": 0.6486816680255547,
+  "axes": {
+    "x": {
+      "metricKey": "public-hall-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

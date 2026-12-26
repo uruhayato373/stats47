@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "training-gym-public",
+  "year": "2021",
+  "unit": "施設",
+  "label": "トレーニング場数（公共）",
+  "source": "r2:app/ranking/training-gym-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug training-gym-public-difference-prefecture-gap --keys training-gym-public --year 2021"
+}

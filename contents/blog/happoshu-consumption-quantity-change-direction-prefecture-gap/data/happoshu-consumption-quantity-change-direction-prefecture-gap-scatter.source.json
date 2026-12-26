@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "happoshu-consumption-quantity",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "l"
+    },
+    {
+      "rankingKey": "happoshu-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "l"
+    },
+    {
+      "rankingKey": "happoshu-consumption-expenditure",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "happoshu-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "displaySources": [
+    {
+      "label": "家計調査"
+    }
+  ],
+  "label": "発泡酒・ビール風アルコール飲料消費量の増減と発泡酒・ビール風アルコール飲料への支出の増減",
+  "pearsonR": 0.9673198331775013,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

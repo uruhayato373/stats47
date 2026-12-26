@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "training-gym-public",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "training-gym-count-private",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "A − B",
+  "label": "トレーニング場数（公共）からトレーニング場数（民間）を引いた差",
+  "unit": "施設",
+  "year": "2021"
+}

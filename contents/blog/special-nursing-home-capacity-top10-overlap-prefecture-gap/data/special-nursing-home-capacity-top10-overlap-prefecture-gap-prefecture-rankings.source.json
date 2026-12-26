@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "special-nursing-home-capacity",
+  "year": "2023",
+  "unit": "人",
+  "label": "介護老人福祉施設定員数",
+  "source": "r2:app/ranking/special-nursing-home-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug special-nursing-home-capacity-top10-overlap-prefecture-gap --keys special-nursing-home-capacity --year 2023"
+}
