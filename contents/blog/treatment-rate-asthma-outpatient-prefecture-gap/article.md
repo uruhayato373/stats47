@@ -4,7 +4,7 @@ seoTitle: "喘息の受療率（外来）都道府県ランキング｜2023年�
 description: 同じ喘息でも、外来にかかる人の割合は住む地域で大きく違います。2023年の都道府県データから、上位と下位の顔ぶれ、地理的な偏り、数字の背景として考えられる要因を読み解きます。
 slug: treatment-rate-asthma-outpatient-prefecture-gap
 publishedAt: 2026-12-07
-published: true
+published: false
 tags: []
 ---
 

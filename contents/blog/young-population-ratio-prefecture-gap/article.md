@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口割合の都道府県ランキング（2025年）沖
 description: 同じ日本でも、子どもの割合には大きな開きがあります。2025年の都道府県データから、上位と下位の顔ぶれ、地理的な偏り、背景として考えられる要因を読み解きます。
 slug: young-population-ratio-prefecture-gap
 publishedAt: 2026-12-07
-published: true
+published: false
 tags: []
 ---
 

@@ -1,4 +1,4 @@
-<!-- data-source: unmarried-tfr-scatter-scatter.json | generated: 2026-12-25T03:36:43.883Z -->
+<!-- data-source: unmarried-tfr-scatter-scatter.json | generated: 2026-12-26T06:43:52.128Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="未婚者割合と合計特殊出生率・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="944.1818181818181" y="1101.2068965517242" text-anchor="end" font-size="32" font-weight="700">東京都</text><text x="607.2208032118156" y="1014.1743564837302" text-anchor="start" font-size="32" font-weight="700">宮城県</text><text x="538.6913240909139" y="1003.2952889752308" text-anchor="end" font-size="32" font-weight="700">北海道</text><text x="450.78248194281406" y="328.7931034482758" text-anchor="start" font-size="32" font-weight="700">沖縄県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">未婚者割合（%）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">合計特殊出生率</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系・人口動態統計</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：国勢調査・人口動態統計</text>
     </g></svg>

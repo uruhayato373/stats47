@@ -58,7 +58,11 @@ export function lintFigureDefinition(charts, definitionOf = readMetricDefinition
 
     const expected = { fiscal: "年度", calendar: "年" }[definition.yearFormat];
     const labels = [json?.title, json?.subtitle].filter((x) => typeof x === "string").join(" ");
-    const wrong = [...labels.matchAll(/(?<![\d,.])((?:19|20)\d{2})\s*年(度)?/g)].find((m) => expected && (m[2] ? "年度" : "年") !== expected);
+    // 計算した図は、分母など別の指標の年も見出しに書く。この指標の年だけを見る。
+    const ownYear = source?.kind === "calculated" ? String(json?.year ?? source.year ?? "") : null;
+    const wrong = [...labels.matchAll(/(?<![\d,.])((?:19|20)\d{2})\s*年(度)?/g)].find(
+      (m) => expected && (!ownYear || ownYear.includes(m[1])) && (m[2] ? "年度" : "年") !== expected
+    );
     if (wrong) hits.push({ base, kind: "year", found: `${wrong[1]}年${wrong[2] ?? ""}`, expected: `${wrong[1]}${expected}` });
 
     const year = Number(String(json?.year ?? source?.year ?? "").match(/^\d{4}/)?.[0]);

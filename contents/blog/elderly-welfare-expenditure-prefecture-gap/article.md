@@ -13,8 +13,8 @@ tags:
   - 介護
   - 高齢者
 publishedAt: 2026-11-23
-updatedAt: 2026-11-23
-published: true
+updatedAt: 2026-12-26
+published: false
 ogImage: /blog/elderly-welfare-expenditure-prefecture-gap/og.png
 ---
 

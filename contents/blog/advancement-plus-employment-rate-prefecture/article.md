@@ -1,6 +1,6 @@
 ---
 title: "進学率だけでは分からない、堅実な県はどこ"
-seoTitle: "高校卒業者の進学率＋就職者割合｜1位京都府・福井県80.1％、最下位は沖縄県60.3％ 47都道府県2023年"
+seoTitle: "高校卒業者の進学率＋就職者割合｜1位京都府・福井県80.1％、最下位は沖縄県60.3％ 47都道府県2023年度"
 subtitle: "進学率と就職者割合を合わせて見える県の姿"
 slug: advancement-plus-employment-rate-prefecture
 description: "大学進学率だけを見ると、青森や秋田、沖縄は下位に沈みます。しかし高校卒業者に占める就職者の割合まで合わせると、青森県だけが10位に浮上します。合成指数の1位は京都府と福井県で80.1％、東海・北陸勢が上位を占め、沖縄県は最下位のままです。"
@@ -13,8 +13,8 @@ tags:
   - 都道府県
   - 学力
 publishedAt: 2026-09-05
-updatedAt: 2026-09-05
-published: true
+updatedAt: 2026-12-26
+published: false
 ogImage: /blog/advancement-plus-employment-rate-prefecture/og.png
 ---
 

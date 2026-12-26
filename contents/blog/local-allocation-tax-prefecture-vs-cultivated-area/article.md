@@ -4,7 +4,7 @@ seoTitle: "地方交付税と耕地面積の関係｜都道府県別データで
 description: 地方交付税が全国で最も多い北海道は、耕地面積でも全国1位です。この財政指標と農地面積という一見無関係な2つのデータがなぜ連動するのか、都道府県別データから読み解きます。
 slug: local-allocation-tax-prefecture-vs-cultivated-area
 publishedAt: 2026-08-30
-published: true
+published: false
 tags: []
 ---
 

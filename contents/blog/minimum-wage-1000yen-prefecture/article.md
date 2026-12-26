@@ -12,8 +12,8 @@ tags:
   - 雇用
   - 都道府県ランキング
 publishedAt: 2026-05-29
-updatedAt: "2026-06-04"
-published: true
+updatedAt: 2026-12-26
+published: false
 ogImage: /blog/minimum-wage-1000yen-prefecture/og.png
 ---
 

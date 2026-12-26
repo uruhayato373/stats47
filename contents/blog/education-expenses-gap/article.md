@@ -10,8 +10,8 @@ tags:
   - 教育格差
 category: economy
 publishedAt: 2026-03-05
-updatedAt: "2026-06-04"
-published: true
+updatedAt: 2026-12-26
+published: false
 ---
 
 教育は都道府県の歳出で民生費に次ぐ大きな柱です。しかし、児童生徒**1人当たり**の学校教育費で見ると、都道府県間に最大**約1.8倍の格差**があります。

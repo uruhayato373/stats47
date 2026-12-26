@@ -4,6 +4,7 @@ import { describe, it } from "node:test";
 import { NATIONAL_AREA_CODE } from "../../../../../area/mirror/prefectures.cjs";
 
 import {
+  alignBodyYear,
   alignWithDefinition,
   compareWithYear,
   findStaleSourceFields,
@@ -559,5 +560,21 @@ describe("取り直した図を指標の定義にそろえる", () => {
     const card = { years: [2024], statsDataId: null, name: "総務省「都道府県決算カード」" };
     const next = alignWithDefinition({ ...data, source: "e-Stat（政府統計の総合窓口）" }, { yearFormat: "fiscal", supplements: [card] }, "2024");
     assert.equal(next.source, "総務省「都道府県決算カード」");
+  });
+});
+
+// 図の年の書き方を定義に合わせたとき、本文だけが元の書き方で残ると、読者には図と本文が別の年に見える。
+describe("alignBodyYear", () => {
+  const fiscal = { year: "2023", yearFormat: "fiscal" };
+  it("図の年だけをそろえ、ほかの年・月日・調査の名前・パス・タグは変えない", () => {
+    assert.equal(alignBodyYear("2023年の値と2022年の値", fiscal), "2023年度の値と2022年の値");
+    for (const kept of ["2023年度の値", "2023年10月1日", "2023年経済センサス", "(data/a-2023年.svg)", "  - 2023年"]) {
+      assert.equal(alignBodyYear(kept, fiscal), kept);
+    }
+    assert.equal(alignBodyYear("2023年度の値、2023年度末", { year: "2023", yearFormat: "calendar" }), "2023年の値、2023年度末");
+  });
+  it("base を渡すと、その図のある節だけを直す", () => {
+    const body = "## A\n![x](data/a.svg)\n2023年\n## B\n![x](data/b.svg)\n2023年\n";
+    assert.equal(alignBodyYear(body, { ...fiscal, base: "a" }), body.replace("2023年", "2023年度"));
   });
 });

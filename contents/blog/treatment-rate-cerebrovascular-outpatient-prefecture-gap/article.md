@@ -4,7 +4,7 @@ seoTitle: "脳血管疾患の受療率（外来）の都道府県ランキング
 description: 同じ日本で、脳血管疾患のために外来へ通う人の割合が県によって大きく開いています。2023年の患者調査をもとに、上位と下位の顔ぶれと、その背景を地理・産業・歴史の面から慎重に読み解きます。
 slug: treatment-rate-cerebrovascular-outpatient-prefecture-gap
 publishedAt: 2026-10-28
-published: true
+published: false
 tags: []
 ---
 

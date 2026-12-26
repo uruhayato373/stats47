@@ -4,7 +4,7 @@ seoTitle: "主要道路舗装率とりんご消費量の関係｜47都道府県�
 description: 主要道路の舗装が進んでいない県ほどりんごをよく食べるという、一見つながりのなさそうな2つの統計を重ねてみます。背景にあるのは山あいの地形という共通の土台です。
 slug: main-road-paving-rate-vs-apple-consumption-quantity
 publishedAt: 2026-08-30
-published: true
+published: false
 tags: []
 ---
 

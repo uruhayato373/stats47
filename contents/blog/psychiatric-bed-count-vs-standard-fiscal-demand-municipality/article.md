@@ -4,7 +4,7 @@ seoTitle: "精神病床数と基準財政需要額の関係｜都道府県別ラ
 description: 精神病床数の多い県と基準財政需要額の大きい県には共通点があります。ただし、この相関だけでは見えてこない例外も存在します。
 slug: psychiatric-bed-count-vs-standard-fiscal-demand-municipality
 publishedAt: 2026-08-20
-published: true
+published: false
 tags: []
 ---
 

@@ -36,3 +36,9 @@ test("実際の定義から区切りと年ごとの出どころを読む", () =>
   assert.equal(readMetricDefinition("future-burden-ratio").yearFormat, "fiscal");
   assert.equal(readMetricDefinition("no-such-metric"), null);
 });
+
+test("計算した図では、分母に使った別の指標の年を誤りにしない", () => {
+  const calc = { kind: "calculated" };
+  assert.deepEqual(kinds(chart({ year: "2020", subtitle: "2020年度(貸出)÷2021年(人口)" }, calc), define("fiscal")), []);
+  assert.deepEqual(kinds(chart({ year: "2020", subtitle: "2020年(貸出)÷2021年(人口)" }, calc), define("fiscal")), ["year"]);
+});

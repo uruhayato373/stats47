@@ -11,8 +11,8 @@ tags:
   - 地方財政
 category: administrativefinancial
 publishedAt: 2026-03-09
-updatedAt: 2026-12-16
-published: true
+updatedAt: 2026-12-26
+published: false
 ---
 
 「行政のお金の使い方」には、地域の歴史と地理が刻まれています。

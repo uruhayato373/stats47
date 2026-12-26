@@ -12,8 +12,8 @@ tags:
   - 地域格差
   - 都道府県
 publishedAt: 2026-12-17
-updatedAt: 2026-12-17
-published: true
+updatedAt: 2026-12-26
+published: false
 ogImage: /blog/fewest-hospitals-prefecture/og.png
 ---
 

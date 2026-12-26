@@ -4,7 +4,7 @@ seoTitle: "共働き世帯割合と生活保護住宅扶助人員の関係｜47�
 description: 共働き世帯の割合が高い県ほど、生活保護の住宅扶助を受ける人が少ない――47都道府県のデータからこの関係をたどり、背景にある地域構造を考えます。
 slug: dual-income-household-ratio-vs-public-assistance-housing
 publishedAt: 2026-08-15
-published: true
+published: false
 tags:
   - 共働き
   - 住宅

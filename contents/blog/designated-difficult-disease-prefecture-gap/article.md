@@ -4,8 +4,8 @@ seoTitle: "指定難病受給者証所持者数ランキング 都道府県別�
 description: 指定難病の医療費助成を受ける人の数は、都道府県によって大きく異なります。この記事では2021年度の都道府県別の受給者証所持者数を確認し、上位と下位の開きと、絶対数ランキングを読むときの注意点を整理します。
 slug: designated-difficult-disease-prefecture-gap
 publishedAt: 2026-08-29
-updatedAt: 2026-12-22
-published: true
+updatedAt: 2026-12-26
+published: false
 tags: []
 ---
 

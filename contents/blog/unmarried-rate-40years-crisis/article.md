@@ -11,8 +11,8 @@ tags:
 category: population
 archetype: C
 publishedAt: 2026-03-06
-updatedAt: 2026-12-25
-published: true
+updatedAt: 2026-12-26
+published: false
 ---
 
 30〜34歳の男性のうち、まだ結婚したことのない人が半分を超える都道府県は、2005年には東京都と神奈川県の2つだけでした。2025年の国勢調査では、それが39になりました。

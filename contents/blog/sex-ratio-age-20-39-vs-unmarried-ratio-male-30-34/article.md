@@ -4,7 +4,7 @@ seoTitle: "人口性比と未婚者割合の関係【2020年・都道府県別�
 description: 若い男性が多い県ほど、30代前半の男性は結婚していないのか。20〜39歳の人口性比と男性30〜34歳の未婚者割合を47都道府県で比べ、見かけの相関と読み違えやすい点を整理します。
 slug: sex-ratio-age-20-39-vs-unmarried-ratio-male-30-34
 publishedAt: 2026-12-25
-published: true
+published: false
 tags: []
 ---
 

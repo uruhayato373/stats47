@@ -4,7 +4,7 @@ seoTitle: "住民基本台帳人口（外国人）の都道府県ランキング
 description: 外国人住民の数は、東京都と最下位の秋田県で大きく開いています。2024年の住民基本台帳人口（外国人）をもとに、上位と下位が分かれる理由を地理・産業・歴史から読み解きます。
 slug: foreign-resident-population-prefecture-gap
 publishedAt: 2026-10-28
-published: true
+published: false
 tags: []
 ---
 

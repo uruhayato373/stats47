@@ -13,8 +13,8 @@ tags:
   - 畜産
   - 北海道
 publishedAt: 2026-06-14
-updatedAt: 2026-10-07
-published: true
+updatedAt: 2026-12-26
+published: false
 ogImage: /blog/dairy-cattle-count/og.png
 ---
 

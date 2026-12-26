@@ -14,8 +14,8 @@ tags:
   - 食生活
   - 地域差
 publishedAt: 2026-07-06
-updatedAt: 2026-11-09
-published: true
+updatedAt: 2026-12-26
+published: false
 ogImage: /blog/tuna-consumption-medical-expense-correlation/og.png
 ---
 

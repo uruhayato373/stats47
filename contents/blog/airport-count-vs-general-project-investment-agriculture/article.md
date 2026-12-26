@@ -4,7 +4,7 @@ seoTitle: "空港数と一般事業投資額の相関を都道府県データで
 description: 空港が多い県ほど農林水産への行政投資も多いのでしょうか。2007年の空港数と2006年度の投資額を比較し、北海道を除いた場合の相関と、この比較では分からないことを確かめます。
 slug: airport-count-vs-general-project-investment-agriculture
 publishedAt: 2026-08-31
-published: true
+published: false
 archetype: B
 tags: []
 ---

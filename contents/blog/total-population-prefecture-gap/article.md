@@ -4,7 +4,7 @@ seoTitle: "総人口の都道府県ランキング2025年｜東京都と鳥取�
 description: 人口が最も多い東京都と最も少ない鳥取県の間には大きな開きがあります。2025年の総人口の上位と下位、地方ごとの偏りを実データから読み解き、その背景を仮説として整理します。
 slug: total-population-prefecture-gap
 publishedAt: 2026-12-06
-published: true
+published: false
 tags: []
 ---
 

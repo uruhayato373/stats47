@@ -4,7 +4,7 @@ seoTitle: "水泳プール数とばい煙発生施設数の関係｜都道府県
 description: 公共水泳プールが最も多い北海道は、ばい煙発生施設数でも全国1位です。娯楽施設と産業施設という異なる分野の2つの指標がなぜ同じ道県で高くなるのか、都道府県別データから読み解きます。
 slug: swimming-pool-public-vs-smoke-emission-facility-count
 publishedAt: 2026-08-30
-published: true
+published: false
 tags: []
 ---
 

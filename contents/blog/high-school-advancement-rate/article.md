@@ -13,8 +13,8 @@ tags:
   - 東京都
   - 都道府県ランキング
 publishedAt: 2026-07-10
-updatedAt: 2026-07-10
-published: true
+updatedAt: 2026-12-26
+published: false
 ogImage: /blog/high-school-advancement-rate/og.png
 ---
 

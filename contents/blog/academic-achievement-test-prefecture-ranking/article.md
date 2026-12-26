@@ -13,8 +13,8 @@ tags:
   - 小中学校
   - 義務教育
 publishedAt: 2026-09-05
-updatedAt: 2026-09-05
-published: true
+updatedAt: 2026-12-26
+published: false
 ogImage: /blog/academic-achievement-test-prefecture-ranking/og.png
 ---
 

@@ -1,9 +1,9 @@
-<!-- data-source: freq-severity-scatter.json | generated: 2026-12-01T13:13:56.411Z -->
+<!-- data-source: freq-severity-scatter.json | generated: 2026-12-26T06:43:53.542Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="労働災害発生の頻度と労働災害の重さの程度・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
       <text x="64" y="120" font-size="47" font-weight="700">労働災害発生の頻度と労働災害の重さの程度</text>
-      <text x="64" y="184" font-size="32" fill="#475569">2023年度</text>
+      <text x="64" y="184" font-size="32" fill="#475569">2023年</text>
       
       <defs><clipPath id="scatter-plot"><rect x="168" y="256" width="832" height="896"/></clipPath></defs>
       <rect x="168" y="256" width="832" height="896" fill="#FFFFFF" stroke="#CBD5E1"/>
