@@ -21,6 +21,8 @@
       "count": 13,
       "medianX": 6.89,
       "medianY": 263.54,
+      "minX": 3.01,
+      "maxX": 12.95,
       "shareAbove": 46.2
     },
     {
@@ -28,6 +30,8 @@
       "count": 13,
       "medianX": 24.22,
       "medianY": 240.48,
+      "minX": 14.29,
+      "maxX": 31.49,
       "shareAbove": 30.8
     },
     {
@@ -35,6 +39,8 @@
       "count": 13,
       "medianX": 47.53,
       "medianY": 387.4,
+      "minX": 32.43,
+      "maxX": 107.81,
       "shareAbove": 69.2
     }
   ],
@@ -369,6 +375,23 @@
   "landlockedCount": 8,
   "landlockedMedian": 357.81,
   "coastalMedian": 263.54,
+  "totalRows": [
+    {
+      "label": "少ない",
+      "count": 13,
+      "ship": 2.56
+    },
+    {
+      "label": "中くらい",
+      "count": 13,
+      "ship": 5.4
+    },
+    {
+      "label": "多い",
+      "count": 13,
+      "ship": 10.69
+    }
+  ],
   "landlockedAboveCoastal": 6,
   "landlocked": [
     {

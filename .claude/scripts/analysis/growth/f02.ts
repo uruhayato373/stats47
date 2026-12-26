@@ -10,6 +10,7 @@ export default relationAnalysis({
   questionTerms: ["医者", "長生き"],
   words: { area: "市区町村", x: "人口10万人当たりの医師数", y: "男性の平均寿命", xUnit: "人", yUnit: "年", high: "医師が多い町", low: "医師が少ない町" },
   groupLabels: ["医師が少ない", "中くらい", "医師が多い"], digits: 2,
+  extra: (_d, _s, _p) => ({ groupGap: 0.3 }),
   links: [["/themes/healthcare", "医療のテーマ"], ["/ranking/life-expectancy-at-birth-male", "平均寿命のランキング"]],
   sourceLinks: [["/municipalities/ranking/physicians-in-medical-facilities", "医師の数を市区町村で見る"], ["/municipalities/ranking/life-expectancy-at-birth-male", "平均寿命を市区町村で見る"]],
   title: "医者が多い町の人は長生きなのか", seoTitle: "医師が多い市区町村ほど平均寿命は長い？男性の寿命で比較",

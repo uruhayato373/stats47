@@ -21,6 +21,8 @@
       "count": 577,
       "medianX": 62.99,
       "medianY": 81.2,
+      "minX": 0,
+      "maxX": 97.99,
       "shareAbove": 42.1
     },
     {
@@ -28,6 +30,8 @@
       "count": 578,
       "medianX": 140.91,
       "medianY": 81.4,
+      "minX": 98.16,
+      "maxX": 188.15,
       "shareAbove": 50.5
     },
     {
@@ -35,6 +39,8 @@
       "count": 577,
       "medianX": 252.7,
       "medianY": 81.5,
+      "minX": 188.41,
+      "maxX": 2804.44,
       "shareAbove": 55.3
     }
   ],
@@ -10526,5 +10532,6 @@
     }
   ],
   "total": 1741,
-  "dropped": 9
+  "dropped": 9,
+  "groupGap": 0.3
 }

@@ -10,6 +10,7 @@ export default relationAnalysis({
   questionTerms: ["転入", "子育て支援"],
   words: { area: "市区町村", x: "子ども1人当たりの児童福祉費", y: "子育て世代の転入超過率", xUnit: "万円", yUnit: "‰", high: "支出が多い町", low: "支出が少ない町" },
   groupLabels: ["支出が少ない", "中くらい", "支出が多い"], digits: 2,
+  extra: () => ({ minPop: 5000 }),
   links: [["/themes/population-dynamics", "人口の動きのテーマ"], ["/themes/childcare-services", "子育てのテーマ"]],
   sourceLinks: [["/municipalities/ranking/child-welfare-expense-municipal", "児童福祉費を市区町村で見る"], ["/municipalities/ranking/net-migration-aged-30s", "30代の転入超過を市区町村で見る"]],
   title: "子ども1人当たりの支出が多い町に、子育て世代は移っているのか", seoTitle: "児童福祉費が多い町は子育て世代の転入が多い？市区町村で比較",
