@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sewerage-coverage-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "下水道処理人口普及率",
+  "source": "r2:app/ranking/sewerage-coverage-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sewerage-coverage-rate-difference-prefecture-gap --keys sewerage-coverage-rate --year 2023"
+}

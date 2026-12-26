@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "burdock-consumption-quantity",
+  "yKey": "lotus-root-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/burdock-consumption-quantity/values.json × r2:app/ranking/lotus-root-consumption-quantity/values.json",
+  "label": "ごぼう消費量とれんこん消費量",
+  "pearsonR": 0.0905242240462915,
+  "axes": {
+    "x": {
+      "metricKey": "burdock-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "lotus-root-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

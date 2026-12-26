@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-classical-music",
+  "yKey": "hobby-participation-rate-popular-music",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-classical-music/values.json × r2:app/ranking/hobby-participation-rate-popular-music/values.json",
+  "label": "クラシック音楽鑑賞をした人の割合とポピュラー音楽鑑賞をした人の割合",
+  "pearsonR": 0.7060552064329612,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-classical-music",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-popular-music",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

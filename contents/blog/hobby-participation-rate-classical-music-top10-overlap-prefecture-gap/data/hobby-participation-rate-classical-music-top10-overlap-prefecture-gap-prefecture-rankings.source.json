@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-classical-music",
+  "year": "2021",
+  "unit": "％",
+  "label": "クラシック音楽鑑賞の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-classical-music/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-classical-music-top10-overlap-prefecture-gap --keys hobby-participation-rate-classical-music --year 2021"
+}

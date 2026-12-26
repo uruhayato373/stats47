@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "specific-health-guidance-completion-rate",
+  "yKey": "specific-health-checkup-participation-rate",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/specific-health-guidance-completion-rate/values.json × r2:app/ranking/specific-health-checkup-participation-rate/values.json",
+  "label": "特定保健指導実施率と特定健診受診率",
+  "pearsonR": 0.13372453386851815,
+  "axes": {
+    "x": {
+      "metricKey": "specific-health-guidance-completion-rate",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "specific-health-checkup-participation-rate",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

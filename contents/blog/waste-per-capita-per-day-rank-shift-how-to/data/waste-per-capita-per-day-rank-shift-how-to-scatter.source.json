@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "waste-per-capita-per-day",
+  "yKey": "garbage-total-output",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "g × t",
+  "source": "r2:app/ranking/waste-per-capita-per-day/values.json × r2:app/ranking/garbage-total-output/values.json",
+  "label": "1人1日当たりのごみ排出量とごみ総排出量",
+  "pearsonR": -0.38797305402007043,
+  "axes": {
+    "x": {
+      "metricKey": "waste-per-capita-per-day",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "garbage-total-output",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1264,3 +1264,15 @@ b500-g07-b1-12261400,2026-12-26,secondary-activity-avg-time-employed-female-diff
 b500-g07-b1-12261400,2026-12-26,total-revenue-prefecture-difference-how-to,claude-sonnet,claude-sonnet,medium,2,2,41244,25115,0.4161,pass,PASS,175
 b500-g07-b1-12261400,2026-12-26,construction-industry-count-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37406,23064,0.3802,pass,PASS,152
 b500-g07-c1-12261407,2026-12-26,public-assistance-expense-municipal-rank-shift-basics,claude-sonnet,claude-sonnet,medium,2,2,37959,39040,0.4995,pass,PASS,287
+b500-g08-a1-12261411,2026-12-26,shrimp-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16512,5093,0.1170,pass,PASS,42
+b500-g08-a1-12261411,2026-12-26,food-manufacturing-shipment-amount-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51871,18067,0.3881,pass,REVISE,128
+b500-g08-a1-12261411,2026-12-26,burdock-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39817,13511,0.2944,pass,PASS,100
+b500-g08-a1-12261411,2026-12-26,specific-health-guidance-completion-rate-four-groups-basics,claude-sonnet,claude-sonnet,low,3,3,61140,27170,0.5162,pass,PASS,184
+b500-g08-a1-12261411,2026-12-26,sewerage-coverage-rate-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37030,15469,0.3028,pass,PASS,112
+b500-g08-a1-12261411,2026-12-26,waste-per-capita-per-day-rank-shift-how-to,claude-sonnet,claude-sonnet,low,2,2,37710,24297,0.3938,pass,PASS,174
+b500-g08-a1-12261411,2026-12-26,broccoli-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39096,21242,0.3688,pass,PASS,159
+b500-g08-a1-12261411,2026-12-26,densely-populated-area-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,54160,18385,0.4005,pass,REVISE,130
+b500-g08-a1-12261411,2026-12-26,hobby-participation-rate-classical-music-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17324,5470,0.1240,pass,PASS,41
+b500-g08-a1-12261411,2026-12-26,road-tunnel-condition-iii-count-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39278,18443,0.3415,pass,PASS,131
+b500-g08-a1-12261411,2026-12-26,specialized-school-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36634,14468,0.2912,pass,REVISE,105
+b500-g08-a1-12261411,2026-12-26,patent-application-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36225,31748,0.4624,pass,PASS,226

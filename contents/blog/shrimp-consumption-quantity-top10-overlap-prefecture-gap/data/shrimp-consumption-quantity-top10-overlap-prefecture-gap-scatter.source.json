@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "shrimp-consumption-quantity",
+  "yKey": "crab-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/shrimp-consumption-quantity/values.json × r2:app/ranking/crab-consumption-quantity/values.json",
+  "label": "えび消費量とかに消費量",
+  "pearsonR": 0.12191294023681756,
+  "axes": {
+    "x": {
+      "metricKey": "shrimp-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "crab-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
