@@ -1,9 +1,17 @@
 {
   "schemaVersion": 1,
-  "summary": {"rows":7528,"continuous":2560,"stepped":4968,"diverging":147,"skipped":12},
+  "summary": {"rows":7529,"continuous":2561,"stepped":4968,"diverging":147,"skipped":22},
   "skipped": [
+    {"metricKey":"crude-birth-rate-city","reason":"no-values"},
+    {"metricKey":"crude-death-rate-city","reason":"no-values"},
+    {"metricKey":"elementary-school-students-per-school-city","reason":"no-values"},
     {"metricKey":"fishery-species-catch-kelp","reason":"too-few-areas"},
     {"metricKey":"fishery-species-catch-scallop","reason":"too-few-areas"},
+    {"metricKey":"junior-high-school-students-per-school-city","reason":"no-values"},
+    {"metricKey":"local-allocation-tax-ratio-municipal","reason":"no-values"},
+    {"metricKey":"local-bond-balance-per-capita-municipal","reason":"no-values"},
+    {"metricKey":"own-source-revenue-ratio-municipal","reason":"no-values"},
+    {"metricKey":"physicians-in-medical-facilities-per-100k-city","reason":"no-values"},
     {"metricKey":"population-migration-inter-prefecture","reason":"no-values"},
     {"metricKey":"port-cargo-coastal-in","reason":"no-values"},
     {"metricKey":"port-cargo-coastal-out","reason":"no-values"},
@@ -13,7 +21,9 @@
     {"metricKey":"port-ships-total","reason":"no-values"},
     {"metricKey":"port-vehicle-ferry-car","reason":"no-values"},
     {"metricKey":"port-vehicle-ferry-total","reason":"no-values"},
-    {"metricKey":"port-vehicle-ferry-truck","reason":"no-values"}
+    {"metricKey":"port-vehicle-ferry-truck","reason":"no-values"},
+    {"metricKey":"projected-population-index-2050-city","reason":"no-values"},
+    {"metricKey":"public-assistance-expense-ratio-municipal","reason":"no-values"}
   ],
   "policies": [
     {"metricKey":"abandoned-cultivated-land-area","grain":"prefecture","year":"2014","areaCount":47,"colorSchemeType":"sequential","classification":{"method":"continuous"}},
@@ -3140,6 +3150,7 @@
     {"metricKey":"induced-housing-standard-households","grain":"prefecture","year":"2023","areaCount":47,"colorSchemeType":"sequential","classification":{"method":"quantile","classes":5}},
     {"metricKey":"induced-housing-standard-households","grain":"municipality-merged","year":"2023","areaCount":1059,"colorSchemeType":"sequential","classification":{"method":"quantile","classes":5}},
     {"metricKey":"induced-housing-standard-households","grain":"municipality-split","year":"2023","areaCount":1208,"colorSchemeType":"sequential","classification":{"method":"quantile","classes":5}},
+    {"metricKey":"induced-stillbirth-rate","grain":"prefecture","year":"2024","areaCount":47,"colorSchemeType":"sequential","classification":{"method":"continuous"}},
     {"metricKey":"industrial-and-quasi-industrial-area","grain":"prefecture","year":"2023","areaCount":47,"colorSchemeType":"sequential","classification":{"method":"quantile","classes":5}},
     {"metricKey":"industrial-and-quasi-industrial-area","grain":"municipality-merged","year":"2023","areaCount":1741,"colorSchemeType":"sequential","classification":{"method":"quantile","classes":5}},
     {"metricKey":"industrial-and-semi-industrial-area-ratio","grain":"prefecture","year":"2023","areaCount":47,"colorSchemeType":"sequential","classification":{"method":"continuous"}},
