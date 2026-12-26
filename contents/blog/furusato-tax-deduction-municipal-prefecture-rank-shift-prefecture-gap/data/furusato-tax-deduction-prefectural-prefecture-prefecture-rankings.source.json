@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "furusato-tax-deduction-prefectural-prefecture",
+  "year": "2026",
+  "unit": "円",
+  "label": "ふるさと納税の道府県民税控除額",
+  "source": "r2:app/ranking/furusato-tax-deduction-prefectural-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug furusato-tax-deduction-municipal-prefecture-rank-shift-prefecture-gap --keys furusato-tax-deduction-prefectural-prefecture --year 2026"
+}

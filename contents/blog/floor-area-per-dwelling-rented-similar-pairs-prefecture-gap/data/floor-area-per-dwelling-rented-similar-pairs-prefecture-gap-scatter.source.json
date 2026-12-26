@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "floor-area-per-dwelling-rented",
+  "yKey": "floor-area-per-dwelling-owner",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "ｍ2 × ｍ2",
+  "source": "r2:app/ranking/floor-area-per-dwelling-rented/values.json × r2:app/ranking/floor-area-per-dwelling-owner/values.json",
+  "label": "借家住宅の延べ面積と持ち家住宅の延べ面積",
+  "pearsonR": 0.5627708023043925,
+  "axes": {
+    "x": {
+      "metricKey": "floor-area-per-dwelling-rented",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "floor-area-per-dwelling-owner",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

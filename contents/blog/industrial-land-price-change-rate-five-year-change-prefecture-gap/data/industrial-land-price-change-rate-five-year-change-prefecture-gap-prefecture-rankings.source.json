@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "industrial-land-price-change-rate",
+  "year": "2024",
+  "unit": "%",
+  "label": "標準価格変動率（工業地）",
+  "source": "r2:app/ranking/industrial-land-price-change-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug industrial-land-price-change-rate-five-year-change-prefecture-gap --keys industrial-land-price-change-rate --year 2024"
+}

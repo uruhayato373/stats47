@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "junior-high-school-count",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    },
+    {
+      "rankingKey": "junior-high-school-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    },
+    {
+      "rankingKey": "elementary-school-count",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    },
+    {
+      "rankingKey": "elementary-school-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "中学校数の増減と小学校数の増減",
+  "pearsonR": 0.819636516480786,
+  "axes": {
+    "x": {
+      "year": "2024年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2024年",
+      "proof": "manifest"
+    }
+  }
+}

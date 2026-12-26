@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "new-inpatients",
+  "year": "2023",
+  "unit": "人",
+  "label": "新入院患者数",
+  "source": "r2:app/ranking/new-inpatients/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug new-inpatients-size-comparison-prefecture-gap --keys new-inpatients --year 2023"
+}
