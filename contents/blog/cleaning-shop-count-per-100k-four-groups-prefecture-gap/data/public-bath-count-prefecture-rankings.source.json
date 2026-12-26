@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-bath-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "一般公衆浴場数",
+  "source": "r2:app/ranking/public-bath-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cleaning-shop-count-per-100k-four-groups-prefecture-gap --keys public-bath-count --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "lowest-temperature",
+  "year": "2024",
+  "unit": "℃",
+  "label": "最低気温",
+  "source": "r2:app/ranking/lowest-temperature/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug lowest-temperature-difference-prefecture-gap --keys lowest-temperature --year 2024"
+}

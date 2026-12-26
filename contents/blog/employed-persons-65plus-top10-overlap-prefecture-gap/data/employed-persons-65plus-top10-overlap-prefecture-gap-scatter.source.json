@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employed-persons-65plus",
+  "yKey": "primary-industry-workers",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/employed-persons-65plus/values.json × r2:app/ranking/primary-industry-workers/values.json",
+  "label": "就業者数と第1次産業就業者数",
+  "pearsonR": 0.25977827696725736,
+  "axes": {
+    "x": {
+      "metricKey": "employed-persons-65plus",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "primary-industry-workers",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-camping",
+  "yKey": "hobby-participation-rate-diy",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-camping/values.json × r2:app/ranking/hobby-participation-rate-diy/values.json",
+  "label": "キャンプをした人の割合と日曜大工をした人の割合",
+  "pearsonR": 0.12141419423761866,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-camping",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-diy",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
