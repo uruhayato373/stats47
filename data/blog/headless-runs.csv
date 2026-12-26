@@ -1442,3 +1442,7 @@ b500-g10-b1-12261626,2026-12-26,retirement-allowance-admin-prefecture-five-year-
 b500-g10-b1-12261626,2026-12-26,womens-shoes-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,60594,25024,0.4926,pass,PASS,175
 b500-g10-b1-12261626,2026-12-26,employment-location-quotient-health-welfare-four-groups-basics,claude-sonnet,claude-sonnet,medium,3,2,61205,32112,0.5659,pass,PASS,227
 b500-g10-b1-12261626,2026-12-26,employed-people-ratio-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,61391,31538,0.5609,pass,PASS,228
+b500-g10-c1-12261636,2026-12-26,occupational-accident-frequency-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,21872,9466,0.1411,reject,,71
+b500-g10-c1-12261636,2026-12-26,local-tax-prefecture-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36227,15421,0.2574,pass,PASS,112
+b500-g10-c1-12261636,2026-12-26,commerce-industry-expenses-prefecture-rank-shift-basics,claude-sonnet,claude-sonnet,medium,2,0,22391,10402,0.1516,reject,,77
+b500-g10-c1-12261636,2026-12-26,sanitation-expenses-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,3,69699,47553,0.6694,pass,PASS,357
