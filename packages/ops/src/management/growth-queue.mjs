@@ -1,4 +1,4 @@
-import { classifyPrQualityPaths } from "../ci/plan-pr-quality.mjs";
+import { planLocalChecks } from "../ci/plan-local-checks.mjs";
 import { weeksOfMonth } from "./review-cadence.mjs";
 import { isoWeekOf, isoWeekRange, jstDateOf } from "../metrics/periods.mjs";
 
@@ -26,26 +26,10 @@ export const blockReasons = ["source", "access", "technical", "accuracy", "right
 const lanes = ["A", "B", "C"];
 const work = Object.keys(tasks).filter(id => lanes.includes(id[0]));
 
-// Z0 固有の追加候補だけを選ぶ。個別機能の検査は変更内容と担当の検査記録から決める。
+// 既存の呼び出し側には従来の形式を返す。差分分類と検査選択は全開発で共通。
 export function growthChecks(paths) {
-  const files = [...new Set(paths)];
-  if (!files.length) return { count: 0, local: [], prFlags: [] };
-  const touches = pattern => files.some(f => pattern.test(f));
-  const local = [];
-  if (touches(/\.(md|mdx)$/i) || touches(/^\.claude\/config\/docs-/)) {
-    local.push("npm run docs:fix", "npm run docs:check");
-  }
-  if (touches(/^(data\/|config\/(datasets\.mjs|schema\/)|\.claude\/state\/|\.claude\/scripts\/lib\/check-datasets)/)) {
-    local.push("npm run check-datasets");
-  }
-  const review = touches(/^\.claude\/(?:config\/review-wiring\.json|skills\/management\/(?:weekly|monthly)-(?:review|plan)\/)/)
-    || touches(/\/management\/(?:__tests__\/)?(?:check-)?review-cadence(?:\.test)?\.mjs$/);
-  if (review || touches(/\/(?:stats47-)?growth-queue(?:\.test)?\.(mjs|md)$|^config\/schema\/agent\.growth-queue\.schema\.json$/)) {
-    local.push("npm run growth:test");
-  }
-  if (review) local.push("npm run review-cadence:test");
-  const ci = classifyPrQualityPaths(files);
-  return { count: files.length, local, prFlags: Object.keys(ci).filter(key => ci[key]) };
+  const { count, local, prFlags } = planLocalChecks(paths, true);
+  return { count, local, prFlags };
 }
 
 export function weeksIn(period) {
