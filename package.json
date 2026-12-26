@@ -19,6 +19,7 @@
     "page-quality:aggregate": "tsx .claude/scripts/page-quality/aggregate.ts",
     "layout:review": "tsx .claude/scripts/page-quality/layout-review.ts",
     "page-quality:test": "node --import tsx --test apps/web/scripts/lib/__tests__/local-verification.test.mjs .claude/scripts/lib/__tests__/page-quality-local-wiring.test.mjs .claude/scripts/lib/__tests__/page-quality-agent-assets.test.mjs packages/ops/src/page-quality/__tests__/*.test.mjs packages/ops/src/page-quality/lib/__tests__/*.test.mjs",
+    "check:plan": "node packages/ops/src/ci/plan-local-checks.mjs",
     "check:local": "tsx apps/web/scripts/local-verification.ts fast",
     "check:release-local": "tsx apps/web/scripts/local-verification.ts release",
     "build": "turbo run build",

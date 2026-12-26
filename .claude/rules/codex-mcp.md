@@ -129,8 +129,8 @@ MCP 経由は同期呼び出しなので、**別プロセス Codex で起きて�
    走らせたまま `workspace-write` の codex を呼ぶと、同時性の race が復活する
 2. **`git add -A` / `commit -a` 厳禁**。編集後は `git status --short` で touch されたパスを確認し、
    **明示パス add** → `git diff --cached --name-only` で混入チェックしてから commit
-3. **取り込み後の検証は `npm run type-check` (turbo 全パッケージ)**。
-   `apps/web` 単体 tsc では monorepo 横断の型不整合を検出できない (2026-06-21 に CI 2 回 fail した実例)
+3. **取り込み後の検証は `.claude/rules/local-environment.md`「検証コマンドの粒度」に従う**。
+   共通の型・依存が変わる場合に `apps/web` 単体 tsc だけで済ませない (2026-06-21 に CI 2 回 fail した実例)。
 4. `package.json` を触られた場合は `npm install --package-lock-only` で lock を同期する
    (同じく 2026-06-21 の `npm ci` 失敗原因)
 5. **codex の成果物はレビューしてから自分で commit する。** codex 自身に commit / push させない
