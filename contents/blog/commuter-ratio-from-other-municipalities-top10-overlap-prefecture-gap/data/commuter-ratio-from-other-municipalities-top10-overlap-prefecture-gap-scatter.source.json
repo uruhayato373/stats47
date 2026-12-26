@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commuter-ratio-from-other-municipalities",
+  "yKey": "commuter-ratio-to-other-municipalities",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/commuter-ratio-from-other-municipalities/values.json × r2:app/ranking/commuter-ratio-to-other-municipalities/values.json",
+  "label": "他市区町村からの通勤者比率と他市区町村への通勤者比率",
+  "pearsonR": 0.8297263653489418,
+  "axes": {
+    "x": {
+      "metricKey": "commuter-ratio-from-other-municipalities",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "commuter-ratio-to-other-municipalities",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

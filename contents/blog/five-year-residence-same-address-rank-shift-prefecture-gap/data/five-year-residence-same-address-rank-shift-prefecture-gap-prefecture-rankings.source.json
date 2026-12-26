@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "five-year-residence-same-address",
+  "year": "2020",
+  "unit": "人",
+  "label": "5年前と同じ住所に住む5歳以上人口",
+  "source": "r2:app/ranking/five-year-residence-same-address/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug five-year-residence-same-address-rank-shift-prefecture-gap --keys five-year-residence-same-address --year 2020"
+}
