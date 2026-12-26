@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "male-scheduled-earnings",
+  "year": "2023",
+  "unit": "千円",
+  "label": "男性所定内給与額",
+  "source": "r2:app/ranking/male-scheduled-earnings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug female-scheduled-earnings-difference-prefecture-gap --keys male-scheduled-earnings --year 2023"
+}

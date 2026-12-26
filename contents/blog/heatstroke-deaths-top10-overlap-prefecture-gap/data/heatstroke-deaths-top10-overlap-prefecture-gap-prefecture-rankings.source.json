@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "heatstroke-deaths",
+  "year": "2024",
+  "unit": "人",
+  "label": "熱中症による死亡数（人口動態統計（確定数））",
+  "source": "r2:app/ranking/heatstroke-deaths/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug heatstroke-deaths-top10-overlap-prefecture-gap --keys heatstroke-deaths --year 2024"
+}

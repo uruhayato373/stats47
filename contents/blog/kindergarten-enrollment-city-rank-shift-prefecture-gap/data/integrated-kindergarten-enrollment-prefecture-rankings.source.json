@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "integrated-kindergarten-enrollment",
+  "year": "2024",
+  "unit": "人",
+  "label": "幼保連携型認定こども園在園者数",
+  "source": "r2:app/ranking/integrated-kindergarten-enrollment/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kindergarten-enrollment-city-rank-shift-prefecture-gap --keys integrated-kindergarten-enrollment --year 2024"
+}

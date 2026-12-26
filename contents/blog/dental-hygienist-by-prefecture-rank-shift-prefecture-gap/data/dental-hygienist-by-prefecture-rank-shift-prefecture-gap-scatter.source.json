@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-hygienist-by-prefecture",
+  "yKey": "dental-hygienist-rate",
+  "xYear": "2020年度",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dental-hygienist-by-prefecture/values.json × r2:app/ranking/dental-hygienist-rate/values.json",
+  "label": "歯科衛生士数と歯科衛生士率（人口10万対）",
+  "pearsonR": -0.16947941006138723,
+  "axes": {
+    "x": {
+      "metricKey": "dental-hygienist-by-prefecture",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dental-hygienist-rate",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "treatment-rate-mood-disorder-outpatient",
+  "yKey": "treatment-rate-mental-disorder-outpatient",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人（人口10万対） × 人（人口10万対）",
+  "source": "r2:app/ranking/treatment-rate-mood-disorder-outpatient/values.json × r2:app/ranking/treatment-rate-mental-disorder-outpatient/values.json",
+  "label": "気分障害（うつ病を含む）の受療率（外来）と精神及び行動の障害の受療率（外来）",
+  "pearsonR": 0.8690157427613119,
+  "axes": {
+    "x": {
+      "metricKey": "treatment-rate-mood-disorder-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "treatment-rate-mental-disorder-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

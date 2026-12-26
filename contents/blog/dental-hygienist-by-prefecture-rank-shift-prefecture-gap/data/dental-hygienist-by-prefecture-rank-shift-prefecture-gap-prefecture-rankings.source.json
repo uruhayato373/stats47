@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-hygienist-by-prefecture",
+  "year": "2020",
+  "unit": "人",
+  "label": "歯科衛生士数（都道府県別）",
+  "source": "r2:app/ranking/dental-hygienist-by-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-hygienist-by-prefecture-rank-shift-prefecture-gap --keys dental-hygienist-by-prefecture --year 2020"
+}

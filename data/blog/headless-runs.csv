@@ -1661,3 +1661,15 @@ b1000-g02-a2-12262022,2026-12-26,milk-group-consumption-expenditure-four-groups-
 b1000-g02-a2-12262022,2026-12-26,carrot-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38223,17534,0.3282,pass,PASS,137
 b1000-g02-a2-12262022,2026-12-26,individual-evacuation-plan-coverage-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60875,18334,0.4268,pass,PASS,125
 b1000-g02-a2-12262022,2026-12-26,pickled-plum-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37275,27283,0.4219,pass,PASS,202
+b1000-g02-a3-12262032,2026-12-26,waste-generated-planned-collection-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22556,6767,0.1579,reject,,47
+b1000-g02-a3-12262032,2026-12-26,treatment-rate-mood-disorder-outpatient-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40056,16914,0.3293,pass,PASS,124
+b1000-g02-a3-12262032,2026-12-26,mochi-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56334,18119,0.4065,pass,PASS,132
+b1000-g02-a3-12262032,2026-12-26,mayonnaise-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61863,35492,0.6023,pass,PASS,253
+b1000-g02-a3-12262032,2026-12-26,subsistence-farm-households-change-direction-basics,claude-sonnet,claude-sonnet,low,3,2,49932,20802,0.4077,pass,REVISE,151
+b1000-g02-a3-12262032,2026-12-26,fire-deaths-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16095,5521,0.1196,pass,PASS,42
+b1000-g02-a3-12262032,2026-12-26,forestry-mushroom-output-value-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,48266,20225,0.3953,reject,REVISE,143
+b1000-g02-a3-12262032,2026-12-26,dental-hygienist-by-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35883,11968,0.2632,pass,PASS,87
+b1000-g02-a3-12262032,2026-12-26,secondary-industry-workers-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36353,17906,0.3245,pass,PASS,128
+b1000-g02-a3-12262032,2026-12-26,female-scheduled-earnings-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56412,28590,0.5115,pass,PASS,210
+b1000-g02-a3-12262032,2026-12-26,heatstroke-deaths-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39012,13428,0.2903,pass,PASS,96
+b1000-g02-a3-12262032,2026-12-26,kindergarten-enrollment-city-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37092,19435,0.3427,pass,PASS,138

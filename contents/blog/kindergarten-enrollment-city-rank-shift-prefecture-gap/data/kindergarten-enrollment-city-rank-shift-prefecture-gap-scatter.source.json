@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "kindergarten-enrollment-city",
+  "yKey": "integrated-kindergarten-enrollment",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/kindergarten-enrollment-city/values.json × r2:app/ranking/integrated-kindergarten-enrollment/values.json",
+  "label": "幼稚園在園者数と幼保連携型認定こども園在園者数",
+  "pearsonR": 0.4121989217720457,
+  "axes": {
+    "x": {
+      "metricKey": "kindergarten-enrollment-city",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "integrated-kindergarten-enrollment",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

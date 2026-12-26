@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mochi-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "もち消費量",
+  "source": "r2:app/ranking/mochi-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mochi-consumption-expenditure-top10-overlap-prefecture-gap --keys mochi-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "treatment-rate-mood-disorder-outpatient",
+  "year": "2023",
+  "unit": "人（人口10万対）",
+  "label": "気分障害（うつ病を含む）の受療率（外来）",
+  "source": "r2:app/ranking/treatment-rate-mood-disorder-outpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug treatment-rate-mood-disorder-outpatient-similar-pairs-prefecture-gap --keys treatment-rate-mood-disorder-outpatient --year 2023"
+}
