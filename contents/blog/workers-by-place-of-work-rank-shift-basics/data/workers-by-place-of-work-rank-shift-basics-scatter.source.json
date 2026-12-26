@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "workers-by-place-of-work",
+  "yKey": "workers-in-other-prefecture",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/workers-by-place-of-work/values.json × r2:app/ranking/workers-in-other-prefecture/values.json",
+  "label": "従業地による就業者数と他県で従業している就業者数",
+  "pearsonR": 0.5717103565656922,
+  "axes": {
+    "x": {
+      "metricKey": "workers-by-place-of-work",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "workers-in-other-prefecture",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

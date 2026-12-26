@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "workers-by-place-of-work",
+  "year": "2020",
+  "unit": "人",
+  "label": "従業地による就業者数",
+  "source": "r2:app/ranking/workers-by-place-of-work/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug workers-by-place-of-work-rank-shift-basics --keys workers-by-place-of-work --year 2020"
+}
