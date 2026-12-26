@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-students",
+  "year": "2024",
+  "unit": "人",
+  "label": "高等学校生徒数",
+  "source": "r2:app/ranking/high-school-students/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug miscellaneous-school-students-rank-shift-prefecture-gap --keys high-school-students --year 2024"
+}

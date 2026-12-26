@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "auto-insurance-penetration-bodily-injury-actual",
+  "year": "2023",
+  "unit": "％",
+  "label": "自動車保険普及率（人身傷害実損払）",
+  "source": "r2:app/ranking/auto-insurance-penetration-bodily-injury-actual/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug auto-insurance-penetration-bodily-injury-fixed-difference-prefecture-gap --keys auto-insurance-penetration-bodily-injury-actual --year 2023"
+}
