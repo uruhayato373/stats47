@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-expenditure",
+  "year": "2022",
+  "unit": "千円",
+  "label": "民生費（歳出決算）",
+  "source": "r2:app/ranking/welfare-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug welfare-expenditure-four-groups-prefecture-gap --keys welfare-expenditure --year 2022"
+}

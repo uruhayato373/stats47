@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "kindergarten-count-city",
+  "yKey": "kindergarten-count-public",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "園 × 園",
+  "source": "r2:app/ranking/kindergarten-count-city/values.json × r2:app/ranking/kindergarten-count-public/values.json",
+  "label": "幼稚園数（総数）と幼稚園数（公立）",
+  "pearsonR": 0.5363062976828319,
+  "axes": {
+    "x": {
+      "metricKey": "kindergarten-count-city",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kindergarten-count-public",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -2093,3 +2093,15 @@ b1000-g09-b1-12270232,2026-12-26,retail-sales-amount-by-prefecture-size-comparis
 b1000-g09-b1-12270232,2026-12-26,auto-insurance-penetration-bodily-injury-fixed-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41832,21852,0.3858,pass,PASS,157
 b1000-g09-c1-12270237,2026-12-26,enterprise-net-value-added-all-industries-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,1,51452,22129,0.3807,reject,REVISE,140
 b1000-g09-c1-12270237,2026-12-26,per-student-public-high-school-expenditure-pref-rank-shift-basics,claude-sonnet,claude-sonnet,medium,4,3,75125,51308,0.7706,pass,PASS,373
+b1000-g10-a1-12270243,2026-12-26,japanese-population-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16386,7061,0.1361,pass,PASS,55
+b1000-g10-a1-12270243,2026-12-26,health-checkup-smoking-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39732,18053,0.3394,pass,REVISE,127
+b1000-g10-a1-12270243,2026-12-26,voluntary-car-insurance-rate-property-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16049,5381,0.1180,pass,PASS,42
+b1000-g10-a1-12270243,2026-12-26,social-welfare-expense-municipal-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38666,34663,0.5013,pass,PASS,251
+b1000-g10-a1-12270243,2026-12-26,garbage-final-disposal-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,74079,35158,0.6479,pass,PASS,243
+b1000-g10-a1-12270243,2026-12-26,foreign-resident-count-korea-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57415,26951,0.4991,pass,PASS,187
+b1000-g10-a1-12270243,2026-12-26,actual-overnight-guests-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60404,27704,0.5186,pass,PASS,190
+b1000-g10-a1-12270243,2026-12-26,average-persons-per-general-household-four-groups-basics,claude-sonnet,claude-sonnet,low,3,3,57333,25971,0.4890,pass,PASS,193
+b1000-g10-a1-12270243,2026-12-26,kindergarten-count-city-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,15892,6457,0.1281,pass,PASS,50
+b1000-g10-a1-12270243,2026-12-26,household-savings-balance-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58738,21255,0.4475,pass,PASS,148
+b1000-g10-a1-12270243,2026-12-26,post-office-count-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,49165,15155,0.3482,pass,PASS,110
+b1000-g10-a1-12270243,2026-12-26,welfare-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37349,20053,0.3499,pass,PASS,149

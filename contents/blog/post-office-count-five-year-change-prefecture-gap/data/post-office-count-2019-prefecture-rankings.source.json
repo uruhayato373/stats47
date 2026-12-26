@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "post-office-count",
+  "year": "2019",
+  "unit": "局",
+  "label": "郵便局数",
+  "source": "r2:app/ranking/post-office-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug post-office-count-five-year-change-prefecture-gap --keys post-office-count --year 2019"
+}

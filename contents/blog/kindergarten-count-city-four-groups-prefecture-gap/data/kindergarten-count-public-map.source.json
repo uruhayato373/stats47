@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "kindergarten-count-public",
+  "year": "2024",
+  "unit": "園",
+  "label": "幼稚園数（公立）",
+  "source": "r2:app/ranking/kindergarten-count-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kindergarten-count-city-four-groups-prefecture-gap --keys kindergarten-count-public --year 2024"
+}

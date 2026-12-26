@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "post-office-count",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "局"
+    },
+    {
+      "rankingKey": "post-office-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "局"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "郵便局数の増減",
+  "unit": "局",
+  "year": "2024"
+}

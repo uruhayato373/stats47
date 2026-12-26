@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "average-persons-per-general-household",
+  "yKey": "single-person-household-ratio",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/average-persons-per-general-household/values.json × r2:app/ranking/single-person-household-ratio/values.json",
+  "label": "一般世帯の平均人員と単独世帯割合",
+  "pearsonR": -0.9318695673159013,
+  "axes": {
+    "x": {
+      "metricKey": "average-persons-per-general-household",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-person-household-ratio",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
