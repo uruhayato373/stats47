@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "car-purchase-consumption-quantity",
+  "year": "2025",
+  "unit": "台",
+  "label": "自動車購入購入数量",
+  "source": "r2:app/ranking/car-purchase-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug automobile-purchases-group-consumption-rank-shift-prefecture-gap --keys car-purchase-consumption-quantity --year 2025"
+}

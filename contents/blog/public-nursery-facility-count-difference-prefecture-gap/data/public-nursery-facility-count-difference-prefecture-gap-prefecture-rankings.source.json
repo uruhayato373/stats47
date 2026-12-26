@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-nursery-facility-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "公営保育所等数",
+  "source": "r2:app/ranking/public-nursery-facility-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-nursery-facility-count-difference-prefecture-gap --keys public-nursery-facility-count --year 2023"
+}

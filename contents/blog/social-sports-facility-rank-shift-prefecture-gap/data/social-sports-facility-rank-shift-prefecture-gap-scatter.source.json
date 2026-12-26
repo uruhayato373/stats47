@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "social-sports-facility",
+  "yKey": "community-sports-facility-count-per-million",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/social-sports-facility/values.json × r2:app/ranking/community-sports-facility-count-per-million/values.json",
+  "label": "社会体育施設数（総数）と社会体育施設数（人口100万人当たり）",
+  "pearsonR": -0.14122348753896313,
+  "axes": {
+    "x": {
+      "metricKey": "social-sports-facility",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "community-sports-facility-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

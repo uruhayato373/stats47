@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "volunteer-activity-annual-participation-rate-15plus",
+  "yKey": "travel-annual-participation-rate",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/volunteer-activity-annual-participation-rate-15plus/values.json × r2:app/ranking/travel-annual-participation-rate/values.json",
+  "label": "ボランティア活動をした人の割合と旅行行動者率",
+  "pearsonR": -0.3220796091939815,
+  "axes": {
+    "x": {
+      "metricKey": "volunteer-activity-annual-participation-rate-15plus",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "travel-annual-participation-rate",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

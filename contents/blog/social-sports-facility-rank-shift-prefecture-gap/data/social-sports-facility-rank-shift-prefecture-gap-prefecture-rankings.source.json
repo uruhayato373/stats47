@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "social-sports-facility",
+  "year": "2021",
+  "unit": "施設",
+  "label": "社会体育施設数（総数）",
+  "source": "r2:app/ranking/social-sports-facility/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug social-sports-facility-rank-shift-prefecture-gap --keys social-sports-facility --year 2021"
+}
