@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-medical-expenses-medical-outpatient",
+  "year": "2022",
+  "unit": "億円",
+  "label": "国民医療費（医科診療）",
+  "source": "r2:app/ranking/national-medical-expenses-medical-outpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-medical-expenses-medical-outpatient-size-comparison-basics --keys national-medical-expenses-medical-outpatient --year 2022"
+}

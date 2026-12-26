@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "manufacturing-value-added-ratio",
+  "yKey": "manufacturing-employees",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × 人",
+  "source": "r2:app/ranking/manufacturing-value-added-ratio/values.json × r2:app/ranking/manufacturing-employees/values.json",
+  "label": "製造業の付加価値率と製造業従業者数",
+  "pearsonR": -0.2044014358934494,
+  "axes": {
+    "x": {
+      "metricKey": "manufacturing-value-added-ratio",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "manufacturing-employees",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

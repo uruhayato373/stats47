@@ -2370,3 +2370,15 @@ b1000-g14-a3-12270636,2026-12-26,labor-union-member-count-four-groups-prefecture
 b1000-g14-a3-12270636,2026-12-26,late-stage-elderly-insured-count-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,38786,16773,0.3229,pass,PASS,118
 b1000-g14-a3-12270636,2026-12-26,lung-cancer-screening-rate-40plus-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,39186,13955,0.2963,pass,PASS,97
 b1000-g14-a3-12270636,2026-12-26,late-stage-elderly-medical-expenses-per-person-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,3,58899,21577,0.4513,pass,PASS,148
+b1000-g14-a4-12270644,2026-12-26,monthly-active-job-openings-general-annual-total-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36945,9237,0.2401,pass,REVISE,67
+b1000-g14-a4-12270644,2026-12-26,main-households-nearest-elderly-day-service-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40398,13350,0.2951,pass,PASS,95
+b1000-g14-a4-12270644,2026-12-26,national-health-insurance-treatment-cost-per-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,37309,11883,0.2681,pass,PASS,86
+b1000-g14-a4-12270644,2026-12-26,national-medical-expenses-medical-outpatient-size-comparison-basics,claude-sonnet,claude-sonnet,low,2,2,35958,13889,0.2827,pass,PASS,102
+b1000-g14-a4-12270644,2026-12-26,manufacturing-value-added-ratio-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,38305,29052,0.4437,pass,PASS,205
+b1000-g14-a4-12270644,2026-12-26,net-assets-per-household-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,37236,13733,0.2863,pass,PASS,96
+b1000-g14-a4-12270644,2026-12-26,net-increase-rate-deposits-worker-households-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37293,13281,0.2820,pass,PASS,91
+b1000-g14-a4-12270644,2026-12-26,net-migration-aged-65-plus-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,46884,11617,0.3037,reject,REVISE,77
+b1000-g14-a4-12270644,2026-12-26,national-pension-category1-insured-count-size-comparison-basics,claude-sonnet,claude-sonnet,low,3,3,57290,31296,0.5421,pass,PASS,223
+b1000-g14-a4-12270644,2026-12-26,net-migration-aged-0-14-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58496,19802,0.4320,pass,PASS,135
+b1000-g14-a4-12270644,2026-12-26,new-inpatients-general-hospital-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36387,10923,0.2548,pass,PASS,80
+b1000-g14-a4-12270644,2026-12-26,new-graduate-scheduled-salary-college-male-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59659,17481,0.4134,pass,PASS,121

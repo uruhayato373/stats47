@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "main-households-nearest-elderly-day-service-2000m-plus",
+  "yKey": "main-households-nearest-nursery-1000m-plus",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/main-households-nearest-elderly-day-service-2000m-plus/values.json × r2:app/ranking/main-households-nearest-nursery-1000m-plus/values.json",
+  "label": "最寄りの老人デイサービスセンターまでの距離が2,000m以上の住宅に住んでいる主世帯数と最寄りの保育所までの距離が1000m以上の住宅に住んでいる主世帯数",
+  "pearsonR": 0.7449872192461223,
+  "axes": {
+    "x": {
+      "metricKey": "main-households-nearest-elderly-day-service-2000m-plus",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "main-households-nearest-nursery-1000m-plus",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

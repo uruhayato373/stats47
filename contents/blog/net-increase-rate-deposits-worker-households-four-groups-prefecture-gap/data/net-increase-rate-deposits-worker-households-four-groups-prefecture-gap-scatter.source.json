@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "net-increase-rate-deposits-worker-households",
+  "yKey": "net-decrease-rate-land-house-loans-worker-households",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/net-increase-rate-deposits-worker-households/values.json × r2:app/ranking/net-decrease-rate-land-house-loans-worker-households/values.json",
+  "label": "預貯金純増率と土地家屋借金純減率",
+  "pearsonR": -0.22380358834199485,
+  "axes": {
+    "x": {
+      "metricKey": "net-increase-rate-deposits-worker-households",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "net-decrease-rate-land-house-loans-worker-households",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

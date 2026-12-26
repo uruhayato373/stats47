@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "new-inpatients-general-hospital",
+  "yKey": "annual-new-inpatients-general-hospital-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/new-inpatients-general-hospital/values.json × r2:app/ranking/annual-new-inpatients-general-hospital-per-100k/values.json",
+  "label": "新入院患者数と一般病院年間新入院患者数",
+  "pearsonR": -0.3216718818672498,
+  "axes": {
+    "x": {
+      "metricKey": "new-inpatients-general-hospital",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "annual-new-inpatients-general-hospital-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

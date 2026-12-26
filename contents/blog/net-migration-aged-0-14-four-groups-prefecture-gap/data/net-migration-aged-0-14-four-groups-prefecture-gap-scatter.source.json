@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "net-migration-aged-0-14",
+  "yKey": "net-migration-aged-30s",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/net-migration-aged-0-14/values.json × r2:app/ranking/net-migration-aged-30s/values.json",
+  "label": "転入超過数（0〜14歳）と転入超過数（30〜39歳）",
+  "pearsonR": 0.4782028496061987,
+  "axes": {
+    "x": {
+      "metricKey": "net-migration-aged-0-14",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "net-migration-aged-30s",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

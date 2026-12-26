@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "housing-land-debt-per-household",
+  "year": "2024",
+  "unit": "千円",
+  "label": "住宅・土地のための負債残高",
+  "source": "r2:app/ranking/housing-land-debt-per-household/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug net-assets-per-household-four-groups-basics --keys housing-land-debt-per-household --year 2024"
+}
