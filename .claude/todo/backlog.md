@@ -1563,6 +1563,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キューA4: 公開中の abortion-rate-prefecture-gap は inline-chart-1 の json が無く括弧の併記30件、water-sewage-crisis は water-sewerage-timeseries の json が無く viewBox も正規でないため quality-gate で落ちる。図のデータを作り直してから改稿する
 - **観測 (2026-12-26)** 成長キュー: 公開中の図のうち133記事214枚で年・年度の書き方か出典が指標の定義と違う (一覧 data/blog/chart-axes-queue.json の definition)。改稿中の20記事は差し替え稿で直る。残り113記事が未着手。quality-gate は改稿で消えた /ranking/ リンクを止めない (blog:compare-published で見る)
 - **観測 (2026-12-26)** 成長キューA5: 公開中の誤り。precipitation-snow-regional-gap の降雪量 (青森567cm等) が出所の maximum-snow-depth と一致しない。pachinko-shop-density-per-10k-vs-high-school-education-cost は行政の高校教育費を通学費等を含む支出として説明。water-sewage-crisis の「更新に130年」「山梨県で約30%値上げ」は出典なし。public-phone-prefecture-vanishing の「19,894台→2,045台」は県平均。いずれも統合案の対象 (2026-12-26-growth-duplicates.md)
+- **観測 (2026-12-26)** 公開中の図の定義違い (残り113記事): 91本を機械で直し差し替え稿にした (align-figure-definition.mjs、審査は未実施)。18本は統合案・差別化の対象で別に扱う。年と年度の違いを本文で説明する agriculture-output-employment-productivity-gap・sixth-industry-direct-sales と、取り出しに失敗する pollution-complaints-regional-map は人が読んで直す
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1991,6 +1992,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キューA4審査: avg-salary-police-prefecture の長野県が2021年度433,991円から2022年度369,580円へ急落 (出典との照合が要る)。convenience-store-count-per-100k は2014年止まりで、2022〜2024年は convenience-store-count-commercial にある
 - **観測 (2026-12-26)** 成長キューA4: flush-toilet-population-ratio (水洗化人口比率) は下水道区域内の接続率で、環境省の水洗化率と別物 (和歌山県2021年度は76.5%対84.4%)。指標名か副題で区別する。R2の convenience-store-count-commercial は暦年の指標なのに yearName が2024年度
 - **観測 (2026-12-26)** 成長キューC3: ファイル取得が要る候補は、自主防災組織の活動カバー率 (消防白書 資料4-1)、地域子育て支援拠点 (こども家庭庁)、献血量 (日本赤十字社の年報PDF)。SSDSの拡充キューに、別の出典で公開済みの重要文化財・消防職員数が検査前の候補として残る。food-expenditure-ratio-multi-person-households の副題は社会・人口統計体系だが2025年の値は家計調査
+- **観測 (2026-12-26)** retail-sales-amount-by-prefecture は経済センサス活動調査 (2021) の値だが yearFormat が fiscal。暦年の売上か、定義と一次資料を照合する (公開中の記事の図の表記もこれに連動)
 
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
