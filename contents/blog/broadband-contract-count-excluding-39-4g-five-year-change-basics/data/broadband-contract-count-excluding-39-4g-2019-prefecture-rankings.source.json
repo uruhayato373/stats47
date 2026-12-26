@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "broadband-contract-count-excluding-39-4g",
+  "year": "2019",
+  "unit": "契約",
+  "label": "ブロードバンドサービス契約数",
+  "source": "r2:app/ranking/broadband-contract-count-excluding-39-4g/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug broadband-contract-count-excluding-39-4g-five-year-change-basics --keys broadband-contract-count-excluding-39-4g --year 2019"
+}

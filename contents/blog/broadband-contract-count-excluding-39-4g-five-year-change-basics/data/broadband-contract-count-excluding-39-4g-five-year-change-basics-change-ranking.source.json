@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系（原典：電気通信サービスの契約数及びシェアに関する四半期データ）",
+      "unit": "契約"
+    },
+    {
+      "rankingKey": "broadband-contract-count-excluding-39-4g",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系（原典：電気通信サービスの契約数及びシェアに関する四半期データ）",
+      "unit": "契約"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "ブロードバンドサービス契約数の増減",
+  "unit": "契約",
+  "year": "2024"
+}

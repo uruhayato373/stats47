@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "agricultural-land-conversion-area",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    },
+    {
+      "rankingKey": "agricultural-land-conversion-area",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "label": "農地の転用面積の増減",
+  "unit": "ｈａ",
+  "year": "2022"
+}

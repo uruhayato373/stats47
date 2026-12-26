@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bank-personal-deposit",
+  "yKey": "domestic-bank-deposit-balance",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "億円 × 億円",
+  "source": "r2:app/ranking/bank-personal-deposit/values.json × r2:app/ranking/domestic-bank-deposit-balance/values.json",
+  "label": "国内銀行個人預金残高と国内銀行預金残高",
+  "pearsonR": 0.9866499155542244,
+  "axes": {
+    "x": {
+      "metricKey": "bank-personal-deposit",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "domestic-bank-deposit-balance",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

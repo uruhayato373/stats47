@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "outflow-commuter-student-population",
+  "yKey": "outflow-population-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/outflow-commuter-student-population/values.json × r2:app/ranking/outflow-population-ratio/values.json",
+  "label": "流出人口（他県で従業・通学している人口）と流出人口比率",
+  "pearsonR": 0.821084352824216,
+  "axes": {
+    "x": {
+      "metricKey": "outflow-commuter-student-population",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "outflow-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}
