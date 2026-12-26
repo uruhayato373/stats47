@@ -101,6 +101,12 @@ describe('blog scatter as the shared type', () => {
     expect(sourceIn('2025年')).toMatchObject({ source: '国勢調査' });
     expect(sourceIn('2020年')).toMatchObject({ source: '社会・人口統計体系' });
   });
+  it('leaves out the dash e-Stat writes as the unit of an index', () => {
+    const points = Array.from({ length: 47 }, (_, i) => ({ code: String(i + 1).padStart(2, '0'), label: `県${i + 1}`, x: i, y: i * 2 }));
+    const metric = { title: '老年人口指数', subtitle: '15～64歳人口100人当たり', unit: '‐', source: { displayName: '国勢調査' } };
+    const chart = scatterChartFromArticleData({ points }, { x: { metric, year: '2025年' }, y: { metric: { ...metric, title: '従属人口指数' }, year: '2025年' }, prefCodeOf: () => '', unitLabel: (u) => u });
+    expect(chart).toMatchObject({ xLabel: '老年人口指数（15～64歳人口100人当たり）' });
+  });
   it('names axes from the metric and leaves out subtitles that do not change the reading', () => {
     const chart = scatterChartFromArticleData({ ...articleData(), xLabel: '年間降水量 (mm) →', xUnit: 'mm', yLabel: '単独世帯割合（65歳以上人口に占める・％）' }, {
       x: { metric: { title: '年間降水量', subtitle: '総数', unit: 'mm' }, year: '2024年' },
