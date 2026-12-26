@@ -1140,3 +1140,15 @@ b500-g05-b1-12261207,2026-12-26,washing-machine-consumption-quantity-top10-overl
 b500-g05-b1-12261207,2026-12-26,cooking-appliance-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42637,20121,0.3717,pass,PASS,150
 b500-g05-b1-12261207,2026-12-26,high-school-graduates-job-ratio-rank-shift-basics,claude-sonnet,claude-sonnet,medium,2,2,42768,30721,0.4783,pass,PASS,221
 b500-g05-b1-12261207,2026-12-26,waste-per-capita-per-day-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,55469,24221,0.4641,pass,PASS,170
+b500-g06-a1-12261218,2026-12-26,population-density-per-km2-inhabitable-area-rank-shift-how-to,claude-sonnet,claude-sonnet,low,2,2,36295,13275,0.2779,pass,PASS,96
+b500-g06-a1-12261218,2026-12-26,fire-department-pump-car-count-per-100-thousand-rank-shift-basics,claude-sonnet,claude-sonnet,low,1,1,16752,6838,0.1354,pass,PASS,50
+b500-g06-a1-12261218,2026-12-26,kerosene-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37931,23104,0.3827,pass,PASS,175
+b500-g06-a1-12261218,2026-12-26,squid-consumption-quantity-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56783,25106,0.4782,pass,PASS,188
+b500-g06-a1-12261218,2026-12-26,delivery-clinic-count-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37928,13293,0.2846,pass,REVISE,99
+b500-g06-a1-12261218,2026-12-26,road-national-route-length-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,67054,23046,0.4986,pass,PASS,168
+b500-g06-a1-12261218,2026-12-26,laspeyres-index-prefecture-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36470,18350,0.3294,pass,PASS,136
+b500-g06-a1-12261218,2026-12-26,junior-high-school-count-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34386,14606,0.2836,pass,REVISE,111
+b500-g06-a1-12261218,2026-12-26,carrot-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39138,9837,0.2549,pass,REVISE,72
+b500-g06-a1-12261218,2026-12-26,spinach-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40906,43812,0.6017,pass,PASS,324
+b500-g06-a1-12261218,2026-12-26,commute-on-foot-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38217,11674,0.2696,pass,REVISE,89
+b500-g06-a1-12261218,2026-12-26,fishery-species-catch-sea-bream-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47529,17324,0.3633,pass,PASS,124

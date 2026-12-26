@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "road-national-route-length",
+  "yKey": "road-municipal-length",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "km × km",
+  "source": "r2:app/ranking/road-national-route-length/values.json × r2:app/ranking/road-municipal-length/values.json",
+  "label": "道路実延長（一般国道）と道路実延長（市町村道）",
+  "pearsonR": 0.700736652901931,
+  "axes": {
+    "x": {
+      "metricKey": "road-national-route-length",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "road-municipal-length",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

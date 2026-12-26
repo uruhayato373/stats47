@@ -1,0 +1,36 @@
+{
+  "kind": "scatter",
+  "xKey": "fishery-species-catch-sea-bream",
+  "yKey": "fishery-species-catch-yellowtail",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "トン × トン",
+  "source": "r2:app/ranking/fishery-species-catch-sea-bream/values.json × r2:app/ranking/fishery-species-catch-yellowtail/values.json",
+  "label": "タイ類漁獲量とブリ類漁獲量",
+  "pearsonR": 0.42362432356032553,
+  "excludedAreas": [
+    "栃木県",
+    "群馬県",
+    "埼玉県",
+    "山梨県",
+    "長野県",
+    "岐阜県",
+    "滋賀県",
+    "奈良県"
+  ],
+  "exclusionReason": "原典に数値の掲載が無い都道府県",
+  "expectedPointCount": 39,
+  "axes": {
+    "x": {
+      "metricKey": "fishery-species-catch-sea-bream",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fishery-species-catch-yellowtail",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

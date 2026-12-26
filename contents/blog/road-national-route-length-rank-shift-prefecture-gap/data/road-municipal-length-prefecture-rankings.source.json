@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-municipal-length",
+  "year": "2023",
+  "unit": "km",
+  "label": "道路実延長（市町村道）",
+  "source": "r2:app/ranking/road-municipal-length/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-national-route-length-rank-shift-prefecture-gap --keys road-municipal-length --year 2023"
+}
