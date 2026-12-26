@@ -38,7 +38,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
+import { readMetricDefinition } from "../../../packages/ops/src/blog/lint/figure-definition-lint.mjs";
 import {
+  alignWithDefinition,
   compareWithYear,
   findYearMentions,
   latestPartition,
@@ -213,6 +215,7 @@ async function main() {
         .flatMap((year) => findStaleSourceFields(nextSource, year, REBUILT_SCATTER_SOURCE_FIELDS).map((field) => `${field} (${year}年)`));
     } else {
       ({ data, notes } = rebuildChartData(chart.data, chart.partition, { ...chart, factor: chart.scale.to }));
+      data = alignWithDefinition(data, readMetricDefinition(chart.rankingKey), chart.toYear);
       // 元の年の値と順位は data JSON に残さず、R2 の全年の partition から比べる (BLOG-DATA-PRIOR-YEAR-KEEP-01)
       chart.comparison = compareWithYear(valuesByKey.get(chart.rankingKey), chart.fromYear, chart.toYear, chart.scale);
       nextSource = rebuildSource(chart.source, chart, fetchedAt);

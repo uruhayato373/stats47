@@ -4,6 +4,7 @@ import { describe, it } from "node:test";
 import { NATIONAL_AREA_CODE } from "../../../../../area/mirror/prefectures.cjs";
 
 import {
+  alignWithDefinition,
   compareWithYear,
   findStaleSourceFields,
   findYearMentions,
@@ -535,5 +536,22 @@ describe("散布図の軸の単位が年で変わるとき", () => {
     const valuesByKey = { "a-metric": values("人", (i) => i * 2), "b-metric": other };
     const plan = planScatterRefresh({ source, data, valuesByKey });
     assert.equal(plan.status, "unit-mismatch");
+  });
+});
+
+describe("取り直した図を指標の定義にそろえる", () => {
+  const supplement = { years: [2025], statsDataId: "0004065933", name: "国勢調査" };
+  const data = { title: "従属人口指数", subtitle: "2025年度", source: "社会・人口統計体系" };
+
+  it("年の区切りと、年を限って別の表から取る出典を直す", () => {
+    const next = alignWithDefinition(data, { yearFormat: "calendar", supplements: [supplement] }, "2025");
+    assert.equal(next.subtitle, "2025年");
+    assert.equal(next.source, "国勢調査");
+  });
+
+  it("補う表を使わない年の出典は変えない", () => {
+    const next = alignWithDefinition({ ...data, subtitle: "2023年" }, { yearFormat: "fiscal", supplements: [supplement] }, "2023");
+    assert.equal(next.subtitle, "2023年度");
+    assert.equal(next.source, "社会・人口統計体系");
   });
 });

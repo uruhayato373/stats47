@@ -208,6 +208,38 @@ export function compareWithYear(values, fromYear, toYear, scale = { from: 1, to:
   return { fromYear: String(fromYear), toYear: String(toYear), rows };
 }
 
+/**
+ * 取り直した図の年の区切り (年 / 年度) と出典を、指標の定義にそろえる。
+ *
+ * 年の数字だけを置き換えると、元の図の「年度」や「社会・人口統計体系」がそのまま残る。年を限って別の表から
+ * 取る指標 (定義の supplementalSources) は、その年の値が社会・人口統計体系に無い (2026-12-26 に 31 本で発生)。
+ *
+ * @param {object} data 図の data JSON
+ * @param {{yearFormat: string|null, supplements: {years: number[], statsDataId: string|null, name: string|null}[]}|null} definition
+ * @param {string|number} year 図の年
+ */
+export function alignWithDefinition(data, definition, year) {
+  if (!definition) return data;
+  const next = { ...data };
+  const suffix = { fiscal: "年度", calendar: "年" }[definition.yearFormat];
+  if (suffix) {
+    for (const field of ["title", "subtitle"]) {
+      if (typeof next[field] !== "string") continue;
+      next[field] = next[field].replace(new RegExp(`(?<!\\d)${year}\\s*年度?`, "g"), `${year}${suffix}`);
+    }
+  }
+  const supplement = definition.supplements.find((entry) => entry.years.includes(Number(year)));
+  if (
+    supplement?.name &&
+    !/^00000[12]\d{4}$/.test(supplement.statsDataId ?? "") &&
+    !supplement.name.includes("社会・人口統計体系") &&
+    String(next.source ?? "").includes("社会・人口統計体系")
+  ) {
+    next.source = supplement.name;
+  }
+  return next;
+}
+
 /** source.json の年を新しい年にし、取り直した元の年を残す。 */
 export function rebuildSource(source, { fromYear, toYear }, fetchedAt) {
   return {
