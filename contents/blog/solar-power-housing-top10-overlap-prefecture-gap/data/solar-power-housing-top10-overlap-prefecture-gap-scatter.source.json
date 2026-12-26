@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "solar-power-housing",
+  "yKey": "solar-panel-housing-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × ％",
+  "source": "r2:app/ranking/solar-power-housing/values.json × r2:app/ranking/solar-panel-housing-rate/values.json",
+  "label": "太陽光を利用した発電機器のある住宅数と太陽光発電機のある住宅率",
+  "pearsonR": 0.021512505886254463,
+  "axes": {
+    "x": {
+      "metricKey": "solar-power-housing",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "solar-panel-housing-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

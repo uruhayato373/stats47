@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "green-pepper-consumption-quantity",
+  "yKey": "green-pepper-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/green-pepper-consumption-quantity/values.json × r2:app/ranking/green-pepper-consumption-expenditure/values.json",
+  "label": "ピーマン消費量とピーマンへの支出",
+  "pearsonR": 0.8667738596643252,
+  "axes": {
+    "x": {
+      "metricKey": "green-pepper-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "green-pepper-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "green-pepper-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ピーマン消費支出額",
+  "source": "r2:app/ranking/green-pepper-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug green-pepper-consumption-quantity-rank-shift-prefecture-gap --keys green-pepper-consumption-expenditure --year 2025"
+}

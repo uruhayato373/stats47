@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "own-source-revenue-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "自主財源額（市町村財政）",
+  "source": "r2:app/ranking/own-source-revenue-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug own-source-revenue-municipal-size-comparison-prefecture-gap --keys own-source-revenue-municipal --year 2022"
+}

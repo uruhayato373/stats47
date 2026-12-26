@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ambulance-transported-mild",
+  "year": "2024",
+  "unit": "人",
+  "label": "救急搬送人員（軽症）",
+  "source": "r2:app/ranking/ambulance-transported-mild/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ambulance-transported-mild-rank-shift-prefecture-gap --keys ambulance-transported-mild --year 2024"
+}

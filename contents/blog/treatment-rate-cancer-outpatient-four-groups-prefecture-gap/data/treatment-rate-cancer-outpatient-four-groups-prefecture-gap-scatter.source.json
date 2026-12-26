@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "treatment-rate-cancer-outpatient",
+  "yKey": "treatment-rate-diabetes-outpatient",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人（人口10万対） × 人（人口10万対）",
+  "source": "r2:app/ranking/treatment-rate-cancer-outpatient/values.json × r2:app/ranking/treatment-rate-diabetes-outpatient/values.json",
+  "label": "がん（悪性新生物）の受療率（外来）と糖尿病の受療率（外来）",
+  "pearsonR": 0.2838505846912216,
+  "axes": {
+    "x": {
+      "metricKey": "treatment-rate-cancer-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "treatment-rate-diabetes-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
