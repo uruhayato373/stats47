@@ -47,6 +47,7 @@ test("GSC のページ別 CSV を読むコードは、分冊をつなぐ共通�
   const files = execFileSync("git", ["grep", "-lE", "pages(-finalized7d)?\\.csv[\"'`]|PAGES_FINALIZED_FILE", "--", "*.mjs", "*.cjs", "*.ts", ":!**/__tests__/**"], { cwd: ROOT, encoding: "utf8" }).trim().split("\n");
   // CSV を読まない (名前の表示・定義だけ)、または共通の読み手に渡すだけのファイル
   const viaOther = [
+    "packages/ops/src/metrics/lib/csv-parts.cjs",
     "packages/ops/src/estat/build-expansion-queue.mjs", // 最新の週を選ぶために有無だけを見る
     "packages/ops/src/metrics/lib/adsense-report-contract.mjs",
     "packages/ops/src/metrics/lib/weekly-summary.mjs",
