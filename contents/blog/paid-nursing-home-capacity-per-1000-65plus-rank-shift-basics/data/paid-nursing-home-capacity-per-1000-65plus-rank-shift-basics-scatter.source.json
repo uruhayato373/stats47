@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "paid-nursing-home-capacity-per-1000-65plus",
+  "yKey": "paid-nursing-home-count-per-100k-65plus",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 所",
+  "source": "r2:app/ranking/paid-nursing-home-capacity-per-1000-65plus/values.json × r2:app/ranking/paid-nursing-home-count-per-100k-65plus/values.json",
+  "label": "有料老人ホーム定員数と有料老人ホーム数",
+  "pearsonR": 0.8943188070275042,
+  "axes": {
+    "x": {
+      "metricKey": "paid-nursing-home-capacity-per-1000-65plus",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "paid-nursing-home-count-per-100k-65plus",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

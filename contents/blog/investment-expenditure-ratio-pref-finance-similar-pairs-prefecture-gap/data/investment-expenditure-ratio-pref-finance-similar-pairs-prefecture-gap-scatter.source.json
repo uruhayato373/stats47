@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "investment-expenditure-ratio-pref-finance",
+  "yKey": "investment-expenses-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "％ × 千円",
+  "source": "r2:app/ranking/investment-expenditure-ratio-pref-finance/values.json × r2:app/ranking/investment-expenses-prefecture/values.json",
+  "label": "投資的経費の割合と投資的経費",
+  "pearsonR": -0.23448024451453087,
+  "axes": {
+    "x": {
+      "metricKey": "investment-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "investment-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

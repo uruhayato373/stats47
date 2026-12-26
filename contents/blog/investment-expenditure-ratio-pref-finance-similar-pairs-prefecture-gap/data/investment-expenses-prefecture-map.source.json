@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "investment-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "投資的経費",
+  "source": "r2:app/ranking/investment-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug investment-expenditure-ratio-pref-finance-similar-pairs-prefecture-gap --keys investment-expenses-prefecture --year 2022"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "haircut-consumption-quantity",
+  "year": "2025",
+  "unit": "回",
+  "label": "カット代消費量",
+  "source": "r2:app/ranking/haircut-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug haircut-consumption-quantity-top10-overlap-prefecture-gap --keys haircut-consumption-quantity --year 2025"
+}

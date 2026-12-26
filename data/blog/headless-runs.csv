@@ -1359,3 +1359,15 @@ b500-g09-a3-12261516,2026-12-26,elderly-care-employment-rate-top10-overlap-prefe
 b500-g09-a3-12261516,2026-12-26,junior-college-capacity-index-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37077,14253,0.2908,pass,PASS,105
 b500-g09-a3-12261516,2026-12-26,urban-planning-expenses-prefecture-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,53517,17641,0.3905,pass,PASS,127
 b500-g09-a3-12261516,2026-12-26,paved-road-main-length-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36826,21513,0.3624,pass,PASS,156
+b500-g09-a4-12261524,2026-12-26,haircut-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36914,14140,0.2890,pass,PASS,107
+b500-g09-a4-12261524,2026-12-26,mens-shoes-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,73995,22705,0.5230,pass,PASS,158
+b500-g09-a4-12261524,2026-12-26,consumer-price-difference-index-education-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58887,25135,0.4869,pass,PASS,187
+b500-g09-a4-12261524,2026-12-26,primary-activity-avg-time-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,4,1,59818,13337,0.3726,reject,REVISE,98
+b500-g09-a4-12261524,2026-12-26,marriages-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47602,22772,0.4181,pass,PASS,167
+b500-g09-a4-12261524,2026-12-26,criminal-recognition-count-of-serious-crime-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38626,12997,0.2845,pass,REVISE,100
+b500-g09-a4-12261524,2026-12-26,paid-nursing-home-capacity-per-1000-65plus-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37355,12819,0.2776,pass,PASS,99
+b500-g09-a4-12261524,2026-12-26,public-university-student-ratio-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35730,12180,0.2647,pass,REVISE,93
+b500-g09-a4-12261524,2026-12-26,laundry-beauty-bath-industry-establishments-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36557,13515,0.2814,pass,PASS,97
+b500-g09-a4-12261524,2026-12-26,commercial-and-neighborhood-commercial-area-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37219,13468,0.2835,pass,PASS,100
+b500-g09-a4-12261524,2026-12-26,urbanization-control-area-ratio-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,62094,21210,0.4604,pass,PASS,155
+b500-g09-a4-12261524,2026-12-26,investment-expenditure-ratio-pref-finance-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57010,25349,0.4815,pass,PASS,181

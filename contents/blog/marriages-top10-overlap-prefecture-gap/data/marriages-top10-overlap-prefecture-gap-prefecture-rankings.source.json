@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "marriages",
+  "year": "2022",
+  "unit": "組",
+  "label": "婚姻件数",
+  "source": "r2:app/ranking/marriages/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug marriages-top10-overlap-prefecture-gap --keys marriages --year 2022"
+}

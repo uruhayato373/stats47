@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "haircut-consumption-quantity",
+  "yKey": "haircut-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "回 × 円",
+  "source": "r2:app/ranking/haircut-consumption-quantity/values.json × r2:app/ranking/haircut-consumption-expenditure/values.json",
+  "label": "カット代消費量とカット代への支出",
+  "pearsonR": 0.9816123145009096,
+  "axes": {
+    "x": {
+      "metricKey": "haircut-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "haircut-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

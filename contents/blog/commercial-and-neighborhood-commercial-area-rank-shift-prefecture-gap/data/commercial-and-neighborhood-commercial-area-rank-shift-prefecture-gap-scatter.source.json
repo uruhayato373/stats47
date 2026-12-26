@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commercial-and-neighborhood-commercial-area-ratio",
+  "yKey": "neighborhood-commercial-area-ratio",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/commercial-and-neighborhood-commercial-area-ratio/values.json × r2:app/ranking/neighborhood-commercial-area-ratio/values.json",
+  "label": "商業・近隣商業地域面積比率と近隣商業地域面積比率",
+  "pearsonR": 0.8181734904286027,
+  "axes": {
+    "x": {
+      "metricKey": "commercial-and-neighborhood-commercial-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "neighborhood-commercial-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

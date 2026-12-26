@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mens-shoes-consumption-quantity",
+  "yKey": "mens-shoes-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "足 × 円",
+  "source": "r2:app/ranking/mens-shoes-consumption-quantity/values.json × r2:app/ranking/mens-shoes-consumption-expenditure/values.json",
+  "label": "男子靴購入数量と男子靴への支出",
+  "pearsonR": 0.768494795905752,
+  "axes": {
+    "x": {
+      "metricKey": "mens-shoes-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mens-shoes-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
