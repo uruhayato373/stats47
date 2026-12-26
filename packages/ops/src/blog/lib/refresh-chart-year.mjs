@@ -1,4 +1,5 @@
 import { isPrefectureAreaCode } from "../../../../area/mirror/prefectures.cjs";
+import { conversionFactor } from "../../../../data-configs/mirror/unit-semantics.mjs";
 /**
  * ブログの図を指標の最新年で取り直すための純粋関数 (refresh-article-data-years.mjs が使う)。
  *
@@ -11,6 +12,9 @@ import { isPrefectureAreaCode } from "../../../../area/mirror/prefectures.cjs";
  *
  * 作り直した data JSON は、行の並び (value 降順・rank 振り直し) と行の項目を fetch-ranking-data-r2.mjs と
  * そろえ、見出し・配色などの表示用の項目はそのまま残す。
+ *
+ * R2 の単位が図の単位と違うときは図の単位へ換算する。換算できないときは作り直さず失敗にする
+ * (数字だけを写すと桁のずれた図になる。2026-12-26 に千円の図へ円の値が入った)。
  */
 
 /** fetch-ranking-data-r2.mjs が行に書く項目。これ以外の項目を持つ行は自動で作り直さない。 */
@@ -67,11 +71,68 @@ export function planChartRefresh({ source, data, latestYear }) {
 const replaceYear = (text, fromYear, toYear) =>
   typeof text === "string" ? text.split(`${fromYear}年`).join(`${toYear}年`) : text;
 
+/** 単位の表記ゆれ (全角・半角、空白) をそろえる。 */
+const normalizeUnit = (unit) => String(unit ?? "").normalize("NFKC").replace(/\s/g, "");
+
+/** `from` の値を `to` で表す倍率。表記が同じなら 1、換算できなければ null (1 に丸めない)。 */
+const unitFactor = (from, to) => (normalizeUnit(from) === normalizeUnit(to) ? 1 : conversionFactor(from, to));
+
+const partitionUnit = (partition) => partition?.values?.find((v) => v.unit != null)?.unit ?? "";
+
+/** 図の値と R2 の値の比の中央値。突き合わせる県が無ければ null。 */
+function observedRatio(data, partition) {
+  const byCode = new Map((partition?.values ?? []).map((v) => [String(v.areaCode), v.value]));
+  const byName = new Map((partition?.values ?? []).map((v) => [v.areaName, v.value]));
+  const ratios = data.data
+    .map((row) => {
+      const actual = byCode.get(String(row.areaCode)) ?? byName.get(row.areaName);
+      return Number.isFinite(actual) && actual !== 0 ? row.value / actual : null;
+    })
+    .filter((ratio) => ratio != null)
+    .sort((a, b) => a - b);
+  return ratios.length > 0 ? ratios[Math.floor(ratios.length / 2)] : null;
+}
+
+/**
+ * 図の単位と R2 の単位を突き合わせて、元の年・新しい年の値に掛ける倍率を返す。
+ *
+ * 単位の表記から換算できるときはその倍率を使い、図の値が R2 の元の年の値 × 倍率と桁で合うことを確かめる。
+ * 表記だけが違う (R2 は空、図は「（人）」など) ときは、両年の R2 の単位が同じで、図の値が R2 の値と
+ * ほぼ一致する場合だけ 1 倍にする。それ以外は失敗にする。
+ *
+ * @returns {{ ok: true, from: number, to: number } | { ok: false, reason: string }}
+ */
+export function planUnitScale({ data, fromPartition, toPartition }) {
+  const chartUnit = data.unit ?? data.data[0]?.unit ?? "";
+  const fromUnit = partitionUnit(fromPartition);
+  const toUnit = partitionUnit(toPartition);
+  const ratio = fromPartition ? observedRatio(data, fromPartition) : null;
+  const fail = (why) => ({ ok: false, reason: `単位が合わない: 図「${chartUnit}」/ R2「${fromUnit}」→「${toUnit}」。${why}` });
+  const from = unitFactor(fromUnit, chartUnit);
+  const to = unitFactor(toUnit, chartUnit);
+  if (from != null && to != null) {
+    if (ratio != null && (ratio / from < 0.5 || ratio / from > 2)) {
+      return fail(`図の値が R2 の値 × ${from} と桁で合わない (比の中央値 ${ratio})`);
+    }
+    return { ok: true, from, to };
+  }
+  if (normalizeUnit(fromUnit) === normalizeUnit(toUnit) && ratio != null && Math.abs(ratio - 1) <= 0.02) {
+    return { ok: true, from: 1, to: 1 };
+  }
+  return fail("換算できない");
+}
+
+const decimalsOfAll = (numbers) => Math.max(0, ...numbers.map((n) => decimalsOf(n)));
+
+/** 換算した値を、元の図の小数の桁に丸める (換算しないときは R2 の値のまま)。 */
+const scaleValue = (value, factor, decimals) => (factor === 1 ? value : Number((value * factor).toFixed(decimals)));
+
 /**
  * 最新年の partition から data JSON を作り直す。行の項目は元の行と同じにする。
  * 見出し・副題の「YYYY年」は新しい年に置き換え、それ以外の年が見出しに残る場合は notes に出す。
  */
-export function rebuildChartData(data, partition, { fromYear, toYear }) {
+export function rebuildChartData(data, partition, { fromYear, toYear, factor = 1 }) {
+  const decimals = decimalsOfAll(data.data.map((row) => row.value));
   const fields = Object.keys(data.data[0]);
   const template = data.data[0];
   const sorted = partition.values
@@ -84,7 +145,7 @@ export function rebuildChartData(data, partition, { fromYear, toYear }) {
       rank: sorted.findIndex((other) => other.value === v.value) + 1,
       areaName: v.areaName,
       pref: v.areaName,
-      value: v.value,
+      value: scaleValue(v.value, factor, decimals),
       areaCode: v.areaCode,
       unit: template.unit,
       label: template.label,
@@ -116,7 +177,7 @@ export function rebuildChartData(data, partition, { fromYear, toYear }) {
  *   value: number, rank: number, previousValue: number, previousRank: number, rankChange: number }> } | null}
  *   rankChange は正なら順位が上がった (数字が小さくなった) 数。どちらかの年が R2 に無ければ null。
  */
-export function compareWithYear(values, fromYear, toYear) {
+export function compareWithYear(values, fromYear, toYear, scale = { from: 1, to: 1 }) {
   const partitions = prefecturePartitions(values);
   const from = partitions.find((p) => p.year === String(fromYear));
   const to = partitions.find((p) => p.year === String(toYear));
@@ -136,9 +197,9 @@ export function compareWithYear(values, fromYear, toYear) {
     rows.push({
       areaCode: now.areaCode,
       areaName: now.areaName,
-      value: now.value,
+      value: scaleValue(now.value, scale.to, 6),
       rank,
-      previousValue: before.value,
+      previousValue: scaleValue(before.value, scale.from, 6),
       previousRank,
       rankChange: previousRank - rank,
     });
@@ -288,7 +349,7 @@ export function prefecturePartitions(values) {
       byName: new Map(
         (p.values ?? [])
           .filter((v) => isPrefectureAreaCode(String(v.areaCode)) && Number.isFinite(v.value))
-          .map((v) => [prefKey(v.areaName), { value: v.value, areaCode: String(v.areaCode), areaName: v.areaName }]),
+          .map((v) => [prefKey(v.areaName), { value: v.value, unit: v.unit, areaCode: String(v.areaCode), areaName: v.areaName }]),
       ),
     }))
     .filter((p) => FOUR_DIGIT_YEAR.test(p.year) && p.byName.size > 0)
@@ -382,6 +443,18 @@ export function planScatterRefresh({ source, data, valuesByKey }) {
     x: { key: oriented.x.key, fromYear: oriented.x.fromYear, toYear: target.x },
     y: { key: oriented.y.key, fromYear: oriented.y.fromYear, toYear: target.y },
   };
+  // 元の図の値は元の年の R2 の値と一致している (matchAxisYear) ので、図の単位は元の年の R2 の単位
+  for (const [name, axis] of [["x", oriented.x], ["y", oriented.y]]) {
+    const unitOf = (year) => [...(axis.parts.find((p) => p.year === year)?.byName.values() ?? [])][0]?.unit ?? "";
+    const factor = unitFactor(unitOf(axes[name].toYear), unitOf(axes[name].fromYear));
+    if (factor == null) {
+      return {
+        status: "unit-mismatch",
+        reason: `${name} 軸の単位が合わない: ${unitOf(axes[name].fromYear)} → ${unitOf(axes[name].toYear)} は換算できない`,
+      };
+    }
+    if (factor !== 1) axes[name].factor = factor;
+  }
   const label = (a, b) => (a === b ? a : `x:${a}/y:${b}`);
   const fromYear = label(axes.x.fromYear, axes.y.fromYear);
   const toYear = label(axes.x.toYear, axes.y.toYear);
@@ -448,8 +521,8 @@ export function rebuildScatterData(data, plan, valuesByKey) {
       name,
       code,
       areaCode: code,
-      x: Number(xv.value.toFixed(xDecimals)),
-      y: Number(yv.value.toFixed(yDecimals)),
+      x: Number((xv.value * (x.factor ?? 1)).toFixed(xDecimals)),
+      y: Number((yv.value * (y.factor ?? 1)).toFixed(yDecimals)),
     };
     points.push(Object.fromEntries(fields.map((f) => [f, full[f]])));
   }

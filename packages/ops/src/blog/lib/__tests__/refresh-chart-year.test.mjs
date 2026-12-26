@@ -11,6 +11,7 @@ import {
   pearsonR,
   planChartRefresh,
   planScatterRefresh,
+  planUnitScale,
   rebuildChartData,
   rebuildScatterData,
   rebuildScatterSource,
@@ -451,5 +452,88 @@ describe("compareWithYear", () => {
   it("どちらかの年が R2 に無ければ null", () => {
     assert.equal(compareWithYear(values, "2023", "2025"), null);
     assert.equal(compareWithYear(null, "2024", "2025"), null);
+  });
+});
+
+// 図の単位と R2 の単位が違うと、数字だけを写すと桁のずれた図になる (2026-12-26 に dual-income-reversal で、
+// 図は千円・R2 は円のまま 1,000 倍の値が入った)。換算できれば換算し、できなければその図を作らないことを固定する。
+describe("planUnitScale (図と R2 の単位)", () => {
+  const chart = (unit, values) => ({
+    unit,
+    data: values.map(([areaName, value], i) => ({ rank: i + 1, areaName, value, areaCode: `0${i + 1}000` })),
+  });
+  const part = (yearCode, unit, values) => ({
+    yearCode,
+    values: values.map(([areaName, value], i) => ({ areaName, value, unit, areaCode: `0${i + 1}000` })),
+  });
+
+  it("千円の図に円の値を入れるときは 1/1000 に換算し、順位は換算前の値で付ける", () => {
+    const data = chart("千円", [["甲県", 500], ["乙県", 400]]);
+    const from = part("2024", "円", [["甲県", 500000], ["乙県", 400000]]);
+    const to = part("2025", "円", [["甲県", 610400], ["乙県", 610300]]);
+    const scale = planUnitScale({ data, fromPartition: from, toPartition: to });
+    assert.deepEqual(scale, { ok: true, from: 0.001, to: 0.001 });
+    const next = rebuildChartData(data, to, { fromYear: "2024", toYear: "2025", factor: scale.to }).data;
+    assert.deepEqual(next.data.map((r) => [r.rank, r.value]), [[1, 610], [2, 610]]);
+    assert.equal(next.unit, "千円");
+  });
+
+  it("換算できない単位の組み合わせは失敗にする", () => {
+    const data = chart("人", [["甲県", 500], ["乙県", 400]]);
+    const from = part("2024", "件", [["甲県", 500], ["乙県", 400]]);
+    const to = part("2025", "人口千対", [["甲県", 5], ["乙県", 4]]);
+    const scale = planUnitScale({ data, fromPartition: from, toPartition: to });
+    assert.equal(scale.ok, false);
+    assert.match(scale.reason, /単位/);
+  });
+
+  it("表記だけの違いで値が一致する図は、そのまま取り直す", () => {
+    const data = chart("（人）", [["甲県", 1.6], ["乙県", 1.5]]);
+    const from = part("2023", "", [["甲県", 1.6], ["乙県", 1.5]]);
+    const to = part("2024", "", [["甲県", 1.54], ["乙県", 1.46]]);
+    assert.deepEqual(planUnitScale({ data, fromPartition: from, toPartition: to }), { ok: true, from: 1, to: 1 });
+  });
+
+  it("単位の表記が同じでも、図の値が R2 の値と桁で合わなければ失敗にする", () => {
+    const data = chart("円", [["甲県", 500], ["乙県", 400]]);
+    const from = part("2024", "円", [["甲県", 500000], ["乙県", 400000]]);
+    const to = part("2025", "円", [["甲県", 510000], ["乙県", 410000]]);
+    assert.equal(planUnitScale({ data, fromPartition: from, toPartition: to }).ok, false);
+  });
+
+  it("比較表も図の単位で返す", () => {
+    const values = { partitions: [part("2024", "円", [["甲県", 500000]]), part("2025", "円", [["甲県", 610000]])] };
+    const rows = compareWithYear(values, "2024", "2025", { from: 0.001, to: 0.001 }).rows;
+    assert.deepEqual([rows[0].previousValue, rows[0].value], [500, 610]);
+  });
+});
+
+describe("散布図の軸の単位が年で変わるとき", () => {
+  const values = (unit2025, v2025) => ({
+    partitions: [
+      { yearCode: "2024", values: [1, 2, 3].map((i) => ({ areaCode: `0${i}000`, areaName: `県${i}県`, value: i * 1000, unit: "円" })) },
+      { yearCode: "2025", values: [1, 2, 3].map((i) => ({ areaCode: `0${i}000`, areaName: `県${i}県`, value: v2025(i), unit: unit2025 })) },
+    ],
+  });
+  const other = {
+    partitions: ["2024", "2025"].map((yearCode) => ({
+      yearCode,
+      values: [1, 2, 3].map((i) => ({ areaCode: `0${i}000`, areaName: `県${i}県`, value: i + Number(yearCode === "2025"), unit: "人" })),
+    })),
+  };
+  const data = { title: "甲と乙（2024年）", points: [1, 2, 3].map((i) => ({ label: `県${i}県`, x: i * 1000, y: i })) };
+  const source = { kind: "scatter", xKey: "a-metric", yKey: "b-metric" };
+
+  it("換算できれば元の図の単位へそろえる", () => {
+    const valuesByKey = { "a-metric": values("千円", (i) => i * 2), "b-metric": other };
+    const plan = planScatterRefresh({ source, data, valuesByKey });
+    assert.equal(plan.status, "refresh");
+    assert.deepEqual(rebuildScatterData(data, plan, valuesByKey).data.points.map((p) => p.x), [2000, 4000, 6000]);
+  });
+
+  it("換算できなければ失敗にする", () => {
+    const valuesByKey = { "a-metric": values("人", (i) => i * 2), "b-metric": other };
+    const plan = planScatterRefresh({ source, data, valuesByKey });
+    assert.equal(plan.status, "unit-mismatch");
   });
 });
