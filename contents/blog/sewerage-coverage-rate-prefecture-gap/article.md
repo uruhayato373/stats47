@@ -8,8 +8,7 @@ published: false
 category: infrastructure
 tags:
   - 下水道
-  - 普及率
-  - 都道府県
+  - 下水道普及率
 updatedAt: "2026-12-26"
 ---
 
