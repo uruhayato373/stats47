@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nurse-annual-income",
+  "yKey": "nurse-salary",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "万円 × 千円",
+  "source": "r2:app/ranking/nurse-annual-income/values.json × r2:app/ranking/nurse-salary/values.json",
+  "label": "看護師の平均年収と看護師の所定内給与（月額）",
+  "pearsonR": 0.9026007245684533,
+  "axes": {
+    "x": {
+      "metricKey": "nurse-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nurse-salary",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

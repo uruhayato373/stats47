@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employment-mobility-rate",
+  "yKey": "job-change-rate",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/employment-mobility-rate/values.json × r2:app/ranking/job-change-rate/values.json",
+  "label": "就業異動率と転職率",
+  "pearsonR": 0.8995948551890542,
+  "axes": {
+    "x": {
+      "metricKey": "employment-mobility-rate",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "job-change-rate",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

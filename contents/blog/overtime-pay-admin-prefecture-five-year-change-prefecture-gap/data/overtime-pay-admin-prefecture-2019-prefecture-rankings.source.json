@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "overtime-pay-admin-prefecture",
+  "year": "2019",
+  "unit": "円",
+  "label": "一般行政職 時間外勤務手当",
+  "source": "r2:app/ranking/overtime-pay-admin-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug overtime-pay-admin-prefecture-five-year-change-prefecture-gap --keys overtime-pay-admin-prefecture --year 2019"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "womens-shoes-consumption-expenditure",
+  "yKey": "womens-shoes-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 足",
+  "source": "r2:app/ranking/womens-shoes-consumption-expenditure/values.json × r2:app/ranking/womens-shoes-consumption-quantity/values.json",
+  "label": "婦人靴への支出と婦人靴購入数量",
+  "pearsonR": 0.6872202789873973,
+  "axes": {
+    "x": {
+      "metricKey": "womens-shoes-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "womens-shoes-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

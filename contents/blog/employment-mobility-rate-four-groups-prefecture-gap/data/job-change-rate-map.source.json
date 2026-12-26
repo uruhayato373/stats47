@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "job-change-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "転職率",
+  "source": "r2:app/ranking/job-change-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-mobility-rate-four-groups-prefecture-gap --keys job-change-rate --year 2022"
+}

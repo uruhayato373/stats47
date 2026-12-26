@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "regional-household-car-final-energy-consumption",
+  "yKey": "regional-household-final-energy-consumption",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "TJ × TJ",
+  "source": "r2:app/ranking/regional-household-car-final-energy-consumption/values.json × r2:app/ranking/regional-household-final-energy-consumption/values.json",
+  "label": "家庭乗用車の最終エネルギー消費量と家庭部門の最終エネルギー消費量",
+  "pearsonR": 0.7444143818730607,
+  "axes": {
+    "x": {
+      "metricKey": "regional-household-car-final-energy-consumption",
+      "year": "2023年度（暫定値）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "regional-household-final-energy-consumption",
+      "year": "2023年度（暫定値）",
+      "proof": "values"
+    }
+  }
+}

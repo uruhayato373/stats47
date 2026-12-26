@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "births-mother-age25to29",
+      "year": "2024",
+      "sourceName": "人口動態統計",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "births-mother-age30to34",
+      "year": "2024",
+      "sourceName": "人口動態統計",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "母が25〜29歳の出生数から母が30〜34歳の出生数を引いた差",
+  "unit": "人",
+  "year": "2024"
+}

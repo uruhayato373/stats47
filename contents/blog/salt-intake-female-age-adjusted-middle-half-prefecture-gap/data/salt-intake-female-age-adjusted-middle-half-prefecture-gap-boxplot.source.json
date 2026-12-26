@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "salt-intake-female-age-adjusted",
+      "year": "2024",
+      "sourceName": "厚生労働省「令和6年国民健康・栄養調査報告」第4部",
+      "unit": "g/日"
+    },
+    {
+      "rankingKey": "salt-intake-male-age-adjusted",
+      "year": "2024",
+      "sourceName": "厚生労働省「令和6年国民健康・栄養調査報告」第4部",
+      "unit": "g/日"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "中央50%の幅の比較",
+  "unit": "g/日",
+  "year": "2024"
+}

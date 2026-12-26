@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "study-participation-rate-other-language",
+  "year": "2021",
+  "unit": "％",
+  "label": "英語以外の外国語学習の行動者率",
+  "source": "r2:app/ranking/study-participation-rate-other-language/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug study-participation-rate-other-language-top10-overlap-prefecture-gap --keys study-participation-rate-other-language --year 2021"
+}
