@@ -2759,6 +2759,366 @@
           "value": "groups.2.medianY"
         }
       ]
+    },
+    {
+      "id": "analysis:M02-2-food-self-sufficiency-support",
+      "issue": "issue:M02-2",
+      "status": "draft",
+      "stage": "figures",
+      "question": "日本の食料自給率はなぜ低いのか、県で見るとどこが支えているのか",
+      "spec": ".claude/scripts/analysis/growth/specs/food-self-sufficiency-support.json",
+      "script": ".claude/scripts/analysis/growth/m022.ts",
+      "finding": "日本の食料自給率を県で見ると、国産の熱量の22.9%は北海道が支えている。自給率10%未満の3都府県に人口の25.8%が住むため、県の値を人口で重み付けた全体は38.0%にとどまる。",
+      "caveats": [
+        "県の貢献は、県の自給率と人口から逆算した値で、農林水産省が公表する内訳ではない。",
+        "食料自給率が低い理由のうち、品目ごとの内訳 (飼料や油脂の輸入など) はこの値からは分からない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "food-self-sufficiency-which-prefectures-support",
+        "titleHint": "日本の食料自給率、国産の熱量はどの県が支えているか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/agriculture-production",
+            "label": "農業生産のテーマ"
+          },
+          {
+            "href": "/ranking/food-self-sufficiency-rate-calorie",
+            "label": "食料自給率の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/food-self-sufficiency-rate-calorie",
+            "label": "食料自給率を県別に見る"
+          },
+          {
+            "href": "/ranking/total-population",
+            "label": "人口を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "食料自給率",
+        "支えている"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "国産の熱量は北海道が22.9%、人口は4.1%。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "都道府県別食料自給率 (カロリーベース、2023年度確定値) と同じ年の総人口。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都道府県すべて。東京都は四捨五入で0%。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "地方ごとの国産熱量の割合の合計は100%。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "全体値は2023年度38.0%、2019年度37.5%、北海道を除くと30.6%。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "県の値は、1人当たりの供給熱量を全国で同じとして生産の熱量を割った指標なので、自給率×人口は生産の熱量に比例する。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "人口で重み付けた全体値は38.0%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "自給率が100%以上でも国産熱量の割合が4%未満の県が5ある。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "品目ごとの原因はこの値では分けられない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "地方の国産熱量と人口の割合の差を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "北海道の国産熱量の割合は22.9%。",
+          "value": "hokkaidoSupply"
+        },
+        {
+          "text": "人口の重み付けの全体値は38.0%。",
+          "value": "national"
+        },
+        {
+          "text": "上位5道県で国産熱量の39.7%。",
+          "value": "topSupply"
+        }
+      ]
+    },
+    {
+      "id": "analysis:C06-elderly-driver-accidents",
+      "issue": "issue:C06",
+      "status": "draft",
+      "stage": "figures",
+      "question": "高齢ドライバーの事故は本当に増えているのか",
+      "spec": ".claude/scripts/analysis/growth/specs/elderly-driver-accidents.json",
+      "script": ".claude/scripts/analysis/growth/c06.ts",
+      "finding": "高齢ドライバーの事故は、免許を持つ人当たりでは減り、全体に占める割合では増えている。75歳以上の事故率は981.9件から566.4件に下がった一方、事故全体に占める割合は4.1%から7.9%に上がった。",
+      "caveats": [
+        "値は原付以上の運転者が第1当事者の事故で、走行距離当たりではない。",
+        "e-Stat に登録された系列は2018年までで、その後の変化は含まない。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "elderly-driver-accident-rate-and-share",
+        "titleHint": "高齢ドライバーの事故は本当に増えているのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/safety",
+            "label": "安全のテーマ"
+          },
+          {
+            "href": "/ranking/traffic-accident-count-per-population",
+            "label": "交通事故の発生件数の県別ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/traffic-accident-count-per-population",
+            "label": "交通事故の発生件数を県別に見る"
+          },
+          {
+            "href": "/ranking/ratio-65-plus",
+            "label": "65歳以上の人口の割合を県別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "高齢ドライバー",
+        "増えている"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "75歳以上の事故率は566.4件、割合は7.9%。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "警察庁の年齢層別の事故件数と免許保有者10万人当たり件数 (全国)。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "全国の原付以上の第1当事者、2,005〜2,018年。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "2018年の第1当事者の事故の年齢構成の合計は100%。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "事故率の変化は65歳以上−44.0%、75歳以上−42.3%、2013年からでは−30.8%。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "免許を持つ人当たりの件数は、運転する距離や回数の違いを含む。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "全年齢の事故率は−45.1%、件数は−43.8%。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "85歳以上の事故件数は2,005年の1,871件から3,971件に増えた。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "走行距離当たりの危険や、2019年以降の動きは分からない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "年齢層ごとの事故率の2008年と2018年を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "75歳以上の免許保有者10万人当たりの事故は2018年に566.4件。",
+          "value": "old.rateTo"
+        },
+        {
+          "text": "75歳以上が事故全体に占める割合は7.9%。",
+          "value": "old.shareTo"
+        },
+        {
+          "text": "全年齢の事故件数は−43.8%。",
+          "value": "all.countChange"
+        }
+      ]
+    },
+    {
+      "id": "analysis:K11-city-food-convergence",
+      "issue": "issue:K11",
+      "status": "draft",
+      "stage": "figures",
+      "question": "この 19 年で、47 の県庁所在市の食卓は似てきたのか",
+      "spec": ".claude/scripts/analysis/growth/specs/city-food-convergence.json",
+      "script": ".claude/scripts/analysis/growth/k11.ts",
+      "finding": "47の県庁所在市の食卓は、支出の構成で見ると少し似てきた。都市ごとの平均的な構成からの隔たりの平均は3.46ポイントから3.04ポイントに縮み (−12.0%)、12区分のうち10区分で都市の間の差が小さくなった。",
+      "caveats": [
+        "支出の金額の構成で、食べた量や栄養の構成ではない。",
+        "家計調査の県庁所在市の値は世帯の標本が小さく、年ごとの揺れがある。"
+      ],
+      "observedAt": "2026-12-26",
+      "article": {
+        "slug": "city-food-spending-convergence",
+        "titleHint": "47の県庁所在市の食卓は、この19年で似てきたのか",
+        "chars": "1600-3200",
+        "links": [
+          {
+            "href": "/themes/household-food-spending",
+            "label": "食の家計支出のテーマ"
+          },
+          {
+            "href": "/ranking/food-expenditure-total",
+            "label": "食料費の県庁所在市ランキング"
+          }
+        ],
+        "sourceLinks": [
+          {
+            "href": "/ranking/prepared-foods-group-consumption-expenditure",
+            "label": "調理食品の支出を都市別に見る"
+          },
+          {
+            "href": "/ranking/seafood-consumption-expenditure",
+            "label": "魚介類の支出を都市別に見る"
+          }
+        ]
+      },
+      "questionTerms": [
+        "食卓",
+        "似てきた"
+      ],
+      "viewpoints": [
+        {
+          "layer": "question",
+          "result": "都市の隔たりは3.46から3.04ポイント。",
+          "evidence": "rows",
+          "status": "done"
+        },
+        {
+          "layer": "data",
+          "result": "家計調査の県庁所在市 (東京は区部) の食料費12区分、二人以上の世帯。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "population",
+          "result": "47都市すべて、各期間3年の平均。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "decomposition",
+          "result": "12区分の構成比は合計100%。2007〜2025年の各区分を足すと食料費の合計に一致する。",
+          "evidence": "shares",
+          "status": "done"
+        },
+        {
+          "layer": "robustness",
+          "result": "中央値で−15.7%、2000年起点で−15.8%、外食と酒類を除くと−20.8%。",
+          "evidence": "robustness",
+          "status": "done"
+        },
+        {
+          "layer": "measurement",
+          "result": "隔たりは、都市の構成比と47市の平均の構成比の差の合計の半分。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "baseline",
+          "result": "2000〜2002年は3.61ポイント。",
+          "evidence": "baseline",
+          "status": "done"
+        },
+        {
+          "layer": "counterexample",
+          "result": "14市は平均から遠くなった。酒類と外食は都市の間の差が広がった。",
+          "evidence": "counter",
+          "status": "done"
+        },
+        {
+          "layer": "limits",
+          "result": "量の変化、世帯構成の違い、調査方法の改定の影響は分けていない。",
+          "evidence": "n",
+          "status": "done"
+        },
+        {
+          "layer": "figures",
+          "result": "費目ごとの都市の間のばらつきの2時点を読む。",
+          "evidence": "rows",
+          "status": "done"
+        }
+      ],
+      "claims": [
+        {
+          "text": "平均の構成からの隔たりは3.04ポイントに縮んだ。",
+          "value": "distTo"
+        },
+        {
+          "text": "魚介類の割合は6.8%に下がった。",
+          "value": "seafood.to"
+        },
+        {
+          "text": "調理食品の割合は14.4%に上がった。",
+          "value": "prepared.to"
+        }
+      ]
     }
   ]
 }

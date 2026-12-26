@@ -1680,6 +1680,628 @@
         ],
         "unit": "kg/m²"
       }
+    },
+    {
+      "id": "figure:M02-2-region-food-supply-population-share-bars",
+      "analysis": "analysis:M02-2-food-self-sufficiency-support",
+      "template": "grouped-bar",
+      "title": "国産の熱量と人口の地方の割合",
+      "reads": "国産の熱量は北海道と東北の割合が人口の割合を大きく上回り、関東は下回る",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "food-self-sufficiency-rate-calorie",
+          "year": 2019
+        },
+        {
+          "key": "food-self-sufficiency-rate-calorie",
+          "year": 2023
+        },
+        {
+          "key": "total-population",
+          "year": 2019
+        },
+        {
+          "key": "total-population",
+          "year": 2023
+        }
+      ],
+      "supports": [
+        "hokkaidoSupply"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "food-self-sufficiency-which-prefectures-support",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "region-food-supply-population-share-bars",
+        "alt": "地方ごとの国産の熱量の割合と人口の割合",
+        "meta": "全国に占める割合（%）・2023年度",
+        "source": "都道府県別食料自給率・人口推計",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "国産の熱量",
+            "field": "supplyShare"
+          },
+          {
+            "label": "人口",
+            "field": "popShare"
+          }
+        ],
+        "unit": "%",
+        "transform": "県の自給率×人口を全国の合計で割って県の国産熱量の割合とし、地方ごとに合計する",
+        "displaySources": [
+          {
+            "label": "都道府県別食料自給率"
+          },
+          {
+            "label": "人口推計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:C06-age-group-accident-rate-bars",
+      "analysis": "analysis:C06-elderly-driver-accidents",
+      "template": "grouped-bar",
+      "title": "年齢層ごとの事故率",
+      "reads": "すべての年齢層で免許保有者当たりの事故は2008年より2018年が少ない",
+      "scope": "prefecture",
+      "metrics": [],
+      "supports": [
+        "old.rateTo"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "elderly-driver-accident-rate-and-share",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "age-group-accident-rate-bars",
+        "alt": "年齢層ごとの免許保有者10万人当たり事故件数の2008年と2018年",
+        "meta": "免許保有者10万人当たりの事故件数・全国",
+        "source": "道路の交通に関する統計",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "2008年",
+            "field": "from"
+          },
+          {
+            "label": "2018年",
+            "field": "to"
+          }
+        ],
+        "unit": "件",
+        "transform": "原付以上の第1当事者の事故件数を同じ年齢層の免許保有者10万人当たりにした公表値を、2008年と2018年で比べる",
+        "displaySources": [
+          {
+            "label": "道路の交通に関する統計"
+          }
+        ]
+      }
+    },
+    {
+      "id": "figure:K11-food-category-variation-bars",
+      "analysis": "analysis:K11-city-food-convergence",
+      "template": "grouped-bar",
+      "title": "費目ごとの都市の間の差",
+      "reads": "多くの費目で都市の間の差は2007〜2009年より2023〜2025年が小さい",
+      "scope": "prefecture",
+      "metrics": [
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "cereals-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "seafood-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "meat-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "dairy-eggs-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "vegetables-seaweed-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "fruits-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "oils-seasonings-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "confectionery-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "prepared-foods-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "beverages-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "alcoholic-beverages-group-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2000
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2001
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2002
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2007
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2008
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2009
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2023
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2024
+        },
+        {
+          "key": "dining-out-consumption-expenditure",
+          "year": 2025
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2000
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2001
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2002
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2007
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2008
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2009
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2023
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2024
+        },
+        {
+          "key": "food-expenditure-total",
+          "year": 2025
+        }
+      ],
+      "supports": [
+        "distTo"
+      ],
+      "destinations": [
+        {
+          "channel": "site",
+          "slug": "city-food-spending-convergence",
+          "status": "draft"
+        }
+      ],
+      "chart": {
+        "name": "food-category-variation-bars",
+        "alt": "食料費12区分の構成比の都市間の変動係数の2時点",
+        "meta": "構成比の都市間のばらつき (変動係数、%)・47県庁所在市",
+        "source": "家計調査",
+        "rows": "rows",
+        "category": "label",
+        "series": [
+          {
+            "label": "2007〜2009年",
+            "field": "from"
+          },
+          {
+            "label": "2023〜2025年",
+            "field": "to"
+          }
+        ],
+        "unit": "%",
+        "transform": "食料費の12区分の構成比を都市ごとに3年平均し、区分ごとに47市の標準偏差を平均で割る",
+        "displaySources": [
+          {
+            "label": "家計調査",
+            "surveyId": "kakei-chousa"
+          }
+        ]
+      }
     }
   ]
 }

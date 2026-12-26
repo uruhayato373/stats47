@@ -2209,6 +2209,21 @@
       "id": "blog:male-bmi-car-commute-prefectures",
       "type": "type:paper",
       "reason": "問いの台帳 F08 に答える。男性の年齢調整BMIと通勤の車の割合を県で比べる"
+    },
+    {
+      "id": "blog:food-self-sufficiency-which-prefectures-support",
+      "type": "type:paper",
+      "reason": "問いの台帳 M02-2 に答える。県の自給率を人口で重み付け、国産の熱量をどの地域が担うかを出す"
+    },
+    {
+      "id": "blog:elderly-driver-accident-rate-and-share",
+      "type": "type:paper",
+      "reason": "問いの台帳 C06 に答える。年齢層ごとの免許保有者当たりの事故件数と件数の構成を10年で比べる"
+    },
+    {
+      "id": "blog:city-food-spending-convergence",
+      "type": "type:paper",
+      "reason": "問いの台帳 K11 に答える。食料費の12区分の構成比が都市の間でどれだけ違うかを2時点で比べる"
     }
   ]
 }

@@ -194,3 +194,8 @@ export async function estat(params: Record<string, string>): Promise<Array<Recor
   writeFileSync(file, JSON.stringify(values));
   return values;
 }
+
+export const sd = (xs: number[]) => {
+  const m = mean(xs);
+  return Math.sqrt(xs.reduce((s, x) => s + (x - m) ** 2, 0) / (xs.length - 1));
+};

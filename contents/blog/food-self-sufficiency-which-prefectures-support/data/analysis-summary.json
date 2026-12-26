@@ -1,0 +1,136 @@
+{
+  "n": 47,
+  "lowThreshold": 10,
+  "fullThreshold": 100,
+  "national": 38,
+  "hokkaidoSupply": 22.9,
+  "hokkaidoPop": 4.1,
+  "topSupply": 39.7,
+  "topPop": 10.6,
+  "top": [
+    {
+      "name": "北海道",
+      "supply": 22.9,
+      "rate": 213
+    },
+    {
+      "name": "新潟県",
+      "supply": 5.1,
+      "rate": 114
+    },
+    {
+      "name": "茨城県",
+      "supply": 4.1,
+      "rate": 69
+    },
+    {
+      "name": "秋田県",
+      "supply": 3.9,
+      "rate": 202
+    },
+    {
+      "name": "宮城県",
+      "supply": 3.6,
+      "rate": 75
+    }
+  ],
+  "lowCount": 3,
+  "lowPop": 25.8,
+  "rows": [
+    {
+      "label": "北海道",
+      "supplyShare": 22.9,
+      "popShare": 4.1
+    },
+    {
+      "label": "東北",
+      "supplyShare": 19.4,
+      "popShare": 6.7
+    },
+    {
+      "label": "関東",
+      "supplyShare": 13.7,
+      "popShare": 35
+    },
+    {
+      "label": "中部",
+      "supplyShare": 15.8,
+      "popShare": 16.7
+    },
+    {
+      "label": "近畿",
+      "supplyShare": 6.6,
+      "popShare": 17.7
+    },
+    {
+      "label": "中国",
+      "supplyShare": 5.2,
+      "popShare": 5.7
+    },
+    {
+      "label": "四国",
+      "supplyShare": 3,
+      "popShare": 2.9
+    },
+    {
+      "label": "九州・沖縄",
+      "supplyShare": 13.5,
+      "popShare": 11.3
+    }
+  ],
+  "shares": {
+    "北海道": 22.9,
+    "東北": 19.4,
+    "関東": 13.7,
+    "中部": 15.8,
+    "近畿": 6.6,
+    "中国": 5.2,
+    "四国": 3,
+    "九州・沖縄": 13.5
+  },
+  "baseline": {
+    "nationalEstimate": 38,
+    "hokkaidoRate": 213
+  },
+  "robustness": [
+    {
+      "case": "2023年度",
+      "value": 38
+    },
+    {
+      "case": "2019年度",
+      "value": 37.5
+    },
+    {
+      "case": "北海道を除く2023年度",
+      "value": 30.6
+    }
+  ],
+  "counter": [
+    {
+      "name": "秋田県",
+      "rate": 202,
+      "supply": 3.9
+    },
+    {
+      "name": "山形県",
+      "rate": 148,
+      "supply": 3.2
+    },
+    {
+      "name": "青森県",
+      "rate": 123,
+      "supply": 3.1
+    },
+    {
+      "name": "岩手県",
+      "rate": 109,
+      "supply": 2.7
+    },
+    {
+      "name": "佐賀県",
+      "rate": 102,
+      "supply": 1.7
+    }
+  ]
+}
