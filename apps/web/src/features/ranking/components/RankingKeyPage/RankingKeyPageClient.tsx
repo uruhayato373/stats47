@@ -278,7 +278,7 @@ export function RankingKeyPageClient({
                 </PanelGrid>
 
                 {/* 関連記事は広い画面では右レールの先頭 (RankingPageSidebarSection)。同じシェル幅基準で出し分け、二重に出さない */}
-                {/* 関連記事が無い指標では中身が空になる。空の枠が格子の余白 (上下 16px) の空の行を作っていたので隠す (2026-11-26) */}
+                {/* 合う記事が無い指標ではテーマを出す。テーマも無ければ中身が空になり、空の枠は格子の余白の空の行になるので隠す (2026-11-26) */}
                 <div className="order-5 empty:hidden rail:hidden">{sections.relatedArticles}</div>
                 <PanelGrid className="order-6">
                     <RankingPageContentSections

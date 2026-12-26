@@ -65,6 +65,7 @@ import { SITEMAP_HELD_KINDS, SITEMAP_SEGMENTS } from "../src/config/sitemap-segm
 import { UNPUBLISHED_BLOG_SLUGS } from "../src/config/unpublished-blog-slugs";
 import { listPublishableCitiesInPrefecture, PUBLISHABLE_CITIES } from "../src/features/area-profile/constants/publishable-cities";
 import { linkedBlogSlugs, selectBlogRelated } from "../src/features/content-navigation/select-blog-related";
+import { selectRankingRelated } from "../src/features/content-navigation/select-ranking-related";
 import { getSpecialWardCodes } from "../src/features/municipalities/services/special-ward-codes";
 import { STOREFRONT_PRODUCTS } from "../src/features/products";
 import { selectGridRankings } from "../src/features/ranking/components/RelatedRankingsGrid/select-related-rankings";
@@ -334,18 +335,20 @@ async function main() {
 
   // 関連記事 (ランキング 3 本・記事 5 本)。選び方は公開アプリと同じ関数
   const articlePages = articles.map((a) => ({
-    id: `blog:${a.slug}`, kind: "blog", key: a.slug, title: a.slug, href: hrefFor("blog", { slug: a.slug }), published: true,
+    id: `blog:${a.slug}`, kind: "blog", key: a.slug, title: a.title, href: hrefFor("blog", { slug: a.slug }), published: true,
     rankingKeys: (a.rankingRefs ?? []).map((r) => r.rankingKey), tagIds: contentTagIds(a.tags.map((t) => t.tagKey)),
   })) as unknown as ContentPage[];
   const articlePageById = new Map(articlePages.map((p) => [p.id, p]));
   const rankingPageById = new Map(catalog.filter((p) => p.kind === "ranking").map((p) => [`ranking:${p.key}`, p as unknown as ContentPage]));
   const contentLinks = [...CONTENT_ENTITY_LINKS, ...CONTENT_NAVIGATION.links] as ContentLink[];
-  const relatedArticles = (sourceId: string, limit: number): string[] => {
-    const own = articlePageById.get(sourceId);
+  const relatedArticles = (rankingKey: string): string[] => {
+    const sourceId = `ranking:${rankingKey}`;
     const rankingPage = rankingPageById.get(sourceId);
-    return selectContentRecommendations(rankingPage ? [rankingPage, ...articlePages] : articlePages, contentLinks, {
-      sourceId, kinds: ["blog"], limit, ...(own ? { rankingKeys: own.rankingKeys, tagIds: own.tagIds } : {}),
-    } as never).map((item: { href: string }) => item.href);
+    const candidates = selectContentRecommendations(rankingPage ? [rankingPage, ...articlePages] : articlePages, contentLinks, {
+      sourceId, kinds: ["blog"], limit: Number.POSITIVE_INFINITY,
+    } as never);
+    const editorialIds = new Set(CONTENT_NAVIGATION.links.filter((l) => l.from === sourceId).map((l) => l.to));
+    return selectRankingRelated({ rankingKey, rankingTitle: rankingPage?.title, editorialIds, candidates, limit: 3 }).map((item) => item.href);
   };
 
   const articleBySlug = new Map(articles.map((a) => [a.slug, a]));
@@ -466,7 +469,7 @@ async function main() {
       case "ranking": {
         const category = rankingCategory.get(s[1]) ?? unlistedCategory.get(s[1]);
         const items = category ? (categoryItems.get(category) ?? []) : [];
-        return [...selectGridRankings(items, s[1], 9).map((i) => ranking(i.rankingKey)), ...relatedArticles(`ranking:${s[1]}`, 3), ...PREFECTURE_AREA_CODES.map(area), ...(KNOWN_MUNICIPALITY_RANKING_KEYS.has(s[1]) ? [muni(s[1])] : [])];
+        return [...selectGridRankings(items, s[1], 9).map((i) => ranking(i.rankingKey)), ...relatedArticles(s[1]), ...PREFECTURE_AREA_CODES.map(area), ...(KNOWN_MUNICIPALITY_RANKING_KEYS.has(s[1]) ? [muni(s[1])] : [])];
       }
       case "blog": {
         const article = articles.find((a) => a.slug === s[1]);
