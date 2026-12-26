@@ -1559,6 +1559,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キューA2の審査: tutoring-cost-university-advancement-gap は issue:E02 と E02-1 の答えに配線されているが、本文に学力も国公立の値も無い。vacant-house-crisis などの data/*.source.json に無関係な世帯数の注記 (314,330 を含む) が混入している。inflation-rate-prefecture-gap と cpi-change-regional-pattern は題材がほぼ重なる (統合は成長キューA5で判断)
 - **観測 (2026-12-26)** 成長キューC2: 棒の図の型は区分名が重なって読めなくても検査で止まらない。4枚が重なったまま通り、名前を短くして個別に直した (62f2769658)
 - **観測 (2026-12-26)** 成長キューA2: 公開中の誤り2件。tuna-medical-expense は沖縄県を「高齢化率が全国で最も低い」とするが、最も低いのは東京都。cpi-change-regional-pattern は月額と年額の負担の計算が違う。どちらも直した下書きが codex/growth-a-1226 にあり、次の公開で差し替える。相関の出典JSONの partialRPopulation は総人口を統制した再計算と合わない (納豆 0.637 と 0.582、まぐろ -0.619 と -0.553)
+- **観測 (2026-12-26)** 成長キューB4・C2: 子育て記事の関連記事4件目に図の作り方の記事 (47本ラインの罠) が出る。平均気温の指標は東京の観測点移転 (2014年12月) の注記が無く、移転をまたいで比べている。ファイル形式の統計表は DB API の検索に出ないので「県別の値は無い」と書く前に e-Gov とファイル一覧も見る
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1594,6 +1595,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 2026-12-25 公開前の新しい記事の URL を開くと、410 が s-maxage=604800 で Cloudflare に 7 日残る。main のデプロイの後に、新しく一覧に載った記事の URL を CDN から消す手順が要る
 - **観測 (2026-12-26)** 成長キュー (worktreeでの実行): node_modules を symlink にした worktree で npm run dev が Turbopack の root エラーになり next dev --webpack が要る。apps/web/tsconfig の相対 typeRoots は依存の無い worktree の型検査を失敗させる。survey-prominence.generated.ts は再生成のたびに無関係な行が並び替わる
 - **観測 (2026-12-26)** 成長キューB2: 公開データの categories/all.json が2026-10-08生成のままで、読み込み時に30日超の鮮度警告が出る。生成の担当jobが動いているかを確かめる
+- **観測 (2026-12-26)** 成長キューB4: next dev --webpack の起動中に globals.css を編集すると tailwind.config.ts で require is not defined になりサーバーが落ちる (2回)
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
