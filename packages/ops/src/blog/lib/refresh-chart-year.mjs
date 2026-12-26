@@ -229,11 +229,14 @@ export function alignWithDefinition(data, definition, year) {
     }
   }
   const supplement = definition.supplements.find((entry) => entry.years.includes(Number(year)));
+  // 決算カードは e-Stat に載らないので、e-Stat という総称の出典も誤りになる。
+  const source = String(next.source ?? "");
+  const wrongSource = source.includes("社会・人口統計体系") || (supplement?.name?.includes("決算カード") && source.startsWith("e-Stat"));
   if (
     supplement?.name &&
     !/^00000[12]\d{4}$/.test(supplement.statsDataId ?? "") &&
     !supplement.name.includes("社会・人口統計体系") &&
-    String(next.source ?? "").includes("社会・人口統計体系")
+    wrongSource
   ) {
     next.source = supplement.name;
   }

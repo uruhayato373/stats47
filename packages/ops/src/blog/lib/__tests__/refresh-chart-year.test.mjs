@@ -554,4 +554,10 @@ describe("取り直した図を指標の定義にそろえる", () => {
     assert.equal(next.subtitle, "2023年度");
     assert.equal(next.source, "社会・人口統計体系");
   });
+
+  it("e-Stat に載らない決算カードの年は、e-Stat の総称も直す", () => {
+    const card = { years: [2024], statsDataId: null, name: "総務省「都道府県決算カード」" };
+    const next = alignWithDefinition({ ...data, source: "e-Stat（政府統計の総合窓口）" }, { yearFormat: "fiscal", supplements: [card] }, "2024");
+    assert.equal(next.source, "総務省「都道府県決算カード」");
+  });
 });
