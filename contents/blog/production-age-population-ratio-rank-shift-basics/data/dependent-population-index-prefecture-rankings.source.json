@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dependent-population-index",
+  "year": "2025",
+  "unit": "指数",
+  "label": "従属人口指数",
+  "source": "r2:app/ranking/dependent-population-index/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug production-age-population-ratio-rank-shift-basics --keys dependent-population-index --year 2025"
+}

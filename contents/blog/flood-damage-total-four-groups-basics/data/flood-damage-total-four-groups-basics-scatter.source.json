@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "flood-damage-total",
+  "yKey": "flood-affected-municipalities",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "百万円 × 延数",
+  "source": "r2:app/ranking/flood-damage-total/values.json × r2:app/ranking/flood-affected-municipalities/values.json",
+  "label": "水害被害額合計と水害被災市区町村数（一般資産等）",
+  "pearsonR": 0.5939832323525982,
+  "axes": {
+    "x": {
+      "metricKey": "flood-damage-total",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "flood-affected-municipalities",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

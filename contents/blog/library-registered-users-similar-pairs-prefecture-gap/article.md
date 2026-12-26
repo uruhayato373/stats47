@@ -1,5 +1,5 @@
 ---
-title: 登録者数が近い静岡県と沖縄県で貸出が違う？
+title: 図書館の登録者数が近い静岡県と沖縄県、貸出は違う？
 seoTitle: "図書館登録者数 都道府県ランキング｜近い県でも館外貸出冊数に差"
 description: 図書館登録者数が近い県どうしでも、館外貸出冊数の差は残ります。2020年度の47都道府県で、近い組32組の差の大きさと、傾向から外れる県を調べました。
 slug: library-registered-users-similar-pairs-prefecture-gap

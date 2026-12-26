@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "detached-house-ratio",
+  "yKey": "wooden-housing-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/detached-house-ratio/values.json × r2:app/ranking/wooden-housing-ratio/values.json",
+  "label": "一戸建住宅比率と木造住宅率",
+  "pearsonR": 0.8751059816423681,
+  "axes": {
+    "x": {
+      "metricKey": "detached-house-ratio",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "wooden-housing-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

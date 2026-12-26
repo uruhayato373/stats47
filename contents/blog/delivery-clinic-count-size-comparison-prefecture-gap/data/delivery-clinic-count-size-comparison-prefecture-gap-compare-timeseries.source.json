@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "delivery-clinic-count",
+      "year": "2023",
+      "sourceName": "厚生労働省 令和5年医療施設（静態）調査",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "delivery-hospital-count",
+      "year": "2023",
+      "sourceName": "厚生労働省 令和5年医療施設（静態）調査",
+      "unit": "施設"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "分娩取扱一般診療所数と分娩取扱病院数",
+  "unit": "施設",
+  "year": "2023"
+}

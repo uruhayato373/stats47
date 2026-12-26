@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prefectural-dx-online-procedure-count",
+  "year": "2023",
+  "unit": "手続",
+  "label": "都道府県行政のオンライン化済手続数",
+  "source": "r2:app/ranking/prefectural-dx-online-procedure-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefectural-dx-applicable-procedure-count-difference-prefecture-gap --keys prefectural-dx-online-procedure-count --year 2023"
+}

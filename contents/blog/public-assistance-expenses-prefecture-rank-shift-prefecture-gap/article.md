@@ -1,5 +1,5 @@
 ---
-title: 総額3位の東京都が、割合では30位に下がるのはどこまで広がる？
+title: 生活保護費3位の東京都、割合では30位に下がる？
 seoTitle: "生活保護費 都道府県ランキング 総額3位の東京都が割合では30位になる食い違い"
 description: 生活保護費で3位の東京都が、生活保護費割合では30位に下がります。2022年度の47都道府県で総額と割合の順位が食い違う県と、両方で上位に入る7県を示します。
 slug: public-assistance-expenses-prefecture-rank-shift-prefecture-gap

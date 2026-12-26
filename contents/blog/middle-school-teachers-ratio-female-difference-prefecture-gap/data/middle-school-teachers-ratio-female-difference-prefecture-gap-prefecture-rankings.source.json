@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "middle-school-teachers-ratio-female",
+  "year": "2024",
+  "unit": "％",
+  "label": "中学校教員割合",
+  "source": "r2:app/ranking/middle-school-teachers-ratio-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug middle-school-teachers-ratio-female-difference-prefecture-gap --keys middle-school-teachers-ratio-female --year 2024"
+}

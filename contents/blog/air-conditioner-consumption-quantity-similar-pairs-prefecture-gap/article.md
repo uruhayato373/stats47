@@ -1,5 +1,5 @@
 ---
-title: 購入台数が同じ金沢市と鹿児島市、支出は何円違う?
+title: エアコンの台数が同じ金沢市と鹿児島市、支出は何円違う？
 seoTitle: "エアコン購入数量 都道府県別ランキング|台数が近い市で支出が違う組"
 description: エアコンを同じ台数買っていても、支払う金額は同じとは限りません。2025年の県庁所在市47市で、購入数量が近い組のエアコンへの支出の差を調べました。
 slug: air-conditioner-consumption-quantity-similar-pairs-prefecture-gap

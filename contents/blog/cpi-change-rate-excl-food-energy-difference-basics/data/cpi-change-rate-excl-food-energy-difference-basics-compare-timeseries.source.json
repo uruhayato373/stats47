@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "cpi-change-rate-excl-food-energy",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "cpi-change-rate-excl-fresh-food-energy",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "消費者物価指数変化率（コアCPI）と消費者物価指数変化率（コアコアCPI）",
+  "unit": "％",
+  "year": "2024"
+}

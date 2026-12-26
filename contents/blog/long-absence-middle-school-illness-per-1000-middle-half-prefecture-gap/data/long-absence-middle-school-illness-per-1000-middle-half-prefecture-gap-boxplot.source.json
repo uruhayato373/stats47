@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "long-absence-middle-school-illness-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "生徒千対"
+    },
+    {
+      "rankingKey": "long-absence-primary-school-illness-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "児童千対"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC。各指標の中央値を100とした相対値",
+  "label": "中央50%の幅の比較",
+  "unit": "中央値=100",
+  "year": "2023"
+}

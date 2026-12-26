@@ -1,5 +1,5 @@
 ---
-title: 茨城県は人数14位なのに比率は35位？
+title: 人口集中地区の人口14位の茨城県、比率は35位？
 seoTitle: "人口集中地区人口 都道府県ランキング 人数と比率で順位が動く県"
 description: 人数では上位なのに、比率では中位以下に下がる県があります。2020年の人口集中地区人口と人口集中地区人口比率を47都道府県で比べ、順位が大きく動く県と、ほとんど動かない県を整理します。
 slug: densely-inhabited-district-population-rank-shift-prefecture-gap

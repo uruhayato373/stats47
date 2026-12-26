@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "flood-damage-total",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "水害被害額合計",
+  "source": "r2:app/ranking/flood-damage-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug flood-damage-total-four-groups-basics --keys flood-damage-total --year 2023"
+}

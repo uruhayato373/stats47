@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "long-absence-middle-school-illness-per-1000",
+  "year": "2023",
+  "unit": "生徒千対",
+  "label": "病気による中学校長期欠席生徒比率",
+  "source": "r2:app/ranking/long-absence-middle-school-illness-per-1000/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug long-absence-middle-school-illness-per-1000-middle-half-prefecture-gap --keys long-absence-middle-school-illness-per-1000 --year 2023"
+}

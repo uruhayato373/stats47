@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commuters-total",
+  "yKey": "commuters-to-other-prefecture",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/commuters-total/values.json × r2:app/ranking/commuters-to-other-prefecture/values.json",
+  "label": "自宅外通勤・通学者数と他県への通勤・通学者数",
+  "pearsonR": 0.7237055189307543,
+  "axes": {
+    "x": {
+      "metricKey": "commuters-total",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "commuters-to-other-prefecture",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}
