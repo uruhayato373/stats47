@@ -1381,3 +1381,6 @@ b500-g09-b1-12261537,2026-12-26,treatment-rate-cancer-inpatient-middle-half-pref
 b500-g09-b1-12261537,2026-12-26,sports-participation-rate-walking-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,59892,25882,0.4984,pass,PASS,181
 b500-g09-b1-12261537,2026-12-26,criminal-recognition-count-of-serious-crime-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21193,8349,0.1683,pass,PASS,61
 b500-g09-b1-12261537,2026-12-26,public-university-student-ratio-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,56800,24100,0.4682,pass,PASS,168
+b500-g09-c1-12261544,2026-12-26,detached-house-ratio-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,22259,7521,0.0803,reject,,50
+b500-g09-c1-12261544,2026-12-26,sole-proprietor-sales-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36612,20803,0.3114,pass,PASS,151
+b500-g09-c1-12261544,2026-12-26,primary-activity-avg-time-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,49601,26318,0.3730,pass,PASS,192

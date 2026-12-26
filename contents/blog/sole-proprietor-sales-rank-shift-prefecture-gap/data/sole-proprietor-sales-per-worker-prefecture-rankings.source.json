@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sole-proprietor-sales-per-worker",
+  "year": "2025",
+  "unit": "万円",
+  "label": "個人企業の従業者1人当たり売上高",
+  "source": "r2:app/ranking/sole-proprietor-sales-per-worker/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sole-proprietor-sales-rank-shift-prefecture-gap --keys sole-proprietor-sales-per-worker --year 2025"
+}
