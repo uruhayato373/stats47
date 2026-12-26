@@ -1117,3 +1117,15 @@ b500-g05-a3-12261148,2026-12-26,consumer-price-difference-index-culture-top10-ov
 b500-g05-a3-12261148,2026-12-26,general-households-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,3,53553,13933,0.3535,pass,PASS,99
 b500-g05-a3-12261148,2026-12-26,floor-area-new-rented-dwelling-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,66396,20202,0.4676,pass,PASS,138
 b500-g05-a3-12261148,2026-12-26,hobby-participation-rate-cooking-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,38089,11602,0.2684,pass,PASS,88
+b500-g05-a4-12261156,2026-12-26,cooking-appliance-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38503,9444,0.2484,pass,REVISE,70
+b500-g05-a4-12261156,2026-12-26,waste-per-capita-per-day-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32151,10751,0.2361,pass,REVISE,83
+b500-g05-a4-12261156,2026-12-26,high-school-graduates-job-ratio-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,38088,12188,0.2742,pass,REVISE,88
+b500-g05-a4-12261156,2026-12-26,medical-physicians-age-40-59-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37544,10365,0.2538,pass,PASS,76
+b500-g05-a4-12261156,2026-12-26,national-assessment-junior-high-self-esteem-rate-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37471,11938,0.2692,pass,PASS,86
+b500-g05-a4-12261156,2026-12-26,maintenance-repair-expenses-prefecture-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35557,15401,0.2962,pass,PASS,109
+b500-g05-a4-12261156,2026-12-26,public-high-school-ratio-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35048,10328,0.2435,pass,PASS,74
+b500-g05-a4-12261156,2026-12-26,elderly-couple-only-household-ratio-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,31110,19065,0.3151,pass,PASS,139
+b500-g05-a4-12261156,2026-12-26,voter-turnout-house-single-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37147,13235,0.2809,pass,PASS,95
+b500-g05-a4-12261156,2026-12-26,female-part-time-hourly-wage-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35266,23053,0.3716,pass,PASS,166
+b500-g05-a4-12261156,2026-12-26,annual-new-inpatients-psychiatric-hospital-per-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33597,15019,0.2846,pass,PASS,109
+b500-g05-a4-12261156,2026-12-26,road-bridge-expenses-prefecture-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,52857,23740,0.4488,pass,PASS,171

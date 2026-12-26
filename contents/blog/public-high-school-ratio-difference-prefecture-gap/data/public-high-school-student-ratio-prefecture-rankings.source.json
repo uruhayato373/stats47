@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-high-school-student-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "公立高等学校生徒比率",
+  "source": "r2:app/ranking/public-high-school-student-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-high-school-ratio-difference-prefecture-gap --keys public-high-school-student-ratio --year 2024"
+}

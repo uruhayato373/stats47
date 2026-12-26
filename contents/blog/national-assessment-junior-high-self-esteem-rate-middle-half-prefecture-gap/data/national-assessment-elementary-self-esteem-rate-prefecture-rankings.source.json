@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-assessment-elementary-self-esteem-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "自分によいところがあると思う小学生の割合",
+  "source": "r2:app/ranking/national-assessment-elementary-self-esteem-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-assessment-junior-high-self-esteem-rate-middle-half-prefecture-gap --keys national-assessment-elementary-self-esteem-rate --year 2025"
+}

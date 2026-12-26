@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "voter-turnout-house-single",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "voter-turnout-house-proportional",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "衆議院議員選挙投票率（小選挙区）から衆議院議員選挙投票率（比例代表）を引いた差",
+  "unit": "ポイント",
+  "year": "2021"
+}

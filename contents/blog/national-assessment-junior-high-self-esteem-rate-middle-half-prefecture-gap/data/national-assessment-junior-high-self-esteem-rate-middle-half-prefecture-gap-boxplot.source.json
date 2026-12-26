@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "national-assessment-junior-high-self-esteem-rate",
+      "year": "2025",
+      "sourceName": "全国学力・学習状況調査 児童生徒質問紙 (生活習慣・都道府県別)",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "national-assessment-elementary-self-esteem-rate",
+      "year": "2025",
+      "sourceName": "全国学力・学習状況調査 児童生徒質問紙 (生活習慣・都道府県別)",
+      "unit": "％"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "中央50%の幅の比較",
+  "unit": "％",
+  "year": "2025"
+}

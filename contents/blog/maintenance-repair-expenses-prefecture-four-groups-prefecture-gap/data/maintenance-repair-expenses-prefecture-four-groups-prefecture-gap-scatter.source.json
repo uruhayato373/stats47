@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "maintenance-repair-expenses-prefecture",
+  "yKey": "investment-expenses-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/maintenance-repair-expenses-prefecture/values.json × r2:app/ranking/investment-expenses-prefecture/values.json",
+  "label": "維持補修費と投資的経費",
+  "pearsonR": 0.9033321650409778,
+  "axes": {
+    "x": {
+      "metricKey": "maintenance-repair-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "investment-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
