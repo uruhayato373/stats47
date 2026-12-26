@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "low-cost-care-home-capacity",
+  "year": "2023",
+  "unit": "人",
+  "label": "軽費老人ホーム定員数",
+  "source": "r2:app/ranking/low-cost-care-home-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug paid-nursing-home-capacity-rank-shift-prefecture-gap --keys low-cost-care-home-capacity --year 2023"
+}

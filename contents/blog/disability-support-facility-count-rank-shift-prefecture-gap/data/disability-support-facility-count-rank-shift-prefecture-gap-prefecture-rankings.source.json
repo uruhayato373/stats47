@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disability-support-facility-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "障害者支援施設等数",
+  "source": "r2:app/ranking/disability-support-facility-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disability-support-facility-count-rank-shift-prefecture-gap --keys disability-support-facility-count --year 2023"
+}

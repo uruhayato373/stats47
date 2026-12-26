@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "japanese-movers-in",
+  "yKey": "moving-in-rate-japanese",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/japanese-movers-in/values.json × r2:app/ranking/moving-in-rate-japanese/values.json",
+  "label": "転入者数と転入率",
+  "pearsonR": 0.7794334453490914,
+  "axes": {
+    "x": {
+      "metricKey": "japanese-movers-in",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "moving-in-rate-japanese",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

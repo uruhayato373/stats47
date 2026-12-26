@@ -1809,3 +1809,15 @@ b1000-g04-b1-12262230,2026-12-26,automobile-purchases-group-consumption-rank-shi
 b1000-g04-b1-12262230,2026-12-26,public-nursery-facility-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39387,23056,0.3881,pass,PASS,174
 b1000-g04-b1-12262230,2026-12-26,social-sports-facility-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39902,15660,0.3162,pass,PASS,108
 b1000-g04-b1-12262230,2026-12-26,minimum-wage-by-region-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35810,34394,0.4872,pass,PASS,250
+b1000-g05-a1-12262236,2026-12-26,wine-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38724,12508,0.2800,pass,PASS,92
+b1000-g05-a1-12262236,2026-12-26,disability-support-facility-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34258,12806,0.2651,pass,PASS,92
+b1000-g05-a1-12262236,2026-12-26,consumer-price-difference-index-overall-excl-four-groups-basics,claude-sonnet,claude-sonnet,low,3,3,59146,17766,0.4142,pass,PASS,120
+b1000-g05-a1-12262236,2026-12-26,regional-industry-final-energy-consumption-size-comparison-basics,claude-sonnet,claude-sonnet,low,2,2,39414,15867,0.3163,pass,PASS,116
+b1000-g05-a1-12262236,2026-12-26,wooden-housing-ratio-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37999,25353,0.4055,pass,REVISE,181
+b1000-g05-a1-12262236,2026-12-26,hobby-participation-rate-manga-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58826,32721,0.5625,pass,PASS,227
+b1000-g05-a1-12262236,2026-12-26,japanese-movers-in-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,46940,15208,0.3398,pass,PASS,112
+b1000-g05-a1-12262236,2026-12-26,paid-nursing-home-capacity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36222,12072,0.2656,pass,PASS,87
+b1000-g05-a1-12262236,2026-12-26,oyster-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38552,21028,0.3645,pass,PASS,155
+b1000-g05-a1-12262236,2026-12-26,japanese-movers-out-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55872,27025,0.4937,pass,PASS,198
+b1000-g05-a1-12262236,2026-12-26,drinking-out-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,45849,25741,0.4408,pass,REVISE,192
+b1000-g05-a1-12262236,2026-12-26,wakame-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,52945,20830,0.4201,pass,PASS,152

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "wine-consumption-expenditure",
+  "yKey": "wine-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × ml",
+  "source": "r2:app/ranking/wine-consumption-expenditure/values.json × r2:app/ranking/wine-consumption-quantity/values.json",
+  "label": "ワインへの支出とワイン消費量",
+  "pearsonR": 0.8397614544681788,
+  "axes": {
+    "x": {
+      "metricKey": "wine-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "wine-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

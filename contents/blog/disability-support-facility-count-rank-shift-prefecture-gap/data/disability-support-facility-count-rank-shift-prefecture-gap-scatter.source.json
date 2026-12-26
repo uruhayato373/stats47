@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "disability-support-facility-count",
+  "yKey": "elderly-welfare-facility-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/disability-support-facility-count/values.json × r2:app/ranking/elderly-welfare-facility-count/values.json",
+  "label": "障害者支援施設等数と老人福祉施設数",
+  "pearsonR": 0.7848145852015888,
+  "axes": {
+    "x": {
+      "metricKey": "disability-support-facility-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-welfare-facility-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
