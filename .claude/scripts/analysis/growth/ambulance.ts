@@ -4,6 +4,7 @@ import { n, signed } from "./md";
 
 interface R extends CustomResult {
   rows: Array<{ label: string; value: number }>;
+  speedRows: Array<{ label: string; count: number; per: number; aging: number }>;
   counts: number; perCapita2019: number; perCapita2023: number; perCapitaExTokyo2019: number; perCapitaExTokyo2023: number;
   interval2019: { low: number; high: number }; interval2023: { low: number; high: number };
   confidenceLevel: number; minChange: number; gap: Array<{ name: string; count: number; per: number; pop: number }>; medianChange2019: number; medianChange2023: number;
