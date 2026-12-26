@@ -9,10 +9,10 @@
     {
       "rankingKey": "consumer-price-difference-index-overall",
       "role": "denominator",
-      "year": "2025"
+      "year": "2021"
     }
   ],
-  "formula": "1人当たり県民所得（2021年度・千円）÷ 消費者物価地域差指数（2025年・全国=100）× 100 を万円に直す（小数1桁）",
+  "formula": "1人当たり県民所得（2021年度・千円）÷ 消費者物価地域差指数（2021年・全国=100）× 100 を万円に直す（小数1桁）",
   "year": "2021",
   "unit": "万円",
   "chartType": "ranking",

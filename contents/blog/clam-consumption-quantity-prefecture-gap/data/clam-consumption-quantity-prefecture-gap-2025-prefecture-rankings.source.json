@@ -1,14 +1,14 @@
 {
-  "kind": "ranking",
-  "rankingKey": "clam-consumption-quantity",
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "clam-consumption-quantity",
+      "year": "2025"
+    }
+  ],
+  "formula": "2025年の数量から兵庫県（神戸市、数量0g・支出額223円で数量が欠けている）を除き、46市の上位5と下位4（43位以下）を抜き出す",
   "year": "2025",
   "unit": "g",
-  "label": "あさり消費量",
-  "readerLabel": "あさり消費量",
-  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
-  "source": "r2:app/ranking/clam-consumption-quantity/values.json",
-  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug clam-consumption-quantity-prefecture-gap --keys clam-consumption-quantity --data-name clam-consumption-quantity-prefecture-gap-2025-prefecture-rankings",
-  "fetchedAt": "2026-12-26T07:59:46.094Z",
-  "generatedBy": "fetch-ranking-data-r2.mjs"
+  "chartType": "bar",
+  "dataFile": "clam-consumption-quantity-prefecture-gap-2025-prefecture-rankings.json"
 }
