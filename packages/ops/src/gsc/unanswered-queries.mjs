@@ -105,7 +105,7 @@ function readCsvParts(file) {
 export async function loadDocuments(root = ROOT) {
   const { require: requireTs } = await import("tsx/cjs/api");
   const { METRICS_REGISTRY } = requireTs("../../../data-configs/src/registry.ts", import.meta.url);
-  const pagesDir = join(root, "data/content/pages");
+  const pagesDir = join(root, datasetDir("content.pages"));
   const documents = [];
   for (const file of readdirSync(pagesDir)) {
     if (file.startsWith("area-") || file === "city.json") continue;

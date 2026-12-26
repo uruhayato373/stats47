@@ -157,6 +157,7 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
 | 商品 | `data/products/PRODUCT-LEDGER.md` (Phase 0b で作り直す)。期日の来た価格実験と商品群は、`data/products/price-history.json` の判定基準で続ける・変える・止めるを決め、決めたら `data/products/product-strategy.json` の該当する商品群の `stance`・`priceRule`・`nextReviewOn` と `basis` (`decidedOn` = 決めた日、`sections` = 理由を書いた戦略の文書の節) を上書きし、理由そのものは戦略の文書へ書く (履歴の一覧は作らない) |
 | GA4の設定 | `data/measurement-cycle/LATEST.md` の「GA4 の設定の変化」(週次の記録は `data/google-admin/audits/<週>.json`)。追加・削除・問題があれば意図した変更か確かめ、意図しないものはバックログへ起票して改善につなげる |
 | SEOの提案 | `data/seo/latest-review.json` と `data/seo/proposals/`。サイトを変えない提案は PR を作らず develop へ記録されるので、ここで読み、担当へ渡すものを起票する |
+| 検索語の競合・ページの無い語 | 週次監査 search-overlap のログ (`npm run gsc:query-overlap`・`npm run gsc:unanswered`)。ページの無い語は、既存指標の言い換え・公式統計で答えない語を除いてから、残りを INDICATOR-CANDIDATES-01 へ observe する |
 | データ品質キュー | `data/data-quality/checks/{LATEST.md,queue.json}`（Phase 0b の `npm run weekly:audits` (ranking-integrity) が毎週生成。`npx tsx packages/ranking/src/scripts/build-data-quality-queue.ts` で再生成）。処置 1 誤り〜4 noindex 候補の件数を前週と比べ、「新規検出 ≤ 処置件数」かを書く (DATA-QUALITY-LOOP-01)。2〜4 は配信年からの推定候補で、公式の最新公表は未照会 |
 | 出典ページの変化 | `data/provenance/source-watch.md`（`npm run weekly:audits` の provenance が毎週生成）。新しい年の表記が増えた出典は、指標ごとに `provenance.restore` の手順で取り込むカードを起票する |
 | 計画差分 | `.claude/todo/weekly.md` |
