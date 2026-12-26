@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "forestry-internal-workers",
+      "year": "2025",
+      "sourceName": "農林水産省「2025年農林業センサス」",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "year": "2025",
+      "sourceName": "農林水産省「2025年農林業センサス」",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "林業経営体の内部労働者数から林業経営体の雇用者数を引いた差",
+  "unit": "人",
+  "year": "2025"
+}

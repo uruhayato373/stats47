@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-water-pipe-renewal-rate",
+  "yKey": "public-water-pipe-aging-rate",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "% × %",
+  "source": "r2:app/ranking/public-water-pipe-renewal-rate/values.json × r2:app/ranking/public-water-pipe-aging-rate/values.json",
+  "label": "水道管路の更新率と水道管路の経年化率",
+  "pearsonR": 0.31382146351973766,
+  "axes": {
+    "x": {
+      "metricKey": "public-water-pipe-renewal-rate",
+      "year": "2024年度（2025年3月31日末）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-water-pipe-aging-rate",
+      "year": "2024年度（2025年3月31日末）",
+      "proof": "values"
+    }
+  }
+}

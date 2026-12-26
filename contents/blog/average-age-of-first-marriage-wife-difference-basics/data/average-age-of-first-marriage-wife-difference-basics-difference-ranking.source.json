@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "average-age-of-first-marriage-wife",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "歳"
+    },
+    {
+      "rankingKey": "mothers-age-at-first-birth",
+      "year": "2023",
+      "sourceName": "人口動態調査",
+      "unit": "歳"
+    }
+  ],
+  "formula": "A − B",
+  "label": "平均初婚年齢（妻）から第1子出生時の母の平均年齢を引いた差",
+  "unit": "歳",
+  "year": "2023"
+}

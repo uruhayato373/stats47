@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "new-owner-occupied-starts",
+  "yKey": "floor-area-new-owner-dwelling",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "戸 × ｍ2",
+  "source": "r2:app/ranking/new-owner-occupied-starts/values.json × r2:app/ranking/floor-area-new-owner-dwelling/values.json",
+  "label": "着工新設持家数と着工新設持ち家住宅の床面積",
+  "pearsonR": 0.33512442440361295,
+  "axes": {
+    "x": {
+      "metricKey": "new-owner-occupied-starts",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "floor-area-new-owner-dwelling",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mothers-age-at-first-birth",
+  "year": "2023",
+  "unit": "歳",
+  "label": "第1子出生時の母の平均年齢",
+  "source": "r2:app/ranking/mothers-age-at-first-birth/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug average-age-of-first-marriage-wife-difference-basics --keys mothers-age-at-first-birth --year 2023"
+}

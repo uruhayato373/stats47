@@ -1081,3 +1081,15 @@ b500-g04-b1-12261121,2026-12-26,pharmacy-count-per-100k-top10-overlap-how-to,cla
 b500-g04-b1-12261121,2026-12-26,movers-in-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,1,48446,19781,0.3916,pass,PASS,143
 b500-g04-b1-12261121,2026-12-26,nonprimary-enterprises-under5-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,58834,25673,0.4920,pass,REVISE,190
 b500-g04-c1-12261128,2026-12-26,barber-beauty-salon-count-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,34232,32870,0.4295,pass,PASS,252
+b500-g05-a1-12261132,2026-12-26,public-water-pipe-renewal-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37395,12510,0.2747,pass,PASS,87
+b500-g05-a1-12261132,2026-12-26,business-tax-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33674,13785,0.2725,pass,PASS,102
+b500-g05-a1-12261132,2026-12-26,kiwi-consumption-quantity-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40184,18074,0.3415,pass,PASS,132
+b500-g05-a1-12261132,2026-12-26,junior-high-club-per100-table-tennis-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16758,6060,0.1276,pass,PASS,46
+b500-g05-a1-12261132,2026-12-26,eggplant-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38011,15053,0.3026,pass,PASS,109
+b500-g05-a1-12261132,2026-12-26,landslide-special-warning-zone-count-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,38397,15581,0.3094,pass,PASS,119
+b500-g05-a1-12261132,2026-12-26,average-age-of-first-marriage-wife-difference-basics,claude-sonnet,claude-sonnet,low,3,3,62164,25573,0.5044,pass,PASS,185
+b500-g05-a1-12261132,2026-12-26,forestry-internal-workers-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51221,14845,0.3533,pass,PASS,111
+b500-g05-a1-12261132,2026-12-26,bacon-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37178,14954,0.2982,pass,PASS,116
+b500-g05-a1-12261132,2026-12-26,paved-road-total-length-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56222,19388,0.4187,pass,PASS,151
+b500-g05-a1-12261132,2026-12-26,new-owner-occupied-starts-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36552,12207,0.2683,pass,PASS,92
+b500-g05-a1-12261132,2026-12-26,sleep-avg-time-female-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56809,20247,0.4297,pass,PASS,151

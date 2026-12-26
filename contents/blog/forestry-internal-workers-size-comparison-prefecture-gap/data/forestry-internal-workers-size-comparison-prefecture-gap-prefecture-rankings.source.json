@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "forestry-internal-workers",
+  "year": "2025",
+  "unit": "人",
+  "label": "林業経営体の内部労働者数",
+  "source": "r2:app/ranking/forestry-internal-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug forestry-internal-workers-size-comparison-prefecture-gap --keys forestry-internal-workers --year 2025"
+}

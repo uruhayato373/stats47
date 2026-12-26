@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bacon-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "ベーコン消費量",
+  "source": "r2:app/ranking/bacon-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bacon-consumption-quantity-rank-shift-prefecture-gap --keys bacon-consumption-quantity --year 2025"
+}
