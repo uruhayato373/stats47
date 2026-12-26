@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "day-time-population",
+  "yKey": "total-population",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/day-time-population/values.json × r2:app/ranking/total-population/values.json",
+  "label": "昼間人口と人口",
+  "pearsonR": 0.9924169068291858,
+  "axes": {
+    "x": {
+      "metricKey": "day-time-population",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-population",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}
