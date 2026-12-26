@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "truck-operators",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "者"
+    },
+    {
+      "rankingKey": "truck-operators",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "者"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "トラック事業者の増減",
+  "unit": "者",
+  "year": "2023"
+}

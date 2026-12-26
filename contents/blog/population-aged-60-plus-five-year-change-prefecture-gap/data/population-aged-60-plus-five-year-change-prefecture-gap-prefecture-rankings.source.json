@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-60-plus",
+  "year": "2025",
+  "unit": "人",
+  "label": "60歳以上人口",
+  "source": "r2:app/ranking/population-aged-60-plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-60-plus-five-year-change-prefecture-gap --keys population-aged-60-plus --year 2025"
+}

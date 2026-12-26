@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sashimi-platter-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "さしみ盛合わせ消費量",
+  "source": "r2:app/ranking/sashimi-platter-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sashimi-platter-consumption-quantity-similar-pairs-prefecture-gap --keys sashimi-platter-consumption-quantity --year 2025"
+}

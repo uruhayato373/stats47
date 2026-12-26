@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "truck-operators",
+  "year": "2023",
+  "unit": "者",
+  "label": "トラック事業者",
+  "source": "r2:app/ranking/truck-operators/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug truck-operators-five-year-change-prefecture-gap --keys truck-operators --year 2023"
+}

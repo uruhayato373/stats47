@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "double-glazed-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "二重サッシ・複層ガラスの窓のある住宅数",
+  "source": "r2:app/ranking/double-glazed-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug double-glazed-dwellings-rank-shift-prefecture-gap --keys double-glazed-dwellings --year 2023"
+}

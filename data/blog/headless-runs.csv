@@ -2228,3 +2228,15 @@ b1000-g12-a1-12270432,2026-12-26,education-expenditure-ratio-multi-person-differ
 b1000-g12-a1-12270432,2026-12-26,cut-flowers-consumption-expenditure-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,6,3,97187,41323,0.8019,pass,PASS,293
 b1000-g12-a1-12270432,2026-12-26,welfare-facilities-count-per-100k-on-assistance-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35917,11218,0.2558,pass,PASS,78
 b1000-g12-a1-12270432,2026-12-26,area-ratio-of-total-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,70652,24566,0.5282,pass,PASS,181
+b1000-g12-a2-12270443,2026-12-26,forestry-management-entities-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,23147,6133,0.1539,reject,,42
+b1000-g12-a2-12270443,2026-12-26,double-glazed-dwellings-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37939,15595,0.3077,pass,PASS,109
+b1000-g12-a2-12270443,2026-12-26,personal-services-entertainment-private-net-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57421,26581,0.4955,pass,PASS,198
+b1000-g12-a2-12270443,2026-12-26,massage-fee-consumption-expenditure-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,5,3,81705,36600,0.6928,pass,PASS,250
+b1000-g12-a2-12270443,2026-12-26,total-households-housing-survey-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37964,17722,0.3291,pass,REVISE,128
+b1000-g12-a2-12270443,2026-12-26,prefectural-nature-park-area-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,73946,38194,0.6777,pass,PASS,276
+b1000-g12-a2-12270443,2026-12-26,truck-operators-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,41154,17673,0.3413,pass,PASS,137
+b1000-g12-a2-12270443,2026-12-26,sashimi-platter-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37550,11934,0.2695,pass,PASS,89
+b1000-g12-a2-12270443,2026-12-26,soy-products-group-consumption-expenditure-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38670,10693,0.2616,pass,PASS,73
+b1000-g12-a2-12270443,2026-12-26,single-father-households-3plus-children-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56991,15370,0.3816,pass,PASS,107
+b1000-g12-a2-12270443,2026-12-26,single-mother-households-2-children-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,50397,17945,0.3810,pass,PASS,127
+b1000-g12-a2-12270443,2026-12-26,population-aged-60-plus-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,42714,30255,0.4734,pass,PASS,228

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "double-glazed-dwellings",
+  "yKey": "solar-power-housing",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/double-glazed-dwellings/values.json × r2:app/ranking/solar-power-housing/values.json",
+  "label": "二重サッシ・複層ガラスの窓のある住宅数と太陽光を利用した発電機器のある住宅数",
+  "pearsonR": 0.6215073985694315,
+  "axes": {
+    "x": {
+      "metricKey": "double-glazed-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "solar-power-housing",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
