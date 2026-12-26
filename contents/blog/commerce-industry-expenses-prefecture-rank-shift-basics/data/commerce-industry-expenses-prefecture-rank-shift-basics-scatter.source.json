@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commerce-industry-expenses-prefecture",
+  "yKey": "commerce-industry-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/commerce-industry-expenses-prefecture/values.json × r2:app/ranking/commerce-industry-expenditure-ratio-pref-finance/values.json",
+  "label": "商工費と商工費割合",
+  "pearsonR": 0.4847785052806006,
+  "axes": {
+    "x": {
+      "metricKey": "commerce-industry-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "commerce-industry-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

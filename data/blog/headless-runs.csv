@@ -1566,3 +1566,16 @@ b500-final-m7,2026-12-26,elderly-welfare-expenses-prefecture-rank-shift-prefectu
 b500-final-m7,2026-12-26,hobby-participation-rate-tea-ceremony-top10-overlap-basics,claude-sonnet,claude-sonnet,medium,2,2,44365,22228,0.3997,pass,PASS,156
 b500-final-m7,2026-12-26,five-year-residence-same-address-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41207,25092,0.4157,pass,PASS,185
 b500-final-m7,2026-12-26,commuter-ratio-from-other-municipalities-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41223,24990,0.4148,pass,PASS,184
+b500-final-critic2,2026-12-26,amusement-industry-revenue-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,0,1,5348,2792,0.0493,pass,PASS,23
+b500-final-critic2,2026-12-26,occupational-accident-frequency-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,0,1,5546,4605,0.0682,pass,REVISE,35
+b500-final-critic2,2026-12-26,sole-proprietor-sales-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,0,1,5067,6377,0.0840,pass,PASS,47
+b500-final-c1,2026-12-26,personnel-expenses-prefecture-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,high,4,2,73241,53653,0.8295,pass,PASS,376
+b500-final-c1,2026-12-26,furusato-return-gift-procurement-cost-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,high,3,2,60937,67537,0.9191,pass,REVISE,479
+b500-final-c1,2026-12-26,public-water-renewed-pipe-length-rank-shift-how-to,claude-sonnet,claude-sonnet,high,3,2,62003,104515,1.2931,pass,PASS,737
+b500-final-c1,2026-12-26,library-count-city-rank-shift-how-to,claude-sonnet,claude-sonnet,high,2,2,42824,56326,0.7345,pass,PASS,410
+b500-final-c1,2026-12-26,pm25-general-station-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,high,3,2,58539,50916,0.7433,pass,PASS,363
+b500-final-c1,2026-12-26,hobby-participation-rate-cooking-rank-shift-basics,claude-sonnet,claude-sonnet,high,4,3,82422,116810,1.4978,pass,PASS,834
+b500-final-c1,2026-12-26,occupational-accident-frequency-rate-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,high,2,2,41473,53589,0.7018,pass,PASS,373
+b500-final-c1,2026-12-26,commerce-industry-expenses-prefecture-rank-shift-basics,claude-sonnet,claude-sonnet,high,3,1,52700,44939,0.6602,pass,PASS,304
+b500-final-c1,2026-12-26,establishment-ratio-100-299-employees-private-difference-how-to,claude-sonnet,claude-sonnet,high,3,3,65280,65907,0.9202,pass,PASS,470
+b500-final-c2,2026-12-26,furusato-return-gift-procurement-cost-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,high,2,2,44760,49806,0.6771,pass,PASS,358

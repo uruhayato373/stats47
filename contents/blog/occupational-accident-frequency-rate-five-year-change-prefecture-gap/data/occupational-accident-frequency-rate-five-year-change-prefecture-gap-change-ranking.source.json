@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "occupational-accident-frequency-rate",
+      "year": "2019",
+      "sourceName": "労働災害動向調査",
+      "unit": "（件/百万時間）"
+    },
+    {
+      "rankingKey": "occupational-accident-frequency-rate",
+      "year": "2024",
+      "sourceName": "労働災害動向調査",
+      "unit": "（件/百万時間）"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "労働災害度数率の増減",
+  "unit": "（件/百万時間）",
+  "year": "2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "commerce-industry-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "商工費",
+  "source": "r2:app/ranking/commerce-industry-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug commerce-industry-expenses-prefecture-rank-shift-basics --keys commerce-industry-expenses-prefecture --year 2022"
+}
