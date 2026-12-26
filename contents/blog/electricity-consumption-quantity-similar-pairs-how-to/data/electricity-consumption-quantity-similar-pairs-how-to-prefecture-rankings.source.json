@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "electricity-consumption-quantity",
+  "year": "2025",
+  "unit": "kWh",
+  "label": "電気使用量",
+  "source": "r2:app/ranking/electricity-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug electricity-consumption-quantity-similar-pairs-how-to --keys electricity-consumption-quantity --year 2025"
+}

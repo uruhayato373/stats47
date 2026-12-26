@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "quasi-national-park-area",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    },
+    {
+      "rankingKey": "national-park-area",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "A − B",
+  "label": "国定公園面積から国立公園面積を引いた差",
+  "unit": "ｈａ",
+  "year": "2024"
+}

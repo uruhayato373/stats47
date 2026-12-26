@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "domestic-travel-consumption-by-destination",
+  "yKey": "inbound-travel-consumption-by-destination",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "億円 × 億円",
+  "source": "r2:app/ranking/domestic-travel-consumption-by-destination/values.json × r2:app/ranking/inbound-travel-consumption-by-destination/values.json",
+  "label": "日本人旅行者の県内消費額と訪日外国人旅行者の県内消費額",
+  "pearsonR": 0.6988344908261116,
+  "axes": {
+    "x": {
+      "metricKey": "domestic-travel-consumption-by-destination",
+      "year": "2025年（暦年）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inbound-travel-consumption-by-destination",
+      "year": "2025年（暦年）",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "electricity-consumption-quantity",
+  "yKey": "electricity-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "kWh × 円",
+  "source": "r2:app/ranking/electricity-consumption-quantity/values.json × r2:app/ranking/electricity-consumption-expenditure/values.json",
+  "label": "電気使用量と電気代への支出",
+  "pearsonR": 0.9273306540421603,
+  "axes": {
+    "x": {
+      "metricKey": "electricity-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "electricity-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

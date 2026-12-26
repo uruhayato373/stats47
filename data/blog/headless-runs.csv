@@ -1023,3 +1023,15 @@ b500-g03-b1-12261014,2026-12-26,monthly-average-actual-working-hours-female-diff
 b500-g03-b1-12261014,2026-12-26,laundry-beauty-bath-industry-revenue-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,46120,23282,0.4173,pass,PASS,182
 b500-g03-b1-12261014,2026-12-26,nonprimary-enterprises-employees-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44336,26662,0.4439,pass,PASS,220
 b500-g03-c1-12261026,2026-12-26,day-time-population-rank-shift-basics,claude-sonnet,claude-sonnet,medium,3,3,59880,51569,0.7132,pass,PASS,452
+b500-g04-a1-12261034,2026-12-26,cheese-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36696,12196,0.2687,pass,PASS,150
+b500-g04-a1-12261034,2026-12-26,foreign-worker-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57961,20502,0.4368,pass,PASS,213
+b500-g04-a1-12261034,2026-12-26,tsunami-evacuation-tower-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37474,9522,0.2451,pass,REVISE,83
+b500-g04-a1-12261034,2026-12-26,domestic-travel-consumption-by-destination-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61675,41016,0.6568,pass,PASS,328
+b500-g04-a1-12261034,2026-12-26,public-construction-contract-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36546,12112,0.2673,pass,REVISE,97
+b500-g04-a1-12261034,2026-12-26,single-mother-households-1-child-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56976,15789,0.3858,pass,PASS,123
+b500-g04-a1-12261034,2026-12-26,road-traffic-congestion-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,38668,13296,0.2876,pass,REVISE,97
+b500-g04-a1-12261034,2026-12-26,electricity-consumption-quantity-similar-pairs-how-to,claude-sonnet,claude-sonnet,low,2,2,37650,12568,0.2763,pass,PASS,95
+b500-g04-a1-12261034,2026-12-26,barber-beauty-salon-count-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,19396,6499,0.1426,reject,,54
+b500-g04-a1-12261034,2026-12-26,library-registered-users-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,76095,27047,0.5748,pass,PASS,198
+b500-g04-a1-12261034,2026-12-26,fresh-fish-group-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38413,25871,0.4123,pass,PASS,197
+b500-g04-a1-12261034,2026-12-26,quasi-national-park-area-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,75514,35835,0.6604,pass,PASS,266

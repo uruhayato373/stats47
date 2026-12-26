@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cheese-consumption-quantity",
+  "yKey": "butter-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/cheese-consumption-quantity/values.json × r2:app/ranking/butter-consumption-quantity/values.json",
+  "label": "チーズ消費量とバター消費量",
+  "pearsonR": 0.34384718183096735,
+  "axes": {
+    "x": {
+      "metricKey": "cheese-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "butter-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
