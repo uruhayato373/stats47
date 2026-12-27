@@ -4,6 +4,6 @@
   "surveyScopeReason": "最寄りの200床以上の病院まで10km超の人口の割合が100%の市区町村の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
   "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-large-hospital-distance-municipalities)",
   "inputs": "contents/blog/geo-large-hospital-distance-prefectures/data/evidence/municipalities.csv",
-  "inputSha256": "52dd3b9ac56dfbd26ad83e75c598a55a7ab164f372b17fefc2cad159d5fde5eb",
+  "inputSha256": "b94b3fef3f7673c18f22473e3e153331a6747da4d7c7d1accc9a2ff882108b1c",
   "derived": "最寄りの200床以上の病院まで10km超の人口の割合が100%の市区町村の数。"
 }

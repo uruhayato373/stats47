@@ -117,12 +117,6 @@
       "rank": 14
     },
     {
-      "areaCode": "33000",
-      "areaName": "岡山県",
-      "value": 5,
-      "rank": 14
-    },
-    {
       "areaCode": "36000",
       "areaName": "徳島県",
       "value": 5,
@@ -132,31 +126,37 @@
       "areaCode": "10000",
       "areaName": "群馬県",
       "value": 4,
-      "rank": 21
+      "rank": 20
     },
     {
       "areaCode": "17000",
       "areaName": "石川県",
       "value": 4,
-      "rank": 21
+      "rank": 20
     },
     {
       "areaCode": "19000",
       "areaName": "山梨県",
       "value": 4,
-      "rank": 21
+      "rank": 20
     },
     {
       "areaCode": "21000",
       "areaName": "岐阜県",
       "value": 4,
-      "rank": 21
+      "rank": 20
     },
     {
       "areaCode": "23000",
       "areaName": "愛知県",
       "value": 4,
-      "rank": 21
+      "rank": 20
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "value": 4,
+      "rank": 20
     },
     {
       "areaCode": "15000",
@@ -195,6 +195,12 @@
       "rank": 30
     },
     {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "value": 2,
+      "rank": 30
+    },
+    {
       "areaCode": "22000",
       "areaName": "静岡県",
       "value": 2,
@@ -222,73 +228,67 @@
       "areaCode": "09000",
       "areaName": "栃木県",
       "value": 1,
-      "rank": 36
+      "rank": 37
     },
     {
       "areaCode": "26000",
       "areaName": "京都府",
       "value": 1,
-      "rank": 36
+      "rank": 37
     },
     {
       "areaCode": "35000",
       "areaName": "山口県",
       "value": 1,
-      "rank": 36
+      "rank": 37
     },
     {
       "areaCode": "37000",
       "areaName": "香川県",
       "value": 1,
-      "rank": 36
+      "rank": 37
     },
     {
       "areaCode": "38000",
       "areaName": "愛媛県",
       "value": 1,
-      "rank": 36
+      "rank": 37
     },
     {
       "areaCode": "40000",
       "areaName": "福岡県",
       "value": 1,
-      "rank": 36
+      "rank": 37
     },
     {
       "areaCode": "41000",
       "areaName": "佐賀県",
       "value": 1,
-      "rank": 36
-    },
-    {
-      "areaCode": "12000",
-      "areaName": "千葉県",
-      "value": 0,
-      "rank": 43
+      "rank": 37
     },
     {
       "areaCode": "14000",
       "areaName": "神奈川県",
       "value": 0,
-      "rank": 43
+      "rank": 44
     },
     {
       "areaCode": "16000",
       "areaName": "富山県",
       "value": 0,
-      "rank": 43
+      "rank": 44
     },
     {
       "areaCode": "25000",
       "areaName": "滋賀県",
       "value": 0,
-      "rank": 43
+      "rank": 44
     },
     {
       "areaCode": "27000",
       "areaName": "大阪府",
       "value": 0,
-      "rank": 43
+      "rank": 44
     }
   ]
 }

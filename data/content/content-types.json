@@ -2454,6 +2454,131 @@
       "id": "note:membership-practice-p-04",
       "type": "type:howto",
       "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "blog:geo-large-hospital-distance-prefectures",
+      "type": "type:reference",
+      "reason": "200床以上の病院まで10km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-large-hospital-distance-municipalities",
+      "type": "type:reference",
+      "reason": "全住民が200床以上の病院から10km超になる市区町村を県ごとに数え、値を引く記事"
+    },
+    {
+      "id": "blog:geo-large-hospital-distance-elderly",
+      "type": "type:reference",
+      "reason": "200床以上の病院まで10km超に住む割合を75歳以上と全年齢で並べる記事。問いの台帳には結びつかない"
+    },
+    {
+      "id": "blog:geo-high-school-distance-prefectures",
+      "type": "type:reference",
+      "reason": "高校まで5km超に住む15〜19歳の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-high-school-distance-municipalities",
+      "type": "type:reference",
+      "reason": "15〜19歳の全員が高校から5km超になる市区町村を県ごとに数え、値を引く記事"
+    },
+    {
+      "id": "blog:geo-airport-distance-prefectures",
+      "type": "type:reference",
+      "reason": "定期便のある空港まで50km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-prefectures-without-airport-nearest",
+      "type": "type:reference",
+      "reason": "空港のない11府県について最寄りの空港と平均距離を引く記事"
+    },
+    {
+      "id": "blog:geo-flood-zone-population-municipalities",
+      "type": "type:reference",
+      "reason": "浸水想定区域に住む人の割合を市区町村で並べ、県の中の差を引く記事"
+    },
+    {
+      "id": "blog:geo-flood-zone-elderly-children",
+      "type": "type:reference",
+      "reason": "浸水想定区域に住む割合を75歳以上・子ども・総人口で並べる記事。問いの台帳には結びつかない"
+    },
+    {
+      "id": "blog:geo-embankment-population-prefectures",
+      "type": "type:reference",
+      "reason": "大規模盛土造成地に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-embankment-population-municipalities",
+      "type": "type:reference",
+      "reason": "大規模盛土造成地に住む人の割合と人数を市区町村で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-embankment-schools",
+      "type": "type:reference",
+      "reason": "大規模盛土造成地にある学校の数を県で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-halving-area-elementary-schools",
+      "type": "type:reference",
+      "reason": "2050年に周りの人口が半分以下になる小学校の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-halving-area-hospitals",
+      "type": "type:reference",
+      "reason": "2050年に周りの人口が半分以下になる病院の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-halving-area-schools-municipalities",
+      "type": "type:reference",
+      "reason": "2050年に周りの人口が半分以下になる小学校の数を市区町村で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-nearest-hospital-outside-prefecture",
+      "type": "type:reference",
+      "reason": "いちばん近い大きな病院が県外にある人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-shinkansen-distance-prefectures",
+      "type": "type:reference",
+      "reason": "新幹線の駅から30km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-special-needs-school-distance-prefectures",
+      "type": "type:reference",
+      "reason": "特別支援学校から10km超に住む5〜19歳の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-prefectural-capital-distance",
+      "type": "type:reference",
+      "reason": "県庁所在地から50km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-railway-station-distance-prefectures",
+      "type": "type:reference",
+      "reason": "鉄道の駅から5km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-sloping-land-population",
+      "type": "type:reference",
+      "reason": "平均の傾きが5度以上の土地に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-high-elevation-population",
+      "type": "type:reference",
+      "reason": "標高300m以上の土地に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-population-weighted-density",
+      "type": "type:reference",
+      "reason": "人口で重みづけた人口密度を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-municipalities-without-railway-station",
+      "type": "type:reference",
+      "reason": "鉄道の駅が無い市区町村の数と割合を県で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-uninhabited-land-prefectures",
+      "type": "type:reference",
+      "reason": "人が住んでいない土地の割合を県で並べ、値と順位を引く記事"
     }
   ]
 }
