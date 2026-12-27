@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "steel-frame-dwellings",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "detached-houses",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "A − B",
+  "label": "鉄骨造住宅数から一戸建住宅数を引いた差",
+  "unit": "戸",
+  "year": "2023"
+}

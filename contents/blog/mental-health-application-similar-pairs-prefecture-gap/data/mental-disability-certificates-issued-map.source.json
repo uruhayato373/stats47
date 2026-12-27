@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mental-disability-certificates-issued",
+  "year": "2020",
+  "unit": "件",
+  "label": "精神障害者保健福祉手帳交付件数",
+  "source": "r2:app/ranking/mental-disability-certificates-issued/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mental-health-application-similar-pairs-prefecture-gap --keys mental-disability-certificates-issued --year 2020"
+}

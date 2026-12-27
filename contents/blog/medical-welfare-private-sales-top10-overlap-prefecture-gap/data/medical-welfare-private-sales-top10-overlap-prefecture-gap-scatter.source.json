@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "medical-welfare-private-sales",
+  "yKey": "sales-private-retail",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/medical-welfare-private-sales/values.json × r2:app/ranking/sales-private-retail/values.json",
+  "label": "売上金額（民営・医療、福祉）と売上金額（民営・小売業）",
+  "pearsonR": 0.8532109636057482,
+  "axes": {
+    "x": {
+      "metricKey": "medical-welfare-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sales-private-retail",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

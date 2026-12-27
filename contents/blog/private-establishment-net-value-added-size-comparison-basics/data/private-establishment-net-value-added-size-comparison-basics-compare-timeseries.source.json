@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "private-establishment-net-value-added",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系（経済センサス‐活動調査）",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "wholesale-retail-private-net-value-added",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "民営事業所の純付加価値額と業種別の純付加価値額",
+  "unit": "百万円",
+  "year": "2020"
+}

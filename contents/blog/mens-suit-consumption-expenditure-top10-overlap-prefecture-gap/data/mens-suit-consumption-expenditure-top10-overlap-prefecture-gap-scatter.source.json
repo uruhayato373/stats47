@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mens-suit-consumption-expenditure",
+  "yKey": "mens-clothing-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/mens-suit-consumption-expenditure/values.json × r2:app/ranking/mens-clothing-consumption-expenditure/values.json",
+  "label": "背広服への支出と男子用洋服への支出",
+  "pearsonR": 0.6307950805945827,
+  "axes": {
+    "x": {
+      "metricKey": "mens-suit-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mens-clothing-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

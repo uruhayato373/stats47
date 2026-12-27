@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elderly-general-worker-old-population-ratio",
+  "yKey": "average-job-tenure",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × 年",
+  "source": "r2:app/ranking/elderly-general-worker-old-population-ratio/values.json × r2:app/ranking/average-job-tenure/values.json",
+  "label": "高齢一般労働者割合と平均勤続年数",
+  "pearsonR": -0.2688675246652414,
+  "axes": {
+    "x": {
+      "metricKey": "elderly-general-worker-old-population-ratio",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "average-job-tenure",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
