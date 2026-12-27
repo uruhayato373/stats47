@@ -1,0 +1,53 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "total-fertility-rate",
+      "year": "2019",
+      "sourceName": "人口動態統計",
+      "unit": ""
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "year": "2024",
+      "sourceName": "人口動態統計",
+      "unit": ""
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "total-population",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "displaySources": [
+    {
+      "label": "人口動態統計"
+    },
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "合計特殊出生率の増減と人口の増減",
+  "pearsonR": 0.21863416169313762,
+  "axes": {
+    "x": {
+      "year": "2024年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2024年",
+      "proof": "manifest"
+    }
+  }
+}

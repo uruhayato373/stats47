@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pickled-plum-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "梅干し消費支出額",
+  "source": "r2:app/ranking/pickled-plum-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pickled-plum-consumption-expenditure-rank-shift-prefecture-gap --keys pickled-plum-consumption-expenditure --year 2025"
+}

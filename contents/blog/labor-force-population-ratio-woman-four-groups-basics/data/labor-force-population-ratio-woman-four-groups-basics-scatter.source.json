@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "labor-force-population-ratio-woman",
+  "yKey": "outflow-population-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/labor-force-population-ratio-woman/values.json × r2:app/ranking/outflow-population-ratio/values.json",
+  "label": "労働力人口比率と流出人口比率",
+  "pearsonR": -0.3272300831517897,
+  "axes": {
+    "x": {
+      "metricKey": "labor-force-population-ratio-woman",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "outflow-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

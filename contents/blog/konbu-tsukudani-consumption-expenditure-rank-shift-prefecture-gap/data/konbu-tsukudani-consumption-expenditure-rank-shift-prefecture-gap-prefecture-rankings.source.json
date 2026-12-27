@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "konbu-tsukudani-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "こんぶつくだ煮消費支出額",
+  "source": "r2:app/ranking/konbu-tsukudani-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug konbu-tsukudani-consumption-expenditure-rank-shift-prefecture-gap --keys konbu-tsukudani-consumption-expenditure --year 2025"
+}

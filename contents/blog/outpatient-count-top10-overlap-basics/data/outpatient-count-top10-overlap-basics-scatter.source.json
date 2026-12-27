@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "outpatient-count",
+  "yKey": "outpatient-visitors",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "人口千対 × 千人",
+  "source": "r2:app/ranking/outpatient-count/values.json × r2:app/ranking/outpatient-visitors/values.json",
+  "label": "通院者率と通院者数",
+  "pearsonR": -0.5386465873081983,
+  "axes": {
+    "x": {
+      "metricKey": "outpatient-count",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "outpatient-visitors",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

@@ -2777,3 +2777,15 @@ b1000-g21-a2-12271211,2026-12-27,nursery-facility-count-four-groups-prefecture-g
 b1000-g21-a2-12271211,2026-12-27,treatment-rate-mental-disorder-inpatient-difference-basics,claude-sonnet,claude-sonnet,low,2,2,40338,18865,0.3500,pass,PASS,145
 b1000-g21-a2-12271211,2026-12-27,beef-cattle-count-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37159,13521,0.2838,pass,PASS,99
 b1000-g21-a2-12271211,2026-12-27,census-population-change-5y-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57479,29940,0.5293,pass,PASS,221
+b1000-g21-a3-12271222,2026-12-27,outpatient-count-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,37788,11224,0.2634,pass,PASS,79
+b1000-g21-a3-12271222,2026-12-27,labor-force-population-ratio-woman-four-groups-basics,claude-sonnet,claude-sonnet,low,2,2,37494,15581,0.3058,pass,PASS,116
+b1000-g21-a3-12271222,2026-12-27,sushi-dining-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61366,21407,0.4595,pass,PASS,148
+b1000-g21-a3-12271222,2026-12-27,kindergarten-count-per-100k-3-5-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56471,15962,0.3855,pass,PASS,116
+b1000-g21-a3-12271222,2026-12-27,konbu-tsukudani-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59855,16694,0.4063,pass,PASS,118
+b1000-g21-a3-12271222,2026-12-27,pickled-plum-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38893,32651,0.4821,pass,PASS,239
+b1000-g21-a3-12271222,2026-12-27,workers-living-in-other-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56516,25396,0.4800,pass,PASS,179
+b1000-g21-a3-12271222,2026-12-27,average-temperature-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37155,16216,0.3108,pass,PASS,124
+b1000-g21-a3-12271222,2026-12-27,saury-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,23883,6038,0.1559,reject,,43
+b1000-g21-a3-12271222,2026-12-27,total-fertility-rate-change-direction-basics,claude-sonnet,claude-sonnet,low,2,2,37433,13942,0.2891,pass,PASS,109
+b1000-g21-a3-12271222,2026-12-27,travel-participation-rate-domestic-tourism-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38989,10683,0.2628,pass,REVISE,78
+b1000-g21-a3-12271222,2026-12-27,transfers-in-municipal-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35975,23862,0.3825,pass,PASS,174
