@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "per-taxpayer-taxable-income",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "万円"
+    }
+  ],
+  "formula": "上位100位以内の市区町村の数",
+  "label": "上位100市区町村の県別の数",
+  "unit": "市区町村",
+  "year": "2024"
+}
