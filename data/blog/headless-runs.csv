@@ -4944,3 +4944,15 @@ fix-blog500-blog1000-fix16-12272032,2026-12-27,cereals-group-consumption-expendi
 fix-blog500-blog1000-fix16-12272032,2026-12-27,company-housing-rent-consumption-expenditure-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,65754,34147,0.6045,pass,PASS,243
 fix-blog500-blog1000-fix16-12272032,2026-12-27,autolock-apartment-main-households-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43273,17615,0.3492,pass,PASS,124
 fix-blog500-blog1000-fix16-12272032,2026-12-27,environmental-sanitation-expenses-prefecture-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,5,3,94337,69345,1.0708,pass,PASS,496
+fix-blog500-blog1000-fix17-12272032,2026-12-27,minimum-housing-standard-households-similar-pairs-basics,claude-sonnet,claude-sonnet,medium,2,2,42146,14874,0.3173,pass,PASS,99
+fix-blog500-blog1000-fix17-12272032,2026-12-27,cpi-change-rate-utilities-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,20928,6368,0.1474,pass,PASS,44
+fix-blog500-blog1000-fix17-12272032,2026-12-27,carried-forward-income-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41782,22105,0.3882,pass,PASS,158
+fix-blog500-blog1000-fix17-12272032,2026-12-27,sushi-takeout-consumption-expenditure-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41626,30470,0.4712,pass,PASS,216
+fix-blog500-blog1000-fix17-12272032,2026-12-27,dental-guidance-persons-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,20306,8539,0.1666,pass,PASS,61
+fix-blog500-blog1000-fix17-12272032,2026-12-27,boys-school-uniform-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42801,28679,0.4580,pass,PASS,215
+fix-blog500-blog1000-fix17-12272032,2026-12-27,entertainment-goods-repair-consumption-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,45021,21108,0.3911,pass,REVISE,150
+fix-blog500-blog1000-fix17-12272032,2026-12-27,health-physical-education-expense-municipal-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40790,21916,0.3823,pass,PASS,159
+fix-blog500-blog1000-fix17-12272032,2026-12-27,public-elementary-school-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21964,9671,0.1846,pass,PASS,69
+fix-blog500-blog1000-fix17-12272032,2026-12-27,public-junior-high-school-consumption-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21936,9644,0.1842,pass,PASS,69
+fix-blog500-blog1000-fix17-12272032,2026-12-27,population-aged-3-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,19146,15015,0.2267,pass,PASS,114
+fix-blog500-blog1000-fix17-12272032,2026-12-27,total-assessed-land-area-ratio-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,63775,33501,0.5901,pass,PASS,230
