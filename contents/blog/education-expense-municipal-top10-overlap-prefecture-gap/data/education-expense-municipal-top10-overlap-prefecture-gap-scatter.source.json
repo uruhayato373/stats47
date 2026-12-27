@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "education-expense-municipal",
+  "yKey": "welfare-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/education-expense-municipal/values.json × r2:app/ranking/welfare-expense-municipal/values.json",
+  "label": "教育費と民生費",
+  "pearsonR": 0.9805564051027701,
+  "axes": {
+    "x": {
+      "metricKey": "education-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "welfare-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "assembly-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "議会費",
+  "source": "r2:app/ranking/assembly-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug assembly-expense-municipal-top10-overlap-prefecture-gap --keys assembly-expense-municipal --year 2022"
+}

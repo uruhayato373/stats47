@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "bod-pollution-load",
+      "year": "2019",
+      "sourceName": "水質汚濁物質排出量総合調査",
+      "unit": "kg/日"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "year": "2019",
+      "sourceName": "水質汚濁物質排出量総合調査",
+      "unit": "kg/日"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "BOD汚濁負荷量とCOD汚濁負荷量",
+  "unit": "kg/日",
+  "year": "2019"
+}

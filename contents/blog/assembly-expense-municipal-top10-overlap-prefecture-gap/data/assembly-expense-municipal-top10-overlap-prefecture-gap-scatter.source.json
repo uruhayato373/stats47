@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "assembly-expense-municipal",
+  "yKey": "fire-service-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/assembly-expense-municipal/values.json × r2:app/ranking/fire-service-expense-municipal/values.json",
+  "label": "議会費と消防費",
+  "pearsonR": 0.8606161192398777,
+  "axes": {
+    "x": {
+      "metricKey": "assembly-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-service-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

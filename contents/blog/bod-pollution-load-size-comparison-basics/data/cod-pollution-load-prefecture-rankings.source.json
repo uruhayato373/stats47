@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cod-pollution-load",
+  "year": "2019",
+  "unit": "kg/日",
+  "label": "COD汚濁負荷量",
+  "source": "r2:app/ranking/cod-pollution-load/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bod-pollution-load-size-comparison-basics --keys cod-pollution-load --year 2019"
+}

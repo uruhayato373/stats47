@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "travel-participation-rate-overnight",
+  "year": "2021",
+  "unit": "％",
+  "label": "旅行（1泊2日以上）の行動者率",
+  "source": "r2:app/ranking/travel-participation-rate-overnight/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug travel-participation-rate-homecoming-rank-shift-prefecture-gap --keys travel-participation-rate-overnight --year 2021"
+}

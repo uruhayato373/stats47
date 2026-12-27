@@ -2597,3 +2597,15 @@ b1000-g18-a2-12270940,2026-12-27,nursing-care-insurance-benefit-rank-shift-prefe
 b1000-g18-a2-12270940,2026-12-27,population-aged-0-3-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,46734,20527,0.3922,pass,PASS,143
 b1000-g18-a2-12270940,2026-12-27,population-working-studying-in-own-municipality-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57337,17440,0.4037,pass,PASS,123
 b1000-g18-a2-12270940,2026-12-27,population-aged-under-15-female-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37215,23827,0.3871,pass,PASS,178
+b1000-g18-a3-12270948,2026-12-27,workers-in-other-prefecture-male-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,48497,11666,0.3106,reject,REVISE,76
+b1000-g18-a3-12270948,2026-12-27,probiotic-drink-consumption-expenditure-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50132,13979,0.3403,pass,PASS,96
+b1000-g18-a3-12270948,2026-12-27,cocoa-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38359,16990,0.3233,pass,PASS,121
+b1000-g18-a3-12270948,2026-12-27,travel-participation-rate-homecoming-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,2,67394,25066,0.5202,pass,PASS,177
+b1000-g18-a3-12270948,2026-12-27,education-expense-municipal-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,5,3,80332,25801,0.5793,pass,PASS,187
+b1000-g18-a3-12270948,2026-12-27,freshwater-clam-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59373,42752,0.6650,pass,PASS,316
+b1000-g18-a3-12270948,2026-12-27,gross-prefectural-product-information-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,76679,19667,0.5034,pass,PASS,132
+b1000-g18-a3-12270948,2026-12-27,local-special-grant-prefecture-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,54856,21011,0.4295,pass,PASS,143
+b1000-g18-a3-12270948,2026-12-27,fresh-shiitake-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38011,13047,0.2825,pass,PASS,95
+b1000-g18-a3-12270948,2026-12-27,assembly-expense-municipal-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34898,10968,0.2493,pass,PASS,79
+b1000-g18-a3-12270948,2026-12-27,road-expressway-length-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57439,20922,0.4390,pass,PASS,146
+b1000-g18-a3-12270948,2026-12-27,bod-pollution-load-size-comparison-basics,claude-sonnet,claude-sonnet,low,3,3,58672,22141,0.4561,pass,PASS,156

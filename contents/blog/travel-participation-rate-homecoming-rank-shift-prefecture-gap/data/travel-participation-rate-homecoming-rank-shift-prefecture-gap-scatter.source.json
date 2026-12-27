@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "travel-participation-rate-homecoming",
+  "yKey": "travel-participation-rate-overnight",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/travel-participation-rate-homecoming/values.json × r2:app/ranking/travel-participation-rate-overnight/values.json",
+  "label": "帰省・訪問などの旅行をした人の割合と旅行（1泊2日以上）をした人の割合",
+  "pearsonR": 0.8727052265786085,
+  "axes": {
+    "x": {
+      "metricKey": "travel-participation-rate-homecoming",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "travel-participation-rate-overnight",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

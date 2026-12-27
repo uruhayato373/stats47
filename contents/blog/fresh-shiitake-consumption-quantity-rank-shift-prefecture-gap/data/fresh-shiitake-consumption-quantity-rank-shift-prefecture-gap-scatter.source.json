@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fresh-shiitake-consumption-quantity",
+  "yKey": "fresh-shiitake-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/fresh-shiitake-consumption-quantity/values.json × r2:app/ranking/fresh-shiitake-consumption-expenditure/values.json",
+  "label": "生しいたけ消費量と生しいたけへの支出",
+  "pearsonR": 0.8377069439712224,
+  "axes": {
+    "x": {
+      "metricKey": "fresh-shiitake-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fresh-shiitake-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

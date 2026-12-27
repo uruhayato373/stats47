@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "freshwater-clam-consumption-expenditure",
+  "yKey": "freshwater-clam-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/freshwater-clam-consumption-expenditure/values.json × r2:app/ranking/freshwater-clam-consumption-quantity/values.json",
+  "label": "しじみへの支出としじみ消費量",
+  "pearsonR": 0.9885867295115383,
+  "axes": {
+    "x": {
+      "metricKey": "freshwater-clam-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "freshwater-clam-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
