@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "commuters-from-other-municipalities",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "他市区町村からの通勤者数の県内1位の割合",
+  "unit": "％",
+  "year": "2020"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "private-establishments-individual",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2021",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "事業所数の県内の分布",
+  "unit": "事業所",
+  "year": "2021"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "waste-recycling-rate",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "ごみのリサイクル率の上位10",
+  "unit": "％",
+  "year": "2023"
+}
