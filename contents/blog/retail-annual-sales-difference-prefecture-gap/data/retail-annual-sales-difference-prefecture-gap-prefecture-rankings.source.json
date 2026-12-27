@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "retail-annual-sales",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "年間商品販売額",
+  "source": "r2:app/ranking/retail-annual-sales/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug retail-annual-sales-difference-prefecture-gap --keys retail-annual-sales --year 2020"
+}

@@ -2832,3 +2832,15 @@ b1000-g21-b1-12271259,2026-12-27,retail-annual-sales-difference-prefecture-gap,c
 b1000-g21-b1-12271259,2026-12-27,workers-in-own-municipality-female-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38474,13599,0.2899,pass,PASS,97
 b1000-g21-b1-12271259,2026-12-27,low-cost-care-home-capacity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41119,22172,0.3862,pass,PASS,163
 b1000-g21-b1-12271259,2026-12-27,orange-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,64643,43641,0.6950,pass,PASS,319
+b2000-pilot-12271309,2026-12-27,elementary-school-children-count-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,31304,11925,0.2444,pass,PASS,107
+b2000-pilot-12271309,2026-12-27,miso-consumption-quantity-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,31363,15467,0.2801,pass,PASS,136
+b2000-pilot-12271309,2026-12-27,crude-birth-rate-long-term-growth-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,42835,17498,0.3463,pass,PASS,155
+b2000-pilot-12271309,2026-12-27,local-allocation-tax-ratio-pref-finance-long-term-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48003,12586,0.3179,pass,REVISE,94
+b2000-pilot-12271309,2026-12-27,average-temperature-long-term-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,50282,16359,0.3647,pass,PASS,124
+b2000-pilot-12271309,2026-12-27,precipitation-annual-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33524,10054,0.2346,pass,REVISE,80
+b2000-pilot-12271309,2026-12-27,total-area-excluding-northern-territories-and-takeshima-municipal-concentration-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,15189,6086,0.1216,reject,,44
+b2000-pilot-12271309,2026-12-27,integrated-kindergarten-enrollment-similar-size-cities-basics,claude-sonnet,claude-sonnet,low,3,1,38577,11016,0.2645,reject,REVISE,75
+b2000-pilot-12271309,2026-12-27,manufacturing-shipment-amount-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,25681,10946,0.2122,pass,PASS,80
+b2000-pilot-12271309,2026-12-27,information-private-employees-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,13301,7034,0.1235,reject,,54
+b2000-pilot-12271309,2026-12-27,commuters-to-other-prefecture-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,29551,17800,0.2962,pass,REVISE,130
+b1000-g21-b1-12271315,2026-12-27,retail-annual-sales-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43152,23631,0.4089,pass,PASS,168
