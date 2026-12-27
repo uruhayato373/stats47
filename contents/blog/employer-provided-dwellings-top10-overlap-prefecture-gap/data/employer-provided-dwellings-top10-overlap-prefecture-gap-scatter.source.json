@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employer-provided-dwellings",
+  "yKey": "employer-housing-starts",
+  "xYear": "2023年",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/employer-provided-dwellings/values.json × r2:app/ranking/employer-housing-starts/values.json",
+  "label": "給与住宅数と着工新設給与住宅数",
+  "pearsonR": 0.6605063220200585,
+  "axes": {
+    "x": {
+      "metricKey": "employer-provided-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employer-housing-starts",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

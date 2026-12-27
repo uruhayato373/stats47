@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "processed-meat-group-consumption-expenditure",
+  "yKey": "other-processed-meat-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/processed-meat-group-consumption-expenditure/values.json × r2:app/ranking/other-processed-meat-consumption-expenditure/values.json",
+  "label": "加工肉への支出と他の加工肉への支出",
+  "pearsonR": 0.599251314411662,
+  "axes": {
+    "x": {
+      "metricKey": "processed-meat-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-processed-meat-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

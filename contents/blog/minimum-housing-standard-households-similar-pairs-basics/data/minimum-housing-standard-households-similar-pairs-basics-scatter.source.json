@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "minimum-housing-standard-households",
+  "yKey": "induced-housing-standard-households",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/minimum-housing-standard-households/values.json × r2:app/ranking/induced-housing-standard-households/values.json",
+  "label": "最低居住面積水準以上の主世帯数と誘導居住面積水準以上の主世帯数",
+  "pearsonR": 0.9895274479839313,
+  "axes": {
+    "x": {
+      "metricKey": "minimum-housing-standard-households",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "induced-housing-standard-households",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

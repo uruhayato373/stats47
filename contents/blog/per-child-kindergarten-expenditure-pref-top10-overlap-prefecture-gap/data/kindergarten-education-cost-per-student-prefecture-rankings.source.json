@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "kindergarten-education-cost-per-student",
+  "year": "2022",
+  "unit": "円",
+  "label": "幼稚園教育費",
+  "source": "r2:app/ranking/kindergarten-education-cost-per-student/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-child-kindergarten-expenditure-pref-top10-overlap-prefecture-gap --keys kindergarten-education-cost-per-student --year 2022"
+}

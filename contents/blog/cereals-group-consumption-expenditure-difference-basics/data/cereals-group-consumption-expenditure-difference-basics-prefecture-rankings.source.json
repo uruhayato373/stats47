@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cereals-group-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "穀類消費支出額",
+  "source": "r2:app/ranking/cereals-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cereals-group-consumption-expenditure-difference-basics --keys cereals-group-consumption-expenditure --year 2025"
+}

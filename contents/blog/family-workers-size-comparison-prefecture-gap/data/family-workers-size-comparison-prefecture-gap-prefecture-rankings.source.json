@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "family-workers",
+  "year": "2020",
+  "unit": "人",
+  "label": "家族従業者数",
+  "source": "r2:app/ranking/family-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug family-workers-size-comparison-prefecture-gap --keys family-workers --year 2020"
+}

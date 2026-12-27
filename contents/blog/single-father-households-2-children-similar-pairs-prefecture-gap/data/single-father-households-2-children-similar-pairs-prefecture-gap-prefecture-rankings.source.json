@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-father-households-2-children",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "子供が2人の父子世帯数",
+  "source": "r2:app/ranking/single-father-households-2-children/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-father-households-2-children-similar-pairs-prefecture-gap --keys single-father-households-2-children --year 2020"
+}

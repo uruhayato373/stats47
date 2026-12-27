@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cabbage-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "キャベツ消費支出額",
+  "source": "r2:app/ranking/cabbage-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cabbage-consumption-expenditure-five-year-change-prefecture-gap --keys cabbage-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cpi-change-rate-utilities",
+  "yKey": "consumer-price-difference-index-utilities",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ",
+  "source": "r2:app/ranking/cpi-change-rate-utilities/values.json × r2:app/ranking/consumer-price-difference-index-utilities/values.json",
+  "label": "消費者物価指数変化率と消費者物価地域差指数",
+  "pearsonR": -0.1438715111862978,
+  "axes": {
+    "x": {
+      "metricKey": "cpi-change-rate-utilities",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumer-price-difference-index-utilities",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

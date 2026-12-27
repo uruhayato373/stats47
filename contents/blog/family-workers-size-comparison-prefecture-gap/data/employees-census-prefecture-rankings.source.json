@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employees-census",
+  "year": "2020",
+  "unit": "人",
+  "label": "雇用者数",
+  "source": "r2:app/ranking/employees-census/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug family-workers-size-comparison-prefecture-gap --keys employees-census --year 2020"
+}

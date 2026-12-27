@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elementary-school-expense-municipal",
+  "yKey": "high-school-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/elementary-school-expense-municipal/values.json × r2:app/ranking/high-school-expense-municipal/values.json",
+  "label": "小学校費と高等学校費",
+  "pearsonR": 0.6171466396917511,
+  "axes": {
+    "x": {
+      "metricKey": "elementary-school-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

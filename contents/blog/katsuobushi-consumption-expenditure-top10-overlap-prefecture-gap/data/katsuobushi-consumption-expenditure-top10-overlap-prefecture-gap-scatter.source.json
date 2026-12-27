@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "katsuobushi-consumption-expenditure",
+  "yKey": "bonito-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/katsuobushi-consumption-expenditure/values.json × r2:app/ranking/bonito-consumption-expenditure/values.json",
+  "label": "かつお節・削り節への支出とかつおへの支出",
+  "pearsonR": 0.3114139800079298,
+  "axes": {
+    "x": {
+      "metricKey": "katsuobushi-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bonito-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-womens-underwear-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "他の婦人用下着消費支出額",
+  "source": "r2:app/ranking/other-womens-underwear-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-womens-underwear-consumption-expenditure-similar-pairs-prefecture-gap --keys other-womens-underwear-consumption-expenditure --year 2025"
+}

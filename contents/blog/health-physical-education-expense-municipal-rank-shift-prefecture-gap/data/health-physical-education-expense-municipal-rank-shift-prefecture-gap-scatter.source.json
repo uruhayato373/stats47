@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-physical-education-expense-municipal",
+  "yKey": "public-health-center-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/health-physical-education-expense-municipal/values.json × r2:app/ranking/public-health-center-expense-municipal/values.json",
+  "label": "保健体育費と保健所費",
+  "pearsonR": 0.837756922570048,
+  "axes": {
+    "x": {
+      "metricKey": "health-physical-education-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-health-center-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

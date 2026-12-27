@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "housing-expenses-prefecture",
+  "yKey": "ordinary-construction-expenses-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/housing-expenses-prefecture/values.json × r2:app/ranking/ordinary-construction-expenses-prefecture/values.json",
+  "label": "住宅費と普通建設事業費",
+  "pearsonR": 0.8688046980267101,
+  "axes": {
+    "x": {
+      "metricKey": "housing-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ordinary-construction-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

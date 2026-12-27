@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "deaths-hypertensive-diseases",
+  "year": "2023",
+  "unit": "人",
+  "label": "高血圧性疾患による死亡者数",
+  "source": "r2:app/ranking/deaths-hypertensive-diseases/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug deaths-lifestyle-diseases-similar-pairs-prefecture-gap --keys deaths-hypertensive-diseases --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-high-club-per100-volleyball",
+  "yKey": "junior-high-club-per100-badminton",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/junior-high-club-per100-volleyball/values.json × r2:app/ranking/junior-high-club-per100-badminton/values.json",
+  "label": "中学部活動 100人あたり部員数（バレーボール部）と中学部活動 100人あたり部員数（バドミントン部）",
+  "pearsonR": -0.23388739189006866,
+  "axes": {
+    "x": {
+      "metricKey": "junior-high-club-per100-volleyball",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-club-per100-badminton",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

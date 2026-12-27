@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "underwear-group-consumption-expenditure",
+  "yKey": "mens-underwear-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/underwear-group-consumption-expenditure/values.json × r2:app/ranking/mens-underwear-group-consumption-expenditure/values.json",
+  "label": "下着類への支出と男性用下着類への支出",
+  "pearsonR": 0.7158069564500252,
+  "axes": {
+    "x": {
+      "metricKey": "underwear-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mens-underwear-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

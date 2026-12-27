@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "高等学校費",
+  "source": "r2:app/ranking/high-school-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary-school-expense-municipal-four-groups-prefecture-gap --keys high-school-expense-municipal --year 2022"
+}

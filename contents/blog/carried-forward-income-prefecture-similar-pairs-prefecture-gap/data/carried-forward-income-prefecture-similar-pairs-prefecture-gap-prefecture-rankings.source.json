@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "carried-forward-income-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "繰越金",
+  "source": "r2:app/ranking/carried-forward-income-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug carried-forward-income-prefecture-similar-pairs-prefecture-gap --keys carried-forward-income-prefecture --year 2022"
+}

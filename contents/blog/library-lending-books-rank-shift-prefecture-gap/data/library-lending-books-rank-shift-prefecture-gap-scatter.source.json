@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "library-lending-books",
+  "yKey": "library-borrowers",
+  "xYear": "2020年度",
+  "yYear": "2020年度",
+  "year": "2020",
+  "unit": "冊 × 人",
+  "source": "r2:app/ranking/library-lending-books/values.json × r2:app/ranking/library-borrowers/values.json",
+  "label": "図書館館外貸出冊数と図書館帯出者数",
+  "pearsonR": 0.9910087958636918,
+  "axes": {
+    "x": {
+      "metricKey": "library-lending-books",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-borrowers",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}

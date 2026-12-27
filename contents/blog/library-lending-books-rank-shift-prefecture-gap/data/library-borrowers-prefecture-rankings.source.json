@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "library-borrowers",
+  "year": "2020",
+  "unit": "人",
+  "label": "図書館帯出者数",
+  "source": "r2:app/ranking/library-borrowers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug library-lending-books-rank-shift-prefecture-gap --keys library-borrowers --year 2020"
+}
