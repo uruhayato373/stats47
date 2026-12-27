@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-debt-current-ratio",
+  "year": "2022",
+  "unit": "％",
+  "label": "地方債現在高の割合",
+  "source": "r2:app/ranking/local-debt-current-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-debt-current-ratio-peak-year-prefecture-gap --keys local-debt-current-ratio --year 2022"
+}

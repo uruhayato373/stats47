@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "agricultural-output",
+      "year": "1975",
+      "sourceName": "生産農業所得統計",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "agricultural-output",
+      "year": "2024",
+      "sourceName": "生産農業所得統計",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "(2024 − 1975) ÷ 1975 × 100",
+  "label": "農業産出額の増減率",
+  "unit": "％",
+  "year": "2024"
+}

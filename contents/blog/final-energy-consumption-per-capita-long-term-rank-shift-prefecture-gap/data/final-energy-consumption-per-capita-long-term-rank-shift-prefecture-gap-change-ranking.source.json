@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "year": "2007",
+      "sourceName": "社会・人口統計体系",
+      "unit": "GJ"
+    },
+    {
+      "rankingKey": "final-energy-consumption-per-capita",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "GJ"
+    }
+  ],
+  "formula": "(2022 − 2007) ÷ 2007 × 100",
+  "label": "1人当たり最終エネルギー消費量の増減率",
+  "unit": "％",
+  "year": "2022"
+}

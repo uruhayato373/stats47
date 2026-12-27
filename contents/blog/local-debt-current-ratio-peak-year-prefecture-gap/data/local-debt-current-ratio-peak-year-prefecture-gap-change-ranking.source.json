@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "local-debt-current-ratio",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "local-debt-current-ratio",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2022 − 1975",
+  "label": "地方債現在高の割合の増減",
+  "unit": "ポイント",
+  "year": "2022"
+}

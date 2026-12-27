@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "year": "2008",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "real-public-debt-service-ratio",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2024 − 2008",
+  "label": "実質公債費比率の増減",
+  "unit": "ポイント",
+  "year": "2024"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "mother-child-households-in-dwellings",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "mother-child-households-in-dwellings",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "(2020 − 1980) ÷ 1980 × 100",
+  "label": "住宅に住む母子世帯数の増減率",
+  "unit": "％",
+  "year": "2020"
+}
