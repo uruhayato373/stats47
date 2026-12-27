@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "fireproof-wooden-dwellings",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2018",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1,000人当たりの防火木造住宅数の上位10",
+  "unit": "戸",
+  "year": "2018"
+}

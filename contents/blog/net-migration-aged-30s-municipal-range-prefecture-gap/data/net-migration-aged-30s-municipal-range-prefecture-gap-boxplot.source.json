@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "net-migration-aged-30s",
+      "year": "2025",
+      "sourceName": "住民基本台帳人口移動報告",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "転入超過数の県内の分布",
+  "unit": "人",
+  "year": "2025"
+}

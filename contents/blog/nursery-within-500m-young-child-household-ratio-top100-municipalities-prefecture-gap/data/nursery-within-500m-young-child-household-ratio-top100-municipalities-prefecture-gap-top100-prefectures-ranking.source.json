@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "nursery-within-500m-young-child-household-ratio",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "上位100位以内の市区町村の数",
+  "label": "上位100市区町村の県別の数",
+  "unit": "市区町村",
+  "year": "2023"
+}

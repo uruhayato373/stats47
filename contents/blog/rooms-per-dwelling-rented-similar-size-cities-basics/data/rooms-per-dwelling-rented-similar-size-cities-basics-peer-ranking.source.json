@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rooms-per-dwelling-rented",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2023",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "居住室数（借家）",
+  "unit": "室",
+  "year": "2023"
+}
