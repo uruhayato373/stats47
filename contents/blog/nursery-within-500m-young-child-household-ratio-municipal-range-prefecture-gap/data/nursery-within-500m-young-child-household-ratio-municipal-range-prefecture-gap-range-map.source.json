@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "nursery-within-500m-young-child-household-ratio",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "保育所まで500m未満の子育て世帯の割合の県内の差",
+  "unit": "ポイント",
+  "year": "2023"
+}
