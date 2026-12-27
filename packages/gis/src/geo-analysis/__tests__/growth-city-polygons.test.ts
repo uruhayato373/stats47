@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { CODE_PROPERTY } from '../../mlit/utils/ward-mode-topology';
-import { cityLocator, halfMeshArea, halfMeshIndex, halfMeshesByCity } from '../growth/city-polygons';
+import { cityLocator, spanningAssigner, halfMeshArea, halfMeshIndex, halfMeshesByCity } from '../growth/city-polygons';
 import { PREFS, meshCenter, type Run } from '../growth/common';
 import { writeMetricValues, type MunicipalityRow } from '../growth/municipalities';
 
@@ -48,6 +48,21 @@ describe('点の市区町村', () => {
     const { run, checks } = fake({ ...topology, objects: { city: { type: 'GeometryCollection', geometries: [{ type: 'Polygon', arcs: [[0]], properties: { [CODE_PROPERTY]: '01999' } }] } } });
     await cityLocator(run);
     expect(checks.some((c) => !c.ok)).toBe(true);
+  });
+});
+
+describe('2つ以上の市区町村にまたがる区画', () => {
+  it('原典のコードにある市区町村の中から、中心がある方に付ける', async () => {
+    const assign = await spanningAssigner(fake().run);
+    expect(assign({ city: '01101_01202', x: 141.09, y: 43.05 })).toBe('01101');
+    // 中心が候補の外 (01102 の中) でも、候補の中だけで決める。
+    expect(assign({ city: '01101_01202', x: 141.05, y: 43.05 })).toBe('01101');
+    expect(assign({ city: '01202', x: 141.02, y: 43.02 })).toBe('01202');
+  });
+
+  it('境界の無いコードが混ざる区画は決めずに残す', async () => {
+    const assign = await spanningAssigner(fake().run);
+    expect(assign({ city: '01101_07999', x: 141.02, y: 43.02 })).toBe('01101_07999');
   });
 });
 

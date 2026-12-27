@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "平均標高が300m以上の1km区画の2020年人口の合計。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-high-elevation-population)",
+  "inputs": "contents/blog/geo-high-elevation-population/data/evidence/municipalities.csv",
+  "inputSha256": "b7b95435df2ce1e91d50c5da4f6c068fff69767965b456e3102dace02859a472",
+  "derived": "平均標高が300m以上の1km区画の2020年人口の合計。"
+}

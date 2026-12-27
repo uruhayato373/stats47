@@ -1,7 +1,7 @@
 import { fetchCities, to2DigitPrefCode } from '@stats47/area';
 import { describe, expect, it } from 'vitest';
 
-import { aggregator, meshCenter, metres, nearestPointIndex, type Run } from '../growth/common';
+import { SCALE, aggregator, meshCenter, metres, nearestPointIndex, type Run } from '../growth/common';
 import { LAT, LON, ROW, SPLIT, area, fillPoints, readGml } from '../growth/embankment-geometry';
 import { municipalityRows } from '../growth/municipalities';
 
@@ -91,5 +91,14 @@ describe('municipalityRows', () => {
     expect(rows.find((r) => r.code === '01202')!.excluded).toContain('区画が20未満');
     expect(rows.find((r) => r.code === '01203')!.excluded).toContain('2割以上');
     expect(rows.find((r) => r.code === '01205')!.excluded).toBe('');
+  });
+
+  it('区画から足した人口が国勢調査と 1 割以上ずれる市区町村は順位から外す', () => {
+    const agg = aggregator();
+    for (const c of fetchCities()) agg.push(to2DigitPrefCode(c.cityCode), c.cityCode, { cells: 30, PTN_2020: 100 * SCALE });
+    const census = new Map(fetchCities().map((c) => [c.cityCode, c.cityCode === '01202' ? 112 : c.cityCode === '01203' ? 105 : 100]));
+    const { rows } = municipalityRows(recorder().run, agg, 'PTN_2020', 20, census);
+    expect(rows.find((r) => r.code === '01202')!.excluded).toContain('国勢調査と1割以上ずれる');
+    expect(rows.find((r) => r.code === '01203')!.excluded).toBe('');
   });
 });

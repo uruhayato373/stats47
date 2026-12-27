@@ -1,8 +1,20 @@
 {
   "status": "PASS",
-  "passed": 154,
-  "total": 154,
+  "passed": 156,
+  "total": 156,
   "checks": [
+    {
+      "name": "名簿に無いコードは所属未定地 (県コード) だけ",
+      "ok": true,
+      "detail": [
+        "12000",
+        "13000",
+        "23000",
+        "40000",
+        "46000",
+        "47000"
+      ]
+    },
     {
       "name": "01: 県の途中の値は公開中の集計と同じ版",
       "ok": true
@@ -796,16 +808,23 @@
       "ok": true
     },
     {
+      "name": "国勢調査の人口が市区町村の分そろう",
+      "ok": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
       "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
       "ok": true,
       "detail": {
-        "municipalities": 111084031,
-        "spanning": 14609616,
+        "municipalities": 125693423,
+        "spanning": 224,
         "unnamed": 452452
       }
     },
     {
-      "name": "flood-zone-population-share: 47 県と市区町村の値が 0〜100% に入る",
+      "name": "flood-zone-population-share: 47 県と市区町村の値が 0 以上 (割合は 100% まで) に入る",
       "ok": true
     },
     {

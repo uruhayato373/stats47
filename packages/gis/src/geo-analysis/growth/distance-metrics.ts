@@ -6,9 +6,10 @@
  */
 import { PREFECTURE_CAPITAL_CITIES, PREFECTURE_COUNT, to2DigitPrefCode } from '@stats47/area';
 
+import { spanningAssigner } from './city-polygons';
 import { PREFS, R2, aggregator, chartData, csv, ensure, nearestPointIndex, pct, people, prefecturePoints, railwayStations, readCells, startRun, verifyNearest, type Run, type Sums } from './common';
 import { cityLocator } from './city-polygons';
-import { municipalityRows, writeMetricValues } from './municipalities';
+import { MIN_CELLS, censusPopulation, municipalityRows, writeMetricValues } from './municipalities';
 
 interface Facility { x: number; y: number; name: string; pref: string }
 interface Spec {
@@ -232,6 +233,7 @@ async function main() {
     return cells;
   };
   const agg = aggregator();
+  const assign = await spanningAssigner(run);
   /** 県ごと・市区町村ごとの、最寄り施設の名前 → 分母の人口。 */
   const byFacility = new Map<string, Map<string, number>>();
   const count = (area: string, name: string, value: number) => {
@@ -242,7 +244,7 @@ async function main() {
   const sample: { x: number; y: number; d: number; pref: string }[] = [];
   let seen = 0;
   for (const pref of PREFS) {
-    const cells = combine(await readCells(run, 'm500r6', pref.code, columns));
+    const cells = combine(await readCells(run, 'm500r6', pref.code, columns)).map((c) => ({ ...c, city: assign(c) }));
     const nearest = spec.withinPref ? nearestPointIndex(inPref(pref.code)) : nearestAll;
     // 別の原典 (1km メッシュ) との照合。
     const coarse = combine(await readCells(run, 'mesh1000r6', pref.code, columns));
@@ -284,7 +286,7 @@ async function main() {
     ...Object.fromEntries(spec.others.flatMap((f) => [[`${f}`, people(s[f]!)], [`far_${f}`, people(s[`far${main}_${f}`]!)], [`farPct_${f}`, pct(s[`far${main}_${f}`]!, s[f]!)]])),
   });
   const share = (s: Sums) => (s[spec.base] === 0 ? null : Number(((s[`far${main}_${spec.base}`]! / s[spec.base]!) * 100).toFixed(3)));
-  const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, spec.base);
+  const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, spec.base, MIN_CELLS, await censusPopulation(run));
   run.write('evidence/prefectures.csv', csv(PREFS.map((p) => ({ pref: p.code, prefName: p.name, ...view(agg.byPref.get(p.code)!), facilities: inPref(p.code).length }))));
   run.write('evidence/municipalities.csv', csv(cities.map((c) => ({ code: c.code, name: c.name, ward: c.ward ? 1 : 0, municipality: c.municipality ? 1 : 0, excluded: c.excluded, spanningShare: c.spanningShare, cells: c.sums.cells, ...view(c.sums) }))));
   // 数の少ない施設 (空港) と県外を数える指標は、県ごとにどの施設 (どの県) がいちばん近い人が何割いるかも残す。

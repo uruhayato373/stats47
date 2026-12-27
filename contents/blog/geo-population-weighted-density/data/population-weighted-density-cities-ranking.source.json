@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "500m区画の人口密度を、その区画の人口で重みづけて平均した値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-population-weighted-density)",
+  "inputs": "contents/blog/geo-population-weighted-density/data/evidence/municipalities.csv",
+  "inputSha256": "3286622fee111fc22c943da1dc7ce3feb9d996fec7fd42c7d2fd7a757ab587ac",
+  "derived": "500m区画の人口密度を、その区画の人口で重みづけて平均した値。"
+}

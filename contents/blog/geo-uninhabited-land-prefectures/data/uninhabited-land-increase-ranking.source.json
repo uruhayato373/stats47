@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "2050年の割合 − 2020年の割合。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-uninhabited-land-prefectures)",
+  "inputs": "contents/blog/geo-uninhabited-land-prefectures/data/evidence/prefectures.csv",
+  "inputSha256": "e440a8f1567394c7817eb043b30ae6e0036042b9123d5a4b7848b8f2d1e6a9c3",
+  "derived": "2050年の割合 − 2020年の割合。"
+}

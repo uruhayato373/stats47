@@ -3,8 +3,9 @@
  *   node --max-old-space-size=8192 --import tsx packages/gis/src/geo-analysis/growth/flood-municipalities.ts
  * 区域の内外は公開中の地域分析 population-flood-risk の判定 (1km 区画の中心点・想定最大規模) をそのまま使い、作り直さない。
  */
+import { spanningAssigner } from './city-polygons';
 import { PREFS, R2, aggregator, chartData, csv, ensure, pct, people, readCells, startRun, type Sums } from './common';
-import { municipalityRows, writeMetricValues } from './municipalities';
+import { MIN_CELLS, censusPopulation, municipalityRows, writeMetricValues } from './municipalities';
 
 const METRIC = 'flood-zone-population-share';
 const FIELDS = ['PTN_2020', 'PTN_2050', 'PT00_2025', 'PTA_2025', 'PTD_2025', 'PT00_2050', 'PTD_2050'] as const;
@@ -16,6 +17,7 @@ async function main() {
   const read = async <T>(key: string) => JSON.parse((await run.fetchInput(`${R2}/${key}`)).toString('utf8')) as T;
   const item = await read<{ generatedAt: string; rows: { areaCode: string; values: Record<string, number> }[] }>('app/geo/population-flood-risk/item.json');
   const agg = aggregator();
+  const assign = await spanningAssigner(run);
   for (const pref of PREFS) {
     const detail = await read<Detail>(`app/geo/population-flood-risk/pref/${pref.code}.json`);
     run.check(`${pref.code}: 県の途中の値は公開中の集計と同じ版`, detail.areaCode === pref.areaCode && detail.generatedAt === item.generatedAt);
@@ -25,7 +27,7 @@ async function main() {
       ensure(!depth.has(m[0]) || depth.get(m[0]) === m[7], `${pref.code} ${m[0]}: 判定が 1 つに決まらない`);
       depth.set(m[0], m[7]);
     }
-    const cells = await readCells(run, 'mesh1000r6', pref.code, FIELDS);
+    const cells = (await readCells(run, 'mesh1000r6', pref.code, FIELDS)).map((c) => ({ ...c, city: assign(c) }));
     run.check(`${pref.code}: 人口の区画と判定の区画が過不足なく一致`, cells.length === detail.meshes.length && cells.every((c) => depth.has(c.code)), { cells: cells.length, judged: detail.meshes.length });
     const rows: (string | number)[][] = [];
     for (const c of cells) {
@@ -58,7 +60,7 @@ async function main() {
     old75In2050: people(s.in_PTD_2050!), agingInside2050: pct(s.in_PTD_2050!, s.in_PT00_2050!), agingOutside2050: pct(s.out_PTD_2050!, s.out_PT00_2050!),
   });
   const share = (s: Sums) => (s.PTN_2020 === 0 ? null : Number(((s.in_PTN_2020! / s.PTN_2020!) * 100).toFixed(3)));
-  const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, 'PTN_2020');
+  const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, 'PTN_2020', MIN_CELLS, await censusPopulation(run));
   run.write('evidence/prefectures.csv', csv(PREFS.map((p) => ({ pref: p.code, prefName: p.name, ...view(agg.byPref.get(p.code)!) }))));
   run.write('evidence/municipalities.csv', csv(cities.map((c) => ({ code: c.code, name: c.name, ward: c.ward ? 1 : 0, municipality: c.municipality ? 1 : 0, excluded: c.excluded, spanningShare: c.spanningShare, cells: c.sums.cells, cellsIn: c.sums.cellsIn, ...view(c.sums) }))));
   run.write('evidence/summary.json', { metricKey: METRIC, national: view(agg.national), analysisGeneratedAt: item.generatedAt, unnamedCodePopulation: unnamedPopulation });

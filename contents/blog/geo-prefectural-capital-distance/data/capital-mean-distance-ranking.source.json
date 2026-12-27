@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "500m区画の中心から同じ県の県庁所在地の市役所までの直線距離を、2020年人口で重みづけて平均した値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-prefectural-capital-distance)",
+  "inputs": "contents/blog/geo-prefectural-capital-distance/data/evidence/prefectures.csv",
+  "inputSha256": "7dc3916f1febeac23c0b87a8a1cce8e9309baa95b43cd1ba351bb2d62c14c77b",
+  "derived": "500m区画の中心から同じ県の県庁所在地の市役所までの直線距離を、2020年人口で重みづけて平均した値。"
+}

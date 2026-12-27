@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "平均傾斜角度が5度以上の1km区画の2020年人口の合計。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-sloping-land-population)",
+  "inputs": "contents/blog/geo-sloping-land-population/data/evidence/municipalities.csv",
+  "inputSha256": "75af1f2b7c63d31903a4311f23224554a3a50b303962ef4cff653ec34d6648f2",
+  "derived": "平均傾斜角度が5度以上の1km区画の2020年人口の合計。"
+}

@@ -3,8 +3,9 @@
  *   node --max-old-space-size=8192 --import tsx packages/gis/src/geo-analysis/growth/terrain-population.ts <slope|elevation>
  * 標高・傾斜度3次メッシュ (G04-a-11) と 1km メッシュ人口 (mesh1000r6-24) を同じ番号で結ぶ。人口は按分しない。
  */
+import { spanningAssigner } from './city-polygons';
 import { PREFS, R2, aggregator, chartData, csv, ensure, pct, people, readCells, startRun, type Sums } from './common';
-import { municipalityRows, writeMetricValues } from './municipalities';
+import { MIN_CELLS, censusPopulation, municipalityRows, writeMetricValues } from './municipalities';
 
 const FIELDS = ['PTN_2020', 'PTN_2050', 'PT00_2025', 'PTD_2025'];
 const SPECS = {
@@ -39,6 +40,7 @@ async function main() {
     }
   }
   const agg = aggregator();
+  const assign = await spanningAssigner(run);
   for (const pref of PREFS) {
     const rows: (string | number | null)[][] = [];
     for (const c of await readCells(run, 'mesh1000r6', pref.code, FIELDS)) {
@@ -48,8 +50,9 @@ async function main() {
         values[f] = c.v[f]!;
         for (const line of spec.lines) values[`over${line}_${f}`] = value !== null && value >= line * 10 ? c.v[f]! : 0;
       }
-      agg.push(pref.code, c.city, values);
-      rows.push([c.code, c.city, value === null ? null : value / 10, ...FIELDS.map((f) => c.v[f]!)]);
+      const city = assign(c);
+      agg.push(pref.code, city, values);
+      rows.push([c.code, city, value === null ? null : value / 10, ...FIELDS.map((f) => c.v[f]!)]);
     }
     run.artifact(`pref/${pref.code}.json`, { columns: ['meshCode', 'cityCode', spec.column, ...FIELDS.map((f) => `${f}x10000`)], rows });
   }
@@ -70,7 +73,7 @@ async function main() {
     old75Over2025: people(s[`over${main}_PTD_2025`]!), old75OverPct2025: pct(s[`over${main}_PTD_2025`]!, s.PTD_2025!), allOverPct2025: pct(s[`over${main}_PT00_2025`]!, s.PT00_2025!),
   });
   const share = (s: Sums) => (s.PTN_2020 === 0 ? null : Number(((s[`over${main}_PTN_2020`]! / s.PTN_2020!) * 100).toFixed(3)));
-  const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, 'PTN_2020');
+  const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, 'PTN_2020', MIN_CELLS, await censusPopulation(run));
   run.write('evidence/prefectures.csv', csv(PREFS.map((p) => ({ pref: p.code, prefName: p.name, ...view(agg.byPref.get(p.code)!) }))));
   run.write('evidence/municipalities.csv', csv(cities.map((c) => ({ code: c.code, name: c.name, ward: c.ward ? 1 : 0, municipality: c.municipality ? 1 : 0, excluded: c.excluded, spanningShare: c.spanningShare, cells: c.sums.cells, ...view(c.sums) }))));
   run.write('evidence/summary.json', {

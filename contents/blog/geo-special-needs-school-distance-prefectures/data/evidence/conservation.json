@@ -1,7 +1,7 @@
 {
   "status": "PASS",
-  "passed": 197,
-  "total": 197,
+  "passed": 199,
+  "total": 199,
   "checks": [
     {
       "name": "P29 01 に地物がある",
@@ -197,6 +197,18 @@
       "detail": {
         "points": 1229
       }
+    },
+    {
+      "name": "名簿に無いコードは所属未定地 (県コード) だけ",
+      "ok": true,
+      "detail": [
+        "12000",
+        "13000",
+        "23000",
+        "40000",
+        "46000",
+        "47000"
+      ]
     },
     {
       "name": "01 PT02_2025+PT03_2025+PT04_2025: 500m の和 = 1km の和",
@@ -784,11 +796,18 @@
       "ok": true
     },
     {
+      "name": "国勢調査の人口が市区町村の分そろう",
+      "ok": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
       "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
       "ok": true,
       "detail": {
-        "municipalities": 14473243,
-        "spanning": 603071,
+        "municipalities": 15076313,
+        "spanning": 1,
         "unnamed": 45501
       }
     },

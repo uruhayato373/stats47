@@ -1,15 +1,19 @@
 /**
  * メッシュの集計を、いまの市区町村 (政令指定都市は市全体と行政区の両方) の行にまとめる。
- * 2 つ以上の市区町村にまたがる区画は按分せず、行の外に置いて割合だけ記録する (district-change と同じ扱い)。
+ * 2 つ以上の市区町村にまたがる区画は按分しない。先に city-polygons.ts の spanningAssigner で中心がある市区町村に付けるか、
+ * 付けないときは行の外に置いて割合だけ記録する (district-change と同じ扱い)。
  */
 import { PREFECTURE_COUNT, buildMunicipalityEntityPolicy, fetchCities, isPrefectureAreaCode, listPublishableMunicipalities, to2DigitPrefCode } from '@stats47/area';
 
-import { add, ensure, people, type Run, type Sums, type aggregator } from './common';
+import { statsR2Key } from '@stats47/r2-storage/keys';
+
+import { R2, add, ensure, people, type Run, type Sums, type aggregator } from './common';
 
 const CITIES = new Map(fetchCities().map((c) => [c.cityCode, c]));
 const MUNICIPALITIES = new Set(listPublishableMunicipalities(buildMunicipalityEntityPolicy()).map((c) => c.code));
 /** 原典は 2023 年時点の区割りなので、浜松市の旧 7 区は市全体にだけ足す。 */
 const FORMER_WARD = new Set(['22131', '22132', '22133', '22134', '22135', '22136', '22137']);
+export const isFormerHamamatsuWard = (code: string) => FORMER_WARD.has(code);
 const parentOf = (code: string) => {
   if (FORMER_WARD.has(code)) return '22130';
   const parent = CITIES.get(code)?.prefCode;
@@ -18,6 +22,16 @@ const parentOf = (code: string) => {
 
 export const MIN_CELLS = 20;
 export const MAX_SPANNING_SHARE = 0.2;
+/** 区画から足した2020年人口と国勢調査の人口の差がこれ以上なら、区画の付け方が粗いとみて順位に使わない。 */
+export const MAX_CENSUS_GAP = 0.1;
+
+/** 市区町村ごとの令和2年国勢調査の総人口 (サイトの総人口ランキングと同じ値)。 */
+export async function censusPopulation(run: Run): Promise<Map<string, number>> {
+  const body = JSON.parse((await run.fetchInput(`${R2}/${statsR2Key('total-population', 'city')}`)).toString('utf8')) as { rows: { areaCode: string; yearCode: string; value: number | null }[] };
+  const out = new Map(body.rows.filter((r) => r.yearCode === '2020' && r.value !== null).map((r) => [r.areaCode, r.value!]));
+  run.check('国勢調査の人口が市区町村の分そろう', [...MUNICIPALITIES].every((c) => out.has(c)), { missing: [...MUNICIPALITIES].filter((c) => !out.has(c)) });
+  return out;
+}
 
 export interface MunicipalityRow {
   code: string;
@@ -33,7 +47,7 @@ export interface MunicipalityRow {
   excluded: string;
 }
 
-export function municipalityRows(run: Run, agg: ReturnType<typeof aggregator>, base: string, minCells = MIN_CELLS): { rows: MunicipalityRow[]; unnamedPopulation: number } {
+export function municipalityRows(run: Run, agg: ReturnType<typeof aggregator>, base: string, minCells = MIN_CELLS, census?: ReadonlyMap<string, number>): { rows: MunicipalityRow[]; unnamedPopulation: number } {
   const own = new Map<string, Sums>();
   const touching = new Map<string, number>();
   let unnamed = 0;
@@ -58,6 +72,7 @@ export function municipalityRows(run: Run, agg: ReturnType<typeof aggregator>, b
       sums[base] === 0 ? '人口が0' : '',
       (sums.cells ?? 0) < minCells ? `区画が${minCells}未満` : '',
       spanningShare >= MAX_SPANNING_SHARE ? 'またがる区画の人口が2割以上' : '',
+      census && Math.abs(people(sums.PTN_2020!) - (census.get(code) ?? 0)) >= MAX_CENSUS_GAP * (census.get(code) ?? 0) ? '区画から足した人口が国勢調査と1割以上ずれる' : '',
     ].filter(Boolean).join('・');
     const city = CITIES.get(code)!;
     return { code, name: city.cityName, pref: to2DigitPrefCode(code), ward: parentOf(code) !== null, municipality: MUNICIPALITIES.has(code), sums, spanningShare: Math.round(spanningShare * 1000) / 1000, excluded };

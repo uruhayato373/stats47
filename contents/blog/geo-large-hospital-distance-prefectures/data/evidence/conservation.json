@@ -1,7 +1,7 @@
 {
   "status": "PASS",
-  "passed": 244,
-  "total": 244,
+  "passed": 246,
+  "total": 246,
   "checks": [
     {
       "name": "P04 01 に地物がある",
@@ -198,6 +198,18 @@
         "hospitals": 8269,
         "large": 2483
       }
+    },
+    {
+      "name": "名簿に無いコードは所属未定地 (県コード) だけ",
+      "ok": true,
+      "detail": [
+        "12000",
+        "13000",
+        "23000",
+        "40000",
+        "46000",
+        "47000"
+      ]
     },
     {
       "name": "01 PTN_2020: 500m の和 = 1km の和",
@@ -973,16 +985,23 @@
       "ok": true
     },
     {
+      "name": "国勢調査の人口が市区町村の分そろう",
+      "ok": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
       "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
       "ok": true,
       "detail": {
-        "municipalities": 120806474,
-        "spanning": 4887137,
+        "municipalities": 125693565,
+        "spanning": 46,
         "unnamed": 452489
       }
     },
     {
-      "name": "large-hospital-over-10km-population-share: 47 県と市区町村の値が 0〜100% に入る",
+      "name": "large-hospital-over-10km-population-share: 47 県と市区町村の値が 0 以上 (割合は 100% まで) に入る",
       "ok": true
     },
     {

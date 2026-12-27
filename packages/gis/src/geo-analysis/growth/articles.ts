@@ -1,5 +1,5 @@
 /**
- * 地図データと人口を重ねた記事 15 本の、図と事実の指定。6 本の計算がすべて PASS したあとに実行する。
+ * 地図データと人口を重ねた記事 25 本の、図と事実の指定。主な指標の計算がすべて PASS したあとに実行する。
  *   node --import tsx packages/gis/src/geo-analysis/growth/articles.ts [slug …]
  */
 import { prefectureAreaCodeOf } from '@stats47/area';
@@ -224,7 +224,103 @@ export const ARTICLES: Article[] = [
       { name: 'schools-majority-halving-municipalities', table: 'cities', label: '半分以上の小学校で周りの人口が半減する市区町村の数', year: '2050', subtitle: '公立小学校が5校以上ある市区町村', unit: '市区町村', map: true, formula: '周りの人口が半分以下になる公立小学校の割合が50%以上の市区町村の数 (公立小学校が5校以上ある市区町村)。', items: countCities(e, (r) => num(r, 'schoolsHalfPct') >= 50) },
     ],
   },
+  // 追加の 10 指標 (2026-12-27)。主な地図と順位は指標の計算が書くので、ここでは続きの図だけを足す。
+  ...distanceArticle('geo-nearest-hospital-outside-prefecture', '200床以上の病院', 'いちばん近い200床以上の病院が県外にある', [['5km', 'さらにその病院まで5km超の人の割合'], ['10km', 'さらにその病院まで10km超の人の割合']], (e) => [
+    count('県外の病院がいちばん近い人が1人もいない県の数', e.prefectures.rows.filter((r) => num(r, 'far') === 0).length, '都道府県'),
+    count('住民の全員が県外の病院のほうが近い市区町村の数', sum(countCities(e, all('farPct'))), '市区町村'),
+  ], (e) => [
+    { name: 'outside-hospital-cities', table: 'cities', label: '県外の大きな病院が近い人が多い市区町村', year: '2020', subtitle: '200床以上の病院・直線距離', unit: '人', formula: 'いちばん近い200床以上の病院が別の都道府県にある区画の2020年人口の合計。', items: topCities(e, 'far', 10) },
+  ]),
+  ...distanceArticle('geo-shinkansen-distance-prefectures', '新幹線の駅', '新幹線の駅から30km超に住む', [['10km', '線を10kmにしたときの割合'], ['50km', '線を50kmにしたときの割合'], ['100km', '線を100kmにしたときの割合']], (e) => [
+    count('住民の全員が30km超に住む県の数', e.prefectures.rows.filter(all('farPct')).length, '都道府県'),
+    count('新幹線の駅が無い県の数', e.prefectures.rows.filter((r) => num(r, 'facilities') === 0).length, '都道府県'),
+  ], (e) => [
+    { name: 'shinkansen-mean-distance', label: '最寄りの新幹線の駅までの平均距離', year: '2020', subtitle: '人口で重みづけた直線距離・駅は2025年末', unit: 'km', formula: '500m区画の中心から最寄りの新幹線の駅までの直線距離を、2020年人口で重みづけて平均した値。', items: byPrefecture(e, 'meanKm') },
+  ]),
+  ...distanceArticle('geo-special-needs-school-distance-prefectures', '特別支援学校', '特別支援学校から10km超に住む5〜19歳', [['5km', '線を5kmにしたときの割合'], ['20km', '線を20kmにしたときの割合']], (e) => [
+    count('5〜19歳の全員が10km超に住む市区町村の数', sum(countCities(e, all('farPct'))), '市区町村'),
+  ], (e) => [
+    { name: 'special-needs-school-far-children', label: '特別支援学校から10km超に住む5〜19歳の人数', year: '2025', subtitle: '学校は2023年度・直線距離', unit: '人', formula: '最寄りの特別支援学校まで10km超の区画の5〜19歳推計人口(2025年)の合計。', items: byPrefecture(e, 'far') },
+  ]),
+  ...distanceArticle('geo-prefectural-capital-distance', '県庁所在地の市役所', '県庁所在地の市役所から50km超に住む', [['30km', '線を30kmにしたときの割合'], ['100km', '線を100kmにしたときの割合']], (e) => [
+    count('50km超に住む人が1人もいない県の数', e.prefectures.rows.filter((r) => num(r, 'far') === 0).length, '都道府県'),
+  ], (e) => [
+    { name: 'capital-mean-distance', label: '県庁所在地の市役所までの平均距離', year: '2020', subtitle: '同じ県の中・人口で重みづけた直線距離', unit: 'km', formula: '500m区画の中心から同じ県の県庁所在地の市役所までの直線距離を、2020年人口で重みづけて平均した値。', items: byPrefecture(e, 'meanKm') },
+  ]),
+  ...distanceArticle('geo-railway-station-distance-prefectures', '路線ごとに数えた鉄道の駅', '鉄道の駅から5km超に住む', [['2km', '線を2kmにしたときの割合'], ['10km', '線を10kmにしたときの割合']], (e) => [
+    compared(e), count('住民の全員が5km超に住む市区町村の数', sum(countCities(e, all('farPct'))), '市区町村'),
+  ], (e) => [
+    { name: 'station-far-cities', table: 'cities', label: '鉄道の駅から5km超に住む人が多い市区町村', year: '2020', subtitle: '直線距離・駅は2025年末', unit: '人', formula: '最寄りの鉄道の駅まで5km超の区画の2020年人口の合計。', items: topCities(e, 'far', 10) },
+  ]),
+  ...([
+    ['geo-sloping-land-population', '平均の傾きが5度以上の土地に住む', '度', [3, 8, 10], 'sloping-land-cities', '傾いた土地に住む人が多い市区町村', '1km区画の平均の傾きが5度以上', '平均傾斜角度が5度以上の1km区画の2020年人口の合計。'],
+    ['geo-high-elevation-population', '標高300m以上の土地に住む', 'm', [100, 200, 500], 'high-elevation-cities', '標高300m以上の土地に住む人が多い市区町村', '1km区画の平均標高', '平均標高が300m以上の1km区画の2020年人口の合計。'],
+  ] as const).map(([slug, phrase, unit, lines, name, label, subtitle, formula]): Article => ({
+    slug, from: slug,
+    facts: (e) => [
+      people(`${phrase}人 (2020年・全国)`, national(e).over!), share(`${phrase}人の割合 (2020年・全国)`, national(e).overPct!),
+      people(`${phrase}人 (2050年・全国)`, national(e).over2050!), share(`${phrase}人の割合 (2050年・全国)`, national(e).overPct2050!),
+      share(`75歳以上のうち${phrase}人の割合 (2025年・全国)`, national(e).old75OverPct2025!), share(`総人口のうち${phrase}人の割合 (2025年・全国)`, national(e).allOverPct2025!),
+      ...lines.map((l) => share(`線を${l}${unit}にしたときの割合 (全国)`, national(e)[`overPct_${l}`]!)),
+      compared(e), count(`住民の半分以上が${phrase}市区町村の数`, e.cities.rows.filter((r) => num(r, 'overPct') >= 50).length, '市区町村'),
+    ],
+    figures: (e) => [{ name, table: 'cities', label, year: '2020', subtitle, unit: '人', formula, items: topCities(e, 'over', 10) }],
+  })),
+  {
+    slug: 'geo-population-weighted-density', from: 'geo-population-weighted-density',
+    facts: (e) => [
+      count('人口で重みづけた人口密度 (2020年・全国)', national(e).density2020!, '人/km²'), count('人口で重みづけた人口密度 (2050年・全国)', national(e).density2050!, '人/km²'),
+      share('1km²あたり4,000人以上の区画に住む人の割合 (2020年・全国)', national(e).densePct2020!), share('1km²あたり4,000人以上の区画に住む人の割合 (2050年・全国)', national(e).densePct2050!),
+      count('2050年に人口で重みづけた密度が上がる県の数', e.prefectures.rows.filter((r) => num(r, 'density2050') > num(r, 'density2020')).length, '都道府県'),
+    ],
+    figures: (e) => [
+      { name: 'dense-area-population-share', label: '1km²あたり4,000人以上の区画に住む人の割合', year: '2020', subtitle: '500m区画の人口密度', unit: '%', formula: '人口密度が1km²あたり4,000人以上の500m区画の2020年人口 ÷ 県の2020年人口。', items: byPrefecture(e, 'densePct2020') },
+      { name: 'population-weighted-density-cities', table: 'cities', label: '人口で重みづけた人口密度が高い市区町村', year: '2020', subtitle: '500m区画の人口密度の、人から見た平均', unit: '人/km²', formula: '500m区画の人口密度を、その区画の人口で重みづけて平均した値。', items: topCities(e, 'density2020', 10) },
+    ],
+  },
+  {
+    slug: 'geo-municipalities-without-railway-station', from: 'geo-municipalities-without-railway-station',
+    facts: (e) => [
+      count('鉄道の駅の数 (300m以内で同じ名前の駅は1駅・全国)', national(e).stations!, '駅'), count('鉄道の駅の数 (路線ごとに数えた場合・全国)', national(e).lineStations!, '駅'),
+      count('市区町村の数', national(e).municipalities!, '市区町村'), count('鉄道の駅が無い市区町村の数 (全国)', national(e).withoutStation!, '市区町村'),
+      count('駅の無い市区町村が1つも無い県の数', e.prefectures.rows.filter((r) => num(r, 'withoutStation') === 0).length, '都道府県'),
+    ],
+    figures: (e) => [
+      { name: 'municipalities-without-station', label: '鉄道の駅が無い市区町村の数', year: '2025', subtitle: '2025年末の鉄道の駅', unit: '市区町村', map: true, formula: '境界の中に鉄道の駅 (N02-25) が1つも無い市区町村の数。', items: byPrefecture(e, 'withoutStation') },
+      { name: 'municipalities-without-station-share', label: '鉄道の駅が無い市区町村の割合', year: '2025', subtitle: '2025年末の鉄道の駅', unit: '%', formula: '境界の中に鉄道の駅 (N02-25) が1つも無い市区町村の数 ÷ 市区町村の数。', items: byPrefecture(e, 'withoutStationPct') },
+    ],
+  },
+  {
+    slug: 'geo-uninhabited-land-prefectures', from: 'geo-uninhabited-land-prefectures',
+    facts: (e) => [
+      count('人が住んでいない区画の面積 (2020年・全国)', national(e).emptyKm2!, 'km²'), share('人が住んでいない区画の面積の割合 (2020年・全国)', national(e).emptyPct2020!),
+      count('人が住んでいない区画の面積 (2050年・全国)', national(e).emptyKm2In2050!, 'km²'), share('人が住んでいない区画の面積の割合 (2050年・全国)', national(e).emptyPct2050!),
+      count('割合が50%を下回る県の数 (2020年)', e.prefectures.rows.filter((r) => num(r, 'emptyPct2020') < 50).length, '都道府県'),
+    ],
+    figures: (e) => [
+      { name: 'uninhabited-land-increase', label: '人の住まない土地の割合の2050年までの増え方', year: '2050', subtitle: '2020年からの差・2050年は推計人口が1人未満の区画', unit: 'ポイント', formula: '2050年の割合 − 2020年の割合。', items: diff(e, 'emptyPct2050', 'emptyPct2020') },
+    ],
+  },
 ];
+
+/** 最寄りの施設までの距離の指標 1 本ぶんの記事。全国の人数と割合・線を変えた値・2050年は、どの施設でも同じ並びで書く。 */
+function distanceArticle(slug: string, facility: string, phrase: string, lines: [string, string][], facts: Article['facts'], figures: Article['figures']): Article[] {
+  return [{
+    slug, from: slug, figures,
+    facts: (e) => {
+      const n = national(e);
+      const who = phrase.endsWith('歳') ? phrase : `${phrase}人`;
+      const [year, later] = slug.includes('special-needs') ? ['2025', 'PT02_2050+PT03_2050+PT04_2050'] : ['2020', 'PTN_2050'];
+      return [
+        count(`${facility}の数`, e.summary.facilities as number, facility.includes('駅') ? '駅' : facility.includes('学校') ? '校' : 'か所'),
+        people(`${who} (${year}年・全国)`, n.far!), share(`${who}の割合 (${year}年・全国)`, n.farPct!),
+        ...lines.map(([line, label]) => share(`${label} (${year}年・全国)`, n[`farPct_${line}`]!)),
+        people(`${who} (2050年・全国)`, n[`far_${later}`]!), share(`${who}の割合 (2050年・全国)`, n[`farPct_${later}`]!),
+        ...facts(e),
+      ];
+    },
+  }];
+}
 
 function main(only: string[]) {
   const opened = new Map<string, Evidence>();

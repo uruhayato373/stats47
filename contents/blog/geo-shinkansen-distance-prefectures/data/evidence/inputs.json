@@ -1,6 +1,13 @@
 {
   "inputs": [
     {
+      "id": "cities.json",
+      "url": "https://storage.stats47.jp/app/stats/total-population/cities.json",
+      "bytes": 2964344,
+      "sha256": "0992fc382a017f0730be86a745bc3493a9bce0b39ca4a7192f9aaae48491b6e4",
+      "retrievedAt": "2026-12-27T02:41:32.223Z"
+    },
+    {
       "id": "data-001.topojson",
       "url": "https://storage.stats47.jp/gis/mlit-ksj/m500r6/24/01/data-001.topojson",
       "bytes": 21580050,

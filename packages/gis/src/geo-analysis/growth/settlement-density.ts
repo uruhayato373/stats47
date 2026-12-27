@@ -6,9 +6,9 @@
 import { to2DigitPrefCode } from '@stats47/area';
 import { statsR2Key } from '@stats47/r2-storage/keys';
 
-import { cityPolygons, halfMeshArea, halfMeshIndex, halfMeshesByCity, HALF_LAT, HALF_ROW } from './city-polygons';
+import { cityPolygons, halfMeshArea, halfMeshIndex, halfMeshesByCity, HALF_LAT, HALF_ROW, spanningAssigner } from './city-polygons';
 import { PREFS, R2, SCALE, aggregator, chartData, csv, ensure, pct, people, readCells, startRun, type Cell, type Sums } from './common';
-import { MIN_CELLS, municipalityRows, writeMetricValues } from './municipalities';
+import { MIN_CELLS, censusPopulation, municipalityRows, writeMetricValues } from './municipalities';
 
 const FIELDS = ['PTN_2020', 'PTN_2050'] as const;
 /** 人口集中地区の目安と同じ 1km2 あたり 4,000 人。 */
@@ -32,10 +32,12 @@ async function weighted() {
   const run = startRun('geo-population-weighted-density');
   const { cells, total } = await readAll(run);
   const agg = aggregator();
+  const assign = await spanningAssigner(run);
   const byPref = new Map<string, (string | number)[][]>(PREFS.map((p) => [p.code, []]));
   for (const c of cells) {
     const values: Sums = { cells: 1 };
-    const row: (string | number)[] = [c.code, c.city];
+    const city = assign(c);
+    const row: (string | number)[] = [c.code, city];
     for (const f of FIELDS) {
       const density = Math.round((total.get(c.code)![f]! / SCALE / halfMeshArea(c.y)) * 1_000_000);
       // 0.1 人単位の整数 × 整数の密度。丸めの誤差なしで保存則を確かめるため。
@@ -46,7 +48,7 @@ async function weighted() {
       values[`dense_${f}`] = density >= DENSE ? c.v[f]! : 0;
       row.push(c.v[f]!, density);
     }
-    agg.push(c.pref, c.city, values);
+    agg.push(c.pref, city, values);
     byPref.get(c.pref)!.push(row);
   }
   ensure(agg.national.density_PTN_2020! < Number.MAX_SAFE_INTEGER, '整数の範囲を超えた');
@@ -60,7 +62,7 @@ async function weighted() {
     changePct: mean(s, 'PTN_2050') === null || !mean(s, 'PTN_2020') ? null : Math.round((mean(s, 'PTN_2050')! / mean(s, 'PTN_2020')! - 1) * 1000) / 10,
     densePct2020: pct(s.dense_PTN_2020!, s.PTN_2020!), densePct2050: pct(s.dense_PTN_2050!, s.PTN_2050!),
   });
-  const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, 'PTN_2020');
+  const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, 'PTN_2020', MIN_CELLS, await censusPopulation(run));
   const formula = '500m区画の人口密度を、その区画の人口で重みづけて平均した値 (2020年)。';
   run.write('evidence/prefectures.csv', csv(PREFS.map((p) => ({ pref: p.code, prefName: p.name, ...view(agg.byPref.get(p.code)!) }))));
   run.write('evidence/municipalities.csv', csv(cities.map((c) => ({ code: c.code, name: c.name, ward: c.ward ? 1 : 0, municipality: c.municipality ? 1 : 0, excluded: c.excluded, spanningShare: c.spanningShare, cells: c.sums.cells, ...view(c.sums) }))));

@@ -5,8 +5,9 @@ import { codeOf } from '../../mlit/utils/ward-mode-topology';
 import { feature } from 'topojson-client';
 import type { GeometryCollection, Topology } from 'topojson-specification';
 
-import { R2, ensure, metres, type Run } from './common';
+import { R2, ensure, metres, type Cell, type Run } from './common';
 import { fillPoints, insideRing, type Ring } from './embankment-geometry';
+import { isFormerHamamatsuWard } from './municipalities';
 
 /** 人の住む市区町村として扱わない北方領土の 6 村。 */
 const NORTHERN = new Set(['01695', '01696', '01697', '01698', '01699', '01700']);
@@ -35,7 +36,7 @@ export async function cityPolygons(run: Run): Promise<CityPolygon[]> {
   return out;
 }
 
-/** 点の市区町村を返す。どの境界にも入らない点は 5km 以内でいちばん近い境界に付け、それも無ければ止める (距離は境界の頂点まで)。 */
+/** 点の市区町村を返す。among を渡すと、その市区町村の中だけで決める。どの境界にも入らない点は 5km 以内でいちばん近い境界に付け、それも無ければ止める (距離は境界の頂点まで)。 */
 export async function cityLocator(run: Run) {
   const polygons = await cityPolygons(run);
   const D = 0.1;
@@ -47,14 +48,15 @@ export async function cityLocator(run: Run) {
         if (!grid.has(key)) grid.set(key, []);
         grid.get(key)!.push(p);
       }
-  const locate = (x: number, y: number): { code: string; inside: boolean } => {
+  const locate = (x: number, y: number, among?: ReadonlySet<string>): { code: string; inside: boolean } => {
+    const near = (key: string) => (grid.get(key) ?? []).filter((p) => !among || among.has(p.code));
     const [ci, cj] = [Math.floor(x / D), Math.floor(y / D)];
-    const hit = (grid.get(`${ci}:${cj}`) ?? []).find((p) => p.rings.reduce((odd, ring) => odd !== insideRing(x, y, ring), false));
+    const hit = near(`${ci}:${cj}`).find((p) => p.rings.reduce((odd, ring) => odd !== insideRing(x, y, ring), false));
     if (hit) return { code: hit.code, inside: true };
     let best = { code: '', d: Infinity };
     for (let i = ci - 1; i <= ci + 1; i += 1)
       for (let j = cj - 1; j <= cj + 1; j += 1)
-        for (const p of grid.get(`${i}:${j}`) ?? [])
+        for (const p of near(`${i}:${j}`))
           for (const ring of p.rings)
             for (const [vx, vy] of ring) {
               const d = metres(x, y, vx!, vy!);
@@ -64,6 +66,25 @@ export async function cityLocator(run: Run) {
     return { code: best.code, inside: false };
   };
   return { polygons, locate };
+}
+
+/** 原典の区割り (2023 年) にある浜松市の旧 7 区を、いまの 3 区の境界で探す。 */
+const HAMAMATSU_WARDS = ['22138', '22139', '22140'];
+
+/**
+ * 2 つ以上の市区町村にまたがる区画 (原典のコードが「31201_31329」の形) を、区画の中心がある市区町村に付ける。
+ * 候補は原典のコードにある市区町村だけ。境界の無いコードが混ざるときは決めずに元のコードのまま返す。
+ * 境の区画を丸ごと外すと、区画の数に対して境の長い東京 23 区などが市区町村の順位から消えるため (2026-12-27)。
+ */
+export async function spanningAssigner(run: Run) {
+  const { polygons, locate } = await cityLocator(run);
+  const known = new Set(polygons.map((p) => p.code));
+  return (cell: Pick<Cell, 'city' | 'x' | 'y'>): string => {
+    const codes = cell.city.split('_');
+    if (codes.length === 1) return cell.city;
+    const among = new Set(codes.flatMap((c) => (isFormerHamamatsuWard(c) ? HAMAMATSU_WARDS : [c])));
+    return [...among].every((c) => known.has(c)) ? locate(cell.x, cell.y, among).code : cell.city;
+  };
 }
 
 /** 500m 区画 (経度 1/160 度・緯度 1/240 度) の番号。中心が境界に入る区画を市区町村ごとに塗るのに使う。 */

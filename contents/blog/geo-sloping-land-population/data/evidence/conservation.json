@@ -1,11 +1,23 @@
 {
   "status": "PASS",
-  "passed": 9,
-  "total": 9,
+  "passed": 11,
+  "total": 11,
   "checks": [
     {
       "name": "標高・傾斜度メッシュの 1 次メッシュが 176 枚そろう",
       "ok": true
+    },
+    {
+      "name": "名簿に無いコードは所属未定地 (県コード) だけ",
+      "ok": true,
+      "detail": [
+        "12000",
+        "13000",
+        "23000",
+        "40000",
+        "46000",
+        "47000"
+      ]
     },
     {
       "name": "市区町村の和 = 県 (全県)",
@@ -31,11 +43,18 @@
       "ok": true
     },
     {
+      "name": "国勢調査の人口が市区町村の分そろう",
+      "ok": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
       "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
       "ok": true,
       "detail": {
-        "municipalities": 111084031,
-        "spanning": 14609616,
+        "municipalities": 125693423,
+        "spanning": 224,
         "unnamed": 452452
       }
     },

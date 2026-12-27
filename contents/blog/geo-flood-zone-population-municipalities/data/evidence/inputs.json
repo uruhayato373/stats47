@@ -337,6 +337,13 @@
       "retrievedAt": "2026-12-27T00:33:08.000Z"
     },
     {
+      "id": "cities.json",
+      "url": "https://storage.stats47.jp/app/stats/total-population/cities.json",
+      "bytes": 2964344,
+      "sha256": "0992fc382a017f0730be86a745bc3493a9bce0b39ca4a7192f9aaae48491b6e4",
+      "retrievedAt": "2026-12-27T02:41:32.223Z"
+    },
+    {
       "id": "01.topojson",
       "url": "https://storage.stats47.jp/gis/mlit-ksj/mesh1000r6/24/01.topojson",
       "bytes": 115487334,
@@ -664,6 +671,13 @@
       "bytes": 8757862,
       "sha256": "5d82f45fd57850a9fc4a1dfc54c3986b36b3ba8d392231be15fccffc7fdc7ba6",
       "retrievedAt": "2026-12-27T00:28:14.000Z"
+    },
+    {
+      "id": "jp_city.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit/20240101/jp_city.topojson",
+      "bytes": 6210870,
+      "sha256": "659b60e170437c8d61779ac377254221485cab2de4ebaa0bae5ed0c3d22ee65b",
+      "retrievedAt": "2026-12-27T02:25:06.157Z"
     }
   ]
 }
