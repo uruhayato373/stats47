@@ -2844,3 +2844,5 @@ b2000-pilot-12271309,2026-12-27,manufacturing-shipment-amount-municipal-per-capi
 b2000-pilot-12271309,2026-12-27,information-private-employees-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,13301,7034,0.1235,reject,,54
 b2000-pilot-12271309,2026-12-27,commuters-to-other-prefecture-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,29551,17800,0.2962,pass,REVISE,130
 b1000-g21-b1-12271315,2026-12-27,retail-annual-sales-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43152,23631,0.4089,pass,PASS,168
+b1000-g21-c1-12271318,2026-12-27,population-aged-75-plus-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,19535,10201,0.1437,reject,,80
+b1000-g21-c1-12271318,2026-12-27,saury-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38356,26444,0.3729,pass,PASS,189
