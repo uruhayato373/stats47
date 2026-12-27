@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pickled-chinese-cabbage-consumption-expenditure",
+  "yKey": "pickled-chinese-cabbage-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/pickled-chinese-cabbage-consumption-expenditure/values.json × r2:app/ranking/pickled-chinese-cabbage-consumption-quantity/values.json",
+  "label": "はくさい漬への支出とはくさい漬消費量",
+  "pearsonR": 0.9546049171329613,
+  "axes": {
+    "x": {
+      "metricKey": "pickled-chinese-cabbage-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "pickled-chinese-cabbage-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

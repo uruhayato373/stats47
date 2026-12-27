@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "doctor-annual-income",
+  "yKey": "pharmacist-annual-income",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/doctor-annual-income/values.json × r2:app/ranking/pharmacist-annual-income/values.json",
+  "label": "医師の平均年収と薬剤師の平均年収",
+  "pearsonR": -0.05741596816065457,
+  "axes": {
+    "x": {
+      "metricKey": "doctor-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "pharmacist-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

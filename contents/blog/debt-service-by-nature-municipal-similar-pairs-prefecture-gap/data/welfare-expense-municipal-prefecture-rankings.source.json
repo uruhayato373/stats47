@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "民生費",
+  "source": "r2:app/ranking/welfare-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug debt-service-by-nature-municipal-similar-pairs-prefecture-gap --keys welfare-expense-municipal --year 2022"
+}

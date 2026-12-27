@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-fish-paste-consumption-expenditure",
+  "yKey": "fish-paste-products-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/other-fish-paste-consumption-expenditure/values.json × r2:app/ranking/fish-paste-products-group-consumption-expenditure/values.json",
+  "label": "他の魚肉練製品への支出と魚肉練製品への支出",
+  "pearsonR": 0.34664187448842304,
+  "axes": {
+    "x": {
+      "metricKey": "other-fish-paste-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fish-paste-products-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

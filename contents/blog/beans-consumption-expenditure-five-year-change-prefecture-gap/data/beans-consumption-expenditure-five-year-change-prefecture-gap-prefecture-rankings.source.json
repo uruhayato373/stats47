@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "beans-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "豆類消費支出額",
+  "source": "r2:app/ranking/beans-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug beans-consumption-expenditure-five-year-change-prefecture-gap --keys beans-consumption-expenditure --year 2025"
+}
