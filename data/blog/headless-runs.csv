@@ -4848,3 +4848,15 @@ fix-blog2000-fix6-12272012,2026-12-27,social-education-staff-full-time-peak-year
 fix-blog2000-fix6-12272012,2026-12-27,home-visit-bathing-users-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35812,19941,0.3426,pass,PASS,152
 fix-blog2000-fix6-12272012,2026-12-27,scallop-consumption-expenditure-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,57398,41932,0.6489,pass,PASS,313
 fix-blog2000-fix6-12272012,2026-12-27,inpatient-days-psychiatric-hospital-long-term-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,26431,10890,0.2146,reject,,76
+fix-blog500-blog1000-fix14-12272021,2026-12-27,saury-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21297,10548,0.1907,pass,PASS,73
+fix-blog500-blog1000-fix14-12272021,2026-12-27,large-retail-store-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21381,10812,0.1936,pass,PASS,75
+fix-blog500-blog1000-fix14-12272021,2026-12-27,japan-health-insurance-society-national-health-insurance-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21309,9589,0.1811,pass,PASS,71
+fix-blog500-blog1000-fix14-12272021,2026-12-27,population-aged-75-plus-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37641,20406,0.3546,pass,PASS,147
+fix-blog500-blog1000-fix14-12272021,2026-12-27,workers-in-own-municipality-female-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40168,31980,0.4805,pass,PASS,233
+fix-blog500-blog1000-fix14-12272021,2026-12-27,commercial-district-area-four-groups-basics,claude-sonnet,claude-sonnet,medium,2,2,41665,14372,0.3104,pass,PASS,100
+fix-blog500-blog1000-fix14-12272021,2026-12-27,workers-living-in-other-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40902,36408,0.5277,pass,PASS,258
+fix-blog500-blog1000-fix14-12272021,2026-12-27,savory-bread-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43792,33323,0.5084,pass,PASS,233
+fix-blog500-blog1000-fix14-12272021,2026-12-27,horse-mackerel-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44097,43411,0.6105,pass,PASS,310
+fix-blog500-blog1000-fix14-12272021,2026-12-27,domestic-student-remittance-consumption-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,66639,41810,0.6846,pass,PASS,299
+fix-blog500-blog1000-fix14-12272021,2026-12-27,population-aged-85-plus-similar-pairs-basics,claude-sonnet,claude-sonnet,medium,2,2,42058,40015,0.5684,pass,REVISE,296
+fix-blog500-blog1000-fix14-12272021,2026-12-27,elderly-on-public-assistance-per-1000-65plus-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,64035,42346,0.6796,pass,PASS,294
