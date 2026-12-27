@@ -143,6 +143,8 @@ export interface InfraNetworkDefinition {
   readonly years: { readonly first: number; readonly last: number };
   /** 年の読み方の注意 (原典仕様に由来するもの) */
   readonly cautions: readonly string[];
+  /** 原典の正式名 → 読者に通じる通称。画面で括弧に添える */
+  readonly commonNames?: Readonly<Record<string, string>>;
 }
 
 // ─── 生成 artifact ────────────────────────────────────────────

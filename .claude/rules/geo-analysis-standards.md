@@ -170,6 +170,7 @@ SHICODEは2023年時点。`31201_31329`のような連結コードは2つ以上�
 非商用の網の公開（R2 反映・検索掲載）は、事務局の了承を `publication.permissionEvidence`（方法 official-terms / written / phone・日付・相手・了承の範囲・要旨・記録者）に記録し `public-approved` にしてから行う。電話も認める（2026-10-29 オーナー決定）。公開には範囲に `ad-free-page` と `processed-data-delivery` の両方が要り、判定は `isInfraNetworkPublishable` に集約する（ページの noindex と `ksj-publication-guard.ts` が同じ関数を使う）。
 それまでは `noindex` で、`ksj-publication-guard.ts` が `app/geo/history/` を拒否する。
 空港は点の網で、外周の頂点の平均を代表点にし、県は属性の市区町村コード（`N08_001`）で決める。指標は延長ではなく施設数（関係 ID の重複を除いて数える）。原典の 11 種別は表示の 4 区分へまとめる（`sourceCodes`）。点だけの TopoJSON は簡略化・再量子化しない（点の座標が二重に量子化される）。
+空港の県のページは「いちばん近い空港」を答える（`app/geo/history/airport/nearest.json`。`build-airport-nearest.ts` が、`geo-analysis/growth/distance-metrics.ts airport` の検算済み evidence から作る。計算を写さない）。定期便のある空港が無い府県は地図より先に置き、description も答えから始める。県の検索語（「◯◯県 空港」）の着地がこのページのため。
 現況の単体ページ（`currentDataId`）と時系列ページは相互にリンクする（`findInfraNetworksForDataset`）。
 種別と色は区分の台帳 `geo.ksj-classifications` を単体 GIS ページと共有する。凡例 (`ChartLegend`) で種別を切ると、地図・合計・推移・県別の一覧を表示中の種別だけで描く。地図の読み方・利用条件・検算は右から開く Sheet に置き、画面には出典の 1 行を常に出す。
 区間は頂点間の線分の中点で県を決め（ポリゴン → 海岸線5km、決まらなければ未帰属）、47県＋未帰属＝全国を保存則で検査する。

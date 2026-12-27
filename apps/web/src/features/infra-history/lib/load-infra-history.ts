@@ -4,7 +4,9 @@ import { cache } from 'react';
 
 import {
   infraHistoryKeys,
+  parseAirportNearest,
   parseInfraHistorySummary,
+  type AirportNearest,
   type InfraHistoryManifest,
   type InfraHistorySummary,
   type InfraNetworkKey,
@@ -26,6 +28,21 @@ export const loadInfraHistorySummary = cache(async (
     );
   } catch (error) {
     logger.error({ error, network }, '交通網の変遷の要約を読めませんでした');
+    return null;
+  }
+});
+
+/** 県ごとの最寄りの空港。空港の県のページだけが読む。読めないときは null (答えの節を出さない) */
+export const loadAirportNearest = cache(async (
+  network: InfraNetworkKey,
+  prefCode: string,
+): Promise<AirportNearest | null> => {
+  if (network !== 'airport') return null;
+  try {
+    const file = parseAirportNearest(await fetchFromR2AsJson<unknown>(infraHistoryKeys.nearest(network)));
+    return file?.prefectures[prefCode] ?? null;
+  } catch (error) {
+    logger.error({ error, prefCode }, '最寄りの空港の集計を読めませんでした');
     return null;
   }
 });

@@ -7,6 +7,7 @@ import {
   buildInfraHistoryDescription,
   infraHistoryPath,
   infraNetworkNoun,
+  loadAirportNearest,
   loadInfraHistoryEvidence,
   loadInfraHistorySummary,
   resolveInfraScope,
@@ -25,10 +26,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const network = findInfraNetwork(networkKey);
   const scope = network ? resolveInfraScope(network.key, scopeSlug) : null;
   if (!network || !scope) return { title: 'ページが見つかりません' };
-  const summary = await loadInfraHistorySummary(network.key);
+  const [summary, nearest] = await Promise.all([
+    loadInfraHistorySummary(network.key),
+    loadAirportNearest(network.key, scopeSlug),
+  ]);
   return {
     title: `${scope.name}の${infraNetworkNoun(network)}の変遷`,
-    description: buildInfraHistoryDescription(network, scope, summary ? seriesForScope(summary, scope) : null),
+    description: buildInfraHistoryDescription(network, scope, summary ? seriesForScope(summary, scope) : null, nearest),
     alternates: { canonical: infraHistoryPath(network.key, scope.slug) },
     // 非商用原典の公開承認が出るまで検索に出さない (台帳 publication と了承の範囲。isInfraNetworkPublishable)
     ...(isInfraNetworkPublishable(network) ? {} : { robots: 'noindex, follow' }),
@@ -40,9 +44,10 @@ export default async function InfraHistoryScopePage({ params }: Props) {
   const network = findInfraNetwork(networkKey);
   const scope = network ? resolveInfraScope(network.key, scopeSlug) : null;
   if (!network || !scope) notFound();
-  const [summary, evidence] = await Promise.all([
+  const [summary, evidence, nearest] = await Promise.all([
     loadInfraHistorySummary(network.key),
     loadInfraHistoryEvidence(network.key),
+    loadAirportNearest(network.key, scopeSlug),
   ]);
-  return <InfraHistoryPage network={network} scope={scope} summary={summary} evidence={evidence} />;
+  return <InfraHistoryPage network={network} scope={scope} summary={summary} evidence={evidence} nearest={nearest} />;
 }

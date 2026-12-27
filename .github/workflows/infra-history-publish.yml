@@ -54,6 +54,9 @@ jobs:
         run: node --import tsx packages/gis/src/infra-history/scripts/build-infra-history.ts --network all
       - name: Build expressway joints
         run: node --import tsx packages/gis/src/infra-history/scripts/build-expressway-joints.ts
+      # 計算は geo-analysis/growth が持つ。検算を通った記事の evidence (原稿か公開 R2) から県別の答えだけを作る
+      - name: Build nearest airports by prefecture
+        run: node --import tsx packages/gis/src/infra-history/scripts/build-airport-nearest.ts
       - name: Dry-run exact publish per network
         run: |
           for network in expressway railway airport; do
@@ -77,3 +80,4 @@ jobs:
               [ "$code" = 200 ] || exit 1
             done
           done
+          curl -sf -o /dev/null "${R2_PUBLIC_FETCH_URL}/app/geo/history/airport/nearest.json"

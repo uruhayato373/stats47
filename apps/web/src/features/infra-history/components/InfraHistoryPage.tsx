@@ -3,6 +3,7 @@ import {
   infraNetworkPageUrl,
   infraNetworkTerms,
   isInfraNetworkAdFree,
+  type AirportNearest,
   type InfraHistorySummary,
   type InfraNetworkDefinition,
 } from '@stats47/gis/infra-history';
@@ -27,6 +28,7 @@ import {
 } from '../lib/infra-history-scope';
 import { buildInfraHistoryStructuredData, seriesForScope } from '../lib/infra-history-structured-data';
 
+import { AirportNearestSection } from './AirportNearestSection';
 import { InfraHistoryDetailsSheet } from './InfraHistoryDetailsSheet';
 import { InfraHistoryExplorer } from './InfraHistoryExplorer';
 
@@ -38,9 +40,11 @@ interface InfraHistoryPageProps {
   readonly scope: ResolvedInfraScope;
   readonly summary: InfraHistorySummary | null;
   readonly evidence: InfraHistoryEvidence | null;
+  /** 県ごとの最寄りの空港 (空港の県のページだけ) */
+  readonly nearest?: AirportNearest | null;
 }
 
-export function InfraHistoryPage({ network, scope, summary, evidence }: InfraHistoryPageProps) {
+export function InfraHistoryPage({ network, scope, summary, evidence, nearest = null }: InfraHistoryPageProps) {
   const series = summary ? seriesForScope(summary, scope) : null;
   const structuredData = buildInfraHistoryStructuredData({
     network,
@@ -58,6 +62,8 @@ export function InfraHistoryPage({ network, scope, summary, evidence }: InfraHis
     scope.kind === 'national'
       ? `${infraNetworkNoun(network)}の変遷（${network.years.first}〜${network.years.last}年）`
       : `${scope.name}の${infraNetworkNoun(network)}の変遷（${network.years.first}〜${network.years.last}年）`;
+
+  const nearestSection = nearest && <AirportNearestSection network={network} name={scope.name} nearest={nearest} />;
 
   return (
     <PageShell
@@ -102,6 +108,9 @@ export function InfraHistoryPage({ network, scope, summary, evidence }: InfraHis
             />
           )}
         </div>
+
+        {/* 定期便のある空港が無い県は地図に見るものが少ないので、答えを先に置く */}
+        {nearest?.airports === 0 && nearestSection}
 
         {explorerProps ? (
           <InfraHistoryExplorer
@@ -205,6 +214,8 @@ export function InfraHistoryPage({ network, scope, summary, evidence }: InfraHis
             <p role="alert">{network.measure.label}のデータを読み込めませんでした。時間をおいて再読み込みしてください。</p>
           </SurfaceCard>
         )}
+
+        {nearest?.airports !== 0 && nearestSection}
 
         {network.currentDataId && (
           <SectionCard title="あわせて見る" icon={<Layers />} headingAs="h2">
