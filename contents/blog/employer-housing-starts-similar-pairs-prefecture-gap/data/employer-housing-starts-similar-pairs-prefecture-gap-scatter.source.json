@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employer-housing-starts",
+  "yKey": "new-housing-starts",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/employer-housing-starts/values.json × r2:app/ranking/new-housing-starts/values.json",
+  "label": "着工新設給与住宅数と着工新設住宅戸数",
+  "pearsonR": 0.6395377364055452,
+  "axes": {
+    "x": {
+      "metricKey": "employer-housing-starts",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "new-housing-starts",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "death-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "死亡数",
+  "source": "r2:app/ranking/death-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug death-count-rank-shift-prefecture-gap --keys death-count --year 2023"
+}

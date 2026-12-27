@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "garbage-collection-population",
+  "yKey": "waste-generated-group-collection",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × t",
+  "source": "r2:app/ranking/garbage-collection-population/values.json × r2:app/ranking/waste-generated-group-collection/values.json",
+  "label": "ごみ計画収集人口とごみの集団回収量",
+  "pearsonR": 0.946038093915935,
+  "axes": {
+    "x": {
+      "metricKey": "garbage-collection-population",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "waste-generated-group-collection",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

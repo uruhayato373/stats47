@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-commissioner-count-per-100k",
+  "year": "2023",
+  "unit": "人",
+  "label": "民生委員数",
+  "source": "r2:app/ranking/welfare-commissioner-count-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-welfare-facility-count-per-100k-four-groups-prefecture-gap --keys welfare-commissioner-count-per-100k --year 2023"
+}

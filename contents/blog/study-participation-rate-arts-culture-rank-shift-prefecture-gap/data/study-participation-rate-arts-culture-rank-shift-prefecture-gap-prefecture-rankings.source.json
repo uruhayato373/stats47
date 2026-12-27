@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "study-participation-rate-arts-culture",
+  "year": "2021",
+  "unit": "％",
+  "label": "芸術・文化の行動者率",
+  "source": "r2:app/ranking/study-participation-rate-arts-culture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug study-participation-rate-arts-culture-rank-shift-prefecture-gap --keys study-participation-rate-arts-culture --year 2021"
+}

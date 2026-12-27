@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "study-participation-rate-arts-culture",
+  "yKey": "hobby-participation-rate-pachinko",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/study-participation-rate-arts-culture/values.json × r2:app/ranking/hobby-participation-rate-pachinko/values.json",
+  "label": "芸術・文化をした人の割合とパチンコをした人の割合",
+  "pearsonR": -0.4826113790979085,
+  "axes": {
+    "x": {
+      "metricKey": "study-participation-rate-arts-culture",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-pachinko",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

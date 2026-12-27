@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-pachinko",
+  "year": "2021",
+  "unit": "％",
+  "label": "パチンコの行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-pachinko/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug study-participation-rate-arts-culture-rank-shift-prefecture-gap --keys hobby-participation-rate-pachinko --year 2021"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "wholesale-retail-private-sales",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "売上金額（民営・卸売業、小売業）",
+  "source": "r2:app/ranking/wholesale-retail-private-sales/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug accommodation-food-services-private-sales-size-comparison-prefecture-gap --keys wholesale-retail-private-sales --year 2020"
+}
