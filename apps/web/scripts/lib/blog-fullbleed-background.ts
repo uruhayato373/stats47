@@ -88,6 +88,8 @@ export const FULLBLEED_SUBJECT_OVERRIDES: Readonly<Record<string, string>> = {
   'shizuoka-migration-flow': 'Subject: exactly one stack of plain ceramic dishes half wrapped in blank packing paper. No logos, letters, or people.',
   'children-more-than-elderly-muni': 'Subject: exactly one pair of small worn children’s sneakers beside one pair of plain adult leather walking shoes, with a simple wooden walking cane resting next to the adult pair. No logos, letters, or people.',
   'international-cooperation-volunteer-map': 'Subject: exactly one worn plain canvas backpack with a pair of used cotton work gloves and a plain metal water bottle beside it. No passports, flags, globes, maps, or people.',
+  // 2026-12-27: 指定なしでは、特別養護老人ホームの定員の題なのに炊き込みご飯のおにぎりが出た
+  'nursing-home-capacity-population-75-growth': 'Subject: exactly one neatly made white pillow and folded cream blanket on a plain wooden tray table, beside one wooden walking cane with a curved handle. No food, people, beds with rails, medical devices, or model buildings.',
 };
 
 export function buildFullbleedBackgroundPrompt(context: BlogArticleImageContext): string {
