@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-employees-company",
+  "yKey": "manufacturing-private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/private-employees-company/values.json × r2:app/ranking/manufacturing-private-employees/values.json",
+  "label": "従業者数（民営・会社事業所）と従業者数（民営・製造業）",
+  "pearsonR": 0.7631849367310035,
+  "axes": {
+    "x": {
+      "metricKey": "private-employees-company",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "manufacturing-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

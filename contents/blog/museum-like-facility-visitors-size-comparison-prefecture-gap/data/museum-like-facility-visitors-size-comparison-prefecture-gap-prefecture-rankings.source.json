@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "museum-like-facility-visitors",
+  "year": "2023",
+  "unit": "人",
+  "label": "博物館類似施設の入館者数",
+  "source": "r2:app/ranking/museum-like-facility-visitors/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug museum-like-facility-visitors-size-comparison-prefecture-gap --keys museum-like-facility-visitors --year 2023"
+}

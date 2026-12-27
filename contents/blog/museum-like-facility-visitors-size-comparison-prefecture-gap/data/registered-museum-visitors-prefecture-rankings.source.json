@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "registered-museum-visitors",
+  "year": "2023",
+  "unit": "人",
+  "label": "登録博物館の入館者数",
+  "source": "r2:app/ranking/registered-museum-visitors/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug museum-like-facility-visitors-size-comparison-prefecture-gap --keys registered-museum-visitors --year 2023"
+}

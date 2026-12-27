@@ -2550,3 +2550,15 @@ b1000-g17-a3-12270904,2026-12-27,flush-toilet-population-ratio-difference-prefec
 b1000-g17-a3-12270904,2026-12-27,clinic-bed-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34693,12701,0.2658,pass,PASS,94
 b1000-g17-a3-12270904,2026-12-27,national-pension-payment-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56590,34028,0.5666,pass,PASS,247
 b1000-g17-a3-12270904,2026-12-27,dental-checkup-persons-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55512,17713,0.3992,pass,PASS,126
+b1000-g17-a4-12270912,2026-12-27,foreign-resident-count-china-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35254,11192,0.2529,pass,REVISE,79
+b1000-g17-a4-12270912,2026-12-27,fire-damage-amount-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36263,15641,0.3014,pass,REVISE,113
+b1000-g17-a4-12270912,2026-12-27,fit-transition-installed-capacity-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,62568,23998,0.4902,pass,PASS,166
+b1000-g17-a4-12270912,2026-12-27,museum-like-facility-visitors-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38257,12402,0.2770,pass,PASS,85
+b1000-g17-a4-12270912,2026-12-27,hobby-participation-rate-home-movie-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36972,18013,0.3280,pass,PASS,131
+b1000-g17-a4-12270912,2026-12-27,national-medical-expense-inpatient-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47855,13590,0.3273,pass,REVISE,97
+b1000-g17-a4-12270912,2026-12-27,private-employees-company-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36286,13981,0.2849,pass,PASS,100
+b1000-g17-a4-12270912,2026-12-27,tea-drink-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36865,14146,0.2889,pass,PASS,106
+b1000-g17-a4-12270912,2026-12-27,national-assessment-elementary-tutoring-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17403,6014,0.1297,pass,PASS,44
+b1000-g17-a4-12270912,2026-12-27,carbonated-drink-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38849,12629,0.2817,pass,PASS,86
+b1000-g17-a4-12270912,2026-12-27,per-student-public-junior-high-school-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37717,11486,0.2657,pass,PASS,80
+b1000-g17-a4-12270912,2026-12-27,retail-establishments-by-prefecture-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36719,9648,0.2433,pass,PASS,69

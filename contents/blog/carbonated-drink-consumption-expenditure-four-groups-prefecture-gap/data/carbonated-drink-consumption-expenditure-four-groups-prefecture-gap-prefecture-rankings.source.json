@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "carbonated-drink-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "炭酸飲料消費支出額",
+  "source": "r2:app/ranking/carbonated-drink-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug carbonated-drink-consumption-expenditure-four-groups-prefecture-gap --keys carbonated-drink-consumption-expenditure --year 2025"
+}

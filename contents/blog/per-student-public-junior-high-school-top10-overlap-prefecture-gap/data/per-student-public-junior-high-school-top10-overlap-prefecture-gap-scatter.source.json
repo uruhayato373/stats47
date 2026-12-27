@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "per-student-public-junior-high-school-expenditure-pref-municipal",
+  "yKey": "per-child-kindergarten-expenditure-pref-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/per-student-public-junior-high-school-expenditure-pref-municipal/values.json × r2:app/ranking/per-child-kindergarten-expenditure-pref-municipal/values.json",
+  "label": "公立中学校費と児童1人当たり幼稚園費",
+  "pearsonR": 0.18615553349306987,
+  "axes": {
+    "x": {
+      "metricKey": "per-student-public-junior-high-school-expenditure-pref-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "per-child-kindergarten-expenditure-pref-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

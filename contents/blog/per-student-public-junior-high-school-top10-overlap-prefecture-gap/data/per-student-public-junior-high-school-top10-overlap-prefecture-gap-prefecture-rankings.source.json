@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-student-public-junior-high-school-expenditure-pref-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "公立中学校費",
+  "source": "r2:app/ranking/per-student-public-junior-high-school-expenditure-pref-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-student-public-junior-high-school-top10-overlap-prefecture-gap --keys per-student-public-junior-high-school-expenditure-pref-municipal --year 2022"
+}

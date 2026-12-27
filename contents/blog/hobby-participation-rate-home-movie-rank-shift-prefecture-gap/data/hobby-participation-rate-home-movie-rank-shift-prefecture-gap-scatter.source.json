@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-home-movie",
+  "yKey": "hobby-participation-rate-art-appreciation",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-home-movie/values.json × r2:app/ranking/hobby-participation-rate-art-appreciation/values.json",
+  "label": "映画館以外での映画鑑賞をした人の割合と美術鑑賞をした人の割合",
+  "pearsonR": 0.502113140296167,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-home-movie",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-art-appreciation",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
