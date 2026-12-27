@@ -4,7 +4,7 @@ seoTitle: "ケーキ消費支出額の都道府県ランキング【2025年・�
 description: 2025年の家計調査でケーキへの支出が最も多いのは埼玉県の9,554円、最も少ないのは長崎県の5,519円です。関東に多い上位県と下位の県を比べ、読み方の注意点を整理します。
 slug: cake-consumption-expenditure-prefecture-gap
 publishedAt: 2026-08-31
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -4,7 +4,7 @@ seoTitle: "平均貯蓄率の都道府県ランキング【2025年】勤労者�
 description: 2025年の平均貯蓄率で1位の福井県は48％、最下位の福岡県は19％です。上位と下位の地域の偏りと、順位の読み方を整理します。
 slug: avg-savings-rate-worker-households-prefecture-gap
 publishedAt: 2026-12-06
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

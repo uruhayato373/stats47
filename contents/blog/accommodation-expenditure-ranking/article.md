@@ -14,7 +14,7 @@ tags:
   - 都道府県ランキング
 publishedAt: 2026-07-09
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/accommodation-expenditure-ranking/og.png
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "中華麺消費支出額ランキング【2025年・家計調査】�
 description: 2025年の家計調査で中華麺への支出が最も多いのは秋田県の6,940円、最も少ないのは高知県の3,206円です。上位に並ぶ東北の県と、下位の四国・九州の県を順位と金額で比べます。
 slug: chinese-noodles-consumption-expenditure-prefecture-gap
 publishedAt: 2026-08-31
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

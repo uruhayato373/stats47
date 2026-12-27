@@ -4,7 +4,7 @@ seoTitle: "救急搬送 病院収容所要時間の都道府県ランキング�
 description: 同じ119番通報でも、病院に収容されるまでの時間は住む県で大きく変わります。2024年は最も長い東京が60.5分、最も短い富山が33.1分でした。上位と下位に並ぶ県の顔ぶれと地図の偏りから、時間の差が生まれる背景を仮説として読み解きます。
 slug: ambulance-hospital-arrival-time-prefecture-gap
 publishedAt: 2026-11-25
-published: false
+published: true
 archetype: A
 tags: []
 updatedAt: "2026-12-26"

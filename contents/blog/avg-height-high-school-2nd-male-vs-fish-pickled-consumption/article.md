@@ -5,7 +5,7 @@ description: 高校2年生男子の平均身長（2023年度）と魚介の漬�
 slug: avg-height-high-school-2nd-male-vs-fish-pickled-consumption
 publishedAt: 2026-08-05
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

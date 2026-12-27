@@ -4,7 +4,7 @@ seoTitle: "運送料消費支出額ランキング｜都道府県別の家計負
 description: 2025年の家計調査で引越代や宅配便などの運送料への支出が最も多いのは鹿児島県の11,541円、最も少ないのは岐阜県の1,617円です。順位の大きな入れ替わりと、読み方の注意を整理します。
 slug: delivery-fee-consumption-expenditure-prefecture-gap
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

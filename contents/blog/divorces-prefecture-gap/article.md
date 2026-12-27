@@ -5,7 +5,7 @@ description: 離婚件数の1位と47位には、数字の上で大きな開き�
 slug: divorces-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

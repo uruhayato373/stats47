@@ -4,7 +4,7 @@ seoTitle: 粗出生率とは｜都道府県ランキング（2023年）沖縄県
 description: 粗出生率とは、人口1,000人あたりの出生数です。2023年は全国が6.0、沖縄県が8.55で1位、秋田県が3.95で最下位でした。上位と下位の顔ぶれ、地理的な偏り、背景として考えられる点を読み解きます。
 slug: crude-birth-rate-prefecture-gap
 publishedAt: 2026-12-07
-published: false
+published: true
 tags: []
 updatedAt: "2026-12-26"
 ---

@@ -5,7 +5,7 @@ description: 2025年の光熱・水道の物価地域差指数は、北海道が
 slug: consumer-price-difference-index-utilities-prefecture-gap
 publishedAt: 2026-09-02
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

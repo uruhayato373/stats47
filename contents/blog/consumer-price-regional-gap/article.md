@@ -14,7 +14,7 @@ tags:
   - 移住
 publishedAt: 2026-06-07
 updatedAt: 2026-12-26
-published: false
+published: true
 ---
 
 「地方に移住すれば生活コストが下がる」──この言説は正確でしょうか。数字を見ると、答えは「費目によって大きく変わる」です。

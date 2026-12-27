@@ -4,7 +4,7 @@ seoTitle: "食用油消費量の都道府県ランキング【2025年・家計�
 description: 2025年の家計調査で食用油の購入量が最も多いのは佐賀県の8,620g、最も少ないのは徳島県の4,854gです。地方をまたいで散らばる上位と下位の顔ぶれと、食文化との関係を読み解きます。
 slug: cooking-oil-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

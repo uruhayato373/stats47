@@ -5,7 +5,7 @@ description: 2023年の水害被害額は、秋田県が最も多く、香川県
 slug: flood-damage-total-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

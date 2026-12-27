@@ -11,7 +11,7 @@ tags:
 category: economy
 publishedAt: 2026-03-05
 updatedAt: 2026-12-26
-published: false
+published: true
 ---
 
 児童生徒**1人当たり**の学校教育費で見ると、都道府県間に最大**約1.8倍の格差**があります。

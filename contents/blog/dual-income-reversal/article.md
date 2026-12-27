@@ -11,7 +11,7 @@ tags:
   - 月収
   - 勤労者世帯
 category: economy
-published: false
+published: true
 publishedAt: 2026-03-09
 updatedAt: 2026-12-26
 ---

@@ -14,7 +14,7 @@ tags:
   - 義務教育
 publishedAt: 2026-09-05
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/academic-achievement-test-prefecture-ranking/og.png
 ---
 

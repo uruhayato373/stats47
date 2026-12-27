@@ -4,7 +4,7 @@ seoTitle: "コーヒー飲料消費支出額の都道府県ランキング【202
 description: 2025年の家計調査でコーヒー飲料への支出が最も多いのは青森県の8,282円、最も少ないのは宮崎県の3,616円です。気温や地域では説明しにくい並びを整理します。
 slug: coffee-drink-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -4,7 +4,7 @@ seoTitle: "大人用サンダル消費支出額の都道府県ランキング【
 description: 同じ日本で、サンダルにかける金額が県によって約5倍も開くのはなぜでしょうか。2025年の家計調査をもとに、上位と下位の差、四国内のばらつき、数字の読み方を整理し、暮らしとの関係を考えます。
 slug: adult-sandals-consumption-expenditure-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

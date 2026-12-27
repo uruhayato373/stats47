@@ -4,7 +4,7 @@ seoTitle: "消費者物価指数変化率（教養娯楽）都道府県ランキ
 description: 2025年の教養娯楽の物価の変化率は、最も高い宮崎県が3.8％、最も低い和歌山県が1.6％です。上位と下位の顔ぶれと、数字の読み方を整理します。
 slug: cpi-change-rate-culture-recreation-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

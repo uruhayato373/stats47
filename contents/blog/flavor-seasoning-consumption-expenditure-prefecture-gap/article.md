@@ -4,7 +4,7 @@ seoTitle: "風味調味料消費支出額の都道府県ランキング【2025�
 description: 2025年の家計調査で風味調味料への支出が最も多いのは福岡県の3,335円、最も少ないのは佐賀県の2,141円です。九州だけに集まらない分布を整理します。
 slug: flavor-seasoning-consumption-expenditure-prefecture-gap
 publishedAt: 2026-09-01
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

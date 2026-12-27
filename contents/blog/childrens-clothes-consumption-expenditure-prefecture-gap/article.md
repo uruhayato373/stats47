@@ -4,7 +4,7 @@ seoTitle: "子供用洋服消費支出額の都道府県ランキング【2025�
 description: 2025年の家計調査で子供用洋服への支出が最も多いのは鹿児島県の9,542円、最も少ないのは兵庫県の2,069円です。子どもの数の影響を踏まえた読み方を整理します。
 slug: childrens-clothes-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

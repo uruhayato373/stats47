@@ -4,7 +4,7 @@ seoTitle: "パン消費支出額と高等学校卒業者の進学率の都道府
 description: 都道府県庁所在市の二人以上の世帯でパンの支出額が多い県ほど、高校卒業者の進学率も高いという一致がデータに表れています。この記事ではパン消費支出額と高等学校卒業者の進学率を照らし合わせ、両者の重なりと例外、相関から言えないことを確かめます。
 slug: bread-consumption-expenditure-vs-high-school-advancement
 publishedAt: 2026-08-18
-published: false
+published: true
 tags: []
 ---
 

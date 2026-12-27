@@ -4,7 +4,7 @@ seoTitle: "牛肉消費量と45〜49歳男性の未婚者割合の関係｜都�
 description: 牛肉をよく食べる県ほど、45〜49歳男性の未婚者割合が低い傾向が2025年のデータで見られます。因果関係ではなく、地域の偏りが背景にある可能性を整理します。
 slug: beef-consumption-quantity-vs-unmarried-ratio-male-45-49
 publishedAt: 2026-08-29
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

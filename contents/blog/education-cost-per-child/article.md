@@ -12,7 +12,7 @@ tags:
 category: educationsports
 publishedAt: 2026-03-09
 updatedAt: 2026-12-26
-published: false
+published: true
 ---
 
 「公教育にかかる費用は全国どこでも同じ」──そう思っていませんか。実は、子ども1人当たりの公立学校費は都道府県で大きく違い、小学校費で**1.7倍**、中学校費と高校費では約2倍の差があります。

@@ -5,7 +5,7 @@ description: 東京都の歯科診療所は10,607施設、島根県は248施設�
 slug: dental-clinic-count-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

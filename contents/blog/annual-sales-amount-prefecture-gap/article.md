@@ -5,7 +5,7 @@ description: 東京都と他の道府県の間には、並べて見るだけで�
 slug: annual-sales-amount-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

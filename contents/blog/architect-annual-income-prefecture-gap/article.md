@@ -4,7 +4,7 @@ seoTitle: "建築技術者の平均年収の都道府県ランキング【2023�
 description: 建築技術者の平均年収は、1位の東京都と最下位の青森県で262.75万円もの開きがあります。上位と下位のグループ間の距離を地方ごとに読み、差が生まれる背景を仮説として整理します。
 slug: architect-annual-income-prefecture-gap
 publishedAt: 2026-12-06
-published: false
+published: true
 tags: []
 updatedAt: "2026-12-26"
 ---

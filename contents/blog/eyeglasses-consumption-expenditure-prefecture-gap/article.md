@@ -4,7 +4,7 @@ seoTitle: "眼鏡消費支出額の都道府県ランキング【2025年・家�
 description: 2025年の家計調査で眼鏡への支出が最も多いのは鳥取県の12,137円、最も少ないのは熊本県の3,228円です。前の年から順位が大きく入れ替わる品目の読み方を整理します。
 slug: eyeglasses-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

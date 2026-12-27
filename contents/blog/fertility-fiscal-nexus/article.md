@@ -13,7 +13,7 @@ tags:
 category: population
 publishedAt: 2026-03-05
 updatedAt: 2026-12-26
-published: false
+published: true
 ---
 
 「財政が豊かな自治体ほど子育て支援が充実する、だから出生率が上がる」──この直感はデータと合いません。

@@ -14,7 +14,7 @@ tags:
   - 統計
 publishedAt: 2026-05-17
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/cc-estat-10-wage-box-plot/og.png
 ---
 

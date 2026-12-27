@@ -4,7 +4,7 @@ seoTitle: "警察官の平均給与月額 都道府県ランキング（2024年�
 description: 2024年の警察職の平均給与月額は、東京都520,847円が1位、長野県371,845円が最下位で約15万円の差です。都道府県平均475,875円との比較と、給料と手当を分けて見たときの違いを確かめます。
 slug: avg-salary-police-prefecture-prefecture-gap
 publishedAt: 2026-08-31
-published: false
+published: true
 tags: []
 updatedAt: "2026-12-26"
 ---

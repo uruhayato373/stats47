@@ -4,7 +4,7 @@ seoTitle: "被服及び履物費の都道府県ランキング【2025年・家�
 description: 2025年の家計調査で服や靴への支出が最も多いのは埼玉県の162,698円、最も少ないのは沖縄県の72,884円です。上位と下位の顔ぶれと地域の分布、読み方の注意点を整理します。
 slug: clothing-footwear-expenditure-total-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

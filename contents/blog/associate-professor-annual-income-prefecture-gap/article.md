@@ -4,7 +4,7 @@ seoTitle: "大学准教授の平均年収を都道府県別に比較【2023年�
 description: 大学准教授の平均年収は、都道府県で298.12万円もの開きがあります。2023年のデータから、上位と下位の顔ぶれと、地方ごとの分布の形を読み解きます。
 slug: associate-professor-annual-income-prefecture-gap
 publishedAt: 2026-12-06
-published: false
+published: true
 tags: []
 updatedAt: "2026-12-26"
 ---

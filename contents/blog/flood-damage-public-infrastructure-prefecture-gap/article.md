@@ -4,7 +4,7 @@ seoTitle: "水害公共土木施設被害額の都道府県ランキング｜202
 description: 2023年の水害による公共土木施設の被害額は静岡県が509.1億円で最も多く、最も少ない埼玉県は0.2億円でした。年による変動の大きさと読み方を整理します。
 slug: flood-damage-public-infrastructure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

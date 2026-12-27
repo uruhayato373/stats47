@@ -4,7 +4,7 @@ seoTitle: "柔軟仕上剤消費支出額の都道府県ランキング【2025�
 description: 2025年の家計調査で柔軟仕上剤への支出が最も多いのは栃木県の4,210円、最も少ないのは兵庫県の2,337円です。大都市圏に低い県が目立つ並びを整理します。
 slug: fabric-softener-consumption-expenditure-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

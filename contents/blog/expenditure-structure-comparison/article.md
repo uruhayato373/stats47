@@ -12,7 +12,7 @@ tags:
 category: administrativefinancial
 publishedAt: 2026-03-09
 updatedAt: 2026-12-26
-published: false
+published: true
 ---
 
 土木費の割合が最も高いのは福島県の**18.56%** で、和歌山県の17.68%が続きます。一方、民生費（福祉）割合が全国1位（21.77%）の[神奈川県](/areas/14000)の土木費は**4.48%で最下位**。同じ「都道府県財政」でも、費目の割合は大きく違います。

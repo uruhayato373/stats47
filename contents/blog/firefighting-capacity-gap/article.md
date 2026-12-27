@@ -12,7 +12,7 @@ tags:
   - 地域格差
 category: safetyenvironment
 publishedAt: 2026-06-13
-published: false
+published: true
 ---
 
 「消防署が多い県ほど火事も少ないはずだ」と考えたくなります。可住地面積100km²当たりの消防署密度は[東京都](/areas/13000)と[北海道](/areas/01000)で11.4倍も開いています。ところが人口10万人当たりの出火件数は東京都31.0件、北海道31.2件でほぼ同じです。

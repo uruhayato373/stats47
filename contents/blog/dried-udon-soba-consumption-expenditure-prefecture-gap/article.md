@@ -4,7 +4,7 @@ seoTitle: "乾うどん・そば消費支出額の都道府県ランキング【
 description: 2025年の家計調査で乾うどん・そばへの支出が最も多いのは秋田県の4,288円、最も少ないのは沖縄県の1,114円です。うどんの香川県やそばどころの県の位置を食文化の面から読み解きます。
 slug: dried-udon-soba-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -4,7 +4,7 @@ seoTitle: "高血圧性疾患の死亡者数は千葉県が最多｜受療率の
 description: "2023年の高血圧性疾患による死亡者数は、千葉県が1,119人で最多、鳥取県が34人で最少です。これは実数の順位で、通院している人の割合は長崎県が最も高くなります。上位と下位の顔ぶれと背景を読み解きます。"
 slug: deaths-hypertensive-diseases-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -4,7 +4,7 @@ seoTitle: "毛布消費支出額の都道府県ランキング【2025年・家�
 description: 2025年の家計調査で毛布への支出が最も多いのは富山県の958円、最も少ないのは徳島県の86円です。寒さと順位の関係をどこまで読めるかを整理します。
 slug: blanket-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

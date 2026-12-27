@@ -4,7 +4,7 @@ seoTitle: "高校2年生男子の平均身長とせんべい消費支出額の�
 description: 身長の高い県といえば東北や北陸を思い浮かべますが、実はせんべいの消費支出額も同じ地域で目立って高くなっています。平均身長とせんべい消費支出額という一見結びつかない2つの指標に、同じ地域的な偏りがどこまで見られるのかをデータから確かめます。
 slug: avg-height-high-school-2nd-male-vs-rice-cracker-consumption
 publishedAt: 2026-08-10
-published: false
+published: true
 tags: []
 ---
 

@@ -6,7 +6,7 @@ description: "都道府県別の電力需要量と1人当たり最終エネル�
 archetype: A
 category: energy
 tags: [電力, エネルギー消費, 産業構造, 省エネ, 都道府県ランキング]
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-26
 ---

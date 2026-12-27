@@ -5,7 +5,7 @@ description: 指定難病の医療費助成を受ける人の数は、都道府�
 slug: designated-difficult-disease-prefecture-gap
 publishedAt: 2026-08-29
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

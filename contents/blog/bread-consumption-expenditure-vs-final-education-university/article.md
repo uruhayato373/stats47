@@ -4,7 +4,7 @@ seoTitle: "パン消費支出額と最終学歴が大学・大学院卒の者の
 description: パンの支出額が多い県ほど、最終学歴が大学・大学院卒の人の割合も高い傾向があります。家計調査と社会・人口統計体系の47都道府県の値を並べ、重なる県と外れる県を示します。理由までは、この2つの値から分かりません。
 slug: bread-consumption-expenditure-vs-final-education-university
 publishedAt: 2026-08-19
-published: false
+published: true
 tags: []
 ---
 

@@ -5,7 +5,7 @@ description: 首位の埼玉県と最下位の沖縄県では、教養娯楽費�
 slug: culture-recreation-expenditure-total-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

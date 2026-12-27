@@ -4,7 +4,7 @@ seoTitle: "水害被災河川・海岸数ランキング｜2023年の都道府�
 description: 2023年の水害統計調査で被災した河川・海岸の延数が最も多いのは秋田県の66延数で、香川県と山梨県は0でした。年による入れ替わりと読み方を整理します。
 slug: flood-affected-rivers-prefecture-gap
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -4,7 +4,7 @@ seoTitle: "女性所定内給与額の都道府県ランキング【2023年】"
 description: 2023年の女性の所定内給与額は、東京都が29.92万円で最も高く、青森県が21.29万円で最も低くなりました。上位と下位の地域の偏りを整理します。
 slug: female-scheduled-earnings-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

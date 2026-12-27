@@ -4,7 +4,7 @@ seoTitle: "切り花消費支出額の都道府県ランキング【2025年・�
 description: 2025年の家計調査で切り花への支出が最も多いのは福島県の14,035円、2位の島根県は10,531円です。2年続けて首位の福島県と下位の県を整理します。
 slug: cut-flowers-consumption-expenditure-prefecture-gap
 publishedAt: 2026-08-31
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

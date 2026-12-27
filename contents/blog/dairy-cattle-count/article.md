@@ -14,7 +14,7 @@ tags:
   - 北海道
 publishedAt: 2026-06-14
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/dairy-cattle-count/og.png
 ---
 

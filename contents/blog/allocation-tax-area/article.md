@@ -12,7 +12,7 @@ category: administrativefinancial
 archetype: B
 publishedAt: 2026-08-28
 updatedAt: 2026-12-26
-published: false
+published: true
 ---
 
 都道府県が国から受け取る地方交付税。その額のランキングには、2つの驚きが詰まっています。1位の北海道は約6,562億円と他県を大きく引き離し、最下位の東京都はゼロ、つまり1円も受け取っていません。

@@ -4,7 +4,7 @@ seoTitle: "平均身長と着工新設持ち家住宅の床面積ランキング
 description: 身長が高い県は家も広いのでしょうか。平均身長と着工新設持ち家住宅の床面積という2つの都道府県ランキングを重ね、重なりと食い違いを確かめ、背景の候補を考えます。
 slug: avg-height-high-school-2nd-male-vs-floor-area-new-owner
 publishedAt: 2026-08-09
-published: false
+published: true
 tags: []
 ---
 

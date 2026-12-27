@@ -4,7 +4,7 @@ seoTitle: "ココア・ココア飲料消費支出額の都道府県ランキン
 description: 2025年の家計調査でココア・ココア飲料への支出が最も多いのは沖縄県の1,022円、最も少ないのは青森県の257円です。寒い地域ほど多いとは限らない地域差を整理します。
 slug: cocoa-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

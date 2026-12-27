@@ -4,7 +4,7 @@ seoTitle: "歯科健診受診延人員ランキング｜都道府県別（人口
 description: 2023年度の歯科健診受診延人員（人口千人当たり）は、最も多い鹿児島県が39.3人、最も少ない徳島県が14.8人でした。上位と下位の顔ぶれ、地域の分布、この数字の読み方を整理します。
 slug: dental-checkup-persons-per-1000-prefecture-gap
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

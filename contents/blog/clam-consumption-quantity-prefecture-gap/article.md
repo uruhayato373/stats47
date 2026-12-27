@@ -4,7 +4,7 @@ seoTitle: "あさり消費量の都道府県ランキング｜家計調査"
 description: 2024年の家計調査では、海のない山梨県と埼玉県が、あさりの購入量で1位と2位でした。47都道府県の順位と、同じ地方の中での開きを示します。順位は年によって大きく入れ替わります。
 slug: clam-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 ---
 

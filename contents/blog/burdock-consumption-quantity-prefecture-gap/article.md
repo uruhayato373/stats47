@@ -4,7 +4,7 @@ seoTitle: "ごぼう消費量の都道府県ランキング【2025年・家計�
 description: 2025年の家計調査で、ごぼうの購入量が最も多いのは山形県の1,857g、最も少ないのは徳島県の668gです。上位に並ぶ東北と九州の県を、食文化や気候の面から読み解きます。
 slug: burdock-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

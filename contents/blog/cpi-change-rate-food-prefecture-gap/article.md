@@ -4,7 +4,7 @@ seoTitle: "消費者物価指数変化率（食料）都道府県ランキング
 description: 2025年の食料の物価の変化率は、最も高い長崎県が8.3％、最も低いのは群馬県と滋賀県の5.5％です。九州に高い県が集まる形を整理します。
 slug: cpi-change-rate-food-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---
