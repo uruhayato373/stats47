@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "population-aged-6-11",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "6～11歳人口の上位10市区町村",
+  "unit": "人",
+  "year": "2025"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elderly-day-service-within-500m-household-ratio",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "県内の市区町村の分布",
+  "unit": "％",
+  "year": "2023"
+}
