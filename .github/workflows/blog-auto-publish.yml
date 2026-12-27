@@ -195,7 +195,7 @@ jobs:
             BLOG_DIR=contents/blog npx tsx --tsconfig apps/web/scripts/tsconfig.ogp.json "$THUMBNAILS" --slug "$1"
           }
           push_images() {
-            test -f "$PLAN" || { echo "exact publish plan が生成されませんでした: $1"; exit 1; }
+            test -f "$PLAN" || { echo "exact publish plan が生成されませんでした: $*"; exit 1; }
             npx tsx packages/r2-storage/src/scripts/push-generated-image-set.ts --plan "$PLAN"
           }
 
@@ -256,18 +256,18 @@ jobs:
             BATCH=("${ALL[@]:START:CHUNK}")
             echo "=== $((START + 1))〜$((START + ${#BATCH[@]})) 本目 / ${#ALL[@]} 本"
             run_pool gate_one "${BATCH[@]}"
-            READY=""
-            for SLUG in "${BATCH[@]}"; do [ -f "$WORK/skip.$SLUG" ] || READY="$READY $SLUG"; done
-            [ -n "$READY" ] || continue
+            READY=()
+            for SLUG in "${BATCH[@]}"; do [ -f "$WORK/skip.$SLUG" ] || READY+=("$SLUG"); done
+            [ ${#READY[@]} -gt 0 ] || continue
 
             # 既知の背景未生成 (exit 20) だけを skip。通信・背景の破損・生成失敗は run を止める。
             THUMBNAIL_STATUS=0
-            make_images "$(echo $READY | tr ' ' ',')" || THUMBNAIL_STATUS=$?
+            make_images "$(IFS=,; echo "${READY[*]}")" || THUMBNAIL_STATUS=$?
             if [ "$THUMBNAIL_STATUS" -eq 0 ]; then
-              push_images "$READY"
+              push_images "${READY[@]}"
             elif [ "$THUMBNAIL_STATUS" -eq 20 ]; then
               # 束のどれかに背景が無い。どの slug かを 1 本ずつ確かめ、無いものだけを外す
-              for SLUG in $READY; do
+              for SLUG in "${READY[@]}"; do
                 THUMBNAIL_STATUS=0
                 make_images "$SLUG" || THUMBNAIL_STATUS=$?
                 if [ "$THUMBNAIL_STATUS" -eq 20 ]; then
@@ -284,10 +284,10 @@ jobs:
               exit "$THUMBNAIL_STATUS"
             fi
 
-            READY=""
-            for SLUG in "${BATCH[@]}"; do [ -f "$WORK/skip.$SLUG" ] || READY="$READY $SLUG"; done
-            [ -n "$READY" ] || continue
-            run_pool publish_one $READY
+            READY=()
+            for SLUG in "${BATCH[@]}"; do [ -f "$WORK/skip.$SLUG" ] || READY+=("$SLUG"); done
+            [ ${#READY[@]} -gt 0 ] || continue
+            run_pool publish_one "${READY[@]}"
           done
 
           PUBLISHED=""
