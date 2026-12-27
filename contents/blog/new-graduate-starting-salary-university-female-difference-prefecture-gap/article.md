@@ -1,5 +1,5 @@
 ---
-title: 大卒初任給は女性が低い県が多い？山梨県は13.8千円差
+title: 大卒初任給は女性が低い県が多い？山梨県は1.38万円差
 seoTitle: "新規学卒者初任給（大卒・女性）都道府県ランキング｜男性との差が大きい県"
 description: 大卒の初任給は、女性の方が低い県が圧倒的に多数です。2019年の女性1位は東京都で、男性との差が最も大きかったのは山梨県でした。男女差の大きい県と小さい県を比べます。
 slug: new-graduate-starting-salary-university-female-difference-prefecture-gap

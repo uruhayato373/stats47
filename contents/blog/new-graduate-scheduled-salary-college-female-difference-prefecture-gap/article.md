@@ -1,7 +1,7 @@
 ---
 title: 女性の新卒給与、短大卒が大卒を上回る地域は？
 seoTitle: "新規学卒者所定内給与額（短大卒・女性）都道府県ランキング｜大卒・女性との差を比較"
-description: 短大卒の女性の新卒給与が大卒を上回る地域は47のうち4つしかありません。2024年の短大卒の1位は千葉県の277.5千円で、大卒との差が符号と大きさでどこまで開くかを地域ごとに調べました。
+description: 短大卒の女性の新卒給与が大卒を上回る地域は47のうち4つしかありません。2024年の短大卒の1位は千葉県の27.75万円で、大卒との差が符号と大きさでどこまで開くかを地域ごとに調べました。
 slug: new-graduate-scheduled-salary-college-female-difference-prefecture-gap
 publishedAt: 未定
 published: false
