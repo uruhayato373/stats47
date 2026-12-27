@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "civil-case-count",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "civil-case-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2023 − 2000) ÷ 2000 × 100",
+  "label": "民事事件件数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

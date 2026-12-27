@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "tatami-per-person-rented-main-households",
+      "year": "1978",
+      "sourceName": "社会・人口統計体系",
+      "unit": "畳"
+    },
+    {
+      "rankingKey": "tatami-per-person-rented-main-households",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "畳"
+    }
+  ],
+  "formula": "(2023 − 1978) ÷ 1978 × 100",
+  "label": "1人当たり畳数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "disabled-job-placement-count",
+      "year": "1997",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "disabled-job-placement-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2024 − 1997) ÷ 1997 × 100",
+  "label": "障害者就職件数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "ambulance-dispatch-count",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "ambulance-dispatch-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2023 − 1976) ÷ 1976 × 100",
+  "label": "救急出動件数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "female-part-time-hourly-wage-pre2019",
+      "year": "1985",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "female-part-time-hourly-wage-pre2019",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "2019 − 1985",
+  "label": "女性パートタイムの給与の増減",
+  "unit": "円",
+  "year": "2019"
+}

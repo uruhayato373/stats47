@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "floor-area-per-owner-occupied-dwelling",
+      "year": "1978",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ2"
+    },
+    {
+      "rankingKey": "floor-area-per-owner-occupied-dwelling",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ2"
+    }
+  ],
+  "formula": "(2023 − 1978) ÷ 1978 × 100",
+  "label": "持ち家の1住宅当たり延べ面積の増減率",
+  "unit": "％",
+  "year": "2023"
+}

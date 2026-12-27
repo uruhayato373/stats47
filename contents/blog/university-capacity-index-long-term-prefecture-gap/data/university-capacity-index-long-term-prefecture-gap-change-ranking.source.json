@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "university-capacity-index",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "指数"
+    },
+    {
+      "rankingKey": "university-capacity-index",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "指数"
+    }
+  ],
+  "formula": "2024 − 1976",
+  "label": "大学収容力指数の増減",
+  "unit": "指数",
+  "year": "2024"
+}
