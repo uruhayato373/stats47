@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "population-working-studying-in-own-municipality",
+  "yKey": "outflow-commuter-student-population",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/population-working-studying-in-own-municipality/values.json × r2:app/ranking/outflow-commuter-student-population/values.json",
+  "label": "自市区町村で従業・通学している人口と流出人口（他県で従業・通学している人口）",
+  "pearsonR": 0.6248635843211108,
+  "axes": {
+    "x": {
+      "metricKey": "population-working-studying-in-own-municipality",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "outflow-commuter-student-population",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

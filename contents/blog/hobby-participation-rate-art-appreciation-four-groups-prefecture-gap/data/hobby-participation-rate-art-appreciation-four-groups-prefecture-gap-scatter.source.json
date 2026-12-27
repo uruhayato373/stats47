@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-art-appreciation",
+  "yKey": "hobby-participation-rate-classical-music",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-art-appreciation/values.json × r2:app/ranking/hobby-participation-rate-classical-music/values.json",
+  "label": "美術鑑賞をした人の割合とクラシック音楽鑑賞をした人の割合",
+  "pearsonR": 0.7365689342213938,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-art-appreciation",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-classical-music",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

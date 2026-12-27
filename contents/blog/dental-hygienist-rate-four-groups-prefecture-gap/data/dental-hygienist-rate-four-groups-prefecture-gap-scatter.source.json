@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-hygienist-rate",
+  "yKey": "nurses-per-100k-population",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dental-hygienist-rate/values.json × r2:app/ranking/nurses-per-100k-population/values.json",
+  "label": "歯科衛生士率（人口10万対）と人口10万対看護師数",
+  "pearsonR": 0.6192998236677942,
+  "axes": {
+    "x": {
+      "metricKey": "dental-hygienist-rate",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nurses-per-100k-population",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

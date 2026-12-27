@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "child-welfare-expenditure-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "児童福祉費割合",
+  "source": "r2:app/ranking/child-welfare-expenditure-ratio-pref-finance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-welfare-expenditure-ratio-pref-finance-rank-shift-basics --keys child-welfare-expenditure-ratio-pref-finance --year 2022"
+}

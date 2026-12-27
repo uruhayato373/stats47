@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "disaster-relief-expense-municipal",
+  "yKey": "disaster-recovery-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/disaster-relief-expense-municipal/values.json × r2:app/ranking/disaster-recovery-expense-municipal/values.json",
+  "label": "災害救助費と災害復旧費",
+  "pearsonR": 0.3754064977637063,
+  "axes": {
+    "x": {
+      "metricKey": "disaster-relief-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "disaster-recovery-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

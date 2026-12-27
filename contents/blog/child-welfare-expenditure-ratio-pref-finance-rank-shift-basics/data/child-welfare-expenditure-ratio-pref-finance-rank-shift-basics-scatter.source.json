@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-welfare-expenditure-ratio-pref-finance",
+  "yKey": "education-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/child-welfare-expenditure-ratio-pref-finance/values.json × r2:app/ranking/education-expenditure-ratio-pref-finance/values.json",
+  "label": "児童福祉費割合と教育費割合",
+  "pearsonR": 0.2125391924290095,
+  "axes": {
+    "x": {
+      "metricKey": "child-welfare-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "education-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

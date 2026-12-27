@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-under-15-female",
+  "year": "2025",
+  "unit": "人",
+  "label": "15歳未満人口",
+  "source": "r2:app/ranking/population-aged-under-15-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-under-15-female-four-groups-prefecture-gap --keys population-aged-under-15-female --year 2025"
+}

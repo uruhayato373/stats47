@@ -2585,3 +2585,15 @@ b1000-g18-a1-12270931,2026-12-27,foreign-resident-population-top10-overlap-prefe
 b1000-g18-a1-12270931,2026-12-27,pet-food-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39088,15261,0.3089,pass,PASS,108
 b1000-g18-a1-12270931,2026-12-27,disaster-damage-amount-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71886,30660,0.5941,pass,PASS,214
 b1000-g18-a1-12270931,2026-12-27,agriculture-forestry-fisheries-expense-municipal-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48038,18506,0.3772,pass,PASS,135
+b1000-g18-a2-12270940,2026-12-27,child-welfare-expenditure-ratio-pref-finance-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,35937,12881,0.2725,pass,PASS,91
+b1000-g18-a2-12270940,2026-12-27,dental-checkup-recipients-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38635,16836,0.3229,pass,PASS,120
+b1000-g18-a2-12270940,2026-12-27,densely-populated-area-change-rate-change-direction-basics,claude-sonnet,claude-sonnet,low,3,3,56535,22691,0.4530,pass,PASS,171
+b1000-g18-a2-12270940,2026-12-27,dental-hygienist-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35989,13421,0.2781,pass,PASS,93
+b1000-g18-a2-12270940,2026-12-27,health-checkup-sufficient-sleep-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,41158,14401,0.3086,pass,PASS,103
+b1000-g18-a2-12270940,2026-12-27,disaster-relief-expense-municipal-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47847,22972,0.4211,pass,PASS,166
+b1000-g18-a2-12270940,2026-12-27,hobby-participation-rate-art-appreciation-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39460,17775,0.3356,pass,PASS,125
+b1000-g18-a2-12270940,2026-12-27,moped-count-50cc-or-less-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38903,11410,0.2697,pass,REVISE,78
+b1000-g18-a2-12270940,2026-12-27,nursing-care-insurance-benefit-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50462,14229,0.3441,pass,REVISE,101
+b1000-g18-a2-12270940,2026-12-27,population-aged-0-3-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,46734,20527,0.3922,pass,PASS,143
+b1000-g18-a2-12270940,2026-12-27,population-working-studying-in-own-municipality-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57337,17440,0.4037,pass,PASS,123
+b1000-g18-a2-12270940,2026-12-27,population-aged-under-15-female-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37215,23827,0.3871,pass,PASS,178
