@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "real-estate-leasing-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数",
+  "source": "r2:app/ranking/real-estate-leasing-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug real-estate-leasing-private-establishments-similar-pairs-prefecture-gap --keys real-estate-leasing-private-employees --year 2021"
+}

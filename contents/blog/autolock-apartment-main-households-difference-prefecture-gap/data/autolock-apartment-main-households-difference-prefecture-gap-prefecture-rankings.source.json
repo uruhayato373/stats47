@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "autolock-apartment-main-households",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "オートロック式共同住宅に住む世帯数",
+  "source": "r2:app/ranking/autolock-apartment-main-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug autolock-apartment-main-households-difference-prefecture-gap --keys autolock-apartment-main-households --year 2023"
+}

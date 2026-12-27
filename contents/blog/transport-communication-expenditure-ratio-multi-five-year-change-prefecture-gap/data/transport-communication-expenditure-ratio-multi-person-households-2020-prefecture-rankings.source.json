@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "transport-communication-expenditure-ratio-multi-person-households",
+  "year": "2020",
+  "unit": "％",
+  "label": "交通・通信費割合",
+  "source": "r2:app/ranking/transport-communication-expenditure-ratio-multi-person-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug transport-communication-expenditure-ratio-multi-five-year-change-prefecture-gap --keys transport-communication-expenditure-ratio-multi-person-households --year 2020"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "supplementary-education-group-consumption-expenditure",
+  "yKey": "elementary-tutoring-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/supplementary-education-group-consumption-expenditure/values.json × r2:app/ranking/elementary-tutoring-consumption-expenditure/values.json",
+  "label": "補習教育への支出と幼児・小学校補習教育への支出",
+  "pearsonR": 0.8505801147165212,
+  "axes": {
+    "x": {
+      "metricKey": "supplementary-education-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary-tutoring-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

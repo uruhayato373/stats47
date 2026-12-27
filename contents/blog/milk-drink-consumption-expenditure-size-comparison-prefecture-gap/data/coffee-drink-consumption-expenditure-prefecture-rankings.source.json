@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "coffee-drink-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "コーヒー飲料消費支出額",
+  "source": "r2:app/ranking/coffee-drink-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug milk-drink-consumption-expenditure-size-comparison-prefecture-gap --keys coffee-drink-consumption-expenditure --year 2025"
+}

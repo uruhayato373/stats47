@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sushi-takeout-consumption-expenditure",
+  "yKey": "bento-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/sushi-takeout-consumption-expenditure/values.json × r2:app/ranking/bento-consumption-expenditure/values.json",
+  "label": "すし(弁当)への支出と弁当への支出",
+  "pearsonR": -0.008768151880921074,
+  "axes": {
+    "x": {
+      "metricKey": "sushi-takeout-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bento-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
