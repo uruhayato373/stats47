@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "snack-consumption-expenditure",
+  "yKey": "chocolate-snack-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/snack-consumption-expenditure/values.json × r2:app/ranking/chocolate-snack-consumption-expenditure/values.json",
+  "label": "スナック菓子への支出とチョコレート菓子への支出",
+  "pearsonR": 0.6658204306294112,
+  "axes": {
+    "x": {
+      "metricKey": "snack-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "chocolate-snack-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

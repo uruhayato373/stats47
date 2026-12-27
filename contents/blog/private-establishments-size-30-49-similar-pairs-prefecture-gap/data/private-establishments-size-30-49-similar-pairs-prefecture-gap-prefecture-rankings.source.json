@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-establishments-size-30-49",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "事業所数（民営・従業者30～49人）",
+  "source": "r2:app/ranking/private-establishments-size-30-49/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-establishments-size-30-49-similar-pairs-prefecture-gap --keys private-establishments-size-30-49 --year 2021"
+}

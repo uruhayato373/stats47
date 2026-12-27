@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-bond-expenses-purpose-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "公債費",
+  "source": "r2:app/ranking/public-bond-expenses-purpose-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug property-expenses-prefecture-rank-shift-basics --keys public-bond-expenses-purpose-prefecture --year 2022"
+}

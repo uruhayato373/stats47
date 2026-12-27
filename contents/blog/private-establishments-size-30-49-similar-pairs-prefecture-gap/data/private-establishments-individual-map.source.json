@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-establishments-individual",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "事業所数（民営・個人事業所）",
+  "source": "r2:app/ranking/private-establishments-individual/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-establishments-size-30-49-similar-pairs-prefecture-gap --keys private-establishments-individual --year 2021"
+}

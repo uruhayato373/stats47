@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mobile-phone-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "携帯電話機消費支出額",
+  "source": "r2:app/ranking/mobile-phone-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mobile-phone-consumption-expenditure-rank-shift-prefecture-gap --keys mobile-phone-consumption-expenditure --year 2025"
+}

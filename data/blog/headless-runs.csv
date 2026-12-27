@@ -2719,3 +2719,15 @@ b1000-g20-a2-12271122,2026-12-27,japan-health-insurance-society-visit-rate-rank-
 b1000-g20-a2-12271122,2026-12-27,mens-underwear-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37198,12709,0.2759,pass,PASS,93
 b1000-g20-a2-12271122,2026-12-27,junior-high-school-expenses-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56732,27120,0.4981,pass,PASS,195
 b1000-g20-a2-12271122,2026-12-27,laundry-service-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,56147,32110,0.5457,pass,PASS,225
+b1000-g20-a3-12271132,2026-12-27,population-aged-15-plus-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37128,11667,0.2652,pass,REVISE,80
+b1000-g20-a3-12271132,2026-12-27,private-establishments-size-30-49-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38279,11708,0.2702,pass,PASS,81
+b1000-g20-a3-12271132,2026-12-27,mobile-phone-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38174,12058,0.2733,pass,PASS,87
+b1000-g20-a3-12271132,2026-12-27,textbooks-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37838,13863,0.2900,pass,PASS,100
+b1000-g20-a3-12271132,2026-12-27,quasi-industrial-district-area-top10-overlap-basics,claude-sonnet,claude-sonnet,low,3,2,50062,15472,0.3549,pass,PASS,108
+b1000-g20-a3-12271132,2026-12-27,property-expenses-prefecture-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,2,46511,15154,0.3376,pass,PASS,113
+b1000-g20-a3-12271132,2026-12-27,traffic-accident-casualties-per-100-accidents-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36786,11265,0.2598,pass,REVISE,79
+b1000-g20-a3-12271132,2026-12-27,transport-postal-private-employees-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59452,20753,0.4453,pass,PASS,142
+b1000-g20-a3-12271132,2026-12-27,general-hospital-bed-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,55946,19485,0.4186,pass,PASS,139
+b1000-g20-a3-12271132,2026-12-27,potato-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17833,9601,0.1673,pass,PASS,70
+b1000-g20-a3-12271132,2026-12-27,household-survey-clothing-footwear-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17194,7787,0.1466,pass,PASS,55
+b1000-g20-a3-12271132,2026-12-27,snack-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,57183,23994,0.4687,pass,PASS,166

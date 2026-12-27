@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "industrial-district-area",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "工業地域面積",
+  "source": "r2:app/ranking/industrial-district-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug quasi-industrial-district-area-top10-overlap-basics --keys industrial-district-area --year 2023"
+}
