@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mackerel-consumption-quantity",
+  "year": "2007",
+  "unit": "g",
+  "label": "さば消費量",
+  "source": "r2:app/ranking/mackerel-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mackerel-consumption-quantity-number-one-history-prefecture-gap --keys mackerel-consumption-quantity --year 2007"
+}

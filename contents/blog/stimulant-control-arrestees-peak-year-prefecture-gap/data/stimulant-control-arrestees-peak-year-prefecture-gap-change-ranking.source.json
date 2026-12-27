@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "stimulant-control-arrestees",
+      "year": "1977",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "stimulant-control-arrestees",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 1977) ÷ 1977 × 100",
+  "label": "覚醒剤取締検挙人員の増減率",
+  "unit": "％",
+  "year": "2023"
+}

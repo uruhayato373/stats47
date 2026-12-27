@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-college-entrants",
+  "year": "2024",
+  "unit": "人",
+  "label": "短期大学入学者数",
+  "source": "r2:app/ranking/junior-college-entrants/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-college-entrants-number-one-history-prefecture-gap --keys junior-college-entrants --year 2024"
+}

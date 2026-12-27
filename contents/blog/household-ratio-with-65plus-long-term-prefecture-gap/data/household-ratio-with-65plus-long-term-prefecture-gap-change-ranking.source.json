@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "household-ratio-with-65plus",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2020 − 1980",
+  "label": "65歳以上の世帯員のいる世帯割合の増減",
+  "unit": "ポイント",
+  "year": "2020"
+}

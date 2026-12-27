@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "middle-aged-job-ratio-45plus",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "middle-aged-job-ratio-45plus",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2018 − 1975",
+  "label": "就職者に占める中高年齢者の比率の増減",
+  "unit": "ポイント",
+  "year": "2018"
+}

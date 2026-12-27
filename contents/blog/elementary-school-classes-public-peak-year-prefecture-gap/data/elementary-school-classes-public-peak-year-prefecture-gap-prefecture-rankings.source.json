@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary-school-classes-public",
+  "year": "2024",
+  "unit": "学級",
+  "label": "小学校学級数",
+  "source": "r2:app/ranking/elementary-school-classes-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary-school-classes-public-peak-year-prefecture-gap --keys elementary-school-classes-public --year 2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "traffic-accident-case-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "交通事故事件件数",
+  "source": "r2:app/ranking/traffic-accident-case-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug traffic-accident-case-count-peak-year-prefecture-gap --keys traffic-accident-case-count --year 2023"
+}
