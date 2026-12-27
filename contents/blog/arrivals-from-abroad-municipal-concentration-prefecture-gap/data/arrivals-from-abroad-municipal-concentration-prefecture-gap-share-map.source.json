@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "arrivals-from-abroad",
+      "year": "2025",
+      "sourceName": "住民基本台帳人口移動報告",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "国外からの転入者数（日本人と外国人の合計）の県内1位の割合",
+  "unit": "％",
+  "year": "2025"
+}
