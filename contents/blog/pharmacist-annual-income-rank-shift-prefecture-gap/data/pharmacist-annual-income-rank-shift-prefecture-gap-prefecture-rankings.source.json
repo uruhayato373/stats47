@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pharmacist-annual-income",
+  "year": "2022",
+  "unit": "万円",
+  "label": "薬剤師の平均年収",
+  "source": "r2:app/ranking/pharmacist-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pharmacist-annual-income-rank-shift-prefecture-gap --keys pharmacist-annual-income --year 2022"
+}

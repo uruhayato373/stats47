@@ -2731,3 +2731,15 @@ b1000-g20-a3-12271132,2026-12-27,general-hospital-bed-count-similar-pairs-prefec
 b1000-g20-a3-12271132,2026-12-27,potato-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17833,9601,0.1673,pass,PASS,70
 b1000-g20-a3-12271132,2026-12-27,household-survey-clothing-footwear-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17194,7787,0.1466,pass,PASS,55
 b1000-g20-a3-12271132,2026-12-27,snack-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,57183,23994,0.4687,pass,PASS,166
+b1000-g20-a4-12271140,2026-12-27,mens-clothing-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38647,15522,0.3098,pass,PASS,113
+b1000-g20-a4-12271140,2026-12-27,shochu-consumption-expenditure-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38314,20254,0.3558,pass,PASS,153
+b1000-g20-a4-12271140,2026-12-27,annual-income-per-household-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47937,23242,0.4241,pass,PASS,167
+b1000-g20-a4-12271140,2026-12-27,maximum-temperature-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39000,23633,0.3923,pass,REVISE,175
+b1000-g20-a4-12271140,2026-12-27,bonus-admin-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49143,16627,0.3628,pass,PASS,121
+b1000-g20-a4-12271140,2026-12-27,private-establishments-middle-half-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58264,19593,0.4290,pass,PASS,140
+b1000-g20-a4-12271140,2026-12-27,consumer-price-difference-index-furniture-rank-shift-basics,claude-sonnet,claude-sonnet,low,3,2,50312,12288,0.3241,pass,REVISE,89
+b1000-g20-a4-12271140,2026-12-27,manufacturing-private-establishments-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36515,13336,0.2794,pass,PASS,97
+b1000-g20-a4-12271140,2026-12-27,pharmacist-annual-income-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37043,18739,0.3355,pass,PASS,136
+b1000-g20-a4-12271140,2026-12-27,tuition-consumption-expenditure-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38333,20189,0.3552,pass,PASS,145
+b1000-g20-a4-12271140,2026-12-27,clinics-with-beds-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36785,21194,0.3591,pass,PASS,154
+b1000-g20-a4-12271140,2026-12-27,entertainment-durables-repair-consumption-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,61659,24902,0.4956,pass,PASS,179

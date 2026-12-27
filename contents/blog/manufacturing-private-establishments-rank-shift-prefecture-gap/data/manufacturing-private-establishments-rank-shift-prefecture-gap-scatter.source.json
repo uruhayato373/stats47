@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "manufacturing-private-establishments",
+  "yKey": "private-establishments",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/manufacturing-private-establishments/values.json × r2:app/ranking/private-establishments/values.json",
+  "label": "事業所数（民営・製造業）と事業所数（民営）",
+  "pearsonR": 0.9250769867725668,
+  "axes": {
+    "x": {
+      "metricKey": "manufacturing-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

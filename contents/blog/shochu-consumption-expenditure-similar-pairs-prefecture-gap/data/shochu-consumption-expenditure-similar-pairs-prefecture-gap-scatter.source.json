@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "shochu-consumption-expenditure",
+  "yKey": "shochu-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × ml",
+  "source": "r2:app/ranking/shochu-consumption-expenditure/values.json × r2:app/ranking/shochu-consumption-quantity/values.json",
+  "label": "焼酎への支出と焼酎消費量",
+  "pearsonR": 0.9403726005583007,
+  "axes": {
+    "x": {
+      "metricKey": "shochu-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "shochu-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

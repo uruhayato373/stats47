@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pharmacist-annual-income",
+  "yKey": "pharmacist-count",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "万円 × 人",
+  "source": "r2:app/ranking/pharmacist-annual-income/values.json × r2:app/ranking/pharmacist-count/values.json",
+  "label": "薬剤師の平均年収と薬剤師数",
+  "pearsonR": -0.008279389989513702,
+  "axes": {
+    "x": {
+      "metricKey": "pharmacist-annual-income",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "pharmacist-count",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

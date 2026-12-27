@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "annual-income-per-household",
+  "yKey": "actual-income-worker-households-per-month",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "千円 × 円",
+  "source": "r2:app/ranking/annual-income-per-household/values.json × r2:app/ranking/actual-income-worker-households-per-month/values.json",
+  "label": "年間収入と実収入",
+  "pearsonR": 0.5479582013570783,
+  "axes": {
+    "x": {
+      "metricKey": "annual-income-per-household",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "actual-income-worker-households-per-month",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pharmacist-count",
+  "year": "2022",
+  "unit": "人",
+  "label": "薬剤師数",
+  "source": "r2:app/ranking/pharmacist-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pharmacist-annual-income-rank-shift-prefecture-gap --keys pharmacist-count --year 2022"
+}
