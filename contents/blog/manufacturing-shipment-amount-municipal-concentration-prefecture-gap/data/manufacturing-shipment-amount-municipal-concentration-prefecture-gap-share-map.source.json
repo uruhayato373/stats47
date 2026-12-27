@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "億円"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "製造品出荷額等（総額）の県内1位の割合",
+  "unit": "％",
+  "year": "2023"
+}

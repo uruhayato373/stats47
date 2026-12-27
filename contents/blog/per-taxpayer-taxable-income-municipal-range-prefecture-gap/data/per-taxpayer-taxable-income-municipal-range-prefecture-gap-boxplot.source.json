@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "per-taxpayer-taxable-income",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "万円"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "課税対象所得の県内の分布",
+  "unit": "万円",
+  "year": "2024"
+}

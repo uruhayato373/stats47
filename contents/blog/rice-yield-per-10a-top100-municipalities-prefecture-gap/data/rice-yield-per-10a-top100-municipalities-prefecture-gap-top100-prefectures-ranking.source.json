@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rice-yield-per-10a",
+      "year": "2024",
+      "sourceName": "作物統計調査",
+      "unit": "kg"
+    }
+  ],
+  "formula": "上位100位以内の市区町村の数",
+  "label": "上位100市区町村の県別の数",
+  "unit": "市区町村",
+  "year": "2024"
+}
