@@ -3285,6 +3285,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:konbu-consumption-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:fishery-species-catch-kelp",
           "kind": "ranking"
         },
@@ -8025,6 +8029,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:vegetables-seaweed-group-consumption-expenditure-prefecture",
           "kind": "blog"

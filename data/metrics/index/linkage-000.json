@@ -865,6 +865,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:prefecture-average-temperature-rise",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:sunshine-pacific-vs-nihonkai",
           "kind": "blog"
         },
@@ -1454,6 +1458,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:beverages-group-consumption-expenditure",
           "kind": "ranking"
         }
@@ -1943,6 +1951,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:aomori-food-culture",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:fukuoka-food-culture",
           "kind": "blog"

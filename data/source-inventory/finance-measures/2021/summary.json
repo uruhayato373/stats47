@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "profile": "finance-measures",
+  "sourceKey": "finance-measures",
+  "edition": "2021",
+  "input": {
+    "documents": 1,
+    "pages": 5,
+    "extractionComplete": true,
+    "internalCropCount": 0
+  },
+  "itemCount": 5,
+  "resolvedCount": 5,
+  "resolutionCoverage": 1,
+  "actionableCount": 5,
+  "blockedCount": 0,
+  "byResolution": {
+    "context-only": 5
+  },
+  "byKind": {
+    "page": 5
+  },
+  "publicOriginalReuse": "forbidden"
+}

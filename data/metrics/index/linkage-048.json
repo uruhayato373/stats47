@@ -2851,6 +2851,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:public-assistance-share-city-finance",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:fiscal-strength-index",
           "kind": "municipality-ranking"
         },
@@ -9595,6 +9599,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:deaths-hypertensive-diseases-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:outpatient-rate-per-1000-vs-treatment-rate-hypertension",
           "kind": "blog"

@@ -442,6 +442,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:convenience-store-density-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:convenience-store-count-commercial",
           "kind": "ranking"
         },
@@ -2583,6 +2587,10 @@
         },
         {
           "pageId": "blog:food-self-sufficiency-rate-calorie-vs-passport-issuance",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-self-sufficiency-which-prefectures-support",
           "kind": "blog"
         },
         {
@@ -5390,6 +5398,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:disaster-recovery-cost-outmigration",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:fertility-fiscal-nexus",
           "kind": "blog"

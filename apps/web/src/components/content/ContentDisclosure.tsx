@@ -52,6 +52,8 @@ export function ContentDisclosure({
   const Heading = headingLevel === 3 ? "h3" : "h2";
   const disclosure = (
     <details
+      // 内部アンカーを開くと、React の起動前にブラウザーがこの details を展開する。
+      suppressHydrationWarning
       open={defaultOpen}
       className="[&[open]>summary_.disclosure-vertical]:scale-y-0"
     >

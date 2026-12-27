@@ -182,7 +182,7 @@ function EmptyResults({ query, nearby, onClearFilters }: { query: string; nearby
     }
     return (
         <div className="py-12 text-center">
-            <p className="mb-2 text-lg font-medium">「{query}」に一致する結果が見つかりませんでした</p>
+            <p className="mb-2 text-lg font-medium">「{query}」に一致するランキング・記事が見つかりませんでした</p>
             <p className="text-muted-foreground">短い語に分けるか、別の言い方で検索してください。一覧からも探せます</p>
             <ul className="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-2 text-sm">
                 {BROWSE_LINKS.map(({ href, label }) => (

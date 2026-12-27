@@ -1,0 +1,40 @@
+{
+  "sourceKey": "finance-measures",
+  "edition": "2021",
+  "reviewedAt": "2026-12-27",
+  "publicOriginalReuse": "forbidden",
+  "analyses": [
+    {
+      "id": "finance-measures-2021-a01",
+      "chapter": 0,
+      "question": "地方財政対策の総額は個別の交付額か",
+      "thesis": "年度ごとの財源対策と個別団体の算定を区別する。",
+      "pages": [
+        1,
+        5
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "過年度の制度資料。第8講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "東京都総務局",
+          "publicationOrDataset": "東京都総務局「地方交付税とは」算定方法",
+          "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/5148_020731_futsu_koufuzei#page=3",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第8講と地域の実習で参照する原典を更新時に再照合する。"
+    }
+  ]
+}

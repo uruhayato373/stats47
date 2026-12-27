@@ -744,6 +744,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:purchasing-power-adjusted",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:consumer-price-difference-index-utilities",
           "kind": "ranking"
         },
@@ -3174,10 +3178,6 @@
           "kind": "blog"
         },
         {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
-        {
           "pageId": "blog:kagoshima-food-culture",
           "kind": "blog"
         },
@@ -4132,6 +4132,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:aging-public-assistance-change-prefectures",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:dual-income-household-ratio-vs-persons-on-public-assistance",
           "kind": "blog"

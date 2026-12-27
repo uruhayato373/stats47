@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "profile": "finance-local-tax",
+  "sourceKey": "finance-local-tax",
+  "edition": "unknown",
+  "input": {
+    "documents": 1,
+    "pages": 65,
+    "extractionComplete": true,
+    "internalCropCount": 0
+  },
+  "itemCount": 65,
+  "resolvedCount": 65,
+  "resolutionCoverage": 1,
+  "actionableCount": 65,
+  "blockedCount": 0,
+  "byResolution": {
+    "context-only": 65
+  },
+  "byKind": {
+    "page": 65
+  },
+  "publicOriginalReuse": "forbidden"
+}

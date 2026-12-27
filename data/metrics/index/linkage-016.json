@@ -1047,10 +1047,6 @@
           "kind": "area-theme"
         },
         {
-          "pageId": "blog:barber-beauty-salon-regional-gap",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:barber-beauty-salon-count",
           "kind": "ranking"
         },
@@ -6363,11 +6359,19 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:doctors-increase-population-75-plus",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:health-life-expectancy-structure",
           "kind": "blog"
         },
         {
           "pageId": "blog:hospital-bed-utilization-map",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:physicians-per-capita-life-expectancy-municipalities",
           "kind": "blog"
         },
         {
@@ -7256,6 +7260,10 @@
         {
           "pageId": "area-theme:47000:construction-industry",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:construction-workers-public-works-contracts",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:public-construction-contract-amount",

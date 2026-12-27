@@ -9,14 +9,13 @@
  * 更新方法: `cd apps/web && npx tsx scripts/generate-known-tag-keys.ts`
  * 更新タイミング: ブログ公開で R2 blog snapshot が変わった後。commit + デプロイで反映。
  *
- * 最終生成日: 2026-12-26
+ * 最終生成日: 2026-12-27
  * 件数: 897
  */
 export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "1000世帯あたり",
   "2019年",
   "2020年",
-  "2022年",
   "2023年",
   "2024年",
   "2024年問題",
@@ -103,6 +102,7 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "なす",
   "のど飴",
   "ふりかけ",
+  "ふるさと納税",
   "ぶどう",
   "ぶり",
   "ほうれんそう消費量",
@@ -339,6 +339,7 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "北前船",
   "北海道",
   "北陸",
+  "医師",
   "医師の年収",
   "医師偏在",
   "医療",
@@ -434,6 +435,7 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "太陽光発電",
   "失業率",
   "奈良県",
+  "女性",
   "女性健康",
   "女性学級",
   "娯楽費",
@@ -585,7 +587,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "検挙率",
   "業務効率化",
   "楽器",
-  "標準財政規模",
   "正規化",
   "歯科医師",
   "歯科衛生士",
@@ -818,7 +819,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "進学率",
   "運動",
   "運動環境",
-  "過疎",
   "過疎化",
   "過疎地域",
   "道の駅",
