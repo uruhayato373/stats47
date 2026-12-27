@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "japan-health-insurance-society-visit-rate-dependents-per-1000",
+  "yKey": "japan-health-insurance-society-visit-rate-insured-per-1000",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "被扶養者千対 × 被保険者千対",
+  "source": "r2:app/ranking/japan-health-insurance-society-visit-rate-dependents-per-1000/values.json × r2:app/ranking/japan-health-insurance-society-visit-rate-insured-per-1000/values.json",
+  "label": "全国保険協会管掌健康保険受診率（被扶養者千人当たり）と全国保険協会管掌健康保険受診率（被保険者千人当たり）",
+  "pearsonR": 0.7143961788116128,
+  "axes": {
+    "x": {
+      "metricKey": "japan-health-insurance-society-visit-rate-dependents-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "japan-health-insurance-society-visit-rate-insured-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

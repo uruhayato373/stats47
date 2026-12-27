@@ -2707,3 +2707,15 @@ b1000-g20-a1-12271112,2026-12-27,beans-consumption-expenditure-five-year-change-
 b1000-g20-a1-12271112,2026-12-27,doctor-annual-income-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37862,15427,0.3057,pass,PASS,107
 b1000-g20-a1-12271112,2026-12-27,garden-plants-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37670,11428,0.2649,pass,PASS,80
 b1000-g20-a1-12271112,2026-12-27,western-clothing-group-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,5,2,87240,23178,0.5807,pass,PASS,145
+b1000-g20-a2-12271122,2026-12-27,foreign-resident-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36915,9248,0.2401,pass,REVISE,67
+b1000-g20-a2-12271122,2026-12-27,yokan-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37555,12640,0.2766,pass,PASS,91
+b1000-g20-a2-12271122,2026-12-27,carryover-income-prefecture-top10-overlap-basics,claude-sonnet,claude-sonnet,low,3,3,57341,19520,0.4245,pass,PASS,134
+b1000-g20-a2-12271122,2026-12-27,dwellings-built-2006-2010-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,49586,19948,0.3978,pass,PASS,141
+b1000-g20-a2-12271122,2026-12-27,education-attainment-high-school-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47932,17523,0.3669,pass,REVISE,134
+b1000-g20-a2-12271122,2026-12-27,furusato-return-gift-shipping-cost-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57851,19982,0.4312,pass,PASS,140
+b1000-g20-a2-12271122,2026-12-27,general-affairs-expenses-prefecture-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35847,14578,0.2892,pass,PASS,109
+b1000-g20-a2-12271122,2026-12-27,health-checkup-recipients-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57997,17297,0.4049,pass,PASS,120
+b1000-g20-a2-12271122,2026-12-27,japan-health-insurance-society-visit-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40540,14640,0.3085,pass,PASS,99
+b1000-g20-a2-12271122,2026-12-27,mens-underwear-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37198,12709,0.2759,pass,PASS,93
+b1000-g20-a2-12271122,2026-12-27,junior-high-school-expenses-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56732,27120,0.4981,pass,PASS,195
+b1000-g20-a2-12271122,2026-12-27,laundry-service-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,56147,32110,0.5457,pass,PASS,225

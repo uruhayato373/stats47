@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "laundry-service-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "洗濯代消費支出額",
+  "source": "r2:app/ranking/laundry-service-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug laundry-service-consumption-expenditure-top10-overlap-prefecture-gap --keys laundry-service-consumption-expenditure --year 2025"
+}

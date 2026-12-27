@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "高等学校費",
+  "source": "r2:app/ranking/high-school-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-expenses-prefecture-similar-pairs-prefecture-gap --keys high-school-expenses-prefecture --year 2022"
+}

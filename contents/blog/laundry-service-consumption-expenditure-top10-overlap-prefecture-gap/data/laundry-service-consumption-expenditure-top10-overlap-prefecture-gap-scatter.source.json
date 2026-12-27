@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "laundry-service-consumption-expenditure",
+  "yKey": "clothing-footwear-expenditure-total",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/laundry-service-consumption-expenditure/values.json × r2:app/ranking/clothing-footwear-expenditure-total/values.json",
+  "label": "洗濯代への支出と被服及び履物費",
+  "pearsonR": 0.6124256718089136,
+  "axes": {
+    "x": {
+      "metricKey": "laundry-service-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "clothing-footwear-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

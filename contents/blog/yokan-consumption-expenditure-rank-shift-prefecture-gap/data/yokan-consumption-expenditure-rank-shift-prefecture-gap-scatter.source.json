@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "yokan-consumption-expenditure",
+  "yKey": "mandarin-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/yokan-consumption-expenditure/values.json × r2:app/ranking/mandarin-consumption-expenditure/values.json",
+  "label": "ようかんへの支出とみかんへの支出",
+  "pearsonR": 0.34372428384803055,
+  "axes": {
+    "x": {
+      "metricKey": "yokan-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mandarin-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
