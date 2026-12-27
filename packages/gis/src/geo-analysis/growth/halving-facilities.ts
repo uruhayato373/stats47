@@ -3,6 +3,8 @@
  *   node --max-old-space-size=8192 --import tsx packages/gis/src/geo-analysis/growth/halving-facilities.ts
  * 施設の代表点から 2km 以内に中心がある 500m 区画 (m500r6-24) の人口を足し、2020 年と 2050 年を比べる。施設は原典の時点のまま。
  */
+import { prefectureAreaCodeOf } from '@stats47/area';
+
 import { PREFS, aggregator, chartData, csv, metres, pct, people, prefecturePoints, readCells, startRun, type Cell, type Sums } from './common';
 import { municipalityRows, writeMetricValues } from './municipalities';
 
@@ -57,7 +59,7 @@ async function main() {
           RADII.forEach((r, n) => { if (d <= r) FIELDS.forEach((k, m) => { sums[n]![m] += c.v[k]!; }); });
         }
     // 病院・診療所は市区町村コードを持たないので、いちばん近い区画の市区町村にする。
-    const city = f.city || nearest.city || `${f.pref}000`;
+    const city = f.city || nearest.city || prefectureAreaCodeOf(f.pref);
     const values: Sums = {};
     RADII.forEach((r, n) => {
       const [a, b, childA, childB] = sums[n]! as [number, number, number, number];

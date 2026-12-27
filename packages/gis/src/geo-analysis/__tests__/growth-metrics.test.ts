@@ -1,3 +1,4 @@
+import { fetchCities, to2DigitPrefCode } from '@stats47/area';
 import { describe, expect, it } from 'vitest';
 
 import { aggregator, meshCenter, metres, nearestPointIndex, type Run } from '../growth/common';
@@ -66,10 +67,9 @@ describe('盛土の面', () => {
 
 describe('municipalityRows', () => {
   // 1 つの県に市区町村の行が 1,500 以上ある全国の集計を小さく作る代わりに、件数の検査が働くことも確かめる。
-  it('政令指定都市は市全体と区の両方に足し、またがる区画は按分せず行の外に置く', async () => {
-    const { fetchCities } = await import('@stats47/area');
+  it('政令指定都市は市全体と区の両方に足し、またがる区画は按分せず行の外に置く', () => {
     const agg = aggregator();
-    for (const c of fetchCities()) if (c.level === '3' || !fetchCities().some((o) => o.prefCode === c.cityCode)) agg.push(c.cityCode.slice(0, 2), c.cityCode, { cells: 30, pop: 100 });
+    for (const c of fetchCities()) if (c.level === '3' || !fetchCities().some((o) => o.prefCode === c.cityCode)) agg.push(to2DigitPrefCode(c.cityCode), c.cityCode, { cells: 30, pop: 100 });
     agg.push('01', '01101_01102', { cells: 1, pop: 7 });
     agg.push('01', '01101_01235', { cells: 1, pop: 5 });
     const { checks, run } = recorder();
@@ -83,10 +83,9 @@ describe('municipalityRows', () => {
     expect(checks.every((c) => c.ok)).toBe(true);
   });
 
-  it('区画が少ない・またがる人口が多い市区町村は順位から外す', async () => {
-    const { fetchCities } = await import('@stats47/area');
+  it('区画が少ない・またがる人口が多い市区町村は順位から外す', () => {
     const agg = aggregator();
-    for (const c of fetchCities()) agg.push(c.cityCode.slice(0, 2), c.cityCode, { cells: c.cityCode === '01202' ? 5 : 30, pop: 100 });
+    for (const c of fetchCities()) agg.push(to2DigitPrefCode(c.cityCode), c.cityCode, { cells: c.cityCode === '01202' ? 5 : 30, pop: 100 });
     agg.push('01', '01203_01204', { cells: 3, pop: 50 });
     const { rows } = municipalityRows(recorder().run, agg, 'pop');
     expect(rows.find((r) => r.code === '01202')!.excluded).toContain('区画が20未満');

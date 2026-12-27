@@ -3,7 +3,7 @@
  *   node --max-old-space-size=8192 --import tsx packages/gis/src/geo-analysis/growth/distance-metrics.ts <hospital|high-school|airport>
  * 500m 区画 (m500r6-24) の中心から最寄りの施設までの直線距離で分ける。施設は原典の時点のまま固定する。
  */
-import { PREFECTURE_COUNT } from '@stats47/area';
+import { PREFECTURE_COUNT, to2DigitPrefCode } from '@stats47/area';
 
 import { PREFS, R2, aggregator, chartData, csv, ensure, nearestPointIndex, pct, people, prefecturePoints, readCells, startRun, verifyNearest, type Run, type Sums } from './common';
 import { municipalityRows, writeMetricValues } from './municipalities';
@@ -40,7 +40,7 @@ async function airports(run: Run): Promise<Facility[]> {
     if (!p.N08_003 || !current(p.N08_015) || String(p.N08_013) !== '1') continue;
     const name = String(p.N08_003);
     flights.set(name, (flights.get(name) ?? new Set()).add(String(p.N08_010)));
-    prefOf.set(name, (prefOf.get(name) ?? new Set()).add(String(p.N08_001).slice(0, 2)));
+    prefOf.set(name, (prefOf.get(name) ?? new Set()).add(to2DigitPrefCode(String(p.N08_001))));
   }
   run.check('空港ごとに定期便の区分が 1 つに決まる', [...flights.values()].every((s) => s.size === 1));
   run.check('空港ごとに県が 1 つに決まる', [...prefOf.values()].every((s) => s.size === 1));

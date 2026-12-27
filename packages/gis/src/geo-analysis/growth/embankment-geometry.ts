@@ -1,4 +1,6 @@
 /** 大規模盛土造成地 (A54-23) の GML の読み取りと、面を格子点に写す処理。 */
+import { to2DigitPrefCode } from '@stats47/area';
+
 import { ensure } from './common';
 
 /** 250m 区画の一辺を 10 等分する (経度 1/3200 度・緯度 1/4800 度。東京付近で約 28m × 23m)。 */
@@ -72,6 +74,6 @@ export function readGml(xml: string): Embankment[] {
   return [...xml.matchAll(/<ksj:LargeScaleFillSlope [^>]*>([\s\S]*?)<\/ksj:LargeScaleFillSlope>/g)].map(([, body]) => {
     const polygons = surfaces.get(/<ksj:bounds xlink:href="#([^"]+)"/.exec(body!)?.[1] ?? '');
     ensure(polygons && polygons.length > 0, '面の無い盛土がある');
-    return { pref: tag(body!, 'prefectureCode').padStart(2, '0'), city: tag(body!, 'administrativeCode'), type: tag(body!, 'fillSlopeClassification'), polygons };
+    return { pref: to2DigitPrefCode(tag(body!, 'prefectureCode')), city: tag(body!, 'administrativeCode'), type: tag(body!, 'fillSlopeClassification'), polygons };
   });
 }

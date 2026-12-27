@@ -2,6 +2,8 @@
  * 地図データと人口を重ねた記事 15 本の、図と事実の指定。6 本の計算がすべて PASS したあとに実行する。
  *   node --import tsx packages/gis/src/geo-analysis/growth/articles.ts [slug …]
  */
+import { prefectureAreaCodeOf } from '@stats47/area';
+
 import { byPrefecture, countCities, num, openEvidence, topCities, writeFacts, writeFigure, type Evidence, type Fact, type Figure, type Item, type Row } from './article-data';
 
 const HOSPITAL = 'geo-large-hospital-distance-prefectures';
@@ -25,7 +27,7 @@ const compared = (e: Evidence) => count('比べた市区町村の数', e.cities.
 /** 県の中でいちばん高い市区町村と低い市区町村の差 (ポイント)。 */
 const gap = (e: Evidence, column: string): Item[] => e.prefectures.rows.map((p) => {
   const values = e.cities.rows.filter((r) => r.code!.startsWith(p.pref!)).map((r) => num(r, column));
-  return { areaCode: `${p.pref}000`, areaName: p.prefName!, value: Math.round((Math.max(...values) - Math.min(...values)) * 10) / 10 };
+  return { areaCode: prefectureAreaCodeOf(p.pref!), areaName: p.prefName!, value: Math.round((Math.max(...values) - Math.min(...values)) * 10) / 10 };
 });
 
 export const ARTICLES: Article[] = [

@@ -6,6 +6,8 @@
  */
 import { spawnSync } from 'node:child_process';
 
+import { PREFECTURE_COUNT } from '@stats47/area';
+
 import { PREFS, aggregator, chartData, csv, ensure, meshCenter, pct, people, prefecturePoints, readCells, startRun, type Sums } from './common';
 import { LAT, LON, ROW, SPLIT, area, fillPoints, insideRing, readGml, type Ring } from './embankment-geometry';
 import { municipalityRows, writeMetricValues } from './municipalities';
@@ -19,7 +21,7 @@ async function main() {
   await run.fetchInput(SOURCE);
   const zip = run.cachePath(SOURCE);
   const entries = spawnSync('unzip', ['-Z1', zip], { encoding: 'utf8' }).stdout.split('\n').filter((n) => /\/A54-23_\d{2}\.xml$/.test(n));
-  run.check('原典 ZIP に 47 県の GML がある', entries.length === 47, { entries: entries.length });
+  run.check('原典 ZIP に 47 県の GML がある', entries.length === PREFECTURE_COUNT, { entries: entries.length });
 
   const covered = new Set<number>();
   const polygons: { rings: Ring[]; west: number; south: number; east: number; north: number; type: string }[] = [];
@@ -49,7 +51,7 @@ async function main() {
       byPref.set(pref, stat);
     }
   }
-  run.check('盛土は 47 県すべてにある', byPref.size === 47, { features, municipalities: cityCodes.size });
+  run.check('盛土は 47 県すべてにある', byPref.size === PREFECTURE_COUNT, { features, municipalities: cityCodes.size });
   const hectares = squareMetres / 10_000;
   // 国土交通省の公表値 (令和 2 年 3 月 51,306 か所・約 10 万 ha、令和 3 年 3 月 50,950 か所・999 市区町村)。
   run.check('面の総面積が公表の約 10 万 ha と 1 割以内', Math.abs(hectares - 100_000) <= 10_000, { hectares: Math.round(hectares) });

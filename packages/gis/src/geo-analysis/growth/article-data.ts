@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { PREFECTURE_COUNT, prefectureAreaCodeOf } from '@stats47/area';
 import { parse } from 'csv-parse/sync';
 
 import { PREFS, ensure, sha256 } from './common';
@@ -26,7 +27,7 @@ export function openEvidence(from: string, outbox = OUTBOX) {
     return { rows: parse(body, { columns: true }) as Row[], sha: sha256(body), file };
   };
   const [prefectures, cities] = [read('prefectures.csv'), read('municipalities.csv')];
-  ensure(prefectures.rows.length === 47, `${from}: 47 県がそろわない`);
+  ensure(prefectures.rows.length === PREFECTURE_COUNT, `${from}: 47 県がそろわない`);
   return {
     from,
     prefectures,
@@ -49,7 +50,7 @@ const ranked = (items: Item[]) => {
 };
 /** 県の列をそのまま 47 県に並べる。 */
 export const byPrefecture = (e: Evidence, column: string, test: (r: Row) => boolean = () => true): Item[] =>
-  e.prefectures.rows.filter(test).map((r) => ({ areaCode: `${r.pref}000`, areaName: r.prefName!, value: num(r, column) }));
+  e.prefectures.rows.filter(test).map((r) => ({ areaCode: prefectureAreaCodeOf(r.pref!), areaName: r.prefName!, value: num(r, column) }));
 /** 県ごとに、条件に合う市区町村を数える。 */
 export const countCities = (e: Evidence, test: (r: Row) => boolean): Item[] =>
   PREFS.map((p) => ({ areaCode: p.areaCode, areaName: p.name, value: e.cities.rows.filter((r) => r.code!.startsWith(p.code) && test(r)).length }));
@@ -75,7 +76,7 @@ export function writeFigure(slug: string, from: string, figure: Figure, outbox =
   };
   const { label, year, unit, subtitle } = figure;
   if (figure.map) {
-    ensure(data.length === 47, `${figure.name}: 地図は 47 県`);
+    ensure(data.length === PREFECTURE_COUNT, `${figure.name}: 地図は 47 県`);
     json(`${figure.name}-tile-grid.json`, { title: label, subtitle, unit, scheme: figure.scheme ?? 'Oranges', legendLabels: ['低い', '高い'], data });
     json(`${figure.name}-tile-grid.source.json`, source);
   }

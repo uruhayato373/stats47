@@ -2,18 +2,18 @@
  * メッシュの集計を、いまの市区町村 (政令指定都市は市全体と行政区の両方) の行にまとめる。
  * 2 つ以上の市区町村にまたがる区画は按分せず、行の外に置いて割合だけ記録する (district-change と同じ扱い)。
  */
-import { buildMunicipalityEntityPolicy, fetchCities, listPublishableMunicipalities } from '@stats47/area';
+import { PREFECTURE_COUNT, buildMunicipalityEntityPolicy, fetchCities, isPrefectureAreaCode, listPublishableMunicipalities, to2DigitPrefCode } from '@stats47/area';
 
 import { add, ensure, people, type Run, type Sums, type aggregator } from './common';
 
 const CITIES = new Map(fetchCities().map((c) => [c.cityCode, c]));
 const MUNICIPALITIES = new Set(listPublishableMunicipalities(buildMunicipalityEntityPolicy()).map((c) => c.code));
 /** 原典は 2023 年時点の区割りなので、浜松市の旧 7 区は市全体にだけ足す。 */
-const FORMER_WARD = /^2213[1-7]$/;
+const FORMER_WARD = new Set(['22131', '22132', '22133', '22134', '22135', '22136', '22137']);
 const parentOf = (code: string) => {
-  if (FORMER_WARD.test(code)) return '22130';
+  if (FORMER_WARD.has(code)) return '22130';
   const parent = CITIES.get(code)?.prefCode;
-  return parent && !parent.endsWith('000') ? parent : null;
+  return parent && !isPrefectureAreaCode(parent) ? parent : null;
 };
 
 export const MIN_CELLS = 20;
@@ -60,7 +60,7 @@ export function municipalityRows(run: Run, agg: ReturnType<typeof aggregator>, b
       spanningShare >= MAX_SPANNING_SHARE ? 'またがる区画の人口が2割以上' : '',
     ].filter(Boolean).join('・');
     const city = CITIES.get(code)!;
-    return { code, name: city.cityName, pref: code.slice(0, 2), ward: parentOf(code) !== null, municipality: MUNICIPALITIES.has(code), sums, spanningShare: Math.round(spanningShare * 1000) / 1000, excluded };
+    return { code, name: city.cityName, pref: to2DigitPrefCode(code), ward: parentOf(code) !== null, municipality: MUNICIPALITIES.has(code), sums, spanningShare: Math.round(spanningShare * 1000) / 1000, excluded };
   }).sort((a, b) => a.code.localeCompare(b.code));
   ensure(rows.length > 1500, '市区町村の行が少なすぎる');
   // 市区町村 (行政区を除く) の和 + またがる区画 + 名称の無いコード = 全国。
@@ -85,7 +85,7 @@ export function writeMetricValues(
   cities: { rows: MunicipalityRow[]; value: (sums: Sums) => number | null }
 ) {
   const values = cities.rows.filter((r) => r.municipality).map((r) => ({ areaCode: r.code, value: cities.value(r.sums), excluded: r.excluded }));
-  run.check(`${metricKey}: 47 県と市区町村の値が 0〜100% に入る`, prefectures.length === 47 && [...prefectures, ...values.filter((v) => !v.excluded)].every((v) => v.value !== null && v.value >= 0 && v.value <= 100));
+  run.check(`${metricKey}: 47 県と市区町村の値が 0〜100% に入る`, prefectures.length === PREFECTURE_COUNT && [...prefectures, ...values.filter((v) => !v.excluded)].every((v) => v.value !== null && v.value >= 0 && v.value <= 100));
   run.write('evidence/metric-values.json', {
     metricKey, year,
     prefectures,
