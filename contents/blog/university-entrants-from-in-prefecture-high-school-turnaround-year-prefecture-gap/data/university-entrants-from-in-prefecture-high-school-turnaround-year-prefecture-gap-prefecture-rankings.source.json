@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "university-entrants-from-in-prefecture-high-school",
+  "year": "2024",
+  "unit": "人",
+  "label": "当該県の高校出身者である大学入学者数",
+  "source": "r2:app/ranking/university-entrants-from-in-prefecture-high-school/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug university-entrants-from-in-prefecture-high-school-turnaround-year-prefecture-gap --keys university-entrants-from-in-prefecture-high-school --year 2024"
+}

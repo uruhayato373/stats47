@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "japan-health-insurance-society-medical-expense-per-person-total",
+      "year": "2009",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "japan-health-insurance-society-medical-expense-per-person-total",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "2023 − 2009",
+  "label": "全国健康保険協会管掌健康保険1人当たり医療費の増減",
+  "unit": "円",
+  "year": "2023"
+}

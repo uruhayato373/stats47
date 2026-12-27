@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "hospital-bed-count-public-medical-institutions",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    },
+    {
+      "rankingKey": "hospital-bed-count-public-medical-institutions",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "病院病床数の増減率",
+  "unit": "％",
+  "year": "2023"
+}
