@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sex-ratio-total",
+  "yKey": "sex-old-population-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": " × ",
+  "source": "r2:app/ranking/sex-ratio-total/values.json × r2:app/ranking/sex-old-population-ratio/values.json",
+  "label": "人口性比（総人口）と人口性比（老年人口）",
+  "pearsonR": 0.8814541319399326,
+  "axes": {
+    "x": {
+      "metricKey": "sex-ratio-total",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sex-old-population-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

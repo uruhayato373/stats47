@@ -2643,3 +2643,15 @@ b1000-g19-a1-12271021,2026-12-27,health-checkup-daily-snacking-rate-rank-shift-p
 b1000-g19-a1-12271021,2026-12-27,housing-expenditure-ratio-multi-person-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39339,13675,0.2941,pass,PASS,91
 b1000-g19-a1-12271021,2026-12-27,household-survey-housing-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37650,16418,0.3148,pass,REVISE,122
 b1000-g19-a1-12271021,2026-12-27,investment-expenditure-municipal-rank-shift-basics,claude-sonnet,claude-sonnet,low,4,2,61912,25156,0.4992,pass,PASS,181
+b1000-g19-a2-12271029,2026-12-27,lesson-fees-group-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38060,10321,0.2554,pass,REVISE,73
+b1000-g19-a2-12271029,2026-12-27,medical-welfare-private-employees-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37116,11375,0.2622,pass,REVISE,81
+b1000-g19-a2-12271029,2026-12-27,kindergarten-education-cost-per-student-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36126,12405,0.2685,pass,PASS,89
+b1000-g19-a2-12271029,2026-12-27,population-aged-4-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,18757,5994,0.1350,reject,,44
+b1000-g19-a2-12271029,2026-12-27,nursery-type-ece-center-enrolled-children-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37810,9967,0.2509,pass,REVISE,72
+b1000-g19-a2-12271029,2026-12-27,mining-private-employees-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,2,60314,17070,0.4119,pass,PASS,121
+b1000-g19-a2-12271029,2026-12-27,population-aged-60-plus-male-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33319,16451,0.2978,pass,PASS,122
+b1000-g19-a2-12271029,2026-12-27,private-employees-size-1-4-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,54234,16259,0.3795,pass,REVISE,110
+b1000-g19-a2-12271029,2026-12-27,population-aged-5-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,40799,24067,0.4038,pass,PASS,176
+b1000-g19-a2-12271029,2026-12-27,sanitation-total-population-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,35803,8932,0.2325,pass,REVISE,64
+b1000-g19-a2-12271029,2026-12-27,sex-ratio-total-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35467,10380,0.2457,pass,PASS,80
+b1000-g19-a2-12271029,2026-12-27,total-production-in-the-prefecture-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,37891,19134,0.3429,pass,PASS,143

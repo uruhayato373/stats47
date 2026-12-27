@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mining-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数",
+  "source": "r2:app/ranking/mining-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mining-private-employees-top10-overlap-prefecture-gap --keys mining-private-employees --year 2021"
+}

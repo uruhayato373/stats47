@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-production-in-the-prefecture",
+  "year": "2021",
+  "unit": "百万円",
+  "label": "県内総生産額",
+  "source": "r2:app/ranking/total-production-in-the-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-production-in-the-prefecture-top10-overlap-basics --keys total-production-in-the-prefecture --year 2021"
+}
