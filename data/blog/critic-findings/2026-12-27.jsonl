@@ -19068,3 +19068,5 @@
 {"key":"3a34f3a3dc1c662c","date":"2026-12-27","slug":"median-age-rank-shift-prefecture-gap","mode":null,"verdict":"REVISE","severity":"MAJOR","type":"structure","summary":"節見出し「順位の差で見る例外: 東京都と高知県、沖縄県と佐賀県」は、本文の「順位差が大きいことは、例外の印ではなく、傾向が強く出た県の印です」と矛盾します。"}
 {"key":"4a1c396590d5542b","date":"2026-12-27","slug":"median-age-rank-shift-prefecture-gap","mode":null,"verdict":"REVISE","severity":"MAJOR","type":"structure","summary":"導入の「傾向から外れる県も人口の少ない側と中位の側にあります」は、本文と合いません。"}
 {"key":"06c4f0a2b7a24ace","date":"2026-12-27","slug":"median-age-rank-shift-prefecture-gap","mode":null,"verdict":"REVISE","severity":"MAJOR","type":"value","summary":"「データについて」の「年齢中位数は表示を小数第2位に丸めた値です」は、本文の値と食い違います。"}
+{"key":"48f6a1e150cb45bb","date":"2026-12-27","slug":"nhi-insured-persons-municipal-per-capita-prefecture-gap","mode":null,"verdict":"REVISE","severity":"BLOCK","type":"value","summary":"「同じ人口当たりの上位でも、総数では300位台から990位台まで幅があります」は、本文中の順位と合いません。"}
+{"key":"d89b2d0e6f7edc27","date":"2026-12-27","slug":"nhi-insured-persons-municipal-per-capita-prefecture-gap","mode":null,"verdict":"REVISE","severity":"MAJOR","type":"reader-value","summary":"第1節で図の外に出ているのは、中央値との比較くらいです。"}
