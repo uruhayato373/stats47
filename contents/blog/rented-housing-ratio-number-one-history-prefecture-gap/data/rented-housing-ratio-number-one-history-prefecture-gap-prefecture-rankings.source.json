@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rented-housing-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "借家比率",
+  "source": "r2:app/ranking/rented-housing-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rented-housing-ratio-number-one-history-prefecture-gap --keys rented-housing-ratio --year 2023"
+}

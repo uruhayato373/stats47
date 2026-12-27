@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-casualties",
+  "year": "2023",
+  "unit": "人",
+  "label": "火災死傷者数",
+  "source": "r2:app/ranking/fire-casualties/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-casualties-peak-year-prefecture-gap --keys fire-casualties --year 2023"
+}

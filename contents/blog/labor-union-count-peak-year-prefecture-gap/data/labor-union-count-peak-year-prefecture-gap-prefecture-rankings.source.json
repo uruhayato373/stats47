@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "labor-union-count",
+  "year": "2024",
+  "unit": "件",
+  "label": "労働組合数",
+  "source": "r2:app/ranking/labor-union-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug labor-union-count-peak-year-prefecture-gap --keys labor-union-count --year 2024"
+}

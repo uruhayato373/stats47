@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "園"
+    },
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "園"
+    }
+  ],
+  "formula": "(2024 − 1975) ÷ 1975 × 100",
+  "label": "幼稚園数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

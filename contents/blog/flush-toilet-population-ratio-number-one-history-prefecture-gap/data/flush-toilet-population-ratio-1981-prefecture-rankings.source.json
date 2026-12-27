@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "flush-toilet-population-ratio",
+  "year": "1981",
+  "unit": "％",
+  "label": "水洗化人口比率",
+  "source": "r2:app/ranking/flush-toilet-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug flush-toilet-population-ratio-number-one-history-prefecture-gap --keys flush-toilet-population-ratio --year 1981"
+}

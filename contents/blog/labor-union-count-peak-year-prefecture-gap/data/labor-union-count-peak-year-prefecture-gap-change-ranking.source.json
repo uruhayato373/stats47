@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "labor-union-count",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "labor-union-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2024 − 1975) ÷ 1975 × 100",
+  "label": "労働組合数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

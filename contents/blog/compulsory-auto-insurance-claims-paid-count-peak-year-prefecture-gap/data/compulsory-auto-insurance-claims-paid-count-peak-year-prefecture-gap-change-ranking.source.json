@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "compulsory-auto-insurance-claims-paid-count",
+      "year": "1994",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "compulsory-auto-insurance-claims-paid-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2023 − 1994) ÷ 1994 × 100",
+  "label": "自動車損害賠償責任保険保険金支払件数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "compulsory-auto-insurance-claims-paid-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "自動車損害賠償責任保険保険金支払件数",
+  "source": "r2:app/ranking/compulsory-auto-insurance-claims-paid-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug compulsory-auto-insurance-claims-paid-count-peak-year-prefecture-gap --keys compulsory-auto-insurance-claims-paid-count --year 2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "long-absence-middle-school-illness-per-1000",
+      "year": "1991",
+      "sourceName": "社会・人口統計体系",
+      "unit": "生徒千対"
+    },
+    {
+      "rankingKey": "long-absence-middle-school-illness-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "生徒千対"
+    }
+  ],
+  "formula": "(2023 − 1991) ÷ 1991 × 100",
+  "label": "病気による中学校長期欠席生徒比率の増減率",
+  "unit": "％",
+  "year": "2023"
+}

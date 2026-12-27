@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "compulsory-auto-insurance-private-car-claims-paid-count",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "compulsory-auto-insurance-private-car-claims-paid-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "自賠責保険（自家用車）の支払件数の増減率",
+  "unit": "％",
+  "year": "2023"
+}
