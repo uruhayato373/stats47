@@ -8,7 +8,7 @@ import { PREFECTURE_COUNT } from '@stats47/area';
 import { PREFS, R2, aggregator, chartData, csv, ensure, nearestPointIndex, pct, people, prefecturePoints, readCells, startRun, verifyNearest, type Run, type Sums } from './common';
 import { municipalityRows, writeMetricValues } from './municipalities';
 
-interface Facility { x: number; y: number; name: string }
+interface Facility { x: number; y: number; name: string; pref: string }
 interface Spec {
   slug: string;
   metricKey: string;
@@ -35,13 +35,16 @@ async function airports(run: Run): Promise<Facility[]> {
   const [tx, ty] = t.transform?.translate ?? [0, 0];
   const current = (value: unknown) => String(value) === '9999';
   const flights = new Map<string, Set<string>>();
+  const prefOf = new Map<string, Set<string>>();
   for (const { properties: p } of all) {
     if (!p.N08_003 || !current(p.N08_015) || String(p.N08_013) !== '1') continue;
     const name = String(p.N08_003);
     flights.set(name, (flights.get(name) ?? new Set()).add(String(p.N08_010)));
+    prefOf.set(name, (prefOf.get(name) ?? new Set()).add(String(p.N08_001).slice(0, 2)));
   }
   run.check('空港ごとに定期便の区分が 1 つに決まる', [...flights.values()].every((s) => s.size === 1));
-  const points = new Map<string, Facility>();
+  run.check('空港ごとに県が 1 つに決まる', [...prefOf.values()].every((s) => s.size === 1));
+  const points = new Map<string, Omit<Facility, 'pref'>>();
   for (const g of all) {
     const p = g.properties;
     if (g.type !== 'Point' || !p.N08_019 || !current(p.N08_023) || String(p.N08_021) !== '1') continue;
@@ -51,7 +54,7 @@ async function airports(run: Run): Promise<Facility[]> {
   const scheduled = [...flights].filter(([, s]) => s.has('1') || s.has('2')).map(([name]) => name);
   const missing = scheduled.filter((name) => !points.has(name));
   run.check('定期便のある空港すべてに標点がある', missing.length === 0, { scheduled: scheduled.length, withoutFlights: flights.size - scheduled.length, missing });
-  return scheduled.map((name) => points.get(name)!);
+  return scheduled.map((name) => ({ ...points.get(name)!, pref: [...prefOf.get(name)!][0]! }));
 }
 
 const SPECS: Record<string, Spec> = {
@@ -70,7 +73,7 @@ const SPECS: Record<string, Spec> = {
       const all = (await prefecturePoints(run, 'P04', '20')).filter((f) => Number(f.p.facilityType) === 1);
       const large = all.filter((f) => Number(f.p.beds) >= 200);
       run.check('病院の病床数がすべて正の数', all.every((f) => Number(f.p.beds) > 0), { hospitals: all.length, large: large.length });
-      return large.map((f) => ({ x: f.x, y: f.y, name: String(f.p.facilityName) }));
+      return large.map((f) => ({ x: f.x, y: f.y, name: String(f.p.facilityName), pref: f.pref }));
     },
   },
   'high-school': {
@@ -88,7 +91,7 @@ const SPECS: Record<string, Spec> = {
       const schools = (await prefecturePoints(run, 'P29', '23')).filter((f) => ['16003', '16004'].includes(String(f.p.P29_003)));
       const open = schools.filter((f) => String(f.p.P29_007) !== '2');
       run.check('高校・中等教育学校が 47 県すべてにある', new Set(open.map((f) => f.pref)).size === PREFECTURE_COUNT, { schools: schools.length, open: open.length });
-      return open.map((f) => ({ x: f.x, y: f.y, name: String(f.p.P29_004) }));
+      return open.map((f) => ({ x: f.x, y: f.y, name: String(f.p.P29_004), pref: f.pref }));
     },
   },
   airport: {
@@ -166,14 +169,15 @@ async function main() {
     ...Object.fromEntries(spec.others.flatMap((f) => [[`${f}`, people(s[f]!)], [`far_${f}`, people(s[`far${main}_${f}`]!)], [`farPct_${f}`, pct(s[`far${main}_${f}`]!, s[f]!)]])),
   });
   const share = (s: Sums) => (s[spec.base] === 0 ? null : Number(((s[`far${main}_${spec.base}`]! / s[spec.base]!) * 100).toFixed(3)));
-  const top = (area: string, n: number) => {
-    const m = [...byFacility.get(area)!].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-    const total = m.reduce((s, [, v]) => s + v, 0);
-    return m.slice(0, n).map(([name, v]) => `${name} ${((v / total) * 100).toFixed(1)}%`).join(' / ');
-  };
+  const facilitiesIn = (pref: string) => facilities.filter((f) => f.pref === pref).length;
   const { rows: cities, unnamedPopulation } = municipalityRows(run, agg, spec.base);
-  run.write('evidence/prefectures.csv', csv(PREFS.map((p) => ({ pref: p.code, prefName: p.name, ...view(agg.byPref.get(p.code)!), ...(facilities.length < 200 ? { nearest: top(p.code, 5) } : {}) }))));
+  run.write('evidence/prefectures.csv', csv(PREFS.map((p) => ({ pref: p.code, prefName: p.name, ...view(agg.byPref.get(p.code)!), facilities: facilitiesIn(p.code) }))));
   run.write('evidence/municipalities.csv', csv(cities.map((c) => ({ code: c.code, name: c.name, ward: c.ward ? 1 : 0, municipality: c.municipality ? 1 : 0, excluded: c.excluded, spanningShare: c.spanningShare, cells: c.sums.cells, ...view(c.sums) }))));
+  // 数の少ない施設 (空港) は、県ごとにどの施設がいちばん近い人が何割いるかも残す。
+  if (facilities.length < 200)
+    run.write('evidence/nearest.csv', csv(PREFS.flatMap((p) => [...byFacility.get(p.code)!].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([name, v]) => ({
+      pref: p.code, prefName: p.name, facility: name, population: people(v), sharePct: pct(v, agg.byPref.get(p.code)![spec.base]!),
+    })))));
   run.write('evidence/summary.json', {
     metricKey: spec.metricKey, formula: spec.formula, facilities: facilities.length, populatedCells: seen,
     national: view(agg.national),
