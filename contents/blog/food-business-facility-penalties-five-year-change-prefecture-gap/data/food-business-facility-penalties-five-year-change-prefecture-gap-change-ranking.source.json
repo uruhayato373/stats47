@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "food-business-facility-penalties",
+      "year": "2015",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "food-business-facility-penalties",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "2020 − 2015",
+  "label": "食品営業施設処分件数の増減",
+  "unit": "件",
+  "year": "2020"
+}

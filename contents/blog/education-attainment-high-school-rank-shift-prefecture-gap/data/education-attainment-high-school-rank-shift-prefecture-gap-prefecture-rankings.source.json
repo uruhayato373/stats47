@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-attainment-high-school",
+  "year": "2020",
+  "unit": "人",
+  "label": "最終学歴人口",
+  "source": "r2:app/ranking/education-attainment-high-school/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-attainment-high-school-rank-shift-prefecture-gap --keys education-attainment-high-school --year 2020"
+}

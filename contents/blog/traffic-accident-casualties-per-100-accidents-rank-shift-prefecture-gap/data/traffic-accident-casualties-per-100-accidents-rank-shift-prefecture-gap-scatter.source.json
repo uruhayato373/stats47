@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "traffic-accident-casualties-per-100-accidents",
+  "yKey": "traffic-accident-deaths-per-100-accidents",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/traffic-accident-casualties-per-100-accidents/values.json × r2:app/ranking/traffic-accident-deaths-per-100-accidents/values.json",
+  "label": "交通事故死傷者数と交通事故死者数",
+  "pearsonR": -0.20571319062210486,
+  "axes": {
+    "x": {
+      "metricKey": "traffic-accident-casualties-per-100-accidents",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "traffic-accident-deaths-per-100-accidents",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}
