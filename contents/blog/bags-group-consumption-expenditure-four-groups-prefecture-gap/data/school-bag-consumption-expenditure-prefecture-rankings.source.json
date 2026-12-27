@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "school-bag-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "通学用かばん消費支出額",
+  "source": "r2:app/ranking/school-bag-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bags-group-consumption-expenditure-four-groups-prefecture-gap --keys school-bag-consumption-expenditure --year 2025"
+}

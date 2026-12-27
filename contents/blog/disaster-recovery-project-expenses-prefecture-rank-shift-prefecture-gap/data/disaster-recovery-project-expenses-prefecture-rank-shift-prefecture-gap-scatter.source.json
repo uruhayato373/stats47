@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "disaster-recovery-project-expenses-prefecture",
+  "yKey": "disaster-recovery-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/disaster-recovery-project-expenses-prefecture/values.json × r2:app/ranking/disaster-recovery-expenditure-ratio-pref-finance/values.json",
+  "label": "災害復旧事業費と災害復旧費割合",
+  "pearsonR": 0.9470019986086593,
+  "axes": {
+    "x": {
+      "metricKey": "disaster-recovery-project-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "disaster-recovery-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

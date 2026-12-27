@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mens-sweater-consumption-quantity",
+  "year": "2025",
+  "unit": "枚",
+  "label": "男子用セーター購入数量",
+  "source": "r2:app/ranking/mens-sweater-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mens-sweater-consumption-quantity-rank-shift-prefecture-gap --keys mens-sweater-consumption-quantity --year 2025"
+}

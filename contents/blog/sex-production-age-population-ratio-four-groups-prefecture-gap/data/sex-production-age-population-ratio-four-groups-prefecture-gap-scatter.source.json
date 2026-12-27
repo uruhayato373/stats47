@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sex-production-age-population-ratio",
+  "yKey": "crude-birth-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": " × 人口千対",
+  "source": "r2:app/ranking/sex-production-age-population-ratio/values.json × r2:app/ranking/crude-birth-rate/values.json",
+  "label": "人口性比と粗出生率",
+  "pearsonR": -0.26728484960776094,
+  "axes": {
+    "x": {
+      "metricKey": "sex-production-age-population-ratio",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "crude-birth-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

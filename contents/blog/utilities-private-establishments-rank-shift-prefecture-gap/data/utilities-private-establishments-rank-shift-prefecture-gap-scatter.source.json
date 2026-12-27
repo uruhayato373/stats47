@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "utilities-private-establishments",
+  "yKey": "utilities-private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/utilities-private-establishments/values.json × r2:app/ranking/utilities-private-employees/values.json",
+  "label": "事業所数と従業者数",
+  "pearsonR": 0.9066885036975891,
+  "axes": {
+    "x": {
+      "metricKey": "utilities-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "utilities-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

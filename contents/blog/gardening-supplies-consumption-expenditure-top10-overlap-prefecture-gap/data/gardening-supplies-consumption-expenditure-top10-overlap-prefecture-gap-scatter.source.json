@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "gardening-supplies-consumption-expenditure",
+  "yKey": "recreational-goods-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/gardening-supplies-consumption-expenditure/values.json × r2:app/ranking/recreational-goods-group-consumption-expenditure/values.json",
+  "label": "園芸用品への支出と教養娯楽用品への支出",
+  "pearsonR": 0.2695418901214872,
+  "axes": {
+    "x": {
+      "metricKey": "gardening-supplies-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "recreational-goods-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

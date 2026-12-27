@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "foreign-resident-count-usa",
+  "yKey": "foreign-resident-count",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/foreign-resident-count-usa/values.json × r2:app/ranking/foreign-resident-count/values.json",
+  "label": "外国人人口（米国籍）と外国人人口（総数）",
+  "pearsonR": 0.8887881651179823,
+  "axes": {
+    "x": {
+      "metricKey": "foreign-resident-count-usa",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "foreign-resident-count",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

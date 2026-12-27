@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "amusement-industry-employees",
+  "yKey": "private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/amusement-industry-employees/values.json × r2:app/ranking/private-employees/values.json",
+  "label": "娯楽業の従業者数と従業者数",
+  "pearsonR": 0.9620633869286485,
+  "axes": {
+    "x": {
+      "metricKey": "amusement-industry-employees",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prefectural-general-administration-staff",
+  "year": "2024",
+  "unit": "人",
+  "label": "一般行政部門職員数",
+  "source": "r2:app/ranking/prefectural-general-administration-staff/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-enterprise-accounting-staff-similar-pairs-prefecture-gap --keys prefectural-general-administration-staff --year 2024"
+}

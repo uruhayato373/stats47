@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "meal-charges-group-consumption-expenditure",
+  "yKey": "sushi-dining-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/meal-charges-group-consumption-expenditure/values.json × r2:app/ranking/sushi-dining-consumption-expenditure/values.json",
+  "label": "食事代への支出とすし(外食)への支出",
+  "pearsonR": 0.5391706185533474,
+  "axes": {
+    "x": {
+      "metricKey": "meal-charges-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sushi-dining-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

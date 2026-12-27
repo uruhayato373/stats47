@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "finance-insurance-private-sales",
+  "yKey": "agriculture-forestry-fisheries-private-sales",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/finance-insurance-private-sales/values.json × r2:app/ranking/agriculture-forestry-fisheries-private-sales/values.json",
+  "label": "売上金額（民営・金融業、保険業）と売上金額（民営・農林漁業）",
+  "pearsonR": -0.0351875601590537,
+  "axes": {
+    "x": {
+      "metricKey": "finance-insurance-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "agriculture-forestry-fisheries-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

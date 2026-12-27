@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "skirt-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "スカート消費支出額",
+  "source": "r2:app/ranking/skirt-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug womens-clothing-consumption-expenditure-rank-shift-prefecture-gap --keys skirt-consumption-expenditure --year 2025"
+}

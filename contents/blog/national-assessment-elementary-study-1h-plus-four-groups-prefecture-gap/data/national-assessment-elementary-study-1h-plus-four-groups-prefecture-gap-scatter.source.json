@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-assessment-elementary-study-1h-plus-rate",
+  "yKey": "national-assessment-elementary-breakfast-rate",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/national-assessment-elementary-study-1h-plus-rate/values.json × r2:app/ranking/national-assessment-elementary-breakfast-rate/values.json",
+  "label": "平日に1時間以上勉強する小学生の割合と朝食を毎日食べている小学生の割合",
+  "pearsonR": 0.2367318359881982,
+  "axes": {
+    "x": {
+      "metricKey": "national-assessment-elementary-study-1h-plus-rate",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-assessment-elementary-breakfast-rate",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

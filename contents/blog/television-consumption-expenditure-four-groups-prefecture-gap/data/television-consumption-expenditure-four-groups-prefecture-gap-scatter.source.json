@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "television-consumption-expenditure",
+  "yKey": "cable-tv-fee-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/television-consumption-expenditure/values.json × r2:app/ranking/cable-tv-fee-consumption-expenditure/values.json",
+  "label": "テレビへの支出とケーブルテレビ放送受信料への支出",
+  "pearsonR": -0.06849311722841464,
+  "axes": {
+    "x": {
+      "metricKey": "television-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cable-tv-fee-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

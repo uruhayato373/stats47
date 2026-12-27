@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ambulance-transported-other",
+  "year": "2024",
+  "unit": "人",
+  "label": "救急搬送人員（その他）",
+  "source": "r2:app/ranking/ambulance-transported-other/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ambulance-transported-other-four-groups-prefecture-gap --keys ambulance-transported-other --year 2024"
+}

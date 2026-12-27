@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-golf",
+  "year": "2021",
+  "unit": "％",
+  "label": "ゴルフの行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-golf/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-ground-golf-top10-overlap-prefecture-gap --keys sports-participation-rate-golf --year 2021"
+}

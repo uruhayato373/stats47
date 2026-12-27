@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ambulance-transported-other",
+  "yKey": "ambulance-transported-severe",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/ambulance-transported-other/values.json × r2:app/ranking/ambulance-transported-severe/values.json",
+  "label": "救急搬送人員（その他）と救急搬送人員（重症）",
+  "pearsonR": 0.04629122994474562,
+  "axes": {
+    "x": {
+      "metricKey": "ambulance-transported-other",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ambulance-transported-severe",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "utilities-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数",
+  "source": "r2:app/ranking/utilities-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug utilities-private-establishments-rank-shift-prefecture-gap --keys utilities-private-employees --year 2021"
+}

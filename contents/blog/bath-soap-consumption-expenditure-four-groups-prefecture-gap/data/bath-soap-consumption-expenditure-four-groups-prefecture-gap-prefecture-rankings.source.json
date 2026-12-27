@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bath-soap-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "浴用・洗顔石けん消費支出額",
+  "source": "r2:app/ranking/bath-soap-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bath-soap-consumption-expenditure-four-groups-prefecture-gap --keys bath-soap-consumption-expenditure --year 2025"
+}

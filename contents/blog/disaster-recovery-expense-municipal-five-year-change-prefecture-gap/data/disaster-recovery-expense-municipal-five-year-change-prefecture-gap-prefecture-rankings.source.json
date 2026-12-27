@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disaster-recovery-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "災害復旧費",
+  "source": "r2:app/ranking/disaster-recovery-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disaster-recovery-expense-municipal-five-year-change-prefecture-gap --keys disaster-recovery-expense-municipal --year 2022"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mens-pants-consumption-quantity",
+  "year": "2025",
+  "unit": "本",
+  "label": "男子用ズボン購入数量",
+  "source": "r2:app/ranking/mens-pants-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mens-pants-consumption-quantity-top10-overlap-prefecture-gap --keys mens-pants-consumption-quantity --year 2025"
+}

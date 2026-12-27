@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "professional-services-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数",
+  "source": "r2:app/ranking/professional-services-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug professional-services-private-employees-similar-pairs-prefecture-gap --keys professional-services-private-employees --year 2021"
+}

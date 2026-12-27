@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mens-pants-consumption-quantity",
+  "yKey": "mens-clothing-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "本 × 円",
+  "source": "r2:app/ranking/mens-pants-consumption-quantity/values.json × r2:app/ranking/mens-clothing-consumption-expenditure/values.json",
+  "label": "男子用ズボン購入数量と男子用洋服への支出",
+  "pearsonR": 0.47403346020204673,
+  "axes": {
+    "x": {
+      "metricKey": "mens-pants-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mens-clothing-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

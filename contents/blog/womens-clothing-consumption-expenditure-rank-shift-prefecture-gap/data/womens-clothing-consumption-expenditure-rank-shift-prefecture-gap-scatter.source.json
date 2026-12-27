@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "womens-clothing-consumption-expenditure",
+  "yKey": "skirt-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/womens-clothing-consumption-expenditure/values.json × r2:app/ranking/skirt-consumption-expenditure/values.json",
+  "label": "婦人用洋服への支出とスカートへの支出",
+  "pearsonR": 0.3068219478834821,
+  "axes": {
+    "x": {
+      "metricKey": "womens-clothing-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "skirt-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sex-production-age-population-ratio",
+  "year": "2023",
+  "unit": "",
+  "label": "人口性比",
+  "source": "r2:app/ranking/sex-production-age-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sex-production-age-population-ratio-four-groups-prefecture-gap --keys sex-production-age-population-ratio --year 2023"
+}

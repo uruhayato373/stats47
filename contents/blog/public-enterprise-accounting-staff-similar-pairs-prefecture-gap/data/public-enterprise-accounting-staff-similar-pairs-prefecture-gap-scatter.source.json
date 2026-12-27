@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-enterprise-accounting-staff",
+  "yKey": "prefectural-general-administration-staff",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/public-enterprise-accounting-staff/values.json × r2:app/ranking/prefectural-general-administration-staff/values.json",
+  "label": "公営企業等会計部門職員数と一般行政部門職員数",
+  "pearsonR": 0.7744536009829395,
+  "axes": {
+    "x": {
+      "metricKey": "public-enterprise-accounting-staff",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "prefectural-general-administration-staff",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

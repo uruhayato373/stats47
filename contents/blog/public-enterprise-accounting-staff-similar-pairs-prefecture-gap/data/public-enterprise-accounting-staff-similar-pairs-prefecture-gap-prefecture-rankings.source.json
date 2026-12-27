@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-enterprise-accounting-staff",
+  "year": "2024",
+  "unit": "人",
+  "label": "公営企業等会計部門職員数",
+  "source": "r2:app/ranking/public-enterprise-accounting-staff/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-enterprise-accounting-staff-similar-pairs-prefecture-gap --keys public-enterprise-accounting-staff --year 2024"
+}

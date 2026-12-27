@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bath-soap-consumption-expenditure",
+  "yKey": "soap-cosmetics-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/bath-soap-consumption-expenditure/values.json × r2:app/ranking/soap-cosmetics-group-consumption-expenditure/values.json",
+  "label": "浴用・洗顔石けんへの支出と石けん類・化粧品への支出",
+  "pearsonR": 0.6503956353273203,
+  "axes": {
+    "x": {
+      "metricKey": "bath-soap-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "soap-cosmetics-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commerce-industry-expense-municipal",
+  "yKey": "housing-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/commerce-industry-expense-municipal/values.json × r2:app/ranking/housing-expense-municipal/values.json",
+  "label": "商工費と住宅費",
+  "pearsonR": 0.7015649881840569,
+  "axes": {
+    "x": {
+      "metricKey": "commerce-industry-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "housing-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

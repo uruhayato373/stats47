@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "exclusive-residential-dwellings",
+  "yKey": "detached-houses",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/exclusive-residential-dwellings/values.json × r2:app/ranking/detached-houses/values.json",
+  "label": "専用住宅数と一戸建住宅数",
+  "pearsonR": 0.9328246070537012,
+  "axes": {
+    "x": {
+      "metricKey": "exclusive-residential-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "detached-houses",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
