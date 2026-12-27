@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "domestic-services-group-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "家事サービス消費支出額",
+  "source": "r2:app/ranking/domestic-services-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug domestic-services-group-consumption-expenditure-top10-overlap-prefecture-gap --keys domestic-services-group-consumption-expenditure --year 2025"
+}
