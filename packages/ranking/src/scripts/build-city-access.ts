@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import { SITE } from '@stats47/types';
 import { parse } from 'csv-parse/sync';
 
+import { datasetPath } from '../../../../config/datasets.mjs';
 import { buildCityAccess, type CityAccessSource } from '../municipalities/build-city-access';
 import { parseCityAccessSnapshot } from '../repositories/schemas/city-access.schema';
 import { cityAccessKeyPath } from '../types/city-access';
@@ -33,7 +34,7 @@ const table = async (slug: string, file: string) => parse(await read(slug, file)
 
 /** 空港の正式名に、台帳の通称を括弧で添える (例: 東京国際空港（羽田空港）)。空港の県別ページと同じ台帳を読む。 */
 function withCommonName(rows: Record<string, string>[]): Record<string, string>[] {
-  const ledger = JSON.parse(readFileSync(path.join(REPO_ROOT, 'data/geo/infra-history/networks.json'), 'utf8')) as { networks: { key: string; commonNames?: Record<string, string> }[] };
+  const ledger = JSON.parse(readFileSync(path.join(REPO_ROOT, datasetPath('geo.infra-history-networks')), 'utf8')) as { networks: { key: string; commonNames?: Record<string, string> }[] };
   const names = ledger.networks.find((network) => network.key === 'airport')?.commonNames ?? {};
   return rows.map((row) => (names[row.facility!] ? { ...row, facility: `${row.facility}（${names[row.facility!]}）` } : row));
 }
