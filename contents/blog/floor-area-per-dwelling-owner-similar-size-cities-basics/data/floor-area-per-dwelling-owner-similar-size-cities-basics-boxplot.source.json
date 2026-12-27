@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ2"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2023",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "持ち家住宅の延べ面積の人口規模別の分布",
+  "unit": "ｍ2",
+  "year": "2023"
+}
