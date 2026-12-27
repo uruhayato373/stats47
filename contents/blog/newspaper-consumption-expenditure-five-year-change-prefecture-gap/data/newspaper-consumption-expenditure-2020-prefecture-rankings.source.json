@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "newspaper-consumption-expenditure",
+  "year": "2020",
+  "unit": "円",
+  "label": "新聞消費支出額",
+  "source": "r2:app/ranking/newspaper-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug newspaper-consumption-expenditure-five-year-change-prefecture-gap --keys newspaper-consumption-expenditure --year 2020"
+}

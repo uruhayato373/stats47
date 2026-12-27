@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "single-person-household-old-population-ratio",
+  "yKey": "ratio-never-married-15-plus",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/single-person-household-old-population-ratio/values.json × r2:app/ranking/ratio-never-married-15-plus/values.json",
+  "label": "65歳以上世帯員の単独世帯の割合と未婚者割合",
+  "pearsonR": -0.481525156561372,
+  "axes": {
+    "x": {
+      "metricKey": "single-person-household-old-population-ratio",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ratio-never-married-15-plus",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

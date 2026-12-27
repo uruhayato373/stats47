@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sugar-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "砂糖消費量",
+  "source": "r2:app/ranking/sugar-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sugar-consumption-expenditure-top10-overlap-prefecture-gap --keys sugar-consumption-quantity --year 2025"
+}

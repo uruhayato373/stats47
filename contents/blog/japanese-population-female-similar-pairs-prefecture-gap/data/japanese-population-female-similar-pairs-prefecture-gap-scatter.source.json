@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "japanese-population-female",
+  "yKey": "foreign-resident-count",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/japanese-population-female/values.json × r2:app/ranking/foreign-resident-count/values.json",
+  "label": "女性の日本人人口と外国人人口",
+  "pearsonR": 0.9504601548282344,
+  "axes": {
+    "x": {
+      "metricKey": "japanese-population-female",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "foreign-resident-count",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

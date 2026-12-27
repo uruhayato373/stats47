@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "toilet-paper-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "トイレットペーパー消費支出額",
+  "source": "r2:app/ranking/toilet-paper-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tissue-toilet-paper-group-consumption-difference-prefecture-gap --keys toilet-paper-consumption-expenditure --year 2025"
+}

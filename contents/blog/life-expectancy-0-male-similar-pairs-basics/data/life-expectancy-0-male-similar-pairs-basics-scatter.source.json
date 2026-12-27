@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "life-expectancy-0-male",
+  "yKey": "life-expectancy-65-male",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "年 × 年",
+  "source": "r2:app/ranking/life-expectancy-0-male/values.json × r2:app/ranking/life-expectancy-65-male/values.json",
+  "label": "平均余命（男性 0歳時点（平均寿命））と平均余命（男性 65歳時点）",
+  "pearsonR": 0.9235426463297918,
+  "axes": {
+    "x": {
+      "metricKey": "life-expectancy-0-male",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "life-expectancy-65-male",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

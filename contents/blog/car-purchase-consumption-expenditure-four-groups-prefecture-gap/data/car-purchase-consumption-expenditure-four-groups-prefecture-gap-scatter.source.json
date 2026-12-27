@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "car-purchase-consumption-expenditure",
+  "yKey": "automobile-maintenance-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/car-purchase-consumption-expenditure/values.json × r2:app/ranking/automobile-maintenance-group-consumption-expenditure/values.json",
+  "label": "自動車購入への支出と自動車等維持への支出",
+  "pearsonR": 0.5690399341364437,
+  "axes": {
+    "x": {
+      "metricKey": "car-purchase-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "automobile-maintenance-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

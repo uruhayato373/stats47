@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "train-student-pass-consumption-expenditure",
+  "yKey": "train-fare-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/train-student-pass-consumption-expenditure/values.json × r2:app/ranking/train-fare-consumption-expenditure/values.json",
+  "label": "鉄道通学定期代への支出と鉄道運賃への支出",
+  "pearsonR": 0.5736822284447927,
+  "axes": {
+    "x": {
+      "metricKey": "train-student-pass-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "train-fare-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
