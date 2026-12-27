@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "physicians-in-medical-facilities",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2022",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1,000人当たりの医師数（医療施設に従事する数）の上位10",
+  "unit": "人",
+  "year": "2022"
+}
