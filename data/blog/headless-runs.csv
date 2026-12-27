@@ -4694,3 +4694,15 @@ b2000m-gL07-c1-12271952,2026-12-27,population-aged-0-3-female-long-term-growth-p
 b2000m-gL07-c1-12271952,2026-12-27,population-aged-6-11-male-long-term-growth-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,31172,22060,0.3109,pass,PASS,173
 b2000m-gL07-c1-12271952,2026-12-27,garbage-final-disposal-long-term-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,45868,32011,0.4684,pass,PASS,239
 b2000m-gM01-b1-12271957,2026-12-27,workers-in-other-prefecture-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,48704,33459,0.5294,pass,PASS,235
+fix-blog500-blog1000-fix7-12271946,2026-12-27,transport-communication-expenditure-total-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41769,20207,0.3691,pass,PASS,147
+fix-blog500-blog1000-fix7-12271946,2026-12-27,salted-salmon-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,58488,23259,0.4665,pass,REVISE,165
+fix-blog500-blog1000-fix7-12271946,2026-12-27,taxpayer-count-equal-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40160,22918,0.3898,pass,PASS,170
+fix-blog500-blog1000-fix7-12271946,2026-12-27,salted-dried-seafood-group-consumption-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40120,21884,0.3793,pass,PASS,157
+fix-blog500-blog1000-fix7-12271946,2026-12-27,single-mother-households-3plus-children-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,59644,35060,0.5892,pass,PASS,247
+fix-blog500-blog1000-fix7-12271946,2026-12-27,junior-high-club-per100-soft-tennis-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44341,17375,0.3511,pass,PASS,116
+fix-blog500-blog1000-fix7-12271946,2026-12-27,dairy-cattle-count-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,58122,47776,0.7102,pass,PASS,339
+fix-blog500-blog1000-fix7-12271946,2026-12-27,public-construction-contract-amount-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21941,10289,0.1906,pass,PASS,75
+fix-blog500-blog1000-fix7-12271946,2026-12-27,pumpkin-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44882,29677,0.4763,pass,PASS,213
+fix-blog500-blog1000-fix7-12271946,2026-12-27,retail-sales-amount-by-prefecture-size-comparison-basics,claude-sonnet,claude-sonnet,medium,2,2,43781,28239,0.4575,pass,PASS,208
+fix-blog500-blog1000-fix7-12271946,2026-12-27,actual-overnight-guests-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,22075,7141,0.1597,pass,PASS,47
+fix-blog500-blog1000-fix7-12271946,2026-12-27,finance-insurance-private-net-value-added-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,59520,24168,0.4797,pass,PASS,163
