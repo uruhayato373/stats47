@@ -4,7 +4,7 @@
  * 既定は確認だけ: R2 の原稿と下書きを照合し、公開設定の画面まで開いて止まる (「投稿する」は押さない)。
  * --commit を付けたときだけ公開し、未ログインの読者に見える内容を照合してから記事台帳と表紙台帳に記録する。
  *
- * - タグは原稿の hashtags.txt の 99 個を送信内容に入れる (画面の入力欄は表示できる数が限られる)。
+ * - タグは原稿の hashtags.txt (重要な順の 99 個) の先頭から、note の上限の 30 個を送信内容に入れる。
  * - 送信内容の題名・価格・本文が下書きと違えば、note へ届く前に止める。
  * - 「投稿する」は 1 回しか押さない。結果が分からないときは note の状態を読み、押し直さない。
  * - すでに公開済みなら押さずに照合と記録だけを行う (記録の途中で落ちたときのやり直し)。
@@ -18,7 +18,7 @@ import { LEDGER_ROOT, findLedgerArticle, readArticleLedger, updateArticleLedger 
 import { createArticleStores, loadArticleFiles } from './article-store.mjs';
 import { recordCoverObservation, updateCoverLedger } from './cover-assets.mjs';
 import { cardEntries, noteRequest } from './lib/native-cards.mjs';
-import { validateHashtags } from './lib/note-hashtags.mjs';
+import { NOTE_HASHTAG_LIMIT, validateHashtags } from './lib/note-hashtags.mjs';
 import { assertAccount, launchVerifiedContext, readAccount } from './lib/note-session.mjs';
 
 export const NOTE_KEY = /^n[0-9a-f]{12}$/;
@@ -143,7 +143,9 @@ export async function submitOnce(page, submit, noteId, spec) {
   await submit.click();
   const result = await response;
   if (blocked && !sent) throw blocked;
-  return { sent, status: result instanceof Error ? null : result.status() };
+  if (result instanceof Error) return { sent, status: null };
+  // 拒否の理由は note の応答本文にしか無い (HTTP の番号だけでは直せない)
+  return { sent, status: result.status(), ...(result.status() >= 400 ? { reason: (await result.text().catch(() => '')).slice(0, 400) } : {}) };
 }
 
 /** 未ログインの読者として読む。公開前は 404 なので null。 */
@@ -227,9 +229,10 @@ export async function main(argv) {
     return Buffer.from(file.bytes).toString('utf8');
   };
   const markdown = read('draft.md');
-  const tags = read('hashtags.txt').split(/\s+/).filter(Boolean);
-  const tagCheck = validateHashtags(tags, { title: article.title, text: markdown });
+  const pool = read('hashtags.txt').split(/\s+/).filter(Boolean);
+  const tagCheck = validateHashtags(pool, { title: article.title, text: markdown });
   if (!tagCheck.ok) throw Error(`${key}: タグが基準を満たさない: ${tagCheck.errors.join('; ')}`);
+  const tags = pool.slice(0, NOTE_HASHTAG_LIMIT);
   const spec = { title: article.title, expected: expectedContent(markdown), tags, account: readAccount().urlname || 'stats47' };
 
   const release = acquireLock();
@@ -254,7 +257,7 @@ export async function main(argv) {
           console.log(`照合済み: ${article.title}\n  本文 ${spec.expected.text.length} 字・カード ${spec.expected.cards.length}・画像 ${spec.expected.images}・タグ ${tags.length}\n  公開設定の画面: ${shot}`);
           if (!commit) { console.log('確認だけで終了 (公開していない)。公開するときは --commit を付ける'); return; }
           const result = await submitOnce(page, submit, draft.id, spec);
-          console.log(`送信: ${result.sent ? '1 回' : 'なし'} / HTTP ${result.status ?? '応答なし'}`);
+          console.log(`送信: ${result.sent ? '1 回' : 'なし'} / HTTP ${result.status ?? '応答なし'}${result.reason ? ` / note の応答: ${result.reason}` : ''}`);
           live = await waitPublic(noteKey, (note) => note.status === 'published');
         } finally { await page.close(); }
       } finally { await api.close(); }

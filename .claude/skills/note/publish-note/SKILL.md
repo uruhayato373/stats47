@@ -318,7 +318,7 @@ node .claude/scripts/note/publish-draft.mjs --key <記事キー> --note <下書�
 node .claude/scripts/note/publish-draft.mjs --key <記事キー> --note <下書きの番号> --commit   # 公開
 ```
 
-- 題名・本文・リンクカード・画像の数・表紙・無料・タグ 99 個のどれかが R2 の原稿と違えば、公開せずに止まる。note 側で直した下書きは、同じ直しを原稿に入れて `npm run note:article -- save <記事キー>` してからやり直す
+- 題名・本文・リンクカード・画像の数・表紙・無料・タグ（`hashtags.txt` の先頭 30 個。note の上限）のどれかが R2 の原稿と違えば、公開せずに止まる。note 側で直した下書きは、同じ直しを原稿に入れて `npm run note:article -- save <記事キー>` してからやり直す
 - 「投稿する」は 1 回しか押さない。公開を確認できずに止まったら、note の記事一覧で状態を見てから同じコマンドをやり直す（公開済みなら、押さずに照合と記録だけを行う）
 - 記事台帳と表紙台帳への記録は道具が行う。このあとは下の手順 3 と 5 だけを行い、手順 5 には `data/note/cover-assets.json` も渡す
 - 専用プロファイル（`.local/playwright-note-profile`）の無い worktree では、起動だけ元の checkout の `launch-note-cdp.mjs` を使う
