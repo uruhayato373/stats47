@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elementary-school-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2024",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1万人当たりの小学校数の上位10",
+  "unit": "校",
+  "year": "2024"
+}
