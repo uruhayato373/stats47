@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "broadcast-media-time-all",
+  "yKey": "average-broadcast-media-consumption-time-employed-man",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "分 × 分",
+  "source": "r2:app/ranking/broadcast-media-time-all/values.json × r2:app/ranking/average-broadcast-media-consumption-time-employed-man/values.json",
+  "label": "テレビ・ラジオ・新聞・雑誌の総平均時間とテレビ・ラジオ・新聞・雑誌の平均時間",
+  "pearsonR": 0.81968733907894,
+  "axes": {
+    "x": {
+      "metricKey": "broadcast-media-time-all",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "average-broadcast-media-consumption-time-employed-man",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

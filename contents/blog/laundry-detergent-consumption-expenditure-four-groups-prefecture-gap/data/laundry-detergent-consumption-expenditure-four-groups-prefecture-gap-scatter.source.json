@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "laundry-detergent-consumption-expenditure",
+  "yKey": "kitchen-detergent-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/laundry-detergent-consumption-expenditure/values.json × r2:app/ranking/kitchen-detergent-consumption-expenditure/values.json",
+  "label": "洗濯用洗剤への支出と台所・住居用洗剤への支出",
+  "pearsonR": 0.36992538578255535,
+  "axes": {
+    "x": {
+      "metricKey": "laundry-detergent-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kitchen-detergent-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

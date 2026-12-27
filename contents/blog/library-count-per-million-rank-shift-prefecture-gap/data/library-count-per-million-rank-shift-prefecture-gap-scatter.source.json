@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "library-count-per-million",
+  "yKey": "community-sports-facility-count-per-million",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "館 × 施設",
+  "source": "r2:app/ranking/library-count-per-million/values.json × r2:app/ranking/community-sports-facility-count-per-million/values.json",
+  "label": "図書館数と社会体育施設数",
+  "pearsonR": 0.7945294579221609,
+  "axes": {
+    "x": {
+      "metricKey": "library-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "community-sports-facility-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "property-income-prefecture",
+  "yKey": "local-bonds-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/property-income-prefecture/values.json × r2:app/ranking/local-bonds-prefecture/values.json",
+  "label": "財産収入と地方債",
+  "pearsonR": 0.6495216194183085,
+  "axes": {
+    "x": {
+      "metricKey": "property-income-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "local-bonds-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

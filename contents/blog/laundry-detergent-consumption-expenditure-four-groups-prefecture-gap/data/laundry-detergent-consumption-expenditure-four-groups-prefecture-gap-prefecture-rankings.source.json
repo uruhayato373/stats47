@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "laundry-detergent-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "洗濯用洗剤消費支出額",
+  "source": "r2:app/ranking/laundry-detergent-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug laundry-detergent-consumption-expenditure-four-groups-prefecture-gap --keys laundry-detergent-consumption-expenditure --year 2025"
+}

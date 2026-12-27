@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elderly-friendly-apartment-dwellings",
+  "yKey": "elderly-equipment-dwellings",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/elderly-friendly-apartment-dwellings/values.json × r2:app/ranking/elderly-equipment-dwellings/values.json",
+  "label": "高齢者対応型共同住宅数と高齢者等用設備住宅数",
+  "pearsonR": 0.9536039765892995,
+  "axes": {
+    "x": {
+      "metricKey": "elderly-friendly-apartment-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-equipment-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

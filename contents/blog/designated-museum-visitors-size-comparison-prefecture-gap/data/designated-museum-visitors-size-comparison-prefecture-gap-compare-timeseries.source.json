@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "designated-museum-visitors",
+      "year": "2023",
+      "sourceName": "社会教育調査",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "museum-like-facility-visitors",
+      "year": "2023",
+      "sourceName": "社会教育調査",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "指定施設の入館者数と博物館類似施設の入館者数",
+  "unit": "人",
+  "year": "2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "information-private-establishments",
+      "year": "2016",
+      "sourceName": "社会・人口統計体系（原典：経済センサス‐活動調査）",
+      "unit": "事業所"
+    },
+    {
+      "rankingKey": "information-private-establishments",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系（原典：経済センサス‐活動調査）",
+      "unit": "事業所"
+    }
+  ],
+  "formula": "2021 − 2016",
+  "label": "情報通信業事業所数（民営）の増減",
+  "unit": "事業所",
+  "year": "2021"
+}
