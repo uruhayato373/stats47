@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "abandoned-cultivated-land-area",
+      "year": "2014",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "耕地放棄面積の上位10市区町村",
+  "unit": "ｈａ",
+  "year": "2014"
+}

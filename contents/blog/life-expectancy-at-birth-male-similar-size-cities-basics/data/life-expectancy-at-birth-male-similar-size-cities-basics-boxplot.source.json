@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "life-expectancy-at-birth-male",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "年"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2020",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "平均余命の人口規模別の分布",
+  "unit": "年",
+  "year": "2020"
+}
