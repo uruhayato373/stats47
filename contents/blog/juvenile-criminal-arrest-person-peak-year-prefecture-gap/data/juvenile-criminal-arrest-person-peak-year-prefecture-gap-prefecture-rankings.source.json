@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "juvenile-criminal-arrest-person",
+  "year": "2023",
+  "unit": "人",
+  "label": "少年刑法犯検挙人員",
+  "source": "r2:app/ranking/juvenile-criminal-arrest-person/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug juvenile-criminal-arrest-person-peak-year-prefecture-gap --keys juvenile-criminal-arrest-person --year 2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "garbage-landfill-rate",
+      "year": "1999",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "garbage-landfill-rate",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2023 − 1999",
+  "label": "ごみ埋立率の増減",
+  "unit": "ポイント",
+  "year": "2023"
+}

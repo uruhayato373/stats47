@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "assistant-nurse-count",
+  "year": "2022",
+  "unit": "人",
+  "label": "准看護師数",
+  "source": "r2:app/ranking/assistant-nurse-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug assistant-nurse-count-peak-year-prefecture-gap --keys assistant-nurse-count --year 2022"
+}

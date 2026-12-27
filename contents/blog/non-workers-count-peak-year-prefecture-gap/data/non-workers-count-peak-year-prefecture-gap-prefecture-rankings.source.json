@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "non-workers-count",
+  "year": "2022",
+  "unit": "千人",
+  "label": "無業者数",
+  "source": "r2:app/ranking/non-workers-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug non-workers-count-peak-year-prefecture-gap --keys non-workers-count --year 2022"
+}
