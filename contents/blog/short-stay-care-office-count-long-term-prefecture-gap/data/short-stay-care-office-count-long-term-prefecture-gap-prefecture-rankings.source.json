@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "short-stay-care-office-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "短期入所生活介護事業所数",
+  "source": "r2:app/ranking/short-stay-care-office-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug short-stay-care-office-count-long-term-prefecture-gap --keys short-stay-care-office-count --year 2023"
+}

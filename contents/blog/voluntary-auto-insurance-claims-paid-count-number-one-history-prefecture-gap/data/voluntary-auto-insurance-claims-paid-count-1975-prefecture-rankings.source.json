@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "voluntary-auto-insurance-claims-paid-count",
+  "year": "1975",
+  "unit": "件",
+  "label": "任意自動車保険保険金支払件数",
+  "source": "r2:app/ranking/voluntary-auto-insurance-claims-paid-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug voluntary-auto-insurance-claims-paid-count-number-one-history-prefecture-gap --keys voluntary-auto-insurance-claims-paid-count --year 1975"
+}

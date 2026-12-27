@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "beef-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "牛肉消費支出額",
+  "source": "r2:app/ranking/beef-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug beef-consumption-expenditure-turnaround-year-prefecture-gap --keys beef-consumption-expenditure --year 2025"
+}

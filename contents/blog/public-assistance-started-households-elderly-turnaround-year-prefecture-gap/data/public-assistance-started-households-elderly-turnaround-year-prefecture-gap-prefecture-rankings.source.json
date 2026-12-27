@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-assistance-started-households-elderly",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "保護開始世帯数",
+  "source": "r2:app/ranking/public-assistance-started-households-elderly/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-assistance-started-households-elderly-turnaround-year-prefecture-gap --keys public-assistance-started-households-elderly --year 2023"
+}

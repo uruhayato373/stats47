@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-assistance-started-households-elderly",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "public-assistance-started-households-elderly",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "保護開始世帯数の増減率",
+  "unit": "％",
+  "year": "2023"
+}
