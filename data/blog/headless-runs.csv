@@ -4257,3 +4257,7 @@ b2000n-gM08-b1-12271826,2026-12-27,debt-service-by-purpose-municipal-similar-siz
 b2000n-gM08-b1-12271826,2026-12-27,elementary-school-within-1km-household-ratio-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,29995,21793,0.3379,pass,PASS,164
 b2000n-gM08-b1-12271826,2026-12-27,population-aged-0-15-municipal-concentration-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,30557,19438,0.3166,pass,PASS,141
 b2000n-gM08-b1-12271826,2026-12-27,elderly-day-service-within-500m-household-ratio-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,46098,35694,0.5413,pass,PASS,270
+b2000m-gM06-c1-12271831,2026-12-27,arrivals-from-abroad-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,14638,15312,0.1575,reject,,115
+b2000m-gM06-c1-12271831,2026-12-27,net-migration-aged-0-14-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,2,45499,29916,0.4315,pass,REVISE,219
+b2000m-gM06-c1-12271831,2026-12-27,arrivals-from-abroad-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,4,2,49567,43821,0.5789,pass,REVISE,325
+b2000n-gM08-c1-12271836,2026-12-27,dwellings-built-1981-1990-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,36523,37558,0.4693,pass,PASS,289
