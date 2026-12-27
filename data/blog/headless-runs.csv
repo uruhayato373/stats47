@@ -4732,3 +4732,15 @@ fix-blog500-blog1000-fix9-12271953,2026-12-27,population-aged-60-plus-five-year-
 fix-blog500-blog1000-fix9-12271953,2026-12-27,foreign-guest-nights-south-korea-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44566,28147,0.4597,pass,PASS,203
 fix-blog500-blog1000-fix9-12271953,2026-12-27,gas-station-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42875,29009,0.4616,pass,PASS,206
 fix-blog500-blog1000-fix9-12271953,2026-12-27,general-clinic-count-nephrology-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,56238,28589,0.5108,pass,PASS,206
+fix-blog2000-fix1-12272002,2026-12-27,public-phone-count-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,19918,10880,0.1885,pass,PASS,79
+fix-blog2000-fix1-12272002,2026-12-27,manufacturing-employees-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36368,17036,0.3158,pass,PASS,118
+fix-blog2000-fix1-12272002,2026-12-27,waste-recycling-rate-long-term-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36915,20065,0.3483,pass,PASS,145
+fix-blog2000-fix1-12272002,2026-12-27,fishery-workers-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38790,21146,0.3666,pass,PASS,156
+fix-blog2000-fix1-12272002,2026-12-27,psychiatric-hospital-avg-length-of-stay-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36654,22848,0.3751,pass,PASS,166
+fix-blog2000-fix1-12272002,2026-12-27,onsen-annual-overnight-guest-count-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,1,36101,25073,0.3951,pass,PASS,183
+fix-blog2000-fix1-12272002,2026-12-27,actual-overnight-guests-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39516,21703,0.3751,pass,PASS,151
+fix-blog2000-fix1-12272002,2026-12-27,national-pension-payment-rate-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,19172,12065,0.1973,pass,PASS,89
+fix-blog2000-fix1-12272002,2026-12-27,fish-catch-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,19721,14328,0.2222,pass,PASS,107
+fix-blog2000-fix1-12272002,2026-12-27,actual-income-worker-households-per-month-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35923,22186,0.3655,pass,PASS,159
+fix-blog2000-fix1-12272002,2026-12-27,agricultural-output-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38582,30980,0.4641,pass,REVISE,226
+fix-blog2000-fix1-12272002,2026-12-27,workers-by-place-of-work-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37881,31281,0.4643,pass,PASS,226
