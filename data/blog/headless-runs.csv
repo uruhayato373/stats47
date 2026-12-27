@@ -2801,3 +2801,16 @@ b1000-g21-a4-12271231,2026-12-27,local-tax-ratio-pref-finance-top10-overlap-basi
 b1000-g21-a4-12271231,2026-12-27,chinese-noodles-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58519,31979,0.5538,pass,PASS,245
 b1000-g21-a4-12271231,2026-12-27,workers-in-own-municipality-female-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47473,16380,0.3537,pass,REVISE,128
 b1000-g21-a4-12271231,2026-12-27,womens-sweater-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58018,20073,0.4328,pass,PASS,208
+b2000-pilot-12271241,2026-12-27,owner-occupied-housing-ratio-top-prefecture-history,claude-sonnet,claude-sonnet,low,2,0,19589,5384,0.1322,reject,,40
+b2000-pilot-12271241,2026-12-27,public-bath-count-long-term-growth-by-prefecture,claude-sonnet,claude-sonnet,low,2,0,21003,10947,0.1935,reject,,87
+b2000-pilot-12271241,2026-12-27,municipal-bonds-outstanding-peak-year-prefectures,claude-sonnet,claude-sonnet,low,2,0,20985,11621,0.2001,reject,,89
+b2000-pilot-12271241,2026-12-27,main-road-paving-rate-long-term-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35655,13375,0.2764,pass,REVISE,99
+b2000-pilot-12271241,2026-12-27,waste-recycling-rate-long-term-rank-shift,claude-sonnet,claude-sonnet,low,2,0,20988,9316,0.1771,reject,,68
+b2000-pilot-12271241,2026-12-27,households-on-public-assistance-turnaround-year-prefectures,claude-sonnet,claude-sonnet,low,2,0,20972,11423,0.1981,reject,,86
+b2000-pilot-12271241,2026-12-27,local-tax-revenue-municipal-similar-size-cities,claude-sonnet,claude-sonnet,low,2,0,13613,7636,0.1308,reject,,57
+b2000-pilot-12271241,2026-12-27,annual-sales-amount-municipal-concentration,claude-sonnet,claude-sonnet,low,2,0,12812,5844,0.1097,reject,,44
+b2000-pilot-12271241,2026-12-27,commercial-farm-households-municipal-gap-within-prefecture,claude-sonnet,claude-sonnet,low,2,0,12999,18333,0.2353,reject,,131
+b2000-pilot-12271241,2026-12-27,per-taxpayer-taxable-income-top100-municipalities,claude-sonnet,claude-sonnet,low,2,0,12338,8880,0.1381,reject,,69
+b2000-pilot-12271241,2026-12-27,vacant-houses-municipalities-per-capita,claude-sonnet,claude-sonnet,low,2,0,12629,20848,0.2590,reject,,189
+b1000-g21-a1-12271249,2026-12-27,low-cost-care-home-capacity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35472,8762,0.2295,pass,REVISE,70
+b1000-g21-a1-12271249,2026-12-27,employed-persons-mainly-working-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,4,2,61662,19243,0.4391,pass,PASS,142
