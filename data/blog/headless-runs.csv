@@ -4860,3 +4860,15 @@ fix-blog500-blog1000-fix14-12272021,2026-12-27,horse-mackerel-consumption-quanti
 fix-blog500-blog1000-fix14-12272021,2026-12-27,domestic-student-remittance-consumption-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,66639,41810,0.6846,pass,PASS,299
 fix-blog500-blog1000-fix14-12272021,2026-12-27,population-aged-85-plus-similar-pairs-basics,claude-sonnet,claude-sonnet,medium,2,2,42058,40015,0.5684,pass,REVISE,296
 fix-blog500-blog1000-fix14-12272021,2026-12-27,elderly-on-public-assistance-per-1000-65plus-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,64035,42346,0.6796,pass,PASS,294
+fix-blog500-blog1000-fix13-12272020,2026-12-27,finance-insurance-private-employees-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40149,16199,0.3226,pass,PASS,116
+fix-blog500-blog1000-fix13-12272020,2026-12-27,medical-welfare-private-sales-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,20234,5512,0.1360,pass,PASS,39
+fix-blog500-blog1000-fix13-12272020,2026-12-27,sex-ratio-total-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,1,49615,21777,0.4162,pass,PASS,161
+fix-blog500-blog1000-fix13-12272020,2026-12-27,retail-private-employees-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,32217,11400,0.2429,reject,,77
+fix-blog500-blog1000-fix13-12272020,2026-12-27,doctor-annual-income-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42951,17632,0.3481,pass,REVISE,120
+fix-blog500-blog1000-fix13-12272020,2026-12-27,total-production-in-the-prefecture-top10-overlap-basics,claude-sonnet,claude-sonnet,medium,3,2,60050,46490,0.7051,pass,PASS,330
+fix-blog500-blog1000-fix13-12272020,2026-12-27,food-business-facility-penalties-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,19469,7801,0.1559,pass,PASS,49
+fix-blog500-blog1000-fix13-12272020,2026-12-27,voluntary-car-insurance-rate-vehicle-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21379,9075,0.1763,pass,PASS,59
+fix-blog500-blog1000-fix13-12272020,2026-12-27,yokan-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43262,28201,0.4550,pass,PASS,214
+fix-blog500-blog1000-fix13-12272020,2026-12-27,mens-underwear-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42353,27736,0.4468,pass,REVISE,203
+fix-blog500-blog1000-fix13-12272020,2026-12-27,treatment-rate-schizophrenia-outpatient-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21988,13386,0.2218,pass,PASS,106
+fix-blog500-blog1000-fix13-12272020,2026-12-27,pickled-plum-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44397,28304,0.4606,pass,PASS,207
