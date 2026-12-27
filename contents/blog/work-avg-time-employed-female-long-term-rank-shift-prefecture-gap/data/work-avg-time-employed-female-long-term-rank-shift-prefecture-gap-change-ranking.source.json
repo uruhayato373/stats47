@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "year": "1981",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    },
+    {
+      "rankingKey": "work-avg-time-employed-female",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    }
+  ],
+  "formula": "(2021 − 1981) ÷ 1981 × 100",
+  "label": "仕事の平均時間の増減率",
+  "unit": "％",
+  "year": "2021"
+}
