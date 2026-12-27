@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "inflow-population-from-other-prefectures",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "流入人口（他県に常住）の県内1位の割合",
+  "unit": "％",
+  "year": "2020"
+}

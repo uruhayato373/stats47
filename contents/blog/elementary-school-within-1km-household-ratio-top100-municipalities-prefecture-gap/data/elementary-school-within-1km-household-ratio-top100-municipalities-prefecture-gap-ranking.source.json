@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elementary-school-within-1km-household-ratio",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "小学校まで1km未満の世帯の割合の上位10",
+  "unit": "％",
+  "year": "2023"
+}

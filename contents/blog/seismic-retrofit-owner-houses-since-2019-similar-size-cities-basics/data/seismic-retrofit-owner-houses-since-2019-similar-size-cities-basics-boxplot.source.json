@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "seismic-retrofit-owner-houses-since-2019",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2023",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "耐震改修工事をした持ち家数の人口規模別の分布",
+  "unit": "戸",
+  "year": "2023"
+}

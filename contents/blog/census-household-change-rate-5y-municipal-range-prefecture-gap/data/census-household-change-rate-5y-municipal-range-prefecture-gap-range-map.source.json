@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "census-household-change-rate-5y",
+      "year": "2025",
+      "sourceName": "国勢調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "5年間の世帯増減率（2020年から2025年（国勢調査））の県内の差",
+  "unit": "ポイント",
+  "year": "2025"
+}

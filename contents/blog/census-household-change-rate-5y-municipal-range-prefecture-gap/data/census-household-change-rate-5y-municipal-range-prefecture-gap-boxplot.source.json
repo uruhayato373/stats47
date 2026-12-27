@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "census-household-change-rate-5y",
+      "year": "2025",
+      "sourceName": "国勢調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "5年間の世帯増減率の県内の分布",
+  "unit": "％",
+  "year": "2025"
+}
