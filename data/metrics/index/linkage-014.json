@@ -7698,6 +7698,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:population-decline-road-bridge-spending",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:road-bridge-expense-municipal",
           "kind": "municipality-ranking"
         },

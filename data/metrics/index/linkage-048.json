@@ -2851,6 +2851,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:public-assistance-share-city-finance",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:fiscal-strength-index",
           "kind": "municipality-ranking"
         },

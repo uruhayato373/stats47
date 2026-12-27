@@ -6836,6 +6836,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:young-women-outflow-local-jobs-daytime",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:net-migration-aged-20s-female",
           "kind": "municipality-ranking"
         },

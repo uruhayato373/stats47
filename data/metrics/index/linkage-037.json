@@ -6615,6 +6615,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:port-cargo-manufacturing-shipment-coastal",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:port-cargo-total",
           "kind": "ranking"
         },

@@ -3107,6 +3107,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:minimum-wage-raise-employment-change",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:employment-insurance-insured-count",
           "kind": "ranking"
         }
@@ -8034,6 +8038,10 @@
         },
         {
           "pageId": "blog:inbound-overnight-stay-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:lodging-growth-young-people-migration",
           "kind": "blog"
         },
         {

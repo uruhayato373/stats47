@@ -1021,6 +1021,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:bmi-car-commute-prefectures",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:bmi-male-20to69-age-adjusted",
           "kind": "ranking"
         },
@@ -1153,6 +1157,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:child-welfare-spending-family-migration",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:child-welfare-expense-municipal",
           "kind": "municipality-ranking"

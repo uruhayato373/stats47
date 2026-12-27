@@ -2481,6 +2481,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:coffee-shop-consumption-expenditure-prefecture-gap",
           "kind": "blog"
         },
@@ -5734,6 +5738,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:meat-group-consumption-expenditure-prefecture-gap",
           "kind": "blog"
         },
@@ -7064,6 +7072,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:hokkaido-owner-occupancy-sapporo",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:owner-occupied-dwellings",
           "kind": "municipality-ranking"

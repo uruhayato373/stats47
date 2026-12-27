@@ -6049,6 +6049,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:child-welfare-spending-family-migration",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:population-aged-0-15",
           "kind": "municipality-ranking"
         },

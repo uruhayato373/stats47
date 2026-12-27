@@ -9254,6 +9254,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:public-assistance-share-city-finance",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:same-size-cities-expenditure-mix",
           "kind": "blog"
         },

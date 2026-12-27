@@ -8030,6 +8030,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:vegetables-seaweed-group-consumption-expenditure-prefecture",
           "kind": "blog"
         },

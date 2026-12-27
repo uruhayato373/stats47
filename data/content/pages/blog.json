@@ -209,6 +209,32 @@
       ]
     },
     {
+      "id": "blog:aging-public-assistance-change-prefectures",
+      "kind": "blog",
+      "key": "aging-public-assistance-change-prefectures",
+      "title": "高齢化が進んだ県ほど生活保護は増えたのか",
+      "href": "/blog/aging-public-assistance-change-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "elderly-on-public-assistance-per-1000-65plus",
+        "employees-pension-average-monthly-amount",
+        "national-pension-average-monthly-amount",
+        "owner-occupied-housing-ratio",
+        "persons-on-public-assistance",
+        "persons-on-public-assistance-per-1000",
+        "public-assistance-actual-households-elderly",
+        "public-assistance-actual-households-receiving",
+        "ratio-65-plus"
+      ],
+      "tagIds": [
+        "tag:aging-population",
+        "tag:t-5e631b14cc84",
+        "tag:social-security",
+        "tag:welfare",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
       "id": "blog:aging-rate-akita-vs-okinawa",
       "kind": "blog",
       "key": "aging-rate-akita-vs-okinawa",
@@ -1258,6 +1284,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:bmi-car-commute-prefectures",
+      "kind": "blog",
+      "key": "bmi-car-commute-prefectures",
+      "title": "肥満が多い県はどこで、車社会と関係するのか",
+      "href": "/blog/bmi-car-commute-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "bmi-male-20to69-age-adjusted",
+        "commute-by-bicycle",
+        "commute-by-bus",
+        "commute-by-car",
+        "commute-by-motorcycle",
+        "commute-by-train",
+        "commute-on-foot",
+        "health-checkup-bmi-25-plus-rate"
+      ],
+      "tagIds": [
+        "tag:health",
+        "tag:t-e2f4e57b1b26",
+        "tag:automobiles",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ]
+    },
+    {
       "id": "blog:bonito-catch-prefecture",
       "kind": "blog",
       "key": "bonito-catch-prefecture",
@@ -1636,6 +1687,29 @@
         "tag:t-ba8e4beb69bf",
         "tag:t-7b96c26b45e8",
         "tag:t-6f414497615e"
+      ]
+    },
+    {
+      "id": "blog:car-commute-share-change-prefectures",
+      "kind": "blog",
+      "key": "car-commute-share-change-prefectures",
+      "title": "車で通勤・通学する人の割合は、2010年から2020年で減ったのか",
+      "href": "/blog/car-commute-share-change-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "commute-by-bicycle",
+        "commute-by-bus",
+        "commute-by-car",
+        "commute-by-motorcycle",
+        "commute-by-train",
+        "commute-on-foot"
+      ],
+      "tagIds": [
+        "tag:t-e2f4e57b1b26",
+        "tag:automobiles",
+        "tag:t-1ab216cc0d26",
+        "tag:t-db192b8bb5b2",
+        "tag:t-0a0d805c8717"
       ]
     },
     {
@@ -2297,6 +2371,28 @@
       ]
     },
     {
+      "id": "blog:child-welfare-spending-family-migration",
+      "kind": "blog",
+      "key": "child-welfare-spending-family-migration",
+      "title": "子ども1人当たりの支出が多い町に、子育て世代は移っているのか",
+      "href": "/blog/child-welfare-spending-family-migration",
+      "published": true,
+      "rankingKeys": [
+        "child-welfare-expense-municipal",
+        "net-migration-aged-0-14",
+        "net-migration-aged-30s",
+        "population-aged-0-15",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-c5df6550e8af",
+        "tag:local-government-finance",
+        "tag:population-migration",
+        "tag:t-45c5f2f012b7",
+        "tag:t-0f04bb93e80e"
+      ]
+    },
+    {
       "id": "blog:childcare-friendly-prefecture-ranking",
       "kind": "blog",
       "key": "childcare-friendly-prefecture-ranking",
@@ -2430,6 +2526,36 @@
         "chocolate-snack-consumption-expenditure"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:city-food-spending-convergence",
+      "kind": "blog",
+      "key": "city-food-spending-convergence",
+      "title": "47の県庁所在市の食卓は、この19年で似てきたのか",
+      "href": "/blog/city-food-spending-convergence",
+      "published": true,
+      "rankingKeys": [
+        "alcoholic-beverages-group-consumption-expenditure",
+        "beverages-group-consumption-expenditure",
+        "cereals-group-consumption-expenditure",
+        "confectionery-consumption-expenditure",
+        "dairy-eggs-group-consumption-expenditure",
+        "dining-out-consumption-expenditure",
+        "food-expenditure-total",
+        "fruits-group-consumption-expenditure",
+        "meat-group-consumption-expenditure",
+        "oils-seasonings-group-consumption-expenditure",
+        "prepared-foods-group-consumption-expenditure",
+        "seafood-consumption-expenditure",
+        "vegetables-seaweed-group-consumption-expenditure"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:t-7b96c26b45e8",
+        "tag:food-culture",
+        "tag:consumption-expenditure",
+        "tag:t-6f414497615e"
+      ]
     },
     {
       "id": "blog:clam-consumption-quantity-prefecture-gap",
@@ -2722,6 +2848,26 @@
         "construction-employed-residents"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:construction-workers-public-works-contracts",
+      "kind": "blog",
+      "key": "construction-workers-public-works-contracts",
+      "title": "建設業で働く人が多い県は、公共工事も多いのか",
+      "href": "/blog/construction-workers-public-works-contracts",
+      "published": true,
+      "rankingKeys": [
+        "construction-employed-residents",
+        "public-construction-contract-amount",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-e200e46ce1e5",
+        "tag:local-government-finance",
+        "tag:t-7da5d35d983c",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ]
     },
     {
       "id": "blog:consumer-price-difference-index-utilities-prefecture-gap",
@@ -3535,6 +3681,26 @@
       ]
     },
     {
+      "id": "blog:disaster-recovery-cost-outmigration",
+      "kind": "blog",
+      "key": "disaster-recovery-cost-outmigration",
+      "title": "災害の復旧費が多かった町で、転出は強まったのか",
+      "href": "/blog/disaster-recovery-cost-outmigration",
+      "published": true,
+      "rankingKeys": [
+        "disaster-recovery-expense-municipal",
+        "moving-in-excess-rate-japanese",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-c4d20d453235",
+        "tag:t-5960c302e68d",
+        "tag:population-migration",
+        "tag:t-0f04bb93e80e",
+        "tag:local-government-finance"
+      ]
+    },
+    {
       "id": "blog:distinctive-place-name-kanji-by-prefecture",
       "kind": "blog",
       "key": "distinctive-place-name-kanji-by-prefecture",
@@ -3599,6 +3765,25 @@
         "tag:t-89a80a8abda1",
         "tag:regional-disparity",
         "tag:t-dc45e56d8a57"
+      ]
+    },
+    {
+      "id": "blog:doctors-increase-population-75-plus",
+      "kind": "blog",
+      "key": "doctors-increase-population-75-plus",
+      "title": "75歳以上が急増した町で、医師も増えたのか",
+      "href": "/blog/doctors-increase-population-75-plus",
+      "published": true,
+      "rankingKeys": [
+        "physicians-in-medical-facilities",
+        "population-aged-75-plus"
+      ],
+      "tagIds": [
+        "tag:t-ac2c087a473b",
+        "tag:aging-population",
+        "tag:t-3f3d2137a155",
+        "tag:t-0f04bb93e80e",
+        "tag:regional-disparity"
       ]
     },
     {
@@ -4058,6 +4243,45 @@
         "population-migration-inter-prefecture"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:elderly-driver-accident-rate-and-share",
+      "kind": "blog",
+      "key": "elderly-driver-accident-rate-and-share",
+      "title": "2008〜2018年、高齢ドライバーの事故は増えていたのか",
+      "href": "/blog/elderly-driver-accident-rate-and-share",
+      "published": true,
+      "rankingKeys": [
+        "ratio-65-plus",
+        "traffic-accident-count"
+      ],
+      "tagIds": [
+        "tag:traffic-accidents",
+        "tag:traffic-safety",
+        "tag:t-5e631b14cc84",
+        "tag:aging-population"
+      ]
+    },
+    {
+      "id": "blog:elderly-migration-nursing-home-capacity",
+      "kind": "blog",
+      "key": "elderly-migration-nursing-home-capacity",
+      "title": "高齢者は介護施設の多い町へ移っているのか",
+      "href": "/blog/elderly-migration-nursing-home-capacity",
+      "published": true,
+      "rankingKeys": [
+        "net-migration-aged-65-plus",
+        "ratio-65-plus",
+        "special-nursing-home-capacity",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:long-term-care",
+        "tag:t-5e631b14cc84",
+        "tag:welfare",
+        "tag:population-migration",
+        "tag:t-0f04bb93e80e"
+      ]
     },
     {
       "id": "blog:elderly-population-care-capacity-gap",
@@ -4606,6 +4830,24 @@
       "tagIds": []
     },
     {
+      "id": "blog:farm-households-decline-agricultural-output",
+      "kind": "blog",
+      "key": "farm-households-decline-agricultural-output",
+      "title": "農家が大きく減った県で、農業の産出額も減ったのか",
+      "href": "/blog/farm-households-decline-agricultural-output",
+      "published": true,
+      "rankingKeys": [
+        "agricultural-output",
+        "commercial-farm-households"
+      ],
+      "tagIds": [
+        "tag:t-d79ce869c68d",
+        "tag:agriculture",
+        "tag:agricultural-output",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
       "id": "blog:farmland-crisis-abandoned-land",
       "kind": "blog",
       "key": "farmland-crisis-abandoned-land",
@@ -4727,6 +4969,26 @@
         "final-disposal-site-remaining-capacity"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:fire-death-rate-incidents-or-severity",
+      "kind": "blog",
+      "key": "fire-death-rate-incidents-or-severity",
+      "title": "火事で亡くなる率が高い県は、火事が多い県なのか",
+      "href": "/blog/fire-death-rate-incidents-or-severity",
+      "published": true,
+      "rankingKeys": [
+        "fire-deaths-per-100k",
+        "fire-incident-count",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:fires",
+        "tag:fire-services",
+        "tag:t-1278c351fdd5",
+        "tag:t-0a0d805c8717",
+        "tag:t-5e631b14cc84"
+      ]
     },
     {
       "id": "blog:fire-deaths-per-100k-prefecture-gap",
@@ -5137,6 +5399,25 @@
         "passport-issuance-count-per-thousand"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:food-self-sufficiency-which-prefectures-support",
+      "kind": "blog",
+      "key": "food-self-sufficiency-which-prefectures-support",
+      "title": "日本の食料自給率、国産の熱量はどの県が支えているか",
+      "href": "/blog/food-self-sufficiency-which-prefectures-support",
+      "published": true,
+      "rankingKeys": [
+        "food-self-sufficiency-rate-calorie",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:food-self-sufficiency",
+        "tag:food-security",
+        "tag:agriculture",
+        "tag:hokkaido",
+        "tag:t-0a0d805c8717"
+      ]
     },
     {
       "id": "blog:food-spending-pattern",
@@ -5686,6 +5967,48 @@
         "furniture-household-expenditure-total"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:furusato-donation-deduction-balance-municipalities",
+      "kind": "blog",
+      "key": "furusato-donation-deduction-balance-municipalities",
+      "title": "ふるさと納税で損している町は？交付税の埋め合わせまで入れて比べる",
+      "href": "/blog/furusato-donation-deduction-balance-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "furusato-donation-amount-city",
+        "furusato-tax-deduction-city",
+        "standard-fiscal-demand-municipality",
+        "standard-fiscal-revenue-municipality",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:furusato-nozei",
+        "tag:local-government-finance",
+        "tag:tax-revenue",
+        "tag:t-0f04bb93e80e",
+        "tag:t-d7eef7209e79"
+      ]
+    },
+    {
+      "id": "blog:furusato-donation-resident-income-change",
+      "kind": "blog",
+      "key": "furusato-donation-resident-income-change",
+      "title": "ふるさと納税の受入が多い町は住民の所得も伸びたのか｜1,740市区町村",
+      "href": "/blog/furusato-donation-resident-income-change",
+      "published": true,
+      "rankingKeys": [
+        "furusato-donation-amount-city",
+        "per-taxpayer-taxable-income",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:furusato-nozei",
+        "tag:local-government-finance",
+        "tag:tax-revenue",
+        "tag:t-0f04bb93e80e",
+        "tag:t-c66f8ee1a95e"
+      ]
     },
     {
       "id": "blog:furusato-fundraising-cost-prefecture-prefecture-gap",
@@ -6812,6 +7135,26 @@
         "population-migration-inter-prefecture"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:hokkaido-owner-occupancy-sapporo",
+      "kind": "blog",
+      "key": "hokkaido-owner-occupancy-sapporo",
+      "title": "北海道の持ち家率はどこで低いのか｜札幌市とそれ以外に分ける",
+      "href": "/blog/hokkaido-owner-occupancy-sapporo",
+      "published": true,
+      "rankingKeys": [
+        "occupied-dwellings",
+        "owner-occupied-dwellings",
+        "owner-occupied-housing-ratio"
+      ],
+      "tagIds": [
+        "tag:t-8400f2b54f61",
+        "tag:housing",
+        "tag:hokkaido",
+        "tag:t-8288bae21e7c",
+        "tag:t-6f414497615e"
+      ]
     },
     {
       "id": "blog:home-ownership-rate-ranking",
@@ -9268,6 +9611,26 @@
       ]
     },
     {
+      "id": "blog:lodging-growth-young-people-migration",
+      "kind": "blog",
+      "key": "lodging-growth-young-people-migration",
+      "title": "宿泊客が増えた県で、若い人は残るようになったのか",
+      "href": "/blog/lodging-growth-young-people-migration",
+      "published": true,
+      "rankingKeys": [
+        "net-migration-aged-20s",
+        "total-overnight-guests",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:tourism",
+        "tag:accommodation",
+        "tag:youth-outmigration",
+        "tag:population-migration",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
       "id": "blog:long-commute-telework-potential",
       "kind": "blog",
       "key": "long-commute-telework-potential",
@@ -10046,6 +10409,24 @@
         "tag:labor",
         "tag:t-2f2e80a155cc",
         "tag:t-c95c0411f5ea"
+      ]
+    },
+    {
+      "id": "blog:minimum-wage-raise-employment-change",
+      "kind": "blog",
+      "key": "minimum-wage-raise-employment-change",
+      "title": "最低賃金を大きく上げた県で、雇用は減ったのか",
+      "href": "/blog/minimum-wage-raise-employment-change",
+      "published": true,
+      "rankingKeys": [
+        "employment-insurance-insured-count",
+        "minimum-wage-by-region"
+      ],
+      "tagIds": [
+        "tag:minimum-wage",
+        "tag:wages",
+        "tag:employment",
+        "tag:t-0a0d805c8717"
       ]
     },
     {
@@ -11075,6 +11456,43 @@
         "nursing-home-capacity-per-1000-65plus"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:nursing-home-capacity-population-75-growth",
+      "kind": "blog",
+      "key": "nursing-home-capacity-population-75-growth",
+      "title": "特養の定員は75歳以上の増加に追いついたのか",
+      "href": "/blog/nursing-home-capacity-population-75-growth",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-75-plus",
+        "special-nursing-home-capacity"
+      ],
+      "tagIds": [
+        "tag:long-term-care",
+        "tag:welfare",
+        "tag:aging-population",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ]
+    },
+    {
+      "id": "blog:obstetric-facility-decline-births",
+      "kind": "blog",
+      "key": "obstetric-facility-decline-births",
+      "title": "産婦人科の分娩が無くなった地域で、出産はどうなったのか",
+      "href": "/blog/obstetric-facility-decline-births",
+      "published": true,
+      "rankingKeys": [
+        "births"
+      ],
+      "tagIds": [
+        "tag:t-7e3781ea90e9",
+        "tag:declining-birthrate",
+        "tag:t-c1f21f14d967",
+        "tag:t-3f3d2137a155",
+        "tag:regional-disparity"
+      ]
     },
     {
       "id": "blog:occupation-income-gap-pilot-vs-careworker",
@@ -12252,6 +12670,26 @@
       ]
     },
     {
+      "id": "blog:physicians-per-capita-life-expectancy-municipalities",
+      "kind": "blog",
+      "key": "physicians-per-capita-life-expectancy-municipalities",
+      "title": "医者が多い町の人は長生きなのか",
+      "href": "/blog/physicians-per-capita-life-expectancy-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "life-expectancy-at-birth-male",
+        "physicians-in-medical-facilities",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-ac2c087a473b",
+        "tag:t-85c48c1e2c3c",
+        "tag:medical-care",
+        "tag:t-0f04bb93e80e",
+        "tag:t-c66f8ee1a95e"
+      ]
+    },
+    {
       "id": "blog:piano-ownership-prefecture-gap",
       "kind": "blog",
       "key": "piano-ownership-prefecture-gap",
@@ -12420,6 +12858,25 @@
       ]
     },
     {
+      "id": "blog:population-decline-food-store-closures",
+      "kind": "blog",
+      "key": "population-decline-food-store-closures",
+      "title": "人口が減る町ほど食料品の店は減ったのか｜1人当たりの店の数も比べる",
+      "href": "/blog/population-decline-food-store-closures",
+      "published": true,
+      "rankingKeys": [
+        "food-store-count",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-decline",
+        "tag:retail",
+        "tag:commerce",
+        "tag:t-0f04bb93e80e",
+        "tag:t-6f414497615e"
+      ]
+    },
+    {
       "id": "blog:population-decline-land-price-divergence",
       "kind": "blog",
       "key": "population-decline-land-price-divergence",
@@ -12433,6 +12890,26 @@
         "tag:t-3fea8411089c",
         "tag:t-aeb3fd4f1716",
         "tag:t-bb576c9f58be"
+      ]
+    },
+    {
+      "id": "blog:population-decline-road-bridge-spending",
+      "kind": "blog",
+      "key": "population-decline-road-bridge-spending",
+      "title": "人口が減る町ほど、道路や橋の負担は重いのか",
+      "href": "/blog/population-decline-road-bridge-spending",
+      "published": true,
+      "rankingKeys": [
+        "projected-population-2050-city",
+        "road-bridge-expense-municipal",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-decline",
+        "tag:roads",
+        "tag:infrastructure",
+        "tag:local-government-finance",
+        "tag:t-0f04bb93e80e"
       ]
     },
     {
@@ -12526,6 +13003,26 @@
         "tag:food-culture",
         "tag:t-ba8e4beb69bf",
         "tag:t-6f414497615e"
+      ]
+    },
+    {
+      "id": "blog:port-cargo-manufacturing-shipment-coastal",
+      "kind": "blog",
+      "key": "port-cargo-manufacturing-shipment-coastal",
+      "title": "港の貨物が多い県は製造品の出荷も多いのか｜人口の影響を分ける",
+      "href": "/blog/port-cargo-manufacturing-shipment-coastal",
+      "published": true,
+      "rankingKeys": [
+        "manufacturing-shipment-amount",
+        "port-cargo-total",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-7055152b9ab6",
+        "tag:manufacturing",
+        "tag:t-feb1cdb82b9b",
+        "tag:logistics",
+        "tag:t-0a0d805c8717"
       ]
     },
     {
@@ -12669,6 +13166,24 @@
         "tag:economy",
         "tag:income",
         "tag:t-b0cd240f0903"
+      ]
+    },
+    {
+      "id": "blog:prefecture-average-temperature-rise",
+      "kind": "blog",
+      "key": "prefecture-average-temperature-rise",
+      "title": "どの県の気温が上がったのか｜40年の10年平均で比べる",
+      "href": "/blog/prefecture-average-temperature-rise",
+      "published": true,
+      "rankingKeys": [
+        "annual-precipitation",
+        "average-temperature"
+      ],
+      "tagIds": [
+        "tag:temperature",
+        "tag:climate",
+        "tag:t-0a0d805c8717",
+        "tag:t-6f414497615e"
       ]
     },
     {
@@ -12881,6 +13396,25 @@
         "public-assistance-education-beneficiaries-per-1000"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:public-assistance-share-city-finance",
+      "kind": "blog",
+      "key": "public-assistance-share-city-finance",
+      "title": "生活保護費の割合が高い市の財政は弱いのか",
+      "href": "/blog/public-assistance-share-city-finance",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index",
+        "total-expenditure-municipal"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:fiscal-capacity-index",
+        "tag:social-security",
+        "tag:welfare",
+        "tag:t-0f04bb93e80e"
+      ]
     },
     {
       "id": "blog:public-bath-consumption-expenditure-prefecture-gap",
@@ -15606,6 +16140,44 @@
       "tagIds": []
     },
     {
+      "id": "blog:thirties-children-migration-municipalities",
+      "kind": "blog",
+      "key": "thirties-children-migration-municipalities",
+      "title": "30代が移る町に、子どもも移っているのか",
+      "href": "/blog/thirties-children-migration-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "net-migration-aged-0-14",
+        "net-migration-aged-30s",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-migration",
+        "tag:t-c5df6550e8af",
+        "tag:t-c68027a62ade",
+        "tag:t-0f04bb93e80e",
+        "tag:net-migration"
+      ]
+    },
+    {
+      "id": "blog:three-generation-households-children-municipalities",
+      "kind": "blog",
+      "key": "three-generation-households-children-municipalities",
+      "title": "三世代同居の多い町は、子どもも多いのか",
+      "href": "/blog/three-generation-households-children-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "total-fertility-rate"
+      ],
+      "tagIds": [
+        "tag:birth-rate",
+        "tag:t-c5df6550e8af",
+        "tag:t-c68027a62ade",
+        "tag:t-db192b8bb5b2",
+        "tag:t-0f04bb93e80e"
+      ]
+    },
+    {
       "id": "blog:tissue-paper-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "tissue-paper-consumption-expenditure-prefecture-gap",
@@ -16919,6 +17491,25 @@
       "tagIds": []
     },
     {
+      "id": "blog:volunteer-firefighters-working-age-decline",
+      "kind": "blog",
+      "key": "volunteer-firefighters-working-age-decline",
+      "title": "働き手が大きく減った県ほど、消防団員も減ったのか",
+      "href": "/blog/volunteer-firefighters-working-age-decline",
+      "published": true,
+      "rankingKeys": [
+        "total-population",
+        "volunteer-firefighters"
+      ],
+      "tagIds": [
+        "tag:volunteer-fire-brigades",
+        "tag:fire-services",
+        "tag:population-decline",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ]
+    },
+    {
       "id": "blog:voter-turnout-house-single-prefecture-gap",
       "kind": "blog",
       "key": "voter-turnout-house-single-prefecture-gap",
@@ -17677,6 +18268,24 @@
       ]
     },
     {
+      "id": "blog:young-adults-retention-population-change",
+      "kind": "blog",
+      "key": "young-adults-retention-population-change",
+      "title": "20代が残る町は、その後も人口が減りにくいのか",
+      "href": "/blog/young-adults-retention-population-change",
+      "published": true,
+      "rankingKeys": [
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-migration",
+        "tag:youth-outmigration",
+        "tag:population-decline",
+        "tag:t-0f04bb93e80e",
+        "tag:t-c66f8ee1a95e"
+      ]
+    },
+    {
       "id": "blog:young-population-ratio-prefecture-gap",
       "kind": "blog",
       "key": "young-population-ratio-prefecture-gap",
@@ -17687,6 +18296,44 @@
         "young-population-ratio"
       ],
       "tagIds": []
+    },
+    {
+      "id": "blog:young-women-outflow-birth-rate-change",
+      "kind": "blog",
+      "key": "young-women-outflow-birth-rate-change",
+      "title": "若い女性が出ていく町では、出生率も下がるのか",
+      "href": "/blog/young-women-outflow-birth-rate-change",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "total-fertility-rate"
+      ],
+      "tagIds": [
+        "tag:birth-rate",
+        "tag:declining-birthrate",
+        "tag:youth-outmigration",
+        "tag:t-6a7ffd13b8ff",
+        "tag:t-0f04bb93e80e"
+      ]
+    },
+    {
+      "id": "blog:young-women-outflow-local-jobs-daytime",
+      "kind": "blog",
+      "key": "young-women-outflow-local-jobs-daytime",
+      "title": "若い女性の流出は、地元に仕事が少ないからなのか",
+      "href": "/blog/young-women-outflow-local-jobs-daytime",
+      "published": true,
+      "rankingKeys": [
+        "net-migration-aged-20s-female",
+        "population-aged-15-64"
+      ],
+      "tagIds": [
+        "tag:youth-outmigration",
+        "tag:t-6a7ffd13b8ff",
+        "tag:employment",
+        "tag:population-migration",
+        "tag:t-0f04bb93e80e"
+      ]
     }
   ]
 }

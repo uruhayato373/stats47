@@ -5617,6 +5617,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:doctors-increase-population-75-plus",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nursing-home-capacity-population-75-growth",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:population-aged-75-plus",
           "kind": "municipality-ranking"
         },

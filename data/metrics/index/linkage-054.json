@@ -999,6 +999,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:disaster-recovery-cost-outmigration",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:disaster-recovery-expense-municipal",
           "kind": "municipality-ranking"
         },

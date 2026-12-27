@@ -2900,6 +2900,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:child-welfare-spending-family-migration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:thirties-children-migration-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:net-migration-aged-0-14",
           "kind": "municipality-ranking"
         },
@@ -4055,6 +4063,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:furusato-donation-deduction-balance-municipalities",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:psychiatric-bed-count-vs-standard-fiscal-demand-municipality",
           "kind": "blog"

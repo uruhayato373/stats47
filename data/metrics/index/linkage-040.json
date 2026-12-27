@@ -6469,6 +6469,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:furusato-donation-resident-income-change",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:overseas-travel-gap",
           "kind": "blog"
         },
@@ -6972,6 +6976,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:young-women-outflow-local-jobs-daytime",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:population-aged-15-64",
           "kind": "municipality-ranking"

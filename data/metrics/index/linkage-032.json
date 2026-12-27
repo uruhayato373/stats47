@@ -2590,6 +2590,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:food-self-sufficiency-which-prefectures-support",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:food-self-sufficiency-rate-calorie",
           "kind": "ranking"
         },
@@ -5394,6 +5398,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:disaster-recovery-cost-outmigration",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:fertility-fiscal-nexus",
           "kind": "blog"

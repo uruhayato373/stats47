@@ -2090,6 +2090,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:furusato-donation-deduction-balance-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:furusato-tax-deduction-city",
           "kind": "municipality-ranking"
         },

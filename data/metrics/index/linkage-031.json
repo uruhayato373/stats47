@@ -846,6 +846,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:confectionery-consumption-expenditure-prefecture-gap",
           "kind": "blog"
         },
@@ -2356,6 +2360,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:aging-public-assistance-change-prefectures",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:employees-pension-average-monthly-amount",
           "kind": "ranking"

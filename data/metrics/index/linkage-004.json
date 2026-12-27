@@ -3072,6 +3072,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:fruits-group-consumption-expenditure-prefecture-gap",
           "kind": "blog"
         },

@@ -4266,6 +4266,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:elderly-migration-nursing-home-capacity",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:net-migration-aged-65-plus",
           "kind": "municipality-ranking"
         },
@@ -4318,6 +4322,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:hokkaido-owner-occupancy-sapporo",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:occupied-dwellings",
           "kind": "municipality-ranking"

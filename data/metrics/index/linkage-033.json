@@ -2609,6 +2609,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:fire-death-rate-incidents-or-severity",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:fire-incident-count",
           "kind": "ranking"
         }
@@ -4004,6 +4008,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:aging-public-assistance-change-prefectures",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:national-pension-average-monthly-amount",
           "kind": "ranking"
         }
@@ -4259,6 +4267,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:oils-seasonings-group-consumption-expenditure-prefecture-gap",
           "kind": "blog"
