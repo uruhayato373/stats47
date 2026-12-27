@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-count",
+  "year": "2022",
+  "unit": "校",
+  "label": "高等学校数",
+  "source": "r2:app/ranking/high-school-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-expenses-prefecture-similar-pairs-prefecture-gap --keys high-school-count --year 2022"
+}

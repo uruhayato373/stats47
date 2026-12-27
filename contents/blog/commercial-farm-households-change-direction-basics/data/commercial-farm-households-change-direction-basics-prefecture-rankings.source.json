@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "commercial-farm-households",
+  "year": "2019",
+  "unit": "戸",
+  "label": "販売農家数",
+  "source": "r2:app/ranking/commercial-farm-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug commercial-farm-households-change-direction-basics --keys commercial-farm-households --year 2019"
+}

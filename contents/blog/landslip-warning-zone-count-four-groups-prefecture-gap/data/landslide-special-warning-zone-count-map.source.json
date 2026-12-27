@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "landslide-special-warning-zone-count",
+  "year": "2026",
+  "unit": "区域",
+  "label": "土砂災害特別警戒区域数",
+  "source": "r2:app/ranking/landslide-special-warning-zone-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug landslip-warning-zone-count-four-groups-prefecture-gap --keys landslide-special-warning-zone-count --year 2026"
+}

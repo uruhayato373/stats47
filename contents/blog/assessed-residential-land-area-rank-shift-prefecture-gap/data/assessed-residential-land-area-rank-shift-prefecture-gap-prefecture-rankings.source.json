@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "assessed-residential-land-area",
+  "year": "2023",
+  "unit": "m²",
+  "label": "評価総地積",
+  "source": "r2:app/ranking/assessed-residential-land-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug assessed-residential-land-area-rank-shift-prefecture-gap --keys assessed-residential-land-area --year 2023"
+}

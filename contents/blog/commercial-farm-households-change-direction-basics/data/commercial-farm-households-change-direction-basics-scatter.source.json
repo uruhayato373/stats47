@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "commercial-farm-households",
+      "year": "2014",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "commercial-farm-households",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "year": "2014",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "agricultural-farm-count",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "2019 − 2014",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "販売農家数の増減と農家数の増減",
+  "pearsonR": 0.949184406502493,
+  "axes": {
+    "x": {
+      "year": "2019年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2019年",
+      "proof": "manifest"
+    }
+  }
+}

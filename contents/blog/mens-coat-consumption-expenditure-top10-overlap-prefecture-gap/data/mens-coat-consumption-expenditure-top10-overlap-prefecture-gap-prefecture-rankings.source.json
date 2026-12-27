@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mens-coat-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "男子用コート消費支出額",
+  "source": "r2:app/ranking/mens-coat-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mens-coat-consumption-expenditure-top10-overlap-prefecture-gap --keys mens-coat-consumption-expenditure --year 2025"
+}

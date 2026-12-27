@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "standard-price-change-rate-residential",
+  "yKey": "housing-expenditure-ratio-multi-person-households",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/standard-price-change-rate-residential/values.json × r2:app/ranking/housing-expenditure-ratio-multi-person-households/values.json",
+  "label": "標準価格対前年平均変動率と住居費割合",
+  "pearsonR": 0.22265128292759623,
+  "axes": {
+    "x": {
+      "metricKey": "standard-price-change-rate-residential",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "housing-expenditure-ratio-multi-person-households",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

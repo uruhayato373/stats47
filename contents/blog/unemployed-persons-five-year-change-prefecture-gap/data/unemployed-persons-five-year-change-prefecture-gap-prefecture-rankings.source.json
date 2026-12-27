@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "unemployed-persons",
+  "year": "2020",
+  "unit": "人",
+  "label": "完全失業者数",
+  "source": "r2:app/ranking/unemployed-persons/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug unemployed-persons-five-year-change-prefecture-gap --keys unemployed-persons --year 2020"
+}

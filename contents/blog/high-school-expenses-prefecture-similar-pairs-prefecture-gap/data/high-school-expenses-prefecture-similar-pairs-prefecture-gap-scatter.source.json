@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-expenses-prefecture",
+  "yKey": "high-school-count",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 校",
+  "source": "r2:app/ranking/high-school-expenses-prefecture/values.json × r2:app/ranking/high-school-count/values.json",
+  "label": "高等学校費と高等学校数",
+  "pearsonR": 0.9580985861274829,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-count",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

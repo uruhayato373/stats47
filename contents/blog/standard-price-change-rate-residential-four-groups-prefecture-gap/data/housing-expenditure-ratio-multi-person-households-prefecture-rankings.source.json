@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "housing-expenditure-ratio-multi-person-households",
+  "year": "2024",
+  "unit": "％",
+  "label": "住居費割合",
+  "source": "r2:app/ranking/housing-expenditure-ratio-multi-person-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standard-price-change-rate-residential-four-groups-prefecture-gap --keys housing-expenditure-ratio-multi-person-households --year 2024"
+}

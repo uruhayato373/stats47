@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "pharmaceutical-sales-count",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "pharmaceutical-sales-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "医薬品販売業数の増減",
+  "unit": "所",
+  "year": "2023"
+}

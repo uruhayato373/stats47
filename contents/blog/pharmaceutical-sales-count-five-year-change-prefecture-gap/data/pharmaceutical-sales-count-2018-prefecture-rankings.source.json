@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pharmaceutical-sales-count",
+  "year": "2018",
+  "unit": "所",
+  "label": "医薬品販売業数",
+  "source": "r2:app/ranking/pharmaceutical-sales-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pharmaceutical-sales-count-five-year-change-prefecture-gap --keys pharmaceutical-sales-count --year 2018"
+}
