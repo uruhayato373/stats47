@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "wholesale-retail-private-sales",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "億円"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2020",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1人当たりの売上金額（民営・卸売業、小売業）",
+  "unit": "万円",
+  "year": "2020"
+}

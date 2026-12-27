@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "commercial-farm-households",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "販売農家数の上位10市区町村",
+  "unit": "戸",
+  "year": "2019"
+}
