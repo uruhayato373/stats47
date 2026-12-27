@@ -919,10 +919,6 @@
           "kind": "blog"
         },
         {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
-        {
           "pageId": "blog:hiroshima-food-culture",
           "kind": "blog"
         },
@@ -1624,10 +1620,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
         {
           "pageId": "blog:nagano-food-culture",
           "kind": "blog"

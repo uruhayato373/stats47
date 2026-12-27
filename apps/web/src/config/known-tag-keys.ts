@@ -10,13 +10,12 @@
  * 更新タイミング: ブログ公開で R2 blog snapshot が変わった後。commit + デプロイで反映。
  *
  * 最終生成日: 2026-12-27
- * 件数: 897
+ * 件数: 895
  */
 export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "1000世帯あたり",
   "2019年",
   "2020年",
-  "2022年",
   "2023年",
   "2024年",
   "2024年問題",
@@ -585,7 +584,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "検挙率",
   "業務効率化",
   "楽器",
-  "標準財政規模",
   "正規化",
   "歯科医師",
   "歯科衛生士",

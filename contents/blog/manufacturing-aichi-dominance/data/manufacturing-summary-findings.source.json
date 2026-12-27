@@ -1,9 +1,0 @@
-{
-  "kind": "authored",
-  "chartType": "findings",
-  "dataFile": "manufacturing-summary-findings.json",
-  "note": "要点テキスト (記事本文由来)。2026-12-22 に出荷額 (2024年)・従業者数 (2025年)・1人当たり出荷額 (2023年) を R2 の値で計算し直した。産業構成比の項目は2023年のまま。",
-  "regenerated": true,
-  "upstream": "記事本文 (authored)。SSOT指標ではない。",
-  "generatedBy": "generate-article-charts.ts"
-}
