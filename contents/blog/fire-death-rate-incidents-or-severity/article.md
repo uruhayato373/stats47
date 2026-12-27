@@ -4,7 +4,7 @@ seoTitle: "火災の死亡率が高い県の特徴は？出火率と1件当た�
 description: "2019〜2023年の火事の死亡率の県の差を、出火の多さと1件当たりの死者の多さに分けました。差の約6割は1件当たりの死者の多さで、出火の多さは約4割です。"
 slug: fire-death-rate-incidents-or-severity
 publishedAt: 未定
-published: false
+published: true
 tags: ["火災", "消防", "消防庁", "都道府県比較", "高齢者"]
 ---
 

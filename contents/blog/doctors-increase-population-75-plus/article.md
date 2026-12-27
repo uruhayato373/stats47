@@ -4,7 +4,7 @@ seoTitle: "高齢者が急増した町の医師は増えた？75歳以上と医�
 description: "2015〜2020年の75歳以上の人口の増え方と、2014〜2020年の医師数の増え方を市区町村で比べました。75歳以上が急増した町でも、医師は同じようには増えていません。"
 slug: doctors-increase-population-75-plus
 publishedAt: 未定
-published: false
+published: true
 tags: ["医師", "高齢化", "医療提供体制", "市区町村", "地域格差"]
 ---
 

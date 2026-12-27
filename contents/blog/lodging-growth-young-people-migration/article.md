@@ -4,7 +4,7 @@ seoTitle: "観光客が増えると若者は残る？宿泊者と20代の移動�
 description: "2014年から2019年の宿泊者の増え方と、20代の転入超過の変化を47都道府県で比べました。宿泊が大きく伸びた県でも20代の流出が止まったとは言えません。"
 slug: lodging-growth-young-people-migration
 publishedAt: 未定
-published: false
+published: true
 tags: ["観光", "宿泊", "若者流出", "人口移動", "都道府県比較"]
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高齢者の運転事故は増えている？2008〜2018年の年齢�
 description: "2008〜2018年の公表値で見ると、75歳以上の免許保有者当たりの事故は2008年から2018年にかけて大きく減りました。一方で免許を持つ高齢者が増え、事故全体に占める割合はほぼ倍になっています。"
 slug: elderly-driver-accident-rate-and-share
 publishedAt: 未定
-published: false
+published: true
 tags: ["交通事故", "交通安全", "高齢者", "高齢化"]
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "人口が減る町は道路や橋の負担が重い？市区町村の
 description: "人口の増減と道路橋りょう費を市区町村で比べました。人口が大きく減った区分の1人当たりの支出は約4万7千円で、減り方が小さい区分の約1万1千円より大きくなっています。"
 slug: population-decline-road-bridge-spending
 publishedAt: 未定
-published: false
+published: true
 tags: ["人口減少", "道路", "インフラ", "地方財政", "市区町村"]
 ---
 

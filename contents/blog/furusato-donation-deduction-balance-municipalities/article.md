@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税で損している自治体は？控除額と交付
 description: "2025年度のふるさと納税の受入額と住民税の控除を市区町村で比べました。交付税の埋め合わせを入れると下回る町は171で、入れないと356です。東京23区など交付税を受けない自治体は埋め合わせがありません。"
 slug: furusato-donation-deduction-balance-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: ["ふるさと納税", "地方財政", "税収", "市区町村", "都市"]
 ---
 

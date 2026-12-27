@@ -4,7 +4,7 @@ seoTitle: "若者が残る町は人口が減りにくい？市区町村の移動
 description: "2014年の20代の移動と2020〜2025年の人口の増減を市区町村で比べました。20代が残る町は人口が減りにくい傾向がありますが、多くはもともとの人口の傾向と重なります。"
 slug: young-adults-retention-population-change
 publishedAt: 未定
-published: false
+published: true
 tags: ["人口移動", "若者流出", "人口減少", "市区町村", "相関分析"]
 ---
 

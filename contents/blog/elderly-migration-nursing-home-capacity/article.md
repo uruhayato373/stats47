@@ -4,7 +4,7 @@ seoTitle: "高齢者は介護施設の多い町へ移住する？特養の定員
 description: "市区町村の特別養護老人ホームの定員と、65歳以上の転入超過を比べました。定員の多い町に高齢者が集まるという一貫した傾向は見えません。"
 slug: elderly-migration-nursing-home-capacity
 publishedAt: 未定
-published: false
+published: true
 tags: ["介護", "高齢者", "福祉", "人口移動", "市区町村"]
 ---
 

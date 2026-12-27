@@ -4,7 +4,7 @@ seoTitle: "災害が多い地域から人は出ていく？2010年と2020年の�
 description: "2011〜2015年度の災害復旧費と転入超過率の変化を市区町村で比べました。全体では傾向が見えず、復旧費の大きい町の低下は主に東日本大震災の被災地を含むためです。"
 slug: disaster-recovery-cost-outmigration
 publishedAt: 未定
-published: false
+published: true
 tags: ["災害", "防災", "人口移動", "市区町村", "地方財政"]
 ---
 

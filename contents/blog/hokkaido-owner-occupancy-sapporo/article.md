@@ -4,7 +4,7 @@ seoTitle: "北海道の持ち家率が低いのはどこ？札幌市とそれ以
 description: "2023年の北海道の持ち家率は57.0%で全国より低くなっています。札幌市は大都市として平均並みで、差の大部分は札幌市以外の道内の低さと、住宅が大都市に集まることから来ています。"
 slug: hokkaido-owner-occupancy-sapporo
 publishedAt: 未定
-published: false
+published: true
 tags: ["持ち家率", "住宅", "北海道", "住宅・土地統計調査", "地域差"]
 ---
 

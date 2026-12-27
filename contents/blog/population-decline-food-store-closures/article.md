@@ -4,7 +4,7 @@ seoTitle: "人口が減った町ほど食料品店は減る？2009〜2021年の�
 description: "2009年と2021年の市区町村の食料品の店と人口を比べました。人口が減った町ほど店の数は大きく減りましたが、住民1人当たりの店の数の減り方はどの区分もほぼ同じです。"
 slug: population-decline-food-store-closures
 publishedAt: 未定
-published: false
+published: true
 tags: ["人口減少", "小売", "商業", "市区町村", "地域差"]
 ---
 

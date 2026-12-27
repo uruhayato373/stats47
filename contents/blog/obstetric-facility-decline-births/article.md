@@ -4,7 +4,7 @@ seoTitle: "産婦人科の減少と出生数は？分娩取扱施設を二次医
 description: "分娩を扱う施設の増減と2014年から2023年の出生数の変化を二次医療圏で比べました。施設が無くなった圏の出生数は大きく減りましたが、同じくらい小さい圏で施設が残った場合とほぼ同じです。"
 slug: obstetric-facility-decline-births
 publishedAt: 未定
-published: false
+published: true
 tags: ["出生", "少子化", "医療機関", "医療提供体制", "地域格差"]
 ---
 

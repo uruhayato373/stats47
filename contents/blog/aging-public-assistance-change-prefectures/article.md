@@ -4,7 +4,7 @@ seoTitle: "高齢化が進むと生活保護は増える？年金・持ち家と
 description: "高齢化の速さと生活保護の変化を47都道府県で2つの期間に分けて比べ、65歳以上の被保護者の割合を年金の月額や持ち家比率と並べました。"
 slug: aging-public-assistance-change-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: ["高齢化", "高齢者", "社会保障", "福祉", "都道府県比較"]
 ---
 

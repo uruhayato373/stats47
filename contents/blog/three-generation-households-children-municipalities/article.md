@@ -4,7 +4,7 @@ seoTitle: "三世代同居が多い町ほど子どもは多い？市区町村の
 description: "市区町村の三世代世帯の割合と、女性当たりの0〜4歳の女の子の数を2020年の国勢調査で比べました。三世代同居の多い少ないで子どもの数はほとんど変わりません。"
 slug: three-generation-households-children-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: ["出生率", "子育て", "世帯", "国勢調査", "市区町村"]
 ---
 

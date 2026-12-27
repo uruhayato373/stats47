@@ -4,7 +4,7 @@ seoTitle: "最低賃金の引き上げで雇用は減った？もとの賃金の
 description: "2018年度から2023年度の47都道府県で、最低賃金の引き上げ率と雇用保険の被保険者数の増減を比べました。率の高い県ほど伸びが小さく見えますが、もとの賃金の差を引くと関係は見えなくなり、雇用が減ったとは言えません。"
 slug: minimum-wage-raise-employment-change
 publishedAt: 未定
-published: false
+published: true
 tags: ["最低賃金", "賃金", "雇用", "都道府県比較"]
 ---
 

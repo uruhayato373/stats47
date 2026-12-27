@@ -4,7 +4,7 @@ seoTitle: "若い女性が出ていく町は出生率も下がる？2015〜2020�
 description: "2015年と2020年の国勢調査で、同じ世代の女性の減り方と出生の変化を市区町村で比べました。出生数は女性が減った町ほど減りましたが、出生率の差は割る年齢を変えると消えます。"
 slug: young-women-outflow-birth-rate-change
 publishedAt: 未定
-published: false
+published: true
 tags: ["出生率", "少子化", "若者流出", "女性", "市区町村"]
 ---
 

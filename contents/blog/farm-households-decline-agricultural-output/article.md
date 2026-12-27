@@ -4,7 +4,7 @@ seoTitle: "販売農家が減った県は農業産出額も減る？2009〜2019�
 description: "2009年から2019年の販売農家の減り方と農業産出額の増減を47都道府県で比べました。農家はすべての県で大きく減りましたが、産出額の増減とはほとんど対応していません。"
 slug: farm-households-decline-agricultural-output
 publishedAt: 未定
-published: false
+published: true
 tags: ["農業就業人口", "農業", "農業産出額", "都道府県比較"]
 ---
 

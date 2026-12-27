@@ -4,7 +4,7 @@ seoTitle: "特養の定員は足りる？75歳以上の増加と定員の増え�
 description: "2018年から2023年の75歳以上の人口の増え方と、特別養護老人ホームの定員の増え方を47都道府県で比べました。多くの県で定員の伸びは高齢者の伸びを下回っています。"
 slug: nursing-home-capacity-population-75-growth
 publishedAt: 未定
-published: false
+published: true
 tags: ["介護", "福祉", "高齢化", "都道府県比較", "相関分析"]
 ---
 

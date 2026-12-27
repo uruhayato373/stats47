@@ -4,7 +4,7 @@ seoTitle: "港の貨物量が多い県は製造業も強いか｜2022年の都�
 description: "2022年の海のある39県で、港の貨物量と製造品出荷額を比べました。総量では多い県ほど多いものの、大部分は人口の違いで説明でき、1人当たりでは順に並びません。"
 slug: port-cargo-manufacturing-shipment-coastal
 publishedAt: 未定
-published: false
+published: true
 tags: ["工業", "製造業", "製造品出荷額", "物流", "都道府県比較"]
 ---
 

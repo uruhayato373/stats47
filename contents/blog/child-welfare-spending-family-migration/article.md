@@ -4,7 +4,7 @@ seoTitle: "児童福祉費が多い町は子育て世代の転入が多い？市
 description: "2017〜2019年度の子ども1人当たりの児童福祉費と、2020〜2022年の子育て世代の移動を市区町村で比べました。支出の多い町に子育て世代が移っているとは言えません。"
 slug: child-welfare-spending-family-migration
 publishedAt: 未定
-published: false
+published: true
 tags: ["子育て", "地方財政", "人口移動", "保育", "市区町村"]
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "医師が多い市区町村ほど平均寿命は長い？男性の寿
 description: "2020年の市区町村で医師の数と男性の平均寿命を比べました。医師が少ない町と多い町の中央値の差は0.3年で、医師が多い町がとくに長生きとは言いにくい結果です。"
 slug: physicians-per-capita-life-expectancy-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: ["医師", "平均寿命", "医療", "市区町村", "相関分析"]
 ---
 

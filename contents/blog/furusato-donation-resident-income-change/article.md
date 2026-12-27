@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税の多い町は住民の所得も増える？市区
 description: "2018〜2020年度のふるさと納税の受入額と、2017年度から2024年度の納税者1人当たりの所得の伸びを比べました。受入が多い町で所得がとくに伸びたとは言えません。"
 slug: furusato-donation-resident-income-change
 publishedAt: 未定
-published: false
+published: true
 tags: ["ふるさと納税", "地方財政", "税収", "市区町村", "相関分析"]
 ---
 

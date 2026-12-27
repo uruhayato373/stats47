@@ -4,7 +4,7 @@ seoTitle: "若い女性が出ていくのは仕事がないから？働く場所
 description: "2020年の町の働き先の多さと、2020〜2022年の20代女性の移動を市区町村で比べました。働き先が多い町ほど若い女性が残るという傾向はなく、所得との並びのほうがはっきりしていました。"
 slug: young-women-outflow-local-jobs-daytime
 publishedAt: 未定
-published: false
+published: true
 tags: ["若者流出", "女性", "雇用", "人口移動", "市区町村"]
 ---
 

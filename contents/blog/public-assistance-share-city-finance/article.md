@@ -4,7 +4,7 @@ seoTitle: "生活保護が多い市の財政は？国の負担と一般財源、
 description: "2018年度の836市で、歳出に占める生活保護費の割合と財政力指数を比べました。割合の高い市の財政が弱いという結果は出ず、人口の規模をそろえると差はほぼ消えます。"
 slug: public-assistance-share-city-finance
 publishedAt: 未定
-published: false
+published: true
 tags: ["地方財政", "財政力指数", "社会保障", "福祉", "市区町村"]
 ---
 

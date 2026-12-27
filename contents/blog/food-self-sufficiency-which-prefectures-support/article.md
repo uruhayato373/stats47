@@ -4,7 +4,7 @@ seoTitle: "食料自給率はどの県が支えている？国産の熱量を人
 description: "2023年度の都道府県別の食料自給率を人口で重み付けると、国産の熱量の22.9%は北海道が生み出しています。上位5道県で39.7%。自給率が高くても量の小さい県との違いを示します。"
 slug: food-self-sufficiency-which-prefectures-support
 publishedAt: 未定
-published: false
+published: true
 tags: ["食料自給率", "食料安全保障", "農業", "北海道", "都道府県比較"]
 ---
 

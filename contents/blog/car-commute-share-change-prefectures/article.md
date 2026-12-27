@@ -4,7 +4,7 @@ seoTitle: "車通勤の割合は減った？2010年と2020年の都道府県を�
 description: "2010年と2020年の国勢調査で、通勤・通学に車を使う割合を47都道府県で比べました。45県で増え、下がったのは東京都と神奈川県だけです。増え方が大きい県と小さい県も示します。"
 slug: car-commute-share-change-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: ["通勤", "自動車", "公共交通", "国勢調査", "都道府県比較"]
 ---
 

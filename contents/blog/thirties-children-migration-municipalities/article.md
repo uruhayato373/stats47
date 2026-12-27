@@ -4,7 +4,7 @@ seoTitle: "30代が転入する町は子どもも増える？市区町村の年�
 description: "2020〜2022年の30代と0〜14歳の転入超過を市区町村で比べました。30代が多く入る町には子どもも入る傾向が強く、家族での移動が見えます。"
 slug: thirties-children-migration-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: ["人口移動", "子育て", "世帯", "市区町村", "転入超過"]
 ---
 

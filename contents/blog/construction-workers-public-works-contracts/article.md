@@ -4,7 +4,7 @@ seoTitle: "建設業の就業者が多い県は公共工事も多い？2020年�
 description: "2020年の47都道府県で建設業の就業者と公共工事の請負額を比べました。就業者が少ない県は請負額も少ないものの、中くらいと多い県はほぼ同じで、密度や年を変えると関係は弱まります。"
 slug: construction-workers-public-works-contracts
 publishedAt: 未定
-published: false
+published: true
 tags: ["建設業", "地方財政", "就業率", "都道府県比較", "相関分析"]
 ---
 

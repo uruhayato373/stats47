@@ -4,7 +4,7 @@ seoTitle: "消防団員の減少は人口減が原因？15〜64歳の増減と�
 description: "2010年から2020年の消防団員の増減と15〜64歳人口の増減を47都道府県で比べました。多くの県で団員は減りましたが、働き手の減り方との結びつきは東京都を含むかどうかで変わります。"
 slug: volunteer-firefighters-working-age-decline
 publishedAt: 未定
-published: false
+published: true
 tags: ["消防団", "消防", "人口減少", "都道府県比較", "相関分析"]
 ---
 

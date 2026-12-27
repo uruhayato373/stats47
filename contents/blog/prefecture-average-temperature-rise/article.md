@@ -4,7 +4,7 @@ seoTitle: "気温が上昇した都道府県は？1975〜84年と直近10年の�
 description: "1975〜1984年と2015〜2024年の年平均気温の10年平均を47都道府県で比べました。すべての県で上がり、中央値は+1.69℃です。観測地点の移転があるため、県の順位は扱いません。"
 slug: prefecture-average-temperature-rise
 publishedAt: 未定
-published: false
+published: true
 tags: ["気温", "気候", "都道府県比較", "地域差"]
 ---
 
