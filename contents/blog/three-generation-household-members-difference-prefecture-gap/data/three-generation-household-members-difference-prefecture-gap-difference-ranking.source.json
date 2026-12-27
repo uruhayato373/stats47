@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "three-generation-household-members",
+      "year": "2020",
+      "sourceName": "国勢調査",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "institutional-household-members",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "3世代世帯人員から施設等の世帯人員数を引いた差",
+  "unit": "人",
+  "year": "2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "propane-gas-consumption-quantity",
+  "year": "2025",
+  "unit": "ｍ3",
+  "label": "プロパンガス消費量",
+  "source": "r2:app/ranking/propane-gas-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug propane-gas-consumption-quantity-rank-shift-basics --keys propane-gas-consumption-quantity --year 2025"
+}

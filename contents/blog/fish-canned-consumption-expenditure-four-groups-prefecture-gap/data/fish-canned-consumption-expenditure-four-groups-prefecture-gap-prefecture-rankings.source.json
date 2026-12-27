@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fish-canned-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "魚介の缶詰消費支出額",
+  "source": "r2:app/ranking/fish-canned-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fish-canned-consumption-expenditure-four-groups-prefecture-gap --keys fish-canned-consumption-expenditure --year 2025"
+}

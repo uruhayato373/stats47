@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "standard-fiscal-demand-municipality",
+  "year": "2022",
+  "unit": "千円",
+  "label": "基準財政需要額",
+  "source": "r2:app/ranking/standard-fiscal-demand-municipality/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standard-fiscal-demand-municipality-similar-pairs-prefecture-gap --keys standard-fiscal-demand-municipality --year 2022"
+}

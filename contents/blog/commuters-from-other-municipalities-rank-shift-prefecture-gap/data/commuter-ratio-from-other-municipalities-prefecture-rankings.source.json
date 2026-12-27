@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "commuter-ratio-from-other-municipalities",
+  "year": "2020",
+  "unit": "％",
+  "label": "他市区町村からの通勤者比率",
+  "source": "r2:app/ranking/commuter-ratio-from-other-municipalities/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug commuters-from-other-municipalities-rank-shift-prefecture-gap --keys commuter-ratio-from-other-municipalities --year 2020"
+}

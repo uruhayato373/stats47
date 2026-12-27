@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "specified-small-moped-count",
+  "yKey": "moped-count-50-90cc",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "台 × 台",
+  "source": "r2:app/ranking/specified-small-moped-count/values.json × r2:app/ranking/moped-count-50-90cc/values.json",
+  "label": "特定小型原動機付自転車台数と50cc超90cc以下の原動機付自転車台数",
+  "pearsonR": 0.7028380867635243,
+  "axes": {
+    "x": {
+      "metricKey": "specified-small-moped-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "moped-count-50-90cc",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

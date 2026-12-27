@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ratio-of-general-households-to-national",
+  "year": "2020",
+  "unit": "％",
+  "label": "全国一般世帯に占める一般世帯割合",
+  "source": "r2:app/ranking/ratio-of-general-households-to-national/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ratio-of-general-households-to-national-four-groups-prefecture-gap --keys ratio-of-general-households-to-national --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "salad-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "サラダ消費支出額",
+  "source": "r2:app/ranking/salad-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug salad-consumption-expenditure-number-one-history-prefecture-gap --keys salad-consumption-expenditure --year 2025"
+}

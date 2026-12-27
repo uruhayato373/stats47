@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "septic-tank-flush-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "水洗化率",
+  "source": "r2:app/ranking/septic-tank-flush-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sanitation-total-population-rank-shift-basics --keys septic-tank-flush-rate --year 2023"
+}

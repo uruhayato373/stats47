@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "water-sewer-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "上下水道料消費支出額",
+  "source": "r2:app/ranking/water-sewer-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug utilities-expenditure-total-rank-shift-prefecture-gap --keys water-sewer-consumption-expenditure --year 2025"
+}

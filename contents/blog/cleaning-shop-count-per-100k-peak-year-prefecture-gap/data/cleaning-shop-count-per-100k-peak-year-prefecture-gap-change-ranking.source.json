@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "cleaning-shop-count-per-100k",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "クリーニング業数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

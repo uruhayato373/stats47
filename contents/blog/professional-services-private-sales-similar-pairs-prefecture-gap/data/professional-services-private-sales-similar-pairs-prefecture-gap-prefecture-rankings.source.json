@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "professional-services-private-sales",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "売上金額（民営・学術研究、専門・技術サービス業）",
+  "source": "r2:app/ranking/professional-services-private-sales/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug professional-services-private-sales-similar-pairs-prefecture-gap --keys professional-services-private-sales --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "教育費",
+  "source": "r2:app/ranking/education-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-physical-education-expenses-prefecture-four-groups-prefecture-gap --keys education-expenses-prefecture --year 2022"
+}

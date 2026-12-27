@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-home-visit-clinic-count",
+  "year": "2023",
+  "unit": "施設",
+  "label": "自宅への訪問診療をする歯科診療所数",
+  "source": "r2:app/ranking/dental-home-visit-clinic-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-home-visit-clinic-count-similar-pairs-prefecture-gap --keys dental-home-visit-clinic-count --year 2023"
+}

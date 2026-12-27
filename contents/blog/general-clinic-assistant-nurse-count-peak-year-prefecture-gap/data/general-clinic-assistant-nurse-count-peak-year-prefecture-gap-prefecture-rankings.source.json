@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-clinic-assistant-nurse-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "一般診療所准看護師数",
+  "source": "r2:app/ranking/general-clinic-assistant-nurse-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-clinic-assistant-nurse-count-peak-year-prefecture-gap --keys general-clinic-assistant-nurse-count --year 2023"
+}

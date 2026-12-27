@@ -1,0 +1,341 @@
+{
+  "title": "救急搬送 病院収容所要時間",
+  "subtitle": "2024年",
+  "label": "救急搬送 病院収容所要時間",
+  "readerLabel": "救急搬送病院収容所要時間",
+  "unit": "分",
+  "year": "2024",
+  "rankingKey": "ambulance-hospital-arrival-time",
+  "source": "消防庁「救急・救助の現況」",
+  "data": [
+    {
+      "rank": 1,
+      "areaName": "東京",
+      "areaCode": "13000",
+      "value": 60.5,
+      "pref": "東京"
+    },
+    {
+      "rank": 2,
+      "areaName": "千葉",
+      "areaCode": "12000",
+      "value": 54.9,
+      "pref": "千葉"
+    },
+    {
+      "rank": 3,
+      "areaName": "福島",
+      "areaCode": "07000",
+      "value": 50.2,
+      "pref": "福島"
+    },
+    {
+      "rank": 4,
+      "areaName": "埼玉",
+      "areaCode": "11000",
+      "value": 49.8,
+      "pref": "埼玉"
+    },
+    {
+      "rank": 5,
+      "areaName": "宮城",
+      "areaCode": "04000",
+      "value": 47.1,
+      "pref": "宮城"
+    },
+    {
+      "rank": 5,
+      "areaName": "茨城",
+      "areaCode": "08000",
+      "value": 47.1,
+      "pref": "茨城"
+    },
+    {
+      "rank": 7,
+      "areaName": "山梨",
+      "areaCode": "19000",
+      "value": 46.9,
+      "pref": "山梨"
+    },
+    {
+      "rank": 8,
+      "areaName": "岩手",
+      "areaCode": "03000",
+      "value": 46.7,
+      "pref": "岩手"
+    },
+    {
+      "rank": 9,
+      "areaName": "栃木",
+      "areaCode": "09000",
+      "value": 46.4,
+      "pref": "栃木"
+    },
+    {
+      "rank": 10,
+      "areaName": "神奈川",
+      "areaCode": "14000",
+      "value": 46.3,
+      "pref": "神奈川"
+    },
+    {
+      "rank": 11,
+      "areaName": "広島",
+      "areaCode": "34000",
+      "value": 45.2,
+      "pref": "広島"
+    },
+    {
+      "rank": 12,
+      "areaName": "新潟",
+      "areaCode": "15000",
+      "value": 45.1,
+      "pref": "新潟"
+    },
+    {
+      "rank": 12,
+      "areaName": "高知",
+      "areaCode": "39000",
+      "value": 45.1,
+      "pref": "高知"
+    },
+    {
+      "rank": 14,
+      "areaName": "宮崎",
+      "areaCode": "45000",
+      "value": 44.7,
+      "pref": "宮崎"
+    },
+    {
+      "rank": 15,
+      "areaName": "北海道",
+      "areaCode": "01000",
+      "value": 44.6,
+      "pref": "北海道"
+    },
+    {
+      "rank": 15,
+      "areaName": "奈良",
+      "areaCode": "29000",
+      "value": 44.6,
+      "pref": "奈良"
+    },
+    {
+      "rank": 17,
+      "areaName": "山口",
+      "areaCode": "35000",
+      "value": 44,
+      "pref": "山口"
+    },
+    {
+      "rank": 18,
+      "areaName": "香川",
+      "areaCode": "37000",
+      "value": 43.5,
+      "pref": "香川"
+    },
+    {
+      "rank": 19,
+      "areaName": "長崎",
+      "areaCode": "42000",
+      "value": 43.4,
+      "pref": "長崎"
+    },
+    {
+      "rank": 20,
+      "areaName": "徳島",
+      "areaCode": "36000",
+      "value": 42.6,
+      "pref": "徳島"
+    },
+    {
+      "rank": 21,
+      "areaName": "静岡",
+      "areaCode": "22000",
+      "value": 42.5,
+      "pref": "静岡"
+    },
+    {
+      "rank": 22,
+      "areaName": "青森",
+      "areaCode": "02000",
+      "value": 42.3,
+      "pref": "青森"
+    },
+    {
+      "rank": 23,
+      "areaName": "山形",
+      "areaCode": "06000",
+      "value": 42,
+      "pref": "山形"
+    },
+    {
+      "rank": 24,
+      "areaName": "和歌山",
+      "areaCode": "30000",
+      "value": 41.9,
+      "pref": "和歌山"
+    },
+    {
+      "rank": 25,
+      "areaName": "群馬",
+      "areaCode": "10000",
+      "value": 41.8,
+      "pref": "群馬"
+    },
+    {
+      "rank": 26,
+      "areaName": "熊本",
+      "areaCode": "43000",
+      "value": 41.6,
+      "pref": "熊本"
+    },
+    {
+      "rank": 27,
+      "areaName": "岡山",
+      "areaCode": "33000",
+      "value": 41.3,
+      "pref": "岡山"
+    },
+    {
+      "rank": 28,
+      "areaName": "鹿児島",
+      "areaCode": "46000",
+      "value": 41,
+      "pref": "鹿児島"
+    },
+    {
+      "rank": 29,
+      "areaName": "兵庫",
+      "areaCode": "28000",
+      "value": 40.6,
+      "pref": "兵庫"
+    },
+    {
+      "rank": 30,
+      "areaName": "長野",
+      "areaCode": "20000",
+      "value": 40.5,
+      "pref": "長野"
+    },
+    {
+      "rank": 31,
+      "areaName": "愛媛",
+      "areaCode": "38000",
+      "value": 40.4,
+      "pref": "愛媛"
+    },
+    {
+      "rank": 32,
+      "areaName": "佐賀",
+      "areaCode": "41000",
+      "value": 39.9,
+      "pref": "佐賀"
+    },
+    {
+      "rank": 33,
+      "areaName": "大分",
+      "areaCode": "44000",
+      "value": 39.8,
+      "pref": "大分"
+    },
+    {
+      "rank": 34,
+      "areaName": "三重",
+      "areaCode": "24000",
+      "value": 39.4,
+      "pref": "三重"
+    },
+    {
+      "rank": 35,
+      "areaName": "秋田",
+      "areaCode": "05000",
+      "value": 39.2,
+      "pref": "秋田"
+    },
+    {
+      "rank": 35,
+      "areaName": "大阪",
+      "areaCode": "27000",
+      "value": 39.2,
+      "pref": "大阪"
+    },
+    {
+      "rank": 37,
+      "areaName": "島根",
+      "areaCode": "32000",
+      "value": 38.7,
+      "pref": "島根"
+    },
+    {
+      "rank": 38,
+      "areaName": "石川",
+      "areaCode": "17000",
+      "value": 38,
+      "pref": "石川"
+    },
+    {
+      "rank": 39,
+      "areaName": "岐阜",
+      "areaCode": "21000",
+      "value": 36.6,
+      "pref": "岐阜"
+    },
+    {
+      "rank": 40,
+      "areaName": "福岡",
+      "areaCode": "40000",
+      "value": 36.3,
+      "pref": "福岡"
+    },
+    {
+      "rank": 41,
+      "areaName": "鳥取",
+      "areaCode": "31000",
+      "value": 35.9,
+      "pref": "鳥取"
+    },
+    {
+      "rank": 42,
+      "areaName": "沖縄",
+      "areaCode": "47000",
+      "value": 35.8,
+      "pref": "沖縄"
+    },
+    {
+      "rank": 43,
+      "areaName": "福井",
+      "areaCode": "18000",
+      "value": 35.3,
+      "pref": "福井"
+    },
+    {
+      "rank": 44,
+      "areaName": "滋賀",
+      "areaCode": "25000",
+      "value": 34.4,
+      "pref": "滋賀"
+    },
+    {
+      "rank": 45,
+      "areaName": "京都",
+      "areaCode": "26000",
+      "value": 34.3,
+      "pref": "京都"
+    },
+    {
+      "rank": 46,
+      "areaName": "愛知",
+      "areaCode": "23000",
+      "value": 34,
+      "pref": "愛知"
+    },
+    {
+      "rank": 47,
+      "areaName": "富山",
+      "areaCode": "16000",
+      "value": 33.1,
+      "pref": "富山"
+    }
+  ]
+}

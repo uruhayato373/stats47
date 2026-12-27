@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-service-officers",
+  "yKey": "fire-department-member-count-per-100-thousand-people",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/fire-service-officers/values.json × r2:app/ranking/fire-department-member-count-per-100-thousand-people/values.json",
+  "label": "消防吏員数（総数）と消防吏員数（人口10万人当たり）",
+  "pearsonR": -0.27619402022464234,
+  "axes": {
+    "x": {
+      "metricKey": "fire-service-officers",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-department-member-count-per-100-thousand-people",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

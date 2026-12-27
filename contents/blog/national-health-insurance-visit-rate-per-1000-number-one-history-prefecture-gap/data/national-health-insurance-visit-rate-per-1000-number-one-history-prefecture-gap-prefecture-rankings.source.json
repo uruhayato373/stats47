@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-health-insurance-visit-rate-per-1000",
+  "year": "2023",
+  "unit": "被保険者千対",
+  "label": "国民健康保険受診率",
+  "source": "r2:app/ranking/national-health-insurance-visit-rate-per-1000/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-health-insurance-visit-rate-per-1000-number-one-history-prefecture-gap --keys national-health-insurance-visit-rate-per-1000 --year 2023"
+}

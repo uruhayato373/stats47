@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "per-taxpayer-taxable-income",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "万円"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "課税対象所得（所得割の納税義務者1人当たり）の県内の差",
+  "unit": "万円",
+  "year": "2024"
+}

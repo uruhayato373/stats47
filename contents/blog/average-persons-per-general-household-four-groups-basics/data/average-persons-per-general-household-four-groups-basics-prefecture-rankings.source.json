@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "average-persons-per-general-household",
+  "year": "2025",
+  "unit": "人",
+  "label": "一般世帯の平均人員",
+  "source": "r2:app/ranking/average-persons-per-general-household/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug average-persons-per-general-household-four-groups-basics --keys average-persons-per-general-household --year 2025"
+}

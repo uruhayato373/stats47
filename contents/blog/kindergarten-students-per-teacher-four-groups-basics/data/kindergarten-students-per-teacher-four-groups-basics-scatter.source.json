@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "kindergarten-students-per-teacher",
+  "yKey": "kindergarten-teachers",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/kindergarten-students-per-teacher/values.json × r2:app/ranking/kindergarten-teachers/values.json",
+  "label": "幼稚園在園者数と幼稚園教員数",
+  "pearsonR": 0.6691616393277698,
+  "axes": {
+    "x": {
+      "metricKey": "kindergarten-students-per-teacher",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kindergarten-teachers",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

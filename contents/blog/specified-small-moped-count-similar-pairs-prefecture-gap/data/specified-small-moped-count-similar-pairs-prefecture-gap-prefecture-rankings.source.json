@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "specified-small-moped-count",
+  "year": "2024",
+  "unit": "台",
+  "label": "特定小型原動機付自転車台数",
+  "source": "r2:app/ranking/specified-small-moped-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug specified-small-moped-count-similar-pairs-prefecture-gap --keys specified-small-moped-count --year 2024"
+}

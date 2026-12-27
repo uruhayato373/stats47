@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursery-children-per-nursery-teacher",
+  "year": "2002",
+  "unit": "人",
+  "label": "保育所等在所児数",
+  "source": "r2:app/ranking/nursery-children-per-nursery-teacher/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursery-children-per-nursery-teacher-number-one-history-prefecture-gap --keys nursery-children-per-nursery-teacher --year 2002"
+}

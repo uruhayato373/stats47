@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "elderly-living-alone-rate",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2020 − 1980",
+  "label": "65歳以上人口に占める一人暮らしの割合の増減",
+  "unit": "ポイント",
+  "year": "2020"
+}

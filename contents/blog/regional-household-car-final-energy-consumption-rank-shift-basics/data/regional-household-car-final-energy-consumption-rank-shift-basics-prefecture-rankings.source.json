@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "regional-household-car-final-energy-consumption",
+  "year": "2023",
+  "unit": "TJ",
+  "label": "家庭乗用車の最終エネルギー消費量",
+  "source": "r2:app/ranking/regional-household-car-final-energy-consumption/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug regional-household-car-final-energy-consumption-rank-shift-basics --keys regional-household-car-final-energy-consumption --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "engel-coefficient",
+  "year": "2020",
+  "unit": "％",
+  "label": "エンゲル係数",
+  "source": "r2:app/ranking/engel-coefficient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug engel-coefficient-five-year-change-prefecture-gap --keys engel-coefficient --year 2020"
+}

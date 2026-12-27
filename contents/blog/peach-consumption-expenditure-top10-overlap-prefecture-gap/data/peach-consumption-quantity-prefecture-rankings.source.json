@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "peach-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "桃消費量",
+  "source": "r2:app/ranking/peach-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug peach-consumption-expenditure-top10-overlap-prefecture-gap --keys peach-consumption-quantity --year 2025"
+}

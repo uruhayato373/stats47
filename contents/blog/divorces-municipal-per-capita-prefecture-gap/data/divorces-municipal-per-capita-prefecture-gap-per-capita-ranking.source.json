@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "divorces",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "組"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2023",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1,000人当たりの離婚件数の上位10",
+  "unit": "組",
+  "year": "2023"
+}

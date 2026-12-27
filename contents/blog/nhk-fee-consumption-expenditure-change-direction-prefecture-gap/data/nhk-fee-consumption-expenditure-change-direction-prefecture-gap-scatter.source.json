@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "nhk-fee-consumption-expenditure",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "nhk-fee-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "broadcasting-fees-group-consumption-expenditure",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "broadcasting-fees-group-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "displaySources": [
+    {
+      "label": "家計調査"
+    }
+  ],
+  "label": "NHK放送受信料への支出の増減と放送受信料への支出の増減",
+  "pearsonR": 0.6781475836925805,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

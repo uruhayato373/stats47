@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "population-density-per-km2-inhabitable-area",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "可住地面積1km²当たり人口密度の上位10",
+  "unit": "人",
+  "year": "2020"
+}

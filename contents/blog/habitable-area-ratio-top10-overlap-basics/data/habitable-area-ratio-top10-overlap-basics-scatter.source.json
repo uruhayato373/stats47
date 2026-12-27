@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "habitable-area-ratio",
+  "yKey": "total-assessed-land-area-ratio-residential",
+  "xYear": "2023年",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/habitable-area-ratio/values.json × r2:app/ranking/total-assessed-land-area-ratio-residential/values.json",
+  "label": "可住地面積割合と評価総地積割合",
+  "pearsonR": 0.7642716875983727,
+  "axes": {
+    "x": {
+      "metricKey": "habitable-area-ratio",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-assessed-land-area-ratio-residential",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

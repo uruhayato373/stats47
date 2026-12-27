@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "current-balance-ratio",
+  "yKey": "real-public-debt-service-ratio",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/current-balance-ratio/values.json × r2:app/ranking/real-public-debt-service-ratio/values.json",
+  "label": "経常収支比率と実質公債費比率",
+  "pearsonR": 0.47515235871570305,
+  "axes": {
+    "x": {
+      "metricKey": "current-balance-ratio",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "real-public-debt-service-ratio",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

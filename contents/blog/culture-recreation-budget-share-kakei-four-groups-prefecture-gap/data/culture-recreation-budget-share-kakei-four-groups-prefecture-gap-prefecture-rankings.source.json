@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "culture-recreation-budget-share-kakei",
+  "year": "2025",
+  "unit": "％",
+  "label": "消費支出に占める教養娯楽の割合",
+  "source": "r2:app/ranking/culture-recreation-budget-share-kakei/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug culture-recreation-budget-share-kakei-four-groups-prefecture-gap --keys culture-recreation-budget-share-kakei --year 2025"
+}

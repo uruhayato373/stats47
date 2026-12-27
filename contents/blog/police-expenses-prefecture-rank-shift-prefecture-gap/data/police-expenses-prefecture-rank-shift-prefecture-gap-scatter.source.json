@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "police-expenses-prefecture",
+  "yKey": "police-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/police-expenses-prefecture/values.json × r2:app/ranking/police-expenditure-ratio-pref-finance/values.json",
+  "label": "警察費と警察費割合",
+  "pearsonR": 0.6512461247930057,
+  "axes": {
+    "x": {
+      "metricKey": "police-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "police-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

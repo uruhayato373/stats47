@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tableware-consumption-quantity",
+  "year": "2025",
+  "unit": "個",
+  "label": "茶わん・皿・鉢購入数量",
+  "source": "r2:app/ranking/tableware-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tableware-consumption-quantity-similar-pairs-prefecture-gap --keys tableware-consumption-quantity --year 2025"
+}

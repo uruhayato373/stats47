@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "gross-prefectural-product-information-communication-h27",
+  "yKey": "sixth-industry-sales-farm-direct-sales-outlets",
+  "xYear": "2021年度",
+  "yYear": "2021年度",
+  "year": "2021",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/gross-prefectural-product-information-communication-h27/values.json × r2:app/ranking/sixth-industry-sales-farm-direct-sales-outlets/values.json",
+  "label": "情報通信業の県内総生産額と6次産業農業生産関連事業体年間販売金額",
+  "pearsonR": -0.013810338831866262,
+  "axes": {
+    "x": {
+      "metricKey": "gross-prefectural-product-information-communication-h27",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sixth-industry-sales-farm-direct-sales-outlets",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

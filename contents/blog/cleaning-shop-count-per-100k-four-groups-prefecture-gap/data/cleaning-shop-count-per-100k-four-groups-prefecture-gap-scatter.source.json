@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cleaning-shop-count-per-100k",
+  "yKey": "public-bath-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/cleaning-shop-count-per-100k/values.json × r2:app/ranking/public-bath-count/values.json",
+  "label": "クリーニング業数と一般公衆浴場数",
+  "pearsonR": -0.09832581822575465,
+  "axes": {
+    "x": {
+      "metricKey": "cleaning-shop-count-per-100k",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-bath-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

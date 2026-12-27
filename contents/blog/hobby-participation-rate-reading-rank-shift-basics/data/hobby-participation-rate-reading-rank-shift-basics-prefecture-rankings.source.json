@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-reading",
+  "year": "2021",
+  "unit": "％",
+  "label": "趣味としての読書の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-reading/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-reading-rank-shift-basics --keys hobby-participation-rate-reading --year 2021"
+}

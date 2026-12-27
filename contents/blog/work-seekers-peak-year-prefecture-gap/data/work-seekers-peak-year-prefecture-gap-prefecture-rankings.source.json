@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "work-seekers",
+  "year": "2022",
+  "unit": "千人",
+  "label": "就業希望者数",
+  "source": "r2:app/ranking/work-seekers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug work-seekers-peak-year-prefecture-gap --keys work-seekers --year 2022"
+}

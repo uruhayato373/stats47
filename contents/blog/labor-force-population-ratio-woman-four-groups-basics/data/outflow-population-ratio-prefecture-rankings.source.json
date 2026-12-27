@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "outflow-population-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "流出人口比率",
+  "source": "r2:app/ranking/outflow-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug labor-force-population-ratio-woman-four-groups-basics --keys outflow-population-ratio --year 2020"
+}

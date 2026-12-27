@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elementary-school-count",
+  "yKey": "elementary-school-children-count",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "校 × 人",
+  "source": "r2:app/ranking/elementary-school-count/values.json × r2:app/ranking/elementary-school-children-count/values.json",
+  "label": "小学校数と小学校児童数",
+  "pearsonR": 0.9610463663601689,
+  "axes": {
+    "x": {
+      "metricKey": "elementary-school-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary-school-children-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

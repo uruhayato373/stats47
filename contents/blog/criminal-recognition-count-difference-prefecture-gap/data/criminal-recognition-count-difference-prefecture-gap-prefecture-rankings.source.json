@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "criminal-recognition-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "刑法犯認知件数",
+  "source": "r2:app/ranking/criminal-recognition-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug criminal-recognition-count-difference-prefecture-gap --keys criminal-recognition-count --year 2023"
+}

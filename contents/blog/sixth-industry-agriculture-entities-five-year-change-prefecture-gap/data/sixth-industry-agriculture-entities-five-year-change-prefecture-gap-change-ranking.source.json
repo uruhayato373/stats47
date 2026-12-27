@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "sixth-industry-agriculture-entities",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業体"
+    },
+    {
+      "rankingKey": "sixth-industry-agriculture-entities",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業体"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "label": "6次産業農業生産関連事業体数の増減",
+  "unit": "事業体",
+  "year": "2022"
+}

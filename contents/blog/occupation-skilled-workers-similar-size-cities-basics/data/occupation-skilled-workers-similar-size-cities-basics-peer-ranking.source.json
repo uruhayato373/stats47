@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "occupation-skilled-workers",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2020",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1,000人当たりの職業別就業者数（技能者）",
+  "unit": "人",
+  "year": "2020"
+}

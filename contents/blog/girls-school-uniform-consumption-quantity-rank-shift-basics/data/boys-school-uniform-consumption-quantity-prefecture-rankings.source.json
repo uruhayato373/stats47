@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "boys-school-uniform-consumption-quantity",
+  "year": "2025",
+  "unit": "着",
+  "label": "男子用学校制服購入数量",
+  "source": "r2:app/ranking/boys-school-uniform-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug girls-school-uniform-consumption-quantity-rank-shift-basics --keys boys-school-uniform-consumption-quantity --year 2025"
+}

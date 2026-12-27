@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "edamame-harvest-volume",
+  "yKey": "tomato-harvest-volume",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "t × t",
+  "source": "r2:app/ranking/edamame-harvest-volume/values.json × r2:app/ranking/tomato-harvest-volume/values.json",
+  "label": "えだまめの収穫量とトマトの収穫量",
+  "pearsonR": 0.22119528117318274,
+  "axes": {
+    "x": {
+      "metricKey": "edamame-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tomato-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

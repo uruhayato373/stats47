@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "wholesale-employees",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "卸売業従業者数と小売業従業者数",
+  "unit": "人",
+  "year": "2021"
+}

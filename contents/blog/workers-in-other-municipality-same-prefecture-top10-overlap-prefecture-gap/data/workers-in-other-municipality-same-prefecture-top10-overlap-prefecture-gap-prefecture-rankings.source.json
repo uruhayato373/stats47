@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "workers-in-other-municipality-same-prefecture",
+  "year": "2020",
+  "unit": "人",
+  "label": "県内他市区町村で従業している就業者数",
+  "source": "r2:app/ranking/workers-in-other-municipality-same-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug workers-in-other-municipality-same-prefecture-top10-overlap-prefecture-gap --keys workers-in-other-municipality-same-prefecture --year 2020"
+}

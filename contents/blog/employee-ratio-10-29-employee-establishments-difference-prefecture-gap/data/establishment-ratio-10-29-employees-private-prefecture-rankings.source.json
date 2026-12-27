@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "establishment-ratio-10-29-employees-private",
+  "year": "2021",
+  "unit": "％",
+  "label": "従業者10～29人の事業所割合",
+  "source": "r2:app/ranking/establishment-ratio-10-29-employees-private/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employee-ratio-10-29-employee-establishments-difference-prefecture-gap --keys establishment-ratio-10-29-employees-private --year 2021"
+}

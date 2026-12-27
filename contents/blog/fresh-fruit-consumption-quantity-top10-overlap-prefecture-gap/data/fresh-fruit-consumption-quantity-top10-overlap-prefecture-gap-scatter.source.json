@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fresh-fruit-consumption-quantity",
+  "yKey": "fresh-fruits-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/fresh-fruit-consumption-quantity/values.json × r2:app/ranking/fresh-fruits-group-consumption-expenditure/values.json",
+  "label": "生鮮果物消費量と生鮮果物への支出",
+  "pearsonR": 0.6688804624389437,
+  "axes": {
+    "x": {
+      "metricKey": "fresh-fruit-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fresh-fruits-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

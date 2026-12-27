@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "quasi-national-park-area",
+  "year": "2024",
+  "unit": "ｈａ",
+  "label": "国定公園面積",
+  "source": "r2:app/ranking/quasi-national-park-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug quasi-national-park-area-size-comparison-prefecture-gap --keys quasi-national-park-area --year 2024"
+}

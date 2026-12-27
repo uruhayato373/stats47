@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "minimum-housing-standard-households",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "最低居住面積水準以上の主世帯数",
+  "source": "r2:app/ranking/minimum-housing-standard-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug minimum-housing-standard-households-similar-pairs-basics --keys minimum-housing-standard-households --year 2023"
+}

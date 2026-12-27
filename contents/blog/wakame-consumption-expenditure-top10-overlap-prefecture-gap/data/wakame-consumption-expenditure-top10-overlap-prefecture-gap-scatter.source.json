@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "wakame-consumption-expenditure",
+  "yKey": "wakame-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/wakame-consumption-expenditure/values.json × r2:app/ranking/wakame-consumption-quantity/values.json",
+  "label": "わかめへの支出とわかめ消費量",
+  "pearsonR": 0.8665504353544453,
+  "axes": {
+    "x": {
+      "metricKey": "wakame-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "wakame-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hospitals-with-long-term-care-beds",
+  "yKey": "hospital-count-public-medical-institutions",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/hospitals-with-long-term-care-beds/values.json × r2:app/ranking/hospital-count-public-medical-institutions/values.json",
+  "label": "療養病床を有する病院数と病院数",
+  "pearsonR": 0.7210189706961478,
+  "axes": {
+    "x": {
+      "metricKey": "hospitals-with-long-term-care-beds",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hospital-count-public-medical-institutions",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

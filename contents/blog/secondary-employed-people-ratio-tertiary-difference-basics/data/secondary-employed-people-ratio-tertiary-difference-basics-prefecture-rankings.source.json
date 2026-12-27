@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "secondary-employed-people-ratio-tertiary",
+  "year": "2020",
+  "unit": "％",
+  "label": "第2次・第3次産業就業者比率",
+  "source": "r2:app/ranking/secondary-employed-people-ratio-tertiary/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug secondary-employed-people-ratio-tertiary-difference-basics --keys secondary-employed-people-ratio-tertiary --year 2020"
+}

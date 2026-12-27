@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "single-person-household-ratio",
+  "yKey": "single-person-household-old-population-ratio",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/single-person-household-ratio/values.json × r2:app/ranking/single-person-household-old-population-ratio/values.json",
+  "label": "単独世帯割合と65歳以上世帯員の単独世帯の割合",
+  "pearsonR": 0.12182027224663328,
+  "axes": {
+    "x": {
+      "metricKey": "single-person-household-ratio",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-person-household-old-population-ratio",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

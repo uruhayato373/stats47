@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "commercial-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "商業事業所数",
+  "source": "r2:app/ranking/commercial-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug commercial-establishments-similar-pairs-prefecture-gap --keys commercial-establishments --year 2021"
+}

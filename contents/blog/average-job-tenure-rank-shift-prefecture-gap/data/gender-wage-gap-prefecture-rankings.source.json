@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "gender-wage-gap",
+  "year": "2023",
+  "unit": "%",
+  "label": "男女間賃金格差（女性/男性）",
+  "source": "r2:app/ranking/gender-wage-gap/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug average-job-tenure-rank-shift-prefecture-gap --keys gender-wage-gap --year 2023"
+}

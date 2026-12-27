@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "smoking-rate-20plus",
+  "year": "2022",
+  "unit": "％",
+  "label": "たばこを吸う人の割合",
+  "source": "r2:app/ranking/smoking-rate-20plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug smoking-rate-20plus-four-groups-prefecture-gap --keys smoking-rate-20plus --year 2022"
+}

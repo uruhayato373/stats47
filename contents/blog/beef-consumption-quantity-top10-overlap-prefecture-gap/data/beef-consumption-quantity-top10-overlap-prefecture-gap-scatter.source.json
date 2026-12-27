@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "beef-consumption-quantity",
+  "yKey": "beef-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/beef-consumption-quantity/values.json × r2:app/ranking/beef-consumption-expenditure/values.json",
+  "label": "牛肉消費量と牛肉への支出",
+  "pearsonR": 0.94579726769874,
+  "axes": {
+    "x": {
+      "metricKey": "beef-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "beef-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

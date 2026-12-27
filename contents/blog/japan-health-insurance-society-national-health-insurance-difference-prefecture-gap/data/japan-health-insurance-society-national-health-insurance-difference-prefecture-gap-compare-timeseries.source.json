@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "japan-health-insurance-society-medical-expense-dependents-per-person",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "national-health-insurance-medical-expense-per-person",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "全国保険協会管掌健康保険医療費と国民健康保険診療費",
+  "unit": "円",
+  "year": "2023"
+}

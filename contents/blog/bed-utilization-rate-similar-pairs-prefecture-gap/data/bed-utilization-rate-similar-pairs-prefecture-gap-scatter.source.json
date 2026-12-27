@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bed-utilization-rate",
+  "yKey": "hospital-bed-count",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "％ × 床",
+  "source": "r2:app/ranking/bed-utilization-rate/values.json × r2:app/ranking/hospital-bed-count/values.json",
+  "label": "病床利用率と病院病床数",
+  "pearsonR": 0.17347718942468066,
+  "axes": {
+    "x": {
+      "metricKey": "bed-utilization-rate",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hospital-bed-count",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

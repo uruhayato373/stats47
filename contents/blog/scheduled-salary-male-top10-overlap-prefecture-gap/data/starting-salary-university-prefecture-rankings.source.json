@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "starting-salary-university",
+  "year": "2023",
+  "unit": "千円",
+  "label": "大卒初任給",
+  "source": "r2:app/ranking/starting-salary-university/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug scheduled-salary-male-top10-overlap-prefecture-gap --keys starting-salary-university --year 2023"
+}

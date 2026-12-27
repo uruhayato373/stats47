@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "independent-revenue-prefecture",
+  "yKey": "self-financing-ratio",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/independent-revenue-prefecture/values.json × r2:app/ranking/self-financing-ratio/values.json",
+  "label": "自主財源額と自主財源の割合",
+  "pearsonR": 0.787620323283593,
+  "axes": {
+    "x": {
+      "metricKey": "independent-revenue-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "self-financing-ratio",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

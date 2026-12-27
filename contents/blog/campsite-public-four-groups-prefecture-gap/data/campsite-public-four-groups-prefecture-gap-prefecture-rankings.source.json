@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "campsite-public",
+  "year": "2021",
+  "unit": "施設",
+  "label": "キャンプ場数",
+  "source": "r2:app/ranking/campsite-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug campsite-public-four-groups-prefecture-gap --keys campsite-public --year 2021"
+}

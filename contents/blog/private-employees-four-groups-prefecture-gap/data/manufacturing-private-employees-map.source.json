@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manufacturing-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数（民営・製造業）",
+  "source": "r2:app/ranking/manufacturing-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-employees-four-groups-prefecture-gap --keys manufacturing-private-employees --year 2021"
+}

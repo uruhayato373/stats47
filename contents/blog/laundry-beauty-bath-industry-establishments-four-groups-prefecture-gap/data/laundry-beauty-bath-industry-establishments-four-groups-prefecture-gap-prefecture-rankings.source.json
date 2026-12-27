@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "laundry-beauty-bath-industry-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "洗濯・理容・美容・浴場業の事業所数",
+  "source": "r2:app/ranking/laundry-beauty-bath-industry-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug laundry-beauty-bath-industry-establishments-four-groups-prefecture-gap --keys laundry-beauty-bath-industry-establishments --year 2021"
+}

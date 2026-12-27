@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "dried-shiitake-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "g"
+    },
+    {
+      "rankingKey": "fresh-shiitake-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "g"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC。各指標の中央値を100とした相対値",
+  "label": "中央50%の幅の比較",
+  "unit": "中央値=100",
+  "year": "2025"
+}

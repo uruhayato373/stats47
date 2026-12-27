@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "construction-industry-count",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "業者"
+    },
+    {
+      "rankingKey": "construction-industry-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "業者"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "建設業者数の増減",
+  "unit": "業者",
+  "year": "2023"
+}

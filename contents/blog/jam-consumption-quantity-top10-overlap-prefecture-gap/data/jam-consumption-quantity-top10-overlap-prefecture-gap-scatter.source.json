@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "jam-consumption-quantity",
+  "yKey": "jam-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/jam-consumption-quantity/values.json × r2:app/ranking/jam-consumption-expenditure/values.json",
+  "label": "ジャム消費量とジャムへの支出",
+  "pearsonR": 0.8692445049474572,
+  "axes": {
+    "x": {
+      "metricKey": "jam-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "jam-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "scatter",
+  "xKey": "care-manager-annual-income",
+  "yKey": "nursing-assistant-annual-income",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/care-manager-annual-income/values.json × r2:app/ranking/nursing-assistant-annual-income/values.json",
+  "displaySources": [
+    {
+      "label": "賃金構造基本統計調査"
+    }
+  ],
+  "label": "ケアマネージャーの平均年収と看護助手の平均年収",
+  "pearsonR": 0.3682349958675989,
+  "axes": {
+    "x": {
+      "metricKey": "care-manager-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursing-assistant-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

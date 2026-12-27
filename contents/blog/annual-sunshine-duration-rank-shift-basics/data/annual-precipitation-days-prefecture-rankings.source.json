@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "annual-precipitation-days",
+  "year": "2024",
+  "unit": "日",
+  "label": "年間降水日数",
+  "source": "r2:app/ranking/annual-precipitation-days/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug annual-sunshine-duration-rank-shift-basics --keys annual-precipitation-days --year 2024"
+}

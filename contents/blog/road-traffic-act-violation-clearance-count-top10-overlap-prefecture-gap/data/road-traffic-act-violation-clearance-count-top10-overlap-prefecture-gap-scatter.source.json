@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "road-traffic-act-violation-clearance-count",
+  "yKey": "road-traffic-law-violation-arrest-count-per-population",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/road-traffic-act-violation-clearance-count/values.json × r2:app/ranking/road-traffic-law-violation-arrest-count-per-population/values.json",
+  "label": "道路交通法違反検挙総件数と道路交通法違反検挙件数",
+  "pearsonR": 0.40320213696442536,
+  "axes": {
+    "x": {
+      "metricKey": "road-traffic-act-violation-clearance-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "road-traffic-law-violation-arrest-count-per-population",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

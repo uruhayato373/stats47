@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "death-accident",
+  "yKey": "senility-death-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/death-accident/values.json × r2:app/ranking/senility-death-count/values.json",
+  "label": "不慮の事故による死亡者数と老衰による死亡者数",
+  "pearsonR": 0.9716389443386905,
+  "axes": {
+    "x": {
+      "metricKey": "death-accident",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "senility-death-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

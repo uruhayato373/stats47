@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "foreign-resident-population",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "住民基本台帳人口（外国人）の上位10市区町村",
+  "unit": "人",
+  "year": "2024"
+}

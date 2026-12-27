@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "convenience-store-sales-monthly",
+  "yKey": "annual-sales-amount",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/convenience-store-sales-monthly/values.json × r2:app/ranking/annual-sales-amount/values.json",
+  "label": "コンビニの年間販売額と商業年間商品販売額",
+  "pearsonR": 0.8951718231716207,
+  "axes": {
+    "x": {
+      "metricKey": "convenience-store-sales-monthly",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "annual-sales-amount",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

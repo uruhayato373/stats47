@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "waste-per-capita-per-day",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "g"
+    },
+    {
+      "rankingKey": "waste-per-capita-per-day",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "g"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "1人1日当たりのごみ排出量の増減",
+  "unit": "g",
+  "year": "2023"
+}

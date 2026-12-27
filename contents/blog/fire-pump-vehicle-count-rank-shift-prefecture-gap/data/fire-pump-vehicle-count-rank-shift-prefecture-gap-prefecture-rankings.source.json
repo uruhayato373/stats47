@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-pump-vehicle-count",
+  "year": "2022",
+  "unit": "台",
+  "label": "消防ポンプ自動車等現有数（総数）",
+  "source": "r2:app/ranking/fire-pump-vehicle-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-pump-vehicle-count-rank-shift-prefecture-gap --keys fire-pump-vehicle-count --year 2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "foreign-resident-count-china",
+  "yKey": "japanese-population",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/foreign-resident-count-china/values.json × r2:app/ranking/japanese-population/values.json",
+  "label": "外国人人口と日本人人口",
+  "pearsonR": 0.9000894739065903,
+  "axes": {
+    "x": {
+      "metricKey": "foreign-resident-count-china",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "japanese-population",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "taxpayer-count-income",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "納税義務者数（所得割）の県内1位の割合",
+  "unit": "％",
+  "year": "2024"
+}

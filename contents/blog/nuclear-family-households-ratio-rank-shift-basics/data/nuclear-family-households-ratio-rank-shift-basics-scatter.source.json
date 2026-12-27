@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nuclear-family-households-ratio",
+  "yKey": "single-person-household-ratio",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/nuclear-family-households-ratio/values.json × r2:app/ranking/single-person-household-ratio/values.json",
+  "label": "核家族世帯割合と単独世帯割合",
+  "pearsonR": -0.7189874290636596,
+  "axes": {
+    "x": {
+      "metricKey": "nuclear-family-households-ratio",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-person-household-ratio",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "urban-parks-area",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "都市公園面積",
+  "source": "r2:app/ranking/urban-parks-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug urban-parks-top10-overlap-prefecture-gap --keys urban-parks-area --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hamburg-steak-consumption-expenditure",
+  "yKey": "hamburger-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/hamburg-steak-consumption-expenditure/values.json × r2:app/ranking/hamburger-consumption-expenditure/values.json",
+  "label": "ハンバーグへの支出とハンバーガーへの支出",
+  "pearsonR": 0.03714005274293548,
+  "axes": {
+    "x": {
+      "metricKey": "hamburg-steak-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hamburger-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

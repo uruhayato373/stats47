@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "certified-childcare-center-education-cost-per-student",
+  "year": "2017",
+  "unit": "円",
+  "label": "幼保連携型認定こども園教育費",
+  "source": "r2:app/ranking/certified-childcare-center-education-cost-per-student/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug certified-childcare-center-education-cost-per-five-year-change-prefecture-gap --keys certified-childcare-center-education-cost-per-student --year 2017"
+}

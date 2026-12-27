@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "shimeji-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "しめじ消費量",
+  "source": "r2:app/ranking/shimeji-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug shimeji-consumption-expenditure-rank-shift-prefecture-gap --keys shimeji-consumption-quantity --year 2025"
+}

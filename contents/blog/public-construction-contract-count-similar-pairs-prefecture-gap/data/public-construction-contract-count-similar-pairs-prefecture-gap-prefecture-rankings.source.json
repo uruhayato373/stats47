@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-construction-contract-count",
+  "year": "2024",
+  "unit": "件",
+  "label": "公共工事の請負契約件数",
+  "source": "r2:app/ranking/public-construction-contract-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-construction-contract-count-similar-pairs-prefecture-gap --keys public-construction-contract-count --year 2024"
+}

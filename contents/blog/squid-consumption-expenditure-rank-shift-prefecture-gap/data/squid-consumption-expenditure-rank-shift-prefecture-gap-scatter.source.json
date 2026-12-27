@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "squid-consumption-expenditure",
+  "yKey": "squid-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/squid-consumption-expenditure/values.json × r2:app/ranking/squid-consumption-quantity/values.json",
+  "label": "いかへの支出といか消費量",
+  "pearsonR": 0.8784193023576075,
+  "axes": {
+    "x": {
+      "metricKey": "squid-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "squid-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

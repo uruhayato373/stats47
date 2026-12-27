@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "other-religion-believers-count",
+      "year": "2005",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "other-religion-believers-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 2005) ÷ 2005 × 100",
+  "label": "諸教信者数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

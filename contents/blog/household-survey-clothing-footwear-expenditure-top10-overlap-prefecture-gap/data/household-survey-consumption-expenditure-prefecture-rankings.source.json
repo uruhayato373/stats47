@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-survey-consumption-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "全国家計構造調査の消費支出",
+  "source": "r2:app/ranking/household-survey-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-survey-clothing-footwear-expenditure-top10-overlap-prefecture-gap --keys household-survey-consumption-expenditure --year 2024"
+}

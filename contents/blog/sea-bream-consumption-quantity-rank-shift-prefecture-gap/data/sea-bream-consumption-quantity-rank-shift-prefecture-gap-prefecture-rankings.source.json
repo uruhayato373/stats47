@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sea-bream-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "たい消費量",
+  "source": "r2:app/ranking/sea-bream-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sea-bream-consumption-quantity-rank-shift-prefecture-gap --keys sea-bream-consumption-quantity --year 2025"
+}

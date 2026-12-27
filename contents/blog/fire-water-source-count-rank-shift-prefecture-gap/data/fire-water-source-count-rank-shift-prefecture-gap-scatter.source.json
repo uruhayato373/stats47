@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-water-source-count",
+  "yKey": "fire-department-water-count-per-100-thousand-people",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/fire-water-source-count/values.json × r2:app/ranking/fire-department-water-count-per-100-thousand-people/values.json",
+  "label": "消防水利数（総数）と消防水利数（人口10万人当たり）",
+  "pearsonR": -0.485636007494346,
+  "axes": {
+    "x": {
+      "metricKey": "fire-water-source-count",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-department-water-count-per-100-thousand-people",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

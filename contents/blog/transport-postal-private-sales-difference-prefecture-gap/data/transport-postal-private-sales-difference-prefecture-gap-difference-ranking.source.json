@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "transport-postal-private-sales",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "transport-postal-private-net-value-added",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "売上金額から業種別の純付加価値額を引いた差",
+  "unit": "百万円",
+  "year": "2020"
+}

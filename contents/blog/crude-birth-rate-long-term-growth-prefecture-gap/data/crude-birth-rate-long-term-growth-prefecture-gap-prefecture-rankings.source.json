@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "crude-birth-rate",
+  "year": "2023",
+  "unit": "人口千対",
+  "label": "粗出生率",
+  "source": "r2:app/ranking/crude-birth-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug crude-birth-rate-long-term-growth-prefecture-gap --keys crude-birth-rate --year 2023"
+}

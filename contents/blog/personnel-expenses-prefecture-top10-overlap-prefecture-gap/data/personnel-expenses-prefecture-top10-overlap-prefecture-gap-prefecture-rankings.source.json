@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "personnel-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "人件費",
+  "source": "r2:app/ranking/personnel-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug personnel-expenses-prefecture-top10-overlap-prefecture-gap --keys personnel-expenses-prefecture --year 2022"
+}

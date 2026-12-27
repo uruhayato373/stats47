@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-not-working-or-studying",
+  "year": "2020",
+  "unit": "人",
+  "label": "従業も通学もしていない人口",
+  "source": "r2:app/ranking/population-not-working-or-studying/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-not-working-or-studying-similar-pairs-prefecture-gap --keys population-not-working-or-studying --year 2020"
+}

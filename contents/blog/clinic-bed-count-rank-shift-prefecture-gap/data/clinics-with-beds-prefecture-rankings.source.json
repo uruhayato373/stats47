@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "clinics-with-beds",
+  "year": "2023",
+  "unit": "施設",
+  "label": "有床一般診療所数",
+  "source": "r2:app/ranking/clinics-with-beds/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug clinic-bed-count-rank-shift-prefecture-gap --keys clinics-with-beds --year 2023"
+}

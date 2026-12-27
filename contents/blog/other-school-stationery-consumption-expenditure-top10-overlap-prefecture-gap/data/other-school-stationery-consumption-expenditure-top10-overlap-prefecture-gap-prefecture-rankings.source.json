@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-school-stationery-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "他の学習用文房具消費支出額",
+  "source": "r2:app/ranking/other-school-stationery-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-school-stationery-consumption-expenditure-top10-overlap-prefecture-gap --keys other-school-stationery-consumption-expenditure --year 2025"
+}

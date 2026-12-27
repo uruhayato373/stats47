@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "foreign-resident-count-korea",
+  "year": "2020",
+  "unit": "人",
+  "label": "外国人人口（韓国・朝鮮籍）",
+  "source": "r2:app/ranking/foreign-resident-count-korea/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-resident-count-korea-difference-prefecture-gap --keys foreign-resident-count-korea --year 2020"
+}

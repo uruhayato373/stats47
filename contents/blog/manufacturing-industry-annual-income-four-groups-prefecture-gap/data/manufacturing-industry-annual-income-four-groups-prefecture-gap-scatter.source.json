@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "manufacturing-industry-annual-income",
+  "yKey": "care-worker-annual-income",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/manufacturing-industry-annual-income/values.json × r2:app/ranking/care-worker-annual-income/values.json",
+  "label": "製造業で働く人の平均年収と介護職員の平均年収",
+  "pearsonR": 0.744010394015393,
+  "axes": {
+    "x": {
+      "metricKey": "manufacturing-industry-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "care-worker-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

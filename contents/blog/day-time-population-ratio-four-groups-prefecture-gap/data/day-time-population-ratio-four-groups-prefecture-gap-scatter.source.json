@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "day-time-population-ratio",
+  "yKey": "inflow-population-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/day-time-population-ratio/values.json × r2:app/ranking/inflow-population-ratio/values.json",
+  "label": "昼夜間人口比率と流入人口比率",
+  "pearsonR": 0.48361779321767784,
+  "axes": {
+    "x": {
+      "metricKey": "day-time-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inflow-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

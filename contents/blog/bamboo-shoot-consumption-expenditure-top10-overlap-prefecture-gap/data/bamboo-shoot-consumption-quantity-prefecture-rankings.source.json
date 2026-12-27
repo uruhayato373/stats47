@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bamboo-shoot-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "たけのこ消費量",
+  "source": "r2:app/ranking/bamboo-shoot-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bamboo-shoot-consumption-expenditure-top10-overlap-prefecture-gap --keys bamboo-shoot-consumption-quantity --year 2025"
+}

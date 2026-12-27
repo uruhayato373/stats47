@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "shochu-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "ml"
+    },
+    {
+      "rankingKey": "sake-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "ml"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "焼酎消費量と清酒消費量",
+  "unit": "ml",
+  "year": "2025"
+}

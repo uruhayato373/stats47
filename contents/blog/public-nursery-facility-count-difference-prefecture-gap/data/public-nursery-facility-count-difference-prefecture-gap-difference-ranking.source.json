@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-nursery-facility-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "nursery-facility-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "A − B",
+  "label": "公営保育所等数から保育所等数を引いた差",
+  "unit": "所",
+  "year": "2023"
+}

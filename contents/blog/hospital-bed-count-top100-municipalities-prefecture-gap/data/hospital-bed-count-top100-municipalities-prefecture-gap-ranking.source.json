@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "hospital-bed-count-city",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "病院病床数（市区町村）の上位10",
+  "unit": "床",
+  "year": "2023"
+}

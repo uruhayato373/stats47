@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-assessment-elementary-breakfast-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "朝食を毎日食べている小学生の割合",
+  "source": "r2:app/ranking/national-assessment-elementary-breakfast-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-assessment-elementary-study-1h-plus-four-groups-prefecture-gap --keys national-assessment-elementary-breakfast-rate --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sex-ratio-total",
+  "year": "2024",
+  "unit": "",
+  "label": "人口性比",
+  "source": "r2:app/ranking/sex-ratio-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug resident-registry-population-total-four-groups-basics --keys sex-ratio-total --year 2024"
+}

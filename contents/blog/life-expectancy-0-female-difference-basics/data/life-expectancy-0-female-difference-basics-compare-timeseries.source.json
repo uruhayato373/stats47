@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "life-expectancy-0-female",
+      "year": "2020",
+      "sourceName": "人口動態統計",
+      "unit": "年"
+    },
+    {
+      "rankingKey": "life-expectancy-0-male",
+      "year": "2020",
+      "sourceName": "人口動態統計",
+      "unit": "年"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "平均余命（女性 0歳時点（平均寿命））と平均余命（男性 0歳時点（平均寿命））",
+  "unit": "年",
+  "year": "2020"
+}

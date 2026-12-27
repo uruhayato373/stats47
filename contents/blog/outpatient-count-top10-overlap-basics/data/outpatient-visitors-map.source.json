@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "outpatient-visitors",
+  "year": "2022",
+  "unit": "千人",
+  "label": "通院者数",
+  "source": "r2:app/ranking/outpatient-visitors/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug outpatient-count-top10-overlap-basics --keys outpatient-visitors --year 2022"
+}

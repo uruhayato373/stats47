@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "consumer-price-difference-index-overall",
+  "yKey": "consumer-price-difference-index-overall-excl-rent",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": " × ",
+  "source": "r2:app/ranking/consumer-price-difference-index-overall/values.json × r2:app/ranking/consumer-price-difference-index-overall-excl-rent/values.json",
+  "label": "消費者物価地域差指数（総合）と消費者物価地域差指数（家賃を除く総合）",
+  "pearsonR": 0.9544754812964559,
+  "axes": {
+    "x": {
+      "metricKey": "consumer-price-difference-index-overall",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumer-price-difference-index-overall-excl-rent",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

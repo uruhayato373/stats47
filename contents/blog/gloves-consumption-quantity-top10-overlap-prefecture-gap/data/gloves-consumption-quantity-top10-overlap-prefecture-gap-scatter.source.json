@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "gloves-consumption-quantity",
+  "yKey": "gloves-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "組 × 円",
+  "source": "r2:app/ranking/gloves-consumption-quantity/values.json × r2:app/ranking/gloves-consumption-expenditure/values.json",
+  "label": "手袋購入数量と手袋への支出",
+  "pearsonR": 0.6045629941270428,
+  "axes": {
+    "x": {
+      "metricKey": "gloves-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "gloves-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

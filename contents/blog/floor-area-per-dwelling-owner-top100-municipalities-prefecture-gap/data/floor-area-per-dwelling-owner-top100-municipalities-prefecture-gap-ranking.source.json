@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "floor-area-per-dwelling-owner",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ2"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "持ち家住宅の延べ面積（1住宅当たり）の上位10",
+  "unit": "ｍ2",
+  "year": "2023"
+}

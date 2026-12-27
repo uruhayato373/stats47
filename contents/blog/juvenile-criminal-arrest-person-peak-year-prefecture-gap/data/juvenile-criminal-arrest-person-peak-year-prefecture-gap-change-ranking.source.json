@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "juvenile-criminal-arrest-person",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "juvenile-criminal-arrest-person",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "少年刑法犯検挙人員の増減率",
+  "unit": "％",
+  "year": "2023"
+}

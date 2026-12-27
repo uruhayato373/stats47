@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inflow-population-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "流入人口比率",
+  "source": "r2:app/ranking/inflow-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inflow-population-ratio-long-term-rank-shift-prefecture-gap --keys inflow-population-ratio --year 2020"
+}

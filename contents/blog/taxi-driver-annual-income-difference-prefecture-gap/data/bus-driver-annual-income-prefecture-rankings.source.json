@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bus-driver-annual-income",
+  "year": "2022",
+  "unit": "万円",
+  "label": "バス運転者の平均年収",
+  "source": "r2:app/ranking/bus-driver-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug taxi-driver-annual-income-difference-prefecture-gap --keys bus-driver-annual-income --year 2022"
+}

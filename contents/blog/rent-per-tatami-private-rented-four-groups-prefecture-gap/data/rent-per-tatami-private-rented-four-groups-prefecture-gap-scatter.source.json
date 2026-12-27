@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "rent-per-tatami-private-rented",
+  "yKey": "floor-area-per-rented-dwelling",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "円 × ｍ2",
+  "source": "r2:app/ranking/rent-per-tatami-private-rented/values.json × r2:app/ranking/floor-area-per-rented-dwelling/values.json",
+  "label": "専用住宅の1畳当たり家賃と借家の1住宅当たり延べ面積",
+  "pearsonR": -0.856630437638175,
+  "axes": {
+    "x": {
+      "metricKey": "rent-per-tatami-private-rented",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "floor-area-per-rented-dwelling",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

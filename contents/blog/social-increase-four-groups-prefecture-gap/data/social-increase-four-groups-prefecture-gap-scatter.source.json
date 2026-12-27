@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "social-increase",
+  "yKey": "population-growth-rate",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × ‰",
+  "source": "r2:app/ranking/social-increase/values.json × r2:app/ranking/population-growth-rate/values.json",
+  "label": "社会増減数と人口増減率",
+  "pearsonR": 0.7227566413129386,
+  "axes": {
+    "x": {
+      "metricKey": "social-increase",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-growth-rate",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

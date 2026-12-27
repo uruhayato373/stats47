@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sauce-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ソース消費支出額",
+  "source": "r2:app/ranking/sauce-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sauce-consumption-expenditure-rank-shift-prefecture-gap --keys sauce-consumption-expenditure --year 2025"
+}

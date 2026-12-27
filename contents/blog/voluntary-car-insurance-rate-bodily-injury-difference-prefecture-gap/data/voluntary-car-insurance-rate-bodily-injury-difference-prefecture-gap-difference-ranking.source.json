@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "voluntary-car-insurance-rate-bodily-injury",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "voluntary-car-insurance-rate-vehicle",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "任意自動車保険普及率（対人）から任意自動車保険普及率（車両）を引いた差",
+  "unit": "ポイント",
+  "year": "2023"
+}

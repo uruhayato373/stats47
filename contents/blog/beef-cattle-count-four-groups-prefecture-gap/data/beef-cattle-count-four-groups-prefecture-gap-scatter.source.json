@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "beef-cattle-count",
+  "yKey": "raw-milk-production",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "頭 × t",
+  "source": "r2:app/ranking/beef-cattle-count/values.json × r2:app/ranking/raw-milk-production/values.json",
+  "label": "肉用牛飼養頭数と生乳生産量",
+  "pearsonR": 0.7732770303891301,
+  "axes": {
+    "x": {
+      "metricKey": "beef-cattle-count",
+      "year": "2025年2月1日現在",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "raw-milk-production",
+      "year": "2025年（確報）",
+      "proof": "values"
+    }
+  }
+}

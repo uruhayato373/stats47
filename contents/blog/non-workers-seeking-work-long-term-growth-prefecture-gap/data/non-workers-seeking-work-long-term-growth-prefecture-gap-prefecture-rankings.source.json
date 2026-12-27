@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "non-workers-seeking-work",
+  "year": "2022",
+  "unit": "千人",
+  "label": "非就業希望者数",
+  "source": "r2:app/ranking/non-workers-seeking-work/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug non-workers-seeking-work-long-term-growth-prefecture-gap --keys non-workers-seeking-work --year 2022"
+}

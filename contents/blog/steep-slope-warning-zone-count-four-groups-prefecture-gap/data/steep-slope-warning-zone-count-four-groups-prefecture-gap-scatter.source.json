@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "steep-slope-warning-zone-count",
+  "yKey": "debris-flow-warning-zone-count",
+  "xYear": "2026年",
+  "yYear": "2026年",
+  "year": "2026",
+  "unit": "区域 × 区域",
+  "source": "r2:app/ranking/steep-slope-warning-zone-count/values.json × r2:app/ranking/debris-flow-warning-zone-count/values.json",
+  "label": "急傾斜地崩壊の警戒区域数と土石流の警戒区域数",
+  "pearsonR": 0.6378215780638532,
+  "axes": {
+    "x": {
+      "metricKey": "steep-slope-warning-zone-count",
+      "year": "2026年6月30日時点",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "debris-flow-warning-zone-count",
+      "year": "2026年6月30日時点",
+      "proof": "values"
+    }
+  }
+}

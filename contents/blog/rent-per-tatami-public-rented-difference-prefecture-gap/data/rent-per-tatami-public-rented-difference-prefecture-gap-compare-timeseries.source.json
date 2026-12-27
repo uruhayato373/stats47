@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rent-per-tatami-public-rented",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "rent-per-tatami-private-rented",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "専用住宅の1畳当たり家賃（公営の借家）と専用住宅の1畳当たり家賃（民営借家）",
+  "unit": "円",
+  "year": "2023"
+}

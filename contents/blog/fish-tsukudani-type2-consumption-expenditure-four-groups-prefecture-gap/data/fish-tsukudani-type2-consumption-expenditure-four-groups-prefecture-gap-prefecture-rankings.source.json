@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fish-tsukudani-type2-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "魚介のつくだ煮消費支出額",
+  "source": "r2:app/ranking/fish-tsukudani-type2-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fish-tsukudani-type2-consumption-expenditure-four-groups-prefecture-gap --keys fish-tsukudani-type2-consumption-expenditure --year 2025"
+}

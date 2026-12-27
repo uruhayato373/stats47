@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residential-land-price-change-rate",
+  "year": "2019",
+  "unit": "%",
+  "label": "住宅地地価変動率",
+  "source": "r2:app/ranking/residential-land-price-change-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-land-price-change-rate-five-year-change-prefecture-gap --keys residential-land-price-change-rate --year 2019"
+}

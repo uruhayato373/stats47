@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "physically-disabled-job-placement-count",
+  "year": "2018",
+  "unit": "件",
+  "label": "身体障害者就職件数",
+  "source": "r2:app/ranking/physically-disabled-job-placement-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug physically-disabled-job-placement-count-number-one-history-prefecture-gap --keys physically-disabled-job-placement-count --year 2018"
+}

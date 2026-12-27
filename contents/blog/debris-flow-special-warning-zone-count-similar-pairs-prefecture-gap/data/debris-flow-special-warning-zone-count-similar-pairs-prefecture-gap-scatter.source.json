@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "debris-flow-special-warning-zone-count",
+  "yKey": "landslide-special-warning-zone-count",
+  "xYear": "2026年",
+  "yYear": "2026年",
+  "year": "2026",
+  "unit": "区域 × 区域",
+  "source": "r2:app/ranking/debris-flow-special-warning-zone-count/values.json × r2:app/ranking/landslide-special-warning-zone-count/values.json",
+  "label": "土石流の特別警戒区域数と土砂災害特別警戒区域数",
+  "pearsonR": 0.8002040917550416,
+  "axes": {
+    "x": {
+      "metricKey": "debris-flow-special-warning-zone-count",
+      "year": "2026年6月30日時点",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "landslide-special-warning-zone-count",
+      "year": "2026年6月30日時点",
+      "proof": "values"
+    }
+  }
+}

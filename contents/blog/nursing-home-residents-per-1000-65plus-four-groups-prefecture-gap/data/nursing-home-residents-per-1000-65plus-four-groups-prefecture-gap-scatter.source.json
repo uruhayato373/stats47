@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nursing-home-residents-per-1000-65plus",
+  "yKey": "elderly-on-public-assistance-per-1000-65plus",
+  "xYear": "2022年",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/nursing-home-residents-per-1000-65plus/values.json × r2:app/ranking/elderly-on-public-assistance-per-1000-65plus/values.json",
+  "label": "老人ホーム在所者数と生活保護被保護高齢者数",
+  "pearsonR": 0.335606443450978,
+  "axes": {
+    "x": {
+      "metricKey": "nursing-home-residents-per-1000-65plus",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-on-public-assistance-per-1000-65plus",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

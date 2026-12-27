@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employee-ratio-100-299-employee-establishments-private",
+  "year": "2021",
+  "unit": "％",
+  "label": "100〜299人事業所の従業者割合",
+  "source": "r2:app/ranking/employee-ratio-100-299-employee-establishments-private/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug establishment-ratio-100-299-employees-private-difference-how-to --keys employee-ratio-100-299-employee-establishments-private --year 2021"
+}

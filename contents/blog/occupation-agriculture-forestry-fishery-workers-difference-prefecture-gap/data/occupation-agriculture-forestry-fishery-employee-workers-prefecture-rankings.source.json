@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "occupation-agriculture-forestry-fishery-employee-workers",
+  "year": "2020",
+  "unit": "人",
+  "label": "職業別就業者数（農林漁業雇用者）",
+  "source": "r2:app/ranking/occupation-agriculture-forestry-fishery-employee-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug occupation-agriculture-forestry-fishery-workers-difference-prefecture-gap --keys occupation-agriculture-forestry-fishery-employee-workers --year 2020"
+}

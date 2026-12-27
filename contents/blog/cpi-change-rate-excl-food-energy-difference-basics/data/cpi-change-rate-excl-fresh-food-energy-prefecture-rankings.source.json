@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cpi-change-rate-excl-fresh-food-energy",
+  "year": "2024",
+  "unit": "％",
+  "label": "消費者物価指数変化率（コアコアCPI）",
+  "source": "r2:app/ranking/cpi-change-rate-excl-fresh-food-energy/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cpi-change-rate-excl-food-energy-difference-basics --keys cpi-change-rate-excl-fresh-food-energy --year 2024"
+}

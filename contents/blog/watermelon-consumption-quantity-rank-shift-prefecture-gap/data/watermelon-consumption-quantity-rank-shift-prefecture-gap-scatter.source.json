@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "watermelon-consumption-quantity",
+  "yKey": "watermelon-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/watermelon-consumption-quantity/values.json × r2:app/ranking/watermelon-consumption-expenditure/values.json",
+  "label": "すいか消費量とすいかへの支出",
+  "pearsonR": 0.4154195747338085,
+  "axes": {
+    "x": {
+      "metricKey": "watermelon-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "watermelon-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

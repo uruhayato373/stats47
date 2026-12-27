@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-expenditure-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "教育費割合",
+  "source": "r2:app/ranking/education-expenditure-ratio-pref-finance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-expenses-prefecture-four-groups-prefecture-gap --keys education-expenditure-ratio-pref-finance --year 2022"
+}

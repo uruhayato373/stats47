@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-survey-food-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "食料支出",
+  "source": "r2:app/ranking/household-survey-food-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-survey-food-expenditure-rank-shift-basics --keys household-survey-food-expenditure --year 2024"
+}

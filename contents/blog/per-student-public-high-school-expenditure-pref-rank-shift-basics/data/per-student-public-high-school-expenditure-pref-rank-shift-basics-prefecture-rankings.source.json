@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-student-public-high-school-expenditure-pref-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "公立高等学校費",
+  "source": "r2:app/ranking/per-student-public-high-school-expenditure-pref-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-student-public-high-school-expenditure-pref-rank-shift-basics --keys per-student-public-high-school-expenditure-pref-municipal --year 2022"
+}

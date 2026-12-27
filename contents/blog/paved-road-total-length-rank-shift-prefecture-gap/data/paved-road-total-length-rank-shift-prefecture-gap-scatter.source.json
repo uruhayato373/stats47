@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "paved-road-total-length",
+  "yKey": "road-total-length",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "km × km",
+  "source": "r2:app/ranking/paved-road-total-length/values.json × r2:app/ranking/road-total-length/values.json",
+  "label": "舗装道路実延長と道路実延長",
+  "pearsonR": 0.9763509303492524,
+  "axes": {
+    "x": {
+      "metricKey": "paved-road-total-length",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "road-total-length",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

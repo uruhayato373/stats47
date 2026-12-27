@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-technician-rate",
+  "year": "2020",
+  "unit": "人",
+  "label": "歯科技工士率（人口10万対）",
+  "source": "r2:app/ranking/dental-technician-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-technician-rate-four-groups-prefecture-gap --keys dental-technician-rate --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "deaths-cerebrovascular-disease",
+  "year": "2023",
+  "unit": "人",
+  "label": "脳血管疾患による死亡者数",
+  "source": "r2:app/ranking/deaths-cerebrovascular-disease/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug deaths-cerebrovascular-disease-top10-overlap-prefecture-gap --keys deaths-cerebrovascular-disease --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employees-pension-average-monthly-amount",
+  "year": "2026",
+  "unit": "円",
+  "label": "厚生年金の平均受給月額",
+  "source": "r2:app/ranking/employees-pension-average-monthly-amount/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employees-pension-average-monthly-amount-difference-prefecture-gap --keys employees-pension-average-monthly-amount --year 2026"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fishery-workers",
+  "year": "2023",
+  "unit": "人",
+  "label": "漁業就業者数",
+  "source": "r2:app/ranking/fishery-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fishery-workers-peak-year-prefecture-gap --keys fishery-workers --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "death-count",
+  "yKey": "outpatient-rate-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/death-count/values.json × r2:app/ranking/outpatient-rate-per-100k/values.json",
+  "label": "死亡数と外来受療率",
+  "pearsonR": -0.09422942361966027,
+  "axes": {
+    "x": {
+      "metricKey": "death-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "outpatient-rate-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

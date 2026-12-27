@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "labor-force-population-city",
+  "yKey": "single-mother-households-not-in-labor-force",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 世帯",
+  "source": "r2:app/ranking/labor-force-population-city/values.json × r2:app/ranking/single-mother-households-not-in-labor-force/values.json",
+  "label": "労働力人口と母子世帯・非労働力人口",
+  "pearsonR": 0.9117827320993822,
+  "axes": {
+    "x": {
+      "metricKey": "labor-force-population-city",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-mother-households-not-in-labor-force",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

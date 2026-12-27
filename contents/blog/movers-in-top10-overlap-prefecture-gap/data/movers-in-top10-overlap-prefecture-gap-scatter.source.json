@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "movers-in",
+  "yKey": "movers-out",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/movers-in/values.json × r2:app/ranking/movers-out/values.json",
+  "label": "転入者数と転出者数",
+  "pearsonR": 0.9980716335068653,
+  "axes": {
+    "x": {
+      "metricKey": "movers-in",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "movers-out",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "daikon-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "だいこん消費量",
+  "source": "r2:app/ranking/daikon-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug carrot-consumption-quantity-change-direction-prefecture-gap --keys daikon-consumption-quantity --year 2025"
+}

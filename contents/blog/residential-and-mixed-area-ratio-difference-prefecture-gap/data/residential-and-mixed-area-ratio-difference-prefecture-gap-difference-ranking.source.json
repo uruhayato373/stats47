@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "residential-and-mixed-area-ratio",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "residential-area-ratio",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "住居専用・住居地域面積比率から住居専用地域面積比率を引いた差",
+  "unit": "ポイント",
+  "year": "2023"
+}

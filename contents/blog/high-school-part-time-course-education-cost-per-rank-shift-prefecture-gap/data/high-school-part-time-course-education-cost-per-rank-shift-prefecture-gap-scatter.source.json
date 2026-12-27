@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-part-time-course-education-cost-per-student",
+  "yKey": "high-school-daytime-course-education-cost-per-student",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/high-school-part-time-course-education-cost-per-student/values.json × r2:app/ranking/high-school-daytime-course-education-cost-per-student/values.json",
+  "label": "在学者1人当たり学校教育費（高等学校・定時制）と在学者1人当たり学校教育費（高等学校・全日制）",
+  "pearsonR": 0.4527075066467925,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-part-time-course-education-cost-per-student",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-daytime-course-education-cost-per-student",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

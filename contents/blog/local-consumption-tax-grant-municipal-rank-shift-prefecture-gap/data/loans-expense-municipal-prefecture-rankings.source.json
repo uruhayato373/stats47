@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "loans-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "貸付金",
+  "source": "r2:app/ranking/loans-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-consumption-tax-grant-municipal-rank-shift-prefecture-gap --keys loans-expense-municipal --year 2022"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "pharmacists-pharmacies-medical-facilities",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "薬局・医療施設薬剤師数の県内1位の割合",
+  "unit": "％",
+  "year": "2022"
+}

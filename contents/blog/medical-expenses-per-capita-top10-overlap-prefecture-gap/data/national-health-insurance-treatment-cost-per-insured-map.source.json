@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-health-insurance-treatment-cost-per-insured",
+  "year": "2022",
+  "unit": "円",
+  "label": "国民健康保険被保険者1人当たり診療費",
+  "source": "r2:app/ranking/national-health-insurance-treatment-cost-per-insured/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-expenses-per-capita-top10-overlap-prefecture-gap --keys national-health-insurance-treatment-cost-per-insured --year 2022"
+}

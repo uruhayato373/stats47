@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "child-atopic-dermatitis-rate-age-11",
+  "year": "2025",
+  "unit": "％",
+  "label": "アトピー性皮膚炎の子どもの割合",
+  "source": "r2:app/ranking/child-atopic-dermatitis-rate-age-11/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-asthma-rate-age-11-four-groups-prefecture-gap --keys child-atopic-dermatitis-rate-age-11 --year 2025"
+}

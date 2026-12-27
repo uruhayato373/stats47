@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "handbag-consumption-quantity",
+  "year": "2025",
+  "unit": "個",
+  "label": "ハンドバッグ購入数量",
+  "source": "r2:app/ranking/handbag-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug handbag-consumption-quantity-rank-shift-prefecture-gap --keys handbag-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "textbook-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "教科書・学習参考教材消費支出額",
+  "source": "r2:app/ranking/textbook-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug textbooks-consumption-expenditure-rank-shift-prefecture-gap --keys textbook-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-department-emergency-car-count-per-100k",
+  "yKey": "ambulance-vehicle-count",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "台 × 台",
+  "source": "r2:app/ranking/fire-department-emergency-car-count-per-100k/values.json × r2:app/ranking/ambulance-vehicle-count/values.json",
+  "label": "救急自動車数（人口10万人当たり）と救急自動車数（総数）",
+  "pearsonR": -0.4911922035323012,
+  "axes": {
+    "x": {
+      "metricKey": "fire-department-emergency-car-count-per-100k",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ambulance-vehicle-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

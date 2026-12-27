@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-total-length-with-expressway",
+  "year": "2023",
+  "unit": "km",
+  "label": "道路実延長（高速道路を含む）",
+  "source": "r2:app/ranking/road-total-length-with-expressway/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-total-length-with-expressway-rank-shift-prefecture-gap --keys road-total-length-with-expressway --year 2023"
+}

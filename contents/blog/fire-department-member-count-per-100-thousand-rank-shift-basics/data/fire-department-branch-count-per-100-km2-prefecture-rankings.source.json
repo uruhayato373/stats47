@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-department-branch-count-per-100-km2",
+  "year": "2022",
+  "unit": "団",
+  "label": "消防団・分団数",
+  "source": "r2:app/ranking/fire-department-branch-count-per-100-km2/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-department-member-count-per-100-thousand-rank-shift-basics --keys fire-department-branch-count-per-100-km2 --year 2022"
+}

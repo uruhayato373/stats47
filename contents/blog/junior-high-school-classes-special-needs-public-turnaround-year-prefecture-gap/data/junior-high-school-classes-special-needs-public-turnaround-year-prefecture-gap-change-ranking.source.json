@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "junior-high-school-classes-special-needs-public",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "学級"
+    },
+    {
+      "rankingKey": "junior-high-school-classes-special-needs-public",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "学級"
+    }
+  ],
+  "formula": "(2024 − 1975) ÷ 1975 × 100",
+  "label": "中学校学級数（特別支援学級）の増減率",
+  "unit": "％",
+  "year": "2024"
+}

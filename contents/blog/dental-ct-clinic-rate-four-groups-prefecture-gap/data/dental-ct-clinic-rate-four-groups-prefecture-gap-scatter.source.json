@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-ct-clinic-rate",
+  "yKey": "dental-implant-clinic-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/dental-ct-clinic-rate/values.json × r2:app/ranking/dental-implant-clinic-rate/values.json",
+  "label": "歯科用CTがある歯科診療所の割合とインプラント手術をする歯科診療所の割合",
+  "pearsonR": 0.8456747134537573,
+  "axes": {
+    "x": {
+      "metricKey": "dental-ct-clinic-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dental-implant-clinic-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

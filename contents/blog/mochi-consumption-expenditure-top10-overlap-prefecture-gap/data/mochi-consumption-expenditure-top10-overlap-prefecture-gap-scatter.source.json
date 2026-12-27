@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mochi-consumption-expenditure",
+  "yKey": "mochi-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/mochi-consumption-expenditure/values.json × r2:app/ranking/mochi-consumption-quantity/values.json",
+  "label": "もちへの支出ともち消費量",
+  "pearsonR": 0.6777267925764053,
+  "axes": {
+    "x": {
+      "metricKey": "mochi-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mochi-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

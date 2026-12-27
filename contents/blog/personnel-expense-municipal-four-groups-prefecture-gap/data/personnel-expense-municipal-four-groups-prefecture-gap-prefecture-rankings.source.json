@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "personnel-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "人件費",
+  "source": "r2:app/ranking/personnel-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug personnel-expense-municipal-four-groups-prefecture-gap --keys personnel-expense-municipal --year 2022"
+}

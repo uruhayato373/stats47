@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rice-consumption-quantity",
+  "year": "2025",
+  "unit": "kg",
+  "label": "米消費量",
+  "source": "r2:app/ranking/rice-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug soy-sauce-consumption-quantity-similar-pairs-prefecture-gap --keys rice-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-works-expenditure-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "土木費割合",
+  "source": "r2:app/ranking/public-works-expenditure-ratio-pref-finance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-works-expenditure-ratio-pref-finance-peak-year-prefecture-gap --keys public-works-expenditure-ratio-pref-finance --year 2022"
+}

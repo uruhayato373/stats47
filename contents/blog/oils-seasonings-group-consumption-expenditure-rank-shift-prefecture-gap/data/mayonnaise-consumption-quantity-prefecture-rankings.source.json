@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mayonnaise-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "マヨネーズ・マヨネーズ風調味料消費量",
+  "source": "r2:app/ranking/mayonnaise-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug oils-seasonings-group-consumption-expenditure-rank-shift-prefecture-gap --keys mayonnaise-consumption-quantity --year 2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-survey-clothing-footwear-expenditure",
+  "yKey": "household-survey-consumption-expenditure",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/household-survey-clothing-footwear-expenditure/values.json × r2:app/ranking/household-survey-consumption-expenditure/values.json",
+  "label": "被服及び履物支出と全国家計構造調査の消費支出",
+  "pearsonR": 0.6657075486860228,
+  "axes": {
+    "x": {
+      "metricKey": "household-survey-clothing-footwear-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "household-survey-consumption-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

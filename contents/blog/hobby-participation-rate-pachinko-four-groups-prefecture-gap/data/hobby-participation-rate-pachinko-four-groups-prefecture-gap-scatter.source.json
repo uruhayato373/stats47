@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-pachinko",
+  "yKey": "hobby-participation-rate-instrument",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-pachinko/values.json × r2:app/ranking/hobby-participation-rate-instrument/values.json",
+  "label": "パチンコをした人の割合と楽器の演奏をした人の割合",
+  "pearsonR": -0.5064148629546878,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-pachinko",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-instrument",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "dwellings-built-2016-2020",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "建築時期別住宅数（2016～2020年）の県内1位の割合",
+  "unit": "％",
+  "year": "2023"
+}

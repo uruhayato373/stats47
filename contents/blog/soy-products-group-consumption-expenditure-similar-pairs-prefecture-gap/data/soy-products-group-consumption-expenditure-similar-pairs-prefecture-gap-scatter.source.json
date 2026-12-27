@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "soy-products-group-consumption-expenditure",
+  "yKey": "natto-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/soy-products-group-consumption-expenditure/values.json × r2:app/ranking/natto-consumption-expenditure/values.json",
+  "label": "大豆加工品への支出と納豆への支出",
+  "pearsonR": 0.7565352276878495,
+  "axes": {
+    "x": {
+      "metricKey": "soy-products-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "natto-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

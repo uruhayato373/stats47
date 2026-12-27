@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employed-people-ratio",
+  "yKey": "employee-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/employed-people-ratio/values.json × r2:app/ranking/employee-ratio/values.json",
+  "label": "就業者比率と雇用者比率",
+  "pearsonR": 0.17743851048569312,
+  "axes": {
+    "x": {
+      "metricKey": "employed-people-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employee-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

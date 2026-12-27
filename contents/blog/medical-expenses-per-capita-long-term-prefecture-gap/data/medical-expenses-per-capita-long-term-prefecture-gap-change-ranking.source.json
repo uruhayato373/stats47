@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "medical-expenses-per-capita",
+      "year": "1999",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "medical-expenses-per-capita",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "2022 − 1999",
+  "label": "1人当たりの医療費の増減",
+  "unit": "万円",
+  "year": "2022"
+}

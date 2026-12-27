@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "deaths-respiratory-diseases",
+  "year": "2023",
+  "unit": "人",
+  "label": "呼吸器系の疾患による死亡者数",
+  "source": "r2:app/ranking/deaths-respiratory-diseases/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug deaths-respiratory-diseases-peak-year-prefecture-gap --keys deaths-respiratory-diseases --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "social-increase",
+  "year": "2024",
+  "unit": "人",
+  "label": "社会増減数",
+  "source": "r2:app/ranking/social-increase/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug social-increase-four-groups-prefecture-gap --keys social-increase --year 2024"
+}

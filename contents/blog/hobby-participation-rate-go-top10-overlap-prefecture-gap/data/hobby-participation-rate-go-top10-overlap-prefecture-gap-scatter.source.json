@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-go",
+  "yKey": "hobby-participation-rate-shogi",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-go/values.json × r2:app/ranking/hobby-participation-rate-shogi/values.json",
+  "label": "囲碁をした人の割合と将棋をした人の割合",
+  "pearsonR": 0.39956903530668714,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-go",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-shogi",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bank-loan-balance",
+  "year": "2024",
+  "unit": "億円",
+  "label": "国内銀行貸出残高",
+  "source": "r2:app/ranking/bank-loan-balance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bank-loan-balance-rank-shift-prefecture-gap --keys bank-loan-balance --year 2024"
+}

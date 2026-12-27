@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "gasoline-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ガソリン消費支出額",
+  "source": "r2:app/ranking/gasoline-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug gasoline-consumption-expenditure-long-term-rank-shift-prefecture-gap --keys gasoline-consumption-expenditure --year 2025"
+}

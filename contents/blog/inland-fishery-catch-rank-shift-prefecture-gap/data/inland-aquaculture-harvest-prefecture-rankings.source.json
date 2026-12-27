@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inland-aquaculture-harvest",
+  "year": "2023",
+  "unit": "トン",
+  "label": "内水面養殖業収獲量",
+  "source": "r2:app/ranking/inland-aquaculture-harvest/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inland-fishery-catch-rank-shift-prefecture-gap --keys inland-aquaculture-harvest --year 2023"
+}

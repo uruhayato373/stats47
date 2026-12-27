@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "burdock-consumption-expenditure",
+  "yKey": "burdock-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/burdock-consumption-expenditure/values.json × r2:app/ranking/burdock-consumption-quantity/values.json",
+  "label": "ごぼうへの支出とごぼう消費量",
+  "pearsonR": 0.8697732768246796,
+  "axes": {
+    "x": {
+      "metricKey": "burdock-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "burdock-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

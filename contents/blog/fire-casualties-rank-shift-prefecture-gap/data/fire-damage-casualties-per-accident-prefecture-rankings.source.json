@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-damage-casualties-per-accident",
+  "year": "2023",
+  "unit": "人",
+  "label": "火災死傷者数（事故当たり）",
+  "source": "r2:app/ranking/fire-damage-casualties-per-accident/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-casualties-rank-shift-prefecture-gap --keys fire-damage-casualties-per-accident --year 2023"
+}

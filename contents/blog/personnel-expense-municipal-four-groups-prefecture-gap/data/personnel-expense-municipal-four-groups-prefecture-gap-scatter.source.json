@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "personnel-expense-municipal",
+  "yKey": "welfare-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/personnel-expense-municipal/values.json × r2:app/ranking/welfare-expense-municipal/values.json",
+  "label": "人件費と民生費",
+  "pearsonR": 0.9580488765189058,
+  "axes": {
+    "x": {
+      "metricKey": "personnel-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "welfare-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

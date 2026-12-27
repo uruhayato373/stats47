@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-new-graduates-employment-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "高等学校新規卒業者の就職率",
+  "source": "r2:app/ranking/high-school-new-graduates-employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-new-graduates-job-opening-ratio-similar-pairs-prefecture-gap --keys high-school-new-graduates-employment-rate --year 2023"
+}

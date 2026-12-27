@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-consultation-center-cases",
+  "yKey": "elementary-school-children-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 人",
+  "source": "r2:app/ranking/child-consultation-center-cases/values.json × r2:app/ranking/elementary-school-children-count/values.json",
+  "label": "児童相談所受付件数と小学校児童数",
+  "pearsonR": 0.9568041082653345,
+  "axes": {
+    "x": {
+      "metricKey": "child-consultation-center-cases",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary-school-children-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

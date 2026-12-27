@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-department-count-per-100-km2",
+  "year": "2024",
+  "unit": "署",
+  "label": "消防署数",
+  "source": "r2:app/ranking/fire-department-count-per-100-km2/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-department-count-per-100-km2-rank-shift-prefecture-gap --keys fire-department-count-per-100-km2 --year 2024"
+}

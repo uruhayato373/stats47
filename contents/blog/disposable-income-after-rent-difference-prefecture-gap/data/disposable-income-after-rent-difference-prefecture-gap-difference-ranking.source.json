@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "disposable-income-after-rent",
+      "year": "2025",
+      "sourceName": "家計調査（家計収支）・家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "real-disposable-income",
+      "year": "2025",
+      "sourceName": "家計調査（家計収支）",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "家賃差引の参考額（月額）から実質可処分所得（物価補正後）を引いた差",
+  "unit": "円",
+  "year": "2025"
+}

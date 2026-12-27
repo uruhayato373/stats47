@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "large-retail-store-count",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2021",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "大型小売店数の上位10市区町村",
+  "unit": "事業所",
+  "year": "2021"
+}

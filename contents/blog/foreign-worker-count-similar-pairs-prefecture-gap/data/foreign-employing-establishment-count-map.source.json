@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "foreign-employing-establishment-count",
+  "year": "2025",
+  "unit": "所",
+  "label": "外国人雇用事業所数",
+  "source": "r2:app/ranking/foreign-employing-establishment-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-worker-count-similar-pairs-prefecture-gap --keys foreign-employing-establishment-count --year 2025"
+}

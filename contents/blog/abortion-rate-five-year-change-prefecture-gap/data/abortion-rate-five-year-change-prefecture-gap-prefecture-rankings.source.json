@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "abortion-rate",
+  "year": "2020",
+  "unit": "‰",
+  "label": "人工妊娠中絶実施率",
+  "source": "r2:app/ranking/abortion-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug abortion-rate-five-year-change-prefecture-gap --keys abortion-rate --year 2020"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "taro-consumption-quantity",
+  "yKey": "taro-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/taro-consumption-quantity/values.json × r2:app/ranking/taro-consumption-expenditure/values.json",
+  "label": "さといも消費量とさといもへの支出",
+  "pearsonR": 0.9183396452433825,
+  "axes": {
+    "x": {
+      "metricKey": "taro-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "taro-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

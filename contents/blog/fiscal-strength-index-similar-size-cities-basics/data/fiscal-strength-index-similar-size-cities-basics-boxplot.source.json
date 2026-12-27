@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "fiscal-strength-index",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "指数"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2024",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "財政力指数の人口規模別の分布",
+  "unit": "指数",
+  "year": "2024"
+}

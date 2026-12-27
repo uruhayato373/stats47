@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employees-pension-beneficiary-count",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "employees-pension-insured-count",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "厚生年金保険受給権者数と厚生年金保険被保険者数",
+  "unit": "人",
+  "year": "2022"
+}

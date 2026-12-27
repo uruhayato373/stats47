@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inpatient-days-psychiatric-hospital",
+  "year": "2023",
+  "unit": "人",
+  "label": "在院患者延数",
+  "source": "r2:app/ranking/inpatient-days-psychiatric-hospital/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inpatient-days-psychiatric-hospital-long-term-rank-shift-prefecture-gap --keys inpatient-days-psychiatric-hospital --year 2023"
+}

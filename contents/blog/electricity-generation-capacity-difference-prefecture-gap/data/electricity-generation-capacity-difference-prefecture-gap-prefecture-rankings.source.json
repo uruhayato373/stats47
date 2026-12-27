@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "electricity-generation-capacity",
+  "year": "2023",
+  "unit": "MWh",
+  "label": "発電電力量",
+  "source": "r2:app/ranking/electricity-generation-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug electricity-generation-capacity-difference-prefecture-gap --keys electricity-generation-capacity --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manufacturing-value-added-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "製造業の付加価値率",
+  "source": "r2:app/ranking/manufacturing-value-added-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug manufacturing-value-added-ratio-four-groups-basics --keys manufacturing-value-added-ratio --year 2023"
+}

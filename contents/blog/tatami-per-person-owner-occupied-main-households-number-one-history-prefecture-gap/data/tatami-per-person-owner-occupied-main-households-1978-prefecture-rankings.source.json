@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tatami-per-person-owner-occupied-main-households",
+  "year": "1978",
+  "unit": "畳",
+  "label": "1人当たり畳数",
+  "source": "r2:app/ranking/tatami-per-person-owner-occupied-main-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tatami-per-person-owner-occupied-main-households-number-one-history-prefecture-gap --keys tatami-per-person-owner-occupied-main-households --year 1978"
+}

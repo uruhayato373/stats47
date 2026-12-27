@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "room-utilization-rate",
+  "year": "2019",
+  "unit": "％",
+  "label": "客室稼働率",
+  "source": "r2:app/ranking/room-utilization-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug room-utilization-rate-five-year-change-prefecture-gap --keys room-utilization-rate --year 2019"
+}

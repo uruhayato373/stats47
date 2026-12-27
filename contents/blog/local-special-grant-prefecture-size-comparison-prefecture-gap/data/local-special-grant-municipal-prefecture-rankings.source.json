@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-special-grant-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "地方特例交付金（市町村財政）",
+  "source": "r2:app/ranking/local-special-grant-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-special-grant-prefecture-size-comparison-prefecture-gap --keys local-special-grant-municipal --year 2022"
+}

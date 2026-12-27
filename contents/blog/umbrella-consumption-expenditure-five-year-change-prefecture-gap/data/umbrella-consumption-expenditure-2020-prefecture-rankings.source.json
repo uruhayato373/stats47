@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "umbrella-consumption-expenditure",
+  "year": "2020",
+  "unit": "円",
+  "label": "傘消費支出額",
+  "source": "r2:app/ranking/umbrella-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug umbrella-consumption-expenditure-five-year-change-prefecture-gap --keys umbrella-consumption-expenditure --year 2020"
+}

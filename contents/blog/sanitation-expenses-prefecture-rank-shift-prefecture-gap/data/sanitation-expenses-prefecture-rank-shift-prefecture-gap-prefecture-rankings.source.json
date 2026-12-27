@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sanitation-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "衛生費",
+  "source": "r2:app/ranking/sanitation-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sanitation-expenses-prefecture-rank-shift-prefecture-gap --keys sanitation-expenses-prefecture --year 2022"
+}

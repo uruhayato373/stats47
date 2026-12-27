@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "kindergarten-count-per-100k-3-5",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "園"
+    },
+    {
+      "rankingKey": "kindergarten-count-city",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "園"
+    }
+  ],
+  "formula": "A − B",
+  "label": "幼稚園数（3～5歳人口10万人当たり）から幼稚園数（総数）を引いた差",
+  "unit": "園",
+  "year": "2024"
+}

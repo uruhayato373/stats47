@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "university-count",
+  "yKey": "university-capacity-index",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "校 × 指数",
+  "source": "r2:app/ranking/university-count/values.json × r2:app/ranking/university-capacity-index/values.json",
+  "label": "大学数と大学収容力指数",
+  "pearsonR": 0.724275270722012,
+  "axes": {
+    "x": {
+      "metricKey": "university-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "university-capacity-index",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

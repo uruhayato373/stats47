@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "whitebait-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "しらす干し消費量",
+  "source": "r2:app/ranking/whitebait-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug whitebait-consumption-quantity-peak-year-prefecture-gap --keys whitebait-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "marine-fishery-output-value",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "海面漁業産出額",
+  "source": "r2:app/ranking/marine-fishery-output-value/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug marine-fishery-catch-rank-shift-prefecture-gap --keys marine-fishery-output-value --year 2023"
+}

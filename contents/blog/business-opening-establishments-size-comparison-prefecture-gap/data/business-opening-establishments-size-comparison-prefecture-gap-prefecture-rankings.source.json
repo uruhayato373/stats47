@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "business-opening-establishments",
+  "year": "2024",
+  "unit": "所",
+  "label": "保険関係新規成立事業所数",
+  "source": "r2:app/ranking/business-opening-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug business-opening-establishments-size-comparison-prefecture-gap --keys business-opening-establishments --year 2024"
+}

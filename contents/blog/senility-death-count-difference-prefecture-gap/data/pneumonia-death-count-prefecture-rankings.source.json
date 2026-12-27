@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pneumonia-death-count",
+  "year": "2024",
+  "unit": "人",
+  "label": "肺炎による死亡者数",
+  "source": "r2:app/ranking/pneumonia-death-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug senility-death-count-difference-prefecture-gap --keys pneumonia-death-count --year 2024"
+}

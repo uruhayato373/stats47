@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "specialized-school-students",
+      "year": "1977",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "specialized-school-students",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2024 − 1977) ÷ 1977 × 100",
+  "label": "専修学校生徒数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "per-child-public-elementary-school-expenditure-pref-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 10",
+  "label": "公立小学校費",
+  "unit": "万円",
+  "year": "2022"
+}

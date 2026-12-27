@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "food-manufacturing-shipment-amount",
+  "yKey": "manufacturing-shipment-amount",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/food-manufacturing-shipment-amount/values.json × r2:app/ranking/manufacturing-shipment-amount/values.json",
+  "label": "食料品製造業の製造品出荷額等と製造品出荷額等",
+  "pearsonR": 0.6809343740171941,
+  "axes": {
+    "x": {
+      "metricKey": "food-manufacturing-shipment-amount",
+      "year": "2023年（2024年調査・再集計参考値）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "manufacturing-shipment-amount",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

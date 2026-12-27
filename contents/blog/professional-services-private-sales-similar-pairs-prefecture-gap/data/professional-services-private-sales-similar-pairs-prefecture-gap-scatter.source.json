@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "professional-services-private-sales",
+  "yKey": "personal-services-entertainment-private-sales",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/professional-services-private-sales/values.json × r2:app/ranking/personal-services-entertainment-private-sales/values.json",
+  "label": "売上金額（民営・学術研究、専門・技術サービス業）と売上金額（民営・生活関連サービス業、娯楽業）",
+  "pearsonR": 0.9609773268837277,
+  "axes": {
+    "x": {
+      "metricKey": "professional-services-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "personal-services-entertainment-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

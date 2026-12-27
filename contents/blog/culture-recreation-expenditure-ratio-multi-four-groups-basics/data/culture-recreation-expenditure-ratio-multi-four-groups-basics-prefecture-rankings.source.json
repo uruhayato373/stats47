@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "culture-recreation-expenditure-ratio-multi-person-households",
+  "year": "2025",
+  "unit": "％",
+  "label": "教養娯楽費割合",
+  "source": "r2:app/ranking/culture-recreation-expenditure-ratio-multi-person-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug culture-recreation-expenditure-ratio-multi-four-groups-basics --keys culture-recreation-expenditure-ratio-multi-person-households --year 2025"
+}

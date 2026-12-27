@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employed-outside-the-prefecture-pre2018",
+  "year": "2000",
+  "unit": "％",
+  "label": "県外就職者比率",
+  "source": "r2:app/ranking/employed-outside-the-prefecture-pre2018/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-outside-the-prefecture-pre2018-number-one-history-prefecture-gap --keys employed-outside-the-prefecture-pre2018 --year 2000"
+}

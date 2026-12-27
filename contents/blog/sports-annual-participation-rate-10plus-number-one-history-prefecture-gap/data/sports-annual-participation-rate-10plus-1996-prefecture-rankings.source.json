@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-annual-participation-rate-10plus",
+  "year": "1996",
+  "unit": "％",
+  "label": "スポーツの年間行動者率",
+  "source": "r2:app/ranking/sports-annual-participation-rate-10plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-annual-participation-rate-10plus-number-one-history-prefecture-gap --keys sports-annual-participation-rate-10plus --year 1996"
+}

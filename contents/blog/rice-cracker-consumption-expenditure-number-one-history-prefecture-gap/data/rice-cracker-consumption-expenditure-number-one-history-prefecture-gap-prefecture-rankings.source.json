@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rice-cracker-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "せんべい消費支出額",
+  "source": "r2:app/ranking/rice-cracker-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rice-cracker-consumption-expenditure-number-one-history-prefecture-gap --keys rice-cracker-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "female-part-time-hourly-wage",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "male-part-time-hourly-wage",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "女性パートタイムの給与と男性パートタイムの給与",
+  "unit": "円",
+  "year": "2024"
+}

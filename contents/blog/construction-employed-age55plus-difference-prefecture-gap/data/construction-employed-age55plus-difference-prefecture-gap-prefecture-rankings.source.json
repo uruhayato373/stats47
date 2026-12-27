@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "construction-employed-age55plus",
+  "year": "2020",
+  "unit": "人",
+  "label": "建設業の55歳以上就業者数",
+  "source": "r2:app/ranking/construction-employed-age55plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug construction-employed-age55plus-difference-prefecture-gap --keys construction-employed-age55plus --year 2020"
+}

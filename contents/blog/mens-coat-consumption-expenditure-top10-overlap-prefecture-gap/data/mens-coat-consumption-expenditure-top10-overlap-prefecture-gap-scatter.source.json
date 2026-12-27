@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mens-coat-consumption-expenditure",
+  "yKey": "mens-coat-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 着",
+  "source": "r2:app/ranking/mens-coat-consumption-expenditure/values.json × r2:app/ranking/mens-coat-consumption-quantity/values.json",
+  "label": "男子用コートへの支出と男子用コート購入数量",
+  "pearsonR": 0.5193354895006276,
+  "axes": {
+    "x": {
+      "metricKey": "mens-coat-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mens-coat-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

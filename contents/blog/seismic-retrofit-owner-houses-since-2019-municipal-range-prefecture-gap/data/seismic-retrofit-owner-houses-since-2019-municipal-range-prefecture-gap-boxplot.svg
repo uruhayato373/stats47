@@ -1,0 +1,38 @@
+<!-- data-source: seismic-retrofit-owner-houses-since-2019-municipal-range-prefecture-gap-boxplot.json | generated: 2026-12-27T03:57:34.586Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="耐震改修工事をした持ち家数の県内の分布" data-theme="light" data-image-template="boxplot" data-groups="4">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="50" font-weight="700">耐震改修工事をした持ち家数の県内の分布</text>
+      <text x="64" y="184" font-size="32" fill="#475569">2023年 · 人口1,000人当たり · 単位：戸</text>
+      
+      <g data-group="熊本県" data-median="7.46"><rect x="64" y="266" width="952" height="180" fill="#ecf0f9"/>
+      <text x="84" y="308" font-size="30" font-weight="700">熊本県</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 7.46</text>
+      <line x1="164.6" y1="384" x2="996.0" y2="384" stroke="#304BC6" stroke-width="3"/>
+      <line x1="164.6" y1="368" x2="164.6" y2="400" stroke="#304BC6" stroke-width="3"/>
+      <line x1="996.0" y1="368" x2="996.0" y2="400" stroke="#304BC6" stroke-width="3"/>
+      <rect x="259.6" y="356" width="133.8" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="347.0" y1="356" x2="347.0" y2="412" stroke="#304BC6" stroke-width="7"/></g><g data-group="福島県" data-median="10.68">
+      <text x="84" y="488" font-size="30" font-weight="700">福島県</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 10.68</text>
+      <line x1="194.8" y1="564" x2="977.9" y2="564" stroke="#304BC6" stroke-width="3"/>
+      <line x1="194.8" y1="548" x2="194.8" y2="580" stroke="#304BC6" stroke-width="3"/>
+      <line x1="977.9" y1="548" x2="977.9" y2="580" stroke="#304BC6" stroke-width="3"/>
+      <rect x="355.3" y="536" width="249.5" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="468.4" y1="536" x2="468.4" y2="592" stroke="#304BC6" stroke-width="7"/></g><g data-group="佐賀県" data-median="5.06"><rect x="64" y="626" width="952" height="180" fill="#ecf0f9"/>
+      <text x="84" y="668" font-size="30" font-weight="700">佐賀県</text>
+      <text x="996" y="668" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 5.06</text>
+      <line x1="210.6" y1="744" x2="345.2" y2="744" stroke="#304BC6" stroke-width="3"/>
+      <line x1="210.6" y1="728" x2="210.6" y2="760" stroke="#304BC6" stroke-width="3"/>
+      <line x1="345.2" y1="728" x2="345.2" y2="760" stroke="#304BC6" stroke-width="3"/>
+      <rect x="230.2" y="716" width="43.7" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="256.6" y1="716" x2="256.6" y2="772" stroke="#304BC6" stroke-width="7"/></g><g data-group="沖縄県" data-median="1.72">
+      <text x="84" y="848" font-size="30" font-weight="700">沖縄県</text>
+      <text x="996" y="848" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 1.72</text>
+      <line x1="84.0" y1="924" x2="212.9" y2="924" stroke="#304BC6" stroke-width="3"/>
+      <line x1="84.0" y1="908" x2="84.0" y2="940" stroke="#304BC6" stroke-width="3"/>
+      <line x1="212.9" y1="908" x2="212.9" y2="940" stroke="#304BC6" stroke-width="3"/>
+      <rect x="108.9" y="896" width="62.6" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="130.7" y1="896" x2="130.7" y2="952" stroke="#304BC6" stroke-width="7"/></g><line x1="84" y1="1022" x2="996" y2="1022" stroke="#CBD5E1" stroke-width="2"/><text x="254.3" y="1056" text-anchor="middle" font-size="30" fill="#475569">5</text><text x="442.8" y="1056" text-anchor="middle" font-size="30" fill="#475569">10</text><text x="631.2" y="1056" text-anchor="middle" font-size="30" fill="#475569">15</text><text x="819.6" y="1056" text-anchor="middle" font-size="30" fill="#475569">20</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系・住民基本台帳</text>
+    </g></svg>

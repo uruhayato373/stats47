@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "independent-revenue-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "自主財源額（都道府県財政）",
+  "source": "r2:app/ranking/independent-revenue-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug own-source-revenue-municipal-size-comparison-prefecture-gap --keys independent-revenue-prefecture --year 2022"
+}

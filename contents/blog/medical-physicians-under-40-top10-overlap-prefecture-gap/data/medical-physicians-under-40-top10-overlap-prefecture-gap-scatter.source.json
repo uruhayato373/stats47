@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "medical-physicians-under-40",
+  "yKey": "medical-physicians-age-60-plus",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/medical-physicians-under-40/values.json × r2:app/ranking/medical-physicians-age-60-plus/values.json",
+  "label": "40歳未満の医療施設従事医師数と60歳以上の医療施設従事医師数",
+  "pearsonR": 0.9784752838401134,
+  "axes": {
+    "x": {
+      "metricKey": "medical-physicians-under-40",
+      "year": "2024年12月31日現在",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "medical-physicians-age-60-plus",
+      "year": "2024年12月31日現在",
+      "proof": "values"
+    }
+  }
+}

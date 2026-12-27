@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-inpatients",
+  "year": "2023",
+  "unit": "人",
+  "label": "在院患者延数",
+  "source": "r2:app/ranking/total-inpatients/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-inpatients-rank-shift-basics --keys total-inpatients --year 2023"
+}

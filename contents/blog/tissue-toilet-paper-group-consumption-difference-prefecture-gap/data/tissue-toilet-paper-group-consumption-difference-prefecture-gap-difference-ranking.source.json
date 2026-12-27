@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "tissue-toilet-paper-group-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "toilet-paper-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "ティッシュペーパー・トイレットペーパー消費支出額からトイレットペーパー消費支出額を引いた差",
+  "unit": "円",
+  "year": "2025"
+}

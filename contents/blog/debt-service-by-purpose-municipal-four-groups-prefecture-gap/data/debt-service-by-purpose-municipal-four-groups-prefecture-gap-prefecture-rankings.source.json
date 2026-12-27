@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "debt-service-by-purpose-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "公債費",
+  "source": "r2:app/ranking/debt-service-by-purpose-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug debt-service-by-purpose-municipal-four-groups-prefecture-gap --keys debt-service-by-purpose-municipal --year 2022"
+}

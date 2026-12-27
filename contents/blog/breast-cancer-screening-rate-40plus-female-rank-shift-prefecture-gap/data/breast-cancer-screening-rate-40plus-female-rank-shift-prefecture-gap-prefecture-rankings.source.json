@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "breast-cancer-screening-rate-40plus-female",
+  "year": "2022",
+  "unit": "％",
+  "label": "乳がん検診を受けた人の割合",
+  "source": "r2:app/ranking/breast-cancer-screening-rate-40plus-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug breast-cancer-screening-rate-40plus-female-rank-shift-prefecture-gap --keys breast-cancer-screening-rate-40plus-female --year 2022"
+}

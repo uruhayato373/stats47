@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "number-of-establishments-information-communication",
+      "year": "2014",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2014",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1万人当たりの事業所数（情報通信業）の上位10",
+  "unit": "所",
+  "year": "2014"
+}

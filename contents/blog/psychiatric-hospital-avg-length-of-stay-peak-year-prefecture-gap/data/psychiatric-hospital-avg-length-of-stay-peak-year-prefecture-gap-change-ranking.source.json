@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "psychiatric-hospital-avg-length-of-stay",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "日"
+    },
+    {
+      "rankingKey": "psychiatric-hospital-avg-length-of-stay",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "日"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "精神科病院平均在院日数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

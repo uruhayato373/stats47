@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "construction-industry-count",
+  "year": "2021",
+  "unit": "業者",
+  "label": "建設業者数",
+  "source": "r2:app/ranking/construction-industry-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug construction-private-employees-similar-pairs-prefecture-gap --keys construction-industry-count --year 2021"
+}

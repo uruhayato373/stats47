@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-construction-contract-amount",
+  "yKey": "prime-contractor-completed-construction",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/public-construction-contract-amount/values.json × r2:app/ranking/prime-contractor-completed-construction/values.json",
+  "label": "公共工事の請負契約額と元請完成工事高",
+  "pearsonR": 0.720594875379484,
+  "axes": {
+    "x": {
+      "metricKey": "public-construction-contract-amount",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "prime-contractor-completed-construction",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

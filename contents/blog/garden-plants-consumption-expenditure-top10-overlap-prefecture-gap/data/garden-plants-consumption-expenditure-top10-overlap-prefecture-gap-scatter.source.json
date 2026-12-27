@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "garden-plants-consumption-expenditure",
+  "yKey": "gardening-supplies-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/garden-plants-consumption-expenditure/values.json × r2:app/ranking/gardening-supplies-consumption-expenditure/values.json",
+  "label": "園芸用植物への支出と園芸用品への支出",
+  "pearsonR": 0.8501049060032977,
+  "axes": {
+    "x": {
+      "metricKey": "garden-plants-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "gardening-supplies-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

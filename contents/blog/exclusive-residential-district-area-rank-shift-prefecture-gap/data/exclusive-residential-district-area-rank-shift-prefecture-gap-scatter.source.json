@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "exclusive-residential-district-area",
+  "yKey": "residential-area-ratio",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "ｈａ × ％",
+  "source": "r2:app/ranking/exclusive-residential-district-area/values.json × r2:app/ranking/residential-area-ratio/values.json",
+  "label": "住居専用地域面積と住居専用地域面積比率",
+  "pearsonR": 0.5568292836551622,
+  "axes": {
+    "x": {
+      "metricKey": "exclusive-residential-district-area",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "residential-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

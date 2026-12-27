@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "auto-insurance-penetration-bodily-injury-fixed",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "auto-insurance-penetration-bodily-injury-actual",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "自動車保険普及率（人身傷害定額払）から自動車保険普及率（人身傷害実損払）を引いた差",
+  "unit": "ポイント",
+  "year": "2023"
+}

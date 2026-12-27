@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "stress-or-worry-rate-12plus",
+  "year": "2022",
+  "unit": "％",
+  "label": "悩みやストレスがある人の割合",
+  "source": "r2:app/ranking/stress-or-worry-rate-12plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug good-self-rated-health-rate-6plus-top10-overlap-prefecture-gap --keys stress-or-worry-rate-12plus --year 2022"
+}

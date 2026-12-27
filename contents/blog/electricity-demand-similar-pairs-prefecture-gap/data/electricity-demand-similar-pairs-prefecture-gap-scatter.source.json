@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "electricity-demand",
+  "yKey": "gasoline-sales-volume",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "MWh × ＫＬ",
+  "source": "r2:app/ranking/electricity-demand/values.json × r2:app/ranking/gasoline-sales-volume/values.json",
+  "label": "電力需要量とガソリン販売量",
+  "pearsonR": 0.9697078115077066,
+  "axes": {
+    "x": {
+      "metricKey": "electricity-demand",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "gasoline-sales-volume",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

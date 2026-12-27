@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employee-ratio-300plus-employee-establishments-private",
+  "yKey": "employee-ratio-1-4-employee-establishments-private",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/employee-ratio-300plus-employee-establishments-private/values.json × r2:app/ranking/employee-ratio-1-4-employee-establishments-private/values.json",
+  "label": "300人以上事業所の従業者割合と1〜4人事業所の従業者割合",
+  "pearsonR": -0.8369006775831466,
+  "axes": {
+    "x": {
+      "metricKey": "employee-ratio-300plus-employee-establishments-private",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employee-ratio-1-4-employee-establishments-private",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

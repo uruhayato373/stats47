@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "root-vegetables-group-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "根菜消費量",
+  "source": "r2:app/ranking/root-vegetables-group-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug root-vegetables-group-consumption-quantity-similar-pairs-prefecture-gap --keys root-vegetables-group-consumption-quantity --year 2025"
+}

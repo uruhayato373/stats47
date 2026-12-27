@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-assistance-expense-municipal",
+  "yKey": "public-assistance-purpose-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/public-assistance-expense-municipal/values.json × r2:app/ranking/public-assistance-purpose-expense-municipal/values.json",
+  "label": "扶助費と生活保護費",
+  "pearsonR": 0.979872935501279,
+  "axes": {
+    "x": {
+      "metricKey": "public-assistance-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-assistance-purpose-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

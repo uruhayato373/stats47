@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "repair-materials-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "修繕材料消費支出額",
+  "source": "r2:app/ranking/repair-materials-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug repair-materials-consumption-expenditure-difference-prefecture-gap --keys repair-materials-consumption-expenditure --year 2025"
+}

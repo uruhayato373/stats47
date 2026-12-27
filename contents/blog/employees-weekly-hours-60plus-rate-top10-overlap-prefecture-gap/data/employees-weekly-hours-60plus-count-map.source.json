@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employees-weekly-hours-60plus-count",
+  "year": "2022",
+  "unit": "人",
+  "label": "週60時間以上就業する雇用者数",
+  "source": "r2:app/ranking/employees-weekly-hours-60plus-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employees-weekly-hours-60plus-rate-top10-overlap-prefecture-gap --keys employees-weekly-hours-60plus-count --year 2022"
+}

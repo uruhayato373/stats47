@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "mobile-phone-bill-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "communication-group-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "携帯電話通信料消費支出額から通信消費支出額を引いた差",
+  "unit": "円",
+  "year": "2025"
+}

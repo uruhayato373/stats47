@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursery-enrolled-children",
+  "year": "2023",
+  "unit": "人",
+  "label": "保育所等在所児数",
+  "source": "r2:app/ranking/nursery-enrolled-children/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursery-enrolled-children-four-groups-prefecture-gap --keys nursery-enrolled-children --year 2023"
+}

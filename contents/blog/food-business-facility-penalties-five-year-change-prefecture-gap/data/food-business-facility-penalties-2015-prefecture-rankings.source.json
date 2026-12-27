@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "food-business-facility-penalties",
+  "year": "2015",
+  "unit": "件",
+  "label": "食品営業施設処分件数",
+  "source": "r2:app/ranking/food-business-facility-penalties/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug food-business-facility-penalties-five-year-change-prefecture-gap --keys food-business-facility-penalties --year 2015"
+}

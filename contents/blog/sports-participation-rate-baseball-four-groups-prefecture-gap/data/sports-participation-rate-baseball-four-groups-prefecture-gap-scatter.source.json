@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-participation-rate-baseball",
+  "yKey": "sports-participation-rate-bowling",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/sports-participation-rate-baseball/values.json × r2:app/ranking/sports-participation-rate-bowling/values.json",
+  "label": "野球をした人の割合とボウリングをした人の割合",
+  "pearsonR": 0.5494409790939655,
+  "axes": {
+    "x": {
+      "metricKey": "sports-participation-rate-baseball",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sports-participation-rate-bowling",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

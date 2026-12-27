@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-department-pump-car-count-per-100-thousand-people",
+  "year": "2022",
+  "unit": "台",
+  "label": "消防ポンプ自動車等現有数（人口10万人当たり）",
+  "source": "r2:app/ranking/fire-department-pump-car-count-per-100-thousand-people/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-pump-vehicle-count-rank-shift-prefecture-gap --keys fire-department-pump-car-count-per-100-thousand-people --year 2022"
+}

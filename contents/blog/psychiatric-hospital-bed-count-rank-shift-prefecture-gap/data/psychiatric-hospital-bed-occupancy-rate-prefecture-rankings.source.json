@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "psychiatric-hospital-bed-occupancy-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "精神科病院病床利用率",
+  "source": "r2:app/ranking/psychiatric-hospital-bed-occupancy-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug psychiatric-hospital-bed-count-rank-shift-prefecture-gap --keys psychiatric-hospital-bed-occupancy-rate --year 2023"
+}

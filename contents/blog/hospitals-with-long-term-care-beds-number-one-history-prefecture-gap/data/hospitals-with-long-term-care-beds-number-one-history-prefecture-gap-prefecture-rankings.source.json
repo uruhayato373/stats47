@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hospitals-with-long-term-care-beds",
+  "year": "2023",
+  "unit": "施設",
+  "label": "療養病床を有する病院数",
+  "source": "r2:app/ranking/hospitals-with-long-term-care-beds/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hospitals-with-long-term-care-beds-number-one-history-prefecture-gap --keys hospitals-with-long-term-care-beds --year 2023"
+}

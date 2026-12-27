@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "patient-survey-inpatients-total-patient-residence",
+  "year": "2023",
+  "unit": "千人",
+  "label": "医療施設推計入院患者数（患者住所地）",
+  "source": "r2:app/ranking/patient-survey-inpatients-total-patient-residence/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug patient-survey-inpatients-cerebrovascular-difference-prefecture-gap --keys patient-survey-inpatients-total-patient-residence --year 2023"
+}

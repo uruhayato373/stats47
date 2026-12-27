@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bread-group-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "パン消費量",
+  "source": "r2:app/ranking/bread-group-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bread-consumption-expenditure-rank-shift-prefecture-gap --keys bread-group-consumption-quantity --year 2025"
+}

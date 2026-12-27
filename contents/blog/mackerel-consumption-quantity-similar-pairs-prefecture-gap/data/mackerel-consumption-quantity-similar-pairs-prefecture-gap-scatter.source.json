@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mackerel-consumption-quantity",
+  "yKey": "mackerel-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/mackerel-consumption-quantity/values.json × r2:app/ranking/mackerel-consumption-expenditure/values.json",
+  "label": "さば消費量とさばへの支出",
+  "pearsonR": 0.9316819336553657,
+  "axes": {
+    "x": {
+      "metricKey": "mackerel-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mackerel-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

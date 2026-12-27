@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "personal-items-service-consumption-expenditure",
+  "yKey": "personal-effects-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/personal-items-service-consumption-expenditure/values.json × r2:app/ranking/personal-effects-group-consumption-expenditure/values.json",
+  "label": "身の回り用品関連サービスへの支出と身の回り用品への支出",
+  "pearsonR": 0.21367463404085085,
+  "axes": {
+    "x": {
+      "metricKey": "personal-items-service-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "personal-effects-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

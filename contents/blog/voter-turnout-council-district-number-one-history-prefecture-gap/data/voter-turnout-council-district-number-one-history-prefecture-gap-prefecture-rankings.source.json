@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "voter-turnout-council-district",
+  "year": "2022",
+  "unit": "％",
+  "label": "参議院議員選挙投票率（選挙区）",
+  "source": "r2:app/ranking/voter-turnout-council-district/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug voter-turnout-council-district-number-one-history-prefecture-gap --keys voter-turnout-council-district --year 2022"
+}

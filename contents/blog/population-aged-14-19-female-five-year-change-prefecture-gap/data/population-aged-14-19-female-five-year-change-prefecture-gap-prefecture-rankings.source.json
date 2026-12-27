@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-14-19-female",
+  "year": "2025",
+  "unit": "人",
+  "label": "14～19歳人口",
+  "source": "r2:app/ranking/population-aged-14-19-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-14-19-female-five-year-change-prefecture-gap --keys population-aged-14-19-female --year 2025"
+}

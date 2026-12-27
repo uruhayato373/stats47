@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "grape-consumption-quantity",
+  "yKey": "grape-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/grape-consumption-quantity/values.json × r2:app/ranking/grape-consumption-expenditure/values.json",
+  "label": "ぶどう消費量とぶどうへの支出",
+  "pearsonR": 0.8299269303358091,
+  "axes": {
+    "x": {
+      "metricKey": "grape-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "grape-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

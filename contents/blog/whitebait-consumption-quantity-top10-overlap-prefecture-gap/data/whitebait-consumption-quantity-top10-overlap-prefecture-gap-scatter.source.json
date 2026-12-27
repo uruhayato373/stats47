@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "whitebait-consumption-quantity",
+  "yKey": "whitebait-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/whitebait-consumption-quantity/values.json × r2:app/ranking/whitebait-consumption-expenditure/values.json",
+  "label": "しらす干し消費量としらす干しへの支出",
+  "pearsonR": 0.9558689138037963,
+  "axes": {
+    "x": {
+      "metricKey": "whitebait-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "whitebait-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

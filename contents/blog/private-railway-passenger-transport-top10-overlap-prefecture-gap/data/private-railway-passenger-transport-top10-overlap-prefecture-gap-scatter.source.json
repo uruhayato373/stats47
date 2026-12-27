@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-railway-passenger-transport",
+  "yKey": "jr-passenger-transport",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千人 × 千人",
+  "source": "r2:app/ranking/private-railway-passenger-transport/values.json × r2:app/ranking/jr-passenger-transport/values.json",
+  "label": "民鉄輸送人員とＪＲ輸送人員",
+  "pearsonR": 0.98116430502464,
+  "axes": {
+    "x": {
+      "metricKey": "private-railway-passenger-transport",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "jr-passenger-transport",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

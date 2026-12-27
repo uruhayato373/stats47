@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "furusato-tax-deduction-municipal-prefecture",
+  "yKey": "furusato-tax-deduction-prefectural-prefecture",
+  "xYear": "2026年度",
+  "yYear": "2026年度",
+  "year": "2026",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/furusato-tax-deduction-municipal-prefecture/values.json × r2:app/ranking/furusato-tax-deduction-prefectural-prefecture/values.json",
+  "label": "ふるさと納税の市町村民税控除額とふるさと納税の道府県民税控除額",
+  "pearsonR": 0.9692896244584842,
+  "axes": {
+    "x": {
+      "metricKey": "furusato-tax-deduction-municipal-prefecture",
+      "year": "2026年度課税",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "furusato-tax-deduction-prefectural-prefecture",
+      "year": "2026年度課税",
+      "proof": "values"
+    }
+  }
+}

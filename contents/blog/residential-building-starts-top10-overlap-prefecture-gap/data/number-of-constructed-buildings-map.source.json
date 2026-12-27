@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "number-of-constructed-buildings",
+  "year": "2024",
+  "unit": "棟",
+  "label": "着工建築物数",
+  "source": "r2:app/ranking/number-of-constructed-buildings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-building-starts-top10-overlap-prefecture-gap --keys number-of-constructed-buildings --year 2024"
+}

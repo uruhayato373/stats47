@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sewage-flush-toilet-population",
+  "yKey": "sewerage-drainage-population",
+  "xYear": "2021年度",
+  "yYear": "2021年度",
+  "year": "2021",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/sewage-flush-toilet-population/values.json × r2:app/ranking/sewerage-drainage-population/values.json",
+  "label": "下水道によるトイレ水洗化人口と下水道排水区域人口",
+  "pearsonR": 0.9997026948224456,
+  "axes": {
+    "x": {
+      "metricKey": "sewage-flush-toilet-population",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sewerage-drainage-population",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

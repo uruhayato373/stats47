@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "marriages",
+  "yKey": "marriages-per-total-population",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "組 × 人口千対",
+  "source": "r2:app/ranking/marriages/values.json × r2:app/ranking/marriages-per-total-population/values.json",
+  "label": "婚姻件数と婚姻率",
+  "pearsonR": 0.7945857564886488,
+  "axes": {
+    "x": {
+      "metricKey": "marriages",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "marriages-per-total-population",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

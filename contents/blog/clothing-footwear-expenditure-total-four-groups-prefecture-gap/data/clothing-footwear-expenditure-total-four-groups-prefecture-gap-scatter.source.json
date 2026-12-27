@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "clothing-footwear-expenditure-total",
+  "yKey": "consumption-expenditure-total",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/clothing-footwear-expenditure-total/values.json × r2:app/ranking/consumption-expenditure-total/values.json",
+  "label": "被服及び履物費と消費支出総額",
+  "pearsonR": 0.838160313637431,
+  "axes": {
+    "x": {
+      "metricKey": "clothing-footwear-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumption-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

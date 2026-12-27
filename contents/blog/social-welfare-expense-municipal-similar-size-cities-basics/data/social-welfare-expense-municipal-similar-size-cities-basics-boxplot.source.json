@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "social-welfare-expense-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "億円"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2022",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "社会福祉費の人口規模別の分布",
+  "unit": "万円",
+  "year": "2022"
+}

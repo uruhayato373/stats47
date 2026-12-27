@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "taxpayer-count-income",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2024",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1,000人当たりの納税義務者数（所得割）の上位10",
+  "unit": "人",
+  "year": "2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-15-plus",
+  "year": "2025",
+  "unit": "人",
+  "label": "15歳以上人口",
+  "source": "r2:app/ranking/population-aged-15-plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-85-plus-similar-pairs-basics --keys population-aged-15-plus --year 2025"
+}

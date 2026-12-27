@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-assessment-junior-high-school-enjoyment-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "学校に行くのが楽しいと思う中学生の割合",
+  "source": "r2:app/ranking/national-assessment-junior-high-school-enjoyment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-assessment-junior-high-friendship-difference-prefecture-gap --keys national-assessment-junior-high-school-enjoyment-rate --year 2025"
+}

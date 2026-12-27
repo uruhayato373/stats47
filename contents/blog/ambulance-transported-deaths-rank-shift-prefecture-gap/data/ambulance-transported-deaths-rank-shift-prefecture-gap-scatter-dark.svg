@@ -1,0 +1,17 @@
+<!-- data-source: ambulance-transported-deaths-rank-shift-prefecture-gap-scatter.json | generated: 2026-12-26T10:20:28.688Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="救急搬送人員と救急搬送 病院収容所要時間・1都道府県" data-theme="dark" data-image-template="scatter" data-points="1">
+    <rect width="1080" height="1350" fill="#262626"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
+      <text x="64" y="120" font-size="47" font-weight="700">救急搬送人員と救急搬送 病院収容所要時間</text>
+      <text x="64" y="184" font-size="32" fill="#B5B5B5">横軸 2024年・縦軸 2024・1都道府県</text>
+      
+      <defs><clipPath id="scatter-plot"><rect x="168" y="256" width="832" height="896"/></clipPath></defs>
+      <rect x="168" y="256" width="832" height="896" fill="#262626" stroke="#8A8A8A"/>
+      <line x1="245.88197767144942" x2="245.88197767144942" y1="256" y2="1152" stroke="#363636"/><text x="245.88197767144942" y="1196" text-anchor="middle" font-size="30" fill="#B5B5B5">5,875</text><line x1="405.3716108452941" x2="405.3716108452941" y1="256" y2="1152" stroke="#363636"/><text x="405.3716108452941" y="1196" text-anchor="middle" font-size="30" fill="#B5B5B5">5,900</text><line x1="564.8612440191387" x2="564.8612440191387" y1="256" y2="1152" stroke="#363636"/><text x="564.8612440191387" y="1196" text-anchor="middle" font-size="30" fill="#B5B5B5">5,925</text><line x1="724.3508771929833" x2="724.3508771929833" y1="256" y2="1152" stroke="#363636"/><text x="724.3508771929833" y="1196" text-anchor="middle" font-size="30" fill="#B5B5B5">5,950</text><line x1="883.8405103668279" x2="883.8405103668279" y1="256" y2="1152" stroke="#363636"/><text x="883.8405103668279" y="1196" text-anchor="middle" font-size="30" fill="#B5B5B5">5,975</text><line x1="168" x2="1000" y1="1012.9655172413791" y2="1012.9655172413791" stroke="#363636"/><text x="152" y="1022.9655172413791" text-anchor="end" font-size="30" fill="#B5B5B5">44.2</text><line x1="168" x2="1000" y1="858.4827586206923" y2="858.4827586206923" stroke="#363636"/><text x="152" y="868.4827586206923" text-anchor="end" font-size="30" fill="#B5B5B5">44.4</text><line x1="168" x2="1000" y1="704" y2="704" stroke="#363636"/><text x="152" y="714" text-anchor="end" font-size="30" fill="#B5B5B5">44.6</text><line x1="168" x2="1000" y1="549.5172413793132" y2="549.5172413793132" stroke="#363636"/><text x="152" y="559.5172413793132" text-anchor="end" font-size="30" fill="#B5B5B5">44.8</text><line x1="168" x2="1000" y1="395.0344827586209" y2="395.0344827586209" stroke="#363636"/><text x="152" y="405.0344827586209" text-anchor="end" font-size="30" fill="#B5B5B5">45</text>
+      <line x1="168" x2="1000" y1="704" y2="704" stroke="#B5B5B5" stroke-width="3" stroke-dasharray="12 8" clip-path="url(#scatter-plot)"/>
+      <circle data-pref="01000" cx="584" cy="704" r="13" fill="#e2abae" stroke="#8A8A8A" stroke-width="2"/>
+      <text x="602" y="715" text-anchor="start" font-size="32" font-weight="700">北海道</text>
+      <text x="584" y="1252" text-anchor="middle" font-size="30">救急搬送人員（人）</text>
+      <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">救急搬送 病院収容所要時間（分）</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：消防庁「救急・救助の現況」</text>
+    </g></svg>

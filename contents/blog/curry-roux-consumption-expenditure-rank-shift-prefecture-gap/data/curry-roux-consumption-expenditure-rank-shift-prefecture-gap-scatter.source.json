@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "curry-roux-consumption-expenditure",
+  "yKey": "curry-roux-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/curry-roux-consumption-expenditure/values.json × r2:app/ranking/curry-roux-consumption-quantity/values.json",
+  "label": "カレールウへの支出とカレールウ消費量",
+  "pearsonR": 0.6831395495264881,
+  "axes": {
+    "x": {
+      "metricKey": "curry-roux-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "curry-roux-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "media-production-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "映像・音声・文字情報制作業の事業所数",
+  "source": "r2:app/ranking/media-production-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug media-production-establishments-top10-overlap-prefecture-gap --keys media-production-establishments --year 2021"
+}

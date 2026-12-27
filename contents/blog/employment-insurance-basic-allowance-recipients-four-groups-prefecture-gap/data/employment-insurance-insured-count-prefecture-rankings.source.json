@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-insurance-insured-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "雇用保険被保険者数",
+  "source": "r2:app/ranking/employment-insurance-insured-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-insurance-basic-allowance-recipients-four-groups-prefecture-gap --keys employment-insurance-insured-count --year 2023"
+}

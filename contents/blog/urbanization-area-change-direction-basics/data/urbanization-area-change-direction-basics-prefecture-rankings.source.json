@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "urbanization-area",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "市街化区域面積",
+  "source": "r2:app/ranking/urbanization-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug urbanization-area-change-direction-basics --keys urbanization-area --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "instant-noodles-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "即席麺消費量",
+  "source": "r2:app/ranking/instant-noodles-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cup-noodles-consumption-quantity-middle-half-basics --keys instant-noodles-consumption-quantity --year 2025"
+}

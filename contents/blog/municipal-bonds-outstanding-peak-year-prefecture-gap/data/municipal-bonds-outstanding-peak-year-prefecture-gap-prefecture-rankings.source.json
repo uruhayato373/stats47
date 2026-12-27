@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "municipal-bonds-outstanding",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 100000",
+  "label": "地方債",
+  "unit": "億円",
+  "year": "2022"
+}

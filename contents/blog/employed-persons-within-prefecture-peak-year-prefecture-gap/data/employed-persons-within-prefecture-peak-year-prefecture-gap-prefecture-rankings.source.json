@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employed-persons-within-prefecture",
+  "year": "2020",
+  "unit": "人",
+  "label": "県内就業者数",
+  "source": "r2:app/ranking/employed-persons-within-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-persons-within-prefecture-peak-year-prefecture-gap --keys employed-persons-within-prefecture --year 2020"
+}

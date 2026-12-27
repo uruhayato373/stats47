@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "miscellaneous-school-count",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    },
+    {
+      "rankingKey": "miscellaneous-school-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    }
+  ],
+  "formula": "(2024 − 1976) ÷ 1976 × 100",
+  "label": "各種学校数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

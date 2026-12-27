@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elderly-workers-ratio",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2020",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "高齢就業者割合の人口規模別の分布",
+  "unit": "％",
+  "year": "2020"
+}

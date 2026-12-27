@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "barrier-free-housing-rate",
+  "yKey": "renovation-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/barrier-free-housing-rate/values.json × r2:app/ranking/renovation-rate/values.json",
+  "label": "バリアフリー化住宅率とリフォーム工事実施率",
+  "pearsonR": 0.7199636429642537,
+  "axes": {
+    "x": {
+      "metricKey": "barrier-free-housing-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "renovation-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "foreign-guest-nights-south-korea",
+  "year": "2024",
+  "unit": "人泊",
+  "label": "外国人延べ宿泊者数（韓国）",
+  "source": "r2:app/ranking/foreign-guest-nights-south-korea/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-guest-nights-south-korea-four-groups-prefecture-gap --keys foreign-guest-nights-south-korea --year 2024"
+}

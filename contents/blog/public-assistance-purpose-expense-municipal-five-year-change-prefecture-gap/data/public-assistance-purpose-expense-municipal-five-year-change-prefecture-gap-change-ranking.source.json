@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-assistance-purpose-expense-municipal",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "public-assistance-purpose-expense-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "label": "生活保護費の増減",
+  "unit": "千円",
+  "year": "2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "criminal-recognition-count-of-serious-crime-rate",
+  "yKey": "criminal-recognition-count-of-theft-crime-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/criminal-recognition-count-of-serious-crime-rate/values.json × r2:app/ranking/criminal-recognition-count-of-theft-crime-rate/values.json",
+  "label": "刑法犯認知件数に占める凶悪犯の割合と刑法犯認知件数に占める窃盗犯の割合",
+  "pearsonR": -0.16925741376969053,
+  "axes": {
+    "x": {
+      "metricKey": "criminal-recognition-count-of-serious-crime-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "criminal-recognition-count-of-theft-crime-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

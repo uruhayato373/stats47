@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "finance-insurance-private-employees",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "private-employees",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "従業者数（民営・金融業、保険業）と従業者数（民営）",
+  "unit": "人",
+  "year": "2021"
+}

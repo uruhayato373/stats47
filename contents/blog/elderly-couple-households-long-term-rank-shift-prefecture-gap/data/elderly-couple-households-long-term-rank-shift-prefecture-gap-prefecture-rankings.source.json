@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-couple-households",
+  "year": "2025",
+  "unit": "世帯",
+  "label": "高齢夫婦のみの世帯数",
+  "source": "r2:app/ranking/elderly-couple-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-couple-households-long-term-rank-shift-prefecture-gap --keys elderly-couple-households --year 2025"
+}

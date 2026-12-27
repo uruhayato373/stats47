@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "consumer-price-difference-index-food",
+  "yKey": "cpi-change-rate-food",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": " × ％",
+  "source": "r2:app/ranking/consumer-price-difference-index-food/values.json × r2:app/ranking/cpi-change-rate-food/values.json",
+  "label": "消費者物価地域差指数と消費者物価指数変化率",
+  "pearsonR": 0.21185931611743827,
+  "axes": {
+    "x": {
+      "metricKey": "consumer-price-difference-index-food",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cpi-change-rate-food",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

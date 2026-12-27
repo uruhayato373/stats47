@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "welfare-commissioner-consultations-per-person",
+  "yKey": "welfare-commissioner-count-per-100k",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 人",
+  "source": "r2:app/ranking/welfare-commissioner-consultations-per-person/values.json × r2:app/ranking/welfare-commissioner-count-per-100k/values.json",
+  "label": "民生委員1人当たり相談・支援件数と民生委員数",
+  "pearsonR": 0.2224441241216702,
+  "axes": {
+    "x": {
+      "metricKey": "welfare-commissioner-consultations-per-person",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "welfare-commissioner-count-per-100k",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

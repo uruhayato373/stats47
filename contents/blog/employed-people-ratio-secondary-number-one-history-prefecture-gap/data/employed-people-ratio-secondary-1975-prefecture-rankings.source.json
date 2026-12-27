@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employed-people-ratio-secondary",
+  "year": "1975",
+  "unit": "％",
+  "label": "第2次産業就業者比率",
+  "source": "r2:app/ranking/employed-people-ratio-secondary/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-people-ratio-secondary-number-one-history-prefecture-gap --keys employed-people-ratio-secondary --year 1975"
+}

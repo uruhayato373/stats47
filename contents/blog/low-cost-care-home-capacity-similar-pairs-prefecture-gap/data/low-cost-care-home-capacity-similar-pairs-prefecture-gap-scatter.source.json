@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "low-cost-care-home-capacity",
+  "yKey": "low-cost-care-home-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 所",
+  "source": "r2:app/ranking/low-cost-care-home-capacity/values.json × r2:app/ranking/low-cost-care-home-count/values.json",
+  "label": "軽費老人ホーム定員数と軽費老人ホーム数",
+  "pearsonR": 0.95573520091752,
+  "axes": {
+    "x": {
+      "metricKey": "low-cost-care-home-capacity",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "low-cost-care-home-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

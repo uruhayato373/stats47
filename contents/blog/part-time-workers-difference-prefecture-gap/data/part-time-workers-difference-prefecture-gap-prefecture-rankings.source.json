@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "part-time-workers",
+  "year": "2020",
+  "unit": "人",
+  "label": "雇用者数（パート・アルバイト・その他）",
+  "source": "r2:app/ranking/part-time-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug part-time-workers-difference-prefecture-gap --keys part-time-workers --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-revenue-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "一般財源",
+  "source": "r2:app/ranking/general-revenue-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-revenue-municipal-rank-shift-prefecture-gap --keys general-revenue-municipal --year 2022"
+}

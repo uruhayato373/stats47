@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "wholesale-retail-private-establishments",
+  "yKey": "wholesale-retail-private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/wholesale-retail-private-establishments/values.json × r2:app/ranking/wholesale-retail-private-employees/values.json",
+  "label": "事業所数と従業者数",
+  "pearsonR": 0.9842802195320897,
+  "axes": {
+    "x": {
+      "metricKey": "wholesale-retail-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "wholesale-retail-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "single-mother-households-income-under100",
+  "yKey": "single-mother-households-income-100to199",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/single-mother-households-income-under100/values.json × r2:app/ranking/single-mother-households-income-100to199/values.json",
+  "label": "所得100万円未満の母子世帯数と所得100〜199万円の母子世帯数",
+  "pearsonR": 0.889822258276557,
+  "axes": {
+    "x": {
+      "metricKey": "single-mother-households-income-under100",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-mother-households-income-100to199",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

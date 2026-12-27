@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ramen-dining-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "中華そば消費支出額",
+  "source": "r2:app/ranking/ramen-dining-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ramen-dining-consumption-expenditure-long-term-rank-shift-prefecture-gap --keys ramen-dining-consumption-expenditure --year 2025"
+}

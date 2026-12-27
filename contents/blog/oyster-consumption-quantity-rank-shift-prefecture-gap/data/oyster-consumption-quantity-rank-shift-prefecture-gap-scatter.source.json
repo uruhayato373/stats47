@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "oyster-consumption-quantity",
+  "yKey": "other-shellfish-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/oyster-consumption-quantity/values.json × r2:app/ranking/other-shellfish-consumption-quantity/values.json",
+  "label": "かき(貝)消費量と他の貝消費量",
+  "pearsonR": 0.12580746725923495,
+  "axes": {
+    "x": {
+      "metricKey": "oyster-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-shellfish-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

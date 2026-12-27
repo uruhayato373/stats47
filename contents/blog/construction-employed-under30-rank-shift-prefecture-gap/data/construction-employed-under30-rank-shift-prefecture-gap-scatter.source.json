@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "construction-employed-under30",
+  "yKey": "construction-employed-age55plus",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/construction-employed-under30/values.json × r2:app/ranking/construction-employed-age55plus/values.json",
+  "label": "建設業の30歳未満就業者数と建設業の55歳以上就業者数",
+  "pearsonR": 0.9737132636859529,
+  "axes": {
+    "x": {
+      "metricKey": "construction-employed-under30",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "construction-employed-age55plus",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

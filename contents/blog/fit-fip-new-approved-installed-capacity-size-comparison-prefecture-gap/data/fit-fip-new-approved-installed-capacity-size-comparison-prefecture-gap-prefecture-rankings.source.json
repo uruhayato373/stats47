@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fit-fip-new-approved-installed-capacity",
+  "year": "2026",
+  "unit": "kW",
+  "label": "FIT・FIP再エネ導入設備容量（新規認定分）",
+  "source": "r2:app/ranking/fit-fip-new-approved-installed-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fit-fip-new-approved-installed-capacity-size-comparison-prefecture-gap --keys fit-fip-new-approved-installed-capacity --year 2026"
+}

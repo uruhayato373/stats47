@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "moving-out-rate",
+  "yKey": "moving-out-rate-japanese",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/moving-out-rate/values.json × r2:app/ranking/moving-out-rate-japanese/values.json",
+  "label": "転出率（外国人移動者を含む）と転出率（日本人移動者）",
+  "pearsonR": 0.9257624920190416,
+  "axes": {
+    "x": {
+      "metricKey": "moving-out-rate",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "moving-out-rate-japanese",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

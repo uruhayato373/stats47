@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ambulance-dispatch-count",
+  "yKey": "annual-emergency-dispatches-per-1000",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/ambulance-dispatch-count/values.json × r2:app/ranking/annual-emergency-dispatches-per-1000/values.json",
+  "label": "救急出動件数と年間救急出動件数",
+  "pearsonR": 0.4845073590100344,
+  "axes": {
+    "x": {
+      "metricKey": "ambulance-dispatch-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "annual-emergency-dispatches-per-1000",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

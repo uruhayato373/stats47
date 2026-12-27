@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-students",
+  "yKey": "high-school-students-per-teacher",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/high-school-students/values.json × r2:app/ranking/high-school-students-per-teacher/values.json",
+  "label": "高等学校生徒数（総数）と高等学校生徒数（教員1人当たり）",
+  "pearsonR": 0.7708453303761261,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-students",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-students-per-teacher",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

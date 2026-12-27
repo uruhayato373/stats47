@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-theme-parks",
+  "yKey": "hobby-participation-rate-sports-spectating",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-theme-parks/values.json × r2:app/ranking/hobby-participation-rate-sports-spectating/values.json",
+  "label": "遊園地・動植物園・水族館をした人の割合とスポーツ観覧をした人の割合",
+  "pearsonR": 0.3551247047109536,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-theme-parks",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-sports-spectating",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

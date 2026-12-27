@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "shellfish-group-consumption-quantity",
+  "yKey": "shellfish-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/shellfish-group-consumption-quantity/values.json × r2:app/ranking/shellfish-group-consumption-expenditure/values.json",
+  "label": "貝類消費量と貝類への支出",
+  "pearsonR": 0.8874058402749312,
+  "axes": {
+    "x": {
+      "metricKey": "shellfish-group-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "shellfish-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

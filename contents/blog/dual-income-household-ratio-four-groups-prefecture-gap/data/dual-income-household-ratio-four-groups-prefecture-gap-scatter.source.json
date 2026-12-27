@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dual-income-household-ratio",
+  "yKey": "labor-force-population-ratio-woman",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/dual-income-household-ratio/values.json × r2:app/ranking/labor-force-population-ratio-woman/values.json",
+  "label": "共働き世帯割合と労働力人口比率",
+  "pearsonR": 0.8899061541967801,
+  "axes": {
+    "x": {
+      "metricKey": "dual-income-household-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "labor-force-population-ratio-woman",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

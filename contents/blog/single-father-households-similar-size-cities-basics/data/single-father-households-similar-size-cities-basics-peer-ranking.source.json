@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "single-father-households",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2020",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1万人当たりの父子世帯数",
+  "unit": "世帯",
+  "year": "2020"
+}

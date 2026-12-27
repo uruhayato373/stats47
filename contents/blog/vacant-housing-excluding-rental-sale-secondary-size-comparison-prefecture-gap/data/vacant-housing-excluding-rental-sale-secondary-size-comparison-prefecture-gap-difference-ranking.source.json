@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "vacant-housing-excluding-rental-sale-secondary",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "vacant-housing-for-rent",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "戸"
+    }
+  ],
+  "formula": "A − B",
+  "label": "賃貸・売却用及び二次的住宅を除く空き家から賃貸用の空き家を引いた差",
+  "unit": "戸",
+  "year": "2023"
+}

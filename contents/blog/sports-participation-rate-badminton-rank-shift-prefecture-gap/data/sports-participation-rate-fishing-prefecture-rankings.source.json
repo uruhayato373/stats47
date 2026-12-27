@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-fishing",
+  "year": "2021",
+  "unit": "％",
+  "label": "つりの行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-fishing/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-badminton-rank-shift-prefecture-gap --keys sports-participation-rate-fishing --year 2021"
+}

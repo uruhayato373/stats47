@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "new-job-applications-general",
+  "year": "2024",
+  "unit": "件",
+  "label": "新規求職申込件数",
+  "source": "r2:app/ranking/new-job-applications-general/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug new-job-applications-general-similar-pairs-prefecture-gap --keys new-job-applications-general --year 2024"
+}

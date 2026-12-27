@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pharmacy-sunday-opening-registered-per-100k",
+  "yKey": "general-clinic-sunday-hours-registered-per-100k",
+  "xYear": "2026年",
+  "yYear": "2026年",
+  "year": "2026",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/pharmacy-sunday-opening-registered-per-100k/values.json × r2:app/ranking/general-clinic-sunday-hours-registered-per-100k/values.json",
+  "label": "日曜に開店時間を登録している薬局数と日曜の診療時間を登録した一般診療所数",
+  "pearsonR": 0.7746940480112688,
+  "axes": {
+    "x": {
+      "metricKey": "pharmacy-sunday-opening-registered-per-100k",
+      "year": "2026年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-clinic-sunday-hours-registered-per-100k",
+      "year": "2026年",
+      "proof": "values"
+    }
+  }
+}

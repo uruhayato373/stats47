@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "neighborhood-commercial-area-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "近隣商業地域面積比率",
+  "source": "r2:app/ranking/neighborhood-commercial-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug commercial-and-neighborhood-commercial-area-rank-shift-prefecture-gap --keys neighborhood-commercial-area-ratio --year 2023"
+}

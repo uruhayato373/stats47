@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rooms-per-household-sharing-households",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    },
+    {
+      "rankingKey": "rooms-per-rented-dwelling",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "1世帯当たり居住室数と1住宅当たり居住室数",
+  "unit": "室",
+  "year": "2023"
+}

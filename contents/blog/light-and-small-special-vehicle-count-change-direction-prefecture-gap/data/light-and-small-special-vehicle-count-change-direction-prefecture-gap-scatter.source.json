@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "light-and-small-special-vehicle-count",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    },
+    {
+      "rankingKey": "light-and-small-special-vehicle-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    },
+    {
+      "rankingKey": "moped-count-50cc-or-less",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    },
+    {
+      "rankingKey": "moped-count-50cc-or-less",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "軽自動車及び小型特殊自動車台数の増減と50cc以下の原動機付自転車台数の増減",
+  "pearsonR": -0.60955835434886,
+  "axes": {
+    "x": {
+      "year": "2024年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2024年",
+      "proof": "manifest"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "births-mother-under25",
+      "year": "2024",
+      "sourceName": "人口動態統計",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "births-mother-age40plus",
+      "year": "2024",
+      "sourceName": "人口動態統計",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "母が25歳未満の出生数と母が40歳以上の出生数",
+  "unit": "人",
+  "year": "2024"
+}

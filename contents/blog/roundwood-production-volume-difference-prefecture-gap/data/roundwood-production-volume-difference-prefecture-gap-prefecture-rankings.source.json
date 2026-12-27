@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "roundwood-production-volume",
+  "year": "2024",
+  "unit": "千ｍ3",
+  "label": "素材生産量",
+  "source": "r2:app/ranking/roundwood-production-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug roundwood-production-volume-difference-prefecture-gap --keys roundwood-production-volume --year 2024"
+}

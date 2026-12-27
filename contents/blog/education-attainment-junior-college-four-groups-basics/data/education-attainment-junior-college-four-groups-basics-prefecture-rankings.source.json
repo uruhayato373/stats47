@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-attainment-junior-college",
+  "year": "2020",
+  "unit": "人",
+  "label": "最終学歴人口",
+  "source": "r2:app/ranking/education-attainment-junior-college/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-attainment-junior-college-four-groups-basics --keys education-attainment-junior-college --year 2020"
+}

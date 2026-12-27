@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "laundry-beauty-bath-industry-establishments",
+  "yKey": "laundry-beauty-bath-industry-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/laundry-beauty-bath-industry-establishments/values.json × r2:app/ranking/laundry-beauty-bath-industry-employees/values.json",
+  "label": "洗濯・理容・美容・浴場業の事業所数と洗濯・理容・美容・浴場業の従業者数",
+  "pearsonR": 0.9882155420379767,
+  "axes": {
+    "x": {
+      "metricKey": "laundry-beauty-bath-industry-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "laundry-beauty-bath-industry-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

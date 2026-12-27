@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sanitation-expenses-prefecture",
+  "yKey": "sanitation-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/sanitation-expenses-prefecture/values.json × r2:app/ranking/sanitation-expenditure-ratio-pref-finance/values.json",
+  "label": "衛生費と衛生費割合",
+  "pearsonR": 0.5498817951643408,
+  "axes": {
+    "x": {
+      "metricKey": "sanitation-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sanitation-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

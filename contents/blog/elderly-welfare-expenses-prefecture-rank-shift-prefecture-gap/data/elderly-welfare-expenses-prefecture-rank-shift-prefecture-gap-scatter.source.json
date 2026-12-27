@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elderly-welfare-expenses-prefecture",
+  "yKey": "elderly-welfare-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/elderly-welfare-expenses-prefecture/values.json × r2:app/ranking/elderly-welfare-expenditure-ratio-pref-finance/values.json",
+  "label": "老人福祉費と老人福祉費割合",
+  "pearsonR": 0.3111589926179695,
+  "axes": {
+    "x": {
+      "metricKey": "elderly-welfare-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-welfare-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

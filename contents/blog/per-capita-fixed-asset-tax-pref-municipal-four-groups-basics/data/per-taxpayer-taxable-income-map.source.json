@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-taxpayer-taxable-income",
+  "year": "2022",
+  "unit": "千円",
+  "label": "課税対象所得",
+  "source": "r2:app/ranking/per-taxpayer-taxable-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-capita-fixed-asset-tax-pref-municipal-four-groups-basics --keys per-taxpayer-taxable-income --year 2022"
+}

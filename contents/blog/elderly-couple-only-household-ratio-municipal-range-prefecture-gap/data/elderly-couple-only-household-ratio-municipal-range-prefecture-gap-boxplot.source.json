@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elderly-couple-only-household-ratio",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "高齢夫婦のみの世帯の割合の県内の分布",
+  "unit": "％",
+  "year": "2025"
+}

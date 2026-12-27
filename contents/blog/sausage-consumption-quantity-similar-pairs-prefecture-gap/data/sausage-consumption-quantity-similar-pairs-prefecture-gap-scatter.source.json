@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sausage-consumption-quantity",
+  "yKey": "sausage-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/sausage-consumption-quantity/values.json × r2:app/ranking/sausage-consumption-expenditure/values.json",
+  "label": "ソーセージ消費量とソーセージへの支出",
+  "pearsonR": 0.8839820122843449,
+  "axes": {
+    "x": {
+      "metricKey": "sausage-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sausage-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

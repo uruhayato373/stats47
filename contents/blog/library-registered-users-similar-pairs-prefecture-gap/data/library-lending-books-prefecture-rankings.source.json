@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "library-lending-books",
+  "year": "2020",
+  "unit": "冊",
+  "label": "図書館館外貸出冊数",
+  "source": "r2:app/ranking/library-lending-books/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug library-registered-users-similar-pairs-prefecture-gap --keys library-lending-books --year 2020"
+}

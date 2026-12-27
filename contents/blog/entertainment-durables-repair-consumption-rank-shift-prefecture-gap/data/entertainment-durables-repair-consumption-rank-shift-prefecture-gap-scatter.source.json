@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "entertainment-durables-repair-consumption-expenditure",
+  "yKey": "recreational-durables-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/entertainment-durables-repair-consumption-expenditure/values.json × r2:app/ranking/recreational-durables-group-consumption-expenditure/values.json",
+  "label": "教養娯楽用耐久財修理代への支出と教養娯楽用耐久財への支出",
+  "pearsonR": 0.5030865766345306,
+  "axes": {
+    "x": {
+      "metricKey": "entertainment-durables-repair-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "recreational-durables-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

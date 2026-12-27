@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "auto-liability-insurance-amount-received-per-payment",
+  "yKey": "private-auto-insurance-penetration-rate-person",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "万円 × ％",
+  "source": "r2:app/ranking/auto-liability-insurance-amount-received-per-payment/values.json × r2:app/ranking/private-auto-insurance-penetration-rate-person/values.json",
+  "label": "自動車損害賠償責任保険受取保険金額と任意自動車保険普及率",
+  "pearsonR": 0.5453716690278549,
+  "axes": {
+    "x": {
+      "metricKey": "auto-liability-insurance-amount-received-per-payment",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-auto-insurance-penetration-rate-person",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

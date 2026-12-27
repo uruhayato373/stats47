@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-water-source-count",
+  "year": "2022",
+  "unit": "所",
+  "label": "消防水利数（総数）",
+  "source": "r2:app/ranking/fire-water-source-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-water-source-count-rank-shift-prefecture-gap --keys fire-water-source-count --year 2022"
+}

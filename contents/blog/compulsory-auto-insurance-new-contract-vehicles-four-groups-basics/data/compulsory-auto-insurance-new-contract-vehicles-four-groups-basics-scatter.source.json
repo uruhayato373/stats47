@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "compulsory-auto-insurance-new-contract-vehicles",
+  "yKey": "voluntary-car-insurance-rate-bodily-injury",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "台 × ％",
+  "source": "r2:app/ranking/compulsory-auto-insurance-new-contract-vehicles/values.json × r2:app/ranking/voluntary-car-insurance-rate-bodily-injury/values.json",
+  "label": "自動車損害賠償責任保険新契約台数と任意自動車保険普及率",
+  "pearsonR": 0.6208750488309017,
+  "axes": {
+    "x": {
+      "metricKey": "compulsory-auto-insurance-new-contract-vehicles",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "voluntary-car-insurance-rate-bodily-injury",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-checkup-persons",
+  "yKey": "dental-preventive-treatment-person-days",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dental-checkup-persons/values.json × r2:app/ranking/dental-preventive-treatment-person-days/values.json",
+  "label": "歯科健診受診延人員と歯科予防処置延人員",
+  "pearsonR": 0.23586327331368012,
+  "axes": {
+    "x": {
+      "metricKey": "dental-checkup-persons",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dental-preventive-treatment-person-days",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

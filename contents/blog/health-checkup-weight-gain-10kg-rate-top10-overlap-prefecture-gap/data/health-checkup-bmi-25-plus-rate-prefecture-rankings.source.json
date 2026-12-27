@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-bmi-25-plus-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "BMIが25以上の人の割合",
+  "source": "r2:app/ranking/health-checkup-bmi-25-plus-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-weight-gain-10kg-rate-top10-overlap-prefecture-gap --keys health-checkup-bmi-25-plus-rate --year 2023"
+}

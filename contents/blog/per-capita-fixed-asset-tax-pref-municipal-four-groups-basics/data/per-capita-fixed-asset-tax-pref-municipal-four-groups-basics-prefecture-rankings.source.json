@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-capita-fixed-asset-tax-pref-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "固定資産税",
+  "source": "r2:app/ranking/per-capita-fixed-asset-tax-pref-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-capita-fixed-asset-tax-pref-municipal-four-groups-basics --keys per-capita-fixed-asset-tax-pref-municipal --year 2022"
+}

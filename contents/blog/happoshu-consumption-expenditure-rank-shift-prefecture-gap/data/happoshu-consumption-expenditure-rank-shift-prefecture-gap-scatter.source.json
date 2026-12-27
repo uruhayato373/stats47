@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "happoshu-consumption-expenditure",
+  "yKey": "beer-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/happoshu-consumption-expenditure/values.json × r2:app/ranking/beer-consumption-expenditure/values.json",
+  "label": "発泡酒・ビール風アルコール飲料への支出とビールへの支出",
+  "pearsonR": 0.13310413601552712,
+  "axes": {
+    "x": {
+      "metricKey": "happoshu-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "beer-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

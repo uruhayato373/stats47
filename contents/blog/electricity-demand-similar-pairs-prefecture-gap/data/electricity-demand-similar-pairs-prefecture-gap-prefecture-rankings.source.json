@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "electricity-demand",
+  "year": "2023",
+  "unit": "MWh",
+  "label": "電力需要量",
+  "source": "r2:app/ranking/electricity-demand/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug electricity-demand-similar-pairs-prefecture-gap --keys electricity-demand --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elementary-school-children-count",
+  "yKey": "elementary-long-term-absent-students",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/elementary-school-children-count/values.json × r2:app/ranking/elementary-long-term-absent-students/values.json",
+  "label": "小学校児童数と小学校長期欠席児童数",
+  "pearsonR": 0.9902651400535165,
+  "axes": {
+    "x": {
+      "metricKey": "elementary-school-children-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary-long-term-absent-students",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

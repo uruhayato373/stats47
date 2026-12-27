@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "debt-service-by-nature-municipal",
+  "yKey": "welfare-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/debt-service-by-nature-municipal/values.json × r2:app/ranking/welfare-expense-municipal/values.json",
+  "label": "公債費と民生費",
+  "pearsonR": 0.7502355608838602,
+  "axes": {
+    "x": {
+      "metricKey": "debt-service-by-nature-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "welfare-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

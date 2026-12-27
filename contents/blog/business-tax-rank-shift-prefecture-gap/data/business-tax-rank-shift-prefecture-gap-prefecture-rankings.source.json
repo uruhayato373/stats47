@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "business-tax",
+  "year": "2022",
+  "unit": "千円",
+  "label": "事業税",
+  "source": "r2:app/ranking/business-tax/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug business-tax-rank-shift-prefecture-gap --keys business-tax --year 2022"
+}

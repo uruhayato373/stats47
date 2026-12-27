@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "yokan-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ようかん消費支出額",
+  "source": "r2:app/ranking/yokan-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug yokan-consumption-expenditure-rank-shift-prefecture-gap --keys yokan-consumption-expenditure --year 2025"
+}

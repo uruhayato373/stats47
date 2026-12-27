@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employee-ratio-10-29-employee-establishments-private",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "establishment-ratio-10-29-employees-private",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "10〜29人事業所の従業者割合から従業者10～29人の事業所割合を引いた差",
+  "unit": "ポイント",
+  "year": "2021"
+}

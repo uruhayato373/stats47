@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "standard-land-price-residential",
+  "year": "2024",
+  "unit": "円/m²",
+  "label": "標準価格",
+  "source": "r2:app/ranking/standard-land-price-residential/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standard-land-price-residential-long-term-prefecture-gap --keys standard-land-price-residential --year 2024"
+}

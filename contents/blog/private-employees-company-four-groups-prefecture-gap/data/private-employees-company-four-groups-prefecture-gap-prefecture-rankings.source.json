@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-employees-company",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数（民営・会社事業所）",
+  "source": "r2:app/ranking/private-employees-company/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-employees-company-four-groups-prefecture-gap --keys private-employees-company --year 2021"
+}

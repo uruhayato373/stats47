@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "waste-generated-group-collection",
+  "year": "2023",
+  "unit": "t",
+  "label": "ごみの集団回収量",
+  "source": "r2:app/ranking/waste-generated-group-collection/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-generated-group-collection-difference-basics --keys waste-generated-group-collection --year 2023"
+}

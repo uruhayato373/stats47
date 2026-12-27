@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-housing-debt-balance",
+  "year": "2025",
+  "unit": "万円",
+  "label": "住宅・土地のための負債",
+  "source": "r2:app/ranking/household-housing-debt-balance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-debt-balance-difference-prefecture-gap --keys household-housing-debt-balance --year 2025"
+}

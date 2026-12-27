@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "colorectal-cancer-screening-rate-40plus",
+      "year": "2022",
+      "sourceName": "国民生活基礎調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "health-checkup-rate-20plus",
+      "year": "2022",
+      "sourceName": "国民生活基礎調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "大腸がん検診を受けた人の割合から健診や人間ドックを受けた人の割合を引いた差",
+  "unit": "ポイント",
+  "year": "2022"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "municipal-general-administration-staff",
+      "year": "1998",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "municipal-general-administration-staff",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2024 − 1998) ÷ 1998 × 100",
+  "label": "一般行政部門職員数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

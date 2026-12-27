@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "media-production-revenue",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "映像・音声・文字情報制作業の企業売上高",
+  "source": "r2:app/ranking/media-production-revenue/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug media-production-revenue-rank-shift-prefecture-gap --keys media-production-revenue --year 2020"
+}

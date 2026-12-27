@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "own-source-revenue-municipal",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "own-source-revenue-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 100000",
+  "unit": "億円",
+  "label": "自主財源額",
+  "year": "2022"
+}

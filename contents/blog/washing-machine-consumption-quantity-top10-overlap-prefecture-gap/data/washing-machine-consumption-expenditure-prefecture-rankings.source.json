@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "washing-machine-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "電気洗濯機消費支出額",
+  "source": "r2:app/ranking/washing-machine-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug washing-machine-consumption-quantity-top10-overlap-prefecture-gap --keys washing-machine-consumption-expenditure --year 2025"
+}

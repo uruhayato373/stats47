@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "delivery-hospital-count",
+  "year": "2023",
+  "unit": "施設",
+  "label": "分娩取扱病院数",
+  "source": "r2:app/ranking/delivery-hospital-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug delivery-clinic-count-size-comparison-prefecture-gap --keys delivery-hospital-count --year 2023"
+}

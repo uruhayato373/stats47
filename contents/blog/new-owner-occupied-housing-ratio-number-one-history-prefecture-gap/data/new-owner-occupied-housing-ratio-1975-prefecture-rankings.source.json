@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "new-owner-occupied-housing-ratio",
+  "year": "1975",
+  "unit": "％",
+  "label": "着工新設持ち家比率",
+  "source": "r2:app/ranking/new-owner-occupied-housing-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug new-owner-occupied-housing-ratio-number-one-history-prefecture-gap --keys new-owner-occupied-housing-ratio --year 1975"
+}

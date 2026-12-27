@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "blank-media-consumption-expenditure",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "blank-media-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "recorded-media-consumption-expenditure",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "recorded-media-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "displaySources": [
+    {
+      "label": "家計調査"
+    }
+  ],
+  "label": "音楽・映像用未使用メディアへの支出の増減と音楽・映像収録済メディアへの支出の増減",
+  "pearsonR": -0.10897861377685142,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

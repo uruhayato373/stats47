@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "junior-high-club-per100-table-tennis",
+      "year": "2025",
+      "sourceName": "(公財)日本中学校体育連盟",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "junior-high-club-per100-track-and-field",
+      "year": "2025",
+      "sourceName": "(公財)日本中学校体育連盟",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "中央50%の幅の比較",
+  "unit": "人",
+  "year": "2025"
+}

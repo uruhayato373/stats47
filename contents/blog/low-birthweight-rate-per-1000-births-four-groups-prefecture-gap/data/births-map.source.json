@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "births",
+  "year": "2023",
+  "unit": "人",
+  "label": "出生数",
+  "source": "r2:app/ranking/births/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug low-birthweight-rate-per-1000-births-four-groups-prefecture-gap --keys births --year 2023"
+}

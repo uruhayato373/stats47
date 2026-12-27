@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "saury-consumption-expenditure",
+  "yKey": "saury-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/saury-consumption-expenditure/values.json × r2:app/ranking/saury-consumption-quantity/values.json",
+  "label": "さんまへの支出とさんま消費量",
+  "pearsonR": 0.8497415388253944,
+  "axes": {
+    "x": {
+      "metricKey": "saury-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "saury-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

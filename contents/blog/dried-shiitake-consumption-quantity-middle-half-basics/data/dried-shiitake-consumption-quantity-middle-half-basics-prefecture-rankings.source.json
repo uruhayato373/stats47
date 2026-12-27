@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dried-shiitake-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "干ししいたけ消費量",
+  "source": "r2:app/ranking/dried-shiitake-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dried-shiitake-consumption-quantity-middle-half-basics --keys dried-shiitake-consumption-quantity --year 2025"
+}

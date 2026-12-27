@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-head-income-worker-households-per-month",
+  "year": "2025",
+  "unit": "千円",
+  "label": "世帯主収入",
+  "source": "r2:app/ranking/household-head-income-worker-households-per-month/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-head-income-worker-households-per-four-groups-prefecture-gap --keys household-head-income-worker-households-per-month --year 2025"
+}

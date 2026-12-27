@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-pension-enrollees-type3-per-1000-20-59",
+  "yKey": "national-pension-category3-insured-count",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/national-pension-enrollees-type3-per-1000-20-59/values.json × r2:app/ranking/national-pension-category3-insured-count/values.json",
+  "label": "第3号国民年金被保険者数と国民年金第3号被保険者数",
+  "pearsonR": 0.37786615479606767,
+  "axes": {
+    "x": {
+      "metricKey": "national-pension-enrollees-type3-per-1000-20-59",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-pension-category3-insured-count",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

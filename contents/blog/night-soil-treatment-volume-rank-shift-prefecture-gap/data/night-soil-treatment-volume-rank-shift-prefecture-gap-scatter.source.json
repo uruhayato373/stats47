@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "night-soil-treatment-volume",
+  "yKey": "non-flush-toilet-population-city",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "kl × 人",
+  "source": "r2:app/ranking/night-soil-treatment-volume/values.json × r2:app/ranking/non-flush-toilet-population-city/values.json",
+  "label": "し尿処理量と非水洗化人口",
+  "pearsonR": 0.5667118738791322,
+  "axes": {
+    "x": {
+      "metricKey": "night-soil-treatment-volume",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "non-flush-toilet-population-city",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

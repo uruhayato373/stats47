@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-mens-shirt-consumption-quantity",
+  "year": "2025",
+  "unit": "枚",
+  "label": "他の男子用シャツ購入数量",
+  "source": "r2:app/ranking/other-mens-shirt-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-mens-shirt-consumption-expenditure-rank-shift-prefecture-gap --keys other-mens-shirt-consumption-quantity --year 2025"
+}

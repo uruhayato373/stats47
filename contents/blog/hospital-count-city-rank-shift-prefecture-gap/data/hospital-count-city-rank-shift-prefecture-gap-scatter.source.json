@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hospital-count-city",
+  "yKey": "hospital-count-public-medical-institutions",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/hospital-count-city/values.json × r2:app/ranking/hospital-count-public-medical-institutions/values.json",
+  "label": "病院数（総数）と病院数（公立医療機関）",
+  "pearsonR": 0.7367813276111136,
+  "axes": {
+    "x": {
+      "metricKey": "hospital-count-city",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hospital-count-public-medical-institutions",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

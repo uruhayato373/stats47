@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "regular-income-worker-households-kakei",
+  "year": "2025",
+  "unit": "円",
+  "label": "経常収入",
+  "source": "r2:app/ranking/regular-income-worker-households-kakei/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug regular-income-worker-households-kakei-difference-basics --keys regular-income-worker-households-kakei --year 2025"
+}

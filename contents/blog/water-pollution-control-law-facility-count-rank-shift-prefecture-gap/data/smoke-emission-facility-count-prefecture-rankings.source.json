@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "smoke-emission-facility-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "ばい煙発生施設数",
+  "source": "r2:app/ranking/smoke-emission-facility-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug water-pollution-control-law-facility-count-rank-shift-prefecture-gap --keys smoke-emission-facility-count --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+  "year": "2024",
+  "unit": "％",
+  "label": "県内大学入学者割合",
+  "source": "r2:app/ranking/in-pref-university-entrance-ratio-by-highschool-origin/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug in-pref-university-entrance-ratio-by-highschool-origin-number-one-history-prefecture-gap --keys in-pref-university-entrance-ratio-by-highschool-origin --year 2024"
+}

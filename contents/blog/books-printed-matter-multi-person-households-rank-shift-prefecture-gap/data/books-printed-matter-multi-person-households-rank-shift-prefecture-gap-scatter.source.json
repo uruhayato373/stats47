@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "books-printed-matter-multi-person-households-kakei",
+  "yKey": "consumption-expenditure-multi-person-households-kakei",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/books-printed-matter-multi-person-households-kakei/values.json × r2:app/ranking/consumption-expenditure-multi-person-households-kakei/values.json",
+  "label": "書籍・他の印刷物と消費支出",
+  "pearsonR": 0.578426482906919,
+  "axes": {
+    "x": {
+      "metricKey": "books-printed-matter-multi-person-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumption-expenditure-multi-person-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

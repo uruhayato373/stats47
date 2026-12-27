@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "waste-generated-direct-delivery",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "t"
+    },
+    {
+      "rankingKey": "garbage-final-disposal",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "t"
+    }
+  ],
+  "formula": "A − B",
+  "label": "ごみの直接搬入量からごみ最終処分量を引いた差",
+  "unit": "t",
+  "year": "2023"
+}

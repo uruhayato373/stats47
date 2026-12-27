@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "practical-nurse-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "准看護師の平均年収",
+  "source": "r2:app/ranking/practical-nurse-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug practical-nurse-annual-income-difference-prefecture-gap --keys practical-nurse-annual-income --year 2023"
+}

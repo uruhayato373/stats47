@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "owner-occupied-housing-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "持ち家比率",
+  "source": "r2:app/ranking/owner-occupied-housing-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug owner-occupied-dwellings-rank-shift-prefecture-gap --keys owner-occupied-housing-ratio --year 2023"
+}

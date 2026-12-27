@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "standard-land-price-commercial",
+  "year": "2024",
+  "unit": "円/m²",
+  "label": "標準価格（平均価格・商業地）",
+  "source": "r2:app/ranking/standard-land-price-commercial/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standard-land-price-commercial-difference-prefecture-gap --keys standard-land-price-commercial --year 2024"
+}

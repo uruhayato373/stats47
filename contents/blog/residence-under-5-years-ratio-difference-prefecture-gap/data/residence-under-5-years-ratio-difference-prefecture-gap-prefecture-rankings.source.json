@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residence-under-5-years-ratio",
+  "year": "2025",
+  "unit": "％",
+  "label": "今の場所に住んで5年未満の人の割合",
+  "source": "r2:app/ranking/residence-under-5-years-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residence-under-5-years-ratio-difference-prefecture-gap --keys residence-under-5-years-ratio --year 2025"
+}

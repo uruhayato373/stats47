@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "integrated-kindergarten-enrollment",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2024",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "幼保連携型認定こども園在園者数の県内の分布",
+  "unit": "人",
+  "year": "2024"
+}

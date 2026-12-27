@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "annual-new-inpatients-psychiatric-hospital-per-100k",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "annual-new-inpatients-psychiatric-hospital-per-100k",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "精神科病院年間新入院患者数の増減",
+  "unit": "人",
+  "year": "2023"
+}

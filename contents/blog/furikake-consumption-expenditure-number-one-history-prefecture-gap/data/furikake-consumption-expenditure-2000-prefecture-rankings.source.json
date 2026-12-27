@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "furikake-consumption-expenditure",
+  "year": "2000",
+  "unit": "円",
+  "label": "ふりかけ消費支出額",
+  "source": "r2:app/ranking/furikake-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug furikake-consumption-expenditure-number-one-history-prefecture-gap --keys furikake-consumption-expenditure --year 2000"
+}

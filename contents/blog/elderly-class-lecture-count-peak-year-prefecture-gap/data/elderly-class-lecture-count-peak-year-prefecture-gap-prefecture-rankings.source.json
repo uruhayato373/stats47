@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-class-lecture-count",
+  "year": "2020",
+  "unit": "学級・講座",
+  "label": "高齢者学級・講座数",
+  "source": "r2:app/ranking/elderly-class-lecture-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-class-lecture-count-peak-year-prefecture-gap --keys elderly-class-lecture-count --year 2020"
+}

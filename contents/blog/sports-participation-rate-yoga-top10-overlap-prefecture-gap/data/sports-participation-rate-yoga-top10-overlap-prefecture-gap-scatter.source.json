@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-participation-rate-yoga",
+  "yKey": "sports-participation-rate-gym-training",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/sports-participation-rate-yoga/values.json × r2:app/ranking/sports-participation-rate-gym-training/values.json",
+  "label": "ヨガをした人の割合と器具を使ったトレーニングをした人の割合",
+  "pearsonR": 0.6479323474440438,
+  "axes": {
+    "x": {
+      "metricKey": "sports-participation-rate-yoga",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sports-participation-rate-gym-training",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-health-insurance-enrollees-per-1000",
+  "year": "2023",
+  "unit": "人",
+  "label": "国民健康保険被保険者数",
+  "source": "r2:app/ranking/national-health-insurance-enrollees-per-1000/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug japan-health-insurance-society-enrollees-per-four-groups-prefecture-gap --keys national-health-insurance-enrollees-per-1000 --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "community-sports-facility-count-per-million",
+  "year": "1987",
+  "unit": "施設",
+  "label": "社会体育施設数",
+  "source": "r2:app/ranking/community-sports-facility-count-per-million/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug community-sports-facility-count-per-million-number-one-history-prefecture-gap --keys community-sports-facility-count-per-million --year 1987"
+}

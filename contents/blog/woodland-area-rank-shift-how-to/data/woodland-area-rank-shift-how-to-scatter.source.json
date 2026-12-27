@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "woodland-area",
+  "yKey": "forest-area-ratio",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "ｈａ × ％",
+  "source": "r2:app/ranking/woodland-area/values.json × r2:app/ranking/forest-area-ratio/values.json",
+  "label": "森林面積と森林面積割合",
+  "pearsonR": 0.27557192899488087,
+  "axes": {
+    "x": {
+      "metricKey": "woodland-area",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "forest-area-ratio",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

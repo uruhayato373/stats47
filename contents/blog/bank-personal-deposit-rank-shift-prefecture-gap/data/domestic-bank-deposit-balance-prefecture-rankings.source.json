@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "domestic-bank-deposit-balance",
+  "year": "2024",
+  "unit": "億円",
+  "label": "国内銀行預金残高",
+  "source": "r2:app/ranking/domestic-bank-deposit-balance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bank-personal-deposit-rank-shift-prefecture-gap --keys domestic-bank-deposit-balance --year 2024"
+}

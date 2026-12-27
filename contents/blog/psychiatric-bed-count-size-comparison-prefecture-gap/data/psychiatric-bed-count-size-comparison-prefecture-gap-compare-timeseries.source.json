@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "psychiatric-bed-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    },
+    {
+      "rankingKey": "general-ward-bed-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "精神病床数と一般病床数",
+  "unit": "床",
+  "year": "2023"
+}

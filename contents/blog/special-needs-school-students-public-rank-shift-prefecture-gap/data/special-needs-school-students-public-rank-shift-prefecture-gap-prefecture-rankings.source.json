@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "special-needs-school-students-public",
+  "year": "2024",
+  "unit": "人",
+  "label": "特別支援学校生徒数",
+  "source": "r2:app/ranking/special-needs-school-students-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug special-needs-school-students-public-rank-shift-prefecture-gap --keys special-needs-school-students-public --year 2024"
+}

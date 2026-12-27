@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "median-age",
+  "yKey": "total-population",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "歳 × 人",
+  "source": "r2:app/ranking/median-age/values.json × r2:app/ranking/total-population/values.json",
+  "label": "年齢中位数と人口",
+  "pearsonR": -0.6355466261621743,
+  "axes": {
+    "x": {
+      "metricKey": "median-age",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-population",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-leisure-avg-time-unemployed-male",
+  "yKey": "tertiary-activity-avg-time-unemployed-male",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "分 × 分",
+  "source": "r2:app/ranking/hobby-leisure-avg-time-unemployed-male/values.json × r2:app/ranking/tertiary-activity-avg-time-unemployed-male/values.json",
+  "label": "趣味・娯楽の平均時間と3次活動の平均時間",
+  "pearsonR": 0.4267720144053202,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-leisure-avg-time-unemployed-male",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tertiary-activity-avg-time-unemployed-male",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

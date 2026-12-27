@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "transfers-in-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "億円"
+    }
+  ],
+  "formula": "市区町村の値 ÷ 100000",
+  "label": "繰入金（市町村財政）の上位10市区町村",
+  "unit": "億円",
+  "year": "2022"
+}

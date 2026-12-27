@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数（民営）",
+  "source": "r2:app/ranking/private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug finance-insurance-private-employees-difference-prefecture-gap --keys private-employees --year 2021"
+}

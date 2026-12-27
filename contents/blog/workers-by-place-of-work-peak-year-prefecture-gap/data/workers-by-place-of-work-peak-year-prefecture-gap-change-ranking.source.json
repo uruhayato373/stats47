@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "workers-by-place-of-work",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "workers-by-place-of-work",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2020 − 1980) ÷ 1980 × 100",
+  "label": "従業地による就業者数の増減率",
+  "unit": "％",
+  "year": "2020"
+}

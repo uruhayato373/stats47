@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "library-books",
+  "year": "2021",
+  "unit": "冊",
+  "label": "図書館蔵書数",
+  "source": "r2:app/ranking/library-books/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug library-books-similar-pairs-prefecture-gap --keys library-books --year 2021"
+}

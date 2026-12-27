@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-guidance-persons",
+  "yKey": "dental-checkup-persons",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dental-guidance-persons/values.json × r2:app/ranking/dental-checkup-persons/values.json",
+  "label": "歯科保健指導延人員と歯科健診受診延人員",
+  "pearsonR": 0.9387520602701379,
+  "axes": {
+    "x": {
+      "metricKey": "dental-guidance-persons",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dental-checkup-persons",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

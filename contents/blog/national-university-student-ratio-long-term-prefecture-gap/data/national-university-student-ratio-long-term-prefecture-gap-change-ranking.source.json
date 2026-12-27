@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "national-university-student-ratio",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "national-university-student-ratio",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2024 − 1975",
+  "label": "国立大学学生数割合の増減",
+  "unit": "ポイント",
+  "year": "2024"
+}

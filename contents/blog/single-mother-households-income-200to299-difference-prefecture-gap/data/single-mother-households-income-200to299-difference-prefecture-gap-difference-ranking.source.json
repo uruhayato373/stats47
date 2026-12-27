@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "single-mother-households-income-200to299",
+      "year": "2022",
+      "sourceName": "総務省「令和4年就業構造基本調査」地域編 第15300表",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "single-mother-households-income-100to199",
+      "year": "2022",
+      "sourceName": "総務省「令和4年就業構造基本調査」地域編 第15300表",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "A − B",
+  "label": "所得200〜299万円の母子世帯数から所得100〜199万円の母子世帯数を引いた差",
+  "unit": "世帯",
+  "year": "2022"
+}

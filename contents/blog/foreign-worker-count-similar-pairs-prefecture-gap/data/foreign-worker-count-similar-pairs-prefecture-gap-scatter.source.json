@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "foreign-worker-count",
+  "yKey": "foreign-employing-establishment-count",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 所",
+  "source": "r2:app/ranking/foreign-worker-count/values.json × r2:app/ranking/foreign-employing-establishment-count/values.json",
+  "label": "外国人労働者数と外国人雇用事業所数",
+  "pearsonR": 0.9958191200213642,
+  "axes": {
+    "x": {
+      "metricKey": "foreign-worker-count",
+      "year": "2025年10月末時点",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "foreign-employing-establishment-count",
+      "year": "2025年10月末時点",
+      "proof": "values"
+    }
+  }
+}

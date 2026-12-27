@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-head-income-worker-households-national-household-survey",
+  "year": "2024",
+  "unit": "円",
+  "label": "世帯主収入",
+  "source": "r2:app/ranking/household-head-income-worker-households-national-household-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-head-income-worker-households-national-four-groups-prefecture-gap --keys household-head-income-worker-households-national-household-survey --year 2024"
+}

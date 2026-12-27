@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "inflow-population-from-other-prefectures",
+  "yKey": "day-time-population",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/inflow-population-from-other-prefectures/values.json × r2:app/ranking/day-time-population/values.json",
+  "label": "流入人口と昼間人口",
+  "pearsonR": 0.8227023789879209,
+  "axes": {
+    "x": {
+      "metricKey": "inflow-population-from-other-prefectures",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "day-time-population",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

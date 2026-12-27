@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "non-store-retailer-count",
+      "year": "2016",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    },
+    {
+      "rankingKey": "non-store-retailer-count",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    },
+    {
+      "rankingKey": "restaurant-count",
+      "year": "2016",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    },
+    {
+      "rankingKey": "restaurant-count",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    }
+  ],
+  "formula": "2021 − 2016",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "無店舗小売店数の増減と飲食店数の増減",
+  "pearsonR": -0.9254722826019495,
+  "axes": {
+    "x": {
+      "year": "2021年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2021年",
+      "proof": "manifest"
+    }
+  }
+}

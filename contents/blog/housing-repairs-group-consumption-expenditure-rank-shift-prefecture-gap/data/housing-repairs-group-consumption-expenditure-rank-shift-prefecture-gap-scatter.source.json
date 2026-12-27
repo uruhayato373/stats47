@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "housing-repairs-group-consumption-expenditure",
+  "yKey": "housing-expenditure-total",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/housing-repairs-group-consumption-expenditure/values.json × r2:app/ranking/housing-expenditure-total/values.json",
+  "label": "設備修繕・維持への支出と住居費",
+  "pearsonR": 0.5556235872194717,
+  "axes": {
+    "x": {
+      "metricKey": "housing-repairs-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "housing-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "precipitation-days-annual",
+  "yKey": "annual-sunshine-duration",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "日 × 時間",
+  "source": "r2:app/ranking/precipitation-days-annual/values.json × r2:app/ranking/annual-sunshine-duration/values.json",
+  "label": "降水日数と日照時間",
+  "pearsonR": -0.7048202770231701,
+  "axes": {
+    "x": {
+      "metricKey": "precipitation-days-annual",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "annual-sunshine-duration",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

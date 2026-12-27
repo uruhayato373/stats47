@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "family-workers-employment-status-survey",
+      "year": "1977",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千人"
+    },
+    {
+      "rankingKey": "family-workers-employment-status-survey",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千人"
+    }
+  ],
+  "formula": "(2022 − 1977) ÷ 1977 × 100",
+  "label": "家族従業者数の増減率",
+  "unit": "％",
+  "year": "2022"
+}

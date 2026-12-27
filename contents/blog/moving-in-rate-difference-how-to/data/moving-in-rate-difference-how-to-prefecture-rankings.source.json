@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "moving-in-rate",
+  "year": "2024",
+  "unit": "％",
+  "label": "転入率（外国人移動者を含む）",
+  "source": "r2:app/ranking/moving-in-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug moving-in-rate-difference-how-to --keys moving-in-rate --year 2024"
+}

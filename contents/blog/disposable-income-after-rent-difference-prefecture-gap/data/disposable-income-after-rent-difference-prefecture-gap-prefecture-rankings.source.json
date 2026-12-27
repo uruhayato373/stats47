@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disposable-income-after-rent",
+  "year": "2025",
+  "unit": "円",
+  "label": "家賃差引の参考額（月額）",
+  "source": "r2:app/ranking/disposable-income-after-rent/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disposable-income-after-rent-difference-prefecture-gap --keys disposable-income-after-rent --year 2025"
+}

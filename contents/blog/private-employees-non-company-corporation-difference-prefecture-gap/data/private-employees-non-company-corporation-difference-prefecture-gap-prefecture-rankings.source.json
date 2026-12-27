@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-employees-non-company-corporation",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数（民営・会社以外の法人）",
+  "source": "r2:app/ranking/private-employees-non-company-corporation/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-employees-non-company-corporation-difference-prefecture-gap --keys private-employees-non-company-corporation --year 2021"
+}

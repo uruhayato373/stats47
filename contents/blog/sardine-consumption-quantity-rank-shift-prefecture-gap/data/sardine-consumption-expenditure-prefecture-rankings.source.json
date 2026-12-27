@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sardine-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "いわし消費支出額",
+  "source": "r2:app/ranking/sardine-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sardine-consumption-quantity-rank-shift-prefecture-gap --keys sardine-consumption-expenditure --year 2025"
+}

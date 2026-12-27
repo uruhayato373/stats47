@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "study-participation-rate-home-economics",
+  "year": "2021",
+  "unit": "％",
+  "label": "家政・家事の行動者率",
+  "source": "r2:app/ranking/study-participation-rate-home-economics/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-cooking-rank-shift-basics --keys study-participation-rate-home-economics --year 2021"
+}

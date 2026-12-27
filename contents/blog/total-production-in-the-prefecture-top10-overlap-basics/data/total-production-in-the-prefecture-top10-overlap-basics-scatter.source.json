@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "total-production-in-the-prefecture",
+  "yKey": "taxable-income-total",
+  "xYear": "2021年度",
+  "yYear": "2021年度",
+  "year": "2021",
+  "unit": "百万円 × 千円",
+  "source": "r2:app/ranking/total-production-in-the-prefecture/values.json × r2:app/ranking/taxable-income-total/values.json",
+  "label": "県内総生産額と課税対象所得",
+  "pearsonR": 0.9710057745915311,
+  "axes": {
+    "x": {
+      "metricKey": "total-production-in-the-prefecture",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "taxable-income-total",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "real-estate-leasing-private-establishments",
+  "yKey": "real-estate-leasing-private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/real-estate-leasing-private-establishments/values.json × r2:app/ranking/real-estate-leasing-private-employees/values.json",
+  "label": "事業所数と従業者数",
+  "pearsonR": 0.9823470499639173,
+  "axes": {
+    "x": {
+      "metricKey": "real-estate-leasing-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "real-estate-leasing-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "wheat-flour-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "小麦粉消費量",
+  "source": "r2:app/ranking/wheat-flour-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug wheat-flour-consumption-quantity-top10-overlap-prefecture-gap --keys wheat-flour-consumption-quantity --year 2025"
+}

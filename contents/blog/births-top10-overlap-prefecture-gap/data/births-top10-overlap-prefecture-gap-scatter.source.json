@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "births",
+  "yKey": "total-fertility-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × ",
+  "source": "r2:app/ranking/births/values.json × r2:app/ranking/total-fertility-rate/values.json",
+  "label": "出生数と合計特殊出生率",
+  "pearsonR": -0.5076425619340258,
+  "axes": {
+    "x": {
+      "metricKey": "births",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-fertility-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

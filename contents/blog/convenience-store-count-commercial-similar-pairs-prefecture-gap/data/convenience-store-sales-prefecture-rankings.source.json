@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "convenience-store-sales",
+  "year": "2024",
+  "unit": "百万円",
+  "label": "コンビニエンスストア販売額",
+  "source": "r2:app/ranking/convenience-store-sales/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug convenience-store-count-commercial-similar-pairs-prefecture-gap --keys convenience-store-sales --year 2024"
+}

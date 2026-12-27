@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-assessed-land-area-ratio-residential",
+  "year": "2023",
+  "unit": "％",
+  "label": "評価総地積割合",
+  "source": "r2:app/ranking/total-assessed-land-area-ratio-residential/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug habitable-area-ratio-top10-overlap-basics --keys total-assessed-land-area-ratio-residential --year 2023"
+}

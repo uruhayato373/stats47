@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "low-cost-care-home-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "軽費老人ホーム数",
+  "source": "r2:app/ranking/low-cost-care-home-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug low-cost-care-home-capacity-similar-pairs-prefecture-gap --keys low-cost-care-home-count --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bonus-admin-prefecture",
+  "year": "2024",
+  "unit": "円",
+  "label": "一般行政職 期末・勤勉手当（ボーナス）",
+  "source": "r2:app/ranking/bonus-admin-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug avg-salary-admin-prefecture-top10-overlap-prefecture-gap --keys bonus-admin-prefecture --year 2024"
+}

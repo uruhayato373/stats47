@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "forestry-timber-output-value",
+  "year": "2024",
+  "unit": "千万円",
+  "label": "木材生産産出額",
+  "source": "r2:app/ranking/forestry-timber-output-value/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug agricultural-output-four-groups-prefecture-gap --keys forestry-timber-output-value --year 2024"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "culture-recreation-budget-share-kakei",
+  "yKey": "recreational-goods-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × 円",
+  "source": "r2:app/ranking/culture-recreation-budget-share-kakei/values.json × r2:app/ranking/recreational-goods-group-consumption-expenditure/values.json",
+  "label": "消費支出に占める教養娯楽の割合と教養娯楽用品への支出",
+  "pearsonR": 0.5364308934837189,
+  "axes": {
+    "x": {
+      "metricKey": "culture-recreation-budget-share-kakei",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "recreational-goods-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

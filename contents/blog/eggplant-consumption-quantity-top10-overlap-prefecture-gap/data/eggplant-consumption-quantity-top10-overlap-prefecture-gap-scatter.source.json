@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "eggplant-consumption-quantity",
+  "yKey": "green-pepper-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/eggplant-consumption-quantity/values.json × r2:app/ranking/green-pepper-consumption-quantity/values.json",
+  "label": "なす消費量とピーマン消費量",
+  "pearsonR": 0.5285129460182547,
+  "axes": {
+    "x": {
+      "metricKey": "eggplant-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "green-pepper-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

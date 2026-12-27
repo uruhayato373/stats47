@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-assistance-facility-residents-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "public-assistance-facility-capacity-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "生活保護施設在所者数から生活保護施設定員数を引いた差",
+  "unit": "人",
+  "year": "2023"
+}

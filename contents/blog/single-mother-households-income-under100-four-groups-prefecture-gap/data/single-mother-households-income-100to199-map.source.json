@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-mother-households-income-100to199",
+  "year": "2022",
+  "unit": "世帯",
+  "label": "所得100〜199万円の母子世帯数",
+  "source": "r2:app/ranking/single-mother-households-income-100to199/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-mother-households-income-under100-four-groups-prefecture-gap --keys single-mother-households-income-100to199 --year 2022"
+}

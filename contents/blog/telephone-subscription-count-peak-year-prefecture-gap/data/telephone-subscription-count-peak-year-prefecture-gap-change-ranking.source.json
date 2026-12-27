@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "telephone-subscription-count",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "加入"
+    },
+    {
+      "rankingKey": "telephone-subscription-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "加入"
+    }
+  ],
+  "formula": "(2024 − 1976) ÷ 1976 × 100",
+  "label": "電話加入数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

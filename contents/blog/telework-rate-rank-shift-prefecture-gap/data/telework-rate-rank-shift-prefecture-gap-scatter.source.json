@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "telework-rate",
+  "yKey": "childcare-employment-rate",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/telework-rate/values.json × r2:app/ranking/childcare-employment-rate/values.json",
+  "label": "テレワーク実施率と育児をしている人の就業率",
+  "pearsonR": -0.46087995453232194,
+  "axes": {
+    "x": {
+      "metricKey": "telework-rate",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "childcare-employment-rate",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

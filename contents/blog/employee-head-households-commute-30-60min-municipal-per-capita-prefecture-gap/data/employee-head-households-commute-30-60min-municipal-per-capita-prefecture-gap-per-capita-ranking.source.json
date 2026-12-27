@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employee-head-households-commute-30-60min",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2018",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1,000人当たりの家計を主に支える者が雇用者である世帯数",
+  "unit": "世帯",
+  "year": "2018"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cram-school-establishment-count",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "学習塾事業所数",
+  "source": "r2:app/ranking/cram-school-establishment-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cram-school-establishment-count-similar-pairs-prefecture-gap --keys cram-school-establishment-count --year 2021"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "landline-bill-consumption-expenditure",
+  "yKey": "mobile-phone-bill-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/landline-bill-consumption-expenditure/values.json × r2:app/ranking/mobile-phone-bill-consumption-expenditure/values.json",
+  "label": "固定電話通信料への支出と携帯電話通信料への支出",
+  "pearsonR": 0.15974265548252908,
+  "axes": {
+    "x": {
+      "metricKey": "landline-bill-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mobile-phone-bill-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

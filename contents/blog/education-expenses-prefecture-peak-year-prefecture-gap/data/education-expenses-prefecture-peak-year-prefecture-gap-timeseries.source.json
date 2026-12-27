@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "education-expenses-prefecture",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "education-expenses-prefecture",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 100000",
+  "unit": "億円",
+  "label": "教育費",
+  "year": "2022"
+}

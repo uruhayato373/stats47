@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "retail-floor-space",
+  "year": "2021",
+  "unit": "m²",
+  "label": "売場面積",
+  "source": "r2:app/ranking/retail-floor-space/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug retail-floor-space-five-year-change-prefecture-gap --keys retail-floor-space --year 2021"
+}

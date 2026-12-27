@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "owner-housing-floor-area-starts",
+  "yKey": "rental-housing-floor-area-starts",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "m² × m²",
+  "source": "r2:app/ranking/owner-housing-floor-area-starts/values.json × r2:app/ranking/rental-housing-floor-area-starts/values.json",
+  "label": "着工新設持家床面積と着工新設貸家床面積",
+  "pearsonR": 0.7920541252517249,
+  "axes": {
+    "x": {
+      "metricKey": "owner-housing-floor-area-starts",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "rental-housing-floor-area-starts",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

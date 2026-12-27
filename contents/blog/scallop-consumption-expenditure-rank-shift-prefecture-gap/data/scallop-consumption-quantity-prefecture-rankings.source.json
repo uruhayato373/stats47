@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "scallop-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "ほたて貝消費量",
+  "source": "r2:app/ranking/scallop-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug scallop-consumption-expenditure-rank-shift-prefecture-gap --keys scallop-consumption-quantity --year 2025"
+}

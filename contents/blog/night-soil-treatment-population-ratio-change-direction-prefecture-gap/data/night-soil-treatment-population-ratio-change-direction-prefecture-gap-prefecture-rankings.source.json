@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "night-soil-treatment-population-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "し尿処理人口比率",
+  "source": "r2:app/ranking/night-soil-treatment-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug night-soil-treatment-population-ratio-change-direction-prefecture-gap --keys night-soil-treatment-population-ratio --year 2023"
+}

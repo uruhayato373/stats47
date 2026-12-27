@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "foundation-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ファンデーション消費支出額",
+  "source": "r2:app/ranking/foundation-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foundation-consumption-expenditure-difference-prefecture-gap --keys foundation-consumption-expenditure --year 2025"
+}

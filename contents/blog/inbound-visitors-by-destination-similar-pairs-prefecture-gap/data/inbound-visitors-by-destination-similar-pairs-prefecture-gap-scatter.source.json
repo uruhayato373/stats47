@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "inbound-visitors-by-destination",
+  "yKey": "inbound-travel-consumption-by-destination",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "万人 × 億円",
+  "source": "r2:app/ranking/inbound-visitors-by-destination/values.json × r2:app/ranking/inbound-travel-consumption-by-destination/values.json",
+  "label": "訪日外国人の都道府県別訪問者数と訪日外国人旅行者の県内消費額",
+  "pearsonR": 0.8664859514822693,
+  "axes": {
+    "x": {
+      "metricKey": "inbound-visitors-by-destination",
+      "year": "2025年（暦年）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inbound-travel-consumption-by-destination",
+      "year": "2025年（暦年）",
+      "proof": "values"
+    }
+  }
+}

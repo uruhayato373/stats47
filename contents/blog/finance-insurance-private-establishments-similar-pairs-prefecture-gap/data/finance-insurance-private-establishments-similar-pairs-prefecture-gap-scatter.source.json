@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "finance-insurance-private-establishments",
+  "yKey": "finance-insurance-private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/finance-insurance-private-establishments/values.json × r2:app/ranking/finance-insurance-private-employees/values.json",
+  "label": "事業所数と従業者数",
+  "pearsonR": 0.9481637097743445,
+  "axes": {
+    "x": {
+      "metricKey": "finance-insurance-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "finance-insurance-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "waste-per-capita-per-day",
+  "year": "2023",
+  "unit": "g",
+  "label": "1人1日当たりのごみ排出量",
+  "source": "r2:app/ranking/waste-per-capita-per-day/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-per-capita-per-day-rank-shift-how-to --keys waste-per-capita-per-day --year 2023"
+}

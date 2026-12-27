@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "row-houses",
+  "yKey": "apartment-dwellings",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/row-houses/values.json × r2:app/ranking/apartment-dwellings/values.json",
+  "label": "長屋建住宅数と共同住宅数",
+  "pearsonR": 0.911439405265686,
+  "axes": {
+    "x": {
+      "metricKey": "row-houses",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "apartment-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-college-new-graduates-unemployment-rate",
+  "yKey": "university-new-graduates-unemployment-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/junior-college-new-graduates-unemployment-rate/values.json × r2:app/ranking/university-new-graduates-unemployment-rate/values.json",
+  "label": "短大新規卒業者の無業者率と大学新規卒業者の無業者率",
+  "pearsonR": 0.4191975833457855,
+  "axes": {
+    "x": {
+      "metricKey": "junior-college-new-graduates-unemployment-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "university-new-graduates-unemployment-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

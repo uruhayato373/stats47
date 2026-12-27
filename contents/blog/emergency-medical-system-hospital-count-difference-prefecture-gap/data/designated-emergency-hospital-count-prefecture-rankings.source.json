@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "designated-emergency-hospital-count",
+  "year": "2023",
+  "unit": "施設",
+  "label": "救急告示病院数",
+  "source": "r2:app/ranking/designated-emergency-hospital-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug emergency-medical-system-hospital-count-difference-prefecture-gap --keys designated-emergency-hospital-count --year 2023"
+}

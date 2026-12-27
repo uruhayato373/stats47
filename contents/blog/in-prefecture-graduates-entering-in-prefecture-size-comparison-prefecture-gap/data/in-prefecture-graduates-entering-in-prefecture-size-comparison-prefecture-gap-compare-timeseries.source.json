@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "in-prefecture-graduates-entering-in-prefecture-university",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "in-prefecture-graduates-entering-other-prefecture-university",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "当該県の高校出身者で当該県の大学入学者数と当該県の高校出身者で他県の大学入学者数",
+  "unit": "人",
+  "year": "2024"
+}

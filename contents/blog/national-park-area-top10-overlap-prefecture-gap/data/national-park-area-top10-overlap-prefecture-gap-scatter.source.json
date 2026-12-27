@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "national-park-area",
+  "yKey": "prefectural-nature-park-area",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "ｈａ × ｈａ",
+  "source": "r2:app/ranking/national-park-area/values.json × r2:app/ranking/prefectural-nature-park-area/values.json",
+  "label": "国立公園面積と都道府県立自然公園面積",
+  "pearsonR": 0.3647414122057679,
+  "axes": {
+    "x": {
+      "metricKey": "national-park-area",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "year": "2024年",
+      "proof": "manifest"
+    }
+  }
+}

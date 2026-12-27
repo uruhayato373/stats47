@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "dwellings-built-1991-2000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "dwellings-built-1970-or-earlier",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "建築時期別住宅数（1991～2000年）と建築時期別住宅数（1970年以前）",
+  "unit": "戸",
+  "year": "2023"
+}

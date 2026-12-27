@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "girls-school-uniform-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "女子用学校制服消費支出額",
+  "source": "r2:app/ranking/girls-school-uniform-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug girls-school-uniform-consumption-quantity-three-year-average-prefecture-gap --keys girls-school-uniform-consumption-expenditure --year 2025"
+}

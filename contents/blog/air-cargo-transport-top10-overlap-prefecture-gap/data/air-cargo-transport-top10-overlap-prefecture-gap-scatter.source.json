@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "air-cargo-transport",
+  "yKey": "air-passenger-transport",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "ｋｇ × 千人",
+  "source": "r2:app/ranking/air-cargo-transport/values.json × r2:app/ranking/air-passenger-transport/values.json",
+  "label": "航空貨物輸送量と航空輸送人員",
+  "pearsonR": 0.9815050592809832,
+  "axes": {
+    "x": {
+      "metricKey": "air-cargo-transport",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "air-passenger-transport",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

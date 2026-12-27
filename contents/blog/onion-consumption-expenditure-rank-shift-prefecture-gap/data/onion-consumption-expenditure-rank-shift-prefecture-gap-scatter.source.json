@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "onion-consumption-expenditure",
+  "yKey": "onion-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/onion-consumption-expenditure/values.json × r2:app/ranking/onion-consumption-quantity/values.json",
+  "label": "たまねぎへの支出とたまねぎ消費量",
+  "pearsonR": 0.7722647614380466,
+  "axes": {
+    "x": {
+      "metricKey": "onion-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "onion-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

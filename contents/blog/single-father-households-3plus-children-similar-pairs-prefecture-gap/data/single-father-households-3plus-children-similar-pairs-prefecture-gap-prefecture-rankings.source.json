@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-father-households-3plus-children",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "子供が3人以上の父子世帯数",
+  "source": "r2:app/ranking/single-father-households-3plus-children/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-father-households-3plus-children-similar-pairs-prefecture-gap --keys single-father-households-3plus-children --year 2020"
+}

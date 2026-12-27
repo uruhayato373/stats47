@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "late-elderly-medical-expense-per-insured",
+  "yKey": "national-health-insurance-medical-expense-per-person",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/late-elderly-medical-expense-per-insured/values.json × r2:app/ranking/national-health-insurance-medical-expense-per-person/values.json",
+  "label": "後期高齢者医療費と国民健康保険診療費",
+  "pearsonR": 0.528717968248895,
+  "axes": {
+    "x": {
+      "metricKey": "late-elderly-medical-expense-per-insured",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-health-insurance-medical-expense-per-person",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

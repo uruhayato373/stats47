@@ -1,0 +1,38 @@
+<!-- data-source: number-of-commercial-employees-wholesale-retail-similar-size-cities-basics-boxplot.json | generated: 2026-12-27T03:54:44.793Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="商業従業者数の人口規模別の分布" data-theme="dark" data-image-template="boxplot" data-groups="4">
+    <rect width="1080" height="1350" fill="#262626"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
+      <text x="64" y="120" font-size="63" font-weight="700">商業従業者数の人口規模別の分布</text>
+      <text x="64" y="184" font-size="32" fill="#B5B5B5">2021年 · 人口1,000人当たり · 単位：人</text>
+      
+      <g data-group="5万〜10万人" data-median="62.89"><rect x="64" y="266" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="308" font-size="30" font-weight="700">5万〜10万人</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 62.89</text>
+      <line x1="84.0" y1="384" x2="996.0" y2="384" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="84.0" y1="368" x2="84.0" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="996.0" y1="368" x2="996.0" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="92.2" y="356" width="7.0" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="95.5" y1="356" x2="95.5" y2="412" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="10万〜20万人" data-median="67.02">
+      <text x="84" y="488" font-size="30" font-weight="700">10万〜20万人</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 67.02</text>
+      <line x1="85.5" y1="564" x2="414.9" y2="564" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="85.5" y1="548" x2="85.5" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="414.9" y1="548" x2="414.9" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="93.1" y="536" width="7.4" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="97.0" y1="536" x2="97.0" y2="592" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="20万〜50万人" data-median="70.77"><rect x="64" y="626" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="668" font-size="30" font-weight="700">20万〜50万人</text>
+      <text x="996" y="668" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 70.77</text>
+      <line x1="86.1" y1="744" x2="318.2" y2="744" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="86.1" y1="728" x2="86.1" y2="760" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="318.2" y1="728" x2="318.2" y2="760" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="93.3" y="716" width="10.2" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="98.5" y1="716" x2="98.5" y2="772" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="50万人以上" data-median="76.98">
+      <text x="84" y="848" font-size="30" font-weight="700">50万人以上</text>
+      <text x="996" y="848" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 76.98</text>
+      <line x1="88.3" y1="924" x2="129.1" y2="924" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="88.3" y1="908" x2="88.3" y2="940" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="129.1" y1="908" x2="129.1" y2="940" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="93.8" y="896" width="11.9" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="100.8" y1="896" x2="100.8" y2="952" stroke="#8d9ce0" stroke-width="7"/></g><line x1="84" y1="1022" x2="996" y2="1022" stroke="#525252" stroke-width="2"/><text x="260.0" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">500</text><text x="448.1" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">1,000</text><text x="636.2" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">1,500</text><text x="824.4" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">2,000</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系・住民基本台帳</text>
+    </g></svg>

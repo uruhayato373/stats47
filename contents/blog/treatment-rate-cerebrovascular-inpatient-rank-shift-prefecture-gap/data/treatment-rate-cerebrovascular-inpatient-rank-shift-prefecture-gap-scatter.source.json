@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "treatment-rate-cerebrovascular-inpatient",
+  "yKey": "treatment-rate-cerebrovascular-outpatient",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人（人口10万対） × 人（人口10万対）",
+  "source": "r2:app/ranking/treatment-rate-cerebrovascular-inpatient/values.json × r2:app/ranking/treatment-rate-cerebrovascular-outpatient/values.json",
+  "label": "脳血管疾患の受療率（入院）と脳血管疾患の受療率（外来）",
+  "pearsonR": 0.44904715229115205,
+  "axes": {
+    "x": {
+      "metricKey": "treatment-rate-cerebrovascular-inpatient",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "treatment-rate-cerebrovascular-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

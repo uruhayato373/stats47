@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "population-not-working-or-studying",
+  "yKey": "outflow-commuter-student-population",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/population-not-working-or-studying/values.json × r2:app/ranking/outflow-commuter-student-population/values.json",
+  "label": "従業も通学もしていない人口と流出人口（他県で従業・通学している人口）",
+  "pearsonR": 0.7249783247361101,
+  "axes": {
+    "x": {
+      "metricKey": "population-not-working-or-studying",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "outflow-commuter-student-population",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

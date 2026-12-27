@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-chorus",
+  "year": "2021",
+  "unit": "％",
+  "label": "コーラス・声楽の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-chorus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-instrument-rank-shift-prefecture-gap --keys hobby-participation-rate-chorus --year 2021"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bank-loan-balance",
+  "yKey": "domestic-bank-deposit-balance",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "億円 × 億円",
+  "source": "r2:app/ranking/bank-loan-balance/values.json × r2:app/ranking/domestic-bank-deposit-balance/values.json",
+  "label": "国内銀行貸出残高と国内銀行預金残高",
+  "pearsonR": 0.9956981623247515,
+  "axes": {
+    "x": {
+      "metricKey": "bank-loan-balance",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "domestic-bank-deposit-balance",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

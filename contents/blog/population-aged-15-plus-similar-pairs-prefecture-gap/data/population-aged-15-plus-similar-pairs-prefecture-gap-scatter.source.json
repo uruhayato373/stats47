@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "population-aged-15-plus",
+  "yKey": "population-aged-75-plus",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/population-aged-15-plus/values.json × r2:app/ranking/population-aged-75-plus/values.json",
+  "label": "15歳以上人口と75歳以上人口",
+  "pearsonR": 0.9903298661830388,
+  "axes": {
+    "x": {
+      "metricKey": "population-aged-15-plus",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-aged-75-plus",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

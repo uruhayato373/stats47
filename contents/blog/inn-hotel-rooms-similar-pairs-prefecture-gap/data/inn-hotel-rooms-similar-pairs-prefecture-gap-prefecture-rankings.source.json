@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inn-hotel-rooms",
+  "year": "2023",
+  "unit": "室",
+  "label": "旅館営業施設客室数",
+  "source": "r2:app/ranking/inn-hotel-rooms/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inn-hotel-rooms-similar-pairs-prefecture-gap --keys inn-hotel-rooms --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-general-worker-old-population-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "高齢一般労働者割合",
+  "source": "r2:app/ranking/elderly-general-worker-old-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-general-worker-old-population-ratio-rank-shift-prefecture-gap --keys elderly-general-worker-old-population-ratio --year 2023"
+}

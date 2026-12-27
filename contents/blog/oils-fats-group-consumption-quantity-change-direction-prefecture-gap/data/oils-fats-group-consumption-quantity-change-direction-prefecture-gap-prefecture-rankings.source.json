@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "oils-fats-group-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "油脂消費量",
+  "source": "r2:app/ranking/oils-fats-group-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug oils-fats-group-consumption-quantity-change-direction-prefecture-gap --keys oils-fats-group-consumption-quantity --year 2025"
+}

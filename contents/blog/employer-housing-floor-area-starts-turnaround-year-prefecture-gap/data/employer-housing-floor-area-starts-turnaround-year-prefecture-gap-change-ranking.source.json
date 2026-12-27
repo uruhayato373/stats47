@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employer-housing-floor-area-starts",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    },
+    {
+      "rankingKey": "employer-housing-floor-area-starts",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    }
+  ],
+  "formula": "(2024 − 2000) ÷ 2000 × 100",
+  "label": "着工新設給与住宅床面積の増減率",
+  "unit": "％",
+  "year": "2024"
+}

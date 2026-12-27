@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "owner-occupied-housing-ratio",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "private-rented-housing-ratio",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "持ち家比率から民営借家比率を引いた差",
+  "unit": "ポイント",
+  "year": "2023"
+}

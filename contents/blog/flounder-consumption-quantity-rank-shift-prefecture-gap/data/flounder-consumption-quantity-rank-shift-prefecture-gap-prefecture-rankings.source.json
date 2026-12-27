@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "flounder-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "かれい消費量",
+  "source": "r2:app/ranking/flounder-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug flounder-consumption-quantity-rank-shift-prefecture-gap --keys flounder-consumption-quantity --year 2025"
+}

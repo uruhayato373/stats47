@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sake-consumption-quantity",
+  "yKey": "sake-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "ml × 円",
+  "source": "r2:app/ranking/sake-consumption-quantity/values.json × r2:app/ranking/sake-consumption-expenditure/values.json",
+  "label": "清酒消費量と清酒への支出",
+  "pearsonR": 0.8184618362971956,
+  "axes": {
+    "x": {
+      "metricKey": "sake-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sake-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

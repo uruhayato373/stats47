@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "large-retail-store-count",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "大型小売店数の県内1位の割合",
+  "unit": "％",
+  "year": "2021"
+}

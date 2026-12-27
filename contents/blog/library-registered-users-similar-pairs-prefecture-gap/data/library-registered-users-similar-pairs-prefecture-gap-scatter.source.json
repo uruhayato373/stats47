@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "library-registered-users",
+  "yKey": "library-lending-books",
+  "xYear": "2020年度",
+  "yYear": "2020年度",
+  "year": "2020",
+  "unit": "人 × 冊",
+  "source": "r2:app/ranking/library-registered-users/values.json × r2:app/ranking/library-lending-books/values.json",
+  "label": "図書館登録者数と図書館館外貸出冊数",
+  "pearsonR": 0.910162531612992,
+  "axes": {
+    "x": {
+      "metricKey": "library-registered-users",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-lending-books",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}

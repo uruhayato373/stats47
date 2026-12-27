@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "floor-area-per-rented-dwelling",
+  "year": "1978",
+  "unit": "ｍ2",
+  "label": "借家の1住宅当たり延べ面積",
+  "source": "r2:app/ranking/floor-area-per-rented-dwelling/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug floor-area-per-rented-dwelling-number-one-history-prefecture-gap --keys floor-area-per-rented-dwelling --year 1978"
+}

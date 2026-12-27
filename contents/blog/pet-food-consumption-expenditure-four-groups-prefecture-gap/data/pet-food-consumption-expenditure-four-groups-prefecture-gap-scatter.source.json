@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pet-food-consumption-expenditure",
+  "yKey": "pet-supplies-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/pet-food-consumption-expenditure/values.json × r2:app/ranking/pet-supplies-consumption-expenditure/values.json",
+  "label": "ペットフードへの支出とペット・他のペット用品への支出",
+  "pearsonR": 0.5126709885368664,
+  "axes": {
+    "x": {
+      "metricKey": "pet-food-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "pet-supplies-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bed-utilization-rate",
+  "year": "2024",
+  "unit": "％",
+  "label": "病床利用率",
+  "source": "r2:app/ranking/bed-utilization-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bed-utilization-rate-similar-pairs-prefecture-gap --keys bed-utilization-rate --year 2024"
+}

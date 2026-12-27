@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "agriculture-forestry-fisheries-expense-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "億円"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2022",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "農林水産業費（市町村財政）の県内の差",
+  "unit": "万円",
+  "year": "2022"
+}

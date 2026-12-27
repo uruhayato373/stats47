@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "deaths-respiratory-diseases",
+      "year": "1995",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "deaths-respiratory-diseases",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 1995) ÷ 1995 × 100",
+  "label": "呼吸器系の疾患による死亡者数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

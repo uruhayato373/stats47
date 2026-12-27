@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "oyster-consumption-expenditure",
+  "yKey": "oyster-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/oyster-consumption-expenditure/values.json × r2:app/ranking/oyster-consumption-quantity/values.json",
+  "label": "かき(貝)への支出とかき(貝)消費量",
+  "pearsonR": 0.6500080356836605,
+  "axes": {
+    "x": {
+      "metricKey": "oyster-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "oyster-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

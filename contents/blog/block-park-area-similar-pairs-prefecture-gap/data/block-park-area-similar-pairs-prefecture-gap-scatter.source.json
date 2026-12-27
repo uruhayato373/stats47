@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "block-park-area",
+  "yKey": "block-park-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "ｈａ × 箇所",
+  "source": "r2:app/ranking/block-park-area/values.json × r2:app/ranking/block-park-count/values.json",
+  "label": "街区公園面積と街区公園数",
+  "pearsonR": 0.9722249192258555,
+  "axes": {
+    "x": {
+      "metricKey": "block-park-area",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "block-park-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

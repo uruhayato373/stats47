@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pickled-plum-consumption-expenditure",
+  "yKey": "whitebait-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/pickled-plum-consumption-expenditure/values.json × r2:app/ranking/whitebait-consumption-quantity/values.json",
+  "label": "梅干しへの支出としらす干し消費量",
+  "pearsonR": 0.18053280247275671,
+  "axes": {
+    "x": {
+      "metricKey": "pickled-plum-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "whitebait-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

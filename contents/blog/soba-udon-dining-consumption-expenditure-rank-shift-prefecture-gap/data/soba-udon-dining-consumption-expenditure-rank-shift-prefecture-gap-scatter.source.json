@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "soba-udon-dining-consumption-expenditure",
+  "yKey": "dried-udon-soba-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/soba-udon-dining-consumption-expenditure/values.json × r2:app/ranking/dried-udon-soba-consumption-expenditure/values.json",
+  "label": "日本そば・うどんへの支出と乾うどん・そばへの支出",
+  "pearsonR": 0.4693613510878048,
+  "axes": {
+    "x": {
+      "metricKey": "soba-udon-dining-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dried-udon-soba-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

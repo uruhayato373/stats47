@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "shop-combined-dwellings",
+  "yKey": "apartment-dwellings",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/shop-combined-dwellings/values.json × r2:app/ranking/apartment-dwellings/values.json",
+  "label": "店舗その他の併用住宅数と共同住宅数",
+  "pearsonR": 0.8799221634323325,
+  "axes": {
+    "x": {
+      "metricKey": "shop-combined-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "apartment-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

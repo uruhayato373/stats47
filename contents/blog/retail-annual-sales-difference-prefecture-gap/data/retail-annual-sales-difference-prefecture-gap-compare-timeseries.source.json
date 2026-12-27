@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "retail-annual-sales",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "annual-sales-amount",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "年間商品販売額と商業年間商品販売額",
+  "unit": "百万円",
+  "year": "2020"
+}

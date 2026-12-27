@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cooking-appliance-consumption-quantity",
+  "yKey": "cooking-appliance-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "台 × 円",
+  "source": "r2:app/ranking/cooking-appliance-consumption-quantity/values.json × r2:app/ranking/cooking-appliance-consumption-expenditure/values.json",
+  "label": "炊事用電気器具購入数量と炊事用電気器具への支出",
+  "pearsonR": 0.638090038736959,
+  "axes": {
+    "x": {
+      "metricKey": "cooking-appliance-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cooking-appliance-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "judo-therapist-rate",
+  "year": "2020",
+  "unit": "人",
+  "label": "人口10万対柔道整復師数",
+  "source": "r2:app/ranking/judo-therapist-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug judo-therapist-rate-top10-overlap-prefecture-gap --keys judo-therapist-rate --year 2020"
+}

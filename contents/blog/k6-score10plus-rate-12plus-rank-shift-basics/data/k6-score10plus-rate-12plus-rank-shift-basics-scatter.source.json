@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "k6-score10plus-rate-12plus",
+  "yKey": "k6-score10plus-estimated-persons-12plus",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "% × 千人",
+  "source": "r2:app/ranking/k6-score10plus-rate-12plus/values.json × r2:app/ranking/k6-score10plus-estimated-persons-12plus/values.json",
+  "label": "K6が10点以上の人の割合（12歳以上）とK6が10点以上の推計人数（12歳以上）",
+  "pearsonR": 0.48889958060305205,
+  "axes": {
+    "x": {
+      "metricKey": "k6-score10plus-rate-12plus",
+      "year": "2025年6月5日調査",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "k6-score10plus-estimated-persons-12plus",
+      "year": "2025年6月5日調査",
+      "proof": "values"
+    }
+  }
+}

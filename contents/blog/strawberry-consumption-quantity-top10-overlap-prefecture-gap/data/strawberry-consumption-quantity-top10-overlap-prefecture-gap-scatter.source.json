@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "strawberry-consumption-quantity",
+  "yKey": "grape-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/strawberry-consumption-quantity/values.json × r2:app/ranking/grape-consumption-quantity/values.json",
+  "label": "いちご消費量とぶどう消費量",
+  "pearsonR": 0.054818289251603466,
+  "axes": {
+    "x": {
+      "metricKey": "strawberry-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "grape-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

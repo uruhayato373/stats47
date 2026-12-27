@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "building-fire-count-per-100-thousand-people",
+  "year": "2023",
+  "unit": "件",
+  "label": "火災出火件数",
+  "source": "r2:app/ranking/building-fire-count-per-100-thousand-people/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug building-fire-count-per-100-thousand-people-rank-shift-prefecture-gap --keys building-fire-count-per-100-thousand-people --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "croquette-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "コロッケ消費支出額",
+  "source": "r2:app/ranking/croquette-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug croquette-consumption-expenditure-five-year-change-prefecture-gap --keys croquette-consumption-expenditure --year 2025"
+}

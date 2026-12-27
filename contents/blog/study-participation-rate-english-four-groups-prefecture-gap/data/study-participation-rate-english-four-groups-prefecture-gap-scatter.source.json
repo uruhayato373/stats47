@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "study-participation-rate-english",
+  "yKey": "sports-participation-rate-swimming",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/study-participation-rate-english/values.json × r2:app/ranking/sports-participation-rate-swimming/values.json",
+  "label": "英語学習をした人の割合と水泳をした人の割合",
+  "pearsonR": 0.5217605219936534,
+  "axes": {
+    "x": {
+      "metricKey": "study-participation-rate-english",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sports-participation-rate-swimming",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-insurance-premium-consumption-expenditure",
+  "yKey": "car-insurance-voluntary-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/health-insurance-premium-consumption-expenditure/values.json × r2:app/ranking/car-insurance-voluntary-consumption-expenditure/values.json",
+  "label": "医療保険料への支出と自動車保険料(任意)への支出",
+  "pearsonR": 0.31938598759786563,
+  "axes": {
+    "x": {
+      "metricKey": "health-insurance-premium-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "car-insurance-voluntary-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

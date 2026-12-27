@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "specialized-school-students",
+  "yKey": "vocational-school-students-upper-secondary-course",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/specialized-school-students/values.json × r2:app/ranking/vocational-school-students-upper-secondary-course/values.json",
+  "label": "専修学校生徒数（総数）と専修学校生徒数（高等課程）",
+  "pearsonR": 0.672762910998293,
+  "axes": {
+    "x": {
+      "metricKey": "specialized-school-students",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vocational-school-students-upper-secondary-course",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

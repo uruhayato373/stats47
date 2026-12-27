@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "non-flush-toilet-population-city",
+  "year": "2023",
+  "unit": "人",
+  "label": "非水洗化人口",
+  "source": "r2:app/ranking/non-flush-toilet-population-city/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug non-flush-toilet-population-city-rank-shift-prefecture-gap --keys non-flush-toilet-population-city --year 2023"
+}

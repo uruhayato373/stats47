@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-heart-disease-history-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "心臓病の既往がある人の割合",
+  "source": "r2:app/ranking/health-checkup-heart-disease-history-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-heart-disease-history-rate-top10-overlap-prefecture-gap --keys health-checkup-heart-disease-history-rate --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "financial-assets-per-household",
+  "year": "2024",
+  "unit": "千円",
+  "label": "金融資産残高",
+  "source": "r2:app/ranking/financial-assets-per-household/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug gini-coefficient-financial-assets-four-groups-basics --keys financial-assets-per-household --year 2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-university-student-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "国立大学学生数割合",
+  "source": "r2:app/ranking/national-university-student-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-university-student-ratio-difference-prefecture-gap --keys national-university-student-ratio --year 2024"
+}

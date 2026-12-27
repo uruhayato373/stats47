@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "furniture-household-expenditure-total",
+  "year": "2025",
+  "unit": "円",
+  "label": "家具・家事用品費",
+  "source": "r2:app/ranking/furniture-household-expenditure-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug furniture-household-expenditure-total-similar-pairs-prefecture-gap --keys furniture-household-expenditure-total --year 2025"
+}

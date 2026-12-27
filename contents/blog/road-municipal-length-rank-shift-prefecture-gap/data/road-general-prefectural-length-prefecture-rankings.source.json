@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "road-general-prefectural-length",
+  "year": "2023",
+  "unit": "km",
+  "label": "道路実延長（一般都道府県道）",
+  "source": "r2:app/ranking/road-general-prefectural-length/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-municipal-length-rank-shift-prefecture-gap --keys road-general-prefectural-length --year 2023"
+}

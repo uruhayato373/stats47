@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "day-time-population-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "昼夜間人口比率",
+  "source": "r2:app/ranking/day-time-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug day-time-population-ratio-four-groups-prefecture-gap --keys day-time-population-ratio --year 2020"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "building-fire-damage-amount",
+  "yKey": "building-fire-damage-amount-per-building-fire",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "千円 × 万円",
+  "source": "r2:app/ranking/building-fire-damage-amount/values.json × r2:app/ranking/building-fire-damage-amount-per-building-fire/values.json",
+  "label": "建物火災損害額（総数）と建物火災損害額（建物火災1件当たり）",
+  "pearsonR": 0.1705168202909488,
+  "axes": {
+    "x": {
+      "metricKey": "building-fire-damage-amount",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "building-fire-damage-amount-per-building-fire",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

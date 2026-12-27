@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "education-expenditure-multi-person-households-kakei",
+  "yKey": "consumption-expenditure-multi-person-households-kakei",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/education-expenditure-multi-person-households-kakei/values.json × r2:app/ranking/consumption-expenditure-multi-person-households-kakei/values.json",
+  "label": "教育費と消費支出",
+  "pearsonR": 0.5341639706533721,
+  "axes": {
+    "x": {
+      "metricKey": "education-expenditure-multi-person-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumption-expenditure-multi-person-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

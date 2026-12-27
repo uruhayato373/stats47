@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "personal-services-entertainment-private-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "事業所数",
+  "source": "r2:app/ranking/personal-services-entertainment-private-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug personal-services-entertainment-private-rank-shift-prefecture-gap --keys personal-services-entertainment-private-establishments --year 2021"
+}

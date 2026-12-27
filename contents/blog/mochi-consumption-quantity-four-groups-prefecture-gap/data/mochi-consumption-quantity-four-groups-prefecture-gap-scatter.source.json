@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mochi-consumption-quantity",
+  "yKey": "bread-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/mochi-consumption-quantity/values.json × r2:app/ranking/bread-consumption-quantity/values.json",
+  "label": "もち消費量とパン消費量",
+  "pearsonR": 0.30888724776995974,
+  "axes": {
+    "x": {
+      "metricKey": "mochi-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bread-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

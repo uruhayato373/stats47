@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "lowest-temperature",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "℃"
+    },
+    {
+      "rankingKey": "maximum-temperature",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "℃"
+    }
+  ],
+  "formula": "A − B",
+  "label": "最低気温から最高気温を引いた差",
+  "unit": "℃",
+  "year": "2024"
+}

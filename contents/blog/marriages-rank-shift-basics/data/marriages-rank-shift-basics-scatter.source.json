@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "marriages",
+  "yKey": "divorces",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "組 × 組",
+  "source": "r2:app/ranking/marriages/values.json × r2:app/ranking/divorces/values.json",
+  "label": "婚姻件数と離婚件数",
+  "pearsonR": 0.97685404034199,
+  "axes": {
+    "x": {
+      "metricKey": "marriages",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "divorces",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

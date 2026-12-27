@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "total-inpatients",
+  "yKey": "total-outpatients",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/total-inpatients/values.json × r2:app/ranking/total-outpatients/values.json",
+  "label": "在院患者延数と外来患者延数",
+  "pearsonR": 0.9708152476005711,
+  "axes": {
+    "x": {
+      "metricKey": "total-inpatients",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-outpatients",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

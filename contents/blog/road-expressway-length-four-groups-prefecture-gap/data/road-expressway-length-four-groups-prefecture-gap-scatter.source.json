@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "road-expressway-length",
+  "yKey": "road-total-length",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "km × km",
+  "source": "r2:app/ranking/road-expressway-length/values.json × r2:app/ranking/road-total-length/values.json",
+  "label": "道路実延長（高速道路）と道路実延長",
+  "pearsonR": 0.7741869838163131,
+  "axes": {
+    "x": {
+      "metricKey": "road-expressway-length",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "road-total-length",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

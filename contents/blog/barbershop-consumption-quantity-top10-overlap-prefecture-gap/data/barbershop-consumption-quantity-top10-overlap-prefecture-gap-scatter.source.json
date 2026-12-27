@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "barbershop-consumption-quantity",
+  "yKey": "barbershop-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "回 × 円",
+  "source": "r2:app/ranking/barbershop-consumption-quantity/values.json × r2:app/ranking/barbershop-consumption-expenditure/values.json",
+  "label": "理髪料消費量と理髪料への支出",
+  "pearsonR": 0.9242041896499464,
+  "axes": {
+    "x": {
+      "metricKey": "barbershop-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "barbershop-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "japan-health-insurance-society-medical-expense-per-person-total",
+  "year": "2023",
+  "unit": "円",
+  "label": "全国健康保険協会管掌健康保険1人当たり医療費",
+  "source": "r2:app/ranking/japan-health-insurance-society-medical-expense-per-person-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug japan-health-insurance-society-benefit-count-rank-shift-prefecture-gap --keys japan-health-insurance-society-medical-expense-per-person-total --year 2023"
+}

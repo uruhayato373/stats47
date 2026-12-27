@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "museum-count-per-million",
+  "year": "2021",
+  "unit": "館",
+  "label": "博物館数",
+  "source": "r2:app/ranking/museum-count-per-million/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug museum-count-per-million-four-groups-prefecture-gap --keys museum-count-per-million --year 2021"
+}

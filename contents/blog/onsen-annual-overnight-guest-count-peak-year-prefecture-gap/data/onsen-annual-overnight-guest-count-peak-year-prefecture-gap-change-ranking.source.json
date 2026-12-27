@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "onsen-annual-overnight-guest-count",
+      "year": "2000",
+      "sourceName": "環境省「温泉利用状況」",
+      "unit": "人泊"
+    },
+    {
+      "rankingKey": "onsen-annual-overnight-guest-count",
+      "year": "2024",
+      "sourceName": "環境省「温泉利用状況」",
+      "unit": "人泊"
+    }
+  ],
+  "formula": "(2024 − 2000) ÷ 2000 × 100",
+  "label": "温泉地の年度延宿泊利用人員の増減率",
+  "unit": "％",
+  "year": "2024"
+}

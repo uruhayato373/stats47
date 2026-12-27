@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "non-store-retailer-count",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2021",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1万人当たりの無店舗小売店数の上位10",
+  "unit": "事業所",
+  "year": "2021"
+}

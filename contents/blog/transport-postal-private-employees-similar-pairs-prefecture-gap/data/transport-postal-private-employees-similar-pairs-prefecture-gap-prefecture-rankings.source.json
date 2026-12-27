@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "transport-postal-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数（民営・運輸業、郵便業）",
+  "source": "r2:app/ranking/transport-postal-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug transport-postal-private-employees-similar-pairs-prefecture-gap --keys transport-postal-private-employees --year 2021"
+}

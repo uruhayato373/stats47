@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "apparel-store-count",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "織物・衣服・身の回り品小売店数",
+  "source": "r2:app/ranking/apparel-store-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug apparel-store-count-similar-pairs-prefecture-gap --keys apparel-store-count --year 2021"
+}

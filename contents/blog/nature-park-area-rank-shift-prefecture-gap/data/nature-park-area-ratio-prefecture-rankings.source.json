@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nature-park-area-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "自然公園面積割合",
+  "source": "r2:app/ranking/nature-park-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nature-park-area-rank-shift-prefecture-gap --keys nature-park-area-ratio --year 2024"
+}

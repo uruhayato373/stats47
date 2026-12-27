@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-insurance-basic-allowance-recipients",
+  "year": "2023",
+  "unit": "人",
+  "label": "雇用保険基本手当受給者実人員",
+  "source": "r2:app/ranking/employment-insurance-basic-allowance-recipients/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-insurance-basic-allowance-recipients-turnaround-year-prefecture-gap --keys employment-insurance-basic-allowance-recipients --year 2023"
+}

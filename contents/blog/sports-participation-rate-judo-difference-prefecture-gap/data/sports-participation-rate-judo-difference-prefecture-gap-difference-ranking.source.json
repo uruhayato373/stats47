@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "sports-participation-rate-judo",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "sports-participation-rate-kendo",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "柔道の行動者率から剣道の行動者率を引いた差",
+  "unit": "ポイント",
+  "year": "2021"
+}

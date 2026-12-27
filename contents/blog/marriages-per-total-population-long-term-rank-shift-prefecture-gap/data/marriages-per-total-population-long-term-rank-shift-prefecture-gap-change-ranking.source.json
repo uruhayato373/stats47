@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "marriages-per-total-population",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人口千対"
+    },
+    {
+      "rankingKey": "marriages-per-total-population",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人口千対"
+    }
+  ],
+  "formula": "(2022 − 1975) ÷ 1975 × 100",
+  "label": "婚姻率の増減率",
+  "unit": "％",
+  "year": "2022"
+}

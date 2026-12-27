@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "chuhai-consumption-quantity",
+  "yKey": "sake-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "ml × ml",
+  "source": "r2:app/ranking/chuhai-consumption-quantity/values.json × r2:app/ranking/sake-consumption-quantity/values.json",
+  "label": "チューハイ・カクテル消費量と清酒消費量",
+  "pearsonR": 0.2726585793901131,
+  "axes": {
+    "x": {
+      "metricKey": "chuhai-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sake-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

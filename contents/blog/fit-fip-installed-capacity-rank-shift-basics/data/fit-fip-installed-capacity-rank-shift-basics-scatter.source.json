@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fit-fip-installed-capacity",
+  "yKey": "fit-fip-new-approved-installed-capacity",
+  "xYear": "2026年",
+  "yYear": "2026年",
+  "year": "2026",
+  "unit": "kW × kW",
+  "source": "r2:app/ranking/fit-fip-installed-capacity/values.json × r2:app/ranking/fit-fip-new-approved-installed-capacity/values.json",
+  "label": "FIT・FIP再エネ導入設備容量とFIT・FIP再エネ導入設備容量（新規認定分）",
+  "pearsonR": 0.9978674054060921,
+  "axes": {
+    "x": {
+      "metricKey": "fit-fip-installed-capacity",
+      "year": "2026年3月31日時点",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fit-fip-new-approved-installed-capacity",
+      "year": "2026年3月31日時点",
+      "proof": "values"
+    }
+  }
+}

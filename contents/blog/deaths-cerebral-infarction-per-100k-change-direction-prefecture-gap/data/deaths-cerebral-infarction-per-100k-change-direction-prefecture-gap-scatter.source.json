@@ -1,0 +1,53 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "deaths-cerebral-infarction-per-100k",
+      "year": "2018",
+      "sourceName": "人口動態調査",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "deaths-cerebral-infarction-per-100k",
+      "year": "2023",
+      "sourceName": "人口動態調査",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "deaths-heart-disease-excl-hypertensive-per-100k",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "deaths-heart-disease-excl-hypertensive-per-100k",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "displaySources": [
+    {
+      "label": "人口動態調査"
+    },
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "脳梗塞による死亡者数の増減と心疾患による死亡者数の増減",
+  "pearsonR": -0.13249859788385907,
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}

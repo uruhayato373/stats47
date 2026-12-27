@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "cpi-change-rate-excl-food-energy",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "cpi-change-rate-excl-fresh-food-energy",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "消費者物価指数変化率（コアCPI）から消費者物価指数変化率（コアコアCPI）を引いた差",
+  "unit": "ポイント",
+  "year": "2024"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "general-clinic-count",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "general-clinic-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "一般診療所数の増減",
+  "unit": "施設",
+  "year": "2024"
+}

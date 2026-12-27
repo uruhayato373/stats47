@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "night-soil-treatment-volume",
+      "year": "2005",
+      "sourceName": "社会・人口統計体系",
+      "unit": "kl"
+    },
+    {
+      "rankingKey": "night-soil-treatment-volume",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "kl"
+    }
+  ],
+  "formula": "(2022 − 2005) ÷ 2005 × 100",
+  "label": "し尿処理量の増減率",
+  "unit": "％",
+  "year": "2022"
+}

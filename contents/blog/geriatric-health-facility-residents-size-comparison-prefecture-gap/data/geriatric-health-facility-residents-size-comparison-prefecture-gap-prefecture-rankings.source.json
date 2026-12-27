@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "geriatric-health-facility-residents",
+  "year": "2023",
+  "unit": "人",
+  "label": "介護老人保健施設在所者数",
+  "source": "r2:app/ranking/geriatric-health-facility-residents/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug geriatric-health-facility-residents-size-comparison-prefecture-gap --keys geriatric-health-facility-residents --year 2023"
+}

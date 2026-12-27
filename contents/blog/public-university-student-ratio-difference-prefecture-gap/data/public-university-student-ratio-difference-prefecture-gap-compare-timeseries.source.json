@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-university-student-ratio",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "national-university-student-ratio",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "公立大学学生数割合と国立大学学生数割合",
+  "unit": "％",
+  "year": "2024"
+}

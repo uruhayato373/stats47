@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-abuse-consultation-cases",
+  "yKey": "welfare-commissioner-consultation-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/child-abuse-consultation-cases/values.json × r2:app/ranking/welfare-commissioner-consultation-count/values.json",
+  "label": "児童相談所における児童虐待相談の対応件数と民生委員（児童委員）相談・支援件数",
+  "pearsonR": 0.6946385985538153,
+  "axes": {
+    "x": {
+      "metricKey": "child-abuse-consultation-cases",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "welfare-commissioner-consultation-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

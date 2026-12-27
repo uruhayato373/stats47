@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-welfare-facility-count-basic-excl-nursery",
+  "yKey": "nursery-facility-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/child-welfare-facility-count-basic-excl-nursery/values.json × r2:app/ranking/nursery-facility-count/values.json",
+  "label": "児童福祉施設等数（基本票）と保育所等数",
+  "pearsonR": 0.9036511704412676,
+  "axes": {
+    "x": {
+      "metricKey": "child-welfare-facility-count-basic-excl-nursery",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursery-facility-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

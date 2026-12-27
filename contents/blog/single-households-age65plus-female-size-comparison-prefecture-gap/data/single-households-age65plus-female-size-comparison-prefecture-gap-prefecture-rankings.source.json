@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-households-age65plus-female",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "65歳以上の女性単独世帯数",
+  "source": "r2:app/ranking/single-households-age65plus-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-households-age65plus-female-size-comparison-prefecture-gap --keys single-households-age65plus-female --year 2020"
+}

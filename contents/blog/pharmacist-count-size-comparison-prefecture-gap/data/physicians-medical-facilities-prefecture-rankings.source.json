@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "physicians-medical-facilities",
+  "year": "2022",
+  "unit": "人",
+  "label": "医療施設医師数",
+  "source": "r2:app/ranking/physicians-medical-facilities/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pharmacist-count-size-comparison-prefecture-gap --keys physicians-medical-facilities --year 2022"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "treatment-rate-cancer-inpatient",
+      "year": "2023",
+      "sourceName": "患者調査 第37表 傷病分類別受療率（がん（悪性新生物）・入院）",
+      "unit": "人（人口10万対）"
+    },
+    {
+      "rankingKey": "treatment-rate-cancer-outpatient",
+      "year": "2023",
+      "sourceName": "患者調査 第37表 傷病分類別受療率（がん（悪性新生物）・外来）",
+      "unit": "人（人口10万対）"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "中央50%の幅の比較",
+  "unit": "人（人口10万対）",
+  "year": "2023"
+}

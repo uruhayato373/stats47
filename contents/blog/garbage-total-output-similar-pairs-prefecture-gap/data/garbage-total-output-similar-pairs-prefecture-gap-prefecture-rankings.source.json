@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "garbage-total-output",
+  "year": "2023",
+  "unit": "t",
+  "label": "ごみ総排出量",
+  "source": "r2:app/ranking/garbage-total-output/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug garbage-total-output-similar-pairs-prefecture-gap --keys garbage-total-output --year 2023"
+}

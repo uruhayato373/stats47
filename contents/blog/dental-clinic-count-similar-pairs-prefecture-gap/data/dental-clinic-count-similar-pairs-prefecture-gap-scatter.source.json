@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-clinic-count",
+  "yKey": "dentists-in-medical-facilities",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "施設 × 人",
+  "source": "r2:app/ranking/dental-clinic-count/values.json × r2:app/ranking/dentists-in-medical-facilities/values.json",
+  "label": "歯科診療所数と歯科医師数",
+  "pearsonR": 0.9968672171963845,
+  "axes": {
+    "x": {
+      "metricKey": "dental-clinic-count",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dentists-in-medical-facilities",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

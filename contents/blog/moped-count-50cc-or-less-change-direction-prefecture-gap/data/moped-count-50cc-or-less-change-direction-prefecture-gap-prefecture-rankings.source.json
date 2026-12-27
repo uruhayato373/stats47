@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "moped-count-50cc-or-less",
+  "year": "2024",
+  "unit": "台",
+  "label": "50cc以下の原動機付自転車台数",
+  "source": "r2:app/ranking/moped-count-50cc-or-less/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug moped-count-50cc-or-less-change-direction-prefecture-gap --keys moped-count-50cc-or-less --year 2024"
+}

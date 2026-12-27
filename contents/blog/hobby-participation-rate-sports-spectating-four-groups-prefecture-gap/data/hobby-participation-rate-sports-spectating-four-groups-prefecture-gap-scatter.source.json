@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-sports-spectating",
+  "yKey": "hobby-participation-rate-camping",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-sports-spectating/values.json × r2:app/ranking/hobby-participation-rate-camping/values.json",
+  "label": "スポーツ観覧をした人の割合とキャンプをした人の割合",
+  "pearsonR": 0.43158990222273796,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-sports-spectating",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-camping",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

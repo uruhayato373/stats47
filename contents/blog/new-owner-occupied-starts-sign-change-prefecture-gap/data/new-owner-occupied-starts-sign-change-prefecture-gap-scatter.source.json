@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "new-owner-occupied-starts",
+  "yKey": "new-rental-starts",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/new-owner-occupied-starts/values.json × r2:app/ranking/new-rental-starts/values.json",
+  "label": "着工新設持家数と着工新設貸家数",
+  "pearsonR": 0.7775326778232651,
+  "axes": {
+    "x": {
+      "metricKey": "new-owner-occupied-starts",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "new-rental-starts",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

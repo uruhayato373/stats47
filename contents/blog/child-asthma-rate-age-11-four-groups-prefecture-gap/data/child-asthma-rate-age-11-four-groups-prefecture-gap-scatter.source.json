@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-asthma-rate-age-11",
+  "yKey": "child-atopic-dermatitis-rate-age-11",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/child-asthma-rate-age-11/values.json × r2:app/ranking/child-atopic-dermatitis-rate-age-11/values.json",
+  "label": "ぜん息の子どもの割合とアトピー性皮膚炎の子どもの割合",
+  "pearsonR": 0.7054314098221318,
+  "axes": {
+    "x": {
+      "metricKey": "child-asthma-rate-age-11",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "child-atopic-dermatitis-rate-age-11",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

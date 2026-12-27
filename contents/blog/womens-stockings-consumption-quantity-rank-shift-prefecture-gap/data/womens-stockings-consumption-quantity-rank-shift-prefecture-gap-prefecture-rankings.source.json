@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "womens-stockings-consumption-quantity",
+  "year": "2024",
+  "unit": "足",
+  "label": "婦人用ストッキング購入数量",
+  "source": "r2:app/ranking/womens-stockings-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug womens-stockings-consumption-quantity-rank-shift-prefecture-gap --keys womens-stockings-consumption-quantity --year 2024"
+}

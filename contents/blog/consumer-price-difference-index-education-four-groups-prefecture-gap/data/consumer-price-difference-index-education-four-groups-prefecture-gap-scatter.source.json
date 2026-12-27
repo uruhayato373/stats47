@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "consumer-price-difference-index-education",
+  "yKey": "cpi-change-rate-education",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": " × ％",
+  "source": "r2:app/ranking/consumer-price-difference-index-education/values.json × r2:app/ranking/cpi-change-rate-education/values.json",
+  "label": "消費者物価地域差指数と消費者物価指数変化率",
+  "pearsonR": 0.07620793700247286,
+  "axes": {
+    "x": {
+      "metricKey": "consumer-price-difference-index-education",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cpi-change-rate-education",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

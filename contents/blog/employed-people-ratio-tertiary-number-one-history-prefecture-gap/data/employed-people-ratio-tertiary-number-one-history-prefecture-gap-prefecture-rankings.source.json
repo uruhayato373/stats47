@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employed-people-ratio-tertiary",
+  "year": "2020",
+  "unit": "％",
+  "label": "第3次産業就業者比率",
+  "source": "r2:app/ranking/employed-people-ratio-tertiary/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-people-ratio-tertiary-number-one-history-prefecture-gap --keys employed-people-ratio-tertiary --year 2020"
+}

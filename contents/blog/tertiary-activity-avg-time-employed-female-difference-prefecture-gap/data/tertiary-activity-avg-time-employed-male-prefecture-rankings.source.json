@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tertiary-activity-avg-time-employed-male",
+  "year": "2021",
+  "unit": "分",
+  "label": "3次活動の平均時間（男性・有業者）",
+  "source": "r2:app/ranking/tertiary-activity-avg-time-employed-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tertiary-activity-avg-time-employed-female-difference-prefecture-gap --keys tertiary-activity-avg-time-employed-male --year 2021"
+}

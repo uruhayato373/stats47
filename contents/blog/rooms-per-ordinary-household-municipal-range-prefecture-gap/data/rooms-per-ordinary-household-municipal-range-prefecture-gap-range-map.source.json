@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rooms-per-ordinary-household",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "1世帯当たり居住室数（普通世帯）の県内の差",
+  "unit": "室",
+  "year": "2018"
+}

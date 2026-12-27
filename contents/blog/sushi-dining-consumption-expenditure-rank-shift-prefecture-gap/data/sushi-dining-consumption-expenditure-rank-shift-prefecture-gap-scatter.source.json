@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sushi-dining-consumption-expenditure",
+  "yKey": "soba-udon-dining-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/sushi-dining-consumption-expenditure/values.json × r2:app/ranking/soba-udon-dining-consumption-expenditure/values.json",
+  "label": "すし(外食)への支出と日本そば・うどんへの支出",
+  "pearsonR": 0.4984274637387129,
+  "axes": {
+    "x": {
+      "metricKey": "sushi-dining-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "soba-udon-dining-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

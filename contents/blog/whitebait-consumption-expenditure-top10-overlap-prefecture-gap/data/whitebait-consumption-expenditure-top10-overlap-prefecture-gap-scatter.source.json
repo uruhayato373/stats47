@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "whitebait-consumption-expenditure",
+  "yKey": "dried-mackerel-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/whitebait-consumption-expenditure/values.json × r2:app/ranking/dried-mackerel-consumption-expenditure/values.json",
+  "label": "しらす干しへの支出と干しあじへの支出",
+  "pearsonR": 0.5397792213572686,
+  "axes": {
+    "x": {
+      "metricKey": "whitebait-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dried-mackerel-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "golf-course-tax-grant-municipal",
+  "yKey": "local-allocation-tax-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/golf-course-tax-grant-municipal/values.json × r2:app/ranking/local-allocation-tax-municipal/values.json",
+  "label": "ゴルフ場利用税交付金と地方交付税",
+  "pearsonR": 0.20321597417685938,
+  "axes": {
+    "x": {
+      "metricKey": "golf-course-tax-grant-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "local-allocation-tax-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

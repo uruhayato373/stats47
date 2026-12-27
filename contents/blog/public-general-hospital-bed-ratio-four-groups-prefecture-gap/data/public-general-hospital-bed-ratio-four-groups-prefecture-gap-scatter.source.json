@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-general-hospital-bed-ratio",
+  "yKey": "general-hospital-bed-occupancy-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/public-general-hospital-bed-ratio/values.json × r2:app/ranking/general-hospital-bed-occupancy-rate/values.json",
+  "label": "公立一般病院病床数の割合と一般病院病床利用率",
+  "pearsonR": -0.194210798718283,
+  "axes": {
+    "x": {
+      "metricKey": "public-general-hospital-bed-ratio",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-hospital-bed-occupancy-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

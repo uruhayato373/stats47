@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "general-ward-bed-count",
+      "year": "2001",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    },
+    {
+      "rankingKey": "general-ward-bed-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    }
+  ],
+  "formula": "(2023 − 2001) ÷ 2001 × 100",
+  "label": "一般病床数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

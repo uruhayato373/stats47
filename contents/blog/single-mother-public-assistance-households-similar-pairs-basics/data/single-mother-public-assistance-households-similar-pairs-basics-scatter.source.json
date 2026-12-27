@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "single-mother-public-assistance-households",
+  "yKey": "households-on-public-assistance",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/single-mother-public-assistance-households/values.json × r2:app/ranking/households-on-public-assistance/values.json",
+  "label": "生活保護を受ける母子世帯数と生活保護被保護実世帯数",
+  "pearsonR": 0.9799016901623879,
+  "axes": {
+    "x": {
+      "metricKey": "single-mother-public-assistance-households",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "households-on-public-assistance",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

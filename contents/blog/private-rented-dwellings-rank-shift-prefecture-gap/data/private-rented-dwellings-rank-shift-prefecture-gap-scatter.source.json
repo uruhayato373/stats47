@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-rented-dwellings",
+  "yKey": "private-rented-housing-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × ％",
+  "source": "r2:app/ranking/private-rented-dwellings/values.json × r2:app/ranking/private-rented-housing-ratio/values.json",
+  "label": "民営借家数と民営借家比率",
+  "pearsonR": 0.6430873777623302,
+  "axes": {
+    "x": {
+      "metricKey": "private-rented-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-rented-housing-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

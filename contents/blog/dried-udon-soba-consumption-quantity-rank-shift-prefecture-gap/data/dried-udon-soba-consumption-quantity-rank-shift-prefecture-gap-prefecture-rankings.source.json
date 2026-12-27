@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dried-udon-soba-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "乾うどん・そば消費量",
+  "source": "r2:app/ranking/dried-udon-soba-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dried-udon-soba-consumption-quantity-rank-shift-prefecture-gap --keys dried-udon-soba-consumption-quantity --year 2025"
+}

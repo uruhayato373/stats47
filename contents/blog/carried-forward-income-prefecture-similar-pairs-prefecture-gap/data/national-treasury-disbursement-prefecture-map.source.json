@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-treasury-disbursement-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "国庫支出金",
+  "source": "r2:app/ranking/national-treasury-disbursement-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug carried-forward-income-prefecture-similar-pairs-prefecture-gap --keys national-treasury-disbursement-prefecture --year 2022"
+}

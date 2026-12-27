@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "births-mother-age35to39",
+  "year": "2024",
+  "unit": "人",
+  "label": "母が35〜39歳の出生数",
+  "source": "r2:app/ranking/births-mother-age35to39/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug births-mother-age35to39-difference-prefecture-gap --keys births-mother-age35to39 --year 2024"
+}

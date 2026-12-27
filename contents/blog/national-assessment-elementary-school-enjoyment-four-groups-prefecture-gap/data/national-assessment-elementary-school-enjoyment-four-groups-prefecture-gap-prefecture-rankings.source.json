@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-assessment-elementary-school-enjoyment-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "学校に行くのが楽しいと思う小学生の割合",
+  "source": "r2:app/ranking/national-assessment-elementary-school-enjoyment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-assessment-elementary-school-enjoyment-four-groups-prefecture-gap --keys national-assessment-elementary-school-enjoyment-rate --year 2025"
+}

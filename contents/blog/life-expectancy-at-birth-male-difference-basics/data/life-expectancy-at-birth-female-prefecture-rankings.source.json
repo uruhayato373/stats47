@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "life-expectancy-at-birth-female",
+  "year": "2020",
+  "unit": "年",
+  "label": "平均余命（0歳・女）",
+  "source": "r2:app/ranking/life-expectancy-at-birth-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug life-expectancy-at-birth-male-difference-basics --keys life-expectancy-at-birth-female --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ketchup-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ケチャップ消費支出額",
+  "source": "r2:app/ranking/ketchup-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ketchup-consumption-expenditure-rank-shift-prefecture-gap --keys ketchup-consumption-expenditure --year 2025"
+}

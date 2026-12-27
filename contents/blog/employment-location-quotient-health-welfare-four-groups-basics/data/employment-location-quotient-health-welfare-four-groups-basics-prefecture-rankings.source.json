@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-location-quotient-health-welfare",
+  "year": "2021",
+  "unit": "倍",
+  "label": "医療・福祉の従業者特化係数",
+  "source": "r2:app/ranking/employment-location-quotient-health-welfare/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-location-quotient-health-welfare-four-groups-basics --keys employment-location-quotient-health-welfare --year 2021"
+}

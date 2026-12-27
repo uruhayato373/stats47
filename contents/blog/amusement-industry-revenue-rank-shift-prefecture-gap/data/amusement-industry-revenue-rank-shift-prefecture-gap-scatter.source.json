@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "amusement-industry-revenue",
+  "yKey": "amusement-industry-net-value-added",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/amusement-industry-revenue/values.json × r2:app/ranking/amusement-industry-net-value-added/values.json",
+  "label": "娯楽業の企業売上高と娯楽業の企業純付加価値額",
+  "pearsonR": 0.9906905608328698,
+  "axes": {
+    "x": {
+      "metricKey": "amusement-industry-revenue",
+      "year": "2020年（2021年調査）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "amusement-industry-net-value-added",
+      "year": "2020年（2021年調査）",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-guest-nights-ryokan",
+  "year": "2024",
+  "unit": "人泊",
+  "label": "延べ宿泊者数",
+  "source": "r2:app/ranking/total-guest-nights-ryokan/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-guest-nights-china-four-groups-prefecture-gap --keys total-guest-nights-ryokan --year 2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "laspeyres-index-prefecture",
+  "year": "2024",
+  "unit": "指数",
+  "label": "ラスパイレス指数",
+  "source": "r2:app/ranking/laspeyres-index-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug laspeyres-index-prefecture-four-groups-prefecture-gap --keys laspeyres-index-prefecture --year 2024"
+}

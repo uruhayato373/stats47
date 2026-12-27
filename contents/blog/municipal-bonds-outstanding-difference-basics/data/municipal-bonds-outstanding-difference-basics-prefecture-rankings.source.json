@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "municipal-bonds-outstanding",
+  "year": "2022",
+  "unit": "千円",
+  "label": "地方債",
+  "source": "r2:app/ranking/municipal-bonds-outstanding/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug municipal-bonds-outstanding-difference-basics --keys municipal-bonds-outstanding --year 2022"
+}

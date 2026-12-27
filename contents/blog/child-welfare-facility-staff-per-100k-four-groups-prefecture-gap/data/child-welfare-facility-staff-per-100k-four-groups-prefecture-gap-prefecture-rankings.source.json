@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "child-welfare-facility-staff-per-100k",
+  "year": "2023",
+  "unit": "人",
+  "label": "児童福祉施設等従事者数",
+  "source": "r2:app/ranking/child-welfare-facility-staff-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-welfare-facility-staff-per-100k-four-groups-prefecture-gap --keys child-welfare-facility-staff-per-100k --year 2023"
+}

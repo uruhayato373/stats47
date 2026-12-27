@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "garbage-final-disposal",
+  "year": "2023",
+  "unit": "t",
+  "label": "ごみ最終処分量",
+  "source": "r2:app/ranking/garbage-final-disposal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-generated-direct-delivery-difference-prefecture-gap --keys garbage-final-disposal --year 2023"
+}

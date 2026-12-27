@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "minimum-wage-by-region",
+  "year": "2024",
+  "unit": "円",
+  "label": "地域別最低賃金",
+  "source": "r2:app/ranking/minimum-wage-by-region/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug parttime-new-job-applications-regular-four-groups-prefecture-gap --keys minimum-wage-by-region --year 2024"
+}

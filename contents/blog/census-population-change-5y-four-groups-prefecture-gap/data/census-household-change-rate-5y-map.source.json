@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "census-household-change-rate-5y",
+  "year": "2025",
+  "unit": "％",
+  "label": "5年間の世帯増減率",
+  "source": "r2:app/ranking/census-household-change-rate-5y/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug census-population-change-5y-four-groups-prefecture-gap --keys census-household-change-rate-5y --year 2025"
+}

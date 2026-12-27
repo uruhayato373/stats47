@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fresh-meat-group-consumption-quantity",
+  "yKey": "fresh-meat-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/fresh-meat-group-consumption-quantity/values.json × r2:app/ranking/fresh-meat-group-consumption-expenditure/values.json",
+  "label": "生鮮肉消費量と生鮮肉への支出",
+  "pearsonR": 0.7877566714338199,
+  "axes": {
+    "x": {
+      "metricKey": "fresh-meat-group-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fresh-meat-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

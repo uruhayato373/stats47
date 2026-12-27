@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "construction-employed-under30",
+  "year": "2020",
+  "unit": "人",
+  "label": "建設業の30歳未満就業者数",
+  "source": "r2:app/ranking/construction-employed-under30/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug construction-employed-under30-rank-shift-prefecture-gap --keys construction-employed-under30 --year 2020"
+}

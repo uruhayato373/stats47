@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "manufacturing-shipment-amount",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "百万円の値 ÷ 100",
+  "unit": "億円",
+  "label": "製造品出荷額等",
+  "year": "2024"
+}

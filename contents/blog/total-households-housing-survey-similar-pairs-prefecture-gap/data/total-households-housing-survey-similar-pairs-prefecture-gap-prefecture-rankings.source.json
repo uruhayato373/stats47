@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-households-housing-survey",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "総世帯数",
+  "source": "r2:app/ranking/total-households-housing-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-households-housing-survey-similar-pairs-prefecture-gap --keys total-households-housing-survey --year 2023"
+}

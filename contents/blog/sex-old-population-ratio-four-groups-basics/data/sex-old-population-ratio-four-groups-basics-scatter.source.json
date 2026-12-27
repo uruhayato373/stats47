@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sex-old-population-ratio",
+  "yKey": "sex-production-age-population-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": " × ",
+  "source": "r2:app/ranking/sex-old-population-ratio/values.json × r2:app/ranking/sex-production-age-population-ratio/values.json",
+  "label": "人口性比（老年人口）と人口性比（生産年齢人口）",
+  "pearsonR": 0.6342372035877543,
+  "axes": {
+    "x": {
+      "metricKey": "sex-old-population-ratio",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sex-production-age-population-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

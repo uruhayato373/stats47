@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mobile-phone-contract-count-per-1000",
+  "yKey": "telephone-subscription-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "契約 × 加入",
+  "source": "r2:app/ranking/mobile-phone-contract-count-per-1000/values.json × r2:app/ranking/telephone-subscription-count/values.json",
+  "label": "携帯電話契約数と電話加入数",
+  "pearsonR": 0.6836083618727137,
+  "axes": {
+    "x": {
+      "metricKey": "mobile-phone-contract-count-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "telephone-subscription-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

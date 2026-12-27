@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "food-self-sufficiency-rate-production",
+  "year": "2024",
+  "unit": "％",
+  "label": "生産額ベースの食料自給率",
+  "source": "r2:app/ranking/food-self-sufficiency-rate-production/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug food-self-sufficiency-rate-production-turnaround-year-prefecture-gap --keys food-self-sufficiency-rate-production --year 2024"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-clinic-sunday-hours-registered-per-100k",
+  "yKey": "general-clinic-sunday-hours-registered-per-100k",
+  "xYear": "2026年",
+  "yYear": "2026年",
+  "year": "2026",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/dental-clinic-sunday-hours-registered-per-100k/values.json × r2:app/ranking/general-clinic-sunday-hours-registered-per-100k/values.json",
+  "label": "日曜の診療時間を登録した歯科診療所数と日曜の診療時間を登録した一般診療所数",
+  "pearsonR": 0.8139838940542182,
+  "axes": {
+    "x": {
+      "metricKey": "dental-clinic-sunday-hours-registered-per-100k",
+      "year": "2026年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-clinic-sunday-hours-registered-per-100k",
+      "year": "2026年",
+      "proof": "values"
+    }
+  }
+}

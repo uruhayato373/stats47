@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "suicide-rate-per-100k",
+  "year": "2023",
+  "unit": "人口10万対",
+  "label": "自殺率",
+  "source": "r2:app/ranking/suicide-rate-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug suicide-rate-per-100k-number-one-history-prefecture-gap --keys suicide-rate-per-100k --year 2023"
+}

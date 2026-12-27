@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "area-ratio-of-total",
+  "yKey": "habitable-area-ratio",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/area-ratio-of-total/values.json × r2:app/ranking/habitable-area-ratio/values.json",
+  "label": "面積割合と可住地面積割合",
+  "pearsonR": -0.213508000404071,
+  "axes": {
+    "x": {
+      "metricKey": "area-ratio-of-total",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "habitable-area-ratio",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

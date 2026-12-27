@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employment-insurance-basic-allowance-recipients",
+      "year": "2009",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "employment-insurance-basic-allowance-recipients",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 2009) ÷ 2009 × 100",
+  "label": "雇用保険基本手当受給者実人員の増減率",
+  "unit": "％",
+  "year": "2023"
+}

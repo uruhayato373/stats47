@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "agricultural-land-conversion-area",
+  "year": "2022",
+  "unit": "ｈａ",
+  "label": "農地の転用面積",
+  "source": "r2:app/ranking/agricultural-land-conversion-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug agricultural-land-conversion-area-five-year-change-prefecture-gap --keys agricultural-land-conversion-area --year 2022"
+}

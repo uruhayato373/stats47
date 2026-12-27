@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "architect-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "electrician-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "建築技術者の平均年収から電気工事従事者の平均年収を引いた差",
+  "unit": "万円",
+  "year": "2023"
+}

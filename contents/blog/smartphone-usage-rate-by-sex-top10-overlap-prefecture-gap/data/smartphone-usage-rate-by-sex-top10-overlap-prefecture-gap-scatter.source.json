@@ -1,0 +1,43 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "smartphone-usage-rate-by-sex",
+      "year": "2021",
+      "sourceName": "スマートフォン・パソコン使用者の趣味・娯楽行動者率",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "smartphone-usage-time-by-age",
+      "year": "2021",
+      "sourceName": "スマートフォン・パソコン使用者の推定人口",
+      "unit": "千人"
+    }
+  ],
+  "formula": "同じ年の2指標を地域ごとに対応させた散布図",
+  "xYear": "2021年度",
+  "yYear": "2021年度",
+  "year": "2021",
+  "displaySources": [
+    {
+      "label": "スマートフォン・パソコン使用者の趣味・娯楽行動者率"
+    },
+    {
+      "label": "スマートフォン・パソコン使用者の推定人口"
+    }
+  ],
+  "label": "スマホ等利用者のうち趣味・娯楽をした人の割合とスマホ・パソコン利用者数",
+  "pearsonR": 0.6894450417446405,
+  "axes": {
+    "x": {
+      "metricKey": "smartphone-usage-rate-by-sex",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "smartphone-usage-time-by-age",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

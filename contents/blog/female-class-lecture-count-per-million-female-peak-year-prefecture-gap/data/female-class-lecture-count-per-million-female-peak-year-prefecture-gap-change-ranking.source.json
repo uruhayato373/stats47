@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "female-class-lecture-count-per-million-female",
+      "year": "1977",
+      "sourceName": "社会・人口統計体系",
+      "unit": "学級･講座"
+    },
+    {
+      "rankingKey": "female-class-lecture-count-per-million-female",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "学級･講座"
+    }
+  ],
+  "formula": "(2020 − 1977) ÷ 1977 × 100",
+  "label": "女性学級・講座数の増減率",
+  "unit": "％",
+  "year": "2020"
+}

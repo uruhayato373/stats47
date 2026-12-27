@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "haircut-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "カット代消費支出額",
+  "source": "r2:app/ranking/haircut-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug haircut-consumption-quantity-top10-overlap-prefecture-gap --keys haircut-consumption-expenditure --year 2025"
+}

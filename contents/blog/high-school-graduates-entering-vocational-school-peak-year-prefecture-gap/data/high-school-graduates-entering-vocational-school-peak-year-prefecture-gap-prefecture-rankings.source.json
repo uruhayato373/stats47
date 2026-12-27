@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-graduates-entering-vocational-school",
+  "year": "2023",
+  "unit": "人",
+  "label": "高等学校卒業者のうち専修学校等入学者数",
+  "source": "r2:app/ranking/high-school-graduates-entering-vocational-school/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-graduates-entering-vocational-school-peak-year-prefecture-gap --keys high-school-graduates-entering-vocational-school --year 2023"
+}

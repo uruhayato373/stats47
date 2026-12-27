@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "standard-fiscal-revenue",
+  "year": "2022",
+  "unit": "千円",
+  "label": "基準財政収入額",
+  "source": "r2:app/ranking/standard-fiscal-revenue/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standard-fiscal-revenue-difference-prefecture-gap --keys standard-fiscal-revenue --year 2022"
+}

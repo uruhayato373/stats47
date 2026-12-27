@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "workers-in-other-prefecture-male",
+  "year": "2020",
+  "unit": "人",
+  "label": "他県で従業している就業者数",
+  "source": "r2:app/ranking/workers-in-other-prefecture-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug workers-in-other-prefecture-male-similar-pairs-prefecture-gap --keys workers-in-other-prefecture-male --year 2020"
+}

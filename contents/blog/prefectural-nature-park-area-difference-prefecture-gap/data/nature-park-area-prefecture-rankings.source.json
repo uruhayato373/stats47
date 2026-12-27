@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nature-park-area",
+  "year": "2024",
+  "unit": "ｈａ",
+  "label": "自然公園面積",
+  "source": "r2:app/ranking/nature-park-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefectural-nature-park-area-difference-prefecture-gap --keys nature-park-area --year 2024"
+}

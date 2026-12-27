@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "general-clinic-assistant-nurse-count",
+      "year": "1996",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "general-clinic-assistant-nurse-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 1996) ÷ 1996 × 100",
+  "label": "一般診療所准看護師数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

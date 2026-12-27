@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "moped-count",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    },
+    {
+      "rankingKey": "moped-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "原動機付自転車台数の増減",
+  "unit": "台",
+  "year": "2024"
+}

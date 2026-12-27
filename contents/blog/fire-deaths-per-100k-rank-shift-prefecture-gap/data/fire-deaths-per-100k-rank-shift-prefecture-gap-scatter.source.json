@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-deaths-per-100k",
+  "yKey": "fire-damage-casualties-per-accident",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/fire-deaths-per-100k/values.json × r2:app/ranking/fire-damage-casualties-per-accident/values.json",
+  "label": "火災死亡者数と火災死傷者数",
+  "pearsonR": -0.04281019972667432,
+  "axes": {
+    "x": {
+      "metricKey": "fire-deaths-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-damage-casualties-per-accident",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

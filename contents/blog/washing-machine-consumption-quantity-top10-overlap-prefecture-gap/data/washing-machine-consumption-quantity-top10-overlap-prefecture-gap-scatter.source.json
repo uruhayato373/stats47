@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "washing-machine-consumption-quantity",
+  "yKey": "washing-machine-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "台 × 円",
+  "source": "r2:app/ranking/washing-machine-consumption-quantity/values.json × r2:app/ranking/washing-machine-consumption-expenditure/values.json",
+  "label": "電気洗濯機購入数量と電気洗濯機への支出",
+  "pearsonR": 0.8336510300169255,
+  "axes": {
+    "x": {
+      "metricKey": "washing-machine-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "washing-machine-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

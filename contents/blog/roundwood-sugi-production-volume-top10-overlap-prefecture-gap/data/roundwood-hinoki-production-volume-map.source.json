@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "roundwood-hinoki-production-volume",
+  "year": "2024",
+  "unit": "千ｍ3",
+  "label": "ひのきの素材生産量",
+  "source": "r2:app/ranking/roundwood-hinoki-production-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug roundwood-sugi-production-volume-top10-overlap-prefecture-gap --keys roundwood-hinoki-production-volume --year 2024"
+}

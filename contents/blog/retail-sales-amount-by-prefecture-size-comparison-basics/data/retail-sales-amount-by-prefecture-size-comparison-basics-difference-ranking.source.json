@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "retail-sales-amount-by-prefecture",
+      "year": "2021",
+      "sourceName": "小売業年間商品販売額（経済センサス活動調査2021）",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "annual-sales-amount",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "小売業年間商品販売額（経済センサス活動調査）から商業年間商品販売額を引いた差",
+  "unit": "百万円",
+  "year": "2021"
+}

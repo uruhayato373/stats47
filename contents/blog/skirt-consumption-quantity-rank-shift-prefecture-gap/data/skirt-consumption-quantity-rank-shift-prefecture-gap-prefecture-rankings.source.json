@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "skirt-consumption-quantity",
+  "year": "2025",
+  "unit": "枚",
+  "label": "スカート購入数量",
+  "source": "r2:app/ranking/skirt-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug skirt-consumption-quantity-rank-shift-prefecture-gap --keys skirt-consumption-quantity --year 2025"
+}

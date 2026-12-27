@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "industrial-and-semi-industrial-area-ratio",
+  "yKey": "industrial-exclusive-area-ratio",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/industrial-and-semi-industrial-area-ratio/values.json × r2:app/ranking/industrial-exclusive-area-ratio/values.json",
+  "label": "工業・準工業地域面積比率と工業専用地域面積比率",
+  "pearsonR": 0.09361614506020464,
+  "axes": {
+    "x": {
+      "metricKey": "industrial-and-semi-industrial-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "industrial-exclusive-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

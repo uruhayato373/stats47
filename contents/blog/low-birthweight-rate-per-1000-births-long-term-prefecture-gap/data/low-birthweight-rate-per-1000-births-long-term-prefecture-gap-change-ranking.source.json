@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "low-birthweight-rate-per-1000-births",
+      "year": "1980",
+      "sourceName": "人口動態統計",
+      "unit": "出生千対"
+    },
+    {
+      "rankingKey": "low-birthweight-rate-per-1000-births",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "出生千対"
+    }
+  ],
+  "formula": "2023 − 1980",
+  "label": "2,500g未満の出生率の増減",
+  "unit": "出生千対",
+  "year": "2023"
+}

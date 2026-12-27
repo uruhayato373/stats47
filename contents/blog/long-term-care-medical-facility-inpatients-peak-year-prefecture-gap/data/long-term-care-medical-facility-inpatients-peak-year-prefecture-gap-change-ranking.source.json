@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "long-term-care-medical-facility-inpatients",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "long-term-care-medical-facility-inpatients",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 2000) ÷ 2000 × 100",
+  "label": "介護療養型医療施設在院者数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

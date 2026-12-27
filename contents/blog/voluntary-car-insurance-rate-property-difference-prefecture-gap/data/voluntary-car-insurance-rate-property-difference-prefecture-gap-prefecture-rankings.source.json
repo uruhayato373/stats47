@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "voluntary-car-insurance-rate-property",
+  "year": "2023",
+  "unit": "％",
+  "label": "任意自動車保険普及率（対物）",
+  "source": "r2:app/ranking/voluntary-car-insurance-rate-property/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug voluntary-car-insurance-rate-property-difference-prefecture-gap --keys voluntary-car-insurance-rate-property --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "healthy-life-expectancy-female",
+  "year": "2022",
+  "unit": "年",
+  "label": "健康寿命（女性）",
+  "source": "r2:app/ranking/healthy-life-expectancy-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug healthy-life-expectancy-female-difference-prefecture-gap --keys healthy-life-expectancy-female --year 2022"
+}

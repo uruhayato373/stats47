@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employed-people-ratio-primary",
+  "year": "2020",
+  "unit": "％",
+  "label": "第1次産業就業者比率",
+  "source": "r2:app/ranking/employed-people-ratio-primary/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-people-ratio-primary-top10-overlap-prefecture-gap --keys employed-people-ratio-primary --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fraud-crime-clearance-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "知能犯検挙件数",
+  "source": "r2:app/ranking/fraud-crime-clearance-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug intellectual-crime-per-100k-difference-prefecture-gap --keys fraud-crime-clearance-count --year 2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "high-school-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2024",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口10万人当たりの高等学校数",
+  "unit": "校",
+  "year": "2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "volunteer-firefighters",
+  "year": "2024",
+  "unit": "人",
+  "label": "消防団員数",
+  "source": "r2:app/ranking/volunteer-firefighters/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug volunteer-firefighters-long-term-growth-prefecture-gap --keys volunteer-firefighters --year 2024"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "outpatient-rate-per-100k",
+  "yKey": "inpatient-rate-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/outpatient-rate-per-100k/values.json × r2:app/ranking/inpatient-rate-per-100k/values.json",
+  "label": "外来受療率と入院受療率",
+  "pearsonR": 0.40130941374327356,
+  "axes": {
+    "x": {
+      "metricKey": "outpatient-rate-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inpatient-rate-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

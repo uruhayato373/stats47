@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fresh-seafood-group-consumption-expenditure",
+  "yKey": "fresh-seafood-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/fresh-seafood-group-consumption-expenditure/values.json × r2:app/ranking/fresh-seafood-consumption-quantity/values.json",
+  "label": "生鮮魚介への支出と生鮮魚介消費量",
+  "pearsonR": 0.7013219138288942,
+  "axes": {
+    "x": {
+      "metricKey": "fresh-seafood-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fresh-seafood-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

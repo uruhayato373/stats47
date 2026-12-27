@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "coffee-shop-consumption-expenditure",
+  "yKey": "dining-out-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/coffee-shop-consumption-expenditure/values.json × r2:app/ranking/dining-out-consumption-expenditure/values.json",
+  "label": "喫茶代への支出と外食への支出",
+  "pearsonR": 0.79205720165089,
+  "axes": {
+    "x": {
+      "metricKey": "coffee-shop-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dining-out-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

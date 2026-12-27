@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "flush-toilet-population-ratio",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "night-soil-treatment-population-ratio",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "水洗化人口比率からし尿処理人口比率を引いた差",
+  "unit": "ポイント",
+  "year": "2021"
+}

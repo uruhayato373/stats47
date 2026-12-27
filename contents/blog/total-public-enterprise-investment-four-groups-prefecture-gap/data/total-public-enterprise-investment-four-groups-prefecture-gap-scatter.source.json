@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "total-public-enterprise-investment",
+  "yKey": "own-source-revenue-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/total-public-enterprise-investment/values.json × r2:app/ranking/own-source-revenue-municipal/values.json",
+  "label": "公営企業総投資額と自主財源額",
+  "pearsonR": 0.9188339370593733,
+  "axes": {
+    "x": {
+      "metricKey": "total-public-enterprise-investment",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "own-source-revenue-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

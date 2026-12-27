@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "stimulant-control-arrestees",
+  "year": "2023",
+  "unit": "人",
+  "label": "覚醒剤取締検挙人員",
+  "source": "r2:app/ranking/stimulant-control-arrestees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug stimulant-control-arrestees-peak-year-prefecture-gap --keys stimulant-control-arrestees --year 2023"
+}

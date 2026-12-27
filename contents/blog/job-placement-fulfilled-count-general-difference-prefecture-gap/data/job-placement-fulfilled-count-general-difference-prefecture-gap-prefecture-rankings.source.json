@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "job-placement-fulfilled-count-general",
+  "year": "2024",
+  "unit": "件",
+  "label": "充足数",
+  "source": "r2:app/ranking/job-placement-fulfilled-count-general/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug job-placement-fulfilled-count-general-difference-prefecture-gap --keys job-placement-fulfilled-count-general --year 2024"
+}

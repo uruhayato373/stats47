@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cut-flowers-consumption-expenditure",
+  "year": "2020",
+  "unit": "円",
+  "label": "切り花消費支出額",
+  "source": "r2:app/ranking/cut-flowers-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cut-flowers-consumption-expenditure-five-year-change-prefecture-gap --keys cut-flowers-consumption-expenditure --year 2020"
+}

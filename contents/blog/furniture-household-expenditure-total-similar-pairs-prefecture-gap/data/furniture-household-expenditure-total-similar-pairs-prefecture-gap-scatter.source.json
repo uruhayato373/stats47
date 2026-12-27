@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "furniture-household-expenditure-total",
+  "yKey": "household-durables-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/furniture-household-expenditure-total/values.json × r2:app/ranking/household-durables-group-consumption-expenditure/values.json",
+  "label": "家具・家事用品費と家庭用耐久財への支出",
+  "pearsonR": 0.8805330267454311,
+  "axes": {
+    "x": {
+      "metricKey": "furniture-household-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "household-durables-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

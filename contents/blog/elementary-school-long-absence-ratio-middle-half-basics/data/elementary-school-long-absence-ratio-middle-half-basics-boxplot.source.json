@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "児童千対"
+    },
+    {
+      "rankingKey": "elementary-school-long-absence-ratio-over-30days-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "児童千対"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "中央50%の幅の比較",
+  "unit": "児童千対",
+  "year": "2023"
+}

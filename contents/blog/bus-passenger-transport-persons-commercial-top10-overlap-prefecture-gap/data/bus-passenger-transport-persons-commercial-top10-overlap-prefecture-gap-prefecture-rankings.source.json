@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bus-passenger-transport-persons-commercial",
+  "year": "2023",
+  "unit": "千人",
+  "label": "旅客輸送人員（営業用・バス）",
+  "source": "r2:app/ranking/bus-passenger-transport-persons-commercial/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bus-passenger-transport-persons-commercial-top10-overlap-prefecture-gap --keys bus-passenger-transport-persons-commercial --year 2023"
+}

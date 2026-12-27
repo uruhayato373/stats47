@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-weight-gain-10kg-rate",
+  "yKey": "health-checkup-bmi-25-plus-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-weight-gain-10kg-rate/values.json × r2:app/ranking/health-checkup-bmi-25-plus-rate/values.json",
+  "label": "20歳の時から体重が10kg以上増えた人の割合とBMIが25以上の人の割合",
+  "pearsonR": 0.8084454513749665,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-weight-gain-10kg-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-bmi-25-plus-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

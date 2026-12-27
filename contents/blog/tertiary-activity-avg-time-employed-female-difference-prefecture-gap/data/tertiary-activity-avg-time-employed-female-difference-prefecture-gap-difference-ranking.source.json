@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "tertiary-activity-avg-time-employed-female",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    },
+    {
+      "rankingKey": "tertiary-activity-avg-time-employed-male",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    }
+  ],
+  "formula": "A − B",
+  "label": "3次活動の平均時間（女性・有業者）から3次活動の平均時間（男性・有業者）を引いた差",
+  "unit": "分",
+  "year": "2021"
+}

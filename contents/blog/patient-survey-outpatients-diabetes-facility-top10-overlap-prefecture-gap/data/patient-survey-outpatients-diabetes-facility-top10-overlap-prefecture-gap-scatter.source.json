@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "patient-survey-outpatients-diabetes-facility-location",
+  "yKey": "patient-survey-outpatients-total-patient-residence",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "千人 × 千人",
+  "source": "r2:app/ranking/patient-survey-outpatients-diabetes-facility-location/values.json × r2:app/ranking/patient-survey-outpatients-total-patient-residence/values.json",
+  "label": "医療施設推計外来患者数（糖尿病・施設所在地）と医療施設推計外来患者数（患者住所地）",
+  "pearsonR": 0.9831376618283846,
+  "axes": {
+    "x": {
+      "metricKey": "patient-survey-outpatients-diabetes-facility-location",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "patient-survey-outpatients-total-patient-residence",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

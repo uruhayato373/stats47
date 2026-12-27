@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "annual-precipitation",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍｍ"
+    },
+    {
+      "rankingKey": "annual-precipitation",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍｍ"
+    },
+    {
+      "rankingKey": "annual-precipitation-days",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "日"
+    },
+    {
+      "rankingKey": "annual-precipitation-days",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "日"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "年間降水量の増減と年間降水日数の増減",
+  "pearsonR": 0.32144025991965514,
+  "axes": {
+    "x": {
+      "year": "2024年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2024年",
+      "proof": "manifest"
+    }
+  }
+}

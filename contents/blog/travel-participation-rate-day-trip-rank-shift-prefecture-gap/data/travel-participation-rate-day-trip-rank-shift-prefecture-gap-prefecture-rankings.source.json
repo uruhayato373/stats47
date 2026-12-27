@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "travel-participation-rate-day-trip",
+  "year": "2021",
+  "unit": "％",
+  "label": "行楽（日帰り）の行動者率",
+  "source": "r2:app/ranking/travel-participation-rate-day-trip/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug travel-participation-rate-day-trip-rank-shift-prefecture-gap --keys travel-participation-rate-day-trip --year 2021"
+}

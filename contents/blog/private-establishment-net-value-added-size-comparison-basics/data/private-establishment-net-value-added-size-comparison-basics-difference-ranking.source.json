@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "private-establishment-net-value-added",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系（経済センサス‐活動調査）",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "wholesale-retail-private-net-value-added",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "民営事業所の純付加価値額から業種別の純付加価値額を引いた差",
+  "unit": "百万円",
+  "year": "2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "resident-foreigner-south-america",
+  "year": "2024",
+  "unit": "人",
+  "label": "在留外国人数（南アメリカ）",
+  "source": "r2:app/ranking/resident-foreigner-south-america/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug resident-foreigner-north-america-four-groups-prefecture-gap --keys resident-foreigner-south-america --year 2024"
+}

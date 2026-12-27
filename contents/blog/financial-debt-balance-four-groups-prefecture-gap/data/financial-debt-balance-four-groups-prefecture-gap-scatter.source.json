@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "financial-debt-balance",
+  "yKey": "financial-assets-balance-savings-balance-multi-person-households",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/financial-debt-balance/values.json × r2:app/ranking/financial-assets-balance-savings-balance-multi-person-households/values.json",
+  "label": "金融負債残高と金融資産残高",
+  "pearsonR": 0.6408059615072598,
+  "axes": {
+    "x": {
+      "metricKey": "financial-debt-balance",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "financial-assets-balance-savings-balance-multi-person-households",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

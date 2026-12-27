@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-tea-leaves-consumption-expenditure",
+  "yKey": "other-tea-leaves-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/other-tea-leaves-consumption-expenditure/values.json × r2:app/ranking/other-tea-leaves-consumption-quantity/values.json",
+  "label": "他の茶葉への支出と他の茶葉消費量",
+  "pearsonR": 0.30618176174852096,
+  "axes": {
+    "x": {
+      "metricKey": "other-tea-leaves-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-tea-leaves-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

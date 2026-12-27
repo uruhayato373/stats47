@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "personal-services-entertainment-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数",
+  "source": "r2:app/ranking/personal-services-entertainment-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug personal-services-entertainment-private-rank-shift-prefecture-gap --keys personal-services-entertainment-private-employees --year 2021"
+}

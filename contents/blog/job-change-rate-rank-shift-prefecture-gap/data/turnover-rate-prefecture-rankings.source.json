@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "turnover-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "離職率",
+  "source": "r2:app/ranking/turnover-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug job-change-rate-rank-shift-prefecture-gap --keys turnover-rate --year 2022"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-person-household-old-population-ratio",
+  "year": "2025",
+  "unit": "％",
+  "label": "65歳以上世帯員の単独世帯の割合",
+  "source": "r2:app/ranking/single-person-household-old-population-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-person-household-old-population-ratio-four-groups-prefecture-gap --keys single-person-household-old-population-ratio --year 2025"
+}

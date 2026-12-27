@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "jam-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "ジャム消費量",
+  "source": "r2:app/ranking/jam-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug jam-consumption-quantity-top10-overlap-prefecture-gap --keys jam-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "postal-savings-balance",
+  "year": "2024",
+  "unit": "億円",
+  "label": "郵便貯金残高",
+  "source": "r2:app/ranking/postal-savings-balance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug postal-savings-balance-four-groups-prefecture-gap --keys postal-savings-balance --year 2024"
+}

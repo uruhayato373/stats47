@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tuna-consumption-quantity",
+  "yKey": "tuna-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/tuna-consumption-quantity/values.json × r2:app/ranking/tuna-consumption-expenditure/values.json",
+  "label": "まぐろ消費量とまぐろへの支出",
+  "pearsonR": 0.9567539668969062,
+  "axes": {
+    "x": {
+      "metricKey": "tuna-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tuna-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

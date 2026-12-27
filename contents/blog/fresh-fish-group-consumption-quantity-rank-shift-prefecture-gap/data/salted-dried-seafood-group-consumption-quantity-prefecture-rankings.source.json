@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "salted-dried-seafood-group-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "塩干魚介消費量",
+  "source": "r2:app/ranking/salted-dried-seafood-group-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fresh-fish-group-consumption-quantity-rank-shift-prefecture-gap --keys salted-dried-seafood-group-consumption-quantity --year 2025"
+}

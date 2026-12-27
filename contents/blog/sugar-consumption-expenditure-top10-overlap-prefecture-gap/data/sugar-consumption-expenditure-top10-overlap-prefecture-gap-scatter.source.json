@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sugar-consumption-expenditure",
+  "yKey": "sugar-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/sugar-consumption-expenditure/values.json × r2:app/ranking/sugar-consumption-quantity/values.json",
+  "label": "砂糖への支出と砂糖消費量",
+  "pearsonR": 0.8588258100196872,
+  "axes": {
+    "x": {
+      "metricKey": "sugar-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sugar-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fish-canned-consumption-expenditure",
+  "yKey": "fresh-seafood-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/fish-canned-consumption-expenditure/values.json × r2:app/ranking/fresh-seafood-group-consumption-expenditure/values.json",
+  "label": "魚介の缶詰への支出と生鮮魚介への支出",
+  "pearsonR": -0.3065441327208866,
+  "axes": {
+    "x": {
+      "metricKey": "fish-canned-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fresh-seafood-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

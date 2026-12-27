@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-elementary-school-consumption-expenditure",
+  "yKey": "school-lunch-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/public-elementary-school-consumption-expenditure/values.json × r2:app/ranking/school-lunch-consumption-expenditure/values.json",
+  "label": "国公立小学校への支出と学校給食への支出",
+  "pearsonR": 0.5216103634402611,
+  "axes": {
+    "x": {
+      "metricKey": "public-elementary-school-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "school-lunch-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

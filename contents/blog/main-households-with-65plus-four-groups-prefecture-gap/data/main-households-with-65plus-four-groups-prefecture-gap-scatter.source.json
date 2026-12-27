@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "main-households-with-65plus",
+  "yKey": "autolock-apartment-main-households",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/main-households-with-65plus/values.json × r2:app/ranking/autolock-apartment-main-households/values.json",
+  "label": "65歳以上の世帯員のいる主世帯数とオートロック式共同住宅に住む世帯数",
+  "pearsonR": 0.9134030106356245,
+  "axes": {
+    "x": {
+      "metricKey": "main-households-with-65plus",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "autolock-apartment-main-households",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

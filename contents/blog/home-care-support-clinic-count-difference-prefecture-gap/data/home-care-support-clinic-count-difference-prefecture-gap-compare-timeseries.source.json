@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "home-care-support-clinic-count",
+      "year": "2023",
+      "sourceName": "医療施設調査",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "home-visit-medical-clinic-count",
+      "year": "2023",
+      "sourceName": "医療施設調査",
+      "unit": "施設"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "在宅療養支援診療所数と訪問診療をする診療所数",
+  "unit": "施設",
+  "year": "2023"
+}

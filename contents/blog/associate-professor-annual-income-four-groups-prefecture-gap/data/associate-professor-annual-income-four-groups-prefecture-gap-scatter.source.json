@@ -1,0 +1,29 @@
+{
+  "kind": "scatter",
+  "xKey": "associate-professor-annual-income",
+  "yKey": "high-school-teacher-annual-income",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/associate-professor-annual-income/values.json × r2:app/ranking/high-school-teacher-annual-income/values.json",
+  "displaySources": [
+    {
+      "label": "賃金構造基本統計調査"
+    }
+  ],
+  "label": "大学准教授の平均年収と高等学校教員の平均年収",
+  "pearsonR": 0.541184551487041,
+  "axes": {
+    "x": {
+      "metricKey": "associate-professor-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-teacher-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employment-insurance-basic-allowance-amount",
+      "year": "2009",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "employment-insurance-basic-allowance-amount",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "(2023 − 2009) ÷ 2009 × 100",
+  "label": "雇用保険基本手当支給額の増減率",
+  "unit": "％",
+  "year": "2023"
+}

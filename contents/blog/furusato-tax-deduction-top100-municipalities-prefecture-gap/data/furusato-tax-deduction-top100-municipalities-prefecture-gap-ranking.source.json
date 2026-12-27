@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "furusato-tax-deduction-city",
+      "year": "2026",
+      "sourceName": "総務省 ふるさと納税に関する現況調査（令和8年度実施）",
+      "unit": "円"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "ふるさと納税の住民税控除額",
+  "unit": "円",
+  "year": "2026"
+}

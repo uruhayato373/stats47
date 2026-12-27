@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "regional-perinatal-center-count",
+  "year": "2026",
+  "unit": "施設",
+  "label": "地域周産期母子医療センター数",
+  "source": "r2:app/ranking/regional-perinatal-center-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug regional-perinatal-center-count-size-comparison-prefecture-gap --keys regional-perinatal-center-count --year 2026"
+}

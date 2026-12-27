@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "roundwood-production-volume",
+      "year": "2024",
+      "sourceName": "農林水産省「令和6年木材需給報告書」",
+      "unit": "千ｍ3"
+    },
+    {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "year": "2024",
+      "sourceName": "農林水産省「令和6年木材需給報告書」",
+      "unit": "千ｍ3"
+    }
+  ],
+  "formula": "A − B",
+  "label": "素材生産量からすぎの素材生産量を引いた差",
+  "unit": "千ｍ3",
+  "year": "2024"
+}

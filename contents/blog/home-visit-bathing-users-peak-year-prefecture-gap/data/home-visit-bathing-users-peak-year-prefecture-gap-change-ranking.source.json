@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "home-visit-bathing-users",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "home-visit-bathing-users",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2021 − 2000) ÷ 2000 × 100",
+  "label": "訪問入浴介護利用者数の増減率",
+  "unit": "％",
+  "year": "2021"
+}

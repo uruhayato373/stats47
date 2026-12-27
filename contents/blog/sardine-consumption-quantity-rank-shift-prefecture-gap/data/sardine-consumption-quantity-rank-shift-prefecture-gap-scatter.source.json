@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sardine-consumption-quantity",
+  "yKey": "sardine-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/sardine-consumption-quantity/values.json × r2:app/ranking/sardine-consumption-expenditure/values.json",
+  "label": "いわし消費量といわしへの支出",
+  "pearsonR": 0.9181829451353737,
+  "axes": {
+    "x": {
+      "metricKey": "sardine-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sardine-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

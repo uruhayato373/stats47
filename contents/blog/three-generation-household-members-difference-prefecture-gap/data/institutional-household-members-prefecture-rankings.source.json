@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "institutional-household-members",
+  "year": "2020",
+  "unit": "人",
+  "label": "施設等の世帯人員数",
+  "source": "r2:app/ranking/institutional-household-members/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug three-generation-household-members-difference-prefecture-gap --keys institutional-household-members --year 2020"
+}

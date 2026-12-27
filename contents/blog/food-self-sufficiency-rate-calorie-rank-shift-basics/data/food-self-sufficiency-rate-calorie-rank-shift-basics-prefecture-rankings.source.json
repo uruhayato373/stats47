@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "food-self-sufficiency-rate-calorie",
+  "year": "2024",
+  "unit": "％",
+  "label": "食料自給率（カロリーベース）",
+  "source": "r2:app/ranking/food-self-sufficiency-rate-calorie/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug food-self-sufficiency-rate-calorie-rank-shift-basics --keys food-self-sufficiency-rate-calorie --year 2024"
+}

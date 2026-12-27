@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "outpatients-per-fulltime-physician-per-day",
+  "year": "2023",
+  "unit": "人",
+  "label": "一般病院外来患者数",
+  "source": "r2:app/ranking/outpatients-per-fulltime-physician-per-day/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug outpatients-per-fulltime-physician-per-day-four-groups-prefecture-gap --keys outpatients-per-fulltime-physician-per-day --year 2023"
+}

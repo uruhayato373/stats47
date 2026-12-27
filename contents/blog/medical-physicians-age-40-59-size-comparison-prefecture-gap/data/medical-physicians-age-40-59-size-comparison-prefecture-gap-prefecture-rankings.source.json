@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "medical-physicians-age-40-59",
+  "year": "2024",
+  "unit": "人",
+  "label": "40〜59歳の医療施設従事医師数",
+  "source": "r2:app/ranking/medical-physicians-age-40-59/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-physicians-age-40-59-size-comparison-prefecture-gap --keys medical-physicians-age-40-59 --year 2024"
+}

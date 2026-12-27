@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-pension-payment-rate",
+  "year": "2022",
+  "unit": "%",
+  "label": "国民年金保険料納付率",
+  "source": "r2:app/ranking/national-pension-payment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-pension-payment-rate-rank-shift-prefecture-gap --keys national-pension-payment-rate --year 2022"
+}

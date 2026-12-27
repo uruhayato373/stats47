@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "agriculture-forestry-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数（民営・農業、林業）",
+  "source": "r2:app/ranking/agriculture-forestry-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-employees-size-30-49-four-groups-prefecture-gap --keys agriculture-forestry-private-employees --year 2021"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "psychiatric-outpatients-per-fulltime-physician-per-day",
+  "yKey": "psychiatric-hospital-avg-length-of-stay",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 日",
+  "source": "r2:app/ranking/psychiatric-outpatients-per-fulltime-physician-per-day/values.json × r2:app/ranking/psychiatric-hospital-avg-length-of-stay/values.json",
+  "label": "精神科病院外来患者数と精神科病院平均在院日数",
+  "pearsonR": -0.02410016207564686,
+  "axes": {
+    "x": {
+      "metricKey": "psychiatric-outpatients-per-fulltime-physician-per-day",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "psychiatric-hospital-avg-length-of-stay",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

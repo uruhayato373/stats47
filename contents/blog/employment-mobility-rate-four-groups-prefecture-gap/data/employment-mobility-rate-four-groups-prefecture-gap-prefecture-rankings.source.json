@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-mobility-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "就業異動率",
+  "source": "r2:app/ranking/employment-mobility-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-mobility-rate-four-groups-prefecture-gap --keys employment-mobility-rate --year 2022"
+}

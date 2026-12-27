@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "after-school-club-registered-children",
+  "year": "2025",
+  "unit": "人",
+  "label": "放課後児童クラブの登録児童数",
+  "source": "r2:app/ranking/after-school-club-registered-children/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug after-school-club-registered-children-four-groups-prefecture-gap --keys after-school-club-registered-children --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "psychiatric-hospital-count",
+  "year": "2023",
+  "unit": "施設",
+  "label": "精神科病院数",
+  "source": "r2:app/ranking/psychiatric-hospital-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug psychiatric-hospital-count-similar-pairs-prefecture-gap --keys psychiatric-hospital-count --year 2023"
+}

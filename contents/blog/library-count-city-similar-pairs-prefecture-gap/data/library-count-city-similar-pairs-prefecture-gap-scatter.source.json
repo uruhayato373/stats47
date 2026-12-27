@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "library-count-city",
+  "yKey": "library-books",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "館 × 冊",
+  "source": "r2:app/ranking/library-count-city/values.json × r2:app/ranking/library-books/values.json",
+  "label": "図書館数と図書館蔵書数",
+  "pearsonR": 0.9572763997567517,
+  "axes": {
+    "x": {
+      "metricKey": "library-count-city",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-books",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

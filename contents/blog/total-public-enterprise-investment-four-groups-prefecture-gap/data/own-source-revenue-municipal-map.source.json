@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "own-source-revenue-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "自主財源額",
+  "source": "r2:app/ranking/own-source-revenue-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-public-enterprise-investment-four-groups-prefecture-gap --keys own-source-revenue-municipal --year 2022"
+}

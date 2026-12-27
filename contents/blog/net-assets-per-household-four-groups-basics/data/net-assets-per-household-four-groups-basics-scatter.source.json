@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "net-assets-per-household",
+  "yKey": "housing-land-debt-per-household",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/net-assets-per-household/values.json × r2:app/ranking/housing-land-debt-per-household/values.json",
+  "label": "純資産額と住宅・土地のための負債残高",
+  "pearsonR": 0.5901978976780313,
+  "axes": {
+    "x": {
+      "metricKey": "net-assets-per-household",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "housing-land-debt-per-household",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

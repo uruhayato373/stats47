@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-tax-collected",
+  "yKey": "local-allocation-tax-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "百万円 × 千円",
+  "source": "r2:app/ranking/national-tax-collected/values.json × r2:app/ranking/local-allocation-tax-prefecture/values.json",
+  "label": "国税収納済額と地方交付税",
+  "pearsonR": -0.2789990197867819,
+  "axes": {
+    "x": {
+      "metricKey": "national-tax-collected",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "local-allocation-tax-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

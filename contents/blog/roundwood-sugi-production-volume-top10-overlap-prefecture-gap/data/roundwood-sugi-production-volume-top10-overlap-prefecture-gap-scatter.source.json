@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "roundwood-sugi-production-volume",
+  "yKey": "roundwood-hinoki-production-volume",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "千ｍ3 × 千ｍ3",
+  "source": "r2:app/ranking/roundwood-sugi-production-volume/values.json × r2:app/ranking/roundwood-hinoki-production-volume/values.json",
+  "label": "すぎの素材生産量とひのきの素材生産量",
+  "pearsonR": 0.3005744193820225,
+  "axes": {
+    "x": {
+      "metricKey": "roundwood-sugi-production-volume",
+      "year": "2024年（確報）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "roundwood-hinoki-production-volume",
+      "year": "2024年（確報）",
+      "proof": "values"
+    }
+  }
+}

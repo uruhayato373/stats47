@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "consumption-expenditure-worker-households-kakei",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "employment-income-worker-households-kakei",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "消費支出と勤め先収入",
+  "unit": "円",
+  "year": "2025"
+}

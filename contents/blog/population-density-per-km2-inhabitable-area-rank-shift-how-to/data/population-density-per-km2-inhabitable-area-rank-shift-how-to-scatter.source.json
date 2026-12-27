@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "population-density-per-km2-inhabitable-area",
+  "yKey": "population-density-per-km2-total-area",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/population-density-per-km2-inhabitable-area/values.json × r2:app/ranking/population-density-per-km2-total-area/values.json",
+  "label": "可住地面積1km²当たり人口密度と総面積1km²当たり人口密度",
+  "pearsonR": 0.9888724328049405,
+  "axes": {
+    "x": {
+      "metricKey": "population-density-per-km2-inhabitable-area",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-density-per-km2-total-area",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

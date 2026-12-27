@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "minimum-wage-by-region",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "minimum-wage-by-region",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "地域別最低賃金の増減",
+  "unit": "円",
+  "year": "2024"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hospital-bed-count-city",
+  "yKey": "hospital-bed-count-public-medical-institutions",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "床 × 床",
+  "source": "r2:app/ranking/hospital-bed-count-city/values.json × r2:app/ranking/hospital-bed-count-public-medical-institutions/values.json",
+  "label": "病院病床数（市区町村）と病院病床数（公立医療機関）",
+  "pearsonR": 0.8987825169185483,
+  "axes": {
+    "x": {
+      "metricKey": "hospital-bed-count-city",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hospital-bed-count-public-medical-institutions",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

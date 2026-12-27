@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "womens-socks-consumption-quantity",
+  "yKey": "womens-socks-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "足 × 円",
+  "source": "r2:app/ranking/womens-socks-consumption-quantity/values.json × r2:app/ranking/womens-socks-consumption-expenditure/values.json",
+  "label": "婦人用ソックス購入数量と婦人用ソックスへの支出",
+  "pearsonR": 0.8083358877034404,
+  "axes": {
+    "x": {
+      "metricKey": "womens-socks-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "womens-socks-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

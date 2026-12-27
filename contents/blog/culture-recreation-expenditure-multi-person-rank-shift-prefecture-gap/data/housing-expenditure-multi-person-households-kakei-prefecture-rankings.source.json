@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "housing-expenditure-multi-person-households-kakei",
+  "year": "2025",
+  "unit": "円",
+  "label": "住居費",
+  "source": "r2:app/ranking/housing-expenditure-multi-person-households-kakei/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug culture-recreation-expenditure-multi-person-rank-shift-prefecture-gap --keys housing-expenditure-multi-person-households-kakei --year 2025"
+}

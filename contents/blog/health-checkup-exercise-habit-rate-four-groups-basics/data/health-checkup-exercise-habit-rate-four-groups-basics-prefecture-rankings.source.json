@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-exercise-habit-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "1回30分以上の運動を週2日以上続けている人の割合",
+  "source": "r2:app/ranking/health-checkup-exercise-habit-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-exercise-habit-rate-four-groups-basics --keys health-checkup-exercise-habit-rate --year 2023"
+}

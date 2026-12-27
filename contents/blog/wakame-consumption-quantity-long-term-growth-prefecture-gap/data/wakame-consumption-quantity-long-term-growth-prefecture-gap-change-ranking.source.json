@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "wakame-consumption-quantity",
+      "year": "2007",
+      "sourceName": "家計調査",
+      "unit": "g"
+    },
+    {
+      "rankingKey": "wakame-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "g"
+    }
+  ],
+  "formula": "(2025 − 2007) ÷ 2007 × 100",
+  "label": "わかめ消費量の増減率",
+  "unit": "％",
+  "year": "2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inbound-visitors-by-destination",
+  "year": "2025",
+  "unit": "万人",
+  "label": "訪日外国人の都道府県別訪問者数",
+  "source": "r2:app/ranking/inbound-visitors-by-destination/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inbound-visit-sample-by-destination-rank-shift-basics --keys inbound-visitors-by-destination --year 2025"
+}

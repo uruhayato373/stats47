@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "resident-foreigner-korea",
+  "year": "2024",
+  "unit": "人",
+  "label": "在留外国人数（韓国）",
+  "source": "r2:app/ranking/resident-foreigner-korea/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug resident-foreigner-korea-similar-pairs-prefecture-gap --keys resident-foreigner-korea --year 2024"
+}

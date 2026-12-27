@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "orange-consumption-expenditure",
+  "yKey": "microwave-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 台",
+  "source": "r2:app/ranking/orange-consumption-expenditure/values.json × r2:app/ranking/microwave-consumption-quantity/values.json",
+  "label": "オレンジへの支出と電子レンジ購入数量",
+  "pearsonR": -0.23309957132248252,
+  "axes": {
+    "x": {
+      "metricKey": "orange-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "microwave-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

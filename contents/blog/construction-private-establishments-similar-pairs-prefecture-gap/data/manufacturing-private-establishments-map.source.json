@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manufacturing-private-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "事業所数（民営・製造業）",
+  "source": "r2:app/ranking/manufacturing-private-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug construction-private-establishments-similar-pairs-prefecture-gap --keys manufacturing-private-establishments --year 2021"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "persimmon-consumption-expenditure",
+  "yKey": "persimmon-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/persimmon-consumption-expenditure/values.json × r2:app/ranking/persimmon-consumption-quantity/values.json",
+  "label": "柿への支出と柿消費量",
+  "pearsonR": 0.9094389616312032,
+  "axes": {
+    "x": {
+      "metricKey": "persimmon-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "persimmon-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

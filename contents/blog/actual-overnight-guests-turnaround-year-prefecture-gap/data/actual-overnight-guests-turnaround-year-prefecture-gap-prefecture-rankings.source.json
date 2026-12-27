@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "actual-overnight-guests",
+  "year": "2024",
+  "unit": "人",
+  "label": "実宿泊者数",
+  "source": "r2:app/ranking/actual-overnight-guests/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug actual-overnight-guests-turnaround-year-prefecture-gap --keys actual-overnight-guests --year 2024"
+}

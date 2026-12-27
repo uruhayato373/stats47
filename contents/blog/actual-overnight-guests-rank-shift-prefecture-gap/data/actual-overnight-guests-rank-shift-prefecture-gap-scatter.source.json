@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "actual-overnight-guests",
+  "yKey": "total-overnight-guests-foreign",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人泊",
+  "source": "r2:app/ranking/actual-overnight-guests/values.json × r2:app/ranking/total-overnight-guests-foreign/values.json",
+  "label": "実宿泊者数と外国人延べ宿泊者数",
+  "pearsonR": 0.9114298271886309,
+  "axes": {
+    "x": {
+      "metricKey": "actual-overnight-guests",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-overnight-guests-foreign",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

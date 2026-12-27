@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "social-welfare-expense-municipal",
+  "yKey": "fire-service-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/social-welfare-expense-municipal/values.json × r2:app/ranking/fire-service-expense-municipal/values.json",
+  "label": "社会福祉費と消防費",
+  "pearsonR": 0.829809890317938,
+  "axes": {
+    "x": {
+      "metricKey": "social-welfare-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-service-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

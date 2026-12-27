@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "care-home-yogo-count",
+  "yKey": "care-home-yogo-residents",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "所 × 人",
+  "source": "r2:app/ranking/care-home-yogo-count/values.json × r2:app/ranking/care-home-yogo-residents/values.json",
+  "label": "養護老人ホーム数と養護老人ホーム在所者数",
+  "pearsonR": 0.9406590721337541,
+  "axes": {
+    "x": {
+      "metricKey": "care-home-yogo-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "care-home-yogo-residents",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

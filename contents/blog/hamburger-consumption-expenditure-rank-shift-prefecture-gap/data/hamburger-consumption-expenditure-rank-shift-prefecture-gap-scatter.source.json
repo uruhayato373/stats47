@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hamburger-consumption-expenditure",
+  "yKey": "dining-out-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/hamburger-consumption-expenditure/values.json × r2:app/ranking/dining-out-consumption-expenditure/values.json",
+  "label": "ハンバーガーへの支出と外食への支出",
+  "pearsonR": 0.45490098842856574,
+  "axes": {
+    "x": {
+      "metricKey": "hamburger-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dining-out-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

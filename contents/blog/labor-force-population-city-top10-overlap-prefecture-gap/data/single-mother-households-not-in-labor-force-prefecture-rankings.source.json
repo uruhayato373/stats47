@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-mother-households-not-in-labor-force",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "母子世帯・非労働力人口",
+  "source": "r2:app/ranking/single-mother-households-not-in-labor-force/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug labor-force-population-city-top10-overlap-prefecture-gap --keys single-mother-households-not-in-labor-force --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "beef-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "牛肉消費量",
+  "source": "r2:app/ranking/beef-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug saury-consumption-quantity-four-groups-prefecture-gap --keys beef-consumption-quantity --year 2025"
+}

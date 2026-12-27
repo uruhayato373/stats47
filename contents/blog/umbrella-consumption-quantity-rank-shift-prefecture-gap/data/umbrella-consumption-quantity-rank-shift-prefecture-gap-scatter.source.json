@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "umbrella-consumption-quantity",
+  "yKey": "umbrella-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "本 × 円",
+  "source": "r2:app/ranking/umbrella-consumption-quantity/values.json × r2:app/ranking/umbrella-consumption-expenditure/values.json",
+  "label": "傘購入数量と傘への支出",
+  "pearsonR": 0.786549445341407,
+  "axes": {
+    "x": {
+      "metricKey": "umbrella-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "umbrella-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

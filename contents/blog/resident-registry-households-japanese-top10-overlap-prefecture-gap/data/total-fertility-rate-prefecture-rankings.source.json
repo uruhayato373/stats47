@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-fertility-rate",
+  "year": "2024",
+  "unit": "",
+  "label": "合計特殊出生率",
+  "source": "r2:app/ranking/total-fertility-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug resident-registry-households-japanese-top10-overlap-prefecture-gap --keys total-fertility-rate --year 2024"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "population-aged-10-13-male",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "population-aged-10-13-male",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "label": "10～13歳人口の増減",
+  "unit": "人",
+  "year": "2025"
+}

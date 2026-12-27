@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-survey-transport-communication-expenditure",
+  "yKey": "household-survey-food-expenditure",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/household-survey-transport-communication-expenditure/values.json × r2:app/ranking/household-survey-food-expenditure/values.json",
+  "label": "交通・通信支出と食料支出",
+  "pearsonR": 0.22012798817406193,
+  "axes": {
+    "x": {
+      "metricKey": "household-survey-transport-communication-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "household-survey-food-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

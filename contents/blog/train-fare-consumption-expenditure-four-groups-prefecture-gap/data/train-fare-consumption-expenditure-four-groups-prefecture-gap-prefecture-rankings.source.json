@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "train-fare-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "鉄道運賃消費支出額",
+  "source": "r2:app/ranking/train-fare-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug train-fare-consumption-expenditure-four-groups-prefecture-gap --keys train-fare-consumption-expenditure --year 2025"
+}

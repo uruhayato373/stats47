@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nursery-children-per-nursery-teacher",
+  "yKey": "nursery-count-per-100k-0-5",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 所",
+  "source": "r2:app/ranking/nursery-children-per-nursery-teacher/values.json × r2:app/ranking/nursery-count-per-100k-0-5/values.json",
+  "label": "保育所等在所児数と保育所等数",
+  "pearsonR": 0.13727035465148799,
+  "axes": {
+    "x": {
+      "metricKey": "nursery-children-per-nursery-teacher",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursery-count-per-100k-0-5",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "actual-expenditure-worker-households",
+  "year": "2024",
+  "unit": "円",
+  "label": "実支出",
+  "source": "r2:app/ranking/actual-expenditure-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug actual-expenditure-worker-households-difference-prefecture-gap --keys actual-expenditure-worker-households --year 2024"
+}

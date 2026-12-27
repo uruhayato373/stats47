@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "after-school-club-waiting-children",
+  "year": "2025",
+  "unit": "人",
+  "label": "放課後児童クラブの待機児童数（総数）",
+  "source": "r2:app/ranking/after-school-club-waiting-children/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug after-school-club-waiting-children-rank-shift-prefecture-gap --keys after-school-club-waiting-children --year 2025"
+}

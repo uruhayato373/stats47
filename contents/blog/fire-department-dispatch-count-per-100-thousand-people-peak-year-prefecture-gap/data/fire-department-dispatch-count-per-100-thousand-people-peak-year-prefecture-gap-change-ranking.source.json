@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "fire-department-dispatch-count-per-100-thousand-people",
+      "year": "1981",
+      "sourceName": "社会・人口統計体系",
+      "unit": "回"
+    },
+    {
+      "rankingKey": "fire-department-dispatch-count-per-100-thousand-people",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "回"
+    }
+  ],
+  "formula": "(2021 − 1981) ÷ 1981 × 100",
+  "label": "消防機関出動回数の増減率",
+  "unit": "％",
+  "year": "2021"
+}

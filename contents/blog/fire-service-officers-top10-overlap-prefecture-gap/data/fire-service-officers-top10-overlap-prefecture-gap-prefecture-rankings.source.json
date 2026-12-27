@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-service-officers",
+  "year": "2022",
+  "unit": "人",
+  "label": "消防吏員数（総数）",
+  "source": "r2:app/ranking/fire-service-officers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-service-officers-top10-overlap-prefecture-gap --keys fire-service-officers --year 2022"
+}

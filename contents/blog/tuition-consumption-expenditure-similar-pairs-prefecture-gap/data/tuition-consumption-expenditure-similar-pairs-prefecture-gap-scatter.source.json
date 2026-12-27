@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tuition-consumption-expenditure",
+  "yKey": "education-expenditure-total",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/tuition-consumption-expenditure/values.json × r2:app/ranking/education-expenditure-total/values.json",
+  "label": "授業料等への支出と教育費",
+  "pearsonR": 0.973736300489504,
+  "axes": {
+    "x": {
+      "metricKey": "tuition-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "education-expenditure-total",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-hall-count-city",
+  "year": "2021",
+  "unit": "館",
+  "label": "公民館数",
+  "source": "r2:app/ranking/public-hall-count-city/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-hall-count-city-rank-shift-prefecture-gap --keys public-hall-count-city --year 2021"
+}

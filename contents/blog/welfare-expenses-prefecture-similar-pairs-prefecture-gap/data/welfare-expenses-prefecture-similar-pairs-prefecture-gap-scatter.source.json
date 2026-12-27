@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "welfare-expenses-prefecture",
+  "yKey": "public-bond-expenses-purpose-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/welfare-expenses-prefecture/values.json × r2:app/ranking/public-bond-expenses-purpose-prefecture/values.json",
+  "label": "民生費と公債費",
+  "pearsonR": 0.8633281522725396,
+  "axes": {
+    "x": {
+      "metricKey": "welfare-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-bond-expenses-purpose-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

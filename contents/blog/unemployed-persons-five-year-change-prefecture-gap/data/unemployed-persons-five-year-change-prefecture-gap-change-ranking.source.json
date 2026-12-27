@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "unemployed-persons",
+      "year": "2015",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "unemployed-persons",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2020 − 2015",
+  "label": "完全失業者数の増減",
+  "unit": "人",
+  "year": "2020"
+}

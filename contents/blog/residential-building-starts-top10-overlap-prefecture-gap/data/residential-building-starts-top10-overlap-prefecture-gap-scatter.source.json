@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "residential-building-starts",
+  "yKey": "number-of-constructed-buildings",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "棟 × 棟",
+  "source": "r2:app/ranking/residential-building-starts/values.json × r2:app/ranking/number-of-constructed-buildings/values.json",
+  "label": "着工居住用建築物数と着工建築物数",
+  "pearsonR": 0.9986634078244494,
+  "axes": {
+    "x": {
+      "metricKey": "residential-building-starts",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "number-of-constructed-buildings",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "night-soil-treatment-volume",
+  "year": "2022",
+  "unit": "kl",
+  "label": "し尿処理量",
+  "source": "r2:app/ranking/night-soil-treatment-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug night-soil-treatment-volume-rank-shift-prefecture-gap --keys night-soil-treatment-volume --year 2022"
+}

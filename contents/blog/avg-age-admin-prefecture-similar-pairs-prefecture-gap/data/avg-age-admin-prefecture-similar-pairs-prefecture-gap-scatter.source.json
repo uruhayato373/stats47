@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "avg-age-admin-prefecture",
+  "yKey": "avg-salary-admin-prefecture",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "歳 × 円",
+  "source": "r2:app/ranking/avg-age-admin-prefecture/values.json × r2:app/ranking/avg-salary-admin-prefecture/values.json",
+  "label": "一般行政職平均年齢と一般行政職平均給与月額",
+  "pearsonR": 0.019129185087458336,
+  "axes": {
+    "x": {
+      "metricKey": "avg-age-admin-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "avg-salary-admin-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

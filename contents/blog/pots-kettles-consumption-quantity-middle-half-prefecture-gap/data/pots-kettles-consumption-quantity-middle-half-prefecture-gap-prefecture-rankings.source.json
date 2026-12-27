@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pots-kettles-consumption-quantity",
+  "year": "2025",
+  "unit": "個",
+  "label": "鍋・やかん購入数量",
+  "source": "r2:app/ranking/pots-kettles-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pots-kettles-consumption-quantity-middle-half-prefecture-gap --keys pots-kettles-consumption-quantity --year 2025"
+}

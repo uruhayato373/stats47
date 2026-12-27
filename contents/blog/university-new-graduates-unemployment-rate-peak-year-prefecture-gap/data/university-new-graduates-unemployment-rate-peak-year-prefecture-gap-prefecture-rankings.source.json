@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "university-new-graduates-unemployment-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "大学新規卒業者の無業者率",
+  "source": "r2:app/ranking/university-new-graduates-unemployment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug university-new-graduates-unemployment-rate-peak-year-prefecture-gap --keys university-new-graduates-unemployment-rate --year 2023"
+}

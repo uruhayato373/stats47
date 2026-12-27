@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-revenue-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "歳入決算総額",
+  "source": "r2:app/ranking/total-revenue-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-revenue-prefecture-difference-how-to --keys total-revenue-prefecture --year 2022"
+}

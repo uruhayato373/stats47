@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "new-housing-construction-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "着工新設住宅比率",
+  "source": "r2:app/ranking/new-housing-construction-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug new-housing-starts-rank-shift-basics --keys new-housing-construction-ratio --year 2024"
+}

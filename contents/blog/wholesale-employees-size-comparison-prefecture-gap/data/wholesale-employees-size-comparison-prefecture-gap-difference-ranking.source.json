@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "wholesale-employees",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "retail-employees",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "卸売業従業者数から小売業従業者数を引いた差",
+  "unit": "人",
+  "year": "2021"
+}

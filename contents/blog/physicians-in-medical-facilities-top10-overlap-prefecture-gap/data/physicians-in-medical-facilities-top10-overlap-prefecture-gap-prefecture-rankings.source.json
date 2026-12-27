@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "physicians-in-medical-facilities",
+  "year": "2022",
+  "unit": "人",
+  "label": "医師数",
+  "source": "r2:app/ranking/physicians-in-medical-facilities/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug physicians-in-medical-facilities-top10-overlap-prefecture-gap --keys physicians-in-medical-facilities --year 2022"
+}

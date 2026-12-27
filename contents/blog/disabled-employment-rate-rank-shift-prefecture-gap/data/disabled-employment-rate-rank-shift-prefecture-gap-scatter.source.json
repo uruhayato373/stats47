@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "disabled-employment-rate",
+  "yKey": "disabled-job-placement-count",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "％ × 件",
+  "source": "r2:app/ranking/disabled-employment-rate/values.json × r2:app/ranking/disabled-job-placement-count/values.json",
+  "label": "障害者就職率と障害者就職件数",
+  "pearsonR": -0.6561813511556902,
+  "axes": {
+    "x": {
+      "metricKey": "disabled-employment-rate",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "disabled-job-placement-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employment-insurance-basic-benefit-average",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "employment-insurance-basic-benefit-average",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 10",
+  "unit": "万円",
+  "label": "雇用保険基本手当平均支給額",
+  "year": "2023"
+}

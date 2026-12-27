@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "population-age-75-79",
+  "yKey": "population-age-5-9",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/population-age-75-79/values.json × r2:app/ranking/population-age-5-9/values.json",
+  "label": "75～79歳人口と5～9歳人口",
+  "pearsonR": 0.9842562784417176,
+  "axes": {
+    "x": {
+      "metricKey": "population-age-75-79",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-age-5-9",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

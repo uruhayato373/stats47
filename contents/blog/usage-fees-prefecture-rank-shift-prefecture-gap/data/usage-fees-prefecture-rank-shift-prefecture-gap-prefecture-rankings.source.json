@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "usage-fees-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "使用料",
+  "source": "r2:app/ranking/usage-fees-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug usage-fees-prefecture-rank-shift-prefecture-gap --keys usage-fees-prefecture --year 2022"
+}

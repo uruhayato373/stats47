@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "psychiatric-hospital-count",
+  "yKey": "hospital-count-city",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/psychiatric-hospital-count/values.json × r2:app/ranking/hospital-count-city/values.json",
+  "label": "精神科病院数と病院数",
+  "pearsonR": 0.8858222300595684,
+  "axes": {
+    "x": {
+      "metricKey": "psychiatric-hospital-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hospital-count-city",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

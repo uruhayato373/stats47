@@ -1,0 +1,31 @@
+{
+  "kind": "scatter",
+  "xKey": "marine-fishery-catch",
+  "yKey": "marine-fishery-output-value",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "トン × 百万円",
+  "source": "r2:app/ranking/marine-fishery-catch/values.json × r2:app/ranking/marine-fishery-output-value/values.json",
+  "label": "海面漁業漁獲量と海面漁業産出額",
+  "pearsonR": 0.9872137486335075,
+  "excludedAreas": [
+    "山形県",
+    "茨城県",
+    "東京都"
+  ],
+  "exclusionReason": "原典に数値の掲載が無い都道府県",
+  "expectedPointCount": 44,
+  "axes": {
+    "x": {
+      "metricKey": "marine-fishery-catch",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "marine-fishery-output-value",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

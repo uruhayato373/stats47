@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "community-building-volunteer-participation-rate-10plus",
+      "year": "2021",
+      "sourceName": "社会生活基本調査",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "volunteer-activity-annual-participation-rate-15plus",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "まちづくり活動の年間行動者率とボランティア活動の年間行動者率",
+  "unit": "％",
+  "year": "2021"
+}

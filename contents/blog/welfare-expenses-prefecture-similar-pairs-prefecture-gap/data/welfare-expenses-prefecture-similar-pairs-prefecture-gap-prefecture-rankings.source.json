@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "民生費",
+  "source": "r2:app/ranking/welfare-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug welfare-expenses-prefecture-similar-pairs-prefecture-gap --keys welfare-expenses-prefecture --year 2022"
+}

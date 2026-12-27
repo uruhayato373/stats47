@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cocoa-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ココア・ココア飲料消費支出額",
+  "source": "r2:app/ranking/cocoa-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cocoa-consumption-expenditure-top10-overlap-prefecture-gap --keys cocoa-consumption-expenditure --year 2025"
+}

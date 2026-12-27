@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-assessment-junior-high-japanese-correct-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "中学生の国語平均正答率",
+  "source": "r2:app/ranking/national-assessment-junior-high-japanese-correct-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-assessment-junior-high-japanese-correct-rank-shift-basics --keys national-assessment-junior-high-japanese-correct-rate --year 2025"
+}

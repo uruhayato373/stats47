@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "juvenile-law-violators-guided",
+  "year": "2023",
+  "unit": "人",
+  "label": "触法少年補導人員",
+  "source": "r2:app/ranking/juvenile-law-violators-guided/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug juvenile-law-violators-guided-turnaround-year-prefecture-gap --keys juvenile-law-violators-guided --year 2023"
+}

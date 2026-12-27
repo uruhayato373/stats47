@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "voluntary-car-insurance-rate-vehicle",
+  "yKey": "auto-insurance-penetration-bodily-injury-actual",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/voluntary-car-insurance-rate-vehicle/values.json × r2:app/ranking/auto-insurance-penetration-bodily-injury-actual/values.json",
+  "label": "任意自動車保険普及率と自動車保険普及率",
+  "pearsonR": 0.8257810583054315,
+  "axes": {
+    "x": {
+      "metricKey": "voluntary-car-insurance-rate-vehicle",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "auto-insurance-penetration-bodily-injury-actual",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

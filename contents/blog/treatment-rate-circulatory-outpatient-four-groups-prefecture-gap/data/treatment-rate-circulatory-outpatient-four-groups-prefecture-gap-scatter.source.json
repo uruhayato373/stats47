@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "treatment-rate-circulatory-outpatient",
+  "yKey": "treatment-rate-diabetes-outpatient",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人（人口10万対） × 人（人口10万対）",
+  "source": "r2:app/ranking/treatment-rate-circulatory-outpatient/values.json × r2:app/ranking/treatment-rate-diabetes-outpatient/values.json",
+  "label": "循環器系の疾患の受療率（外来）と糖尿病の受療率（外来）",
+  "pearsonR": 0.6223000054366438,
+  "axes": {
+    "x": {
+      "metricKey": "treatment-rate-circulatory-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "treatment-rate-diabetes-outpatient",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "establishment-ratio-1-4-employees-private",
+  "year": "2021",
+  "unit": "％",
+  "label": "従業者1～4人の事業所割合",
+  "source": "r2:app/ranking/establishment-ratio-1-4-employees-private/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug establishment-ratio-5-9-employees-private-rank-shift-prefecture-gap --keys establishment-ratio-1-4-employees-private --year 2021"
+}

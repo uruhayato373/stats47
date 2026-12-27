@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "black-tea-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "紅茶消費量",
+  "source": "r2:app/ranking/black-tea-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug black-tea-consumption-quantity-rank-shift-prefecture-gap --keys black-tea-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "maintenance-repair-expenses-prefecture",
+  "year": "2017",
+  "unit": "千円",
+  "label": "維持補修費",
+  "source": "r2:app/ranking/maintenance-repair-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug maintenance-repair-expenses-prefecture-five-year-change-prefecture-gap --keys maintenance-repair-expenses-prefecture --year 2017"
+}

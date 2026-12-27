@@ -1,0 +1,38 @@
+<!-- data-source: housing-floor-area-municipal-range-prefecture-gap-boxplot.json | generated: 2026-12-27T03:54:04.363Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="1住宅当たり延べ面積の県内の分布" data-theme="light" data-image-template="boxplot" data-groups="4">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="61" font-weight="700">1住宅当たり延べ面積の県内の分布</text>
+      <text x="64" y="184" font-size="32" fill="#475569">2023年 · 単位：m²</text>
+      
+      <g data-group="石川県" data-median="141.21"><rect x="64" y="266" width="952" height="180" fill="#ecf0f9"/>
+      <text x="84" y="308" font-size="30" font-weight="700">石川県</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 141.21</text>
+      <line x1="207.4" y1="384" x2="996.0" y2="384" stroke="#304BC6" stroke-width="3"/>
+      <line x1="207.4" y1="368" x2="207.4" y2="400" stroke="#304BC6" stroke-width="3"/>
+      <line x1="996.0" y1="368" x2="996.0" y2="400" stroke="#304BC6" stroke-width="3"/>
+      <rect x="586.0" y="356" width="258.9" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="632.7" y1="356" x2="632.7" y2="412" stroke="#304BC6" stroke-width="7"/></g><g data-group="兵庫県" data-median="121.51">
+      <text x="84" y="488" font-size="30" font-weight="700">兵庫県</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 121.51</text>
+      <line x1="89.7" y1="564" x2="849.7" y2="564" stroke="#304BC6" stroke-width="3"/>
+      <line x1="89.7" y1="548" x2="89.7" y2="580" stroke="#304BC6" stroke-width="3"/>
+      <line x1="849.7" y1="548" x2="849.7" y2="580" stroke="#304BC6" stroke-width="3"/>
+      <rect x="346.6" y="536" width="278.2" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="490.1" y1="536" x2="490.1" y2="592" stroke="#304BC6" stroke-width="7"/></g><g data-group="沖縄県" data-median="76.73"><rect x="64" y="626" width="952" height="180" fill="#ecf0f9"/>
+      <text x="84" y="668" font-size="30" font-weight="700">沖縄県</text>
+      <text x="996" y="668" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 76.73</text>
+      <line x1="84.0" y1="744" x2="291.0" y2="744" stroke="#304BC6" stroke-width="3"/>
+      <line x1="84.0" y1="728" x2="84.0" y2="760" stroke="#304BC6" stroke-width="3"/>
+      <line x1="291.0" y1="728" x2="291.0" y2="760" stroke="#304BC6" stroke-width="3"/>
+      <rect x="144.5" y="716" width="69.1" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="165.9" y1="716" x2="165.9" y2="772" stroke="#304BC6" stroke-width="7"/></g><g data-group="宮崎県" data-median="100.88">
+      <text x="84" y="848" font-size="30" font-weight="700">宮崎県</text>
+      <text x="996" y="848" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 100.88</text>
+      <line x1="230.8" y1="924" x2="407.8" y2="924" stroke="#304BC6" stroke-width="3"/>
+      <line x1="230.8" y1="908" x2="230.8" y2="940" stroke="#304BC6" stroke-width="3"/>
+      <line x1="407.8" y1="908" x2="407.8" y2="940" stroke="#304BC6" stroke-width="3"/>
+      <rect x="317.7" y="896" width="49.6" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="340.7" y1="896" x2="340.7" y2="952" stroke="#304BC6" stroke-width="7"/></g><line x1="84" y1="1022" x2="996" y2="1022" stroke="#CBD5E1" stroke-width="2"/><text x="153.4" y="1056" text-anchor="middle" font-size="30" fill="#475569">75</text><text x="334.4" y="1056" text-anchor="middle" font-size="30" fill="#475569">100</text><text x="515.3" y="1056" text-anchor="middle" font-size="30" fill="#475569">125</text><text x="696.3" y="1056" text-anchor="middle" font-size="30" fill="#475569">150</text><text x="877.3" y="1056" text-anchor="middle" font-size="30" fill="#475569">175</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+    </g></svg>

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dressing-consumption-quantity",
+  "yKey": "dressing-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "ml × 円",
+  "source": "r2:app/ranking/dressing-consumption-quantity/values.json × r2:app/ranking/dressing-consumption-expenditure/values.json",
+  "label": "ドレッシング消費量とドレッシングへの支出",
+  "pearsonR": 0.9237766262966147,
+  "axes": {
+    "x": {
+      "metricKey": "dressing-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dressing-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

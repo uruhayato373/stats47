@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "patient-survey-inpatients-total-patient-residence",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千人"
+    },
+    {
+      "rankingKey": "patient-survey-outpatients-total-patient-residence",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "医療施設推計入院患者数から医療施設推計外来患者数を引いた差",
+  "unit": "千人",
+  "year": "2023"
+}

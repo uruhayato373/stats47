@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "new-employment-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "新規就業率",
+  "source": "r2:app/ranking/new-employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug new-employment-rate-five-year-change-prefecture-gap --keys new-employment-rate --year 2022"
+}

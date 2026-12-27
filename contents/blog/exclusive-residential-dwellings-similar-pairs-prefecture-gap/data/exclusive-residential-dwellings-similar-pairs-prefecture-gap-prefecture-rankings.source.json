@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "exclusive-residential-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "専用住宅数",
+  "source": "r2:app/ranking/exclusive-residential-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug exclusive-residential-dwellings-similar-pairs-prefecture-gap --keys exclusive-residential-dwellings --year 2023"
+}

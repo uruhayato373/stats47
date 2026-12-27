@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "wooden-housing-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "木造住宅率",
+  "source": "r2:app/ranking/wooden-housing-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug wooden-housing-ratio-four-groups-prefecture-gap --keys wooden-housing-ratio --year 2023"
+}

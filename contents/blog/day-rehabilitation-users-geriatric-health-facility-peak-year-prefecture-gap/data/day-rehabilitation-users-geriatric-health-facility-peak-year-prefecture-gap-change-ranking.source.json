@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "day-rehabilitation-users-geriatric-health-facility",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "day-rehabilitation-users-geriatric-health-facility",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2021 − 2000) ÷ 2000 × 100",
+  "label": "通所リハビリテーション利用者数の増減率",
+  "unit": "％",
+  "year": "2021"
+}

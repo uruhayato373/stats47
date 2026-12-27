@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "police-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "警察費",
+  "source": "r2:app/ranking/police-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug police-expenses-prefecture-rank-shift-prefecture-gap --keys police-expenses-prefecture --year 2022"
+}

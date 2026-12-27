@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sixth-industry-entities-farm-direct-sales-outlets",
+  "yKey": "sixth-industry-sales-farm-direct-sales-outlets",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "事業体 × 百万円",
+  "source": "r2:app/ranking/sixth-industry-entities-farm-direct-sales-outlets/values.json × r2:app/ranking/sixth-industry-sales-farm-direct-sales-outlets/values.json",
+  "label": "6次産業農業生産関連事業体数と6次産業農業生産関連事業体年間販売金額",
+  "pearsonR": 0.7296671401790658,
+  "axes": {
+    "x": {
+      "metricKey": "sixth-industry-entities-farm-direct-sales-outlets",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sixth-industry-sales-farm-direct-sales-outlets",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

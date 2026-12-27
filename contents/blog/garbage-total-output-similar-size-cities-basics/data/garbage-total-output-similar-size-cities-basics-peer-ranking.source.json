@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "garbage-total-output",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "t"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2023",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口1,000人当たりのごみ総排出量",
+  "unit": "t",
+  "year": "2023"
+}

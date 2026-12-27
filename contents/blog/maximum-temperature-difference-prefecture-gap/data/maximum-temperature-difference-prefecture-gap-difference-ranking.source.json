@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "maximum-temperature",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "℃"
+    },
+    {
+      "rankingKey": "average-temperature",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "℃"
+    }
+  ],
+  "formula": "A − B",
+  "label": "最高気温から年平均気温を引いた差",
+  "unit": "℃",
+  "year": "2024"
+}

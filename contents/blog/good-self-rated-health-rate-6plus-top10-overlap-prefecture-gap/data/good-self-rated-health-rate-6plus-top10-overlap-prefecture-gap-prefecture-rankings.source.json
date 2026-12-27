@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "good-self-rated-health-rate-6plus",
+  "year": "2022",
+  "unit": "％",
+  "label": "自分の健康をよい・まあよいと感じる人の割合",
+  "source": "r2:app/ranking/good-self-rated-health-rate-6plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug good-self-rated-health-rate-6plus-top10-overlap-prefecture-gap --keys good-self-rated-health-rate-6plus --year 2022"
+}

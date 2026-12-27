@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "womens-shoes-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "婦人靴消費支出額",
+  "source": "r2:app/ranking/womens-shoes-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug womens-shoes-consumption-expenditure-similar-pairs-prefecture-gap --keys womens-shoes-consumption-expenditure --year 2025"
+}

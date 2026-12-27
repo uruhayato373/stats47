@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-rental-housing-rent-per-3-3m2",
+  "year": "2023",
+  "unit": "円",
+  "label": "民営家賃（3.3m²当たり月額）",
+  "source": "r2:app/ranking/private-rental-housing-rent-per-3-3m2/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-rental-housing-rent-per-3-3m2-four-groups-prefecture-gap --keys private-rental-housing-rent-per-3-3m2 --year 2023"
+}

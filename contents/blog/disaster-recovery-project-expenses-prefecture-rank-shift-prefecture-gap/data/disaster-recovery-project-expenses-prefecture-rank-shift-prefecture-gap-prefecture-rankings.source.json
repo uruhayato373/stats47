@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disaster-recovery-project-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "災害復旧事業費",
+  "source": "r2:app/ranking/disaster-recovery-project-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disaster-recovery-project-expenses-prefecture-rank-shift-prefecture-gap --keys disaster-recovery-project-expenses-prefecture --year 2022"
+}

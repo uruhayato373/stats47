@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "chinese-noodles-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "中華麺消費支出額",
+  "source": "r2:app/ranking/chinese-noodles-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug chinese-noodles-consumption-quantity-rank-shift-prefecture-gap --keys chinese-noodles-consumption-expenditure --year 2025"
+}

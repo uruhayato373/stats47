@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "milk-drink-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "乳飲料消費支出額",
+  "source": "r2:app/ranking/milk-drink-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug milk-drink-consumption-expenditure-size-comparison-prefecture-gap --keys milk-drink-consumption-expenditure --year 2025"
+}

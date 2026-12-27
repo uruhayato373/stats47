@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tableware-consumption-quantity",
+  "yKey": "tableware-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "個 × 円",
+  "source": "r2:app/ranking/tableware-consumption-quantity/values.json × r2:app/ranking/tableware-consumption-expenditure/values.json",
+  "label": "茶わん・皿・鉢購入数量と茶わん・皿・鉢への支出",
+  "pearsonR": 0.3753950845776537,
+  "axes": {
+    "x": {
+      "metricKey": "tableware-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tableware-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "female-part-time-hourly-wage",
+  "year": "2024",
+  "unit": "円",
+  "label": "女性パートタイムの給与",
+  "source": "r2:app/ranking/female-part-time-hourly-wage/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug female-part-time-hourly-wage-difference-prefecture-gap --keys female-part-time-hourly-wage --year 2024"
+}

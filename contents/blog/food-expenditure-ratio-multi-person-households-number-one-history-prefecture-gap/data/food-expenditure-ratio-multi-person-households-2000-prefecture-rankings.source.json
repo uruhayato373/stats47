@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "food-expenditure-ratio-multi-person-households",
+  "year": "2000",
+  "unit": "％",
+  "label": "食料費割合",
+  "source": "r2:app/ranking/food-expenditure-ratio-multi-person-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug food-expenditure-ratio-multi-person-households-number-one-history-prefecture-gap --keys food-expenditure-ratio-multi-person-households --year 2000"
+}

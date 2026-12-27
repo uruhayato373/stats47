@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "shimeji-consumption-expenditure",
+  "yKey": "shimeji-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/shimeji-consumption-expenditure/values.json × r2:app/ranking/shimeji-consumption-quantity/values.json",
+  "label": "しめじへの支出としめじ消費量",
+  "pearsonR": 0.7755954034958475,
+  "axes": {
+    "x": {
+      "metricKey": "shimeji-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "shimeji-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

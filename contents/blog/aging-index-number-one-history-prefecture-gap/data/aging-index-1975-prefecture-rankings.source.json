@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "aging-index",
+  "year": "1975",
+  "unit": "指数",
+  "label": "老年化指数",
+  "source": "r2:app/ranking/aging-index/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug aging-index-number-one-history-prefecture-gap --keys aging-index --year 1975"
+}

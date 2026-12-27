@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "crab-consumption-quantity",
+  "yKey": "crab-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/crab-consumption-quantity/values.json × r2:app/ranking/crab-consumption-expenditure/values.json",
+  "label": "かに消費量とかにへの支出",
+  "pearsonR": 0.9083491087742793,
+  "axes": {
+    "x": {
+      "metricKey": "crab-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "crab-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

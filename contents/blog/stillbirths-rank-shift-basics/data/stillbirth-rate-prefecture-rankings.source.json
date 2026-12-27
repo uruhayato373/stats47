@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "stillbirth-rate",
+  "year": "2023",
+  "unit": "出産千対",
+  "label": "死産率",
+  "source": "r2:app/ranking/stillbirth-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug stillbirths-rank-shift-basics --keys stillbirth-rate --year 2023"
+}

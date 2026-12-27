@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "soy-sauce-consumption-quantity",
+  "yKey": "rice-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "ml × kg",
+  "source": "r2:app/ranking/soy-sauce-consumption-quantity/values.json × r2:app/ranking/rice-consumption-quantity/values.json",
+  "label": "しょう油消費量と米消費量",
+  "pearsonR": 0.1314664618463044,
+  "axes": {
+    "x": {
+      "metricKey": "soy-sauce-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "rice-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-kindergarten-student-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "公立幼稚園在園者比率",
+  "source": "r2:app/ranking/public-kindergarten-student-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kindergarten-enrolled-children-public-four-groups-prefecture-gap --keys public-kindergarten-student-ratio --year 2024"
+}

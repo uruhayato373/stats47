@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "juvenile-theft-offender-arrests-per-1000-14-19",
+  "yKey": "criminal-arrest-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/juvenile-theft-offender-arrests-per-1000-14-19/values.json × r2:app/ranking/criminal-arrest-rate/values.json",
+  "label": "少年窃盗犯検挙人員と刑法犯検挙率",
+  "pearsonR": -0.16595917324861412,
+  "axes": {
+    "x": {
+      "metricKey": "juvenile-theft-offender-arrests-per-1000-14-19",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "criminal-arrest-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

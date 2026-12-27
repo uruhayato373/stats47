@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "waste-direct-recycling",
+  "yKey": "waste-treated-total",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "t × t",
+  "source": "r2:app/ranking/waste-direct-recycling/values.json × r2:app/ranking/waste-treated-total/values.json",
+  "label": "ごみ処理量（直接資源化）とごみ処理量（総量）",
+  "pearsonR": 0.822500876246139,
+  "axes": {
+    "x": {
+      "metricKey": "waste-direct-recycling",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "waste-treated-total",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

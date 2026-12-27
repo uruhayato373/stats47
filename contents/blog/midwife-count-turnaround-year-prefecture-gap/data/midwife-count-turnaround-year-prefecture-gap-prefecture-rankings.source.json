@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "midwife-count",
+  "year": "2022",
+  "unit": "人",
+  "label": "助産師数",
+  "source": "r2:app/ranking/midwife-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug midwife-count-turnaround-year-prefecture-gap --keys midwife-count --year 2022"
+}

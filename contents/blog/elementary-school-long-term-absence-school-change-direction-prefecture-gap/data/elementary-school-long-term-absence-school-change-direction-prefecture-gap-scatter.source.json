@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elementary-school-long-term-absence-school-refusal",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "elementary-school-long-term-absence-school-refusal",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "junior-high-school-long-term-absence-school-refusal",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "junior-high-school-long-term-absence-school-refusal",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "小学校長期欠席児童数（不登校）の増減と中学校長期欠席生徒数（不登校）の増減",
+  "pearsonR": 0.9821668443041506,
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}

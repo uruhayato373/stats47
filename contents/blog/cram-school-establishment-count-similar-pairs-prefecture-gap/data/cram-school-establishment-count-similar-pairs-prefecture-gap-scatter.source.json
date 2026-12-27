@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cram-school-establishment-count",
+  "yKey": "private-establishments",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/cram-school-establishment-count/values.json × r2:app/ranking/private-establishments/values.json",
+  "label": "学習塾事業所数と事業所数",
+  "pearsonR": 0.9500457084040046,
+  "axes": {
+    "x": {
+      "metricKey": "cram-school-establishment-count",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary-school-teachers",
+  "year": "2024",
+  "unit": "人",
+  "label": "小学校教員数",
+  "source": "r2:app/ranking/elementary-school-teachers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary-school-classes-change-direction-prefecture-gap --keys elementary-school-teachers --year 2024"
+}

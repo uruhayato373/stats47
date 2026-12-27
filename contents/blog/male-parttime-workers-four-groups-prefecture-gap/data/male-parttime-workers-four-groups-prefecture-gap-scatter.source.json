@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "male-parttime-workers",
+  "yKey": "male-part-time-hourly-wage",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 円",
+  "source": "r2:app/ranking/male-parttime-workers/values.json × r2:app/ranking/male-part-time-hourly-wage/values.json",
+  "label": "男性パートタイム労働者数と男性パートタイムの給与",
+  "pearsonR": 0.20611187260357786,
+  "axes": {
+    "x": {
+      "metricKey": "male-parttime-workers",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "male-part-time-hourly-wage",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

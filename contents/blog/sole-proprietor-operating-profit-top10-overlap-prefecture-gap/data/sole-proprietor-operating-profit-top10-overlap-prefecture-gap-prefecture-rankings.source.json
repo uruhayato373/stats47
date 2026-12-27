@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sole-proprietor-operating-profit",
+  "year": "2025",
+  "unit": "万円",
+  "label": "個人企業の営業利益",
+  "source": "r2:app/ranking/sole-proprietor-operating-profit/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sole-proprietor-operating-profit-top10-overlap-prefecture-gap --keys sole-proprietor-operating-profit --year 2025"
+}

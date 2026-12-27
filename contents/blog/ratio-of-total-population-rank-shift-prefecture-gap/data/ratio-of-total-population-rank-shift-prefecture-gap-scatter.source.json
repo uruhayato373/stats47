@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ratio-of-total-population",
+  "yKey": "ratio-65-plus",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/ratio-of-total-population/values.json × r2:app/ranking/ratio-65-plus/values.json",
+  "label": "全国総人口に占める割合と65歳以上人口割合",
+  "pearsonR": -0.7075633429546577,
+  "axes": {
+    "x": {
+      "metricKey": "ratio-of-total-population",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ratio-65-plus",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

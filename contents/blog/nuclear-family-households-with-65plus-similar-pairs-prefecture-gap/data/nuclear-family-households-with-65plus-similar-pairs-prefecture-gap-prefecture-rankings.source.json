@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nuclear-family-households-with-65plus",
+  "year": "2025",
+  "unit": "世帯",
+  "label": "65歳以上の世帯員のいる核家族世帯数",
+  "source": "r2:app/ranking/nuclear-family-households-with-65plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nuclear-family-households-with-65plus-similar-pairs-prefecture-gap --keys nuclear-family-households-with-65plus --year 2025"
+}

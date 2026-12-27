@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sunshine-hours-annual",
+  "year": "2024",
+  "unit": "時間",
+  "label": "日照時間",
+  "source": "r2:app/ranking/sunshine-hours-annual/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sunshine-hours-annual-turnaround-year-prefecture-gap --keys sunshine-hours-annual --year 2024"
+}

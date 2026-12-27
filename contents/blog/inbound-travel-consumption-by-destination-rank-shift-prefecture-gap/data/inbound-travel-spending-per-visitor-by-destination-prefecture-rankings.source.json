@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inbound-travel-spending-per-visitor-by-destination",
+  "year": "2025",
+  "unit": "万円",
+  "label": "訪日外国人1人の県内消費額",
+  "source": "r2:app/ranking/inbound-travel-spending-per-visitor-by-destination/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug inbound-travel-consumption-by-destination-rank-shift-prefecture-gap --keys inbound-travel-spending-per-visitor-by-destination --year 2025"
+}

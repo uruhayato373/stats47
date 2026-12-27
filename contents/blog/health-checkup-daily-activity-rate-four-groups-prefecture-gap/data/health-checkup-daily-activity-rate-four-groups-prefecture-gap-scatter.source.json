@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-daily-activity-rate",
+  "yKey": "health-checkup-fast-walking-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-daily-activity-rate/values.json × r2:app/ranking/health-checkup-fast-walking-rate/values.json",
+  "label": "歩行などの身体活動を1日1時間以上している人の割合と同年代の同性より歩く速度が速い人の割合",
+  "pearsonR": 0.7125673055775892,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-daily-activity-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-fast-walking-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

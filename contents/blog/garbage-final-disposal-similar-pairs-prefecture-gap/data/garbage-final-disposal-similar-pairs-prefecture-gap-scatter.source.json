@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "garbage-final-disposal",
+  "yKey": "waste-treated-total",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "t × t",
+  "source": "r2:app/ranking/garbage-final-disposal/values.json × r2:app/ranking/waste-treated-total/values.json",
+  "label": "ごみ最終処分量とごみ処理量",
+  "pearsonR": 0.8257432041848435,
+  "axes": {
+    "x": {
+      "metricKey": "garbage-final-disposal",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "waste-treated-total",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

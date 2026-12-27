@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "telephone-subscription-count",
+  "year": "2023",
+  "unit": "加入",
+  "label": "電話加入数",
+  "source": "r2:app/ranking/telephone-subscription-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mobile-phone-contract-count-per-1000-rank-shift-basics --keys telephone-subscription-count --year 2023"
+}

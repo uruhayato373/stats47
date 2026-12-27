@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "driver-license-holders-class1-ordinary-under-3-5t",
+  "yKey": "driver-license-holders-class1-ordinary-under-3-5t-75plus",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/driver-license-holders-class1-ordinary-under-3-5t/values.json × r2:app/ranking/driver-license-holders-class1-ordinary-under-3-5t-75plus/values.json",
+  "label": "運転免許保有者数（第一種免許・普通・車両総重量3.5t未満）と運転免許保有者数（第一種免許・普通・車両総重量3.5t未満・75歳以上）",
+  "pearsonR": 0.4498872614714785,
+  "axes": {
+    "x": {
+      "metricKey": "driver-license-holders-class1-ordinary-under-3-5t",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "driver-license-holders-class1-ordinary-under-3-5t-75plus",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

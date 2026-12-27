@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "life-expectancy-0-male",
+  "year": "2020",
+  "unit": "年",
+  "label": "平均余命（男性 0歳時点（平均寿命））",
+  "source": "r2:app/ranking/life-expectancy-0-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug life-expectancy-0-male-similar-pairs-basics --keys life-expectancy-0-male --year 2020"
+}

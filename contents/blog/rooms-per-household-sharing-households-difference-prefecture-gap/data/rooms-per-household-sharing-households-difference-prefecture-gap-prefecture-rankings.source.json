@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rooms-per-household-sharing-households",
+  "year": "2023",
+  "unit": "室",
+  "label": "1世帯当たり居住室数",
+  "source": "r2:app/ranking/rooms-per-household-sharing-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rooms-per-household-sharing-households-difference-prefecture-gap --keys rooms-per-household-sharing-households --year 2023"
+}

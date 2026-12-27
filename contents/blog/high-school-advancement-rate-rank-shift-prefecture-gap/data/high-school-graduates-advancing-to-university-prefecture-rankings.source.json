@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-graduates-advancing-to-university",
+  "year": "2023",
+  "unit": "人",
+  "label": "高等学校卒業者のうち大学進学者数",
+  "source": "r2:app/ranking/high-school-graduates-advancing-to-university/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-advancement-rate-rank-shift-prefecture-gap --keys high-school-graduates-advancing-to-university --year 2023"
+}

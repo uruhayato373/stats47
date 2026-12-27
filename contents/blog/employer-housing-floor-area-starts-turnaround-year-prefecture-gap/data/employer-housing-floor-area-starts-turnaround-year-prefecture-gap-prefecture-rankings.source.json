@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employer-housing-floor-area-starts",
+  "year": "2024",
+  "unit": "m²",
+  "label": "着工新設給与住宅床面積",
+  "source": "r2:app/ranking/employer-housing-floor-area-starts/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employer-housing-floor-area-starts-turnaround-year-prefecture-gap --keys employer-housing-floor-area-starts --year 2024"
+}

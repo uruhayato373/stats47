@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "long-term-care-medical-facility-capacity",
+  "year": "2023",
+  "unit": "人",
+  "label": "介護療養型医療施設定員数",
+  "source": "r2:app/ranking/long-term-care-medical-facility-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug geriatric-health-facility-capacity-four-groups-prefecture-gap --keys long-term-care-medical-facility-capacity --year 2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "avg-salary-all-prefecture",
+      "year": "2024",
+      "sourceName": "地方公務員給与実態調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "avg-salary-education-prefecture",
+      "year": "2024",
+      "sourceName": "地方公務員給与実態調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "全職種 平均給与月額と教育公務員 平均給与月額",
+  "unit": "円",
+  "year": "2024"
+}

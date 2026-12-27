@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "barber-beauty-salon-count",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "barber-beauty-salon-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "理容・美容所数の増減",
+  "unit": "所",
+  "year": "2023"
+}

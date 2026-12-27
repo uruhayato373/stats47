@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-debt-current",
+  "year": "2022",
+  "unit": "千円",
+  "label": "地方債現在高",
+  "source": "r2:app/ranking/local-debt-current/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-debt-current-rank-shift-prefecture-gap --keys local-debt-current --year 2022"
+}

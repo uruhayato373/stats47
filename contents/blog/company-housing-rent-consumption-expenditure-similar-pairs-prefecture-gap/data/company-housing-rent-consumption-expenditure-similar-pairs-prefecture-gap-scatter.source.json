@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "company-housing-rent-consumption-expenditure",
+  "yKey": "company-housing-rent-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 畳",
+  "source": "r2:app/ranking/company-housing-rent-consumption-expenditure/values.json × r2:app/ranking/company-housing-rent-consumption-quantity/values.json",
+  "label": "給与住宅家賃への支出と給与住宅家賃消費量",
+  "pearsonR": 0.8206542053239025,
+  "axes": {
+    "x": {
+      "metricKey": "company-housing-rent-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "company-housing-rent-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

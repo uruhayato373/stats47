@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "octopus-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "たこ消費支出額",
+  "source": "r2:app/ranking/octopus-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug octopus-consumption-quantity-change-direction-prefecture-gap --keys octopus-consumption-expenditure --year 2025"
+}

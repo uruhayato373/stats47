@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "senility-death-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "老衰による死亡者数",
+  "source": "r2:app/ranking/senility-death-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug death-accident-similar-pairs-basics --keys senility-death-count --year 2023"
+}

@@ -54,7 +54,9 @@
       "-consumption-quantity": "type:reference",
       "-food-culture": "type:reference",
       "-migration-flow": "type:reference",
-      "-municipal-finance": "type:reference"
+      "-municipal-finance": "type:reference",
+      "-basics": "type:textbook",
+      "-how-to": "type:howto"
     },
     "noteVerticals": {
       "koumuin-claude-code": "type:howto",

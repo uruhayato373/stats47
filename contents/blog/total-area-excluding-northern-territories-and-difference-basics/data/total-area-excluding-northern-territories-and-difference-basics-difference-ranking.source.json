@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    },
+    {
+      "rankingKey": "habitable-area",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "A − B",
+  "label": "総面積から可住地面積を引いた差",
+  "unit": "ｈａ",
+  "year": "2024"
+}

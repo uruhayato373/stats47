@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-water-pipe-renewal-rate",
+  "year": "2024",
+  "unit": "%",
+  "label": "水道管路の更新率",
+  "source": "r2:app/ranking/public-water-pipe-renewal-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-water-renewed-pipe-length-rank-shift-how-to --keys public-water-pipe-renewal-rate --year 2024"
+}

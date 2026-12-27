@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "social-education-supervisors-full-time",
+  "year": "2021",
+  "unit": "人",
+  "label": "社会教育主事数",
+  "source": "r2:app/ranking/social-education-supervisors-full-time/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug social-education-supervisors-full-time-peak-year-prefecture-gap --keys social-education-supervisors-full-time --year 2021"
+}

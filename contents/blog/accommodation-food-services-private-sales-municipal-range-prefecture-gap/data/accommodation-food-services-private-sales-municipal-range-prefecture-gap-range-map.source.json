@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "accommodation-food-services-private-sales",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "億円"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2020",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "売上金額（民営・宿泊業、飲食サービス業）の県内の差",
+  "unit": "万円",
+  "year": "2020"
+}

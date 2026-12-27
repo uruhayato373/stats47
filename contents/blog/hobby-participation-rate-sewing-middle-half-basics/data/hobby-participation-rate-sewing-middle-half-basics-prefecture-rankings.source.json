@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-sewing",
+  "year": "2021",
+  "unit": "％",
+  "label": "和裁・洋裁の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-sewing/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-sewing-middle-half-basics --keys hobby-participation-rate-sewing --year 2021"
+}

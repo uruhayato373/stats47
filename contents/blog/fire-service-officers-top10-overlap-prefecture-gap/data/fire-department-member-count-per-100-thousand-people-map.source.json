@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-department-member-count-per-100-thousand-people",
+  "year": "2022",
+  "unit": "人",
+  "label": "消防吏員数（人口10万人当たり）",
+  "source": "r2:app/ranking/fire-department-member-count-per-100-thousand-people/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-service-officers-top10-overlap-prefecture-gap --keys fire-department-member-count-per-100-thousand-people --year 2022"
+}

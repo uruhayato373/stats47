@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-gym-training",
+  "year": "2021",
+  "unit": "％",
+  "label": "器具を使ったトレーニングの行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-gym-training/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-gym-training-middle-half-prefecture-gap --keys sports-participation-rate-gym-training --year 2021"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "waste-treated-total",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "t"
+    },
+    {
+      "rankingKey": "waste-generated-group-collection",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "t"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "ごみ処理量とごみの集団回収量",
+  "unit": "t",
+  "year": "2023"
+}

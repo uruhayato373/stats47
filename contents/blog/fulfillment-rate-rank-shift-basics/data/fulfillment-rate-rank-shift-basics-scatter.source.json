@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fulfillment-rate",
+  "yKey": "active-job-opening-ratio",
+  "xYear": "2021年度",
+  "yYear": "2021年度",
+  "year": "2021",
+  "unit": "％ × 倍",
+  "source": "r2:app/ranking/fulfillment-rate/values.json × r2:app/ranking/active-job-opening-ratio/values.json",
+  "label": "充足率と有効求人倍率",
+  "pearsonR": 0.2173196690804244,
+  "axes": {
+    "x": {
+      "metricKey": "fulfillment-rate",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "active-job-opening-ratio",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

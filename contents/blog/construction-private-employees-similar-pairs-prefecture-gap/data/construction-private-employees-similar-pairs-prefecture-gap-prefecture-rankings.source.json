@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "construction-private-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "建設業従業者数（民営）",
+  "source": "r2:app/ranking/construction-private-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug construction-private-employees-similar-pairs-prefecture-gap --keys construction-private-employees --year 2021"
+}

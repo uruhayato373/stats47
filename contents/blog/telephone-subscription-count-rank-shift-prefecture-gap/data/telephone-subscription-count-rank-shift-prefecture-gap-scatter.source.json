@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "telephone-subscription-count",
+  "yKey": "post-office-count",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "加入 × 局",
+  "source": "r2:app/ranking/telephone-subscription-count/values.json × r2:app/ranking/post-office-count/values.json",
+  "label": "電話加入数と郵便局数",
+  "pearsonR": 0.8891666951390202,
+  "axes": {
+    "x": {
+      "metricKey": "telephone-subscription-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "post-office-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

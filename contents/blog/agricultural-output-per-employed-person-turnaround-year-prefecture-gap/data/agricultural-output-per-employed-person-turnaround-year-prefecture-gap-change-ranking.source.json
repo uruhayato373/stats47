@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "year": "1989",
+      "sourceName": "社会・人口統計体系",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "agricultural-output-per-employed-person",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "万円"
+    }
+  ],
+  "formula": "(2018 − 1989) ÷ 1989 × 100",
+  "label": "就業者1人当たり農業産出額の増減率",
+  "unit": "％",
+  "year": "2018"
+}

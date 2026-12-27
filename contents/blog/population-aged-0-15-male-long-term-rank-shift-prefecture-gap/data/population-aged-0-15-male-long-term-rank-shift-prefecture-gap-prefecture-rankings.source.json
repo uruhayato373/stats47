@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-0-15-male",
+  "year": "2025",
+  "unit": "人",
+  "label": "0～15歳人口",
+  "source": "r2:app/ranking/population-aged-0-15-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-0-15-male-long-term-rank-shift-prefecture-gap --keys population-aged-0-15-male --year 2025"
+}

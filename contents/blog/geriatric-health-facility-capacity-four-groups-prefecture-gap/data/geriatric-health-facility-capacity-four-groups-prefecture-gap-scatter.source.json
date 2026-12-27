@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "geriatric-health-facility-capacity",
+  "yKey": "long-term-care-medical-facility-capacity",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/geriatric-health-facility-capacity/values.json × r2:app/ranking/long-term-care-medical-facility-capacity/values.json",
+  "label": "介護老人保健施設定員数と介護療養型医療施設定員数",
+  "pearsonR": 0.6139980212684945,
+  "axes": {
+    "x": {
+      "metricKey": "geriatric-health-facility-capacity",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "long-term-care-medical-facility-capacity",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

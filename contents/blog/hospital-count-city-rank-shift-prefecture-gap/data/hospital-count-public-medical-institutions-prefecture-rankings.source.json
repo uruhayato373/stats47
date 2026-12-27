@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hospital-count-public-medical-institutions",
+  "year": "2023",
+  "unit": "施設",
+  "label": "病院数（公立医療機関）",
+  "source": "r2:app/ranking/hospital-count-public-medical-institutions/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hospital-count-city-rank-shift-prefecture-gap --keys hospital-count-public-medical-institutions --year 2023"
+}

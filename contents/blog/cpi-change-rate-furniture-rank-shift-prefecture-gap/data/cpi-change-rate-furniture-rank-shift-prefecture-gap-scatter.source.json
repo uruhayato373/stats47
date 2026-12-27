@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "cpi-change-rate-furniture",
+  "yKey": "consumer-price-difference-index-furniture-household",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "％ × ",
+  "source": "r2:app/ranking/cpi-change-rate-furniture/values.json × r2:app/ranking/consumer-price-difference-index-furniture-household/values.json",
+  "label": "消費者物価指数変化率と消費者物価地域差指数",
+  "pearsonR": 0.22213575827809695,
+  "axes": {
+    "x": {
+      "metricKey": "cpi-change-rate-furniture",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumer-price-difference-index-furniture-household",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

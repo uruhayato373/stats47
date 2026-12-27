@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "habitable-area-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "可住地面積割合",
+  "source": "r2:app/ranking/habitable-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug area-ratio-of-total-top10-overlap-prefecture-gap --keys habitable-area-ratio --year 2024"
+}

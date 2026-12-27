@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-single-households",
+  "year": "2025",
+  "unit": "世帯",
+  "label": "65歳以上世帯員の単独世帯数",
+  "source": "r2:app/ranking/elderly-single-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug households-with-non-relatives-four-groups-prefecture-gap --keys elderly-single-households --year 2025"
+}

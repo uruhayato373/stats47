@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nonprimary-enterprises-under5-employees",
+  "year": "2021",
+  "unit": "人",
+  "label": "常用雇用者0〜4人企業の従業者数",
+  "source": "r2:app/ranking/nonprimary-enterprises-under5-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nonprimary-enterprises-under5-count-rank-shift-prefecture-gap --keys nonprimary-enterprises-under5-employees --year 2021"
+}

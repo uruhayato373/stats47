@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "chocolate-snack-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "チョコレート菓子消費支出額",
+  "source": "r2:app/ranking/chocolate-snack-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug chocolate-snack-consumption-expenditure-rank-shift-prefecture-gap --keys chocolate-snack-consumption-expenditure --year 2025"
+}

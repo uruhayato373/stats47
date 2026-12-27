@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "natural-increase-rate",
+  "year": "2024",
+  "unit": "‰",
+  "label": "自然増減率",
+  "source": "r2:app/ranking/natural-increase-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-growth-rate-difference-prefecture-gap --keys natural-increase-rate --year 2024"
+}

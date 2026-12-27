@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "compulsory-auto-insurance-new-contract-vehicles",
+  "year": "2023",
+  "unit": "台",
+  "label": "自動車損害賠償責任保険新契約台数",
+  "source": "r2:app/ranking/compulsory-auto-insurance-new-contract-vehicles/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug compulsory-auto-insurance-new-contract-vehicles-four-groups-basics --keys compulsory-auto-insurance-new-contract-vehicles --year 2023"
+}

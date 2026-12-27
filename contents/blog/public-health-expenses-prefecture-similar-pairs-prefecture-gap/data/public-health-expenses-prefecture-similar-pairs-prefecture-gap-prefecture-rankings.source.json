@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-health-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "公衆衛生費",
+  "source": "r2:app/ranking/public-health-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-health-expenses-prefecture-similar-pairs-prefecture-gap --keys public-health-expenses-prefecture --year 2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nuclear-family-households-with-65plus",
+  "yKey": "elderly-single-households",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/nuclear-family-households-with-65plus/values.json × r2:app/ranking/elderly-single-households/values.json",
+  "label": "65歳以上の世帯員のいる核家族世帯数と65歳以上世帯員の単独世帯数",
+  "pearsonR": 0.979125638622882,
+  "axes": {
+    "x": {
+      "metricKey": "nuclear-family-households-with-65plus",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-single-households",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

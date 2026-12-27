@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-consumption-tax-grant-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "地方消費税交付金",
+  "source": "r2:app/ranking/local-consumption-tax-grant-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-consumption-tax-grant-municipal-rank-shift-prefecture-gap --keys local-consumption-tax-grant-municipal --year 2022"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "subsistence-farm-households",
+  "year": "2019",
+  "unit": "戸",
+  "label": "自給的農家数",
+  "source": "r2:app/ranking/subsistence-farm-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug subsistence-farm-households-change-direction-basics --keys subsistence-farm-households --year 2019"
+}

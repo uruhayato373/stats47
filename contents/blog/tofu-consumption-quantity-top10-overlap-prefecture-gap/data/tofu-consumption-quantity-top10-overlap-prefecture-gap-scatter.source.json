@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tofu-consumption-quantity",
+  "yKey": "tofu-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "丁 × 円",
+  "source": "r2:app/ranking/tofu-consumption-quantity/values.json × r2:app/ranking/tofu-consumption-expenditure/values.json",
+  "label": "豆腐消費量と豆腐への支出",
+  "pearsonR": 0.20672485676921132,
+  "axes": {
+    "x": {
+      "metricKey": "tofu-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tofu-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

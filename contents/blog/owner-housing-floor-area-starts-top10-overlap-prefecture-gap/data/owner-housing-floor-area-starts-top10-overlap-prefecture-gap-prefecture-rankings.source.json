@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "owner-housing-floor-area-starts",
+  "year": "2024",
+  "unit": "m²",
+  "label": "着工新設持家床面積",
+  "source": "r2:app/ranking/owner-housing-floor-area-starts/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug owner-housing-floor-area-starts-top10-overlap-prefecture-gap --keys owner-housing-floor-area-starts --year 2024"
+}

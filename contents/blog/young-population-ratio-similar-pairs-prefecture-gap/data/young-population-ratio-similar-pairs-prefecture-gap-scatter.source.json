@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "young-population-ratio",
+  "yKey": "single-person-household-ratio",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/young-population-ratio/values.json × r2:app/ranking/single-person-household-ratio/values.json",
+  "label": "15歳未満人口割合と単独世帯割合",
+  "pearsonR": 0.12815504848226505,
+  "axes": {
+    "x": {
+      "metricKey": "young-population-ratio",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-person-household-ratio",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

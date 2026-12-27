@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "total-assessed-land-area",
+  "yKey": "total-assessed-land-area-ratio",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "ｍ2 × ％",
+  "source": "r2:app/ranking/total-assessed-land-area/values.json × r2:app/ranking/total-assessed-land-area-ratio/values.json",
+  "label": "評価総地積と評価総地積割合",
+  "pearsonR": -0.10394602053842757,
+  "axes": {
+    "x": {
+      "metricKey": "total-assessed-land-area",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-assessed-land-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

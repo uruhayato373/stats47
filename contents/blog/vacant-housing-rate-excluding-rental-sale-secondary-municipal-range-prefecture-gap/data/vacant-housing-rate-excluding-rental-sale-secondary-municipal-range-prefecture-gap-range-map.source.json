@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "vacant-housing-rate-excluding-rental-sale-secondary",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "賃貸・売却用及び二次的住宅を除く空き家率の県内の差",
+  "unit": "ポイント",
+  "year": "2023"
+}

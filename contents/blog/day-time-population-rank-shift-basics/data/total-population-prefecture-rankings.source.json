@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-population",
+  "year": "2020",
+  "unit": "人",
+  "label": "総人口",
+  "source": "r2:app/ranking/total-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug day-time-population-rank-shift-basics --keys total-population --year 2020"
+}

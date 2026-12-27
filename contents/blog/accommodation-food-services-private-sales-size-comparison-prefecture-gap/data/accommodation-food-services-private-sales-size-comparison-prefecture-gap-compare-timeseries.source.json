@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "accommodation-food-services-private-sales",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "wholesale-retail-private-sales",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "売上金額（民営・宿泊業、飲食サービス業）と売上金額（民営・卸売業、小売業）",
+  "unit": "百万円",
+  "year": "2020"
+}

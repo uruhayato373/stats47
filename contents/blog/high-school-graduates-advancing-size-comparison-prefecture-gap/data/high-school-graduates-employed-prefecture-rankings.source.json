@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-graduates-employed",
+  "year": "2023",
+  "unit": "人",
+  "label": "高等学校卒業者のうち就職者数",
+  "source": "r2:app/ranking/high-school-graduates-employed/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-graduates-advancing-size-comparison-prefecture-gap --keys high-school-graduates-employed --year 2023"
+}

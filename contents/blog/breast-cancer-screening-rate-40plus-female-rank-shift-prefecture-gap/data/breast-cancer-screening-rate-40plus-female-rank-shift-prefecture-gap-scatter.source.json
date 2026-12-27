@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "breast-cancer-screening-rate-40plus-female",
+  "yKey": "health-checkup-rate-20plus",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/breast-cancer-screening-rate-40plus-female/values.json × r2:app/ranking/health-checkup-rate-20plus/values.json",
+  "label": "乳がん検診を受けた人の割合と健診や人間ドックを受けた人の割合",
+  "pearsonR": 0.7310646266773857,
+  "axes": {
+    "x": {
+      "metricKey": "breast-cancer-screening-rate-40plus-female",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-rate-20plus",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

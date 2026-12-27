@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-annual-participation-rate-10plus",
+  "yKey": "hobby-participation-rate-sports-spectating",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/sports-annual-participation-rate-10plus/values.json × r2:app/ranking/hobby-participation-rate-sports-spectating/values.json",
+  "label": "スポーツをした人の割合とスポーツ観覧をした人の割合",
+  "pearsonR": 0.34763753014518767,
+  "axes": {
+    "x": {
+      "metricKey": "sports-annual-participation-rate-10plus",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-sports-spectating",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

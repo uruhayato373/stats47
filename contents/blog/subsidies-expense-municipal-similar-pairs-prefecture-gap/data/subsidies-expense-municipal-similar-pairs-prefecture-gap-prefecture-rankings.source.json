@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "subsidies-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "補助費等",
+  "source": "r2:app/ranking/subsidies-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug subsidies-expense-municipal-similar-pairs-prefecture-gap --keys subsidies-expense-municipal --year 2022"
+}

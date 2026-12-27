@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "childcare-employment-rate",
+  "year": "2022",
+  "unit": "％",
+  "label": "育児をしている人の就業率",
+  "source": "r2:app/ranking/childcare-employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-care-employment-rate-top10-overlap-prefecture-gap --keys childcare-employment-rate --year 2022"
+}

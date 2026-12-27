@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-assessed-land-area-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "評価総地積割合（課税対象土地）",
+  "source": "r2:app/ranking/total-assessed-land-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-assessed-land-area-ratio-four-groups-prefecture-gap --keys total-assessed-land-area-ratio --year 2023"
+}

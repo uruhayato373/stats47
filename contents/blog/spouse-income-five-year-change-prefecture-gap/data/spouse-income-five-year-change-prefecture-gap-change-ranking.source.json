@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "spouse-income",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "spouse-income",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "label": "配偶者の収入（勤労者世帯）の増減",
+  "unit": "円",
+  "year": "2025"
+}

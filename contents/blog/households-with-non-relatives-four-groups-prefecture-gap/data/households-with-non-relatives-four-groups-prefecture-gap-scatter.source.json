@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "households-with-non-relatives",
+  "yKey": "elderly-single-households",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/households-with-non-relatives/values.json × r2:app/ranking/elderly-single-households/values.json",
+  "label": "非親族を含む世帯数と65歳以上世帯員の単独世帯数",
+  "pearsonR": 0.963761318052417,
+  "axes": {
+    "x": {
+      "metricKey": "households-with-non-relatives",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-single-households",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

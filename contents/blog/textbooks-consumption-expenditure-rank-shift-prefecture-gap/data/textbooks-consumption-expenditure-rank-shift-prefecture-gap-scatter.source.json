@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "textbooks-consumption-expenditure",
+  "yKey": "textbook-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/textbooks-consumption-expenditure/values.json × r2:app/ranking/textbook-consumption-expenditure/values.json",
+  "label": "教科書への支出と教科書・学習参考教材への支出",
+  "pearsonR": 0.7332077685971798,
+  "axes": {
+    "x": {
+      "metricKey": "textbooks-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "textbook-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "property-income-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "財産収入",
+  "source": "r2:app/ranking/property-income-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug property-income-prefecture-rank-shift-prefecture-gap --keys property-income-prefecture --year 2022"
+}

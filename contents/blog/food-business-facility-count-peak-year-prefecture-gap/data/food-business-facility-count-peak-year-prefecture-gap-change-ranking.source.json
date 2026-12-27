@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "food-business-facility-count",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "food-business-facility-count",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "(2020 − 1975) ÷ 1975 × 100",
+  "label": "食品営業施設数の増減率",
+  "unit": "％",
+  "year": "2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "monthly-average-actual-working-hours-male",
+  "year": "2024",
+  "unit": "時間",
+  "label": "月間平均実労働時間数（男性・1人当たり月間平均）",
+  "source": "r2:app/ranking/monthly-average-actual-working-hours-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug monthly-average-actual-working-hours-female-difference-prefecture-gap --keys monthly-average-actual-working-hours-male --year 2024"
+}

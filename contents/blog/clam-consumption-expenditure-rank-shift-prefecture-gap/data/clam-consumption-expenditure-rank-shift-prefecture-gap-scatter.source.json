@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "clam-consumption-expenditure",
+  "yKey": "clam-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/clam-consumption-expenditure/values.json × r2:app/ranking/clam-consumption-quantity/values.json",
+  "label": "あさりへの支出とあさり消費量",
+  "pearsonR": 0.9012612170063296,
+  "axes": {
+    "x": {
+      "metricKey": "clam-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "clam-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

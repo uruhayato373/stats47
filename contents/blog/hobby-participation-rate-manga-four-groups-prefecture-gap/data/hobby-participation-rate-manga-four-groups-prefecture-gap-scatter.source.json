@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-manga",
+  "yKey": "hobby-participation-rate-karaoke",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-manga/values.json × r2:app/ranking/hobby-participation-rate-karaoke/values.json",
+  "label": "マンガを読んだ人の割合とカラオケをした人の割合",
+  "pearsonR": 0.5602125379154205,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-manga",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-karaoke",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

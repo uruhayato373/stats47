@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "melon-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "メロン消費量",
+  "source": "r2:app/ranking/melon-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug melon-consumption-quantity-rank-shift-prefecture-gap --keys melon-consumption-quantity --year 2025"
+}

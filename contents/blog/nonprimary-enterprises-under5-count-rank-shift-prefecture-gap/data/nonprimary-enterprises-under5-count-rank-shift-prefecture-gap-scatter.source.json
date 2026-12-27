@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nonprimary-enterprises-under5-count",
+  "yKey": "nonprimary-enterprises-under5-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "企業等 × 人",
+  "source": "r2:app/ranking/nonprimary-enterprises-under5-count/values.json × r2:app/ranking/nonprimary-enterprises-under5-employees/values.json",
+  "label": "常用雇用者0〜4人の企業数と常用雇用者0〜4人企業の従業者数",
+  "pearsonR": 0.9997473351973173,
+  "axes": {
+    "x": {
+      "metricKey": "nonprimary-enterprises-under5-count",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nonprimary-enterprises-under5-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

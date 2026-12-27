@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "population-aged-under-15-female",
+  "yKey": "young-population-ratio",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/population-aged-under-15-female/values.json × r2:app/ranking/young-population-ratio/values.json",
+  "label": "15歳未満人口と15歳未満人口割合",
+  "pearsonR": 0.04018975970472044,
+  "axes": {
+    "x": {
+      "metricKey": "population-aged-under-15-female",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "young-population-ratio",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

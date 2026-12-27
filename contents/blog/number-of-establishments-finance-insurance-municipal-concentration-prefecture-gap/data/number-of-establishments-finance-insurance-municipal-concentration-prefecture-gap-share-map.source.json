@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "number-of-establishments-finance-insurance",
+      "year": "2014",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "事業所数（金融業、保険業）の県内1位の割合",
+  "unit": "％",
+  "year": "2014"
+}

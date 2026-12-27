@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "geriatric-health-facility-count",
+  "yKey": "geriatric-health-facility-capacity",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "所 × 人",
+  "source": "r2:app/ranking/geriatric-health-facility-count/values.json × r2:app/ranking/geriatric-health-facility-capacity/values.json",
+  "label": "介護老人保健施設数と介護老人保健施設定員数",
+  "pearsonR": 0.9846864022318355,
+  "axes": {
+    "x": {
+      "metricKey": "geriatric-health-facility-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "geriatric-health-facility-capacity",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "accommodation-food-services-private-sales",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "売上金額（民営・宿泊業、飲食サービス業）",
+  "source": "r2:app/ranking/accommodation-food-services-private-sales/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug accommodation-food-services-private-sales-size-comparison-prefecture-gap --keys accommodation-food-services-private-sales --year 2020"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "regional-transport-co2-emissions-estimate",
+  "yKey": "regional-industry-co2-emissions-estimate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千t-CO₂ × 千t-CO₂",
+  "source": "r2:app/ranking/regional-transport-co2-emissions-estimate/values.json × r2:app/ranking/regional-industry-co2-emissions-estimate/values.json",
+  "label": "運輸部門のCO₂排出量推計と産業部門のCO₂排出量推計",
+  "pearsonR": 0.594137545635692,
+  "axes": {
+    "x": {
+      "metricKey": "regional-transport-co2-emissions-estimate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "regional-industry-co2-emissions-estimate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

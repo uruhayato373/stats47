@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "flood-affected-municipalities",
+  "year": "2023",
+  "unit": "延数",
+  "label": "水害被災市区町村数（一般資産等）",
+  "source": "r2:app/ranking/flood-affected-municipalities/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug flood-damage-total-four-groups-basics --keys flood-affected-municipalities --year 2023"
+}

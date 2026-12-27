@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "non-agriculture-excl-public-private-sales",
+      "year": "2015",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "non-agriculture-excl-public-private-sales",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "2020 − 2015",
+  "label": "売上金額の増減",
+  "unit": "百万円",
+  "year": "2020"
+}

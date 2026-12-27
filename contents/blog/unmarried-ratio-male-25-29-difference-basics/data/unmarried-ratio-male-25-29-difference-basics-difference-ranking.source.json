@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "unmarried-ratio-male-25-29",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "unmarried-ratio-female-25-29",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "未婚者割合（男性 25〜29歳）から未婚者割合（女性 25〜29歳）を引いた差",
+  "unit": "ポイント",
+  "year": "2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "water-pollution-control-law-facility-count",
+  "yKey": "smoke-emission-facility-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/water-pollution-control-law-facility-count/values.json × r2:app/ranking/smoke-emission-facility-count/values.json",
+  "label": "水質汚濁防止法上の特定事業場数とばい煙発生施設数",
+  "pearsonR": 0.4355882199829141,
+  "axes": {
+    "x": {
+      "metricKey": "water-pollution-control-law-facility-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "smoke-emission-facility-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "households-on-public-assistance",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "生活保護被保護実世帯数",
+  "source": "r2:app/ranking/households-on-public-assistance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-assistance-aided-households-nursing-care-difference-prefecture-gap --keys households-on-public-assistance --year 2023"
+}

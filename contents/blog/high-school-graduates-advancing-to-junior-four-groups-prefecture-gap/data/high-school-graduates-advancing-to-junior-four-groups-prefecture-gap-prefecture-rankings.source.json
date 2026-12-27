@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-graduates-advancing-to-junior-college",
+  "year": "2023",
+  "unit": "人",
+  "label": "高等学校卒業者のうち短期大学進学者数",
+  "source": "r2:app/ranking/high-school-graduates-advancing-to-junior-college/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-graduates-advancing-to-junior-four-groups-prefecture-gap --keys high-school-graduates-advancing-to-junior-college --year 2023"
+}

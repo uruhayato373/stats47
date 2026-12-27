@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "gasoline-sales-volume",
+      "year": "1985",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ＫＬ"
+    },
+    {
+      "rankingKey": "gasoline-sales-volume",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ＫＬ"
+    }
+  ],
+  "formula": "(2023 − 1985) ÷ 1985 × 100",
+  "label": "ガソリン販売量の増減率",
+  "unit": "％",
+  "year": "2023"
+}

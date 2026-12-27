@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "vacant-housing-for-rent",
+  "yKey": "vacant-housing-secondary-residences",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/vacant-housing-for-rent/values.json × r2:app/ranking/vacant-housing-secondary-residences/values.json",
+  "label": "賃貸用の空き家と二次的住宅",
+  "pearsonR": 0.1969707474581803,
+  "axes": {
+    "x": {
+      "metricKey": "vacant-housing-for-rent",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vacant-housing-secondary-residences",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

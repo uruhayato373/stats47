@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "national-assessment-junior-high-friendship-satisfaction-rate",
+      "year": "2025",
+      "sourceName": "全国学力・学習状況調査 児童生徒質問紙 (生活習慣・都道府県別)",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "national-assessment-junior-high-school-enjoyment-rate",
+      "year": "2025",
+      "sourceName": "全国学力・学習状況調査 児童生徒質問紙 (生活習慣・都道府県別)",
+      "unit": "％"
+    }
+  ],
+  "formula": "A − B",
+  "label": "友達関係に満足する中学生の割合から学校に行くのが楽しいと思う中学生の割合を引いた差",
+  "unit": "ポイント",
+  "year": "2025"
+}

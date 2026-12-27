@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "certified-child-center-count-integrated",
+  "year": "2024",
+  "unit": "園",
+  "label": "認定こども園数（幼保連携型）",
+  "source": "r2:app/ranking/certified-child-center-count-integrated/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug certified-child-center-count-integrated-top10-overlap-prefecture-gap --keys certified-child-center-count-integrated --year 2024"
+}

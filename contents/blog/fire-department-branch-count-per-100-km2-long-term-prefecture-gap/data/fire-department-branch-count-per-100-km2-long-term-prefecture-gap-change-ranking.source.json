@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "fire-department-branch-count-per-100-km2",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "団"
+    },
+    {
+      "rankingKey": "fire-department-branch-count-per-100-km2",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "団"
+    }
+  ],
+  "formula": "2024 − 1975",
+  "label": "消防団・分団数の増減",
+  "unit": "団",
+  "year": "2024"
+}

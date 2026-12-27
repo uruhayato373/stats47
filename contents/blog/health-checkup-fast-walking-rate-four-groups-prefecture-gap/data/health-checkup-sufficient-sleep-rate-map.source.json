@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-sufficient-sleep-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "睡眠で休養が十分とれている人の割合",
+  "source": "r2:app/ranking/health-checkup-sufficient-sleep-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-fast-walking-rate-four-groups-prefecture-gap --keys health-checkup-sufficient-sleep-rate --year 2023"
+}

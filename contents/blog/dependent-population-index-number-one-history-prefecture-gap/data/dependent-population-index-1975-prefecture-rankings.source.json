@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dependent-population-index",
+  "year": "1975",
+  "unit": "指数",
+  "label": "従属人口指数",
+  "source": "r2:app/ranking/dependent-population-index/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dependent-population-index-number-one-history-prefecture-gap --keys dependent-population-index --year 1975"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "in-prefecture-employed-people-ratio",
+  "yKey": "commuter-ratio-to-other-municipalities",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/in-prefecture-employed-people-ratio/values.json × r2:app/ranking/commuter-ratio-to-other-municipalities/values.json",
+  "label": "県内就業者比率と他市区町村への通勤者比率",
+  "pearsonR": -0.7367590031467908,
+  "axes": {
+    "x": {
+      "metricKey": "in-prefecture-employed-people-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "commuter-ratio-to-other-municipalities",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "penal-code-offense-arrestees",
+  "year": "2023",
+  "unit": "人",
+  "label": "刑法犯検挙人員",
+  "source": "r2:app/ranking/penal-code-offense-arrestees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug penal-code-offense-arrestees-peak-year-prefecture-gap --keys penal-code-offense-arrestees --year 2023"
+}

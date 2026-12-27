@@ -1,0 +1,38 @@
+<!-- data-source: park-within-500m-household-ratio-municipal-range-prefecture-gap-boxplot.json | generated: 2026-12-27T03:54:48.150Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="公園まで500m未満の世帯の割合の県内の分布" data-theme="dark" data-image-template="boxplot" data-groups="4">
+    <rect width="1080" height="1350" fill="#262626"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
+      <text x="64" y="120" font-size="46" font-weight="700">公園まで500m未満の世帯の割合の県内の分布</text>
+      <text x="64" y="184" font-size="32" fill="#B5B5B5">2023年 · 単位：％</text>
+      
+      <g data-group="兵庫県" data-median="53.15"><rect x="64" y="266" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="308" font-size="30" font-weight="700">兵庫県</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 53.15</text>
+      <line x1="84.0" y1="384" x2="996.0" y2="384" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="84.0" y1="368" x2="84.0" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="996.0" y1="368" x2="996.0" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="384.9" y="356" width="523.8" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="564.0" y1="356" x2="564.0" y2="412" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="福岡県" data-median="72.4">
+      <text x="84" y="488" font-size="30" font-weight="700">福岡県</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 72.40</text>
+      <line x1="91.4" y1="564" x2="996.0" y2="564" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="91.4" y1="548" x2="91.4" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="996.0" y1="548" x2="996.0" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="271.2" y="536" width="567.6" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="741.5" y1="536" x2="741.5" y2="592" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="福井県" data-median="49.2"><rect x="64" y="626" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="668" font-size="30" font-weight="700">福井県</text>
+      <text x="996" y="668" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 49.20</text>
+      <line x1="334.8" y1="744" x2="865.1" y2="744" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="334.8" y1="728" x2="334.8" y2="760" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="865.1" y1="728" x2="865.1" y2="760" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="439.0" y="716" width="205.6" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="527.6" y1="716" x2="527.6" y2="772" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="島根県" data-median="21.85">
+      <text x="84" y="848" font-size="30" font-weight="700">島根県</text>
+      <text x="996" y="848" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 21.85</text>
+      <line x1="130.1" y1="924" x2="423.3" y2="924" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="130.1" y1="908" x2="130.1" y2="940" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="423.3" y1="908" x2="423.3" y2="940" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="175.1" y="896" width="170.1" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="275.3" y1="896" x2="275.3" y2="952" stroke="#8d9ce0" stroke-width="7"/></g><line x1="84" y1="1022" x2="996" y2="1022" stroke="#525252" stroke-width="2"/><text x="258.3" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">20</text><text x="442.7" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">40</text><text x="627.1" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">60</text><text x="811.6" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">80</text><text x="996.0" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">100</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：住宅・土地統計調査</text>
+    </g></svg>

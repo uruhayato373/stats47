@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dried-udon-soba-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "乾うどん・そば消費支出額",
+  "source": "r2:app/ranking/dried-udon-soba-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug soba-udon-dining-consumption-expenditure-rank-shift-prefecture-gap --keys dried-udon-soba-consumption-expenditure --year 2025"
+}

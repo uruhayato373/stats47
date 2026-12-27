@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "laspeyres-index-prefecture",
+  "yKey": "avg-salary-admin-prefecture",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "指数 × 円",
+  "source": "r2:app/ranking/laspeyres-index-prefecture/values.json × r2:app/ranking/avg-salary-admin-prefecture/values.json",
+  "label": "ラスパイレス指数と一般行政職平均給与月額",
+  "pearsonR": 0.6106821489216051,
+  "axes": {
+    "x": {
+      "metricKey": "laspeyres-index-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "avg-salary-admin-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

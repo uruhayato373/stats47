@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "road-bridge-condition-iii-count",
+  "yKey": "road-bridge-diagnosed-count",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "橋 × 橋",
+  "source": "r2:app/ranking/road-bridge-condition-iii-count/values.json × r2:app/ranking/road-bridge-diagnosed-count/values.json",
+  "label": "道路橋の判定区分Ⅲの施設数と道路橋の診断済総数",
+  "pearsonR": 0.6616547665870566,
+  "axes": {
+    "x": {
+      "metricKey": "road-bridge-condition-iii-count",
+      "year": "2025年度末（2026年3月31日）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "road-bridge-diagnosed-count",
+      "year": "2025年度末（2026年3月31日）",
+      "proof": "values"
+    }
+  }
+}

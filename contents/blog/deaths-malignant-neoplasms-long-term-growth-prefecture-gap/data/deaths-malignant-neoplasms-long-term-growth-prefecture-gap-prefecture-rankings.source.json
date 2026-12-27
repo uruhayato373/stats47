@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "deaths-malignant-neoplasms",
+  "year": "2023",
+  "unit": "人",
+  "label": "悪性新生物（腫瘍）による死亡者数",
+  "source": "r2:app/ranking/deaths-malignant-neoplasms/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug deaths-malignant-neoplasms-long-term-growth-prefecture-gap --keys deaths-malignant-neoplasms --year 2023"
+}

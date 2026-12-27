@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "consumer-price-difference-index-utilities",
+  "yKey": "consumer-price-difference-index-overall",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": " × ",
+  "source": "r2:app/ranking/consumer-price-difference-index-utilities/values.json × r2:app/ranking/consumer-price-difference-index-overall/values.json",
+  "label": "消費者物価地域差指数（光熱・水道）と消費者物価地域差指数（総合）",
+  "pearsonR": 0.06529757620427522,
+  "axes": {
+    "x": {
+      "metricKey": "consumer-price-difference-index-utilities",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumer-price-difference-index-overall",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

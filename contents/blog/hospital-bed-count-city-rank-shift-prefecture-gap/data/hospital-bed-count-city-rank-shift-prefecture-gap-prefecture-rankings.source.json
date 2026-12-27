@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hospital-bed-count-city",
+  "year": "2023",
+  "unit": "床",
+  "label": "病院病床数（市区町村）",
+  "source": "r2:app/ranking/hospital-bed-count-city/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hospital-bed-count-city-rank-shift-prefecture-gap --keys hospital-bed-count-city --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "water-supply-annual-volume",
+  "yKey": "sewage-flush-toilet-population",
+  "xYear": "2021年度",
+  "yYear": "2021年度",
+  "year": "2021",
+  "unit": "千m3 × 人",
+  "source": "r2:app/ranking/water-supply-annual-volume/values.json × r2:app/ranking/sewage-flush-toilet-population/values.json",
+  "label": "上水道年間給水量と下水道によるトイレ水洗化人口",
+  "pearsonR": 0.9870770051337402,
+  "axes": {
+    "x": {
+      "metricKey": "water-supply-annual-volume",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sewage-flush-toilet-population",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

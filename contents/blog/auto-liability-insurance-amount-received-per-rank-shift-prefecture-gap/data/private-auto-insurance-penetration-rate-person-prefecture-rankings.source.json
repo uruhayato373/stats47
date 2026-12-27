@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-auto-insurance-penetration-rate-person",
+  "year": "2023",
+  "unit": "％",
+  "label": "任意自動車保険普及率",
+  "source": "r2:app/ranking/private-auto-insurance-penetration-rate-person/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug auto-liability-insurance-amount-received-per-rank-shift-prefecture-gap --keys private-auto-insurance-penetration-rate-person --year 2023"
+}

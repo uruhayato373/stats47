@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "wholesale-annual-sales-amount",
+  "yKey": "wholesale-establishments",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "百万円 × 事業所",
+  "source": "r2:app/ranking/wholesale-annual-sales-amount/values.json × r2:app/ranking/wholesale-establishments/values.json",
+  "label": "卸売業年間商品販売額と卸売業事業所数",
+  "pearsonR": 0.8963779936928008,
+  "axes": {
+    "x": {
+      "metricKey": "wholesale-annual-sales-amount",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "wholesale-establishments",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

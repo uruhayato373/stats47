@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pregnancy-notification-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "妊娠の届出数",
+  "source": "r2:app/ranking/pregnancy-notification-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pregnancy-notification-count-long-term-growth-prefecture-gap --keys pregnancy-notification-count --year 2023"
+}

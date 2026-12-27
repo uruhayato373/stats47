@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "foreign-resident-population",
+  "yKey": "total-population",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/foreign-resident-population/values.json × r2:app/ranking/total-population/values.json",
+  "label": "住民基本台帳人口（外国人）と人口",
+  "pearsonR": 0.958830393320051,
+  "axes": {
+    "x": {
+      "metricKey": "foreign-resident-population",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "total-population",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

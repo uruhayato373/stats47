@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "judo-therapist-rate",
+  "yKey": "acupuncturist-rate",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/judo-therapist-rate/values.json × r2:app/ranking/acupuncturist-rate/values.json",
+  "label": "人口10万対柔道整復師数と人口10万対はり師数",
+  "pearsonR": 0.6709687663379643,
+  "axes": {
+    "x": {
+      "metricKey": "judo-therapist-rate",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "acupuncturist-rate",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

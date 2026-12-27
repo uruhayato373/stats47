@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-admission-game-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "他の入場・ゲーム代消費支出額",
+  "source": "r2:app/ranking/other-admission-game-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug admission-game-fees-group-consumption-rank-shift-prefecture-gap --keys other-admission-game-consumption-expenditure --year 2025"
+}

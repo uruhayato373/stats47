@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "workers-in-own-municipality-female",
+  "yKey": "workers-in-other-prefecture",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/workers-in-own-municipality-female/values.json × r2:app/ranking/workers-in-other-prefecture/values.json",
+  "label": "自市区町村で従業している就業者数と他県で従業している就業者数",
+  "pearsonR": 0.6228992543448639,
+  "axes": {
+    "x": {
+      "metricKey": "workers-in-own-municipality-female",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "workers-in-other-prefecture",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

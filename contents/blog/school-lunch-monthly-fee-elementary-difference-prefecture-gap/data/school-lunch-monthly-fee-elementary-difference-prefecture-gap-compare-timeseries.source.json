@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "school-lunch-monthly-fee-elementary",
+      "year": "2025",
+      "sourceName": "文部科学省「学校給食実施状況等調査」",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "school-lunch-monthly-fee-junior-high",
+      "year": "2025",
+      "sourceName": "文部科学省「学校給食実施状況等調査」",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "学校給食費（食材費相当額）の平均月額（公立小学校）と学校給食費（食材費相当額）の平均月額（公立中学校）",
+  "unit": "円",
+  "year": "2025"
+}

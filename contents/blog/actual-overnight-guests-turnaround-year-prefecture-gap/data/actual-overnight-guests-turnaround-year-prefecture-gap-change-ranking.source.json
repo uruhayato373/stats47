@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "actual-overnight-guests",
+      "year": "2009",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "actual-overnight-guests",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2024 − 2009) ÷ 2009 × 100",
+  "label": "実宿泊者数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

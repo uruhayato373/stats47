@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "food-manufacturing-shipment-amount",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "食料品製造業の製造品出荷額等",
+  "source": "r2:app/ranking/food-manufacturing-shipment-amount/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug food-manufacturing-shipment-amount-rank-shift-prefecture-gap --keys food-manufacturing-shipment-amount --year 2023"
+}

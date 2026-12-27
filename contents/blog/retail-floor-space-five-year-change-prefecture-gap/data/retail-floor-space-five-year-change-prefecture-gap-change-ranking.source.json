@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "retail-floor-space",
+      "year": "2016",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    },
+    {
+      "rankingKey": "retail-floor-space",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    }
+  ],
+  "formula": "2021 − 2016",
+  "label": "売場面積の増減",
+  "unit": "m²",
+  "year": "2021"
+}

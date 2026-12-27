@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "apparel-store-count",
+  "yKey": "general-merchandise-store-count",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/apparel-store-count/values.json × r2:app/ranking/general-merchandise-store-count/values.json",
+  "label": "織物・衣服・身の回り品小売店数と各種商品小売店数",
+  "pearsonR": 0.9714995980355783,
+  "axes": {
+    "x": {
+      "metricKey": "apparel-store-count",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-merchandise-store-count",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

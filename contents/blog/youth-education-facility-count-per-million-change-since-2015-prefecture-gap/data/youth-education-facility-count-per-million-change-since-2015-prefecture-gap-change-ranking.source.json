@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "youth-education-facility-count-per-million",
+      "year": "2015",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "youth-education-facility-count-per-million",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "2021 − 2015",
+  "label": "青少年教育施設数の増減",
+  "unit": "所",
+  "year": "2021"
+}

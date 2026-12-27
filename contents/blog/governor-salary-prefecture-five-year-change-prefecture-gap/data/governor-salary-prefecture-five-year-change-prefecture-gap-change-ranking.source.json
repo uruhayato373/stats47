@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "governor-salary-prefecture",
+      "year": "2019",
+      "sourceName": "地方公務員給与実態調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "governor-salary-prefecture",
+      "year": "2024",
+      "sourceName": "地方公務員給与実態調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "知事 給料月額の増減",
+  "unit": "円",
+  "year": "2024"
+}

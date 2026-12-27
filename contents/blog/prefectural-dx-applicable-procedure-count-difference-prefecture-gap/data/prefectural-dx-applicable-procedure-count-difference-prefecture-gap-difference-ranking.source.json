@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "prefectural-dx-applicable-procedure-count",
+      "year": "2023",
+      "sourceName": "総務省「地方公共団体における行政手続等に係るオンライン利用状況調査」",
+      "unit": "手続"
+    },
+    {
+      "rankingKey": "prefectural-dx-online-procedure-count",
+      "year": "2023",
+      "sourceName": "総務省「地方公共団体における行政手続等に係るオンライン利用状況調査」",
+      "unit": "手続"
+    }
+  ],
+  "formula": "A − B",
+  "label": "都道府県行政のオンライン化対象手続数から都道府県行政のオンライン化済手続数を引いた差",
+  "unit": "手続",
+  "year": "2023"
+}

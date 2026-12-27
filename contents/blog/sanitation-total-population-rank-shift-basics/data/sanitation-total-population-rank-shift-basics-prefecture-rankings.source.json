@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sanitation-total-population",
+  "year": "2023",
+  "unit": "人",
+  "label": "し尿処理の対象人口",
+  "source": "r2:app/ranking/sanitation-total-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sanitation-total-population-rank-shift-basics --keys sanitation-total-population --year 2023"
+}

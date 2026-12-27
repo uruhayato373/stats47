@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "doctor-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "医師の平均年収",
+  "source": "r2:app/ranking/doctor-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug physical-therapist-annual-income-difference-prefecture-gap --keys doctor-annual-income --year 2023"
+}

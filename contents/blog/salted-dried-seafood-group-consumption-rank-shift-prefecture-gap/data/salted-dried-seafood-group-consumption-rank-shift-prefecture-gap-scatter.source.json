@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "salted-dried-seafood-group-consumption-expenditure",
+  "yKey": "salted-dried-seafood-group-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/salted-dried-seafood-group-consumption-expenditure/values.json × r2:app/ranking/salted-dried-seafood-group-consumption-quantity/values.json",
+  "label": "塩干魚介への支出と塩干魚介消費量",
+  "pearsonR": 0.8409668911345909,
+  "axes": {
+    "x": {
+      "metricKey": "salted-dried-seafood-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "salted-dried-seafood-group-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

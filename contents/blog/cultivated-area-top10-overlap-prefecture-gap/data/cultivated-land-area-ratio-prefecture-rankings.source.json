@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cultivated-land-area-ratio",
+  "year": "2024",
+  "unit": "％",
+  "label": "耕地面積比率",
+  "source": "r2:app/ranking/cultivated-land-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cultivated-area-top10-overlap-prefecture-gap --keys cultivated-land-area-ratio --year 2024"
+}

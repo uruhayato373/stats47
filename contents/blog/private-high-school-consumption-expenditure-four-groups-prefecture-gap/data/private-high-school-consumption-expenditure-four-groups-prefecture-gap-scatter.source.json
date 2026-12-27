@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-high-school-consumption-expenditure",
+  "yKey": "private-university-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/private-high-school-consumption-expenditure/values.json × r2:app/ranking/private-university-consumption-expenditure/values.json",
+  "label": "私立高校への支出と私立大学への支出",
+  "pearsonR": 0.4228904385754758,
+  "axes": {
+    "x": {
+      "metricKey": "private-high-school-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-university-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

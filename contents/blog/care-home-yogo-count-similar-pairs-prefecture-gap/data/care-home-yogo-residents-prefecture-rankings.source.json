@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "care-home-yogo-residents",
+  "year": "2023",
+  "unit": "人",
+  "label": "養護老人ホーム在所者数",
+  "source": "r2:app/ranking/care-home-yogo-residents/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug care-home-yogo-count-similar-pairs-prefecture-gap --keys care-home-yogo-residents --year 2023"
+}

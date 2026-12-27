@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "job-change-rate",
+  "yKey": "turnover-rate",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/job-change-rate/values.json × r2:app/ranking/turnover-rate/values.json",
+  "label": "転職率と離職率",
+  "pearsonR": 0.3041748392103526,
+  "axes": {
+    "x": {
+      "metricKey": "job-change-rate",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "turnover-rate",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

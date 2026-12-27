@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "traffic-accident-deaths",
+  "year": "2024",
+  "unit": "人",
+  "label": "交通事故死者数",
+  "source": "r2:app/ranking/traffic-accident-deaths/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug traffic-accident-injuries-rank-shift-prefecture-gap --keys traffic-accident-deaths --year 2024"
+}

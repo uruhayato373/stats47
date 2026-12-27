@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "welfare-office-public-assistance-applications-per-1000-households",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "welfare-office-public-assistance-applications-per-1000-households",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "福祉事務所生活保護申請件数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

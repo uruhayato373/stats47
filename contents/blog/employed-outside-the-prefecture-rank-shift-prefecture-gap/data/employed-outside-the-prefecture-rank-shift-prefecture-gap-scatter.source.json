@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employed-outside-the-prefecture",
+  "yKey": "high-school-graduates-out-of-prefecture-job-ratio",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/employed-outside-the-prefecture/values.json × r2:app/ranking/high-school-graduates-out-of-prefecture-job-ratio/values.json",
+  "label": "県外就職者比率と高等学校卒業者に占める県外就職者の割合",
+  "pearsonR": 0.10702331260828801,
+  "axes": {
+    "x": {
+      "metricKey": "employed-outside-the-prefecture",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-graduates-out-of-prefecture-job-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "miso-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "みそ消費量",
+  "source": "r2:app/ranking/miso-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug miso-consumption-quantity-number-one-history-prefecture-gap --keys miso-consumption-quantity --year 2025"
+}

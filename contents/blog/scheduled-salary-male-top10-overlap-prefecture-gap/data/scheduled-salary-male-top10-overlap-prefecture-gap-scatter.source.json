@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "scheduled-salary-male",
+  "yKey": "starting-salary-university",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/scheduled-salary-male/values.json × r2:app/ranking/starting-salary-university/values.json",
+  "label": "所定内給与額（男）と大卒初任給",
+  "pearsonR": 0.40093567786476025,
+  "axes": {
+    "x": {
+      "metricKey": "scheduled-salary-male",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "starting-salary-university",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

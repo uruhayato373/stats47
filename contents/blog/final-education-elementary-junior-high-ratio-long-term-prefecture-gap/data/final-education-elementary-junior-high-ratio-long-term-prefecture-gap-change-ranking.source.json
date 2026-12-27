@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "final-education-elementary-junior-high-ratio",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "final-education-elementary-junior-high-ratio",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2020 − 1980",
+  "label": "最終学歴が小学・中学卒の者の割合の増減",
+  "unit": "ポイント",
+  "year": "2020"
+}

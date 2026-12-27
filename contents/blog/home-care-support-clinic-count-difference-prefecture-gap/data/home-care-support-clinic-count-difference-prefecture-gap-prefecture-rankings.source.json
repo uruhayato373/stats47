@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "home-care-support-clinic-count",
+  "year": "2023",
+  "unit": "施設",
+  "label": "在宅療養支援診療所数",
+  "source": "r2:app/ranking/home-care-support-clinic-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug home-care-support-clinic-count-difference-prefecture-gap --keys home-care-support-clinic-count --year 2023"
+}

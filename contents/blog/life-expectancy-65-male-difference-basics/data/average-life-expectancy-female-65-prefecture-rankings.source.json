@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "average-life-expectancy-female-65",
+  "year": "2020",
+  "unit": "年",
+  "label": "平均余命（女性 65歳時点）",
+  "source": "r2:app/ranking/average-life-expectancy-female-65/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug life-expectancy-65-male-difference-basics --keys average-life-expectancy-female-65 --year 2020"
+}

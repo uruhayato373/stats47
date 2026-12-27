@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-physical-education-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "保健体育費",
+  "source": "r2:app/ranking/health-physical-education-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-physical-education-expense-municipal-rank-shift-prefecture-gap --keys health-physical-education-expense-municipal --year 2022"
+}

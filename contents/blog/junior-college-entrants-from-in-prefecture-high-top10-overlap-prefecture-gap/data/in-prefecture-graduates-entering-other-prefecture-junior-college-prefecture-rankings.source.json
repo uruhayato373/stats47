@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "in-prefecture-graduates-entering-other-prefecture-junior-college",
+  "year": "2024",
+  "unit": "人",
+  "label": "当該県の高校出身者で他県の短期大学入学者数",
+  "source": "r2:app/ranking/in-prefecture-graduates-entering-other-prefecture-junior-college/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-college-entrants-from-in-prefecture-high-top10-overlap-prefecture-gap --keys in-prefecture-graduates-entering-other-prefecture-junior-college --year 2024"
+}

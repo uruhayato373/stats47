@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "民生費（市町村財政）",
+  "source": "r2:app/ranking/welfare-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug welfare-expense-municipal-size-comparison-prefecture-gap --keys welfare-expense-municipal --year 2022"
+}

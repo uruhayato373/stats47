@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "actual-income-worker-households-per-month",
+  "yKey": "avg-salary-police-prefecture",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/actual-income-worker-households-per-month/values.json × r2:app/ranking/avg-salary-police-prefecture/values.json",
+  "label": "実収入と警察職平均給与月額",
+  "pearsonR": 0.39419468197289337,
+  "axes": {
+    "x": {
+      "metricKey": "actual-income-worker-households-per-month",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "avg-salary-police-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

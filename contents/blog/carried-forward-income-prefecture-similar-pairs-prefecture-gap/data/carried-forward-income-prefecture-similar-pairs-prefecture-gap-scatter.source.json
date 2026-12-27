@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "carried-forward-income-prefecture",
+  "yKey": "national-treasury-disbursement-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/carried-forward-income-prefecture/values.json × r2:app/ranking/national-treasury-disbursement-prefecture/values.json",
+  "label": "繰越金と国庫支出金",
+  "pearsonR": 0.7295463002335397,
+  "axes": {
+    "x": {
+      "metricKey": "carried-forward-income-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-treasury-disbursement-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

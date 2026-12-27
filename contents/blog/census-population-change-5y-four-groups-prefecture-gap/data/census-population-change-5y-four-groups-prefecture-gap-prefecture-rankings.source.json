@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "census-population-change-5y",
+  "year": "2025",
+  "unit": "人",
+  "label": "5年間の人口増減数",
+  "source": "r2:app/ranking/census-population-change-5y/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug census-population-change-5y-four-groups-prefecture-gap --keys census-population-change-5y --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "civil-engineering-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "土木費（市町村財政）",
+  "source": "r2:app/ranking/civil-engineering-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug civil-engineering-expense-municipal-size-comparison-prefecture-gap --keys civil-engineering-expense-municipal --year 2022"
+}

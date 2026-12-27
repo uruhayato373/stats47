@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "business-tax",
+  "yKey": "local-tax-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/business-tax/values.json × r2:app/ranking/local-tax-prefecture/values.json",
+  "label": "事業税と地方税",
+  "pearsonR": 0.9946414237892424,
+  "axes": {
+    "x": {
+      "metricKey": "business-tax",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "local-tax-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

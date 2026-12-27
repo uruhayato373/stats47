@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "melon-consumption-quantity",
+  "yKey": "melon-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/melon-consumption-quantity/values.json × r2:app/ranking/melon-consumption-expenditure/values.json",
+  "label": "メロン消費量とメロンへの支出",
+  "pearsonR": 0.8489515319190847,
+  "axes": {
+    "x": {
+      "metricKey": "melon-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "melon-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "annual-income-per-household",
+  "year": "2019",
+  "unit": "千円",
+  "label": "年間収入",
+  "source": "r2:app/ranking/annual-income-per-household/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug annual-income-per-household-rank-shift-prefecture-gap --keys annual-income-per-household --year 2019"
+}

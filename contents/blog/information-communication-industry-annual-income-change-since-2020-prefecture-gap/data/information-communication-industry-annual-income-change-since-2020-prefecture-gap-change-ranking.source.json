@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "year": "2020",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "information-communication-industry-annual-income",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    }
+  ],
+  "formula": "2023 − 2020",
+  "label": "情報通信業で働く人の平均年収の増減",
+  "unit": "万円",
+  "year": "2023"
+}

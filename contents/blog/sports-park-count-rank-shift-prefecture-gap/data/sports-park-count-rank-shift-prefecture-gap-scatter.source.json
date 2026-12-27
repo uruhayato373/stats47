@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-park-count",
+  "yKey": "neighborhood-park-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "箇所 × 箇所",
+  "source": "r2:app/ranking/sports-park-count/values.json × r2:app/ranking/neighborhood-park-count/values.json",
+  "label": "運動公園数と近隣公園数",
+  "pearsonR": 0.7287783528824012,
+  "axes": {
+    "x": {
+      "metricKey": "sports-park-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "neighborhood-park-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

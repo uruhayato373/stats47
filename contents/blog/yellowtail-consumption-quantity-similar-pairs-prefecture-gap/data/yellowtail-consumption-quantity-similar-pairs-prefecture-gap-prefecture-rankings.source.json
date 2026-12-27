@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "yellowtail-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "ぶり消費量",
+  "source": "r2:app/ranking/yellowtail-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug yellowtail-consumption-quantity-similar-pairs-prefecture-gap --keys yellowtail-consumption-quantity --year 2025"
+}

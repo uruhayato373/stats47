@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-clinic-count-urology",
+  "year": "2023",
+  "unit": "施設",
+  "label": "診療科目別一般診療所数",
+  "source": "r2:app/ranking/general-clinic-count-urology/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-clinic-count-urology-size-comparison-prefecture-gap --keys general-clinic-count-urology --year 2023"
+}

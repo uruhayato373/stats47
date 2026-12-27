@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "police-expenditure-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "警察費割合",
+  "source": "r2:app/ranking/police-expenditure-ratio-pref-finance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug police-expenses-prefecture-rank-shift-prefecture-gap --keys police-expenditure-ratio-pref-finance --year 2022"
+}

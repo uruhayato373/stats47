@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sex-young-population-ratio",
+  "yKey": "young-population-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": " × ％",
+  "source": "r2:app/ranking/sex-young-population-ratio/values.json × r2:app/ranking/young-population-ratio/values.json",
+  "label": "人口性比と15歳未満人口割合",
+  "pearsonR": 0.0794006137211696,
+  "axes": {
+    "x": {
+      "metricKey": "sex-young-population-ratio",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "young-population-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

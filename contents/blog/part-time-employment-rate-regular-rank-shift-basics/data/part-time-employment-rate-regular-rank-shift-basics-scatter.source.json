@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "part-time-employment-rate-regular",
+  "yKey": "employment-rate",
+  "xYear": "2021年度",
+  "yYear": "2021年度",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/part-time-employment-rate-regular/values.json × r2:app/ranking/employment-rate/values.json",
+  "label": "パートタイム就職率と就職率",
+  "pearsonR": 0.9019626341627462,
+  "axes": {
+    "x": {
+      "metricKey": "part-time-employment-rate-regular",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employment-rate",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-womens-underwear-consumption-expenditure",
+  "yKey": "womens-underwear-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/other-womens-underwear-consumption-expenditure/values.json × r2:app/ranking/womens-underwear-group-consumption-expenditure/values.json",
+  "label": "他の婦人用下着への支出と女性用下着類への支出",
+  "pearsonR": 0.8951632926819741,
+  "axes": {
+    "x": {
+      "metricKey": "other-womens-underwear-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "womens-underwear-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

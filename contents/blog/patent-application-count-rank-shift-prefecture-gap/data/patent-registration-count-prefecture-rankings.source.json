@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "patent-registration-count",
+  "year": "2024",
+  "unit": "件",
+  "label": "特許登録件数",
+  "source": "r2:app/ranking/patent-registration-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug patent-application-count-rank-shift-prefecture-gap --keys patent-registration-count --year 2024"
+}

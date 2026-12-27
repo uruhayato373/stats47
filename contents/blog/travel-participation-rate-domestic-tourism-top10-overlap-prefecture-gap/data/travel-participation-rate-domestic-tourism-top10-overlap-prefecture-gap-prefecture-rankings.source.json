@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "travel-participation-rate-domestic-tourism",
+  "year": "2021",
+  "unit": "％",
+  "label": "国内観光旅行の行動者率",
+  "source": "r2:app/ranking/travel-participation-rate-domestic-tourism/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug travel-participation-rate-domestic-tourism-top10-overlap-prefecture-gap --keys travel-participation-rate-domestic-tourism --year 2021"
+}

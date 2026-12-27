@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-bonds-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "地方債",
+  "source": "r2:app/ranking/local-bonds-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-bonds-prefecture-four-groups-prefecture-gap --keys local-bonds-prefecture --year 2022"
+}

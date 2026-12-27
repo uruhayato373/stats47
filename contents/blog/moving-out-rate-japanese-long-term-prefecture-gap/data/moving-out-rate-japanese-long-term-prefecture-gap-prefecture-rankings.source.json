@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "moving-out-rate-japanese",
+  "year": "2024",
+  "unit": "％",
+  "label": "転出率",
+  "source": "r2:app/ranking/moving-out-rate-japanese/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug moving-out-rate-japanese-long-term-prefecture-gap --keys moving-out-rate-japanese --year 2024"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-graduate-scheduled-salary-highschool-female",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "new-graduate-scheduled-salary-highschool-male",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "新規学卒者所定内給与額（高卒・女性）と新規学卒者所定内給与額（高卒・男性）",
+  "unit": "千円",
+  "year": "2024"
+}

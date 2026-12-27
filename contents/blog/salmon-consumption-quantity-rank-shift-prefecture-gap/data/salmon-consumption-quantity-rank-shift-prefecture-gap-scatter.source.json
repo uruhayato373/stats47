@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "salmon-consumption-quantity",
+  "yKey": "salmon-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/salmon-consumption-quantity/values.json × r2:app/ranking/salmon-consumption-expenditure/values.json",
+  "label": "さけ消費量とさけへの支出",
+  "pearsonR": 0.8435846043021517,
+  "axes": {
+    "x": {
+      "metricKey": "salmon-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "salmon-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

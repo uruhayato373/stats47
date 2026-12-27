@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "regional-household-final-energy-consumption",
+  "yKey": "regional-business-final-energy-consumption",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "TJ × TJ",
+  "source": "r2:app/ranking/regional-household-final-energy-consumption/values.json × r2:app/ranking/regional-business-final-energy-consumption/values.json",
+  "label": "家庭部門の最終エネルギー消費量と業務他部門の最終エネルギー消費量",
+  "pearsonR": 0.9367599338596344,
+  "axes": {
+    "x": {
+      "metricKey": "regional-household-final-energy-consumption",
+      "year": "2023年度（暫定値）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "regional-business-final-energy-consumption",
+      "year": "2023年度（暫定値）",
+      "proof": "values"
+    }
+  }
+}

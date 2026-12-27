@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fishery-species-catch-yellowtail",
+  "year": "2023",
+  "unit": "トン",
+  "label": "ブリ類漁獲量",
+  "source": "r2:app/ranking/fishery-species-catch-yellowtail/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fishery-species-catch-sea-bream-top10-overlap-prefecture-gap --keys fishery-species-catch-yellowtail --year 2023"
+}

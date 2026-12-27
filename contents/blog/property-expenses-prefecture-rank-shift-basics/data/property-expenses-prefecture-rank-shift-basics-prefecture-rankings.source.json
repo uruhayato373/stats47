@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "property-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "物件費",
+  "source": "r2:app/ranking/property-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug property-expenses-prefecture-rank-shift-basics --keys property-expenses-prefecture --year 2022"
+}

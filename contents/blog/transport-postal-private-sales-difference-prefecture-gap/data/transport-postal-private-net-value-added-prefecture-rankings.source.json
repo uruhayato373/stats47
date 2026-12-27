@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "transport-postal-private-net-value-added",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "業種別の純付加価値額",
+  "source": "r2:app/ranking/transport-postal-private-net-value-added/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug transport-postal-private-sales-difference-prefecture-gap --keys transport-postal-private-net-value-added --year 2020"
+}

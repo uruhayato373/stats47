@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-condo-starts",
+      "year": "2009",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "new-condo-starts",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "(2024 − 2009) ÷ 2009 × 100",
+  "label": "着工新設分譲住宅数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

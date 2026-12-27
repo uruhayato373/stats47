@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "property-expenses-prefecture",
+  "yKey": "public-bond-expenses-purpose-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/property-expenses-prefecture/values.json × r2:app/ranking/public-bond-expenses-purpose-prefecture/values.json",
+  "label": "物件費と公債費",
+  "pearsonR": 0.6411290363872868,
+  "axes": {
+    "x": {
+      "metricKey": "property-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-bond-expenses-purpose-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-hall-count-per-million",
+  "year": "2021",
+  "unit": "館",
+  "label": "公民館数",
+  "source": "r2:app/ranking/public-hall-count-per-million/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-hall-count-per-million-four-groups-prefecture-gap --keys public-hall-count-per-million --year 2021"
+}

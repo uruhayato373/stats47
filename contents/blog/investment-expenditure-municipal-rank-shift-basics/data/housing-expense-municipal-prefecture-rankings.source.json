@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "housing-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "住宅費",
+  "source": "r2:app/ranking/housing-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug investment-expenditure-municipal-rank-shift-basics --keys housing-expense-municipal --year 2022"
+}

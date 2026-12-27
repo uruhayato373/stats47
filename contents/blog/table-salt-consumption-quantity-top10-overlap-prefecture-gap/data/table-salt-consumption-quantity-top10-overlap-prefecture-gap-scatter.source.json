@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "table-salt-consumption-quantity",
+  "yKey": "table-salt-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/table-salt-consumption-quantity/values.json × r2:app/ranking/table-salt-consumption-expenditure/values.json",
+  "label": "食塩消費量と食塩への支出",
+  "pearsonR": 0.45788013061116783,
+  "axes": {
+    "x": {
+      "metricKey": "table-salt-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "table-salt-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

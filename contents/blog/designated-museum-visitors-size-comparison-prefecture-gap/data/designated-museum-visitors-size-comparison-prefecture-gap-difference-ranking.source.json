@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "designated-museum-visitors",
+      "year": "2023",
+      "sourceName": "社会教育調査",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "museum-like-facility-visitors",
+      "year": "2023",
+      "sourceName": "社会教育調査",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "指定施設の入館者数から博物館類似施設の入館者数を引いた差",
+  "unit": "人",
+  "year": "2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "precipitation-days-annual",
+  "year": "2024",
+  "unit": "日",
+  "label": "降水日数",
+  "source": "r2:app/ranking/precipitation-days-annual/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug precipitation-days-annual-top10-overlap-prefecture-gap --keys precipitation-days-annual --year 2024"
+}

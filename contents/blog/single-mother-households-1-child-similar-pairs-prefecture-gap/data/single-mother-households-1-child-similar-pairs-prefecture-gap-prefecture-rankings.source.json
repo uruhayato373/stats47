@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-mother-households-1-child",
+  "year": "2025",
+  "unit": "世帯",
+  "label": "子供が1人の母子世帯数",
+  "source": "r2:app/ranking/single-mother-households-1-child/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-mother-households-1-child-similar-pairs-prefecture-gap --keys single-mother-households-1-child --year 2025"
+}

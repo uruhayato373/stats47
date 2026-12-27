@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-mother-households",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "母子世帯数",
+  "source": "r2:app/ranking/single-mother-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-mother-households-similar-pairs-prefecture-gap --keys single-mother-households --year 2020"
+}

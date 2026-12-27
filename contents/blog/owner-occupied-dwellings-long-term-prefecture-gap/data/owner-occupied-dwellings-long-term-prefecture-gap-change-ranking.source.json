@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "owner-occupied-dwellings",
+      "year": "1983",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "owner-occupied-dwellings",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "2023 − 1983",
+  "label": "持ち家数の増減",
+  "unit": "戸",
+  "year": "2023"
+}

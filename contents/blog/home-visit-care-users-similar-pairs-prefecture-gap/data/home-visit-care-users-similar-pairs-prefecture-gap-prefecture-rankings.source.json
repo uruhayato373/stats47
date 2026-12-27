@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "home-visit-care-users",
+  "year": "2023",
+  "unit": "人",
+  "label": "訪問介護利用者数（総数）",
+  "source": "r2:app/ranking/home-visit-care-users/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug home-visit-care-users-similar-pairs-prefecture-gap --keys home-visit-care-users --year 2023"
+}

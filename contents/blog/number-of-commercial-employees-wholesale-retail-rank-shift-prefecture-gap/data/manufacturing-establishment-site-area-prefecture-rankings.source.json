@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manufacturing-establishment-site-area",
+  "year": "2021",
+  "unit": "千ｍ2",
+  "label": "製造業事業所敷地面積",
+  "source": "r2:app/ranking/manufacturing-establishment-site-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug number-of-commercial-employees-wholesale-retail-rank-shift-prefecture-gap --keys manufacturing-establishment-site-area --year 2021"
+}

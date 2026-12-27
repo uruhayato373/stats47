@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-clinic-nurse-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "一般診療所看護師数",
+  "source": "r2:app/ranking/general-clinic-nurse-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-clinic-nurse-count-difference-prefecture-gap --keys general-clinic-nurse-count --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "taxpayer-count-equal",
+  "year": "2019",
+  "unit": "人",
+  "label": "納税義務者数",
+  "source": "r2:app/ranking/taxpayer-count-equal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug taxpayer-count-equal-five-year-change-prefecture-gap --keys taxpayer-count-equal --year 2019"
+}

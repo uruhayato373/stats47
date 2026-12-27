@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "secondary-industry-workers",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "secondary-industry-workers",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2020 − 1980) ÷ 1980 × 100",
+  "label": "第2次産業就業者数の増減率",
+  "unit": "％",
+  "year": "2020"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-head-income-worker-households-per-month",
+  "yKey": "consumption-expenditure-multi-person-households-per-month",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/household-head-income-worker-households-per-month/values.json × r2:app/ranking/consumption-expenditure-multi-person-households-per-month/values.json",
+  "label": "世帯主収入と二人以上世帯の1か月の消費支出",
+  "pearsonR": 0.7520296450995245,
+  "axes": {
+    "x": {
+      "metricKey": "household-head-income-worker-households-per-month",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "consumption-expenditure-multi-person-households-per-month",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

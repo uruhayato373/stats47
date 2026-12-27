@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prefectural-disbursements-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "県支出金",
+  "source": "r2:app/ranking/prefectural-disbursements-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug transfers-in-municipal-difference-prefecture-gap --keys prefectural-disbursements-municipal --year 2022"
+}

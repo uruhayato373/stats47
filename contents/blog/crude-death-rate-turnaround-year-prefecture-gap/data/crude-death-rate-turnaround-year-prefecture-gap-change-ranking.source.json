@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "crude-death-rate",
+      "year": "1975",
+      "sourceName": "人口動態統計",
+      "unit": "人口千対"
+    },
+    {
+      "rankingKey": "crude-death-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "人口千対"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "粗死亡率の増減率",
+  "unit": "％",
+  "year": "2023"
+}

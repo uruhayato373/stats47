@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "parttime-new-job-applications-regular",
+  "year": "2024",
+  "unit": "件",
+  "label": "パートタイム新規求職申込件数",
+  "source": "r2:app/ranking/parttime-new-job-applications-regular/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug parttime-new-job-applications-regular-peak-year-prefecture-gap --keys parttime-new-job-applications-regular --year 2024"
+}

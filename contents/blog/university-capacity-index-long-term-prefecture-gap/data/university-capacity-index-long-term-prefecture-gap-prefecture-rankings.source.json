@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "university-capacity-index",
+  "year": "2024",
+  "unit": "指数",
+  "label": "大学収容力指数",
+  "source": "r2:app/ranking/university-capacity-index/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug university-capacity-index-long-term-prefecture-gap --keys university-capacity-index --year 2024"
+}

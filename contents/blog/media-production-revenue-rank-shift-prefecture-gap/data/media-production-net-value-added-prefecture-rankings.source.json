@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "media-production-net-value-added",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "映像・音声・文字情報制作業の企業純付加価値額",
+  "source": "r2:app/ranking/media-production-net-value-added/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug media-production-revenue-rank-shift-prefecture-gap --keys media-production-net-value-added --year 2020"
+}

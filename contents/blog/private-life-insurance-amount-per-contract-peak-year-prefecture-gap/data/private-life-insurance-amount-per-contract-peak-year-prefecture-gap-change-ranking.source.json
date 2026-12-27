@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "private-life-insurance-amount-per-contract",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "private-life-insurance-amount-per-contract",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "万円"
+    }
+  ],
+  "formula": "(2024 − 1975) ÷ 1975 × 100",
+  "label": "民間生命保険保険金額の増減率",
+  "unit": "％",
+  "year": "2024"
+}

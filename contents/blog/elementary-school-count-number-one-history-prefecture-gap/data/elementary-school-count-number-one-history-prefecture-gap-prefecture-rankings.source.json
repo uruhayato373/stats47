@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary-school-count",
+  "year": "2024",
+  "unit": "校",
+  "label": "小学校数",
+  "source": "r2:app/ranking/elementary-school-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary-school-count-number-one-history-prefecture-gap --keys elementary-school-count --year 2024"
+}

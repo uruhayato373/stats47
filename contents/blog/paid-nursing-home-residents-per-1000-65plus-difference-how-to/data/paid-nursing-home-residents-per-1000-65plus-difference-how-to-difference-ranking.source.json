@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "paid-nursing-home-residents-per-1000-65plus",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "paid-nursing-home-capacity-per-1000-65plus",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "有料老人ホーム在所者数から有料老人ホーム定員数を引いた差",
+  "unit": "人",
+  "year": "2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "final-disposal-site-remaining-capacity",
+  "yKey": "electricity-generation-capacity",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千ｍ3 × MWh",
+  "source": "r2:app/ranking/final-disposal-site-remaining-capacity/values.json × r2:app/ranking/electricity-generation-capacity/values.json",
+  "label": "最終処分場残余容量と発電電力量",
+  "pearsonR": 0.11817894422093286,
+  "axes": {
+    "x": {
+      "metricKey": "final-disposal-site-remaining-capacity",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "electricity-generation-capacity",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

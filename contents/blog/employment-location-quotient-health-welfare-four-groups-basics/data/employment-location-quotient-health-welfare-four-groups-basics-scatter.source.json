@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employment-location-quotient-health-welfare",
+  "yKey": "employment-location-quotient-information-communication",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "倍 × 倍",
+  "source": "r2:app/ranking/employment-location-quotient-health-welfare/values.json × r2:app/ranking/employment-location-quotient-information-communication/values.json",
+  "label": "医療・福祉の従業者特化係数と情報通信業の従業者特化係数",
+  "pearsonR": -0.33794946389525987,
+  "axes": {
+    "x": {
+      "metricKey": "employment-location-quotient-health-welfare",
+      "year": "2021年6月1日現在",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employment-location-quotient-information-communication",
+      "year": "2021年6月1日現在",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "meal-charges-group-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "食事代消費支出額",
+  "source": "r2:app/ranking/meal-charges-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug meal-charges-group-consumption-expenditure-four-groups-prefecture-gap --keys meal-charges-group-consumption-expenditure --year 2025"
+}

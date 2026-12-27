@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "late-stage-elderly-insured-count",
+  "yKey": "late-elderly-medical-expense-per-insured",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 円",
+  "source": "r2:app/ranking/late-stage-elderly-insured-count/values.json × r2:app/ranking/late-elderly-medical-expense-per-insured/values.json",
+  "label": "後期高齢者医療被保険者数と後期高齢者医療費",
+  "pearsonR": 0.039659238143777496,
+  "axes": {
+    "x": {
+      "metricKey": "late-stage-elderly-insured-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "late-elderly-medical-expense-per-insured",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

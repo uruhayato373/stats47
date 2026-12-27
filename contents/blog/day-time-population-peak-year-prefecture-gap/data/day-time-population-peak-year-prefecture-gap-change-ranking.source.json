@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "day-time-population",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "day-time-population",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2020 − 1980) ÷ 1980 × 100",
+  "label": "昼間人口の増減率",
+  "unit": "％",
+  "year": "2020"
+}

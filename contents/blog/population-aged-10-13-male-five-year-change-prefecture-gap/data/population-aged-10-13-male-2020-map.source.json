@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-10-13-male",
+  "year": "2020",
+  "unit": "人",
+  "label": "10～13歳人口",
+  "source": "r2:app/ranking/population-aged-10-13-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-10-13-male-five-year-change-prefecture-gap --keys population-aged-10-13-male --year 2020"
+}

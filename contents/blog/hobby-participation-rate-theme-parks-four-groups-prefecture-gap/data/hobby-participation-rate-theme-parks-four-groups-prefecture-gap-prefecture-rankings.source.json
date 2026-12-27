@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-theme-parks",
+  "year": "2021",
+  "unit": "％",
+  "label": "遊園地・動植物園・水族館の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-theme-parks/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-theme-parks-four-groups-prefecture-gap --keys hobby-participation-rate-theme-parks --year 2021"
+}

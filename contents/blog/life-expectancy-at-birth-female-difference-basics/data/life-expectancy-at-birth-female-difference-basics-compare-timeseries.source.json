@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "life-expectancy-at-birth-female",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "年"
+    },
+    {
+      "rankingKey": "average-life-expectancy-female-65",
+      "year": "2020",
+      "sourceName": "人口動態統計",
+      "unit": "年"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "平均余命（0歳・女）と平均余命（女性 65歳時点）",
+  "unit": "年",
+  "year": "2020"
+}

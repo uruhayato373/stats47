@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "japan-health-insurance-society-visit-rate-dependents-per-1000",
+  "year": "2023",
+  "unit": "被扶養者千対",
+  "label": "全国保険協会管掌健康保険受診率（被扶養者千人当たり）",
+  "source": "r2:app/ranking/japan-health-insurance-society-visit-rate-dependents-per-1000/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug japan-health-insurance-society-visit-rate-rank-shift-prefecture-gap --keys japan-health-insurance-society-visit-rate-dependents-per-1000 --year 2023"
+}

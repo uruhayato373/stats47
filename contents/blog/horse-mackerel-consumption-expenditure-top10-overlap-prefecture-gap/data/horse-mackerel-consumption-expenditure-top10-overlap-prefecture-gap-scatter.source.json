@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "horse-mackerel-consumption-expenditure",
+  "yKey": "horse-mackerel-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/horse-mackerel-consumption-expenditure/values.json × r2:app/ranking/horse-mackerel-consumption-quantity/values.json",
+  "label": "あじへの支出とあじ消費量",
+  "pearsonR": 0.9433527234423302,
+  "axes": {
+    "x": {
+      "metricKey": "horse-mackerel-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "horse-mackerel-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fish-paste-consumption-expenditure",
+  "yKey": "deep-fried-fish-cake-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/fish-paste-consumption-expenditure/values.json × r2:app/ranking/deep-fried-fish-cake-consumption-expenditure/values.json",
+  "label": "かまぼこへの支出と揚げかまぼこへの支出",
+  "pearsonR": 0.03775821739713224,
+  "axes": {
+    "x": {
+      "metricKey": "fish-paste-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "deep-fried-fish-cake-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

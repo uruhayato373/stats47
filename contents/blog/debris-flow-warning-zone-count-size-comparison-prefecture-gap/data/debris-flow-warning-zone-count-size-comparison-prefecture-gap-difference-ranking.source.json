@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "debris-flow-warning-zone-count",
+      "year": "2026",
+      "sourceName": "国土交通省「土砂災害警戒区域等の指定状況」",
+      "unit": "区域"
+    },
+    {
+      "rankingKey": "landslide-warning-zone-count",
+      "year": "2026",
+      "sourceName": "国土交通省「土砂災害警戒区域等の指定状況」",
+      "unit": "区域"
+    }
+  ],
+  "formula": "A − B",
+  "label": "土石流の警戒区域数から土砂災害警戒区域数を引いた差",
+  "unit": "区域",
+  "year": "2026"
+}

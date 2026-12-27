@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "financial-assets-balance-savings-balance-multi-person-households",
+  "year": "2019",
+  "unit": "千円",
+  "label": "金融資産残高",
+  "source": "r2:app/ranking/financial-assets-balance-savings-balance-multi-person-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug financial-debt-balance-four-groups-prefecture-gap --keys financial-assets-balance-savings-balance-multi-person-households --year 2019"
+}

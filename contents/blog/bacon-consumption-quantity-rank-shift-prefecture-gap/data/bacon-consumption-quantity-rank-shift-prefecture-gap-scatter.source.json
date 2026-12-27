@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bacon-consumption-quantity",
+  "yKey": "bacon-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/bacon-consumption-quantity/values.json × r2:app/ranking/bacon-consumption-expenditure/values.json",
+  "label": "ベーコン消費量とベーコンへの支出",
+  "pearsonR": 0.8792614167494317,
+  "axes": {
+    "x": {
+      "metricKey": "bacon-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bacon-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

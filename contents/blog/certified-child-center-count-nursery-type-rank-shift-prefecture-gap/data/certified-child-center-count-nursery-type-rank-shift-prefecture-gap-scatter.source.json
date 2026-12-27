@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "certified-child-center-count-nursery-type",
+  "yKey": "nursery-facility-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "園 × 所",
+  "source": "r2:app/ranking/certified-child-center-count-nursery-type/values.json × r2:app/ranking/nursery-facility-count/values.json",
+  "label": "認定こども園数と保育所等数",
+  "pearsonR": 0.22585716160947186,
+  "axes": {
+    "x": {
+      "metricKey": "certified-child-center-count-nursery-type",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursery-facility-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

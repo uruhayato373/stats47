@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "site-area-per-dwelling",
+  "yKey": "floor-area-per-dwelling-owner",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "ｍ2 × ｍ2",
+  "source": "r2:app/ranking/site-area-per-dwelling/values.json × r2:app/ranking/floor-area-per-dwelling-owner/values.json",
+  "label": "住宅の敷地面積と持ち家住宅の延べ面積",
+  "pearsonR": 0.6900390367177492,
+  "axes": {
+    "x": {
+      "metricKey": "site-area-per-dwelling",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "floor-area-per-dwelling-owner",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

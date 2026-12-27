@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ketchup-consumption-expenditure",
+  "yKey": "ketchup-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/ketchup-consumption-expenditure/values.json × r2:app/ranking/ketchup-consumption-quantity/values.json",
+  "label": "ケチャップへの支出とケチャップ消費量",
+  "pearsonR": 0.5171452572891982,
+  "axes": {
+    "x": {
+      "metricKey": "ketchup-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ketchup-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

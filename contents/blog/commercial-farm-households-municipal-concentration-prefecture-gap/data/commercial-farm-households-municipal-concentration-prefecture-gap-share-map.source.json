@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "commercial-farm-households",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "販売農家数の県内1位の割合",
+  "unit": "％",
+  "year": "2019"
+}

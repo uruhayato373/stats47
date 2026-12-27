@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "inpatients-from-outside-prefecture-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "県外から入院している患者の割合",
+  "source": "r2:app/ranking/inpatients-from-outside-prefecture-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug outpatients-treated-outside-prefecture-rate-size-comparison-prefecture-gap --keys inpatients-from-outside-prefecture-rate --year 2023"
+}

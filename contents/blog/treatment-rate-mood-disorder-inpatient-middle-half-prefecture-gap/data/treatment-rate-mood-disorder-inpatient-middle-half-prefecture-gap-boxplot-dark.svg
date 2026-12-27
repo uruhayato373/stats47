@@ -1,0 +1,24 @@
+<!-- data-source: treatment-rate-mood-disorder-inpatient-middle-half-prefecture-gap-boxplot.json | generated: 2026-12-25T22:30:48.775Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="中央50%の幅の比較" data-theme="dark" data-image-template="boxplot" data-groups="2">
+    <rect width="1080" height="1350" fill="#262626"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
+      <text x="64" y="120" font-size="72" font-weight="700">中央50%の幅の比較</text>
+      <text x="64" y="184" font-size="32" fill="#B5B5B5">2023年 · 単位：人（人口10万対）</text>
+      
+      <g data-group="気分障害（うつ病を含む）の受療率（入院）" data-median="22"><rect x="64" y="266" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="308" font-size="30" font-weight="700">気分障害（うつ病を含む）の受療率（入院）</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 22.0</text>
+      <line x1="84.0" y1="384" x2="474.9" y2="384" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="84.0" y1="368" x2="84.0" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="474.9" y1="368" x2="474.9" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="132.9" y="356" width="97.7" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="165.4" y1="356" x2="165.4" y2="412" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="気分障害（うつ病を含む）の受療率（外来）" data-median="66">
+      <text x="84" y="488" font-size="30" font-weight="700">気分障害（うつ病を含む）の受療率（外来）</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 66.0</text>
+      <line x1="198.0" y1="564" x2="996.0" y2="564" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="198.0" y1="548" x2="198.0" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="996.0" y1="548" x2="996.0" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="369.0" y="536" width="280.9" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="523.7" y1="536" x2="523.7" y2="592" stroke="#8d9ce0" stroke-width="7"/></g><line x1="84" y1="662" x2="996" y2="662" stroke="#525252" stroke-width="2"/><text x="149.1" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">20</text><text x="312.0" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">40</text><text x="474.9" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">60</text><text x="637.7" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">80</text><text x="800.6" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">100</text><text x="963.4" y="696" text-anchor="middle" font-size="30" fill="#B5B5B5">120</text>
+      <text x="64" y="1292" font-size="30" fill="#B5B5B5">出典：患者調査 第37表 傷病分類別受療率（気分障害・入院）</text><text x="64" y="1330" font-size="30" fill="#B5B5B5">・患者調査 第37表 傷病分類別受療率（気分障害・外来）</text>
+    </g></svg>

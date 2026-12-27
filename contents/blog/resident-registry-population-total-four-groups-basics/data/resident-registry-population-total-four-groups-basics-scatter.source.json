@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "resident-registry-population-total",
+  "yKey": "sex-ratio-total",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × ",
+  "source": "r2:app/ranking/resident-registry-population-total/values.json × r2:app/ranking/sex-ratio-total/values.json",
+  "label": "住民基本台帳の総人口と人口性比",
+  "pearsonR": 0.3000708079468014,
+  "axes": {
+    "x": {
+      "metricKey": "resident-registry-population-total",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sex-ratio-total",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

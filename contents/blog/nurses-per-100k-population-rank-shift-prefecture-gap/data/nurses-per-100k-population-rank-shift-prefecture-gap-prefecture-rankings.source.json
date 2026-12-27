@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nurses-per-100k-population",
+  "year": "2020",
+  "unit": "人",
+  "label": "人口10万対看護師数",
+  "source": "r2:app/ranking/nurses-per-100k-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nurses-per-100k-population-rank-shift-prefecture-gap --keys nurses-per-100k-population --year 2020"
+}

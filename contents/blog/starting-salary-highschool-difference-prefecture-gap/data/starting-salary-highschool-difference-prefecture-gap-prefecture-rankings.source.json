@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "starting-salary-highschool",
+  "year": "2023",
+  "unit": "千円",
+  "label": "高卒初任給",
+  "source": "r2:app/ranking/starting-salary-highschool/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug starting-salary-highschool-difference-prefecture-gap --keys starting-salary-highschool --year 2023"
+}

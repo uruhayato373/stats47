@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-glucose-medication-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "血糖を下げる薬やインスリン注射を使っている人の割合",
+  "source": "r2:app/ranking/health-checkup-glucose-medication-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-glucose-medication-rate-rank-shift-prefecture-gap --keys health-checkup-glucose-medication-rate --year 2023"
+}

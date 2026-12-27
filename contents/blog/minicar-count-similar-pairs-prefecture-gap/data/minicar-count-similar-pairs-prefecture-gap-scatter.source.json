@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "minicar-count",
+  "yKey": "moped-count-50cc-or-less",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "台 × 台",
+  "source": "r2:app/ranking/minicar-count/values.json × r2:app/ranking/moped-count-50cc-or-less/values.json",
+  "label": "ミニカー台数と50cc以下の原動機付自転車台数",
+  "pearsonR": 0.835273177858058,
+  "axes": {
+    "x": {
+      "metricKey": "minicar-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "moped-count-50cc-or-less",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

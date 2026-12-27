@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "electrician-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "電気工事従事者の平均年収",
+  "source": "r2:app/ranking/electrician-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug architect-annual-income-difference-prefecture-gap --keys electrician-annual-income --year 2023"
+}

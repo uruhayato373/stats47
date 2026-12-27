@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "japan-health-insurance-society-benefit-count-medical-fee-insured",
+  "yKey": "japan-health-insurance-society-medical-expense-insured-per-person",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 円",
+  "source": "r2:app/ranking/japan-health-insurance-society-benefit-count-medical-fee-insured/values.json × r2:app/ranking/japan-health-insurance-society-medical-expense-insured-per-person/values.json",
+  "label": "全国健康保険協会管掌健康保険給付件数と全国保険協会管掌健康保険医療費",
+  "pearsonR": -0.15781351078504827,
+  "axes": {
+    "x": {
+      "metricKey": "japan-health-insurance-society-benefit-count-medical-fee-insured",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "japan-health-insurance-society-medical-expense-insured-per-person",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

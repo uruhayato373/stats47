@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "gas-station-count",
+  "year": "2024",
+  "unit": "箇所",
+  "label": "給油所数",
+  "source": "r2:app/ranking/gas-station-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug gas-station-count-similar-pairs-prefecture-gap --keys gas-station-count --year 2024"
+}

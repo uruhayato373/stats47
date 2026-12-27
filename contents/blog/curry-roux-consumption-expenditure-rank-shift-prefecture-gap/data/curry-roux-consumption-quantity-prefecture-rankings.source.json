@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "curry-roux-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "カレールウ消費量",
+  "source": "r2:app/ranking/curry-roux-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug curry-roux-consumption-expenditure-rank-shift-prefecture-gap --keys curry-roux-consumption-quantity --year 2025"
+}

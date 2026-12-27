@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "information-communication-expenditure",
+  "year": "2000",
+  "unit": "円",
+  "label": "情報通信関係費",
+  "source": "r2:app/ranking/information-communication-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug information-communication-expenditure-number-one-history-prefecture-gap --keys information-communication-expenditure --year 2000"
+}

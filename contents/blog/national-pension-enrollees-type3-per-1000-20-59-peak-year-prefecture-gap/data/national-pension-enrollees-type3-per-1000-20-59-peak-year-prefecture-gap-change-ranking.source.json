@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "national-pension-enrollees-type3-per-1000-20-59",
+      "year": "1986",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "national-pension-enrollees-type3-per-1000-20-59",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2022 − 1986) ÷ 1986 × 100",
+  "label": "第3号国民年金被保険者数の増減率",
+  "unit": "％",
+  "year": "2022"
+}

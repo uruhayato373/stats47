@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bean-sprouts-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "もやし消費量",
+  "source": "r2:app/ranking/bean-sprouts-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bean-sprouts-consumption-quantity-four-groups-prefecture-gap --keys bean-sprouts-consumption-quantity --year 2025"
+}

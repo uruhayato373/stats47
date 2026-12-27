@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "air-passenger-transport",
+  "year": "2023",
+  "unit": "千人",
+  "label": "航空輸送人員",
+  "source": "r2:app/ranking/air-passenger-transport/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug air-cargo-transport-top10-overlap-prefecture-gap --keys air-passenger-transport --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dairy-cattle-holdings",
+  "yKey": "beef-cattle-count",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "戸 × 頭",
+  "source": "r2:app/ranking/dairy-cattle-holdings/values.json × r2:app/ranking/beef-cattle-count/values.json",
+  "label": "乳用牛飼養戸数と肉用牛飼養頭数",
+  "pearsonR": 0.7828834784385815,
+  "axes": {
+    "x": {
+      "metricKey": "dairy-cattle-holdings",
+      "year": "2025年2月1日現在",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "beef-cattle-count",
+      "year": "2025年2月1日現在",
+      "proof": "values"
+    }
+  }
+}

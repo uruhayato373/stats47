@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-hygienist-rate",
+  "year": "2020",
+  "unit": "人",
+  "label": "歯科衛生士率（人口10万対）",
+  "source": "r2:app/ranking/dental-hygienist-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-hygienist-by-prefecture-rank-shift-prefecture-gap --keys dental-hygienist-rate --year 2020"
+}

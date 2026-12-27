@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mandarin-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "みかん消費量",
+  "source": "r2:app/ranking/mandarin-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mandarin-consumption-quantity-top10-overlap-prefecture-gap --keys mandarin-consumption-quantity --year 2025"
+}

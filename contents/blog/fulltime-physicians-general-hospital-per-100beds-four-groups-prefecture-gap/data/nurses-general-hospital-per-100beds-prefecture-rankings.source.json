@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nurses-general-hospital-per-100beds",
+  "year": "2023",
+  "unit": "人",
+  "label": "一般病院看護師・准看護師数",
+  "source": "r2:app/ranking/nurses-general-hospital-per-100beds/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fulltime-physicians-general-hospital-per-100beds-four-groups-prefecture-gap --keys nurses-general-hospital-per-100beds --year 2023"
+}

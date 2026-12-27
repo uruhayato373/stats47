@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "heatstroke-deaths",
+  "yKey": "heatstroke-deaths-per-100k",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/heatstroke-deaths/values.json × r2:app/ranking/heatstroke-deaths-per-100k/values.json",
+  "label": "熱中症による死亡数（人口動態統計（確定数））と熱中症による死亡数（人口10万人当たり）",
+  "pearsonR": 0.4050605181222708,
+  "axes": {
+    "x": {
+      "metricKey": "heatstroke-deaths",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "heatstroke-deaths-per-100k",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hospital-count-city",
+  "year": "2023",
+  "unit": "施設",
+  "label": "病院数（総数）",
+  "source": "r2:app/ranking/hospital-count-city/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hospital-count-city-rank-shift-prefecture-gap --keys hospital-count-city --year 2023"
+}

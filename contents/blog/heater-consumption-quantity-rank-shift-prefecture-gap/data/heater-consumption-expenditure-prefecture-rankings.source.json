@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "heater-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ストーブ・温風ヒーター消費支出額",
+  "source": "r2:app/ranking/heater-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug heater-consumption-quantity-rank-shift-prefecture-gap --keys heater-consumption-expenditure --year 2025"
+}

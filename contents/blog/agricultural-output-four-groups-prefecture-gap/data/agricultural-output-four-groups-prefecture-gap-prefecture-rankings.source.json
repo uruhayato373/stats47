@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "agricultural-output",
+  "year": "2024",
+  "unit": "百万円",
+  "label": "農業産出額",
+  "source": "r2:app/ranking/agricultural-output/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug agricultural-output-four-groups-prefecture-gap --keys agricultural-output --year 2024"
+}

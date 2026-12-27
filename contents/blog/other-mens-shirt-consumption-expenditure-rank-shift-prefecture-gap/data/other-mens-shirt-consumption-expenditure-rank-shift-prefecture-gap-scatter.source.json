@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-mens-shirt-consumption-expenditure",
+  "yKey": "other-mens-shirt-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 枚",
+  "source": "r2:app/ranking/other-mens-shirt-consumption-expenditure/values.json × r2:app/ranking/other-mens-shirt-consumption-quantity/values.json",
+  "label": "他の男子用シャツへの支出と他の男子用シャツ購入数量",
+  "pearsonR": 0.7813787988963804,
+  "axes": {
+    "x": {
+      "metricKey": "other-mens-shirt-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-mens-shirt-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

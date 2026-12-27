@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rice-staple-food-planted-area",
+      "year": "2020",
+      "sourceName": "農林水産省「作物統計調査」収穫量累年統計 水稲",
+      "unit": "ha"
+    },
+    {
+      "rankingKey": "rice-staple-food-planted-area",
+      "year": "2025",
+      "sourceName": "農林水産省「作物統計調査」収穫量累年統計 水稲",
+      "unit": "ha"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "label": "主食用米の作付面積の増減",
+  "unit": "ha",
+  "year": "2025"
+}

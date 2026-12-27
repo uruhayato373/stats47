@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-department-emergency-car-count-per-100k",
+  "year": "2024",
+  "unit": "台",
+  "label": "救急自動車数（人口10万人当たり）",
+  "source": "r2:app/ranking/fire-department-emergency-car-count-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-department-emergency-car-count-per-100k-rank-shift-prefecture-gap --keys fire-department-emergency-car-count-per-100k --year 2024"
+}

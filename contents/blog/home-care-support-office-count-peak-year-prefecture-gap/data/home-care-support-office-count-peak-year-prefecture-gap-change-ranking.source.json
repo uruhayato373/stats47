@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "home-care-support-office-count",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "home-care-support-office-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "(2023 − 2000) ÷ 2000 × 100",
+  "label": "居宅介護支援事業所数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

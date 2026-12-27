@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "retail-employees",
+  "yKey": "retail-floor-space",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × m²",
+  "source": "r2:app/ranking/retail-employees/values.json × r2:app/ranking/retail-floor-space/values.json",
+  "label": "小売業従業者数と売場面積",
+  "pearsonR": 0.9677229077245432,
+  "axes": {
+    "x": {
+      "metricKey": "retail-employees",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "retail-floor-space",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

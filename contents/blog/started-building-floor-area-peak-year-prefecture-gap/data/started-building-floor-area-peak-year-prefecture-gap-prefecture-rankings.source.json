@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "started-building-floor-area",
+  "year": "2024",
+  "unit": "m²",
+  "label": "着工建築物床面積",
+  "source": "r2:app/ranking/started-building-floor-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug started-building-floor-area-peak-year-prefecture-gap --keys started-building-floor-area --year 2024"
+}

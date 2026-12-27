@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "library-staff",
+  "year": "2021",
+  "unit": "人",
+  "label": "図書館職員数",
+  "source": "r2:app/ranking/library-staff/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug library-staff-four-groups-prefecture-gap --keys library-staff --year 2021"
+}

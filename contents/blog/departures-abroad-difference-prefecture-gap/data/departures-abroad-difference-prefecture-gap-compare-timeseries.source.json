@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "departures-abroad",
+      "year": "2025",
+      "sourceName": "住民基本台帳人口移動報告",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "arrivals-from-abroad",
+      "year": "2025",
+      "sourceName": "住民基本台帳人口移動報告",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "国外への転出者数と国外からの転入者数",
+  "unit": "人",
+  "year": "2025"
+}

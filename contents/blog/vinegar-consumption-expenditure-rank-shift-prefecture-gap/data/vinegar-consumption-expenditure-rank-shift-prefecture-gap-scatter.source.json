@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "vinegar-consumption-expenditure",
+  "yKey": "vinegar-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × ml",
+  "source": "r2:app/ranking/vinegar-consumption-expenditure/values.json × r2:app/ranking/vinegar-consumption-quantity/values.json",
+  "label": "酢への支出と酢消費量",
+  "pearsonR": 0.5833902552031595,
+  "axes": {
+    "x": {
+      "metricKey": "vinegar-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vinegar-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

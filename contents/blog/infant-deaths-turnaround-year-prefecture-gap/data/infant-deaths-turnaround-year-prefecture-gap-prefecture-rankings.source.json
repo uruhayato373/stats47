@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "infant-deaths",
+  "year": "2024",
+  "unit": "人",
+  "label": "乳児死亡数",
+  "source": "r2:app/ranking/infant-deaths/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug infant-deaths-turnaround-year-prefecture-gap --keys infant-deaths --year 2024"
+}

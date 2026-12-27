@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "number-of-simple-lodging-facilities",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "number-of-simple-lodging-facilities",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "簡易宿所営業施設数の増減",
+  "unit": "施設",
+  "year": "2023"
+}

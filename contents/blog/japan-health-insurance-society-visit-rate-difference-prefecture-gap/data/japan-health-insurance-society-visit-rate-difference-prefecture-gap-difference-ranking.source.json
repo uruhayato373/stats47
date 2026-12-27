@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "japan-health-insurance-society-visit-rate-insured-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "被保険者千対"
+    },
+    {
+      "rankingKey": "national-health-insurance-visit-rate-per-1000",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "被保険者千対"
+    }
+  ],
+  "formula": "A − B",
+  "label": "全国保険協会管掌健康保険受診率から国民健康保険受診率を引いた差",
+  "unit": "被保険者千対",
+  "year": "2023"
+}

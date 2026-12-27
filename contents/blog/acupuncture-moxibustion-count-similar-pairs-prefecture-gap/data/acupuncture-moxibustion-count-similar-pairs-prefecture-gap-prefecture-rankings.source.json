@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "acupuncture-moxibustion-count",
+  "year": "2022",
+  "unit": "人",
+  "label": "はり・きゅう師数",
+  "source": "r2:app/ranking/acupuncture-moxibustion-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug acupuncture-moxibustion-count-similar-pairs-prefecture-gap --keys acupuncture-moxibustion-count --year 2022"
+}

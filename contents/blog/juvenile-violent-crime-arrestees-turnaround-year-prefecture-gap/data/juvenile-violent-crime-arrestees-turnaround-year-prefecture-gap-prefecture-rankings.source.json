@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "juvenile-violent-crime-arrestees",
+  "year": "2023",
+  "unit": "人",
+  "label": "少年粗暴犯検挙人員",
+  "source": "r2:app/ranking/juvenile-violent-crime-arrestees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug juvenile-violent-crime-arrestees-turnaround-year-prefecture-gap --keys juvenile-violent-crime-arrestees --year 2023"
+}

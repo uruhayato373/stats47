@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mother-child-households-in-dwellings",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "住宅に住む母子世帯数",
+  "source": "r2:app/ranking/mother-child-households-in-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mother-child-households-in-dwellings-peak-year-prefecture-gap --keys mother-child-households-in-dwellings --year 2020"
+}

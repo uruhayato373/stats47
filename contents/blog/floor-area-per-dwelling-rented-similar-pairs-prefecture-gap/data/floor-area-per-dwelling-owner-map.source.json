@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "floor-area-per-dwelling-owner",
+  "year": "2023",
+  "unit": "ｍ2",
+  "label": "持ち家住宅の延べ面積",
+  "source": "r2:app/ranking/floor-area-per-dwelling-owner/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug floor-area-per-dwelling-rented-similar-pairs-prefecture-gap --keys floor-area-per-dwelling-owner --year 2023"
+}

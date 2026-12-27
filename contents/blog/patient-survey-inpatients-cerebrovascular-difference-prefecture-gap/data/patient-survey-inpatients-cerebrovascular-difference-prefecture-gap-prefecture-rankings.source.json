@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "patient-survey-inpatients-cerebrovascular-disease-facility-location",
+  "year": "2023",
+  "unit": "千人",
+  "label": "医療施設推計入院患者数（脳血管疾患・施設所在地）",
+  "source": "r2:app/ranking/patient-survey-inpatients-cerebrovascular-disease-facility-location/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug patient-survey-inpatients-cerebrovascular-difference-prefecture-gap --keys patient-survey-inpatients-cerebrovascular-disease-facility-location --year 2023"
+}

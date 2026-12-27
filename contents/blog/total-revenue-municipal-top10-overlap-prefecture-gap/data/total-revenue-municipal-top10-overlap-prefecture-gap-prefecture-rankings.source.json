@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-revenue-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "歳入決算総額",
+  "source": "r2:app/ranking/total-revenue-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-revenue-municipal-top10-overlap-prefecture-gap --keys total-revenue-municipal --year 2022"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "taxi-driver-annual-income",
+      "year": "2022",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    },
+    {
+      "rankingKey": "bus-driver-annual-income",
+      "year": "2022",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "万円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "タクシー運転者の平均年収からバス運転者の平均年収を引いた差",
+  "unit": "万円",
+  "year": "2022"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "general-clinic-count-obstetrics-gynecology",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "general-hospital-count-obstetrics-gynecology",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "A − B",
+  "label": "診療科目別一般診療所数から診療科目別一般病院数を引いた差",
+  "unit": "施設",
+  "year": "2023"
+}

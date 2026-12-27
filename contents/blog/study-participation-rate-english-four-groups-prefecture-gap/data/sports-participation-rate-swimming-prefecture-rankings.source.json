@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-swimming",
+  "year": "2021",
+  "unit": "％",
+  "label": "水泳の行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-swimming/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug study-participation-rate-english-four-groups-prefecture-gap --keys sports-participation-rate-swimming --year 2021"
+}

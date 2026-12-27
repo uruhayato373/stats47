@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "net-increase-rate-deposits-worker-households",
+  "year": "2024",
+  "unit": "％",
+  "label": "預貯金純増率",
+  "source": "r2:app/ranking/net-increase-rate-deposits-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug net-increase-rate-deposits-worker-households-four-groups-prefecture-gap --keys net-increase-rate-deposits-worker-households --year 2024"
+}

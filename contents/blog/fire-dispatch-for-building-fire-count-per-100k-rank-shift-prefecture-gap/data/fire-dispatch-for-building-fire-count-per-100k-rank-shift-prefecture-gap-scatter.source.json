@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-dispatch-for-building-fire-count-per-100k",
+  "yKey": "building-fire-count-per-100-thousand-people",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "回 × 件",
+  "source": "r2:app/ranking/fire-dispatch-for-building-fire-count-per-100k/values.json × r2:app/ranking/building-fire-count-per-100-thousand-people/values.json",
+  "label": "火災のための消防機関出動回数と火災出火件数",
+  "pearsonR": 0.6519266502433403,
+  "axes": {
+    "x": {
+      "metricKey": "fire-dispatch-for-building-fire-count-per-100k",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "building-fire-count-per-100-thousand-people",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

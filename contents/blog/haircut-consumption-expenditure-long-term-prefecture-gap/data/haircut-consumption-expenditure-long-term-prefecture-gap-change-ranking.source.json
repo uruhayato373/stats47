@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "haircut-consumption-expenditure",
+      "year": "2000",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "haircut-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "2025 − 2000",
+  "label": "カット代消費支出額の増減",
+  "unit": "円",
+  "year": "2025"
+}

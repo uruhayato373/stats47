@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursing-care-insurance-benefit",
+  "year": "2023",
+  "unit": "千円",
+  "label": "介護保険給付費用額",
+  "source": "r2:app/ranking/nursing-care-insurance-benefit/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursing-care-insurance-benefit-rank-shift-prefecture-gap --keys nursing-care-insurance-benefit --year 2023"
+}

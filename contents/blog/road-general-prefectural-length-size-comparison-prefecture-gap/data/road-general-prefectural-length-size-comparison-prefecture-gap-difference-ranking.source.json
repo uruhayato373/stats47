@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "road-general-prefectural-length",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "km"
+    },
+    {
+      "rankingKey": "road-national-route-length",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "km"
+    }
+  ],
+  "formula": "A − B",
+  "label": "道路実延長（一般都道府県道）から道路実延長（一般国道）を引いた差",
+  "unit": "km",
+  "year": "2023"
+}

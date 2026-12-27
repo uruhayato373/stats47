@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mental-health-application",
+  "yKey": "mental-disability-certificates-issued",
+  "xYear": "2020年度",
+  "yYear": "2020年度",
+  "year": "2020",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/mental-health-application/values.json × r2:app/ranking/mental-disability-certificates-issued/values.json",
+  "label": "精神障害に関する申請・通報・届出件数と精神障害者保健福祉手帳交付件数",
+  "pearsonR": 0.9335567649974232,
+  "axes": {
+    "x": {
+      "metricKey": "mental-health-application",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mental-disability-certificates-issued",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}

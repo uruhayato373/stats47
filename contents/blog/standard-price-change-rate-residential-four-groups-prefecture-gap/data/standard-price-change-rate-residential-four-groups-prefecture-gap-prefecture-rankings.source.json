@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "standard-price-change-rate-residential",
+  "year": "2024",
+  "unit": "％",
+  "label": "標準価格対前年平均変動率",
+  "source": "r2:app/ranking/standard-price-change-rate-residential/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standard-price-change-rate-residential-four-groups-prefecture-gap --keys standard-price-change-rate-residential --year 2024"
+}

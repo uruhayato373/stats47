@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "movers-out",
+  "yKey": "moving-in-rate",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/movers-out/values.json × r2:app/ranking/moving-in-rate/values.json",
+  "label": "転出者数と転入率",
+  "pearsonR": 0.7594622773280486,
+  "axes": {
+    "x": {
+      "metricKey": "movers-out",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "moving-in-rate",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

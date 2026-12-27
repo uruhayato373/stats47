@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursing-assistant-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "看護助手の平均年収",
+  "source": "r2:app/ranking/nursing-assistant-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursing-assistant-annual-income-four-groups-prefecture-gap --keys nursing-assistant-annual-income --year 2023"
+}

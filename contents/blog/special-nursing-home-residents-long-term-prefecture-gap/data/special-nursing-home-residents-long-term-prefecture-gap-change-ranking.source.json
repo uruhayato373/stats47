@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "special-nursing-home-residents",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "special-nursing-home-residents",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2023 − 2000",
+  "label": "介護老人福祉施設在所者数の増減",
+  "unit": "人",
+  "year": "2023"
+}

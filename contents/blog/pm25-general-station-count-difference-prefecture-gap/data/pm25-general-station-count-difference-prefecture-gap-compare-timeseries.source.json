@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "pm25-general-station-count",
+      "year": "2024",
+      "sourceName": "環境省「大気汚染状況」",
+      "unit": "局"
+    },
+    {
+      "rankingKey": "pm25-valid-general-station-count",
+      "year": "2024",
+      "sourceName": "環境省「大気汚染状況」",
+      "unit": "局"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "PM2.5の一般環境大気測定局数とPM2.5の有効な一般環境大気測定局数",
+  "unit": "局",
+  "year": "2024"
+}

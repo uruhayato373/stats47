@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "shellfish-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "貝類消費量",
+  "source": "r2:app/ranking/shellfish-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug shellfish-consumption-quantity-four-groups-prefecture-gap --keys shellfish-consumption-quantity --year 2025"
+}

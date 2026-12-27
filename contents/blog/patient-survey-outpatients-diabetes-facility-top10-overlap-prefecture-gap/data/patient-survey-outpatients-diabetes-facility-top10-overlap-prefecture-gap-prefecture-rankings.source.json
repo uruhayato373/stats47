@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "patient-survey-outpatients-diabetes-facility-location",
+  "year": "2023",
+  "unit": "千人",
+  "label": "医療施設推計外来患者数（糖尿病・施設所在地）",
+  "source": "r2:app/ranking/patient-survey-outpatients-diabetes-facility-location/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug patient-survey-outpatients-diabetes-facility-top10-overlap-prefecture-gap --keys patient-survey-outpatients-diabetes-facility-location --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "active-job-opening-ratio",
+  "year": "2021",
+  "unit": "倍",
+  "label": "有効求人倍率",
+  "source": "r2:app/ranking/active-job-opening-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fulfillment-rate-rank-shift-basics --keys active-job-opening-ratio --year 2021"
+}

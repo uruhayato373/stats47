@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "large-retail-store-count",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "大型小売店数",
+  "source": "r2:app/ranking/large-retail-store-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug department-supermarket-count-similar-pairs-prefecture-gap --keys large-retail-store-count --year 2021"
+}

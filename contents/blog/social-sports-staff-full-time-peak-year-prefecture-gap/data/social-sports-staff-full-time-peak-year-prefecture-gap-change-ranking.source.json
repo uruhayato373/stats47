@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "social-sports-staff-full-time",
+      "year": "1978",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "social-sports-staff-full-time",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2021 − 1978) ÷ 1978 × 100",
+  "label": "社会体育担当職員数の増減率",
+  "unit": "％",
+  "year": "2021"
+}

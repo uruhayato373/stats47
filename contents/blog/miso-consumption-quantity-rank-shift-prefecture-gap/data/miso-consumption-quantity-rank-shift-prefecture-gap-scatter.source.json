@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "miso-consumption-quantity",
+  "yKey": "miso-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/miso-consumption-quantity/values.json × r2:app/ranking/miso-consumption-expenditure/values.json",
+  "label": "みそ消費量とみそへの支出",
+  "pearsonR": 0.8561023647822482,
+  "axes": {
+    "x": {
+      "metricKey": "miso-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "miso-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

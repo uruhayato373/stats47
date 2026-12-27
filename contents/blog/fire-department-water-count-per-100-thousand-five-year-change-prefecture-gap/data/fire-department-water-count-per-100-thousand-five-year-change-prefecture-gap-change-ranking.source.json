@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "fire-department-water-count-per-100-thousand-people",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "fire-department-water-count-per-100-thousand-people",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "label": "消防水利数の増減",
+  "unit": "所",
+  "year": "2022"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-department-dispatch-count-per-100-thousand-people",
+  "year": "2021",
+  "unit": "回",
+  "label": "消防機関出動回数",
+  "source": "r2:app/ranking/fire-department-dispatch-count-per-100-thousand-people/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-department-dispatch-count-per-100-thousand-people-peak-year-prefecture-gap --keys fire-department-dispatch-count-per-100-thousand-people --year 2021"
+}

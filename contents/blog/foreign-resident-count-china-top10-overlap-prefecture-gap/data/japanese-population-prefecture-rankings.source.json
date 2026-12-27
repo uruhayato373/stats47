@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "japanese-population",
+  "year": "2020",
+  "unit": "人",
+  "label": "日本人人口",
+  "source": "r2:app/ranking/japanese-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-resident-count-china-top10-overlap-prefecture-gap --keys japanese-population --year 2020"
+}

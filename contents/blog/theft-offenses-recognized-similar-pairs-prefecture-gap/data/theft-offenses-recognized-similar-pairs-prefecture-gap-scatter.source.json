@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "theft-offenses-recognized",
+  "yKey": "theft-criminal-arrest-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "件 × ％",
+  "source": "r2:app/ranking/theft-offenses-recognized/values.json × r2:app/ranking/theft-criminal-arrest-rate/values.json",
+  "label": "窃盗犯認知件数と窃盗犯検挙率",
+  "pearsonR": -0.6871543287707272,
+  "axes": {
+    "x": {
+      "metricKey": "theft-offenses-recognized",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "theft-criminal-arrest-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

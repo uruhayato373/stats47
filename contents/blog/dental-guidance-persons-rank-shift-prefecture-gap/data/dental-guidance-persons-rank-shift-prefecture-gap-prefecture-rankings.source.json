@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-guidance-persons",
+  "year": "2023",
+  "unit": "人",
+  "label": "歯科保健指導延人員",
+  "source": "r2:app/ranking/dental-guidance-persons/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-guidance-persons-rank-shift-prefecture-gap --keys dental-guidance-persons --year 2023"
+}

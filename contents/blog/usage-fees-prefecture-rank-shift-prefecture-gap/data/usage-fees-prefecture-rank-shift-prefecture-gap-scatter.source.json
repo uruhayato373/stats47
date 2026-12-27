@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "usage-fees-prefecture",
+  "yKey": "commission-fees-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/usage-fees-prefecture/values.json × r2:app/ranking/commission-fees-prefecture/values.json",
+  "label": "使用料と手数料",
+  "pearsonR": 0.904301332947318,
+  "axes": {
+    "x": {
+      "metricKey": "usage-fees-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "commission-fees-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

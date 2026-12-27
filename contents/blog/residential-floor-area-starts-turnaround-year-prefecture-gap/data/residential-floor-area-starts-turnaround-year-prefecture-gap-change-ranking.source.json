@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "residential-floor-area-starts",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    },
+    {
+      "rankingKey": "residential-floor-area-starts",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    }
+  ],
+  "formula": "(2019 − 2000) ÷ 2000 × 100",
+  "label": "着工居住用建築物床面積の増減率",
+  "unit": "％",
+  "year": "2019"
+}

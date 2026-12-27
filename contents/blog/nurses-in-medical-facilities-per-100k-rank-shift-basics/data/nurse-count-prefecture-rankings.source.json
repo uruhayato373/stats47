@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nurse-count",
+  "year": "2022",
+  "unit": "人",
+  "label": "看護師数",
+  "source": "r2:app/ranking/nurse-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nurses-in-medical-facilities-per-100k-rank-shift-basics --keys nurse-count --year 2022"
+}

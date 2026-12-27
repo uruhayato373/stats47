@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "housework-avg-time-female",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    },
+    {
+      "rankingKey": "housework-avg-time-male",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    }
+  ],
+  "formula": "A − B",
+  "label": "家事の平均時間（女性・15歳以上の1日平均）から家事の平均時間（男性・15歳以上の1日平均）を引いた差",
+  "unit": "分",
+  "year": "2021"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "theft-criminal-arrest-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "窃盗犯検挙率",
+  "source": "r2:app/ranking/theft-criminal-arrest-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug theft-criminal-arrest-rate-number-one-history-prefecture-gap --keys theft-criminal-arrest-rate --year 2023"
+}

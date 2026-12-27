@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "main-households-nearest-nursery-1000m-plus",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "最寄りの保育所までの距離が1000m以上の住宅に住んでいる主世帯数",
+  "source": "r2:app/ranking/main-households-nearest-nursery-1000m-plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug main-households-nearest-elderly-day-service-four-groups-prefecture-gap --keys main-households-nearest-nursery-1000m-plus --year 2023"
+}

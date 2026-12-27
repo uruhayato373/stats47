@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "travel-participation-rate-domestic-tourism",
+  "yKey": "travel-participation-rate-homecoming",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/travel-participation-rate-domestic-tourism/values.json × r2:app/ranking/travel-participation-rate-homecoming/values.json",
+  "label": "国内観光旅行をした人の割合と帰省・訪問などの旅行をした人の割合",
+  "pearsonR": 0.7569801325022764,
+  "axes": {
+    "x": {
+      "metricKey": "travel-participation-rate-domestic-tourism",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "travel-participation-rate-homecoming",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

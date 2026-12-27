@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "scheduled-salary-male",
+  "year": "2023",
+  "unit": "千円",
+  "label": "所定内給与額（男）",
+  "source": "r2:app/ranking/scheduled-salary-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug scheduled-salary-male-top10-overlap-prefecture-gap --keys scheduled-salary-male --year 2023"
+}

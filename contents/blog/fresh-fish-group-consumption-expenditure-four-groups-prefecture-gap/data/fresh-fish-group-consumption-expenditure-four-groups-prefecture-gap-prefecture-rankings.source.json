@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fresh-fish-group-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "鮮魚消費支出額",
+  "source": "r2:app/ranking/fresh-fish-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fresh-fish-group-consumption-expenditure-four-groups-prefecture-gap --keys fresh-fish-group-consumption-expenditure --year 2025"
+}

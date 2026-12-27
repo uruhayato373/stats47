@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "specific-health-checkup-participation-rate",
+  "yKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/specific-health-checkup-participation-rate/values.json × r2:app/ranking/metabolic-syndrome-prevalence-among-checkup-recipients/values.json",
+  "label": "特定健診受診率と健診受診者のメタボ該当割合",
+  "pearsonR": -0.33515732319347125,
+  "axes": {
+    "x": {
+      "metricKey": "specific-health-checkup-participation-rate",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

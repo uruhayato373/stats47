@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "paid-nursing-home-count-per-100k-65plus",
+  "year": "2007",
+  "unit": "所",
+  "label": "有料老人ホーム数",
+  "source": "r2:app/ranking/paid-nursing-home-count-per-100k-65plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug paid-nursing-home-count-per-100k-65plus-number-one-history-prefecture-gap --keys paid-nursing-home-count-per-100k-65plus --year 2007"
+}

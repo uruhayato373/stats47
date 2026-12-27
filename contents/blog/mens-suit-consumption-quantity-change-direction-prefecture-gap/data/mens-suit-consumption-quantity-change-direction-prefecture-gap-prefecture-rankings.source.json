@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mens-suit-consumption-quantity",
+  "year": "2025",
+  "unit": "着",
+  "label": "背広服購入数量",
+  "source": "r2:app/ranking/mens-suit-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mens-suit-consumption-quantity-change-direction-prefecture-gap --keys mens-suit-consumption-quantity --year 2025"
+}

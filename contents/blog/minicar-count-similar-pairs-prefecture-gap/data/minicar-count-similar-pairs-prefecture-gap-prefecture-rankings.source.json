@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "minicar-count",
+  "year": "2024",
+  "unit": "台",
+  "label": "ミニカー台数",
+  "source": "r2:app/ranking/minicar-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug minicar-count-similar-pairs-prefecture-gap --keys minicar-count --year 2024"
+}

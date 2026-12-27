@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-mother-households-3plus-children",
+  "year": "2020",
+  "unit": "世帯",
+  "label": "子供が3人以上の母子世帯数",
+  "source": "r2:app/ranking/single-mother-households-3plus-children/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug single-mother-households-3plus-children-similar-pairs-prefecture-gap --keys single-mother-households-3plus-children --year 2020"
+}

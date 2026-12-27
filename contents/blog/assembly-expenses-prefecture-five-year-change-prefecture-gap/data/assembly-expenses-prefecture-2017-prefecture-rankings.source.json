@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "assembly-expenses-prefecture",
+  "year": "2017",
+  "unit": "千円",
+  "label": "議会費",
+  "source": "r2:app/ranking/assembly-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug assembly-expenses-prefecture-five-year-change-prefecture-gap --keys assembly-expenses-prefecture --year 2017"
+}

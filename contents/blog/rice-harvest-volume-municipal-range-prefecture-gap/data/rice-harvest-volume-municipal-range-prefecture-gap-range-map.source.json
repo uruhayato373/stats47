@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rice-harvest-volume",
+      "year": "2024",
+      "sourceName": "作物統計調査",
+      "unit": "t"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2024",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "水稲収穫量（水稲（子実用）の収穫量）の県内の差",
+  "unit": "t",
+  "year": "2024"
+}

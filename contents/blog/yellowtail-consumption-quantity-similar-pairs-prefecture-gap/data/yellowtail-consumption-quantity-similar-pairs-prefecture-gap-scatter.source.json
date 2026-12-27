@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "yellowtail-consumption-quantity",
+  "yKey": "yellowtail-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/yellowtail-consumption-quantity/values.json × r2:app/ranking/yellowtail-consumption-expenditure/values.json",
+  "label": "ぶり消費量とぶりへの支出",
+  "pearsonR": 0.933578052802494,
+  "axes": {
+    "x": {
+      "metricKey": "yellowtail-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "yellowtail-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

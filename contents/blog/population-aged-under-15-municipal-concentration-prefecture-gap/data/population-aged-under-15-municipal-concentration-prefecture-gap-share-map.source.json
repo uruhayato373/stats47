@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "population-aged-under-15",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系（市区町村データ・廃置分合処理済）",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "15歳未満人口の県内1位の割合",
+  "unit": "％",
+  "year": "2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sea-bream-consumption-quantity",
+  "yKey": "sea-bream-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/sea-bream-consumption-quantity/values.json × r2:app/ranking/sea-bream-consumption-expenditure/values.json",
+  "label": "たい消費量とたいへの支出",
+  "pearsonR": 0.8924643630206788,
+  "axes": {
+    "x": {
+      "metricKey": "sea-bream-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sea-bream-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

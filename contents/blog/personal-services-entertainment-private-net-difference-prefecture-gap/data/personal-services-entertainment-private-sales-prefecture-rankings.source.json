@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "personal-services-entertainment-private-sales",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "売上金額",
+  "source": "r2:app/ranking/personal-services-entertainment-private-sales/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug personal-services-entertainment-private-net-difference-prefecture-gap --keys personal-services-entertainment-private-sales --year 2020"
+}

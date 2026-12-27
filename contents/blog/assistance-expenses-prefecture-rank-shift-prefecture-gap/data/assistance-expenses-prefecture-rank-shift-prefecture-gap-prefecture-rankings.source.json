@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "assistance-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "扶助費",
+  "source": "r2:app/ranking/assistance-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug assistance-expenses-prefecture-rank-shift-prefecture-gap --keys assistance-expenses-prefecture --year 2022"
+}

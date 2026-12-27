@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "ordinary-construction-expenses-prefecture",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "ordinary-construction-expenses-prefecture",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "(2022 − 1975) ÷ 1975 × 100",
+  "label": "普通建設事業費の増減率",
+  "unit": "％",
+  "year": "2022"
+}

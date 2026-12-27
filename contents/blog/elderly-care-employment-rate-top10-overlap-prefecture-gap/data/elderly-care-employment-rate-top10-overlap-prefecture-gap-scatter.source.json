@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elderly-care-employment-rate",
+  "yKey": "childcare-employment-rate",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/elderly-care-employment-rate/values.json × r2:app/ranking/childcare-employment-rate/values.json",
+  "label": "介護をしている人の就業率と育児をしている人の就業率",
+  "pearsonR": 0.34881305366023013,
+  "axes": {
+    "x": {
+      "metricKey": "elderly-care-employment-rate",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "childcare-employment-rate",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

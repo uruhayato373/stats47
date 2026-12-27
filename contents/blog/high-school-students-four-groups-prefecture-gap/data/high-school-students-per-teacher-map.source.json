@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-students-per-teacher",
+  "year": "2024",
+  "unit": "人",
+  "label": "高等学校生徒数（教員1人当たり）",
+  "source": "r2:app/ranking/high-school-students-per-teacher/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-students-four-groups-prefecture-gap --keys high-school-students-per-teacher --year 2024"
+}

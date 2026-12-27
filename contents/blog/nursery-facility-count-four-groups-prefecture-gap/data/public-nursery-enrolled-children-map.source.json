@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-nursery-enrolled-children",
+  "year": "2023",
+  "unit": "人",
+  "label": "公営保育所等在所児数",
+  "source": "r2:app/ranking/public-nursery-enrolled-children/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursery-facility-count-four-groups-prefecture-gap --keys public-nursery-enrolled-children --year 2023"
+}

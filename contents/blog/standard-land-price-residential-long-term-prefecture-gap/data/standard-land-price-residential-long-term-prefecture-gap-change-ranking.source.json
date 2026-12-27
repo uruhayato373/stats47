@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "standard-land-price-residential",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円/m²"
+    },
+    {
+      "rankingKey": "standard-land-price-residential",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円/m²"
+    }
+  ],
+  "formula": "2024 − 1976",
+  "label": "標準価格の増減",
+  "unit": "円/m²",
+  "year": "2024"
+}

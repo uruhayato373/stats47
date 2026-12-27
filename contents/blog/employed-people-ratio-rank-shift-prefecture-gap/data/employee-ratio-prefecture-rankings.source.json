@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employee-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "雇用者比率",
+  "source": "r2:app/ranking/employee-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-people-ratio-rank-shift-prefecture-gap --keys employee-ratio --year 2020"
+}

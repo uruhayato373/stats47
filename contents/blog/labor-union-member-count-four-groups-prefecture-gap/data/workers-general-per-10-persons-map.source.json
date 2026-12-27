@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "workers-general-per-10-persons",
+  "year": "2024",
+  "unit": "10人",
+  "label": "労働者数",
+  "source": "r2:app/ranking/workers-general-per-10-persons/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug labor-union-member-count-four-groups-prefecture-gap --keys workers-general-per-10-persons --year 2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-securities-balance",
+  "year": "2025",
+  "unit": "万円",
+  "label": "有価証券の現在高",
+  "source": "r2:app/ranking/household-securities-balance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-securities-balance-rank-shift-prefecture-gap --keys household-securities-balance --year 2025"
+}

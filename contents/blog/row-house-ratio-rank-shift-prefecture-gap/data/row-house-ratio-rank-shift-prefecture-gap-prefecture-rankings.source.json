@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "row-house-ratio",
+  "year": "2023",
+  "unit": "％",
+  "label": "長屋建住宅比率",
+  "source": "r2:app/ranking/row-house-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug row-house-ratio-rank-shift-prefecture-gap --keys row-house-ratio --year 2023"
+}

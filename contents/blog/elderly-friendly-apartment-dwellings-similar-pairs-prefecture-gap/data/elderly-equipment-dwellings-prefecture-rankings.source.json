@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elderly-equipment-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "高齢者等用設備住宅数",
+  "source": "r2:app/ranking/elderly-equipment-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-friendly-apartment-dwellings-similar-pairs-prefecture-gap --keys elderly-equipment-dwellings --year 2023"
+}

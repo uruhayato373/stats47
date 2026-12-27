@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "average-length-of-stay",
+  "year": "2024",
+  "unit": "日",
+  "label": "平均在院日数",
+  "source": "r2:app/ranking/average-length-of-stay/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hospital-bed-count-rank-shift-prefecture-gap --keys average-length-of-stay --year 2024"
+}

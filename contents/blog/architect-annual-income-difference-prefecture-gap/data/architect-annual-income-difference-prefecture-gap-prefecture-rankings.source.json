@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "architect-annual-income",
+  "year": "2023",
+  "unit": "万円",
+  "label": "建築技術者の平均年収",
+  "source": "r2:app/ranking/architect-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug architect-annual-income-difference-prefecture-gap --keys architect-annual-income --year 2023"
+}

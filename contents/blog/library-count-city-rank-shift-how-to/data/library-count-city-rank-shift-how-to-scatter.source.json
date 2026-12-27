@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "library-count-city",
+  "yKey": "library-count-per-million",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "館 × 館",
+  "source": "r2:app/ranking/library-count-city/values.json × r2:app/ranking/library-count-per-million/values.json",
+  "label": "図書館数（総数）と図書館数（人口100万人当たり）",
+  "pearsonR": -0.2429108335146416,
+  "axes": {
+    "x": {
+      "metricKey": "library-count-city",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-count-per-million",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

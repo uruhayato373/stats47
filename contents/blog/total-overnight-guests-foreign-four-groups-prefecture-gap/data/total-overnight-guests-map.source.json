@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-overnight-guests",
+  "year": "2024",
+  "unit": "人泊",
+  "label": "延べ宿泊者数",
+  "source": "r2:app/ranking/total-overnight-guests/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-overnight-guests-foreign-four-groups-prefecture-gap --keys total-overnight-guests --year 2024"
+}

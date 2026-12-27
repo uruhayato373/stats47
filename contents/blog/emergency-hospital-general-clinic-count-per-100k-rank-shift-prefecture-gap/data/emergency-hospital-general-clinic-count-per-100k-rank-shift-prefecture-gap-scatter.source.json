@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "emergency-hospital-general-clinic-count-per-100k",
+  "yKey": "inpatient-rate-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 人",
+  "source": "r2:app/ranking/emergency-hospital-general-clinic-count-per-100k/values.json × r2:app/ranking/inpatient-rate-per-100k/values.json",
+  "label": "救急告示病院・一般診療所数と入院受療率",
+  "pearsonR": 0.7259114718111886,
+  "axes": {
+    "x": {
+      "metricKey": "emergency-hospital-general-clinic-count-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "inpatient-rate-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "propane-gas-consumption-quantity",
+  "yKey": "kerosene-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "ｍ3 × l",
+  "source": "r2:app/ranking/propane-gas-consumption-quantity/values.json × r2:app/ranking/kerosene-consumption-quantity/values.json",
+  "label": "プロパンガス消費量と灯油消費量",
+  "pearsonR": 0.15350034184618166,
+  "axes": {
+    "x": {
+      "metricKey": "propane-gas-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kerosene-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

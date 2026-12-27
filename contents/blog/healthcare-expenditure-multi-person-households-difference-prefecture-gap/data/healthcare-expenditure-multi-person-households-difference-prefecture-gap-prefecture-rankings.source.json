@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "healthcare-expenditure-multi-person-households-kakei",
+  "year": "2025",
+  "unit": "円",
+  "label": "保健医療費",
+  "source": "r2:app/ranking/healthcare-expenditure-multi-person-households-kakei/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug healthcare-expenditure-multi-person-households-difference-prefecture-gap --keys healthcare-expenditure-multi-person-households-kakei --year 2025"
+}

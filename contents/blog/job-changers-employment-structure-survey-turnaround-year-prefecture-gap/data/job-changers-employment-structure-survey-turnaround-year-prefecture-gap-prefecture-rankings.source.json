@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "job-changers-employment-structure-survey",
+  "year": "2022",
+  "unit": "千人",
+  "label": "転職者数",
+  "source": "r2:app/ranking/job-changers-employment-structure-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug job-changers-employment-structure-survey-turnaround-year-prefecture-gap --keys job-changers-employment-structure-survey --year 2022"
+}

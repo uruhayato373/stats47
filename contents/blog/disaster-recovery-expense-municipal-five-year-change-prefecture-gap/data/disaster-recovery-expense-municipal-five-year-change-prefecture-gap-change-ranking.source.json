@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "disaster-recovery-expense-municipal",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "disaster-recovery-expense-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "label": "災害復旧費の増減",
+  "unit": "千円",
+  "year": "2022"
+}

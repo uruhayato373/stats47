@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "heatstroke-emergency-transports",
+  "year": "2025",
+  "unit": "人",
+  "label": "熱中症救急搬送人員（2025年5〜9月）",
+  "source": "r2:app/ranking/heatstroke-emergency-transports/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug heatstroke-emergency-transports-difference-prefecture-gap --keys heatstroke-emergency-transports --year 2025"
+}

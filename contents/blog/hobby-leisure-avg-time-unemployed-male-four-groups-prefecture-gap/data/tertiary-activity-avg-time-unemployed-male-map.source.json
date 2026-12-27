@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tertiary-activity-avg-time-unemployed-male",
+  "year": "2021",
+  "unit": "分",
+  "label": "3次活動の平均時間",
+  "source": "r2:app/ranking/tertiary-activity-avg-time-unemployed-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-leisure-avg-time-unemployed-male-four-groups-prefecture-gap --keys tertiary-activity-avg-time-unemployed-male --year 2021"
+}

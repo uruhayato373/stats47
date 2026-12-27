@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bicycle-involved-traffic-accident-share",
+  "year": "2025",
+  "unit": "％",
+  "label": "自転車が関係する交通事故の割合",
+  "source": "r2:app/ranking/bicycle-involved-traffic-accident-share/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bicycle-involved-traffic-accident-share-four-groups-prefecture-gap --keys bicycle-involved-traffic-accident-share --year 2025"
+}

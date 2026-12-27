@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "moped-count",
+  "year": "2019",
+  "unit": "台",
+  "label": "原動機付自転車台数",
+  "source": "r2:app/ranking/moped-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug moped-count-five-year-change-prefecture-gap --keys moped-count --year 2019"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-salted-dried-fish-consumption-quantity",
+  "yKey": "fresh-seafood-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/other-salted-dried-fish-consumption-quantity/values.json × r2:app/ranking/fresh-seafood-consumption-quantity/values.json",
+  "label": "他の塩干魚介消費量と生鮮魚介消費量",
+  "pearsonR": 0.5281825077464819,
+  "axes": {
+    "x": {
+      "metricKey": "other-salted-dried-fish-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fresh-seafood-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

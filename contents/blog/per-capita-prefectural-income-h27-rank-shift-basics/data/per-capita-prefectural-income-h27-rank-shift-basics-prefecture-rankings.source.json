@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-capita-prefectural-income-h27",
+  "year": "2021",
+  "unit": "千円",
+  "label": "1人当たり県民所得",
+  "source": "r2:app/ranking/per-capita-prefectural-income-h27/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-capita-prefectural-income-h27-rank-shift-basics --keys per-capita-prefectural-income-h27 --year 2021"
+}

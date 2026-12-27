@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "taxi-fare-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "タクシー代消費支出額",
+  "source": "r2:app/ranking/taxi-fare-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug taxi-fare-consumption-expenditure-turnaround-year-prefecture-gap --keys taxi-fare-consumption-expenditure --year 2025"
+}

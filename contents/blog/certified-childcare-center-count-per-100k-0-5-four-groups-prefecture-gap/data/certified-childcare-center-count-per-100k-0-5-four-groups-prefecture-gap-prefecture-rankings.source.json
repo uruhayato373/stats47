@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "certified-childcare-center-count-per-100k-0-5",
+  "year": "2024",
+  "unit": "園",
+  "label": "認定こども園数",
+  "source": "r2:app/ranking/certified-childcare-center-count-per-100k-0-5/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug certified-childcare-center-count-per-100k-0-5-four-groups-prefecture-gap --keys certified-childcare-center-count-per-100k-0-5 --year 2024"
+}

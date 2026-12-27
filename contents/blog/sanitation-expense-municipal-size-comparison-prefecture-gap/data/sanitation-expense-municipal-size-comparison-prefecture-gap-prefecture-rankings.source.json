@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sanitation-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "衛生費（市町村財政）",
+  "source": "r2:app/ranking/sanitation-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sanitation-expense-municipal-size-comparison-prefecture-gap --keys sanitation-expense-municipal --year 2022"
+}

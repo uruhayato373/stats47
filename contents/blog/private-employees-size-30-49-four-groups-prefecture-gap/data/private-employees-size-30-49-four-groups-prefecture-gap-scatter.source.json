@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-employees-size-30-49",
+  "yKey": "agriculture-forestry-private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/private-employees-size-30-49/values.json × r2:app/ranking/agriculture-forestry-private-employees/values.json",
+  "label": "従業者数（民営・従業者30～49人）と従業者数（民営・農業、林業）",
+  "pearsonR": 0.08269229291581165,
+  "axes": {
+    "x": {
+      "metricKey": "private-employees-size-30-49",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "agriculture-forestry-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

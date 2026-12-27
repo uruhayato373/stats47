@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "integrated-ece-center-enrolled-children",
+  "year": "2022",
+  "unit": "人",
+  "label": "認定こども園在所児数",
+  "source": "r2:app/ranking/integrated-ece-center-enrolled-children/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug integrated-ece-center-enrolled-children-size-comparison-prefecture-gap --keys integrated-ece-center-enrolled-children --year 2022"
+}

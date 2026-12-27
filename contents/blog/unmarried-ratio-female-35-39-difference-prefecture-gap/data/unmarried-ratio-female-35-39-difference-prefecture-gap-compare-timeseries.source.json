@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "unmarried-ratio-female-35-39",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "unmarried-ratio-male-35-39",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "未婚者割合（女性 35〜39歳）と未婚者割合（男性 35〜39歳）",
+  "unit": "％",
+  "year": "2025"
+}

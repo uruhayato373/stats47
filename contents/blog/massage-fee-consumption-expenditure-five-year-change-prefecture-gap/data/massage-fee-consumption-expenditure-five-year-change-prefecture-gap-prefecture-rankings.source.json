@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "massage-fee-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "マッサージ料金等(診療外)消費支出額",
+  "source": "r2:app/ranking/massage-fee-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug massage-fee-consumption-expenditure-five-year-change-prefecture-gap --keys massage-fee-consumption-expenditure --year 2025"
+}

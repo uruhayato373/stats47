@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "electricity-generation-capacity",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "MWh"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "MWh"
+    }
+  ],
+  "formula": "A − B",
+  "label": "発電電力量から電力需要量を引いた差",
+  "unit": "MWh",
+  "year": "2023"
+}

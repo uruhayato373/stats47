@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "paved-road-total-length",
+  "year": "2023",
+  "unit": "km",
+  "label": "舗装道路実延長",
+  "source": "r2:app/ranking/paved-road-total-length/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug paved-road-total-length-rank-shift-prefecture-gap --keys paved-road-total-length --year 2023"
+}

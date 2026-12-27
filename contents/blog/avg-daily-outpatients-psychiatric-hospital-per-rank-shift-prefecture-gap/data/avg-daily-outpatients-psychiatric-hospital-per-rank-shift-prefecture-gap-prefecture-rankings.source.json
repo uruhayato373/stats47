@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "avg-daily-outpatients-psychiatric-hospital-per-100k",
+  "year": "2023",
+  "unit": "人",
+  "label": "精神科病院の1日平均外来患者数",
+  "source": "r2:app/ranking/avg-daily-outpatients-psychiatric-hospital-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug avg-daily-outpatients-psychiatric-hospital-per-rank-shift-prefecture-gap --keys avg-daily-outpatients-psychiatric-hospital-per-100k --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "car-accessories-consumption-expenditure",
+  "yKey": "automobile-related-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/car-accessories-consumption-expenditure/values.json × r2:app/ranking/automobile-related-group-consumption-expenditure/values.json",
+  "label": "自動車等関連用品への支出と自動車等関係費への支出",
+  "pearsonR": 0.5988987510584733,
+  "axes": {
+    "x": {
+      "metricKey": "car-accessories-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "automobile-related-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

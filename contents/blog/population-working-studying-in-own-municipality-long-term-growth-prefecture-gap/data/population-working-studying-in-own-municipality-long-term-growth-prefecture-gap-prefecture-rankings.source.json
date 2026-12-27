@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-working-studying-in-own-municipality",
+  "year": "2020",
+  "unit": "人",
+  "label": "自市区町村で従業・通学している人口",
+  "source": "r2:app/ranking/population-working-studying-in-own-municipality/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-working-studying-in-own-municipality-long-term-growth-prefecture-gap --keys population-working-studying-in-own-municipality --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursing-home-count-per-100k-65plus",
+  "year": "2023",
+  "unit": "所",
+  "label": "老人ホーム数",
+  "source": "r2:app/ranking/nursing-home-count-per-100k-65plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nursing-home-staff-per-100k-65plus-four-groups-prefecture-gap --keys nursing-home-count-per-100k-65plus --year 2023"
+}

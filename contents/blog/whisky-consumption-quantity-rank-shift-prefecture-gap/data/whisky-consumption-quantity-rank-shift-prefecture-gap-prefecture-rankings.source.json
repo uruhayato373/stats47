@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "whisky-consumption-quantity",
+  "year": "2025",
+  "unit": "ml",
+  "label": "ウイスキー消費量",
+  "source": "r2:app/ranking/whisky-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug whisky-consumption-quantity-rank-shift-prefecture-gap --keys whisky-consumption-quantity --year 2025"
+}

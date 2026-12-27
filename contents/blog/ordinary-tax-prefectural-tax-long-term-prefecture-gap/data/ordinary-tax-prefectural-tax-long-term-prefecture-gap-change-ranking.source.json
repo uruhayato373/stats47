@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "ordinary-tax-prefectural-tax",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "ordinary-tax-prefectural-tax",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "2022 − 1975",
+  "label": "普通税の増減",
+  "unit": "億円",
+  "year": "2022"
+}

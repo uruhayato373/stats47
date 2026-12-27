@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "average-job-tenure",
+  "yKey": "gender-wage-gap",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "年 × %",
+  "source": "r2:app/ranking/average-job-tenure/values.json × r2:app/ranking/gender-wage-gap/values.json",
+  "label": "平均勤続年数と男女間賃金格差（女性/男性）",
+  "pearsonR": -0.16693272463068182,
+  "axes": {
+    "x": {
+      "metricKey": "average-job-tenure",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "gender-wage-gap",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

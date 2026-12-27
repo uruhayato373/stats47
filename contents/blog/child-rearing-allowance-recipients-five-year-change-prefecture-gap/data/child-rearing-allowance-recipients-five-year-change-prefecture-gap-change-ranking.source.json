@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系（原典：福祉行政報告例）",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系（原典：福祉行政報告例）",
+      "unit": "人"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "児童扶養手当受給者数の増減",
+  "unit": "人",
+  "year": "2023"
+}

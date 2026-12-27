@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mens-jacket-consumption-quantity",
+  "year": "2025",
+  "unit": "着",
+  "label": "男子用上着購入数量",
+  "source": "r2:app/ranking/mens-jacket-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mens-jacket-consumption-quantity-four-groups-prefecture-gap --keys mens-jacket-consumption-quantity --year 2025"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "housing-land-debt-per-household",
+      "year": "2024",
+      "sourceName": "全国家計構造調査",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 10",
+  "label": "住宅・土地のための負債残高",
+  "unit": "万円",
+  "year": "2024"
+}

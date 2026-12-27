@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-cooking",
+  "yKey": "study-participation-rate-home-economics",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-cooking/values.json × r2:app/ranking/study-participation-rate-home-economics/values.json",
+  "label": "趣味としての料理・菓子作りをした人の割合と家政・家事をした人の割合",
+  "pearsonR": 0.7814580092598417,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-cooking",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "study-participation-rate-home-economics",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

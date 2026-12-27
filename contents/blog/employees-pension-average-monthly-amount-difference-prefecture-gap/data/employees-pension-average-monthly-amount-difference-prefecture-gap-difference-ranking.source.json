@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employees-pension-average-monthly-amount",
+      "year": "2026",
+      "sourceName": "厚生労働省「厚生年金保険・国民年金事業月報（速報）」",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "national-pension-average-monthly-amount",
+      "year": "2026",
+      "sourceName": "厚生労働省「厚生年金保険・国民年金事業月報（速報）」",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "厚生年金の平均受給月額から国民年金の平均受給月額を引いた差",
+  "unit": "円",
+  "year": "2026"
+}

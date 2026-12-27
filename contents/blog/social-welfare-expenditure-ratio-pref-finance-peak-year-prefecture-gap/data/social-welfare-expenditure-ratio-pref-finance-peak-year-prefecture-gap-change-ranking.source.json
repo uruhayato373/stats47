@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "social-welfare-expenditure-ratio-pref-finance",
+      "year": "2005",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "social-welfare-expenditure-ratio-pref-finance",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2022 − 2005",
+  "label": "社会福祉費割合の増減",
+  "unit": "ポイント",
+  "year": "2022"
+}

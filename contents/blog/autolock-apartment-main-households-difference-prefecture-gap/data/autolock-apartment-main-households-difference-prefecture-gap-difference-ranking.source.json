@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "autolock-apartment-main-households",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "total-households-housing-survey",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "A − B",
+  "label": "オートロック式共同住宅に住む世帯数から総世帯数を引いた差",
+  "unit": "世帯",
+  "year": "2023"
+}

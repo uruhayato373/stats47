@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "welfare-facilities-count-per-100k-on-assistance",
+  "yKey": "late-elderly-medical-expense-per-insured",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "所 × 円",
+  "source": "r2:app/ranking/welfare-facilities-count-per-100k-on-assistance/values.json × r2:app/ranking/late-elderly-medical-expense-per-insured/values.json",
+  "label": "保護施設数と後期高齢者医療費",
+  "pearsonR": -0.21361795021460894,
+  "axes": {
+    "x": {
+      "metricKey": "welfare-facilities-count-per-100k-on-assistance",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "late-elderly-medical-expense-per-insured",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

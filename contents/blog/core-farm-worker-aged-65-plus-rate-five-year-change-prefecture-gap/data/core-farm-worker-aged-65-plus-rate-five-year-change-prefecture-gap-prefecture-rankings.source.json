@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "core-farm-worker-aged-65-plus-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "基幹的農業従事者に占める65歳以上の割合",
+  "source": "r2:app/ranking/core-farm-worker-aged-65-plus-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug core-farm-worker-aged-65-plus-rate-five-year-change-prefecture-gap --keys core-farm-worker-aged-65-plus-rate --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-medical-expenditure-total",
+  "year": "2025",
+  "unit": "円",
+  "label": "保健医療費",
+  "source": "r2:app/ranking/health-medical-expenditure-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-supplements-group-consumption-expenditure-four-groups-prefecture-gap --keys health-medical-expenditure-total --year 2025"
+}

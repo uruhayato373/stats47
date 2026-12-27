@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "births-second-child",
+  "yKey": "births-third-child-plus",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/births-second-child/values.json × r2:app/ranking/births-third-child-plus/values.json",
+  "label": "第2子の出生数と第3子以降の出生数",
+  "pearsonR": 0.9646235235685287,
+  "axes": {
+    "x": {
+      "metricKey": "births-second-child",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "births-third-child-plus",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

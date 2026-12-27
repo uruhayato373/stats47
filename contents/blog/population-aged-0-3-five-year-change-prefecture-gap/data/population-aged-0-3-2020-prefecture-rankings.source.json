@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-0-3",
+  "year": "2020",
+  "unit": "人",
+  "label": "0～3歳人口",
+  "source": "r2:app/ranking/population-aged-0-3/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-0-3-five-year-change-prefecture-gap --keys population-aged-0-3 --year 2020"
+}

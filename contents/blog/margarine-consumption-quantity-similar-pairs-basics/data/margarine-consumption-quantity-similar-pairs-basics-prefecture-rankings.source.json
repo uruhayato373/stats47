@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "margarine-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "マーガリン消費量",
+  "source": "r2:app/ranking/margarine-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug margarine-consumption-quantity-similar-pairs-basics --keys margarine-consumption-quantity --year 2025"
+}

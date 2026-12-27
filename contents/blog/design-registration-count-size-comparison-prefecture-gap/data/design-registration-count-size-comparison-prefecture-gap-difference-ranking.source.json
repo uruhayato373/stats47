@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "design-registration-count",
+      "year": "2024",
+      "sourceName": "特許庁「特許行政年次報告書」",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "patent-registration-count",
+      "year": "2024",
+      "sourceName": "特許庁「特許行政年次報告書」",
+      "unit": "件"
+    }
+  ],
+  "formula": "A − B",
+  "label": "意匠登録件数から特許登録件数を引いた差",
+  "unit": "件",
+  "year": "2024"
+}

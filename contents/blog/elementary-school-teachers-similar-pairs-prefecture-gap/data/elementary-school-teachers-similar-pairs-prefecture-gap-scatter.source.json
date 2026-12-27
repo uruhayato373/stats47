@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elementary-school-teachers",
+  "yKey": "kindergarten-teachers",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/elementary-school-teachers/values.json × r2:app/ranking/kindergarten-teachers/values.json",
+  "label": "小学校教員数と幼稚園教員数",
+  "pearsonR": 0.9675801645458859,
+  "axes": {
+    "x": {
+      "metricKey": "elementary-school-teachers",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kindergarten-teachers",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

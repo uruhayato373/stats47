@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "municipal-road-paving-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "市町村道舗装率",
+  "source": "r2:app/ranking/municipal-road-paving-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug municipal-road-paving-rate-number-one-history-prefecture-gap --keys municipal-road-paving-rate --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "books-printed-matter-multi-person-households-kakei",
+  "year": "2025",
+  "unit": "円",
+  "label": "書籍・他の印刷物",
+  "source": "r2:app/ranking/books-printed-matter-multi-person-households-kakei/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug books-printed-matter-multi-person-households-rank-shift-prefecture-gap --keys books-printed-matter-multi-person-households-kakei --year 2025"
+}

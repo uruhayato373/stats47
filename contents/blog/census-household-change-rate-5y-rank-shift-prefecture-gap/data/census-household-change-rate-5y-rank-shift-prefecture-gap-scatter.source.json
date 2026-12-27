@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "census-household-change-rate-5y",
+  "yKey": "census-population-change-rate-5y",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/census-household-change-rate-5y/values.json × r2:app/ranking/census-population-change-rate-5y/values.json",
+  "label": "5年間の世帯増減率と5年間の人口増減率",
+  "pearsonR": 0.9258266740420243,
+  "axes": {
+    "x": {
+      "metricKey": "census-household-change-rate-5y",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "census-population-change-rate-5y",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

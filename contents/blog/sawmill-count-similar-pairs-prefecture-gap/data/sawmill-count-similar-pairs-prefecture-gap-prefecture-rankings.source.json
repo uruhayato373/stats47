@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sawmill-count",
+  "year": "2024",
+  "unit": "工場",
+  "label": "製材工場数",
+  "source": "r2:app/ranking/sawmill-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sawmill-count-similar-pairs-prefecture-gap --keys sawmill-count --year 2024"
+}

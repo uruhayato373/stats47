@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fresh-meat-group-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "生鮮肉消費量",
+  "source": "r2:app/ranking/fresh-meat-group-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-meat-consumption-expenditure-rank-shift-prefecture-gap --keys fresh-meat-group-consumption-quantity --year 2025"
+}

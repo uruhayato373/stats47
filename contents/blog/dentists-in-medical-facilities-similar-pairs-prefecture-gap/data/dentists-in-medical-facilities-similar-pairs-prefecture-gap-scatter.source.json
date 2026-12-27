@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dentists-in-medical-facilities",
+  "yKey": "nurse-count-medical-facilities",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dentists-in-medical-facilities/values.json × r2:app/ranking/nurse-count-medical-facilities/values.json",
+  "label": "歯科医師数と医療施設看護師数",
+  "pearsonR": 0.96211891552104,
+  "axes": {
+    "x": {
+      "metricKey": "dentists-in-medical-facilities",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nurse-count-medical-facilities",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

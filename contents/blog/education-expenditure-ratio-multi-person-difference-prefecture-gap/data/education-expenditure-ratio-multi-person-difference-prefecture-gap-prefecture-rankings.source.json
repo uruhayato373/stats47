@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-expenditure-ratio-multi-person-households",
+  "year": "2022",
+  "unit": "％",
+  "label": "教育費割合（複数人世帯）",
+  "source": "r2:app/ranking/education-expenditure-ratio-multi-person-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-expenditure-ratio-multi-person-difference-prefecture-gap --keys education-expenditure-ratio-multi-person-households --year 2022"
+}

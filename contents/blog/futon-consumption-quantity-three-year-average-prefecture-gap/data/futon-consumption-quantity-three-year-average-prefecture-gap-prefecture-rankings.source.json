@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "futon-consumption-quantity",
+  "year": "2025",
+  "unit": "枚",
+  "label": "布団購入数量",
+  "source": "r2:app/ranking/futon-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug futon-consumption-quantity-three-year-average-prefecture-gap --keys futon-consumption-quantity --year 2025"
+}

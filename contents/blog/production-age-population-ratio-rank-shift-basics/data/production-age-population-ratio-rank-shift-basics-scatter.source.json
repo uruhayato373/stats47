@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "production-age-population-ratio",
+  "yKey": "dependent-population-index",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × 指数",
+  "source": "r2:app/ranking/production-age-population-ratio/values.json × r2:app/ranking/dependent-population-index/values.json",
+  "label": "15～64歳人口割合と従属人口指数",
+  "pearsonR": -0.99744439412691,
+  "axes": {
+    "x": {
+      "metricKey": "production-age-population-ratio",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dependent-population-index",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

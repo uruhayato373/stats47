@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "five-year-residence-same-address",
+  "yKey": "five-year-residence-other-prefecture",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/five-year-residence-same-address/values.json × r2:app/ranking/five-year-residence-other-prefecture/values.json",
+  "label": "5年前と同じ住所に住む5歳以上人口と5年前は他県に住んでいた5歳以上人口",
+  "pearsonR": 0.9338283467398016,
+  "axes": {
+    "x": {
+      "metricKey": "five-year-residence-same-address",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "five-year-residence-other-prefecture",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "shared-burden-fees-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "分担金及び負担金（都道府県財政）",
+  "source": "r2:app/ranking/shared-burden-fees-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug contributions-and-charges-municipal-top10-overlap-prefecture-gap --keys shared-burden-fees-prefecture --year 2022"
+}

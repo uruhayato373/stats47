@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-insurance-claims-paid-amount",
+  "yKey": "fire-insurance-claims-paid-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千円 × 件",
+  "source": "r2:app/ranking/fire-insurance-claims-paid-amount/values.json × r2:app/ranking/fire-insurance-claims-paid-count/values.json",
+  "label": "火災保険保険金支払金額と火災保険保険金支払件数",
+  "pearsonR": 0.9007360974756735,
+  "axes": {
+    "x": {
+      "metricKey": "fire-insurance-claims-paid-amount",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-insurance-claims-paid-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "study-participation-rate-other-language",
+  "yKey": "study-participation-rate-english",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/study-participation-rate-other-language/values.json × r2:app/ranking/study-participation-rate-english/values.json",
+  "label": "英語以外の外国語学習をした人の割合と英語学習をした人の割合",
+  "pearsonR": 0.9341578464803422,
+  "axes": {
+    "x": {
+      "metricKey": "study-participation-rate-other-language",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "study-participation-rate-english",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

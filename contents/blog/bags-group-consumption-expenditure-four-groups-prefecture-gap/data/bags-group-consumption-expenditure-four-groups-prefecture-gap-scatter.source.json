@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bags-group-consumption-expenditure",
+  "yKey": "school-bag-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/bags-group-consumption-expenditure/values.json × r2:app/ranking/school-bag-consumption-expenditure/values.json",
+  "label": "かばん類への支出と通学用かばんへの支出",
+  "pearsonR": 0.1347662101982605,
+  "axes": {
+    "x": {
+      "metricKey": "bags-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "school-bag-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ham-consumption-expenditure",
+  "yKey": "ham-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/ham-consumption-expenditure/values.json × r2:app/ranking/ham-consumption-quantity/values.json",
+  "label": "ハムへの支出とハム消費量",
+  "pearsonR": 0.8537486084093374,
+  "axes": {
+    "x": {
+      "metricKey": "ham-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ham-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

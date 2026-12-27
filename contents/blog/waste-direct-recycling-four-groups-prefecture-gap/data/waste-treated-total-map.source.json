@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "waste-treated-total",
+  "year": "2023",
+  "unit": "t",
+  "label": "ごみ処理量（総量）",
+  "source": "r2:app/ranking/waste-treated-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-direct-recycling-four-groups-prefecture-gap --keys waste-treated-total --year 2023"
+}

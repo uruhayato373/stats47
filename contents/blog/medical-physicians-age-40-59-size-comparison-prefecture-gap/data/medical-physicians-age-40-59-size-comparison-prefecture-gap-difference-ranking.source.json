@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "medical-physicians-age-40-59",
+      "year": "2024",
+      "sourceName": "厚生労働省「令和6年医師・歯科医師・薬剤師統計」",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "medical-physicians-under-40",
+      "year": "2024",
+      "sourceName": "厚生労働省「令和6年医師・歯科医師・薬剤師統計」",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "40〜59歳の医療施設従事医師数から40歳未満の医療施設従事医師数を引いた差",
+  "unit": "人",
+  "year": "2024"
+}

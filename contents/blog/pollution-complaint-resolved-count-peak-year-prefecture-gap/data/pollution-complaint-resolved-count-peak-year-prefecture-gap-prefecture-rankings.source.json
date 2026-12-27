@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pollution-complaint-resolved-count",
+  "year": "2021",
+  "unit": "件",
+  "label": "公害苦情処理件数",
+  "source": "r2:app/ranking/pollution-complaint-resolved-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pollution-complaint-resolved-count-peak-year-prefecture-gap --keys pollution-complaint-resolved-count --year 2021"
+}

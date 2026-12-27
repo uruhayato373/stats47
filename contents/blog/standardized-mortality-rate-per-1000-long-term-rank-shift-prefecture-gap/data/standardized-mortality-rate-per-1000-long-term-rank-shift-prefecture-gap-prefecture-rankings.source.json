@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "standardized-mortality-rate-per-1000",
+  "year": "2020",
+  "unit": "人口千対",
+  "label": "標準化死亡率",
+  "source": "r2:app/ranking/standardized-mortality-rate-per-1000/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standardized-mortality-rate-per-1000-long-term-rank-shift-prefecture-gap --keys standardized-mortality-rate-per-1000 --year 2020"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "main-road-length-per-km2",
+  "year": "2023",
+  "unit": "km",
+  "label": "主要道路実延長",
+  "source": "r2:app/ranking/main-road-length-per-km2/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug road-length-per-km2-difference-prefecture-gap --keys main-road-length-per-km2 --year 2023"
+}

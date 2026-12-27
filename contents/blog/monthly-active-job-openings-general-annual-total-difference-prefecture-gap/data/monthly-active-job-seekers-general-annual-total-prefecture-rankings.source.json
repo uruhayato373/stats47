@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "monthly-active-job-seekers-general-annual-total",
+  "year": "2024",
+  "unit": "人",
+  "label": "月間有効求職者数（一般）",
+  "source": "r2:app/ranking/monthly-active-job-seekers-general-annual-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug monthly-active-job-openings-general-annual-total-difference-prefecture-gap --keys monthly-active-job-seekers-general-annual-total --year 2024"
+}

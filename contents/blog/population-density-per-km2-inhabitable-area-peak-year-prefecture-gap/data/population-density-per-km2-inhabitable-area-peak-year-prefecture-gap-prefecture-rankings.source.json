@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-density-per-km2-inhabitable-area",
+  "year": "2024",
+  "unit": "人",
+  "label": "可住地面積1km²当たり人口密度",
+  "source": "r2:app/ranking/population-density-per-km2-inhabitable-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-density-per-km2-inhabitable-area-peak-year-prefecture-gap --keys population-density-per-km2-inhabitable-area --year 2024"
+}

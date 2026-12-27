@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "primary-industry-workers",
+  "year": "2020",
+  "unit": "人",
+  "label": "第1次産業就業者数",
+  "source": "r2:app/ranking/primary-industry-workers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-persons-female-four-groups-prefecture-gap --keys primary-industry-workers --year 2020"
+}

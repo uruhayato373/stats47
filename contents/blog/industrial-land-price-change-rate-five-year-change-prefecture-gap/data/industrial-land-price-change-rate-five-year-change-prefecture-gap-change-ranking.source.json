@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "%"
+    },
+    {
+      "rankingKey": "industrial-land-price-change-rate",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "%"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "標準価格変動率（工業地）の増減",
+  "unit": "ポイント",
+  "year": "2024"
+}

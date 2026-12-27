@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "physical-disability-rehabilitation-center-cases",
+  "year": "2023",
+  "unit": "人",
+  "label": "身体障害者更生相談所取扱実人員",
+  "source": "r2:app/ranking/physical-disability-rehabilitation-center-cases/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug physical-disability-certificates-issued-top10-overlap-prefecture-gap --keys physical-disability-rehabilitation-center-cases --year 2023"
+}

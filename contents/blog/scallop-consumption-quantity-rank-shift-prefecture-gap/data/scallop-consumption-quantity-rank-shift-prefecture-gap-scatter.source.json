@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "scallop-consumption-quantity",
+  "yKey": "other-shellfish-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × g",
+  "source": "r2:app/ranking/scallop-consumption-quantity/values.json × r2:app/ranking/other-shellfish-consumption-quantity/values.json",
+  "label": "ほたて貝消費量と他の貝消費量",
+  "pearsonR": 0.5928471627111661,
+  "axes": {
+    "x": {
+      "metricKey": "scallop-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-shellfish-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

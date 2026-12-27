@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "kerosene-consumption-quantity",
+  "yKey": "kerosene-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "l × 円",
+  "source": "r2:app/ranking/kerosene-consumption-quantity/values.json × r2:app/ranking/kerosene-consumption-expenditure/values.json",
+  "label": "灯油消費量と灯油への支出",
+  "pearsonR": 0.9997303027296046,
+  "axes": {
+    "x": {
+      "metricKey": "kerosene-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kerosene-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "patent-inventor-count",
+  "year": "2024",
+  "unit": "人",
+  "label": "特許出願の延べ発明者数",
+  "source": "r2:app/ranking/patent-inventor-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug patent-inventor-count-rank-shift-prefecture-gap --keys patent-inventor-count --year 2024"
+}

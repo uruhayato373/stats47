@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tofu-consumption-quantity",
+  "year": "2025",
+  "unit": "丁",
+  "label": "豆腐消費量",
+  "source": "r2:app/ranking/tofu-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tofu-consumption-quantity-top10-overlap-prefecture-gap --keys tofu-consumption-quantity --year 2025"
+}

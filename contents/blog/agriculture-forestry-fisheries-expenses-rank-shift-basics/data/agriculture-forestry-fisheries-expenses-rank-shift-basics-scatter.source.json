@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "agriculture-forestry-fisheries-expenses-prefecture",
+  "yKey": "agriculture-forestry-fisheries-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/agriculture-forestry-fisheries-expenses-prefecture/values.json × r2:app/ranking/agriculture-forestry-fisheries-expenditure-ratio-pref-finance/values.json",
+  "label": "農林水産業費と農林水産業費割合",
+  "pearsonR": 0.413258947506975,
+  "axes": {
+    "x": {
+      "metricKey": "agriculture-forestry-fisheries-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "agriculture-forestry-fisheries-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

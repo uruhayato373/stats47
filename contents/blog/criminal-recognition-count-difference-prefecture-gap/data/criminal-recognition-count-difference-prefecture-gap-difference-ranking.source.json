@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "criminal-recognition-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "penal-code-offense-clearance-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "A − B",
+  "label": "刑法犯認知件数から刑法犯検挙件数を引いた差",
+  "unit": "件",
+  "year": "2023"
+}

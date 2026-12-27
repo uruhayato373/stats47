@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "food-manufacturing-establishments",
+  "yKey": "food-manufacturing-employees",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/food-manufacturing-establishments/values.json × r2:app/ranking/food-manufacturing-employees/values.json",
+  "label": "食料品製造業の事業所数と食料品製造業の従業者数",
+  "pearsonR": 0.8994384767971705,
+  "axes": {
+    "x": {
+      "metricKey": "food-manufacturing-establishments",
+      "year": "2024年6月1日現在",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "food-manufacturing-employees",
+      "year": "2024年6月1日現在",
+      "proof": "values"
+    }
+  }
+}

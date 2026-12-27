@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "home-visit-care-users",
+  "yKey": "home-helper-users-per-office",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/home-visit-care-users/values.json × r2:app/ranking/home-helper-users-per-office/values.json",
+  "label": "訪問介護利用者数（総数）と訪問介護利用者数（訪問介護1事業所当たり）",
+  "pearsonR": 0.04708279024030904,
+  "axes": {
+    "x": {
+      "metricKey": "home-visit-care-users",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "home-helper-users-per-office",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-soy-products-consumption-expenditure",
+  "yKey": "soy-products-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/other-soy-products-consumption-expenditure/values.json × r2:app/ranking/soy-products-group-consumption-expenditure/values.json",
+  "label": "他の大豆製品への支出と大豆加工品への支出",
+  "pearsonR": 0.15455914015168057,
+  "axes": {
+    "x": {
+      "metricKey": "other-soy-products-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "soy-products-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

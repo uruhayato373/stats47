@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-hospital-count-orthopedics",
+  "year": "2023",
+  "unit": "施設",
+  "label": "診療科目別一般病院数",
+  "source": "r2:app/ranking/general-hospital-count-orthopedics/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-clinic-count-orthopedics-size-comparison-prefecture-gap --keys general-hospital-count-orthopedics --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "waste-recycled-after-processing",
+  "year": "2023",
+  "unit": "t",
+  "label": "中間処理後再生利用量",
+  "source": "r2:app/ranking/waste-recycled-after-processing/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug waste-recycled-after-processing-difference-prefecture-gap --keys waste-recycled-after-processing --year 2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "consumption-expenditure-worker-households",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "可処分所得から消費支出を引いた差",
+  "unit": "円",
+  "year": "2024"
+}

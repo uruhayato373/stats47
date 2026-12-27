@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "preschool-fee-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "幼児教育費用消費支出額",
+  "source": "r2:app/ranking/preschool-fee-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug preschool-fee-consumption-expenditure-four-groups-prefecture-gap --keys preschool-fee-consumption-expenditure --year 2025"
+}

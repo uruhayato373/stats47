@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "average-job-tenure",
+  "year": "2023",
+  "unit": "年",
+  "label": "平均勤続年数",
+  "source": "r2:app/ranking/average-job-tenure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug average-job-tenure-rank-shift-prefecture-gap --keys average-job-tenure --year 2023"
+}

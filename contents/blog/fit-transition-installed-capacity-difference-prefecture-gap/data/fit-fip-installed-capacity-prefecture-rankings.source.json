@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fit-fip-installed-capacity",
+  "year": "2026",
+  "unit": "kW",
+  "label": "FIT・FIP再エネ導入設備容量",
+  "source": "r2:app/ranking/fit-fip-installed-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fit-transition-installed-capacity-difference-prefecture-gap --keys fit-fip-installed-capacity --year 2026"
+}

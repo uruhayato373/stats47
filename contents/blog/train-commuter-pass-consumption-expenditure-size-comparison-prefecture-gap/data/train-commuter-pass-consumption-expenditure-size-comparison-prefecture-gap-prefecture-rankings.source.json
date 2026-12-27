@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "train-commuter-pass-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "鉄道通勤定期代消費支出額",
+  "source": "r2:app/ranking/train-commuter-pass-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug train-commuter-pass-consumption-expenditure-size-comparison-prefecture-gap --keys train-commuter-pass-consumption-expenditure --year 2025"
+}

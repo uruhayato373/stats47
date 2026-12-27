@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-area-excluding-northern-territories-and-takeshima",
+  "year": "2024",
+  "unit": "ｈａ",
+  "label": "総面積",
+  "source": "r2:app/ranking/total-area-excluding-northern-territories-and-takeshima/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-area-excluding-northern-territories-and-difference-basics --keys total-area-excluding-northern-territories-and-takeshima --year 2024"
+}

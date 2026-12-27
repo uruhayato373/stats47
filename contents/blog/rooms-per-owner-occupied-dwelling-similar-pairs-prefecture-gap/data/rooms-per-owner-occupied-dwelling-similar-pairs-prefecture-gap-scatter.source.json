@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "rooms-per-owner-occupied-dwelling",
+  "yKey": "floor-area-per-owner-occupied-dwelling",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "室 × ｍ2",
+  "source": "r2:app/ranking/rooms-per-owner-occupied-dwelling/values.json × r2:app/ranking/floor-area-per-owner-occupied-dwelling/values.json",
+  "label": "1住宅当たり居住室数と持ち家の1住宅当たり延べ面積",
+  "pearsonR": 0.9661768318726838,
+  "axes": {
+    "x": {
+      "metricKey": "rooms-per-owner-occupied-dwelling",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "floor-area-per-owner-occupied-dwelling",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

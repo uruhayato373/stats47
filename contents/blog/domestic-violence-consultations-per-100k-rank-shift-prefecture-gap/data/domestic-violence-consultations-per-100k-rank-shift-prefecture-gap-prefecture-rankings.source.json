@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "domestic-violence-consultations-per-100k",
+  "year": "2024",
+  "unit": "件",
+  "label": "配偶者暴力相談支援センターの相談件数（人口10万人当たり）",
+  "source": "r2:app/ranking/domestic-violence-consultations-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug domestic-violence-consultations-per-100k-rank-shift-prefecture-gap --keys domestic-violence-consultations-per-100k --year 2024"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employment-insurance-basic-allowance-recipients",
+  "yKey": "employment-insurance-insured-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/employment-insurance-basic-allowance-recipients/values.json × r2:app/ranking/employment-insurance-insured-count/values.json",
+  "label": "雇用保険基本手当受給者実人員と雇用保険被保険者数",
+  "pearsonR": 0.8602498509060817,
+  "axes": {
+    "x": {
+      "metricKey": "employment-insurance-basic-allowance-recipients",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employment-insurance-insured-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "avg-daily-outpatients-psychiatric-hospital-per-100k",
+  "yKey": "psychiatric-outpatients-per-fulltime-physician-per-day",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/avg-daily-outpatients-psychiatric-hospital-per-100k/values.json × r2:app/ranking/psychiatric-outpatients-per-fulltime-physician-per-day/values.json",
+  "label": "精神科病院の1日平均外来患者数と精神科病院外来患者数",
+  "pearsonR": 0.4410578795722881,
+  "axes": {
+    "x": {
+      "metricKey": "avg-daily-outpatients-psychiatric-hospital-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "psychiatric-outpatients-per-fulltime-physician-per-day",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

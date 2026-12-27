@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "tsunami-evacuation-tower-count",
+      "year": "2023",
+      "sourceName": "内閣府「津波避難ビル及び津波避難タワー等の整備数」",
+      "unit": "棟"
+    },
+    {
+      "rankingKey": "tsunami-evacuation-building-count",
+      "year": "2023",
+      "sourceName": "内閣府「津波避難ビル及び津波避難タワー等の整備数」",
+      "unit": "棟"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "津波避難タワー等数と津波避難ビル数",
+  "unit": "棟",
+  "year": "2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "single-mother-households",
+  "yKey": "single-father-households",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/single-mother-households/values.json × r2:app/ranking/single-father-households/values.json",
+  "label": "母子世帯数と父子世帯数",
+  "pearsonR": 0.9753526981139591,
+  "axes": {
+    "x": {
+      "metricKey": "single-mother-households",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-father-households",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

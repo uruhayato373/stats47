@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-life-insurance-contracts",
+  "year": "2024",
+  "unit": "件",
+  "label": "民間生命保険保有契約件数",
+  "source": "r2:app/ranking/private-life-insurance-contracts/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-life-insurance-contracts-four-groups-prefecture-gap --keys private-life-insurance-contracts --year 2024"
+}

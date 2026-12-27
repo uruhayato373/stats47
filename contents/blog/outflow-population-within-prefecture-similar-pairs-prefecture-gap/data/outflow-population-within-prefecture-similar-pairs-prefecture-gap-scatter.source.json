@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "outflow-population-within-prefecture",
+  "yKey": "population-working-studying-in-own-municipality",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/outflow-population-within-prefecture/values.json × r2:app/ranking/population-working-studying-in-own-municipality/values.json",
+  "label": "県内他市区町村への流出人口と自市区町村で従業・通学している人口",
+  "pearsonR": 0.9199104751120966,
+  "axes": {
+    "x": {
+      "metricKey": "outflow-population-within-prefecture",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-working-studying-in-own-municipality",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

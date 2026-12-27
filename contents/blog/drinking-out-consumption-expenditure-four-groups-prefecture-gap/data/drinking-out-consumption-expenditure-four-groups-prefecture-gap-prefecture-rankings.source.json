@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "drinking-out-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "飲酒代消費支出額",
+  "source": "r2:app/ranking/drinking-out-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug drinking-out-consumption-expenditure-four-groups-prefecture-gap --keys drinking-out-consumption-expenditure --year 2025"
+}

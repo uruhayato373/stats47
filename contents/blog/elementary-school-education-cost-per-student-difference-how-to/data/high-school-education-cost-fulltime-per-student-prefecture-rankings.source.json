@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-education-cost-fulltime-per-student",
+  "year": "2022",
+  "unit": "円",
+  "label": "高等学校教育費",
+  "source": "r2:app/ranking/high-school-education-cost-fulltime-per-student/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary-school-education-cost-per-student-difference-how-to --keys high-school-education-cost-fulltime-per-student --year 2022"
+}

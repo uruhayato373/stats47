@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-assessment-elementary-japanese-correct-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "小学生の国語平均正答率",
+  "source": "r2:app/ranking/national-assessment-elementary-japanese-correct-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-assessment-elementary-japanese-correct-top10-overlap-prefecture-gap --keys national-assessment-elementary-japanese-correct-rate --year 2025"
+}

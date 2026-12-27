@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "intellectual-crime-per-100k",
+      "year": "2005",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "intellectual-crime-per-100k",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2023 − 2005) ÷ 2005 × 100",
+  "label": "知能犯認知件数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

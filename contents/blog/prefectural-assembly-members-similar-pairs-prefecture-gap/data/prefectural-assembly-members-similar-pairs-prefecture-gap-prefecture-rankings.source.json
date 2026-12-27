@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prefectural-assembly-members",
+  "year": "2024",
+  "unit": "人",
+  "label": "都道府県議会議員数",
+  "source": "r2:app/ranking/prefectural-assembly-members/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prefectural-assembly-members-similar-pairs-prefecture-gap --keys prefectural-assembly-members --year 2024"
+}

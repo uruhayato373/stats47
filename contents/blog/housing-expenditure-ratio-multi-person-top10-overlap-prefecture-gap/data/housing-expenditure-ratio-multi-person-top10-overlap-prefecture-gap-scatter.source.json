@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "housing-expenditure-ratio-multi-person-households",
+  "yKey": "vacant-housing-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/housing-expenditure-ratio-multi-person-households/values.json × r2:app/ranking/vacant-housing-rate/values.json",
+  "label": "住居費割合と空き家率",
+  "pearsonR": 0.04045753260006482,
+  "axes": {
+    "x": {
+      "metricKey": "housing-expenditure-ratio-multi-person-households",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vacant-housing-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

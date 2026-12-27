@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-music-listening",
+  "year": "2021",
+  "unit": "％",
+  "label": "CD・スマートフォンなどによる音楽鑑賞の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-music-listening/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-popular-music-difference-prefecture-gap --keys hobby-participation-rate-music-listening --year 2021"
+}

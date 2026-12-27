@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "individual-evacuation-plan-listed-persons",
+  "year": "2026",
+  "unit": "人",
+  "label": "避難行動要支援者名簿の掲載人数",
+  "source": "r2:app/ranking/individual-evacuation-plan-listed-persons/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug individual-evacuation-plan-coverage-rate-rank-shift-prefecture-gap --keys individual-evacuation-plan-listed-persons --year 2026"
+}

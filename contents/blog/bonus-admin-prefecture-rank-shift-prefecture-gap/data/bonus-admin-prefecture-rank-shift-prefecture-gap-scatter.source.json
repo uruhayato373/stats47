@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bonus-admin-prefecture",
+  "yKey": "avg-salary-police-prefecture",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/bonus-admin-prefecture/values.json × r2:app/ranking/avg-salary-police-prefecture/values.json",
+  "label": "一般行政職期末・勤勉手当（ボーナス）と警察職平均給与月額",
+  "pearsonR": 0.5790112278805913,
+  "axes": {
+    "x": {
+      "metricKey": "bonus-admin-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "avg-salary-police-prefecture",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

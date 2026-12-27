@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disabled-employment-rate",
+  "year": "2024",
+  "unit": "％",
+  "label": "障害者就職率",
+  "source": "r2:app/ranking/disabled-employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disabled-employment-rate-rank-shift-prefecture-gap --keys disabled-employment-rate --year 2024"
+}

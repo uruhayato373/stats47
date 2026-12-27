@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "chocolate-snack-consumption-expenditure",
+  "yKey": "confectionery-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/chocolate-snack-consumption-expenditure/values.json × r2:app/ranking/confectionery-consumption-expenditure/values.json",
+  "label": "チョコレート菓子への支出と菓子類への支出",
+  "pearsonR": 0.5113089843366022,
+  "axes": {
+    "x": {
+      "metricKey": "chocolate-snack-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "confectionery-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

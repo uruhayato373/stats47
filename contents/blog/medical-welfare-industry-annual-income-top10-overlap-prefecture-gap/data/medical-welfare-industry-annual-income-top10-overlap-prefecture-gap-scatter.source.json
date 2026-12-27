@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "medical-welfare-industry-annual-income",
+  "yKey": "manufacturing-industry-annual-income",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "万円 × 万円",
+  "source": "r2:app/ranking/medical-welfare-industry-annual-income/values.json × r2:app/ranking/manufacturing-industry-annual-income/values.json",
+  "label": "医療・福祉で働く人の平均年収と製造業で働く人の平均年収",
+  "pearsonR": 0.6304981473814045,
+  "axes": {
+    "x": {
+      "metricKey": "medical-welfare-industry-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "manufacturing-industry-annual-income",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

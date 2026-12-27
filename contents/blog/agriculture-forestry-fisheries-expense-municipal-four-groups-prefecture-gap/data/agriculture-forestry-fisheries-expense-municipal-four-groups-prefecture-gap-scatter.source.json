@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "agriculture-forestry-fisheries-expense-municipal",
+  "yKey": "fire-service-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/agriculture-forestry-fisheries-expense-municipal/values.json × r2:app/ranking/fire-service-expense-municipal/values.json",
+  "label": "農林水産業費と消防費",
+  "pearsonR": 0.3437558885425312,
+  "axes": {
+    "x": {
+      "metricKey": "agriculture-forestry-fisheries-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-service-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

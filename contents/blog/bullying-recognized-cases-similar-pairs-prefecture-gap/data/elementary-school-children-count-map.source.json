@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary-school-children-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "小学校児童数",
+  "source": "r2:app/ranking/elementary-school-children-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bullying-recognized-cases-similar-pairs-prefecture-gap --keys elementary-school-children-count --year 2023"
+}

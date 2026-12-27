@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-establishments-size-30-49",
+  "yKey": "private-establishments-individual",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/private-establishments-size-30-49/values.json × r2:app/ranking/private-establishments-individual/values.json",
+  "label": "事業所数（民営・従業者30～49人）と事業所数（民営・個人事業所）",
+  "pearsonR": 0.9645072256094384,
+  "axes": {
+    "x": {
+      "metricKey": "private-establishments-size-30-49",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-establishments-individual",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

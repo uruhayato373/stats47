@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-facilities-count-per-100k-on-assistance",
+  "year": "2023",
+  "unit": "所",
+  "label": "保護施設数",
+  "source": "r2:app/ranking/welfare-facilities-count-per-100k-on-assistance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug welfare-facilities-count-per-100k-on-assistance-rank-shift-prefecture-gap --keys welfare-facilities-count-per-100k-on-assistance --year 2023"
+}

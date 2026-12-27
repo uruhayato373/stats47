@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "densely-inhabited-district-population-ratio",
+  "yKey": "densely-populated-area-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/densely-inhabited-district-population-ratio/values.json × r2:app/ranking/densely-populated-area-ratio/values.json",
+  "label": "人口集中地区人口比率と人口集中地区面積比率",
+  "pearsonR": 0.8059092762614718,
+  "axes": {
+    "x": {
+      "metricKey": "densely-inhabited-district-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "densely-populated-area-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

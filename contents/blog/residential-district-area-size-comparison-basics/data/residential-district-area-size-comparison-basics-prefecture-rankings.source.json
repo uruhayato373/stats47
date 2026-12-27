@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residential-district-area",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "住居地域面積",
+  "source": "r2:app/ranking/residential-district-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-district-area-size-comparison-basics --keys residential-district-area --year 2023"
+}

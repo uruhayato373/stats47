@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "bod-pollution-load",
+      "year": "2019",
+      "sourceName": "水質汚濁物質排出量総合調査",
+      "unit": "kg/日"
+    },
+    {
+      "rankingKey": "cod-pollution-load",
+      "year": "2019",
+      "sourceName": "水質汚濁物質排出量総合調査",
+      "unit": "kg/日"
+    }
+  ],
+  "formula": "A − B",
+  "label": "COD汚濁負荷量OD汚濁負荷量からBを引いた差",
+  "unit": "kg/日",
+  "year": "2019"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "actual-expenditure-worker-households",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "disposable-income-worker-households",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "実支出から可処分所得を引いた差",
+  "unit": "円",
+  "year": "2024"
+}

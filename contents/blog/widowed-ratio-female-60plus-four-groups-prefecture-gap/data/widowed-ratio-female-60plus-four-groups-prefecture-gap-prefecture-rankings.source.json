@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "widowed-ratio-female-60plus",
+  "year": "2020",
+  "unit": "％",
+  "label": "死別者割合",
+  "source": "r2:app/ranking/widowed-ratio-female-60plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug widowed-ratio-female-60plus-four-groups-prefecture-gap --keys widowed-ratio-female-60plus --year 2020"
+}

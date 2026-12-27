@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "young-population-index",
+  "year": "2025",
+  "unit": "指数",
+  "label": "年少人口指数",
+  "source": "r2:app/ranking/young-population-index/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug young-population-index-four-groups-prefecture-gap --keys young-population-index --year 2025"
+}

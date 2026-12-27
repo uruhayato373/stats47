@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "information-private-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "情報通信業事業所数（民営）",
+  "source": "r2:app/ranking/information-private-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug information-private-establishments-five-year-change-prefecture-gap --keys information-private-establishments --year 2021"
+}

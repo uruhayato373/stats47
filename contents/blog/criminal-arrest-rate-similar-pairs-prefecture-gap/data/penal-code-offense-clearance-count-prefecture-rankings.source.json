@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "penal-code-offense-clearance-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "刑法犯検挙件数",
+  "source": "r2:app/ranking/penal-code-offense-clearance-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug criminal-arrest-rate-similar-pairs-prefecture-gap --keys penal-code-offense-clearance-count --year 2023"
+}

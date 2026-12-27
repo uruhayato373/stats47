@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-works-expenses-prefecture",
+  "yKey": "public-works-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/public-works-expenses-prefecture/values.json × r2:app/ranking/public-works-expenditure-ratio-pref-finance/values.json",
+  "label": "土木費と土木費割合",
+  "pearsonR": -0.18869512989766435,
+  "axes": {
+    "x": {
+      "metricKey": "public-works-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-works-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employees-pension-insured-count",
+      "year": "1997",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "employees-pension-insured-count",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2022 − 1997) ÷ 1997 × 100",
+  "label": "厚生年金保険被保険者数の増減率",
+  "unit": "％",
+  "year": "2022"
+}

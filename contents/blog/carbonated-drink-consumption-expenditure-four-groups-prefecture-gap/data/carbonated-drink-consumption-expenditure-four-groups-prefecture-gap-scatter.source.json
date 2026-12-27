@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "carbonated-drink-consumption-expenditure",
+  "yKey": "beverages-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/carbonated-drink-consumption-expenditure/values.json × r2:app/ranking/beverages-group-consumption-expenditure/values.json",
+  "label": "炭酸飲料への支出と飲料への支出",
+  "pearsonR": 0.5549484171440545,
+  "axes": {
+    "x": {
+      "metricKey": "carbonated-drink-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "beverages-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

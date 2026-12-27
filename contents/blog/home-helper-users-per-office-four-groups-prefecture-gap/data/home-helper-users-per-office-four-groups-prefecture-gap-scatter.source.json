@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "home-helper-users-per-office",
+  "yKey": "nursing-home-residents-per-1000-65plus",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/home-helper-users-per-office/values.json × r2:app/ranking/nursing-home-residents-per-1000-65plus/values.json",
+  "label": "訪問介護利用者数と老人ホーム在所者数",
+  "pearsonR": -0.34366349058369505,
+  "axes": {
+    "x": {
+      "metricKey": "home-helper-users-per-office",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nursing-home-residents-per-1000-65plus",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

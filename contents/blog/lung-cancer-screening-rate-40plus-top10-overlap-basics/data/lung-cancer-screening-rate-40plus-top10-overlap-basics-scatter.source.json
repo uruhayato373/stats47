@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "lung-cancer-screening-rate-40plus",
+  "yKey": "breast-cancer-screening-rate-40plus-female",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/lung-cancer-screening-rate-40plus/values.json × r2:app/ranking/breast-cancer-screening-rate-40plus-female/values.json",
+  "label": "肺がん検診を受けた人の割合と乳がん検診を受けた人の割合",
+  "pearsonR": 0.7542744345214785,
+  "axes": {
+    "x": {
+      "metricKey": "lung-cancer-screening-rate-40plus",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "breast-cancer-screening-rate-40plus-female",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-health-nurse-count",
+  "yKey": "nurse-count",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/public-health-nurse-count/values.json × r2:app/ranking/nurse-count/values.json",
+  "label": "保健師数と看護師数",
+  "pearsonR": 0.9687800572898795,
+  "axes": {
+    "x": {
+      "metricKey": "public-health-nurse-count",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "nurse-count",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

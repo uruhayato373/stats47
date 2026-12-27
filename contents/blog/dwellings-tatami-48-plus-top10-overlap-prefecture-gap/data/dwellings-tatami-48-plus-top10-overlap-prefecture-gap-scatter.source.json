@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dwellings-tatami-48-plus",
+  "yKey": "dwellings-tatami-under-6",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/dwellings-tatami-48-plus/values.json × r2:app/ranking/dwellings-tatami-under-6/values.json",
+  "label": "居住室の畳数別住宅数（48.0畳以上）と居住室の畳数別住宅数（5.9畳以下）",
+  "pearsonR": 0.6204236558879687,
+  "axes": {
+    "x": {
+      "metricKey": "dwellings-tatami-48-plus",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dwellings-tatami-under-6",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

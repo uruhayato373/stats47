@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-participation-rate-jogging",
+  "yKey": "sports-participation-rate-fishing",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/sports-participation-rate-jogging/values.json × r2:app/ranking/sports-participation-rate-fishing/values.json",
+  "label": "ジョギング・マラソンをした人の割合とつりをした人の割合",
+  "pearsonR": -0.37300226237779144,
+  "axes": {
+    "x": {
+      "metricKey": "sports-participation-rate-jogging",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sports-participation-rate-fishing",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

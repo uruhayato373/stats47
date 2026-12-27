@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "margarine-consumption-quantity",
+  "yKey": "margarine-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/margarine-consumption-quantity/values.json × r2:app/ranking/margarine-consumption-expenditure/values.json",
+  "label": "マーガリン消費量とマーガリンへの支出",
+  "pearsonR": 0.919690357826584,
+  "axes": {
+    "x": {
+      "metricKey": "margarine-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "margarine-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

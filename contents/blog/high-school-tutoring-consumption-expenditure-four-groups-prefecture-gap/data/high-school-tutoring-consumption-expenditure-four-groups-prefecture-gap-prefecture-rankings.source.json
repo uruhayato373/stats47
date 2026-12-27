@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-tutoring-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "高校補習教育・予備校消費支出額",
+  "source": "r2:app/ranking/high-school-tutoring-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-tutoring-consumption-expenditure-four-groups-prefecture-gap --keys high-school-tutoring-consumption-expenditure --year 2025"
+}

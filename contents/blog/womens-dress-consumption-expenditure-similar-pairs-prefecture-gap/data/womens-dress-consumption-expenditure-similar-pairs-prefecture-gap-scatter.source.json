@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "womens-dress-consumption-expenditure",
+  "yKey": "womens-jacket-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/womens-dress-consumption-expenditure/values.json × r2:app/ranking/womens-jacket-consumption-expenditure/values.json",
+  "label": "婦人服への支出と婦人用上着への支出",
+  "pearsonR": 0.31547838708256826,
+  "axes": {
+    "x": {
+      "metricKey": "womens-dress-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "womens-jacket-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

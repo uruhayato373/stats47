@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "frequency-of-occupational-accidents",
+  "year": "2023",
+  "unit": "（件/百万時間）",
+  "label": "労働災害発生の頻度",
+  "source": "r2:app/ranking/frequency-of-occupational-accidents/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug frequency-of-occupational-accidents-turnaround-year-prefecture-gap --keys frequency-of-occupational-accidents --year 2023"
+}

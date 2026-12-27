@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "furusato-return-gift-shipping-cost-prefecture",
+  "year": "2025",
+  "unit": "円",
+  "label": "ふるさと納税返礼品送付費",
+  "source": "r2:app/ranking/furusato-return-gift-shipping-cost-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug furusato-fundraising-cost-prefecture-difference-prefecture-gap --keys furusato-return-gift-shipping-cost-prefecture --year 2025"
+}

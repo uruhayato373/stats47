@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "home-nursing-visit-cases",
+  "year": "2023",
+  "unit": "件",
+  "label": "訪問看護・指導の実施件数",
+  "source": "r2:app/ranking/home-nursing-visit-cases/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug home-nursing-visit-cases-four-groups-prefecture-gap --keys home-nursing-visit-cases --year 2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "ambulance-transported-moderate",
+      "year": "2024",
+      "sourceName": "消防庁「救急・救助の現況」",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "ambulance-transported-mild",
+      "year": "2024",
+      "sourceName": "消防庁「救急・救助の現況」",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "救急搬送人員（中等症）と救急搬送人員（軽症）",
+  "unit": "人",
+  "year": "2024"
+}

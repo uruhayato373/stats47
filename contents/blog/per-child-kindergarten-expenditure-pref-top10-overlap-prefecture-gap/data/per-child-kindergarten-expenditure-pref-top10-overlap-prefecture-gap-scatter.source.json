@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "per-child-kindergarten-expenditure-pref-municipal",
+  "yKey": "kindergarten-education-cost-per-student",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 円",
+  "source": "r2:app/ranking/per-child-kindergarten-expenditure-pref-municipal/values.json × r2:app/ranking/kindergarten-education-cost-per-student/values.json",
+  "label": "児童1人当たり幼稚園費と幼稚園教育費",
+  "pearsonR": -0.14967303965509346,
+  "axes": {
+    "x": {
+      "metricKey": "per-child-kindergarten-expenditure-pref-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kindergarten-education-cost-per-student",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

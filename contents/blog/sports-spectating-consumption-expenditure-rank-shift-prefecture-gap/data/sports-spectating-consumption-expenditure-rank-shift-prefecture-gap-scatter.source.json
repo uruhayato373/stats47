@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-spectating-consumption-expenditure",
+  "yKey": "sports-lesson-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/sports-spectating-consumption-expenditure/values.json × r2:app/ranking/sports-lesson-consumption-expenditure/values.json",
+  "label": "スポーツ観覧料への支出とスポーツ月謝への支出",
+  "pearsonR": 0.048289076065008193,
+  "axes": {
+    "x": {
+      "metricKey": "sports-spectating-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sports-lesson-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-ur-corporation-rented-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "公的借家数",
+  "source": "r2:app/ranking/public-ur-corporation-rented-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-ur-corporation-rented-dwellings-difference-basics --keys public-ur-corporation-rented-dwellings --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "per-student-public-high-school-expenditure-pref-municipal",
+  "yKey": "high-school-expenses-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/per-student-public-high-school-expenditure-pref-municipal/values.json × r2:app/ranking/high-school-expenses-prefecture/values.json",
+  "label": "公立高等学校費と高等学校費",
+  "pearsonR": -0.28007134289248253,
+  "axes": {
+    "x": {
+      "metricKey": "per-student-public-high-school-expenditure-pref-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

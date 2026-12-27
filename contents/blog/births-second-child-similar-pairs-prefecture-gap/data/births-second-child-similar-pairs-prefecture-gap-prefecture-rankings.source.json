@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "births-second-child",
+  "year": "2024",
+  "unit": "人",
+  "label": "第2子の出生数",
+  "source": "r2:app/ranking/births-second-child/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug births-second-child-similar-pairs-prefecture-gap --keys births-second-child --year 2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "water-pollution-control-law-facility-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "水質汚濁防止法上の特定事業場数",
+  "source": "r2:app/ranking/water-pollution-control-law-facility-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug water-pollution-control-law-facility-count-rank-shift-prefecture-gap --keys water-pollution-control-law-facility-count --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "disaster-damage-amount",
+  "yKey": "flood-damage-total",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "円 × 百万円",
+  "source": "r2:app/ranking/disaster-damage-amount/values.json × r2:app/ranking/flood-damage-total/values.json",
+  "label": "災害被害額と水害被害額合計",
+  "pearsonR": 0.7129135505940123,
+  "axes": {
+    "x": {
+      "metricKey": "disaster-damage-amount",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "flood-damage-total",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

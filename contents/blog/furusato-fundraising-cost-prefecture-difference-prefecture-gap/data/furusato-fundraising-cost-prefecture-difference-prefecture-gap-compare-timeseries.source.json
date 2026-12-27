@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "furusato-fundraising-cost-prefecture",
+      "year": "2025",
+      "sourceName": "総務省「ふるさと納税に関する現況調査」令和8年度",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "furusato-return-gift-shipping-cost-prefecture",
+      "year": "2025",
+      "sourceName": "総務省「ふるさと納税に関する現況調査」令和8年度",
+      "unit": "円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "ふるさと納税募集経費とふるさと納税返礼品送付費",
+  "unit": "円",
+  "year": "2025"
+}

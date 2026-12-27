@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-classes-single-grade-public",
+  "year": "2024",
+  "unit": "学級",
+  "label": "中学校学級数（単式学級）",
+  "source": "r2:app/ranking/junior-high-school-classes-single-grade-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-classes-single-grade-public-peak-year-prefecture-gap --keys junior-high-school-classes-single-grade-public --year 2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "day-rehabilitation-users-geriatric-health-facility",
+  "year": "2021",
+  "unit": "人",
+  "label": "通所リハビリテーション利用者数",
+  "source": "r2:app/ranking/day-rehabilitation-users-geriatric-health-facility/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug day-rehabilitation-users-geriatric-health-facility-peak-year-prefecture-gap --keys day-rehabilitation-users-geriatric-health-facility --year 2021"
+}

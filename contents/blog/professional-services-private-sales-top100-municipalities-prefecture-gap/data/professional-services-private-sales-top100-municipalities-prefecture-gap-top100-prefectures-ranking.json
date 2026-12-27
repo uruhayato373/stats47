@@ -1,0 +1,69 @@
+{
+  "title": "売上金額上位100の県別の数",
+  "subtitle": "2020年",
+  "unit": "市区町村",
+  "year": "2020",
+  "source": "社会・人口統計体系・住民基本台帳",
+  "data": [
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "value": 21,
+      "rank": 1
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "value": 10,
+      "rank": 2
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "value": 8,
+      "rank": 3
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "value": 6,
+      "rank": 4
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "value": 4,
+      "rank": 5
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "value": 4,
+      "rank": 5
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "value": 4,
+      "rank": 5
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "value": 3,
+      "rank": 8
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "value": 3,
+      "rank": 8
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "value": 3,
+      "rank": 8
+    }
+  ]
+}

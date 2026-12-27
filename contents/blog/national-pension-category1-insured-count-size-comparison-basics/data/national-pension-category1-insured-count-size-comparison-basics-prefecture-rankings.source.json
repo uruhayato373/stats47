@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-pension-category1-insured-count",
+  "year": "2022",
+  "unit": "人",
+  "label": "国民年金第1号被保険者数",
+  "source": "r2:app/ranking/national-pension-category1-insured-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-pension-category1-insured-count-size-comparison-basics --keys national-pension-category1-insured-count --year 2022"
+}

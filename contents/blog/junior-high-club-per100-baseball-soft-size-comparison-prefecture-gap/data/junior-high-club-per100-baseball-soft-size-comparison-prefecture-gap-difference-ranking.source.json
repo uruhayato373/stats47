@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "junior-high-club-per100-baseball-soft",
+      "year": "2025",
+      "sourceName": "(公財)日本中学校体育連盟",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "junior-high-club-per100-soccer",
+      "year": "2025",
+      "sourceName": "(公財)日本中学校体育連盟",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "中学部活動 100人あたり部員数（野球部(軟式)）から中学部活動 100人あたり部員数（サッカー部）を引いた差",
+  "unit": "人",
+  "year": "2025"
+}

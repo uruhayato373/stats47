@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "frozen-food-consumption-expenditure",
+  "yKey": "prepared-foods-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/frozen-food-consumption-expenditure/values.json × r2:app/ranking/prepared-foods-group-consumption-expenditure/values.json",
+  "label": "冷凍調理食品への支出と調理食品への支出",
+  "pearsonR": 0.5683812859338686,
+  "axes": {
+    "x": {
+      "metricKey": "frozen-food-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "prepared-foods-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sports-participation-rate-ground-golf",
+  "yKey": "sports-participation-rate-golf",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/sports-participation-rate-ground-golf/values.json × r2:app/ranking/sports-participation-rate-golf/values.json",
+  "label": "グラウンドゴルフをした人の割合とゴルフをした人の割合",
+  "pearsonR": -0.0607276099725692,
+  "axes": {
+    "x": {
+      "metricKey": "sports-participation-rate-ground-golf",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sports-participation-rate-golf",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

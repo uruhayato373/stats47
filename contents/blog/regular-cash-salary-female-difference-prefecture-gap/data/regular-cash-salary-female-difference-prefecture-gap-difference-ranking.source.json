@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "regular-cash-salary-female",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "regular-cash-salary-male",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "きまって支給する現金給与月額（女性）からきまって支給する現金給与月額（男性）を引いた差",
+  "unit": "千円",
+  "year": "2024"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "general-hospital-count",
+  "yKey": "general-clinic-count",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/general-hospital-count/values.json × r2:app/ranking/general-clinic-count/values.json",
+  "label": "一般病院数と一般診療所数",
+  "pearsonR": 0.8942923130352715,
+  "axes": {
+    "x": {
+      "metricKey": "general-hospital-count",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-clinic-count",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

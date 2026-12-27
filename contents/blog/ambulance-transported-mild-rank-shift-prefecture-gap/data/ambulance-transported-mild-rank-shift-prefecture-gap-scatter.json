@@ -1,0 +1,19 @@
+{
+  "chartType": "scatter",
+  "title": "救急搬送人員（軽症）と救急搬送病院収容所要時間",
+  "xLabel": "救急搬送人員（軽症）",
+  "xUnit": "人",
+  "yLabel": "救急搬送 病院収容所要時間",
+  "yUnit": "分",
+  "labelPoints": [
+    "北海道"
+  ],
+  "points": [
+    {
+      "x": 117717,
+      "y": 44.6,
+      "label": "北海道",
+      "areaCode": "01000"
+    }
+  ]
+}

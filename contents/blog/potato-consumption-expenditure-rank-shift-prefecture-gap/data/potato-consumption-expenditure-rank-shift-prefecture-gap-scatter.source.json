@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "potato-consumption-expenditure",
+  "yKey": "sweet-potato-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/potato-consumption-expenditure/values.json × r2:app/ranking/sweet-potato-consumption-expenditure/values.json",
+  "label": "じゃがいもへの支出とさつまいもへの支出",
+  "pearsonR": 0.25549034184851577,
+  "axes": {
+    "x": {
+      "metricKey": "potato-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sweet-potato-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "womens-shirts-sweaters-group-consumption-expenditure",
+  "yKey": "womens-sweater-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/womens-shirts-sweaters-group-consumption-expenditure/values.json × r2:app/ranking/womens-sweater-consumption-expenditure/values.json",
+  "label": "女性用シャツ・セーター類への支出と婦人用セーターへの支出",
+  "pearsonR": 0.7943766916029344,
+  "axes": {
+    "x": {
+      "metricKey": "womens-shirts-sweaters-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "womens-sweater-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

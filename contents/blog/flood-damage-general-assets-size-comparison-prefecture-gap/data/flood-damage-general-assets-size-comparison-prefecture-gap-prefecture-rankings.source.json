@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "flood-damage-general-assets",
+  "year": "2023",
+  "unit": "百万円",
+  "label": "水害一般資産等被害額",
+  "source": "r2:app/ranking/flood-damage-general-assets/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug flood-damage-general-assets-size-comparison-prefecture-gap --keys flood-damage-general-assets --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "individual-evacuation-plan-listed-persons",
+  "yKey": "individual-evacuation-plan-covered-persons",
+  "xYear": "2026年",
+  "yYear": "2026年",
+  "year": "2026",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/individual-evacuation-plan-listed-persons/values.json × r2:app/ranking/individual-evacuation-plan-covered-persons/values.json",
+  "label": "避難行動要支援者名簿の掲載人数と個別避難計画が作成された人数",
+  "pearsonR": 0.7783934715863193,
+  "axes": {
+    "x": {
+      "metricKey": "individual-evacuation-plan-listed-persons",
+      "year": "2026年4月1日現在",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "individual-evacuation-plan-covered-persons",
+      "year": "2026年4月1日現在",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "japanese-movers-out",
+  "year": "2024",
+  "unit": "人",
+  "label": "転出者数",
+  "source": "r2:app/ranking/japanese-movers-out/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug japanese-movers-out-similar-pairs-prefecture-gap --keys japanese-movers-out --year 2024"
+}

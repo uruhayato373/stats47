@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "life-expectancy-at-birth-male",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "年"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "平均余命（0歳・男）の県内の差",
+  "unit": "年",
+  "year": "2020"
+}

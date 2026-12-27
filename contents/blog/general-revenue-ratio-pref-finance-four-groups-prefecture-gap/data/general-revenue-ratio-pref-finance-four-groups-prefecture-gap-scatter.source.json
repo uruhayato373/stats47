@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "general-revenue-ratio-pref-finance",
+  "yKey": "self-financing-ratio",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/general-revenue-ratio-pref-finance/values.json × r2:app/ranking/self-financing-ratio/values.json",
+  "label": "一般財源の割合と自主財源の割合",
+  "pearsonR": 0.20502163328534312,
+  "axes": {
+    "x": {
+      "metricKey": "general-revenue-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "self-financing-ratio",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "hobby-participation-rate-tea-ceremony",
+  "yKey": "hobby-participation-rate-flower-arrangement",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/hobby-participation-rate-tea-ceremony/values.json × r2:app/ranking/hobby-participation-rate-flower-arrangement/values.json",
+  "label": "茶道をした人の割合と華道をした人の割合",
+  "pearsonR": 0.6735696242924455,
+  "axes": {
+    "x": {
+      "metricKey": "hobby-participation-rate-tea-ceremony",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "hobby-participation-rate-flower-arrangement",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

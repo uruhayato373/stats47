@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-pump-vehicle-count",
+  "yKey": "fire-department-pump-car-count-per-100-thousand-people",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "台 × 台",
+  "source": "r2:app/ranking/fire-pump-vehicle-count/values.json × r2:app/ranking/fire-department-pump-car-count-per-100-thousand-people/values.json",
+  "label": "消防ポンプ自動車等現有数（総数）と消防ポンプ自動車等現有数（人口10万人当たり）",
+  "pearsonR": -0.04566302937038931,
+  "axes": {
+    "x": {
+      "metricKey": "fire-pump-vehicle-count",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-department-pump-car-count-per-100-thousand-people",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

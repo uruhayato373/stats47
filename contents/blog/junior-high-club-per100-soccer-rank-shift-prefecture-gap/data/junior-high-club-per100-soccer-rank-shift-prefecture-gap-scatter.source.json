@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-high-club-per100-soccer",
+  "yKey": "junior-high-club-per100-soft-tennis",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/junior-high-club-per100-soccer/values.json × r2:app/ranking/junior-high-club-per100-soft-tennis/values.json",
+  "label": "中学部活動 100人あたり部員数（サッカー部）と中学部活動 100人あたり部員数（ソフトテニス部）",
+  "pearsonR": 0.2616505650018883,
+  "axes": {
+    "x": {
+      "metricKey": "junior-high-club-per100-soccer",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-club-per100-soft-tennis",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

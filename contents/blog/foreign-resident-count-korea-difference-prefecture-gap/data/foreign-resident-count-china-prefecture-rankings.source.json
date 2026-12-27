@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "foreign-resident-count-china",
+  "year": "2020",
+  "unit": "人",
+  "label": "外国人人口（中国籍）",
+  "source": "r2:app/ranking/foreign-resident-count-china/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-resident-count-korea-difference-prefecture-gap --keys foreign-resident-count-china --year 2020"
+}

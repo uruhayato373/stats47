@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "labor-force-population-female",
+      "year": "2015",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "labor-force-population-female",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2020 − 2015",
+  "label": "労働力人口の増減",
+  "unit": "人",
+  "year": "2020"
+}

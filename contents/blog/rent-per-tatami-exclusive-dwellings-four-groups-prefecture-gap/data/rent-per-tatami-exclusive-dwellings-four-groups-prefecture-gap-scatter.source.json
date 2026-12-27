@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "rent-per-tatami-exclusive-dwellings",
+  "yKey": "exclusive-residential-dwellings",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "円 × 戸",
+  "source": "r2:app/ranking/rent-per-tatami-exclusive-dwellings/values.json × r2:app/ranking/exclusive-residential-dwellings/values.json",
+  "label": "専用住宅の1畳当たり家賃と専用住宅数",
+  "pearsonR": 0.8971386171600207,
+  "axes": {
+    "x": {
+      "metricKey": "rent-per-tatami-exclusive-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "exclusive-residential-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

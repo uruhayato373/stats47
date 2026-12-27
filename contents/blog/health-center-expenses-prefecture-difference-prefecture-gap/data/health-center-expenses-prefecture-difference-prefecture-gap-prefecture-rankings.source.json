@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-center-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "保健所費（都道府県財政）",
+  "source": "r2:app/ranking/health-center-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-center-expenses-prefecture-difference-prefecture-gap --keys health-center-expenses-prefecture --year 2022"
+}

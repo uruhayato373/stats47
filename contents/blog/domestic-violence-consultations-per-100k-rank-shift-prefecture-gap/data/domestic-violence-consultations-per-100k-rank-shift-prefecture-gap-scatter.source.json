@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "domestic-violence-consultations-per-100k",
+  "yKey": "domestic-violence-consultations",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/domestic-violence-consultations-per-100k/values.json × r2:app/ranking/domestic-violence-consultations/values.json",
+  "label": "配偶者暴力相談支援センターの相談件数（人口10万人当たり）と配偶者暴力相談支援センターの相談件数（年度間）",
+  "pearsonR": 0.3761289590757869,
+  "axes": {
+    "x": {
+      "metricKey": "domestic-violence-consultations-per-100k",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "domestic-violence-consultations",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

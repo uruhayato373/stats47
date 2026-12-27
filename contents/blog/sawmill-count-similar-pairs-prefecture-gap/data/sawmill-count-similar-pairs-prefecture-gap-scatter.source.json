@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sawmill-count",
+  "yKey": "sawnwood-shipment-volume",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "工場 × 千ｍ3",
+  "source": "r2:app/ranking/sawmill-count/values.json × r2:app/ranking/sawnwood-shipment-volume/values.json",
+  "label": "製材工場数と製材品出荷量",
+  "pearsonR": 0.36594920103492506,
+  "axes": {
+    "x": {
+      "metricKey": "sawmill-count",
+      "year": "2024年（確報）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "sawnwood-shipment-volume",
+      "year": "2024年（確報）",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "inpatient-days-psychiatric-hospital",
+      "year": "1978",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "inpatient-days-psychiatric-hospital",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 1978) ÷ 1978 × 100",
+  "label": "在院患者延数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

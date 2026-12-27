@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "education-attainment-high-school",
+  "yKey": "final-education-highschool-old-junior-high-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × ％",
+  "source": "r2:app/ranking/education-attainment-high-school/values.json × r2:app/ranking/final-education-highschool-old-junior-high-ratio/values.json",
+  "label": "最終学歴人口と最終学歴が高校・旧中卒の者の割合",
+  "pearsonR": -0.6674668284627782,
+  "axes": {
+    "x": {
+      "metricKey": "education-attainment-high-school",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "final-education-highschool-old-junior-high-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

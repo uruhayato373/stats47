@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "number-of-commercial-employees-wholesale-retail",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "number-of-commercial-employees-wholesale-retail",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2021 − 1976) ÷ 1976 × 100",
+  "label": "商業従業者数の増減率",
+  "unit": "％",
+  "year": "2021"
+}

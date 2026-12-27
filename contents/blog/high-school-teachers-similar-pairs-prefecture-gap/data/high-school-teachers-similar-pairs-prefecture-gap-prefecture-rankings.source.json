@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-teachers",
+  "year": "2024",
+  "unit": "人",
+  "label": "高等学校教員数",
+  "source": "r2:app/ranking/high-school-teachers/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-teachers-similar-pairs-prefecture-gap --keys high-school-teachers --year 2024"
+}

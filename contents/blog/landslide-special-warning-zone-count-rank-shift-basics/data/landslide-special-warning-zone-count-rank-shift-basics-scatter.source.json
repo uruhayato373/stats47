@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "landslide-special-warning-zone-count",
+  "yKey": "landslide-warning-zone-count",
+  "xYear": "2026年",
+  "yYear": "2026年",
+  "year": "2026",
+  "unit": "区域 × 区域",
+  "source": "r2:app/ranking/landslide-special-warning-zone-count/values.json × r2:app/ranking/landslide-warning-zone-count/values.json",
+  "label": "土砂災害特別警戒区域数と土砂災害警戒区域数",
+  "pearsonR": 0.9797466332326044,
+  "axes": {
+    "x": {
+      "metricKey": "landslide-special-warning-zone-count",
+      "year": "2026年6月30日時点",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "landslide-warning-zone-count",
+      "year": "2026年6月30日時点",
+      "proof": "values"
+    }
+  }
+}

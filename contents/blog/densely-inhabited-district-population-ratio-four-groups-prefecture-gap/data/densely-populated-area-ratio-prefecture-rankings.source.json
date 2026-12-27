@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "densely-populated-area-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "人口集中地区面積比率",
+  "source": "r2:app/ranking/densely-populated-area-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug densely-inhabited-district-population-ratio-four-groups-prefecture-gap --keys densely-populated-area-ratio --year 2020"
+}

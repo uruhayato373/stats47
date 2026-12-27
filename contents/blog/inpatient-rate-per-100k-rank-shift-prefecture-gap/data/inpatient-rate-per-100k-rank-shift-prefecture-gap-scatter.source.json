@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "inpatient-rate-per-100k",
+  "yKey": "annual-new-inpatients-general-hospital-per-100k",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/inpatient-rate-per-100k/values.json × r2:app/ranking/annual-new-inpatients-general-hospital-per-100k/values.json",
+  "label": "入院受療率と一般病院年間新入院患者数",
+  "pearsonR": 0.8336684853134307,
+  "axes": {
+    "x": {
+      "metricKey": "inpatient-rate-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "annual-new-inpatients-general-hospital-per-100k",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

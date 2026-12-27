@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "municipal-resident-tax",
+  "year": "2022",
+  "unit": "千円",
+  "label": "市町村民税",
+  "source": "r2:app/ranking/municipal-resident-tax/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fixed-asset-tax-municipal-size-comparison-prefecture-gap --keys municipal-resident-tax --year 2022"
+}

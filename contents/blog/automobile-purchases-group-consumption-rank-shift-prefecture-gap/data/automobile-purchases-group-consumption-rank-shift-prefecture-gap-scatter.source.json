@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "automobile-purchases-group-consumption-expenditure",
+  "yKey": "car-purchase-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 台",
+  "source": "r2:app/ranking/automobile-purchases-group-consumption-expenditure/values.json × r2:app/ranking/car-purchase-consumption-quantity/values.json",
+  "label": "自動車等購入への支出と自動車購入購入数量",
+  "pearsonR": 0.893695517216357,
+  "axes": {
+    "x": {
+      "metricKey": "automobile-purchases-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "car-purchase-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

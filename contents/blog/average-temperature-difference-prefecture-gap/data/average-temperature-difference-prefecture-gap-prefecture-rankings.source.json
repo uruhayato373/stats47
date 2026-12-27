@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "average-temperature",
+  "year": "2024",
+  "unit": "℃",
+  "label": "年平均気温",
+  "source": "r2:app/ranking/average-temperature/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug average-temperature-difference-prefecture-gap --keys average-temperature --year 2024"
+}

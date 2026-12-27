@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "general-hospital-count-public-medical-institutions",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "general-hospital-count-public-medical-institutions",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "2023 − 1975",
+  "label": "一般病院数の増減",
+  "unit": "施設",
+  "year": "2023"
+}

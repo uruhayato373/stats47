@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "single-person-household-old-population-ratio",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "65歳以上世帯員の単独世帯の割合の上位10",
+  "unit": "％",
+  "year": "2025"
+}

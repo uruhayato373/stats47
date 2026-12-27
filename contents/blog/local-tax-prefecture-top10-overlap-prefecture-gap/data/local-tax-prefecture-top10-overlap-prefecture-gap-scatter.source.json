@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "local-tax-prefecture",
+  "yKey": "local-tax-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/local-tax-prefecture/values.json × r2:app/ranking/local-tax-ratio-pref-finance/values.json",
+  "label": "地方税と地方税割合",
+  "pearsonR": 0.7456978650145581,
+  "axes": {
+    "x": {
+      "metricKey": "local-tax-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "local-tax-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

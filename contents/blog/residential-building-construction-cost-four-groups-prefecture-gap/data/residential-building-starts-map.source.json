@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residential-building-starts",
+  "year": "2024",
+  "unit": "棟",
+  "label": "着工居住用建築物数",
+  "source": "r2:app/ranking/residential-building-starts/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-building-construction-cost-four-groups-prefecture-gap --keys residential-building-starts --year 2024"
+}

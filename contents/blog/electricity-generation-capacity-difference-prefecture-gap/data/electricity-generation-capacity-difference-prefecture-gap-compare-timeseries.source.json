@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "electricity-generation-capacity",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "MWh"
+    },
+    {
+      "rankingKey": "electricity-demand",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "MWh"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "発電電力量と電力需要量",
+  "unit": "MWh",
+  "year": "2023"
+}

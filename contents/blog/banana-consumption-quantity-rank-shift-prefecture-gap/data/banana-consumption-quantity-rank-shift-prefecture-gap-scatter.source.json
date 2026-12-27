@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "banana-consumption-quantity",
+  "yKey": "banana-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/banana-consumption-quantity/values.json × r2:app/ranking/banana-consumption-expenditure/values.json",
+  "label": "バナナ消費量とバナナへの支出",
+  "pearsonR": 0.8531409367444495,
+  "axes": {
+    "x": {
+      "metricKey": "banana-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "banana-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

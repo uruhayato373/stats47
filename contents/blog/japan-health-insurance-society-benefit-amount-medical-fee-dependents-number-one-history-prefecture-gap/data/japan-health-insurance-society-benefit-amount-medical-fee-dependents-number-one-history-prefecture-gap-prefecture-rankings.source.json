@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 100000",
+  "label": "全国健康保険協会管掌健康保険給付金額",
+  "unit": "億円",
+  "year": "2023"
+}

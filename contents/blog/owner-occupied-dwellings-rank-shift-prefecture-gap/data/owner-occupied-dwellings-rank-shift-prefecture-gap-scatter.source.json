@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "owner-occupied-dwellings",
+  "yKey": "owner-occupied-housing-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × ％",
+  "source": "r2:app/ranking/owner-occupied-dwellings/values.json × r2:app/ranking/owner-occupied-housing-ratio/values.json",
+  "label": "持ち家数と持ち家比率",
+  "pearsonR": -0.5769466090804357,
+  "axes": {
+    "x": {
+      "metricKey": "owner-occupied-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "owner-occupied-housing-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "fit-transition-installed-capacity",
+      "year": "2026",
+      "sourceName": "資源エネルギー庁 再エネ特措法情報公表（A表）",
+      "unit": "kW"
+    },
+    {
+      "rankingKey": "fit-fip-installed-capacity",
+      "year": "2026",
+      "sourceName": "資源エネルギー庁 再エネ特措法情報公表（A表）",
+      "unit": "kW"
+    }
+  ],
+  "formula": "A − B",
+  "label": "再エネ導入設備容量（旧制度移行認定分）からFIT・FIP再エネ導入設備容量を引いた差",
+  "unit": "kW",
+  "year": "2026"
+}

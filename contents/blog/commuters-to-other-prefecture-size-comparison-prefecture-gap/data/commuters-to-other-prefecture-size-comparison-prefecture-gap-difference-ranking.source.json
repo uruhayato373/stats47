@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "commuters-to-other-prefecture",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "commuters-to-other-municipality-same-prefecture",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "他県への通勤・通学者数から県内他市区町村への通勤・通学者数を引いた差",
+  "unit": "人",
+  "year": "2020"
+}

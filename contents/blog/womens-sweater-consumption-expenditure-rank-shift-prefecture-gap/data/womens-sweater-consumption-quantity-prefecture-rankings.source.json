@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "womens-sweater-consumption-quantity",
+  "year": "2025",
+  "unit": "枚",
+  "label": "婦人用セーター購入数量",
+  "source": "r2:app/ranking/womens-sweater-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug womens-sweater-consumption-expenditure-rank-shift-prefecture-gap --keys womens-sweater-consumption-quantity --year 2025"
+}

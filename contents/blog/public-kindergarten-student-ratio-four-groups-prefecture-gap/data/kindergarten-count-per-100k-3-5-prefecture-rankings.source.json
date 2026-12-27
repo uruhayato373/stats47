@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "kindergarten-count-per-100k-3-5",
+  "year": "2024",
+  "unit": "園",
+  "label": "幼稚園数",
+  "source": "r2:app/ranking/kindergarten-count-per-100k-3-5/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-kindergarten-student-ratio-four-groups-prefecture-gap --keys kindergarten-count-per-100k-3-5 --year 2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "net-migration-aged-30s",
+  "year": "2025",
+  "unit": "人",
+  "label": "転入超過数（30〜39歳）",
+  "source": "r2:app/ranking/net-migration-aged-30s/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug net-migration-aged-0-14-four-groups-prefecture-gap --keys net-migration-aged-30s --year 2025"
+}

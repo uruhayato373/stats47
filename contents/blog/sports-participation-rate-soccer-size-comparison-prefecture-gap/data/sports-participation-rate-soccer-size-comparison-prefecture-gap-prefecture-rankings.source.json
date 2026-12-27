@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-participation-rate-soccer",
+  "year": "2021",
+  "unit": "％",
+  "label": "サッカーの行動者率",
+  "source": "r2:app/ranking/sports-participation-rate-soccer/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-participation-rate-soccer-size-comparison-prefecture-gap --keys sports-participation-rate-soccer --year 2021"
+}

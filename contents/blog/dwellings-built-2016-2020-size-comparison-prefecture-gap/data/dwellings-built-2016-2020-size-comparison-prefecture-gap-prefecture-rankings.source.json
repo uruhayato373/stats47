@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dwellings-built-2016-2020",
+  "year": "2023",
+  "unit": "戸",
+  "label": "建築時期別住宅数",
+  "source": "r2:app/ranking/dwellings-built-2016-2020/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dwellings-built-2016-2020-size-comparison-prefecture-gap --keys dwellings-built-2016-2020 --year 2023"
+}

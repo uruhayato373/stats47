@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-capita-inhabitant-tax-pref-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "住民税",
+  "source": "r2:app/ranking/per-capita-inhabitant-tax-pref-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-taxpayer-taxable-income-difference-prefecture-gap --keys per-capita-inhabitant-tax-pref-municipal --year 2022"
+}

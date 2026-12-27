@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "solar-panel-housing-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "太陽光発電機のある住宅率",
+  "source": "r2:app/ranking/solar-panel-housing-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug solar-panel-housing-rate-four-groups-prefecture-gap --keys solar-panel-housing-rate --year 2023"
+}

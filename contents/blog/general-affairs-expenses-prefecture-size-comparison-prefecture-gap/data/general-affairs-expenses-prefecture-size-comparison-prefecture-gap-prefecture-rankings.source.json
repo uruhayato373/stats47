@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-affairs-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "総務費（都道府県財政）",
+  "source": "r2:app/ranking/general-affairs-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-affairs-expenses-prefecture-size-comparison-prefecture-gap --keys general-affairs-expenses-prefecture --year 2022"
+}

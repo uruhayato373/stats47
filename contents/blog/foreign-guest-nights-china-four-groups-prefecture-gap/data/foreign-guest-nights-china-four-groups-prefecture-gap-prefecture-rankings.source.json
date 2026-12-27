@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "foreign-guest-nights-china",
+  "year": "2024",
+  "unit": "人泊",
+  "label": "外国人延べ宿泊者数",
+  "source": "r2:app/ranking/foreign-guest-nights-china/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-guest-nights-china-four-groups-prefecture-gap --keys foreign-guest-nights-china --year 2024"
+}

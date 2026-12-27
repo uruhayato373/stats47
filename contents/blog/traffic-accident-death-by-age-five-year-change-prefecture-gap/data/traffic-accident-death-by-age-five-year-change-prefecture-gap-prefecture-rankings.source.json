@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "traffic-accident-death-by-age",
+  "year": "2024",
+  "unit": "人",
+  "label": "路上交通事故死亡数（傷害発生地・性年齢総数）",
+  "source": "r2:app/ranking/traffic-accident-death-by-age/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug traffic-accident-death-by-age-five-year-change-prefecture-gap --keys traffic-accident-death-by-age --year 2024"
+}

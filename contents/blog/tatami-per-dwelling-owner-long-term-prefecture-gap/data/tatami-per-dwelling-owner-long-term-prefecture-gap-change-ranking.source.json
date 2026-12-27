@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "tatami-per-dwelling-owner",
+      "year": "1978",
+      "sourceName": "社会・人口統計体系",
+      "unit": "畳"
+    },
+    {
+      "rankingKey": "tatami-per-dwelling-owner",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "畳"
+    }
+  ],
+  "formula": "2023 − 1978",
+  "label": "持ち家住宅の居住室の畳数の増減",
+  "unit": "畳",
+  "year": "2023"
+}

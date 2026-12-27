@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "probiotic-drink-consumption-expenditure",
+  "yKey": "milk-drink-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/probiotic-drink-consumption-expenditure/values.json × r2:app/ranking/milk-drink-consumption-expenditure/values.json",
+  "label": "乳酸菌飲料への支出と乳飲料への支出",
+  "pearsonR": 0.044574131366459824,
+  "axes": {
+    "x": {
+      "metricKey": "probiotic-drink-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "milk-drink-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

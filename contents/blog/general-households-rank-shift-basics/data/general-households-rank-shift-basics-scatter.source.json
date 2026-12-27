@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "general-households",
+  "yKey": "households",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "万世帯 × 世帯",
+  "source": "r2:app/ranking/general-households/values.json × r2:app/ranking/households/values.json",
+  "label": "一般世帯数と世帯数",
+  "pearsonR": 0.9999996163716088,
+  "axes": {
+    "x": {
+      "metricKey": "general-households",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "households",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

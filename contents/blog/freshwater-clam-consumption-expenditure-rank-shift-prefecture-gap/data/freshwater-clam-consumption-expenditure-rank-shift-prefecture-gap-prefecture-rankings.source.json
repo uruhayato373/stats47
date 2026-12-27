@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "freshwater-clam-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "しじみ消費支出額",
+  "source": "r2:app/ranking/freshwater-clam-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug freshwater-clam-consumption-expenditure-rank-shift-prefecture-gap --keys freshwater-clam-consumption-expenditure --year 2025"
+}

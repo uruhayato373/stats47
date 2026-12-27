@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "autolock-apartment-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "オートロック付共同住宅率",
+  "source": "r2:app/ranking/autolock-apartment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug autolock-apartment-rate-four-groups-prefecture-gap --keys autolock-apartment-rate --year 2023"
+}

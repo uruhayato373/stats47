@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sanitation-expenditure-ratio-pref-finance",
+  "year": "2022",
+  "unit": "％",
+  "label": "衛生費割合",
+  "source": "r2:app/ranking/sanitation-expenditure-ratio-pref-finance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sanitation-expenses-prefecture-rank-shift-prefecture-gap --keys sanitation-expenditure-ratio-pref-finance --year 2022"
+}

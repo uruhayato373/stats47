@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "car-insurance-voluntary-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "自動車保険料(任意)消費支出額",
+  "source": "r2:app/ranking/car-insurance-voluntary-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-insurance-premium-consumption-expenditure-four-groups-prefecture-gap --keys car-insurance-voluntary-consumption-expenditure --year 2025"
+}

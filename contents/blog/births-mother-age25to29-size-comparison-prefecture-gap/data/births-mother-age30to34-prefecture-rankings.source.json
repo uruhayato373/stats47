@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "births-mother-age30to34",
+  "year": "2024",
+  "unit": "人",
+  "label": "母が30〜34歳の出生数",
+  "source": "r2:app/ranking/births-mother-age30to34/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug births-mother-age25to29-size-comparison-prefecture-gap --keys births-mother-age30to34 --year 2024"
+}
