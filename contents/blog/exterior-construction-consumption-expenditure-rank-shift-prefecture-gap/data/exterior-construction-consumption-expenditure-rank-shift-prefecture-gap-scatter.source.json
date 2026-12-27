@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "exterior-construction-consumption-expenditure",
+  "yKey": "plumbing-construction-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/exterior-construction-consumption-expenditure/values.json × r2:app/ranking/plumbing-construction-consumption-expenditure/values.json",
+  "label": "外壁・塀等工事費への支出と給排水関係工事費への支出",
+  "pearsonR": 0.18417227915310597,
+  "axes": {
+    "x": {
+      "metricKey": "exterior-construction-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "plumbing-construction-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "exterior-construction-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "外壁・塀等工事費消費支出額",
+  "source": "r2:app/ranking/exterior-construction-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug exterior-construction-consumption-expenditure-rank-shift-prefecture-gap --keys exterior-construction-consumption-expenditure --year 2025"
+}
