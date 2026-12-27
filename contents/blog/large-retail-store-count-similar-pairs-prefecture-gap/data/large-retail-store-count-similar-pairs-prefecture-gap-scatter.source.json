@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "large-retail-store-count",
+  "yKey": "restaurant-count",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/large-retail-store-count/values.json × r2:app/ranking/restaurant-count/values.json",
+  "label": "大型小売店数と飲食店数",
+  "pearsonR": 0.980554887004843,
+  "axes": {
+    "x": {
+      "metricKey": "large-retail-store-count",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "restaurant-count",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

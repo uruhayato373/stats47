@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "childrens-socks-consumption-quantity",
+  "yKey": "childrens-socks-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "足 × 円",
+  "source": "r2:app/ranking/childrens-socks-consumption-quantity/values.json × r2:app/ranking/childrens-socks-consumption-expenditure/values.json",
+  "label": "子供用靴下購入数量と子供用靴下への支出",
+  "pearsonR": 0.8714242719466846,
+  "axes": {
+    "x": {
+      "metricKey": "childrens-socks-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "childrens-socks-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

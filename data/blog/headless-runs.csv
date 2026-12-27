@@ -2992,3 +2992,12 @@ b2000m-gM01-a3-12271428,2026-12-27,commute-by-car-municipal-range-prefecture-gap
 b2000m-gM01-a3-12271428,2026-12-27,nursery-facility-count-similar-size-cities-basics,claude-sonnet,claude-sonnet,low,3,3,43768,14121,0.3163,pass,PASS,100
 b2000m-gM01-a3-12271428,2026-12-27,rice-harvest-volume-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,low,4,1,40983,11481,0.2787,reject,REVISE,81
 b2000-gL01-c1-12271430,2026-12-27,fishery-workers-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,43747,31335,0.4179,pass,PASS,247
+b1000-g22-b1-12271426,2026-12-27,labor-force-population-city-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40056,12978,0.2900,pass,PASS,86
+b1000-g22-b1-12271426,2026-12-27,large-retail-store-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41260,16135,0.3264,pass,PASS,111
+b1000-g22-b1-12271426,2026-12-27,welfare-expenses-prefecture-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43176,21984,0.3925,pass,PASS,157
+b1000-g22-b1-12271426,2026-12-27,childrens-socks-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43375,38476,0.5582,pass,PASS,283
+b1000-g22-b1-12271426,2026-12-27,health-medical-expenditure-total-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,22222,12850,0.2174,pass,PASS,91
+b1000-g22-b1-12271426,2026-12-27,cram-school-establishment-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42637,36050,0.5310,pass,PASS,263
+b1000-g22-b1-12271426,2026-12-27,unmarried-ratio-male-40-44-difference-basics,claude-sonnet,claude-sonnet,medium,1,1,21007,14422,0.2282,pass,PASS,103
+b1000-g22-b1-12271426,2026-12-27,kindergarten-teachers-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38426,14261,0.2963,pass,PASS,105
+b1000-g22-b1-12271426,2026-12-27,factory-establishment-count-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36887,22468,0.3722,pass,PASS,169

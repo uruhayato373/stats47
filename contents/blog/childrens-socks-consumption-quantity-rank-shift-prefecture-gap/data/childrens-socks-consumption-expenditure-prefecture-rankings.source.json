@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "childrens-socks-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "子供用靴下消費支出額",
+  "source": "r2:app/ranking/childrens-socks-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug childrens-socks-consumption-quantity-rank-shift-prefecture-gap --keys childrens-socks-consumption-expenditure --year 2025"
+}
