@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000",
+  "year": "2023",
+  "unit": "児童千対",
+  "label": "不登校による小学校長期欠席児童比率",
+  "source": "r2:app/ranking/elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000-long-term-prefecture-gap --keys elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000 --year 2023"
+}

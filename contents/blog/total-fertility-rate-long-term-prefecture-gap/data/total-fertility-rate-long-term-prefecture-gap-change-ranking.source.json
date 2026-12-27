@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "total-fertility-rate",
+      "year": "1980",
+      "sourceName": "人口動態統計",
+      "unit": ""
+    },
+    {
+      "rankingKey": "total-fertility-rate",
+      "year": "2024",
+      "sourceName": "人口動態統計",
+      "unit": ""
+    }
+  ],
+  "formula": "2024 − 1980",
+  "label": "合計特殊出生率の増減",
+  "unit": "",
+  "year": "2024"
+}

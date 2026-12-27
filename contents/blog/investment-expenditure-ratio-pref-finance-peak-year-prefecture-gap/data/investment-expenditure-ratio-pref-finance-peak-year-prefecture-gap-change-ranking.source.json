@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "investment-expenditure-ratio-pref-finance",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2022 − 1975",
+  "label": "投資的経費の割合の増減",
+  "unit": "ポイント",
+  "year": "2022"
+}

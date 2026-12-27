@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "high-school-new-graduates-job-opening-ratio",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "倍"
+    },
+    {
+      "rankingKey": "high-school-new-graduates-job-opening-ratio",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "倍"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "高等学校新規卒業者の求人倍率の増減率",
+  "unit": "％",
+  "year": "2023"
+}

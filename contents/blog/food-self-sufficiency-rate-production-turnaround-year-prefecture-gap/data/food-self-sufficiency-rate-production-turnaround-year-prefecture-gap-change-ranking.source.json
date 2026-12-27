@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "food-self-sufficiency-rate-production",
+      "year": "1998",
+      "sourceName": "農林水産省「都道府県別食料自給率」",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "food-self-sufficiency-rate-production",
+      "year": "2024",
+      "sourceName": "農林水産省「都道府県別食料自給率」",
+      "unit": "％"
+    }
+  ],
+  "formula": "2024 − 1998",
+  "label": "生産額ベースの食料自給率の増減",
+  "unit": "ポイント",
+  "year": "2024"
+}

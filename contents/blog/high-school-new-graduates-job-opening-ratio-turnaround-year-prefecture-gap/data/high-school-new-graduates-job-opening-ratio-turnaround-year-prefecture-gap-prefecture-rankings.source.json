@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-new-graduates-job-opening-ratio",
+  "year": "2023",
+  "unit": "倍",
+  "label": "高等学校新規卒業者の求人倍率",
+  "source": "r2:app/ranking/high-school-new-graduates-job-opening-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-new-graduates-job-opening-ratio-turnaround-year-prefecture-gap --keys high-school-new-graduates-job-opening-ratio --year 2023"
+}
