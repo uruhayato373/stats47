@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "commuters-to-other-prefecture",
+  "year": "2020",
+  "unit": "人",
+  "label": "他県への通勤・通学者数",
+  "source": "r2:app/ranking/commuters-to-other-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug commuters-using-three-plus-modes-similar-pairs-prefecture-gap --keys commuters-to-other-prefecture --year 2020"
+}

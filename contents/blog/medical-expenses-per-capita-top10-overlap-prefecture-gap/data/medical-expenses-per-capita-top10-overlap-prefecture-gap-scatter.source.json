@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "medical-expenses-per-capita",
+  "yKey": "national-health-insurance-treatment-cost-per-insured",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 円",
+  "source": "r2:app/ranking/medical-expenses-per-capita/values.json × r2:app/ranking/national-health-insurance-treatment-cost-per-insured/values.json",
+  "label": "1人当たりの医療費と国民健康保険被保険者1人当たり診療費",
+  "pearsonR": 0.8223857135811499,
+  "axes": {
+    "x": {
+      "metricKey": "medical-expenses-per-capita",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-health-insurance-treatment-cost-per-insured",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "konbu-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "g"
+    },
+    {
+      "rankingKey": "konbu-tsukudani-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "g"
+    }
+  ],
+  "formula": "A − B",
+  "label": "こんぶ消費量からこんぶつくだ煮消費量を引いた差",
+  "unit": "g",
+  "year": "2025"
+}

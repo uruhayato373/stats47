@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "konnyaku-consumption-expenditure",
+  "yKey": "konbu-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/konnyaku-consumption-expenditure/values.json × r2:app/ranking/konbu-consumption-expenditure/values.json",
+  "label": "こんにゃくへの支出とこんぶへの支出",
+  "pearsonR": 0.2317166285158975,
+  "axes": {
+    "x": {
+      "metricKey": "konnyaku-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "konbu-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

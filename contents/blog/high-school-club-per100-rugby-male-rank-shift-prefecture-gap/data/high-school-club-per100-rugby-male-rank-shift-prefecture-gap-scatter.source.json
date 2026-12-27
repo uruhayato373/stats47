@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-club-per100-rugby-male",
+  "yKey": "junior-high-club-per100-volleyball",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/high-school-club-per100-rugby-male/values.json × r2:app/ranking/junior-high-club-per100-volleyball/values.json",
+  "label": "高校男子100人あたりラグビー部員数と中学部活動100人あたり部員数",
+  "pearsonR": -0.3221078909717119,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-club-per100-rugby-male",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-club-per100-volleyball",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

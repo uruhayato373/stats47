@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-club-per100-rugby-male",
+  "year": "2025",
+  "unit": "人",
+  "label": "高校男子 100人あたり ラグビー部員数",
+  "source": "r2:app/ranking/high-school-club-per100-rugby-male/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-club-per100-rugby-male-rank-shift-prefecture-gap --keys high-school-club-per100-rugby-male --year 2025"
+}

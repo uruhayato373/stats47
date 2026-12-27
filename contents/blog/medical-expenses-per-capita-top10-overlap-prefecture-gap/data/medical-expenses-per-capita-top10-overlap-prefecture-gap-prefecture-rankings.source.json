@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "medical-expenses-per-capita",
+  "year": "2022",
+  "unit": "千円",
+  "label": "1人当たりの医療費",
+  "source": "r2:app/ranking/medical-expenses-per-capita/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-expenses-per-capita-top10-overlap-prefecture-gap --keys medical-expenses-per-capita --year 2022"
+}

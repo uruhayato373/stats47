@@ -1,0 +1,53 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-hire-count",
+      "year": "2015",
+      "sourceName": "雇用動向調査",
+      "unit": "千人"
+    },
+    {
+      "rankingKey": "new-hire-count",
+      "year": "2020",
+      "sourceName": "雇用動向調査",
+      "unit": "千人"
+    },
+    {
+      "rankingKey": "employed-persons",
+      "year": "2015",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "employed-persons",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2020 − 2015",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "displaySources": [
+    {
+      "label": "雇用動向調査"
+    },
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "入職者数の増減と就業者数の増減",
+  "pearsonR": -0.29973454045349296,
+  "axes": {
+    "x": {
+      "year": "2020年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020年",
+      "proof": "manifest"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-worker-households",
+  "year": "2024",
+  "unit": "円",
+  "label": "教育",
+  "source": "r2:app/ranking/education-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-worker-households-rank-shift-prefecture-gap --keys education-worker-households --year 2024"
+}

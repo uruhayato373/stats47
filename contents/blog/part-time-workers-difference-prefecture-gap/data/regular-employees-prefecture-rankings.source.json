@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "regular-employees",
+  "year": "2020",
+  "unit": "人",
+  "label": "雇用者数（正規の職員・従業員）",
+  "source": "r2:app/ranking/regular-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug part-time-workers-difference-prefecture-gap --keys regular-employees --year 2020"
+}
