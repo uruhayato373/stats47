@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "agriculture-forestry-fisheries-private-establishments",
+  "yKey": "fisheries-private-establishments",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/agriculture-forestry-fisheries-private-establishments/values.json × r2:app/ranking/fisheries-private-establishments/values.json",
+  "label": "事業所数（民営・農林漁業）と事業所数（民営・漁業）",
+  "pearsonR": 0.8487404792274668,
+  "axes": {
+    "x": {
+      "metricKey": "agriculture-forestry-fisheries-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fisheries-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
