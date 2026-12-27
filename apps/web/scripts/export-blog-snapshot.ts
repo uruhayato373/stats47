@@ -127,6 +127,9 @@ function hasValidPublishedAt(v: unknown): boolean {
   return !!v && /^\d{4}-\d{2}-\d{2}/.test(String(v));
 }
 
+/** 同時に読む記事の本数 */
+const READ_CONCURRENCY = 16;
+
 async function main() {
   // 配信中の all.json = published 状態の真実源 (旧 D1 articles の sticky 状態のブリッジ)。
   // 古い記事は frontmatter に `published` を持たず publishedAt のみでライブなので、
@@ -170,10 +173,9 @@ async function main() {
     return pending;
   };
 
-  const articles: SnapshotArticle[] = [];
   // 記事末尾「データ出典」を出せない公開記事。止めずに列挙し、日次の blog 監査 (ratchet) が増加を拒否する
   const sourcelessSlugs: string[] = [];
-  for (const slug of slugs) {
+  const buildEntry = async (slug: string): Promise<SnapshotArticle | null> => {
     const info = slugInfo.get(slug);
     const prev = priorBySlug.get(slug);
     const ext: 'md' | 'mdx' =
@@ -183,12 +185,8 @@ async function main() {
     );
     if (content === null) {
       // 本文を取得できない場合は配信中エントリをそのまま保持 (記事を消さない)
-      if (prev) {
-        articles.push(prev);
-      } else {
-        console.warn(`⚠️  本文を読めず配信エントリも無いためスキップ: ${slug}`);
-      }
-      continue;
+      if (!prev) console.warn(`⚠️  本文を読めず配信エントリも無いためスキップ: ${slug}`);
+      return prev ?? null;
     }
     const fm = parseBlogSnapshotFrontmatter(content, slug);
     const tags = (Array.isArray(fm.tags) ? (fm.tags as string[]) : []).map(
@@ -218,7 +216,7 @@ async function main() {
       ? await resolveArticleRankingRefs({ slug, content }, fetchSource)
       : [];
     if (published && sources.length === 0) sourcelessSlugs.push(slug);
-    articles.push({
+    return {
       slug,
       title: fm.title ?? slug,
       seoTitle: fm.seoTitle ?? null,
@@ -239,8 +237,21 @@ async function main() {
       figureSources,
       ...(metricPairs.length > 0 ? { metricPairs } : {}),
       ...(rankingRefs.length > 0 ? { rankingRefs } : {}),
-    });
-  }
+    };
+  };
+  // 待ちの大半は R2 との通信。1 本ずつだと 1,091 本で 11 分かかったので並べて読む。並びは slugs の順を保つ
+  const entries = new Array<SnapshotArticle | null>(slugs.length).fill(null);
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: READ_CONCURRENCY }, async () => {
+      while (next < slugs.length) {
+        const i = next++;
+        entries[i] = await buildEntry(slugs[i]!);
+      }
+    })
+  );
+  const articles = entries.filter((entry) => entry !== null);
+  sourcelessSlugs.sort();
 
   if (sourcelessSlugs.length > 0) {
     console.warn(
