@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "criminal-arrest-rate",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2023 − 1975",
+  "label": "刑法犯検挙率の増減",
+  "unit": "ポイント",
+  "year": "2023"
+}

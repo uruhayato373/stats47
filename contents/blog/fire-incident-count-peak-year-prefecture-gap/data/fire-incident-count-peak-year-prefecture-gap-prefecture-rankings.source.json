@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-incident-count",
+  "year": "2023",
+  "unit": "件",
+  "label": "出火件数",
+  "source": "r2:app/ranking/fire-incident-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-incident-count-peak-year-prefecture-gap --keys fire-incident-count --year 2023"
+}

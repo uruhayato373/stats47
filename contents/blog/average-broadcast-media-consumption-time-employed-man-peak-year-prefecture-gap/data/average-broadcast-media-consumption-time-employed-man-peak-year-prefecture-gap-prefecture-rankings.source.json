@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "average-broadcast-media-consumption-time-employed-man",
+  "year": "2021",
+  "unit": "分",
+  "label": "テレビ・ラジオ・新聞・雑誌の平均時間",
+  "source": "r2:app/ranking/average-broadcast-media-consumption-time-employed-man/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug average-broadcast-media-consumption-time-employed-man-peak-year-prefecture-gap --keys average-broadcast-media-consumption-time-employed-man --year 2021"
+}

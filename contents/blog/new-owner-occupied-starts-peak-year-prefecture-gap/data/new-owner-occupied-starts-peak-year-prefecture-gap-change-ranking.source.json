@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-owner-occupied-starts",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "new-owner-occupied-starts",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "(2024 − 1975) ÷ 1975 × 100",
+  "label": "着工新設持家数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

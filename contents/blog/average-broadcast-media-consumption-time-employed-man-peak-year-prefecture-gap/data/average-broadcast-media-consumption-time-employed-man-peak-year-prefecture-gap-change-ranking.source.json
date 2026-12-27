@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "average-broadcast-media-consumption-time-employed-man",
+      "year": "1981",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    },
+    {
+      "rankingKey": "average-broadcast-media-consumption-time-employed-man",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "分"
+    }
+  ],
+  "formula": "(2021 − 1981) ÷ 1981 × 100",
+  "label": "テレビ・ラジオ・新聞・雑誌の平均時間の増減率",
+  "unit": "％",
+  "year": "2021"
+}
