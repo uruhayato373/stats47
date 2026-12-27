@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "labor-force-population-female",
+  "year": "2020",
+  "unit": "人",
+  "label": "労働力人口",
+  "source": "r2:app/ranking/labor-force-population-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug labor-force-population-female-five-year-change-prefecture-gap --keys labor-force-population-female --year 2020"
+}

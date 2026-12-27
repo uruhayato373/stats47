@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "industrial-exclusive-area-ratio",
+  "yKey": "residential-area-ratio",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/industrial-exclusive-area-ratio/values.json × r2:app/ranking/residential-area-ratio/values.json",
+  "label": "工業専用地域面積比率と住居専用地域面積比率",
+  "pearsonR": -0.3297258375415568,
+  "axes": {
+    "x": {
+      "metricKey": "industrial-exclusive-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "residential-area-ratio",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

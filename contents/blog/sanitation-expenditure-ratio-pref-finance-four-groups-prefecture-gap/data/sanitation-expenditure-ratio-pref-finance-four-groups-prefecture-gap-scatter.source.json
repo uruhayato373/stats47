@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sanitation-expenditure-ratio-pref-finance",
+  "yKey": "welfare-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/sanitation-expenditure-ratio-pref-finance/values.json × r2:app/ranking/welfare-expenditure-ratio-pref-finance/values.json",
+  "label": "衛生費割合と民生費割合",
+  "pearsonR": 0.4527207697550086,
+  "axes": {
+    "x": {
+      "metricKey": "sanitation-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "welfare-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

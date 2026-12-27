@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-sports-facility",
+  "year": "2021",
+  "unit": "施設",
+  "label": "民間体育施設数",
+  "source": "r2:app/ranking/private-sports-facility/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-sports-facility-four-groups-prefecture-gap --keys private-sports-facility --year 2021"
+}

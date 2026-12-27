@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "solar-panel-housing-rate",
+  "yKey": "vacant-housing-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/solar-panel-housing-rate/values.json × r2:app/ranking/vacant-housing-rate/values.json",
+  "label": "太陽光発電機のある住宅率と空き家率",
+  "pearsonR": 0.4540800147042164,
+  "axes": {
+    "x": {
+      "metricKey": "solar-panel-housing-rate",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vacant-housing-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

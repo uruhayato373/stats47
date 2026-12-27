@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "medical-welfare-private-establishments",
+  "year": "2016",
+  "unit": "事業所",
+  "label": "事業所数",
+  "source": "r2:app/ranking/medical-welfare-private-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-welfare-private-establishments-five-year-change-prefecture-gap --keys medical-welfare-private-establishments --year 2016"
+}

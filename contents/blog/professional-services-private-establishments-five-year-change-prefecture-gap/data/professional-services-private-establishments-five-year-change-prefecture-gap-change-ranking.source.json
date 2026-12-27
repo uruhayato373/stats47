@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "professional-services-private-establishments",
+      "year": "2016",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    },
+    {
+      "rankingKey": "professional-services-private-establishments",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "事業所"
+    }
+  ],
+  "formula": "2021 − 2016",
+  "label": "事業所数の増減",
+  "unit": "事業所",
+  "year": "2021"
+}
