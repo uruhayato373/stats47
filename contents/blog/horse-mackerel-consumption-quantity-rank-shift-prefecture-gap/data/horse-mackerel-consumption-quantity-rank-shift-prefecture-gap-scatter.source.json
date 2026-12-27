@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "horse-mackerel-consumption-quantity",
+  "yKey": "dried-mackerel-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/horse-mackerel-consumption-quantity/values.json × r2:app/ranking/dried-mackerel-consumption-expenditure/values.json",
+  "label": "あじ消費量と干しあじへの支出",
+  "pearsonR": 0.10098314441091075,
+  "axes": {
+    "x": {
+      "metricKey": "horse-mackerel-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dried-mackerel-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

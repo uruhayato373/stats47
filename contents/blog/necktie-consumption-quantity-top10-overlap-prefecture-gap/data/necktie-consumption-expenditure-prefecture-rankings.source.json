@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "necktie-consumption-expenditure",
+  "year": "2024",
+  "unit": "円",
+  "label": "ネクタイ消費支出額",
+  "source": "r2:app/ranking/necktie-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug necktie-consumption-quantity-top10-overlap-prefecture-gap --keys necktie-consumption-expenditure --year 2024"
+}

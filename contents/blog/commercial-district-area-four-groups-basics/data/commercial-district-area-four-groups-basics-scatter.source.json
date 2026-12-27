@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commercial-district-area",
+  "yKey": "industrial-district-area",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "ｈａ × ｈａ",
+  "source": "r2:app/ranking/commercial-district-area/values.json × r2:app/ranking/industrial-district-area/values.json",
+  "label": "商業地域面積と工業地域面積",
+  "pearsonR": 0.5597189005652824,
+  "axes": {
+    "x": {
+      "metricKey": "commercial-district-area",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "industrial-district-area",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

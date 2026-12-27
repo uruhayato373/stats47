@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-health-insurance-medical-expense-per-person",
+  "year": "2023",
+  "unit": "円",
+  "label": "国民健康保険診療費",
+  "source": "r2:app/ranking/national-health-insurance-medical-expense-per-person/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug japan-health-insurance-society-national-health-insurance-difference-prefecture-gap --keys national-health-insurance-medical-expense-per-person --year 2023"
+}

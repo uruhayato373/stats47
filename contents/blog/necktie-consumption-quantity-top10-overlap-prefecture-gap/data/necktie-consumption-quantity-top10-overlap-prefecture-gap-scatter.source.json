@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "necktie-consumption-quantity",
+  "yKey": "necktie-consumption-expenditure",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "本 × 円",
+  "source": "r2:app/ranking/necktie-consumption-quantity/values.json × r2:app/ranking/necktie-consumption-expenditure/values.json",
+  "label": "ネクタイ購入数量とネクタイへの支出",
+  "pearsonR": 0.7862892793887071,
+  "axes": {
+    "x": {
+      "metricKey": "necktie-consumption-quantity",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "necktie-consumption-expenditure",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

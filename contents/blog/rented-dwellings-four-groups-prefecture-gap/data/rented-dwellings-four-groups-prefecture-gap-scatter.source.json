@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "rented-dwellings",
+  "yKey": "public-rented-dwellings",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/rented-dwellings/values.json × r2:app/ranking/public-rented-dwellings/values.json",
+  "label": "借家数と公営の借家数",
+  "pearsonR": 0.9238011405558403,
+  "axes": {
+    "x": {
+      "metricKey": "rented-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-rented-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

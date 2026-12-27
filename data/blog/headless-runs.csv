@@ -2846,3 +2846,15 @@ b2000-pilot-12271309,2026-12-27,commuters-to-other-prefecture-municipal-range-pr
 b1000-g21-b1-12271315,2026-12-27,retail-annual-sales-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43152,23631,0.4089,pass,PASS,168
 b1000-g21-c1-12271318,2026-12-27,population-aged-75-plus-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,19535,10201,0.1437,reject,,80
 b1000-g21-c1-12271318,2026-12-27,saury-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38356,26444,0.3729,pass,PASS,189
+b1000-g22-a1-12271321,2026-12-27,labor-force-population-city-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36614,9014,0.2366,pass,REVISE,62
+b1000-g22-a1-12271321,2026-12-27,large-retail-store-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36985,13647,0.2844,pass,REVISE,101
+b1000-g22-a1-12271321,2026-12-27,necktie-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36895,10045,0.2480,pass,PASS,74
+b1000-g22-a1-12271321,2026-12-27,wholesale-annual-sales-amount-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40075,25716,0.4174,pass,PASS,184
+b1000-g22-a1-12271321,2026-12-27,childrens-socks-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,2,67285,25468,0.5238,pass,REVISE,182
+b1000-g22-a1-12271321,2026-12-27,horse-mackerel-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38544,18256,0.3367,pass,PASS,133
+b1000-g22-a1-12271321,2026-12-27,sweet-potato-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39043,12713,0.2833,pass,PASS,91
+b1000-g22-a1-12271321,2026-12-27,leek-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,59553,27926,0.5174,pass,PASS,202
+b1000-g22-a1-12271321,2026-12-27,rented-dwellings-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36053,12348,0.2677,pass,PASS,86
+b1000-g22-a1-12271321,2026-12-27,japan-health-insurance-society-national-health-insurance-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37367,15477,0.3042,pass,PASS,112
+b1000-g22-a1-12271321,2026-12-27,per-capita-prefectural-income-h27-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,37157,15162,0.3002,pass,PASS,113
+b1000-g22-a1-12271321,2026-12-27,commercial-district-area-four-groups-basics,claude-sonnet,claude-sonnet,low,3,3,59452,23816,0.4759,pass,PASS,165
