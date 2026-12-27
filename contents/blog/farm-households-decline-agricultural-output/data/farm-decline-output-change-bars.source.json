@@ -1,0 +1,14 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/commercial-farm-households/values.json + r2:app/stats/agricultural-output/values.json",
+  "transform": "販売農家の増減率で47都道府県を3区分し、区分ごとの農業産出額の増減率の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "農林業センサス"
+    },
+    {
+      "label": "生産農業所得統計"
+    }
+  ]
+}

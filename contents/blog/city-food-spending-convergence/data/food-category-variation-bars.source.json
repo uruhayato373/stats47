@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "source": "r2:app/stats/cereals-group-consumption-expenditure/values.json + r2:app/stats/seafood-consumption-expenditure/values.json + r2:app/stats/meat-group-consumption-expenditure/values.json + r2:app/stats/dairy-eggs-group-consumption-expenditure/values.json + r2:app/stats/vegetables-seaweed-group-consumption-expenditure/values.json + r2:app/stats/fruits-group-consumption-expenditure/values.json + r2:app/stats/oils-seasonings-group-consumption-expenditure/values.json + r2:app/stats/confectionery-consumption-expenditure/values.json + r2:app/stats/prepared-foods-group-consumption-expenditure/values.json + r2:app/stats/beverages-group-consumption-expenditure/values.json + r2:app/stats/alcoholic-beverages-group-consumption-expenditure/values.json + r2:app/stats/dining-out-consumption-expenditure/values.json + r2:app/stats/food-expenditure-total/values.json",
+  "transform": "食料費の12区分の構成比を都市ごとに3年平均し、区分ごとに47市の標準偏差を平均で割る",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "家計調査",
+      "surveyId": "kakei-chousa"
+    }
+  ]
+}
