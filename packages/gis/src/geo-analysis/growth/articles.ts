@@ -1,5 +1,5 @@
 /**
- * 地図データと人口を重ねた記事 25 本の、図と事実の指定。主な指標の計算がすべて PASS したあとに実行する。
+ * 地図データと人口を重ねた記事 34 本の、図と事実の指定。主な指標の計算がすべて PASS したあとに実行する。
  *   node --import tsx packages/gis/src/geo-analysis/growth/articles.ts [slug …]
  */
 import { prefectureAreaCodeOf } from '@stats47/area';
@@ -12,6 +12,9 @@ const AIRPORT = 'geo-airport-distance-prefectures';
 const FLOOD = 'geo-flood-zone-population-municipalities';
 const FILL = 'geo-embankment-population-prefectures';
 const HALF = 'geo-halving-area-elementary-schools';
+const LAND = 'geo-rising-residential-land';
+const STATION_2050 = 'geo-railway-station-area-2050';
+const CEDAR = 'geo-national-forest-cedar-age';
 
 interface Article { slug: string; from: string; facts: (e: Evidence) => Fact[]; figures: (e: Evidence) => (Omit<Figure, 'source'> & { table?: 'prefectures' | 'cities' })[] }
 
@@ -301,7 +304,154 @@ export const ARTICLES: Article[] = [
       { name: 'uninhabited-land-increase', label: '人の住まない土地の割合の2050年までの増え方', year: '2050', subtitle: '2020年からの差・2050年は推計人口が1人未満の区画', unit: 'ポイント', formula: '2050年の割合 − 2020年の割合。', items: diff(e, 'emptyPct2050', 'emptyPct2020') },
     ],
   },
+  {
+    slug: 'geo-land-price-station-distance', from: 'geo-land-price-station-distance',
+    facts: (e) => {
+      const bands = e.table('bands.csv').rows;
+      const [wide] = (e.summary.sensitivity as { nearM: number; farM: number; farNearPct: number }[]).filter((s) => s.farM === 3_000);
+      return [
+        count('住宅地の地点の数 (2026年・全国)', national(e).points!, '地点'), count('住宅地の価格の中央値 (2026年・全国)', national(e).medianPrice!, '円/m²'),
+        ...bands.flatMap((b) => [count(`${bandName(b)}の地点の数`, num(b, 'points'), '地点'), share(`${bandName(b)}で前年より価格が上がった地点の割合`, num(b, 'risingPct'))]),
+        count('同じ駅の近い側と遠い側を比べられた駅の数', national(e).pairs!, '駅'), share('同じ駅で、2km以上の地点の価格が1km未満の地点の何%か (中央値・全国)', national(e).farNearPct!),
+        count('遠い側のほうが安い駅の数', national(e).farCheaper!, '駅'), share('遠い側のほうが安い駅の割合', national(e).farCheaperPct!),
+        share('遠い側を3km以上にしたときの、近い側に対する価格 (中央値・全国)', wide!.farNearPct),
+        count(`比べられる駅が${MIN_STATION_PAIRS}以上ある県の数`, e.prefectures.rows.filter((r) => num(r, 'pairs') >= MIN_STATION_PAIRS).length, '都道府県'),
+      ];
+    },
+    figures: (e) => [
+      { name: 'land-price-by-station-distance', label: '最寄り駅からの距離ごとの住宅地の価格', year: '2026', subtitle: '地価公示の中央値・道路に沿った距離', unit: '円/m²', formula: '地価公示(L01-26)の住宅地を最寄り駅までの道路距離で分けた、価格の中央値。', items: e.table('bands.csv').rows.map((b) => ({ areaName: bandName(b), value: num(b, 'medianPrice') })) },
+      { name: 'land-price-far-near-ratio', label: '駅から2km以上の地価は1km未満の何%か', year: '2026', subtitle: `同じ駅どうしの比べ・比べられる駅が${MIN_STATION_PAIRS}以上ある県`, unit: '%', formula: '最寄り駅が同じ住宅地で、2km以上の地点の価格の中央値 ÷ 1km未満の地点の価格の中央値を駅ごとに求め、県ごとに中央値をとった。', items: byPrefecture(e, 'farNearPct', (r) => num(r, 'pairs') >= MIN_STATION_PAIRS) },
+    ],
+  },
+  {
+    slug: LAND, from: LAND,
+    facts: (e) => [
+      count('前年と比べられる住宅地の地点の数 (全国)', national(e).continuing!, '地点'), count('価格が上がった地点の数 (全国)', national(e).rising!, '地点'), share('価格が上がった地点の割合 (全国)', national(e).risingPct!),
+      count('価格が下がった地点の数 (全国)', national(e).falling!, '地点'), share('価格が下がった地点の割合 (全国)', national(e).fallingPct!),
+      count('上がった地点が半分を超える県の数', e.prefectures.rows.filter((r) => num(r, 'risingPct') > 50).length, '都道府県'),
+      count('下がった地点のほうが上がった地点より多い県の数', e.prefectures.rows.filter((r) => num(r, 'falling') > num(r, 'rising')).length, '都道府県'),
+      count('5地点以上を比べられる市区町村の数', e.cities.rows.length, '市区町村'), count('すべての地点が上がった市区町村の数', sum(countCities(e, all('risingPct'))), '市区町村'),
+      count('上がった地点が1つも無い市区町村の数', e.cities.rows.filter((r) => num(r, 'rising') === 0).length, '市区町村'),
+    ],
+    figures: (e) => [
+      { name: 'falling-residential-land-share', label: '前年より地価が下がった住宅地の割合', year: '2026', subtitle: '地価公示・2026年1月1日と前年の比較', unit: '%', formula: '地価公示(L01-26)の住宅地のうち、2026年の価格が2025年より低い地点の数 ÷ 両方の年に価格がある地点の数。', items: byPrefecture(e, 'fallingPct') },
+    ],
+  },
+  {
+    slug: 'geo-land-price-gap-within-city', from: LAND,
+    facts: (e) => {
+      const spreads = e.cities.rows.map((r) => num(r, 'spread')).sort((a, b) => a - b);
+      const widest = [...e.cities.rows].sort((a, b) => num(b, 'spread') - num(a, 'spread')).slice(0, 3);
+      return [
+        count('5地点以上を比べられる市区町村の数', spreads.length, '市区町村'), count('いちばん高い地点が最も安い地点の何倍か (市区町村の中央値)', spreads[spreads.length >> 1]!, '倍'),
+        count('10倍以上の市区町村の数', spreads.filter((s) => s >= 10).length, '市区町村'), count('2倍未満の市区町村の数', spreads.filter((s) => s < 2).length, '市区町村'),
+        ...widest.flatMap((r) => [count(`${r.name!.replace(/ /g, '')}のいちばん高い住宅地`, num(r, 'highest'), '円/m²'), count(`${r.name!.replace(/ /g, '')}のいちばん安い住宅地`, num(r, 'lowest'), '円/m²'), count(`${r.name!.replace(/ /g, '')}の地点の数`, num(r, 'points'), '地点')]),
+      ];
+    },
+    figures: (e) => [
+      { name: 'land-price-gap-cities', table: 'cities', label: '市内の住宅地の価格の差が大きい市区町村', year: '2026', subtitle: 'いちばん高い地点が最も安い地点の何倍か', unit: '倍', formula: '市区町村の中の住宅地の標準地で、いちばん高い価格 ÷ いちばん安い価格。前年と比べられる地点が5つ以上ある市区町村。', items: topCities(e, 'spread', 10) },
+      { name: 'land-price-gap-over-10-municipalities', table: 'cities', label: '住宅地の価格の差が10倍以上の市区町村の数', year: '2026', subtitle: '前年と比べられる地点が5つ以上の市区町村', unit: '市区町村', map: true, formula: 'いちばん高い地点の価格が、いちばん安い地点の10倍以上ある市区町村の数。', items: countCities(e, (r) => num(r, 'spread') >= 10) },
+    ],
+  },
+  {
+    slug: 'geo-land-price-since-1991', from: 'geo-land-price-since-1991',
+    facts: (e) => {
+      const series = e.table('series.csv').rows;
+      const lowest = series.reduce((a, b) => (num(b, 'index') < num(a, 'index') ? b : a));
+      return [
+        count('1991年と2026年の両方に価格がある住宅地の数 (全国)', national(e).points!, '地点'), count('1991年を100とした2026年の価格の中央値 (全国)', national(e).index!, '(1991年=100)'),
+        count('1991年の価格を超えた地点の数 (全国)', national(e).above!, '地点'), share('1991年の価格を超えた地点の割合 (全国)', national(e).abovePct!),
+        count('1991年の価格を超えた地点が1つも無い県の数', e.prefectures.rows.filter((r) => num(r, 'above') === 0).length, '都道府県'),
+        count('中央値が50を下回る県の数', e.prefectures.rows.filter((r) => num(r, 'index') < 50).length, '都道府県'),
+        count('1991年から毎年価格がある地点の数', national(e).everyYearPoints!, '地点'), count('毎年価格がある地点の中央値がいちばん低かった年', num(lowest, 'year'), '年'), count('その年の値', num(lowest, 'index'), '(1991年=100)'),
+        ...['47', '45', '40', '30', '27'].map((code) => { const p = e.prefectures.rows.find((r) => r.pref === code)!; return count(`${p.prefName}の地点の数`, num(p, 'points'), '地点'); }),
+      ];
+    },
+    figures: () => [],
+  },
+  {
+    slug: 'geo-land-price-flood-zone', from: 'geo-land-price-flood-zone',
+    facts: (e) => {
+      const group = (key: string) => e.summary[key] as Record<string, number>;
+      return [
+        count('住宅地の地点の数 (全国)', national(e).points!, '地点'), count('浸水想定区域の中にある地点の数 (全国)', national(e).inZone!, '地点'), share('浸水想定区域の中にある地点の割合 (全国)', national(e).inZonePct!),
+        count('区域の中の価格の中央値 (全国)', national(e).insideMedian!, '円/m²'), count('区域の外の価格の中央値 (全国)', national(e).outsideMedian!, '円/m²'),
+        count('区域の中の地点から最寄り駅までの距離の中央値', national(e).insideStationM!, 'm'), count('区域の外の地点から最寄り駅までの距離の中央値', national(e).outsideStationM!, 'm'),
+        count('中と外の両方に3地点以上ある市区町村の数', group('sameCity').groups!, '市区町村'), share('同じ市区町村の中で、区域の中の価格が外の何%か (中央値)', group('sameCity').insideOutsidePct!),
+        count('同じ市区町村の中で、区域の中のほうが安い市区町村の数', group('sameCity').insideCheaper!, '市区町村'), share('同じ市区町村の中で、区域の中のほうが安い市区町村の割合', group('sameCity').insideCheaperPct!),
+        count('中と外の両方に地点がある駅の数', group('sameStation').groups!, '駅'), share('同じ最寄り駅の中で、区域の中の価格が外の何%か (中央値)', group('sameStation').insideOutsidePct!), share('同じ最寄り駅の中で、区域の中のほうが安い駅の割合', group('sameStation').insideCheaperPct!),
+        share('浸水の深さ3m以上の地点だけにしたとき、同じ市区町村の外の何%か (中央値)', group('sameCityDeep').insideOutsidePct!),
+      ];
+    },
+    figures: (e) => [
+      { name: 'flood-zone-land-price-comparison', label: '浸水想定区域の中の地価は外の何%か', year: '2026', subtitle: '住宅地の価格の中央値の比べ方ごとの違い', unit: '%', formula: '区域の中の住宅地の価格の中央値 ÷ 区域の外の中央値。全国の地点全体・同じ市区町村の中・同じ最寄り駅の中・深さ3m以上に限った同じ市区町村の中で求めた値。', items: [
+        { areaName: '全国の地点をそのまま比較', value: Math.round((national(e).insideMedian! / national(e).outsideMedian!) * 1000) / 10 },
+        ...([['sameCity', '同じ市区町村の中'], ['sameStation', '同じ最寄り駅の中'], ['sameCityDeep', '同じ市区町村・深さ3m以上']] as const).map(([key, areaName]) => ({ areaName, value: (e.summary[key] as Record<string, number>).insideOutsidePct! })),
+      ] },
+    ],
+  },
+  {
+    slug: STATION_2050, from: STATION_2050,
+    facts: (e) => [
+      count('鉄道の駅の数 (全国)', national(e).stations!, '駅'), count('1km以内に200人以上が住む駅の数 (全国)', national(e).compared!, '駅'),
+      count('周りの人口が半分以下になる駅の数 (全国)', national(e).half!, '駅'), share('周りの人口が半分以下になる駅の割合 (全国)', national(e).halfPct!), share('周りを2kmに広げたときの割合 (全国)', (e.summary.sensitivity as { metres: number; halfPct: number }[]).find((s) => s.metres === 2_000)!.halfPct),
+      count('周りの人口が増える駅の数 (全国)', national(e).grow!, '駅'), share('周りの人口が増える駅の割合 (全国)', national(e).growPct!),
+      count('半分以下になる駅が1つも無い県の数', e.prefectures.rows.filter((r) => num(r, 'half') === 0).length, '都道府県'),
+      count('3駅以上を比べられる市区町村の数', e.cities.rows.length, '市区町村'), count('比べた駅がすべて半分以下になる市区町村の数', sum(countCities(e, all('halfPct'))), '市区町村'),
+    ],
+    figures: (e) => [
+      { name: 'station-population-halving-count', label: '周りの人口が半分以下になる駅の数', year: '2050', subtitle: '1km以内の人口を2020年と比較・駅は2025年末', unit: '駅', formula: '1km以内の人口が2050年に2020年の半分以下になる駅の数 (2020年に200人以上が住む駅)。', items: byPrefecture(e, 'half') },
+    ],
+  },
+  {
+    slug: 'geo-railway-station-area-growth', from: STATION_2050,
+    facts: (e) => [
+      count('1km以内に200人以上が住む駅の数 (全国)', national(e).compared!, '駅'), count('周りの人口が増える駅の数 (全国)', national(e).grow!, '駅'), share('周りの人口が増える駅の割合 (全国)', national(e).growPct!),
+      share('周りを2kmに広げたときの割合 (全国)', (e.summary.sensitivity as { metres: number; growPct: number }[]).find((s) => s.metres === 2_000)!.growPct),
+      count('増える駅が1つも無い県の数', e.prefectures.rows.filter((r) => num(r, 'grow') === 0).length, '都道府県'), count('周りの人口が半分以下になる駅の数 (全国)', national(e).half!, '駅'),
+      count('増える駅が10駅以上ある県の数', e.prefectures.rows.filter((r) => num(r, 'grow') >= 10).length, '都道府県'),
+    ],
+    figures: (e) => [
+      { name: 'station-population-growth-share', label: '周りの人口が増える駅の割合', year: '2050', subtitle: '1km以内の人口を2020年と比較・駅は2025年末', unit: '%', map: true, scheme: 'Blues', formula: '1km以内の人口が2050年に2020年以上になる駅の数 ÷ 2020年に1km以内に200人以上が住む駅の数。', items: byPrefecture(e, 'growPct') },
+      { name: 'station-population-growth-count', label: '周りの人口が増える駅の数', year: '2050', subtitle: '1km以内の人口を2020年と比較・駅は2025年末', unit: '駅', formula: '1km以内の人口が2050年に2020年以上になる駅の数。', items: byPrefecture(e, 'grow') },
+      { name: 'station-population-growth-cities', table: 'cities', label: '周りの人口が増える駅が多い市区町村', year: '2050', subtitle: '1km以内の人口を2020年と比較・駅は2025年末', unit: '駅', formula: '1km以内の人口が2050年に2020年以上になる駅の数。', items: topCities(e, 'grow', 10) },
+    ],
+  },
+  {
+    slug: CEDAR, from: CEDAR,
+    facts: (e) => [
+      count('国有林の面積 (全国)', national(e).forestHa!, 'ha'), count('スギの面積 (全国)', national(e).cedarHa!, 'ha'), share('国有林の面積に占めるスギの割合 (全国)', national(e).cedarSharePct!),
+      ...e.table('ages.csv').rows.flatMap((r) => { const name = `${r.fromAge}年生${r.toAge ? `から${r.toAge}年生` : '以上'}のスギ`; return [count(`${name}の面積`, num(r, 'ha'), 'ha'), share(`${name}の割合`, num(r, 'pct'))]; }),
+      share('51年生以上のスギの割合 (全国)', national(e).over50Pct!), count('スギが1,000ha以上ある道府県の数', e.summary.rankedPrefectures as number, '道府県'),
+    ],
+    figures: (e) => [
+      { name: 'national-forest-cedar-ages', label: '国有林のスギの年齢ごとの面積', year: '2019', subtitle: '国有林野データ 2019年版', unit: 'ha', formula: '国有林野(A45-19)のスギの面積を、最新の林齢で分けた合計。', items: e.table('ages.csv').rows.map((r) => ({ areaName: `${r.fromAge}年生${r.toAge ? `〜${r.toAge}年生` : '以上'}`, value: num(r, 'ha') })) },
+    ],
+  },
+  {
+    slug: 'geo-national-forest-cedar-or-cypress', from: CEDAR,
+    facts: (e) => {
+      const more = (a: string, b: string) => e.prefectures.rows.filter((r) => num(r, a) > num(r, b)).length;
+      return [
+        count('スギの面積 (全国)', national(e).cedarHa!, 'ha'), count('ヒノキの面積 (全国)', national(e).cypressHa!, 'ha'),
+        count('スギのほうが広い都道府県の数', more('cedarHa', 'cypressHa'), '都道府県'), count('ヒノキのほうが広い都道府県の数', more('cypressHa', 'cedarHa'), '都道府県'),
+        ...e.table('species.csv').rows.filter((r) => !['他Ｌ', '記載なし', 'スギ'].includes(r.name!)).slice(0, 3).flatMap((r) => [count(`${r.name}の面積 (全国)`, num(r, 'ha'), 'ha'), share(`国有林の面積に占める${r.name}の割合 (全国)`, num(r, 'pct'))]),
+      ];
+    },
+    figures: (e) => [
+      { name: 'national-forest-cypress-area', label: '国有林のヒノキの面積', year: '2019', subtitle: '国有林野データ 2019年版', unit: 'ha', map: true, scheme: 'Greens', formula: '国有林野(A45-19)の小班のうち、面積の割合がいちばん大きい樹種がヒノキのものの面積の合計。', items: byPrefecture(e, 'cypressHa') },
+      { name: 'national-forest-cedar-share-of-two', label: 'スギとヒノキの合計に占めるスギの割合', year: '2019', subtitle: `国有林・2つの合計が1,000ha以上の都道府県`, unit: '%', formula: 'スギの面積 ÷ (スギの面積 + ヒノキの面積)。', items: e.prefectures.rows.filter((r) => num(r, 'cedarHa') + num(r, 'cypressHa') >= 1_000).map((r) => ({ areaCode: prefectureAreaCodeOf(r.pref!), areaName: r.prefName!, value: Math.round((num(r, 'cedarHa') / (num(r, 'cedarHa') + num(r, 'cypressHa'))) * 1000) / 10 })) },
+    ],
+  },
 ];
+
+/** 駅からの距離の帯の名前。 */
+function bandName(b: Row) {
+  const km = (m: number) => (m < 1_000 ? `${m}m` : `${m / 1_000}km`);
+  return b.toM === '' ? `${km(num(b, 'fromM'))}以上` : num(b, 'fromM') === 0 ? `${km(num(b, 'toM'))}未満` : `${km(num(b, 'fromM'))}から${km(num(b, 'toM'))}`;
+}
+/** 駅の組がこれより少ない県は、1 駅の違いで中央値が動くので図に入れない。 */
+const MIN_STATION_PAIRS = 20;
 
 /** 最寄りの施設までの距離の指標 1 本ぶんの記事。全国の人数と割合・線を変えた値・2050年は、どの施設でも同じ並びで書く。 */
 function distanceArticle(slug: string, facility: string, phrase: string, lines: [string, string][], facts: Article['facts'], figures: Article['figures']): Article[] {

@@ -30,6 +30,14 @@ test("洪水のように県の値を別の取り込みが持つ指標は、市�
   assert.deepEqual(buildPayloads(input).map((p) => p.entityKind), ["city"]);
 });
 
+test("地点が少なく市区町村に分けられない指標は、県だけを書く", () => {
+  const input = fixture();
+  input.source.prefectureOnly = true;
+  assert.throws(() => buildPayloads(input), /市区町村の値がある/);
+  input.values.cities = [];
+  assert.deepEqual(buildPayloads(input).map((p) => p.entityKind), ["prefecture"]);
+});
+
 test("検算に落ちた版・割合でない値・名前の無い市区町村は書かない", () => {
   const failed = fixture();
   failed.conservation = { status: "FAIL", passed: 2, total: 3 };

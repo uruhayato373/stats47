@@ -7359,6 +7359,34 @@
       ]
     },
     {
+      "metricKey": "rising-residential-land-point-share",
+      "pageId": null,
+      "title": "地価が前年より上がった住宅地の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L01-2026.html"
+        },
+        "fetcherKey": "manual",
+        "configHash": "608df12b85c80412"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:rising-residential-land-point-share",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:rising-residential-land-point-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "school-counselor-regular-placement-rate-elementary",
       "pageId": "ranking:school-counselor-regular-placement-rate-elementary",
       "title": "スクールカウンセラーを定期配置する学校の割合",

@@ -3,13 +3,11 @@
  *   node --import tsx packages/gis/src/geo-analysis/growth/flood-facilities.ts
  * 病院 (P04-20) と学校 (P29-23) の代表点を、A31b-25 の想定最大規模 (河川区分 10・20 の承認済み全 ZIP) に包含判定する。
  */
-import { spawn } from 'node:child_process';
-
 import { fetchCities } from '@stats47/area';
 
 import { FLOOD_ARCHIVES } from '../flood-inputs';
-import { readFloodFeatures } from '../flood-source-reader';
 import { PREFS, R2, aggregator, chartData, csv, ensure, metres, pct, prefecturePoints, readCells, startRun } from './common';
+import { assignFloodDepth } from './flood-points';
 
 interface Facility { kind: 'hospital' | 'school'; pref: string; city: string; name: string; type: string; x: number; y: number; beds: number; depth: number }
 
@@ -27,16 +25,6 @@ function cityFromAddress(pref: (typeof PREFS)[number], address: string): string 
     if ((text.startsWith(local) || text.replace(/^.+?郡/, '').startsWith(local)) && local.length > best.length) best = { code: city.cityCode, length: local.length };
   }
   return best.code;
-}
-
-function inRing(x: number, y: number, ring: number[][]) {
-  let inside = false;
-  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-    const [ax, ay] = ring[i]!;
-    const [bx, by] = ring[j]!;
-    if (ay! > y !== by! > y && x < ((bx! - ax!) * (y - ay!)) / (by! - ay!) + ax!) inside = !inside;
-  }
-  return inside;
 }
 
 async function main() {
@@ -65,45 +53,7 @@ async function main() {
   }
   run.check('すべての施設に市区町村コードがある', facilities.every((f) => /^\d{5}$/.test(f.city)), { addressMatched, byLocation: unresolved.length });
 
-  const D = 0.02;
-  const grid = new Map<string, Facility[]>();
-  for (const f of facilities) {
-    const key = `${Math.floor(f.x / D)}:${Math.floor(f.y / D)}`;
-    grid.set(key, [...(grid.get(key) ?? []), f]);
-  }
-
-  // 原典 ZIP は 8 本ずつ先に取り、判定は 1 本ずつ読む。
-  for (let i = 0; i < FLOOD_ARCHIVES.length; i += 8) await Promise.all(FLOOD_ARCHIVES.slice(i, i + 8).map((a) => run.fetchInput(a.url)));
-  let features = 0;
-  const perArchive: (string | number)[][] = [];
-  for (const [index, archive] of FLOOD_ARCHIVES.entries()) {
-    const unzip = spawn('unzip', ['-p', run.cachePath(archive.url), `*${archive.entrySuffix}`], { stdio: ['ignore', 'pipe', 'inherit'] });
-    const closed = new Promise<number | null>((resolve) => unzip.on('close', resolve));
-    const count = await readFloodFeatures(unzip.stdout, (feature) => {
-      const depth = Number(feature.properties.A31b_201);
-      ensure(Number.isInteger(depth) && depth >= 1 && depth <= 6, `${archive.url}: 浸水深コード ${depth}`);
-      const polygons = (feature.geometry.type === 'Polygon' ? [feature.geometry.coordinates] : feature.geometry.coordinates) as number[][][][];
-      for (const rings of polygons) {
-        let [west, south, east, north] = [Infinity, Infinity, -Infinity, -Infinity];
-        for (const [x, y] of rings[0]!) {
-          west = Math.min(west, x!);
-          east = Math.max(east, x!);
-          south = Math.min(south, y!);
-          north = Math.max(north, y!);
-        }
-        for (let i = Math.floor(west / D); i <= Math.floor(east / D); i += 1)
-          for (let j = Math.floor(south / D); j <= Math.floor(north / D); j += 1)
-            for (const f of grid.get(`${i}:${j}`) ?? []) {
-              if (f.depth >= depth || f.x < west || f.x > east || f.y < south || f.y > north) continue;
-              if (rings.reduce((inside, ring) => inside !== inRing(f.x, f.y, ring), false)) f.depth = depth;
-            }
-      }
-    });
-    ensure((await closed) === 0, `${archive.url}: unzip 失敗`);
-    features += count;
-    perArchive.push([archive.riverClass, archive.meshCode, count]);
-    if (index % 20 === 0) console.log(index, FLOOD_ARCHIVES.length);
-  }
+  const { features, perArchive } = await assignFloodDepth(run, facilities);
   run.check('承認済みの洪水 ZIP をすべて読んだ', perArchive.length === FLOOD_ARCHIVES.length, { archives: perArchive.length, features });
   run.artifact('flood-feature-counts.json', perArchive);
   run.artifact('facilities.json', facilities);

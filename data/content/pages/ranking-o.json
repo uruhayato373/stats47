@@ -8162,6 +8162,14 @@
       "published": false
     },
     {
+      "id": "ranking:railway-station-population-halving-share",
+      "kind": "ranking",
+      "key": "railway-station-population-halving-share",
+      "title": "周りの人口が将来半分以下になる駅の割合",
+      "href": "/ranking/railway-station-population-halving-share",
+      "published": false
+    },
+    {
       "id": "ranking:ramen-dining-consumption-expenditure",
       "kind": "ranking",
       "key": "ramen-dining-consumption-expenditure",
@@ -9338,6 +9346,14 @@
       "published": true
     },
     {
+      "id": "ranking:residential-land-price-index-since-1991",
+      "kind": "ranking",
+      "key": "residential-land-price-index-since-1991",
+      "title": "1991年と比べた住宅地の地価",
+      "href": "/ranking/residential-land-price-index-since-1991",
+      "published": false
+    },
+    {
       "id": "ranking:residential-land-transaction-median-price",
       "kind": "ranking",
       "key": "residential-land-transaction-median-price",
@@ -9616,6 +9632,14 @@
       "title": "水稲10a当たり収量",
       "href": "/ranking/rice-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:rising-residential-land-point-share",
+      "kind": "ranking",
+      "key": "rising-residential-land-point-share",
+      "title": "地価が前年より上がった住宅地の割合",
+      "href": "/ranking/rising-residential-land-point-share",
+      "published": false
     },
     {
       "id": "ranking:ritual-goods-tombstone-consumption-expenditure",

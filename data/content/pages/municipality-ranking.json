@@ -7090,6 +7090,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:railway-station-population-halving-share",
+      "kind": "municipality-ranking",
+      "key": "railway-station-population-halving-share",
+      "title": "周りの人口が将来半分以下になる駅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/railway-station-population-halving-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:ratio-65-plus",
       "kind": "municipality-ranking",
       "key": "ratio-65-plus",
@@ -7584,6 +7592,14 @@
       "title": "水稲10a当たり収量の市区町村ランキング",
       "href": "/municipalities/ranking/rice-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:rising-residential-land-point-share",
+      "kind": "municipality-ranking",
+      "key": "rising-residential-land-point-share",
+      "title": "地価が前年より上がった住宅地の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/rising-residential-land-point-share",
+      "published": false
     },
     {
       "id": "municipality-ranking:road-bridge-expense-municipal",

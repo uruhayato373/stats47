@@ -36,13 +36,16 @@ export const SOURCES = [
   { metricKey: 'population-weighted-density', slug: 'geo-population-weighted-density' },
   { metricKey: 'railway-station-group-count', slug: 'geo-municipalities-without-railway-station' },
   { metricKey: 'uninhabited-land-share', slug: 'geo-uninhabited-land-prefectures' },
+  { metricKey: 'railway-station-population-halving-share', slug: 'geo-railway-station-area-2050' },
+  { metricKey: 'rising-residential-land-point-share', slug: 'geo-rising-residential-land' },
+  { metricKey: 'residential-land-price-index-since-1991', slug: 'geo-land-price-since-1991', prefectureOnly: true },
   { metricKey: 'flood-zone-population-share', slug: 'geo-flood-zone-population-municipalities', cityOnly: true },
 ];
 const MIN_CITIES = 500;
 
 /** 検算が PASS の版だけを受け取り、県 (47) と市区町村の観測値を作る。値の範囲・重複・名前の無いコードがあれば書かない。 */
 export function buildPayloads({ source, values, conservation, cityNames, recipe, yearFormat, generatedAt }) {
-  const { metricKey, cityOnly = false } = source;
+  const { metricKey, cityOnly = false, prefectureOnly = false } = source;
   assert.equal(conservation?.status, 'PASS', `${metricKey}: 検算が PASS でない`);
   assert.equal(conservation.passed, conservation.total, `${metricKey}: 検算に落ちた項目がある`);
   assert.equal(values?.metricKey, metricKey, `${metricKey}: 別の指標の値`);
@@ -61,10 +64,11 @@ export function buildPayloads({ source, values, conservation, cityNames, recipe,
     return { metricKey, entityKind, rows: ranked, meta: { generatedAt, rowCount: ranked.length, areaCount: ranked.length, yearRange: [year, year], recipe } };
   };
   assert.equal(values.prefectures.length, 47, `${metricKey}: 47 県がそろわない`);
-  assert.ok(values.cities.length >= MIN_CITIES, `${metricKey}: 市区町村が ${values.cities.length} しかない`);
+  if (prefectureOnly) assert.equal(values.cities.length, 0, `${metricKey}: 県だけの指標に市区町村の値がある`);
+  else assert.ok(values.cities.length >= MIN_CITIES, `${metricKey}: 市区町村が ${values.cities.length} しかない`);
   return [
     ...(cityOnly ? [] : [build('prefecture', values.prefectures, prefectureNames)]),
-    build('city', values.cities, cityNames),
+    ...(prefectureOnly ? [] : [build('city', values.cities, cityNames)]),
   ];
 }
 

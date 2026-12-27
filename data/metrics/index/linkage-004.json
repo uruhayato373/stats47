@@ -7082,6 +7082,30 @@
       "themes": []
     },
     {
+      "metricKey": "residential-land-price-index-since-1991",
+      "pageId": null,
+      "title": "1991年と比べた住宅地の地価",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L01-2026.html"
+        },
+        "fetcherKey": "manual",
+        "configHash": "608df12b85c80412"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:residential-land-price-index-since-1991",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "roundwood-hinoki-production-volume",
       "pageId": "ranking:roundwood-hinoki-production-volume",
       "title": "ひのきの素材生産量",

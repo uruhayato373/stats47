@@ -4688,6 +4688,7 @@ import { railwayPassengers } from "../../../data/metrics/railway-passengers";
 import { railwayStationCount } from "../../../data/metrics/railway-station-count";
 import { railwayStationGroupCount } from "../../../data/metrics/railway-station-group-count";
 import { railwayStationOver5kmPopulationShare } from "../../../data/metrics/railway-station-over-5km-population-share";
+import { railwayStationPopulationHalvingShare } from "../../../data/metrics/railway-station-population-halving-share";
 import { ramenDiningConsumptionExpenditure } from "../../../data/metrics/ramen-dining-consumption-expenditure";
 import { ratio65PlusFemale } from "../../../data/metrics/ratio-65-plus-female";
 import { ratio65PlusMale } from "../../../data/metrics/ratio-65-plus-male";
@@ -4835,6 +4836,7 @@ import { residentialFloorAreaStartsSteel } from "../../../data/metrics/residenti
 import { residentialFloorAreaStartsWooden } from "../../../data/metrics/residential-floor-area-starts-wooden";
 import { residentialFloorAreaStarts } from "../../../data/metrics/residential-floor-area-starts";
 import { residentialLandPriceChangeRate } from "../../../data/metrics/residential-land-price-change-rate";
+import { residentialLandPriceIndexSince1991 } from "../../../data/metrics/residential-land-price-index-since-1991";
 import { residentialLandTransactionMedianPrice } from "../../../data/metrics/residential-land-transaction-median-price";
 import { residentialLandTransactionSampleCount } from "../../../data/metrics/residential-land-transaction-sample-count";
 import { residentialOfficialLandMedianPrice } from "../../../data/metrics/residential-official-land-median-price";
@@ -4870,6 +4872,7 @@ import { riceCultivatedArea } from "../../../data/metrics/rice-cultivated-area";
 import { riceHarvestVolume } from "../../../data/metrics/rice-harvest-volume";
 import { riceStapleFoodPlantedArea } from "../../../data/metrics/rice-staple-food-planted-area";
 import { riceYieldPer10a } from "../../../data/metrics/rice-yield-per-10a";
+import { risingResidentialLandPointShare } from "../../../data/metrics/rising-residential-land-point-share";
 import { ritualGoodsTombstoneConsumptionExpenditure } from "../../../data/metrics/ritual-goods-tombstone-consumption-expenditure";
 import { roadBridgeConditionIiiCount } from "../../../data/metrics/road-bridge-condition-iii-count";
 import { roadBridgeConditionIvCount } from "../../../data/metrics/road-bridge-condition-iv-count";
@@ -10801,6 +10804,7 @@ const METRICS: readonly MetricConfig[] = [
   railwayStationCount,
   railwayStationGroupCount,
   railwayStationOver5kmPopulationShare,
+  railwayStationPopulationHalvingShare,
   ramenDiningConsumptionExpenditure,
   ratio65PlusFemale,
   ratio65PlusMale,
@@ -10948,6 +10952,7 @@ const METRICS: readonly MetricConfig[] = [
   residentialFloorAreaStartsWooden,
   residentialFloorAreaStarts,
   residentialLandPriceChangeRate,
+  residentialLandPriceIndexSince1991,
   residentialLandTransactionMedianPrice,
   residentialLandTransactionSampleCount,
   residentialOfficialLandMedianPrice,
@@ -10983,6 +10988,7 @@ const METRICS: readonly MetricConfig[] = [
   riceHarvestVolume,
   riceStapleFoodPlantedArea,
   riceYieldPer10a,
+  risingResidentialLandPointShare,
   ritualGoodsTombstoneConsumptionExpenditure,
   roadBridgeConditionIiiCount,
   roadBridgeConditionIvCount,

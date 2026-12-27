@@ -158,7 +158,7 @@ export function topoPoints(body: Buffer): { x: number; y: number; p: Record<stri
 export async function railwayStations(run: Run) {
   const points = topoPoints(await run.fetchInput(`${R2}/gis/mlit-ksj/N02/25/N02-25_Station.topojson`));
   run.check('駅の行がすべて駅名とグループコードを持つ', points.length > 10_000 && points.every((s) => s.p.stationName && s.p.stationGroupCode), { rows: points.length });
-  return points.map((s) => ({ x: s.x, y: s.y, name: String(s.p.stationName), group: String(s.p.stationGroupCode), code: String(s.p.stationCode), provider: String(s.p.serviceProviderType) }));
+  return points.map((s) => ({ x: s.x, y: s.y, name: String(s.p.stationName), group: String(s.p.stationGroupCode), code: String(s.p.stationCode), provider: String(s.p.serviceProviderType), line: String(s.p.lineName), operator: String(s.p.operatorName) }));
 }
 
 /** 公開 R2 の単体 GIS 配信一覧から県別ファイルを 47 県そろえて読む。 */
