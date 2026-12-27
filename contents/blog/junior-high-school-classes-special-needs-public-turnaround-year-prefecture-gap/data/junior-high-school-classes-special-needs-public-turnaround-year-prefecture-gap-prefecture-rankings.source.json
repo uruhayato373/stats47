@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-classes-special-needs-public",
+  "year": "2024",
+  "unit": "学級",
+  "label": "中学校学級数（特別支援学級）",
+  "source": "r2:app/ranking/junior-high-school-classes-special-needs-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-classes-special-needs-public-turnaround-year-prefecture-gap --keys junior-high-school-classes-special-needs-public --year 2024"
+}

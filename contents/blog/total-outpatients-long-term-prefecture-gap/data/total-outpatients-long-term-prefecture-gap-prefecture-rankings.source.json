@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-outpatients",
+  "year": "2023",
+  "unit": "人",
+  "label": "外来患者延数",
+  "source": "r2:app/ranking/total-outpatients/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-outpatients-long-term-prefecture-gap --keys total-outpatients --year 2023"
+}

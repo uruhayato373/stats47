@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-college-graduates-employed",
+  "year": "2023",
+  "unit": "人",
+  "label": "短期大学卒業者のうち就職者数",
+  "source": "r2:app/ranking/junior-college-graduates-employed/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-college-graduates-employed-peak-year-prefecture-gap --keys junior-college-graduates-employed --year 2023"
+}

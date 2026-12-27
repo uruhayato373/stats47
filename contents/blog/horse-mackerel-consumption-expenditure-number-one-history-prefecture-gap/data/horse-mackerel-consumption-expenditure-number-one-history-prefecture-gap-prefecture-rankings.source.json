@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "horse-mackerel-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "あじ消費支出額",
+  "source": "r2:app/ranking/horse-mackerel-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug horse-mackerel-consumption-expenditure-number-one-history-prefecture-gap --keys horse-mackerel-consumption-expenditure --year 2025"
+}
