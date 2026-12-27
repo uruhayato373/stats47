@@ -13,6 +13,57 @@ GSC（Google Search Console）の継続的追跡と改善施策の記録。
 - **想定効果は必ず根拠を併記**（過去事例 / Google 公式ガイド / 計算式）
 - **実測値は取得コマンドへのリンク併記**
 
+## [LOCAL-FINANCE-GUIDE-OBS-01] 地方財政講座を検索で見つけた人が地元の決算まで読めるか
+
+2026-12-27 に [PR #1510](https://github.com/uruhayato373/stats47/pull/1510) を main に統合（8b736d1e44）。[配信処理](https://github.com/uruhayato373/stats47/actions/runs/52076107550) で講座を配信し、[23 URLのキャッシュ更新](https://github.com/uruhayato373/stats47/actions/runs/52077865958) を実施。
+
+「地方交付税が一番多い県」を調べる人は、総額、住民1人当たり、歳入比で首位が変わることを見落としやすい。第7講で三つの計算を示し、選んだ地域の数字で無料で試せるようにした。学習（A）の需要を扱い、購入意図は仮定しない。講座は1つの正規URLに集約し、全国テーマ、ランキング6件、記事7件、地域の決算ページと用語検索から該当箇所に案内する。
+
+- **公開確認（2026-12-27 JST）**　curl で本番113 URL（県47・市区町村49・記事7・ランキング6・テーマと講座・サイトマップ2）を検査し、すべて HTTP 200。県の交付税額・人口当たり額・歳入比、市区町村の経常収支比率と全国中央値を照合した。別途 `node --import tsx apps/web/scripts/audit-local-finance-exercises.ts <取得先のR2ルート>` で実習用の47県・1,741市区町村を確認した。Playwright で検索と歳入比ランキングから第7講へ遷移し、島根県の実習に進めた。初回訪問の全国版と、地域を記憶した再訪の県別版を分けて確認した。
+- **検索への掲載**　Googlebot の User-Agent で取得した講座HTMLは `index, follow`、自己参照の canonical、本文24講、ページ内リンク244件の参照先あり。サイトマップの第0分割に正規URLが1件。16時56分に `/submit-sitemap` 相当の Search Console API でサイトマップの送信が受理された（HTTP 204）。直後の `/inspect-url` 相当の結果はGoogle未認識。登録完了と流入増加は未確認。
+- **検索流入の基準**　GSCの確定7日分を2026-W48〜W51の4週で合算（11月20日〜12月17日）。講座を除く14 URL中、記録がある10 URLで254クリック、41,519表示、CTR 0.61%。残る4 URLの値は不明。W51だけで183クリック、39,700表示を占め、地方交付税の歳入比ランキングは103クリック、23,268表示。公開前から需要が急増している。
+- **検証**　2027-02-06に2027-W01〜W04（1月1日〜28日）の確定日を確認し、講座単独と同じ14 URLを含む計15 URLを別々に集計する。28日で合計280クリック（基準254の10%を切り上げて26増）を運用目標とする。これは予測値ではない。公開前後の記録範囲、交付税に関する検索需要、順位、既存ページからの流入の移動を確認する。年末年始や需要変化が重なるため、合計の増減だけで因果を判定しない。講座単独の記録がなければインデックス状態と内部リンクを確認する。地域実習への遷移はGA4の計測記録がある場合に別集計し、検索クリックとは混ぜない。
+- **再集計**　リポジトリ直下で実行する。正規URLの完全一致のみ数え、フラグメントや県選択パラメータの付いた行は除外する。未取得の週は集計を止める。
+
+```bash
+python3 - <<'PY'
+import csv, json
+from pathlib import Path
+urls = {'https://stats47.jp'+p for p in '''/blog/local-allocation-tax-total-per-capita-ratio
+/blog/allocation-tax-area
+/blog/fiscal-health-50years-trend
+/blog/fiscal-strength-vs-current-balance-municipal
+/blog/nagano-municipal-finance
+/blog/ishikawa-municipal-finance
+/blog/settlement-card-five-numbers-municipal
+/ranking/local-allocation-tax-prefecture
+/ranking/local-allocation-tax-ratio-pref-finance
+/ranking/fiscal-strength-index-prefecture
+/ranking/current-balance-ratio
+/ranking/real-public-debt-service-ratio
+/ranking/future-burden-ratio
+/themes/local-finance
+/themes/local-finance/guide'''.split()}
+guide = 'https://stats47.jp/themes/local-finance/guide'
+for year, first in [(2026, 48), (2027, 1)]:
+    rows = []
+    for week in range(first, first+4):
+        root = Path(f'data/gsc/snapshots/{year}-W{week:02d}')
+        if not (root/'pages-finalized7d.csv').exists():
+            print(root, '未取得')
+            break
+        period = json.loads((root/'summary.json').read_text())['finalized7d']
+        assert period['isFinalized']
+        with (root/'pages-finalized7d.csv').open() as f:
+            weekrows = [r for r in csv.DictReader(f) if r['page'] in urls]
+        print(period['periodStart'], period['periodEnd'], len(weekrows), sum(int(r['clicks']) for r in weekrows))
+        rows.extend(weekrows)
+    else:
+        for label, group in [('合計', rows), ('講座', [r for r in rows if r['page']==guide])]:
+            print(year, label, len({r['page'] for r in group}), [sum(int(r[k]) for r in group) for k in ['clicks','impressions']] if group else '記録なし')
+PY
+```
+
 ## [AREA-THEME-RELEASE-2026-12-09-2] 都道府県×テーマ 45 テーマ・県のトップ・テーマのトップの解説を本番に出した (OBS-02 の反映)
 
 - **反映**: 2026-12-09 (PR #1336 → main `0581d2315`、deploy-workers run 48313634849 success)。公開の段 (`generate-area-theme-commentary.ts`) は 2,332 件を監査して 2,332 件公開・0 件止め (run のログ `{"files":2332,"written":2332,"blocked":0}`)。
