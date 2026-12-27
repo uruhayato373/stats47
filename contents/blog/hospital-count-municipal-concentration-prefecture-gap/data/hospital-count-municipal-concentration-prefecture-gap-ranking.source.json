@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "hospital-count-city",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "病院数の上位10市区町村",
+  "unit": "施設",
+  "year": "2023"
+}
