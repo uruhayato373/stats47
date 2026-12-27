@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "residence-20-years-plus-ratio",
+      "year": "2025",
+      "sourceName": "国勢調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "同じ場所に20年以上住む人の割合の県内の差",
+  "unit": "ポイント",
+  "year": "2025"
+}
