@@ -67,6 +67,7 @@
 - [blog mass rewrite lessons](project_blog_mass_rewrite_lessons.md)・[blog brushup risk](project_blog_brushup_risk_2026_05_25.md) — 大量リライトは 15〜20 本ずつ / 自動 brushup は本文数値の突合が要る
 - [blog brushup dbless](project_blog_brushup_dbless_scaffold.md)・[blog svg lineage](project_blog_svg_lineage_enforcement.md) — brushup の DB レスの落とし穴 / 1 画像 = 1 設定ファイル
 - [blog topic queue](project_blog_topic_queue_seo_expansion.md)・[blog background codex only](feedback_blog_background_codex_only.md) — 次に書く記事は topic-queue.json / 背景は Codex で作り git に置く
+- [blog photo reuse](feedback_blog_photo_reuse.md) — 専用の写真が無い記事は、題材の近い写真を台帳で借りてよい (2026-12-27)
 - [blog photo thumbnail](project_blog_photo_thumbnail.md)・[chart ledger read first](feedback_chart_ledger_read_first.md) — 新規サムネイルは写真風・旧経路は触らない / 図の欠けを語る前に台帳を読む
 - [chart image copy](../rules/chart-image-copy.md)・[stat image type ledger](feedback_stat_image_type_ledger_first.md) — 画像内の説明文を最小にする規約 / 統計画像は描く前に型を引く
 - [ai content remediation](project_ai_content_remediation_queue.md)・[ai content headless batch](project_ai_content_headless_claude_batch.md) — ranking AI 解説は全量 done / 個別改善は headless author+critic
