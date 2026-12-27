@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "city-ward-assembly-members",
+      "year": "2005",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "city-ward-assembly-members",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2024 − 2005) ÷ 2005 × 100",
+  "label": "市区議会議員数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

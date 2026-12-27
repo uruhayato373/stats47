@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "avg-daily-inpatients-general-hospital-per-100k",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "avg-daily-inpatients-general-hospital-per-100k",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "一般病院の1日平均在院患者数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

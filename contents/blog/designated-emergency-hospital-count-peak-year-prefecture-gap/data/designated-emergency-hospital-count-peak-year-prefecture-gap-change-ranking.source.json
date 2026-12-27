@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "designated-emergency-hospital-count",
+      "year": "1983",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "designated-emergency-hospital-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "(2023 − 1983) ÷ 1983 × 100",
+  "label": "救急告示病院数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "館"
+    },
+    {
+      "rankingKey": "public-hall-count-per-million",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "館"
+    }
+  ],
+  "formula": "(2021 − 1975) ÷ 1975 × 100",
+  "label": "公民館数の増減率",
+  "unit": "％",
+  "year": "2021"
+}

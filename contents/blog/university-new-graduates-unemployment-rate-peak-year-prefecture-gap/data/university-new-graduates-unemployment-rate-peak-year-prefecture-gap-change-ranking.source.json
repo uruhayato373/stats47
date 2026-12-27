@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "university-new-graduates-unemployment-rate",
+      "year": "1993",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "university-new-graduates-unemployment-rate",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2023 − 1993",
+  "label": "大学新規卒業者の無業者率の増減",
+  "unit": "ポイント",
+  "year": "2023"
+}

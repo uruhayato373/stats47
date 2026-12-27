@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "parttime-job-placements-regular",
+      "year": "1977",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "parttime-job-placements-regular",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "2024 − 1977",
+  "label": "パートタイム就職件数の増減",
+  "unit": "件",
+  "year": "2024"
+}

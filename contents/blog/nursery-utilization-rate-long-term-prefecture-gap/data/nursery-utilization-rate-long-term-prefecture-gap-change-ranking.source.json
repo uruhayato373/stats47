@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "nursery-utilization-rate",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2020 − 1975",
+  "label": "保育所等利用率の増減",
+  "unit": "ポイント",
+  "year": "2020"
+}

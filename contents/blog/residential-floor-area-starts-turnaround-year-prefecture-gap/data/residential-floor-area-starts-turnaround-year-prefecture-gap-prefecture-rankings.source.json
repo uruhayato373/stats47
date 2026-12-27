@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residential-floor-area-starts",
+  "year": "2019",
+  "unit": "m²",
+  "label": "着工居住用建築物床面積",
+  "source": "r2:app/ranking/residential-floor-area-starts/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-floor-area-starts-turnaround-year-prefecture-gap --keys residential-floor-area-starts --year 2019"
+}

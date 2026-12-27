@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "taxpayer-ratio-per-pref-resident",
+      "year": "1985",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "taxpayer-ratio-per-pref-resident",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2024 − 1985",
+  "label": "納税義務者割合の増減",
+  "unit": "ポイント",
+  "year": "2024"
+}

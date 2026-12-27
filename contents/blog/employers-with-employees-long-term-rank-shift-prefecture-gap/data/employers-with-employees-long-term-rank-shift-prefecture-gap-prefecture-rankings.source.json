@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employers-with-employees",
+  "year": "2020",
+  "unit": "人",
+  "label": "雇人のある業主数",
+  "source": "r2:app/ranking/employers-with-employees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employers-with-employees-long-term-rank-shift-prefecture-gap --keys employers-with-employees --year 2020"
+}

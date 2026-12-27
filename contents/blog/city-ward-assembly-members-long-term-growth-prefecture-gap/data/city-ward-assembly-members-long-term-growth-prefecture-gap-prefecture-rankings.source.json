@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "city-ward-assembly-members",
+  "year": "2024",
+  "unit": "人",
+  "label": "市区議会議員数",
+  "source": "r2:app/ranking/city-ward-assembly-members/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug city-ward-assembly-members-long-term-growth-prefecture-gap --keys city-ward-assembly-members --year 2024"
+}
