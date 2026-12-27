@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "nursing-care-insurance-benefit",
+  "yKey": "japan-health-insurance-society-benefit-amount",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/nursing-care-insurance-benefit/values.json × r2:app/ranking/japan-health-insurance-society-benefit-amount/values.json",
+  "label": "介護保険給付費用額と全国健康保険協会管掌健康保険給付金額",
+  "pearsonR": 0.9296080156506772,
+  "axes": {
+    "x": {
+      "metricKey": "nursing-care-insurance-benefit",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "japan-health-insurance-society-benefit-amount",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

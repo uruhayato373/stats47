@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-physical-education-expenses-prefecture",
+  "yKey": "education-expenses-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/health-physical-education-expenses-prefecture/values.json × r2:app/ranking/education-expenses-prefecture/values.json",
+  "label": "保健体育費と教育費",
+  "pearsonR": 0.7080590230562465,
+  "axes": {
+    "x": {
+      "metricKey": "health-physical-education-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "education-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

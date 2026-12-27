@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "hobby-participation-rate-sports-spectating",
+  "year": "2021",
+  "unit": "％",
+  "label": "スポーツ観覧の行動者率",
+  "source": "r2:app/ranking/hobby-participation-rate-sports-spectating/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug hobby-participation-rate-theme-parks-four-groups-prefecture-gap --keys hobby-participation-rate-sports-spectating --year 2021"
+}
