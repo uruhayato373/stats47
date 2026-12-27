@@ -17,6 +17,7 @@ import { normalizationOptionId } from "@stats47/types";
 
 import { ArticleShell, PanelGrid } from "@/components/layout";
 import { ShareButtons } from "@/components/molecules/ShareButtons";
+import { FinanceGuideLink } from "@/components/navigation/FinanceGuideLink";
 
 
 import { RailAdSlot } from "@/features/ads";
@@ -264,6 +265,9 @@ export function RankingKeyPageClient({
                         valueDisplay={valueDisplay}
                         onAreaViewed={setViewedAreaCode}
                     />
+                    {currentAreaType === "prefecture" && (
+                        <FinanceGuideLink from="ranking" contentKey={rankingKey} pref={viewedAreaCode} />
+                    )}
                     <RankingHeaderStats
                         metricTitle={displayInfo.title}
                         presentation={presentedItem.visualization}

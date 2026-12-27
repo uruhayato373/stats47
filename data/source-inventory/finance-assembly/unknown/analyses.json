@@ -1,0 +1,72 @@
+{
+  "sourceKey": "finance-assembly",
+  "edition": "unknown",
+  "reviewedAt": "2026-12-27",
+  "publicOriginalReuse": "forbidden",
+  "analyses": [
+    {
+      "id": "finance-assembly-unknown-a01",
+      "chapter": 0,
+      "question": "議会で歳入歳出の差を見るときに何を控除するか",
+      "thesis": "翌年度への繰越財源を確かめて実質収支を読む。",
+      "pages": [
+        1,
+        35
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第13講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "越前市",
+          "publicationOrDataset": "越前市「令和6年度各会計歳入歳出決算及び基金運用状況審査意見書」13頁 一般会計",
+          "url": "https://www.city.echizen.lg.jp/office/120/010/kessannsinnsa_d/fil/R6kakukaikei.pdf#page=20",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第13講と地域の実習で参照する原典を更新時に再照合する。"
+    },
+    {
+      "id": "finance-assembly-unknown-a02",
+      "chapter": 0,
+      "question": "黒字と予算の余裕はどう違うか",
+      "thesis": "経常経費と一般財源から毎年の制約を説明する。",
+      "pages": [
+        36,
+        60
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第15講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "デジタル庁",
+          "publicationOrDataset": "デジタル庁「地方財政に関するダッシュボードで扱う財政項目の説明」 4.2・4.7 実質収支と経常収支比率",
+          "url": "https://www.digital.go.jp/resources/japandashboard/local-finance-introduction",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第15講と地域の実習で参照する原典を更新時に再照合する。"
+    }
+  ]
+}

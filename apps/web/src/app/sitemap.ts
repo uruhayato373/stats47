@@ -44,6 +44,7 @@ import { MIN_INDEXABLE_TAG_ARTICLES, UrlPolicy } from '@/lib/url-policy';
 
 import { BLOG_SLUG_REDIRECTS } from '@/config/blog-redirects';
 import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
+import { FINANCE_GUIDE_PATH } from '@/config/local-finance-guide';
 import { SITE_ORIGIN } from '@/config/site';
 import {
   SITEMAP_BLOG_ENTRIES,
@@ -98,6 +99,7 @@ const STATIC_PAGES: MetadataRoute.Sitemap = [
   { url: `${BASE_URL}/ranking`, changeFrequency: 'weekly', priority: 0.8 },
   { url: `${BASE_URL}/areas`, changeFrequency: 'weekly', priority: 0.8 },
   { url: `${BASE_URL}/themes`, changeFrequency: 'weekly', priority: 0.8 },
+  { url: `${BASE_URL}${FINANCE_GUIDE_PATH}`, changeFrequency: 'monthly', priority: 0.6 },
   // タグの一覧 (robots は index)。2026-12-25 まで載せ忘れていた
   { url: `${BASE_URL}/blog/tags`, changeFrequency: 'weekly', priority: 0.4 },
   ...GEO_PAGES,

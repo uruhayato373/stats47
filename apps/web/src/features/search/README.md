@@ -21,6 +21,8 @@ MiniSearch + `Intl.Segmenter` によるサーバー側の全文検索。
 | `municipality-ranking` | 市区町村ランキング |
 | `blog` | ブログ記事 |
 
+種類・カテゴリを指定しない検索では、地方財政講座の語句や読みと一致すると、関連講へのリンクを見出しに添える（`lib/finance-guide-result.ts`）。ランキング・記事の検索件数には含めない。
+
 検索語は `lib/search-intent.ts` が「統計の語・地名・地域の単位・年」に分ける。ランキングは全地域の値を持つので、地名は題に無くても満たすとみなす。
 言い換え (`SPELLINGS`・`STATISTICAL_NAMES`) を足すときは、`lib/__tests__/search-fixed-queries.test.ts` に検索語を足して上位 3 件を固定する。
 年は絞り込みに使わない (年は各ランキングのページで選ぶ)。
