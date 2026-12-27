@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "boys-school-uniform-consumption-quantity",
+  "yKey": "boys-school-uniform-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "着 × 円",
+  "source": "r2:app/ranking/boys-school-uniform-consumption-quantity/values.json × r2:app/ranking/boys-school-uniform-consumption-expenditure/values.json",
+  "label": "男子用学校制服購入数量と男子用学校制服への支出",
+  "pearsonR": 0.8869002945333077,
+  "axes": {
+    "x": {
+      "metricKey": "boys-school-uniform-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "boys-school-uniform-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

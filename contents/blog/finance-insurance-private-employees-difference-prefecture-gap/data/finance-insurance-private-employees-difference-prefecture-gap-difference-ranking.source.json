@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "finance-insurance-private-employees",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "private-employees",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "従業者数（民営・金融業、保険業）から従業者数（民営）を引いた差",
+  "unit": "人",
+  "year": "2021"
+}
