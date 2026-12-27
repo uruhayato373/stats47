@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "garbage-final-disposal",
+      "year": "1999",
+      "sourceName": "社会・人口統計体系",
+      "unit": "t"
+    },
+    {
+      "rankingKey": "garbage-final-disposal",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "t"
+    }
+  ],
+  "formula": "(2023 − 1999) ÷ 1999 × 100",
+  "label": "ごみ最終処分量の増減率",
+  "unit": "％",
+  "year": "2023"
+}
