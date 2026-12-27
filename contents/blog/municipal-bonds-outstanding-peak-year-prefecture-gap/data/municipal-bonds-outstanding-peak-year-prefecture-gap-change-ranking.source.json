@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "municipal-bonds-outstanding",
+      "year": "1993",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "municipal-bonds-outstanding",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "(2022 − 1993) ÷ 1993 × 100",
+  "label": "地方債の増減率",
+  "unit": "％",
+  "year": "2022"
+}
