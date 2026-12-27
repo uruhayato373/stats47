@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "furusato-donation-amount-city",
+      "year": "2025",
+      "sourceName": "総務省 ふるさと納税に関する現況調査（令和8年度実施）",
+      "unit": "円"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "ふるさと納税受入額（市区町村が受け入れた寄附）の県内の差",
+  "unit": "円",
+  "year": "2025"
+}
