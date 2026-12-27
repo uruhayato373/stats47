@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "life-expectancy-at-birth-male",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "年"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "平均余命（0歳・男）の上位10",
+  "unit": "年",
+  "year": "2020"
+}

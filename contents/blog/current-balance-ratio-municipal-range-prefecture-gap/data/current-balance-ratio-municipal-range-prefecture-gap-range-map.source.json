@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "current-balance-ratio-city",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系（市区町村データ・廃置分合処理済）",
+      "unit": "％"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "経常収支比率（市町村財政）（市町村分）の県内の差",
+  "unit": "ポイント",
+  "year": "2024"
+}
