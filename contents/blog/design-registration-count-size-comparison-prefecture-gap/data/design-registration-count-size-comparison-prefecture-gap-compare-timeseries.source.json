@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "design-registration-count",
+      "year": "2024",
+      "sourceName": "特許庁「特許行政年次報告書」",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "patent-registration-count",
+      "year": "2024",
+      "sourceName": "特許庁「特許行政年次報告書」",
+      "unit": "件"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "意匠登録件数と特許登録件数",
+  "unit": "件",
+  "year": "2024"
+}

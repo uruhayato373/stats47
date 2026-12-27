@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "acupuncture-moxibustion-count",
+  "yKey": "anma-massage-count",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/acupuncture-moxibustion-count/values.json × r2:app/ranking/anma-massage-count/values.json",
+  "label": "はり・きゅう師数とあんま・マッサージ師数",
+  "pearsonR": 0.9610883542749811,
+  "axes": {
+    "x": {
+      "metricKey": "acupuncture-moxibustion-count",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "anma-massage-count",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

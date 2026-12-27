@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "anma-massage-count",
+  "year": "2022",
+  "unit": "人",
+  "label": "あんま・マッサージ師数",
+  "source": "r2:app/ranking/anma-massage-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug acupuncture-moxibustion-count-similar-pairs-prefecture-gap --keys anma-massage-count --year 2022"
+}
