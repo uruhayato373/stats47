@@ -108,10 +108,10 @@
     },
     {
       "slug": "academic-achievement-test-prefecture-ranking",
-      "title": "学力トップは東京｜なぜ都市部と北陸が並ぶ?",
+      "title": "学力テスト2025は東京がトップ｜都市部と北陸が上位",
       "status": "published",
       "publishedAt": "2026-09-05",
-      "updatedAt": "2026-09-05",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "academic-achievement-test-average-rate"
       ],
@@ -141,11 +141,12 @@
       "title": "宿泊に一番お金を使う県は?",
       "status": "published",
       "publishedAt": "2026-07-09",
-      "updatedAt": "2026-07-10",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "accommodation-consumption-expenditure",
         "domestic-package-tour-consumption-expenditure",
-        "overseas-package-tour-consumption-expenditure"
+        "overseas-package-tour-consumption-expenditure",
+        "total-overnight-guests"
       ],
       "tagIds": [
         "tag:t-ba8e4beb69bf",
@@ -174,6 +175,18 @@
       "r2Path": "blog/accommodation-peak-month-by-prefecture/article.md"
     },
     {
+      "slug": "adult-sandals-consumption-expenditure-prefecture-gap",
+      "title": "サンダルへの支出、1位と47位は約5倍も違う？",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "adult-sandals-consumption-expenditure"
+      ],
+      "tagIds": [],
+      "r2Path": "blog/adult-sandals-consumption-expenditure-prefecture-gap/article.md"
+    },
+    {
       "slug": "adult-sneakers-consumption-expenditure-prefecture-gap",
       "title": "運動靴への支出、最多の佐賀県と最少の青森県の差は？",
       "status": "published",
@@ -187,10 +200,10 @@
     },
     {
       "slug": "advancement-plus-employment-rate-prefecture",
-      "title": "進学率だけでは分からない、堅実な県はどこ",
+      "title": "進学率に就職者割合を足すと順位はどう変わる",
       "status": "published",
       "publishedAt": "2026-09-05",
-      "updatedAt": "2026-09-05",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "academic-achievement-test-average-rate",
         "high-school-advancement-rate",
@@ -204,6 +217,32 @@
         "tag:t-cd17971e155b"
       ],
       "r2Path": "blog/advancement-plus-employment-rate-prefecture/article.md"
+    },
+    {
+      "slug": "aging-public-assistance-change-prefectures",
+      "title": "高齢化が進んだ県ほど生活保護は増えたのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "elderly-on-public-assistance-per-1000-65plus",
+        "employees-pension-average-monthly-amount",
+        "national-pension-average-monthly-amount",
+        "owner-occupied-housing-ratio",
+        "persons-on-public-assistance",
+        "persons-on-public-assistance-per-1000",
+        "public-assistance-actual-households-elderly",
+        "public-assistance-actual-households-receiving",
+        "ratio-65-plus"
+      ],
+      "tagIds": [
+        "tag:aging-population",
+        "tag:t-5e631b14cc84",
+        "tag:social-security",
+        "tag:welfare",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/aging-public-assistance-change-prefectures/article.md"
     },
     {
       "slug": "aging-rate-akita-vs-okinawa",
@@ -507,7 +546,7 @@
       "title": "地方交付税は面積で決まる?",
       "status": "published",
       "publishedAt": "2026-08-28",
-      "updatedAt": "2026-08-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "local-allocation-tax-prefecture",
         "total-area-excluding-northern-territories-and-takeshima"
@@ -525,7 +564,7 @@
       "title": "119番から病院収容まで、東京は富山の1.83倍",
       "status": "published",
       "publishedAt": "2026-11-25",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "ambulance-hospital-arrival-time"
       ],
@@ -561,7 +600,7 @@
       "title": "雨の「量」と「日数」は1位の県が違う｜2024年は静岡3,753.5mm、富山182日",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "annual-precipitation",
         "annual-precipitation-days",
@@ -577,10 +616,10 @@
     },
     {
       "slug": "annual-sales-amount-prefecture-gap",
-      "title": "商業の販売額で東京都が突出するのはなぜか？",
+      "title": "商業の販売額は東京都が2位の大阪府の約3.2倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "annual-sales-amount"
       ],
@@ -589,10 +628,10 @@
     },
     {
       "slug": "annual-sunshine-duration-prefecture-gap",
-      "title": "日照時間1位はなぜ高知?日本海側との差",
+      "title": "日照時間1位は高知、最下位は山形",
       "status": "published",
       "publishedAt": "2026-09-02",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "annual-sunshine-duration"
       ],
@@ -611,25 +650,33 @@
     },
     {
       "slug": "aomori-food-culture",
-      "title": "青森の食卓｜りんご王国なのに首位は岩手?",
+      "title": "青森の食卓｜りんご王国なのに支出は何位?",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-09-05",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "apple-consumption-expenditure",
+        "cabbage-consumption-expenditure",
+        "cabbage-consumption-quantity",
+        "crab-consumption-expenditure",
+        "crab-consumption-quantity",
         "cup-noodles-consumption-expenditure",
         "flounder-consumption-expenditure",
         "flounder-consumption-quantity",
         "freshwater-clam-consumption-expenditure",
         "freshwater-clam-consumption-quantity",
-        "pickled-plum-consumption-expenditure",
-        "pickled-plum-consumption-quantity",
+        "orange-consumption-expenditure",
+        "orange-consumption-quantity",
+        "pickled-chinese-cabbage-consumption-expenditure",
+        "pickled-chinese-cabbage-consumption-quantity",
         "scallop-consumption-expenditure",
         "scallop-consumption-quantity",
-        "tuna-consumption-expenditure",
-        "tuna-consumption-quantity",
-        "watermelon-consumption-expenditure",
-        "watermelon-consumption-quantity"
+        "sea-bream-consumption-expenditure",
+        "sea-bream-consumption-quantity",
+        "table-salt-consumption-expenditure",
+        "table-salt-consumption-quantity",
+        "whisky-consumption-expenditure",
+        "whisky-consumption-quantity"
       ],
       "tagIds": [
         "tag:t-8b3772aa929f",
@@ -675,7 +722,7 @@
       "title": "建築技術者の年収は東京都が青森県の1.58倍",
       "status": "published",
       "publishedAt": "2026-12-06",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "architect-annual-income"
       ],
@@ -720,10 +767,10 @@
     },
     {
       "slug": "associate-professor-annual-income-prefecture-gap",
-      "title": "大学准教授の年収、1位は最下位の1.44倍？",
+      "title": "大学准教授の年収、1位は最下位の1.44倍",
       "status": "published",
       "publishedAt": "2026-12-06",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "associate-professor-annual-income"
       ],
@@ -822,7 +869,7 @@
       "title": "高校2年男子の身長、新潟・福井が171cm",
       "status": "published",
       "publishedAt": "2026-06-21",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "avg-height-high-school-2nd-male"
       ],
@@ -839,7 +886,7 @@
       "title": "身長が高い県は魚介の漬物も多い?",
       "status": "published",
       "publishedAt": "2026-08-05",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "avg-height-high-school-2nd-male",
         "fish-pickled-consumption-expenditure"
@@ -887,10 +934,10 @@
     },
     {
       "slug": "avg-salary-police-prefecture-prefecture-gap",
-      "title": "警察職の給与、東京と長野で14万円差",
+      "title": "警察官の給与月額、1位は東京の52万円",
       "status": "published",
       "publishedAt": "2026-08-31",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "avg-salary-police-prefecture"
       ],
@@ -912,10 +959,10 @@
     },
     {
       "slug": "avg-savings-rate-worker-households-prefecture-gap",
-      "title": "平均貯蓄率は最高と最低で1.92倍の開き",
+      "title": "平均貯蓄率は最高と最低で2.5倍の開き",
       "status": "published",
       "publishedAt": "2026-12-06",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "avg-savings-rate-worker-households"
       ],
@@ -957,15 +1004,14 @@
     },
     {
       "slug": "bank-deposit-balance-shikoku-anomaly",
-      "title": "預金残高トップは東京2641万円｜なぜ徳島が大都市を抜くのか",
+      "title": "預金残高トップは東京2641万円｜徳島が3位に入る",
       "status": "published",
       "publishedAt": "2026-05-29",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "avg-savings-rate-worker-households",
         "bank-deposit-balance-per-person",
-        "consumption-expenditure-multi-person-households-per-month",
-        "per-capita-prefectural-income-h27"
+        "consumption-expenditure-multi-person-households-per-month"
       ],
       "tagIds": [
         "tag:t-36f41f2ddbc1",
@@ -978,16 +1024,13 @@
     },
     {
       "slug": "barber-beauty-salon-regional-gap",
-      "title": "人口が減った地域ほど美容室が増える──分母縮小と出店ブームが作る密度の逆説",
+      "title": "理容所・美容所の密度は秋田が神奈川の約3倍",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
-        "barber-beauty-salon-count",
         "barber-beauty-salon-count-per-100k",
-        "cleaning-shop-count-per-100k",
-        "public-bath-count",
-        "public-bath-count-per-100k"
+        "cleaning-shop-count-per-100k"
       ],
       "tagIds": [
         "tag:barbershops",
@@ -1092,7 +1135,7 @@
     },
     {
       "slug": "beef-consumption-quantity-vs-municipal-road-paving-rate",
-      "title": "牛肉消費量が多い県はなぜ道路整備も進むのか",
+      "title": "牛肉消費量と市町村道舗装率に関係はある？",
       "status": "published",
       "publishedAt": "2026-08-29",
       "updatedAt": null,
@@ -1108,7 +1151,7 @@
       "title": "牛肉消費量と45〜49歳男性未婚者割合はなぜ重なる?",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "beef-consumption-quantity",
         "unmarried-ratio-male-45-49"
@@ -1172,10 +1215,10 @@
     },
     {
       "slug": "beer-vs-happoshu-shift",
-      "title": "ビールと発泡酒、県で首位はなぜ違う",
+      "title": "ビールと発泡酒、首位は青森と鳥取",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "beer-consumption-expenditure",
         "happoshu-consumption-expenditure",
@@ -1280,15 +1323,40 @@
     },
     {
       "slug": "blanket-consumption-expenditure-prefecture-gap",
-      "title": "毛布への支出が最も多いのはどの県か？",
+      "title": "毛布の支出は富山が1位、徳島の11.1倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "blanket-consumption-expenditure"
       ],
       "tagIds": [],
       "r2Path": "blog/blanket-consumption-expenditure-prefecture-gap/article.md"
+    },
+    {
+      "slug": "bmi-car-commute-prefectures",
+      "title": "肥満が多い県はどこで、車社会と関係するのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "bmi-male-20to69-age-adjusted",
+        "commute-by-bicycle",
+        "commute-by-bus",
+        "commute-by-car",
+        "commute-by-motorcycle",
+        "commute-by-train",
+        "commute-on-foot",
+        "health-checkup-bmi-25-plus-rate"
+      ],
+      "tagIds": [
+        "tag:health",
+        "tag:t-e2f4e57b1b26",
+        "tag:automobiles",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ],
+      "r2Path": "blog/bmi-car-commute-prefectures/article.md"
     },
     {
       "slug": "bonito-catch-prefecture",
@@ -1422,7 +1490,7 @@
     },
     {
       "slug": "bread-consumption-expenditure-vs-final-education-university",
-      "title": "パン消費の多い県はなぜ大卒率も高いのか",
+      "title": "パンの支出が多い県は、大学を出た人の割合も高い傾向",
       "status": "published",
       "publishedAt": "2026-08-19",
       "updatedAt": null,
@@ -1481,10 +1549,10 @@
     },
     {
       "slug": "burdock-consumption-quantity-prefecture-gap",
-      "title": "ごぼうを一番買う県と買わない県はどこか？",
+      "title": "ごぼうを一番買う県はどこか？山形が1位、徳島が47位",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "burdock-consumption-quantity"
       ],
@@ -1561,10 +1629,10 @@
     },
     {
       "slug": "cake-consumption-expenditure-prefecture-gap",
-      "title": "ケーキ支出額、埼玉と福井で4千円差",
+      "title": "ケーキへの支出、埼玉と長崎で1.7倍",
       "status": "published",
       "publishedAt": "2026-08-31",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "cake-consumption-expenditure"
       ],
@@ -1670,6 +1738,29 @@
         "tag:t-6f414497615e"
       ],
       "r2Path": "blog/capital-city-food-pattern-clusters-47/article.md"
+    },
+    {
+      "slug": "car-commute-share-change-prefectures",
+      "title": "車で通勤・通学する人の割合は、2010年から2020年で減ったのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "commute-by-bicycle",
+        "commute-by-bus",
+        "commute-by-car",
+        "commute-by-motorcycle",
+        "commute-by-train",
+        "commute-on-foot"
+      ],
+      "tagIds": [
+        "tag:t-e2f4e57b1b26",
+        "tag:automobiles",
+        "tag:t-1ab216cc0d26",
+        "tag:t-db192b8bb5b2",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/car-commute-share-change-prefectures/article.md"
     },
     {
       "slug": "car-ownership-household-prefecture-gap",
@@ -1909,10 +2000,10 @@
     },
     {
       "slug": "cc-estat-08-bar-chart-race",
-      "title": "製造品出荷額 30 年の Bar Chart Race を Remotion で出す｜Claude Code で動画生成",
+      "title": "製造品出荷額 1990〜2024年の Bar Chart Race を Remotion で出す｜Claude Code で動画生成",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-05-17",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "manufacturing-shipment-amount"
       ],
@@ -1954,7 +2045,7 @@
       "title": "賃金の都道府県格差をボックスプロット｜外れ値ハイライトを Claude Code で",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-05-17",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "regular-cash-salary-male"
       ],
@@ -2036,7 +2127,7 @@
       "title": "電力消費の積み上げ面｜stack 系列の順序を会話で決める Claude Code",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "electricity-demand"
       ],
@@ -2072,7 +2163,7 @@
       "title": "商業販売額バブルチャート｜人口で重み付けする Claude Code",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-05-17",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "annual-sales-amount"
       ],
@@ -2340,11 +2431,33 @@
       "r2Path": "blog/child-height-regional-gap/article.md"
     },
     {
+      "slug": "child-welfare-spending-family-migration",
+      "title": "子ども1人当たりの支出が多い町に、子育て世代は移っているのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "child-welfare-expense-municipal",
+        "net-migration-aged-0-14",
+        "net-migration-aged-30s",
+        "population-aged-0-15",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-c5df6550e8af",
+        "tag:local-government-finance",
+        "tag:population-migration",
+        "tag:t-45c5f2f012b7",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/child-welfare-spending-family-migration/article.md"
+    },
+    {
       "slug": "childcare-friendly-prefecture-ranking",
       "title": "子育てしやすい県ランキング",
       "status": "published",
       "publishedAt": "2026-03-27",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "child-welfare-expenses-prefecture",
         "childcare-employment-rate",
@@ -2388,10 +2501,10 @@
     },
     {
       "slug": "childrens-clothes-consumption-expenditure-prefecture-gap",
-      "title": "子供服への支出が最も多い県は？埼玉県と長崎県の開き",
+      "title": "子供服の支出は鹿児島が1位、兵庫の4.6倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "childrens-clothes-consumption-expenditure"
       ],
@@ -2412,10 +2525,10 @@
     },
     {
       "slug": "chinese-noodles-consumption-expenditure-prefecture-gap",
-      "title": "中華麺、なぜ東北勢が上位を独占するのか",
+      "title": "中華麺への支出、1位の秋田と47位の高知で2.2倍",
       "status": "published",
       "publishedAt": "2026-08-31",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "chinese-noodles-consumption-expenditure"
       ],
@@ -2475,8 +2588,38 @@
       "r2Path": "blog/chocolate-snack-consumption-expenditure-prefecture-gap/article.md"
     },
     {
+      "slug": "city-food-spending-convergence",
+      "title": "47の県庁所在市の食卓は、この19年で似てきたのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "alcoholic-beverages-group-consumption-expenditure",
+        "beverages-group-consumption-expenditure",
+        "cereals-group-consumption-expenditure",
+        "confectionery-consumption-expenditure",
+        "dairy-eggs-group-consumption-expenditure",
+        "dining-out-consumption-expenditure",
+        "food-expenditure-total",
+        "fruits-group-consumption-expenditure",
+        "meat-group-consumption-expenditure",
+        "oils-seasonings-group-consumption-expenditure",
+        "prepared-foods-group-consumption-expenditure",
+        "seafood-consumption-expenditure",
+        "vegetables-seaweed-group-consumption-expenditure"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:t-7b96c26b45e8",
+        "tag:food-culture",
+        "tag:consumption-expenditure",
+        "tag:t-6f414497615e"
+      ],
+      "r2Path": "blog/city-food-spending-convergence/article.md"
+    },
+    {
       "slug": "clam-consumption-quantity-prefecture-gap",
-      "title": "あさり消費量1位は、なぜ海のない山梨なのか？",
+      "title": "2024年のあさり購入量、海のない山梨県と埼玉県が全国の上位2県",
       "status": "published",
       "publishedAt": "2026-10-28",
       "updatedAt": null,
@@ -2504,10 +2647,10 @@
     },
     {
       "slug": "clothing-footwear-expenditure-total-prefecture-gap",
-      "title": "被服及び履物費、埼玉と東京は293円差の首位争い？",
+      "title": "服と靴への支出は埼玉が1位、47位の沖縄と2.2倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "clothing-footwear-expenditure-total"
       ],
@@ -2528,10 +2671,10 @@
     },
     {
       "slug": "cocoa-consumption-expenditure-prefecture-gap",
-      "title": "ココア支出が多い県はどこ？沖縄は最下位の3倍超",
+      "title": "ココア支出が多い県は沖縄、青森の4.0倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "cocoa-consumption-expenditure"
       ],
@@ -2560,10 +2703,10 @@
     },
     {
       "slug": "coffee-drink-consumption-expenditure-prefecture-gap",
-      "title": "コーヒー飲料の支出が多いのは青森県？",
+      "title": "コーヒー飲料の支出は青森が1位、宮崎の2.3倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "coffee-drink-consumption-expenditure"
       ],
@@ -2604,12 +2747,11 @@
     },
     {
       "slug": "commercial-sales-productivity-gap",
-      "title": "飲食料品店が高知に最も多く神奈川に最も少ない──商業効率と生活インフラが逆転する都道府県の構造",
+      "title": "人口あたりの飲食料品店は高知が最多（2006年）｜販売額1位は東京（2022年）",
       "status": "published",
       "publishedAt": "2026-03-09",
       "updatedAt": "2026-05-28",
       "rankingKeys": [
-        "annual-sales-amount",
         "annual-sales-amount-per-employee",
         "annual-sales-amount-per-establishment",
         "food-retail-store-count-per-1000"
@@ -2625,10 +2767,10 @@
     },
     {
       "slug": "communication-cost-burden",
-      "title": "家計の交通・通信費の地域差は車の費用の差──群馬19.9%と大阪10.7%",
+      "title": "家計の交通・通信費の地域差は車の費用の差──鳥取19.9%と兵庫9.6%",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "mobile-phone-contract-count-per-1000",
         "transport-communication-expenditure-ratio-multi-person-households"
@@ -2768,11 +2910,31 @@
       "r2Path": "blog/construction-employed-residents-prefecture-gap/article.md"
     },
     {
+      "slug": "construction-workers-public-works-contracts",
+      "title": "建設業で働く人が多い県は、公共工事も多いのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "construction-employed-residents",
+        "public-construction-contract-amount",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-e200e46ce1e5",
+        "tag:local-government-finance",
+        "tag:t-7da5d35d983c",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ],
+      "r2Path": "blog/construction-workers-public-works-contracts/article.md"
+    },
+    {
       "slug": "consumer-price-difference-index-utilities-prefecture-gap",
-      "title": "光熱・水道費はなぜ北海道が突出して高いのか",
+      "title": "光熱・水道の物価、北海道が117.8で突出",
       "status": "published",
       "publishedAt": "2026-09-02",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "consumer-price-difference-index-utilities"
       ],
@@ -2784,7 +2946,7 @@
       "title": "移住すれば生活コストは本当に下がる?",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "consumer-price-difference-index-clothing-footwear",
         "consumer-price-difference-index-culture-recreation",
@@ -2809,7 +2971,7 @@
     },
     {
       "slug": "consumption-expenditure-multi-person-households-per-month",
-      "title": "消費支出が多い県ほど社会福祉費が少ないのはなぜ",
+      "title": "消費支出が多い県ほど社会福祉費は少ない？",
       "status": "published",
       "publishedAt": "2026-09-02",
       "updatedAt": null,
@@ -2863,13 +3025,14 @@
       "title": "コンビニが最も多い県、少ない県",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
+        "convenience-store-count-commercial",
         "convenience-store-count-per-100k",
         "department-supermarket-count",
         "large-retail-store-count-per-100k",
         "retail-store-count",
-        "retail-store-count-per-1000"
+        "total-population"
       ],
       "tagIds": [
         "tag:convenience-stores",
@@ -2893,10 +3056,10 @@
     },
     {
       "slug": "cooking-oil-consumption-quantity-prefecture-gap",
-      "title": "食用油の消費量が最も多い県はどこか？",
+      "title": "食用油を一番多く買う県は佐賀、47位は徳島",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "cooking-oil-consumption-quantity"
       ],
@@ -2917,10 +3080,10 @@
     },
     {
       "slug": "cpi-change-rate-culture-recreation-prefecture-gap",
-      "title": "物価上昇率、最高の県は最低の何倍なのか",
+      "title": "教養娯楽の物価上昇率は宮崎が1位、和歌山の2.4倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "cpi-change-rate-culture-recreation"
       ],
@@ -2929,10 +3092,10 @@
     },
     {
       "slug": "cpi-change-rate-food-prefecture-gap",
-      "title": "物価の上がり方が最も大きい県はどこか？",
+      "title": "食料の物価上昇が最も大きいのは長崎県",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "cpi-change-rate-food"
       ],
@@ -2941,10 +3104,10 @@
     },
     {
       "slug": "cpi-change-regional-pattern",
-      "title": "同じ3%インフレでも奈良は食料高・愛媛は電気代高──なぜ都道府県で「型」が違う",
+      "title": "同じ3％台の物価上昇でも中身は県で違う",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "consumption-expenditure-multi-person-households-per-month",
         "cpi-change-rate-food",
@@ -3027,7 +3190,7 @@
       "title": "出生率の1位と最下位で2.16倍の開き",
       "status": "published",
       "publishedAt": "2026-12-07",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "crude-birth-rate"
       ],
@@ -3039,7 +3202,7 @@
       "title": "教養娯楽費の首位と最下位、差は何倍か？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "culture-recreation-expenditure-total"
       ],
@@ -3124,10 +3287,10 @@
     },
     {
       "slug": "cut-flowers-consumption-expenditure-prefecture-gap",
-      "title": "切り花支出、福島が2位の1.4倍で独走",
+      "title": "切り花の支出は福島が1位、2位の島根の1.3倍",
       "status": "published",
       "publishedAt": "2026-08-31",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "cut-flowers-consumption-expenditure"
       ],
@@ -3176,7 +3339,7 @@
       "title": "東京と大阪で乳用牛が少ないのはなぜ?",
       "status": "published",
       "publishedAt": "2026-06-14",
-      "updatedAt": "2026-10-07",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "cultivated-area",
         "dairy-cattle-count",
@@ -3319,9 +3482,10 @@
       "title": "高血圧で亡くなる人が最多の県はどこ？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
-        "deaths-hypertensive-diseases"
+        "deaths-hypertensive-diseases",
+        "treatment-rate-hypertension-outpatient"
       ],
       "tagIds": [],
       "r2Path": "blog/deaths-hypertensive-diseases-prefecture-gap/article.md"
@@ -3340,10 +3504,10 @@
     },
     {
       "slug": "delivery-fee-consumption-expenditure-prefecture-gap",
-      "title": "運送料の支出額、山形と大阪でなぜ違うのか",
+      "title": "運送料の支出、1位の鹿児島は岐阜の7.1倍",
       "status": "published",
       "publishedAt": "2026-08-30",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "delivery-fee-consumption-expenditure"
       ],
@@ -3400,7 +3564,7 @@
     },
     {
       "slug": "dental-checkup-persons-per-1000-prefecture-gap",
-      "title": "歯科健診、鹿児島と徳島で受診率が違う理由",
+      "title": "歯科健診の受診延人員、鹿児島と徳島で2.7倍の差",
       "status": "published",
       "publishedAt": "2026-08-30",
       "updatedAt": null,
@@ -3415,7 +3579,7 @@
       "title": "歯科診療所が最多の東京都は最少の何倍か？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "dental-clinic-count"
       ],
@@ -3513,7 +3677,7 @@
       "title": "指定難病の受給者証所持者数ランキングをどう読むか",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "designated-difficult-disease"
       ],
@@ -3597,6 +3761,26 @@
       "r2Path": "blog/disaster-damage-per-person-prefecture-gap/article.md"
     },
     {
+      "slug": "disaster-recovery-cost-outmigration",
+      "title": "災害の復旧費が多かった町で、転出は強まったのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "disaster-recovery-expense-municipal",
+        "moving-in-excess-rate-japanese",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-c4d20d453235",
+        "tag:t-5960c302e68d",
+        "tag:population-migration",
+        "tag:t-0f04bb93e80e",
+        "tag:local-government-finance"
+      ],
+      "r2Path": "blog/disaster-recovery-cost-outmigration/article.md"
+    },
+    {
       "slug": "distinctive-place-name-kanji-by-prefecture",
       "title": "47都道府県、地名で一番「特徴的」な漢字は何か",
       "status": "published",
@@ -3636,7 +3820,7 @@
       "title": "離婚件数が最も多いのは？1位と47位は何倍か",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "divorces"
       ],
@@ -3662,6 +3846,25 @@
         "tag:t-dc45e56d8a57"
       ],
       "r2Path": "blog/doctor-income-prefecture-gap/article.md"
+    },
+    {
+      "slug": "doctors-increase-population-75-plus",
+      "title": "75歳以上が急増した町で、医師も増えたのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "physicians-in-medical-facilities",
+        "population-aged-75-plus"
+      ],
+      "tagIds": [
+        "tag:t-ac2c087a473b",
+        "tag:aging-population",
+        "tag:t-3f3d2137a155",
+        "tag:t-0f04bb93e80e",
+        "tag:regional-disparity"
+      ],
+      "r2Path": "blog/doctors-increase-population-75-plus/article.md"
     },
     {
       "slug": "dog-registration-prefecture-gap",
@@ -3731,10 +3934,10 @@
     },
     {
       "slug": "dried-udon-soba-consumption-expenditure-prefecture-gap",
-      "title": "乾うどん・そば支出、香川と大分で何倍違う？",
+      "title": "乾うどん・そばの支出は秋田が1位、47位の沖縄と3.8倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "dried-udon-soba-consumption-expenditure"
       ],
@@ -3857,7 +4060,7 @@
     },
     {
       "slug": "dual-income-household-ratio-vs-public-assistance-housing",
-      "title": "共働き世帯が多い県ほど生活保護は少ないのか",
+      "title": "共働き世帯が多い県ほど生活保護の住宅扶助は少ないのか",
       "status": "published",
       "publishedAt": "2026-08-15",
       "updatedAt": null,
@@ -3932,10 +4135,10 @@
     },
     {
       "slug": "dual-income-reversal",
-      "title": "共働き率で逆転する世帯月収",
+      "title": "世帯主以外の収入で順位が入れ替わる世帯月収",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "actual-income-worker-households-per-month",
         "household-head-income-worker-households-per-month"
@@ -3997,7 +4200,7 @@
       "title": "公立小の教育費は県で1.7倍違う",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "education-expenditure-ratio-pref-finance",
         "per-child-public-elementary-school-expenditure-pref-municipal",
@@ -4030,7 +4233,7 @@
       "title": "教育費は岩手147万円 vs 埼玉82万円",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "elementary-school-education-cost-per-student",
         "junior-high-school-education-cost-per-student"
@@ -4122,6 +4325,45 @@
       "r2Path": "blog/ehime-migration-flow/article.md"
     },
     {
+      "slug": "elderly-driver-accident-rate-and-share",
+      "title": "2008〜2018年、高齢ドライバーの事故は増えていたのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "ratio-65-plus",
+        "traffic-accident-count"
+      ],
+      "tagIds": [
+        "tag:traffic-accidents",
+        "tag:traffic-safety",
+        "tag:t-5e631b14cc84",
+        "tag:aging-population"
+      ],
+      "r2Path": "blog/elderly-driver-accident-rate-and-share/article.md"
+    },
+    {
+      "slug": "elderly-migration-nursing-home-capacity",
+      "title": "高齢者は介護施設の多い町へ移っているのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "net-migration-aged-65-plus",
+        "ratio-65-plus",
+        "special-nursing-home-capacity",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:long-term-care",
+        "tag:t-5e631b14cc84",
+        "tag:welfare",
+        "tag:population-migration",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/elderly-migration-nursing-home-capacity/article.md"
+    },
+    {
       "slug": "elderly-population-care-capacity-gap",
       "title": "高齢者あたりの介護施設定員が薄い県は",
       "status": "published",
@@ -4158,10 +4400,10 @@
     },
     {
       "slug": "elderly-welfare-expenditure-prefecture-gap",
-      "title": "老人福祉費は県で1.5倍差｜なぜ千葉・埼玉は最下位なのか",
+      "title": "老人福祉費は県で1.5倍差｜栃木・千葉・埼玉が下位",
       "status": "published",
       "publishedAt": "2026-11-23",
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "per-capita-elderly-welfare-expenditure-65plus-pref-municipal"
       ],
@@ -4189,10 +4431,10 @@
     },
     {
       "slug": "electricity-bill-hike-impact",
-      "title": "電気代値上げで最も打撃を受ける県はどこか",
+      "title": "光熱費の値上がりが家計に響く県はどこか",
       "status": "published",
       "publishedAt": "2026-03-28",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "consumer-price-difference-index-utilities",
         "cpi-change-rate-utilities",
@@ -4224,7 +4466,7 @@
       "title": "電力消費は産業構造で22倍違う",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-06-21",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "electricity-demand",
         "electricity-generation-capacity",
@@ -4365,10 +4607,10 @@
     },
     {
       "slug": "energy-consumption-structure-shift",
-      "title": "エネルギー消費は大分が埼玉の4.9倍",
+      "title": "1人当たりエネルギー消費は大分が埼玉の4.9倍",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "consumer-price-difference-index-utilities",
         "final-energy-consumption-per-capita",
@@ -4386,7 +4628,7 @@
       "title": "電気をつくる県と使う県はどれだけ違う？｜埼玉の発電量は需要の1.5%、福井は7倍",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "city-gas-sales-volume",
         "city-gas-supply-area-household-ratio",
@@ -4578,10 +4820,10 @@
     },
     {
       "slug": "expenditure-structure-comparison",
-      "title": "土木費1位の福島、民生費1位の神奈川──都道府県の歳出はどう違うか",
+      "title": "土木費の割合1位の福島、民生費の割合1位の神奈川──都道府県の歳出はどう違うか",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "commerce-industry-expenditure-ratio-pref-finance",
         "personnel-expenditure-ratio-pref-finance",
@@ -4631,10 +4873,10 @@
     },
     {
       "slug": "eyeglasses-consumption-expenditure-prefecture-gap",
-      "title": "眼鏡への支出が最も多い県はどこか？",
+      "title": "眼鏡への支出が最も多い県は鳥取、47位の熊本と3.8倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "eyeglasses-consumption-expenditure"
       ],
@@ -4643,10 +4885,10 @@
     },
     {
       "slug": "fabric-softener-consumption-expenditure-prefecture-gap",
-      "title": "柔軟仕上剤消費支出、栃木が1位で奈良の1.9倍",
+      "title": "柔軟仕上剤の支出は栃木が1位、兵庫の1.8倍",
       "status": "published",
       "publishedAt": "2026-09-02",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "fabric-softener-consumption-expenditure"
       ],
@@ -4678,6 +4920,24 @@
       "r2Path": "blog/factory-location-area-annual-prefecture-gap/article.md"
     },
     {
+      "slug": "farm-households-decline-agricultural-output",
+      "title": "農家が大きく減った県で、農業の産出額も減ったのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "agricultural-output",
+        "commercial-farm-households"
+      ],
+      "tagIds": [
+        "tag:t-d79ce869c68d",
+        "tag:agriculture",
+        "tag:agricultural-output",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/farm-households-decline-agricultural-output/article.md"
+    },
+    {
       "slug": "farmland-crisis-abandoned-land",
       "title": "耕作放棄地42.3万ha、なぜ東北に集中?",
       "status": "published",
@@ -4700,10 +4960,10 @@
     },
     {
       "slug": "female-lecture-prefecture-gap",
-      "title": "女性学級・講座数 なぜ島根が東京の600倍? 公民館文化 vs 民間代替の地理",
+      "title": "女性学級・講座数は島根が東京の600倍｜公民館と民間講座を考える",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-06-15",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "female-class-lecture-count-per-million-female"
       ],
@@ -4718,10 +4978,10 @@
     },
     {
       "slug": "female-scheduled-earnings-prefecture-gap",
-      "title": "女性所定内給与が最も多い県はどこ？",
+      "title": "女性の所定内給与が最も高いのは東京、青森の1.4倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "female-scheduled-earnings"
       ],
@@ -4730,10 +4990,10 @@
     },
     {
       "slug": "fertility-fiscal-nexus",
-      "title": "財政が豊かなほど少子化が深刻──東京0.99・沖縄1.60の逆説",
+      "title": "財政が豊かなほど少子化が深刻──東京0.96・沖縄1.54の逆説",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "fiscal-strength-index-prefecture",
         "moving-in-excess-rate-japanese",
@@ -4753,7 +5013,7 @@
       "title": "結婚が早い県ほど出生率は高いのか",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "average-age-of-first-marriage-wife",
         "total-fertility-rate"
@@ -4772,7 +5032,7 @@
       "title": "病院が最少は鳥取、人口あたりでは神奈川",
       "status": "published",
       "publishedAt": "2026-12-17",
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "general-hospital-bed-count-per-100k",
         "general-hospital-count",
@@ -4801,6 +5061,26 @@
       "r2Path": "blog/final-disposal-site-remaining-capacity-prefecture-gap/article.md"
     },
     {
+      "slug": "fire-death-rate-incidents-or-severity",
+      "title": "火事で亡くなる率が高い県は、火事が多い県なのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "fire-deaths-per-100k",
+        "fire-incident-count",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:fires",
+        "tag:fire-services",
+        "tag:t-1278c351fdd5",
+        "tag:t-0a0d805c8717",
+        "tag:t-5e631b14cc84"
+      ],
+      "r2Path": "blog/fire-death-rate-incidents-or-severity/article.md"
+    },
+    {
       "slug": "fire-deaths-per-100k-prefecture-gap",
       "title": "火災死亡者が最も多い県は？東京都と高知県の差",
       "status": "published",
@@ -4826,7 +5106,7 @@
     },
     {
       "slug": "firefighting-capacity-gap",
-      "title": "消防署が密な都市部ほど火事が少ない逆転",
+      "title": "消防署の密度と火災件数｜4指標で見る地域差",
       "status": "published",
       "publishedAt": "2026-06-13",
       "updatedAt": "2026-05-28",
@@ -4850,7 +5130,7 @@
       "title": "2024年度に財政力指数が1.0を超えたのは東京都だけ──1991年度は4都府県だった",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "current-balance-ratio",
         "fiscal-strength-index-prefecture",
@@ -4916,10 +5196,10 @@
     },
     {
       "slug": "fish-canned-consumption-expenditure-prefecture-gap",
-      "title": "魚介の缶詰、沖縄が1位なのはなぜ？",
+      "title": "魚介の缶詰への支出は沖縄が5年続けて最多",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "fish-canned-consumption-expenditure"
       ],
@@ -5014,10 +5294,10 @@
     },
     {
       "slug": "flavor-seasoning-consumption-expenditure-prefecture-gap",
-      "title": "風味調味料消費額はなぜ九州に集中するのか",
+      "title": "風味調味料の支出は福岡が1位、佐賀の1.6倍",
       "status": "published",
       "publishedAt": "2026-09-01",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "flavor-seasoning-consumption-expenditure"
       ],
@@ -5029,7 +5309,7 @@
       "title": "水害被災河川が多いのはどこの県?",
       "status": "published",
       "publishedAt": "2026-08-30",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "flood-affected-rivers"
       ],
@@ -5038,10 +5318,10 @@
     },
     {
       "slug": "flood-damage-public-infrastructure-prefecture-gap",
-      "title": "水害の公共土木施設被害、1位は最下位の約165倍？",
+      "title": "水害の公共土木施設被害、2023年は静岡が509億円で最多",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "flood-damage-public-infrastructure"
       ],
@@ -5050,10 +5330,10 @@
     },
     {
       "slug": "flood-damage-total-prefecture-gap",
-      "title": "水害被害額が最も多い県は？広島県が1位の顔ぶれ",
+      "title": "水害被害額が最も多い県は？秋田県が1位の顔ぶれ",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "flood-damage-total"
       ],
@@ -5090,7 +5370,7 @@
       "title": "山形市の中華そばは26年中22年で首位",
       "status": "published",
       "publishedAt": "2026-03-16",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "beer-consumption-expenditure",
         "coffee-consumption-expenditure",
@@ -5209,7 +5489,7 @@
       "title": "食料自給率が高い県は学習塾が少ないのか?",
       "status": "published",
       "publishedAt": "2026-10-29",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "food-self-sufficiency-rate-calorie",
         "national-assessment-elementary-tutoring-rate"
@@ -5222,13 +5502,32 @@
       "title": "食料自給率が高い県ほど旅券発行が少ないのは本当か？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "food-self-sufficiency-rate-calorie",
         "passport-issuance-count-per-thousand"
       ],
       "tagIds": [],
       "r2Path": "blog/food-self-sufficiency-rate-calorie-vs-passport-issuance/article.md"
+    },
+    {
+      "slug": "food-self-sufficiency-which-prefectures-support",
+      "title": "日本の食料自給率、国産の熱量はどの県が支えているか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "food-self-sufficiency-rate-calorie",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:food-self-sufficiency",
+        "tag:food-security",
+        "tag:agriculture",
+        "tag:hokkaido",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/food-self-sufficiency-which-prefectures-support/article.md"
     },
     {
       "slug": "food-spending-pattern",
@@ -5380,7 +5679,7 @@
       "title": "外国人が最も多い県、少ない県",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "foreign-resident-count",
         "manufacturing-shipment-amount",
@@ -5414,7 +5713,7 @@
     },
     {
       "slug": "forest-coverage-woodland-economy",
-      "title": "森林大国なのに林業は稼げない",
+      "title": "森林率1位の高知は林業の総生産で11位、広さと順位は別",
       "status": "published",
       "publishedAt": "2026-03-06",
       "updatedAt": "2026-05-28",
@@ -5429,16 +5728,16 @@
         "tag:forests",
         "tag:t-6796ef55db49",
         "tag:t-55b34108c19b",
-        "tag:carbon-neutral"
+        "tag:t-b0cd240f0903"
       ],
       "r2Path": "blog/forest-coverage-woodland-economy/article.md"
     },
     {
       "slug": "fresh-fruit-consumption-quantity-prefecture-gap",
-      "title": "山形が果物消費で首位、産地と消費量は一致する？",
+      "title": "果物の消費量は奈良が1位、産地と一致する？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "fresh-fruit-consumption-quantity"
       ],
@@ -5497,7 +5796,7 @@
       "title": "生しいたけ、秋田県と沖縄県で何倍違うのか？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "fresh-shiitake-consumption-quantity"
       ],
@@ -5559,22 +5858,23 @@
     },
     {
       "slug": "fried-tofu-consumption-expenditure-prefecture-gap",
-      "title": "油揚げ支出、福井は沖縄の3倍超なのはなぜ?",
+      "title": "油揚げへの支出、1位の福井は沖縄の約4倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
-        "fried-tofu-consumption-expenditure"
+        "fried-tofu-consumption-expenditure",
+        "tofu-consumption-expenditure"
       ],
       "tagIds": [],
       "r2Path": "blog/fried-tofu-consumption-expenditure-prefecture-gap/article.md"
     },
     {
       "slug": "frozen-food-consumption-expenditure-prefecture-gap",
-      "title": "冷凍調理食品、支出が最も多い県はどこか？",
+      "title": "冷凍調理食品の支出は福島が1位、沖縄の3.0倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "frozen-food-consumption-expenditure"
       ],
@@ -5779,6 +6079,48 @@
       "r2Path": "blog/furniture-household-expenditure-total-prefecture-gap/article.md"
     },
     {
+      "slug": "furusato-donation-deduction-balance-municipalities",
+      "title": "ふるさと納税で損している町は？交付税の埋め合わせまで入れて比べる",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "furusato-donation-amount-city",
+        "furusato-tax-deduction-city",
+        "standard-fiscal-demand-municipality",
+        "standard-fiscal-revenue-municipality",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:furusato-nozei",
+        "tag:local-government-finance",
+        "tag:tax-revenue",
+        "tag:t-0f04bb93e80e",
+        "tag:t-d7eef7209e79"
+      ],
+      "r2Path": "blog/furusato-donation-deduction-balance-municipalities/article.md"
+    },
+    {
+      "slug": "furusato-donation-resident-income-change",
+      "title": "ふるさと納税の受入が多い町は住民の所得も伸びたのか｜1,740市区町村",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "furusato-donation-amount-city",
+        "per-taxpayer-taxable-income",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:furusato-nozei",
+        "tag:local-government-finance",
+        "tag:tax-revenue",
+        "tag:t-0f04bb93e80e",
+        "tag:t-c66f8ee1a95e"
+      ],
+      "r2Path": "blog/furusato-donation-resident-income-change/article.md"
+    },
+    {
       "slug": "furusato-fundraising-cost-prefecture-prefecture-gap",
       "title": "ふるさと納税の募集経費、1位と46位は約1,300倍？",
       "status": "published",
@@ -5792,19 +6134,20 @@
     },
     {
       "slug": "future-burden-ratio-extreme-gap",
-      "title": "将来負担は兵庫330%vs東京17%｜なぜ19倍も開く?",
+      "title": "将来負担比率は兵庫311%・東京14%で約23倍の差",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
-        "future-burden-ratio"
+        "future-burden-ratio",
+        "real-public-debt-service-ratio"
       ],
       "tagIds": [
         "tag:future-burden-ratio",
         "tag:local-government-finance",
         "tag:t-735120cb7ebb",
         "tag:t-21a5efa56c4c",
-        "tag:t-bdbebd273e45"
+        "tag:t-71e69a814d46"
       ],
       "r2Path": "blog/future-burden-ratio-extreme-gap/article.md"
     },
@@ -5866,10 +6209,10 @@
     },
     {
       "slug": "game-console-consumption-expenditure-prefecture-gap",
-      "title": "ゲーム機への支出、静岡と新潟が上位で0円の県も?",
+      "title": "ゲーム機への支出は香川が1位、0円の県も",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "game-console-consumption-expenditure"
       ],
@@ -5878,10 +6221,10 @@
     },
     {
       "slug": "game-software-consumption-expenditure-prefecture-gap",
-      "title": "ゲームソフト支出の県差、1位の岡山は本当に突出か？",
+      "title": "ゲームソフトの支出は埼玉が1位、兵庫と13.4倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "game-software-consumption-expenditure"
       ],
@@ -5914,12 +6257,11 @@
     },
     {
       "slug": "garbage-total-output",
-      "title": "ごみ排出量は東京が鳥取の21倍——なぜ上位10県のほぼ全てが三大都市圏に集中するのか (2023年度)",
+      "title": "ごみ総排出量は東京が鳥取の21倍｜上位10のうち7都府県が三大都市圏（2023年度）",
       "status": "published",
       "publishedAt": "2026-06-21",
-      "updatedAt": "2026-06-21",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
-        "elementary-school-children-count",
         "garbage-total-output",
         "population-density-per-km2-total-area"
       ],
@@ -5974,10 +6316,10 @@
     },
     {
       "slug": "gasoline-car-society-map",
-      "title": "ガソリン消費が多いのは地方より東京｜なぜ?",
+      "title": "ガソリン販売量が最も多いのは東京都｜島根の17倍",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-06-21",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "city-gas-sales-volume",
         "city-gas-supply-area-households",
@@ -6034,10 +6376,10 @@
     },
     {
       "slug": "gasoline-expenditure-ranking",
-      "title": "ガソリン代、県で5倍差の理由",
+      "title": "ガソリン代は県で5.5倍の差、1位は山口県",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-07-10",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "car-purchase-consumption-expenditure",
         "gasoline-consumption-expenditure",
@@ -6139,7 +6481,7 @@
       "title": "一般世帯数の県差は何を映すのか",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "general-households"
       ],
@@ -6293,10 +6635,10 @@
     },
     {
       "slug": "gini-coefficient-disposable-income-prefecture-gap",
-      "title": "所得格差の指数は沖縄と広島で1.32倍",
+      "title": "所得格差の指数は沖縄が最も高く、山口の1.3倍",
       "status": "published",
       "publishedAt": "2026-12-07",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "gini-coefficient-disposable-income"
       ],
@@ -6406,10 +6748,10 @@
     },
     {
       "slug": "grilled-eel-consumption-expenditure-prefecture-gap",
-      "title": "うなぎ消費額はなぜ和歌山が1位なのか",
+      "title": "うなぎ消費額は島根が1位、福岡の3.1倍",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "grilled-eel-consumption-expenditure"
       ],
@@ -6418,37 +6760,16 @@
     },
     {
       "slug": "gunma-food-culture",
-      "title": "群馬の食卓｜ねぎの本場なのに家計は低迷する謎",
+      "title": "群馬の食卓｜きゅうりは上位、名産のねぎは支出が少ない",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-09-05",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
-        "black-tea-consumption-expenditure",
-        "black-tea-consumption-quantity",
         "cucumber-consumption-expenditure",
-        "dressing-consumption-expenditure",
-        "dressing-consumption-quantity",
-        "jam-consumption-expenditure",
-        "jam-consumption-quantity",
         "leek-consumption-expenditure",
-        "mackerel-consumption-expenditure",
-        "mackerel-consumption-quantity",
         "miso-consumption-expenditure",
-        "miso-consumption-quantity",
         "pear-consumption-expenditure",
-        "pear-consumption-quantity",
-        "rice-consumption-expenditure",
-        "rice-consumption-quantity",
-        "strawberry-consumption-expenditure",
-        "strawberry-consumption-quantity",
-        "table-salt-consumption-expenditure",
-        "table-salt-consumption-quantity",
-        "tuna-consumption-expenditure",
-        "tuna-consumption-quantity",
-        "whisky-consumption-expenditure",
-        "whisky-consumption-quantity",
-        "whitebait-consumption-expenditure",
-        "whitebait-consumption-quantity"
+        "pear-consumption-quantity"
       ],
       "tagIds": [
         "tag:t-3a857ae9e828",
@@ -6650,7 +6971,7 @@
       "title": "進学率トップは東京・京都｜なぜ都市部ほど高いのか",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-07-10",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "high-school-advancement-rate"
       ],
@@ -6741,10 +7062,10 @@
     },
     {
       "slug": "highway-japan-58years",
-      "title": "日本の高速道路は58年で14,805 kmに広がった｜1962年たった3kmから始まった軌跡",
+      "title": "1963年の名神から広がった高速道路｜北海道が最長で東京が45位の県別の長さ",
       "status": "published",
       "publishedAt": "2026-05-25",
-      "updatedAt": "2026-06-21",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "average-road-traffic-volume",
         "road-expressway-length",
@@ -6944,11 +7265,31 @@
       "r2Path": "blog/hokkaido-migration-flow/article.md"
     },
     {
+      "slug": "hokkaido-owner-occupancy-sapporo",
+      "title": "北海道の持ち家率はどこで低いのか｜札幌市とそれ以外に分ける",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "occupied-dwellings",
+        "owner-occupied-dwellings",
+        "owner-occupied-housing-ratio"
+      ],
+      "tagIds": [
+        "tag:t-8400f2b54f61",
+        "tag:housing",
+        "tag:hokkaido",
+        "tag:t-8288bae21e7c",
+        "tag:t-6f414497615e"
+      ],
+      "r2Path": "blog/hokkaido-owner-occupancy-sapporo/article.md"
+    },
+    {
       "slug": "home-ownership-rate-ranking",
-      "title": "持家率トップ福井95%、沖縄はなぜ54%止まり",
+      "title": "持家率は三重96.5%と沖縄48.4%で約2倍の差",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-07-10",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "home-ownership-rate-kakei",
         "new-owner-occupied-starts",
@@ -7168,10 +7509,10 @@
     },
     {
       "slug": "household-spending-prefecture-gap",
-      "title": "月の消費支出は県庁所在市の家計で1.4倍違う",
+      "title": "月の消費支出は県庁所在市の家計で1.5倍違う",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "clothing-footwear-expenditure-ratio-multi-person-households",
         "consumption-expenditure-multi-person-households-per-month",
@@ -7228,7 +7569,7 @@
       "title": "日本の世帯は「小さく」なった",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "average-persons-per-general-household",
         "elderly-single-households",
@@ -7301,12 +7642,14 @@
     },
     {
       "slug": "households-on-public-assistance-per-1000-prefecture-gap",
-      "title": "生活保護率、なぜ大阪と沖縄で高いのか",
+      "title": "生活保護の世帯割合、大阪と沖縄は富山の5倍超",
       "status": "published",
       "publishedAt": "2026-08-30",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
-        "households-on-public-assistance-per-1000"
+        "households-on-public-assistance",
+        "households-on-public-assistance-per-1000",
+        "owner-occupied-housing-ratio"
       ],
       "tagIds": [],
       "r2Path": "blog/households-on-public-assistance-per-1000-prefecture-gap/article.md"
@@ -7469,10 +7812,10 @@
     },
     {
       "slug": "ict-digital-divide-composite-analysis",
-      "title": "交通費型と通信費型──都市と地方で「デジタル格差」の中身が全く異なる",
+      "title": "交通・通信費とICT指標で見る都市と地方の差",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "average-broadcast-media-consumption-time-employed-man",
         "mobile-phone-contract-count-per-1000",
@@ -7527,10 +7870,10 @@
     },
     {
       "slug": "inbound-overnight-guests-prefecture",
-      "title": "訪日宿泊は東京 vs 島根で700倍｜なぜ回復は一極集中したのか",
+      "title": "訪日宿泊は東京と島根で700倍｜回復はどこに集中したのか",
       "status": "published",
       "publishedAt": "2026-05-29",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "room-utilization-rate",
         "total-overnight-guests",
@@ -7909,22 +8252,23 @@
     },
     {
       "slug": "infant-deaths-prefecture-gap",
-      "title": "乳児死亡数は東京と高知で33.75倍の差",
+      "title": "乳児死亡数は東京が最多、人数で見るときの注意",
       "status": "published",
       "publishedAt": "2026-12-07",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
-        "infant-deaths"
+        "infant-deaths",
+        "infant-mortality-rate-per-1000-births"
       ],
       "tagIds": [],
       "r2Path": "blog/infant-deaths-prefecture-gap/article.md"
     },
     {
       "slug": "inflation-rate-prefecture-gap",
-      "title": "同じ2024年なのに奈良と福井でインフレの痛み方が違う｜光熱費は愛媛が広島の10倍上がった真因",
+      "title": "2025年の物価上昇は佐賀が最も高く、島根が最も低い｜費目で順位が入れ替わる",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "cpi-change-rate-food",
         "cpi-change-rate-housing",
@@ -7960,11 +8304,12 @@
     },
     {
       "slug": "information-communication-coefficient-ranking",
-      "title": "通信費の家計負担、なぜ地方が重い",
+      "title": "通信費の家計負担が重いのはどの県か",
       "status": "published",
       "publishedAt": "2026-09-05",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
+        "engel-coefficient",
         "information-communication-coefficient",
         "information-communication-expenditure"
       ],
@@ -8427,7 +8772,7 @@
       "title": "中学校生徒数、1位と47位は約22倍の差？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "elementary-school-children-count",
         "junior-high-school-students-count"
@@ -8661,10 +9006,10 @@
     },
     {
       "slug": "kei-car-density-prefecture-gap",
-      "title": "軽自動車が一番多い県は愛知220万台｜地方じゃない意外",
+      "title": "軽自動車税の対象台数は愛知が最多220万台｜原付なども含む値",
       "status": "published",
       "publishedAt": "2026-05-31",
-      "updatedAt": "2026-06-21",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "kei-car-count"
       ],
@@ -8691,10 +9036,10 @@
     },
     {
       "slug": "ketchup-consumption-expenditure-prefecture-gap",
-      "title": "ケチャップ支出、岐阜は秋田の約2倍？",
+      "title": "ケチャップ支出の首位は宮城、岩手との差は？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "ketchup-consumption-expenditure"
       ],
@@ -8795,8 +9140,9 @@
       "title": "昆布の産地・北海道が消費44位の逆説",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-11-14",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
+        "fishery-species-catch-kelp",
         "konbu-consumption-expenditure",
         "konbu-consumption-quantity",
         "konbu-tsukudani-consumption-quantity"
@@ -8833,7 +9179,7 @@
       "title": "こんにゃく消費、山形は沖縄の2.75倍｜生産地の群馬が下位5に沈む",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "konnyaku-consumption-expenditure"
       ],
@@ -9085,7 +9431,7 @@
       "title": "レタス消費量が多い県はどこ？最大は最小の約2倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "lettuce-consumption-quantity"
       ],
@@ -9174,10 +9520,10 @@
     },
     {
       "slug": "lipstick-consumption-expenditure-prefecture-gap",
-      "title": "口紅への支出が最も多い県はなぜ愛知なのか？",
+      "title": "口紅の支出は広島が1位、三重の3.9倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "lipstick-consumption-expenditure"
       ],
@@ -9226,7 +9572,7 @@
     },
     {
       "slug": "local-allocation-tax-prefecture-vs-cultivated-area",
-      "title": "地方交付税と耕地面積、なぜ同じ順になる?",
+      "title": "地方交付税と耕地面積は連動している?",
       "status": "published",
       "publishedAt": "2026-08-30",
       "updatedAt": null,
@@ -9294,10 +9640,10 @@
     },
     {
       "slug": "local-debt-current-ratio-prefecture-gap",
-      "title": "地方債1位は静岡208%・東京41%、なぜ板挟みの県が借金漬けか",
+      "title": "地方債残高の割合は静岡208%・東京41%｜県の歳出に対する借金の大きさ",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-06-13",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "local-debt-current-ratio"
       ],
@@ -9305,8 +9651,7 @@
         "tag:local-government-finance",
         "tag:local-government-bonds",
         "tag:t-735120cb7ebb",
-        "tag:t-2472b61a93a3",
-        "tag:t-30cbf4ae7b71"
+        "tag:t-2472b61a93a3"
       ],
       "r2Path": "blog/local-debt-current-ratio-prefecture-gap/article.md"
     },
@@ -9334,7 +9679,7 @@
       "title": "地方債残高は歳出の何倍か",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "future-burden-ratio",
         "local-debt-current",
@@ -9413,8 +9758,9 @@
       "title": "地方税だけで回る県、回らない県",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
+        "local-allocation-tax-prefecture",
         "local-allocation-tax-ratio-pref-finance",
         "local-tax-ratio-pref-finance",
         "national-treasury-disbursement-ratio-pref-finance",
@@ -9428,6 +9774,26 @@
         "tag:revenue-composition"
       ],
       "r2Path": "blog/local-tax-revenue-gap/article.md"
+    },
+    {
+      "slug": "lodging-growth-young-people-migration",
+      "title": "宿泊客が増えた県で、若い人は残るようになったのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "net-migration-aged-20s",
+        "total-overnight-guests",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:tourism",
+        "tag:accommodation",
+        "tag:youth-outmigration",
+        "tag:population-migration",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/lodging-growth-young-people-migration/article.md"
     },
     {
       "slug": "long-commute-telework-potential",
@@ -9454,7 +9820,7 @@
       "title": "れんこん首位は茨城でなく石川",
       "status": "published",
       "publishedAt": "2026-09-05",
-      "updatedAt": "2026-09-05",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "green-beans-consumption-expenditure",
         "green-beans-consumption-quantity",
@@ -9496,10 +9862,10 @@
       "title": "物価が安い県は暮らしが楽なのか",
       "status": "published",
       "publishedAt": "2026-07-16",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "consumer-price-difference-index-overall",
-        "real-disposable-income"
+        "disposable-income-worker-households"
       ],
       "tagIds": [
         "tag:prices",
@@ -9531,7 +9897,7 @@
     },
     {
       "slug": "main-road-paving-rate-prefecture-gap",
-      "title": "主要道路舗装率100％の県が4つもあるのはなぜか",
+      "title": "主要道路舗装率100％は4県、最下位は岩手の92.1％",
       "status": "published",
       "publishedAt": "2026-09-02",
       "updatedAt": null,
@@ -9603,7 +9969,7 @@
       "title": "製造業の王者は愛知59.3兆円、1人当たりは大分が首位",
       "status": "published",
       "publishedAt": "2026-03-03",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "manufacturing-employees",
         "manufacturing-shipment-amount",
@@ -9646,10 +10012,10 @@
     },
     {
       "slug": "manufacturing-industry-added-value-prefecture-gap",
-      "title": "製造業付加価値額は愛知が沖縄の94倍",
+      "title": "製造業付加価値額は愛知が沖縄の106倍",
       "status": "published",
       "publishedAt": "2026-09-01",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "manufacturing-industry-added-value"
       ],
@@ -9719,7 +10085,7 @@
       "title": "出荷額が多い県ほど工場の敷地も広い?",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "manufacturing-establishment-site-area",
         "manufacturing-shipment-amount"
@@ -9865,10 +10231,10 @@
     },
     {
       "slug": "marriages-prefecture-gap",
-      "title": "婚姻件数が多い県はどこ、最大と最小で39.65倍",
+      "title": "婚姻件数が多い県はどこ、最大と最小で約44倍",
       "status": "published",
       "publishedAt": "2026-12-07",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "marriages"
       ],
@@ -9991,10 +10357,10 @@
     },
     {
       "slug": "mens-clothing-consumption-expenditure-prefecture-gap",
-      "title": "男子用洋服の支出、愛知県は島根県の何倍か",
+      "title": "男性の洋服代は千葉が1位、沖縄の2.6倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "mens-clothing-consumption-expenditure"
       ],
@@ -10042,7 +10408,7 @@
       "title": "中2男子の身長、秋田と高知で3.9cm差",
       "status": "published",
       "publishedAt": "2026-03-29",
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "average-height-middle-school-second-grade-male"
       ],
@@ -10150,7 +10516,7 @@
     },
     {
       "slug": "minimum-wage-1000yen-breakthrough",
-      "title": "人手不足の県ほど最低賃金が高い？崩れる需給の常識──全県1000円突破",
+      "title": "人手不足の県ほど最低賃金が高いとは言えない──全県1000円突破",
       "status": "published",
       "publishedAt": "2026-03-29",
       "updatedAt": "2026-05-28",
@@ -10168,10 +10534,10 @@
     },
     {
       "slug": "minimum-wage-1000yen-prefecture",
-      "title": "最低賃金1000円超えは47都道府県中わずか16県｜東京1163円vs秋田951円、なぜ31県は届かないのか",
+      "title": "最低賃金2024年度は1000円超えが16県｜東京1163円と秋田951円、2025年度に全県が超えた",
       "status": "published",
       "publishedAt": "2026-05-29",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "active-job-opening-ratio",
         "minimum-wage-by-region"
@@ -10204,10 +10570,10 @@
     },
     {
       "slug": "minimum-wage-increase-rate-prefecture-gap",
-      "title": "最低賃金はなぜ東京1163円・秋田951円?｜上昇率は地方が逆転する14年",
+      "title": "最低賃金の上昇率1位は徳島｜東京を率で上回る県はどう上がったか",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-06-23",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "minimum-wage-by-region"
       ],
@@ -10219,6 +10585,24 @@
         "tag:t-c95c0411f5ea"
       ],
       "r2Path": "blog/minimum-wage-increase-rate-prefecture-gap/article.md"
+    },
+    {
+      "slug": "minimum-wage-raise-employment-change",
+      "title": "最低賃金を大きく上げた県で、雇用は減ったのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "employment-insurance-insured-count",
+        "minimum-wage-by-region"
+      ],
+      "tagIds": [
+        "tag:minimum-wage",
+        "tag:wages",
+        "tag:employment",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/minimum-wage-raise-employment-change/article.md"
     },
     {
       "slug": "miscellaneous-group-consumption-expenditure-prefecture-gap",
@@ -10234,7 +10618,7 @@
     },
     {
       "slug": "miscellaneous-school-students-prefecture-gap",
-      "title": "各種学校の生徒数、東京都が716倍の格差",
+      "title": "各種学校の生徒数は東京と宮崎で716倍",
       "status": "published",
       "publishedAt": "2026-09-02",
       "updatedAt": null,
@@ -10780,7 +11164,7 @@
     },
     {
       "slug": "national-pension-full-exemption-rate-prefecture-gap",
-      "title": "年金保険料の免除率、沖縄はなぜ突出?",
+      "title": "2006年度の年金保険料全額免除、沖縄41%と神奈川19%",
       "status": "published",
       "publishedAt": "2026-09-01",
       "updatedAt": null,
@@ -10792,7 +11176,7 @@
     },
     {
       "slug": "national-pension-payment-rate-prefecture-gap",
-      "title": "国民年金の納付率、島根と大阪でなぜ17ポイント違うのか",
+      "title": "国民年金の納付率は島根86.8%と大阪69.2%で17.6ポイント差",
       "status": "published",
       "publishedAt": "2026-08-30",
       "updatedAt": null,
@@ -10839,10 +11223,10 @@
     },
     {
       "slug": "natto-child-weight-correlation",
-      "title": "納豆消費と子供の体重、なぜ相関する県が同じ?",
+      "title": "納豆をよく買う県は小学生の体重が重い？相関0.58を確かめる",
       "status": "published",
       "publishedAt": "2026-07-12",
-      "updatedAt": "2026-07-12",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "average-weight-primary-school-fifth-grade-male",
         "natto-consumption-expenditure"
@@ -10897,7 +11281,7 @@
       "title": "納豆消費、水戸は首位ではなかった",
       "status": "published",
       "publishedAt": "2026-07-19",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "gyoza-frozen-consumption-expenditure",
         "natto-consumption-expenditure"
@@ -10916,7 +11300,7 @@
       "title": "自然増減率1位でも人口は減っている",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "natural-increase-rate"
       ],
@@ -11122,7 +11506,7 @@
       "title": "うどんの香川と中華そばの山形、麺類の好みは重なる?",
       "status": "published",
       "publishedAt": "2026-05-06",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "fresh-udon-soba-consumption-quantity",
         "ramen-dining-consumption-expenditure",
@@ -11133,10 +11517,10 @@
     },
     {
       "slug": "notebooks-paper-consumption-expenditure-prefecture-gap",
-      "title": "ノート・紙製品への支出が最も多い県は？",
+      "title": "ノート・紙製品への支出が最も多いのは山形県",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "notebooks-paper-consumption-expenditure"
       ],
@@ -11148,7 +11532,7 @@
       "title": "原発の「0か所」は施設なし？33基と15発電所の違い",
       "status": "published",
       "publishedAt": "2026-09-01",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [],
       "tagIds": [
         "tag:energy"
@@ -11266,6 +11650,43 @@
       ],
       "tagIds": [],
       "r2Path": "blog/nursing-home-capacity-per-1000-65plus-vs-long-term-care/article.md"
+    },
+    {
+      "slug": "nursing-home-capacity-population-75-growth",
+      "title": "特養の定員は75歳以上の増加に追いついたのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "population-aged-75-plus",
+        "special-nursing-home-capacity"
+      ],
+      "tagIds": [
+        "tag:long-term-care",
+        "tag:welfare",
+        "tag:aging-population",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ],
+      "r2Path": "blog/nursing-home-capacity-population-75-growth/article.md"
+    },
+    {
+      "slug": "obstetric-facility-decline-births",
+      "title": "産婦人科の分娩が無くなった地域で、出産はどうなったのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "births"
+      ],
+      "tagIds": [
+        "tag:t-7e3781ea90e9",
+        "tag:declining-birthrate",
+        "tag:t-c1f21f14d967",
+        "tag:t-3f3d2137a155",
+        "tag:regional-disparity"
+      ],
+      "r2Path": "blog/obstetric-facility-decline-births/article.md"
     },
     {
       "slug": "occupation-income-gap-pilot-vs-careworker",
@@ -11559,8 +11980,9 @@
       "title": "他のパン消費、埼玉県が首位に立った2025年をどう読むか",
       "status": "published",
       "publishedAt": "2026-06-21",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
+        "bread-group-consumption-quantity",
         "other-bread-consumption-quantity",
         "pasta-consumption-quantity",
         "wheat-flour-consumption-quantity"
@@ -11600,10 +12022,10 @@
     },
     {
       "slug": "other-fresh-fish-consumption-quantity-prefecture-gap",
-      "title": "他の鮮魚の消費量、1位と最下位は何倍違う？",
+      "title": "他の鮮魚の消費量、長崎と静岡で4.3倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "other-fresh-fish-consumption-quantity"
       ],
@@ -11612,10 +12034,10 @@
     },
     {
       "slug": "other-fresh-fruit-consumption-quantity-prefecture-gap",
-      "title": "他の果物消費量は最大で何倍の差があるのか？",
+      "title": "「他の果物」は東京が1位、大分と3.0倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "other-fresh-fruit-consumption-quantity"
       ],
@@ -11639,7 +12061,7 @@
       "title": "他の和生菓子への支出が最も多い県はどこ？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "other-japanese-sweets-consumption-expenditure"
       ],
@@ -11708,10 +12130,10 @@
     },
     {
       "slug": "other-processed-meat-consumption-expenditure-prefecture-gap",
-      "title": "他の加工肉の支出、沖縄と奈良で何倍違う？",
+      "title": "他の加工肉の支出、1位の沖縄と47位の高知で2.9倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "other-processed-meat-consumption-expenditure"
       ],
@@ -11732,10 +12154,10 @@
     },
     {
       "slug": "other-stationery-consumption-expenditure-prefecture-gap",
-      "title": "他の文房具への支出が最も多い県はどこでしょうか？",
+      "title": "「他の文房具」は山口が1位、兵庫の4.8倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "other-stationery-consumption-expenditure"
       ],
@@ -11756,10 +12178,10 @@
     },
     {
       "slug": "other-vegetable-pickles-consumption-expenditure-prefecture",
-      "title": "京都府の漬物支出は最少の高知県の何倍？",
+      "title": "「他の野菜の漬物」への支出、千葉は高知の3.4倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "other-vegetable-pickles-consumption-expenditure"
       ],
@@ -11815,7 +12237,7 @@
       "title": "宿泊者数の激変15年史",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [
         "total-overnight-guests",
         "total-overnight-guests-foreign"
@@ -11917,10 +12339,10 @@
     },
     {
       "slug": "pachinko-shop-density-per-10k-vs-dependent-population-index",
-      "title": "パチンコ店密度と従属人口指数、なぜ連動する?",
+      "title": "パチンコ店密度と従属人口指数の相関は0.74",
       "status": "published",
       "publishedAt": "2026-08-30",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "dependent-population-index",
         "pachinko-shop-density-per-10k"
@@ -11942,6 +12364,19 @@
       "r2Path": "blog/pachinko-shop-density-per-10k-vs-high-school-education-cost/article.md"
     },
     {
+      "slug": "pachinko-shop-density-per-10k-vs-high-school-students-per",
+      "title": "パチンコ店が多い県は高校の教員1人当たりの生徒が少ないのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "high-school-students-per-teacher",
+        "pachinko-shop-density-per-10k"
+      ],
+      "tagIds": [],
+      "r2Path": "blog/pachinko-shop-density-per-10k-vs-high-school-students-per/article.md"
+    },
+    {
       "slug": "paper-diapers-consumption-expenditure-prefecture-gap",
       "title": "紙おむつ支出の6倍差は実態か、調査のぶれか",
       "status": "published",
@@ -11958,13 +12393,14 @@
       "title": "自然豊かな滋賀に国立公園はゼロ──3指標で変わる47都道府県の「緑」の本当の姿",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-06-21",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "block-park-count-per-100km2",
         "national-park-area",
         "nature-park-area-ratio",
         "neighborhood-park-count-per-100km2",
-        "urban-park-count-per-100km2"
+        "urban-park-count-per-100km2",
+        "urban-parks-area"
       ],
       "tagIds": [
         "tag:parks",
@@ -12025,10 +12461,10 @@
     },
     {
       "slug": "paved-road-total-length",
-      "title": "舗装道路が最長の北海道は沖縄の8.4倍｜なぜ広い岩手より工業県・愛知が長い (2023)",
+      "title": "舗装道路が最長の北海道は沖縄の8.4倍｜2位は面積27位の愛知 (2023)",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-06-07",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "paved-road-total-length"
       ],
@@ -12055,10 +12491,10 @@
     },
     {
       "slug": "peach-consumption-expenditure-prefecture-gap",
-      "title": "桃への支出、福島県は岡山県の約何倍か",
+      "title": "桃への支出、福島は2位の山梨の何倍？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "peach-consumption-expenditure"
       ],
@@ -12083,7 +12519,7 @@
       "title": "もも購入額は福島だけ平均の5.7倍｜山梨にも2倍超の差",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "peach-consumption-expenditure"
       ],
@@ -12101,7 +12537,7 @@
       "title": "梨消費支出額、鳥取県はなぜ首位なのか",
       "status": "published",
       "publishedAt": "2026-09-02",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "pear-consumption-expenditure"
       ],
@@ -12147,14 +12583,17 @@
     },
     {
       "slug": "per-capita-fixed-asset-tax-pref-municipal-prefecture-gap",
-      "title": "固定資産税、東京都はなぜ突出して高いのか",
+      "title": "固定資産税、東京都は1人当たりで長崎・奈良の2.2倍",
       "status": "published",
       "publishedAt": "2026-09-02",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "per-capita-fixed-asset-tax-pref-municipal"
       ],
-      "tagIds": [],
+      "tagIds": [
+        "tag:local-taxes",
+        "tag:local-government-finance"
+      ],
       "r2Path": "blog/per-capita-fixed-asset-tax-pref-municipal-prefecture-gap/article.md"
     },
     {
@@ -12254,10 +12693,10 @@
     },
     {
       "slug": "persimmon-consumption-expenditure-prefecture-gap",
-      "title": "柿への支出、奈良は群馬の約5倍も多い？",
+      "title": "柿への支出、岐阜は山口の4.9倍も多い？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "persimmon-consumption-expenditure"
       ],
@@ -12366,10 +12805,10 @@
     },
     {
       "slug": "pharmacy-count-prefecture-ranking",
-      "title": "沖縄はかつて薬局密度の全国最高だった──医薬分業で他県に追い抜かれた逆転の構造",
+      "title": "沖縄の薬局密度は全国1位から47位へ",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "pharmacy-count-per-100k"
       ],
@@ -12425,6 +12864,26 @@
       "r2Path": "blog/physical-therapist-income-prefecture-gap/article.md"
     },
     {
+      "slug": "physicians-per-capita-life-expectancy-municipalities",
+      "title": "医者が多い町の人は長生きなのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "life-expectancy-at-birth-male",
+        "physicians-in-medical-facilities",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-ac2c087a473b",
+        "tag:t-85c48c1e2c3c",
+        "tag:medical-care",
+        "tag:t-0f04bb93e80e",
+        "tag:t-c66f8ee1a95e"
+      ],
+      "r2Path": "blog/physicians-per-capita-life-expectancy-municipalities/article.md"
+    },
+    {
       "slug": "piano-ownership-prefecture-gap",
       "title": "山梨が全国トップのピアノ保有数｜なぜ大都市が沈み内陸県が強い? (2014年度)",
       "status": "published",
@@ -12456,10 +12915,10 @@
     },
     {
       "slug": "pickled-plum-consumption-expenditure-prefecture-gap",
-      "title": "梅干し消費額、なぜ紀州より青森が僅差なのか",
+      "title": "梅干しの支出は本場の和歌山が1位、47位は静岡",
       "status": "published",
       "publishedAt": "2026-09-02",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "pickled-plum-consumption-expenditure"
       ],
@@ -12468,10 +12927,10 @@
     },
     {
       "slug": "pickled-plum-consumption-quantity-prefecture-gap",
-      "title": "梅干し消費量はなぜ和歌山県が圧倒的か",
+      "title": "梅干し消費量1位は北海道、産地の和歌山はなぜ3位か",
       "status": "published",
       "publishedAt": "2026-08-31",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "pickled-plum-consumption-quantity"
       ],
@@ -12516,10 +12975,10 @@
     },
     {
       "slug": "pneumonia-death-rate-prefecture-gap",
-      "title": "肺炎の死亡者数、青森県と沖縄県で約2.9倍の差はなぜ？",
+      "title": "人口当たりの肺炎死亡は山口と沖縄で2.7倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "pneumonia-death-rate"
       ],
@@ -12528,7 +12987,7 @@
     },
     {
       "slug": "pocket-money-group-consumption-expenditure-prefecture-gap",
-      "title": "こづかい(使途不明)の支出、上位と下位で何が違う？",
+      "title": "こづかい(使途不明)の支出は、静岡県と福井県で約3.5倍の差",
       "status": "published",
       "publishedAt": "2026-11-04",
       "updatedAt": null,
@@ -12553,10 +13012,10 @@
     },
     {
       "slug": "police-officer-density-vs-crime-gap",
-      "title": "なぜ警察官が手薄な埼玉ほど犯罪が多い｜守りと犯罪のズレ",
+      "title": "警察官の多い県で犯罪が多いとは限らない｜密度と犯罪率はほぼ無関係",
       "status": "published",
       "publishedAt": "2026-05-29",
-      "updatedAt": "2026-05-30",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "penal-code-offenses-recognized-per-1000",
         "per-capita-police-expenditure-pref-municipal",
@@ -12603,6 +13062,25 @@
       "r2Path": null
     },
     {
+      "slug": "population-decline-food-store-closures",
+      "title": "人口が減る町ほど食料品の店は減ったのか｜1人当たりの店の数も比べる",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "food-store-count",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-decline",
+        "tag:retail",
+        "tag:commerce",
+        "tag:t-0f04bb93e80e",
+        "tag:t-6f414497615e"
+      ],
+      "r2Path": "blog/population-decline-food-store-closures/article.md"
+    },
+    {
       "slug": "population-decline-land-price-divergence",
       "title": "人口増の東京にも減少地点？",
       "status": "published",
@@ -12627,6 +13105,26 @@
       "rankingKeys": [],
       "tagIds": [],
       "r2Path": null
+    },
+    {
+      "slug": "population-decline-road-bridge-spending",
+      "title": "人口が減る町ほど、道路や橋の負担は重いのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "projected-population-2050-city",
+        "road-bridge-expense-municipal",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-decline",
+        "tag:roads",
+        "tag:infrastructure",
+        "tag:local-government-finance",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/population-decline-road-bridge-spending/article.md"
     },
     {
       "slug": "population-density-land-use-structure",
@@ -12673,22 +13171,21 @@
     },
     {
       "slug": "population-migration-tokyo-concentration",
-      "title": "人口を集める首都圏3県が昼間人口では最下位──通勤帝国が作り出す二重構造",
+      "title": "人口を集める首都圏3県は昼夜間人口比率で下位──埼玉は47位の89.6%",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [
         "day-time-population-ratio",
         "moving-in-excess-rate",
-        "population-growth-rate",
+        "natural-increase-rate",
         "social-increase-rate"
       ],
       "tagIds": [
         "tag:population-migration",
         "tag:tokyo-concentration",
         "tag:net-migration",
-        "tag:regional-revitalization",
-        "tag:youth-outmigration"
+        "tag:regional-revitalization"
       ],
       "r2Path": "blog/population-migration-tokyo-concentration/article.md"
     },
@@ -12733,8 +13230,28 @@
       "r2Path": "blog/pork-consumption-quantity/article.md"
     },
     {
+      "slug": "port-cargo-manufacturing-shipment-coastal",
+      "title": "港の貨物が多い県は製造品の出荷も多いのか｜人口の影響を分ける",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "manufacturing-shipment-amount",
+        "port-cargo-total",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:t-7055152b9ab6",
+        "tag:manufacturing",
+        "tag:t-feb1cdb82b9b",
+        "tag:logistics",
+        "tag:t-0a0d805c8717"
+      ],
+      "r2Path": "blog/port-cargo-manufacturing-shipment-coastal/article.md"
+    },
+    {
       "slug": "post-office-last-window",
-      "title": "郵便局もデジタルも届かない地域がある──二重インフラ不足が浮かび上がる構造",
+      "title": "郵便局の密度は東京と北海道で16倍──都道府県の差を地図で見る",
       "status": "published",
       "publishedAt": "2026-03-06",
       "updatedAt": "2026-05-28",
@@ -12822,7 +13339,7 @@
       "title": "県の借金は働く世代1人当たりいくら？｜秋田255万円・東京41万円、返す負担の順位は別",
       "status": "published",
       "publishedAt": "2026-04-27",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "future-burden-ratio",
         "local-debt-current",
@@ -12836,10 +13353,10 @@
     },
     {
       "slug": "prefectural-height-male-female-gap",
-      "title": "なぜ東北の子は背が高い?──小5身長は青森141.4cm vs 愛媛138.5cm、半世紀続く東西差",
+      "title": "東北の子は背が高い?──小5身長は青森141.4cm、愛媛138.5cm",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-06-23",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "average-height-middle-school-second-grade-female",
         "average-height-middle-school-second-grade-male",
@@ -12874,6 +13391,24 @@
         "tag:t-b0cd240f0903"
       ],
       "r2Path": "blog/prefectural-income-gdp-ranking/article.md"
+    },
+    {
+      "slug": "prefecture-average-temperature-rise",
+      "title": "どの県の気温が上がったのか｜40年の10年平均で比べる",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "annual-precipitation",
+        "average-temperature"
+      ],
+      "tagIds": [
+        "tag:temperature",
+        "tag:climate",
+        "tag:t-0a0d805c8717",
+        "tag:t-6f414497615e"
+      ],
+      "r2Path": "blog/prefecture-average-temperature-rise/article.md"
     },
     {
       "slug": "prefecture-designated-cultural-property-count-prefecture-gap",
@@ -12959,13 +13494,14 @@
     },
     {
       "slug": "price-index-high-low-prefecture",
-      "title": "物価格差の真因は食費ではなく家賃",
+      "title": "物価の指数の開きは住居が最大、総合は食料と住居が動かす",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-06-07",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
+        "consumer-price-difference-index-housing",
         "consumer-price-difference-index-overall",
-        "per-capita-kenmin-shotoku-h23"
+        "per-capita-kenmin-shotoku-h27"
       ],
       "tagIds": [
         "tag:prices",
@@ -12977,10 +13513,10 @@
     },
     {
       "slug": "professor-income-prefecture-gap",
-      "title": "大学教授の年収は県で426万円違う｜東京1225万vs宮崎799万、なぜ?",
+      "title": "大学教授の年収は県で約1.5倍の差｜東京1,225万円、宮崎799万円",
       "status": "published",
       "publishedAt": "2026-05-31",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "university-professor-annual-income"
       ],
@@ -12995,10 +13531,10 @@
     },
     {
       "slug": "psychiatric-bed-count-vs-elementary-school-count",
-      "title": "精神病床数と小学校数はなぜ似るのか",
+      "title": "精神病床数と小学校数が似るのは人口の多さが大きい",
       "status": "published",
       "publishedAt": "2026-08-11",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "elementary-school-count",
         "psychiatric-bed-count"
@@ -13026,7 +13562,7 @@
     },
     {
       "slug": "psychiatric-bed-count-vs-standard-fiscal-demand-municipality",
-      "title": "精神病床数はなぜ財政規模と連動するのか",
+      "title": "精神病床数の多い県は市町村の基準財政需要額も大きい？",
       "status": "published",
       "publishedAt": "2026-08-20",
       "updatedAt": null,
@@ -13066,7 +13602,7 @@
       "title": "精神科病院が最も多い県はどこでしょうか？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "psychiatric-hospital-count"
       ],
@@ -13086,11 +13622,30 @@
       "r2Path": "blog/public-assistance-education-beneficiaries-prefecture-gap/article.md"
     },
     {
+      "slug": "public-assistance-share-city-finance",
+      "title": "生活保護費の割合が高い市の財政は弱いのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "fiscal-strength-index",
+        "total-expenditure-municipal"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:fiscal-capacity-index",
+        "tag:social-security",
+        "tag:welfare",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/public-assistance-share-city-finance/article.md"
+    },
+    {
       "slug": "public-bath-consumption-expenditure-prefecture-gap",
       "title": "温泉・銭湯への支出が最も多い県はどこ？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "public-bath-consumption-expenditure"
       ],
@@ -13154,19 +13709,19 @@
     },
     {
       "slug": "public-phone-count-gap",
-      "title": "公衆電話 台数最多の東京が人口あたりでは下位｜密度で順位は逆転する (2024)",
+      "title": "公衆電話 台数最多の東京が人口あたりでは30位｜高知が密度1位 (2024)",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-06-14",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [
+        "japanese-population",
         "public-phone-count"
       ],
       "tagIds": [
         "tag:t-435f9d280962",
         "tag:t-03209e3a8a96",
         "tag:t-9bdb41d2ecb1",
-        "tag:t-3dfcbdc38d3e",
-        "tag:t-79ed467ae71d"
+        "tag:t-3dfcbdc38d3e"
       ],
       "r2Path": "blog/public-phone-count-gap/article.md"
     },
@@ -13258,12 +13813,16 @@
     },
     {
       "slug": "purchasing-power-adjusted",
-      "title": "物価補正で逆転する県の豊かさ",
+      "title": "物価で割っても県民所得の1位は東京、神奈川は15位に",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [
+        "consumer-price-difference-index-education",
+        "consumer-price-difference-index-food",
+        "consumer-price-difference-index-housing",
         "consumer-price-difference-index-overall",
+        "consumer-price-difference-index-utilities",
         "per-capita-prefectural-income-h27"
       ],
       "tagIds": [
@@ -13288,10 +13847,10 @@
     },
     {
       "slug": "railway-station-count-prefecture-gap",
-      "title": "鉄道駅の数はなぜ北海道が上位に入るのか",
+      "title": "鉄道駅の記録数は東京892件、人口当たりは高知が最多",
       "status": "published",
       "publishedAt": "2026-08-30",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "railway-station-count"
       ],
@@ -13339,10 +13898,10 @@
     },
     {
       "slug": "real-disposable-income-reversal",
-      "title": "物価補正で東京が首位を落とすのはなぜ",
+      "title": "物価で割り戻すと東京の手取りは何位になるのか",
       "status": "published",
       "publishedAt": "2026-07-20",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "consumer-price-difference-index-overall",
         "disposable-income-after-rent",
@@ -13362,7 +13921,7 @@
     },
     {
       "slug": "real-disposable-income-vs-per-capita-social-welfare",
-      "title": "所得が低い県ほど福祉費が高いのはなぜ?",
+      "title": "所得が低い県ほど社会福祉費は高い？",
       "status": "published",
       "publishedAt": "2026-08-30",
       "updatedAt": null,
@@ -13392,7 +13951,7 @@
       "title": "実質の手取り日本一はどこ?",
       "status": "published",
       "publishedAt": "2026-08-28",
-      "updatedAt": "2026-08-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "real-disposable-income",
         "taxpayer-ratio-per-pref-resident"
@@ -13493,10 +14052,10 @@
     },
     {
       "slug": "regular-cash-salary-male-prefecture-gap",
-      "title": "現金給与は東京と鳥取でなぜ137.5千円違う？",
+      "title": "男性の現金給与は東京と沖縄で1.5倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "regular-cash-salary-male"
       ],
@@ -13657,7 +14216,7 @@
       "title": "米どころ新潟、消費トップに届かず",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-11-14",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "bread-consumption-expenditure",
         "rice-consumption-expenditure",
@@ -13727,7 +14286,7 @@
       "title": "市町村道の舗装率が低い県は？｜岩手59.8%・佐賀96.6%、下位は雪国だけではない",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "average-road-traffic-volume",
         "average-temperature",
@@ -14087,7 +14646,7 @@
       "title": "あなたの県の貯蓄額は全国何位？",
       "status": "published",
       "publishedAt": "2026-03-05",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "avg-savings-rate-worker-households",
         "consumption-expenditure-multi-person-households-per-month",
@@ -14106,7 +14665,7 @@
       "title": "貯蓄率が高い市は貯金も多い？｜5年平均は福井市42.9%、貯蓄額の1位は東京都区部2,702万円",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "avg-savings-rate-worker-households",
         "disposable-income-worker-households",
@@ -14122,10 +14681,10 @@
     },
     {
       "slug": "savory-bread-consumption-expenditure-prefecture-gap",
-      "title": "調理パンの支出、1位と最下位で何倍の差？",
+      "title": "調理パンの支出は東京が1位、鹿児島の2.5倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "savory-bread-consumption-expenditure"
       ],
@@ -14198,7 +14757,7 @@
       "title": "不登校、宮城と福井で1.7倍の差",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000",
         "junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000",
@@ -14279,10 +14838,10 @@
     },
     {
       "slug": "self-financing-ratio-prefecture-gap",
-      "title": "自主財源が最多なのは東京89%・最下位高知26%｜なぜ37県が歳入の半分を国に頼る? (2022)",
+      "title": "自主財源の割合は東京89%・高知26%｜34県は50%に届かない (2022)",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-06-23",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "local-allocation-tax-prefecture",
         "local-debt-current",
@@ -14363,7 +14922,7 @@
     },
     {
       "slug": "sewage-treatment-coverage-rate-prefecture-gap",
-      "title": "汚水処理人口普及率はなぜ徳島が最下位か",
+      "title": "汚水処理人口普及率は徳島が68.5％で最下位",
       "status": "published",
       "publishedAt": "2026-08-31",
       "updatedAt": null,
@@ -14375,15 +14934,19 @@
     },
     {
       "slug": "sewage-treatment-coverage-rate-vs-flush-toilet-population",
-      "title": "汚水処理人口普及率はなぜ水洗化率と一致しないのか",
+      "title": "水洗トイレの普及率は全国96.5%、汚水処理の普及率との違い",
       "status": "published",
       "publishedAt": "2026-08-31",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "flush-toilet-population-ratio",
         "sewage-treatment-coverage-rate"
       ],
-      "tagIds": [],
+      "tagIds": [
+        "tag:sewerage",
+        "tag:flush-toilet-coverage-rate",
+        "tag:combined-treatment-septic-tank"
+      ],
       "r2Path": "blog/sewage-treatment-coverage-rate-vs-flush-toilet-population/article.md"
     },
     {
@@ -14401,14 +14964,17 @@
     },
     {
       "slug": "sewerage-coverage-rate-prefecture-gap",
-      "title": "下水道普及率、なぜ東京と徳島で差が開くのか",
+      "title": "下水道普及率、東京99.7%と徳島19.5%の差",
       "status": "published",
       "publishedAt": "2026-09-02",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "sewerage-coverage-rate"
       ],
-      "tagIds": [],
+      "tagIds": [
+        "tag:sewerage",
+        "tag:sewerage-coverage-rate"
+      ],
       "r2Path": "blog/sewerage-coverage-rate-prefecture-gap/article.md"
     },
     {
@@ -14847,10 +15413,10 @@
     },
     {
       "slug": "soba-udon-dining-consumption-expenditure-prefecture-gap",
-      "title": "香川のそば・うどん外食費は沖縄の6倍",
+      "title": "香川のそば・うどん外食費は沖縄の8.1倍",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": "2026-10-08",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "fresh-udon-soba-consumption-quantity",
         "soba-udon-dining-consumption-expenditure"
@@ -15278,8 +15844,9 @@
       "title": "いかをよく食べる県は、漁業大国・北海道ではなく鳥取と富山｜埼玉と3.7倍差 (2025)",
       "status": "published",
       "publishedAt": "2026-06-21",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
+        "fishery-species-catch-japanese-squid",
         "konbu-consumption-quantity",
         "squid-consumption-quantity",
         "tuna-consumption-quantity"
@@ -15410,7 +15977,7 @@
       "title": "自殺率と高齢化の相関",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [
         "ratio-65-plus",
         "suicide-count",
@@ -15608,10 +16175,10 @@
     },
     {
       "slug": "table-salt-consumption-quantity-prefecture-gap",
-      "title": "食塩消費量は県で3.3倍差｜日本海側になぜ集中するのか",
+      "title": "食塩の購入量は新潟が1位、福岡の4.6倍",
       "status": "published",
       "publishedAt": "2026-09-02",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "table-salt-consumption-quantity"
       ],
@@ -15676,10 +16243,10 @@
     },
     {
       "slug": "taxi-fare-consumption-expenditure-prefecture-gap",
-      "title": "タクシー代が最も高いのは奈良県？1位と47位は7倍超",
+      "title": "タクシー代は奈良が1位、福井の7倍超",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "taxi-fare-consumption-expenditure"
       ],
@@ -15770,12 +16337,14 @@
     },
     {
       "slug": "temperature-extremes-map",
-      "title": "最も猛暑日が多い県は沖縄ではなく京都",
+      "title": "最も猛暑日が多いのは沖縄ではなく京都",
       "status": "published",
       "publishedAt": "2026-03-09",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [
-        "average-temperature"
+        "average-temperature",
+        "lowest-temperature",
+        "maximum-temperature"
       ],
       "tagIds": [
         "tag:temperature",
@@ -15855,20 +16424,60 @@
       "r2Path": "blog/theft-offenses-recognized-prefecture-gap/article.md"
     },
     {
+      "slug": "thirties-children-migration-municipalities",
+      "title": "30代が移る町に、子どもも移っているのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "net-migration-aged-0-14",
+        "net-migration-aged-30s",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-migration",
+        "tag:t-c5df6550e8af",
+        "tag:t-c68027a62ade",
+        "tag:t-0f04bb93e80e",
+        "tag:net-migration"
+      ],
+      "r2Path": "blog/thirties-children-migration-municipalities/article.md"
+    },
+    {
+      "slug": "three-generation-households-children-municipalities",
+      "title": "三世代同居の多い町は、子どもも多いのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "total-fertility-rate"
+      ],
+      "tagIds": [
+        "tag:birth-rate",
+        "tag:t-c5df6550e8af",
+        "tag:t-c68027a62ade",
+        "tag:t-db192b8bb5b2",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/three-generation-households-children-municipalities/article.md"
+    },
+    {
       "slug": "tissue-paper-consumption-expenditure-prefecture-gap",
-      "title": "ティッシュ代、東北vs近畿で19年続く差",
+      "title": "ティッシュ代、東北vs近畿で26年続く差",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": "2026-11-14",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "tissue-paper-consumption-expenditure"
       ],
-      "tagIds": [],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf"
+      ],
       "r2Path": "blog/tissue-paper-consumption-expenditure-prefecture-gap/article.md"
     },
     {
       "slug": "tissue-paper-consumption-expenditure-vs-average-weight",
-      "title": "ティッシュ消費が多い県はなぜ体重も重いのか",
+      "title": "ティッシュ消費が多い県は体重も重い？",
       "status": "published",
       "publishedAt": "2026-08-29",
       "updatedAt": null,
@@ -15957,10 +16566,10 @@
     },
     {
       "slug": "toilet-paper-consumption-expenditure-prefecture-gap",
-      "title": "トイレットペーパー、青森と沖縄が突出",
+      "title": "トイレットペーパー代は沖縄が1位、三重の1.4倍",
       "status": "published",
       "publishedAt": "2026-08-31",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "toilet-paper-consumption-expenditure"
       ],
@@ -16026,7 +16635,7 @@
       "title": "東京はトマト・パスタ・チーズの3品目で首位、その中身は同じではない",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "bamboo-shoot-consumption-expenditure",
         "bamboo-shoot-consumption-quantity",
@@ -16042,8 +16651,10 @@
         "oyster-consumption-expenditure",
         "oyster-consumption-quantity",
         "pasta-consumption-expenditure",
+        "per-capita-prefectural-income-h27",
         "persimmon-consumption-expenditure",
         "persimmon-consumption-quantity",
+        "population-density-per-km2-total-area",
         "sake-consumption-expenditure",
         "sake-consumption-quantity",
         "sashimi-platter-consumption-expenditure",
@@ -16052,6 +16663,7 @@
         "shellfish-group-consumption-quantity",
         "tomato-consumption-expenditure",
         "tomato-consumption-quantity",
+        "total-population",
         "tuna-consumption-expenditure",
         "tuna-consumption-quantity",
         "watermelon-consumption-expenditure",
@@ -16110,10 +16722,10 @@
     },
     {
       "slug": "toothbrush-consumption-expenditure-prefecture-gap",
-      "title": "歯ブラシに一番お金を使う県はどこ？",
+      "title": "歯ブラシに一番お金を使うのは山口県",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "toothbrush-consumption-expenditure"
       ],
@@ -16122,11 +16734,12 @@
     },
     {
       "slug": "toothpaste-consumption-expenditure-prefecture-gap",
-      "title": "歯磨きへの支出が最も多い県はどこなのか？",
+      "title": "歯磨きへの支出が最も多いのは山口、沖縄と1.5倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
+        "toothbrush-consumption-expenditure",
         "toothpaste-consumption-expenditure"
       ],
       "tagIds": [],
@@ -16585,7 +17198,7 @@
       "title": "まぐろ消費と医療費、逆相関は因果なのか？｜静岡3,520g vs 大分475g (2025)",
       "status": "published",
       "publishedAt": "2026-07-06",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "national-health-insurance-medical-expense-per-person",
         "tuna-consumption-quantity"
@@ -16643,7 +17256,7 @@
       "title": "まぐろ消費が多い県ほど医療費は低いのか",
       "status": "published",
       "publishedAt": "2026-08-04",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "national-medical-expense-per-person",
         "tuna-consumption-quantity"
@@ -16662,12 +17275,14 @@
       "title": "まぐろ消費量が多い県は男性の割合も高いのか",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "sex-ratio-total",
         "tuna-consumption-quantity"
       ],
-      "tagIds": [],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf"
+      ],
       "r2Path": "blog/tuna-consumption-quantity-vs-sex-ratio-total/article.md"
     },
     {
@@ -16675,7 +17290,7 @@
       "title": "まぐろを食べる県は医療費が安い?",
       "status": "published",
       "publishedAt": "2026-08-28",
-      "updatedAt": "2026-08-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "national-medical-expense-per-person",
         "tuna-consumption-quantity"
@@ -16702,10 +17317,10 @@
     },
     {
       "slug": "tutoring-cost-university-advancement-gap",
-      "title": "塾代は最下位級でも京都の進学率はトップ級",
+      "title": "京都府は塾代の5年平均が30位でも進学率は首位",
       "status": "published",
       "publishedAt": "2026-07-26",
-      "updatedAt": "2026-07-20",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "elementary-tutoring-consumption-expenditure",
         "high-school-advancement-rate",
@@ -16742,10 +17357,10 @@
     },
     {
       "slug": "umbrella-consumption-quantity-prefecture-gap",
-      "title": "傘を最も買う県はどこ？埼玉と秋田の開き",
+      "title": "傘を最も買う県はどこ？1位の広島と47位の青森",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "umbrella-consumption-quantity"
       ],
@@ -16865,7 +17480,7 @@
     },
     {
       "slug": "university-new-graduates-unemployment-rate-prefecture-gap",
-      "title": "大卒の未就職率、沖縄と福井でなぜ6倍違うのか",
+      "title": "大卒の無業者率、沖縄と福井で6倍の差",
       "status": "published",
       "publishedAt": "2026-08-30",
       "updatedAt": null,
@@ -16892,7 +17507,7 @@
       "title": "30代前半の男性、39都道府県で過半数が未婚",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "marriages-per-total-population",
         "total-fertility-rate",
@@ -16942,10 +17557,10 @@
     },
     {
       "slug": "vacant-house-crisis",
-      "title": "なぜ徳島は空き家が5軒に1軒なのか",
+      "title": "徳島は空き家が5軒に1軒、高齢化との相関は0.74",
       "status": "published",
       "publishedAt": "2026-03-04",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "ratio-65-plus",
         "vacant-housing-ratio"
@@ -16985,7 +17600,7 @@
       "title": "空き家率と高齢化はなぜ相関する?",
       "status": "published",
       "publishedAt": "2026-07-09",
-      "updatedAt": "2026-07-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "old-population-index",
         "vacant-housing-rate"
@@ -17004,7 +17619,7 @@
       "title": "空き家1位は徳島、実家は他人事か",
       "status": "published",
       "publishedAt": "2026-11-23",
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-17",
       "rankingKeys": [
         "vacant-housing-rate"
       ],
@@ -17019,10 +17634,10 @@
     },
     {
       "slug": "vacant-housing-rate-vs-dependent-population-index",
-      "title": "空き家が多い県は高齢者も多い?",
+      "title": "空き家が多い県は働く世代以外の割合も高い?",
       "status": "published",
       "publishedAt": "2026-08-30",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "dependent-population-index",
         "vacant-housing-rate"
@@ -17128,10 +17743,10 @@
     },
     {
       "slug": "vacuum-cleaner-consumption-quantity-prefecture-gap",
-      "title": "掃除機の購入数量は埼玉と大阪で約6倍違う",
+      "title": "掃除機の購入数量、埼玉と青森で約6.5倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "vacuum-cleaner-consumption-quantity"
       ],
@@ -17152,10 +17767,10 @@
     },
     {
       "slug": "vinegar-consumption-quantity-prefecture-gap",
-      "title": "酢の消費量は岐阜と石川で何倍違う？",
+      "title": "酢の消費量は鹿児島と滋賀で何倍違う？",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "vinegar-consumption-quantity"
       ],
@@ -17164,14 +17779,18 @@
     },
     {
       "slug": "voluntary-car-insurance-rate-bodily-injury-prefecture-gap",
-      "title": "任意自動車保険はなぜ都市部で高いのか",
+      "title": "任意自動車保険の普及率、大阪82.8%・沖縄55.0%",
       "status": "published",
       "publishedAt": "2026-08-29",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "voluntary-car-insurance-rate-bodily-injury"
       ],
-      "tagIds": [],
+      "tagIds": [
+        "tag:automobiles",
+        "tag:t-31cb06645c5a",
+        "tag:traffic-safety"
+      ],
       "r2Path": "blog/voluntary-car-insurance-rate-bodily-injury-prefecture-gap/article.md"
     },
     {
@@ -17185,6 +17804,25 @@
       ],
       "tagIds": [],
       "r2Path": "blog/volunteer-activity-annual-participation-rate-prefecture-gap/article.md"
+    },
+    {
+      "slug": "volunteer-firefighters-working-age-decline",
+      "title": "働き手が大きく減った県ほど、消防団員も減ったのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "total-population",
+        "volunteer-firefighters"
+      ],
+      "tagIds": [
+        "tag:volunteer-fire-brigades",
+        "tag:fire-services",
+        "tag:population-decline",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ],
+      "r2Path": "blog/volunteer-firefighters-working-age-decline/article.md"
     },
     {
       "slug": "voter-turnout-house-single-prefecture-gap",
@@ -17309,10 +17947,10 @@
     },
     {
       "slug": "washing-machine-consumption-quantity-prefecture-gap",
-      "title": "洗濯機の購入数量、最多と最少で9.8倍の差があるのはなぜ？",
+      "title": "洗濯機の購入数量、岩手と福島で8.1倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "washing-machine-consumption-quantity"
       ],
@@ -17324,9 +17962,10 @@
       "title": "ごみリサイクル率29%の県と12%の県",
       "status": "published",
       "publishedAt": "2026-03-06",
-      "updatedAt": "2026-05-28",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "final-disposal-site-remaining-capacity",
+        "garbage-final-disposal",
         "garbage-landfill-rate",
         "waste-recycling-rate"
       ],
@@ -17476,10 +18115,10 @@
     },
     {
       "slug": "western-food-dining-consumption-expenditure-prefecture-gap",
-      "title": "洋食への支出が最も多い県はどこ？",
+      "title": "洋食への支出は京都が1位、三重の4.3倍",
       "status": "published",
       "publishedAt": "2026-10-28",
-      "updatedAt": null,
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "western-food-dining-consumption-expenditure"
       ],
@@ -17506,10 +18145,10 @@
     },
     {
       "slug": "wheat-flour-consumption-prefecture",
-      "title": "小麦粉の購入量、なぜ長野は福井の4倍超?",
+      "title": "小麦粉の購入量、長野と福井の4倍超の差は毎年続いているのか",
       "status": "published",
       "publishedAt": "2026-05-17",
-      "updatedAt": "2026-11-14",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "wheat-flour-consumption-expenditure",
         "wheat-flour-consumption-quantity"
@@ -17528,7 +18167,7 @@
       "title": "小麦粉を多く買う県は、金額も高いのか｜量と金額がズレる県の正体 (2025年)",
       "status": "published",
       "publishedAt": "2026-06-07",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "wheat-flour-consumption-expenditure",
         "wheat-flour-consumption-quantity"
@@ -17623,7 +18262,7 @@
       "title": "風車304基の北海道がなぜ容量で青森に負けるのか",
       "status": "published",
       "publishedAt": "2026-06-02",
-      "updatedAt": "2026-06-04",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "wind-power-capacity",
         "wind-power-turbine-count"
@@ -17678,10 +18317,10 @@
     },
     {
       "slug": "womens-clothing-expenditure-ranking",
-      "title": "婦人服にお金をかける県は?東京でも大阪でもなく愛知が首位 (2025)",
+      "title": "婦人服にお金をかける県は?愛知が首位、東京は3位 (2025)",
       "status": "published",
       "publishedAt": "2026-07-10",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-12-26",
       "rankingKeys": [
         "mens-clothing-consumption-expenditure",
         "womens-clothing-consumption-expenditure"
@@ -17741,7 +18380,7 @@
     },
     {
       "slug": "workplace-accident-regional-map",
-      "title": "労災が多い県には理由がある",
+      "title": "労災は「多い県」と「重い県」が違う",
       "status": "published",
       "publishedAt": "2026-03-09",
       "updatedAt": "2026-05-28",
@@ -17972,6 +18611,24 @@
       "r2Path": "blog/yokan-expenditure-ranking/article.md"
     },
     {
+      "slug": "young-adults-retention-population-change",
+      "title": "20代が残る町は、その後も人口が減りにくいのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-migration",
+        "tag:youth-outmigration",
+        "tag:population-decline",
+        "tag:t-0f04bb93e80e",
+        "tag:t-c66f8ee1a95e"
+      ],
+      "r2Path": "blog/young-adults-retention-population-change/article.md"
+    },
+    {
       "slug": "young-population-ratio-prefecture-gap",
       "title": "子どもの割合、沖縄と秋田で1.82倍の差",
       "status": "published",
@@ -17982,6 +18639,44 @@
       ],
       "tagIds": [],
       "r2Path": "blog/young-population-ratio-prefecture-gap/article.md"
+    },
+    {
+      "slug": "young-women-outflow-birth-rate-change",
+      "title": "若い女性が出ていく町では、出生率も下がるのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "births",
+        "total-fertility-rate"
+      ],
+      "tagIds": [
+        "tag:birth-rate",
+        "tag:declining-birthrate",
+        "tag:youth-outmigration",
+        "tag:t-6a7ffd13b8ff",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/young-women-outflow-birth-rate-change/article.md"
+    },
+    {
+      "slug": "young-women-outflow-local-jobs-daytime",
+      "title": "若い女性の流出は、地元に仕事が少ないからなのか",
+      "status": "published",
+      "publishedAt": "2026-12-27",
+      "updatedAt": null,
+      "rankingKeys": [
+        "net-migration-aged-20s-female",
+        "population-aged-15-64"
+      ],
+      "tagIds": [
+        "tag:youth-outmigration",
+        "tag:t-6a7ffd13b8ff",
+        "tag:employment",
+        "tag:population-migration",
+        "tag:t-0f04bb93e80e"
+      ],
+      "r2Path": "blog/young-women-outflow-local-jobs-daytime/article.md"
     }
   ]
 }

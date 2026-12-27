@@ -56,12 +56,12 @@ export function GuideReader({ children }: { children: ReactNode }) {
 }
 
 export function GuideLessonLink({ lesson, className, children }: { lesson: number; className: string; children: ReactNode }) {
-  const href = `#lesson-${lesson}`;
   return (
     <a
       className={className}
-      href={href}
+      href={`#lesson-${lesson}`}
       onClick={(event) => {
+        const href = event.currentTarget.hash;
         // 共有した講を閉じてからもう一度選ぶと、hashchange は発火しない。
         if (href !== window.location.hash || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();

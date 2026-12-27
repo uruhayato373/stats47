@@ -1,10 +1,14 @@
 import { ChartPanel } from '@stats47/components';
+import { getReferenceDataSource } from '@stats47/data-configs/data-source';
 
+import { ExternalAnchor } from '@/components/atoms/ExternalAnchor';
 import Link from '@/components/atoms/SiteLink';
 
 import { financeGuideHref } from '@/config/local-finance-guide';
 
 import type { CityFinanceTrendSnapshot } from '@stats47/ranking';
+
+const card = getReferenceDataSource('municipal-settlement-card');
 
 interface Props {
   areaCode: string;
@@ -34,7 +38,7 @@ export function CityFinanceExercise({ areaCode, cityCode, cityName, specialWard,
         <div className="flex flex-wrap gap-x-4 gap-y-1 text-primary">
           <Link href={financeGuideHref(15, areaCode)}>第15講で経常収支比率を学ぶ ›</Link>
           <Link href={financeGuideHref(24, areaCode)}>第24講で決算を読み解く ›</Link>
-          <a href="https://www.soumu.go.jp/iken/zaisei/card.html">総務省の決算カードを開く ›</a>
+          <ExternalAnchor href={card.url}>{card.organization}の決算カードを開く ›</ExternalAnchor>
         </div>
       }
     >

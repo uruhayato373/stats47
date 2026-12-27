@@ -1,5 +1,6 @@
 import { hrefFor } from '@stats47/data-configs/content/href';
 
+import { ExternalAnchor } from '@/components/atoms/ExternalAnchor';
 import Link from '@/components/atoms/SiteLink';
 import { ContentDisclosure, FaqSection } from '@/components/content';
 import { PanelGrid } from '@/components/layout';
@@ -82,7 +83,7 @@ function Lesson({ lesson }: { lesson: (typeof lessons)[number] }) {
           <h4 className="font-medium">出典・参考資料</h4>
           <ul className="space-y-1" data-nav-surface="theme_evidence">
             {sources.map(({ label, url }) => (
-              <li key={label + url}><a className={linkClass} href={url} target="_blank" rel="noopener noreferrer">{label}<span className="sr-only">（新しいタブ）</span></a></li>
+              <li key={label + url}><ExternalAnchor className={linkClass} href={url}>{label}<span className="sr-only">（新しいタブ）</span></ExternalAnchor></li>
             ))}
           </ul>
         </div>

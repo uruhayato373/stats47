@@ -1,8 +1,10 @@
 import { PREFECTURE_COUNT, prefectureNameOf } from '@stats47/area';
 import { ChartPanel } from '@stats47/components';
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { getReferenceDataSource } from '@stats47/data-configs/data-source';
 import { readStatsValues } from '@stats47/stats-r2/readers';
 
+import { ExternalAnchor } from '@/components/atoms/ExternalAnchor';
 import Link from '@/components/atoms/SiteLink';
 import { ValueTable } from '@/components/surface';
 
@@ -11,6 +13,9 @@ import { readCityFinanceTrend } from '@/features/municipalities/server';
 import { financeGuideHref } from '@/config/local-finance-guide';
 
 import { allocationTaxExercise, cityFinanceSummary } from '../lib/finance-exercise';
+
+const ssds = getReferenceDataSource('ssds');
+const card = getReferenceDataSource('municipal-settlement-card');
 
 const linkClass = 'text-primary underline-offset-4 hover:underline';
 const number = (value: number, digits = 0) => value.toLocaleString('ja-JP', { maximumFractionDigits: digits });
@@ -35,7 +40,7 @@ export async function AllocationTaxExercise({ areaCode }: { areaCode: string }) 
       className="scroll-mt-16"
       title={`${name}の地方交付税を3通りで比べる`}
       description={`${data.year}年度の都道府県の会計。市区町村が受け取った分は含みません。`}
-      footer={<span>総務省統計局「<a className={linkClass} href="https://www.stat.go.jp/data/ssds/index.htm">社会・人口統計体系</a>」から算出。順位は丸める前の値で比較。1人当たりは比較用の換算額で、個人への給付額とは異なります。</span>}
+      footer={<span>{ssds.organization}「<ExternalAnchor className={linkClass} href={ssds.url}>{ssds.label}</ExternalAnchor>」から算出。順位は丸める前の値で比較。1人当たりは比較用の換算額で、個人への給付額とは異なります。</span>}
     >
       <ValueTable
         scrollRegion
@@ -96,7 +101,7 @@ export async function CityFinanceSummary({ areaCode }: { areaCode: string }) {
     <ChartPanel
       title={`${name}内の市区町村と全国の中央値`}
       description={`${year}年度の市区町村決算。域内${count}団体のうち、値のある団体を1件ずつ数えています。`}
-      footer={<span>総務省「<a className={linkClass} href="https://www.soumu.go.jp/iken/zaisei/card.html">市町村決算カード</a>」から集計。原表の「―」や未収録の値は除き、0は含めています。</span>}
+      footer={<span>{card.organization}「<ExternalAnchor className={linkClass} href={card.url}>{card.label}</ExternalAnchor>」から集計。原表の「―」や未収録の値は除き、0は含めています。</span>}
     >
       <ValueTable
         ariaLabel={`${year}年度の${name}内と全国の市区町村別決算の中央値`}
