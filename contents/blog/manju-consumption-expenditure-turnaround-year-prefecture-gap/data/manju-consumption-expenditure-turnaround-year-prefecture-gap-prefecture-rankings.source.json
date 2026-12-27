@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "manju-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "まんじゅう消費支出額",
+  "source": "r2:app/ranking/manju-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug manju-consumption-expenditure-turnaround-year-prefecture-gap --keys manju-consumption-expenditure --year 2025"
+}

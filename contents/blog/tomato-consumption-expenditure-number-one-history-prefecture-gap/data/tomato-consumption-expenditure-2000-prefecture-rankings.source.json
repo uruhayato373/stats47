@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tomato-consumption-expenditure",
+  "year": "2000",
+  "unit": "円",
+  "label": "トマト消費支出額",
+  "source": "r2:app/ranking/tomato-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tomato-consumption-expenditure-number-one-history-prefecture-gap --keys tomato-consumption-expenditure --year 2000"
+}

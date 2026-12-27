@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "in-prefecture-graduates-entering-other-prefecture-university",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "in-prefecture-graduates-entering-other-prefecture-university",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2024 − 2000) ÷ 2000 × 100",
+  "label": "当該県の高校出身者で他県の大学入学者数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

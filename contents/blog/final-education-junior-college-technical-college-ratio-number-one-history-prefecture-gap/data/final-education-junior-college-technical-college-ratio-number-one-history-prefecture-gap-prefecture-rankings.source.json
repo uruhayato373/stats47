@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "final-education-junior-college-technical-college-ratio",
+  "year": "2020",
+  "unit": "％",
+  "label": "最終学歴が短大・高専卒の者の割合",
+  "source": "r2:app/ranking/final-education-junior-college-technical-college-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug final-education-junior-college-technical-college-ratio-number-one-history-prefecture-gap --keys final-education-junior-college-technical-college-ratio --year 2020"
+}

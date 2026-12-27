@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "female-class-lecture-count-per-million-female",
+  "year": "2020",
+  "unit": "学級･講座",
+  "label": "女性学級・講座数",
+  "source": "r2:app/ranking/female-class-lecture-count-per-million-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug female-class-lecture-count-per-million-female-peak-year-prefecture-gap --keys female-class-lecture-count-per-million-female --year 2020"
+}
