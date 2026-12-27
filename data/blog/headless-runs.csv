@@ -4836,3 +4836,15 @@ fix-blog2000-fix5-12272011,2026-12-27,public-assistance-medical-beneficiaries-pe
 fix-blog2000-fix5-12272011,2026-12-27,juvenile-law-violators-guided-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37104,28103,0.4294,pass,PASS,205
 b2000m-gM06-b1-12272023,2026-12-27,arrivals-from-abroad-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,3,2,44481,25570,0.4336,pass,PASS,178
 b2000m-gM06-b1-12272023,2026-12-27,net-migration-aged-0-14-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,2,53647,27957,0.4941,pass,PASS,204
+fix-blog2000-fix6-12272012,2026-12-27,short-stay-care-office-count-long-term-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35398,22450,0.3661,pass,PASS,171
+fix-blog2000-fix6-12272012,2026-12-27,per-child-public-elementary-school-expenditure-pref-municipal-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,50792,30777,0.5109,pass,REVISE,217
+fix-blog2000-fix6-12272012,2026-12-27,wakame-consumption-quantity-long-term-growth-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,3,69926,50101,0.7807,pass,PASS,369
+fix-blog2000-fix6-12272012,2026-12-27,midwife-count-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36342,25743,0.4028,pass,PASS,199
+fix-blog2000-fix6-12272012,2026-12-27,in-prefecture-graduates-entering-other-prefecture-university-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38942,22955,0.3853,pass,PASS,165
+fix-blog2000-fix6-12272012,2026-12-27,train-commuter-pass-consumption-expenditure-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,19620,7148,0.1500,pass,PASS,49
+fix-blog2000-fix6-12272012,2026-12-27,junior-high-school-classes-special-needs-public-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37769,19528,0.3463,pass,PASS,139
+fix-blog2000-fix6-12272012,2026-12-27,employment-insurance-basic-benefit-average-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,19027,12399,0.2001,pass,PASS,87
+fix-blog2000-fix6-12272012,2026-12-27,social-education-staff-full-time-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36251,19492,0.3399,pass,PASS,139
+fix-blog2000-fix6-12272012,2026-12-27,home-visit-bathing-users-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35812,19941,0.3426,pass,PASS,152
+fix-blog2000-fix6-12272012,2026-12-27,scallop-consumption-expenditure-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,57398,41932,0.6489,pass,PASS,313
+fix-blog2000-fix6-12272012,2026-12-27,inpatient-days-psychiatric-hospital-long-term-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,26431,10890,0.2146,reject,,76
