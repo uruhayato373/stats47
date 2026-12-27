@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-dispatch-for-building-fire-count-per-100k",
+  "year": "2021",
+  "unit": "回",
+  "label": "火災のための消防機関出動回数",
+  "source": "r2:app/ranking/fire-dispatch-for-building-fire-count-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-dispatch-for-building-fire-count-per-100k-number-one-history-prefecture-gap --keys fire-dispatch-for-building-fire-count-per-100k --year 2021"
+}

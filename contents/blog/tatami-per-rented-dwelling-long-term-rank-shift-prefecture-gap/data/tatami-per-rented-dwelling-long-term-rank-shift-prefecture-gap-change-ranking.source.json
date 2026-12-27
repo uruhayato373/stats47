@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "tatami-per-rented-dwelling",
+      "year": "1978",
+      "sourceName": "社会・人口統計体系",
+      "unit": "畳"
+    },
+    {
+      "rankingKey": "tatami-per-rented-dwelling",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "畳"
+    }
+  ],
+  "formula": "(2023 − 1978) ÷ 1978 × 100",
+  "label": "借家の1住宅当たり居住室の畳数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

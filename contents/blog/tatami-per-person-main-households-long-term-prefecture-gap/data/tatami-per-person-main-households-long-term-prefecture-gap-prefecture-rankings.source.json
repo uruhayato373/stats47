@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tatami-per-person-main-households",
+  "year": "2023",
+  "unit": "畳",
+  "label": "1人当たり畳数",
+  "source": "r2:app/ranking/tatami-per-person-main-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tatami-per-person-main-households-long-term-prefecture-gap --keys tatami-per-person-main-households --year 2023"
+}

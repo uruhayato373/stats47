@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "old-population-index",
+  "year": "2025",
+  "unit": "指数",
+  "label": "老年人口指数",
+  "source": "r2:app/ranking/old-population-index/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug old-population-index-long-term-prefecture-gap --keys old-population-index --year 2025"
+}

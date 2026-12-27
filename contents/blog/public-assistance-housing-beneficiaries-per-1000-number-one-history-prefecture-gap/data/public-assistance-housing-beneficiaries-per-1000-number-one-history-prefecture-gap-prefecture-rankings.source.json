@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-assistance-housing-beneficiaries-per-1000",
+  "year": "2023",
+  "unit": "人",
+  "label": "生活保護住宅扶助人員",
+  "source": "r2:app/ranking/public-assistance-housing-beneficiaries-per-1000/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-assistance-housing-beneficiaries-per-1000-number-one-history-prefecture-gap --keys public-assistance-housing-beneficiaries-per-1000 --year 2023"
+}

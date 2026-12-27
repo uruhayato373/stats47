@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "self-financing-ratio",
+  "year": "2022",
+  "unit": "％",
+  "label": "自主財源の割合",
+  "source": "r2:app/ranking/self-financing-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug self-financing-ratio-long-term-prefecture-gap --keys self-financing-ratio --year 2022"
+}

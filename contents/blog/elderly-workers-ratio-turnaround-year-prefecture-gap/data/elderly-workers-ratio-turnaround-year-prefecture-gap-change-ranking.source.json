@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elderly-workers-ratio",
+      "year": "2000",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "elderly-workers-ratio",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2020 − 2000",
+  "label": "高齢就業者割合の増減",
+  "unit": "ポイント",
+  "year": "2020"
+}

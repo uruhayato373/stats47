@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-rented-housing-ratio",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "new-rented-housing-ratio",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2024 − 1975",
+  "label": "着工新設貸家比率の増減",
+  "unit": "ポイント",
+  "year": "2024"
+}

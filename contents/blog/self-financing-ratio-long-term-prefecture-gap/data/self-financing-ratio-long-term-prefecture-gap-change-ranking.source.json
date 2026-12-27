@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "self-financing-ratio",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "self-financing-ratio",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2022 − 1975",
+  "label": "自主財源の割合の増減",
+  "unit": "ポイント",
+  "year": "2022"
+}

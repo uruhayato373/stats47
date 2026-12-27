@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-assistance-actual-households-receiving",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "現に保護を受けた生活保護被保護実世帯数",
+  "source": "r2:app/ranking/public-assistance-actual-households-receiving/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-assistance-actual-households-receiving-turnaround-year-prefecture-gap --keys public-assistance-actual-households-receiving --year 2023"
+}

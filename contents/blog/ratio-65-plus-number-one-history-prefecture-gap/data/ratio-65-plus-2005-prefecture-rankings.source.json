@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ratio-65-plus",
+  "year": "2005",
+  "unit": "％",
+  "label": "65歳以上人口割合",
+  "source": "r2:app/ranking/ratio-65-plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ratio-65-plus-number-one-history-prefecture-gap --keys ratio-65-plus --year 2005"
+}

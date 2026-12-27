@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "private-auto-insurance-penetration-rate-object",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "private-auto-insurance-penetration-rate-object",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2023 − 1976",
+  "label": "任意自動車保険普及率の増減",
+  "unit": "ポイント",
+  "year": "2023"
+}

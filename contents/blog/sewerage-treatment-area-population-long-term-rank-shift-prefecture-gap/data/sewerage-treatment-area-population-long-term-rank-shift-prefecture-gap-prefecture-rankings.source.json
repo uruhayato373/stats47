@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sewerage-treatment-area-population",
+  "year": "2021",
+  "unit": "人",
+  "label": "下水道処理区域人口",
+  "source": "r2:app/ranking/sewerage-treatment-area-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sewerage-treatment-area-population-long-term-rank-shift-prefecture-gap --keys sewerage-treatment-area-population --year 2021"
+}

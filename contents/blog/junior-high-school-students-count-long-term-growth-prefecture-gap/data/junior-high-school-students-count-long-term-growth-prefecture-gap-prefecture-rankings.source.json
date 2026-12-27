@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-students-count",
+  "year": "2024",
+  "unit": "人",
+  "label": "中学校生徒数",
+  "source": "r2:app/ranking/junior-high-school-students-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-students-count-long-term-growth-prefecture-gap --keys junior-high-school-students-count --year 2024"
+}
