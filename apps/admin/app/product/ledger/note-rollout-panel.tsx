@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@stats47/components";
 import { readNoteRollout } from "@stats47/ops/products/lib/note-rollout.mjs";
 
 import { PanelCard, StatusBadge } from "@/components/admin-ui";
@@ -41,12 +42,12 @@ export function NoteRolloutPanel() {
         <div>
           <h3 className="font-semibold">無料記事から商品の作成例へ</h3>
           {r.ideas.map((c: Idea) => (
-            <details key={c.key} id={c.key} className="scroll-mt-20 border-b py-2">
-              <summary className="cursor-pointer">
+            <Collapsible key={c.key} id={c.key} className="scroll-mt-20 border-b py-2">
+              <CollapsibleTrigger className="w-full cursor-pointer text-left">
                 <span className="font-medium">{c.productId}　{c.headline}</span>
                 <span className="ml-2 text-muted-foreground">{c.free.state} · 関連記事 {views(c.views)}</span>
-              </summary>
-              <div className="space-y-2 py-3">
+              </CollapsibleTrigger>
+              <CollapsibleContent className="space-y-2 py-3">
                 <p>{c.buyer}向け。{c.action}。</p>
                 {c.related.url && <p>関連記事　<a className="underline" href={c.related.url}>{c.related.title}</a></p>}
                 {c.draft && <p className="whitespace-pre-wrap bg-muted p-3">{c.draft}</p>}
@@ -60,32 +61,34 @@ export function NoteRolloutPanel() {
                 <p>会員実習案（{c.practice.state}）　{c.member}</p>
                 <p>掲示板で聞くこと　{c.question}</p>
                 <code>npm run -s note:rollout -- --key {c.productId}</code>
-              </div>
-            </details>
+              </CollapsibleContent>
+            </Collapsible>
           ))}
           <p className="mt-2 text-muted-foreground">{r.excluded.join("。")}</p>
         </div>
         <div>
           <h3 className="font-semibold">公務員AIノート　月2本の連載と別枠の実習</h3>
           {r.lessons.map((l) => (
-            <details key={l.key} id={l.key} className="scroll-mt-20 border-b py-2">
-              <summary className="cursor-pointer">
+            <Collapsible key={l.key} id={l.key} className="scroll-mt-20 border-b py-2">
+              <CollapsibleTrigger className="w-full cursor-pointer text-left">
                 {l.number ? "第" + l.number + "回" : "別枠"}　{l.topic}　<StatusBadge tone="neutral">{l.state}</StatusBadge>
-              </summary>
-              <div className="space-y-2 py-3">
+              </CollapsibleTrigger>
+              <CollapsibleContent className="space-y-2 py-3">
                 <p>{l.deliverable}</p>
                 <p>掲示板で聞くこと　{l.question}</p>
                 {l.source?.url && <p><a className="underline" href={l.source.url}>{l.source.title}</a>　{views(l.source.views)}</p>}
                 <p>{l.action}　{l.gates.join(" ／ ")}</p>
                 <code>npm run -s note:rollout -- --key {l.key}</code>
-              </div>
-            </details>
+              </CollapsibleContent>
+            </Collapsible>
           ))}
         </div>
-        <details>
-          <summary className="cursor-pointer font-semibold">次に検討する題材　未採用の無料記事から{r.discover.length}本</summary>
-          {r.discover.map((d: Topic) => <p key={d.key}><a className="underline" href={d.url}>{d.title}</a>　{views(d.views)}</p>)}
-        </details>
+        <Collapsible>
+          <CollapsibleTrigger className="w-full cursor-pointer text-left font-semibold">次に検討する題材　未採用の無料記事から{r.discover.length}本</CollapsibleTrigger>
+          <CollapsibleContent>
+            {r.discover.map((d: Topic) => <p key={d.key}><a className="underline" href={d.url}>{d.title}</a>　{views(d.views)}</p>)}
+          </CollapsibleContent>
+        </Collapsible>
         <p><Link href="/channel/note" className="underline">原稿と表紙の確認</Link>　<Link href="#rollout" className="underline">販売版と採算の確認</Link></p>
       </div>
     </PanelCard>

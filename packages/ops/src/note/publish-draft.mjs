@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { parseArgs } from 'node:util';
 import * as cheerio from 'cheerio';
 import { chromium } from 'playwright';
 import { LEDGER_ROOT, findLedgerArticle, readArticleLedger, updateArticleLedger } from './article-ledger.mjs';
@@ -207,19 +208,14 @@ async function openContext() {
   return { context, close: () => browser.close() };
 }
 
-export function parseArgs(argv) {
-  const options = { commit: false };
-  for (let i = 0; i < argv.length; i += 1) {
-    if (argv[i] === '--commit') options.commit = true;
-    else if (argv[i] === '--key' || argv[i] === '--note') options[argv[i].slice(2)] = argv[i += 1];
-    else throw Error(`知らない引数: ${argv[i]}`);
-  }
-  if (!options.key || !options.note) throw Error('使い方: publish-draft.mjs --key <記事キー> --note <下書きの番号> [--commit]');
-  return options;
+export function readOptions(args) {
+  const { values } = parseArgs({ args, options: { key: { type: 'string' }, note: { type: 'string' }, commit: { type: 'boolean', default: false } } });
+  if (!values.key || !values.note) throw Error('使い方: publish-draft.mjs --key <記事キー> --note <下書きの番号> [--commit]');
+  return values;
 }
 
 export async function main(argv) {
-  const { key, note: noteKey, commit } = parseArgs(argv);
+  const { key, note: noteKey, commit } = readOptions(argv);
   const article = findLedgerArticle(readArticleLedger(), key);
   assertPublishable(article, noteKey);
   const files = await loadArticleFiles(article, createArticleStores(article));

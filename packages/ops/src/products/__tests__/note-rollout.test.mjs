@@ -94,10 +94,12 @@ test("重複、販売停止、対象外の会員記事への誤った接続を�
 test("購入案内の点検候補を、関連記事の人気で代用しない", () => {
   const x = fixture();
   x.measurementInputs = { week: null, navCsv: null, referralsCsv: null, noteDaily: [], salesLedger: null };
+  // 実物の台帳は公開が進むと次の候補が無くなるので、1 本を下書きに戻して確かめる
+  Object.assign(x.articles.find((a) => a.key === "h-practice-p-04"), { status: "draft", noteUrl: null, publishedAt: null });
   const r = buildNoteRollout(x);
   assert.deepEqual(r.productChecks, []);
   assert.ok(r.ideas.every((c) => c.clicks === null && c.units === null));
-  assert.ok(r.nextFree);
+  assert.equal(r.nextFree, idea(x).key);
 });
 
 test("同題の既存記事がある場合は新規原稿を生成しない", () => {

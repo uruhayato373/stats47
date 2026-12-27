@@ -34,7 +34,7 @@ import { regionNetSteps, renderWaterfallChart } from '../lib/template-waterfall'
 import { CHART_THEMES } from '../../remotion/src/features/data-cards/chart-theme';
 import { datasetPath } from '../../../config/datasets.mjs';
 import { chartSourceName, groupedBarChartFromArticleData, itemBarChartFromArticleData, lineChartFromArticleData, rankingChartFromArticleData, stackedChartFromArticleData } from '../lib/type-chart-input';
-import { fetchPrefectures, to2DigitPrefCode } from '@stats47/area';
+import { fetchPrefectures, to2DigitPrefCode, to5DigitPrefCode } from '@stats47/area';
 import { assertMinimalChartCopy } from '@stats47/ops/media/image-copy.mjs';
 import { SITE } from '@stats47/types';
 import { metricPresentation } from '../../../packages/data-configs/src/color-policy';
@@ -99,7 +99,7 @@ async function pairedSample(id: string, label: string) {
   const areas = [['28', '兵庫県'], ['08', '茨城県'], ['32', '島根県']] as const;
   const panels = await Promise.all((['fiscal-strength-index-prefecture', 'real-public-debt-service-ratio'] as const).map(async (key) => {
     const rows = parseStatsValuesPayload(await json(statsR2Key(key, 'prefecture'))).rows.filter((row) => row.yearCode === PAIRED_YEAR);
-    const values = areas.map(([code]) => Number(rows.find((row) => row.areaCode === `${code}000`)?.value));
+    const values = areas.map(([code]) => Number(rows.find((row) => row.areaCode === to5DigitPrefCode(code))?.value));
     const metric = getMetricConfig(key)!;
     return { label: metric.title, period: `${PAIRED_YEAR}年度`, unit: metric.unit, values, decimals: key === 'real-public-debt-service-ratio' ? 1 : 3 };
   }));

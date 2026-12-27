@@ -6,7 +6,7 @@ import path from 'node:path';
 import { datasetPath } from '../../../../../config/datasets.mjs';
 import { emptyCoverArticle, readCoverLedger, updateCoverLedger } from '../cover-assets.mjs';
 import { LEDGER_ROOT, readArticleLedger } from '../article-ledger.mjs';
-import { assertPublishable, bodyContent, contentDifferences, expectedContent, jstDate, noteDifferences, parseArgs, publishPayload,
+import { assertPublishable, bodyContent, contentDifferences, expectedContent, jstDate, noteDifferences, publishPayload, readOptions,
   recordPublication, submitOnce, tagDifferences } from '../publish-draft.mjs';
 
 const KEY = 'nabcdef012345';
@@ -96,10 +96,10 @@ test('a wrong payload or another article never reaches note', async () => {
 });
 
 test('nothing is published unless --commit is written out', () => {
-  assert.deepEqual(parseArgs(['--key', 'h-a', '--note', KEY]), { commit: false, key: 'h-a', note: KEY });
-  assert.equal(parseArgs(['--key', 'h-a', '--note', KEY, '--commit']).commit, true);
-  assert.throws(() => parseArgs(['--key', 'h-a', '--note', KEY, '--publish']), /知らない引数/);
-  assert.throws(() => parseArgs(['--key', 'h-a']), /使い方/);
+  assert.deepEqual({ ...readOptions(['--key', 'h-a', '--note', KEY]) }, { commit: false, key: 'h-a', note: KEY });
+  assert.equal(readOptions(['--key', 'h-a', '--note', KEY, '--commit']).commit, true);
+  assert.throws(() => readOptions(['--key', 'h-a', '--note', KEY, '--publish']), { code: 'ERR_PARSE_ARGS_UNKNOWN_OPTION' });
+  assert.throws(() => readOptions(['--key', 'h-a']), /使い方/);
 });
 
 test('the article and cover ledgers receive the same URL and the Japanese publication date', async () => {
