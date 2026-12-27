@@ -1,4 +1,4 @@
-<!-- data-source: average-persons-per-general-household-four-groups-basics-scatter.json | generated: 2026-12-26T10:22:19.054Z -->
+<!-- data-source: average-persons-per-general-household-four-groups-basics-scatter.json | generated: 2026-12-27T11:00:09.860Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="一般世帯の平均人員と単独世帯割合・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
@@ -13,5 +13,5 @@
       <text x="946" y="1135.2068965517242" text-anchor="middle" font-size="32" font-weight="700">山形県</text><text x="223.81818181818167" y="328.79310344827593" text-anchor="start" font-size="32" font-weight="700">東京都</text><text x="747.6628400114639" y="1101.2068965517242" text-anchor="end" font-size="32" font-weight="700">奈良県</text><text x="351.88371905803075" y="652.471264367816" text-anchor="start" font-size="32" font-weight="700">北海道</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">一般世帯の平均人員（人）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">単独世帯割合（%）</text>
-      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：国勢調査</text>
     </g></svg>

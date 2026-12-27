@@ -1,4 +1,4 @@
-<!-- data-source: population-aged-15-64-female-top10-overlap-prefecture-gap-scatter.json | generated: 2026-12-27T02:22:34.708Z -->
+<!-- data-source: population-aged-15-64-female-top10-overlap-prefecture-gap-scatter.json | generated: 2026-12-27T11:00:23.654Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="15～64歳人口と15～64歳人口割合・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
@@ -13,5 +13,5 @@
       <text x="443.12547067537105" y="826.3494519185433" text-anchor="start" font-size="32" font-weight="700">北海道</text><text x="252.11830806724632" y="638.8268019491169" text-anchor="middle" font-size="32" font-weight="700">滋賀県</text><text x="365.5867467692438" y="792.4330768164857" text-anchor="start" font-size="32" font-weight="700">静岡県</text><text x="944.1818181818182" y="328.79310344827604" text-anchor="end" font-size="32" font-weight="700">東京都</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">15～64歳人口（万人）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">15～64歳人口割合（%）</text>
-      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：国勢調査</text>
     </g></svg>

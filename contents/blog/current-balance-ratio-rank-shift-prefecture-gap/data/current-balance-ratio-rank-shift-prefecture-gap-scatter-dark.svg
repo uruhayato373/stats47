@@ -1,4 +1,4 @@
-<!-- data-source: current-balance-ratio-rank-shift-prefecture-gap-scatter.json | generated: 2026-12-26T10:22:34.639Z -->
+<!-- data-source: current-balance-ratio-rank-shift-prefecture-gap-scatter.json | generated: 2026-12-27T11:00:13.528Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="経常収支比率と実質公債費比率・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="580.6666666666667" y="562.9823917828319" text-anchor="start" font-size="32" font-weight="700">秋田県</text><text x="836.6666666666666" y="842.3661041819516" text-anchor="start" font-size="32" font-weight="700">沖縄県</text><text x="630.0000000000002" y="599.9596478356566" text-anchor="end" font-size="32" font-weight="700">愛知県</text><text x="844.4242424242425" y="797.1716801173881" text-anchor="start" font-size="32" font-weight="700">神奈川県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">経常収支比率（%）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">実質公債費比率（%）</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：総務省「都道府県決算カード」</text>
     </g></svg>

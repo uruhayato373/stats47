@@ -1,4 +1,4 @@
-<!-- data-source: single-person-household-old-population-ratio-four-groups-prefecture-gap-scatter.json | generated: 2026-12-27T02:21:15.857Z -->
+<!-- data-source: single-person-household-old-population-ratio-four-groups-prefecture-gap-scatter.json | generated: 2026-12-27T11:00:31.197Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="65歳以上世帯員の単独世帯の割合と未婚者割合・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="720.0740740740741" y="1101.2068965517242" text-anchor="end" font-size="32" font-weight="700">秋田県</text><text x="223.81818181818176" y="878.2420902950587" text-anchor="start" font-size="32" font-weight="700">滋賀県</text><text x="729.4118967452299" y="1061.3917525773195" text-anchor="end" font-size="32" font-weight="700">宮崎県</text><text x="222" y="692.9445431923211" text-anchor="middle" font-size="32" font-weight="700">愛知県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">65歳以上世帯員の単独世帯の割合（%）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">未婚者割合（%）</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：国勢調査</text>
     </g></svg>

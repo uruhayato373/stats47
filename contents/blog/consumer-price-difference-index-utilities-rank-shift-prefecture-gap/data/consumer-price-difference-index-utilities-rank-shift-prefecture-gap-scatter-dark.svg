@@ -1,4 +1,4 @@
-<!-- data-source: consumer-price-difference-index-utilities-rank-shift-prefecture-gap-scatter.json | generated: 2026-12-26T10:21:05.389Z -->
+<!-- data-source: consumer-price-difference-index-utilities-rank-shift-prefecture-gap-scatter.json | generated: 2026-12-27T11:00:11.651Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="消費者物価地域差指数（光熱・水道と総合）・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="310.02139037433176" y="328.79310344827593" text-anchor="start" font-size="32" font-weight="700">東京都</text><text x="679.860962566845" y="975.6896551724141" text-anchor="start" font-size="32" font-weight="700">茨城県</text><text x="376.75935828877004" y="628.1034482758629" text-anchor="start" font-size="32" font-weight="700">京都府</text><text x="735.6256684491979" y="937.068965517241" text-anchor="end" font-size="32" font-weight="700">青森県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">消費者物価地域差指数（光熱・水道）（全国=100）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">消費者物価地域差指数（総合）（全国=100）</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：小売物価統計調査（構造編）</text>
     </g></svg>

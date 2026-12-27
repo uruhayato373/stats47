@@ -1,4 +1,4 @@
-<!-- data-source: real-public-debt-service-ratio-four-groups-basics-scatter.json | generated: 2026-12-26T10:20:30.659Z -->
+<!-- data-source: real-public-debt-service-ratio-four-groups-basics-scatter.json | generated: 2026-12-27T11:00:29.862Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="実質公債費比率と将来負担比率・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
@@ -13,5 +13,5 @@
       <text x="678.6499032882011" y="986.0064517623621" text-anchor="end" font-size="32" font-weight="700">青森県</text><text x="533.6054158607351" y="585.1400391507303" text-anchor="start" font-size="32" font-weight="700">熊本県</text><text x="642.2321083172146" y="857.3140629886602" text-anchor="start" font-size="32" font-weight="700">宮崎県</text><text x="545.6750483558994" y="552.9669419573048" text-anchor="start" font-size="32" font-weight="700">岐阜県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">実質公債費比率（%）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">将来負担比率（%）</text>
-      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：総務省「都道府県決算カード」</text>
     </g></svg>

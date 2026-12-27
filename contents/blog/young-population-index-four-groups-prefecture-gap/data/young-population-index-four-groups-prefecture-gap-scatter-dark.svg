@@ -1,4 +1,4 @@
-<!-- data-source: young-population-index-four-groups-prefecture-gap-scatter.json | generated: 2026-12-25T22:33:59.353Z -->
+<!-- data-source: young-population-index-four-groups-prefecture-gap-scatter.json | generated: 2026-12-27T11:00:34.789Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="年少人口指数と老年人口指数・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="944.1818181818182" y="985.0809048778572" text-anchor="end" font-size="32" font-weight="700">沖縄県</text><text x="283.7281728172817" y="328.79310344827593" text-anchor="start" font-size="32" font-weight="700">秋田県</text><text x="584.7218721872187" y="893.5876993166287" text-anchor="end" font-size="32" font-weight="700">滋賀県</text><text x="270.1944194419442" y="663.0952006912262" text-anchor="end" font-size="32" font-weight="700">北海道</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">年少人口指数（指数・15～64歳人口100人当たり）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">老年人口指数（指数・15～64歳人口100人当たり）</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：国勢調査</text>
     </g></svg>

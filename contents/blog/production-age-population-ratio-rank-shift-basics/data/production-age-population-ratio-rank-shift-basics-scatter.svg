@@ -1,4 +1,4 @@
-<!-- data-source: production-age-population-ratio-rank-shift-basics-scatter.json | generated: 2026-12-25T22:33:37.460Z -->
+<!-- data-source: production-age-population-ratio-rank-shift-basics-scatter.json | generated: 2026-12-27T11:00:29.338Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="15～64歳人口割合と従属人口指数・全47都道府県" data-theme="light" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#F8FAFC"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
@@ -13,5 +13,5 @@
       <text x="223.81818181818164" y="328.7931034482758" text-anchor="start" font-size="32" font-weight="700">秋田県</text><text x="944.1818181818184" y="1101.2068965517242" text-anchor="end" font-size="32" font-weight="700">東京都</text><text x="281.8081961941747" y="393.288822031937" text-anchor="middle" font-size="32" font-weight="700">島根県</text><text x="768.0345807294198" y="954.327316207668" text-anchor="end" font-size="32" font-weight="700">神奈川県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">15～64歳人口割合（%）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">従属人口指数（指数・15～64歳人口100人当たり）</text>
-      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：国勢調査</text>
     </g></svg>

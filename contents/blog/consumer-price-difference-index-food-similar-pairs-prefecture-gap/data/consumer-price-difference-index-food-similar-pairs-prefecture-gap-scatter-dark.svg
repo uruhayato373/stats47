@@ -1,4 +1,4 @@
-<!-- data-source: consumer-price-difference-index-food-similar-pairs-prefecture-gap-scatter.json | generated: 2026-12-25T22:32:38.520Z -->
+<!-- data-source: consumer-price-difference-index-food-similar-pairs-prefecture-gap-scatter.json | generated: 2026-12-27T11:00:09.880Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="消費者物価地域差指数と消費者物価指数変化率・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="605.1222570532921" y="383.96551724137964" text-anchor="end" font-size="32" font-weight="700">高知県</text><text x="592.0815047021947" y="990.8620689655172" text-anchor="end" font-size="32" font-weight="700">徳島県</text><text x="331.266457680251" y="659.8275862068967" text-anchor="end" font-size="32" font-weight="700">茨城県</text><text x="611.6426332288404" y="328.79310344827593" text-anchor="end" font-size="32" font-weight="700">長崎県</text>
       <text x="584" y="1252" text-anchor="middle" font-size="30">消費者物価地域差指数（全国=100）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">消費者物価指数変化率（%）</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：小売物価統計調査（構造編）・消費者物価指数（2025年基準）</text>
     </g></svg>

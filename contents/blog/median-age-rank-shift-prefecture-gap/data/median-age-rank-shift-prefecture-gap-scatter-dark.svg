@@ -1,4 +1,4 @@
-<!-- data-source: median-age-rank-shift-prefecture-gap-scatter.json | generated: 2026-12-26T10:22:44.779Z -->
+<!-- data-source: median-age-rank-shift-prefecture-gap-scatter.json | generated: 2026-12-27T11:00:19.904Z -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="年齢中位数と総人口・全47都道府県" data-theme="dark" data-image-template="scatter" data-points="47">
     <rect width="1080" height="1350" fill="#262626"/>
     <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
@@ -13,5 +13,5 @@
       <text x="267.9671115439324" y="328.79310344827593" text-anchor="start" font-size="32" font-weight="700">東京都</text><text x="807.0034621445359" y="1094.4612642303398" text-anchor="start" font-size="32" font-weight="700">高知県</text><text x="358.9538189026191" y="711.1590398963607" text-anchor="end" font-size="32" font-weight="700">愛知県</text><text x="946" y="1047.0202413486384" text-anchor="middle" font-size="32" font-weight="700">秋田県</text>
       <text x="592" y="1252" text-anchor="middle" font-size="30">年齢中位数（歳）</text>
       <text x="56" y="704" text-anchor="middle" font-size="30" transform="rotate(-90 56 704)">総人口（万人）</text>
-      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：国勢調査</text>
     </g></svg>
