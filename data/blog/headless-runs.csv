@@ -2987,3 +2987,7 @@ b2000-gL01-b1-12271416,2026-12-27,criminal-recognition-count-peak-year-prefectur
 b2000-gL01-b1-12271416,2026-12-27,national-pension-payment-rate-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37795,25444,0.4056,pass,PASS,188
 b2000-gL01-b1-12271416,2026-12-27,sunshine-hours-annual-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,56210,53427,0.7591,pass,PASS,394
 b2000-gL01-b1-12271416,2026-12-27,fish-catch-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,54986,54441,0.7643,pass,PASS,403
+b2000m-gM01-a3-12271428,2026-12-27,donations-received-municipal-municipal-concentration-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,38730,10778,0.2627,pass,REVISE,78
+b2000m-gM01-a3-12271428,2026-12-27,commute-by-car-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,28179,12451,0.2372,pass,PASS,91
+b2000m-gM01-a3-12271428,2026-12-27,nursery-facility-count-similar-size-cities-basics,claude-sonnet,claude-sonnet,low,3,3,43768,14121,0.3163,pass,PASS,100
+b2000m-gM01-a3-12271428,2026-12-27,rice-harvest-volume-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,low,4,1,40983,11481,0.2787,reject,REVISE,81
