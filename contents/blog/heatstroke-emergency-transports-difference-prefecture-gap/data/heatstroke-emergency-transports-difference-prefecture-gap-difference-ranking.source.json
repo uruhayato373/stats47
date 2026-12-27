@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "heatstroke-emergency-transports",
+      "year": "2025",
+      "sourceName": "消防庁「熱中症による救急搬送状況」",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "heatstroke-emergency-transports-per-100k",
+      "year": "2025",
+      "sourceName": "消防庁「熱中症による救急搬送状況」",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "熱中症救急搬送人員（2025年5〜9月）から熱中症救急搬送人員（人口10万人当たり）を引いた差",
+  "unit": "人",
+  "year": "2025"
+}

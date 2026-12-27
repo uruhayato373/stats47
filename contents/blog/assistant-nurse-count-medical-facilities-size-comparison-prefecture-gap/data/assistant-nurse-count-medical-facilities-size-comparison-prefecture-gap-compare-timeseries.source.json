@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "assistant-nurse-count-medical-facilities",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "nurse-count-medical-facilities",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "医療施設准看護師数と医療施設看護師数",
+  "unit": "人",
+  "year": "2022"
+}

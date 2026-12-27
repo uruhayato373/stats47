@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "certified-child-center-count-integrated",
+  "yKey": "certified-child-center-count-total",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "園 × 園",
+  "source": "r2:app/ranking/certified-child-center-count-integrated/values.json × r2:app/ranking/certified-child-center-count-total/values.json",
+  "label": "認定こども園数（幼保連携型）と認定こども園数（総数）",
+  "pearsonR": 0.9469390485317584,
+  "axes": {
+    "x": {
+      "metricKey": "certified-child-center-count-integrated",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "certified-child-center-count-total",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

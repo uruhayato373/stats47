@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "households-with-non-relatives",
+  "year": "2025",
+  "unit": "世帯",
+  "label": "非親族を含む世帯数",
+  "source": "r2:app/ranking/households-with-non-relatives/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug households-with-non-relatives-four-groups-prefecture-gap --keys households-with-non-relatives --year 2025"
+}

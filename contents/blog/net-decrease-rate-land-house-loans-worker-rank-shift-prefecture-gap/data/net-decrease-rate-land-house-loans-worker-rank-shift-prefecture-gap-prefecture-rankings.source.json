@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "net-decrease-rate-land-house-loans-worker-households",
+  "year": "2024",
+  "unit": "％",
+  "label": "土地家屋借金純減率",
+  "source": "r2:app/ranking/net-decrease-rate-land-house-loans-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug net-decrease-rate-land-house-loans-worker-rank-shift-prefecture-gap --keys net-decrease-rate-land-house-loans-worker-households --year 2024"
+}

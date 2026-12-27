@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursery-facility-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "保育所等数",
+  "source": "r2:app/ranking/nursery-facility-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug certified-child-center-count-nursery-type-rank-shift-prefecture-gap --keys nursery-facility-count --year 2023"
+}

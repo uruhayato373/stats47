@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-obesity-rate-age-14",
+  "yKey": "child-underweight-rate-age-14",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/child-obesity-rate-age-14/values.json × r2:app/ranking/child-underweight-rate-age-14/values.json",
+  "label": "肥満傾向の子どもの割合とやせ傾向の子どもの割合",
+  "pearsonR": -0.43437825858936974,
+  "axes": {
+    "x": {
+      "metricKey": "child-obesity-rate-age-14",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "child-underweight-rate-age-14",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

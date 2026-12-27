@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "balanced-diet-rate-20plus",
+  "yKey": "smoking-rate-20plus",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/balanced-diet-rate-20plus/values.json × r2:app/ranking/smoking-rate-20plus/values.json",
+  "label": "バランスのとれた食事をしている人の割合とたばこを吸う人の割合",
+  "pearsonR": -0.5534823344175943,
+  "axes": {
+    "x": {
+      "metricKey": "balanced-diet-rate-20plus",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "smoking-rate-20plus",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

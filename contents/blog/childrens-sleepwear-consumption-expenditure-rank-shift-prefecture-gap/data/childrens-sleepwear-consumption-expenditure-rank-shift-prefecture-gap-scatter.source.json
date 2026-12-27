@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "childrens-sleepwear-consumption-expenditure",
+  "yKey": "childrens-socks-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 足",
+  "source": "r2:app/ranking/childrens-sleepwear-consumption-expenditure/values.json × r2:app/ranking/childrens-socks-consumption-quantity/values.json",
+  "label": "子供用寝巻きへの支出と子供用靴下購入数量",
+  "pearsonR": 0.4464885400374256,
+  "axes": {
+    "x": {
+      "metricKey": "childrens-sleepwear-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "childrens-socks-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

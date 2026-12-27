@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "child-welfare-facility-count-basic-excl-nursery",
+  "year": "2023",
+  "unit": "所",
+  "label": "児童福祉施設等数（基本票）",
+  "source": "r2:app/ranking/child-welfare-facility-count-basic-excl-nursery/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-welfare-facility-count-basic-excl-nursery-top10-overlap-prefecture-gap --keys child-welfare-facility-count-basic-excl-nursery --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "housing-budget-share-kakei",
+  "yKey": "transport-communication-budget-share-kakei",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/housing-budget-share-kakei/values.json × r2:app/ranking/transport-communication-budget-share-kakei/values.json",
+  "label": "消費支出に占める住居の割合と消費支出に占める交通・通信の割合",
+  "pearsonR": -0.5013278218897634,
+  "axes": {
+    "x": {
+      "metricKey": "housing-budget-share-kakei",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "transport-communication-budget-share-kakei",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

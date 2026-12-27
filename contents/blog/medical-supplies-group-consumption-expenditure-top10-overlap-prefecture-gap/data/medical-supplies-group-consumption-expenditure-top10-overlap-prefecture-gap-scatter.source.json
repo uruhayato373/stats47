@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "medical-supplies-group-consumption-expenditure",
+  "yKey": "medical-services-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/medical-supplies-group-consumption-expenditure/values.json × r2:app/ranking/medical-services-group-consumption-expenditure/values.json",
+  "label": "保健医療用品・器具への支出と保健医療サービスへの支出",
+  "pearsonR": 0.24296502689724794,
+  "axes": {
+    "x": {
+      "metricKey": "medical-supplies-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "medical-services-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

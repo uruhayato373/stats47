@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "certified-child-center-count-nursery-type",
+  "year": "2023",
+  "unit": "園",
+  "label": "認定こども園数",
+  "source": "r2:app/ranking/certified-child-center-count-nursery-type/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug certified-child-center-count-nursery-type-rank-shift-prefecture-gap --keys certified-child-center-count-nursery-type --year 2023"
+}

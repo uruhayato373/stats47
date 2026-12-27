@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-employees-corporate",
+  "yKey": "retail-private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/private-employees-corporate/values.json × r2:app/ranking/retail-private-employees/values.json",
+  "label": "従業者数（民営・法人事業所）と従業者数（民営・小売業）",
+  "pearsonR": 0.9765859783622765,
+  "axes": {
+    "x": {
+      "metricKey": "private-employees-corporate",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "retail-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
