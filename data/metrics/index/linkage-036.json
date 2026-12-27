@@ -2090,6 +2090,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:furusato-donation-deduction-balance-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:furusato-tax-deduction-city",
           "kind": "municipality-ranking"
         },
@@ -4756,10 +4760,6 @@
           "kind": "blog"
         },
         {
-          "pageId": "blog:aomori-food-culture",
-          "kind": "blog"
-        },
-        {
           "pageId": "blog:kanagawa-food-culture",
           "kind": "blog"
         },
@@ -6969,10 +6969,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
         {
           "pageId": "blog:ibaraki-food-culture",
           "kind": "blog"

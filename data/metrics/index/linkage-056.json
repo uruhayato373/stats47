@@ -1409,6 +1409,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:information-communication-coefficient-ranking",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:engel-coefficient",
           "kind": "ranking"
         },
@@ -3547,6 +3551,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:temperature-extremes-map",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:maximum-temperature",
           "kind": "ranking"
         },
@@ -4000,10 +4008,6 @@
           "kind": "blog"
         },
         {
-          "pageId": "blog:gunma-food-culture",
-          "kind": "blog"
-        },
-        {
           "pageId": "blog:iwate-food-culture",
           "kind": "blog"
         },
@@ -4262,6 +4266,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:elderly-migration-nursing-home-capacity",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:net-migration-aged-65-plus",
           "kind": "municipality-ranking"
         },
@@ -4314,6 +4322,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:hokkaido-owner-occupancy-sapporo",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:occupied-dwellings",
           "kind": "municipality-ranking"
@@ -6994,6 +7006,10 @@
         },
         {
           "pageId": "blog:childcare-friendly-prefecture-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:park-green-space-gap",
           "kind": "blog"
         },
         {

@@ -2321,6 +2321,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:dairy-eggs-group-consumption-expenditure-prefecture-gap",
           "kind": "blog"
         },

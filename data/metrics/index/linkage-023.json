@@ -5133,6 +5133,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:population-decline-road-bridge-spending",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:projected-population-2050-city",
           "kind": "municipality-ranking"
         },

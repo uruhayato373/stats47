@@ -7267,10 +7267,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "blog:price-index-high-low-prefecture",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:per-capita-kenmin-shotoku-h23",
           "kind": "ranking"
         }
@@ -9257,6 +9253,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:public-assistance-share-city-finance",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:same-size-cities-expenditure-mix",
           "kind": "blog"

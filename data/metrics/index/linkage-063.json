@@ -2204,6 +2204,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:households-on-public-assistance-per-1000-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:households-on-public-assistance",
           "kind": "ranking"
         },
@@ -2894,6 +2898,14 @@
         {
           "pageId": "area-theme:47000:population-dynamics",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:child-welfare-spending-family-migration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:thirties-children-migration-municipalities",
+          "kind": "blog"
         },
         {
           "pageId": "municipality-ranking:net-migration-aged-0-14",
@@ -4052,6 +4064,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:furusato-donation-deduction-balance-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:psychiatric-bed-count-vs-standard-fiscal-demand-municipality",
           "kind": "blog"
         },
@@ -4166,6 +4182,10 @@
       "consumers": [
         {
           "pageId": "blog:toothbrush-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toothpaste-consumption-expenditure-prefecture-gap",
           "kind": "blog"
         },
         {

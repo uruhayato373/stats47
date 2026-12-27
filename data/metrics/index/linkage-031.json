@@ -320,6 +320,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:other-bread-consumption-quantity",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:bread-group-consumption-quantity",
           "kind": "ranking"
         },
@@ -840,6 +844,10 @@
         {
           "pageId": "area-theme:47000:household-food-spending",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:city-food-spending-convergence",
+          "kind": "blog"
         },
         {
           "pageId": "blog:confectionery-consumption-expenditure-prefecture-gap",
@@ -2352,6 +2360,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:aging-public-assistance-change-prefectures",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:employees-pension-average-monthly-amount",
           "kind": "ranking"

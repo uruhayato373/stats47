@@ -292,10 +292,6 @@
           "kind": "blog"
         },
         {
-          "pageId": "blog:commercial-sales-productivity-gap",
-          "kind": "blog"
-        },
-        {
           "pageId": "municipality-ranking:annual-sales-amount",
           "kind": "municipality-ranking"
         },
@@ -6243,6 +6239,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:aomori-food-culture",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:fukui-food-culture",
           "kind": "blog"
         },
@@ -6614,6 +6614,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:port-cargo-manufacturing-shipment-coastal",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:port-cargo-total",
           "kind": "ranking"

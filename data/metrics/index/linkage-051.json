@@ -1364,6 +1364,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:purchasing-power-adjusted",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:consumer-price-difference-index-education",
           "kind": "ranking"
         },
@@ -3203,6 +3207,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:waste-management-recycling-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:garbage-final-disposal",
           "kind": "municipality-ranking"
         },
@@ -4195,6 +4203,10 @@
         },
         {
           "pageId": "blog:childcare-friendly-prefecture-ranking",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:infant-deaths-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -5975,6 +5987,10 @@
       "consumers": [
         {
           "pageId": "blog:aichi-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-food-culture",
           "kind": "blog"
         },
         {
@@ -7937,10 +7953,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "blog:convenience-store-density-map",
-          "kind": "blog"
-        },
         {
           "pageId": "municipality-ranking:retail-store-count-per-1000",
           "kind": "municipality-ranking"
