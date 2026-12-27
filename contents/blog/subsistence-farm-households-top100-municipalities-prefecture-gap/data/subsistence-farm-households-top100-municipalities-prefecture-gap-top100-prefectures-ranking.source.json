@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "subsistence-farm-households",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2019",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "上位100位以内の市区町村の数",
+  "label": "上位100市区町村の県別の数",
+  "unit": "市区町村",
+  "year": "2019"
+}

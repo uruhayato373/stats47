@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "cultivated-area",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "耕地面積（総面積）の県内1位の割合",
+  "unit": "％",
+  "year": "2024"
+}
