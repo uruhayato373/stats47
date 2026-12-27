@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 
 import { Button } from '@stats47/components/atoms/ui/button';
 import { Input } from '@stats47/components/atoms/ui/input';
@@ -26,37 +26,50 @@ function openLesson(hash: string) {
 
 /** 本文はサーバーで描画。閉じた本文内のアンカーはJSなしでもブラウザ標準の展開対象。 */
 export function GuideReader({ children }: { children: ReactNode }) {
+  const root = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
+    const controller = new AbortController();
+    const { signal } = controller;
     const followHash = () => openLesson(window.location.hash);
     followHash();
-    window.addEventListener('hashchange', followHash);
-    return () => window.removeEventListener('hashchange', followHash);
+    window.addEventListener('hashchange', followHash, { signal });
+    // 講の見出しだけで共有URLを更新する。解答や用語の開閉は対象外。
+    root.current?.querySelectorAll('[id^="lesson-"]').forEach((lesson) => {
+      const details = lesson.closest('details');
+      if (!details) return;
+      details.querySelector('summary')?.addEventListener('click', () => {
+        if (details.open) return;
+        const href = `#${lesson.id}`;
+        window.history.replaceState(null, '', href);
+        trackNavClick({ surface: 'theme_section', label: `finance-${lesson.id}`, href });
+      }, { signal });
+    });
+    return () => controller.abort();
   }, []);
 
   return (
     <ThemePrefectureProvider>
-      <div
-        className="contents"
-        onClick={(event) => {
-          if (!(event.target instanceof Element)) return;
-          const hash = event.target.closest('a')?.getAttribute('href');
-          // 共有した講を閉じてからもう一度選ぶと、hashchange は発火しない。
-          if (hash?.startsWith('#lesson-') && hash === window.location.hash) {
-            event.preventDefault();
-            openLesson(hash);
-          }
-          const details = event.target.closest('summary')?.parentElement;
-          if (!(details instanceof HTMLDetailsElement) || details.open) return;
-          const lesson = details.querySelector(':scope > div > [id^="lesson-"]');
-          if (!lesson) return;
-          const href = `#${lesson.id}`;
-          window.history.replaceState(null, '', href);
-          trackNavClick({ surface: 'theme_section', label: `finance-${lesson.id}`, href });
-        }}
-      >
-        {children}
-      </div>
+      <div ref={root} className="contents">{children}</div>
     </ThemePrefectureProvider>
+  );
+}
+
+export function GuideLessonLink({ lesson, className, children }: { lesson: number; className: string; children: ReactNode }) {
+  const href = `#lesson-${lesson}`;
+  return (
+    <a
+      className={className}
+      href={href}
+      onClick={(event) => {
+        // 共有した講を閉じてからもう一度選ぶと、hashchange は発火しない。
+        if (href !== window.location.hash || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        openLesson(href);
+      }}
+    >
+      {children}
+    </a>
   );
 }
 
@@ -141,7 +154,7 @@ export function GuideGlossary({ terms }: { terms: Term[] }) {
             <dt className="font-medium">{term}<span className="block text-xs font-normal text-muted-foreground">{reading}</span></dt>
             <dd className="leading-relaxed">
               {definition}
-              <a className="ml-2 inline-block text-primary underline underline-offset-4" href={`#lesson-${lesson}`}>第{lesson}講</a>
+              <GuideLessonLink className="ml-2 inline-block text-primary underline underline-offset-4" lesson={lesson}>第{lesson}講</GuideLessonLink>
             </dd>
           </div>
         ))}

@@ -1,4 +1,5 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
@@ -56,7 +57,8 @@ describe('地方財政講座', () => {
     }
   });
 
-  it('県付きの講へのリンクで該当講が開き、県の交付税の実習と市区町村の比較へ移れる', () => {
+  it('県付きの講へのリンクで該当講が開き、県の交付税の実習と市区町村の比較へ移れる', async () => {
+    const user = userEvent.setup();
     history.replaceState(null, '', FINANCE_GUIDE_PATH + '?pref=01000#lesson-7');
     render(<LocalFinanceGuidePage />);
     const lesson = document.getElementById('lesson-7')!;
@@ -65,7 +67,9 @@ describe('地方財政講座', () => {
     expect(within(lesson).getByText('北海道内の市区町村を比べる')).toHaveAttribute('href', '/areas/01000/local-finance/cities');
     fireEvent.click(lesson.closest('details')!.querySelector('summary')!);
     expect(lesson.closest('details')).not.toHaveAttribute('open');
-    fireEvent.click(screen.getByText('交付税を比べる'));
+    screen.getByText('交付税を比べる').focus();
+    await user.keyboard('{Enter}');
+    expect(lesson.closest('details')!.querySelector('summary')).toHaveFocus();
     expect(lesson.closest('details')).toHaveAttribute('open');
   });
 

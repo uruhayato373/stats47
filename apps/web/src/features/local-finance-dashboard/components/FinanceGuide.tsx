@@ -8,10 +8,9 @@ import { ValueTable } from '@/components/surface';
 import guide from '../../../../../../data/themes/local-finance-guide.json';
 import lessons from '../../../../../../data/themes/local-finance-lessons.json';
 
-import { GuideGlossary, GuideReader, GuideRegionLink, GuideRegionPicker } from './GuideControls';
+import { GuideGlossary, GuideLessonLink, GuideReader, GuideRegionLink, GuideRegionPicker } from './GuideControls';
 
 const chapters = [...new Set(lessons.map((lesson) => lesson.chapter))];
-const lessonHref = (id: number) => `#lesson-${id}`;
 const linkClass = 'text-primary underline underline-offset-4';
 const rankingLinks = new Map([
   [7, [['local-allocation-tax-prefecture', '交付税の総額'], ['local-allocation-tax-ratio-pref-finance', '歳入に占める割合']]],
@@ -88,9 +87,9 @@ function Lesson({ lesson }: { lesson: (typeof lessons)[number] }) {
           </ul>
         </div>
         <nav className="flex flex-wrap justify-between gap-3 border-t pt-3" aria-label={`第${id}講の前後`} data-nav-surface="theme_section">
-          {id > 1 && <a href={lessonHref(id - 1)} className={linkClass}>前の講へ</a>}
+          {id > 1 && <GuideLessonLink className={linkClass} lesson={id - 1}>前の講へ</GuideLessonLink>}
           <a href="#contents" className={linkClass}>目次へ</a>
-          {id < lessons.length && <a href={lessonHref(id + 1)} className={linkClass}>第{id + 1}講へ進む</a>}
+          {id < lessons.length && <GuideLessonLink className={linkClass} lesson={id + 1}>第{id + 1}講へ進む</GuideLessonLink>}
         </nav>
       </div>
     </ContentDisclosure>
@@ -114,10 +113,10 @@ export function FinanceGuide() {
             </Link>
           </nav>
           <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm" aria-label="読み始めるところ" data-nav-surface="theme_section">
-            <a className={linkClass} href="#lesson-1">最初から学ぶ</a>
-            <a className={linkClass} href="#lesson-7">交付税を比べる</a>
-            <a className={linkClass} href="#lesson-15">黒字と財政の余裕</a>
-            <a className={linkClass} href="#lesson-24">決算カードの実習</a>
+            <GuideLessonLink className={linkClass} lesson={1}>最初から学ぶ</GuideLessonLink>
+            <GuideLessonLink className={linkClass} lesson={7}>交付税を比べる</GuideLessonLink>
+            <GuideLessonLink className={linkClass} lesson={15}>黒字と財政の余裕</GuideLessonLink>
+            <GuideLessonLink className={linkClass} lesson={24}>決算カードの実習</GuideLessonLink>
             <a className={linkClass} href="#questions">よくある質問</a>
             <a className={linkClass} href="#terms">用語を調べる</a>
           </nav>
@@ -141,7 +140,7 @@ export function FinanceGuide() {
             items={guide.questions}
             renderAnswer={(answer, item) => {
               const question = guide.questions.find(({ question }) => question === item.question);
-              return <p>{answer} {question && <a className={linkClass} href={lessonHref(question.lesson)}>第{question.lesson}講で確かめる</a>}</p>;
+              return <p>{answer} {question && <GuideLessonLink className={linkClass} lesson={question.lesson}>第{question.lesson}講で確かめる</GuideLessonLink>}</p>;
             }}
           />
         </div>
