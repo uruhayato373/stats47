@@ -85,6 +85,7 @@ import { airFareConsumptionExpenditure } from "../../../data/metrics/air-fare-co
 import { airFreshenerConsumptionExpenditure } from "../../../data/metrics/air-freshener-consumption-expenditure";
 import { airPassengerTransport } from "../../../data/metrics/air-passenger-transport";
 import { airportCount } from "../../../data/metrics/airport-count";
+import { airportOver50kmPopulationShare } from "../../../data/metrics/airport-over-50km-population-share";
 import { alcoholSalesPerAdultBeer } from "../../../data/metrics/alcohol-sales-per-adult-beer";
 import { alcoholSalesPerAdultSake } from "../../../data/metrics/alcohol-sales-per-adult-sake";
 import { alcoholSalesPerAdultShochu } from "../../../data/metrics/alcohol-sales-per-adult-shochu";
@@ -1302,6 +1303,7 @@ import { elementarySchoolLongAbsenceRatioNonattendanceOver30daysPer1000 } from "
 import { elementarySchoolLongAbsenceRatioOver30daysPer1000 } from "../../../data/metrics/elementary-school-long-absence-ratio-over-30days-per-1000";
 import { elementarySchoolLongTermAbsenceSchoolRefusal } from "../../../data/metrics/elementary-school-long-term-absence-school-refusal";
 import { elementarySchoolLongTermAbsentPupilsIllness30DaysPlus } from "../../../data/metrics/elementary-school-long-term-absent-pupils-illness-30-days-plus";
+import { elementarySchoolPopulationHalvingShare } from "../../../data/metrics/elementary-school-population-halving-share";
 import { elementarySchoolPupilsBullyingDisapprovalRate } from "../../../data/metrics/elementary-school-pupils-bullying-disapproval-rate";
 import { elementarySchoolPupilsConsultAdultsRate } from "../../../data/metrics/elementary-school-pupils-consult-adults-rate";
 import { elementarySchoolPupilsMultiGradePublic } from "../../../data/metrics/elementary-school-pupils-multi-grade-public";
@@ -2390,6 +2392,7 @@ import { highSchoolNewGraduatesEmploymentRate } from "../../../data/metrics/high
 import { highSchoolNewGraduatesJobOpeningRatio } from "../../../data/metrics/high-school-new-graduates-job-opening-ratio";
 import { highSchoolNewGraduatesJobOpenings } from "../../../data/metrics/high-school-new-graduates-job-openings";
 import { highSchoolNewGraduatesJobSeekers } from "../../../data/metrics/high-school-new-graduates-job-seekers";
+import { highSchoolOver5kmTeenShare } from "../../../data/metrics/high-school-over-5km-teen-share";
 import { highSchoolPartTimeCourseEducationCostPerStudent } from "../../../data/metrics/high-school-part-time-course-education-cost-per-student";
 import { highSchoolStudentsCorrespondence } from "../../../data/metrics/high-school-students-correspondence";
 import { highSchoolStudentsDaytimeCourse } from "../../../data/metrics/high-school-students-daytime-course";
@@ -2947,6 +2950,8 @@ import { laptopPcOwnershipMultiPersonHouseholds } from "../../../data/metrics/la
 import { largeDisplayClassroomRateElementary } from "../../../data/metrics/large-display-classroom-rate-elementary";
 import { largeDisplayClassroomRateHighSchool } from "../../../data/metrics/large-display-classroom-rate-high-school";
 import { largeDisplayClassroomRateJuniorHigh } from "../../../data/metrics/large-display-classroom-rate-junior-high";
+import { largeEmbankmentPopulationShare } from "../../../data/metrics/large-embankment-population-share";
+import { largeHospitalOver10kmPopulationShare } from "../../../data/metrics/large-hospital-over-10km-population-share";
 import { largeRetailStoreCountPer100kAlt } from "../../../data/metrics/large-retail-store-count-per-100k-alt";
 import { largeRetailStoreCountPer100k } from "../../../data/metrics/large-retail-store-count-per-100k";
 import { largeRetailStoreCount } from "../../../data/metrics/large-retail-store-count";
@@ -6183,6 +6188,7 @@ const METRICS: readonly MetricConfig[] = [
   airFreshenerConsumptionExpenditure,
   airPassengerTransport,
   airportCount,
+  airportOver50kmPopulationShare,
   alcoholSalesPerAdultBeer,
   alcoholSalesPerAdultSake,
   alcoholSalesPerAdultShochu,
@@ -7400,6 +7406,7 @@ const METRICS: readonly MetricConfig[] = [
   elementarySchoolLongAbsenceRatioOver30daysPer1000,
   elementarySchoolLongTermAbsenceSchoolRefusal,
   elementarySchoolLongTermAbsentPupilsIllness30DaysPlus,
+  elementarySchoolPopulationHalvingShare,
   elementarySchoolPupilsBullyingDisapprovalRate,
   elementarySchoolPupilsConsultAdultsRate,
   elementarySchoolPupilsMultiGradePublic,
@@ -8488,6 +8495,7 @@ const METRICS: readonly MetricConfig[] = [
   highSchoolNewGraduatesJobOpeningRatio,
   highSchoolNewGraduatesJobOpenings,
   highSchoolNewGraduatesJobSeekers,
+  highSchoolOver5kmTeenShare,
   highSchoolPartTimeCourseEducationCostPerStudent,
   highSchoolStudentsCorrespondence,
   highSchoolStudentsDaytimeCourse,
@@ -9045,6 +9053,8 @@ const METRICS: readonly MetricConfig[] = [
   largeDisplayClassroomRateElementary,
   largeDisplayClassroomRateHighSchool,
   largeDisplayClassroomRateJuniorHigh,
+  largeEmbankmentPopulationShare,
+  largeHospitalOver10kmPopulationShare,
   largeRetailStoreCountPer100kAlt,
   largeRetailStoreCountPer100k,
   largeRetailStoreCount,

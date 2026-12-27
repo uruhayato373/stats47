@@ -28,6 +28,7 @@ on:
           - national-assessment
           - culture-tourism
           - flood-zone-population
+          - geo-growth-metrics
           - after-school-clubs
           - dv-consultations
           - local-finance-years
@@ -97,6 +98,7 @@ jobs:
             jma-hot-days) script=packages/ops/src/open-data/ingest-jma-hot-days.mjs; report=.local/verification/themes/jma-hot-days-source.json ;;
             tourism-consumption) script=packages/ops/src/themes/ingest-tourism-consumption.mjs; report=.local/verification/themes/tourism-consumption-source.json ;;
             flood-zone-population) script=packages/ops/src/data/ingest-flood-zone-population.mjs; report=.local/verification/themes/flood-zone-population-source.json ;;
+            geo-growth-metrics) script=packages/ops/src/data/ingest-geo-growth-metrics.mjs; report=.local/verification/themes/geo-growth-metrics-source.json ;;
             ndb-questionnaire)
               script=.claude/scripts/themes/ingest-ndb-questionnaire.mjs
               report=.local/verification/themes/ndb-questionnaire-source.json

@@ -3737,6 +3737,34 @@
       "themes": []
     },
     {
+      "metricKey": "large-embankment-population-share",
+      "pageId": null,
+      "title": "大規模盛土造成地に住む人口の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-mesh250r6.html"
+        },
+        "fetcherKey": "manual",
+        "configHash": "53ce83ef3036958c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:large-embankment-population-share",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:large-embankment-population-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "main-household-ratio-main-earner-employee-commute-90min",
       "pageId": "ranking:main-household-ratio-main-earner-employee-commute-90min",
       "title": "雇用者世帯の通勤時間",

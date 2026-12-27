@@ -642,6 +642,14 @@
       "published": true
     },
     {
+      "id": "ranking:airport-over-50km-population-share",
+      "kind": "ranking",
+      "key": "airport-over-50km-population-share",
+      "title": "定期便のある空港まで50km超に住む人口の割合",
+      "href": "/ranking/airport-over-50km-population-share",
+      "published": false
+    },
+    {
       "id": "ranking:alcohol-sales-per-adult-beer",
       "kind": "ranking",
       "key": "alcohol-sales-per-adult-beer",
@@ -10376,6 +10384,14 @@
       "title": "小学校長期欠席児童数（病気）",
       "href": "/ranking/elementary-school-long-term-absent-pupils-illness-30-days-plus",
       "published": true
+    },
+    {
+      "id": "ranking:elementary-school-population-halving-share",
+      "kind": "ranking",
+      "key": "elementary-school-population-halving-share",
+      "title": "周りの人口が将来半分以下になる小学校の割合",
+      "href": "/ranking/elementary-school-population-halving-share",
+      "published": false
     },
     {
       "id": "ranking:elementary-school-pupils-bullying-disapproval-rate",

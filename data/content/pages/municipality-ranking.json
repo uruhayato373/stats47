@@ -210,6 +210,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:airport-over-50km-population-share",
+      "kind": "municipality-ranking",
+      "key": "airport-over-50km-population-share",
+      "title": "定期便のある空港まで50km超に住む人口の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/airport-over-50km-population-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:annual-income",
       "kind": "municipality-ranking",
       "key": "annual-income",
@@ -2050,6 +2058,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:elementary-school-population-halving-share",
+      "kind": "municipality-ranking",
+      "key": "elementary-school-population-halving-share",
+      "title": "周りの人口が将来半分以下になる小学校の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/elementary-school-population-halving-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:elementary-school-students-per-school-city",
       "kind": "municipality-ranking",
       "key": "elementary-school-students-per-school-city",
@@ -2850,6 +2866,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:flood-zone-population-share",
+      "kind": "municipality-ranking",
+      "key": "flood-zone-population-share",
+      "title": "洪水浸水想定区域に住む人口の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-zone-population-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:floor-area-per-dwelling-owner",
       "kind": "municipality-ranking",
       "key": "floor-area-per-dwelling-owner",
@@ -3344,6 +3368,14 @@
       "title": "高等学校費の市区町村ランキング",
       "href": "/municipalities/ranking/high-school-expense-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:high-school-over-5km-teen-share",
+      "kind": "municipality-ranking",
+      "key": "high-school-over-5km-teen-share",
+      "title": "高校まで5km超に住む15〜19歳の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/high-school-over-5km-teen-share",
+      "published": false
     },
     {
       "id": "municipality-ranking:high-school-students",
@@ -3895,6 +3927,22 @@
       "key": "laptop-pc-ownership-multi-person-households",
       "title": "パソコン（ノート型（モバイル・ネットブックを含む））所有数量の市区町村ランキング",
       "href": "/municipalities/ranking/laptop-pc-ownership-multi-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:large-embankment-population-share",
+      "kind": "municipality-ranking",
+      "key": "large-embankment-population-share",
+      "title": "大規模盛土造成地に住む人口の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/large-embankment-population-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:large-hospital-over-10km-population-share",
+      "kind": "municipality-ranking",
+      "key": "large-hospital-over-10km-population-share",
+      "title": "200床以上の病院まで10km超に住む人口の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/large-hospital-over-10km-population-share",
       "published": false
     },
     {

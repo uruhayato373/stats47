@@ -170,17 +170,17 @@ export async function prefecturePoints(run: Run, dataId: 'P04' | 'P11' | 'P29', 
 }
 
 // ---- メッシュ ---------------------------------------------------------------
-/** 3次 (8桁) と 2分の1 (9桁) メッシュの中心。 */
+/** 3次 (8桁)・2分の1 (9桁)・4分の1 (10桁) メッシュの中心。 */
 export function meshCenter(meshCode: string): [number, number] {
-  ensure(/^\d{4}[0-7]{2}\d{2}[1-4]?$/.test(meshCode), `メッシュコード ${meshCode}`);
+  ensure(/^\d{4}[0-7]{2}\d{2}[1-4]{0,2}$/.test(meshCode), `メッシュコード ${meshCode}`);
   let south = (Number(meshCode.slice(0, 2)) * 2) / 3 + Number(meshCode[4]) / 12 + Number(meshCode[6]) / 120;
   let west = 100 + Number(meshCode.slice(2, 4)) + Number(meshCode[5]) / 8 + Number(meshCode[7]) / 80;
   let w = 1 / 80;
   let h = 1 / 120;
-  if (meshCode.length === 9) {
+  for (const digit of meshCode.slice(8)) {
     w /= 2;
     h /= 2;
-    const q = Number(meshCode[8]) - 1;
+    const q = Number(digit) - 1;
     west += (q % 2) * w;
     south += Math.floor(q / 2) * h;
   }
@@ -189,23 +189,32 @@ export function meshCenter(meshCode: string): [number, number] {
 
 export interface Cell { code: string; city: string; x: number; y: number; v: Record<string, number>; secret: boolean }
 
+/** 4分の1 (250m) メッシュは承認済み集合に無いので、公開 R2 の配布一覧から読む。版は evidence/inputs.json が固定する。 */
+async function quarterMeshFiles(run: Run, pref: string) {
+  const list = JSON.parse((await run.fetchInput(`${R2}/app/geo/datasets/m250r6/item.json`)).toString('utf8')) as { version: string; assets: { key: string }[] };
+  return list.assets.map((a) => a.key).filter((key) => key.startsWith(`gis/mlit-ksj/m250r6/${list.version}/${pref}/`));
+}
+
 async function mirrorFiles() {
   const inputs = await import('../district-change-inputs');
   return { m500r6: inputs.DISTRICT_CHANGE_M500_FILES, mesh1000r6: inputs.DISTRICT_CHANGE_M1000_FILES };
 }
 
 /** 承認済みの入力集合 (bytes・SHA-256 固定) から県の区画を読む。fields は 1 万倍の整数にする。 */
-export async function readCells(run: Run, dataId: 'm500r6' | 'mesh1000r6', pref: string, fields: readonly string[]): Promise<Cell[]> {
-  const files = (await mirrorFiles())[dataId].filter(([key]) =>
-    dataId === 'm500r6' ? key.startsWith(`gis/mlit-ksj/m500r6/24/${pref}/`) : key.endsWith(`/24/${pref}.topojson`)
-  );
+export async function readCells(run: Run, dataId: 'm250r6' | 'm500r6' | 'mesh1000r6', pref: string, fields: readonly string[]): Promise<Cell[]> {
+  const files: readonly (readonly [key: string, bytes?: number, hash?: string, records?: number])[] =
+    dataId === 'm250r6'
+      ? (await quarterMeshFiles(run, pref)).map((key) => [key] as const)
+      : (await mirrorFiles())[dataId].filter(([key]) =>
+          dataId === 'm500r6' ? key.startsWith(`gis/mlit-ksj/m500r6/24/${pref}/`) : key.endsWith(`/24/${pref}.topojson`)
+        );
   ensure(files.length > 0, `${dataId} ${pref}: 承認済み入力が無い`);
   const cells: Cell[] = [];
   for (const [key, bytes, hash, records] of files) {
-    const body = await run.fetchInput(`${R2}/${key}`, { bytes, sha256: hash });
+    const body = await run.fetchInput(`${R2}/${key}`, bytes && hash ? { bytes, sha256: hash } : undefined);
     const t = JSON.parse(body.toString('utf8')) as Topology;
     const list = Object.values(t.objects)[0]!.geometries;
-    ensure(list.length === records, `${key}: 地物数が一致しない`);
+    ensure(records === undefined || list.length === records, `${key}: 地物数が一致しない`);
     for (const { properties: p } of list) {
       const code = String(p.MESH_ID);
       const [x, y] = meshCenter(code);
@@ -228,10 +237,10 @@ export function metres(ax: number, ay: number, bx: number, by: number) {
   return 12_742_000 * Math.asin(Math.sqrt(s));
 }
 
-/** 県境を越えて最寄りを探す格子索引。距離は直線 (大円) で道のりではない。 */
-export function nearestIndex(points: readonly { x: number; y: number }[]) {
+/** 県境を越えて最寄りを探す格子索引。距離は直線 (大円) で道のりではない。同じ距離なら入力の並びで先の点を返す。 */
+export function nearestPointIndex<T extends { x: number; y: number }>(points: readonly T[]) {
   const D = 0.05;
-  const grid = new Map<number, { x: number; y: number }[]>();
+  const grid = new Map<number, T[]>();
   const key = (i: number, j: number) => i * 100_000 + j;
   for (const p of points) {
     const k = key(Math.floor(p.x / D), Math.floor(p.y / D));
@@ -240,22 +249,31 @@ export function nearestIndex(points: readonly { x: number; y: number }[]) {
     else grid.set(k, [p]);
   }
   ensure(points.length > 0, '最寄り探索の点が無い');
-  return (x: number, y: number) => {
+  return (x: number, y: number): { point: T; d: number } => {
     const ci = Math.floor(x / D);
     const cj = Math.floor(y / D);
     // 輪 r の点は少なくとも (r-1) 格子ぶん離れる。経度 1 度が最も短い方向で下限を取る。
     const step = D * 111_000 * Math.cos(((Math.abs(y) + 1) * Math.PI) / 180);
     let best = Infinity;
+    let point = points[0]!;
     for (let r = 0; (r - 1) * step <= best && r < 800; r += 1) {
       for (let i = ci - r; i <= ci + r; i += 1) {
         const edge = i === ci - r || i === ci + r;
         for (let j = cj - r; j <= cj + r; j += edge ? 1 : Math.max(1, 2 * r)) {
-          for (const p of grid.get(key(i, j)) ?? []) best = Math.min(best, metres(x, y, p.x, p.y));
+          for (const p of grid.get(key(i, j)) ?? []) {
+            const d = metres(x, y, p.x, p.y);
+            if (d < best) { best = d; point = p; }
+          }
         }
       }
     }
-    return best;
+    return { point, d: best };
   };
+}
+
+export function nearestIndex(points: readonly { x: number; y: number }[]) {
+  const nearest = nearestPointIndex(points);
+  return (x: number, y: number) => nearest(x, y).d;
 }
 
 /** 索引の結果を総当たりと照合する (固定間隔の標本)。 */

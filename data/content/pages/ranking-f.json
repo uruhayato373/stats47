@@ -6274,6 +6274,14 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-over-5km-teen-share",
+      "kind": "ranking",
+      "key": "high-school-over-5km-teen-share",
+      "title": "高校まで5km超に住む15〜19歳の割合",
+      "href": "/ranking/high-school-over-5km-teen-share",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-part-time-course-education-cost-per-student",
       "kind": "ranking",
       "key": "high-school-part-time-course-education-cost-per-student",
@@ -10728,6 +10736,22 @@
       "title": "普通教室の大型提示装置整備率",
       "href": "/ranking/large-display-classroom-rate-junior-high",
       "published": true
+    },
+    {
+      "id": "ranking:large-embankment-population-share",
+      "kind": "ranking",
+      "key": "large-embankment-population-share",
+      "title": "大規模盛土造成地に住む人口の割合",
+      "href": "/ranking/large-embankment-population-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-hospital-over-10km-population-share",
+      "kind": "ranking",
+      "key": "large-hospital-over-10km-population-share",
+      "title": "200床以上の病院まで10km超に住む人口の割合",
+      "href": "/ranking/large-hospital-over-10km-population-share",
+      "published": false
     },
     {
       "id": "ranking:large-retail-store-count",
