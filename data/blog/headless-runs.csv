@@ -4770,3 +4770,15 @@ fix-blog2000-fix3-12272002,2026-12-27,main-households-with-65plus-long-term-grow
 fix-blog2000-fix3-12272002,2026-12-27,public-general-hospital-bed-ratio-long-term-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35678,24052,0.3832,pass,PASS,177
 b2000m-gM04-b1-12272003,2026-12-27,food-store-count-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,1,1,15862,7141,0.1348,pass,PASS,51
 b2000m-gM04-b1-12272003,2026-12-27,marriages-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,46156,19514,0.3797,pass,PASS,134
+fix-blog500-blog1000-fix11-12272003,2026-12-27,recreation-services-expenditure-multi-person-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41591,20775,0.3741,pass,PASS,141
+fix-blog500-blog1000-fix11-12272003,2026-12-27,population-aged-14-19-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,48514,24332,0.4374,pass,PASS,171
+fix-blog500-blog1000-fix11-12272003,2026-12-27,tomato-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42079,25942,0.4277,pass,PASS,189
+fix-blog500-blog1000-fix11-12272003,2026-12-27,dwellings-built-2016-2020-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,62507,37534,0.6253,pass,PASS,262
+fix-blog500-blog1000-fix11-12272003,2026-12-27,cleaning-expense-municipal-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,43047,24815,0.4203,pass,PASS,181
+fix-blog500-blog1000-fix11-12272003,2026-12-27,commuters-by-taxi-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41304,23785,0.4031,pass,PASS,162
+fix-blog500-blog1000-fix11-12272003,2026-12-27,employed-persons-65plus-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,57569,25342,0.4837,pass,PASS,176
+fix-blog500-blog1000-fix11-12272003,2026-12-27,residential-district-area-size-comparison-basics,claude-sonnet,claude-sonnet,medium,2,2,41002,16598,0.3300,pass,PASS,114
+fix-blog500-blog1000-fix11-12272003,2026-12-27,total-assessed-land-area-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,59075,32982,0.5661,pass,PASS,229
+fix-blog500-blog1000-fix11-12272003,2026-12-27,employed-persons-female-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39586,19594,0.3543,pass,PASS,143
+fix-blog500-blog1000-fix11-12272003,2026-12-27,food-manufacturing-employees-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44291,34286,0.5200,pass,PASS,241
+fix-blog500-blog1000-fix11-12272003,2026-12-27,criminal-recognition-count-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40951,21007,0.3739,pass,PASS,150
