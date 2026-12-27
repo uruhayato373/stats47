@@ -14,7 +14,7 @@ tags:
   - 食文化
 publishedAt: 2026-07-10
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/gunma-food-culture/og.png
 ---
 

@@ -5,7 +5,7 @@ description: 食料自給率が高い県ほど、学習塾や家庭教師に教�
 slug: food-self-sufficiency-rate-calorie-vs-national-assessment
 publishedAt: 2026-10-29
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

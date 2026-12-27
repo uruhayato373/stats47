@@ -6,7 +6,7 @@ description: "「地方はクルマがないと暮らせない」とよく言わ
 archetype: B
 category: energy
 tags: [ガソリン, 給油所, 車社会, 都市ガス, 交通]
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-26
 ---

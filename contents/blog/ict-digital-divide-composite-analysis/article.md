@@ -10,7 +10,7 @@ tags:
   - DX
   - 情報リテラシー
   - 地方創生
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-26
 ---

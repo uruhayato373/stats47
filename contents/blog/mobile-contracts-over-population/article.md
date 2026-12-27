@@ -9,7 +9,7 @@ tags:
   - 通信契約
   - スマートフォン
   - デジタルインフラ
-published: false
+published: true
 publishedAt: 2026-03-06
 ---
 

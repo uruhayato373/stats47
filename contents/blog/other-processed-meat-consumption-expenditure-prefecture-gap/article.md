@@ -4,7 +4,7 @@ seoTitle: "他の加工肉消費支出額の都道府県ランキング【2025�
 description: 2025年の家計調査で「他の加工肉」への支出が最も多いのは沖縄県の6,483円、最も少ないのは高知県の2,228円です。北海道・東北の傾向と沖縄の突出を、仮説も交えて読み解きます。
 slug: other-processed-meat-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

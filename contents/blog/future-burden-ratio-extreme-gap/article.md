@@ -14,7 +14,7 @@ tags:
   - 2024年
 publishedAt: 2026-05-17
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/future-burden-ratio-extreme-gap/og.png
 ---
 総務省「都道府県決算カード」にもとづく2024年度の将来負担比率を都道府県別に並べると、1位の**兵庫県の311.3%** と最下位の**東京都の13.6%** で、約**23倍**の開きがあります。

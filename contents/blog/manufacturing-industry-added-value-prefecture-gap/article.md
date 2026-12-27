@@ -5,7 +5,7 @@ description: 同じ日本国内でも、製造業が生み出す付加価値に�
 slug: manufacturing-industry-added-value-prefecture-gap
 publishedAt: 2026-09-01
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

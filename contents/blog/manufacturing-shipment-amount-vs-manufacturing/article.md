@@ -5,7 +5,7 @@ description: 出荷額の多い県は、本当に広い工場用地を抱えて�
 slug: manufacturing-shipment-amount-vs-manufacturing
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

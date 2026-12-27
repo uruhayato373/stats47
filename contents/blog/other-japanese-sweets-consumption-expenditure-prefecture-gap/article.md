@@ -5,7 +5,7 @@ description: 2025年の家計調査から、ようかん・まんじゅう以外
 slug: other-japanese-sweets-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

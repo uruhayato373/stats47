@@ -4,7 +4,7 @@ seoTitle: "生鮮果物消費量の都道府県ランキング【2025年家計�
 description: 2025年の家計調査で生鮮果物の購入量が最も多いのは奈良県の79,459g、最も少ないのは沖縄県の41,773gです。果樹の産地と消費量の順位がどこまで重なるかを確かめます。
 slug: fresh-fruit-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

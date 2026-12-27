@@ -4,7 +4,7 @@ seoTitle: "ノート・紙製品消費支出額の都道府県ランキング【
 description: 2025年の家計調査でノート・紙製品への支出が最も多いのは山形県の4,318円、最も少ないのは青森県の1,942円で2.2倍の差があります。地方ごとの並び方と読み方を整理します。
 slug: notebooks-paper-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -5,7 +5,7 @@ description: 人口1万人当たりのパチンコ店舗数と従属人口指数
 slug: pachinko-shop-density-per-10k-vs-dependent-population-index
 publishedAt: 2026-08-30
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

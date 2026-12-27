@@ -4,7 +4,7 @@ seoTitle: "一人当たり固定資産税ランキング｜1位東京都120.2千
 description: 2022年度の1人当たり固定資産税額は、東京都の120.2千円が1位で、長崎県と奈良県の54千円が最下位です。都道府県と市町村の財政の合計で比べた順位と、東京23区の扱いを確かめます。
 slug: per-capita-fixed-asset-tax-pref-municipal-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 category: economy
 tags:
   - 地方税

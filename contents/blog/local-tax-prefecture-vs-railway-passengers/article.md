@@ -4,7 +4,7 @@ seoTitle: "地方税ランキング 都道府県別 2022年度"
 description: 地方税収が多い都道府県ほど鉄道駅の乗降客数も多いという強い相関がありますが、この裏には経済活動が集中する場所という共通の土台があります。
 slug: local-tax-prefecture-vs-railway-passengers
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

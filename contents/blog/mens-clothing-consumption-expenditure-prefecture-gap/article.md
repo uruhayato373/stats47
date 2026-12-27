@@ -4,7 +4,7 @@ seoTitle: "男子用洋服消費支出額の都道府県ランキング【2025�
 description: 2025年の家計調査で男子用洋服への支出が最も多いのは千葉県の26,242円、最も少ないのは沖縄県の9,921円です。首都圏と下位の県の違いを整理します。
 slug: mens-clothing-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

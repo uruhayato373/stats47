@@ -14,7 +14,7 @@ tags:
   - 東北
 publishedAt: 2026-07-12
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/natto-child-weight-correlation/og.png
 ---
 

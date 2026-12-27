@@ -4,7 +4,7 @@ seoTitle: "国民年金保険料全額免除割合ランキング 都道府県�
 description: 2006年度のデータでは、国民年金の全額免除を受けている割合は県によって2倍以上違いました。沖縄県が41％で1位、神奈川県と埼玉県が19％で最下位だった分布を都道府県別に見ます。
 slug: national-pension-full-exemption-rate-prefecture-gap
 publishedAt: 2026-09-01
-published: false
+published: true
 tags: []
 ---
 

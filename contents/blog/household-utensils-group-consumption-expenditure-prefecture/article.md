@@ -4,7 +4,7 @@ seoTitle: "家事雑貨消費支出額の都道府県ランキング【2025年�
 description: 家事雑貨への支出は、1位の千葉県と47位の青森県で1.8倍ほどの開きがあります。2025年の家計調査をもとに、都道府県ごとの差と、その読み方を整理します。
 slug: household-utensils-group-consumption-expenditure-prefecture
 publishedAt: 2026-11-04
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "等価可処分所得ジニ係数の都道府県ランキング【202
 description: 2024年の全国家計構造調査で、県内の所得の不均等度を示すジニ係数は沖縄県が0.314で最も高く、山口県と新潟県が0.25で最も低くなりました。
 slug: gini-coefficient-disposable-income-prefecture-gap
 publishedAt: 2026-12-07
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

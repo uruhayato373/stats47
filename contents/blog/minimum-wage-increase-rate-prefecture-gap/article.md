@@ -14,7 +14,7 @@ tags:
   - 都道府県別
 publishedAt: 2026-05-17
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/minimum-wage-increase-rate-prefecture-gap/og.png
 ---
 

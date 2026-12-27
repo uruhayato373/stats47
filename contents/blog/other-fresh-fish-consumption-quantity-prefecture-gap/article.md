@@ -4,7 +4,7 @@ seoTitle: "他の鮮魚消費量の都道府県ランキング【2025年・家�
 description: 2025年の家計調査で「他の鮮魚」の購入量が最も多いのは長崎県の7,527g、最も少ないのは静岡県の1,743gです。主な魚を除いた鮮魚の地域差を、食文化や流通の面から読み解きます。
 slug: other-fresh-fish-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

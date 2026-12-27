@@ -5,7 +5,7 @@ description: 生しいたけの購入量は、1位の秋田県と最下位の沖
 slug: fresh-shiitake-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

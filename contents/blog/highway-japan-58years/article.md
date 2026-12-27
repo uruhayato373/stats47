@@ -13,7 +13,7 @@ tags:
   - 歴史
 publishedAt: 2026-05-25
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/highway-japan-58years/og.png
 ---
 

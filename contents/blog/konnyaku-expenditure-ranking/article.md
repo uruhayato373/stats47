@@ -14,7 +14,7 @@ tags:
   - 食文化
 publishedAt: 2026-07-10
 updatedAt: "2026-12-26"
-published: false
+published: true
 ogImage: /blog/konnyaku-expenditure-ranking/og.png
 ---
 こんにゃくは低カロリーで食物繊維が豊富な、日本の食卓に古くから根付く食材です。おでんや煮物、田楽など調理法も幅広く、全国どこでも売られています。ですが1世帯あたりの年間消費支出額を都道府県庁所在市別に見ると、実は2.7倍を超える地域差があります。

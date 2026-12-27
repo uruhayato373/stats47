@@ -4,7 +4,7 @@ seoTitle: "パチンコ店舗数と高校の教員1人当たり生徒数を47都
 description: "人口1万人当たりのパチンコ店舗数（2025年）と、高校の教員1人当たりの生徒数（2024年度）を47都道府県で比べます。店舗が多い県ほど教員1人当たりの生徒が少ない関係がありますが、どちらかが原因であることは示しません。"
 slug: pachinko-shop-density-per-10k-vs-high-school-students-per
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

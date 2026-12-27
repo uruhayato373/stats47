@@ -5,7 +5,7 @@ description: 東京都と鳥取県では、1年間に結ばれる婚姻の数が
 slug: marriages-prefecture-gap
 publishedAt: 2026-12-07
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

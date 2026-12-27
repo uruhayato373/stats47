@@ -4,7 +4,7 @@ seoTitle: "ケチャップ消費支出額の都道府県ランキング【2025�
 description: 2025年の家計調査でケチャップへの支出が最も多いのは宮城県の966円、最も少ないのは岩手県の658円です。食文化や暮らし方との関係を仮説として整理します。
 slug: ketchup-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -4,7 +4,7 @@ seoTitle: "地方交付税と耕地面積の関係｜都道府県別データで
 description: "2022年度の地方交付税が最も多い北海道は、2024年の耕地面積でも全国1位です。2つの値の重なりを47都道府県で確かめると、北海道を除けば関係は弱くなります。"
 slug: local-allocation-tax-prefecture-vs-cultivated-area
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

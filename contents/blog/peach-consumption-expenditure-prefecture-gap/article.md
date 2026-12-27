@@ -4,7 +4,7 @@ seoTitle: "桃消費支出額の都道府県ランキング【2025年・家計�
 description: 2025年の家計調査で桃への支出が最も多いのは福島県の7,041円で、2位の山梨県の3,328円を大きく上回ります。最も少ないのは沖縄県の292円です。産地との重なりを整理します。
 slug: peach-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

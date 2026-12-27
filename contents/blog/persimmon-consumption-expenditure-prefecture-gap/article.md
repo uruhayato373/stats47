@@ -4,7 +4,7 @@ seoTitle: "柿消費支出額の都道府県ランキング【家計調査 2025�
 description: 2025年の家計調査で柿への支出が最も多いのは岐阜県の2,029円、最も少ないのは山口県の410円です。産地の印象と支出の順位が重なるところと重ならないところを整理します。
 slug: persimmon-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

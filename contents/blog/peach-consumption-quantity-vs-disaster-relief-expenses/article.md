@@ -4,7 +4,7 @@ seoTitle: "桃消費量と災害救助費の関係｜都道府県別データで
 description: 桃をよく食べる県ほど災害救助費も多いという、一見すると奇妙な一致があります。ところが他の桃の産地を見ていくと、その関係はあっさりと崩れてしまいます。
 slug: peach-consumption-quantity-vs-disaster-relief-expenses
 publishedAt: 2026-08-29
-published: false
+published: true
 tags: []
 ---
 

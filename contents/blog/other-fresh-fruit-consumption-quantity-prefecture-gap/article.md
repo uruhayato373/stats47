@@ -4,7 +4,7 @@ seoTitle: "他の果物消費量の都道府県ランキング(2025年・家計�
 description: 2025年の家計調査で「他の果物」の購入量が最も多いのは東京都の7,203g、最も少ないのは大分県の2,429gで約3倍の差があります。産地の知名度と順位のずれを整理します。
 slug: other-fresh-fruit-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -13,7 +13,7 @@ tags:
   - 財政指標
 publishedAt: 2026-05-17
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/local-debt-current-ratio-prefecture-gap/og.png
 ---
 

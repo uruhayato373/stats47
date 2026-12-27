@@ -4,7 +4,7 @@ seoTitle: "主要道路舗装率ランキング｜1位高知県・佐賀県・�
 description: 社会・人口統計体系の2023年度の主要道路舗装率は、高知・佐賀・宮崎・鹿児島の4県が100％、最下位の岩手県が92.1％です。上位と下位の顔ぶれと、当てはまらない県を確かめます。
 slug: main-road-paving-rate-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 tags: []
 ---
 

@@ -5,7 +5,7 @@ description: 食料を自給できる県ほど、パスポートを取る人は�
 slug: food-self-sufficiency-rate-calorie-vs-passport-issuance
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ゲーム機消費支出額の都道府県ランキング 2025年 家
 description: 2025年の家計調査でゲーム機への支出が最も多いのは香川県の5,392円、福島県は0円でした。標本の揺れが大きいという前提で、数字の読み方を整理します。
 slug: game-console-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

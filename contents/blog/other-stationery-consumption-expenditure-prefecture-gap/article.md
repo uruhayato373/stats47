@@ -4,7 +4,7 @@ seoTitle: "他の文房具消費支出額の都道府県ランキング【2025�
 description: 2025年の家計調査で「他の文房具」への支出が最も多いのは山口県の1,431円、最も少ないのは兵庫県の296円です。定番以外の文房具の地域差と読み方を整理します。
 slug: other-stationery-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

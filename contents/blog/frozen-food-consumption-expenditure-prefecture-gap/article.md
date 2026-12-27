@@ -4,7 +4,7 @@ seoTitle: "冷凍調理食品消費支出額の都道府県ランキング【202
 description: 2025年の家計調査で冷凍調理食品への支出が最も多いのは福島県の16,498円、最も少ないのは沖縄県の5,548円です。上位の顔ぶれと、前の年からの入れ替わりを整理します。
 slug: frozen-food-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -4,7 +4,7 @@ seoTitle: "国民年金保険料納付率ランキング｜都道府県別の地
 description: 国民年金の保険料をどれだけの人が納めているかは、都道府県で17ポイント以上の開きがあります。2022年度の納付率を都道府県別にたどり、差に関わっていそうな働き方や制度の仕組みを整理します。
 slug: national-pension-payment-rate-prefecture-gap
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

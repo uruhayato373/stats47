@@ -4,7 +4,7 @@ seoTitle: "生活保護の世帯割合 都道府県ランキング（2023年度�
 description: 2023年度の生活保護の被保護世帯数（月平均、一般世帯1,000世帯当たり）は、大阪府53.13、沖縄県52.48が上位で、富山県9.19が最も少ない値でした。都道府県の順位と地図の分布、理由を考えるときの注意を整理します。
 slug: households-on-public-assistance-per-1000-prefecture-gap
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 updatedAt: "2026-12-26"
 ---

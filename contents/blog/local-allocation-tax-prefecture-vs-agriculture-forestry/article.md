@@ -4,7 +4,7 @@ seoTitle: "地方交付税と農林水産業費の関係｜47都道府県の財�
 description: 国から配分される地方交付税が多い県ほど、農林水産業に使う予算も大きいのでしょうか。地方交付税と農林水産業費を都道府県別に重ね、その背景にある構造を確かめます。
 slug: local-allocation-tax-prefecture-vs-agriculture-forestry
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

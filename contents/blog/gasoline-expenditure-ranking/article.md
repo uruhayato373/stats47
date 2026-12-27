@@ -13,7 +13,7 @@ tags:
   - 生活費
 publishedAt: 2026-07-10
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/gasoline-expenditure-ranking/og.png
 ---
 

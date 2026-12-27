@@ -14,7 +14,7 @@ tags:
   - 家計調査
 publishedAt: 2026-05-17
 updatedAt: "2026-12-26"
-published: false
+published: true
 ogImage: /blog/konbu-consumption-prefecture-gap/og.png
 ---
 

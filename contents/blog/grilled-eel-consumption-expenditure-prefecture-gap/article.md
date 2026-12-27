@@ -4,7 +4,7 @@ seoTitle: "うなぎのかば焼き消費支出額の都道府県ランキング
 description: 2025年の家計調査でうなぎのかば焼きへの支出が最も多いのは島根県の4,045円、最も少ないのは福岡県の1,313円です。近畿に集まる上位の県を整理します。
 slug: grilled-eel-consumption-expenditure-prefecture-gap
 publishedAt: 2026-08-29
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

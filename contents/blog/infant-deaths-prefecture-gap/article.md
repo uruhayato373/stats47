@@ -4,7 +4,7 @@ seoTitle: "乳児死亡数の都道府県ランキング【2024年】人口動�
 description: 2024年の乳児死亡数は東京都の113人が最も多く、島根県・福井県・秋田県が3人で最も少なくなりました。人数と率の違いに注意して読みます。
 slug: infant-deaths-prefecture-gap
 publishedAt: 2026-12-07
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

@@ -5,7 +5,7 @@ description: 油揚げ・がんもどきへの年間支出は、1位の福井県
 slug: fried-tofu-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

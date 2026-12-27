@@ -14,7 +14,7 @@ tags:
   - 食文化
 publishedAt: 2026-09-05
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/lotus-root-green-beans-mandarin-consumption/og.png
 ---
 

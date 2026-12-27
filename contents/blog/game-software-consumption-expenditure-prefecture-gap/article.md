@@ -4,7 +4,7 @@ seoTitle: "ゲームソフト消費支出額の都道府県ランキング【202
 description: 2025年の家計調査でゲームソフトへの支出が最も多いのは埼玉県の7,595円、最も少ないのは兵庫県の566円です。順位の大きな入れ替わりと読み方を整理します。
 slug: game-software-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

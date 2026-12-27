@@ -4,7 +4,7 @@ seoTitle: "各種学校生徒数ランキング|都道府県別2024年度デー�
 description: 東京都と宮崎県では、各種学校の生徒の数が大きく違います。2024年度の各種学校生徒数は東京都の25,077人が最も多く、宮崎県の35人が最も少なく、約716倍の開きがあります。上位と下位の顔ぶれと地図を確かめます。
 slug: miscellaneous-school-students-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 tags: []
 ---
 

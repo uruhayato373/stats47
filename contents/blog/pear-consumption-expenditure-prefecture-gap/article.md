@@ -4,7 +4,7 @@ seoTitle: "梨消費支出額ランキング 都道府県別2025年 鳥取県が
 description: 2025年の家計調査で梨への支出が最も多いのは鳥取県の6,856円、最も少ないのは青森県の726円で9.4倍の差があります。産地とのつながりを図で確かめます。
 slug: pear-consumption-expenditure-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

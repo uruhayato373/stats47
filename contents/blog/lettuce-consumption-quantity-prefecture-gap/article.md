@@ -5,7 +5,7 @@ description: 同じ野菜でも、買われる量は県によって倍近く違�
 slug: lettuce-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 
