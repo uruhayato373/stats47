@@ -14,7 +14,7 @@ tags:
   - 米離れ
 publishedAt: 2026-07-10
 updatedAt: "2026-12-26"
-published: false
+published: true
 ogImage: /blog/rice-consumption-quantity-ranking/og.png
 ---
 

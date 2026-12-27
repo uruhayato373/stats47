@@ -6,7 +6,7 @@ description: "上水道年間給水量・施設能力・下水道排水区域人
 category: energy
 tags: [水道, インフラ, 人口減少, 下水道, 公共サービス]
 archetype: A
-published: false
+published: true
 publishedAt: 2026-03-06
 ---
 

@@ -5,7 +5,7 @@ description: 入浴にお金をかける県とほとんどかけない県の間�
 slug: public-bath-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

@@ -6,7 +6,7 @@ description: "ごみのリサイクル率、埋立率、最終処分場残余容
 category: infrastructure
 tags: [ごみ, リサイクル, 廃棄物, 環境, 最終処分場]
 archetype: E
-published: false
+published: true
 publishedAt: 2026-03-06
 updatedAt: 2026-12-26
 ---

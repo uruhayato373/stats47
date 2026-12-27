@@ -4,7 +4,7 @@ seoTitle: "ティッシュペーパー消費支出額と小学生の平均体重
 description: 家計調査でティッシュペーパー消費支出額が上位の県は、小学5年生男子の平均体重でも上位に来るという奇妙な一致があります。47都道府県の実データで、両者に関係があると言えるのかを考えます。
 slug: tissue-paper-consumption-expenditure-vs-average-weight
 publishedAt: 2026-08-29
-published: false
+published: true
 tags: []
 ---
 

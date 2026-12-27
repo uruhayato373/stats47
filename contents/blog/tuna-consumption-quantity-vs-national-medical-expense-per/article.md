@@ -5,7 +5,7 @@ description: 同じ日本でも、まぐろをよく食べる県と医療費が�
 slug: tuna-consumption-quantity-vs-national-medical-expense-per
 publishedAt: 2026-08-04
 updatedAt: 2026-12-26
-published: false
+published: true
 tags:
   - まぐろ
   - 消費量

@@ -4,7 +4,7 @@ seoTitle: "食塩消費量の都道府県ランキング【2025年・家計調�
 description: 2025年の家計調査で食塩の購入量が最も多いのは新潟県の2,964g、最も少ないのは福岡県の639gです。漬物などの保存食との関係を仮説として整理します。
 slug: table-salt-consumption-quantity-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

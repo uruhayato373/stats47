@@ -4,7 +4,7 @@ seoTitle: "電気洗濯機消費量の都道府県ランキング【2025年家�
 description: 2025年の家計調査で洗濯機の購入数量が最も多いのは岩手県の0.105台、最も少ないのは兵庫県の0.013台です。普及率ではなく買った台数を測る指標の読み方を整理します。
 slug: washing-machine-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

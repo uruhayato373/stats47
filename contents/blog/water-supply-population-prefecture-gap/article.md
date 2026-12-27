@@ -4,7 +4,7 @@ seoTitle: "上水道給水人口ランキング2023年度｜都道府県別の�
 description: 日本で上水道を使う人の数は、住む県によって大きく違います。この記事では2023年度の上水道給水人口を都道府県別に比較し、上位と下位でおよそ28.9倍もの開きが生まれる理由を地理と人口構造から読み解きます。
 slug: water-supply-population-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "肺炎による死亡者数（人口10万人当たり）の都道府�
 description: 2024年の人口10万人当たりの肺炎による死亡者数は、山口県の117.9人に対して沖縄県は43.1人です。順位の形と地図の偏り、年齢構成の影響を整理します。
 slug: pneumonia-death-rate-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

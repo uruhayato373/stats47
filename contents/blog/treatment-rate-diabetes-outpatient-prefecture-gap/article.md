@@ -4,7 +4,7 @@ seoTitle: "糖尿病の受療率（外来）の都道府県ランキング【202
 description: 糖尿病で外来にかかった人の割合は、最も高い山口県と最も低い沖縄県で2倍を超える開きがあります。2023年の患者調査をもとに、47都道府県の順位と地図を確かめます。
 slug: treatment-rate-diabetes-outpatient-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 ---
 

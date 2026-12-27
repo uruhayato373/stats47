@@ -4,7 +4,7 @@ seoTitle: "こづかい(使途不明)消費支出額の都道府県ランキン�
 description: 2025年の家計調査で、使い道が分からないこづかいの支出は、静岡県が88,032円で最も多く、福井県が25,318円で最も少なくなりました。上位と下位、同じ地方の中での開き、数字の読み方を示します。
 slug: pocket-money-group-consumption-expenditure-prefecture-gap
 publishedAt: 2026-11-04
-published: false
+published: true
 tags: []
 ---
 

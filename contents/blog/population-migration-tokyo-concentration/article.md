@@ -11,7 +11,7 @@ tags:
 category: population
 publishedAt: 2026-03-05
 updatedAt: 2026-12-17
-published: false
+published: true
 ---
 
 「地方から東京に人が集まりすぎている」という問題を数字で見ると、人が移り住む先と、昼に人が集まる先は同じではありません。

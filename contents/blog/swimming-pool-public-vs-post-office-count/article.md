@@ -4,7 +4,7 @@ seoTitle: "水泳プール（公共）と郵便局数の関係を都道府県別
 description: 公共の水泳プールが多い県は、郵便局の数も多いのでしょうか。人口や面積が異なる都道府県の公共施設2種類を並べて、その関係をデータで確かめます。
 slug: swimming-pool-public-vs-post-office-count
 publishedAt: 2026-08-29
-published: false
+published: true
 tags: []
 ---
 

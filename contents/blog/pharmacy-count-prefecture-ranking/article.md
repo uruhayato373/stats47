@@ -8,7 +8,7 @@ tags:
   - 薬局
   - 社会保障
 category: socialsecurity
-published: false
+published: true
 publishedAt: 2026-06-07
 updatedAt: 2026-12-26
 ---

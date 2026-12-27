@@ -4,7 +4,7 @@ seoTitle: "男性の現金給与月額の都道府県ランキング【2024年�
 description: 2024年の男性のきまって支給する現金給与月額は、東京都が47.52万円で最も高く、沖縄県が30.82万円で最も低くなりました。大都市圏との差を整理します。
 slug: regular-cash-salary-male-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

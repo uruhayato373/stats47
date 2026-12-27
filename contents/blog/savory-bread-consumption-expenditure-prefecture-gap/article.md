@@ -4,7 +4,7 @@ seoTitle: "調理パン消費支出額の都道府県ランキング【2025年�
 description: 2025年の家計調査で調理パンへの支出が最も多いのは東京都の10,269円、最も少ないのは鹿児島県の4,175円です。上位と下位の顔ぶれと読み方を整理します。
 slug: savory-bread-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

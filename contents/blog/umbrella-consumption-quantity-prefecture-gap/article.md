@@ -4,7 +4,7 @@ seoTitle: "傘消費量の都道府県ランキング【2025年・家計調査�
 description: 2025年の家計調査で傘の購入本数が最も多いのは広島県の0.891本、最も少ないのは青森県の0.269本です。雨や雪の多さだけでは説明できない地域差と、順位が年で大きく動く理由を整理します。
 slug: umbrella-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

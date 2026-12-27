@@ -5,7 +5,7 @@ description: "国土数値情報の駅データを都道府県別に数えると
 slug: railway-station-count-prefecture-gap
 publishedAt: 2026-08-30
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 国土数値情報の2024年の駅データを都道府県別に数えると、東京都が892件で最も多く、大阪府が601件、愛知県が544件で続きます。最も少ないのは沖縄県の19件です。この値は同じ駅でも路線ごとに別に数えた「駅の記録数」で、実際の駅の数より多くなります。

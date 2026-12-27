@@ -5,7 +5,7 @@ description: 2025年の家計調査で、外食の日本そば・うどんへの
 slug: soba-udon-dining-consumption-expenditure-prefecture-gap
 publishedAt: 2026-08-29
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

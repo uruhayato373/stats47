@@ -12,7 +12,7 @@ category: socialsecurity
 archetype: B
 publishedAt: 2026-08-28
 updatedAt: 2026-12-26
-published: false
+published: true
 ---
 
 まぐろの消費量が多い県ほど、1人当たりの医療費が低い──47都道府県のデータを突き合わせると、相関係数−0.59という負の相関が現れます。まぐろに含まれるDHAやEPAが健康に良いから、と結論づけたくなるかもしれません。

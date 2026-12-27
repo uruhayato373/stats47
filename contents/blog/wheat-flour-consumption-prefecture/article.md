@@ -14,7 +14,7 @@ tags:
   - うどん
 publishedAt: 2026-05-17
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/wheat-flour-consumption-prefecture/og.png
 ---
 

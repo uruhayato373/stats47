@@ -4,7 +4,7 @@ seoTitle: "任意保険の普及率 都道府県ランキング（2023年度）�
 description: 対人賠償の任意自動車保険の普及率は、2023年度末の全国で75.5%、共済を含めると88.7%です。都道府県別では大阪82.8%が1位、沖縄55.0%が最下位。共済を足すと県の差がどう変わるかも確かめます。
 slug: voluntary-car-insurance-rate-bodily-injury-prefecture-gap
 publishedAt: 2026-08-29
-published: false
+published: true
 category: safetyenvironment
 tags:
   - 自動車

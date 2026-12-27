@@ -14,7 +14,7 @@ tags:
   - 東北
 publishedAt: 2026-05-17
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/prefectural-height-male-female-gap/og.png
 ---
 

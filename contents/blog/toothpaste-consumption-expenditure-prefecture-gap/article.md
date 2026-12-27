@@ -4,7 +4,7 @@ seoTitle: "歯磨き消費支出額の都道府県ランキング【2025年 家�
 description: 2025年の家計調査で歯磨きへの支出が最も多いのは山口県の5,081円、最も少ないのは沖縄県の3,286円です。地域差の読み方と、歯ブラシの支出との並びを整理します。
 slug: toothpaste-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

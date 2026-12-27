@@ -4,7 +4,7 @@ seoTitle: "梅干し消費量の都道府県ランキング【2025年・家計�
 description: 2025年の家計調査で梅干しの購入量が最も多いのは北海道の947g、産地の和歌山県は876gで3位です。最下位との差と、寒冷地でも消費が多い背景を読み解きます。
 slug: pickled-plum-consumption-quantity-prefecture-gap
 publishedAt: 2026-08-31
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

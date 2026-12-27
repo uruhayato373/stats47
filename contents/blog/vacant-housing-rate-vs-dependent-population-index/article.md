@@ -5,7 +5,7 @@ description: 空き家が目立つ地域ほど、働き手に対する高齢者�
 slug: vacant-housing-rate-vs-dependent-population-index
 publishedAt: 2026-08-30
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "電気掃除機消費量の都道府県ランキング【2025年・�
 description: 2025年の家計調査で掃除機の購入数量が最も多いのは埼玉県の0.201台、最も少ないのは青森県の0.031台です。保有台数ではなく買った台数を測る指標の読み方を整理します。
 slug: vacuum-cleaner-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

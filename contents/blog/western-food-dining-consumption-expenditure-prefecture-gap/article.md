@@ -4,7 +4,7 @@ seoTitle: "洋食消費支出額の都道府県ランキング【2025年・家�
 description: 2025年の家計調査で外食の洋食への支出が最も多いのは京都府の26,463円、最も少ないのは三重県の6,100円です。都市部と産地の区分では読めない地域差を整理します。
 slug: western-food-dining-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

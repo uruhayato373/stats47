@@ -4,7 +4,7 @@ seoTitle: "大学新規卒業者の無業者率ランキング｜都道府県別
 description: 大学の卒業者のうち進学も就職もしていない人の割合（無業者率）は、都道府県で6倍以上違います。2023年度のデータをたどり、背景として考えられることを整理します。
 slug: university-new-graduates-unemployment-rate-prefecture-gap
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

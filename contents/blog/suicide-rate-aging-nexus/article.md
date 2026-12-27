@@ -11,7 +11,7 @@ tags:
 category: safetyenvironment
 publishedAt: 2026-03-09
 updatedAt: 2026-12-17
-published: false
+published: true
 ---
 
 2023年の自殺者数は約2万1千人でした。都道府県別の自殺率（日本人人口10万人当たり）には、**約1.6倍**の差があります。

@@ -4,7 +4,7 @@ seoTitle: "梅干し消費支出額ランキング【2025年・家計調査】47
 description: 2025年の家計調査で梅干しへの支出が最も多いのは梅の産地の和歌山県で2,756円、最も少ないのは静岡県の743円です。47都道府県の地域差を生む食文化を読み解きます。
 slug: pickled-plum-consumption-expenditure-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

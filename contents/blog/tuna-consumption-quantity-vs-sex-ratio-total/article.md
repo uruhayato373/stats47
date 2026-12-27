@@ -5,7 +5,7 @@ description: まぐろ消費量が多い県は、人口に占める男性の割�
 slug: tuna-consumption-quantity-vs-sex-ratio-total
 publishedAt: 2026-08-29
 updatedAt: "2026-12-26"
-published: false
+published: true
 category: population
 tags:
   - 家計調査

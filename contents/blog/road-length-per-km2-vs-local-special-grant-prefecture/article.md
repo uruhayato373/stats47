@@ -4,7 +4,7 @@ seoTitle: "道路実延長と地方特例交付金の相関｜都道府県デー
 description: 道路が張り巡らされた県ほど、国からの交付金も多いのでしょうか。この記事では2023年度の道路実延長と2022年度の地方特例交付金を都道府県別に比較し、重なりの背景として人口の規模などを考えます。
 slug: road-length-per-km2-vs-local-special-grant-prefecture
 publishedAt: 2026-08-31
-published: false
+published: true
 tags: []
 ---
 

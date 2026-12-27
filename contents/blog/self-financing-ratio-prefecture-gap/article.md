@@ -14,7 +14,7 @@ tags:
   - 総務省
 publishedAt: 2026-05-17
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/self-financing-ratio-prefecture-gap/og.png
 ---
 

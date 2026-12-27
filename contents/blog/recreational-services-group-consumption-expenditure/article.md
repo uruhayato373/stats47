@@ -4,7 +4,7 @@ seoTitle: "教養娯楽サービス消費支出額の都道府県ランキング
 description: 娯楽の支出で首位に立ったのは東京都ではありませんでした。2025年の家計調査をもとに、教養娯楽サービスへの支出の地域差を分解し、数字の読み違えを防ぐ視点を明らかにします。
 slug: recreational-services-group-consumption-expenditure
 publishedAt: 2026-11-04
-published: false
+published: true
 tags: []
 ---
 

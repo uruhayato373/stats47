@@ -5,7 +5,7 @@ description: 毎日の暮らしに欠かせないティッシュペーパーで�
 slug: tissue-paper-consumption-expenditure-prefecture-gap
 publishedAt: 2026-08-29
 updatedAt: "2026-12-26"
-published: false
+published: true
 category: economy
 tags:
   - 家計調査

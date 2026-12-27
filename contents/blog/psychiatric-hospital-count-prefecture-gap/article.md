@@ -5,7 +5,7 @@ description: 精神科病院が最も多い県と最も少ない県の間には�
 slug: psychiatric-hospital-count-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

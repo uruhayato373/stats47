@@ -9,7 +9,7 @@ tags:
   - 通信インフラ
   - 過疎地域
   - 公共サービス
-published: false
+published: true
 publishedAt: 2026-03-06
 ---
 

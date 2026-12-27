@@ -4,7 +4,7 @@ seoTitle: "道路実延長と道路平均交通量の関係｜都道府県別デ
 description: 道路実延長が最も密な埼玉県は、道路平均交通量でも上位に入っています。1平方キロメートル当たりの道路の長さと、道路を走る車の量というこの2つの指標がなぜ同じ都府県で高くなるのか、データから読み解きます。
 slug: road-length-per-km2-vs-average-road-traffic-volume
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

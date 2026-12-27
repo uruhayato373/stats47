@@ -4,7 +4,7 @@ seoTitle: "タクシー代消費支出額の都道府県ランキング【2025�
 description: 2025年の家計調査でタクシー代が最も多いのは奈良県の12,800円、最も少ないのは福井県の1,827円で7.0倍の開きがあります。車社会と都市部の違いを整理します。
 slug: taxi-fare-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

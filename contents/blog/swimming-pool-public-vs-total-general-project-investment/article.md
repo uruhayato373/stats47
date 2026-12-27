@@ -4,7 +4,7 @@ seoTitle: "水泳プール数（公共）ランキング 都道府県別 2021年
 description: 公共水泳プールが多い県ほど一般事業総投資額も多いという傾向がありますが、この背後には自治体など公的部門の投資規模という共通の物差しが隠れています。
 slug: swimming-pool-public-vs-total-general-project-investment
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

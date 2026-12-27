@@ -4,7 +4,7 @@ seoTitle: "酢消費量の都道府県ランキング2025｜家計調査にみ�
 description: 2025年の家計調査で酢の購入量が最も多いのは鹿児島県の2,447ml、最も少ないのは滋賀県の671mlです。食文化や産地との関係を、仮説の範囲に分けて読み解きます。
 slug: vinegar-consumption-quantity-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

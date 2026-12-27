@@ -14,7 +14,7 @@ tags:
   - 警察費
 publishedAt: 2026-05-29
 updatedAt: 2026-12-26
-published: false
+published: true
 ogImage: /blog/police-officer-density-vs-crime-gap/og.png
 ---
 

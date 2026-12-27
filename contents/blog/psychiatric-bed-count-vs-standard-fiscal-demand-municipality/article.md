@@ -4,7 +4,7 @@ seoTitle: "精神病床数と市町村の基準財政需要額の関係｜都道
 description: 精神病床数の多い県と、市町村分を合計した基準財政需要額の大きい県には重なりがあります。ただし、この相関だけでは見えてこない例外も存在します。
 slug: psychiatric-bed-count-vs-standard-fiscal-demand-municipality
 publishedAt: 2026-08-20
-published: false
+published: true
 tags: []
 ---
 

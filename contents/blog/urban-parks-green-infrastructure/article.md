@@ -5,7 +5,7 @@ subtitle: "北海道28m2 vs 東京4m2 -- 緑のインフラ格差6倍超"
 description: "都市公園面積（1人当たり）と公園数（可住地面積当たり）を47都道府県別に比較します。北海道27.8m2と東京4.3m2で6倍超の差があり、公園の数の順位は面積の順位と一致しません。東京都の内訳もあわせて紹介します。"
 category: infrastructure
 tags: [都市公園, 緑地, 公園面積, 住みやすさ, まちづくり]
-published: false
+published: true
 publishedAt: 2026-03-06
 ---
 

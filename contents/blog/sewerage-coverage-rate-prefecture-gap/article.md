@@ -4,7 +4,7 @@ seoTitle: "下水道普及率 都道府県ランキング（2023年度）｜全�
 description: 2023年度の下水道処理人口普及率は、全国81.4%に対し、東京都99.7%が1位、徳島県19.5%が47位です。都道府県の順位と地図、徳島県が整備の遅れの理由として挙げる点を確かめます。
 slug: sewerage-coverage-rate-prefecture-gap
 publishedAt: 2026-09-02
-published: false
+published: true
 category: infrastructure
 tags:
   - 下水道

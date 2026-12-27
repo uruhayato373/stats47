@@ -4,7 +4,7 @@ seoTitle: "実質可処分所得と社会福祉費の関係｜47都道府県の�
 description: 県庁所在市等の勤労者世帯の実質可処分所得と、都道府県・市町村を合わせた1人当たり社会福祉費を47都道府県で重ね、関係を確かめます。
 slug: real-disposable-income-vs-per-capita-social-welfare
 publishedAt: 2026-08-30
-published: false
+published: true
 tags: []
 ---
 

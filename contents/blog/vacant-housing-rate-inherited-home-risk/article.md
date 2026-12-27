@@ -14,7 +14,7 @@ tags:
   - 地方
 publishedAt: 2026-11-23
 updatedAt: 2026-12-17
-published: false
+published: true
 ogImage: /blog/vacant-housing-rate-inherited-home-risk/og.png
 ---
 

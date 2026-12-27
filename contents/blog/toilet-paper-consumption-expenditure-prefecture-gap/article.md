@@ -4,7 +4,7 @@ seoTitle: "トイレットペーパー消費支出額の都道府県ランキン
 description: 2025年の家計調査でトイレットペーパーへの支出が最も多いのは沖縄県の5,656円、最も少ないのは三重県の3,920円です。小さな差で並ぶ県の読み方を整理します。
 slug: toilet-paper-consumption-expenditure-prefecture-gap
 publishedAt: 2026-08-31
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---

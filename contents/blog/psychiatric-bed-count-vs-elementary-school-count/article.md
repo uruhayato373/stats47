@@ -4,7 +4,7 @@ seoTitle: "精神病床数ランキング｜小学校数との相関を都道府
 description: 精神病床数の多い都道府県は、なぜか小学校数も多いという意外な共通点があります。どちらも人口の多い県ほど多いためで、相関係数は0.92です。人口の影響を除いた偏相関は0.71です。
 slug: psychiatric-bed-count-vs-elementary-school-count
 publishedAt: 2026-08-11
-published: false
+published: true
 tags: [医療, 教育, 社会保障, 小学校]
 updatedAt: 2026-12-26
 ---

@@ -4,7 +4,7 @@ seoTitle: "水洗トイレの普及率は？全国96.5%（2024年度）｜汚水
 description: 2024年度の全国の水洗化率は96.5%、2025年度末の汚水処理人口普及率は94.0%です。数え方の違いと、汚水処理人口普及率（2023年度）・下水道区域内の水洗化率（2021年度）の都道府県順位を確かめます。
 slug: sewage-treatment-coverage-rate-vs-flush-toilet-population
 publishedAt: 2026-08-31
-published: false
+published: true
 category: infrastructure
 tags:
   - 下水道

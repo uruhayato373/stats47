@@ -4,7 +4,7 @@ seoTitle: "精神病床数と近隣公園数の都道府県比較"
 description: 医療の受け皿と身近な緑地は同じ理由で増えているのでしょうか。都道府県別の精神病床数と近隣公園数を突き合わせ、見かけの相関と背後にある真因を整理します。
 slug: psychiatric-bed-count-vs-neighborhood-park-count
 publishedAt: 2026-08-29
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "歯ブラシ消費支出額の都道府県ランキング【2025年�
 description: 2025年の家計調査で歯ブラシへの支出が最も多いのは山口県の3,048円、最も少ないのは和歌山県の1,545円で約2倍の開きがあります。地域差の背景を仮説として整理します。
 slug: toothbrush-consumption-expenditure-prefecture-gap
 publishedAt: 2026-10-28
-published: false
+published: true
 tags: []
 updatedAt: 2026-12-26
 ---
