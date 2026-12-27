@@ -4095,3 +4095,6 @@ b2000m-gM05-b1-12271759,2026-12-27,elementary-school-within-1km-household-ratio-
 b2000m-gM05-b1-12271759,2026-12-27,tertiary-industry-workers-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32806,16677,0.2980,pass,REVISE,127
 b2000m-gM05-b1-12271759,2026-12-27,single-person-household-old-population-ratio-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,2,2,35098,21329,0.3537,pass,REVISE,153
 b2000m-gM05-b1-12271759,2026-12-27,nursery-facility-count-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,30361,26084,0.3823,pass,PASS,195
+b1000-g26-c1-12271807,2026-12-27,domestic-services-group-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,25292,9137,0.1454,reject,,67
+b1000-g26-c1-12271807,2026-12-27,social-education-expenses-prefecture-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,1,27879,15696,0.2260,pass,PASS,117
+b1000-g26-c1-12271807,2026-12-27,avg-daily-outpatients-psychiatric-hospital-per-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,1,28797,33616,0.3632,pass,PASS,248

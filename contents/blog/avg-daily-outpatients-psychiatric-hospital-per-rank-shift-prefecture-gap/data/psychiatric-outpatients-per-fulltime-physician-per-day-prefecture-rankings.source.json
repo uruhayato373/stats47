@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "psychiatric-outpatients-per-fulltime-physician-per-day",
+  "year": "2023",
+  "unit": "人",
+  "label": "精神科病院外来患者数",
+  "source": "r2:app/ranking/psychiatric-outpatients-per-fulltime-physician-per-day/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug avg-daily-outpatients-psychiatric-hospital-per-rank-shift-prefecture-gap --keys psychiatric-outpatients-per-fulltime-physician-per-day --year 2023"
+}
