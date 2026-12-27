@@ -4744,3 +4744,15 @@ fix-blog2000-fix1-12272002,2026-12-27,fish-catch-peak-year-prefecture-gap,claude
 fix-blog2000-fix1-12272002,2026-12-27,actual-income-worker-households-per-month-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35923,22186,0.3655,pass,PASS,159
 fix-blog2000-fix1-12272002,2026-12-27,agricultural-output-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38582,30980,0.4641,pass,REVISE,226
 fix-blog2000-fix1-12272002,2026-12-27,workers-by-place-of-work-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37881,31281,0.4643,pass,PASS,226
+fix-blog2000-fix2-12272002,2026-12-27,avg-daily-inpatients-psychiatric-hospital-per-100k-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36887,17049,0.3180,pass,PASS,118
+fix-blog2000-fix2-12272002,2026-12-27,fire-deaths-per-100k-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37095,20241,0.3508,pass,REVISE,157
+fix-blog2000-fix2-12272002,2026-12-27,single-person-household-old-population-ratio-long-term-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37517,22976,0.3798,pass,PASS,166
+fix-blog2000-fix2-12272002,2026-12-27,current-balance-ratio-long-term-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37787,26483,0.4160,pass,PASS,189
+fix-blog2000-fix2-12272002,2026-12-27,employed-people-ratio-tertiary-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,47586,30099,0.4913,pass,PASS,221
+fix-blog2000-fix2-12272002,2026-12-27,cultivated-land-area-ratio-long-term-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36307,34342,0.4886,pass,REVISE,252
+fix-blog2000-fix2-12272002,2026-12-27,intellectual-crime-per-100k-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37345,18137,0.3307,pass,PASS,133
+fix-blog2000-fix2-12272002,2026-12-27,university-capacity-index-long-term-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37875,23298,0.3845,pass,PASS,162
+fix-blog2000-fix2-12272002,2026-12-27,public-works-expenditure-ratio-pref-finance-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37871,19613,0.3476,pass,PASS,135
+fix-blog2000-fix2-12272002,2026-12-27,new-owner-occupied-housing-ratio-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,48904,22595,0.4215,pass,PASS,162
+fix-blog2000-fix2-12272002,2026-12-27,fire-dispatch-for-building-fire-count-per-100k-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,47960,35218,0.5440,pass,PASS,261
+fix-blog2000-fix2-12272002,2026-12-27,food-self-sufficiency-rate-production-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,3,73957,48770,0.7835,pass,PASS,344
