@@ -4810,3 +4810,15 @@ b2000m-gM05-b1-12272012,2026-12-27,single-person-household-old-population-ratio-
 b2000m-gM05-b1-12272012,2026-12-27,outflow-commuter-student-population-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32638,17373,0.3043,pass,PASS,126
 b2000m-gM05-b1-12272012,2026-12-27,public-nursery-enrolled-children-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,30571,19434,0.3166,pass,PASS,144
 b2000m-gM05-b1-12272012,2026-12-27,tertiary-industry-workers-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39431,21078,0.3685,pass,PASS,145
+fix-blog2000-fix4-12272010,2026-12-27,rooms-per-dwelling-owner-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,26427,18174,0.2874,reject,,130
+fix-blog2000-fix4-12272010,2026-12-27,public-hall-count-per-million-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38556,22310,0.3773,pass,REVISE,155
+fix-blog2000-fix4-12272010,2026-12-27,population-aged-80-plus-long-term-growth-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,49765,25579,0.4548,pass,PASS,192
+fix-blog2000-fix4-12272010,2026-12-27,kindergarten-students-per-teacher-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36608,17182,0.3182,pass,REVISE,121
+fix-blog2000-fix4-12272010,2026-12-27,ordinary-tax-prefectural-tax-long-term-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35679,18788,0.3306,pass,PASS,143
+fix-blog2000-fix4-12272010,2026-12-27,designated-emergency-hospital-count-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36796,20573,0.3529,pass,PASS,149
+fix-blog2000-fix4-12272010,2026-12-27,high-school-graduates-advancing-to-junior-college-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37522,18466,0.3347,pass,PASS,137
+fix-blog2000-fix4-12272010,2026-12-27,theft-criminal-arrest-rate-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,17992,15408,0.2260,pass,PASS,115
+fix-blog2000-fix4-12272010,2026-12-27,standardized-mortality-rate-per-1000-long-term-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,1,48269,37213,0.5652,pass,PASS,268
+fix-blog2000-fix4-12272010,2026-12-27,high-school-graduates-employed-in-prefecture-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37420,19716,0.3468,pass,PASS,138
+fix-blog2000-fix4-12272010,2026-12-27,employment-insurance-basic-allowance-recipients-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36600,16300,0.3094,pass,PASS,116
+fix-blog2000-fix4-12272010,2026-12-27,traffic-accident-case-count-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,56945,47597,0.7037,pass,PASS,345
