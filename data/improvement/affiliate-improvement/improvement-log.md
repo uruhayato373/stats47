@@ -409,7 +409,9 @@ agent 用詳細ログ。施策一覧 (簡易表) は `.claude/todo/improvements.
 - **判定基準 (実験台帳 `target_delta` で先に固定)**: 6週の表示が群ごとに300未満は判定不能 (0 にしない)。クリック率 (product_click ÷ product_impression) 1%以上は案内が機能、0.3%未満は見せ方を変える、その間は続ける。注文は販売台帳の月次 (窓をはみ出す月は判定不能) と note データ集5本の売上
 - **検証コマンド**: `ls data/ga4/snapshots/` の最新週で `product-referrals.csv` の placement × product_id 別 product_impression・product_click を読む。注文は `npm run products:sales --workspace=@stats47/product-factory -- validate` と `data/products/sales-ledger.json`、note は `data/note/dashboard/latest.json`
 - **注意**: 2026-11-15 に群外の記事 assembly-answer-chatgpt-5steps へ P-04 の案内を足した。集計は記事パスを持たないので、判定時に pagePath で分けるか群に含めたと明記する。GA4 の dimension 登録前の週と KDP の取得失敗の月は判定不能
-- **期日**: 2026-12-26 (実験台帳 `next_check_date`)
+- **実測 (2026-12-27 取得)**: 11-14〜12-19 の表示は kindle-k-s1-02 が 234、workplace-blog-10 が 83。product_click の行は2群とも無い。`data/ga4/snapshots/2026-W47` と `2026-W51` の `product-referrals.csv` (重ならない2つの28日) を足した。12-20〜12-26 は未取得。workplace-blog-10 は 12-05 に案内を外したので固定基準の300には届かない。内訳と読み方は実験台帳 EXP-013 の `actions`
+- **判定**: effect/pending [根拠: 6週のうち最後の1週が未取得。経過 43 日]
+- **期日**: 2027-01-02 (実験台帳 `next_check_date`。2026-12-26 から延ばした。`data/ga4/snapshots/2026-W52` が入ったら W48 と W52 を足して6週の合計を出し、`result` を書く。2027-01-02 に W52 が無ければ、12-19 までの値で2群とも判定不能と書いて閉じる)
 - **期日に動いていなければ**: [仮説] (a) 案内が読者の視野に入っていない (表示率が低い)、(b) 置き場所と商品の関連が薄い。次の手は置き場所別の表示・クリックを比べ、残す・直す・外すを backlog に起票する。表示・クリック・注文、または判定不能とその理由を EXP-013 の `result` に書いてから、この行を削除する
 
 ---

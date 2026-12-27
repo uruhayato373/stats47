@@ -363,7 +363,7 @@ export function buildPlans(source, views, options) {
               sourceNoteKey: article.noteUrl ? noteKeyFromUrl(article.noteUrl) : null,
               nextNoteUrl: next?.noteUrl || null,
               nextNoteKey: next?.noteUrl ? noteKeyFromUrl(next.noteUrl) : null,
-              nextNoteLead: next ? `「${next.title}」も同じテーマで読まれています。` : null,
+              nextNoteLead: next ? `関連する記事は「${next.title}」です。` : null,
               magazineUrl: magazine?.noteUrl || null,
               magazineName: magazine?.name || null,
               magazineDescription: magazine?.description || null,

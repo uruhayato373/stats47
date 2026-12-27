@@ -9454,12 +9454,12 @@
       "body": {
         "store": "r2-public",
         "manifest": {
-          "sha256": "3a2ed1cc8ccf676d9e1b1e5696e9c7c12bc162095d8ed0e87dc0e0eb361a453d",
+          "sha256": "f995638511faf473eea556a301f1d5409f2ee520493e6e638b2ba75ac8025c0c",
           "files": 4,
-          "bytes": 115883,
-          "savedAt": "2026-12-26T23:32:09.439Z"
+          "bytes": 116002,
+          "savedAt": "2026-12-27T06:48:04.065Z"
         },
-        "verifiedAt": "2026-12-26T23:32:09.439Z"
+        "verifiedAt": "2026-12-27T06:48:04.065Z"
       },
       "stats47Targets": [
         "/ranking/manufacturing-shipment-amount",
@@ -9761,12 +9761,240 @@
       "body": {
         "store": "r2-private",
         "manifest": {
-          "sha256": "a1c725c60d088dda14263ab7934e1e759be43f20da45063c59dc72411dac8c45",
+          "sha256": "6443261caa044a55ef1b7728bdc3813273f17900c04fb04f0b56d0a4d75f8502",
           "files": 1,
-          "bytes": 5836,
-          "savedAt": "2026-12-26T23:30:35.880Z"
+          "bytes": 5817,
+          "savedAt": "2026-12-27T06:48:33.141Z"
         },
-        "verifiedAt": "2026-12-26T23:30:35.880Z"
+        "verifiedAt": "2026-12-27T06:48:33.141Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-01",
+      "vertical": "membership",
+      "title": "高齢化率の説明文で、分母を一文ずつ確かめる ── 割り算が公表値とずれたときの確認票",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-01",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "c7dcea3582af491bdae14522472bc98fe3bffe4740e3e8705ac8f9c11bdc6791",
+          "files": 1,
+          "bytes": 5484,
+          "savedAt": "2026-12-27T06:48:34.397Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:34.397Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-02",
+      "vertical": "membership",
+      "title": "求人倍率の説明文から、分子と分母の数字だけを抜き出す ── 足りないときの答え方つき",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-02",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "e97ebe39f1c1152853606a15658a1995e181198802c762cf2351326a4101eed3",
+          "files": 1,
+          "bytes": 7008,
+          "savedAt": "2026-12-27T06:48:35.215Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:35.215Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-03",
+      "vertical": "membership",
+      "title": "宿泊統計の2つの表をAIに照合させる ── 施設の規模と期間をそろえる検算票",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-03",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "48bb889f61f6c29f55ab4c19e0160e6b3abb9567379323676c212d24cbe0d932",
+          "files": 1,
+          "bytes": 5819,
+          "savedAt": "2026-12-27T06:48:36.190Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:36.190Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-05",
+      "vertical": "membership",
+      "title": "「人口当たり」の説明文を一文ずつ赤入れする ── 分母・倍率・調査年の一覧表",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-05",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "b718abc26262766adcd4be306de9707a0a26f89ca92d81bc3a7378566da97fcb",
+          "files": 1,
+          "bytes": 6006,
+          "savedAt": "2026-12-27T06:48:37.052Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:37.052Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-06",
+      "vertical": "membership",
+      "title": "教員・学級・学校を混ぜた見出しを直す ── 学校基本調査の注記と照らす演習",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-06",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "b02f5943d86ed16b63c04d84b37cc6cd03432866a95615ef08bf2a0e2fd7e651",
+          "files": 1,
+          "bytes": 5774,
+          "savedAt": "2026-12-27T06:48:37.909Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:37.909Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-07",
+      "vertical": "membership",
+      "title": "物価の指数の要約を一文ずつ赤入れする ── 比較の基準を冒頭に書く図注の型",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-07",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "a4d56de04a9ba36d20f740cedb7c7e01ab1636967d916198d03552f35b3e3364",
+          "files": 1,
+          "bytes": 5727,
+          "savedAt": "2026-12-27T06:48:38.735Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:38.735Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-08",
+      "vertical": "membership",
+      "title": "販売額の説明文を列対応表で確かめる ── 事業所と店舗、平均と1軒の売上を分ける",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-08",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "408801659fe6871208d7f01178e2261689d964afba6964ed9f2b42da54472dc8",
+          "files": 1,
+          "bytes": 7036,
+          "savedAt": "2026-12-27T06:48:39.762Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:39.762Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-09",
+      "vertical": "membership",
+      "title": "出荷額と従業者数の比較表を作る ── AIが計算してよい列の組を先に決める",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-09",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "9e4c64ce43a91013b765fdf10f42536f5372dafd05c19e38954bbaaac504ff8a",
+          "files": 1,
+          "bytes": 5584,
+          "savedAt": "2026-12-27T06:48:42.580Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:42.580Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-10",
+      "vertical": "membership",
+      "title": "地図の説明文を観察と推測に分ける ── 整備率と被害額のあいだに因果を書かない校正",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-10",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "3cef4174f0244d048e97b291c12e94eed3546e8326aa60cca233cc0d7d5efc7d",
+          "files": 1,
+          "bytes": 7135,
+          "savedAt": "2026-12-27T06:48:43.509Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:43.509Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-11",
+      "vertical": "membership",
+      "title": "地図の代替テキストを一文ずつ校正する ── 年・単位・県名を原表に戻す校正シート",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-11",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "9e1b6251c6cefb3dfd30d13a30b9d5a35e5acaf4483b5925fe72785f457adbbc",
+          "files": 1,
+          "bytes": 6022,
+          "savedAt": "2026-12-27T06:48:44.372Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:44.372Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-12",
+      "vertical": "membership",
+      "title": "年の違う3つの図の引継ぎ台帳を作る ── 来年差し替える図をAIと見分ける",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-12",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "07c7fb5afd50eef0218f6eb4e8c2317493b90d81d4e1e4c028b48a7b7abed602",
+          "files": 1,
+          "bytes": 6017,
+          "savedAt": "2026-12-27T06:48:45.310Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:45.310Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-14",
+      "vertical": "membership",
+      "title": "支出額と購入数量の2表をつなぐ ── 円とグラムを逆にしたときに気付く検算",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-14",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "82333e607ed4ecf5725cc7bc0729cdd28d87c03620f5fadd7955965527832735",
+          "files": 1,
+          "bytes": 7148,
+          "savedAt": "2026-12-27T06:48:46.443Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:46.443Z"
       }
     }
   ]
