@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "rice-yield-per-10a",
+  "yKey": "rice-harvest-volume",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "kg × t",
+  "source": "r2:app/ranking/rice-yield-per-10a/values.json × r2:app/ranking/rice-harvest-volume/values.json",
+  "label": "水稲10a当たり収量と水稲収穫量",
+  "pearsonR": 0.5979993188164742,
+  "axes": {
+    "x": {
+      "metricKey": "rice-yield-per-10a",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "rice-harvest-volume",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-daily-snacking-rate",
+  "yKey": "health-checkup-fast-eating-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/health-checkup-daily-snacking-rate/values.json × r2:app/ranking/health-checkup-fast-eating-rate/values.json",
+  "label": "間食や甘い飲み物を毎日とる人の割合と食べる速度が速い人の割合",
+  "pearsonR": 0.6689517335215986,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-daily-snacking-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-fast-eating-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

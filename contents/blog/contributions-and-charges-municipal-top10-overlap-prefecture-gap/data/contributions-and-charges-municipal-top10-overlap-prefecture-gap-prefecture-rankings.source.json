@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "contributions-and-charges-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "分担金及び負担金（市町村財政）",
+  "source": "r2:app/ranking/contributions-and-charges-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug contributions-and-charges-municipal-top10-overlap-prefecture-gap --keys contributions-and-charges-municipal --year 2022"
+}

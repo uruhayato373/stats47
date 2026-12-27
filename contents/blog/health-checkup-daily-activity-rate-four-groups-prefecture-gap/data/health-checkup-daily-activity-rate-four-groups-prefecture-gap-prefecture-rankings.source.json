@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-daily-activity-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "歩行などの身体活動を1日1時間以上している人の割合",
+  "source": "r2:app/ranking/health-checkup-daily-activity-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug health-checkup-daily-activity-rate-four-groups-prefecture-gap --keys health-checkup-daily-activity-rate --year 2023"
+}

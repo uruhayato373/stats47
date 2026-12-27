@@ -2631,3 +2631,15 @@ b1000-g18-b1-12271011,2026-12-27,health-physical-education-expenses-prefecture-f
 b1000-g18-b1-12271011,2026-12-27,hobby-participation-rate-theme-parks-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,45001,27175,0.4517,pass,PASS,193
 b1000-g18-c1-12271018,2026-12-27,workers-in-other-prefecture-male-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,36683,22522,0.3302,pass,PASS,166
 b1000-g18-c1-12271018,2026-12-27,population-not-working-or-studying-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,57827,29157,0.4802,pass,PASS,214
+b1000-g19-a1-12271021,2026-12-27,boys-school-uniform-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,1,50350,11654,0.3179,reject,REVISE,79
+b1000-g19-a1-12271021,2026-12-27,auto-liability-insurance-amount-received-per-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,56255,16024,0.3852,pass,PASS,115
+b1000-g19-a1-12271021,2026-12-27,rice-yield-per-10a-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,2,63656,17516,0.4298,pass,PASS,118
+b1000-g19-a1-12271021,2026-12-27,construction-employed-age55plus-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38066,10550,0.2577,pass,REVISE,75
+b1000-g19-a1-12271021,2026-12-27,employees-census-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36768,12969,0.2767,pass,PASS,88
+b1000-g19-a1-12271021,2026-12-27,fire-affected-persons-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36267,12274,0.2678,pass,PASS,90
+b1000-g19-a1-12271021,2026-12-27,contributions-and-charges-municipal-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58839,21847,0.4538,pass,PASS,154
+b1000-g19-a1-12271021,2026-12-27,health-checkup-daily-activity-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38028,11513,0.2672,pass,PASS,81
+b1000-g19-a1-12271021,2026-12-27,health-checkup-daily-snacking-rate-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16890,6444,0.1320,pass,PASS,49
+b1000-g19-a1-12271021,2026-12-27,housing-expenditure-ratio-multi-person-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39339,13675,0.2941,pass,PASS,91
+b1000-g19-a1-12271021,2026-12-27,household-survey-housing-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37650,16418,0.3148,pass,REVISE,122
+b1000-g19-a1-12271021,2026-12-27,investment-expenditure-municipal-rank-shift-basics,claude-sonnet,claude-sonnet,low,4,2,61912,25156,0.4992,pass,PASS,181

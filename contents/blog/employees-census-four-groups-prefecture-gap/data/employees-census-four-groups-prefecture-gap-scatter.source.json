@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employees-census",
+  "yKey": "occupation-agriculture-forestry-fishery-employee-workers",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/employees-census/values.json × r2:app/ranking/occupation-agriculture-forestry-fishery-employee-workers/values.json",
+  "label": "雇用者数と職業別就業者数",
+  "pearsonR": 0.19523919621552172,
+  "axes": {
+    "x": {
+      "metricKey": "employees-census",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "occupation-agriculture-forestry-fishery-employee-workers",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

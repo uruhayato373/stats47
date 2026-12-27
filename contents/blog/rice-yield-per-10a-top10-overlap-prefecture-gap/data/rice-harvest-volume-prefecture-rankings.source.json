@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rice-harvest-volume",
+  "year": "2019",
+  "unit": "t",
+  "label": "水稲収穫量",
+  "source": "r2:app/ranking/rice-harvest-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rice-yield-per-10a-top10-overlap-prefecture-gap --keys rice-harvest-volume --year 2019"
+}

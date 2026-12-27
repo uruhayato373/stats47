@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rice-yield-per-10a",
+  "year": "2019",
+  "unit": "kg",
+  "label": "水稲10a当たり収量",
+  "source": "r2:app/ranking/rice-yield-per-10a/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rice-yield-per-10a-top10-overlap-prefecture-gap --keys rice-yield-per-10a --year 2019"
+}

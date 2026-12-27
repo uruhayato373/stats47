@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "contributions-and-charges-municipal",
+  "yKey": "shared-burden-fees-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/contributions-and-charges-municipal/values.json × r2:app/ranking/shared-burden-fees-prefecture/values.json",
+  "label": "分担金及び負担金（市町村財政）と分担金及び負担金（都道府県財政）",
+  "pearsonR": 0.6165641236421251,
+  "axes": {
+    "x": {
+      "metricKey": "contributions-and-charges-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "shared-burden-fees-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

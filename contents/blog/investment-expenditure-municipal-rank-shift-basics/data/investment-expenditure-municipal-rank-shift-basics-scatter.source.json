@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "investment-expenditure-municipal",
+  "yKey": "housing-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/investment-expenditure-municipal/values.json × r2:app/ranking/housing-expense-municipal/values.json",
+  "label": "投資的経費と住宅費",
+  "pearsonR": 0.8030157042854429,
+  "axes": {
+    "x": {
+      "metricKey": "investment-expenditure-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "housing-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
