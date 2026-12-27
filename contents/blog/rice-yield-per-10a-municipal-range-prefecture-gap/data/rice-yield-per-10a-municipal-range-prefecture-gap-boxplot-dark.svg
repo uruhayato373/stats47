@@ -1,0 +1,38 @@
+<!-- data-source: rice-yield-per-10a-municipal-range-prefecture-gap-boxplot.json | generated: 2026-12-27T03:50:35.298Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="水稲10a当たり収量の県内の分布" data-theme="dark" data-image-template="boxplot" data-groups="4">
+    <rect width="1080" height="1350" fill="#262626"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
+      <text x="64" y="120" font-size="64" font-weight="700">水稲10a当たり収量の県内の分布</text>
+      <text x="64" y="184" font-size="32" fill="#B5B5B5">2024年 · 単位：kg</text>
+      
+      <g data-group="北海道" data-median="550"><rect x="64" y="266" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="308" font-size="30" font-weight="700">北海道</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 550.0</text>
+      <line x1="84.0" y1="384" x2="980.4" y2="384" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="84.0" y1="368" x2="84.0" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="980.4" y1="368" x2="980.4" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="682.0" y="356" width="193.5" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="768.5" y1="356" x2="768.5" y2="412" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="青森県" data-median="594">
+      <text x="84" y="488" font-size="30" font-weight="700">青森県</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 594.0</text>
+      <line x1="443.7" y1="564" x2="996.0" y2="564" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="443.7" y1="548" x2="443.7" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="996.0" y1="548" x2="996.0" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="822.9" y="536" width="64.2" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="854.0" y1="536" x2="854.0" y2="592" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="滋賀県" data-median="524"><rect x="64" y="626" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="668" font-size="30" font-weight="700">滋賀県</text>
+      <text x="996" y="668" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 524.0</text>
+      <line x1="655.7" y1="744" x2="747.1" y2="744" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="655.7" y1="728" x2="655.7" y2="760" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="747.1" y1="728" x2="747.1" y2="760" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="681.0" y="716" width="45.7" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="717.9" y1="716" x2="717.9" y2="772" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="大阪府" data-median="481">
+      <text x="84" y="848" font-size="30" font-weight="700">大阪府</text>
+      <text x="996" y="848" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 481.0</text>
+      <line x1="618.8" y1="924" x2="649.9" y2="924" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="618.8" y1="908" x2="618.8" y2="940" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="649.9" y1="908" x2="649.9" y2="940" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="626.5" y="896" width="15.6" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="634.3" y1="896" x2="634.3" y2="952" stroke="#8d9ce0" stroke-width="7"/></g><line x1="84" y1="1022" x2="996" y2="1022" stroke="#525252" stroke-width="2"/><text x="87.9" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">200</text><text x="282.3" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">300</text><text x="476.8" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">400</text><text x="671.3" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">500</text><text x="865.7" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">600</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：作物統計調査</text>
+    </g></svg>

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rice-harvest-volume",
+      "year": "2024",
+      "sourceName": "作物統計調査",
+      "unit": "t"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "水稲収穫量（水稲（子実用）の収穫量）の上位10市区町村",
+  "unit": "t",
+  "year": "2024"
+}
