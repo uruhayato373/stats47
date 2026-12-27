@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "区域に中心点が入る1km区画の75歳以上推計人口(2025年) ÷ 県の75歳以上推計人口(2025年)。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-flood-zone-population-municipalities)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "区域に中心点が入る1km区画の75歳以上推計人口(2025年) ÷ 県の75歳以上推計人口(2025年)。"
+}

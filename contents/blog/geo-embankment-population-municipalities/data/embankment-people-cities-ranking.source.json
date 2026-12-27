@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "250m区画の2020年人口を盛土の面積の割合で分けた合計。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-embankment-population-municipalities)",
+  "inputs": "contents/blog/geo-embankment-population-prefectures/data/evidence/municipalities.csv",
+  "inputSha256": "5a5dd99bb53235f8d279b8ef6a665ea9e8c74a54ecf25a2377c3cc9d4481b72c",
+  "derived": "250m区画の2020年人口を盛土の面積の割合で分けた合計。"
+}

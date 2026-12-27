@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "学校の代表点が大規模盛土造成地の範囲に入る学校の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-embankment-schools)",
+  "inputs": "contents/blog/geo-embankment-population-prefectures/data/evidence/prefectures.csv",
+  "inputSha256": "3abca7d34c335628dc0ff7e6a406b22fa136a145ee4c438a7362e091b5dc8e72",
+  "derived": "学校の代表点が大規模盛土造成地の範囲に入る学校の数。"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "代表点から2km以内の人口が2050年に2020年の半分以下になる診療所の数 ÷ 県内の診療所の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-halving-area-hospitals)",
+  "inputs": "contents/blog/geo-halving-area-elementary-schools/data/evidence/prefectures.csv",
+  "inputSha256": "84fb762049773f3f222f331a92179a20c5c62227a3215550e9aa75abe0917fba",
+  "derived": "代表点から2km以内の人口が2050年に2020年の半分以下になる診療所の数 ÷ 県内の診療所の数。"
+}

@@ -1,0 +1,26 @@
+{
+  "metricKey": "large-embankment-population-share",
+  "national": {
+    "pop2020": 126146099,
+    "on2020": 4426497,
+    "sharePct2020": 3.5,
+    "touchingPct": 13.9,
+    "halfPct": 1.9,
+    "pop2050": 104686386,
+    "on2050": 3701410,
+    "sharePct2050": 3.5
+  },
+  "schools": {
+    "schools": 35364,
+    "schoolsOn": 1023,
+    "schoolsOnPct": 2.9,
+    "schoolsNear50m": 2446,
+    "elementary": 18980,
+    "elementaryOn": 523
+  },
+  "embankments": 52530,
+  "municipalitiesWithEmbankment": 998,
+  "hectares": 95429,
+  "unnamedCodePopulation": 452508,
+  "sensitivity": "面積で分けた値 (sharePct)・区画の半分以上が盛土の区画だけ (halfPct)・盛土に少しでもかかる区画すべて (touchingPct)"
+}

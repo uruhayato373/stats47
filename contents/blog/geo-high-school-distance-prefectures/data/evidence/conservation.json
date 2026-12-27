@@ -1,0 +1,805 @@
+{
+  "status": "PASS",
+  "passed": 197,
+  "total": 197,
+  "checks": [
+    {
+      "name": "P29 01 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 02 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 03 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 04 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 05 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 06 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 07 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 08 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 09 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 10 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 11 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 12 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 13 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 14 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 15 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 16 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 17 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 18 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 19 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 20 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 21 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 22 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 23 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 24 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 25 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 26 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 27 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 28 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 29 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 30 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 31 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 32 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 33 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 34 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 35 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 36 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 37 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 38 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 39 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 40 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 41 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 42 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 43 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 44 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 45 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 46 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "P29 47 に地物がある",
+      "ok": true
+    },
+    {
+      "name": "高校・中等教育学校が 47 県すべてにある",
+      "ok": true,
+      "detail": {
+        "schools": 5000,
+        "open": 5000
+      }
+    },
+    {
+      "name": "01 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "01 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "01 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "02 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "02 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "02 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "03 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "03 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "03 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "04 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "04 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "04 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "05 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "05 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "05 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "06 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "06 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "06 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "07 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "07 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "07 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "08 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "08 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "08 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "09 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "09 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "09 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "10 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "10 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "10 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "11 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "11 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "11 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "12 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "12 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "12 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "13 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "13 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "13 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "14 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "14 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "14 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "15 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "15 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "15 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "16 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "16 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "16 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "17 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "17 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "17 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "18 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "18 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "18 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "19 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "19 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "19 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "20 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "20 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "20 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "21 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "21 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "21 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "22 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "22 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "22 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "23 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "23 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "23 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "24 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "24 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "24 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "25 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "25 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "25 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "26 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "26 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "26 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "27 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "27 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "27 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "28 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "28 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "28 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "29 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "29 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "29 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "30 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "30 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "30 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "31 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "31 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "31 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "32 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "32 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "32 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "33 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "33 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "33 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "34 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "34 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "34 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "35 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "35 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "35 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "36 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "36 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "36 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "37 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "37 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "37 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "38 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "38 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "38 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "39 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "39 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "39 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "40 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "40 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "40 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "41 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "41 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "41 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "42 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "42 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "42 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "43 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "43 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "43 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "44 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "44 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "44 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "45 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "45 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "45 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "46 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "46 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "46 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "47 PT04_2025: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "47 PT04_2050: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "47 PTN_2020: 500m の和 = 1km の和",
+      "ok": true
+    },
+    {
+      "name": "高校から5km超に住む15〜19歳の割合: 最寄り距離が総当たりと一致 (234 区画)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "市区町村の和 = 県 (全県)",
+      "ok": true
+    },
+    {
+      "name": "県の和 = 全国",
+      "ok": true
+    },
+    {
+      "name": "2020年の総人口 = 令和2年国勢調査 126,146,099 人",
+      "ok": true
+    },
+    {
+      "name": "最寄り施設ごとの人口の和 = 全国",
+      "ok": true
+    },
+    {
+      "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
+      "ok": true,
+      "detail": {
+        "municipalities": 5207068,
+        "spanning": 219056,
+        "unnamed": 15648
+      }
+    },
+    {
+      "name": "high-school-over-5km-teen-share: 47 県と市区町村の値が 0〜100% に入る",
+      "ok": true
+    },
+    {
+      "name": "high-school-far-share: 地図は 47 県",
+      "ok": true
+    }
+  ]
+}

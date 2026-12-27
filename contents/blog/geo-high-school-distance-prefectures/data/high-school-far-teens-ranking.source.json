@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "最寄りの高校まで5km超の500m区画の15〜19歳推計人口(2025年)の合計。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-high-school-distance-prefectures)",
+  "inputs": "contents/blog/geo-high-school-distance-prefectures/data/evidence/prefectures.csv",
+  "inputSha256": "6add48cc5c919a25909a906c6c894d8f28b46bf6ba20368acd70f56184779e24",
+  "derived": "最寄りの高校まで5km超の500m区画の15〜19歳推計人口(2025年)の合計。"
+}

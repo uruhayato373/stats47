@@ -1,0 +1,74 @@
+{
+  "label": "空港のない府県から最寄りの空港までの平均距離",
+  "year": "2020",
+  "subtitle": "定期便のある空港・人口で重みづけた直線距離",
+  "unit": "km",
+  "data": [
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "value": 83.5,
+      "rank": 1
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "value": 73.6,
+      "rank": 2
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "value": 62.6,
+      "rank": 3
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "value": 58.5,
+      "rank": 4
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "value": 50.7,
+      "rank": 5
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "value": 37.8,
+      "rank": 6
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "value": 37.1,
+      "rank": 7
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "value": 35.8,
+      "rank": 8
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "value": 32.2,
+      "rank": 9
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "value": 30.6,
+      "rank": 10
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "value": 23.5,
+      "rank": 11
+    }
+  ]
+}
