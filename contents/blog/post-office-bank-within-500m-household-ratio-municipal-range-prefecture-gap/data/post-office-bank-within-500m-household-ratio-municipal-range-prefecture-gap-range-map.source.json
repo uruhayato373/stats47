@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "post-office-bank-within-500m-household-ratio",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "郵便局・銀行まで500m未満の世帯の割合の県内の差",
+  "unit": "ポイント",
+  "year": "2023"
+}

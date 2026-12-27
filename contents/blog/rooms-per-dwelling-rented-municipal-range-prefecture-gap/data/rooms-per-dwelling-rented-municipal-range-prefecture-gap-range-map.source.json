@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rooms-per-dwelling-rented",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "居住室数（借家）の県内の差",
+  "unit": "室",
+  "year": "2023"
+}
