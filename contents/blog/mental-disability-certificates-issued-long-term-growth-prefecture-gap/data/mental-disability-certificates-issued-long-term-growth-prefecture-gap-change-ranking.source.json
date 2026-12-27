@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "mental-disability-certificates-issued",
+      "year": "1997",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "mental-disability-certificates-issued",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2023 − 1997) ÷ 1997 × 100",
+  "label": "精神障害者保健福祉手帳交付件数の増減率",
+  "unit": "％",
+  "year": "2023"
+}
