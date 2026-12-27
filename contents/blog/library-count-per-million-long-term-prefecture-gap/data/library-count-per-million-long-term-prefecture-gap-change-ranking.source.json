@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "library-count-per-million",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "館"
+    },
+    {
+      "rankingKey": "library-count-per-million",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "館"
+    }
+  ],
+  "formula": "2021 − 1975",
+  "label": "図書館数の増減",
+  "unit": "館",
+  "year": "2021"
+}
