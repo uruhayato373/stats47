@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "per-child-kindergarten-expenditure-pref-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "児童1人当たり幼稚園費",
+  "source": "r2:app/ranking/per-child-kindergarten-expenditure-pref-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug per-child-public-elementary-school-expenditure-rank-shift-prefecture-gap --keys per-child-kindergarten-expenditure-pref-municipal --year 2022"
+}

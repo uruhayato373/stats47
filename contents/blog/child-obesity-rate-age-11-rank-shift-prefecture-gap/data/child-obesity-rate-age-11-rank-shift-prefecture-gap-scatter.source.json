@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-obesity-rate-age-11",
+  "yKey": "child-obesity-rate-age-14",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/child-obesity-rate-age-11/values.json × r2:app/ranking/child-obesity-rate-age-14/values.json",
+  "label": "肥満傾向の子どもの割合（11歳（小学6年生））と肥満傾向の子どもの割合（14歳（中学3年生））",
+  "pearsonR": 0.67554992540905,
+  "axes": {
+    "x": {
+      "metricKey": "child-obesity-rate-age-11",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "child-obesity-rate-age-14",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "child-obesity-rate-age-11",
+  "year": "2025",
+  "unit": "％",
+  "label": "肥満傾向の子どもの割合（11歳（小学6年生））",
+  "source": "r2:app/ranking/child-obesity-rate-age-11/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-obesity-rate-age-11-rank-shift-prefecture-gap --keys child-obesity-rate-age-11 --year 2025"
+}

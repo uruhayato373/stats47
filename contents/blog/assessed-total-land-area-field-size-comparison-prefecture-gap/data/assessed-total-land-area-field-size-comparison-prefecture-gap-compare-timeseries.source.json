@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "assessed-total-land-area-field",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    },
+    {
+      "rankingKey": "assessed-total-land-area-paddy",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "評価総地積（畑）と評価総地積（田）",
+  "unit": "m²",
+  "year": "2023"
+}

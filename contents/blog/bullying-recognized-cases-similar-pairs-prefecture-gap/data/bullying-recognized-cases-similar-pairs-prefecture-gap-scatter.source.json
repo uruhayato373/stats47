@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bullying-recognized-cases",
+  "yKey": "elementary-school-children-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 人",
+  "source": "r2:app/ranking/bullying-recognized-cases/values.json × r2:app/ranking/elementary-school-children-count/values.json",
+  "label": "都道府県別いじめ認知件数等と小学校児童数",
+  "pearsonR": 0.9104001924888172,
+  "axes": {
+    "x": {
+      "metricKey": "bullying-recognized-cases",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary-school-children-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

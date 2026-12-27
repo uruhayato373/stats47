@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bullying-recognized-cases",
+  "year": "2023",
+  "unit": "件",
+  "label": "都道府県別いじめ認知件数等",
+  "source": "r2:app/ranking/bullying-recognized-cases/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bullying-recognized-cases-similar-pairs-prefecture-gap --keys bullying-recognized-cases --year 2023"
+}
