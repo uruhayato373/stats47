@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "environmental-sanitation-expenses-prefecture",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "sanitation-expenses-prefecture",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "環境衛生費と衛生費",
+  "unit": "千円",
+  "year": "2022"
+}
