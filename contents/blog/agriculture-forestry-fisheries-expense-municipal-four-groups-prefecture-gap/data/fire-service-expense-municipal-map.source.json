@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-service-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "消防費",
+  "source": "r2:app/ranking/fire-service-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug agriculture-forestry-fisheries-expense-municipal-four-groups-prefecture-gap --keys fire-service-expense-municipal --year 2022"
+}

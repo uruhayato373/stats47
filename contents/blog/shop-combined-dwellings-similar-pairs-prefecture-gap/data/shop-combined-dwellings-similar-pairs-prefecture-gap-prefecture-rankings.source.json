@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "shop-combined-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "店舗その他の併用住宅数",
+  "source": "r2:app/ranking/shop-combined-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug shop-combined-dwellings-similar-pairs-prefecture-gap --keys shop-combined-dwellings --year 2023"
+}

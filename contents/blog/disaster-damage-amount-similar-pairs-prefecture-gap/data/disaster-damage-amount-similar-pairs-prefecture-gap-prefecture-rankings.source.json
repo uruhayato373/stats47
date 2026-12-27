@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disaster-damage-amount",
+  "year": "2023",
+  "unit": "円",
+  "label": "災害被害額",
+  "source": "r2:app/ranking/disaster-damage-amount/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug disaster-damage-amount-similar-pairs-prefecture-gap --keys disaster-damage-amount --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "intellectual-disability-rehabilitation-center-cases",
+  "yKey": "intellectual-disability-certificates-issued",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/intellectual-disability-rehabilitation-center-cases/values.json × r2:app/ranking/intellectual-disability-certificates-issued/values.json",
+  "label": "知的障害者更生相談所取扱実人員と知的障害者療育手帳交付数",
+  "pearsonR": 0.7895862419383737,
+  "axes": {
+    "x": {
+      "metricKey": "intellectual-disability-rehabilitation-center-cases",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "intellectual-disability-certificates-issued",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

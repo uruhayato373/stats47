@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "dwellings-built-1970-or-earlier",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "dwellings-built-2016-2020",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "A − B",
+  "label": "建築時期別住宅数（1970年以前）から建築時期別住宅数（2016～2020年）を引いた差",
+  "unit": "戸",
+  "year": "2023"
+}

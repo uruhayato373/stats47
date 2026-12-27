@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pet-food-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ペットフード消費支出額",
+  "source": "r2:app/ranking/pet-food-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pet-food-consumption-expenditure-four-groups-prefecture-gap --keys pet-food-consumption-expenditure --year 2025"
+}

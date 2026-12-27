@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "intellectual-disability-certificates-issued",
+  "year": "2023",
+  "unit": "人",
+  "label": "知的障害者療育手帳交付数",
+  "source": "r2:app/ranking/intellectual-disability-certificates-issued/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug intellectual-disability-rehabilitation-center-rank-shift-prefecture-gap --keys intellectual-disability-certificates-issued --year 2023"
+}

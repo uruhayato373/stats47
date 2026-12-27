@@ -2573,3 +2573,15 @@ b1000-g17-b1-12270921,2026-12-27,fire-damage-amount-similar-pairs-prefecture-gap
 b1000-g17-b1-12270921,2026-12-27,foundation-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42261,47957,0.6486,pass,PASS,362
 b1000-g17-b1-12270921,2026-12-27,foreign-resident-count-china-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39306,20436,0.3616,pass,PASS,146
 b1000-g17-b1-12270921,2026-12-27,national-medical-expense-inpatient-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,1,34904,17345,0.3131,pass,PASS,123
+b1000-g18-a1-12270931,2026-12-27,dwellings-built-1970-or-earlier-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37524,13822,0.2883,pass,PASS,98
+b1000-g18-a1-12270931,2026-12-27,other-leafy-vegetables-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39698,13423,0.2930,pass,PASS,98
+b1000-g18-a1-12270931,2026-12-27,population-not-working-or-studying-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,22791,6736,0.1585,reject,,47
+b1000-g18-a1-12270931,2026-12-27,intellectual-disability-rehabilitation-center-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,67940,22283,0.4946,pass,PASS,162
+b1000-g18-a1-12270931,2026-12-27,private-employees-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47400,15951,0.3491,pass,PASS,112
+b1000-g18-a1-12270931,2026-12-27,single-father-households-1-child-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36786,15333,0.3005,pass,PASS,109
+b1000-g18-a1-12270931,2026-12-27,traffic-accident-death-by-age-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32399,9670,0.2263,pass,REVISE,74
+b1000-g18-a1-12270931,2026-12-27,shop-combined-dwellings-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36707,28202,0.4288,pass,PASS,206
+b1000-g18-a1-12270931,2026-12-27,foreign-resident-population-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,45947,13665,0.3204,pass,REVISE,95
+b1000-g18-a1-12270931,2026-12-27,pet-food-consumption-expenditure-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39088,15261,0.3089,pass,PASS,108
+b1000-g18-a1-12270931,2026-12-27,disaster-damage-amount-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,71886,30660,0.5941,pass,PASS,214
+b1000-g18-a1-12270931,2026-12-27,agriculture-forestry-fisheries-expense-municipal-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,48038,18506,0.3772,pass,PASS,135
