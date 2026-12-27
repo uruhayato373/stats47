@@ -9,7 +9,7 @@ import { PREFECTURE_CAPITAL_CITIES, PREFECTURE_COUNT, to2DigitPrefCode } from '@
 import { spanningAssigner } from './city-polygons';
 import { PREFS, R2, aggregator, chartData, csv, ensure, nearestPointIndex, pct, people, prefecturePoints, railwayStations, readCells, startRun, verifyNearest, type Run, type Sums } from './common';
 import { cityLocator } from './city-polygons';
-import { MIN_CELLS, censusPopulation, municipalityRows, writeMetricValues } from './municipalities';
+import { MIN_CELLS, censusPopulation, municipalityRows, parentOf, writeMetricValues } from './municipalities';
 
 interface Facility { x: number; y: number; name: string; pref: string }
 interface Spec {
@@ -30,6 +30,8 @@ interface Spec {
   withinPref?: boolean;
   /** いちばん近い施設が別の県にある人だけを数える (線はその中でさらに距離を分ける)。 */
   outsidePref?: boolean;
+  /** 市区町村ごとに、いちばん近い人が最も多い施設の名前を残す。 */
+  cityNearest?: boolean;
   facilities(run: Run): Promise<Facility[]>;
 }
 
@@ -108,6 +110,7 @@ const SPECS: Record<string, Spec> = {
     base: 'PTN_2020',
     others: ['PTN_2050', 'PTD_2025'],
     lines: [30_000, 10_000, 50_000, 100_000],
+    cityNearest: true,
     async facilities(run) {
       const list = (await railwayStations(run)).filter((s) => s.provider === '1');
       const groups = new Map(list.map((s) => [s.group, s]));
@@ -212,6 +215,7 @@ const SPECS: Record<string, Spec> = {
     base: 'PTN_2020',
     others: ['PTN_2050', 'PTD_2025'],
     lines: [50_000, 30_000, 70_000, 100_000],
+    cityNearest: true,
     facilities: airports,
   },
 };
@@ -241,6 +245,8 @@ async function main() {
     const m = byFacility.get(area)!;
     m.set(name, (m.get(name) ?? 0) + value);
   };
+  /** 市区町村のページ (packages/ranking/src/scripts/build-city-access.ts) が使う、市区町村ごとの最寄り施設。政令指定都市は市全体にも足す。 */
+  const byCity = new Map<string, Map<string, number>>();
   const sample: { x: number; y: number; d: number; pref: string }[] = [];
   let seen = 0;
   for (const pref of PREFS) {
@@ -265,6 +271,12 @@ async function main() {
       values.distance = c.v[spec.base]! * Math.round(d / 100);
       agg.push(pref.code, c.city, values);
       count(pref.code, spec.outsidePref ? point.pref : point.name, c.v[spec.base]!);
+      if (spec.cityNearest)
+        for (const code of [c.city, parentOf(c.city)]) {
+          if (code === null) continue;
+          const names = byCity.get(code) ?? new Map<string, number>();
+          byCity.set(code, names.set(point.name, (names.get(point.name) ?? 0) + c.v[spec.base]!));
+        }
       rows.push([c.code, c.city, Math.round(d), spec.outsidePref ? point.pref : point.name, ...fields.map((f) => c.v[f]!)]);
     }
     run.artifact(`pref/${pref.code}.json`, { columns: ['meshCode', 'cityCode', 'distanceM', 'nearest', ...fields.map((f) => `${f}x10000`)], rows });
@@ -294,6 +306,11 @@ async function main() {
     run.write('evidence/nearest.csv', csv(PREFS.flatMap((p) => [...byFacility.get(p.code)!].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([name, v]) => ({
       pref: p.code, prefName: p.name, facility: name, population: people(v), sharePct: pct(v, agg.byPref.get(p.code)![spec.base]!),
     })))));
+  if (spec.cityNearest)
+    run.write('evidence/nearest-municipalities.csv', csv(cities.filter((c) => c.municipality && !c.excluded).map((c) => {
+      const [name, v] = [...byCity.get(c.code)!].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0]!;
+      return { code: c.code, facility: name, sharePct: pct(v, c.sums[spec.base]!) };
+    })));
   run.write('evidence/summary.json', {
     metricKey: spec.metricKey, formula: spec.formula, facilities: facilities.length, populatedCells: seen,
     national: view(agg.national),

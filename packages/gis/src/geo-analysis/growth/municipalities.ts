@@ -14,7 +14,8 @@ const MUNICIPALITIES = new Set(listPublishableMunicipalities(buildMunicipalityEn
 /** 原典は 2023 年時点の区割りなので、浜松市の旧 7 区は市全体にだけ足す。 */
 const FORMER_WARD = new Set(['22131', '22132', '22133', '22134', '22135', '22136', '22137']);
 export const isFormerHamamatsuWard = (code: string) => FORMER_WARD.has(code);
-const parentOf = (code: string) => {
+/** 行政区なら市全体のコード、そうでなければ null。 */
+export const parentOf = (code: string) => {
   if (FORMER_WARD.has(code)) return '22130';
   const parent = CITIES.get(code)?.prefCode;
   return parent && !isPrefectureAreaCode(parent) ? parent : null;

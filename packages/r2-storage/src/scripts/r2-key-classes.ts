@@ -67,6 +67,8 @@ export const R2_KEY_CLASSES: readonly R2KeyClassRule[] = [
     `${DESIGN} 市区町村の通勤・引っ越しの相手先`),
   row(P, "app/city-producers/", "市区町村ごとの農業・漁業の経営体の数と県内の順位。e-Stat の原表から ingest-city-producers.ts が決定的に作る", "regenerable", "ci", ["commute-flow-ingest.yml"],
     `${DESIGN} 市区町村の農業・漁業の経営体`),
+  row(P, "app/city-access/", "市区町村ごとの、駅・高校・病院・新幹線・空港・県庁までの直線距離の平均と、区域の中に住む人口の割合。記事の data/evidence から build-city-access.ts が決定的に作る", "regenerable", "ci", ["commute-flow-ingest.yml"],
+    `${DESIGN} 施設までの距離と土地の条件`),
   row(P, "app/japan/", "公式の全国の系列 (指標ごとの series.json)。e-Stat の全国の行か、県の観測値の足し上げ", "authoritative", "ci",
     ["data-refresh.yml (refresh-japan-series.ts)"], `${ARCH} Observation と同じく外部統計の値。${UNLISTED}`),
 

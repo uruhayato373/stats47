@@ -9,6 +9,7 @@ export * from './city-finance-trend';
 export * from './city-profile';
 export * from './city-flow';
 export * from './city-producers';
+export * from './city-access';
 export {
   rankingDownloadKeyPath,
   rankingNationalTrendPath,
