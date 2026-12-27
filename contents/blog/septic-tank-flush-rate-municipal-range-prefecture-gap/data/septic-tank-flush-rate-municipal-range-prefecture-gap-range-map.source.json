@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "septic-tank-flush-rate",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "水洗化率（浄化槽人口）の県内の差",
+  "unit": "ポイント",
+  "year": "2023"
+}

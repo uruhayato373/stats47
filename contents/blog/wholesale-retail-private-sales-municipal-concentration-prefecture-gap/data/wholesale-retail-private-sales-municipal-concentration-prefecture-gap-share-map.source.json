@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "wholesale-retail-private-sales",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "億円"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "売上金額（民営・卸売業、小売業）の県内1位の割合",
+  "unit": "％",
+  "year": "2020"
+}
