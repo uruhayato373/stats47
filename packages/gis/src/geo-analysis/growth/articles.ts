@@ -2,7 +2,7 @@
  * 地図データと人口を重ねた記事 34 本の、図と事実の指定。主な指標の計算がすべて PASS したあとに実行する。
  *   node --import tsx packages/gis/src/geo-analysis/growth/articles.ts [slug …]
  */
-import { prefectureAreaCodeOf } from '@stats47/area';
+import { prefectureAreaCodeOf, prefectureNameOf } from '@stats47/area';
 
 import { byPrefecture, countCities, num, openEvidence, topCities, writeFacts, writeFigure, type Evidence, type Fact, type Figure, type Item, type Row } from './article-data';
 
@@ -345,7 +345,7 @@ export const ARTICLES: Article[] = [
       return [
         count('5地点以上を比べられる市区町村の数', spreads.length, '市区町村'), count('いちばん高い地点が最も安い地点の何倍か (市区町村の中央値)', spreads[spreads.length >> 1]!, '倍'),
         count('10倍以上の市区町村の数', spreads.filter((s) => s >= 10).length, '市区町村'), count('2倍未満の市区町村の数', spreads.filter((s) => s < 2).length, '市区町村'),
-        count('千葉県でいちばん差の大きい市区町村の倍率', Math.max(...e.cities.rows.filter((r) => r.code!.startsWith('12')).map((r) => num(r, 'spread'))), '倍'),
+        count('千葉県でいちばん差の大きい市区町村の倍率', Math.max(...e.cities.rows.filter((r) => prefectureNameOf(prefectureAreaCodeOf(r.code!)) === '千葉県').map((r) => num(r, 'spread'))), '倍'),
         ...widest.flatMap((r) => [count(`${r.name!.replace(/ /g, '')}のいちばん高い住宅地`, num(r, 'highest'), '円/m²'), count(`${r.name!.replace(/ /g, '')}のいちばん安い住宅地`, num(r, 'lowest'), '円/m²'), count(`${r.name!.replace(/ /g, '')}の地点の数`, num(r, 'points'), '地点')]),
       ];
     },

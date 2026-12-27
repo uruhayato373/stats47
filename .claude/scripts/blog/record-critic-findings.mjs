@@ -17,7 +17,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { datasetDir } from "../../../config/datasets.mjs";
-import { ledgerFileFor, parseReview, readLedgerRows, reviewProblems, toLedgerRows } from "./lib/critic-findings.mjs";
+import { appendLedgerRows, parseReview, readLedgerRows, reviewProblems, toLedgerRows } from "./lib/critic-findings.mjs";
 
 const PROJECT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const BLOG_DIR = path.join(PROJECT_ROOT, datasetDir("blog.operations"));
@@ -57,11 +57,7 @@ for (const target of targets) {
 
 const byDate = new Map();
 for (const row of added) byDate.set(row.date, [...(byDate.get(row.date) ?? []), row]);
-for (const [date, rows] of byDate) {
-  const file = ledgerFileFor(BLOG_DIR, date);
-  fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.appendFileSync(file, rows.map((row) => JSON.stringify(row)).join("\n") + "\n");
-}
+for (const [date, rows] of byDate) appendLedgerRows(BLOG_DIR, date, rows);
 const unclassified = added.filter((row) => row.type === "unclassified").length;
 console.log(
   `[ok] 追記 ${added.length} 件${unclassified ? ` (型の無い指摘 ${unclassified} 件: review.md の指摘に [型:<key>] を付けると数えられる)` : ""}`,

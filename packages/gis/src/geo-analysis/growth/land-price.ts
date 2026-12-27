@@ -22,10 +22,10 @@ const sincePeak = (p: LandPoint) => p.priceIn(PEAK) > 0;
 
 /** 同じ駅を最寄りとする地点どうしで、近い側 (1km 未満) と遠い側 (2km 以上) の中央値を比べる。 */
 function stationPairs(points: readonly LandPoint[]) {
-  return [...byStation(points)].flatMap(([key, list]) => {
+  return [...byStation(points).values()].flatMap((list) => {
     const near = median(list.filter((p) => p.stationM! < NEAR).map((p) => p.price));
     const far = median(list.filter((p) => p.stationM! >= FAR).map((p) => p.price));
-    return near === null || far === null ? [] : [{ pref: key.slice(0, 2), station: list[0]!.station, near, far, ratio: far / near, points: list.length }];
+    return near === null || far === null ? [] : [{ pref: list[0]!.pref, station: list[0]!.station, near, far, ratio: far / near, points: list.length }];
   });
 }
 

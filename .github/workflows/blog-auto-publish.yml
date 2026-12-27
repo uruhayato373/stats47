@@ -27,6 +27,11 @@ on:
         description: '公開する slug (空白/カンマ区切り)。空なら develop 最新コミットの差分から検出'
         required: false
         type: string
+      defer_index:
+        description: '記事の中身だけを送り、一覧 (all.json) への掲載を後の回に回す。大量の公開を何回かに分けるとき、最後の回以外で使う'
+        required: false
+        type: boolean
+        default: false
   # Phase 2 (2026-06-02): develop に article.md が push されたら自動公開。
   # 外部連携トークンは workflow_dispatch を起動できない (actions:write なし → 403) ため、
   # push を公開トリガーにして「クラウド / web 実行環境でも publish が git push だけで完結」させる。
@@ -302,15 +307,17 @@ jobs:
 
       # 全件が skip (ゲート未達・背景未生成) の run は R2 に何も書いていないので、索引を作り直さない。
       # 作り直しは公開中の全記事 (約 870 件) を読み、1 回 13 分かかる (run 45378329880 は PUBLISHED が空のまま 827 秒。
-      # CI-TOOLING-FOLLOWUP-04)。CDN の purge も同じ理由で公開があった run だけにする
+      # CI-TOOLING-FOLLOWUP-04)。CDN の purge も同じ理由で公開があった run だけにする。
+      # defer_index の回も作り直さない。新しい記事は本番の deploy が済むまで middleware が 410 を返すので、
+      # 先に一覧へ載せると開けない記事へのリンクが並ぶ。後の回が R2 の一覧から全部を拾って 1 度に載せる
       - name: 🧮 Regenerate blog index (all.json) + push
-        if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' }}
+        if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' && !inputs.defer_index }}
         run: |
           NODE_OPTIONS='--conditions react-server' npx tsx apps/web/scripts/export-blog-snapshot.ts
           npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/blog
 
       - name: 🧹 Purge ISR + CDN (公開記事URL + 一覧/ホーム/sitemap のみ)
-        if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' }}
+        if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' && !inputs.defer_index }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -422,7 +429,7 @@ jobs:
       # サイト全体の検査で、記事と関係の無いデータの不備でも落ちる。掃除より前に置くと、公開は済んだのに原稿が
       # 送り箱に残る (10-28〜11-05 に 236 本たまった)。掃除の後に置き、落ちた run は失敗のまま残す (BLOG-OUTBOX-PASS-PUBLISH-01)
       - name: 🌐 Audit public data contracts after blog publish
-        if: ${{ env.PUBLISHED != '' }}
+        if: ${{ env.PUBLISHED != '' && !inputs.defer_index }}
         run: npm run audit:public-data-contract
 
       - name: 📝 Summary

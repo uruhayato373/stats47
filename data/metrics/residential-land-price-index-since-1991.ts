@@ -3,7 +3,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 
 export const residentialLandPriceIndexSince1991: MetricConfig = {
   "key": "residential-land-price-index-since-1991",
-  "title": "1991年と比べた住宅地の地価",
+  "title": "バブル期と比べた住宅地の地価",
   "subtitle": "1991年と2026年の両方に価格がある地点の中央値（1991年=100）",
   "note": "1991年から同じ場所で調べ続けている地点だけの比べで、1991年より後に選ばれた地点は入らない。続いている地点は当時の市街地に偏る。県によっては11地点と少なく、数地点の違いで順位が変わる。物価の変化は差し引いていない。",
   "description": "国土数値情報の地価公示（2026年版）の住宅地の標準地のうち、1991年と2026年の両方に価格がある地点ごとに、2026年の価格を1991年の価格で割って100を掛け、県ごとに中央値をとった値。",
