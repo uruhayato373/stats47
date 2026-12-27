@@ -4968,3 +4968,15 @@ fix-blog2000-fix10-12272038,2026-12-27,medical-facility-within-500m-household-ra
 fix-blog2000-fix10-12272038,2026-12-27,housing-floor-area-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32538,24631,0.3764,pass,PASS,178
 fix-blog2000-fix10-12272038,2026-12-27,employed-people-ratio-secondary-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,30690,14231,0.2651,pass,PASS,98
 fix-blog2000-fix10-12272038,2026-12-27,primary-industry-workers-municipal-concentration-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32428,23006,0.3598,pass,PASS,163
+fix-blog2000-fix11-12272041,2026-12-27,disaster-recovery-project-expense-municipal-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32414,18492,0.3146,pass,PASS,129
+fix-blog2000-fix11-12272041,2026-12-27,occupation-skilled-workers-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,31882,18275,0.3103,pass,REVISE,134
+fix-blog2000-fix11-12272041,2026-12-27,tatami-per-dwelling-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32564,30235,0.4326,pass,PASS,219
+fix-blog2000-fix11-12272041,2026-12-27,elderly-workers-ratio-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,2,2,33758,14731,0.2823,pass,PASS,105
+fix-blog2000-fix11-12272041,2026-12-27,company-executives-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,45325,26948,0.4508,pass,PASS,199
+fix-blog2000-fix11-12272041,2026-12-27,family-workers-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,29856,16597,0.2854,pass,PASS,123
+fix-blog2000-fix11-12272041,2026-12-27,workers-in-other-municipality-same-prefecture-municipal-concentration-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32057,22655,0.3548,pass,PASS,161
+fix-blog2000-fix11-12272041,2026-12-27,marriages-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,1,1,15859,8150,0.1449,pass,PASS,58
+fix-blog2000-fix11-12272041,2026-12-27,double-glazed-dwellings-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,35557,17037,0.3126,pass,PASS,120
+fix-blog2000-fix11-12272041,2026-12-27,municipal-bonds-outstanding-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32288,23435,0.3635,pass,PASS,176
+fix-blog2000-fix11-12272041,2026-12-27,japanese-movers-out-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,29505,16959,0.2876,pass,REVISE,125
+fix-blog2000-fix11-12272041,2026-12-27,local-bond-balance-municipal-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,32528,24156,0.3717,pass,PASS,181
