@@ -7267,10 +7267,6 @@
       "normalizationDependencies": [],
       "consumers": [
         {
-          "pageId": "blog:price-index-high-low-prefecture",
-          "kind": "blog"
-        },
-        {
           "pageId": "ranking:per-capita-kenmin-shotoku-h23",
           "kind": "ranking"
         }

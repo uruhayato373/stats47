@@ -10,7 +10,7 @@
  * 更新タイミング: ブログ公開で R2 blog snapshot が変わった後。commit + デプロイで反映。
  *
  * 最終生成日: 2026-12-27
- * 件数: 895
+ * 件数: 893
  */
 export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "1000世帯あたり",
@@ -755,7 +755,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "舗装率",
   "舗装道路",
   "若年雇用",
-  "若者流出",
   "苦情",
   "茨城県",
   "蔵書数",
@@ -816,7 +815,6 @@ export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "進学率",
   "運動",
   "運動環境",
-  "過疎",
   "過疎化",
   "過疎地域",
   "道の駅",
