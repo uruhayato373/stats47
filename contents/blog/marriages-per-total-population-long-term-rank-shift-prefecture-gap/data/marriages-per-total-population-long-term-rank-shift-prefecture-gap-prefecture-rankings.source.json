@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "marriages-per-total-population",
+  "year": "2022",
+  "unit": "人口千対",
+  "label": "婚姻率",
+  "source": "r2:app/ranking/marriages-per-total-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug marriages-per-total-population-long-term-rank-shift-prefecture-gap --keys marriages-per-total-population --year 2022"
+}
