@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-medical-expense-inpatient",
+  "year": "2022",
+  "unit": "億円",
+  "label": "国民医療費",
+  "source": "r2:app/ranking/national-medical-expense-inpatient/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-medical-expense-inpatient-rank-shift-prefecture-gap --keys national-medical-expense-inpatient --year 2022"
+}

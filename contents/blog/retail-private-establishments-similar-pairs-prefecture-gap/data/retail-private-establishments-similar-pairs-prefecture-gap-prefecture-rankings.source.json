@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "retail-private-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "事業所数（民営・小売業）",
+  "source": "r2:app/ranking/retail-private-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug retail-private-establishments-similar-pairs-prefecture-gap --keys retail-private-establishments --year 2021"
+}

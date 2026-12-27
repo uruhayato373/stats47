@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-assessment-elementary-breakfast-rate",
+  "yKey": "national-assessment-elementary-tutoring-rate",
+  "xYear": "2025年度",
+  "yYear": "2025年度",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/national-assessment-elementary-breakfast-rate/values.json × r2:app/ranking/national-assessment-elementary-tutoring-rate/values.json",
+  "label": "朝食を毎日食べている小学生の割合と学習塾・家庭教師で教わっている小学生の割合",
+  "pearsonR": -0.4577446410709448,
+  "axes": {
+    "x": {
+      "metricKey": "national-assessment-elementary-breakfast-rate",
+      "year": "2025年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-assessment-elementary-tutoring-rate",
+      "year": "2025年度",
+      "proof": "values"
+    }
+  }
+}
