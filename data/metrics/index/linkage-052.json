@@ -67,6 +67,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:adult-sandals-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:adult-sandals-consumption-expenditure",
           "kind": "ranking"
         }
@@ -7198,6 +7202,10 @@
       "consumers": [
         {
           "pageId": "blog:akita-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-food-culture",
           "kind": "blog"
         },
         {

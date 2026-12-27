@@ -5978,6 +5978,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:aomori-food-culture",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:fukui-food-culture",
           "kind": "blog"
         },
@@ -7937,10 +7941,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "blog:convenience-store-density-map",
-          "kind": "blog"
-        },
         {
           "pageId": "municipality-ranking:retail-store-count-per-1000",
           "kind": "municipality-ranking"

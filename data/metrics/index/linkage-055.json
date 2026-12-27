@@ -1979,6 +1979,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:aomori-food-culture",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:crab-expenditure-ranking",
           "kind": "blog"
         },
@@ -2065,6 +2069,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:aomori-food-culture",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:crab-expenditure-ranking",
           "kind": "blog"
@@ -6023,6 +6031,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:aomori-food-culture",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:fukushima-food-culture",
           "kind": "blog"
         },
@@ -6075,6 +6087,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:aomori-food-culture",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:fukushima-food-culture",
           "kind": "blog"
