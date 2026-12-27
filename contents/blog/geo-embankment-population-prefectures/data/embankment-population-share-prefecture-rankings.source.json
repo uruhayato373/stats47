@@ -4,5 +4,15 @@
   "surveyScopeReason": "250m区画の2020年人口を、大規模盛土造成地(A54-23)に入る面積の割合で分けて足し、県の2020年人口で割った値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
   "source": "script:packages/gis/src/geo-analysis/growth/ (geo-embankment-population-prefectures)",
   "inputs": "data/evidence/inputs.json",
-  "derived": "250m区画の2020年人口を、大規模盛土造成地(A54-23)に入る面積の割合で分けて足し、県の2020年人口で割った値。"
+  "derived": "250m区画の2020年人口を、大規模盛土造成地(A54-23)に入る面積の割合で分けて足し、県の2020年人口で割った値。",
+  "displaySources": [
+    {
+      "label": "国土数値情報 大規模盛土造成地 2023年度",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A54-2023.html"
+    },
+    {
+      "label": "国土数値情報 250mメッシュ別将来推計人口",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-mesh250r6.html"
+    }
+  ]
 }

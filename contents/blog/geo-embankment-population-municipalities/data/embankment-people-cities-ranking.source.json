@@ -5,5 +5,15 @@
   "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-embankment-population-municipalities)",
   "inputs": "contents/blog/geo-embankment-population-prefectures/data/evidence/municipalities.csv",
   "inputSha256": "5a5dd99bb53235f8d279b8ef6a665ea9e8c74a54ecf25a2377c3cc9d4481b72c",
-  "derived": "250m区画の2020年人口を盛土の面積の割合で分けた合計。"
+  "derived": "250m区画の2020年人口を盛土の面積の割合で分けた合計。",
+  "displaySources": [
+    {
+      "label": "国土数値情報 大規模盛土造成地 2023年度",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A54-2023.html"
+    },
+    {
+      "label": "国土数値情報 250mメッシュ別将来推計人口",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-mesh250r6.html"
+    }
+  ]
 }
