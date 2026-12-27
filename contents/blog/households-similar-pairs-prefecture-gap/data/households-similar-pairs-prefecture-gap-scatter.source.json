@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "households",
+  "yKey": "single-mother-households",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/households/values.json × r2:app/ranking/single-mother-households/values.json",
+  "label": "世帯数と母子世帯数",
+  "pearsonR": 0.9420464786141579,
+  "axes": {
+    "x": {
+      "metricKey": "households",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-mother-households",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

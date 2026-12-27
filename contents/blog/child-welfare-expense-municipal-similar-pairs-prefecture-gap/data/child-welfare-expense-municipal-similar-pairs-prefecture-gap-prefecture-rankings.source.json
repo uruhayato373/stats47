@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "child-welfare-expense-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "児童福祉費",
+  "source": "r2:app/ranking/child-welfare-expense-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-welfare-expense-municipal-similar-pairs-prefecture-gap --keys child-welfare-expense-municipal --year 2022"
+}

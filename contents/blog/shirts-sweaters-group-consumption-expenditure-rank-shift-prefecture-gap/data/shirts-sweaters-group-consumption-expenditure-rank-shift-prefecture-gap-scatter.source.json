@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "shirts-sweaters-group-consumption-expenditure",
+  "yKey": "childrens-shirts-sweaters-group-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 枚",
+  "source": "r2:app/ranking/shirts-sweaters-group-consumption-expenditure/values.json × r2:app/ranking/childrens-shirts-sweaters-group-consumption-quantity/values.json",
+  "label": "シャツ・セーター類への支出と子供用シャツ・セーター類消費量",
+  "pearsonR": 0.4517873789819007,
+  "axes": {
+    "x": {
+      "metricKey": "shirts-sweaters-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "childrens-shirts-sweaters-group-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

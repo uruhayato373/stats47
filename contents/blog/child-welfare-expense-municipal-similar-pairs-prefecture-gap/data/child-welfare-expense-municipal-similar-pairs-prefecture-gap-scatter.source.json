@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "child-welfare-expense-municipal",
+  "yKey": "social-welfare-expense-municipal",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/child-welfare-expense-municipal/values.json × r2:app/ranking/social-welfare-expense-municipal/values.json",
+  "label": "児童福祉費と社会福祉費",
+  "pearsonR": 0.9674919534791482,
+  "axes": {
+    "x": {
+      "metricKey": "child-welfare-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "social-welfare-expense-municipal",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

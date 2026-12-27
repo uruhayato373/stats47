@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "childrens-shirts-sweaters-group-consumption-quantity",
+  "year": "2025",
+  "unit": "枚",
+  "label": "子供用シャツ・セーター類消費量",
+  "source": "r2:app/ranking/childrens-shirts-sweaters-group-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug shirts-sweaters-group-consumption-expenditure-rank-shift-prefecture-gap --keys childrens-shirts-sweaters-group-consumption-quantity --year 2025"
+}

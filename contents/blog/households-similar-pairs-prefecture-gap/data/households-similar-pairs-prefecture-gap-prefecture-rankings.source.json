@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "households",
+  "year": "2025",
+  "unit": "世帯",
+  "label": "世帯数",
+  "source": "r2:app/ranking/households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug households-similar-pairs-prefecture-gap --keys households --year 2025"
+}
