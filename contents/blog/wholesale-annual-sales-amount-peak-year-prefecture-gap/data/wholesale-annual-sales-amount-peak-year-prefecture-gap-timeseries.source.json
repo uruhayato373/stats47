@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "wholesale-annual-sales-amount",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "wholesale-annual-sales-amount",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "百万円の値 ÷ 100",
+  "unit": "億円",
+  "label": "卸売業年間商品販売額",
+  "year": "2023"
+}

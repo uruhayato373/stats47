@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "green-pepper-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "ピーマン消費量",
+  "source": "r2:app/ranking/green-pepper-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug green-pepper-consumption-quantity-number-one-history-prefecture-gap --keys green-pepper-consumption-quantity --year 2025"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "household-head-income-worker-households-per-month",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 10",
+  "label": "世帯主収入",
+  "unit": "万円",
+  "year": "2025"
+}

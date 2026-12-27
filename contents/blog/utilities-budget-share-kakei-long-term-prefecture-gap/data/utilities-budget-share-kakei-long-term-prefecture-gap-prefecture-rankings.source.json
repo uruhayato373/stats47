@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "utilities-budget-share-kakei",
+  "year": "2025",
+  "unit": "％",
+  "label": "消費支出に占める光熱・水道の割合",
+  "source": "r2:app/ranking/utilities-budget-share-kakei/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug utilities-budget-share-kakei-long-term-prefecture-gap --keys utilities-budget-share-kakei --year 2025"
+}
