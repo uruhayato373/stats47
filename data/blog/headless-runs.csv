@@ -901,3 +901,12 @@ geo-trial-new9,2026-12-27,geo-national-forest-cedar-age,claude-sonnet,claude-son
 geo-trial-new9,2026-12-27,geo-land-price-flood-zone,claude-sonnet,claude-sonnet,low,2,2,26928,10556,0.1882,pass,PASS,76
 geo-trial-new9-r2,2026-12-27,geo-land-price-gap-within-city,claude-sonnet,claude-sonnet,medium,2,2,32326,19965,0.3289,pass,PASS,145
 geo-trial-new9-r2,2026-12-27,geo-national-forest-cedar-or-cypress,claude-sonnet,claude-sonnet,medium,2,2,30479,20171,0.3236,pass,PASS,145
+geo-recheck-12271425,2026-12-27,geo-land-price-since-1991,claude-sonnet,claude-sonnet,low,0,1,4884,1405,0.0336,pass,REVISE,13
+geo-recheck-12271425,2026-12-27,geo-land-price-flood-zone,claude-sonnet,claude-sonnet,low,0,1,4869,2753,0.0470,pass,PASS,23
+geo-recheck-12271425,2026-12-27,geo-land-price-gap-within-city,claude-sonnet,claude-sonnet,low,0,1,5651,3719,0.0598,pass,PASS,30
+geo-recheck-12271425,2026-12-27,geo-railway-station-area-2050,claude-sonnet,claude-sonnet,low,0,1,4836,2371,0.0430,pass,PASS,20
+geo-recheck-12271425,2026-12-27,geo-national-forest-cedar-or-cypress,claude-sonnet,claude-sonnet,low,0,1,5007,1823,0.0383,pass,REVISE,16
+geo-recheck-12271425,2026-12-27,geo-railway-station-area-growth,claude-sonnet,claude-sonnet,low,0,1,4866,3319,0.0526,pass,PASS,26
+geo-recheck2-12271430,2026-12-27,geo-land-price-since-1991,claude-sonnet,claude-sonnet,low,0,1,4855,1935,0.0388,pass,PASS,17
+geo-recheck3-12271432,2026-12-27,geo-national-forest-cedar-or-cypress,claude-sonnet,claude-sonnet,low,0,1,4906,1296,0.0326,pass,REVISE,12
+geo-recheck4-12271434,2026-12-27,geo-national-forest-cedar-or-cypress,claude-sonnet,claude-sonnet,low,0,1,4961,2486,0.0447,pass,PASS,20
