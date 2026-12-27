@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-rental-housing-rent-per-3-3m2",
+  "yKey": "owner-occupied-housing-ratio",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "円 × ％",
+  "source": "r2:app/ranking/private-rental-housing-rent-per-3-3m2/values.json × r2:app/ranking/owner-occupied-housing-ratio/values.json",
+  "label": "民営家賃（3.3m²当たり月額）と持ち家比率",
+  "pearsonR": -0.628151306794571,
+  "axes": {
+    "x": {
+      "metricKey": "private-rental-housing-rent-per-3-3m2",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "owner-occupied-housing-ratio",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

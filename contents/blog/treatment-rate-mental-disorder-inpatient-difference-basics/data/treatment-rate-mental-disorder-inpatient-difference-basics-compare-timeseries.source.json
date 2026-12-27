@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "treatment-rate-mental-disorder-inpatient",
+      "year": "2023",
+      "sourceName": "患者調査",
+      "unit": "人（人口10万対）"
+    },
+    {
+      "rankingKey": "treatment-rate-mood-disorder-inpatient",
+      "year": "2023",
+      "sourceName": "患者調査",
+      "unit": "人（人口10万対）"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "精神及び行動の障害の受療率（入院）と気分障害（うつ病を含む）の受療率（入院）",
+  "unit": "人（人口10万対）",
+  "year": "2023"
+}

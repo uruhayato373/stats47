@@ -2765,3 +2765,15 @@ b1000-g21-a1-12271203,2026-12-27,inpatient-rate-per-100k-rank-shift-prefecture-g
 b1000-g21-a1-12271203,2026-12-27,metabolic-syndrome-prevalence-among-checkup-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51410,18083,0.3864,pass,PASS,123
 b1000-g21-a1-12271203,2026-12-27,bonito-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36865,13184,0.2793,pass,PASS,95
 b1000-g21-a1-12271203,2026-12-27,soy-sauce-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38408,16133,0.3149,pass,PASS,111
+b1000-g21-a2-12271211,2026-12-27,commute-by-car-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36650,14333,0.2899,pass,PASS,108
+b1000-g21-a2-12271211,2026-12-27,private-rental-housing-rent-per-3-3m2-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38341,16561,0.3190,pass,PASS,120
+b1000-g21-a2-12271211,2026-12-27,per-taxpayer-taxable-income-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51766,22570,0.4327,pass,REVISE,168
+b1000-g21-a2-12271211,2026-12-27,treatment-rate-osteoporosis-outpatient-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,75572,24417,0.5464,pass,PASS,172
+b1000-g21-a2-12271211,2026-12-27,induced-housing-standard-households-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37589,17443,0.3248,pass,REVISE,128
+b1000-g21-a2-12271211,2026-12-27,manufacturing-shipment-amount-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38570,35231,0.5066,pass,PASS,260
+b1000-g21-a2-12271211,2026-12-27,other-noodles-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37450,14380,0.2936,pass,PASS,105
+b1000-g21-a2-12271211,2026-12-27,resident-foreigner-europe-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38240,15326,0.3062,pass,PASS,114
+b1000-g21-a2-12271211,2026-12-27,nursery-facility-count-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36337,13499,0.2803,pass,PASS,103
+b1000-g21-a2-12271211,2026-12-27,treatment-rate-mental-disorder-inpatient-difference-basics,claude-sonnet,claude-sonnet,low,2,2,40338,18865,0.3500,pass,PASS,145
+b1000-g21-a2-12271211,2026-12-27,beef-cattle-count-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37159,13521,0.2838,pass,PASS,99
+b1000-g21-a2-12271211,2026-12-27,census-population-change-5y-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,57479,29940,0.5293,pass,PASS,221

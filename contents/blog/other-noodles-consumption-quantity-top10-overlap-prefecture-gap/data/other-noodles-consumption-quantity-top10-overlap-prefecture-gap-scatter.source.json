@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-noodles-consumption-quantity",
+  "yKey": "other-noodles-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "g × 円",
+  "source": "r2:app/ranking/other-noodles-consumption-quantity/values.json × r2:app/ranking/other-noodles-consumption-expenditure/values.json",
+  "label": "他の麺類消費量と他の麺類への支出",
+  "pearsonR": 0.901813723685787,
+  "axes": {
+    "x": {
+      "metricKey": "other-noodles-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-noodles-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
