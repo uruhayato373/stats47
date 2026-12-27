@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-religion-believers-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "諸教信者数",
+  "source": "r2:app/ranking/other-religion-believers-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-religion-believers-count-long-term-growth-prefecture-gap --keys other-religion-believers-count --year 2023"
+}

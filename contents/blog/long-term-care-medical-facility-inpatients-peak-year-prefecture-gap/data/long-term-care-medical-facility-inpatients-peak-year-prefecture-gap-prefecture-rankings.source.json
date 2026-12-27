@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "long-term-care-medical-facility-inpatients",
+  "year": "2023",
+  "unit": "人",
+  "label": "介護療養型医療施設在院者数",
+  "source": "r2:app/ranking/long-term-care-medical-facility-inpatients/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug long-term-care-medical-facility-inpatients-peak-year-prefecture-gap --keys long-term-care-medical-facility-inpatients --year 2023"
+}

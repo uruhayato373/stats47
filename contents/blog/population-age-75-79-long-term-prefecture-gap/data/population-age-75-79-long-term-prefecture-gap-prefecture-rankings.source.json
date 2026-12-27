@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-age-75-79",
+  "year": "2024",
+  "unit": "人",
+  "label": "75～79歳人口",
+  "source": "r2:app/ranking/population-age-75-79/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-age-75-79-long-term-prefecture-gap --keys population-age-75-79 --year 2024"
+}

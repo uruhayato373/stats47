@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tofu-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "豆腐消費支出額",
+  "source": "r2:app/ranking/tofu-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tofu-consumption-expenditure-number-one-history-prefecture-gap --keys tofu-consumption-expenditure --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "outpatient-patient-days-general-hospital",
+  "year": "2023",
+  "unit": "人",
+  "label": "外来患者延数",
+  "source": "r2:app/ranking/outpatient-patient-days-general-hospital/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug outpatient-patient-days-general-hospital-peak-year-prefecture-gap --keys outpatient-patient-days-general-hospital --year 2023"
+}

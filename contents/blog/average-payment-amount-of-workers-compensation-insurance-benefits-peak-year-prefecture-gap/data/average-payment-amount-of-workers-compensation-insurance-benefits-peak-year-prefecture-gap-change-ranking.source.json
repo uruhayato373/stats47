@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "average-payment-amount-of-workers-compensation-insurance-benefits",
+      "year": "1978",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "average-payment-amount-of-workers-compensation-insurance-benefits",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "(2023 − 1978) ÷ 1978 × 100",
+  "label": "労働者災害補償保険給付平均支給額の増減率",
+  "unit": "％",
+  "year": "2023"
+}

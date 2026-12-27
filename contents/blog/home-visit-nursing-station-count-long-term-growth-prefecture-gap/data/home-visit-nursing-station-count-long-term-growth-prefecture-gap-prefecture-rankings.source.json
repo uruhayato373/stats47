@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "home-visit-nursing-station-count",
+  "year": "2023",
+  "unit": "所",
+  "label": "訪問看護ステーション数",
+  "source": "r2:app/ranking/home-visit-nursing-station-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug home-visit-nursing-station-count-long-term-growth-prefecture-gap --keys home-visit-nursing-station-count --year 2023"
+}

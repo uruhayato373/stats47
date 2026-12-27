@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-graduate-starting-salary-highschool-male",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "new-graduate-starting-salary-highschool-male",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 10",
+  "unit": "万円",
+  "label": "新規学卒者初任給",
+  "year": "2019"
+}

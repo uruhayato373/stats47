@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-age-20-24",
+  "year": "2024",
+  "unit": "人",
+  "label": "20～24歳人口",
+  "source": "r2:app/ranking/population-age-20-24/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-age-20-24-long-term-prefecture-gap --keys population-age-20-24 --year 2024"
+}
