@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "disaster-recovery-project-expense-municipal",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "disaster-recovery-project-expense-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "disaster-relief-expense-municipal",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "disaster-relief-expense-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "災害復旧事業費の増減と災害救助費の増減",
+  "pearsonR": 0.4830615745837265,
+  "axes": {
+    "x": {
+      "year": "2022年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2022年",
+      "proof": "manifest"
+    }
+  }
+}

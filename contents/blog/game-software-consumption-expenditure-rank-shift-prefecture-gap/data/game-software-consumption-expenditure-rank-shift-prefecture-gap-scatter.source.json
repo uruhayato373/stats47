@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "game-software-consumption-expenditure",
+  "yKey": "icecream-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/game-software-consumption-expenditure/values.json × r2:app/ranking/icecream-consumption-expenditure/values.json",
+  "label": "ゲームソフト等への支出とアイスクリーム・シャーベットへの支出",
+  "pearsonR": 0.4293014215521601,
+  "axes": {
+    "x": {
+      "metricKey": "game-software-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "icecream-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

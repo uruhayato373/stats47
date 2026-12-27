@@ -2655,3 +2655,15 @@ b1000-g19-a2-12271029,2026-12-27,population-aged-5-five-year-change-prefecture-g
 b1000-g19-a2-12271029,2026-12-27,sanitation-total-population-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,35803,8932,0.2325,pass,REVISE,64
 b1000-g19-a2-12271029,2026-12-27,sex-ratio-total-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35467,10380,0.2457,pass,PASS,80
 b1000-g19-a2-12271029,2026-12-27,total-production-in-the-prefecture-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,37891,19134,0.3429,pass,PASS,143
+b1000-g19-a3-12271037,2026-12-27,dairy-cattle-holdings-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37124,12206,0.2705,pass,PASS,86
+b1000-g19-a3-12271037,2026-12-27,hobby-activity-singleperson-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38579,13514,0.2894,pass,REVISE,95
+b1000-g19-a3-12271037,2026-12-27,game-software-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39087,18405,0.3404,pass,PASS,134
+b1000-g19-a3-12271037,2026-12-27,rent-per-tatami-exclusive-dwellings-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37390,14411,0.2937,pass,PASS,101
+b1000-g19-a3-12271037,2026-12-27,apartment-dwellings-non-wooden-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36749,9269,0.2397,pass,REVISE,66
+b1000-g19-a3-12271037,2026-12-27,agriculture-forestry-fisheries-private-sales-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38936,16513,0.3209,pass,REVISE,115
+b1000-g19-a3-12271037,2026-12-27,construction-private-establishments-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37060,10340,0.2516,pass,PASS,72
+b1000-g19-a3-12271037,2026-12-27,beauty-services-group-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,39603,15419,0.3126,pass,PASS,110
+b1000-g19-a3-12271037,2026-12-27,dwellings-tatami-48-plus-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36461,10615,0.2520,pass,PASS,76
+b1000-g19-a3-12271037,2026-12-27,disaster-recovery-project-expense-municipal-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38368,19004,0.3435,pass,PASS,140
+b1000-g19-a3-12271037,2026-12-27,education-budget-share-kakei-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37606,19186,0.3423,pass,PASS,144
+b1000-g19-a3-12271037,2026-12-27,elderly-equipment-dwellings-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37792,15603,0.3072,pass,PASS,110

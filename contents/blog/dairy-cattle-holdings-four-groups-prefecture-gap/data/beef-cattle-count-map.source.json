@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "beef-cattle-count",
+  "year": "2025",
+  "unit": "頭",
+  "label": "肉用牛飼養頭数",
+  "source": "r2:app/ranking/beef-cattle-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dairy-cattle-holdings-four-groups-prefecture-gap --keys beef-cattle-count --year 2025"
+}

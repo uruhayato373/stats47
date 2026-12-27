@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-budget-share-kakei",
+  "year": "2025",
+  "unit": "％",
+  "label": "消費支出に占める教育の割合",
+  "source": "r2:app/ranking/education-budget-share-kakei/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-budget-share-kakei-rank-shift-prefecture-gap --keys education-budget-share-kakei --year 2025"
+}

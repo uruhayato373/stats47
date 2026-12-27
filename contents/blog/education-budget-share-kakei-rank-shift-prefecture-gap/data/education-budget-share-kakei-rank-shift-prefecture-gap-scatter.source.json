@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "education-budget-share-kakei",
+  "yKey": "utilities-budget-share-kakei",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/education-budget-share-kakei/values.json × r2:app/ranking/utilities-budget-share-kakei/values.json",
+  "label": "消費支出に占める教育の割合と消費支出に占める光熱・水道の割合",
+  "pearsonR": -0.578995567256767,
+  "axes": {
+    "x": {
+      "metricKey": "education-budget-share-kakei",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "utilities-budget-share-kakei",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
