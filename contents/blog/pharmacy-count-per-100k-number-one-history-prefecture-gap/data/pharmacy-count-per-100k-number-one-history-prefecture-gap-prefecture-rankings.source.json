@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pharmacy-count-per-100k",
+  "year": "2023",
+  "unit": "所",
+  "label": "人口10万人あたり薬局数",
+  "source": "r2:app/ranking/pharmacy-count-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug pharmacy-count-per-100k-number-one-history-prefecture-gap --keys pharmacy-count-per-100k --year 2023"
+}

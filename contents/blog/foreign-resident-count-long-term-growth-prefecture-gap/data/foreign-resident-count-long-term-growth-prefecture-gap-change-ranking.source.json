@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "foreign-resident-count",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "foreign-resident-count",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2025 − 1980) ÷ 1980 × 100",
+  "label": "外国人人口の増減率",
+  "unit": "％",
+  "year": "2025"
+}
