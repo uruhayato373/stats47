@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "single-households-with-65plus",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "single-households-with-65plus",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "(2020 − 1980) ÷ 1980 × 100",
+  "label": "65歳以上の世帯員のいる単独世帯数の増減率",
+  "unit": "％",
+  "year": "2020"
+}
