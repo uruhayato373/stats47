@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "frequency-of-occupational-accidents",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "（件/百万時間）"
+    },
+    {
+      "rankingKey": "frequency-of-occupational-accidents",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "（件/百万時間）"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "労働災害発生の頻度の増減率",
+  "unit": "％",
+  "year": "2023"
+}

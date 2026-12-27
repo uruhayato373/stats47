@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "local-tax-revenue-municipal",
+      "year": "1980",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "local-tax-revenue-municipal",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "千円の値 ÷ 100000",
+  "unit": "億円",
+  "label": "地方税",
+  "year": "2022"
+}

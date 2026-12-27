@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-hospital-bed-occupancy-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "一般病院病床利用率",
+  "source": "r2:app/ranking/general-hospital-bed-occupancy-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-hospital-bed-occupancy-rate-number-one-history-prefecture-gap --keys general-hospital-bed-occupancy-rate --year 2023"
+}

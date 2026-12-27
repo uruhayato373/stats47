@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-general-hospital-bed-ratio",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "public-general-hospital-bed-ratio",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2023 − 1975",
+  "label": "公立一般病院病床数の割合の増減",
+  "unit": "ポイント",
+  "year": "2023"
+}

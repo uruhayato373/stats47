@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "new-rental-starts",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "new-rental-starts",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "2024 − 1975",
+  "label": "着工新設貸家数の増減",
+  "unit": "戸",
+  "year": "2024"
+}

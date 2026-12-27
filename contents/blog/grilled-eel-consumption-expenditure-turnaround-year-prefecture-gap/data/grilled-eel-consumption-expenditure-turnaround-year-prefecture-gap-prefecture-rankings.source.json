@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "grilled-eel-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "うなぎのかば焼き消費支出額",
+  "source": "r2:app/ranking/grilled-eel-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug grilled-eel-consumption-expenditure-turnaround-year-prefecture-gap --keys grilled-eel-consumption-expenditure --year 2025"
+}

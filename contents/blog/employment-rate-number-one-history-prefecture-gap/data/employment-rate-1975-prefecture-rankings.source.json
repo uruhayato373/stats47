@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-rate",
+  "year": "1975",
+  "unit": "％",
+  "label": "就職率",
+  "source": "r2:app/ranking/employment-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-rate-number-one-history-prefecture-gap --keys employment-rate --year 1975"
+}

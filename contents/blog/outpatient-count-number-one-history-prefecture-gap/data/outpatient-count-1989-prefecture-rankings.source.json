@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "outpatient-count",
+  "year": "1989",
+  "unit": "人口千対",
+  "label": "通院者率",
+  "source": "r2:app/ranking/outpatient-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug outpatient-count-number-one-history-prefecture-gap --keys outpatient-count --year 1989"
+}
