@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T06:11:40.548Z",
+  "generatedAt": "2026-12-27T06:20:56.654Z",
   "account": "stats47",
-  "mode": "audit-only",
+  "mode": "commit",
   "measurementContract": {
     "site": "GA4 sessionSource=note.com × landingPagePlusQueryString（計測用UTMは付けず、検証済み画像版s47_ogpだけを付与）",
     "noteToNote": "遷移先記事のnote月間views差分（noteは記事間clickを提供しない）",
@@ -39,7 +39,27 @@
       "wouldAddDataset": false,
       "wouldDedupeFooterHeading": false,
       "wouldRewriteDatasetWording": false,
-      "wouldNormalizeLegacyLinks": false
+      "wouldNormalizeLegacyLinks": false,
+      "result": {
+        "status": "updated",
+        "beforeBodySignature": "fc6287ef",
+        "afterBodySignature": "d3420956",
+        "hashtagCount": 100,
+        "apiStatus": 200,
+        "identicalDraft": false,
+        "draftCompatibility": "none",
+        "paidBodyPreservedByPayload": false,
+        "changed": true,
+        "normalizedLegacyLinks": false,
+        "addedNextNote": true,
+        "addedMagazine": false,
+        "addedSite": false,
+        "addedProduct": false,
+        "addedDataset": false,
+        "dedupedFooterHeading": false,
+        "rewroteDatasetWording": false,
+        "repairs": []
+      }
     }
   ]
 }

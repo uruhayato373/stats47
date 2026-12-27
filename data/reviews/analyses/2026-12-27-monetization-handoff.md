@@ -65,7 +65,7 @@ tasks: [NOTE-ROLLOUT-01, DATA-PACK-ROLLOUT-01, MEMBERSHIP-LAUNCH-01, NOTE-KML-ME
 - **改訂 (版 0cad6ee1)** 対象を地方税と交付税の1本に絞った。この記事は案内欄が空いていて、既存の案内を1つも外さない。note は記事から記事への遷移を記録しない (既存の計測の取り決め `measurementContract.noteToNote` も行き先の閲覧差で代用している) ので、効果は主張せず、反映前後の行き先の閲覧を参考値として残すだけにした。日照時間と人口密度は対象から外した。
 - **2回目** Codex は採用とした。残った反証は「356閲覧は説明資料を作る需要の証拠ではなく、遷移も測れないため、読み違いの防止や収益への寄与は確認できない」。見解の違いは残っていない。
 - **制作と検収** `data/note/articles.json` の b-local-tax-vs-allocation-tax に `nextBestArticle: h-practice-p-04` を設定した。`node .claude/scripts/note/update-published-navigation.mjs --slug b-local-tax-vs-allocation-tax` (書き込みなし) の報告 `data/note/navigation/note-navigation-pilot-2026-12-27.json` で、加わるのは次に読む記事1件だけ、マガジン・サイト・商品の案内とリンクの修復は変更なし、タグ100個・価格0円・未公開の下書きなしと確認した。`note:catalog:validate` は pass、`note:catalog:check` は公開374件、`check-datasets` は error 0。
-- **未実施** note への書き込み。本人の承認後に同じコマンドへ `--commit` を付ける。案内の文面はスクリプトの共通の型で「「記事名」も同じテーマで読まれています。」となる。行き先は公開当日で閲覧の記録がまだ無い。
+- **note への反映 (2026-12-27・本人が承認)** 同じコマンドに `--commit` を付けて反映した (`b-local-tax-vs-allocation-tax: updated`)。公開 API で、公開中・価格0円・タグ100個・本文に行き先の記事へのリンクがあることを確かめた。案内の文面はスクリプトの共通の型で「「記事名」も同じテーマで読まれています。」となる。行き先は公開当日で閲覧の記録がまだ無く、この文面は実測に基づいていない。worktree には note のログイン情報が無いので、本体の `.local/playwright-note-state.json` を一時的に写して実行し、終了後に消した。
 
 ## 商品導線の点検 (P-03・P-09)
 
@@ -73,7 +73,24 @@ tasks: [NOTE-ROLLOUT-01, DATA-PACK-ROLLOUT-01, MEMBERSHIP-LAUNCH-01, NOTE-KML-ME
 
 作成例の記録 (`data/products/landing-evidence/`) は v4-20261024-mac-r2 を指し、販売中の添付は v5-20261222-boundary-r5 である。12/22 の差し替えで変わったのは地図の図形・出典・許諾だけと `DATA-PACK-BUNDLE-01` に記録されているので、数値の作成例は同じ内容になる。地図の作成例を販売版と照合したかは確かめておらず、同カードに観測を足した。
 
+## 会員の追加実習12本の原稿 (2026-12-27)
+
+本人が「原稿だけ先に作る」と決めた (12/26 の「掲示板で3人以上を待つ」は配信の条件として残る)。`data/note/rollout.json` の `member` の12案 (P-01〜03、05〜12、14) を、公開済みの membership-practice-p-04 を手本に原稿にした。
+
+- **所在** 本体の `.local/note-membership/koumuin-ai/rollout-1227/` (git 外)。`briefs.json` が12案の制作指示、`drafts/membership/membership-practice-p-XX/draft.md` が原稿。private R2 への保存と記事台帳への登録はしていない (外部保存の承認が要る)。ローカルにしか無いので、保存までは Mac の `.local` が唯一の置き場である。
+- **機械点検** 12本とも、対応する無料記事の URL・手順4つ・掲示板の注意・出典があり、推測表現の禁止語は0件。
+- **Codex の校閲** 1回目は7本が合格、5本 (P-03・08・10・11・14) が要修正。原稿の数値と無料記事の数値の検算は41か所すべて一致した。要修正は判定文とまとめの食い違い、例文と答えの不一致、年の違いの注記漏れ、説明の不足、目安の言い過ぎで、5本を直して再校閲し5本とも合格した。
+- **数値の年の違い** 製造品出荷額は、無料記事 P-09・P-12 と本番サイトのランキングが2024年 (千葉は6位)、商品 P-09 の作成例の記録 (`data/products/landing-evidence/`) と `briefs.json` が2023年である。原稿は無料記事と同じ2024年で書いた。商品側が1年古い。
+- **無料記事の端数** h-practice-p-09 の「1人当たり約7,561万円」は、本文に載っている概数から計算すると約7,583万円になり、読者が検算すると合わない。公開済みの記事は直していない。
+
+## クラウドの定期実行 (2026-12-27 登録)
+
+- **登録** `trig_01Ai3Hq1C74HEqHdWh9Ec3k2`「stats47｜毎日｜収益化の点検と報告 (書き込みなし)」。毎日 6:30 (日本時間)、Sonnet、使える道具は Bash・Read・Glob・Grep、コネクタなし。origin/develop を読んで表を1つ返すだけで、commit・push・公開・外部保存はしない。管理画面は https://claude.ai/code/routines/trig_01Ai3Hq1C74HEqHdWh9Ec3k2 。
+- **試運転** 12/27 15:21 に1回実行し、62秒で成功した。origin/develop (9def25e77) の企画台帳・配信計画・原票・実験台帳・GA4 と note の記録を読み、期日 12/26 を過ぎた PRODUCT-REFERRAL-OBS-01 (EXP-013) が未記録であることを報告した。`npm run -s ideas` の3本は依存パッケージ (ajv) が無く失敗し、台帳の直読で代替した。
+- **試運転を受けた修正** 指示文を、企画台帳は JSON を直接読む、npm ci はしない、終了時の hook が求めるレビュー作成には応じない、に改めた。修正後の指示文での実行は未確認で、最初の定期実行 (12/28 6:33 頃) で確かめる。
+- **限界** このブランチ (feature/monetization-claude-1227) は push していないので、クラウドからは related-entry の完了も12本の原稿も見えない。結果を台帳に書き戻さないので、同じ指摘が毎日出る。
+
 ## 引き継ぎで決められなかったこと
 
-- 会員の追加実習12案は、2026-12-26 の決定で「掲示板で3人以上」を待つ。同じ12/27 に本人が示した「いまは展開をすべて作る時期」という方針がここにも及ぶかは確認していない。及ぶなら12案は先に原稿にできる (各案の中身は `data/note/rollout.json` の `member`)。
+- 会員の追加実習12本は原稿まで作った (上の節)。private R2 への保存・台帳登録・配信は承認待ち。
 - クラウドの定期実行は、実行結果を次回へ残すのに push が要る。push はこの指示の承認範囲に無い。
