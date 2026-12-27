@@ -11,12 +11,12 @@ export const ROW = 1_000_000;
 export type Ring = number[][];
 
 /** 環の内側にある格子点を、行ごとの交点から塗る (穴は偶奇で抜ける)。 */
-export function fillPoints(rings: Ring[], visit: (index: number) => void) {
+export function fillPoints(rings: Ring[], visit: (index: number) => void, lon = LON, lat = LAT) {
   let south = Infinity;
   let north = -Infinity;
   for (const [, y] of rings[0]!) { south = Math.min(south, y!); north = Math.max(north, y!); }
-  for (let j = Math.ceil(south * LAT - 0.5); (j + 0.5) / LAT <= north; j += 1) {
-    const y = (j + 0.5) / LAT;
+  for (let j = Math.ceil(south * lat - 0.5); (j + 0.5) / lat <= north; j += 1) {
+    const y = (j + 0.5) / lat;
     const xs: number[] = [];
     for (const ring of rings)
       for (let i = 0, k = ring.length - 1; i < ring.length; k = i++) {
@@ -26,7 +26,7 @@ export function fillPoints(rings: Ring[], visit: (index: number) => void) {
       }
     xs.sort((a, b) => a - b);
     for (let n = 0; n + 1 < xs.length; n += 2)
-      for (let i = Math.ceil(xs[n]! * LON - 0.5); (i + 0.5) / LON < xs[n + 1]!; i += 1) visit(j * ROW + i);
+      for (let i = Math.ceil(xs[n]! * lon - 0.5); (i + 0.5) / lon < xs[n + 1]!; i += 1) visit(j * ROW + i);
   }
 }
 

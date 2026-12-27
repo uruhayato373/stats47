@@ -41,3 +41,13 @@ test("検算に落ちた版・割合でない値・名前の無い市区町村�
   unknown.values.cities[0].areaCode = "99999";
   assert.throws(() => buildPayloads(unknown), /名前の無い地域 99999/);
 });
+
+test("割合でない指標は、書かれた単位で 100 を超える値を通し、負の値は止める", () => {
+  const density = fixture();
+  density.values.unit = "人/km²";
+  density.values.cities[0].value = 17000;
+  const [, city] = buildPayloads(density);
+  assert.equal(city.rows.find((r) => r.value === 17000).unit, "人/km²");
+  density.values.cities[0].value = -1;
+  assert.throws(() => buildPayloads(density));
+});

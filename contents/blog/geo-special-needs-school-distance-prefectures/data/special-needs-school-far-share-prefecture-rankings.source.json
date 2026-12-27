@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "500m区画の中心から最寄りの特別支援学校(P29-23)が10km超の区画の5〜19歳推計人口(2025年) ÷ 県の5〜19歳推計人口(2025年)。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-special-needs-school-distance-prefectures)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "500m区画の中心から最寄りの特別支援学校(P29-23)が10km超の区画の5〜19歳推計人口(2025年) ÷ 県の5〜19歳推計人口(2025年)。"
+}

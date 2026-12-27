@@ -26,6 +26,16 @@ export const SOURCES = [
   { metricKey: 'airport-over-50km-population-share', slug: 'geo-airport-distance-prefectures' },
   { metricKey: 'large-embankment-population-share', slug: 'geo-embankment-population-prefectures' },
   { metricKey: 'elementary-school-population-halving-share', slug: 'geo-halving-area-elementary-schools' },
+  { metricKey: 'nearest-large-hospital-outside-prefecture-share', slug: 'geo-nearest-hospital-outside-prefecture' },
+  { metricKey: 'shinkansen-station-over-30km-population-share', slug: 'geo-shinkansen-distance-prefectures' },
+  { metricKey: 'special-needs-school-over-10km-child-share', slug: 'geo-special-needs-school-distance-prefectures' },
+  { metricKey: 'prefectural-capital-over-50km-population-share', slug: 'geo-prefectural-capital-distance' },
+  { metricKey: 'railway-station-over-5km-population-share', slug: 'geo-railway-station-distance-prefectures' },
+  { metricKey: 'sloping-land-population-share', slug: 'geo-sloping-land-population' },
+  { metricKey: 'high-elevation-population-share', slug: 'geo-high-elevation-population' },
+  { metricKey: 'population-weighted-density', slug: 'geo-population-weighted-density' },
+  { metricKey: 'railway-station-group-count', slug: 'geo-municipalities-without-railway-station' },
+  { metricKey: 'uninhabited-land-share', slug: 'geo-uninhabited-land-prefectures' },
   { metricKey: 'flood-zone-population-share', slug: 'geo-flood-zone-population-municipalities', cityOnly: true },
 ];
 const MIN_CITIES = 500;
@@ -36,15 +46,16 @@ export function buildPayloads({ source, values, conservation, cityNames, recipe,
   assert.equal(conservation?.status, 'PASS', `${metricKey}: 検算が PASS でない`);
   assert.equal(conservation.passed, conservation.total, `${metricKey}: 検算に落ちた項目がある`);
   assert.equal(values?.metricKey, metricKey, `${metricKey}: 別の指標の値`);
-  const { year } = values;
+  // 割合でない指標は、計算の側が単位を書く。
+  const { year, unit = '%' } = values;
   assert.match(year, /^\d{4}$/, `${metricKey}: 年が 4 桁でない`);
   const prefectureNames = new Map(PREFECTURES.map((p) => [p.prefCode, p.prefName]));
   const build = (entityKind, rows, names) => {
     assert.equal(new Set(rows.map((r) => r.areaCode)).size, rows.length, `${metricKey}: 地域の重複`);
     const ranked = assignRanks(rows.map(({ areaCode, value }) => {
       assert.ok(names.has(areaCode), `${metricKey}: 名前の無い地域 ${areaCode}`);
-      assert.ok(Number.isFinite(value) && value >= 0 && value <= 100, `${metricKey}: ${areaCode} の値 ${value} が割合でない`);
-      return { areaCode, areaName: names.get(areaCode), yearCode: year, yearName: yearNameFor(yearFormat)(year), value, unit: '%', rank: null,
+      assert.ok(Number.isFinite(value) && value >= 0 && (unit !== '%' || value <= 100), `${metricKey}: ${areaCode} の値 ${value} が割合でない`);
+      return { areaCode, areaName: names.get(areaCode), yearCode: year, yearName: yearNameFor(yearFormat)(year), value, unit, rank: null,
         ...(entityKind === 'city' ? { prefectureCode: to2DigitPrefCode(areaCode) } : {}) };
     }));
     return { metricKey, entityKind, rows: ranked, meta: { generatedAt, rowCount: ranked.length, areaCount: ranked.length, yearRange: [year, year], recipe } };

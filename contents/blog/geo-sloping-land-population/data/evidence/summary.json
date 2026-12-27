@@ -1,0 +1,133 @@
+{
+  "metricKey": "sloping-land-population-share",
+  "formula": "平均傾斜角度(G04-a-11)が5度以上の1km区画の2020年人口 ÷ 県の2020年人口。",
+  "national": {
+    "base": 126146099,
+    "over": 9319271,
+    "overPct": 7.4,
+    "mean": 1.5,
+    "overPct_3": 14.9,
+    "overPct_8": 2.8,
+    "overPct_10": 1.4,
+    "over2050": 5779775,
+    "overPct2050": 5.5,
+    "old75Over2025": 2122960,
+    "old75OverPct2025": 9.9,
+    "allOverPct2025": 7
+  },
+  "unnamedCodePopulation": 452452,
+  "sensitivity": [
+    {
+      "line": 5,
+      "unit": "度",
+      "population": 9319271,
+      "pct": 7.4,
+      "top5": [
+        {
+          "name": "長崎県",
+          "value": 41.3
+        },
+        {
+          "name": "広島県",
+          "value": 33.5
+        },
+        {
+          "name": "高知県",
+          "value": 28.6
+        },
+        {
+          "name": "長野県",
+          "value": 21.9
+        },
+        {
+          "name": "山梨県",
+          "value": 21.4
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "unit": "度",
+      "population": 18778903,
+      "pct": 14.9,
+      "top5": [
+        {
+          "name": "長崎県",
+          "value": 68.5
+        },
+        {
+          "name": "広島県",
+          "value": 49.9
+        },
+        {
+          "name": "高知県",
+          "value": 47.3
+        },
+        {
+          "name": "鹿児島県",
+          "value": 45.1
+        },
+        {
+          "name": "大分県",
+          "value": 39.6
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "unit": "度",
+      "population": 3534037,
+      "pct": 2.8,
+      "top5": [
+        {
+          "name": "長崎県",
+          "value": 13.7
+        },
+        {
+          "name": "広島県",
+          "value": 13.3
+        },
+        {
+          "name": "高知県",
+          "value": 12.5
+        },
+        {
+          "name": "山梨県",
+          "value": 10.5
+        },
+        {
+          "name": "長野県",
+          "value": 10.2
+        }
+      ]
+    },
+    {
+      "line": 10,
+      "unit": "度",
+      "population": 1720550,
+      "pct": 1.4,
+      "top5": [
+        {
+          "name": "高知県",
+          "value": 7.7
+        },
+        {
+          "name": "広島県",
+          "value": 6.6
+        },
+        {
+          "name": "山梨県",
+          "value": 6.1
+        },
+        {
+          "name": "愛媛県",
+          "value": 6.1
+        },
+        {
+          "name": "長野県",
+          "value": 5.7
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "metricKey": "nearest-large-hospital-outside-prefecture-share",
+  "formula": "500m区画の中心からいちばん近い200床以上の病院(P04-20)が別の都道府県にある区画の2020年人口 ÷ 県の2020年人口。",
+  "facilities": 2483,
+  "populatedCells": 466792,
+  "national": {
+    "base": 126146099,
+    "far": 2857940,
+    "farPct": 2.3,
+    "meanKm": 3.2,
+    "farPct_5km": 0.8,
+    "farPct_10km": 0.6,
+    "PTN_2050": 104686386,
+    "far_PTN_2050": 2250828,
+    "farPct_PTN_2050": 2.2,
+    "PTD_2025": 21546558,
+    "far_PTD_2025": 531396,
+    "farPct_PTD_2025": 2.5
+  },
+  "sensitivity": [
+    {
+      "metres": 0,
+      "far_PTN_2020": 2857940,
+      "farPct_PTN_2020": 2.3,
+      "far_PTN_2050": 2250828,
+      "farPct_PTN_2050": 2.2,
+      "far_PTD_2025": 531396,
+      "farPct_PTD_2025": 2.5,
+      "top5": [
+        {
+          "name": "鳥取県",
+          "value": 7.6
+        },
+        {
+          "name": "大分県",
+          "value": 6.1
+        },
+        {
+          "name": "奈良県",
+          "value": 5.5
+        },
+        {
+          "name": "栃木県",
+          "value": 5
+        },
+        {
+          "name": "埼玉県",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "metres": 5000,
+      "far_PTN_2020": 1060064,
+      "farPct_PTN_2020": 0.8,
+      "far_PTN_2050": 620665,
+      "farPct_PTN_2050": 0.6,
+      "far_PTD_2025": 240696,
+      "farPct_PTD_2025": 1.1,
+      "top5": [
+        {
+          "name": "鳥取県",
+          "value": 7
+        },
+        {
+          "name": "大分県",
+          "value": 6.1
+        },
+        {
+          "name": "島根県",
+          "value": 3.8
+        },
+        {
+          "name": "鹿児島県",
+          "value": 3.6
+        },
+        {
+          "name": "茨城県",
+          "value": 3.3
+        }
+      ]
+    },
+    {
+      "metres": 10000,
+      "far_PTN_2020": 695403,
+      "farPct_PTN_2020": 0.6,
+      "far_PTN_2050": 380598,
+      "farPct_PTN_2050": 0.4,
+      "far_PTD_2025": 165062,
+      "farPct_PTD_2025": 0.8,
+      "top5": [
+        {
+          "name": "大分県",
+          "value": 6.1
+        },
+        {
+          "name": "鳥取県",
+          "value": 4.5
+        },
+        {
+          "name": "島根県",
+          "value": 3.7
+        },
+        {
+          "name": "山梨県",
+          "value": 3.1
+        },
+        {
+          "name": "鹿児島県",
+          "value": 2.6
+        }
+      ]
+    }
+  ],
+  "unnamedCodePopulation": 452489
+}

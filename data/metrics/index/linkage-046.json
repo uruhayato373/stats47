@@ -5390,6 +5390,34 @@
       "themes": []
     },
     {
+      "metricKey": "shinkansen-station-over-30km-population-share",
+      "pageId": null,
+      "title": "新幹線の駅まで30km超に住む人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-mesh500r6.html"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6890f5d34aaf7d34"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:shinkansen-station-over-30km-population-share",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:shinkansen-station-over-30km-population-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "socializing-avg-time-female-employed",
       "pageId": null,
       "title": "交際・付き合いの平均時間",

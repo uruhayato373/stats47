@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "2020年に人が住んでいない500m区画の面積 ÷ 県の面積 (どちらも中心が県に入る区画で数える)。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-uninhabited-land-prefectures)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "2020年に人が住んでいない500m区画の面積 ÷ 県の面積 (どちらも中心が県に入る区画で数える)。"
+}

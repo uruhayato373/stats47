@@ -5938,6 +5938,14 @@
       "published": true
     },
     {
+      "id": "ranking:high-elevation-population-share",
+      "kind": "ranking",
+      "key": "high-elevation-population-share",
+      "title": "標高300m以上の土地に住む人の割合",
+      "href": "/ranking/high-elevation-population-share",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-advancement-rate",
       "kind": "ranking",
       "key": "high-school-advancement-rate",
@@ -14824,6 +14832,14 @@
       "title": "自然公園面積割合",
       "href": "/ranking/nature-park-area-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:nearest-large-hospital-outside-prefecture-share",
+      "kind": "ranking",
+      "key": "nearest-large-hospital-outside-prefecture-share",
+      "title": "最寄りの大きな病院が県外にある人の割合",
+      "href": "/ranking/nearest-large-hospital-outside-prefecture-share",
+      "published": false
     },
     {
       "id": "ranking:necktie-consumption-expenditure",

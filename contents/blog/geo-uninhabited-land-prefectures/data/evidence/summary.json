@@ -1,0 +1,296 @@
+{
+  "metricKey": "uninhabited-land-share",
+  "formula": "2020年に人が住んでいない500m区画の面積 ÷ 県の面積 (どちらも中心が県に入る区画で数える)。",
+  "national": {
+    "areaKm2": 372800,
+    "emptyKm2": 253723,
+    "emptyPct2020": 68.1,
+    "emptyStrictPct2020": 68.1,
+    "emptyKm2In2050": 270002,
+    "emptyPct2050": 72.4
+  },
+  "areaComparison": [
+    {
+      "name": "北海道",
+      "published": 78419.21,
+      "computed": 78363,
+      "diffPct": -0.1
+    },
+    {
+      "name": "青森県",
+      "published": 9645.11,
+      "computed": 9632,
+      "diffPct": -0.1
+    },
+    {
+      "name": "岩手県",
+      "published": 15275.05,
+      "computed": 15259,
+      "diffPct": -0.1
+    },
+    {
+      "name": "宮城県",
+      "published": 7282.3,
+      "computed": 7269,
+      "diffPct": -0.2
+    },
+    {
+      "name": "秋田県",
+      "published": 11637.52,
+      "computed": 11623,
+      "diffPct": -0.1
+    },
+    {
+      "name": "山形県",
+      "published": 9323.15,
+      "computed": 9320,
+      "diffPct": 0
+    },
+    {
+      "name": "福島県",
+      "published": 13784.39,
+      "computed": 13776,
+      "diffPct": -0.1
+    },
+    {
+      "name": "茨城県",
+      "published": 6098.32,
+      "computed": 6093,
+      "diffPct": -0.1
+    },
+    {
+      "name": "栃木県",
+      "published": 6408.09,
+      "computed": 6407,
+      "diffPct": 0
+    },
+    {
+      "name": "群馬県",
+      "published": 6362.28,
+      "computed": 6359,
+      "diffPct": -0.1
+    },
+    {
+      "name": "埼玉県",
+      "published": 3797.75,
+      "computed": 3796,
+      "diffPct": 0
+    },
+    {
+      "name": "千葉県",
+      "published": 5156.48,
+      "computed": 5159,
+      "diffPct": 0
+    },
+    {
+      "name": "東京都",
+      "published": 2199.94,
+      "computed": 2191,
+      "diffPct": -0.4
+    },
+    {
+      "name": "神奈川県",
+      "published": 2416.55,
+      "computed": 2410,
+      "diffPct": -0.3
+    },
+    {
+      "name": "新潟県",
+      "published": 12583.67,
+      "computed": 12573,
+      "diffPct": -0.1
+    },
+    {
+      "name": "富山県",
+      "published": 4247.54,
+      "computed": 4254,
+      "diffPct": 0.2
+    },
+    {
+      "name": "石川県",
+      "published": 4186.2,
+      "computed": 4181,
+      "diffPct": -0.1
+    },
+    {
+      "name": "福井県",
+      "published": 4190.57,
+      "computed": 4192,
+      "diffPct": 0
+    },
+    {
+      "name": "山梨県",
+      "published": 4465.27,
+      "computed": 4469,
+      "diffPct": 0.1
+    },
+    {
+      "name": "長野県",
+      "published": 13561.56,
+      "computed": 13552,
+      "diffPct": -0.1
+    },
+    {
+      "name": "岐阜県",
+      "published": 10621.29,
+      "computed": 10621,
+      "diffPct": 0
+    },
+    {
+      "name": "静岡県",
+      "published": 7777.01,
+      "computed": 7776,
+      "diffPct": 0
+    },
+    {
+      "name": "愛知県",
+      "published": 5173.21,
+      "computed": 5170,
+      "diffPct": -0.1
+    },
+    {
+      "name": "三重県",
+      "published": 5774.48,
+      "computed": 5770,
+      "diffPct": -0.1
+    },
+    {
+      "name": "滋賀県",
+      "published": 4017.38,
+      "computed": 4019,
+      "diffPct": 0
+    },
+    {
+      "name": "京都府",
+      "published": 4612.21,
+      "computed": 4606,
+      "diffPct": -0.1
+    },
+    {
+      "name": "大阪府",
+      "published": 1905.34,
+      "computed": 1903,
+      "diffPct": -0.1
+    },
+    {
+      "name": "兵庫県",
+      "published": 8400.82,
+      "computed": 8407,
+      "diffPct": 0.1
+    },
+    {
+      "name": "奈良県",
+      "published": 3690.94,
+      "computed": 3690,
+      "diffPct": 0
+    },
+    {
+      "name": "和歌山県",
+      "published": 4724.66,
+      "computed": 4724,
+      "diffPct": 0
+    },
+    {
+      "name": "鳥取県",
+      "published": 3507.03,
+      "computed": 3506,
+      "diffPct": 0
+    },
+    {
+      "name": "島根県",
+      "published": 6707.58,
+      "computed": 6704,
+      "diffPct": -0.1
+    },
+    {
+      "name": "岡山県",
+      "published": 7114.44,
+      "computed": 7114,
+      "diffPct": 0
+    },
+    {
+      "name": "広島県",
+      "published": 8478.16,
+      "computed": 8479,
+      "diffPct": 0
+    },
+    {
+      "name": "山口県",
+      "published": 6113,
+      "computed": 6114,
+      "diffPct": 0
+    },
+    {
+      "name": "徳島県",
+      "published": 4147,
+      "computed": 4149,
+      "diffPct": 0
+    },
+    {
+      "name": "香川県",
+      "published": 1876.86,
+      "computed": 1878,
+      "diffPct": 0.1
+    },
+    {
+      "name": "愛媛県",
+      "published": 5675.89,
+      "computed": 5676,
+      "diffPct": 0
+    },
+    {
+      "name": "高知県",
+      "published": 7102.28,
+      "computed": 7101,
+      "diffPct": 0
+    },
+    {
+      "name": "福岡県",
+      "published": 4987.66,
+      "computed": 4992,
+      "diffPct": 0.1
+    },
+    {
+      "name": "佐賀県",
+      "published": 2440.64,
+      "computed": 2441,
+      "diffPct": 0
+    },
+    {
+      "name": "長崎県",
+      "published": 4131.2,
+      "computed": 4120,
+      "diffPct": -0.3
+    },
+    {
+      "name": "熊本県",
+      "published": 7409.19,
+      "computed": 7412,
+      "diffPct": 0
+    },
+    {
+      "name": "大分県",
+      "published": 6340.7,
+      "computed": 6336,
+      "diffPct": -0.1
+    },
+    {
+      "name": "宮崎県",
+      "published": 7734.16,
+      "computed": 7735,
+      "diffPct": 0
+    },
+    {
+      "name": "鹿児島県",
+      "published": 9186.2,
+      "computed": 9194,
+      "diffPct": 0.1
+    },
+    {
+      "name": "沖縄県",
+      "published": 2282.11,
+      "computed": 2285,
+      "diffPct": 0.1
+    }
+  ]
+}

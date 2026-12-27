@@ -5218,6 +5218,14 @@
       "published": true
     },
     {
+      "id": "ranking:population-weighted-density",
+      "kind": "ranking",
+      "key": "population-weighted-density",
+      "title": "住民から見た人口密度",
+      "href": "/ranking/population-weighted-density",
+      "published": false
+    },
+    {
       "id": "ranking:population-working-studying-in-own-municipality",
       "kind": "ranking",
       "key": "population-working-studying-in-own-municipality",
@@ -5592,6 +5600,14 @@
       "title": "自動車税環境性能割の申告納付のオンライン申請率",
       "href": "/ranking/prefectural-auto-environment-tax-online-application-rate",
       "published": true
+    },
+    {
+      "id": "ranking:prefectural-capital-over-50km-population-share",
+      "kind": "ranking",
+      "key": "prefectural-capital-over-50km-population-share",
+      "title": "県庁所在地まで50km超に住む人の割合",
+      "href": "/ranking/prefectural-capital-over-50km-population-share",
+      "published": false
     },
     {
       "id": "ranking:prefectural-cultural-property-protection-expenditure",
@@ -8128,6 +8144,22 @@
       "title": "鉄道駅数",
       "href": "/ranking/railway-station-count",
       "published": true
+    },
+    {
+      "id": "ranking:railway-station-group-count",
+      "kind": "ranking",
+      "key": "railway-station-group-count",
+      "title": "鉄道の駅の数（乗換駅は1駅）",
+      "href": "/ranking/railway-station-group-count",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-station-over-5km-population-share",
+      "kind": "ranking",
+      "key": "railway-station-over-5km-population-share",
+      "title": "鉄道の駅まで5km超に住む人の割合",
+      "href": "/ranking/railway-station-over-5km-population-share",
+      "published": false
     },
     {
       "id": "ranking:ramen-dining-consumption-expenditure",
@@ -11626,6 +11658,14 @@
       "published": true
     },
     {
+      "id": "ranking:shinkansen-station-over-30km-population-share",
+      "kind": "ranking",
+      "key": "shinkansen-station-over-30km-population-share",
+      "title": "新幹線の駅まで30km超に住む人の割合",
+      "href": "/ranking/shinkansen-station-over-30km-population-share",
+      "published": false
+    },
+    {
       "id": "ranking:shinto-believers-count",
       "kind": "ranking",
       "key": "shinto-believers-count",
@@ -12418,6 +12458,14 @@
       "published": true
     },
     {
+      "id": "ranking:sloping-land-population-share",
+      "kind": "ranking",
+      "key": "sloping-land-population-share",
+      "title": "平均の傾きが5度以上の土地に住む人の割合",
+      "href": "/ranking/sloping-land-population-share",
+      "published": false
+    },
+    {
       "id": "ranking:small-scale-farm-households",
       "kind": "ranking",
       "key": "small-scale-farm-households",
@@ -13000,6 +13048,14 @@
       "title": "特別支援学校（高等部）卒業者のうち大学進学者数",
       "href": "/ranking/special-needs-school-high-school-division-graduates-advancing-to-university",
       "published": true
+    },
+    {
+      "id": "ranking:special-needs-school-over-10km-child-share",
+      "kind": "ranking",
+      "key": "special-needs-school-over-10km-child-share",
+      "title": "特別支援学校まで10km超に住む5〜19歳の割合",
+      "href": "/ranking/special-needs-school-over-10km-child-share",
+      "published": false
     },
     {
       "id": "ranking:special-needs-school-students-elementary-division-public",
@@ -16704,6 +16760,14 @@
       "title": "失業対策事業費",
       "href": "/ranking/unemployment-relief-expenditure-municipal-finance",
       "published": true
+    },
+    {
+      "id": "ranking:uninhabited-land-share",
+      "kind": "ranking",
+      "key": "uninhabited-land-share",
+      "title": "人が住んでいない土地の割合",
+      "href": "/ranking/uninhabited-land-share",
+      "published": false
     },
     {
       "id": "ranking:union-health-insurance-association-count",

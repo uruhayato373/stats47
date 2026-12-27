@@ -82,12 +82,15 @@ export function writeMetricValues(
   metricKey: string,
   year: string,
   prefectures: { areaCode: string; value: number }[],
-  cities: { rows: MunicipalityRow[]; value: (sums: Sums) => number | null }
+  cities: { rows: MunicipalityRow[]; value: (sums: Sums) => number | null },
+  /** 割合 (0〜100%) でない指標は単位を書く。 */
+  unit = '%'
 ) {
+  const inRange = (v: number | null) => v !== null && Number.isFinite(v) && v >= 0 && (unit !== '%' || v <= 100);
   const values = cities.rows.filter((r) => r.municipality).map((r) => ({ areaCode: r.code, value: cities.value(r.sums), excluded: r.excluded }));
-  run.check(`${metricKey}: 47 県と市区町村の値が 0〜100% に入る`, prefectures.length === PREFECTURE_COUNT && [...prefectures, ...values.filter((v) => !v.excluded)].every((v) => v.value !== null && v.value >= 0 && v.value <= 100));
+  run.check(`${metricKey}: 47 県と市区町村の値が 0 以上 (割合は 100% まで) に入る`, prefectures.length === PREFECTURE_COUNT && [...prefectures, ...values.filter((v) => !v.excluded)].every((v) => inRange(v.value)));
   run.write('evidence/metric-values.json', {
-    metricKey, year,
+    metricKey, year, ...(unit === '%' ? {} : { unit }),
     prefectures,
     cities: values.filter((v) => !v.excluded).map(({ areaCode, value }) => ({ areaCode, value })),
     excludedCities: values.filter((v) => v.excluded).map(({ areaCode, excluded }) => ({ areaCode, reason: excluded })),

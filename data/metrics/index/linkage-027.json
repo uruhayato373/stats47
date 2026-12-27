@@ -5344,6 +5344,34 @@
       ]
     },
     {
+      "metricKey": "prefectural-capital-over-50km-population-share",
+      "pageId": null,
+      "title": "県庁所在地まで50km超に住む人の割合",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-mesh500r6.html"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6890f5d34aaf7d34"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:prefectural-capital-over-50km-population-share",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:prefectural-capital-over-50km-population-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "primary-activity-avg-time-female-age-35-44",
       "pageId": null,
       "title": "1次活動の平均時間",

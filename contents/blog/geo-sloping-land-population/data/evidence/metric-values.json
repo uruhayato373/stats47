@@ -1,0 +1,7098 @@
+{
+  "metricKey": "sloping-land-population-share",
+  "year": "2020",
+  "prefectures": [
+    {
+      "areaCode": "01000",
+      "value": 5
+    },
+    {
+      "areaCode": "02000",
+      "value": 3.231
+    },
+    {
+      "areaCode": "03000",
+      "value": 17.971
+    },
+    {
+      "areaCode": "04000",
+      "value": 4.689
+    },
+    {
+      "areaCode": "05000",
+      "value": 6.125
+    },
+    {
+      "areaCode": "06000",
+      "value": 8.767
+    },
+    {
+      "areaCode": "07000",
+      "value": 7.402
+    },
+    {
+      "areaCode": "08000",
+      "value": 1.914
+    },
+    {
+      "areaCode": "09000",
+      "value": 3.942
+    },
+    {
+      "areaCode": "10000",
+      "value": 7.475
+    },
+    {
+      "areaCode": "11000",
+      "value": 0.962
+    },
+    {
+      "areaCode": "12000",
+      "value": 0.355
+    },
+    {
+      "areaCode": "13000",
+      "value": 0.403
+    },
+    {
+      "areaCode": "14000",
+      "value": 1.708
+    },
+    {
+      "areaCode": "15000",
+      "value": 6.034
+    },
+    {
+      "areaCode": "16000",
+      "value": 2.982
+    },
+    {
+      "areaCode": "17000",
+      "value": 5.964
+    },
+    {
+      "areaCode": "18000",
+      "value": 15.209
+    },
+    {
+      "areaCode": "19000",
+      "value": 21.423
+    },
+    {
+      "areaCode": "20000",
+      "value": 21.89
+    },
+    {
+      "areaCode": "21000",
+      "value": 16.446
+    },
+    {
+      "areaCode": "22000",
+      "value": 10.992
+    },
+    {
+      "areaCode": "23000",
+      "value": 1.359
+    },
+    {
+      "areaCode": "24000",
+      "value": 6.529
+    },
+    {
+      "areaCode": "25000",
+      "value": 8.049
+    },
+    {
+      "areaCode": "26000",
+      "value": 12.59
+    },
+    {
+      "areaCode": "27000",
+      "value": 2.46
+    },
+    {
+      "areaCode": "28000",
+      "value": 14.639
+    },
+    {
+      "areaCode": "29000",
+      "value": 9.301
+    },
+    {
+      "areaCode": "30000",
+      "value": 19.32
+    },
+    {
+      "areaCode": "31000",
+      "value": 16.11
+    },
+    {
+      "areaCode": "32000",
+      "value": 20.434
+    },
+    {
+      "areaCode": "33000",
+      "value": 19.754
+    },
+    {
+      "areaCode": "34000",
+      "value": 33.45
+    },
+    {
+      "areaCode": "35000",
+      "value": 16.766
+    },
+    {
+      "areaCode": "36000",
+      "value": 16.219
+    },
+    {
+      "areaCode": "37000",
+      "value": 12.458
+    },
+    {
+      "areaCode": "38000",
+      "value": 21.185
+    },
+    {
+      "areaCode": "39000",
+      "value": 28.586
+    },
+    {
+      "areaCode": "40000",
+      "value": 5.643
+    },
+    {
+      "areaCode": "41000",
+      "value": 11.195
+    },
+    {
+      "areaCode": "42000",
+      "value": 41.269
+    },
+    {
+      "areaCode": "43000",
+      "value": 9.039
+    },
+    {
+      "areaCode": "44000",
+      "value": 17.027
+    },
+    {
+      "areaCode": "45000",
+      "value": 8.805
+    },
+    {
+      "areaCode": "46000",
+      "value": 15.78
+    },
+    {
+      "areaCode": "47000",
+      "value": 4.039
+    }
+  ],
+  "cities": [
+    {
+      "areaCode": "01100",
+      "value": 4.333
+    },
+    {
+      "areaCode": "01202",
+      "value": 4.577
+    },
+    {
+      "areaCode": "01203",
+      "value": 37.03
+    },
+    {
+      "areaCode": "01204",
+      "value": 0.357
+    },
+    {
+      "areaCode": "01205",
+      "value": 30.647
+    },
+    {
+      "areaCode": "01206",
+      "value": 0.142
+    },
+    {
+      "areaCode": "01207",
+      "value": 0.019
+    },
+    {
+      "areaCode": "01208",
+      "value": 3.064
+    },
+    {
+      "areaCode": "01209",
+      "value": 57.561
+    },
+    {
+      "areaCode": "01210",
+      "value": 0.639
+    },
+    {
+      "areaCode": "01211",
+      "value": 3.325
+    },
+    {
+      "areaCode": "01212",
+      "value": 4.175
+    },
+    {
+      "areaCode": "01213",
+      "value": 0
+    },
+    {
+      "areaCode": "01214",
+      "value": 15.129
+    },
+    {
+      "areaCode": "01215",
+      "value": 1.479
+    },
+    {
+      "areaCode": "01216",
+      "value": 11.251
+    },
+    {
+      "areaCode": "01217",
+      "value": 0
+    },
+    {
+      "areaCode": "01218",
+      "value": 25.708
+    },
+    {
+      "areaCode": "01219",
+      "value": 2.356
+    },
+    {
+      "areaCode": "01220",
+      "value": 2.88
+    },
+    {
+      "areaCode": "01221",
+      "value": 0.296
+    },
+    {
+      "areaCode": "01222",
+      "value": 8.72
+    },
+    {
+      "areaCode": "01223",
+      "value": 0
+    },
+    {
+      "areaCode": "01224",
+      "value": 0.2
+    },
+    {
+      "areaCode": "01225",
+      "value": 0.005
+    },
+    {
+      "areaCode": "01226",
+      "value": 0.069
+    },
+    {
+      "areaCode": "01228",
+      "value": 0.647
+    },
+    {
+      "areaCode": "01229",
+      "value": 3.24
+    },
+    {
+      "areaCode": "01231",
+      "value": 0
+    },
+    {
+      "areaCode": "01233",
+      "value": 2.733
+    },
+    {
+      "areaCode": "01303",
+      "value": 0.262
+    },
+    {
+      "areaCode": "01304",
+      "value": 0
+    },
+    {
+      "areaCode": "01331",
+      "value": 13.685
+    },
+    {
+      "areaCode": "01332",
+      "value": 27.226
+    },
+    {
+      "areaCode": "01333",
+      "value": 12.233
+    },
+    {
+      "areaCode": "01334",
+      "value": 1.238
+    },
+    {
+      "areaCode": "01343",
+      "value": 0.451
+    },
+    {
+      "areaCode": "01345",
+      "value": 1.371
+    },
+    {
+      "areaCode": "01346",
+      "value": 9.014
+    },
+    {
+      "areaCode": "01347",
+      "value": 5.238
+    },
+    {
+      "areaCode": "01361",
+      "value": 0
+    },
+    {
+      "areaCode": "01362",
+      "value": 34.768
+    },
+    {
+      "areaCode": "01363",
+      "value": 12.924
+    },
+    {
+      "areaCode": "01364",
+      "value": 45.999
+    },
+    {
+      "areaCode": "01367",
+      "value": 59.627
+    },
+    {
+      "areaCode": "01370",
+      "value": 3.179
+    },
+    {
+      "areaCode": "01371",
+      "value": 12.229
+    },
+    {
+      "areaCode": "01391",
+      "value": 67.92
+    },
+    {
+      "areaCode": "01392",
+      "value": 33.636
+    },
+    {
+      "areaCode": "01393",
+      "value": 6.04
+    },
+    {
+      "areaCode": "01394",
+      "value": 11.119
+    },
+    {
+      "areaCode": "01395",
+      "value": 4.62
+    },
+    {
+      "areaCode": "01396",
+      "value": 1.292
+    },
+    {
+      "areaCode": "01397",
+      "value": 14.256
+    },
+    {
+      "areaCode": "01398",
+      "value": 15.156
+    },
+    {
+      "areaCode": "01399",
+      "value": 2.504
+    },
+    {
+      "areaCode": "01400",
+      "value": 1.165
+    },
+    {
+      "areaCode": "01405",
+      "value": 73.71
+    },
+    {
+      "areaCode": "01406",
+      "value": 50.627
+    },
+    {
+      "areaCode": "01407",
+      "value": 14.056
+    },
+    {
+      "areaCode": "01408",
+      "value": 1.844
+    },
+    {
+      "areaCode": "01409",
+      "value": 28.297
+    },
+    {
+      "areaCode": "01423",
+      "value": 0
+    },
+    {
+      "areaCode": "01424",
+      "value": 2.083
+    },
+    {
+      "areaCode": "01427",
+      "value": 0.197
+    },
+    {
+      "areaCode": "01428",
+      "value": 0.789
+    },
+    {
+      "areaCode": "01429",
+      "value": 0.286
+    },
+    {
+      "areaCode": "01430",
+      "value": 0
+    },
+    {
+      "areaCode": "01431",
+      "value": 0
+    },
+    {
+      "areaCode": "01432",
+      "value": 1.266
+    },
+    {
+      "areaCode": "01433",
+      "value": 0
+    },
+    {
+      "areaCode": "01434",
+      "value": 0
+    },
+    {
+      "areaCode": "01436",
+      "value": 0.252
+    },
+    {
+      "areaCode": "01437",
+      "value": 1.935
+    },
+    {
+      "areaCode": "01438",
+      "value": 0
+    },
+    {
+      "areaCode": "01454",
+      "value": 1.343
+    },
+    {
+      "areaCode": "01455",
+      "value": 1.611
+    },
+    {
+      "areaCode": "01456",
+      "value": 18.791
+    },
+    {
+      "areaCode": "01457",
+      "value": 34.114
+    },
+    {
+      "areaCode": "01458",
+      "value": 2.321
+    },
+    {
+      "areaCode": "01459",
+      "value": 4.994
+    },
+    {
+      "areaCode": "01460",
+      "value": 0.673
+    },
+    {
+      "areaCode": "01461",
+      "value": 11.147
+    },
+    {
+      "areaCode": "01462",
+      "value": 25.424
+    },
+    {
+      "areaCode": "01463",
+      "value": 43.516
+    },
+    {
+      "areaCode": "01464",
+      "value": 1.915
+    },
+    {
+      "areaCode": "01465",
+      "value": 1.788
+    },
+    {
+      "areaCode": "01468",
+      "value": 6.035
+    },
+    {
+      "areaCode": "01469",
+      "value": 1.789
+    },
+    {
+      "areaCode": "01471",
+      "value": 1.819
+    },
+    {
+      "areaCode": "01472",
+      "value": 7.08
+    },
+    {
+      "areaCode": "01481",
+      "value": 6.011
+    },
+    {
+      "areaCode": "01482",
+      "value": 2.371
+    },
+    {
+      "areaCode": "01483",
+      "value": 2.662
+    },
+    {
+      "areaCode": "01484",
+      "value": 0.26
+    },
+    {
+      "areaCode": "01485",
+      "value": 1.394
+    },
+    {
+      "areaCode": "01486",
+      "value": 0.837
+    },
+    {
+      "areaCode": "01487",
+      "value": 0
+    },
+    {
+      "areaCode": "01511",
+      "value": 0
+    },
+    {
+      "areaCode": "01512",
+      "value": 1.923
+    },
+    {
+      "areaCode": "01513",
+      "value": 1.955
+    },
+    {
+      "areaCode": "01514",
+      "value": 12.136
+    },
+    {
+      "areaCode": "01516",
+      "value": 2.429
+    },
+    {
+      "areaCode": "01517",
+      "value": 56.517
+    },
+    {
+      "areaCode": "01518",
+      "value": 0.346
+    },
+    {
+      "areaCode": "01519",
+      "value": 5.655
+    },
+    {
+      "areaCode": "01520",
+      "value": 0.254
+    },
+    {
+      "areaCode": "01543",
+      "value": 0.247
+    },
+    {
+      "areaCode": "01544",
+      "value": 6.311
+    },
+    {
+      "areaCode": "01545",
+      "value": 5.878
+    },
+    {
+      "areaCode": "01546",
+      "value": 0.952
+    },
+    {
+      "areaCode": "01547",
+      "value": 0
+    },
+    {
+      "areaCode": "01549",
+      "value": 1.085
+    },
+    {
+      "areaCode": "01550",
+      "value": 65.932
+    },
+    {
+      "areaCode": "01552",
+      "value": 7.291
+    },
+    {
+      "areaCode": "01555",
+      "value": 14.267
+    },
+    {
+      "areaCode": "01559",
+      "value": 4.563
+    },
+    {
+      "areaCode": "01560",
+      "value": 28.583
+    },
+    {
+      "areaCode": "01561",
+      "value": 2.538
+    },
+    {
+      "areaCode": "01562",
+      "value": 74.169
+    },
+    {
+      "areaCode": "01563",
+      "value": 0.119
+    },
+    {
+      "areaCode": "01564",
+      "value": 0.282
+    },
+    {
+      "areaCode": "01571",
+      "value": 60.387
+    },
+    {
+      "areaCode": "01575",
+      "value": 51.762
+    },
+    {
+      "areaCode": "01578",
+      "value": 1.747
+    },
+    {
+      "areaCode": "01581",
+      "value": 0.574
+    },
+    {
+      "areaCode": "01584",
+      "value": 41.448
+    },
+    {
+      "areaCode": "01585",
+      "value": 0.07
+    },
+    {
+      "areaCode": "01586",
+      "value": 11.87
+    },
+    {
+      "areaCode": "01601",
+      "value": 5.43
+    },
+    {
+      "areaCode": "01602",
+      "value": 10.467
+    },
+    {
+      "areaCode": "01604",
+      "value": 9.572
+    },
+    {
+      "areaCode": "01607",
+      "value": 16.718
+    },
+    {
+      "areaCode": "01608",
+      "value": 11.308
+    },
+    {
+      "areaCode": "01609",
+      "value": 31.055
+    },
+    {
+      "areaCode": "01610",
+      "value": 4.499
+    },
+    {
+      "areaCode": "01631",
+      "value": 0.044
+    },
+    {
+      "areaCode": "01632",
+      "value": 0.4
+    },
+    {
+      "areaCode": "01633",
+      "value": 2.392
+    },
+    {
+      "areaCode": "01634",
+      "value": 0.556
+    },
+    {
+      "areaCode": "01635",
+      "value": 8.635
+    },
+    {
+      "areaCode": "01636",
+      "value": 0.271
+    },
+    {
+      "areaCode": "01637",
+      "value": 0.062
+    },
+    {
+      "areaCode": "01638",
+      "value": 0.211
+    },
+    {
+      "areaCode": "01639",
+      "value": 0
+    },
+    {
+      "areaCode": "01641",
+      "value": 0.52
+    },
+    {
+      "areaCode": "01642",
+      "value": 0.753
+    },
+    {
+      "areaCode": "01643",
+      "value": 0.378
+    },
+    {
+      "areaCode": "01644",
+      "value": 2.29
+    },
+    {
+      "areaCode": "01645",
+      "value": 0.299
+    },
+    {
+      "areaCode": "01646",
+      "value": 18.985
+    },
+    {
+      "areaCode": "01647",
+      "value": 9.157
+    },
+    {
+      "areaCode": "01648",
+      "value": 54.36
+    },
+    {
+      "areaCode": "01649",
+      "value": 2.892
+    },
+    {
+      "areaCode": "01662",
+      "value": 3.578
+    },
+    {
+      "areaCode": "01663",
+      "value": 0
+    },
+    {
+      "areaCode": "01664",
+      "value": 0.083
+    },
+    {
+      "areaCode": "01665",
+      "value": 1.79
+    },
+    {
+      "areaCode": "01667",
+      "value": 0.59
+    },
+    {
+      "areaCode": "01668",
+      "value": 1.51
+    },
+    {
+      "areaCode": "01691",
+      "value": 0
+    },
+    {
+      "areaCode": "01692",
+      "value": 0.035
+    },
+    {
+      "areaCode": "01693",
+      "value": 0.201
+    },
+    {
+      "areaCode": "01694",
+      "value": 86.522
+    },
+    {
+      "areaCode": "02201",
+      "value": 1.144
+    },
+    {
+      "areaCode": "02202",
+      "value": 0.819
+    },
+    {
+      "areaCode": "02203",
+      "value": 0.808
+    },
+    {
+      "areaCode": "02204",
+      "value": 4.877
+    },
+    {
+      "areaCode": "02205",
+      "value": 0.334
+    },
+    {
+      "areaCode": "02206",
+      "value": 1.651
+    },
+    {
+      "areaCode": "02207",
+      "value": 0
+    },
+    {
+      "areaCode": "02208",
+      "value": 6.079
+    },
+    {
+      "areaCode": "02209",
+      "value": 0
+    },
+    {
+      "areaCode": "02210",
+      "value": 9.299
+    },
+    {
+      "areaCode": "02301",
+      "value": 9.33
+    },
+    {
+      "areaCode": "02303",
+      "value": 11.908
+    },
+    {
+      "areaCode": "02307",
+      "value": 29.218
+    },
+    {
+      "areaCode": "02321",
+      "value": 11.949
+    },
+    {
+      "areaCode": "02323",
+      "value": 32.488
+    },
+    {
+      "areaCode": "02362",
+      "value": 51.485
+    },
+    {
+      "areaCode": "02387",
+      "value": 7.353
+    },
+    {
+      "areaCode": "02401",
+      "value": 0
+    },
+    {
+      "areaCode": "02402",
+      "value": 0.408
+    },
+    {
+      "areaCode": "02406",
+      "value": 0
+    },
+    {
+      "areaCode": "02408",
+      "value": 0.013
+    },
+    {
+      "areaCode": "02411",
+      "value": 15.393
+    },
+    {
+      "areaCode": "02424",
+      "value": 22.123
+    },
+    {
+      "areaCode": "02441",
+      "value": 27.12
+    },
+    {
+      "areaCode": "02442",
+      "value": 5.796
+    },
+    {
+      "areaCode": "02443",
+      "value": 20.157
+    },
+    {
+      "areaCode": "02445",
+      "value": 16.782
+    },
+    {
+      "areaCode": "02450",
+      "value": 41.868
+    },
+    {
+      "areaCode": "03201",
+      "value": 4.745
+    },
+    {
+      "areaCode": "03202",
+      "value": 38.229
+    },
+    {
+      "areaCode": "03203",
+      "value": 53.01
+    },
+    {
+      "areaCode": "03205",
+      "value": 8.215
+    },
+    {
+      "areaCode": "03206",
+      "value": 1.658
+    },
+    {
+      "areaCode": "03207",
+      "value": 26.067
+    },
+    {
+      "areaCode": "03208",
+      "value": 36.852
+    },
+    {
+      "areaCode": "03209",
+      "value": 18.005
+    },
+    {
+      "areaCode": "03210",
+      "value": 33.619
+    },
+    {
+      "areaCode": "03211",
+      "value": 95.854
+    },
+    {
+      "areaCode": "03213",
+      "value": 39.698
+    },
+    {
+      "areaCode": "03214",
+      "value": 14.756
+    },
+    {
+      "areaCode": "03215",
+      "value": 4.032
+    },
+    {
+      "areaCode": "03301",
+      "value": 10.965
+    },
+    {
+      "areaCode": "03302",
+      "value": 95.283
+    },
+    {
+      "areaCode": "03303",
+      "value": 31.529
+    },
+    {
+      "areaCode": "03366",
+      "value": 33.522
+    },
+    {
+      "areaCode": "03381",
+      "value": 0
+    },
+    {
+      "areaCode": "03441",
+      "value": 99.015
+    },
+    {
+      "areaCode": "03461",
+      "value": 88.301
+    },
+    {
+      "areaCode": "03482",
+      "value": 49.787
+    },
+    {
+      "areaCode": "03483",
+      "value": 96.368
+    },
+    {
+      "areaCode": "03484",
+      "value": 52.12
+    },
+    {
+      "areaCode": "03485",
+      "value": 93.034
+    },
+    {
+      "areaCode": "03501",
+      "value": 15.948
+    },
+    {
+      "areaCode": "03503",
+      "value": 7.073
+    },
+    {
+      "areaCode": "03506",
+      "value": 26.981
+    },
+    {
+      "areaCode": "03507",
+      "value": 1.09
+    },
+    {
+      "areaCode": "03524",
+      "value": 75.644
+    },
+    {
+      "areaCode": "04100",
+      "value": 3.169
+    },
+    {
+      "areaCode": "04202",
+      "value": 12.686
+    },
+    {
+      "areaCode": "04205",
+      "value": 14.799
+    },
+    {
+      "areaCode": "04206",
+      "value": 17.226
+    },
+    {
+      "areaCode": "04208",
+      "value": 3.126
+    },
+    {
+      "areaCode": "04211",
+      "value": 0.76
+    },
+    {
+      "areaCode": "04212",
+      "value": 6.948
+    },
+    {
+      "areaCode": "04213",
+      "value": 2.253
+    },
+    {
+      "areaCode": "04214",
+      "value": 0
+    },
+    {
+      "areaCode": "04215",
+      "value": 2.761
+    },
+    {
+      "areaCode": "04301",
+      "value": 16.418
+    },
+    {
+      "areaCode": "04302",
+      "value": 55.23
+    },
+    {
+      "areaCode": "04324",
+      "value": 19.695
+    },
+    {
+      "areaCode": "04341",
+      "value": 29.129
+    },
+    {
+      "areaCode": "04361",
+      "value": 1.295
+    },
+    {
+      "areaCode": "04362",
+      "value": 3.965
+    },
+    {
+      "areaCode": "04401",
+      "value": 0.708
+    },
+    {
+      "areaCode": "04422",
+      "value": 0
+    },
+    {
+      "areaCode": "04445",
+      "value": 2.607
+    },
+    {
+      "areaCode": "04581",
+      "value": 74.586
+    },
+    {
+      "areaCode": "04606",
+      "value": 14.282
+    },
+    {
+      "areaCode": "05201",
+      "value": 0.238
+    },
+    {
+      "areaCode": "05202",
+      "value": 4.812
+    },
+    {
+      "areaCode": "05203",
+      "value": 5.528
+    },
+    {
+      "areaCode": "05204",
+      "value": 6.26
+    },
+    {
+      "areaCode": "05206",
+      "value": 2.824
+    },
+    {
+      "areaCode": "05207",
+      "value": 30.246
+    },
+    {
+      "areaCode": "05209",
+      "value": 15.789
+    },
+    {
+      "areaCode": "05210",
+      "value": 12.533
+    },
+    {
+      "areaCode": "05212",
+      "value": 1.686
+    },
+    {
+      "areaCode": "05213",
+      "value": 12.809
+    },
+    {
+      "areaCode": "05214",
+      "value": 2.058
+    },
+    {
+      "areaCode": "05215",
+      "value": 14.563
+    },
+    {
+      "areaCode": "05303",
+      "value": 34.004
+    },
+    {
+      "areaCode": "05327",
+      "value": 22.501
+    },
+    {
+      "areaCode": "05346",
+      "value": 32.03
+    },
+    {
+      "areaCode": "05348",
+      "value": 0.262
+    },
+    {
+      "areaCode": "05349",
+      "value": 32.158
+    },
+    {
+      "areaCode": "05366",
+      "value": 0
+    },
+    {
+      "areaCode": "05463",
+      "value": 4.068
+    },
+    {
+      "areaCode": "05464",
+      "value": 93.091
+    },
+    {
+      "areaCode": "06201",
+      "value": 8.917
+    },
+    {
+      "areaCode": "06202",
+      "value": 5.293
+    },
+    {
+      "areaCode": "06203",
+      "value": 10.772
+    },
+    {
+      "areaCode": "06204",
+      "value": 3.055
+    },
+    {
+      "areaCode": "06205",
+      "value": 2.27
+    },
+    {
+      "areaCode": "06206",
+      "value": 3.333
+    },
+    {
+      "areaCode": "06207",
+      "value": 22.309
+    },
+    {
+      "areaCode": "06208",
+      "value": 16.376
+    },
+    {
+      "areaCode": "06209",
+      "value": 2.727
+    },
+    {
+      "areaCode": "06210",
+      "value": 3.019
+    },
+    {
+      "areaCode": "06211",
+      "value": 3.042
+    },
+    {
+      "areaCode": "06212",
+      "value": 8.775
+    },
+    {
+      "areaCode": "06213",
+      "value": 16.567
+    },
+    {
+      "areaCode": "06321",
+      "value": 3.075
+    },
+    {
+      "areaCode": "06322",
+      "value": 82.244
+    },
+    {
+      "areaCode": "06323",
+      "value": 33.783
+    },
+    {
+      "areaCode": "06361",
+      "value": 34.281
+    },
+    {
+      "areaCode": "06362",
+      "value": 17.129
+    },
+    {
+      "areaCode": "06363",
+      "value": 39.695
+    },
+    {
+      "areaCode": "06364",
+      "value": 14.948
+    },
+    {
+      "areaCode": "06365",
+      "value": 29.202
+    },
+    {
+      "areaCode": "06366",
+      "value": 22.874
+    },
+    {
+      "areaCode": "06367",
+      "value": 31.001
+    },
+    {
+      "areaCode": "06381",
+      "value": 9.058
+    },
+    {
+      "areaCode": "06382",
+      "value": 1.512
+    },
+    {
+      "areaCode": "06401",
+      "value": 27.945
+    },
+    {
+      "areaCode": "06402",
+      "value": 20.982
+    },
+    {
+      "areaCode": "06403",
+      "value": 8.191
+    },
+    {
+      "areaCode": "06428",
+      "value": 4.106
+    },
+    {
+      "areaCode": "06461",
+      "value": 5.861
+    },
+    {
+      "areaCode": "07201",
+      "value": 7.265
+    },
+    {
+      "areaCode": "07202",
+      "value": 7.732
+    },
+    {
+      "areaCode": "07203",
+      "value": 1.511
+    },
+    {
+      "areaCode": "07207",
+      "value": 1.191
+    },
+    {
+      "areaCode": "07208",
+      "value": 8.413
+    },
+    {
+      "areaCode": "07210",
+      "value": 8.428
+    },
+    {
+      "areaCode": "07211",
+      "value": 14.1
+    },
+    {
+      "areaCode": "07213",
+      "value": 13.492
+    },
+    {
+      "areaCode": "07214",
+      "value": 0.4
+    },
+    {
+      "areaCode": "07308",
+      "value": 46.103
+    },
+    {
+      "areaCode": "07362",
+      "value": 65.486
+    },
+    {
+      "areaCode": "07367",
+      "value": 65.792
+    },
+    {
+      "areaCode": "07368",
+      "value": 58.961
+    },
+    {
+      "areaCode": "07405",
+      "value": 36.309
+    },
+    {
+      "areaCode": "07407",
+      "value": 8.524
+    },
+    {
+      "areaCode": "07408",
+      "value": 24.076
+    },
+    {
+      "areaCode": "07421",
+      "value": 3.829
+    },
+    {
+      "areaCode": "07423",
+      "value": 70.091
+    },
+    {
+      "areaCode": "07444",
+      "value": 100
+    },
+    {
+      "areaCode": "07445",
+      "value": 99.623
+    },
+    {
+      "areaCode": "07446",
+      "value": 100
+    },
+    {
+      "areaCode": "07447",
+      "value": 6.317
+    },
+    {
+      "areaCode": "07464",
+      "value": 0.301
+    },
+    {
+      "areaCode": "07466",
+      "value": 0
+    },
+    {
+      "areaCode": "07482",
+      "value": 39.308
+    },
+    {
+      "areaCode": "07483",
+      "value": 50.563
+    },
+    {
+      "areaCode": "07484",
+      "value": 22.34
+    },
+    {
+      "areaCode": "07501",
+      "value": 37.092
+    },
+    {
+      "areaCode": "07502",
+      "value": 5.662
+    },
+    {
+      "areaCode": "07503",
+      "value": 5.93
+    },
+    {
+      "areaCode": "07505",
+      "value": 88.318
+    },
+    {
+      "areaCode": "07522",
+      "value": 5.987
+    },
+    {
+      "areaCode": "08201",
+      "value": 0
+    },
+    {
+      "areaCode": "08202",
+      "value": 11.255
+    },
+    {
+      "areaCode": "08204",
+      "value": 0
+    },
+    {
+      "areaCode": "08207",
+      "value": 0
+    },
+    {
+      "areaCode": "08212",
+      "value": 13.462
+    },
+    {
+      "areaCode": "08214",
+      "value": 2.711
+    },
+    {
+      "areaCode": "08215",
+      "value": 3.375
+    },
+    {
+      "areaCode": "08216",
+      "value": 1.896
+    },
+    {
+      "areaCode": "08220",
+      "value": 1.234
+    },
+    {
+      "areaCode": "08221",
+      "value": 0
+    },
+    {
+      "areaCode": "08222",
+      "value": 0
+    },
+    {
+      "areaCode": "08223",
+      "value": 0
+    },
+    {
+      "areaCode": "08225",
+      "value": 13.476
+    },
+    {
+      "areaCode": "08227",
+      "value": 0
+    },
+    {
+      "areaCode": "08228",
+      "value": 0
+    },
+    {
+      "areaCode": "08229",
+      "value": 0
+    },
+    {
+      "areaCode": "08231",
+      "value": 11.882
+    },
+    {
+      "areaCode": "08232",
+      "value": 0
+    },
+    {
+      "areaCode": "08233",
+      "value": 0
+    },
+    {
+      "areaCode": "08234",
+      "value": 0
+    },
+    {
+      "areaCode": "08310",
+      "value": 4.455
+    },
+    {
+      "areaCode": "08341",
+      "value": 0
+    },
+    {
+      "areaCode": "08364",
+      "value": 44.823
+    },
+    {
+      "areaCode": "08542",
+      "value": 0
+    },
+    {
+      "areaCode": "09201",
+      "value": 0.338
+    },
+    {
+      "areaCode": "09202",
+      "value": 9.935
+    },
+    {
+      "areaCode": "09203",
+      "value": 3.667
+    },
+    {
+      "areaCode": "09204",
+      "value": 8.376
+    },
+    {
+      "areaCode": "09205",
+      "value": 10.991
+    },
+    {
+      "areaCode": "09206",
+      "value": 24.731
+    },
+    {
+      "areaCode": "09208",
+      "value": 0
+    },
+    {
+      "areaCode": "09209",
+      "value": 0.063
+    },
+    {
+      "areaCode": "09211",
+      "value": 0.487
+    },
+    {
+      "areaCode": "09213",
+      "value": 2.67
+    },
+    {
+      "areaCode": "09214",
+      "value": 0
+    },
+    {
+      "areaCode": "09215",
+      "value": 6.017
+    },
+    {
+      "areaCode": "09343",
+      "value": 13.688
+    },
+    {
+      "areaCode": "09361",
+      "value": 0
+    },
+    {
+      "areaCode": "09364",
+      "value": 0
+    },
+    {
+      "areaCode": "09384",
+      "value": 14.199
+    },
+    {
+      "areaCode": "09386",
+      "value": 0
+    },
+    {
+      "areaCode": "09407",
+      "value": 8.371
+    },
+    {
+      "areaCode": "09411",
+      "value": 23.59
+    },
+    {
+      "areaCode": "10201",
+      "value": 0.33
+    },
+    {
+      "areaCode": "10202",
+      "value": 2.865
+    },
+    {
+      "areaCode": "10204",
+      "value": 0
+    },
+    {
+      "areaCode": "10205",
+      "value": 1.061
+    },
+    {
+      "areaCode": "10207",
+      "value": 0
+    },
+    {
+      "areaCode": "10208",
+      "value": 24.474
+    },
+    {
+      "areaCode": "10210",
+      "value": 4.328
+    },
+    {
+      "areaCode": "10211",
+      "value": 9.475
+    },
+    {
+      "areaCode": "10366",
+      "value": 100
+    },
+    {
+      "areaCode": "10367",
+      "value": 100
+    },
+    {
+      "areaCode": "10383",
+      "value": 100
+    },
+    {
+      "areaCode": "10424",
+      "value": 61.181
+    },
+    {
+      "areaCode": "10425",
+      "value": 47.872
+    },
+    {
+      "areaCode": "10428",
+      "value": 34.866
+    },
+    {
+      "areaCode": "10443",
+      "value": 100
+    },
+    {
+      "areaCode": "10449",
+      "value": 72.243
+    },
+    {
+      "areaCode": "10521",
+      "value": 0
+    },
+    {
+      "areaCode": "11100",
+      "value": 0
+    },
+    {
+      "areaCode": "11207",
+      "value": 27.409
+    },
+    {
+      "areaCode": "11208",
+      "value": 0
+    },
+    {
+      "areaCode": "11216",
+      "value": 0
+    },
+    {
+      "areaCode": "11343",
+      "value": 8.055
+    },
+    {
+      "areaCode": "11363",
+      "value": 89.3
+    },
+    {
+      "areaCode": "11365",
+      "value": 61.958
+    },
+    {
+      "areaCode": "12100",
+      "value": 0
+    },
+    {
+      "areaCode": "12202",
+      "value": 0
+    },
+    {
+      "areaCode": "12205",
+      "value": 1.172
+    },
+    {
+      "areaCode": "12206",
+      "value": 0.046
+    },
+    {
+      "areaCode": "12208",
+      "value": 0
+    },
+    {
+      "areaCode": "12210",
+      "value": 0
+    },
+    {
+      "areaCode": "12215",
+      "value": 0
+    },
+    {
+      "areaCode": "12218",
+      "value": 3.347
+    },
+    {
+      "areaCode": "12222",
+      "value": 0
+    },
+    {
+      "areaCode": "12223",
+      "value": 22.647
+    },
+    {
+      "areaCode": "12225",
+      "value": 3.331
+    },
+    {
+      "areaCode": "12226",
+      "value": 7.453
+    },
+    {
+      "areaCode": "12229",
+      "value": 0
+    },
+    {
+      "areaCode": "12231",
+      "value": 0
+    },
+    {
+      "areaCode": "12234",
+      "value": 17.284
+    },
+    {
+      "areaCode": "12236",
+      "value": 0
+    },
+    {
+      "areaCode": "12238",
+      "value": 0
+    },
+    {
+      "areaCode": "12441",
+      "value": 11.653
+    },
+    {
+      "areaCode": "12463",
+      "value": 10.406
+    },
+    {
+      "areaCode": "13205",
+      "value": 16.743
+    },
+    {
+      "areaCode": "13209",
+      "value": 0
+    },
+    {
+      "areaCode": "13307",
+      "value": 100
+    },
+    {
+      "areaCode": "13308",
+      "value": 100
+    },
+    {
+      "areaCode": "13361",
+      "value": 36.046
+    },
+    {
+      "areaCode": "13381",
+      "value": 75.913
+    },
+    {
+      "areaCode": "13401",
+      "value": 32.518
+    },
+    {
+      "areaCode": "14100",
+      "value": 0
+    },
+    {
+      "areaCode": "14130",
+      "value": 0
+    },
+    {
+      "areaCode": "14150",
+      "value": 4.475
+    },
+    {
+      "areaCode": "14201",
+      "value": 1.432
+    },
+    {
+      "areaCode": "14203",
+      "value": 0
+    },
+    {
+      "areaCode": "14206",
+      "value": 6.474
+    },
+    {
+      "areaCode": "14210",
+      "value": 0
+    },
+    {
+      "areaCode": "14364",
+      "value": 100
+    },
+    {
+      "areaCode": "14382",
+      "value": 78.289
+    },
+    {
+      "areaCode": "14384",
+      "value": 49.859
+    },
+    {
+      "areaCode": "15100",
+      "value": 0.099
+    },
+    {
+      "areaCode": "15202",
+      "value": 3.901
+    },
+    {
+      "areaCode": "15204",
+      "value": 2.181
+    },
+    {
+      "areaCode": "15205",
+      "value": 6.336
+    },
+    {
+      "areaCode": "15206",
+      "value": 1.083
+    },
+    {
+      "areaCode": "15208",
+      "value": 15.635
+    },
+    {
+      "areaCode": "15209",
+      "value": 6.688
+    },
+    {
+      "areaCode": "15210",
+      "value": 30.825
+    },
+    {
+      "areaCode": "15212",
+      "value": 13.715
+    },
+    {
+      "areaCode": "15216",
+      "value": 32.338
+    },
+    {
+      "areaCode": "15217",
+      "value": 14.334
+    },
+    {
+      "areaCode": "15218",
+      "value": 2.43
+    },
+    {
+      "areaCode": "15222",
+      "value": 7.405
+    },
+    {
+      "areaCode": "15223",
+      "value": 1.982
+    },
+    {
+      "areaCode": "15224",
+      "value": 18.183
+    },
+    {
+      "areaCode": "15225",
+      "value": 24.954
+    },
+    {
+      "areaCode": "15226",
+      "value": 25.618
+    },
+    {
+      "areaCode": "15227",
+      "value": 2.608
+    },
+    {
+      "areaCode": "15385",
+      "value": 49.674
+    },
+    {
+      "areaCode": "15405",
+      "value": 2.264
+    },
+    {
+      "areaCode": "15461",
+      "value": 60.755
+    },
+    {
+      "areaCode": "15482",
+      "value": 45.776
+    },
+    {
+      "areaCode": "15581",
+      "value": 21.683
+    },
+    {
+      "areaCode": "16201",
+      "value": 1.835
+    },
+    {
+      "areaCode": "16202",
+      "value": 1.365
+    },
+    {
+      "areaCode": "16204",
+      "value": 3.697
+    },
+    {
+      "areaCode": "16205",
+      "value": 10.785
+    },
+    {
+      "areaCode": "16206",
+      "value": 0.751
+    },
+    {
+      "areaCode": "16207",
+      "value": 6.822
+    },
+    {
+      "areaCode": "16209",
+      "value": 7.251
+    },
+    {
+      "areaCode": "16210",
+      "value": 7.286
+    },
+    {
+      "areaCode": "16342",
+      "value": 0
+    },
+    {
+      "areaCode": "16343",
+      "value": 15
+    },
+    {
+      "areaCode": "17201",
+      "value": 4.838
+    },
+    {
+      "areaCode": "17202",
+      "value": 8.052
+    },
+    {
+      "areaCode": "17203",
+      "value": 1.167
+    },
+    {
+      "areaCode": "17204",
+      "value": 31.607
+    },
+    {
+      "areaCode": "17205",
+      "value": 12.909
+    },
+    {
+      "areaCode": "17206",
+      "value": 12.552
+    },
+    {
+      "areaCode": "17207",
+      "value": 3.959
+    },
+    {
+      "areaCode": "17209",
+      "value": 0.549
+    },
+    {
+      "areaCode": "17361",
+      "value": 7.585
+    },
+    {
+      "areaCode": "17384",
+      "value": 9.568
+    },
+    {
+      "areaCode": "17386",
+      "value": 4.387
+    },
+    {
+      "areaCode": "17407",
+      "value": 23.306
+    },
+    {
+      "areaCode": "17461",
+      "value": 4.281
+    },
+    {
+      "areaCode": "17463",
+      "value": 18.802
+    },
+    {
+      "areaCode": "18201",
+      "value": 5.781
+    },
+    {
+      "areaCode": "18202",
+      "value": 12.09
+    },
+    {
+      "areaCode": "18204",
+      "value": 54.461
+    },
+    {
+      "areaCode": "18205",
+      "value": 9.74
+    },
+    {
+      "areaCode": "18206",
+      "value": 23.318
+    },
+    {
+      "areaCode": "18207",
+      "value": 9.959
+    },
+    {
+      "areaCode": "18208",
+      "value": 3.232
+    },
+    {
+      "areaCode": "18209",
+      "value": 22.4
+    },
+    {
+      "areaCode": "18382",
+      "value": 94.272
+    },
+    {
+      "areaCode": "18404",
+      "value": 73.271
+    },
+    {
+      "areaCode": "18423",
+      "value": 39.19
+    },
+    {
+      "areaCode": "18442",
+      "value": 41.733
+    },
+    {
+      "areaCode": "18481",
+      "value": 23.453
+    },
+    {
+      "areaCode": "18483",
+      "value": 59.066
+    },
+    {
+      "areaCode": "18501",
+      "value": 51.937
+    },
+    {
+      "areaCode": "19204",
+      "value": 86.47
+    },
+    {
+      "areaCode": "19206",
+      "value": 100
+    },
+    {
+      "areaCode": "19207",
+      "value": 16.16
+    },
+    {
+      "areaCode": "19208",
+      "value": 4.882
+    },
+    {
+      "areaCode": "19209",
+      "value": 26.098
+    },
+    {
+      "areaCode": "19212",
+      "value": 79.155
+    },
+    {
+      "areaCode": "19364",
+      "value": 100
+    },
+    {
+      "areaCode": "19365",
+      "value": 86.936
+    },
+    {
+      "areaCode": "19366",
+      "value": 77.274
+    },
+    {
+      "areaCode": "19368",
+      "value": 25.112
+    },
+    {
+      "areaCode": "19422",
+      "value": 100
+    },
+    {
+      "areaCode": "20201",
+      "value": 14.329
+    },
+    {
+      "areaCode": "20202",
+      "value": 11.499
+    },
+    {
+      "areaCode": "20203",
+      "value": 19.008
+    },
+    {
+      "areaCode": "20204",
+      "value": 29.568
+    },
+    {
+      "areaCode": "20205",
+      "value": 22.071
+    },
+    {
+      "areaCode": "20206",
+      "value": 24.453
+    },
+    {
+      "areaCode": "20207",
+      "value": 9.915
+    },
+    {
+      "areaCode": "20208",
+      "value": 26.744
+    },
+    {
+      "areaCode": "20210",
+      "value": 11.173
+    },
+    {
+      "areaCode": "20211",
+      "value": 22.9
+    },
+    {
+      "areaCode": "20212",
+      "value": 23.964
+    },
+    {
+      "areaCode": "20213",
+      "value": 35.877
+    },
+    {
+      "areaCode": "20214",
+      "value": 23.087
+    },
+    {
+      "areaCode": "20217",
+      "value": 14.908
+    },
+    {
+      "areaCode": "20218",
+      "value": 36.051
+    },
+    {
+      "areaCode": "20220",
+      "value": 11.601
+    },
+    {
+      "areaCode": "20304",
+      "value": 99.325
+    },
+    {
+      "areaCode": "20305",
+      "value": 46.074
+    },
+    {
+      "areaCode": "20321",
+      "value": 7.631
+    },
+    {
+      "areaCode": "20324",
+      "value": 18.646
+    },
+    {
+      "areaCode": "20350",
+      "value": 95.44
+    },
+    {
+      "areaCode": "20362",
+      "value": 21.605
+    },
+    {
+      "areaCode": "20382",
+      "value": 59.285
+    },
+    {
+      "areaCode": "20383",
+      "value": 11.354
+    },
+    {
+      "areaCode": "20404",
+      "value": 100
+    },
+    {
+      "areaCode": "20407",
+      "value": 87.044
+    },
+    {
+      "areaCode": "20410",
+      "value": 100
+    },
+    {
+      "areaCode": "20411",
+      "value": 89.459
+    },
+    {
+      "areaCode": "20412",
+      "value": 100
+    },
+    {
+      "areaCode": "20413",
+      "value": 100
+    },
+    {
+      "areaCode": "20417",
+      "value": 100
+    },
+    {
+      "areaCode": "20422",
+      "value": 99.781
+    },
+    {
+      "areaCode": "20423",
+      "value": 100
+    },
+    {
+      "areaCode": "20425",
+      "value": 100
+    },
+    {
+      "areaCode": "20430",
+      "value": 100
+    },
+    {
+      "areaCode": "20432",
+      "value": 91.193
+    },
+    {
+      "areaCode": "20452",
+      "value": 82.823
+    },
+    {
+      "areaCode": "20485",
+      "value": 21.768
+    },
+    {
+      "areaCode": "20486",
+      "value": 100
+    },
+    {
+      "areaCode": "20521",
+      "value": 36.231
+    },
+    {
+      "areaCode": "20543",
+      "value": 35.615
+    },
+    {
+      "areaCode": "20561",
+      "value": 74.429
+    },
+    {
+      "areaCode": "20583",
+      "value": 15.217
+    },
+    {
+      "areaCode": "20588",
+      "value": 100
+    },
+    {
+      "areaCode": "20590",
+      "value": 36.459
+    },
+    {
+      "areaCode": "20602",
+      "value": 92.614
+    },
+    {
+      "areaCode": "21203",
+      "value": 35.524
+    },
+    {
+      "areaCode": "21205",
+      "value": 9.139
+    },
+    {
+      "areaCode": "21206",
+      "value": 37.302
+    },
+    {
+      "areaCode": "21207",
+      "value": 55.57
+    },
+    {
+      "areaCode": "21208",
+      "value": 30.76
+    },
+    {
+      "areaCode": "21209",
+      "value": 0
+    },
+    {
+      "areaCode": "21210",
+      "value": 26.402
+    },
+    {
+      "areaCode": "21212",
+      "value": 11.367
+    },
+    {
+      "areaCode": "21213",
+      "value": 7.827
+    },
+    {
+      "areaCode": "21219",
+      "value": 87.974
+    },
+    {
+      "areaCode": "21220",
+      "value": 97.31
+    },
+    {
+      "areaCode": "21362",
+      "value": 34.739
+    },
+    {
+      "areaCode": "21504",
+      "value": 92.392
+    },
+    {
+      "areaCode": "21506",
+      "value": 100
+    },
+    {
+      "areaCode": "21507",
+      "value": 100
+    },
+    {
+      "areaCode": "21604",
+      "value": 100
+    },
+    {
+      "areaCode": "22100",
+      "value": 13.933
+    },
+    {
+      "areaCode": "22130",
+      "value": 3.517
+    },
+    {
+      "areaCode": "22203",
+      "value": 10.212
+    },
+    {
+      "areaCode": "22205",
+      "value": 98.454
+    },
+    {
+      "areaCode": "22207",
+      "value": 12.713
+    },
+    {
+      "areaCode": "22208",
+      "value": 55.699
+    },
+    {
+      "areaCode": "22209",
+      "value": 16.866
+    },
+    {
+      "areaCode": "22210",
+      "value": 4.589
+    },
+    {
+      "areaCode": "22211",
+      "value": 0.549
+    },
+    {
+      "areaCode": "22212",
+      "value": 0.53
+    },
+    {
+      "areaCode": "22213",
+      "value": 2.297
+    },
+    {
+      "areaCode": "22215",
+      "value": 3.884
+    },
+    {
+      "areaCode": "22216",
+      "value": 0.031
+    },
+    {
+      "areaCode": "22219",
+      "value": 60.205
+    },
+    {
+      "areaCode": "22221",
+      "value": 1.38
+    },
+    {
+      "areaCode": "22222",
+      "value": 96.619
+    },
+    {
+      "areaCode": "22223",
+      "value": 0
+    },
+    {
+      "areaCode": "22224",
+      "value": 0.759
+    },
+    {
+      "areaCode": "22225",
+      "value": 17.65
+    },
+    {
+      "areaCode": "22301",
+      "value": 69.958
+    },
+    {
+      "areaCode": "22302",
+      "value": 90.956
+    },
+    {
+      "areaCode": "22304",
+      "value": 72.413
+    },
+    {
+      "areaCode": "22305",
+      "value": 54.155
+    },
+    {
+      "areaCode": "22306",
+      "value": 90.7
+    },
+    {
+      "areaCode": "22344",
+      "value": 50.424
+    },
+    {
+      "areaCode": "22429",
+      "value": 93.027
+    },
+    {
+      "areaCode": "23100",
+      "value": 0
+    },
+    {
+      "areaCode": "23201",
+      "value": 3.047
+    },
+    {
+      "areaCode": "23202",
+      "value": 4.735
+    },
+    {
+      "areaCode": "23203",
+      "value": 0
+    },
+    {
+      "areaCode": "23205",
+      "value": 0
+    },
+    {
+      "areaCode": "23207",
+      "value": 4.554
+    },
+    {
+      "areaCode": "23211",
+      "value": 5.311
+    },
+    {
+      "areaCode": "23213",
+      "value": 2.82
+    },
+    {
+      "areaCode": "23214",
+      "value": 2.152
+    },
+    {
+      "areaCode": "23221",
+      "value": 24.173
+    },
+    {
+      "areaCode": "23231",
+      "value": 13.619
+    },
+    {
+      "areaCode": "23445",
+      "value": 1.132
+    },
+    {
+      "areaCode": "23446",
+      "value": 0
+    },
+    {
+      "areaCode": "23561",
+      "value": 75.047
+    },
+    {
+      "areaCode": "23562",
+      "value": 97.372
+    },
+    {
+      "areaCode": "23563",
+      "value": 100
+    },
+    {
+      "areaCode": "24201",
+      "value": 3.382
+    },
+    {
+      "areaCode": "24202",
+      "value": 0.036
+    },
+    {
+      "areaCode": "24203",
+      "value": 3.56
+    },
+    {
+      "areaCode": "24204",
+      "value": 5.852
+    },
+    {
+      "areaCode": "24205",
+      "value": 0.865
+    },
+    {
+      "areaCode": "24207",
+      "value": 0.701
+    },
+    {
+      "areaCode": "24208",
+      "value": 18.287
+    },
+    {
+      "areaCode": "24209",
+      "value": 55.023
+    },
+    {
+      "areaCode": "24210",
+      "value": 2.291
+    },
+    {
+      "areaCode": "24211",
+      "value": 34.203
+    },
+    {
+      "areaCode": "24212",
+      "value": 63.509
+    },
+    {
+      "areaCode": "24214",
+      "value": 4.105
+    },
+    {
+      "areaCode": "24215",
+      "value": 1.667
+    },
+    {
+      "areaCode": "24216",
+      "value": 9.21
+    },
+    {
+      "areaCode": "24341",
+      "value": 2.502
+    },
+    {
+      "areaCode": "24472",
+      "value": 70.134
+    },
+    {
+      "areaCode": "24543",
+      "value": 59.015
+    },
+    {
+      "areaCode": "24561",
+      "value": 16.879
+    },
+    {
+      "areaCode": "24562",
+      "value": 37.544
+    },
+    {
+      "areaCode": "25201",
+      "value": 16.743
+    },
+    {
+      "areaCode": "25202",
+      "value": 3.614
+    },
+    {
+      "areaCode": "25203",
+      "value": 13.06
+    },
+    {
+      "areaCode": "25204",
+      "value": 1.779
+    },
+    {
+      "areaCode": "25209",
+      "value": 6.536
+    },
+    {
+      "areaCode": "25211",
+      "value": 13.355
+    },
+    {
+      "areaCode": "25212",
+      "value": 11.358
+    },
+    {
+      "areaCode": "25213",
+      "value": 3.502
+    },
+    {
+      "areaCode": "25214",
+      "value": 23.793
+    },
+    {
+      "areaCode": "25383",
+      "value": 1.314
+    },
+    {
+      "areaCode": "26100",
+      "value": 10.772
+    },
+    {
+      "areaCode": "26201",
+      "value": 22.211
+    },
+    {
+      "areaCode": "26202",
+      "value": 42.241
+    },
+    {
+      "areaCode": "26203",
+      "value": 43.421
+    },
+    {
+      "areaCode": "26205",
+      "value": 46.721
+    },
+    {
+      "areaCode": "26206",
+      "value": 24.848
+    },
+    {
+      "areaCode": "26212",
+      "value": 20.399
+    },
+    {
+      "areaCode": "26213",
+      "value": 45.619
+    },
+    {
+      "areaCode": "26344",
+      "value": 31.35
+    },
+    {
+      "areaCode": "26365",
+      "value": 56.154
+    },
+    {
+      "areaCode": "26367",
+      "value": 21.89
+    },
+    {
+      "areaCode": "26407",
+      "value": 53.254
+    },
+    {
+      "areaCode": "26463",
+      "value": 100
+    },
+    {
+      "areaCode": "26465",
+      "value": 38.335
+    },
+    {
+      "areaCode": "27100",
+      "value": 0
+    },
+    {
+      "areaCode": "27210",
+      "value": 0.081
+    },
+    {
+      "areaCode": "27321",
+      "value": 25.156
+    },
+    {
+      "areaCode": "27322",
+      "value": 88.9
+    },
+    {
+      "areaCode": "27366",
+      "value": 21.665
+    },
+    {
+      "areaCode": "28100",
+      "value": 16.278
+    },
+    {
+      "areaCode": "28201",
+      "value": 13.921
+    },
+    {
+      "areaCode": "28205",
+      "value": 15.42
+    },
+    {
+      "areaCode": "28208",
+      "value": 38.54
+    },
+    {
+      "areaCode": "28209",
+      "value": 33.376
+    },
+    {
+      "areaCode": "28212",
+      "value": 28.997
+    },
+    {
+      "areaCode": "28213",
+      "value": 41.471
+    },
+    {
+      "areaCode": "28215",
+      "value": 0.294
+    },
+    {
+      "areaCode": "28218",
+      "value": 0.705
+    },
+    {
+      "areaCode": "28219",
+      "value": 7.867
+    },
+    {
+      "areaCode": "28220",
+      "value": 9.695
+    },
+    {
+      "areaCode": "28221",
+      "value": 36.417
+    },
+    {
+      "areaCode": "28222",
+      "value": 88.874
+    },
+    {
+      "areaCode": "28223",
+      "value": 49.875
+    },
+    {
+      "areaCode": "28224",
+      "value": 17.847
+    },
+    {
+      "areaCode": "28225",
+      "value": 66.526
+    },
+    {
+      "areaCode": "28226",
+      "value": 27.131
+    },
+    {
+      "areaCode": "28227",
+      "value": 84.626
+    },
+    {
+      "areaCode": "28228",
+      "value": 8.524
+    },
+    {
+      "areaCode": "28229",
+      "value": 25.728
+    },
+    {
+      "areaCode": "28365",
+      "value": 63.427
+    },
+    {
+      "areaCode": "28442",
+      "value": 35.998
+    },
+    {
+      "areaCode": "28446",
+      "value": 68.939
+    },
+    {
+      "areaCode": "28481",
+      "value": 54.788
+    },
+    {
+      "areaCode": "28501",
+      "value": 81.952
+    },
+    {
+      "areaCode": "28585",
+      "value": 69.392
+    },
+    {
+      "areaCode": "28586",
+      "value": 75.039
+    },
+    {
+      "areaCode": "29201",
+      "value": 1.908
+    },
+    {
+      "areaCode": "29207",
+      "value": 17.937
+    },
+    {
+      "areaCode": "29209",
+      "value": 15.485
+    },
+    {
+      "areaCode": "29212",
+      "value": 48.655
+    },
+    {
+      "areaCode": "29322",
+      "value": 66.886
+    },
+    {
+      "areaCode": "29385",
+      "value": 100
+    },
+    {
+      "areaCode": "29386",
+      "value": 84.878
+    },
+    {
+      "areaCode": "29441",
+      "value": 81.627
+    },
+    {
+      "areaCode": "29444",
+      "value": 100
+    },
+    {
+      "areaCode": "29446",
+      "value": 100
+    },
+    {
+      "areaCode": "29447",
+      "value": 100
+    },
+    {
+      "areaCode": "29449",
+      "value": 100
+    },
+    {
+      "areaCode": "29452",
+      "value": 100
+    },
+    {
+      "areaCode": "29453",
+      "value": 99.232
+    },
+    {
+      "areaCode": "30201",
+      "value": 7.855
+    },
+    {
+      "areaCode": "30203",
+      "value": 19.492
+    },
+    {
+      "areaCode": "30204",
+      "value": 42.402
+    },
+    {
+      "areaCode": "30206",
+      "value": 27.734
+    },
+    {
+      "areaCode": "30207",
+      "value": 28.659
+    },
+    {
+      "areaCode": "30341",
+      "value": 24.727
+    },
+    {
+      "areaCode": "30344",
+      "value": 44.599
+    },
+    {
+      "areaCode": "30366",
+      "value": 39.816
+    },
+    {
+      "areaCode": "30383",
+      "value": 71.341
+    },
+    {
+      "areaCode": "30390",
+      "value": 39.559
+    },
+    {
+      "areaCode": "30391",
+      "value": 24.26
+    },
+    {
+      "areaCode": "30401",
+      "value": 18.763
+    },
+    {
+      "areaCode": "30406",
+      "value": 60.75
+    },
+    {
+      "areaCode": "30421",
+      "value": 33.36
+    },
+    {
+      "areaCode": "30428",
+      "value": 12.354
+    },
+    {
+      "areaCode": "31201",
+      "value": 18.045
+    },
+    {
+      "areaCode": "31202",
+      "value": 0.685
+    },
+    {
+      "areaCode": "31203",
+      "value": 18.289
+    },
+    {
+      "areaCode": "31204",
+      "value": 0
+    },
+    {
+      "areaCode": "31302",
+      "value": 32.06
+    },
+    {
+      "areaCode": "31325",
+      "value": 100
+    },
+    {
+      "areaCode": "31328",
+      "value": 100
+    },
+    {
+      "areaCode": "31329",
+      "value": 40.98
+    },
+    {
+      "areaCode": "31364",
+      "value": 92.014
+    },
+    {
+      "areaCode": "31371",
+      "value": 7.695
+    },
+    {
+      "areaCode": "31386",
+      "value": 4.244
+    },
+    {
+      "areaCode": "31389",
+      "value": 33.848
+    },
+    {
+      "areaCode": "31401",
+      "value": 83.6
+    },
+    {
+      "areaCode": "31402",
+      "value": 99.449
+    },
+    {
+      "areaCode": "31403",
+      "value": 95.284
+    },
+    {
+      "areaCode": "32201",
+      "value": 10.71
+    },
+    {
+      "areaCode": "32202",
+      "value": 29.194
+    },
+    {
+      "areaCode": "32203",
+      "value": 10.777
+    },
+    {
+      "areaCode": "32204",
+      "value": 15.478
+    },
+    {
+      "areaCode": "32205",
+      "value": 22.327
+    },
+    {
+      "areaCode": "32206",
+      "value": 19.813
+    },
+    {
+      "areaCode": "32207",
+      "value": 17.976
+    },
+    {
+      "areaCode": "32209",
+      "value": 43.783
+    },
+    {
+      "areaCode": "32343",
+      "value": 44.751
+    },
+    {
+      "areaCode": "32386",
+      "value": 48.392
+    },
+    {
+      "areaCode": "32441",
+      "value": 86.495
+    },
+    {
+      "areaCode": "32448",
+      "value": 91.291
+    },
+    {
+      "areaCode": "32449",
+      "value": 46.861
+    },
+    {
+      "areaCode": "32501",
+      "value": 95.53
+    },
+    {
+      "areaCode": "32505",
+      "value": 87.83
+    },
+    {
+      "areaCode": "32525",
+      "value": 28.143
+    },
+    {
+      "areaCode": "32526",
+      "value": 95.337
+    },
+    {
+      "areaCode": "32528",
+      "value": 26.13
+    },
+    {
+      "areaCode": "33100",
+      "value": 9.482
+    },
+    {
+      "areaCode": "33202",
+      "value": 8.52
+    },
+    {
+      "areaCode": "33203",
+      "value": 10.996
+    },
+    {
+      "areaCode": "33204",
+      "value": 48.711
+    },
+    {
+      "areaCode": "33205",
+      "value": 40.268
+    },
+    {
+      "areaCode": "33207",
+      "value": 47.25
+    },
+    {
+      "areaCode": "33208",
+      "value": 11.124
+    },
+    {
+      "areaCode": "33209",
+      "value": 92.403
+    },
+    {
+      "areaCode": "33210",
+      "value": 83.883
+    },
+    {
+      "areaCode": "33211",
+      "value": 83.968
+    },
+    {
+      "areaCode": "33213",
+      "value": 24.836
+    },
+    {
+      "areaCode": "33214",
+      "value": 60.753
+    },
+    {
+      "areaCode": "33215",
+      "value": 65.981
+    },
+    {
+      "areaCode": "33346",
+      "value": 62.472
+    },
+    {
+      "areaCode": "33461",
+      "value": 52.521
+    },
+    {
+      "areaCode": "33586",
+      "value": 100
+    },
+    {
+      "areaCode": "33606",
+      "value": 35.695
+    },
+    {
+      "areaCode": "33623",
+      "value": 10.957
+    },
+    {
+      "areaCode": "33643",
+      "value": 100
+    },
+    {
+      "areaCode": "33681",
+      "value": 46.626
+    },
+    {
+      "areaCode": "34100",
+      "value": 34.307
+    },
+    {
+      "areaCode": "34202",
+      "value": 63.133
+    },
+    {
+      "areaCode": "34203",
+      "value": 50.182
+    },
+    {
+      "areaCode": "34204",
+      "value": 42.18
+    },
+    {
+      "areaCode": "34205",
+      "value": 43.457
+    },
+    {
+      "areaCode": "34207",
+      "value": 14.22
+    },
+    {
+      "areaCode": "34208",
+      "value": 36.009
+    },
+    {
+      "areaCode": "34209",
+      "value": 37.392
+    },
+    {
+      "areaCode": "34210",
+      "value": 45.99
+    },
+    {
+      "areaCode": "34211",
+      "value": 41.843
+    },
+    {
+      "areaCode": "34212",
+      "value": 14.762
+    },
+    {
+      "areaCode": "34213",
+      "value": 27.049
+    },
+    {
+      "areaCode": "34214",
+      "value": 60.155
+    },
+    {
+      "areaCode": "34215",
+      "value": 69.813
+    },
+    {
+      "areaCode": "34307",
+      "value": 37.959
+    },
+    {
+      "areaCode": "34368",
+      "value": 100
+    },
+    {
+      "areaCode": "34369",
+      "value": 31.388
+    },
+    {
+      "areaCode": "34431",
+      "value": 51.78
+    },
+    {
+      "areaCode": "34462",
+      "value": 26.788
+    },
+    {
+      "areaCode": "34545",
+      "value": 41.052
+    },
+    {
+      "areaCode": "35201",
+      "value": 7.958
+    },
+    {
+      "areaCode": "35202",
+      "value": 0.531
+    },
+    {
+      "areaCode": "35203",
+      "value": 21.126
+    },
+    {
+      "areaCode": "35204",
+      "value": 34.157
+    },
+    {
+      "areaCode": "35206",
+      "value": 10.216
+    },
+    {
+      "areaCode": "35207",
+      "value": 17.432
+    },
+    {
+      "areaCode": "35208",
+      "value": 27.751
+    },
+    {
+      "areaCode": "35210",
+      "value": 15.225
+    },
+    {
+      "areaCode": "35211",
+      "value": 28.963
+    },
+    {
+      "areaCode": "35212",
+      "value": 30.073
+    },
+    {
+      "areaCode": "35213",
+      "value": 36.848
+    },
+    {
+      "areaCode": "35215",
+      "value": 25.825
+    },
+    {
+      "areaCode": "35216",
+      "value": 1.037
+    },
+    {
+      "areaCode": "35305",
+      "value": 62.065
+    },
+    {
+      "areaCode": "35341",
+      "value": 96.67
+    },
+    {
+      "areaCode": "35502",
+      "value": 61.706
+    },
+    {
+      "areaCode": "36201",
+      "value": 8.727
+    },
+    {
+      "areaCode": "36204",
+      "value": 12.609
+    },
+    {
+      "areaCode": "36205",
+      "value": 16.276
+    },
+    {
+      "areaCode": "36206",
+      "value": 9.527
+    },
+    {
+      "areaCode": "36207",
+      "value": 41.075
+    },
+    {
+      "areaCode": "36208",
+      "value": 78.534
+    },
+    {
+      "areaCode": "36301",
+      "value": 76.592
+    },
+    {
+      "areaCode": "36302",
+      "value": 100
+    },
+    {
+      "areaCode": "36321",
+      "value": 100
+    },
+    {
+      "areaCode": "36342",
+      "value": 100
+    },
+    {
+      "areaCode": "36368",
+      "value": 100
+    },
+    {
+      "areaCode": "36383",
+      "value": 40.182
+    },
+    {
+      "areaCode": "36387",
+      "value": 67.722
+    },
+    {
+      "areaCode": "36388",
+      "value": 26.145
+    },
+    {
+      "areaCode": "36468",
+      "value": 97.999
+    },
+    {
+      "areaCode": "36489",
+      "value": 36.849
+    },
+    {
+      "areaCode": "37201",
+      "value": 11.416
+    },
+    {
+      "areaCode": "37202",
+      "value": 3.705
+    },
+    {
+      "areaCode": "37203",
+      "value": 23.362
+    },
+    {
+      "areaCode": "37205",
+      "value": 8.637
+    },
+    {
+      "areaCode": "37206",
+      "value": 13.843
+    },
+    {
+      "areaCode": "37207",
+      "value": 13.176
+    },
+    {
+      "areaCode": "37208",
+      "value": 20.611
+    },
+    {
+      "areaCode": "37322",
+      "value": 48.053
+    },
+    {
+      "areaCode": "37324",
+      "value": 47.538
+    },
+    {
+      "areaCode": "38201",
+      "value": 7.617
+    },
+    {
+      "areaCode": "38202",
+      "value": 14.043
+    },
+    {
+      "areaCode": "38203",
+      "value": 55.641
+    },
+    {
+      "areaCode": "38204",
+      "value": 98.542
+    },
+    {
+      "areaCode": "38205",
+      "value": 8.576
+    },
+    {
+      "areaCode": "38206",
+      "value": 7.515
+    },
+    {
+      "areaCode": "38207",
+      "value": 62.47
+    },
+    {
+      "areaCode": "38213",
+      "value": 25.08
+    },
+    {
+      "areaCode": "38214",
+      "value": 75.265
+    },
+    {
+      "areaCode": "38356",
+      "value": 46.626
+    },
+    {
+      "areaCode": "38386",
+      "value": 99.425
+    },
+    {
+      "areaCode": "38422",
+      "value": 56.092
+    },
+    {
+      "areaCode": "38442",
+      "value": 97.901
+    },
+    {
+      "areaCode": "38484",
+      "value": 55.183
+    },
+    {
+      "areaCode": "38488",
+      "value": 54.441
+    },
+    {
+      "areaCode": "38506",
+      "value": 43.872
+    },
+    {
+      "areaCode": "39201",
+      "value": 15.715
+    },
+    {
+      "areaCode": "39202",
+      "value": 71.185
+    },
+    {
+      "areaCode": "39203",
+      "value": 29.855
+    },
+    {
+      "areaCode": "39205",
+      "value": 23.28
+    },
+    {
+      "areaCode": "39206",
+      "value": 57.833
+    },
+    {
+      "areaCode": "39208",
+      "value": 26.226
+    },
+    {
+      "areaCode": "39209",
+      "value": 52.019
+    },
+    {
+      "areaCode": "39210",
+      "value": 27.449
+    },
+    {
+      "areaCode": "39211",
+      "value": 17.014
+    },
+    {
+      "areaCode": "39212",
+      "value": 29.807
+    },
+    {
+      "areaCode": "39301",
+      "value": 23.655
+    },
+    {
+      "areaCode": "39304",
+      "value": 61.83
+    },
+    {
+      "areaCode": "39341",
+      "value": 100
+    },
+    {
+      "areaCode": "39344",
+      "value": 100
+    },
+    {
+      "areaCode": "39363",
+      "value": 100
+    },
+    {
+      "areaCode": "39364",
+      "value": 100
+    },
+    {
+      "areaCode": "39387",
+      "value": 100
+    },
+    {
+      "areaCode": "39401",
+      "value": 53.553
+    },
+    {
+      "areaCode": "39402",
+      "value": 40.637
+    },
+    {
+      "areaCode": "39403",
+      "value": 86.479
+    },
+    {
+      "areaCode": "39405",
+      "value": 100
+    },
+    {
+      "areaCode": "39411",
+      "value": 82.145
+    },
+    {
+      "areaCode": "39412",
+      "value": 64.724
+    },
+    {
+      "areaCode": "39424",
+      "value": 44.344
+    },
+    {
+      "areaCode": "39427",
+      "value": 88.294
+    },
+    {
+      "areaCode": "39428",
+      "value": 44.368
+    },
+    {
+      "areaCode": "40100",
+      "value": 14.417
+    },
+    {
+      "areaCode": "40130",
+      "value": 1.828
+    },
+    {
+      "areaCode": "40202",
+      "value": 3.364
+    },
+    {
+      "areaCode": "40203",
+      "value": 1.98
+    },
+    {
+      "areaCode": "40205",
+      "value": 2.936
+    },
+    {
+      "areaCode": "40210",
+      "value": 25.85
+    },
+    {
+      "areaCode": "40214",
+      "value": 5.601
+    },
+    {
+      "areaCode": "40220",
+      "value": 3.816
+    },
+    {
+      "areaCode": "40230",
+      "value": 6.089
+    },
+    {
+      "areaCode": "40342",
+      "value": 13.669
+    },
+    {
+      "areaCode": "40383",
+      "value": 6.265
+    },
+    {
+      "areaCode": "40448",
+      "value": 76.261
+    },
+    {
+      "areaCode": "40647",
+      "value": 7.157
+    },
+    {
+      "areaCode": "41201",
+      "value": 2.767
+    },
+    {
+      "areaCode": "41202",
+      "value": 22.085
+    },
+    {
+      "areaCode": "41203",
+      "value": 1.365
+    },
+    {
+      "areaCode": "41204",
+      "value": 28.327
+    },
+    {
+      "areaCode": "41205",
+      "value": 18.102
+    },
+    {
+      "areaCode": "41206",
+      "value": 21.109
+    },
+    {
+      "areaCode": "41207",
+      "value": 12.769
+    },
+    {
+      "areaCode": "41208",
+      "value": 6.717
+    },
+    {
+      "areaCode": "41209",
+      "value": 38.177
+    },
+    {
+      "areaCode": "41387",
+      "value": 47.31
+    },
+    {
+      "areaCode": "41401",
+      "value": 24.073
+    },
+    {
+      "areaCode": "41441",
+      "value": 32.197
+    },
+    {
+      "areaCode": "42201",
+      "value": 68.69
+    },
+    {
+      "areaCode": "42202",
+      "value": 44.751
+    },
+    {
+      "areaCode": "42203",
+      "value": 11.21
+    },
+    {
+      "areaCode": "42204",
+      "value": 15.938
+    },
+    {
+      "areaCode": "42205",
+      "value": 9.247
+    },
+    {
+      "areaCode": "42207",
+      "value": 43.207
+    },
+    {
+      "areaCode": "42208",
+      "value": 40.16
+    },
+    {
+      "areaCode": "42209",
+      "value": 55.798
+    },
+    {
+      "areaCode": "42210",
+      "value": 6.59
+    },
+    {
+      "areaCode": "42211",
+      "value": 17.101
+    },
+    {
+      "areaCode": "42212",
+      "value": 51.35
+    },
+    {
+      "areaCode": "42213",
+      "value": 25.5
+    },
+    {
+      "areaCode": "42214",
+      "value": 24.541
+    },
+    {
+      "areaCode": "42321",
+      "value": 59.398
+    },
+    {
+      "areaCode": "42322",
+      "value": 25.933
+    },
+    {
+      "areaCode": "42323",
+      "value": 22.392
+    },
+    {
+      "areaCode": "42383",
+      "value": 1.267
+    },
+    {
+      "areaCode": "42391",
+      "value": 47.056
+    },
+    {
+      "areaCode": "42411",
+      "value": 67.793
+    },
+    {
+      "areaCode": "43100",
+      "value": 3.74
+    },
+    {
+      "areaCode": "43202",
+      "value": 9.772
+    },
+    {
+      "areaCode": "43203",
+      "value": 5.246
+    },
+    {
+      "areaCode": "43204",
+      "value": 0.428
+    },
+    {
+      "areaCode": "43205",
+      "value": 43.847
+    },
+    {
+      "areaCode": "43206",
+      "value": 2.504
+    },
+    {
+      "areaCode": "43208",
+      "value": 13.491
+    },
+    {
+      "areaCode": "43210",
+      "value": 2.296
+    },
+    {
+      "areaCode": "43212",
+      "value": 34.617
+    },
+    {
+      "areaCode": "43213",
+      "value": 12.243
+    },
+    {
+      "areaCode": "43214",
+      "value": 17.739
+    },
+    {
+      "areaCode": "43215",
+      "value": 29.719
+    },
+    {
+      "areaCode": "43367",
+      "value": 15.083
+    },
+    {
+      "areaCode": "43403",
+      "value": 3.818
+    },
+    {
+      "areaCode": "43423",
+      "value": 27.843
+    },
+    {
+      "areaCode": "43424",
+      "value": 23.134
+    },
+    {
+      "areaCode": "43425",
+      "value": 10.48
+    },
+    {
+      "areaCode": "43428",
+      "value": 36.355
+    },
+    {
+      "areaCode": "43433",
+      "value": 36.681
+    },
+    {
+      "areaCode": "43447",
+      "value": 19.233
+    },
+    {
+      "areaCode": "43482",
+      "value": 68.406
+    },
+    {
+      "areaCode": "43484",
+      "value": 88.716
+    },
+    {
+      "areaCode": "43511",
+      "value": 100
+    },
+    {
+      "areaCode": "43531",
+      "value": 20.097
+    },
+    {
+      "areaCode": "44201",
+      "value": 3.229
+    },
+    {
+      "areaCode": "44202",
+      "value": 28.929
+    },
+    {
+      "areaCode": "44203",
+      "value": 10.374
+    },
+    {
+      "areaCode": "44204",
+      "value": 20.32
+    },
+    {
+      "areaCode": "44205",
+      "value": 53.63
+    },
+    {
+      "areaCode": "44206",
+      "value": 22.562
+    },
+    {
+      "areaCode": "44207",
+      "value": 80.652
+    },
+    {
+      "areaCode": "44208",
+      "value": 10.596
+    },
+    {
+      "areaCode": "44209",
+      "value": 18.174
+    },
+    {
+      "areaCode": "44210",
+      "value": 19.959
+    },
+    {
+      "areaCode": "44211",
+      "value": 12.506
+    },
+    {
+      "areaCode": "44212",
+      "value": 12.996
+    },
+    {
+      "areaCode": "44213",
+      "value": 48.378
+    },
+    {
+      "areaCode": "44214",
+      "value": 28.416
+    },
+    {
+      "areaCode": "44341",
+      "value": 36.61
+    },
+    {
+      "areaCode": "44461",
+      "value": 58.163
+    },
+    {
+      "areaCode": "44462",
+      "value": 31.853
+    },
+    {
+      "areaCode": "45201",
+      "value": 1.014
+    },
+    {
+      "areaCode": "45202",
+      "value": 1.279
+    },
+    {
+      "areaCode": "45203",
+      "value": 23.291
+    },
+    {
+      "areaCode": "45204",
+      "value": 27.441
+    },
+    {
+      "areaCode": "45205",
+      "value": 6.1
+    },
+    {
+      "areaCode": "45206",
+      "value": 14.204
+    },
+    {
+      "areaCode": "45207",
+      "value": 15.273
+    },
+    {
+      "areaCode": "45208",
+      "value": 3.614
+    },
+    {
+      "areaCode": "45209",
+      "value": 7.994
+    },
+    {
+      "areaCode": "45382",
+      "value": 4.523
+    },
+    {
+      "areaCode": "45383",
+      "value": 8.468
+    },
+    {
+      "areaCode": "45401",
+      "value": 0.138
+    },
+    {
+      "areaCode": "45402",
+      "value": 0
+    },
+    {
+      "areaCode": "45403",
+      "value": 100
+    },
+    {
+      "areaCode": "45405",
+      "value": 1.089
+    },
+    {
+      "areaCode": "45406",
+      "value": 9.673
+    },
+    {
+      "areaCode": "45421",
+      "value": 6.184
+    },
+    {
+      "areaCode": "45430",
+      "value": 100
+    },
+    {
+      "areaCode": "45431",
+      "value": 70.995
+    },
+    {
+      "areaCode": "45441",
+      "value": 85.806
+    },
+    {
+      "areaCode": "45443",
+      "value": 71.486
+    },
+    {
+      "areaCode": "46201",
+      "value": 13.458
+    },
+    {
+      "areaCode": "46203",
+      "value": 5.896
+    },
+    {
+      "areaCode": "46204",
+      "value": 11.26
+    },
+    {
+      "areaCode": "46206",
+      "value": 7.836
+    },
+    {
+      "areaCode": "46208",
+      "value": 6.109
+    },
+    {
+      "areaCode": "46210",
+      "value": 14.446
+    },
+    {
+      "areaCode": "46213",
+      "value": 3.031
+    },
+    {
+      "areaCode": "46214",
+      "value": 30.278
+    },
+    {
+      "areaCode": "46215",
+      "value": 17.241
+    },
+    {
+      "areaCode": "46216",
+      "value": 9.583
+    },
+    {
+      "areaCode": "46217",
+      "value": 2.339
+    },
+    {
+      "areaCode": "46218",
+      "value": 18.676
+    },
+    {
+      "areaCode": "46219",
+      "value": 10.293
+    },
+    {
+      "areaCode": "46220",
+      "value": 18.753
+    },
+    {
+      "areaCode": "46221",
+      "value": 3.878
+    },
+    {
+      "areaCode": "46222",
+      "value": 88.248
+    },
+    {
+      "areaCode": "46223",
+      "value": 10.798
+    },
+    {
+      "areaCode": "46224",
+      "value": 6.111
+    },
+    {
+      "areaCode": "46225",
+      "value": 9.568
+    },
+    {
+      "areaCode": "46392",
+      "value": 13.832
+    },
+    {
+      "areaCode": "46404",
+      "value": 58.868
+    },
+    {
+      "areaCode": "46452",
+      "value": 12.764
+    },
+    {
+      "areaCode": "46490",
+      "value": 41.023
+    },
+    {
+      "areaCode": "46491",
+      "value": 50.241
+    },
+    {
+      "areaCode": "46501",
+      "value": 3.58
+    },
+    {
+      "areaCode": "46502",
+      "value": 17.873
+    },
+    {
+      "areaCode": "46505",
+      "value": 51.334
+    },
+    {
+      "areaCode": "46524",
+      "value": 91.61
+    },
+    {
+      "areaCode": "46525",
+      "value": 85.436
+    },
+    {
+      "areaCode": "46527",
+      "value": 80.652
+    },
+    {
+      "areaCode": "46529",
+      "value": 4.923
+    },
+    {
+      "areaCode": "46530",
+      "value": 5.091
+    },
+    {
+      "areaCode": "46531",
+      "value": 9.194
+    },
+    {
+      "areaCode": "46532",
+      "value": 3.57
+    },
+    {
+      "areaCode": "46533",
+      "value": 0
+    },
+    {
+      "areaCode": "46534",
+      "value": 16.387
+    },
+    {
+      "areaCode": "46535",
+      "value": 0
+    },
+    {
+      "areaCode": "47207",
+      "value": 1.717
+    },
+    {
+      "areaCode": "47209",
+      "value": 12.922
+    },
+    {
+      "areaCode": "47213",
+      "value": 1.314
+    },
+    {
+      "areaCode": "47214",
+      "value": 0
+    },
+    {
+      "areaCode": "47301",
+      "value": 65.845
+    },
+    {
+      "areaCode": "47302",
+      "value": 59.974
+    },
+    {
+      "areaCode": "47303",
+      "value": 25.84
+    },
+    {
+      "areaCode": "47306",
+      "value": 5.312
+    },
+    {
+      "areaCode": "47308",
+      "value": 34.228
+    },
+    {
+      "areaCode": "47311",
+      "value": 3.291
+    },
+    {
+      "areaCode": "47314",
+      "value": 7.127
+    },
+    {
+      "areaCode": "47324",
+      "value": 0
+    },
+    {
+      "areaCode": "47357",
+      "value": 0
+    },
+    {
+      "areaCode": "47361",
+      "value": 6.779
+    },
+    {
+      "areaCode": "47381",
+      "value": 7.371
+    }
+  ],
+  "excludedCities": [
+    {
+      "areaCode": "01227",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "01230",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01234",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01235",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01236",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01337",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01401",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01402",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01403",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "01404",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "01425",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01452",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01453",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "01470",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "01661",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "02304",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "02343",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "02361",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "02367",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "02381",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "02384",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "02405",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "02412",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "02423",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "02425",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "02426",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "02446",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "03216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "03321",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "03322",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "03402",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04203",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04207",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04209",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04321",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04322",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04323",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04404",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04406",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04421",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04424",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04444",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04501",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "04505",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "05211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "05361",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "05363",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "05368",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "05434",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "06301",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "06302",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "06324",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "06341",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "06426",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07205",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07301",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07303",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07322",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07342",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07344",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07364",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "07402",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07422",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07461",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07465",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07481",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07504",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "07521",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08203",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08205",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08208",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08217",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08219",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08224",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08226",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08230",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08235",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08236",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08302",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08309",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08442",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08443",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08447",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08521",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08546",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "08564",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "09210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "09216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "09301",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "09342",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "09344",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "09345",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10203",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10206",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10209",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10212",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10344",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10345",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10382",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10384",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10421",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10426",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "10429",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10444",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10448",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10464",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10522",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10523",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10524",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "10525",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11201",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11202",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11203",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11206",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11209",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11212",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11214",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11215",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11217",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11218",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11219",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11221",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11222",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11223",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11224",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11225",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11227",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11228",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11229",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11230",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11231",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11232",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11233",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11234",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11235",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11237",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11238",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11239",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11240",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11241",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11242",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11243",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11245",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11246",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11301",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11324",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11326",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11327",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11341",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11342",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11346",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11347",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11348",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11349",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11361",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11362",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11369",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11381",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11383",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11385",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11408",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11442",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11464",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "11465",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12203",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12207",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12212",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12213",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12216",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12217",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12219",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12220",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12221",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12224",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12227",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12228",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12230",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12232",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12233",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12235",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12237",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12239",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12322",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12329",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12342",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12347",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12349",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12403",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12409",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12410",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12421",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12422",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12423",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12424",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12426",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12427",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "12443",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13101",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13102",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13103",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13104",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13105",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13106",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13107",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13108",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13109",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13110",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13111",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13112",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13113",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13114",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13115",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13116",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13117",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13118",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13119",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13120",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13121",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13122",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13123",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13201",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13202",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13203",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13204",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13206",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13207",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13208",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13210",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13211",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13212",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13213",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13214",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13215",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13218",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13219",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13220",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13221",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13222",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13223",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13224",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13225",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13227",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13228",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13229",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13303",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13305",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "13362",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "13363",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "13364",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "13382",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "13402",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "13421",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "14204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14205",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14207",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14208",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14212",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14213",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14214",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14215",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14216",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14217",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14218",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14301",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14321",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14341",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14342",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14361",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14362",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14363",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14366",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14383",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14401",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "14402",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "15211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "15213",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "15307",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "15342",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "15361",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "15504",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "15586",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "16208",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "16211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "16322",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "16323",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "17210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "17211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "17212",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "17324",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "17365",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "18210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "18322",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19201",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19202",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19205",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19213",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19214",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19346",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19384",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19423",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19424",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19425",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19429",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19430",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "19442",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "19443",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "20209",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20215",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20219",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20303",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20306",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "20307",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "20309",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20323",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20349",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20361",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20363",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20384",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20385",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20386",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20388",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20402",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20403",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20409",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "20414",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20415",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20416",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20429",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "20446",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20448",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20450",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20451",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "20481",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20482",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20541",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20562",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "20563",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "21201",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21202",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21214",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21215",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21216",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21217",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21218",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21221",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21302",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21303",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21341",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21361",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21381",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21382",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21383",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21401",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21403",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21404",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21421",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21501",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21502",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21503",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21505",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "21521",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22206",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22214",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22220",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22226",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22325",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22341",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22342",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22424",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "22461",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23206",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23208",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23209",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23212",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23215",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23217",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23219",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23220",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23222",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23223",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23224",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23225",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23226",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23227",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23228",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23229",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23230",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23232",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23233",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23234",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23235",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23236",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23237",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23238",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23302",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23342",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23361",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23362",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23424",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23425",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23427",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23441",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23442",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23447",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "23501",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24303",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "24324",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24343",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24344",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24441",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24442",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24443",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24461",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24470",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "24471",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25206",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25207",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25208",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25384",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25425",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25441",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25442",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "25443",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26207",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26208",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26209",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26214",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26303",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26322",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26343",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "26364",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "26366",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27140",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27202",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27203",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27205",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27206",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27207",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27208",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27209",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27212",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27213",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27214",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27215",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27217",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27218",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27219",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27220",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27221",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27222",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27223",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27224",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27225",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27226",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27227",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27228",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27229",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27230",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27231",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27232",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27301",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27361",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27362",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27381",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27382",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "27383",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28202",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28203",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28206",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28207",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28214",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28217",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28301",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28381",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28382",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28443",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "28464",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29202",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29203",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29205",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29206",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29208",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29210",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29211",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29342",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29343",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29344",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29345",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29361",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29363",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29401",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29402",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29424",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29425",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29426",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29427",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29442",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29443",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "29450",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "29451",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "30202",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30205",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30208",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30209",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30304",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30343",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30361",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30362",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30381",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30382",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30392",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30404",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30422",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "30424",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "30427",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "31370",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "31372",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "31384",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "31390",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "32527",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "33212",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "33216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "33423",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "33445",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "33622",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "33663",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "33666",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "34302",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "34304",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "34309",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "35321",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "35343",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "35344",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "36202",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "36203",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "36341",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "36401",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "36402",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "36403",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "36404",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "36405",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "37204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "37341",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "37364",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "37386",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "37387",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "37403",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "37404",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "37406",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "38210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "38215",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "38401",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "38402",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "39204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "39302",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "39303",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "39305",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "39306",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "39307",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "39386",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "39410",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40204",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40206",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40207",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40212",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40213",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40215",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40217",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40218",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40219",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40221",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40223",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40224",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40225",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40226",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40227",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40228",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40229",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40231",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40341",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40343",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40344",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40345",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40348",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40349",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40381",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40382",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40384",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40401",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40402",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40421",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40447",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40503",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40522",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40544",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40601",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40602",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40604",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40605",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40608",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40609",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40610",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40621",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40625",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40642",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "40646",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "41210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "41327",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "41341",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "41345",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "41346",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "41423",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "41424",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "41425",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "42307",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "42308",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43216",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43348",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43364",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43368",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43369",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43404",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43432",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43441",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43442",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43443",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43444",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43468",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43501",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43505",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43506",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43507",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43510",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43512",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43513",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "43514",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "44322",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "45341",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "45361",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "45404",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "45429",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "45442",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "46303",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "46304",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "46468",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "46482",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "46492",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "46523",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47201",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47205",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47208",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47210",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47211",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47212",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47215",
+      "reason": "またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47313",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47315",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47325",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47326",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47327",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47328",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47329",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47348",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47350",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47353",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47354",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47355",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47356",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47358",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47359",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47360",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47362",
+      "reason": "区画が20未満・またがる区画の人口が2割以上"
+    },
+    {
+      "areaCode": "47375",
+      "reason": "区画が20未満"
+    },
+    {
+      "areaCode": "47382",
+      "reason": "区画が20未満"
+    }
+  ]
+}

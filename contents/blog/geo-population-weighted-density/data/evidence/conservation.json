@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "passed": 7,
+  "total": 7,
+  "checks": [
+    {
+      "name": "2020年の総人口 = 令和2年国勢調査 126,146,099 人",
+      "ok": true
+    },
+    {
+      "name": "市区町村の和 = 県 (全県)",
+      "ok": true
+    },
+    {
+      "name": "県の和 = 全国",
+      "ok": true
+    },
+    {
+      "name": "どの県の平均も、0 より大きく全国でいちばん濃い区画より小さい",
+      "ok": true
+    },
+    {
+      "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
+      "ok": true,
+      "detail": {
+        "municipalities": 120806474,
+        "spanning": 4887137,
+        "unnamed": 452489
+      }
+    },
+    {
+      "name": "population-weighted-density: 47 県と市区町村の値が 0 以上 (割合は 100% まで) に入る",
+      "ok": true
+    },
+    {
+      "name": "population-weighted-density: 地図は 47 県",
+      "ok": true
+    }
+  ]
+}

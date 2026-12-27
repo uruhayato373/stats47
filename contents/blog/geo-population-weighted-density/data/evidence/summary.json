@@ -1,0 +1,15 @@
+{
+  "metricKey": "population-weighted-density",
+  "formula": "500m区画の人口密度を、その区画の人口で重みづけて平均した値 (2020年)。",
+  "denseLinePerKm2": 4000,
+  "densestCellPerKm2": 56692,
+  "national": {
+    "pop2020": 126146099,
+    "density2020": 7436,
+    "density2050": 8003,
+    "changePct": 7.6,
+    "densePct2020": 60.9,
+    "densePct2050": 61.2
+  },
+  "unnamedCodePopulation": 452489
+}

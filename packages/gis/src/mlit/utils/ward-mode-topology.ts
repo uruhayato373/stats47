@@ -3,7 +3,7 @@ import * as topojsonClient from "topojson-client";
 import type { TopoJSONGeometry, TopoJSONTopology } from "@stats47/types";
 
 /** 国土数値情報 N03 の行政区域コード (5 桁) */
-const CODE_PROPERTY = "N03_007";
+export const CODE_PROPERTY = "N03_007";
 /** 国の元データ (N03) で、行政区の行に入る市の名前 */
 const DESIGNATED_CITY_NAME_PROPERTY = "N03_003";
 /** 市区町村の名前。R2 の分割版は N03_003 を持たず、行政区の行のここに市の名前 (「横浜市」) が入っている */

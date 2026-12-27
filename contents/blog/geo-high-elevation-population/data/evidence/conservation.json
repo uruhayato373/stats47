@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "passed": 9,
+  "total": 9,
+  "checks": [
+    {
+      "name": "標高・傾斜度メッシュの 1 次メッシュが 176 枚そろう",
+      "ok": true
+    },
+    {
+      "name": "市区町村の和 = 県 (全県)",
+      "ok": true
+    },
+    {
+      "name": "県の和 = 全国",
+      "ok": true
+    },
+    {
+      "name": "2020年の総人口 = 令和2年国勢調査 126,146,099 人",
+      "ok": true
+    },
+    {
+      "name": "値が不明な区画の人口が全国の 0.01% 未満",
+      "ok": true,
+      "detail": {
+        "people": 1
+      }
+    },
+    {
+      "name": "線を上げるほど人口が減る",
+      "ok": true
+    },
+    {
+      "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
+      "ok": true,
+      "detail": {
+        "municipalities": 111084031,
+        "spanning": 14609616,
+        "unnamed": 452452
+      }
+    },
+    {
+      "name": "high-elevation-population-share: 47 県と市区町村の値が 0 以上 (割合は 100% まで) に入る",
+      "ok": true
+    },
+    {
+      "name": "high-elevation-share: 地図は 47 県",
+      "ok": true
+    }
+  ]
+}

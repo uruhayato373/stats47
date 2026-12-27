@@ -5044,6 +5044,34 @@
       "themes": []
     },
     {
+      "metricKey": "railway-station-group-count",
+      "pageId": null,
+      "title": "鉄道の駅の数（乗換駅は1駅）",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html"
+        },
+        "fetcherKey": "manual",
+        "configHash": "4ee35115057c7398"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:railway-station-group-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:railway-station-group-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "registered-foreigner-population",
       "pageId": "ranking:registered-foreigner-population",
       "title": "外国人登録人口",
