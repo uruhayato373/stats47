@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "cultivated-land-area-ratio",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "cultivated-land-area-ratio",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2024 − 1975",
+  "label": "耕地面積比率の増減",
+  "unit": "ポイント",
+  "year": "2024"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-deaths-per-100k",
+  "year": "2023",
+  "unit": "人",
+  "label": "火災死亡者数",
+  "source": "r2:app/ranking/fire-deaths-per-100k/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-deaths-per-100k-peak-year-prefecture-gap --keys fire-deaths-per-100k --year 2023"
+}

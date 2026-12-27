@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "suicide-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "自殺者数",
+  "source": "r2:app/ranking/suicide-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug suicide-count-peak-year-prefecture-gap --keys suicide-count --year 2023"
+}

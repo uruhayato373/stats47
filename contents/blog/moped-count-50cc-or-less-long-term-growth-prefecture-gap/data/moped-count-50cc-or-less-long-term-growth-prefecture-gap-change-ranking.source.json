@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "moped-count-50cc-or-less",
+      "year": "2010",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    },
+    {
+      "rankingKey": "moped-count-50cc-or-less",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "台"
+    }
+  ],
+  "formula": "(2024 − 2010) ÷ 2010 × 100",
+  "label": "50cc以下の原動機付自転車台数の増減率",
+  "unit": "％",
+  "year": "2024"
+}
