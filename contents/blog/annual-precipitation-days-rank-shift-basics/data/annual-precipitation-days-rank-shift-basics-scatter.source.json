@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "annual-precipitation-days",
+  "yKey": "precipitation-annual",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "日 × mm",
+  "source": "r2:app/ranking/annual-precipitation-days/values.json × r2:app/ranking/precipitation-annual/values.json",
+  "label": "年間降水日数と降水量",
+  "pearsonR": 0.44995010679798864,
+  "axes": {
+    "x": {
+      "metricKey": "annual-precipitation-days",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "precipitation-annual",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

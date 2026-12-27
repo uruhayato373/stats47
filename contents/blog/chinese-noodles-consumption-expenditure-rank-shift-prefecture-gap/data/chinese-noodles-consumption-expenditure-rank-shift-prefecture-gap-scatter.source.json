@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "chinese-noodles-consumption-expenditure",
+  "yKey": "chinese-food-dining-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/chinese-noodles-consumption-expenditure/values.json × r2:app/ranking/chinese-food-dining-consumption-expenditure/values.json",
+  "label": "中華麺への支出と中華食への支出",
+  "pearsonR": 0.03723092626817678,
+  "axes": {
+    "x": {
+      "metricKey": "chinese-noodles-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "chinese-food-dining-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

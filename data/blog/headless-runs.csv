@@ -2789,3 +2789,15 @@ b1000-g21-a3-12271222,2026-12-27,saury-consumption-quantity-four-groups-prefectu
 b1000-g21-a3-12271222,2026-12-27,total-fertility-rate-change-direction-basics,claude-sonnet,claude-sonnet,low,2,2,37433,13942,0.2891,pass,PASS,109
 b1000-g21-a3-12271222,2026-12-27,travel-participation-rate-domestic-tourism-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38989,10683,0.2628,pass,REVISE,78
 b1000-g21-a3-12271222,2026-12-27,transfers-in-municipal-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35975,23862,0.3825,pass,PASS,174
+b1000-g21-a4-12271231,2026-12-27,other-tea-leaves-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38600,14300,0.2974,pass,PASS,105
+b1000-g21-a4-12271231,2026-12-27,treatment-rate-cerebrovascular-outpatient-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,54065,15934,0.3756,pass,PASS,114
+b1000-g21-a4-12271231,2026-12-27,treatment-rate-musculoskeletal-inpatient-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,40080,15807,0.3184,pass,PASS,115
+b1000-g21-a4-12271231,2026-12-27,orange-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38553,9324,0.2474,pass,REVISE,75
+b1000-g21-a4-12271231,2026-12-27,population-aged-75-plus-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,19597,5961,0.1380,reject,,53
+b1000-g21-a4-12271231,2026-12-27,cup-noodles-consumption-expenditure-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34369,18859,0.3261,pass,PASS,149
+b1000-g21-a4-12271231,2026-12-27,retail-annual-sales-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,53960,20616,0.4220,pass,REVISE,157
+b1000-g21-a4-12271231,2026-12-27,annual-precipitation-days-rank-shift-basics,claude-sonnet,claude-sonnet,low,2,2,35833,13466,0.2780,pass,PASS,106
+b1000-g21-a4-12271231,2026-12-27,local-tax-ratio-pref-finance-top10-overlap-basics,claude-sonnet,claude-sonnet,low,2,2,37811,16278,0.3140,pass,PASS,126
+b1000-g21-a4-12271231,2026-12-27,chinese-noodles-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58519,31979,0.5538,pass,PASS,245
+b1000-g21-a4-12271231,2026-12-27,workers-in-own-municipality-female-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,47473,16380,0.3537,pass,REVISE,128
+b1000-g21-a4-12271231,2026-12-27,womens-sweater-consumption-quantity-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58018,20073,0.4328,pass,PASS,208

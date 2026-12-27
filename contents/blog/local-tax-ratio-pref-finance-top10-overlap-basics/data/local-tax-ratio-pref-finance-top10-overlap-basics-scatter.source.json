@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "local-tax-ratio-pref-finance",
+  "yKey": "public-works-expenditure-ratio-pref-finance",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/local-tax-ratio-pref-finance/values.json × r2:app/ranking/public-works-expenditure-ratio-pref-finance/values.json",
+  "label": "地方税割合と土木費割合",
+  "pearsonR": -0.6468709610833624,
+  "axes": {
+    "x": {
+      "metricKey": "local-tax-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-works-expenditure-ratio-pref-finance",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}
