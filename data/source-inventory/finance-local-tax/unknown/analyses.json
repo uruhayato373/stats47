@@ -1,0 +1,72 @@
+{
+  "sourceKey": "finance-local-tax",
+  "edition": "unknown",
+  "reviewedAt": "2026-12-27",
+  "publicOriginalReuse": "forbidden",
+  "analyses": [
+    {
+      "id": "finance-local-tax-unknown-a01",
+      "chapter": 0,
+      "question": "住民数と地方税収は比例するか",
+      "thesis": "税目ごとの課税対象と負担者を分ける。",
+      "pages": [
+        1,
+        35
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第4講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "宇都宮市",
+          "publicationOrDataset": "宇都宮市「税の種類」市税の種類",
+          "url": "https://www.city.utsunomiya.lg.jp/kurashi/zei-info/shiryo/1003700.html",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第4講と地域の実習で参照する原典を更新時に再照合する。"
+    },
+    {
+      "id": "finance-local-tax-unknown-a02",
+      "chapter": 0,
+      "question": "財源は何を基準に分類するか",
+      "thesis": "自ら集めるか、使途が特定されるかは別の区分になる。",
+      "pages": [
+        36,
+        65
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第5講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "宮崎県",
+          "publicationOrDataset": "宮崎県「用語の説明」財源・歳出の区分",
+          "url": "https://www.pref.miyazaki.lg.jp/documents/107551/107551_20260317161628-1.pdf#page=2",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第5講と地域の実習で参照する原典を更新時に再照合する。"
+    }
+  ]
+}

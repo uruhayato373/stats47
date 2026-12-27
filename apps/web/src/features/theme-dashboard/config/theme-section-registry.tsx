@@ -48,8 +48,9 @@ import { ThemeDepopulationMedicalLazy, ThemeStationPassengersLazy, ThemeSunshine
  *
  * client section (migration-flow / station-passengers / depopulation-medical / sunshine-map) と
  * async server component (highway) が混在するが、いずれも引数なしで描画できる。
+ * 県のページでは、サーバーで地域別データを読む章に5桁の areaCode を渡す。
  */
-export const THEME_SECTION_REGISTRY: Record<string, ComponentType> = {
+export const THEME_SECTION_REGISTRY: Record<string, ComponentType | ComponentType<{ areaCode?: string }>> = {
   'tsunami-scenario-exposure': ThemeTsunamiExposureSection,
   'shelter-applicability': ThemeShelterApplicabilitySection,
   'snow-designation-population': ThemeGeoSnowDesignationSection,

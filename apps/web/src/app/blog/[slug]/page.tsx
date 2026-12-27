@@ -18,6 +18,7 @@ import Link from "@/components/atoms/SiteLink";
 import { ArticleShell, CURRENT_ITEM_CLASS, PanelGrid } from "@/components/layout";
 import { DataSourceList } from "@/components/molecules/DataSourceList";
 import { ShareButtons } from "@/components/molecules/ShareButtons";
+import { FinanceGuideLink } from '@/components/navigation/FinanceGuideLink';
 import { RailDataDiscoveryCards, RailLinksCard, RailSearchCard } from "@/components/rail";
 import { ContentNavigation } from '@/components/rail/ContentNavigation';
 import { ArticleCard } from "@/components/surface";
@@ -380,6 +381,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <PanelGrid>
                     <ArticleCard>
                             {/* 目次 (全幅共通でタイトルの後・本文の前に 1 か所だけ) */}
+                            <FinanceGuideLink from="blog" contentKey={slug} />
                             <ArticleTableOfContents content={renderedArticle.content} />
 
                             {/* 記事本文 */}
