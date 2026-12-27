@@ -2753,3 +2753,15 @@ b1000-g20-b1-12271154,2026-12-27,population-aged-15-plus-similar-pairs-prefectur
 b1000-g20-b1-12271154,2026-12-27,maximum-temperature-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42566,34300,0.5132,pass,PASS,240
 b1000-g20-b1-12271154,2026-12-27,food-business-facility-penalties-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,39703,19127,0.3501,pass,PASS,143
 b1000-g20-b1-12271154,2026-12-27,consumer-price-difference-index-furniture-rank-shift-basics,claude-sonnet,claude-sonnet,medium,3,3,64628,31243,0.5709,pass,PASS,223
+b1000-g21-a1-12271203,2026-12-27,shellfish-group-consumption-quantity-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,16517,7284,0.1389,pass,PASS,55
+b1000-g21-a1-12271203,2026-12-27,voluntary-car-insurance-rate-vehicle-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38262,23925,0.3923,pass,PASS,171
+b1000-g21-a1-12271203,2026-12-27,total-population-change-direction-basics,claude-sonnet,claude-sonnet,low,3,3,59337,24800,0.4853,pass,PASS,183
+b1000-g21-a1-12271203,2026-12-27,treatment-rate-schizophrenia-outpatient-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51104,18322,0.3876,pass,PASS,132
+b1000-g21-a1-12271203,2026-12-27,local-allocation-tax-municipal-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37134,14403,0.2925,pass,PASS,105
+b1000-g21-a1-12271203,2026-12-27,public-water-pipe-aging-rate-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,58574,16723,0.4015,pass,PASS,119
+b1000-g21-a1-12271203,2026-12-27,fresh-seafood-group-consumption-expenditure-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,1,1,17818,8666,0.1579,pass,PASS,61
+b1000-g21-a1-12271203,2026-12-27,bread-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,50186,27401,0.4747,pass,PASS,203
+b1000-g21-a1-12271203,2026-12-27,inpatient-rate-per-100k-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34394,12362,0.2612,pass,PASS,88
+b1000-g21-a1-12271203,2026-12-27,metabolic-syndrome-prevalence-among-checkup-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51410,18083,0.3864,pass,PASS,123
+b1000-g21-a1-12271203,2026-12-27,bonito-consumption-quantity-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36865,13184,0.2793,pass,PASS,95
+b1000-g21-a1-12271203,2026-12-27,soy-sauce-consumption-quantity-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38408,16133,0.3149,pass,PASS,111

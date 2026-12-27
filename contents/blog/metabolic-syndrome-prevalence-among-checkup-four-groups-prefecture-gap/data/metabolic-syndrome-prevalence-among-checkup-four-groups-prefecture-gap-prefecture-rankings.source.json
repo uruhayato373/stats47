@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+  "year": "2024",
+  "unit": "％",
+  "label": "健診受診者のメタボ該当割合",
+  "source": "r2:app/ranking/metabolic-syndrome-prevalence-among-checkup-recipients/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug metabolic-syndrome-prevalence-among-checkup-four-groups-prefecture-gap --keys metabolic-syndrome-prevalence-among-checkup-recipients --year 2024"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+  "yKey": "specific-health-guidance-completion-rate",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/metabolic-syndrome-prevalence-among-checkup-recipients/values.json × r2:app/ranking/specific-health-guidance-completion-rate/values.json",
+  "label": "健診受診者のメタボ該当割合と特定保健指導実施率",
+  "pearsonR": 0.15975491785309073,
+  "axes": {
+    "x": {
+      "metricKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "specific-health-guidance-completion-rate",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
