@@ -2579,6 +2579,51 @@
       "id": "blog:geo-uninhabited-land-prefectures",
       "type": "type:reference",
       "reason": "人が住んでいない土地の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-land-price-station-distance",
+      "type": "type:reference",
+      "reason": "最寄り駅からの距離の帯ごとに住宅地の地価を並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-rising-residential-land",
+      "type": "type:reference",
+      "reason": "前年より地価が上がった住宅地の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-land-price-gap-within-city",
+      "type": "type:reference",
+      "reason": "市区町村の中の住宅地の価格の差を倍率で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-land-price-since-1991",
+      "type": "type:reference",
+      "reason": "1991年を100とした住宅地の地価を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-land-price-flood-zone",
+      "type": "type:reference",
+      "reason": "浸水想定区域の中と外の住宅地の地価を比べ方ごとに並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-railway-station-area-2050",
+      "type": "type:reference",
+      "reason": "周りの人口が2050年に半分以下になる駅の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-railway-station-area-growth",
+      "type": "type:reference",
+      "reason": "周りの人口が2050年に増える駅の数と割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-national-forest-cedar-age",
+      "type": "type:reference",
+      "reason": "国有林のスギの面積を年齢と県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-national-forest-cedar-or-cypress",
+      "type": "type:reference",
+      "reason": "国有林のスギとヒノキの面積を県で並べ、値と順位を引く記事"
     }
   ]
 }

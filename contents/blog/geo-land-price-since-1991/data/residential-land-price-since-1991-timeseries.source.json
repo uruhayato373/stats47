@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "地価公示の地点ごとの価格から計算した独自の派生値で、統計調査の集計表ではない。",
+  "source": "script:packages/gis/src/geo-analysis/growth/land-price.ts (geo-land-price-since-1991)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "1991年から2026年まで毎年価格がある住宅地の地点ごとに、その年の価格 ÷ 1991年の価格 × 100 を求めた中央値。"
+}

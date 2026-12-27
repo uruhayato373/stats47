@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "地価公示(L01-26)の住宅地を最寄り駅までの道路距離で分けた、価格の中央値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-land-price-station-distance)",
+  "inputs": "contents/blog/geo-land-price-station-distance/data/evidence/prefectures.csv",
+  "inputSha256": "8c80bb4d0c8daf8db9991fe99762d9b7fbcd0dda7e9244aeeaafe2069b0c681a",
+  "derived": "地価公示(L01-26)の住宅地を最寄り駅までの道路距離で分けた、価格の中央値。"
+}

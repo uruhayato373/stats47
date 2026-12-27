@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "地価公示(L01-26)の住宅地のうち1991年と2026年の両方に価格がある地点ごとに、2026年の価格 ÷ 1991年の価格 × 100 を求めた中央値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-land-price-since-1991)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "地価公示(L01-26)の住宅地のうち1991年と2026年の両方に価格がある地点ごとに、2026年の価格 ÷ 1991年の価格 × 100 を求めた中央値。"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "区域の中の住宅地の価格の中央値 ÷ 区域の外の中央値。全国の地点全体・同じ市区町村の中・同じ最寄り駅の中・深さ3m以上に限った同じ市区町村の中で求めた値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-land-price-flood-zone)",
+  "inputs": "contents/blog/geo-land-price-flood-zone/data/evidence/prefectures.csv",
+  "inputSha256": "7c0eac9952a74c33f02e6f29139b97bdd357e0e1368dbfef64a7769c5a146772",
+  "derived": "区域の中の住宅地の価格の中央値 ÷ 区域の外の中央値。全国の地点全体・同じ市区町村の中・同じ最寄り駅の中・深さ3m以上に限った同じ市区町村の中で求めた値。"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "国有林野(A45-19)の小班のうち、面積の割合がいちばん大きい樹種がスギのものの面積の合計。同じ小班の重なりは1回だけ数える。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-national-forest-cedar-age)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "国有林野(A45-19)の小班のうち、面積の割合がいちばん大きい樹種がスギのものの面積の合計。同じ小班の重なりは1回だけ数える。"
+}

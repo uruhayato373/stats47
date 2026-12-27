@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "passed": 7,
+  "total": 7,
+  "checks": [
+    {
+      "name": "地価公示の版が 26 で、ファイルが 1 つ",
+      "ok": true
+    },
+    {
+      "name": "価格の年がすべて 2026 年",
+      "ok": true,
+      "detail": {
+        "points": 25565
+      }
+    },
+    {
+      "name": "最後の価格の列 = 公示価格 (列と年の対応)",
+      "ok": true
+    },
+    {
+      "name": "前年の価格から計算した変動率 = 原典の変動率",
+      "ok": true,
+      "detail": {
+        "continuing": 17422,
+        "newPoints": 468
+      }
+    },
+    {
+      "name": "標準地の番号が重ならない",
+      "ok": true
+    },
+    {
+      "name": "47 県のすべてに 1991 年から続く地点が 10 以上ある",
+      "ok": true,
+      "detail": {
+        "points": 4607
+      }
+    },
+    {
+      "name": "residential-land-price-since-1991: 地図は 47 県",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "title": "1991年を100とした2026年の住宅地の地価",
+  "subtitle": "地価公示・両方の年に価格がある地点の中央値",
+  "unit": "指数",
+  "scheme": "Oranges",
+  "legendLabels": [
+    "低い",
+    "高い"
+  ],
+  "data": [
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "rank": 1,
+      "value": 108.5
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "rank": 2,
+      "value": 91.6
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "rank": 3,
+      "value": 86
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "rank": 4,
+      "value": 84.7
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "rank": 5,
+      "value": 77.9
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "rank": 6,
+      "value": 76.7
+    },
+    {
+      "areaCode": "43000",
+      "areaName": "熊本県",
+      "rank": 7,
+      "value": 74.8
+    },
+    {
+      "areaCode": "07000",
+      "areaName": "福島県",
+      "rank": 8,
+      "value": 74
+    },
+    {
+      "areaCode": "01000",
+      "areaName": "北海道",
+      "rank": 9,
+      "value": 73.2
+    },
+    {
+      "areaCode": "42000",
+      "areaName": "長崎県",
+      "rank": 10,
+      "value": 73
+    },
+    {
+      "areaCode": "44000",
+      "areaName": "大分県",
+      "rank": 11,
+      "value": 70.9
+    },
+    {
+      "areaCode": "46000",
+      "areaName": "鹿児島県",
+      "rank": 12,
+      "value": 69.2
+    },
+    {
+      "areaCode": "03000",
+      "areaName": "岩手県",
+      "rank": 13,
+      "value": 66.9
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "rank": 14,
+      "value": 66.5
+    },
+    {
+      "areaCode": "23000",
+      "areaName": "愛知県",
+      "rank": 15,
+      "value": 62.2
+    },
+    {
+      "areaCode": "06000",
+      "areaName": "山形県",
+      "rank": 16,
+      "value": 62
+    },
+    {
+      "areaCode": "33000",
+      "areaName": "岡山県",
+      "rank": 17,
+      "value": 60.8
+    },
+    {
+      "areaCode": "24000",
+      "areaName": "三重県",
+      "rank": 18,
+      "value": 60.1
+    },
+    {
+      "areaCode": "35000",
+      "areaName": "山口県",
+      "rank": 19,
+      "value": 59
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "rank": 20,
+      "value": 58.9
+    },
+    {
+      "areaCode": "34000",
+      "areaName": "広島県",
+      "rank": 21,
+      "value": 57.8
+    },
+    {
+      "areaCode": "02000",
+      "areaName": "青森県",
+      "rank": 22,
+      "value": 56.9
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "rank": 23,
+      "value": 56.6
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "rank": 24,
+      "value": 55.9
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "rank": 25,
+      "value": 54.8
+    },
+    {
+      "areaCode": "31000",
+      "areaName": "鳥取県",
+      "rank": 26,
+      "value": 53.3
+    },
+    {
+      "areaCode": "16000",
+      "areaName": "富山県",
+      "rank": 27,
+      "value": 53.1
+    },
+    {
+      "areaCode": "05000",
+      "areaName": "秋田県",
+      "rank": 28,
+      "value": 52.9
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "rank": 29,
+      "value": 51.8
+    },
+    {
+      "areaCode": "17000",
+      "areaName": "石川県",
+      "rank": 30,
+      "value": 51.6
+    },
+    {
+      "areaCode": "22000",
+      "areaName": "静岡県",
+      "rank": 31,
+      "value": 50.4
+    },
+    {
+      "areaCode": "25000",
+      "areaName": "滋賀県",
+      "rank": 32,
+      "value": 50
+    },
+    {
+      "areaCode": "20000",
+      "areaName": "長野県",
+      "rank": 33,
+      "value": 49.3
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "rank": 34,
+      "value": 48.3
+    },
+    {
+      "areaCode": "10000",
+      "areaName": "群馬県",
+      "rank": 35,
+      "value": 45.9
+    },
+    {
+      "areaCode": "11000",
+      "areaName": "埼玉県",
+      "rank": 36,
+      "value": 44.7
+    },
+    {
+      "areaCode": "18000",
+      "areaName": "福井県",
+      "rank": 37,
+      "value": 42.4
+    },
+    {
+      "areaCode": "21000",
+      "areaName": "岐阜県",
+      "rank": 38,
+      "value": 41
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "rank": 39,
+      "value": 37.9
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "rank": 40,
+      "value": 36.1
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "rank": 41,
+      "value": 35.9
+    },
+    {
+      "areaCode": "19000",
+      "areaName": "山梨県",
+      "rank": 42,
+      "value": 34.1
+    },
+    {
+      "areaCode": "29000",
+      "areaName": "奈良県",
+      "rank": 42,
+      "value": 34.1
+    },
+    {
+      "areaCode": "26000",
+      "areaName": "京都府",
+      "rank": 44,
+      "value": 33.6
+    },
+    {
+      "areaCode": "12000",
+      "areaName": "千葉県",
+      "rank": 45,
+      "value": 32.9
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "rank": 46,
+      "value": 31.4
+    },
+    {
+      "areaCode": "30000",
+      "areaName": "和歌山県",
+      "rank": 47,
+      "value": 31.3
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "最寄り駅が同じ住宅地で、2km以上の地点の価格の中央値 ÷ 1km未満の地点の価格の中央値を駅ごとに求め、県ごとに中央値をとった。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-land-price-station-distance)",
+  "inputs": "contents/blog/geo-land-price-station-distance/data/evidence/prefectures.csv",
+  "inputSha256": "8c80bb4d0c8daf8db9991fe99762d9b7fbcd0dda7e9244aeeaafe2069b0c681a",
+  "derived": "最寄り駅が同じ住宅地で、2km以上の地点の価格の中央値 ÷ 1km未満の地点の価格の中央値を駅ごとに求め、県ごとに中央値をとった。"
+}

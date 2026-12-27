@@ -1,0 +1,47 @@
+{
+  "national": {
+    "points": 17890,
+    "inZone": 7049,
+    "inZonePct": 39.4,
+    "deep3m": 1551,
+    "deep3mPct": 8.7,
+    "insideMedian": 72500,
+    "outsideMedian": 75800,
+    "insideStationM": 1200,
+    "outsideStationM": 1300
+  },
+  "sameCity": {
+    "groups": 388,
+    "insideOutsidePct": 111.4,
+    "insideCheaper": 135,
+    "insideCheaperPct": 34.8
+  },
+  "sameStation": {
+    "groups": 1403,
+    "insideOutsidePct": 109.2,
+    "insideCheaper": 566,
+    "insideCheaperPct": 40.3
+  },
+  "sameCityDeep": {
+    "groups": 86,
+    "insideOutsidePct": 122,
+    "insideCheaper": 32,
+    "insideCheaperPct": 37.2
+  },
+  "sensitivity": [
+    {
+      "minimum": 2,
+      "groups": 533,
+      "insideOutsidePct": 111.6,
+      "insideCheaper": 191,
+      "insideCheaperPct": 35.8
+    },
+    {
+      "minimum": 5,
+      "groups": 265,
+      "insideOutsidePct": 110.5,
+      "insideCheaper": 93,
+      "insideCheaperPct": 35.1
+    }
+  ]
+}

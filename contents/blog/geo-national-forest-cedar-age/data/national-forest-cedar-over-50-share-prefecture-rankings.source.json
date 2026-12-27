@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "国有林野(A45-19)のスギの面積のうち、最新の林齢が51年以上の面積の割合。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-national-forest-cedar-age)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "国有林野(A45-19)のスギの面積のうち、最新の林齢が51年以上の面積の割合。"
+}

@@ -1,0 +1,7162 @@
+{
+  "metricKey": "railway-station-population-halving-share",
+  "year": "2050",
+  "prefectures": [
+    {
+      "areaCode": "01000",
+      "value": 20.058
+    },
+    {
+      "areaCode": "02000",
+      "value": 43.182
+    },
+    {
+      "areaCode": "03000",
+      "value": 44.526
+    },
+    {
+      "areaCode": "04000",
+      "value": 12
+    },
+    {
+      "areaCode": "05000",
+      "value": 52.033
+    },
+    {
+      "areaCode": "06000",
+      "value": 26.168
+    },
+    {
+      "areaCode": "07000",
+      "value": 24.54
+    },
+    {
+      "areaCode": "08000",
+      "value": 8.397
+    },
+    {
+      "areaCode": "09000",
+      "value": 6.452
+    },
+    {
+      "areaCode": "10000",
+      "value": 13.846
+    },
+    {
+      "areaCode": "11000",
+      "value": 2.655
+    },
+    {
+      "areaCode": "12000",
+      "value": 10.876
+    },
+    {
+      "areaCode": "13000",
+      "value": 0.462
+    },
+    {
+      "areaCode": "14000",
+      "value": 0.872
+    },
+    {
+      "areaCode": "15000",
+      "value": 18.28
+    },
+    {
+      "areaCode": "16000",
+      "value": 4.444
+    },
+    {
+      "areaCode": "17000",
+      "value": 8.333
+    },
+    {
+      "areaCode": "18000",
+      "value": 3.306
+    },
+    {
+      "areaCode": "19000",
+      "value": 22.857
+    },
+    {
+      "areaCode": "20000",
+      "value": 8.017
+    },
+    {
+      "areaCode": "21000",
+      "value": 9.357
+    },
+    {
+      "areaCode": "22000",
+      "value": 10.204
+    },
+    {
+      "areaCode": "23000",
+      "value": 1.05
+    },
+    {
+      "areaCode": "24000",
+      "value": 11.765
+    },
+    {
+      "areaCode": "25000",
+      "value": 0
+    },
+    {
+      "areaCode": "26000",
+      "value": 5.628
+    },
+    {
+      "areaCode": "27000",
+      "value": 2.075
+    },
+    {
+      "areaCode": "28000",
+      "value": 4.722
+    },
+    {
+      "areaCode": "29000",
+      "value": 15.079
+    },
+    {
+      "areaCode": "30000",
+      "value": 17.544
+    },
+    {
+      "areaCode": "31000",
+      "value": 15.278
+    },
+    {
+      "areaCode": "32000",
+      "value": 16.279
+    },
+    {
+      "areaCode": "33000",
+      "value": 9.74
+    },
+    {
+      "areaCode": "34000",
+      "value": 5.172
+    },
+    {
+      "areaCode": "35000",
+      "value": 24.818
+    },
+    {
+      "areaCode": "36000",
+      "value": 32.394
+    },
+    {
+      "areaCode": "37000",
+      "value": 4.902
+    },
+    {
+      "areaCode": "38000",
+      "value": 10.563
+    },
+    {
+      "areaCode": "39000",
+      "value": 17.647
+    },
+    {
+      "areaCode": "40000",
+      "value": 2.339
+    },
+    {
+      "areaCode": "41000",
+      "value": 2.564
+    },
+    {
+      "areaCode": "42000",
+      "value": 4.348
+    },
+    {
+      "areaCode": "43000",
+      "value": 9.286
+    },
+    {
+      "areaCode": "44000",
+      "value": 20.482
+    },
+    {
+      "areaCode": "45000",
+      "value": 13.889
+    },
+    {
+      "areaCode": "46000",
+      "value": 12.174
+    },
+    {
+      "areaCode": "47000",
+      "value": 0
+    }
+  ],
+  "cities": [
+    {
+      "areaCode": "01100",
+      "value": 0
+    },
+    {
+      "areaCode": "01202",
+      "value": 3.448
+    },
+    {
+      "areaCode": "01203",
+      "value": 28.571
+    },
+    {
+      "areaCode": "01204",
+      "value": 14.286
+    },
+    {
+      "areaCode": "01205",
+      "value": 37.5
+    },
+    {
+      "areaCode": "01206",
+      "value": 14.286
+    },
+    {
+      "areaCode": "01207",
+      "value": 0
+    },
+    {
+      "areaCode": "01208",
+      "value": 22.222
+    },
+    {
+      "areaCode": "01210",
+      "value": 40
+    },
+    {
+      "areaCode": "01211",
+      "value": 0
+    },
+    {
+      "areaCode": "01213",
+      "value": 0
+    },
+    {
+      "areaCode": "01215",
+      "value": 100
+    },
+    {
+      "areaCode": "01217",
+      "value": 0
+    },
+    {
+      "areaCode": "01218",
+      "value": 100
+    },
+    {
+      "areaCode": "01221",
+      "value": 33.333
+    },
+    {
+      "areaCode": "01230",
+      "value": 33.333
+    },
+    {
+      "areaCode": "01231",
+      "value": 0
+    },
+    {
+      "areaCode": "01233",
+      "value": 33.333
+    },
+    {
+      "areaCode": "01236",
+      "value": 25
+    },
+    {
+      "areaCode": "01303",
+      "value": 33.333
+    },
+    {
+      "areaCode": "01334",
+      "value": 100
+    },
+    {
+      "areaCode": "01337",
+      "value": 0
+    },
+    {
+      "areaCode": "01345",
+      "value": 100
+    },
+    {
+      "areaCode": "01346",
+      "value": 0
+    },
+    {
+      "areaCode": "01394",
+      "value": 33.333
+    },
+    {
+      "areaCode": "01555",
+      "value": 60
+    },
+    {
+      "areaCode": "01571",
+      "value": 33.333
+    },
+    {
+      "areaCode": "01578",
+      "value": 66.667
+    },
+    {
+      "areaCode": "01585",
+      "value": 25
+    },
+    {
+      "areaCode": "01668",
+      "value": 100
+    },
+    {
+      "areaCode": "02201",
+      "value": 22.222
+    },
+    {
+      "areaCode": "02202",
+      "value": 5.882
+    },
+    {
+      "areaCode": "02203",
+      "value": 7.692
+    },
+    {
+      "areaCode": "02205",
+      "value": 66.667
+    },
+    {
+      "areaCode": "02208",
+      "value": 25
+    },
+    {
+      "areaCode": "02209",
+      "value": 75
+    },
+    {
+      "areaCode": "02210",
+      "value": 16.667
+    },
+    {
+      "areaCode": "02301",
+      "value": 100
+    },
+    {
+      "areaCode": "02303",
+      "value": 100
+    },
+    {
+      "areaCode": "02304",
+      "value": 100
+    },
+    {
+      "areaCode": "02321",
+      "value": 100
+    },
+    {
+      "areaCode": "02323",
+      "value": 100
+    },
+    {
+      "areaCode": "02361",
+      "value": 33.333
+    },
+    {
+      "areaCode": "02362",
+      "value": 100
+    },
+    {
+      "areaCode": "02367",
+      "value": 0
+    },
+    {
+      "areaCode": "02387",
+      "value": 100
+    },
+    {
+      "areaCode": "02406",
+      "value": 33.333
+    },
+    {
+      "areaCode": "02408",
+      "value": 0
+    },
+    {
+      "areaCode": "02445",
+      "value": 75
+    },
+    {
+      "areaCode": "03201",
+      "value": 0
+    },
+    {
+      "areaCode": "03202",
+      "value": 46.154
+    },
+    {
+      "areaCode": "03203",
+      "value": 50
+    },
+    {
+      "areaCode": "03205",
+      "value": 12.5
+    },
+    {
+      "areaCode": "03206",
+      "value": 0
+    },
+    {
+      "areaCode": "03207",
+      "value": 66.667
+    },
+    {
+      "areaCode": "03208",
+      "value": 57.143
+    },
+    {
+      "areaCode": "03209",
+      "value": 47.059
+    },
+    {
+      "areaCode": "03211",
+      "value": 50
+    },
+    {
+      "areaCode": "03213",
+      "value": 0
+    },
+    {
+      "areaCode": "03214",
+      "value": 87.5
+    },
+    {
+      "areaCode": "03215",
+      "value": 25
+    },
+    {
+      "areaCode": "03216",
+      "value": 0
+    },
+    {
+      "areaCode": "03303",
+      "value": 100
+    },
+    {
+      "areaCode": "03321",
+      "value": 0
+    },
+    {
+      "areaCode": "03461",
+      "value": 100
+    },
+    {
+      "areaCode": "03482",
+      "value": 100
+    },
+    {
+      "areaCode": "03503",
+      "value": 33.333
+    },
+    {
+      "areaCode": "03507",
+      "value": 87.5
+    },
+    {
+      "areaCode": "03524",
+      "value": 66.667
+    },
+    {
+      "areaCode": "04100",
+      "value": 0
+    },
+    {
+      "areaCode": "04202",
+      "value": 7.692
+    },
+    {
+      "areaCode": "04203",
+      "value": 0
+    },
+    {
+      "areaCode": "04206",
+      "value": 40
+    },
+    {
+      "areaCode": "04207",
+      "value": 0
+    },
+    {
+      "areaCode": "04208",
+      "value": 0
+    },
+    {
+      "areaCode": "04209",
+      "value": 0
+    },
+    {
+      "areaCode": "04212",
+      "value": 33.333
+    },
+    {
+      "areaCode": "04213",
+      "value": 0
+    },
+    {
+      "areaCode": "04214",
+      "value": 0
+    },
+    {
+      "areaCode": "04215",
+      "value": 25
+    },
+    {
+      "areaCode": "04323",
+      "value": 0
+    },
+    {
+      "areaCode": "04361",
+      "value": 0
+    },
+    {
+      "areaCode": "04401",
+      "value": 14.286
+    },
+    {
+      "areaCode": "04406",
+      "value": 66.667
+    },
+    {
+      "areaCode": "04501",
+      "value": 33.333
+    },
+    {
+      "areaCode": "04505",
+      "value": 0
+    },
+    {
+      "areaCode": "05201",
+      "value": 9.091
+    },
+    {
+      "areaCode": "05202",
+      "value": 75
+    },
+    {
+      "areaCode": "05203",
+      "value": 0
+    },
+    {
+      "areaCode": "05204",
+      "value": 33.333
+    },
+    {
+      "areaCode": "05206",
+      "value": 100
+    },
+    {
+      "areaCode": "05207",
+      "value": 66.667
+    },
+    {
+      "areaCode": "05209",
+      "value": 57.143
+    },
+    {
+      "areaCode": "05210",
+      "value": 35.294
+    },
+    {
+      "areaCode": "05211",
+      "value": 0
+    },
+    {
+      "areaCode": "05212",
+      "value": 10
+    },
+    {
+      "areaCode": "05213",
+      "value": 93.333
+    },
+    {
+      "areaCode": "05214",
+      "value": 60
+    },
+    {
+      "areaCode": "05215",
+      "value": 87.5
+    },
+    {
+      "areaCode": "05348",
+      "value": 100
+    },
+    {
+      "areaCode": "05349",
+      "value": 100
+    },
+    {
+      "areaCode": "06201",
+      "value": 0
+    },
+    {
+      "areaCode": "06202",
+      "value": 16.667
+    },
+    {
+      "areaCode": "06203",
+      "value": 40
+    },
+    {
+      "areaCode": "06204",
+      "value": 20
+    },
+    {
+      "areaCode": "06205",
+      "value": 0
+    },
+    {
+      "areaCode": "06206",
+      "value": 0
+    },
+    {
+      "areaCode": "06207",
+      "value": 66.667
+    },
+    {
+      "areaCode": "06209",
+      "value": 0
+    },
+    {
+      "areaCode": "06210",
+      "value": 0
+    },
+    {
+      "areaCode": "06211",
+      "value": 0
+    },
+    {
+      "areaCode": "06213",
+      "value": 16.667
+    },
+    {
+      "areaCode": "06362",
+      "value": 83.333
+    },
+    {
+      "areaCode": "06363",
+      "value": 66.667
+    },
+    {
+      "areaCode": "06382",
+      "value": 0
+    },
+    {
+      "areaCode": "06402",
+      "value": 0
+    },
+    {
+      "areaCode": "06403",
+      "value": 0
+    },
+    {
+      "areaCode": "06428",
+      "value": 33.333
+    },
+    {
+      "areaCode": "06461",
+      "value": 66.667
+    },
+    {
+      "areaCode": "07201",
+      "value": 0
+    },
+    {
+      "areaCode": "07202",
+      "value": 18.182
+    },
+    {
+      "areaCode": "07203",
+      "value": 9.091
+    },
+    {
+      "areaCode": "07204",
+      "value": 8.333
+    },
+    {
+      "areaCode": "07205",
+      "value": 0
+    },
+    {
+      "areaCode": "07207",
+      "value": 0
+    },
+    {
+      "areaCode": "07208",
+      "value": 16.667
+    },
+    {
+      "areaCode": "07210",
+      "value": 0
+    },
+    {
+      "areaCode": "07211",
+      "value": 50
+    },
+    {
+      "areaCode": "07212",
+      "value": 50
+    },
+    {
+      "areaCode": "07213",
+      "value": 20
+    },
+    {
+      "areaCode": "07362",
+      "value": 80
+    },
+    {
+      "areaCode": "07368",
+      "value": 75
+    },
+    {
+      "areaCode": "07408",
+      "value": 80
+    },
+    {
+      "areaCode": "07421",
+      "value": 0
+    },
+    {
+      "areaCode": "07445",
+      "value": 75
+    },
+    {
+      "areaCode": "07447",
+      "value": 33.333
+    },
+    {
+      "areaCode": "07481",
+      "value": 0
+    },
+    {
+      "areaCode": "07482",
+      "value": 25
+    },
+    {
+      "areaCode": "08201",
+      "value": 0
+    },
+    {
+      "areaCode": "08202",
+      "value": 0
+    },
+    {
+      "areaCode": "08203",
+      "value": 0
+    },
+    {
+      "areaCode": "08207",
+      "value": 0
+    },
+    {
+      "areaCode": "08208",
+      "value": 0
+    },
+    {
+      "areaCode": "08210",
+      "value": 0
+    },
+    {
+      "areaCode": "08211",
+      "value": 0
+    },
+    {
+      "areaCode": "08212",
+      "value": 0
+    },
+    {
+      "areaCode": "08215",
+      "value": 33.333
+    },
+    {
+      "areaCode": "08216",
+      "value": 0
+    },
+    {
+      "areaCode": "08217",
+      "value": 0
+    },
+    {
+      "areaCode": "08220",
+      "value": 0
+    },
+    {
+      "areaCode": "08221",
+      "value": 0
+    },
+    {
+      "areaCode": "08222",
+      "value": 0
+    },
+    {
+      "areaCode": "08224",
+      "value": 0
+    },
+    {
+      "areaCode": "08225",
+      "value": 66.667
+    },
+    {
+      "areaCode": "08226",
+      "value": 0
+    },
+    {
+      "areaCode": "08227",
+      "value": 0
+    },
+    {
+      "areaCode": "08231",
+      "value": 33.333
+    },
+    {
+      "areaCode": "08234",
+      "value": 0
+    },
+    {
+      "areaCode": "08364",
+      "value": 100
+    },
+    {
+      "areaCode": "09201",
+      "value": 0
+    },
+    {
+      "areaCode": "09202",
+      "value": 0
+    },
+    {
+      "areaCode": "09203",
+      "value": 0
+    },
+    {
+      "areaCode": "09204",
+      "value": 0
+    },
+    {
+      "areaCode": "09205",
+      "value": 0
+    },
+    {
+      "areaCode": "09206",
+      "value": 28.571
+    },
+    {
+      "areaCode": "09208",
+      "value": 0
+    },
+    {
+      "areaCode": "09209",
+      "value": 0
+    },
+    {
+      "areaCode": "09213",
+      "value": 0
+    },
+    {
+      "areaCode": "09215",
+      "value": 20
+    },
+    {
+      "areaCode": "09216",
+      "value": 0
+    },
+    {
+      "areaCode": "09344",
+      "value": 0
+    },
+    {
+      "areaCode": "09361",
+      "value": 0
+    },
+    {
+      "areaCode": "09386",
+      "value": 0
+    },
+    {
+      "areaCode": "10201",
+      "value": 0
+    },
+    {
+      "areaCode": "10202",
+      "value": 0
+    },
+    {
+      "areaCode": "10203",
+      "value": 20
+    },
+    {
+      "areaCode": "10204",
+      "value": 0
+    },
+    {
+      "areaCode": "10205",
+      "value": 0
+    },
+    {
+      "areaCode": "10207",
+      "value": 0
+    },
+    {
+      "areaCode": "10208",
+      "value": 12.5
+    },
+    {
+      "areaCode": "10210",
+      "value": 12.5
+    },
+    {
+      "areaCode": "10211",
+      "value": 16.667
+    },
+    {
+      "areaCode": "10212",
+      "value": 44.444
+    },
+    {
+      "areaCode": "10424",
+      "value": 33.333
+    },
+    {
+      "areaCode": "10425",
+      "value": 0
+    },
+    {
+      "areaCode": "10429",
+      "value": 75
+    },
+    {
+      "areaCode": "10449",
+      "value": 75
+    },
+    {
+      "areaCode": "10524",
+      "value": 0
+    },
+    {
+      "areaCode": "11100",
+      "value": 0
+    },
+    {
+      "areaCode": "11201",
+      "value": 0
+    },
+    {
+      "areaCode": "11202",
+      "value": 0
+    },
+    {
+      "areaCode": "11203",
+      "value": 0
+    },
+    {
+      "areaCode": "11206",
+      "value": 0
+    },
+    {
+      "areaCode": "11207",
+      "value": 18.182
+    },
+    {
+      "areaCode": "11208",
+      "value": 0
+    },
+    {
+      "areaCode": "11209",
+      "value": 0
+    },
+    {
+      "areaCode": "11210",
+      "value": 0
+    },
+    {
+      "areaCode": "11211",
+      "value": 0
+    },
+    {
+      "areaCode": "11214",
+      "value": 0
+    },
+    {
+      "areaCode": "11215",
+      "value": 0
+    },
+    {
+      "areaCode": "11216",
+      "value": 0
+    },
+    {
+      "areaCode": "11217",
+      "value": 0
+    },
+    {
+      "areaCode": "11218",
+      "value": 0
+    },
+    {
+      "areaCode": "11219",
+      "value": 0
+    },
+    {
+      "areaCode": "11221",
+      "value": 0
+    },
+    {
+      "areaCode": "11222",
+      "value": 0
+    },
+    {
+      "areaCode": "11224",
+      "value": 0
+    },
+    {
+      "areaCode": "11225",
+      "value": 0
+    },
+    {
+      "areaCode": "11227",
+      "value": 0
+    },
+    {
+      "areaCode": "11232",
+      "value": 0
+    },
+    {
+      "areaCode": "11235",
+      "value": 0
+    },
+    {
+      "areaCode": "11237",
+      "value": 0
+    },
+    {
+      "areaCode": "11239",
+      "value": 0
+    },
+    {
+      "areaCode": "11242",
+      "value": 0
+    },
+    {
+      "areaCode": "11301",
+      "value": 0
+    },
+    {
+      "areaCode": "11326",
+      "value": 0
+    },
+    {
+      "areaCode": "11343",
+      "value": 66.667
+    },
+    {
+      "areaCode": "11363",
+      "value": 25
+    },
+    {
+      "areaCode": "11408",
+      "value": 12.5
+    },
+    {
+      "areaCode": "11442",
+      "value": 0
+    },
+    {
+      "areaCode": "12100",
+      "value": 0
+    },
+    {
+      "areaCode": "12202",
+      "value": 85.714
+    },
+    {
+      "areaCode": "12203",
+      "value": 0
+    },
+    {
+      "areaCode": "12204",
+      "value": 0
+    },
+    {
+      "areaCode": "12205",
+      "value": 0
+    },
+    {
+      "areaCode": "12206",
+      "value": 0
+    },
+    {
+      "areaCode": "12207",
+      "value": 0
+    },
+    {
+      "areaCode": "12208",
+      "value": 0
+    },
+    {
+      "areaCode": "12210",
+      "value": 0
+    },
+    {
+      "areaCode": "12211",
+      "value": 0
+    },
+    {
+      "areaCode": "12212",
+      "value": 0
+    },
+    {
+      "areaCode": "12213",
+      "value": 0
+    },
+    {
+      "areaCode": "12215",
+      "value": 0
+    },
+    {
+      "areaCode": "12216",
+      "value": 0
+    },
+    {
+      "areaCode": "12217",
+      "value": 0
+    },
+    {
+      "areaCode": "12218",
+      "value": 75
+    },
+    {
+      "areaCode": "12219",
+      "value": 35
+    },
+    {
+      "areaCode": "12220",
+      "value": 0
+    },
+    {
+      "areaCode": "12221",
+      "value": 0
+    },
+    {
+      "areaCode": "12222",
+      "value": 0
+    },
+    {
+      "areaCode": "12223",
+      "value": 0
+    },
+    {
+      "areaCode": "12224",
+      "value": 0
+    },
+    {
+      "areaCode": "12225",
+      "value": 25
+    },
+    {
+      "areaCode": "12226",
+      "value": 50
+    },
+    {
+      "areaCode": "12227",
+      "value": 0
+    },
+    {
+      "areaCode": "12229",
+      "value": 0
+    },
+    {
+      "areaCode": "12231",
+      "value": 0
+    },
+    {
+      "areaCode": "12234",
+      "value": 16.667
+    },
+    {
+      "areaCode": "12236",
+      "value": 33.333
+    },
+    {
+      "areaCode": "12237",
+      "value": 0
+    },
+    {
+      "areaCode": "12238",
+      "value": 10
+    },
+    {
+      "areaCode": "12322",
+      "value": 0
+    },
+    {
+      "areaCode": "12441",
+      "value": 37.5
+    },
+    {
+      "areaCode": "13101",
+      "value": 0
+    },
+    {
+      "areaCode": "13102",
+      "value": 0
+    },
+    {
+      "areaCode": "13103",
+      "value": 0
+    },
+    {
+      "areaCode": "13104",
+      "value": 0
+    },
+    {
+      "areaCode": "13105",
+      "value": 0
+    },
+    {
+      "areaCode": "13106",
+      "value": 0
+    },
+    {
+      "areaCode": "13107",
+      "value": 0
+    },
+    {
+      "areaCode": "13108",
+      "value": 0
+    },
+    {
+      "areaCode": "13109",
+      "value": 0
+    },
+    {
+      "areaCode": "13110",
+      "value": 0
+    },
+    {
+      "areaCode": "13111",
+      "value": 0
+    },
+    {
+      "areaCode": "13112",
+      "value": 0
+    },
+    {
+      "areaCode": "13113",
+      "value": 0
+    },
+    {
+      "areaCode": "13114",
+      "value": 0
+    },
+    {
+      "areaCode": "13115",
+      "value": 0
+    },
+    {
+      "areaCode": "13116",
+      "value": 0
+    },
+    {
+      "areaCode": "13117",
+      "value": 0
+    },
+    {
+      "areaCode": "13118",
+      "value": 0
+    },
+    {
+      "areaCode": "13119",
+      "value": 0
+    },
+    {
+      "areaCode": "13120",
+      "value": 0
+    },
+    {
+      "areaCode": "13121",
+      "value": 0
+    },
+    {
+      "areaCode": "13122",
+      "value": 0
+    },
+    {
+      "areaCode": "13123",
+      "value": 0
+    },
+    {
+      "areaCode": "13201",
+      "value": 4.545
+    },
+    {
+      "areaCode": "13202",
+      "value": 0
+    },
+    {
+      "areaCode": "13204",
+      "value": 0
+    },
+    {
+      "areaCode": "13205",
+      "value": 10
+    },
+    {
+      "areaCode": "13206",
+      "value": 0
+    },
+    {
+      "areaCode": "13207",
+      "value": 0
+    },
+    {
+      "areaCode": "13208",
+      "value": 0
+    },
+    {
+      "areaCode": "13209",
+      "value": 0
+    },
+    {
+      "areaCode": "13210",
+      "value": 0
+    },
+    {
+      "areaCode": "13211",
+      "value": 0
+    },
+    {
+      "areaCode": "13212",
+      "value": 0
+    },
+    {
+      "areaCode": "13213",
+      "value": 0
+    },
+    {
+      "areaCode": "13214",
+      "value": 0
+    },
+    {
+      "areaCode": "13215",
+      "value": 0
+    },
+    {
+      "areaCode": "13218",
+      "value": 0
+    },
+    {
+      "areaCode": "13220",
+      "value": 0
+    },
+    {
+      "areaCode": "13224",
+      "value": 0
+    },
+    {
+      "areaCode": "13225",
+      "value": 0
+    },
+    {
+      "areaCode": "13228",
+      "value": 0
+    },
+    {
+      "areaCode": "13229",
+      "value": 0
+    },
+    {
+      "areaCode": "13308",
+      "value": 20
+    },
+    {
+      "areaCode": "14100",
+      "value": 0
+    },
+    {
+      "areaCode": "14130",
+      "value": 0
+    },
+    {
+      "areaCode": "14150",
+      "value": 0
+    },
+    {
+      "areaCode": "14201",
+      "value": 0
+    },
+    {
+      "areaCode": "14204",
+      "value": 0
+    },
+    {
+      "areaCode": "14205",
+      "value": 0
+    },
+    {
+      "areaCode": "14206",
+      "value": 0
+    },
+    {
+      "areaCode": "14207",
+      "value": 0
+    },
+    {
+      "areaCode": "14208",
+      "value": 0
+    },
+    {
+      "areaCode": "14211",
+      "value": 0
+    },
+    {
+      "areaCode": "14213",
+      "value": 0
+    },
+    {
+      "areaCode": "14215",
+      "value": 0
+    },
+    {
+      "areaCode": "14216",
+      "value": 0
+    },
+    {
+      "areaCode": "14217",
+      "value": 0
+    },
+    {
+      "areaCode": "14321",
+      "value": 0
+    },
+    {
+      "areaCode": "14364",
+      "value": 66.667
+    },
+    {
+      "areaCode": "14382",
+      "value": 8.333
+    },
+    {
+      "areaCode": "15100",
+      "value": 0
+    },
+    {
+      "areaCode": "15202",
+      "value": 0
+    },
+    {
+      "areaCode": "15204",
+      "value": 0
+    },
+    {
+      "areaCode": "15205",
+      "value": 21.429
+    },
+    {
+      "areaCode": "15206",
+      "value": 0
+    },
+    {
+      "areaCode": "15208",
+      "value": 0
+    },
+    {
+      "areaCode": "15210",
+      "value": 25
+    },
+    {
+      "areaCode": "15212",
+      "value": 60
+    },
+    {
+      "areaCode": "15213",
+      "value": 0
+    },
+    {
+      "areaCode": "15216",
+      "value": 45.455
+    },
+    {
+      "areaCode": "15217",
+      "value": 50
+    },
+    {
+      "areaCode": "15218",
+      "value": 25
+    },
+    {
+      "areaCode": "15222",
+      "value": 5.263
+    },
+    {
+      "areaCode": "15223",
+      "value": 0
+    },
+    {
+      "areaCode": "15225",
+      "value": 44.444
+    },
+    {
+      "areaCode": "15226",
+      "value": 0
+    },
+    {
+      "areaCode": "15385",
+      "value": 100
+    },
+    {
+      "areaCode": "15461",
+      "value": 0
+    },
+    {
+      "areaCode": "15482",
+      "value": 50
+    },
+    {
+      "areaCode": "16201",
+      "value": 2.703
+    },
+    {
+      "areaCode": "16202",
+      "value": 0
+    },
+    {
+      "areaCode": "16204",
+      "value": 0
+    },
+    {
+      "areaCode": "16206",
+      "value": 0
+    },
+    {
+      "areaCode": "16207",
+      "value": 10
+    },
+    {
+      "areaCode": "16208",
+      "value": 0
+    },
+    {
+      "areaCode": "16210",
+      "value": 0
+    },
+    {
+      "areaCode": "16211",
+      "value": 0
+    },
+    {
+      "areaCode": "16322",
+      "value": 0
+    },
+    {
+      "areaCode": "16323",
+      "value": 9.091
+    },
+    {
+      "areaCode": "17201",
+      "value": 0
+    },
+    {
+      "areaCode": "17202",
+      "value": 42.857
+    },
+    {
+      "areaCode": "17203",
+      "value": 0
+    },
+    {
+      "areaCode": "17206",
+      "value": 0
+    },
+    {
+      "areaCode": "17207",
+      "value": 33.333
+    },
+    {
+      "areaCode": "17209",
+      "value": 0
+    },
+    {
+      "areaCode": "17210",
+      "value": 0
+    },
+    {
+      "areaCode": "17212",
+      "value": 0
+    },
+    {
+      "areaCode": "17361",
+      "value": 0
+    },
+    {
+      "areaCode": "17386",
+      "value": 33.333
+    },
+    {
+      "areaCode": "17407",
+      "value": 25
+    },
+    {
+      "areaCode": "18201",
+      "value": 0
+    },
+    {
+      "areaCode": "18202",
+      "value": 25
+    },
+    {
+      "areaCode": "18204",
+      "value": 0
+    },
+    {
+      "areaCode": "18205",
+      "value": 28.571
+    },
+    {
+      "areaCode": "18206",
+      "value": 0
+    },
+    {
+      "areaCode": "18207",
+      "value": 0
+    },
+    {
+      "areaCode": "18208",
+      "value": 0
+    },
+    {
+      "areaCode": "18209",
+      "value": 0
+    },
+    {
+      "areaCode": "18210",
+      "value": 0
+    },
+    {
+      "areaCode": "18322",
+      "value": 0
+    },
+    {
+      "areaCode": "18404",
+      "value": 0
+    },
+    {
+      "areaCode": "18481",
+      "value": 0
+    },
+    {
+      "areaCode": "18501",
+      "value": 14.286
+    },
+    {
+      "areaCode": "19201",
+      "value": 0
+    },
+    {
+      "areaCode": "19202",
+      "value": 0
+    },
+    {
+      "areaCode": "19204",
+      "value": 0
+    },
+    {
+      "areaCode": "19206",
+      "value": 85.714
+    },
+    {
+      "areaCode": "19207",
+      "value": 0
+    },
+    {
+      "areaCode": "19209",
+      "value": 0
+    },
+    {
+      "areaCode": "19213",
+      "value": 0
+    },
+    {
+      "areaCode": "19346",
+      "value": 0
+    },
+    {
+      "areaCode": "19365",
+      "value": 100
+    },
+    {
+      "areaCode": "19366",
+      "value": 100
+    },
+    {
+      "areaCode": "20201",
+      "value": 0
+    },
+    {
+      "areaCode": "20202",
+      "value": 0
+    },
+    {
+      "areaCode": "20203",
+      "value": 0
+    },
+    {
+      "areaCode": "20205",
+      "value": 0
+    },
+    {
+      "areaCode": "20207",
+      "value": 0
+    },
+    {
+      "areaCode": "20208",
+      "value": 0
+    },
+    {
+      "areaCode": "20209",
+      "value": 0
+    },
+    {
+      "areaCode": "20210",
+      "value": 0
+    },
+    {
+      "areaCode": "20211",
+      "value": 0
+    },
+    {
+      "areaCode": "20212",
+      "value": 0
+    },
+    {
+      "areaCode": "20213",
+      "value": 37.5
+    },
+    {
+      "areaCode": "20215",
+      "value": 0
+    },
+    {
+      "areaCode": "20217",
+      "value": 0
+    },
+    {
+      "areaCode": "20218",
+      "value": 0
+    },
+    {
+      "areaCode": "20220",
+      "value": 0
+    },
+    {
+      "areaCode": "20303",
+      "value": 0
+    },
+    {
+      "areaCode": "20305",
+      "value": 0
+    },
+    {
+      "areaCode": "20309",
+      "value": 0
+    },
+    {
+      "areaCode": "20321",
+      "value": 0
+    },
+    {
+      "areaCode": "20362",
+      "value": 0
+    },
+    {
+      "areaCode": "20382",
+      "value": 16.667
+    },
+    {
+      "areaCode": "20383",
+      "value": 0
+    },
+    {
+      "areaCode": "20384",
+      "value": 0
+    },
+    {
+      "areaCode": "20403",
+      "value": 0
+    },
+    {
+      "areaCode": "20430",
+      "value": 33.333
+    },
+    {
+      "areaCode": "20432",
+      "value": 33.333
+    },
+    {
+      "areaCode": "20452",
+      "value": 100
+    },
+    {
+      "areaCode": "20482",
+      "value": 0
+    },
+    {
+      "areaCode": "20485",
+      "value": 0
+    },
+    {
+      "areaCode": "20561",
+      "value": 66.667
+    },
+    {
+      "areaCode": "20602",
+      "value": 100
+    },
+    {
+      "areaCode": "21201",
+      "value": 0
+    },
+    {
+      "areaCode": "21202",
+      "value": 10
+    },
+    {
+      "areaCode": "21203",
+      "value": 0
+    },
+    {
+      "areaCode": "21204",
+      "value": 0
+    },
+    {
+      "areaCode": "21205",
+      "value": 0
+    },
+    {
+      "areaCode": "21206",
+      "value": 0
+    },
+    {
+      "areaCode": "21207",
+      "value": 40
+    },
+    {
+      "areaCode": "21209",
+      "value": 0
+    },
+    {
+      "areaCode": "21210",
+      "value": 0
+    },
+    {
+      "areaCode": "21211",
+      "value": 0
+    },
+    {
+      "areaCode": "21213",
+      "value": 0
+    },
+    {
+      "areaCode": "21214",
+      "value": 0
+    },
+    {
+      "areaCode": "21216",
+      "value": 0
+    },
+    {
+      "areaCode": "21217",
+      "value": 0
+    },
+    {
+      "areaCode": "21218",
+      "value": 25
+    },
+    {
+      "areaCode": "21219",
+      "value": 10.526
+    },
+    {
+      "areaCode": "21220",
+      "value": 50
+    },
+    {
+      "areaCode": "21221",
+      "value": 0
+    },
+    {
+      "areaCode": "21341",
+      "value": 0
+    },
+    {
+      "areaCode": "21381",
+      "value": 0
+    },
+    {
+      "areaCode": "21401",
+      "value": 66.667
+    },
+    {
+      "areaCode": "21404",
+      "value": 0
+    },
+    {
+      "areaCode": "21521",
+      "value": 0
+    },
+    {
+      "areaCode": "22100",
+      "value": 0
+    },
+    {
+      "areaCode": "22130",
+      "value": 16.327
+    },
+    {
+      "areaCode": "22203",
+      "value": 0
+    },
+    {
+      "areaCode": "22205",
+      "value": 0
+    },
+    {
+      "areaCode": "22206",
+      "value": 0
+    },
+    {
+      "areaCode": "22207",
+      "value": 0
+    },
+    {
+      "areaCode": "22208",
+      "value": 0
+    },
+    {
+      "areaCode": "22209",
+      "value": 0
+    },
+    {
+      "areaCode": "22210",
+      "value": 0
+    },
+    {
+      "areaCode": "22211",
+      "value": 0
+    },
+    {
+      "areaCode": "22213",
+      "value": 0
+    },
+    {
+      "areaCode": "22215",
+      "value": 0
+    },
+    {
+      "areaCode": "22219",
+      "value": 33.333
+    },
+    {
+      "areaCode": "22221",
+      "value": 0
+    },
+    {
+      "areaCode": "22225",
+      "value": 0
+    },
+    {
+      "areaCode": "22301",
+      "value": 60
+    },
+    {
+      "areaCode": "22429",
+      "value": 100
+    },
+    {
+      "areaCode": "22461",
+      "value": 0
+    },
+    {
+      "areaCode": "23100",
+      "value": 0
+    },
+    {
+      "areaCode": "23201",
+      "value": 0
+    },
+    {
+      "areaCode": "23202",
+      "value": 0
+    },
+    {
+      "areaCode": "23203",
+      "value": 0
+    },
+    {
+      "areaCode": "23204",
+      "value": 0
+    },
+    {
+      "areaCode": "23205",
+      "value": 0
+    },
+    {
+      "areaCode": "23206",
+      "value": 0
+    },
+    {
+      "areaCode": "23207",
+      "value": 0
+    },
+    {
+      "areaCode": "23209",
+      "value": 0
+    },
+    {
+      "areaCode": "23210",
+      "value": 0
+    },
+    {
+      "areaCode": "23211",
+      "value": 0
+    },
+    {
+      "areaCode": "23212",
+      "value": 0
+    },
+    {
+      "areaCode": "23213",
+      "value": 0
+    },
+    {
+      "areaCode": "23214",
+      "value": 0
+    },
+    {
+      "areaCode": "23215",
+      "value": 0
+    },
+    {
+      "areaCode": "23216",
+      "value": 0
+    },
+    {
+      "areaCode": "23219",
+      "value": 0
+    },
+    {
+      "areaCode": "23220",
+      "value": 0
+    },
+    {
+      "areaCode": "23221",
+      "value": 30.769
+    },
+    {
+      "areaCode": "23222",
+      "value": 0
+    },
+    {
+      "areaCode": "23224",
+      "value": 0
+    },
+    {
+      "areaCode": "23225",
+      "value": 0
+    },
+    {
+      "areaCode": "23226",
+      "value": 0
+    },
+    {
+      "areaCode": "23227",
+      "value": 0
+    },
+    {
+      "areaCode": "23228",
+      "value": 0
+    },
+    {
+      "areaCode": "23230",
+      "value": 0
+    },
+    {
+      "areaCode": "23231",
+      "value": 0
+    },
+    {
+      "areaCode": "23232",
+      "value": 0
+    },
+    {
+      "areaCode": "23233",
+      "value": 0
+    },
+    {
+      "areaCode": "23235",
+      "value": 0
+    },
+    {
+      "areaCode": "23237",
+      "value": 0
+    },
+    {
+      "areaCode": "23238",
+      "value": 0
+    },
+    {
+      "areaCode": "23362",
+      "value": 0
+    },
+    {
+      "areaCode": "23425",
+      "value": 0
+    },
+    {
+      "areaCode": "23441",
+      "value": 0
+    },
+    {
+      "areaCode": "23442",
+      "value": 0
+    },
+    {
+      "areaCode": "23446",
+      "value": 0
+    },
+    {
+      "areaCode": "23447",
+      "value": 0
+    },
+    {
+      "areaCode": "23501",
+      "value": 0
+    },
+    {
+      "areaCode": "24201",
+      "value": 10
+    },
+    {
+      "areaCode": "24202",
+      "value": 0
+    },
+    {
+      "areaCode": "24203",
+      "value": 0
+    },
+    {
+      "areaCode": "24204",
+      "value": 0
+    },
+    {
+      "areaCode": "24205",
+      "value": 0
+    },
+    {
+      "areaCode": "24207",
+      "value": 0
+    },
+    {
+      "areaCode": "24208",
+      "value": 0
+    },
+    {
+      "areaCode": "24209",
+      "value": 100
+    },
+    {
+      "areaCode": "24210",
+      "value": 0
+    },
+    {
+      "areaCode": "24211",
+      "value": 75
+    },
+    {
+      "areaCode": "24212",
+      "value": 50
+    },
+    {
+      "areaCode": "24214",
+      "value": 0
+    },
+    {
+      "areaCode": "24215",
+      "value": 12.5
+    },
+    {
+      "areaCode": "24216",
+      "value": 4.762
+    },
+    {
+      "areaCode": "24341",
+      "value": 0
+    },
+    {
+      "areaCode": "24441",
+      "value": 0
+    },
+    {
+      "areaCode": "24443",
+      "value": 25
+    },
+    {
+      "areaCode": "24471",
+      "value": 100
+    },
+    {
+      "areaCode": "24543",
+      "value": 75
+    },
+    {
+      "areaCode": "24561",
+      "value": 0
+    },
+    {
+      "areaCode": "25201",
+      "value": 0
+    },
+    {
+      "areaCode": "25202",
+      "value": 0
+    },
+    {
+      "areaCode": "25203",
+      "value": 0
+    },
+    {
+      "areaCode": "25204",
+      "value": 0
+    },
+    {
+      "areaCode": "25209",
+      "value": 0
+    },
+    {
+      "areaCode": "25211",
+      "value": 0
+    },
+    {
+      "areaCode": "25212",
+      "value": 0
+    },
+    {
+      "areaCode": "25213",
+      "value": 0
+    },
+    {
+      "areaCode": "25214",
+      "value": 0
+    },
+    {
+      "areaCode": "26100",
+      "value": 0
+    },
+    {
+      "areaCode": "26201",
+      "value": 8.333
+    },
+    {
+      "areaCode": "26202",
+      "value": 50
+    },
+    {
+      "areaCode": "26203",
+      "value": 0
+    },
+    {
+      "areaCode": "26204",
+      "value": 0
+    },
+    {
+      "areaCode": "26205",
+      "value": 22.222
+    },
+    {
+      "areaCode": "26206",
+      "value": 0
+    },
+    {
+      "areaCode": "26207",
+      "value": 0
+    },
+    {
+      "areaCode": "26208",
+      "value": 0
+    },
+    {
+      "areaCode": "26209",
+      "value": 0
+    },
+    {
+      "areaCode": "26210",
+      "value": 0
+    },
+    {
+      "areaCode": "26211",
+      "value": 0
+    },
+    {
+      "areaCode": "26212",
+      "value": 14.286
+    },
+    {
+      "areaCode": "26213",
+      "value": 0
+    },
+    {
+      "areaCode": "26214",
+      "value": 0
+    },
+    {
+      "areaCode": "26366",
+      "value": 0
+    },
+    {
+      "areaCode": "26407",
+      "value": 100
+    },
+    {
+      "areaCode": "27100",
+      "value": 0
+    },
+    {
+      "areaCode": "27140",
+      "value": 0
+    },
+    {
+      "areaCode": "27202",
+      "value": 0
+    },
+    {
+      "areaCode": "27203",
+      "value": 0
+    },
+    {
+      "areaCode": "27205",
+      "value": 0
+    },
+    {
+      "areaCode": "27206",
+      "value": 0
+    },
+    {
+      "areaCode": "27207",
+      "value": 0
+    },
+    {
+      "areaCode": "27208",
+      "value": 0
+    },
+    {
+      "areaCode": "27209",
+      "value": 0
+    },
+    {
+      "areaCode": "27210",
+      "value": 0
+    },
+    {
+      "areaCode": "27211",
+      "value": 0
+    },
+    {
+      "areaCode": "27212",
+      "value": 0
+    },
+    {
+      "areaCode": "27213",
+      "value": 0
+    },
+    {
+      "areaCode": "27214",
+      "value": 0
+    },
+    {
+      "areaCode": "27215",
+      "value": 0
+    },
+    {
+      "areaCode": "27216",
+      "value": 28.571
+    },
+    {
+      "areaCode": "27217",
+      "value": 0
+    },
+    {
+      "areaCode": "27218",
+      "value": 0
+    },
+    {
+      "areaCode": "27219",
+      "value": 0
+    },
+    {
+      "areaCode": "27220",
+      "value": 0
+    },
+    {
+      "areaCode": "27221",
+      "value": 11.111
+    },
+    {
+      "areaCode": "27222",
+      "value": 0
+    },
+    {
+      "areaCode": "27223",
+      "value": 0
+    },
+    {
+      "areaCode": "27224",
+      "value": 0
+    },
+    {
+      "areaCode": "27225",
+      "value": 0
+    },
+    {
+      "areaCode": "27226",
+      "value": 0
+    },
+    {
+      "areaCode": "27227",
+      "value": 0
+    },
+    {
+      "areaCode": "27228",
+      "value": 0
+    },
+    {
+      "areaCode": "27230",
+      "value": 0
+    },
+    {
+      "areaCode": "27231",
+      "value": 0
+    },
+    {
+      "areaCode": "27232",
+      "value": 20
+    },
+    {
+      "areaCode": "27321",
+      "value": 100
+    },
+    {
+      "areaCode": "27366",
+      "value": 60
+    },
+    {
+      "areaCode": "28100",
+      "value": 0.82
+    },
+    {
+      "areaCode": "28201",
+      "value": 0
+    },
+    {
+      "areaCode": "28202",
+      "value": 0
+    },
+    {
+      "areaCode": "28203",
+      "value": 0
+    },
+    {
+      "areaCode": "28204",
+      "value": 0
+    },
+    {
+      "areaCode": "28206",
+      "value": 0
+    },
+    {
+      "areaCode": "28207",
+      "value": 0
+    },
+    {
+      "areaCode": "28209",
+      "value": 0
+    },
+    {
+      "areaCode": "28210",
+      "value": 0
+    },
+    {
+      "areaCode": "28212",
+      "value": 20
+    },
+    {
+      "areaCode": "28213",
+      "value": 0
+    },
+    {
+      "areaCode": "28214",
+      "value": 0
+    },
+    {
+      "areaCode": "28215",
+      "value": 0
+    },
+    {
+      "areaCode": "28216",
+      "value": 0
+    },
+    {
+      "areaCode": "28217",
+      "value": 0
+    },
+    {
+      "areaCode": "28218",
+      "value": 0
+    },
+    {
+      "areaCode": "28219",
+      "value": 10
+    },
+    {
+      "areaCode": "28220",
+      "value": 0
+    },
+    {
+      "areaCode": "28221",
+      "value": 0
+    },
+    {
+      "areaCode": "28223",
+      "value": 0
+    },
+    {
+      "areaCode": "28225",
+      "value": 0
+    },
+    {
+      "areaCode": "28228",
+      "value": 0
+    },
+    {
+      "areaCode": "28229",
+      "value": 0
+    },
+    {
+      "areaCode": "28446",
+      "value": 33.333
+    },
+    {
+      "areaCode": "28481",
+      "value": 66.667
+    },
+    {
+      "areaCode": "28501",
+      "value": 50
+    },
+    {
+      "areaCode": "28585",
+      "value": 100
+    },
+    {
+      "areaCode": "28586",
+      "value": 66.667
+    },
+    {
+      "areaCode": "29201",
+      "value": 0
+    },
+    {
+      "areaCode": "29202",
+      "value": 0
+    },
+    {
+      "areaCode": "29203",
+      "value": 0
+    },
+    {
+      "areaCode": "29204",
+      "value": 0
+    },
+    {
+      "areaCode": "29205",
+      "value": 0
+    },
+    {
+      "areaCode": "29206",
+      "value": 16.667
+    },
+    {
+      "areaCode": "29207",
+      "value": 66.667
+    },
+    {
+      "areaCode": "29208",
+      "value": 100
+    },
+    {
+      "areaCode": "29209",
+      "value": 0
+    },
+    {
+      "areaCode": "29210",
+      "value": 0
+    },
+    {
+      "areaCode": "29211",
+      "value": 0
+    },
+    {
+      "areaCode": "29212",
+      "value": 66.667
+    },
+    {
+      "areaCode": "29342",
+      "value": 0
+    },
+    {
+      "areaCode": "29343",
+      "value": 0
+    },
+    {
+      "areaCode": "29363",
+      "value": 0
+    },
+    {
+      "areaCode": "29425",
+      "value": 0
+    },
+    {
+      "areaCode": "29427",
+      "value": 0
+    },
+    {
+      "areaCode": "29441",
+      "value": 100
+    },
+    {
+      "areaCode": "29442",
+      "value": 66.667
+    },
+    {
+      "areaCode": "30201",
+      "value": 3.226
+    },
+    {
+      "areaCode": "30202",
+      "value": 20
+    },
+    {
+      "areaCode": "30203",
+      "value": 0
+    },
+    {
+      "areaCode": "30204",
+      "value": 0
+    },
+    {
+      "areaCode": "30205",
+      "value": 0
+    },
+    {
+      "areaCode": "30206",
+      "value": 0
+    },
+    {
+      "areaCode": "30207",
+      "value": 0
+    },
+    {
+      "areaCode": "30208",
+      "value": 0
+    },
+    {
+      "areaCode": "30341",
+      "value": 20
+    },
+    {
+      "areaCode": "30343",
+      "value": 100
+    },
+    {
+      "areaCode": "30390",
+      "value": 0
+    },
+    {
+      "areaCode": "30401",
+      "value": 0
+    },
+    {
+      "areaCode": "30421",
+      "value": 57.143
+    },
+    {
+      "areaCode": "30428",
+      "value": 85.714
+    },
+    {
+      "areaCode": "31201",
+      "value": 0
+    },
+    {
+      "areaCode": "31202",
+      "value": 0
+    },
+    {
+      "areaCode": "31204",
+      "value": 0
+    },
+    {
+      "areaCode": "31302",
+      "value": 0
+    },
+    {
+      "areaCode": "31328",
+      "value": 80
+    },
+    {
+      "areaCode": "31329",
+      "value": 10
+    },
+    {
+      "areaCode": "31371",
+      "value": 0
+    },
+    {
+      "areaCode": "31386",
+      "value": 0
+    },
+    {
+      "areaCode": "32201",
+      "value": 6.25
+    },
+    {
+      "areaCode": "32202",
+      "value": 28.571
+    },
+    {
+      "areaCode": "32203",
+      "value": 0
+    },
+    {
+      "areaCode": "32204",
+      "value": 14.286
+    },
+    {
+      "areaCode": "32205",
+      "value": 33.333
+    },
+    {
+      "areaCode": "32207",
+      "value": 16.667
+    },
+    {
+      "areaCode": "32209",
+      "value": 16.667
+    },
+    {
+      "areaCode": "32343",
+      "value": 100
+    },
+    {
+      "areaCode": "32501",
+      "value": 33.333
+    },
+    {
+      "areaCode": "33100",
+      "value": 2.083
+    },
+    {
+      "areaCode": "33202",
+      "value": 0
+    },
+    {
+      "areaCode": "33203",
+      "value": 0
+    },
+    {
+      "areaCode": "33204",
+      "value": 0
+    },
+    {
+      "areaCode": "33207",
+      "value": 0
+    },
+    {
+      "areaCode": "33208",
+      "value": 0
+    },
+    {
+      "areaCode": "33209",
+      "value": 50
+    },
+    {
+      "areaCode": "33210",
+      "value": 80
+    },
+    {
+      "areaCode": "33211",
+      "value": 33.333
+    },
+    {
+      "areaCode": "33212",
+      "value": 0
+    },
+    {
+      "areaCode": "33214",
+      "value": 16.667
+    },
+    {
+      "areaCode": "33215",
+      "value": 0
+    },
+    {
+      "areaCode": "33461",
+      "value": 0
+    },
+    {
+      "areaCode": "33663",
+      "value": 0
+    },
+    {
+      "areaCode": "34100",
+      "value": 0
+    },
+    {
+      "areaCode": "34202",
+      "value": 7.692
+    },
+    {
+      "areaCode": "34203",
+      "value": 60
+    },
+    {
+      "areaCode": "34204",
+      "value": 20
+    },
+    {
+      "areaCode": "34205",
+      "value": 0
+    },
+    {
+      "areaCode": "34207",
+      "value": 0
+    },
+    {
+      "areaCode": "34208",
+      "value": 42.857
+    },
+    {
+      "areaCode": "34209",
+      "value": 7.692
+    },
+    {
+      "areaCode": "34210",
+      "value": 25
+    },
+    {
+      "areaCode": "34212",
+      "value": 0
+    },
+    {
+      "areaCode": "34213",
+      "value": 0
+    },
+    {
+      "areaCode": "34214",
+      "value": 33.333
+    },
+    {
+      "areaCode": "35201",
+      "value": 35
+    },
+    {
+      "areaCode": "35202",
+      "value": 6.667
+    },
+    {
+      "areaCode": "35203",
+      "value": 13.043
+    },
+    {
+      "areaCode": "35204",
+      "value": 62.5
+    },
+    {
+      "areaCode": "35206",
+      "value": 0
+    },
+    {
+      "areaCode": "35207",
+      "value": 0
+    },
+    {
+      "areaCode": "35208",
+      "value": 30
+    },
+    {
+      "areaCode": "35210",
+      "value": 0
+    },
+    {
+      "areaCode": "35211",
+      "value": 55.556
+    },
+    {
+      "areaCode": "35212",
+      "value": 0
+    },
+    {
+      "areaCode": "35213",
+      "value": 83.333
+    },
+    {
+      "areaCode": "35215",
+      "value": 0
+    },
+    {
+      "areaCode": "35216",
+      "value": 0
+    },
+    {
+      "areaCode": "35502",
+      "value": 66.667
+    },
+    {
+      "areaCode": "36201",
+      "value": 0
+    },
+    {
+      "areaCode": "36202",
+      "value": 0
+    },
+    {
+      "areaCode": "36203",
+      "value": 0
+    },
+    {
+      "areaCode": "36204",
+      "value": 22.222
+    },
+    {
+      "areaCode": "36205",
+      "value": 11.111
+    },
+    {
+      "areaCode": "36208",
+      "value": 100
+    },
+    {
+      "areaCode": "36387",
+      "value": 80
+    },
+    {
+      "areaCode": "36388",
+      "value": 75
+    },
+    {
+      "areaCode": "36489",
+      "value": 33.333
+    },
+    {
+      "areaCode": "37201",
+      "value": 0
+    },
+    {
+      "areaCode": "37202",
+      "value": 0
+    },
+    {
+      "areaCode": "37203",
+      "value": 0
+    },
+    {
+      "areaCode": "37205",
+      "value": 0
+    },
+    {
+      "areaCode": "37206",
+      "value": 0
+    },
+    {
+      "areaCode": "37207",
+      "value": 80
+    },
+    {
+      "areaCode": "37208",
+      "value": 0
+    },
+    {
+      "areaCode": "37341",
+      "value": 0
+    },
+    {
+      "areaCode": "37387",
+      "value": 0
+    },
+    {
+      "areaCode": "37403",
+      "value": 33.333
+    },
+    {
+      "areaCode": "37406",
+      "value": 0
+    },
+    {
+      "areaCode": "38201",
+      "value": 0
+    },
+    {
+      "areaCode": "38202",
+      "value": 25
+    },
+    {
+      "areaCode": "38203",
+      "value": 33.333
+    },
+    {
+      "areaCode": "38204",
+      "value": 66.667
+    },
+    {
+      "areaCode": "38205",
+      "value": 0
+    },
+    {
+      "areaCode": "38206",
+      "value": 0
+    },
+    {
+      "areaCode": "38207",
+      "value": 27.273
+    },
+    {
+      "areaCode": "38210",
+      "value": 18.182
+    },
+    {
+      "areaCode": "38213",
+      "value": 0
+    },
+    {
+      "areaCode": "38214",
+      "value": 0
+    },
+    {
+      "areaCode": "38215",
+      "value": 0
+    },
+    {
+      "areaCode": "38401",
+      "value": 0
+    },
+    {
+      "areaCode": "38484",
+      "value": 33.333
+    },
+    {
+      "areaCode": "38488",
+      "value": 33.333
+    },
+    {
+      "areaCode": "39201",
+      "value": 0
+    },
+    {
+      "areaCode": "39203",
+      "value": 57.143
+    },
+    {
+      "areaCode": "39204",
+      "value": 0
+    },
+    {
+      "areaCode": "39206",
+      "value": 50
+    },
+    {
+      "areaCode": "39208",
+      "value": 75
+    },
+    {
+      "areaCode": "39210",
+      "value": 0
+    },
+    {
+      "areaCode": "39211",
+      "value": 0
+    },
+    {
+      "areaCode": "39344",
+      "value": 100
+    },
+    {
+      "areaCode": "39386",
+      "value": 0
+    },
+    {
+      "areaCode": "39402",
+      "value": 0
+    },
+    {
+      "areaCode": "39410",
+      "value": 33.333
+    },
+    {
+      "areaCode": "39412",
+      "value": 71.429
+    },
+    {
+      "areaCode": "39428",
+      "value": 50
+    },
+    {
+      "areaCode": "40100",
+      "value": 0
+    },
+    {
+      "areaCode": "40130",
+      "value": 0
+    },
+    {
+      "areaCode": "40202",
+      "value": 0
+    },
+    {
+      "areaCode": "40203",
+      "value": 0
+    },
+    {
+      "areaCode": "40204",
+      "value": 0
+    },
+    {
+      "areaCode": "40205",
+      "value": 0
+    },
+    {
+      "areaCode": "40206",
+      "value": 12.5
+    },
+    {
+      "areaCode": "40207",
+      "value": 0
+    },
+    {
+      "areaCode": "40211",
+      "value": 0
+    },
+    {
+      "areaCode": "40213",
+      "value": 0
+    },
+    {
+      "areaCode": "40214",
+      "value": 0
+    },
+    {
+      "areaCode": "40215",
+      "value": 0
+    },
+    {
+      "areaCode": "40216",
+      "value": 0
+    },
+    {
+      "areaCode": "40217",
+      "value": 0
+    },
+    {
+      "areaCode": "40218",
+      "value": 0
+    },
+    {
+      "areaCode": "40219",
+      "value": 0
+    },
+    {
+      "areaCode": "40220",
+      "value": 0
+    },
+    {
+      "areaCode": "40221",
+      "value": 0
+    },
+    {
+      "areaCode": "40223",
+      "value": 0
+    },
+    {
+      "areaCode": "40225",
+      "value": 0
+    },
+    {
+      "areaCode": "40228",
+      "value": 0
+    },
+    {
+      "areaCode": "40229",
+      "value": 0
+    },
+    {
+      "areaCode": "40230",
+      "value": 0
+    },
+    {
+      "areaCode": "40344",
+      "value": 0
+    },
+    {
+      "areaCode": "40349",
+      "value": 0
+    },
+    {
+      "areaCode": "40401",
+      "value": 0
+    },
+    {
+      "areaCode": "40447",
+      "value": 0
+    },
+    {
+      "areaCode": "40601",
+      "value": 0
+    },
+    {
+      "areaCode": "40602",
+      "value": 75
+    },
+    {
+      "areaCode": "40604",
+      "value": 0
+    },
+    {
+      "areaCode": "40609",
+      "value": 0
+    },
+    {
+      "areaCode": "40610",
+      "value": 0
+    },
+    {
+      "areaCode": "40625",
+      "value": 25
+    },
+    {
+      "areaCode": "41201",
+      "value": 0
+    },
+    {
+      "areaCode": "41202",
+      "value": 13.333
+    },
+    {
+      "areaCode": "41203",
+      "value": 0
+    },
+    {
+      "areaCode": "41204",
+      "value": 0
+    },
+    {
+      "areaCode": "41205",
+      "value": 0
+    },
+    {
+      "areaCode": "41206",
+      "value": 0
+    },
+    {
+      "areaCode": "41207",
+      "value": 0
+    },
+    {
+      "areaCode": "41341",
+      "value": 0
+    },
+    {
+      "areaCode": "41401",
+      "value": 0
+    },
+    {
+      "areaCode": "42201",
+      "value": 0
+    },
+    {
+      "areaCode": "42202",
+      "value": 0
+    },
+    {
+      "areaCode": "42203",
+      "value": 0
+    },
+    {
+      "areaCode": "42204",
+      "value": 5
+    },
+    {
+      "areaCode": "42205",
+      "value": 0
+    },
+    {
+      "areaCode": "42207",
+      "value": 25
+    },
+    {
+      "areaCode": "42208",
+      "value": 50
+    },
+    {
+      "areaCode": "42213",
+      "value": 0
+    },
+    {
+      "areaCode": "42307",
+      "value": 0
+    },
+    {
+      "areaCode": "42391",
+      "value": 0
+    },
+    {
+      "areaCode": "43100",
+      "value": 0
+    },
+    {
+      "areaCode": "43202",
+      "value": 37.5
+    },
+    {
+      "areaCode": "43203",
+      "value": 0
+    },
+    {
+      "areaCode": "43205",
+      "value": 33.333
+    },
+    {
+      "areaCode": "43206",
+      "value": 0
+    },
+    {
+      "areaCode": "43211",
+      "value": 20
+    },
+    {
+      "areaCode": "43213",
+      "value": 0
+    },
+    {
+      "areaCode": "43214",
+      "value": 0
+    },
+    {
+      "areaCode": "43216",
+      "value": 0
+    },
+    {
+      "areaCode": "43433",
+      "value": 0
+    },
+    {
+      "areaCode": "43482",
+      "value": 100
+    },
+    {
+      "areaCode": "43501",
+      "value": 0
+    },
+    {
+      "areaCode": "43505",
+      "value": 0
+    },
+    {
+      "areaCode": "43514",
+      "value": 0
+    },
+    {
+      "areaCode": "44201",
+      "value": 5.882
+    },
+    {
+      "areaCode": "44202",
+      "value": 0
+    },
+    {
+      "areaCode": "44203",
+      "value": 0
+    },
+    {
+      "areaCode": "44204",
+      "value": 37.5
+    },
+    {
+      "areaCode": "44205",
+      "value": 57.143
+    },
+    {
+      "areaCode": "44206",
+      "value": 40
+    },
+    {
+      "areaCode": "44208",
+      "value": 0
+    },
+    {
+      "areaCode": "44210",
+      "value": 33.333
+    },
+    {
+      "areaCode": "44211",
+      "value": 16.667
+    },
+    {
+      "areaCode": "44212",
+      "value": 16.667
+    },
+    {
+      "areaCode": "44213",
+      "value": 0
+    },
+    {
+      "areaCode": "44341",
+      "value": 0
+    },
+    {
+      "areaCode": "44461",
+      "value": 33.333
+    },
+    {
+      "areaCode": "45201",
+      "value": 4.762
+    },
+    {
+      "areaCode": "45202",
+      "value": 10
+    },
+    {
+      "areaCode": "45203",
+      "value": 28.571
+    },
+    {
+      "areaCode": "45204",
+      "value": 22.222
+    },
+    {
+      "areaCode": "45206",
+      "value": 0
+    },
+    {
+      "areaCode": "45207",
+      "value": 60
+    },
+    {
+      "areaCode": "45209",
+      "value": 25
+    },
+    {
+      "areaCode": "46201",
+      "value": 1.818
+    },
+    {
+      "areaCode": "46204",
+      "value": 33.333
+    },
+    {
+      "areaCode": "46206",
+      "value": 50
+    },
+    {
+      "areaCode": "46208",
+      "value": 0
+    },
+    {
+      "areaCode": "46210",
+      "value": 11.111
+    },
+    {
+      "areaCode": "46215",
+      "value": 16.667
+    },
+    {
+      "areaCode": "46216",
+      "value": 0
+    },
+    {
+      "areaCode": "46218",
+      "value": 0
+    },
+    {
+      "areaCode": "46219",
+      "value": 0
+    },
+    {
+      "areaCode": "46223",
+      "value": 62.5
+    },
+    {
+      "areaCode": "46225",
+      "value": 0
+    },
+    {
+      "areaCode": "46452",
+      "value": 33.333
+    },
+    {
+      "areaCode": "47201",
+      "value": 0
+    },
+    {
+      "areaCode": "47208",
+      "value": 0
+    }
+  ],
+  "excludedCities": [
+    {
+      "areaCode": "01209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01216",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01219",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01220",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01222",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01223",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01224",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01225",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01226",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01227",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01228",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01229",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01234",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01235",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01304",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01331",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01332",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01333",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01343",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01347",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01363",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01367",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01370",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01371",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01391",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01392",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01393",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01395",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01396",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01397",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01398",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01399",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01400",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01403",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01405",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01406",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01407",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01408",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01409",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01425",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01427",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01428",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01429",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01430",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01431",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01432",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01433",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01434",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01436",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01437",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01438",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01452",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01453",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01454",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01455",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01456",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01457",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01458",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01459",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01460",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01461",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01462",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01463",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01464",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01465",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01468",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01469",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01470",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01471",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01472",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01481",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01482",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01483",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01484",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01485",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01486",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01487",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01511",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01512",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01513",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01514",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01516",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01517",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01518",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01519",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01520",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01543",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01544",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01545",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01546",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01547",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01549",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01550",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01552",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01559",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01560",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01561",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01562",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01563",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01564",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01575",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01581",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01584",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01586",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01601",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01602",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01604",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01607",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01608",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01609",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01610",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01631",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01632",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01633",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01634",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01635",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01636",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01637",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01638",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01639",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01641",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01642",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01643",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01644",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01645",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01646",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01647",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01648",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01649",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01661",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01662",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01663",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01664",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01665",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01667",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01691",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01692",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01693",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "01694",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02204",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02206",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02207",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02307",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02343",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02405",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02411",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02412",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02425",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02426",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02441",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02446",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "02450",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03366",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03441",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03483",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03484",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03485",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03501",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "03506",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04211",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04216",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04321",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04324",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04421",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04422",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04444",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04445",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04581",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "04606",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05327",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05346",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05363",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05366",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05368",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05434",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05463",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "05464",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06321",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06323",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06324",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06365",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06366",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06367",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "06426",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07308",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07344",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07367",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07405",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07407",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07422",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07444",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07446",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07461",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07464",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07465",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07466",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07483",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07484",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07501",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07502",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07503",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07504",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07505",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07521",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07522",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07541",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07542",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07543",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07544",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07545",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07546",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07547",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07548",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07561",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "07564",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08204",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08219",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08223",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08228",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08229",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08230",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08232",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08233",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08235",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08236",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08309",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08310",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08447",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08521",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08542",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08546",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "08564",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09211",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09343",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09345",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09407",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "09411",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10206",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10344",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10345",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10366",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10367",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10421",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10426",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10428",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10444",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10448",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10464",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10521",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10522",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10523",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "10525",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11223",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11228",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11229",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11230",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11231",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11233",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11234",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11238",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11240",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11241",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11243",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11245",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11246",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11324",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11327",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11346",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11347",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11348",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11349",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11365",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11369",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11385",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11464",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "11465",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12228",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12230",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12232",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12233",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12235",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12239",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12329",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12347",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12349",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12403",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12409",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12410",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12421",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12422",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12426",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12427",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "12463",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13203",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13219",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13221",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13222",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13223",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13227",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13305",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13307",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13363",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "13421",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14203",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14218",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14363",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14366",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "14402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15211",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15224",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15227",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15307",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15405",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15504",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15581",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "15586",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "16205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "16209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "16321",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "16342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "16343",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "17204",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "17205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "17211",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "17324",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "17365",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "17384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "17461",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "17463",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "18382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "18423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "18442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "18483",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19211",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19368",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19422",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19425",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19429",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19430",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "19443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20204",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20206",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20219",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20304",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20306",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20307",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20323",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20324",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20349",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20350",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20363",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20385",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20386",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20388",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20407",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20409",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20410",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20411",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20412",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20413",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20414",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20415",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20416",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20417",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20422",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20425",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20429",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20446",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20448",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20450",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20451",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20481",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20486",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20521",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20541",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20543",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20562",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20563",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20583",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20588",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "20590",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21215",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21403",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21421",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21501",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21502",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21503",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21504",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21505",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21506",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21507",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "21604",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22216",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22220",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22222",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22223",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22224",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22226",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22304",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22305",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22306",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22325",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22344",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "22424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23217",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23223",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23229",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23234",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23236",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23427",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23445",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23561",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23562",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "23563",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24324",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24343",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24344",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24461",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24470",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24472",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "24562",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25206",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25207",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25425",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25441",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "25443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26343",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26344",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26365",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26367",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26463",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "26465",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27204",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27229",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "27383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28222",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28224",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28226",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28227",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28365",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "28464",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29344",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29345",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29385",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29386",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29426",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29444",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29446",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29447",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29449",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29450",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29451",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29452",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "29453",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30304",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30344",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30366",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30391",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30392",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30406",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30422",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "30427",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31203",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31325",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31370",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31372",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31389",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31390",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "31403",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32206",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32386",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32441",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32448",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32449",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32505",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32525",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32526",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32527",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "32528",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33213",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33216",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33346",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33445",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33586",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33606",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33622",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33623",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33643",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33666",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "33681",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34211",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34215",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34304",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34307",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34309",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34368",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34369",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34431",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34462",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "34545",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "35305",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "35321",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "35341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "35343",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "35344",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36206",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36207",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36321",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36368",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36403",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36405",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "36468",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "37204",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "37322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "37324",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "37364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "37386",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "37404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "38356",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "38386",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "38402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "38422",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "38442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "38506",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39202",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39304",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39305",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39306",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39307",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39363",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39387",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39403",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39405",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39411",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "39427",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40224",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40226",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40227",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40231",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40342",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40343",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40345",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40348",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40384",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40421",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40448",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40503",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40522",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40544",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40605",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40608",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40621",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40642",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40646",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "40647",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41327",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41345",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41346",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41387",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41425",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "41441",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42211",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42308",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42321",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42323",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "42411",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43204",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43215",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43348",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43364",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43367",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43368",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43369",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43403",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43423",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43424",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43425",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43428",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43432",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43441",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43444",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43447",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43468",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43484",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43506",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43507",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43510",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43511",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43512",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43513",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "43531",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "44207",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "44209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "44214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "44322",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "44462",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45208",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45341",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45382",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45383",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45401",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45402",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45403",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45405",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45406",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45421",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45429",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45430",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45431",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45441",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45442",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "45443",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46203",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46213",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46217",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46220",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46221",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46222",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46224",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46304",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46392",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46404",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46468",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46482",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46490",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46491",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46492",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46501",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46502",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46505",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46523",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46524",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46525",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46527",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46529",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46530",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46531",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46532",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46533",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46534",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "46535",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47205",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47207",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47209",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47210",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47211",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47212",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47213",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47214",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47215",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47301",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47302",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47303",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47306",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47308",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47311",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47313",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47314",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47315",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47324",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47325",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47326",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47327",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47328",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47329",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47348",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47350",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47353",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47354",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47355",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47356",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47357",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47358",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47359",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47360",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47361",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47362",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47375",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47381",
+      "reason": "比べられる駅が3駅未満"
+    },
+    {
+      "areaCode": "47382",
+      "reason": "比べられる駅が3駅未満"
+    }
+  ]
+}

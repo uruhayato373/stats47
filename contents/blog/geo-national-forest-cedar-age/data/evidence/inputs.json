@@ -1,0 +1,865 @@
+{
+  "inputs": [
+    {
+      "id": "item.json",
+      "url": "https://storage.stats47.jp/app/geo/datasets/A45/item.json",
+      "bytes": 13241,
+      "sha256": "bcbc06219d24853a2a8391e2a73daf97299d8ee35211f18b31271337df3fcbb0",
+      "retrievedAt": "2026-12-27T03:58:21.320Z"
+    },
+    {
+      "id": "data-001.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-001.topojson",
+      "bytes": 9332396,
+      "sha256": "1a3424551ccf8995931ddb6509f29ee8476b40500a2b4c84585ae5854ae990dc",
+      "retrievedAt": "2026-12-27T03:58:25.494Z"
+    },
+    {
+      "id": "data-002.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-002.topojson",
+      "bytes": 9042302,
+      "sha256": "0e45770272ce3301482140be5929112d4355f084ef67789384a04d05d1f4754c",
+      "retrievedAt": "2026-12-27T03:58:25.772Z"
+    },
+    {
+      "id": "data-003.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-003.topojson",
+      "bytes": 10352508,
+      "sha256": "834dfebfbe24a5357f9647c2bc1ac55fb80572902d445a8e561cd948d6e6def6",
+      "retrievedAt": "2026-12-27T03:58:25.891Z"
+    },
+    {
+      "id": "data-004.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-004.topojson",
+      "bytes": 9410646,
+      "sha256": "116ce9b5159b399756d462705c65cbaa7ae116c05dca337b7444797775e51ab8",
+      "retrievedAt": "2026-12-27T03:58:25.853Z"
+    },
+    {
+      "id": "data-005.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-005.topojson",
+      "bytes": 9695922,
+      "sha256": "09f7aee3ad689c27b2ef39848b15b6f18fd667700badbf2ec8472143c2275d07",
+      "retrievedAt": "2026-12-27T03:58:25.901Z"
+    },
+    {
+      "id": "data-006.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-006.topojson",
+      "bytes": 10117590,
+      "sha256": "1cf26a7b254332755a5f218de02f58590b49c85aebeaa411535ca9aced43ade8",
+      "retrievedAt": "2026-12-27T03:58:25.877Z"
+    },
+    {
+      "id": "data-007.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-007.topojson",
+      "bytes": 8621648,
+      "sha256": "65ed92aaa22ceab152aeba1e96abbb0ee2c3b4a30d1b34d5bd9c048808927212",
+      "retrievedAt": "2026-12-27T03:58:25.837Z"
+    },
+    {
+      "id": "data-008.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-008.topojson",
+      "bytes": 10590936,
+      "sha256": "aa8ea9ddbb23bbe0ffb943d1538118e1b2209d6634a9474d0e48c62dba93c91e",
+      "retrievedAt": "2026-12-27T03:58:25.923Z"
+    },
+    {
+      "id": "data-009.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-009.topojson",
+      "bytes": 7808358,
+      "sha256": "ed5e4515702bd4e725e24564a3f1080978688a4c01b46bceae35158636a94dc7",
+      "retrievedAt": "2026-12-27T03:58:25.848Z"
+    },
+    {
+      "id": "data-010.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-010.topojson",
+      "bytes": 8256319,
+      "sha256": "9c0632dc8d19f13601a8f3b99c37a3bcf23819325a870d48a85bd7ab28e93f9f",
+      "retrievedAt": "2026-12-27T03:58:26.221Z"
+    },
+    {
+      "id": "data-011.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-011.topojson",
+      "bytes": 6895086,
+      "sha256": "fa2b85a801e80a0b4c5543ddbb5eb03ae4f307e231ba71caf35f1c12ec15d621",
+      "retrievedAt": "2026-12-27T03:58:26.207Z"
+    },
+    {
+      "id": "data-012.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-012.topojson",
+      "bytes": 8701637,
+      "sha256": "648c906f20618c5652d978490ebc441111d07c05293bdf7e3049689f88ba817e",
+      "retrievedAt": "2026-12-27T03:58:26.240Z"
+    },
+    {
+      "id": "data-013.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-013.topojson",
+      "bytes": 8978202,
+      "sha256": "a2aa3ef682291cbc212ad929d9977740f4e45350e4daf9251a51707636c9cc24",
+      "retrievedAt": "2026-12-27T03:58:26.292Z"
+    },
+    {
+      "id": "data-014.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-014.topojson",
+      "bytes": 10123451,
+      "sha256": "bb3879b6650c514634e7f06dd005a1f89cb99dfdbac68e5d4cfd792d3f2f0335",
+      "retrievedAt": "2026-12-27T03:58:26.278Z"
+    },
+    {
+      "id": "data-015.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-015.topojson",
+      "bytes": 9628108,
+      "sha256": "f5556bdba0c1efaea42d269b09d03e4deb62d66c636e9c1aa802213b46b0b845",
+      "retrievedAt": "2026-12-27T03:58:26.271Z"
+    },
+    {
+      "id": "data-016.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-016.topojson",
+      "bytes": 12638458,
+      "sha256": "df579b993a9671090a76084f8deb78af8168f064543bb1395494c05c18cc33fe",
+      "retrievedAt": "2026-12-27T03:58:26.313Z"
+    },
+    {
+      "id": "data-017.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-017.topojson",
+      "bytes": 9752444,
+      "sha256": "2c87ad11240fec9086b4e140826d87212517bb9d2178f4631c2b2f333948d5bb",
+      "retrievedAt": "2026-12-27T03:58:26.232Z"
+    },
+    {
+      "id": "data-018.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-018.topojson",
+      "bytes": 9211413,
+      "sha256": "84cdc2e25d1f6fc6617bf0aecb3a89a626e6a1db57edadfc468f05b728487ec8",
+      "retrievedAt": "2026-12-27T03:58:26.676Z"
+    },
+    {
+      "id": "data-019.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-019.topojson",
+      "bytes": 9010303,
+      "sha256": "b717c3ae1237cebd8e76e509668161e3c59fcefd85dfb63c0c445141cdf78a75",
+      "retrievedAt": "2026-12-27T03:58:26.649Z"
+    },
+    {
+      "id": "data-020.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-020.topojson",
+      "bytes": 9370542,
+      "sha256": "c0a1097307ee7004f0550f2c51a5c72f4d617d7c25d21a43bde8221012f1a681",
+      "retrievedAt": "2026-12-27T03:58:26.684Z"
+    },
+    {
+      "id": "data-021.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-021.topojson",
+      "bytes": 9080951,
+      "sha256": "537caa281b7d1441d2540ad5a695b5ec34e4985d1d950cc2ac419490e46ba612",
+      "retrievedAt": "2026-12-27T03:58:26.664Z"
+    },
+    {
+      "id": "data-022.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-022.topojson",
+      "bytes": 9629121,
+      "sha256": "e53602c7830105431ef49751abedbcd607b78e07df9855fe12f9b6e73813d8e4",
+      "retrievedAt": "2026-12-27T03:58:26.618Z"
+    },
+    {
+      "id": "data-023.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-023.topojson",
+      "bytes": 9880864,
+      "sha256": "1671e4e78d979093aab358e13c521cc6abe6dec8314944de19a8dda6fe9f94c0",
+      "retrievedAt": "2026-12-27T03:58:26.626Z"
+    },
+    {
+      "id": "data-024.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-024.topojson",
+      "bytes": 12453576,
+      "sha256": "c92d050a6384b903991f00b761315944f0d0bb19268ebba7ff9a986dba47700d",
+      "retrievedAt": "2026-12-27T03:58:26.697Z"
+    },
+    {
+      "id": "data-025.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-025.topojson",
+      "bytes": 9556547,
+      "sha256": "43e4854eff8db8d70b95532de7e6613a3c6545bc82698bc7ed87170c28308db6",
+      "retrievedAt": "2026-12-27T03:58:26.597Z"
+    },
+    {
+      "id": "data-026.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-026.topojson",
+      "bytes": 9163459,
+      "sha256": "e66b4ac3a07f30efce42ab4114777bdceb881305729aa2a577f80a706dcf68a4",
+      "retrievedAt": "2026-12-27T03:58:27.011Z"
+    },
+    {
+      "id": "data-027.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-027.topojson",
+      "bytes": 11134271,
+      "sha256": "2e559c50775db895b437a0b2b4371551e7c24a6f38d860d92a935ecf8083fd2c",
+      "retrievedAt": "2026-12-27T03:58:27.094Z"
+    },
+    {
+      "id": "data-028.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-028.topojson",
+      "bytes": 11210186,
+      "sha256": "fcd79dbb25d06ddac711b6d479dea292e7df399be0198a822b1ab65dcf6d9b0c",
+      "retrievedAt": "2026-12-27T03:58:27.087Z"
+    },
+    {
+      "id": "data-029.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-029.topojson",
+      "bytes": 10275952,
+      "sha256": "1c4d9f700a5107118697dc480dc46095a162ab0d23116436c1cc4bd0a5d0a24e",
+      "retrievedAt": "2026-12-27T03:58:27.060Z"
+    },
+    {
+      "id": "data-030.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-030.topojson",
+      "bytes": 9186323,
+      "sha256": "ff33069aa00abedada873cae5372357687d9d8072643a8ce2e3a40f4858f8162",
+      "retrievedAt": "2026-12-27T03:58:27.072Z"
+    },
+    {
+      "id": "data-031.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-031.topojson",
+      "bytes": 9107344,
+      "sha256": "7c2337aeeb4d8024bc724f0e7232b35cd5afc4172a6b177605a1bec441ba68df",
+      "retrievedAt": "2026-12-27T03:58:27.054Z"
+    },
+    {
+      "id": "data-032.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-032.topojson",
+      "bytes": 7137102,
+      "sha256": "637f1490947cab72b37d683d42d3599a8c5badc9a4241664700c37baffa50c4b",
+      "retrievedAt": "2026-12-27T03:58:27.051Z"
+    },
+    {
+      "id": "data-033.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-033.topojson",
+      "bytes": 8243532,
+      "sha256": "385ada715008b3f2d320496e06450b66f40b72ce750a1ade66f24c0a56e5fad5",
+      "retrievedAt": "2026-12-27T03:58:27.066Z"
+    },
+    {
+      "id": "data-034.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-034.topojson",
+      "bytes": 7337301,
+      "sha256": "9faba8d9f3e555ad36f1ed77dc1478be402b04451c7054197f3bd2131aa6e866",
+      "retrievedAt": "2026-12-27T03:58:27.390Z"
+    },
+    {
+      "id": "data-035.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-035.topojson",
+      "bytes": 9567927,
+      "sha256": "cae7d74a4c89843329b2e1295b28d33dbecb6b76e78596652b22793c4dcce286",
+      "retrievedAt": "2026-12-27T03:58:27.354Z"
+    },
+    {
+      "id": "data-036.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-036.topojson",
+      "bytes": 11201838,
+      "sha256": "5d662a7eafa915feb3964236ab903cc98ac77c3f0a74cba7952233dd3364f065",
+      "retrievedAt": "2026-12-27T03:58:27.428Z"
+    },
+    {
+      "id": "data-037.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-037.topojson",
+      "bytes": 10206443,
+      "sha256": "7ea71f3f5357af17b4bd853029fd39f00a8044fb3dfb0da5c2ce6df6dca18e31",
+      "retrievedAt": "2026-12-27T03:58:27.405Z"
+    },
+    {
+      "id": "data-038.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-038.topojson",
+      "bytes": 8670194,
+      "sha256": "d780a39065ecf3a467e676f125a2463ff5cafd0bd8e4829d77d45f07c0c57bcc",
+      "retrievedAt": "2026-12-27T03:58:27.417Z"
+    },
+    {
+      "id": "data-039.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-039.topojson",
+      "bytes": 10052752,
+      "sha256": "86354874038b5e61976c6e42c6a8e68aa9c7fa1c1cb3289097e48e4f5529c7c3",
+      "retrievedAt": "2026-12-27T03:58:27.443Z"
+    },
+    {
+      "id": "data-040.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-040.topojson",
+      "bytes": 6616308,
+      "sha256": "53044189e97be8d172307b84ad60fd8d6058a27eaebb657f473d9039c012815a",
+      "retrievedAt": "2026-12-27T03:58:27.396Z"
+    },
+    {
+      "id": "data-041.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-041.topojson",
+      "bytes": 7059000,
+      "sha256": "033707859879a335f81f3d84eb3931eb87c585ed04f17586ac595e72c6b2a065",
+      "retrievedAt": "2026-12-27T03:58:27.318Z"
+    },
+    {
+      "id": "data-042.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/01/data-042.topojson",
+      "bytes": 2506104,
+      "sha256": "3b42204920142dd37103a608daea4a02a988beb2329ef4aae1d6900174d25bc0",
+      "retrievedAt": "2026-12-27T03:58:27.543Z"
+    },
+    {
+      "id": "data-001.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/02/data-001.topojson",
+      "bytes": 8294757,
+      "sha256": "ae312c8956a4d35c15a20461f776b01cdb053067f0090a9cc3929fd65f592a1d",
+      "retrievedAt": "2026-12-27T03:58:24.313Z"
+    },
+    {
+      "id": "data-002.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/02/data-002.topojson",
+      "bytes": 6741380,
+      "sha256": "cccb0b3ddb9d75f471bbcc2a3fb5e181e1abf07c0cda51e949f446a13f3720c7",
+      "retrievedAt": "2026-12-27T03:58:24.305Z"
+    },
+    {
+      "id": "data-003.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/02/data-003.topojson",
+      "bytes": 9123236,
+      "sha256": "4540d5d3a7bb0f20565f76862d372d124e1b82cc4934fc030b1b8102b0cff042",
+      "retrievedAt": "2026-12-27T03:58:24.338Z"
+    },
+    {
+      "id": "data-004.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/02/data-004.topojson",
+      "bytes": 7380988,
+      "sha256": "4e8d0ad24340fe42e6dcd8b402d12bd734162e9f9ba8e631467d68224f615bc5",
+      "retrievedAt": "2026-12-27T03:58:24.268Z"
+    },
+    {
+      "id": "data-005.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/02/data-005.topojson",
+      "bytes": 9339822,
+      "sha256": "a3c5325b9bf7961813e5f7900f8198bea8d77f1b431e2def6b0ec853f1ab9202",
+      "retrievedAt": "2026-12-27T03:58:24.258Z"
+    },
+    {
+      "id": "data-006.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/02/data-006.topojson",
+      "bytes": 8984393,
+      "sha256": "2e25d6a9f18a3f0a02d62f4c14130dfcc718f12b94126dfda8b6393d2fec3bd6",
+      "retrievedAt": "2026-12-27T03:58:24.361Z"
+    },
+    {
+      "id": "data-007.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/02/data-007.topojson",
+      "bytes": 9623432,
+      "sha256": "5c6ea4b18404d62303d4ef4ee3ff46732efb4270249abd836f8e079244a86937",
+      "retrievedAt": "2026-12-27T03:58:24.354Z"
+    },
+    {
+      "id": "data-008.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/02/data-008.topojson",
+      "bytes": 1844389,
+      "sha256": "d3a1a62a9a41c48363aae431a6fee318f0ba12896bda3fe93a1e27e6c29e5ef6",
+      "retrievedAt": "2026-12-27T03:58:24.109Z"
+    },
+    {
+      "id": "data-001.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/03/data-001.topojson",
+      "bytes": 9780856,
+      "sha256": "529c84ea80e968329be4be3bcaafe9ecfb23ed9d1aab7df04fd879c4860be13a",
+      "retrievedAt": "2026-12-27T03:58:21.636Z"
+    },
+    {
+      "id": "data-002.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/03/data-002.topojson",
+      "bytes": 9324854,
+      "sha256": "7cf8a48a71011a6757a68c1854977794e82103067976e53f238797f1f1806380",
+      "retrievedAt": "2026-12-27T03:58:21.601Z"
+    },
+    {
+      "id": "data-003.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/03/data-003.topojson",
+      "bytes": 10564475,
+      "sha256": "c7fa491c628a288b01c61b377fdd1c8591ec85ea9176bd7c1165c52e7f333d8b",
+      "retrievedAt": "2026-12-27T03:58:21.647Z"
+    },
+    {
+      "id": "data-004.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/03/data-004.topojson",
+      "bytes": 9309613,
+      "sha256": "c8b82bd1a3f4cd150cac92c1139b9438fcdb4b5f89081a375ee5d01382c39961",
+      "retrievedAt": "2026-12-27T03:58:21.939Z"
+    },
+    {
+      "id": "data-005.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/03/data-005.topojson",
+      "bytes": 9307411,
+      "sha256": "fd4b6f2140e08e8c4a4bdfbe5b75d4e30e59a71fdde2100da23cbaa23f8433d9",
+      "retrievedAt": "2026-12-27T03:58:22.019Z"
+    },
+    {
+      "id": "data-006.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/03/data-006.topojson",
+      "bytes": 9758686,
+      "sha256": "8a4d960ba50ef003bef11f63576e9d46bbd4c31c49c92725b6743fad40bedec5",
+      "retrievedAt": "2026-12-27T03:58:21.956Z"
+    },
+    {
+      "id": "data-007.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/03/data-007.topojson",
+      "bytes": 1261264,
+      "sha256": "c3aedf6cb35eadade4cef1aa801f19e315381bbd976dd09095da66dd6832c328",
+      "retrievedAt": "2026-12-27T03:58:21.776Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/04/data.topojson",
+      "bytes": 19723938,
+      "sha256": "8e02065b8606ca9aa55c6348cdf05fa940b46c71fb0efe6a6748fa541b3d2380",
+      "retrievedAt": "2026-12-27T03:58:22.556Z"
+    },
+    {
+      "id": "data-001.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/05/data-001.topojson",
+      "bytes": 9680701,
+      "sha256": "538e7d23ddfbaaee7eed1fc6c96dc1b5a997be597a4b6683bebed42d03c9349d",
+      "retrievedAt": "2026-12-27T03:58:23.391Z"
+    },
+    {
+      "id": "data-002.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/05/data-002.topojson",
+      "bytes": 9793880,
+      "sha256": "aa2f6fe4c4914f7596fb5b84ac63cabc6b939653acbc879b3aec4f1e37a56b08",
+      "retrievedAt": "2026-12-27T03:58:23.961Z"
+    },
+    {
+      "id": "data-003.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/05/data-003.topojson",
+      "bytes": 9162075,
+      "sha256": "4b7e34c2ae17899d3d73b626d65bd22db0c22a9da1d7c78e27a30afa37f22f55",
+      "retrievedAt": "2026-12-27T03:58:23.944Z"
+    },
+    {
+      "id": "data-004.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/05/data-004.topojson",
+      "bytes": 9814752,
+      "sha256": "d65180ad1cae717b924935aae28157dd13d441226007a69c4d73d72161b9dbda",
+      "retrievedAt": "2026-12-27T03:58:23.973Z"
+    },
+    {
+      "id": "data-005.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/05/data-005.topojson",
+      "bytes": 9851933,
+      "sha256": "44f32c78ff294db04a57cb589e4fb87a2ac11c1e1643a1c133af16adcaec5f33",
+      "retrievedAt": "2026-12-27T03:58:23.936Z"
+    },
+    {
+      "id": "data-006.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/05/data-006.topojson",
+      "bytes": 9510988,
+      "sha256": "0d4cf61a1eac92499ad882e045bdd601edf694b33f5ab2b58b493cb336ce6c0c",
+      "retrievedAt": "2026-12-27T03:58:23.912Z"
+    },
+    {
+      "id": "data-007.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/05/data-007.topojson",
+      "bytes": 3285510,
+      "sha256": "768b3ea4f9d4c0925474a2dfeea98c55c3b878313a2e99dd737fd536b1bdd27b",
+      "retrievedAt": "2026-12-27T03:58:23.882Z"
+    },
+    {
+      "id": "data-001.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/06/data-001.topojson",
+      "bytes": 8383455,
+      "sha256": "8fcb59ff2dfebdac84aa18dddaa0f1d8abc0710f8382bf1eafe1f1fd655d84dd",
+      "retrievedAt": "2026-12-27T03:58:22.948Z"
+    },
+    {
+      "id": "data-002.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/06/data-002.topojson",
+      "bytes": 7631999,
+      "sha256": "2df48f9b2c2531ca30a39fdedfe7373dd109958838b1b731c106e60c7fd01112",
+      "retrievedAt": "2026-12-27T03:58:22.932Z"
+    },
+    {
+      "id": "data-003.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/06/data-003.topojson",
+      "bytes": 8371214,
+      "sha256": "8cbad941d4b190fce82a60ae3556c4b7661ac3f8830dacb4c36e1c7a960f9940",
+      "retrievedAt": "2026-12-27T03:58:22.917Z"
+    },
+    {
+      "id": "data-004.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/06/data-004.topojson",
+      "bytes": 8340848,
+      "sha256": "4056973a6c1b8e4186a489a035f412d32469a23b4b2280447b7729cf2d4b0915",
+      "retrievedAt": "2026-12-27T03:58:23.396Z"
+    },
+    {
+      "id": "data-005.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/06/data-005.topojson",
+      "bytes": 7231585,
+      "sha256": "927cb5b144f4ba3725f8943d79bfe52b0bc19a751aefc8c7f80a9615e622790a",
+      "retrievedAt": "2026-12-27T03:58:23.343Z"
+    },
+    {
+      "id": "data-006.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/06/data-006.topojson",
+      "bytes": 5172135,
+      "sha256": "05f4f92ea74d7810fd041fec3c91bd805c91e1d39fe20877dcae766e19143a77",
+      "retrievedAt": "2026-12-27T03:58:23.319Z"
+    },
+    {
+      "id": "data-001.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/07/data-001.topojson",
+      "bytes": 9156013,
+      "sha256": "8c31dfb6a985a7a77f4c5d27162f6a12430b9b3e02b8e2f06e4ce54c0e120e7c",
+      "retrievedAt": "2026-12-27T03:58:25.506Z"
+    },
+    {
+      "id": "data-002.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/07/data-002.topojson",
+      "bytes": 10049030,
+      "sha256": "215519ca3955c4a45c53c808beec46e07e6dc2d3579382d9714d565272621416",
+      "retrievedAt": "2026-12-27T03:58:25.523Z"
+    },
+    {
+      "id": "data-003.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/07/data-003.topojson",
+      "bytes": 9258684,
+      "sha256": "2a2be86df04cf901737391f56c35b73e3cfff0ebedd1088bfbbfcf797e4233c8",
+      "retrievedAt": "2026-12-27T03:58:25.461Z"
+    },
+    {
+      "id": "data-004.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/07/data-004.topojson",
+      "bytes": 8608215,
+      "sha256": "d578c0417cffeaa75fd21d4b602c6da815ca9a2af3fb4d7aa66998d5214975d9",
+      "retrievedAt": "2026-12-27T03:58:25.432Z"
+    },
+    {
+      "id": "data-005.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/07/data-005.topojson",
+      "bytes": 9517021,
+      "sha256": "d4e38e7015992b839de262451b7323453884d5d245341002d765c3a28d3d59cc",
+      "retrievedAt": "2026-12-27T03:58:25.499Z"
+    },
+    {
+      "id": "data-006.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/07/data-006.topojson",
+      "bytes": 9939150,
+      "sha256": "e83453e73e22cc4f9c7360846987d8f14efc642d28bddd0f67caeb59cb123687",
+      "retrievedAt": "2026-12-27T03:58:25.512Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/08/data.topojson",
+      "bytes": 12733179,
+      "sha256": "72f51f73eba4f6f2f59127960e04741bcafe6a6669fdf3b82bcae6b6dd59e183",
+      "retrievedAt": "2026-12-27T03:58:21.656Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/09/data.topojson",
+      "bytes": 15798013,
+      "sha256": "d8473c6a8c5faacb6a9b6e24be3bd9550e1ea082dec80057f20e3a9048d43a09",
+      "retrievedAt": "2026-12-27T03:58:25.128Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/10/data.topojson",
+      "bytes": 26169033,
+      "sha256": "99c1e485baa2698089899fb54155599252dd4f62e4f42310727d1c0cdb9e6793",
+      "retrievedAt": "2026-12-27T03:58:22.642Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/11/data.topojson",
+      "bytes": 1137425,
+      "sha256": "72cd8bc73df73ab4b8bd68ce83505ef135098d44d2661f19ce08d50c1065bd05",
+      "retrievedAt": "2026-12-27T03:58:22.808Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/12/data.topojson",
+      "bytes": 2839759,
+      "sha256": "9c54e5ab313c3fb1633ba7276116030ba13383e44b184ab2319f6ceecf264736",
+      "retrievedAt": "2026-12-27T03:58:24.550Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/13/data.topojson",
+      "bytes": 1795241,
+      "sha256": "a930047e4b1800cfd00b417eb14cb8443d04ac1df90dca9eb1c35c9556e2c5d2",
+      "retrievedAt": "2026-12-27T03:58:24.959Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/14/data.topojson",
+      "bytes": 1527519,
+      "sha256": "e5488fb30ec3840fb1aa0a1d9b864a67e10429e370093017012b23ed008aeba4",
+      "retrievedAt": "2026-12-27T03:58:23.739Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/15/data.topojson",
+      "bytes": 17909912,
+      "sha256": "b9dd5524919ba6c7edd0b27edf2ec4d0ae26b4a31a375864fb5265ea88a5743f",
+      "retrievedAt": "2026-12-27T03:58:24.015Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/16/data.topojson",
+      "bytes": 1627817,
+      "sha256": "34d8e9ea43da11adb7bfb8dda5b89763765bea77cd32a02ddbe8cce8f10c4fa8",
+      "retrievedAt": "2026-12-27T03:58:25.009Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/17/data.topojson",
+      "bytes": 1619800,
+      "sha256": "9e8273c3c4b418583c4cbb40a7a9958f9ecabec380db075e094fc479e3e97ba6",
+      "retrievedAt": "2026-12-27T03:58:24.538Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/18/data.topojson",
+      "bytes": 3608234,
+      "sha256": "f18d9ff43a5321e2b74ef7f50dcfbe344fa0bf6890e971c9d14428f0ae822930",
+      "retrievedAt": "2026-12-27T03:58:24.995Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/19/data.topojson",
+      "bytes": 1198506,
+      "sha256": "9fea79a380cd5152afe065d4bbe5ccfc4d9a9681474ba1801310d3481067044a",
+      "retrievedAt": "2026-12-27T03:58:23.272Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/20/data.topojson",
+      "bytes": 36008785,
+      "sha256": "cdc3df7175cf3b14bec2627a32eb69e1f3260dbfbf5da395bbffdcaf98d6d8f5",
+      "retrievedAt": "2026-12-27T03:58:24.847Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/21/data.topojson",
+      "bytes": 19561602,
+      "sha256": "c031a201411d142b8c72b7898cd1e39ff545a5d03073fe9b9cd927ff45d24f35",
+      "retrievedAt": "2026-12-27T03:58:22.093Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/22/data.topojson",
+      "bytes": 17415799,
+      "sha256": "b9adb20da2e5b29385cd3e03d7f9288cb1bb82dfb25ba268e1dc3a12d66c389d",
+      "retrievedAt": "2026-12-27T03:58:24.653Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/23/data.topojson",
+      "bytes": 2815632,
+      "sha256": "0d8b11333288f2a0d976c4381e8306ea0a8a63d941fb378b67bb77f564598b2e",
+      "retrievedAt": "2026-12-27T03:58:21.520Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/24/data.topojson",
+      "bytes": 4188817,
+      "sha256": "4f74c966948b89b36e759f36ee8bdbe44617a3f8a2ee49fea13b0696ac16018f",
+      "retrievedAt": "2026-12-27T03:58:22.853Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/25/data.topojson",
+      "bytes": 2964982,
+      "sha256": "a52cd214a0d0f8c9547a2550e67b57b621826fa0f12621196cbe8c4e7840aafd",
+      "retrievedAt": "2026-12-27T03:58:23.261Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/26/data.topojson",
+      "bytes": 1455815,
+      "sha256": "7ac7ddf68d2e65752d25e2de44361d74cd4e2cb7eddb5d25ddead9e01b5bfc69",
+      "retrievedAt": "2026-12-27T03:58:22.199Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/27/data.topojson",
+      "bytes": 422097,
+      "sha256": "68a3568ddc20c78e93a83508dc259ad4de42c22f984612968cfad4d7ce7919ec",
+      "retrievedAt": "2026-12-27T03:58:24.560Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/28/data.topojson",
+      "bytes": 4819745,
+      "sha256": "aedb5173ba7f5fd22dedfca6ce15fd965bf81ea4a589790c0bd6e4ea93699f2e",
+      "retrievedAt": "2026-12-27T03:58:25.343Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/29/data.topojson",
+      "bytes": 1932211,
+      "sha256": "49fedc2ed766b8820e4ae41592e63e8d4acfd30fa66cc8b9df9f1dd63e303596",
+      "retrievedAt": "2026-12-27T03:58:24.946Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/30/data.topojson",
+      "bytes": 3272159,
+      "sha256": "8585f55a0c6c4e2a819f8816462a14274e9bf5bdae05e9f1704f2e807e8bc4e4",
+      "retrievedAt": "2026-12-27T03:58:27.530Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/31/data.topojson",
+      "bytes": 4830974,
+      "sha256": "ecd95293798836600ad81213c8d6609f2c9edf23537330a08474eaafa111a6f2",
+      "retrievedAt": "2026-12-27T03:58:24.545Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/32/data.topojson",
+      "bytes": 4875214,
+      "sha256": "d2bb79545e4e19e1c9091093e0ff705526715feaa697f11ba00a33701c67cb64",
+      "retrievedAt": "2026-12-27T03:58:25.026Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/33/data.topojson",
+      "bytes": 6161591,
+      "sha256": "5cd18cdf63968fe7f698367c799be102d3e0050ceb45083e1b914258b0f4e86a",
+      "retrievedAt": "2026-12-27T03:58:21.588Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/34/data.topojson",
+      "bytes": 9549769,
+      "sha256": "cd7082cbbfebcf1ef0f6e34ec0640d1aabdde4f153909022fb827c69ec1c7eff",
+      "retrievedAt": "2026-12-27T03:58:22.456Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/35/data.topojson",
+      "bytes": 1973787,
+      "sha256": "dbbaf70dd99a80acb5141e1e747a5016108ffa831e1fd3cc960688e687a94346",
+      "retrievedAt": "2026-12-27T03:58:23.185Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/36/data.topojson",
+      "bytes": 1335155,
+      "sha256": "84821e4dcbb6717597c5d32478a916db86f246ff067d71f140449c9f36c3a20c",
+      "retrievedAt": "2026-12-27T03:58:25.007Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/37/data.topojson",
+      "bytes": 1130579,
+      "sha256": "c8331996f6bda2d25718921220a2b3cb561a4a4056239b7d955b35662b2eaee1",
+      "retrievedAt": "2026-12-27T03:58:22.742Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/38/data.topojson",
+      "bytes": 3573798,
+      "sha256": "95507f34f6f73074a563075f8d07312ba1363f4fec7c76a239f46ee13d9eb6cc",
+      "retrievedAt": "2026-12-27T03:58:21.549Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/39/data.topojson",
+      "bytes": 12812412,
+      "sha256": "87b2e83cd843dd487fd4004b04134317570516a2efffa4d0f8d9bb4ad0949e21",
+      "retrievedAt": "2026-12-27T03:58:22.959Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/40/data.topojson",
+      "bytes": 7378397,
+      "sha256": "e49e5319d15dcd68dda49c662ada772ba37e40bb9d0a92477995e00531df5173",
+      "retrievedAt": "2026-12-27T03:58:25.086Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/41/data.topojson",
+      "bytes": 5078304,
+      "sha256": "0e6794c4814ce007b8213bd910fe5d02d02766a545192b74c8de2cf37b1b0481",
+      "retrievedAt": "2026-12-27T03:58:22.927Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/42/data.topojson",
+      "bytes": 5135571,
+      "sha256": "7693896a7f876139f794b8d689a1184c727d974d72ad36b3ba674f623d92abf7",
+      "retrievedAt": "2026-12-27T03:58:24.541Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/43/data.topojson",
+      "bytes": 17592935,
+      "sha256": "5d037e505252e2969cf7b07bc1e3c76a5de90fe26aabbd4dee1059ef5b2b8f45",
+      "retrievedAt": "2026-12-27T03:58:22.514Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/44/data.topojson",
+      "bytes": 9217024,
+      "sha256": "64b7f585752a254b1912db7212271d4653b282298d153887d9efddb139611bb8",
+      "retrievedAt": "2026-12-27T03:58:24.585Z"
+    },
+    {
+      "id": "data-001.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/45/data-001.topojson",
+      "bytes": 7731298,
+      "sha256": "4846f869fb49a34af243b2a22108c9d8d4afbb931941ceb04e5f9297af15c4ba",
+      "retrievedAt": "2026-12-27T03:58:21.975Z"
+    },
+    {
+      "id": "data-002.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/45/data-002.topojson",
+      "bytes": 8211464,
+      "sha256": "056dd98e0e3bd6eb3dcd2438e119f61603ef53817758fbe376b6836603195107",
+      "retrievedAt": "2026-12-27T03:58:22.007Z"
+    },
+    {
+      "id": "data-003.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/45/data-003.topojson",
+      "bytes": 7732744,
+      "sha256": "fe599748b9d1f9713bed73e6f4f9c4ec4669530335886586970f6a03810ed52f",
+      "retrievedAt": "2026-12-27T03:58:21.947Z"
+    },
+    {
+      "id": "data-004.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/45/data-004.topojson",
+      "bytes": 8611425,
+      "sha256": "f3ab60f56d440824e0ab80f6aa23b8497aecd93b833fa723c71e2dd3ad894056",
+      "retrievedAt": "2026-12-27T03:58:22.465Z"
+    },
+    {
+      "id": "data-005.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/45/data-005.topojson",
+      "bytes": 7488386,
+      "sha256": "95dc4a1f8cde23feae075aedcbcbcdb0df51d4eb1340618f3df59d7e17ba0763",
+      "retrievedAt": "2026-12-27T03:58:22.404Z"
+    },
+    {
+      "id": "data-006.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/45/data-006.topojson",
+      "bytes": 4761157,
+      "sha256": "a4a1cd26ebcc4a492259e636c94c20c07f2336ac1dd1233a8167a181585cfb60",
+      "retrievedAt": "2026-12-27T03:58:22.319Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/46/data.topojson",
+      "bytes": 36430908,
+      "sha256": "1b9eefc4edb9fe28c931907f7515cd05809e46194423a780559f9c5aa56dd4e5",
+      "retrievedAt": "2026-12-27T03:58:23.609Z"
+    },
+    {
+      "id": "data.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/A45/19/47/data.topojson",
+      "bytes": 1067264,
+      "sha256": "6e060be9bd74e0b523e9a3292400e21058de2a8d0ef186dfd6de8c670b6960d7",
+      "retrievedAt": "2026-12-27T03:58:21.535Z"
+    }
+  ]
+}

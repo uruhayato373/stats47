@@ -345,6 +345,7 @@ export const ARTICLES: Article[] = [
       return [
         count('5地点以上を比べられる市区町村の数', spreads.length, '市区町村'), count('いちばん高い地点が最も安い地点の何倍か (市区町村の中央値)', spreads[spreads.length >> 1]!, '倍'),
         count('10倍以上の市区町村の数', spreads.filter((s) => s >= 10).length, '市区町村'), count('2倍未満の市区町村の数', spreads.filter((s) => s < 2).length, '市区町村'),
+        count('千葉県でいちばん差の大きい市区町村の倍率', Math.max(...e.cities.rows.filter((r) => r.code!.startsWith('12')).map((r) => num(r, 'spread'))), '倍'),
         ...widest.flatMap((r) => [count(`${r.name!.replace(/ /g, '')}のいちばん高い住宅地`, num(r, 'highest'), '円/m²'), count(`${r.name!.replace(/ /g, '')}のいちばん安い住宅地`, num(r, 'lowest'), '円/m²'), count(`${r.name!.replace(/ /g, '')}の地点の数`, num(r, 'points'), '地点')]),
       ];
     },
@@ -380,7 +381,7 @@ export const ARTICLES: Article[] = [
         count('中と外の両方に3地点以上ある市区町村の数', group('sameCity').groups!, '市区町村'), share('同じ市区町村の中で、区域の中の価格が外の何%か (中央値)', group('sameCity').insideOutsidePct!),
         count('同じ市区町村の中で、区域の中のほうが安い市区町村の数', group('sameCity').insideCheaper!, '市区町村'), share('同じ市区町村の中で、区域の中のほうが安い市区町村の割合', group('sameCity').insideCheaperPct!),
         count('中と外の両方に地点がある駅の数', group('sameStation').groups!, '駅'), share('同じ最寄り駅の中で、区域の中の価格が外の何%か (中央値)', group('sameStation').insideOutsidePct!), share('同じ最寄り駅の中で、区域の中のほうが安い駅の割合', group('sameStation').insideCheaperPct!),
-        share('浸水の深さ3m以上の地点だけにしたとき、同じ市区町村の外の何%か (中央値)', group('sameCityDeep').insideOutsidePct!),
+        count('中に浸水の深さ3m以上の地点、外の地点がどちらも3地点以上ある市区町村の数', group('sameCityDeep').groups!, '市区町村'), share('浸水の深さ3m以上の地点だけにしたとき、同じ市区町村の外の何%か (中央値)', group('sameCityDeep').insideOutsidePct!),
       ];
     },
     figures: (e) => [
@@ -432,8 +433,10 @@ export const ARTICLES: Article[] = [
     slug: 'geo-national-forest-cedar-or-cypress', from: CEDAR,
     facts: (e) => {
       const more = (a: string, b: string) => e.prefectures.rows.filter((r) => num(r, a) > num(r, b)).length;
+      const north = e.prefectures.rows.slice(0, 7).reduce((total, r) => total + num(r, 'cedarHa'), 0);
       return [
         count('スギの面積 (全国)', national(e).cedarHa!, 'ha'), count('ヒノキの面積 (全国)', national(e).cypressHa!, 'ha'),
+        count('北海道・東北7道県のスギの面積の合計', north, 'ha'), share('全国のスギの面積に占める北海道・東北7道県の割合', Math.round((north / national(e).cedarHa!) * 1000) / 10),
         count('スギのほうが広い都道府県の数', more('cedarHa', 'cypressHa'), '都道府県'), count('ヒノキのほうが広い都道府県の数', more('cypressHa', 'cedarHa'), '都道府県'),
         ...e.table('species.csv').rows.filter((r) => !['他Ｌ', '記載なし', 'スギ'].includes(r.name!)).slice(0, 3).flatMap((r) => [count(`${r.name}の面積 (全国)`, num(r, 'ha'), 'ha'), share(`国有林の面積に占める${r.name}の割合 (全国)`, num(r, 'pct'))]),
       ];

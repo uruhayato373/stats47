@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "地価公示(L01-26)の住宅地の標準地のうち、位置がA31b-25(想定最大規模)の区域に入る地点の割合。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-land-price-flood-zone)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "地価公示(L01-26)の住宅地の標準地のうち、位置がA31b-25(想定最大規模)の区域に入る地点の割合。"
+}
