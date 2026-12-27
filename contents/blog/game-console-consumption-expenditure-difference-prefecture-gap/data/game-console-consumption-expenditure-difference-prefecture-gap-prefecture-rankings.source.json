@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "game-console-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "ゲーム機消費支出額",
+  "source": "r2:app/ranking/game-console-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug game-console-consumption-expenditure-difference-prefecture-gap --keys game-console-consumption-expenditure --year 2025"
+}
