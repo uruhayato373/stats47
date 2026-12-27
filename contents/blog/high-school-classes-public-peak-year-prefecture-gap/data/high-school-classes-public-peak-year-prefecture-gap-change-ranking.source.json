@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "high-school-classes-public",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "学級"
+    },
+    {
+      "rankingKey": "high-school-classes-public",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "学級"
+    }
+  ],
+  "formula": "(2024 − 1976) ÷ 1976 × 100",
+  "label": "高等学校学級数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

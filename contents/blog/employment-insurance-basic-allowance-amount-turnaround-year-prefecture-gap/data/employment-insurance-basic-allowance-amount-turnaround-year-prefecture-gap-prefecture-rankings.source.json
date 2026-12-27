@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-insurance-basic-allowance-amount",
+  "year": "2023",
+  "unit": "円",
+  "label": "雇用保険基本手当支給額",
+  "source": "r2:app/ranking/employment-insurance-basic-allowance-amount/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-insurance-basic-allowance-amount-turnaround-year-prefecture-gap --keys employment-insurance-basic-allowance-amount --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-3-5",
+  "year": "2025",
+  "unit": "人",
+  "label": "3～5歳人口",
+  "source": "r2:app/ranking/population-aged-3-5/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-3-5-long-term-growth-prefecture-gap --keys population-aged-3-5 --year 2025"
+}

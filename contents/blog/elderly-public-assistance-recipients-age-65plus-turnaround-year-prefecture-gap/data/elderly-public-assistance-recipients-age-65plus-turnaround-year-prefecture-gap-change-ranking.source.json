@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elderly-public-assistance-recipients-age-65plus",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "elderly-public-assistance-recipients-age-65plus",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2022 − 1975) ÷ 1975 × 100",
+  "label": "生活保護被保護高齢者数の増減率",
+  "unit": "％",
+  "year": "2022"
+}

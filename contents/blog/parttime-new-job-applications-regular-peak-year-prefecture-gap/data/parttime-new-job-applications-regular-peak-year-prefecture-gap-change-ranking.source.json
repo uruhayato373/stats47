@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "parttime-new-job-applications-regular",
+      "year": "2004",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "parttime-new-job-applications-regular",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2024 − 2004) ÷ 2004 × 100",
+  "label": "パートタイム新規求職申込件数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

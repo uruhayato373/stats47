@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "family-workers-employment-status-survey",
+  "year": "2022",
+  "unit": "千人",
+  "label": "家族従業者数",
+  "source": "r2:app/ranking/family-workers-employment-status-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug family-workers-employment-status-survey-long-term-growth-prefecture-gap --keys family-workers-employment-status-survey --year 2022"
+}
