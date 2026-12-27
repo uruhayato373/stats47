@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "nursing-home-capacity-per-1000-65plus",
+  "year": "2022",
+  "unit": "人",
+  "label": "老人ホーム定員数",
+  "source": "r2:app/ranking/nursing-home-capacity-per-1000-65plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug elderly-on-public-assistance-per-1000-65plus-change-direction-prefecture-gap --keys nursing-home-capacity-per-1000-65plus --year 2022"
+}

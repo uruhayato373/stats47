@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "starting-salary-university",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "female-scheduled-earnings",
+      "year": "2023",
+      "sourceName": "賃金構造基本統計調査",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "大卒初任給から女性所定内給与額を引いた差",
+  "unit": "千円",
+  "year": "2023"
+}

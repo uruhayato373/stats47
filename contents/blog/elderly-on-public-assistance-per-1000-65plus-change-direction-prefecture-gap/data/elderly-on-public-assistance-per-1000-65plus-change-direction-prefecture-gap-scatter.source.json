@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "elderly-on-public-assistance-per-1000-65plus",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "elderly-on-public-assistance-per-1000-65plus",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "nursing-home-capacity-per-1000-65plus",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "xYear": "2022年度",
+  "yYear": "2022年",
+  "year": "2022",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "生活保護被保護高齢者数の増減と老人ホーム定員数の増減",
+  "pearsonR": -0.0671573649033853,
+  "axes": {
+    "x": {
+      "year": "2022年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2022年",
+      "proof": "manifest"
+    }
+  }
+}

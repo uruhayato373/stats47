@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+  "yKey": "in-prefecture-graduates-entering-in-prefecture-university",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "％ × 人",
+  "source": "r2:app/ranking/in-pref-university-entrance-ratio-by-highschool-origin/values.json × r2:app/ranking/in-prefecture-graduates-entering-in-prefecture-university/values.json",
+  "label": "県内大学入学者割合と当該県の高校出身者で当該県の大学入学者数",
+  "pearsonR": 0.723900002159022,
+  "axes": {
+    "x": {
+      "metricKey": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "in-prefecture-graduates-entering-in-prefecture-university",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

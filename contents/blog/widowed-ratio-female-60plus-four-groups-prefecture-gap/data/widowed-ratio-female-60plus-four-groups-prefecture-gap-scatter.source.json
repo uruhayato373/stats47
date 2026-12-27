@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "widowed-ratio-female-60plus",
+  "yKey": "single-person-household-old-population-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/widowed-ratio-female-60plus/values.json × r2:app/ranking/single-person-household-old-population-ratio/values.json",
+  "label": "死別者割合と65歳以上世帯員の単独世帯の割合",
+  "pearsonR": 0.3513596415716145,
+  "axes": {
+    "x": {
+      "metricKey": "widowed-ratio-female-60plus",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "single-person-household-old-population-ratio",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

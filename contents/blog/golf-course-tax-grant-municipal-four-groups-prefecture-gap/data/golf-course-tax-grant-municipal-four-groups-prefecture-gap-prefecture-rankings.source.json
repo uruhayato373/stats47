@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "golf-course-tax-grant-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "ゴルフ場利用税交付金",
+  "source": "r2:app/ranking/golf-course-tax-grant-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug golf-course-tax-grant-municipal-four-groups-prefecture-gap --keys golf-course-tax-grant-municipal --year 2022"
+}
