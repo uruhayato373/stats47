@@ -23,7 +23,7 @@
 
 ## 運用規約
 
-- **収益化の企画発掘・相互審査・引き継ぎ** は [共通手順](.claude/prompts/local/stats47-ideas.md) を使う。Codex と Claude Code の担当は固定しない。提案者と審査者は分け、制作候補は共通の作業ツリーで `npm run -s ideas -- handoff` から取得する。
+- **収益化の継続運用・Claudeへの引き継ぎ** は [実行指示](.claude/prompts/local/stats47-monetization.md) から始める。企画発掘・審査だけの依頼は [共通手順](.claude/prompts/local/stats47-ideas.md) を使う。Codex と Claude Code の担当は固定せず、同じ版の提案者と審査者を分ける。
 
 - **対象指定のない「次」「優先順で進めて」** は毎回 `npm run backlog:next` で現在の最上位を選ぶ。前のセッションや引継ぎの有無は優先理由にしない。質問なら候補を報告し、実行依頼なら原票を確認して着手する。複数件は1件ごとに再選定する → `.claude/rules/todo-standards.md` §5
 
