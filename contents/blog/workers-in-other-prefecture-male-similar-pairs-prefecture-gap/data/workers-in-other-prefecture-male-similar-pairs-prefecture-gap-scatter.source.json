@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "workers-in-other-prefecture-male",
+  "yKey": "workers-living-in-other-prefecture",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/workers-in-other-prefecture-male/values.json × r2:app/ranking/workers-living-in-other-prefecture/values.json",
+  "label": "他県で従業している就業者数と他県に常住している就業者数",
+  "pearsonR": 0.3781229159409082,
+  "axes": {
+    "x": {
+      "metricKey": "workers-in-other-prefecture-male",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "workers-living-in-other-prefecture",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}
