@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employed-people-ratio-secondary",
+      "year": "2020",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "第2次産業就業者比率の県内の分布",
+  "unit": "％",
+  "year": "2020"
+}

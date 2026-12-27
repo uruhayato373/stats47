@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "clinics-with-beds",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2023",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "人口10万人当たりの有床一般診療所数の上位10",
+  "unit": "施設",
+  "year": "2023"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "population-aged-75-plus",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "75歳以上人口の県内1位の割合",
+  "unit": "％",
+  "year": "2025"
+}

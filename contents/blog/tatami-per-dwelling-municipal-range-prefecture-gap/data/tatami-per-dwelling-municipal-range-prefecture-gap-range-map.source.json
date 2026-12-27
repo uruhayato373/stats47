@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "tatami-per-dwelling",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "畳"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "1住宅当たり居住室の畳数の県内の差",
+  "unit": "畳",
+  "year": "2023"
+}
