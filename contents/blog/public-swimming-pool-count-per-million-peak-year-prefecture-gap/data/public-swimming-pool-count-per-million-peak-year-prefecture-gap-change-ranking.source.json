@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-swimming-pool-count-per-million",
+      "year": "1987",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "public-swimming-pool-count-per-million",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "(2021 − 1987) ÷ 1987 × 100",
+  "label": "水泳プール数の増減率",
+  "unit": "％",
+  "year": "2021"
+}

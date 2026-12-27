@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "japan-health-insurance-society-dependents-count",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "japan-health-insurance-society-dependents-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "全国健康保険協会管掌健康保険被扶養者数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

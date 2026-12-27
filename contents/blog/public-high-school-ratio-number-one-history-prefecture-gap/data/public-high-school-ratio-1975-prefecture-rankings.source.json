@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-high-school-ratio",
+  "year": "1975",
+  "unit": "％",
+  "label": "公立高等学校割合",
+  "source": "r2:app/ranking/public-high-school-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-high-school-ratio-number-one-history-prefecture-gap --keys public-high-school-ratio --year 1975"
+}

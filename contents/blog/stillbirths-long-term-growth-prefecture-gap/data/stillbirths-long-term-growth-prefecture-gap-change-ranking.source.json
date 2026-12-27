@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "stillbirths",
+      "year": "1975",
+      "sourceName": "人口動態統計",
+      "unit": "胎"
+    },
+    {
+      "rankingKey": "stillbirths",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "胎"
+    }
+  ],
+  "formula": "(2023 − 1975) ÷ 1975 × 100",
+  "label": "死産数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

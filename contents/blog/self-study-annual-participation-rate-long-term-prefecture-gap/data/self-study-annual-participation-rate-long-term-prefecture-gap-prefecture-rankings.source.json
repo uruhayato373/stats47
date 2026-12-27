@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "self-study-annual-participation-rate",
+  "year": "2021",
+  "unit": "％",
+  "label": "学習・自己啓発・訓練行動者率",
+  "source": "r2:app/ranking/self-study-annual-participation-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug self-study-annual-participation-rate-long-term-prefecture-gap --keys self-study-annual-participation-rate --year 2021"
+}

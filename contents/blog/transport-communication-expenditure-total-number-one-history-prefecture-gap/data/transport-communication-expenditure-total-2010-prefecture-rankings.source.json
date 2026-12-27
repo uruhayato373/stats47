@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "transport-communication-expenditure-total",
+  "year": "2010",
+  "unit": "円",
+  "label": "交通・通信費",
+  "source": "r2:app/ranking/transport-communication-expenditure-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug transport-communication-expenditure-total-number-one-history-prefecture-gap --keys transport-communication-expenditure-total --year 2010"
+}

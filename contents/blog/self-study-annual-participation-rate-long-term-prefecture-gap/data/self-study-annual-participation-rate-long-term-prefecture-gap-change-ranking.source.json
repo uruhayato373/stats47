@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "self-study-annual-participation-rate",
+      "year": "2001",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "self-study-annual-participation-rate",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2021 − 2001",
+  "label": "学習・自己啓発・訓練行動者率の増減",
+  "unit": "ポイント",
+  "year": "2021"
+}
