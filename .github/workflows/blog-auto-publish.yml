@@ -60,7 +60,7 @@ env:
 jobs:
   auto-publish:
     runs-on: ubuntu-latest
-    # 1 本 25 秒前後かかる。40 分だと 81 本の公開で一覧の更新の前に打ち切られた (2026-11-05)
+    # 40 分だと 81 本の公開で一覧の更新の前に打ち切られた (2026-11-05)
     timeout-minutes: 120
     steps:
       - name: 🧰 Checkout develop
@@ -169,37 +169,39 @@ jobs:
           TARGET_SLUGS: ${{ steps.detect.outputs.slugs }}
         run: |
           set -e
-          PUBLISHED=""
-          SKIPPED=""
-          for SLUG in $TARGET_SLUGS; do
-            echo "::group::publish $SLUG"
-            DRAFT="contents/blog/$SLUG/article.md"
-            # --- ゲート (公開前ブロック) ---
+          # 12 本ずつの束で進める。束の中は「検査 (並行) → 画像 (まとめて 1 回) → 記事の送信 (並行)」の順。
+          # 1 本ずつ直列だと 1 本 38 秒かかり、89 本で 56 分だった (run 52040580468。待ちの大半は R2 との通信)。
+          # 画像の staging と publish plan は置き場が 1 つなので並行にせず、複数 slug を 1 回で渡す (中で並行に作る)。
+          CHUNK=12
+          WORKERS=6
+          WORK=$(mktemp -d)
+          PLAN=".local/image-generation-publish-plan-blog.json"
+          THUMBNAILS="apps/web/scripts/generate-blog-thumbnails.ts"
+
+          # --- ゲート (公開前ブロック)。落ちた slug は印を残して外す ---
+          gate_one() {
+            local SLUG="$1"
             if ! node .claude/scripts/blog/ci-factual-gate.mjs "$SLUG"; then
-              echo "❌ $SLUG: factual gate fail → skip"; SKIPPED="$SKIPPED $SLUG"; echo "::endgroup::"; continue
+              echo "❌ $SLUG: factual gate fail → skip"; touch "$WORK/skip.$SLUG"; return 0
             fi
-            if ! node .claude/scripts/blog/quality-gate.mjs "$DRAFT"; then
-              echo "❌ $SLUG: quality gate fail → skip"; SKIPPED="$SKIPPED $SLUG"; echo "::endgroup::"; continue
+            if ! node .claude/scripts/blog/quality-gate.mjs "contents/blog/$SLUG/article.md"; then
+              echo "❌ $SLUG: quality gate fail → skip"; touch "$WORK/skip.$SLUG"; return 0
             fi
-            # --- thumbnail を outbox から先に検証・生成 (isolated staging + exact plan) ---
-            # 既知の背景未生成 (exit 20) だけを skip。
-            # 通信・背景の破損・生成失敗は run を止める。
-            # 記事本体を先に staging すると、末尾の app/blog sync が未完成記事も公開してしまう。
-            if BLOG_DIR=contents/blog npx tsx --tsconfig apps/web/scripts/tsconfig.ogp.json apps/web/scripts/generate-blog-thumbnails.ts --slug "$SLUG"; then
-              :
-            else
-              THUMBNAIL_STATUS=$?
-              if [ "$THUMBNAIL_STATUS" -eq 20 ]; then
-                echo "::warning::$SLUG: 背景未生成 → skip (R2 未反映)"
-                echo "- ⏭️ $SLUG: 背景未生成 (R2 未反映)" >> "$GITHUB_STEP_SUMMARY"
-              else
-                exit "$THUMBNAIL_STATUS"
-              fi
-              SKIPPED="$SKIPPED $SLUG"
-              echo "::endgroup::"
-              continue
-            fi
-            # --- ステージ (publishedAt 補完) ---
+          }
+
+          # --- thumbnail を outbox から先に検証・生成 (isolated staging + exact plan) し、asset → manifest の順で反映 ---
+          # 記事本体を先に staging すると、末尾の app/blog sync が未完成記事も公開してしまう。
+          make_images() {
+            BLOG_DIR=contents/blog npx tsx --tsconfig apps/web/scripts/tsconfig.ogp.json "$THUMBNAILS" --slug "$1"
+          }
+          push_images() {
+            test -f "$PLAN" || { echo "exact publish plan が生成されませんでした: $1"; exit 1; }
+            npx tsx packages/r2-storage/src/scripts/push-generated-image-set.ts --plan "$PLAN"
+          }
+
+          # --- ステージ (publishedAt 補完) と記事本体の R2 への push ---
+          publish_one() {
+            local SLUG="$1"
             mkdir -p ".local/r2/app/blog/$SLUG"
             # 送り箱の図は書かれた時点の形のまま。公開中の新しい型の図を古い版で上書きしない
             node .claude/scripts/blog/drop-outdated-outbox-charts.mjs --slug "$SLUG"
@@ -207,15 +209,10 @@ jobs:
             # 公開しない作業ファイル (NotebookLM の調査材料・審査結果・prompt) を公開 R2 へ上げない。
             # 審査の指摘は下の record-critic-findings で台帳に残る
             rm -f ".local/r2/app/blog/$SLUG/research.md" ".local/r2/app/blog/$SLUG/review.md" ".local/r2/app/blog/$SLUG/"*.prompt.txt
-            A=".local/r2/app/blog/$SLUG/article.md"
+            local A=".local/r2/app/blog/$SLUG/article.md"
             if grep -qE '^publishedAt:\s*\(未定\)' "$A" || ! grep -qE '^publishedAt:\s*[0-9]' "$A"; then
               perl -i -pe "s/^publishedAt:.*/publishedAt: $(date -u +%Y-%m-%d)/" "$A"
             fi
-            # --- 生成した画像だけを asset → manifest の順で反映 ---
-            PLAN=".local/image-generation-publish-plan-blog.json"
-            test -f "$PLAN" || { echo "exact publish plan が生成されませんでした: $SLUG"; exit 1; }
-            npx tsx packages/r2-storage/src/scripts/push-generated-image-set.ts --plan "$PLAN"
-            # --- 記事本体を R2 へ push ---
             # prefix には画像 manifest も含まれる。exact plan の前に同期すると
             # manifest の楽観ロックを自分自身で壊すため、画像セット確定後に同期する。
             # 上書きの前後で本文の版を private R2 (blog-archive/<slug>/<sha>.md) に退避する (読み戻して SHA を照合)
@@ -223,9 +220,80 @@ jobs:
             # 再公開は R2 が正本の本文 (article.md・data/*.json) を置き換える。直前の行で旧版を blog-archive に退避済みなので上書きを許す
             npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix "app/blog/$SLUG"
             node .claude/scripts/blog/archive-blog-articles.mjs --file "$A" --slug "$SLUG"
-            PUBLISHED="$PUBLISHED $SLUG"
+            touch "$WORK/done.$SLUG"
             echo "✅ $SLUG published"
-            echo "::endgroup::"
+          }
+
+          # 関数 $1 を残りの slug へ並行に当てる。1 本でも失敗したら新しい slug を始めず、動いている分を待って非 0 で返す。
+          # 失敗を拾うため run_pool を if や || の中で呼ばない (その中では set -e が効かず、失敗した記事が先へ進む)。
+          run_pool() {
+            local FN="$1"; shift
+            local PIDS="" FAILED=0 W PID
+            for ((W = 0; W < WORKERS; W++)); do
+              (
+                set -e
+                LOG="$WORK/log.$W"; : > "$LOG"
+                trap 'cat "$LOG"; [ -f "$WORK/ok.$W" ] || touch "$WORK/stop"' EXIT
+                I=0
+                for SLUG in "$@"; do
+                  if [ $((I++ % WORKERS)) -eq "$W" ] && [ ! -f "$WORK/stop" ]; then
+                    echo "::group::$FN $SLUG" >> "$LOG"
+                    "$FN" "$SLUG" >> "$LOG" 2>&1
+                    echo "::endgroup::" >> "$LOG"
+                  fi
+                done
+                touch "$WORK/ok.$W"
+              ) &
+              PIDS="$PIDS $!"
+            done
+            for PID in $PIDS; do wait "$PID" || FAILED=1; done
+            rm -f "$WORK"/ok.*
+            return "$FAILED"
+          }
+
+          ALL=($TARGET_SLUGS)
+          for ((START = 0; START < ${#ALL[@]}; START += CHUNK)); do
+            BATCH=("${ALL[@]:START:CHUNK}")
+            echo "=== $((START + 1))〜$((START + ${#BATCH[@]})) 本目 / ${#ALL[@]} 本"
+            run_pool gate_one "${BATCH[@]}"
+            READY=""
+            for SLUG in "${BATCH[@]}"; do [ -f "$WORK/skip.$SLUG" ] || READY="$READY $SLUG"; done
+            [ -n "$READY" ] || continue
+
+            # 既知の背景未生成 (exit 20) だけを skip。通信・背景の破損・生成失敗は run を止める。
+            THUMBNAIL_STATUS=0
+            make_images "$(echo $READY | tr ' ' ',')" || THUMBNAIL_STATUS=$?
+            if [ "$THUMBNAIL_STATUS" -eq 0 ]; then
+              push_images "$READY"
+            elif [ "$THUMBNAIL_STATUS" -eq 20 ]; then
+              # 束のどれかに背景が無い。どの slug かを 1 本ずつ確かめ、無いものだけを外す
+              for SLUG in $READY; do
+                THUMBNAIL_STATUS=0
+                make_images "$SLUG" || THUMBNAIL_STATUS=$?
+                if [ "$THUMBNAIL_STATUS" -eq 20 ]; then
+                  echo "::warning::$SLUG: 背景未生成 → skip (R2 未反映)"
+                  echo "- ⏭️ $SLUG: 背景未生成 (R2 未反映)" >> "$GITHUB_STEP_SUMMARY"
+                  touch "$WORK/skip.$SLUG"
+                elif [ "$THUMBNAIL_STATUS" -ne 0 ]; then
+                  exit "$THUMBNAIL_STATUS"
+                else
+                  push_images "$SLUG"
+                fi
+              done
+            else
+              exit "$THUMBNAIL_STATUS"
+            fi
+
+            READY=""
+            for SLUG in "${BATCH[@]}"; do [ -f "$WORK/skip.$SLUG" ] || READY="$READY $SLUG"; done
+            [ -n "$READY" ] || continue
+            run_pool publish_one $READY
+          done
+
+          PUBLISHED=""
+          SKIPPED=""
+          for SLUG in "${ALL[@]}"; do
+            if [ -f "$WORK/done.$SLUG" ]; then PUBLISHED="$PUBLISHED $SLUG"; else SKIPPED="$SKIPPED $SLUG"; fi
           done
           {
             echo "PUBLISHED=$PUBLISHED"

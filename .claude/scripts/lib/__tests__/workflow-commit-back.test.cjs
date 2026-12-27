@@ -49,7 +49,7 @@ npx() {
   fi
   case "$script" in
     *generate-blog-thumbnails.ts)
-      if [ "$slug" = missing ]; then return ${thumbnailExit}; fi
+      case ",$slug," in *,missing,*) return ${thumbnailExit} ;; esac
       test -f "$BLOG_DIR/ready/article.md" || return 99
       mkdir -p .local
       printf '{}' > .local/image-generation-publish-plan-blog.json
@@ -83,6 +83,86 @@ npx() {
     }
   });
 }
+
+// 束ごとの並行処理 (2026-12-27)。1 本ずつ直列だと 89 本で 56 分かかった。速くしても、画像は記事より先に確定し、
+// ゲート落ちは R2 に触れず、記事の送信が失敗したら run を止めて後の束へ進まないことを、実 workflow の shell で確かめる。
+function runBlogPublish({ slugs, gateFail = '', pushFail = '' }) {
+  const dir = fs.mkdtempSync(path.join(tmpdir(), 'stats47-blog-pool-test-'));
+  try {
+    const doc = yaml.load(fs.readFileSync(path.join(WORKFLOW_DIR, 'blog-auto-publish.yml'), 'utf8'));
+    const step = doc.jobs['auto-publish'].steps.find((s) => s.name.includes('Gate + Stage'));
+    for (const slug of slugs) {
+      const draft = path.join(dir, 'contents/blog', slug);
+      fs.mkdirSync(draft, { recursive: true });
+      fs.writeFileSync(path.join(draft, 'article.md'), '---\npublished: true\npublishedAt: 2026-09-07\n---\n本文\n');
+      fs.writeFileSync(path.join(draft, 'review.md'), '審査\n');
+    }
+    for (const file of ['env', 'summary', 'calls']) fs.writeFileSync(path.join(dir, file), '');
+    const stubs = `
+node() {
+  case "$1" in *quality-gate.mjs) [ "$2" != "contents/blog/${gateFail}/article.md" ] || return 1 ;; esac
+  return 0
+}
+npx() {
+  if [ "$2" = --tsconfig ]; then
+    printf 'images %s\\n' "$6" >> "$CALLS"
+    mkdir -p .local; printf '{}' > .local/image-generation-publish-plan-blog.json
+    return 0
+  fi
+  case "$2" in
+    *push-generated-image-set.ts) echo 'push-images' >> "$CALLS" ;;
+    *diff-push-r2.ts)
+      sleep 0.2
+      [ "$5" != "app/blog/${pushFail}" ] || return 7
+      printf 'article %s\\n' "$5" >> "$CALLS" ;;
+    *) return 98 ;;
+  esac
+}
+`;
+    const result = spawnSync('bash', ['-e', '-c', stubs + step.run], {
+      cwd: dir,
+      encoding: 'utf8',
+      env: { ...process.env, TARGET_SLUGS: slugs.join(' '), GITHUB_ENV: path.join(dir, 'env'), GITHUB_STEP_SUMMARY: path.join(dir, 'summary'), CALLS: path.join(dir, 'calls') },
+    });
+    return {
+      status: result.status,
+      output: result.stdout + result.stderr,
+      env: fs.readFileSync(path.join(dir, 'env'), 'utf8'),
+      calls: fs.readFileSync(path.join(dir, 'calls'), 'utf8').split('\n').filter(Boolean),
+      stagedReviews: slugs.filter((slug) => fs.existsSync(path.join(dir, '.local/r2/app/blog', slug, 'review.md'))),
+      staged: slugs.filter((slug) => fs.existsSync(path.join(dir, '.local/r2/app/blog', slug))),
+    };
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+const poolSlugs = Array.from({ length: 14 }, (_, i) => `s${String(i + 1).padStart(2, '0')}`);
+
+test('blog publish: 束ごとに画像を先に確定し、全記事を 1 回ずつ公開する', () => {
+  const r = runBlogPublish({ slugs: poolSlugs });
+  assert.equal(r.status, 0, r.output);
+  assert.match(r.env, new RegExp(`PUBLISHED= ${poolSlugs.join(' ')}\\n`));
+  assert.deepEqual(r.calls.filter((c) => c.startsWith('article')).sort(), poolSlugs.map((s) => `article app/blog/${s}`));
+  assert.deepEqual(r.calls.slice(0, 2), [`images ${poolSlugs.slice(0, 12).join(',')}`, 'push-images']);
+  assert.deepEqual(r.calls.slice(14, 16), [`images ${poolSlugs.slice(12).join(',')}`, 'push-images']);
+  assert.deepEqual(r.stagedReviews, []);
+});
+
+test('blog publish: ゲートに落ちた記事だけを外し、画像も本文も送らない', () => {
+  const r = runBlogPublish({ slugs: poolSlugs.slice(0, 3), gateFail: 's02' });
+  assert.equal(r.status, 0, r.output);
+  assert.match(r.env, /PUBLISHED= s01 s03\nSKIPPED= s02\n/);
+  assert.equal(r.calls.some((c) => c.includes('s02')), false);
+  assert.deepEqual(r.staged, ['s01', 's03']);
+});
+
+test('blog publish: 記事の送信が 1 本でも失敗したら run を止め、公開済みと記録せず次の束へ進まない', () => {
+  const r = runBlogPublish({ slugs: poolSlugs, pushFail: 's02' });
+  assert.notEqual(r.status, 0, r.output);
+  assert.equal(r.env, '');
+  assert.doesNotMatch(r.output, /s02 published/);
+  assert.equal(r.calls.some((c) => c.includes('s13')), false);
+});
 
 // ── ブログの公開と snapshot の同期は、記事台帳・ページの索引・指標の逆引きまで書き戻す ──────────
 // (BLOG-LEDGER-PUBLISH-SYNC-01) 公開の書き戻しが known-tag-keys だけを進めると data/content/pages/tag.json と
