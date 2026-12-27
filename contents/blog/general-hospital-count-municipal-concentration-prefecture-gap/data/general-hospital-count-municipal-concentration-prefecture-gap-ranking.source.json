@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "general-hospital-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "一般病院数の上位10市区町村",
+  "unit": "施設",
+  "year": "2023"
+}

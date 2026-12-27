@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "median-age",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "歳"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "年齢中位数の県内の分布",
+  "unit": "歳",
+  "year": "2025"
+}

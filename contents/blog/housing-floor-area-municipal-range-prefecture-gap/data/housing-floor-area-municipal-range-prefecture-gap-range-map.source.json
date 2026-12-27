@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "housing-floor-area",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "m²"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "1住宅当たり延べ面積の県内の差",
+  "unit": "m²",
+  "year": "2023"
+}
