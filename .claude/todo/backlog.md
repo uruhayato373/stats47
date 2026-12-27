@@ -399,6 +399,8 @@ updated: 2026-12-15
 - **観測 (2026-12-27)** 12/27 当日の公開は publish-draft.mjs --key <記事キー> --note <下書きの番号> で確認し、--commit で公開する。14本とも下書き・原稿・タグの一致を確認済み。コードは codex/note-rollout-1226 にだけあるので、当日はこの worktree で実行する
 - **変更 (2026-12-27)** オーナーの指示で無料14本を 2026-12-27 に一括公開した。次は公開から28日後の点検
 - **観測 (2026-12-27)** 12/27 無料14本を公開 (公開済み14・会員と有料は下書きのまま)。未ログインで14本とも HTTP 200、原稿・表紙・タグ30個と一致。URL は articles.json。残り: 2027-01-24 に note から stats47 への送客・作成例の利用・販売を記録し、次の題材を選ぶ。同じ日にまとめて出したので、公開日の違いによる比較はできない。membership-practice-p-04 の本文に無料記事の URL (n/ncca32bfeb818) を入れられるようになった
+- **観測 (2026-12-27)** 12/27 Claude Code が運用を引き継いだ。審査依頼と制作の引き継ぎは0件。新規に related-entry (地方税と交付税の記事 ne8f39a64c5f0 の空いている「次に読む」を h-practice-p-04 に向ける) を提案し、Codex の要修正→1本に絞った改訂→採用を経て制作・検収した。台帳 data/note/articles.json に nextBestArticle を設定、audit-only で追加は次に読む記事1件だけと確認。note への書き込みは未実施 (本人の承認後に update-published-navigation.mjs --slug b-local-tax-vs-allocation-tax --commit)。1/24 の14本の点検では h-practice-p-04 に印を付ける。membership-practice-p-04 の本文に無料記事の URL を入れる作業は R2 の保存の承認待ちで未実施
+- **観測 (2026-12-27)** 2026-12-27 地方税と交付税の記事 (b-local-tax-vs-allocation-tax) に h-practice-p-04 への案内1件を note へ反映した (本人承認・公開 API で確認)。会員の追加実習12本は本人が「原稿だけ先に作る」と決め、本体の .local/note-membership/koumuin-ai/rollout-1227/ に原稿を作って Codex 校閲に全数合格した。private R2 保存・台帳登録・配信は承認待ち。公開済みの h-practice-p-09 の「1人当たり約7,561万円」は本文の概数から計算すると約7,583万円になり検算が合わない (未修正)。毎日 6:30 のクラウド点検 trig_01Ai3Hq1C74HEqHdWh9Ec3k2 を登録した (読み取りと報告のみ)。詳細は data/reviews/analyses/2026-12-27-monetization-handoff.md。
 
 ### [NOTE-KML-MEMBER-01] 八王子市の学校と公示地価を重ねる会員実習を検証し、公開準備を終える
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-21] [領域:チャネル]
@@ -912,6 +914,8 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** オーナー承認で note の添付を v5-20261222-boundary-r5 へ差し替え開始。1 日目 9 本 (P-01〜P-09) 済み・公開後の確認 11 項目すべて合格 (記録 data/products/note-pack-attachment-replacement-2026-12-22.json)。台帳 note-pack-deliveries.json と R2 の原稿も同じ日にそろえた。残り: ① 12-23 に P-10・P-11・P-12・P-14 を同じ手順で (node .claude/scripts/note/replace-pack-attachments.mjs update → record、--report data/products/note-pack-boundary-rebuild-2026-12-22.json --root <.local のある checkout> --commit。12-22 の添付アップロードは 9 回使用済み・上限 1 日 10 回)、その後 4 本の原稿を R2 へ保存 ② 本文の説明文で新しい ZIP と合わないもの (同梱 PNG を見本と同じとする文 = P-01・03・04・05・06・07・09・10・14、SOURCES.csv の行数が境界の 1 行分多い = 13 本、P-04 の見本の説明、P-14 の「2024年版の見本として、」の 5 回重複) の直しはオーナーの承認待ち ③ 商品ページの見本画像と landing-evidence は旧版のまま。作り直すと画像の SHA が変わるので、サイトの本番反映と同じ時に products:landing:assets で作り直す ④ 購入者としての受け取りは実購入が無く未確認
 - **観測 (2026-12-22)** オーナー承認で、新しい ZIP と合わない本文の説明 4 種類を直した。P-01〜P-09 は公開済み (公開後の確認 11 項目すべて合格・R2 の原稿も保存済み)。P-10・P-11・P-12・P-14 は replace-pack-attachments.mjs の update が添付と同時に直す (試し実行は 4 本とも合格)。上の残り ② はこれで済み。残りは ① の 4 本・③・④
 - **観測 (2026-12-23)** 2026-12-23 に P-10・P-11・P-12・P-14 の添付を v5-20261222-boundary-r5 へ差し替え、本文の説明も同時に直した (公開後の確認 11 項目は 4 本とも合格)。これで 13 本すべて差し替え済み。台帳 note-pack-deliveries.json は Office の実機確認日 2026-12-22 で更新、R2 の原稿 4 本も公開中の本文に合わせて保存した。価格・題名・タグは変えていない。残りは上の ③ 商品ページの見本画像と landing-evidence の作り直し (サイトの本番反映と同じ時) と ④ 購入者としての受け取りの確認 (実購入が無く未確認)
+- **観測 (2026-12-27)** 12/27 商品ページの作成例の記録 (data/products/landing-evidence/p-*.json) は v4-20261024-mac-r2 か v5-20261104-mac-r1 を指したままで、販売中の添付 v5-20261222-boundary-r5 と版が違う (npm run -s note:rollout -- --json の exampleVersion と version)。12/22 の差し替えで変わったのは地図の図形・出典・許諾だけと記録されているので数値の作成例は同じ内容だが、地図の作成例を販売版で照合したかは未確認。P-03・P-09 は 12/27 に商品ページ200・note の販売ページ公開中・980円・未ログインで添付の露出なしを確認
+- **観測 (2026-12-27)** 2026-12-27 商品 P-09 の作成例の記録 (data/products/landing-evidence) の製造品出荷額は2023年、無料記事 h-practice-p-09・p-12 と本番サイトのランキングは2024年 (千葉6位)。商品側が1年古い。販売中の添付の年は開いて確かめていない。
 
 ### [PRODUCT-REFERRAL-MEASURE-01] note の本文リンクに計測用の UTM を付け、商品への送客を販売まで測れるようにする
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run products:sales --workspace=@stats47/product-factory -- validate] [起票:2026-11-03] [領域:商品] [待ち:ログイン]
@@ -921,6 +925,7 @@ updated: 2026-12-15
 - **残り**: EXP-013 の対象記事だけ、note の本文リンクに UTM を付ける (`node .claude/scripts/note/update-published-navigation.mjs --slug <key>`。note の 403 が解けてから、ログインは人手。全記事を一括で変えない)。Kindle の出典ページのリンクは次の再アップロード (`KDP-K-S1-08-REUPLOAD-01`) で入る。
 - **禁止**: アトリビューション分析はしない。欠測を 0 にしない。note の編集はオーナー承認の後。
 - **完了条件**: EXP-013 の対象記事の本文リンクに UTM が付き、公開 API の本文で確かめた。
+- **観測 (2026-12-27)** 12/27 EXP-013 の期日 (12/26) の観測。重ならない2つの28日 (GA4 2026-W47 と W51、計測開始 11/14〜12/19) で、kindle-k-s1-02 の表示は 64+170=234、workplace-blog-10 (note データ集 blog_product) は 57+26=83、どちらも product_click の行は無い。実験台帳の基準 (群ごとに300未満は判定不能) では2群とも判定不能。12/20〜12/26 は W52 の記録が origin/develop に無く未集計。KDP は 12/03 に撤退、workplace-blog-10 の案内は 12/05 に外したので表示は今後増えない。実験を閉じるか対象から外すかは本人の判断待ち。集計は data/reviews/analyses/2026-12-27-monetization-handoff.md
 
 ### [GIT-PUSH-SSH-TIMEOUT-01] 会社の Windows PC で、push の前の検査が通った後に git が exit 141 で止まり push が届かない
 タグ: [インフラ・計測] [種類:不具合] [実行:windows] [起票:2026-11-16] [領域:管理]
