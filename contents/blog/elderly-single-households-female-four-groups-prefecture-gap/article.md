@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯数 都道府県ランキング｜
 description: 高齢の単独世帯が最も多い東京都は、割合では45位にとどまります。2025年の65歳以上世帯員の単独世帯の数と割合を比べ、多い県と高い県のずれを読み解きます。
 slug: elderly-single-households-female-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

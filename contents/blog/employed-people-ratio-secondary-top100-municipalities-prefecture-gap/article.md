@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 市区町村ランキング: 上位100�
 description: 第2次産業で働く人の割合が高い市区町村は、一部の県に固まっています。2020年の国勢調査をもとに、上位100市区町村の県別の数と、県内で上位に入る割合を読み解きます。
 slug: employed-people-ratio-secondary-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

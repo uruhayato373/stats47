@@ -4,7 +4,7 @@ seoTitle: "刑法犯認知件数 推移 都道府県別 ピークからの減り
 description: 刑法犯認知件数は2002年に中央値が頂点に達し、2023年には7,769件まで下がりました。1975年から2023年の推移をたどり、県ごとの減り方の差を確かめます。
 slug: criminal-recognition-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

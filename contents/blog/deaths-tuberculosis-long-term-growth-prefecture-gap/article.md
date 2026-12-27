@@ -4,7 +4,7 @@ seoTitle: "結核による死亡者数 推移 都道府県 1975年から2023年�
 description: 結核による死亡者数は1975年から2023年で全47都道府県が減りました。その一方で、沖縄県と茨城県は途中から増え、山梨県は96.1%減。減り方の差を確かめます。
 slug: deaths-tuberculosis-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

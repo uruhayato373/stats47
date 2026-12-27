@@ -4,7 +4,7 @@ seoTitle: "高齢一般労働者割合 都道府県ランキング｜平均勤�
 description: 高齢一般労働者割合が高い県ほど、平均勤続年数はやや短い傾向があります。2023年の47都道府県で、東京都や沖縄県など割合の高い県の勤続年数と、傾向に当てはまらない県を読み解きます。
 slug: elderly-general-worker-old-population-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "死亡数 市区町村ランキング|人口1,000人当たりの死�
 description: 死亡数の総数で1位の市は、人口当たりでは1056位でした。総数と人口1,000人当たりで市区町村の顔ぶれがどれだけ違うかを、2023年の人口動態統計で読み解きます。
 slug: death-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

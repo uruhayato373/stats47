@@ -4,7 +4,7 @@ seoTitle: "人口1,000人当たりの国外への転出者数（外国人）市�
 description: 人口1,000人当たりで見ると、外国人の国外転出が桁違いに多い町があります。上位100市区町村がどの県に集まり、突出する県と横並びの県がどう違うかを、2025年の市区町村別データで読み解きます。
 slug: departures-abroad-foreign-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

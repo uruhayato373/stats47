@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・農林漁業）都道府県ランキング｜
 description: 農林漁業の事業所数が同じ758事業所でも、漁業は山形県と長崎県で245事業所違います。2021年の都道府県別データから、近い県どうしの漁業の差を読み解きます。
 slug: agriculture-forestry-fisheries-private-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "医療・福祉の従業者特化係数 都道府県ランキング�
 description: 医療・福祉が高い県ほど情報通信業は低いのでしょうか。2021年の従業者特化係数を47都道府県で比べ、片方だけ中央値を超える地域と両方高い地域を対比します。
 slug: employment-location-quotient-health-welfare-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "子供用洋服への支出 都道府県ランキング 下着類と�
 description: 子供用洋服で44位の静岡市が、子供用下着類では13位に入ります。2025年の家計調査で2つの支出の順位を比べ、上位が重なる市と食い違う市を読み解きます。
 slug: childrens-clothing-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

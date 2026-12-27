@@ -4,7 +4,7 @@ seoTitle: "チーズへの支出 推移 都道府県 チーズ消費支出額の
 description: チーズへの支出は2005年に中央値が底を打ち、2025年には6,645円まで増えました。2000年から2025年の推移と、底からの増え方が地域で大きく違う点を県庁所在市の値で読みます。
 slug: cheese-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

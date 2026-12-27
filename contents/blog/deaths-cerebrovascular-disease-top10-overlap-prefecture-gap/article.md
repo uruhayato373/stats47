@@ -4,7 +4,7 @@ seoTitle: "脳血管疾患による死亡者数 都道府県ランキング|脳�
 description: 脳血管疾患の死亡者数で1位の東京都は、脳梗塞の人口10万人当たり死亡数では47位です。2023年の47都道府県で、実数の上位と人口当たりの上位が入れ替わる県を比べ、反転が起きる構造を読みます。
 slug: deaths-cerebrovascular-disease-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高齢夫婦のみの世帯数 推移 都道府県 1990年から2025�
 description: 1990年から2025年の35年で、全47都道府県の高齢夫婦のみの世帯は増えました。増減率が最大の滋賀県は44位から29位へ、高知県は30位から43位へ動いた変化を読みます。
 slug: elderly-couple-households-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

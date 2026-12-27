@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者数 都道府県ランキング|比�
 description: 他市区町村へ通う人の数は東京都が1位ですが、比率に直すと順位が大きく入れ替わる県があります。2020年の47都道府県で、山梨県と北海道の食い違いを読み解きます。
 slug: commuters-from-other-municipalities-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

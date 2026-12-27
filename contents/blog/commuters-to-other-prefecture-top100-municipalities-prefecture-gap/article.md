@@ -4,7 +4,7 @@ seoTitle: "他県への通勤・通学者数 市区町村ランキング|人口1
 description: 他県へ通う人が多い市区町村は、一部の県に偏っています。2020年の上位100市区町村を県別に数え、件数の多い県と県内の割合が高い県の違い、上位10の内訳を読み解きます。
 slug: commuters-to-other-prefecture-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

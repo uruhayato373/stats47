@@ -4,7 +4,7 @@ seoTitle: "はくさいへの支出 都道府県ランキング 生と白菜漬�
 description: 生の白菜では1位でも、白菜漬では41位まで下がる高松市があります。2025年の家計調査から、はくさいへの支出とはくさい漬への支出の差が県庁所在市ごとにどう違うかを読み解きます。
 slug: chinese-cabbage-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "大人用運動靴購入数量 都道府県ランキング|購入数�
 description: 運動靴の購入数が減った18市のうち13市で支出は増えていました。2020年から2025年の家計調査をもとに、購入数と支出が同じ向きに動いた市と逆に動いた市を、県庁所在市の値で比べます。
 slug: adult-sneakers-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

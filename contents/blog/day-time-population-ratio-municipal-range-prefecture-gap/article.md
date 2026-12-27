@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率（社会・人口統計体系）市区町村ラ
 description: 同じ県の中で、昼間に人が集まる町と出ていく町はどれほど違うのか。2020年の昼夜間人口比率を市区町村別に比べ、県内の差が大きい県と小さい県を、値の散らばりまで含めて読み解きます。
 slug: day-time-population-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

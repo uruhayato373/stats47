@@ -4,7 +4,7 @@ seoTitle: "出生数の市区町村ランキング 人口1,000人当たりの出
 description: 同じ県の中でも、人口1,000人当たりの出生数は市区町村で大きく開きます。県内の差が最も大きい京都府と、小さい富山県などを2023年のデータで比べ、市区町村差の読み方を説明します。
 slug: births-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

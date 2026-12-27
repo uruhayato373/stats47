@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数（2011～2015年）の市区町村ランキ�
 description: 2011〜2015年築の住宅が人口の割に多い上位100市区町村は、東京都・宮城県・沖縄県に偏ります。上位100の入り口と最高値の開き、県内での集まり方を市区町村単位で読み解きます。
 slug: dwellings-built-2011-2015-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "農業産出額 推移 都道府県ランキング 1975年から2024�
 description: 農業産出額の中央値は1984年の1,865億円から2024年の1,540億円へ下がりました。1975年から2024年の長い変化と、持ち直した県・減ったままの県の違いを読み解きます。
 slug: agricultural-output-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

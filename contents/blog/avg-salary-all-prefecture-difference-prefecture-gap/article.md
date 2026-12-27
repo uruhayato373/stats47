@@ -4,7 +4,7 @@ seoTitle: "全職種平均給与月額 都道府県ランキング｜教育公�
 description: 全職種より教育公務員の給与が高い都道府県が15あります。2024年の差がプラス32、マイナス15に分かれる様子と、順位が大きくずれる県を実数で読み解きます。
 slug: avg-salary-all-prefecture-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

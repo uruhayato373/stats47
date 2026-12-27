@@ -4,7 +4,7 @@ seoTitle: "人工妊娠中絶実施率 都道府県ランキング 2015年から
 description: 2020年の人工妊娠中絶実施率は宮崎県が8.2‰で1位でした。2015年からの5年間で42地域が下がり、増えたのは4地域だけです。減り方の大きい県と増えた県を、推移の図で読み解きます。
 slug: abortion-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

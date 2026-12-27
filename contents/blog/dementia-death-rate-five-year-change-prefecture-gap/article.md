@@ -4,7 +4,7 @@ seoTitle: "認知症死亡率 都道府県ランキング 2019年度から2024�
 description: 認知症による死亡率は2019年度から2024年度に47地域中43地域で上がりました。1位の新潟県、上昇が最も大きい宮崎県、下がった4地域を数字で確かめます。
 slug: dementia-death-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

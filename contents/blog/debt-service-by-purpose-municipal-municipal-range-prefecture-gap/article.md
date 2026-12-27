@@ -4,7 +4,7 @@ seoTitle: "公債費 市区町村ランキング 人口1人当たりの公債費
 description: 同じ県の中で、借金返済の負担が30.63万円も開く県があります。2022年度の人口1人当たりの公債費で、県内の差が大きい県と小さい県、少数の町が差を作っている県を明らかにします。
 slug: debt-service-by-purpose-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

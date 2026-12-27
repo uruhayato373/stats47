@@ -4,7 +4,7 @@ seoTitle: "菓子類への支出 推移 都道府県ランキング｜1位は25�
 description: 菓子類への支出で1位の座は、2000年から2025年の間に11回入れ替わりました。最多は金沢市の19回ですが、2025年はさいたま市です。1位の移り変わりと、4市の長い推移を読みます。
 slug: confectionery-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

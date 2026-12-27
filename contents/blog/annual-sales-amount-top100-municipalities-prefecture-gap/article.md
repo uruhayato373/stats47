@@ -4,7 +4,7 @@ seoTitle: "商業年間商品販売額 市区町村ランキング 人口1人当
 description: 上位100市区町村に1つも入らない県が8あります。人口1人当たりの商業年間商品販売額を2020年の市区町村で比べ、どの県に集まるのか、県内の割合や上位10の顔ぶれから読み解きます。
 slug: annual-sales-amount-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

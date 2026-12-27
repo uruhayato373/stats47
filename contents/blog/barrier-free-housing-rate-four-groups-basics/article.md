@@ -4,7 +4,7 @@ seoTitle: "バリアフリー化住宅率の都道府県ランキング｜リフ
 description: 島根県のバリアフリー化住宅率は63.3％で1位ですが、リフォーム工事実施率は片方だけ高い地域もあります。2023年の47都道府県で、両方高い17県と片方だけ高い12地域を比べ、食い違いの例を示します。
 slug: barrier-free-housing-rate-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

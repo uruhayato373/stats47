@@ -4,7 +4,7 @@ seoTitle: "生活保護被保護高齢者数（65歳以上）の都道府県ラ�
 description: 東京都は人数で1位でも、高齢者千人当たりでは沖縄県が1位です。2022年度の被保護高齢者の人数と千人当たりの順位がどこでずれるかを、47都道府県で比べて明らかにします。
 slug: elderly-public-assistance-recipients-age-65plus-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

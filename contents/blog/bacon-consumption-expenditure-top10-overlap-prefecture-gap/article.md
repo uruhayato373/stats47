@@ -4,7 +4,7 @@ seoTitle: "ベーコンへの支出 都道府県ランキング 納豆との上�
 description: ベーコンの支出が多い市と納豆の支出が多い市は同じでしょうか。2025年の家計調査をもとに、上位10位の重なりと、片方だけ上位に入る市の顔ぶれを明らかにします。
 slug: bacon-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

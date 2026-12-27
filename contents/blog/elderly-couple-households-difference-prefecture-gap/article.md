@@ -4,7 +4,7 @@ seoTitle: "高齢夫婦のみの世帯数 都道府県ランキング｜65歳以
 description: 高齢夫婦のみの世帯数が65歳以上の単独世帯数を上回る県は、47都道府県のうち9地域にとどまります。2025年の2つの世帯数を比べ、順位が食い違う岐阜県・沖縄県・滋賀県も読み解きます。
 slug: elderly-couple-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

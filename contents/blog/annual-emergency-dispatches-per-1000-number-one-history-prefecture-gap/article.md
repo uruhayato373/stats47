@@ -4,7 +4,7 @@ seoTitle: "年間救急出動件数 推移 都道府県 1位は2006年から大�
 description: 救急出動件数の1位は、1976年から2023年の47年で東京都と大阪府の間を3回替わりました。同率から単独への移行も1回に数えた回数です。全47地域が増える中での順位の入れ替わりを読み解きます。
 slug: annual-emergency-dispatches-per-1000-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

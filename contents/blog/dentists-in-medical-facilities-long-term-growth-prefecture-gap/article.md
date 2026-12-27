@@ -4,7 +4,7 @@ seoTitle: "歯科医師数 推移 都道府県 1975年から2022年の増減率�
 description: 歯科医師数の1位は東京都でも、増減率の1位は沖縄県でした。1975年から2022年の47年間で47都道府県の歯科医師数がどれだけ増え、どの県で伸びが小さかったのかを、実数と増減率で比べます。
 slug: dentists-in-medical-facilities-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

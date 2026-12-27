@@ -4,7 +4,7 @@ seoTitle: "BOD汚濁負荷量の都道府県ランキング｜CODとの大小を
 description: 水質の指標でBODがCODを上回る県は、47都道府県のうち新潟県だけでした。2019年度の両指標を並べ、差の大きさと傾向から外れる県を読み解きます。
 slug: bod-pollution-load-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "児童福祉施設等数（基本票）の都道府県ランキング
 description: 保育所が多い県は児童福祉施設も多いのか。2023年の児童福祉施設等数（基本票）と保育所等数を47都道府県で比べ、上位10位の重なりと宮城県・広島県の食い違いを読み解きます。
 slug: child-welfare-facility-count-basic-excl-nursery-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

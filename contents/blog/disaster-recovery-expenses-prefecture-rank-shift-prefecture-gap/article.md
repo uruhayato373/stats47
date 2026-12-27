@@ -4,7 +4,7 @@ seoTitle: "災害復旧費 都道府県ランキング 総額と割合の順位�
 description: 熊本県の災害復旧費は2022年度に約489億円で1位でした。総額と割合で順位が大きく動く鳥取県や福岡県を、47都道府県の比較から読み解きます。
 slug: disaster-recovery-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

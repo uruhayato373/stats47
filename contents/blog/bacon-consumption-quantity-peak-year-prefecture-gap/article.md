@@ -4,7 +4,7 @@ seoTitle: "ベーコン消費量 推移 都道府県別 2007年から2025年の�
 description: 2018年から2020年に急に伸びたベーコン消費量は、2025年に2007年の水準を下回りました。県庁所在市の家計調査から、中央値の転換点と、市ごとのピークからの減り方の差を読み解きます。
 slug: bacon-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

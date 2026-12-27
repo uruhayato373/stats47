@@ -4,7 +4,7 @@ seoTitle: "障害者支援施設等数 都道府県ランキング|老人福祉�
 description: 障害者支援施設等数で1位の神奈川県は、老人福祉施設数では11位にとどまります。2023年の47都道府県で2つの順位を比べ、沖縄県や京都府の食い違いを読み解きます。
 slug: disability-support-facility-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

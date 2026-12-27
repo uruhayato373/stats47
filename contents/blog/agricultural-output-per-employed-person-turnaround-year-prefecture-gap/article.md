@@ -4,7 +4,7 @@ seoTitle: "就業者1人当たり農業産出額 推移 都道府県|県ごと�
 description: 農業で働く1人当たりの産出額は、47都道府県の中央値で2001年に底を打ちました。県ごとの底の年は1989年から2011年まで散らばり、底から2018年までの伸びも県で大きく違います。北海道と鹿児島県の動きを中心に読み解きます。
 slug: agricultural-output-per-employed-person-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

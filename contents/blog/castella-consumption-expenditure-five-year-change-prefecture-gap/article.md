@@ -4,7 +4,7 @@ seoTitle: "カステラへの支出 都道府県ランキング｜2020年から2
 description: 長崎市は2025年に5,223円で、最下位の山形市の16.53倍でした。カステラへの支出が2020年から2025年に41地域で増え、6地域で減った地域差を県庁所在市の値で読みます。
 slug: castella-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

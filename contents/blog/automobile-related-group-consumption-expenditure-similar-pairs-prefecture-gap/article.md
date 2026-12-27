@@ -4,7 +4,7 @@ seoTitle: "自動車等関係費への支出 都道府県別ランキングと�
 description: 自動車等関係費への支出が近い市どうしでも、維持への支出が9.4万円開く組があります。2025年の家計調査から、鳥取市の1位と近い組の差、散布図で外れる市を読み解きます。
 slug: automobile-related-group-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

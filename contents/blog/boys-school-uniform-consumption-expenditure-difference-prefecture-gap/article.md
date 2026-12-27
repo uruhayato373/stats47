@@ -4,7 +4,7 @@ seoTitle: "男子用学校制服への支出 都道府県ランキング 2025年
 description: 男子用の学校制服への支出が0円なのに、女子用は全国1位という市があります。2025年の県庁所在市で男女の支出を比べ、差が大きい市に共通する構造と、読み違えやすい点を整理します。
 slug: boys-school-uniform-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

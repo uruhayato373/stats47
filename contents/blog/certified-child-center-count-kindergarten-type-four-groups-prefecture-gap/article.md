@@ -4,7 +4,7 @@ seoTitle: "認定こども園数（幼稚園型）都道府県ランキング｜
 description: 幼稚園型の認定こども園は大阪府が127園で最多ですが、保育所型では15位です。2024年の47都道府県で、2つの型の多い県と少ない県のずれを比べます。
 slug: certified-child-center-count-kindergarten-type-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

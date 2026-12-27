@@ -4,7 +4,7 @@ seoTitle: "粗出生率 都道府県ランキング 2023年｜粗死亡率との
 description: 全47都道府県で粗出生率が粗死亡率を下回りました。粗出生率1位の沖縄県から最下位の秋田県まで、2023年の二つの率の差がどこまで開くかを比べます。
 slug: crude-birth-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

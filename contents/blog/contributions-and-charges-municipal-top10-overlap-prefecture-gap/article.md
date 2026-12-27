@@ -4,7 +4,7 @@ seoTitle: "分担金及び負担金（市町村財政）都道府県ランキン
 description: 市町村の分担金で上位でも、県の分担金では順位が大きく下がる県があります。2022年度の上位10地域の重なりと、片方だけ上位の県を数字で確かめます。
 slug: contributions-and-charges-municipal-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "子供用寝巻きへの支出 都道府県ランキング 子供用�
 description: 寝巻きに多く使う市は、靴下も多く買っているのでしょうか。2025年の家計調査で、寝巻きは31位なのに靴下は1位の岡山市など、順位が食い違う市を取り上げます。2つの順位差の中央値は12で、多くの市は小さな食い違いにとどまります。
 slug: childrens-sleepwear-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

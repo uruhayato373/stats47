@@ -4,7 +4,7 @@ seoTitle: "チョコレートへの支出 都道府県ランキング｜チョ�
 description: チョコレートへの支出が最下位の青森市は、チョコレート菓子では16位でした。長野市や東京都区部も順位が大きく食い違います。2025年の家計調査で、県庁所在市ごとの2つの支出を比べます。
 slug: chocolate-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "預貯金 推移 都道府県ランキング｜1975年から2025年�
 description: 預貯金の1位は、1975年から2025年のデータがある年で34回入れ替わりました。2025年の1位は山口県で、1975年は11位でした。長い変化と県ごとの違いを読み解きます。
 slug: deposits-worker-households-household-survey-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

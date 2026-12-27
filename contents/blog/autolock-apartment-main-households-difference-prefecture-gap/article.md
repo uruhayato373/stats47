@@ -4,7 +4,7 @@ seoTitle: "オートロック式共同住宅に住む世帯数 都道府県ラ�
 description: オートロック住宅に住む世帯数が最多の東京都は、総世帯数の0.35倍です。2023年の2つの指標から、倍率の中央値0.07倍と、総世帯数の順位から外れる県を読み解きます。
 slug: autolock-apartment-main-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

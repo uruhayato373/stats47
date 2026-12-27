@@ -4,7 +4,7 @@ seoTitle: "清掃・廃棄物処理従事者の平均年収 都道府県ラン�
 description: 清掃・廃棄物処理従事者の年収が最も高いのは和歌山県ですが、警備員との差は県によって向きも大きさも異なります。2023年の47都道府県で、逆転する県と差が開く県を比べます。
 slug: cleaning-worker-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

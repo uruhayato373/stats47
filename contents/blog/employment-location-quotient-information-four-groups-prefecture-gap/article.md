@@ -4,7 +4,7 @@ seoTitle: "情報通信業の従業者特化係数 都道府県ランキング�
 description: 東京都は情報通信業で突出し、製造業では下位です。2021年の47都道府県で、両方が中央値を超える10県と片方だけ高い地域を比べ、散布図で傾向から外れる県も確かめます。
 slug: employment-location-quotient-information-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

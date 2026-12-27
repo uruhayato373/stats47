@@ -4,7 +4,7 @@ seoTitle: "経常収支比率（市町村財政）の市区町村ランキング
 description: 経常収支比率が高い市区町村は、どの県に多いのでしょうか。2024年度の上位100市区町村を県別に数え、大阪府と宮城県の件数と、1つも入らない県の存在を読み解きます。
 slug: current-balance-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "歯科衛生士数 都道府県ランキング｜人数と人口10万
 description: 歯科衛生士数は東京都が1位でも、人口10万対では31位に下がります。2020年度の人数と2020年の人口10万対を比べ、順位が大きく入れ替わる県と、就職先を探すときの見方を整理します。
 slug: dental-hygienist-by-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

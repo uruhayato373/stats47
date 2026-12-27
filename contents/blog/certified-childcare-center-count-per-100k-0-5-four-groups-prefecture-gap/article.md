@@ -4,7 +4,7 @@ seoTitle: "認定こども園数 都道府県ランキング｜幼稚園数と�
 description: 認定こども園が多い県でも幼稚園が多いとは限りません。2024年の認定こども園数と2024年度の幼稚園数を47都道府県で比べ、富山県や山口県など順位が食い違う県を読み解きます。
 slug: certified-childcare-center-count-per-100k-0-5-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

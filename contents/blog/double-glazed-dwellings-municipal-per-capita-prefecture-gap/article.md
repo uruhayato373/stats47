@@ -4,7 +4,7 @@ seoTitle: "二重サッシ・複層ガラスの窓のある住宅数 市区町�
 description: 住宅数が最も多い市が、人口当たりでも1位とは限りません。二重サッシ・複層ガラスの窓のある住宅数を、総数と人口1,000人当たりの両面から市区町村別に比べ、北海道の市町が並ぶ上位の姿を読みます。
 slug: double-glazed-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

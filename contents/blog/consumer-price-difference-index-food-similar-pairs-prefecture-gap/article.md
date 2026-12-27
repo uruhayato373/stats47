@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数 都道府県ランキング｜水準�
 description: 食料の価格水準が並ぶ県どうしでも、値上がり幅には最大2.2ポイントの開きがありました。2025年の47都道府県で、高知県と徳島県などの食い違いを読み解きます。
 slug: consumer-price-difference-index-food-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

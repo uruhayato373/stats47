@@ -4,7 +4,7 @@ seoTitle: "二重サッシ・複層ガラスの窓のある住宅数 市区町�
 description: 人口が同じ規模でも、窓の断熱の備えには大きな開きがあります。人口20万〜30万人の48市区で、人口1,000人当たりの複層ガラス住宅が多い市と少ない市の違いを比べます。
 slug: double-glazed-dwellings-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自宅への訪問診療をする歯科診療所数 都道府県ラ�
 description: 歯科の訪問診療が近い県どうしは、一般診療所の訪問診療も近い傾向があります。ただし福岡県と兵庫県のように250施設開く例もあります。2023年の47都道府県で近い組の差を整理します。
 slug: dental-home-visit-clinic-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "人口集中地区面積の都道府県ランキング｜面積と比
 description: 人口集中地区面積で5位の北海道は、比率では44位まで下がります。2020年の面積と比率の順位を47都道府県で比べ、順位が動く県と動かない県を整理します。
 slug: densely-populated-area-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

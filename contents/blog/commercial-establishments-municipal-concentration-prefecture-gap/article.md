@@ -4,7 +4,7 @@ seoTitle: "商業事業所数（卸売業＋小売業）の市区町村ランキ
 description: 卸売・小売の事業所が県内の1市にどれだけ偏るかを、2021年の市区町村別データで確かめます。京都府京都市は県内の6割を超え、東京都は6.3%にとどまります。
 slug: commercial-establishments-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

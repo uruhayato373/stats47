@@ -4,7 +4,7 @@ seoTitle: "有床一般診療所数 都道府県ランキング|順位が近い�
 description: 有床の診療所数が近い県でも、診療所の総数は大きく食い違います。長崎県と大阪府など有床一般診療所数の順位が近い組を、2023年の一般診療所数の差で確かめます。
 slug: clinics-with-beds-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

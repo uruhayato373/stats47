@@ -4,7 +4,7 @@ seoTitle: "一般病院の1日平均在院患者数 都道府県ランキング�
 description: 入院で上位の県が、外来では中位以下に下がることがあります。一般病院の1日平均在院患者数を外来と並べ、福岡県など順位が大きく動く県と、ほとんど動かない県を読み解きます。
 slug: avg-daily-inpatients-general-hospital-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

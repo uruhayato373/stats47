@@ -4,7 +4,7 @@ seoTitle: "販売農家数 市区町村別|県内最大の市区町村が占め�
 description: 県内の半分以上を1つの市区町村が占める県はありませんでした。2019年の販売農家数を市区町村別に比べ、県内で最大の市区町村が占める割合が県によってどれだけ違うかを示します。
 slug: commercial-farm-households-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

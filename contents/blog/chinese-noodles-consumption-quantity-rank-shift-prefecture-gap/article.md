@@ -4,7 +4,7 @@ seoTitle: "中華麺消費量 都道府県ランキング｜購入量と支出�
 description: 中華麺を多く買う都市が、支出でも上位とは限りません。2025年の家計調査で、購入量と支出額の順位が最大23ずれる和歌山市や福井市の例から、両者の関係を読み解きます。
 slug: chinese-noodles-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

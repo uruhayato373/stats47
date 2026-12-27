@@ -4,7 +4,7 @@ seoTitle: "消費支出 推移 都道府県 1975年から2025年の差の変化"
 description: 消費支出の都道府県の差は縮んでいません。1975年から2025年の50年間で、中央50%の幅は中央値の5.9%から12.1%に広がりました。愛知県と沖縄県の動きから地域差を読みます。
 slug: consumption-expenditure-worker-households-kakei-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

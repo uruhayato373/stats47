@@ -4,7 +4,7 @@ seoTitle: "火災出火件数 都道府県ランキング｜火災損害額と�
 description: 出火件数が多い県で損害額が大きいとは限りません。2023年の火災出火件数と火災損害額を比べ、順位が大きく食い違う県と、その読み方を整理します。
 slug: building-fire-count-per-100-thousand-people-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

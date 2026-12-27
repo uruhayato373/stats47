@@ -4,7 +4,7 @@ seoTitle: "救急搬送人員（その他）の都道府県ランキング｜重
 description: 救急搬送人員（その他）が最も多いのは福岡県ですが、重症の搬送人員が最多の東京都では0人です。2024年の47都道府県で、二つの関係と傾向から外れる地域を確かめます。
 slug: ambulance-transported-other-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "たらこ消費量 都道府県ランキング|購入量と支出額�
 description: たらこをたくさん買う市と、たくさんお金を使う市は同じなのでしょうか。2025年の家計調査から、購入量と支出額の順位が大きく食い違う前橋市や金沢市を読み解きます。
 slug: cod-roe-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

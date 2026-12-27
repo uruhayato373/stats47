@@ -4,7 +4,7 @@ seoTitle: "一般行政職平均年齢 都道府県ランキング｜年齢が�
 description: 県職員の平均年齢が0.1歳しか違わないのに、給与月額が85,894円も開く組があります。年齢が近い104組を比べ、差の大きさと多くの組の小ささを確かめます。
 slug: avg-age-admin-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

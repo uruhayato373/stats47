@@ -4,7 +4,7 @@ seoTitle: "鶏肉消費量 都道府県ランキング 2025年｜購入量と支
 description: 鶏肉をたくさん買う市と、たくさん支払う市は同じなのでしょうか。2025年の家計調査から、鶏肉消費量と鶏肉への支出の上位10地域の重なりを調べ、札幌市や京都市に出る順位の食い違いを示します。
 slug: chicken-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

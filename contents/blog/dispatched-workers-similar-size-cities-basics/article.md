@@ -4,7 +4,7 @@ seoTitle: "雇用者数（派遣社員）の市区町村ランキング 人口10
 description: 同じ人口規模の市でも、人口当たりの派遣社員は最大5.1倍も開きます。人口10万人以上15万人未満の103市で、上位と下位の市、そして分布の読み方を確かめます。
 slug: dispatched-workers-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

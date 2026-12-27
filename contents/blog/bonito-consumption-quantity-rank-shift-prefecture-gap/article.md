@@ -4,7 +4,7 @@ seoTitle: "かつお消費量 都道府県ランキング 2025年｜削り節へ
 description: かつおをよく買う都市が、削り節にも多く支払うとは限りません。2025年の家計調査から、かつお消費量とかつお節・削り節への支出の順位が最大34ずれる県庁所在市を読み解きます。
 slug: bonito-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

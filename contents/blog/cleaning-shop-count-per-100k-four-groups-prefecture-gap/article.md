@@ -4,7 +4,7 @@ seoTitle: "クリーニング業数 都道府県ランキング｜福井県1位�
 description: クリーニング業が最も多いのは福井県なのに、一般公衆浴場数は31位です。2023年度の2つの指標を47都道府県で比べ、重なる県と片方だけ多い県を整理します。
 slug: cleaning-shop-count-per-100k-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "経常収支比率 都道府県ランキング｜実質公債費比�
 description: 財政の硬さと借金返済の重さは同じ向きに動くのか。2024年度の経常収支比率と実質公債費比率を47都道府県で比べ、秋田県や沖縄県など順位差が36に達する県の配置を読み解きます。
 slug: current-balance-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

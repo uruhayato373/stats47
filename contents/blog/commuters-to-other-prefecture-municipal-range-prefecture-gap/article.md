@@ -4,7 +4,7 @@ seoTitle: "他県への通勤・通学者数の市区町村ランキング|人�
 description: 同じ埼玉県の中でも、他県へ通う人の多さは市区町村で大きく開きます。人口1,000人当たりの他県への通勤・通学者数を2020年の市区町村別に比べ、県内の差が大きい県と小さい県の分布を読み解きます。
 slug: commuters-to-other-prefecture-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

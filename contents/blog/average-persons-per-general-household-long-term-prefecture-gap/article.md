@@ -4,7 +4,7 @@ seoTitle: "一般世帯の平均人員 推移 都道府県ランキング｜1980
 description: 一世帯あたりの人数は、1980年から2025年にかけて47都道府県すべてで減りました。県の差は縮んだのか、1位の山形県と最下位の東京都の変化から読み解きます。
 slug: average-persons-per-general-household-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

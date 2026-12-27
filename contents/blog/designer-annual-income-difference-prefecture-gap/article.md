@@ -4,7 +4,7 @@ seoTitle: "デザイナーの平均年収 都道府県ランキング｜販売�
 description: デザイナーの年収は多くの県で販売店員より高いのに、4県では逆転します。2023年のデータで、デザイナーの平均年収の1位と、販売店員との差が最大の長野県を確かめます。
 slug: designer-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

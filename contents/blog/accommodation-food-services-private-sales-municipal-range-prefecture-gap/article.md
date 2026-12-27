@@ -4,7 +4,7 @@ seoTitle: "人口1人当たりの売上金額（民営・宿泊業、飲食サ�
 description: 同じ県の中でも、宿泊・飲食業の住民1人当たり売上は市区町村で桁違いに開きます。2020年のデータから、差の大きい県と小さい県の違いを読み解きます。
 slug: accommodation-food-services-private-sales-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

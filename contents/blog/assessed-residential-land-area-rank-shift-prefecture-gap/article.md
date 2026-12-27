@@ -4,7 +4,7 @@ seoTitle: "評価総地積 都道府県ランキング｜北海道は総地積1�
 description: 評価総地積で1位の北海道は、評価総地積割合では46位です。宅地の総量と割合で県の順位がどれだけ食い違うかを、2023年度のデータで比べます。
 slug: assessed-residential-land-area-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

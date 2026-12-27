@@ -4,7 +4,7 @@ seoTitle: "共同住宅比率 都道府県ランキング 持ち家比率との�
 description: 共同住宅比率の上位10地域は、持ち家比率の上位10地域に1つも入りません。2023年の47都道府県で、東京都や沖縄県と秋田県の食い違いを読み解きます。
 slug: apartment-ratio-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

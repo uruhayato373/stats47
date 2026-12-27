@@ -4,7 +4,7 @@ seoTitle: "教育 都道府県ランキング2024｜可処分所得と兵庫県�
 description: 教育費が高い県は手取りも高いとは限りません。2024年の県庁所在市の勤労者世帯で、教育費1位の奈良県と、順位が大きく食い違う兵庫県・大阪府・和歌山県を比べます。
 slug: education-worker-households-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

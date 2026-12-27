@@ -4,7 +4,7 @@ seoTitle: "商工費 都道府県ランキング:金額と割合で順位が動�
 description: 商工費の金額で2位の東京都は、商工費割合では36位に下がります。2022年度の47都道府県で、順位差が5以内の地域は約半数にとどまる一方、大きく動く県もあります。金額と割合の順位の動きを整理します。
 slug: commerce-industry-expenses-prefecture-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "消費支出総額 都道府県ランキング: 住居費との順位
 description: 消費支出が多い市ほど住居費も多いとは限りません。2025年の家計調査で、さいたま市と那覇市の順位が大きく食い違う様子を読み解きます。
 slug: consumption-expenditure-total-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

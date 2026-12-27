@@ -4,7 +4,7 @@ seoTitle: "第1子の出生数 都道府県ランキング|第2子の上位10県
 description: 第1子の出生数が多い県は、第2子も多いのでしょうか。2024年の47都道府県で上位10位の顔ぶれがどこまで重なるかを調べ、中位で順位が動く県と地方ごとの偏りも確かめます。
 slug: births-first-child-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

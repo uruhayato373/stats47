@@ -4,7 +4,7 @@ seoTitle: "全産業の企業純付加価値額 都道府県ランキング｜�
 description: 全産業の企業純付加価値額で東京都は1位でも、民営・農林漁業の純付加価値額では33位です。2020年の47都道府県を比べ、両方で上位に入る県と食い違う県を読み解きます。
 slug: enterprise-net-value-added-all-industries-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

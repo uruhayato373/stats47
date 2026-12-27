@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・宿泊業、飲食サービス業）の都道
 description: 宿泊・飲食サービス業の売上は、47都道府県のどこでも卸売・小売業を下回りました。2020年の両業種を比べ、比が最大の沖縄県と最小の東京都の実数から、県ごとの業種構成の違いを読み解きます。
 slug: accommodation-food-services-private-sales-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

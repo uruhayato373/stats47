@@ -4,7 +4,7 @@ seoTitle: "電気使用量 都道府県ランキング｜近い市どうしの�
 description: 電気使用量が近い市どうしでも、電気代への支出には最大 29,632円の差が残ります。ただし多くの組は小さな差です。2025年の県庁所在市47市で、近い組の差を表計算で再現する手順とあわせて確かめます。
 slug: electricity-consumption-quantity-similar-pairs-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "従業者数 都道府県ランキング 2021年：順位が近い県
 description: 農林業の従業者数は北海道が1位です。順位が近い県でも事業所数には最大259事業所の開きがあります。広島県と熊本県の比較から読み方を整理します。
 slug: agriculture-forestry-private-employees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

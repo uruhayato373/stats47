@@ -4,7 +4,7 @@ seoTitle: "電力需要量 都道府県ランキング｜近い県でガソリ�
 description: 電力需要量が近い県どうしでも、ガソリン販売量には最大658,023ＫＬの開きが出ます。2023年度の47都道府県で、近い組の差の大きさと、傾向から外れる県を読み解きます。
 slug: electricity-demand-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

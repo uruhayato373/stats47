@@ -4,7 +4,7 @@ seoTitle: "母が40歳以上の出生数 都道府県別ランキング｜40歳�
 description: 東京都の母が40歳以上の出生数は7,798人で、最下位の鳥取県の42.85倍です。人口規模から外れる沖縄県などの県を、40歳以上人口との比較から読み解きます。
 slug: births-mother-age40plus-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

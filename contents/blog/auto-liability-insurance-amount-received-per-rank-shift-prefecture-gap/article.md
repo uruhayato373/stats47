@@ -4,7 +4,7 @@ seoTitle: "自動車損害賠償責任保険受取保険金額 都道府県ラ�
 description: 自賠責の1件当たり保険金が高い県でも、任意の対人賠償保険の普及率が低いことがあります。2023年度の47都道府県で2つの順位を比べ、食い違う県の偏りを確かめます。
 slug: auto-liability-insurance-amount-received-per-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

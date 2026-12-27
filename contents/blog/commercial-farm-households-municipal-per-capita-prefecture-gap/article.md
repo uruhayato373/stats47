@@ -4,7 +4,7 @@ seoTitle: "販売農家数 市区町村ランキング|人口1,000人当たり�
 description: 販売農家数の総数で1位の新潟県新潟市は、人口1,000人当たりでは717位にとどまります。総数と人口当たりで上位の顔ぶれがどう入れ替わるかを、2019年の市区町村データで確かめます。
 slug: commercial-farm-households-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

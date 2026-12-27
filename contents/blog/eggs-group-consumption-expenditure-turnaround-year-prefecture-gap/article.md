@@ -4,7 +4,7 @@ seoTitle: "卵への支出 推移 都道府県 ― 卵消費支出額の2000年�
 description: 2000年と比べて47地域すべてで増えた卵への支出ですが、底を打つ年は市ごとにばらばらです。中央値の底の性質、底からの増え方、1位と最下位の差を県庁所在市の家計調査から読み解きます。
 slug: eggs-group-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "小学校まで1km未満の世帯の割合 市区町村別の県内�
 description: 同じ県の中で、小学校まで1km未満の世帯の割合が90.4％の市と2.5％の村に分かれる県があります。2023年の住宅・土地統計調査から、県内の市区町村差が大きい県と小さい県を読み解きます。
 slug: elementary-school-within-1km-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般世帯の平均人員 都道府県別ランキング 単独世�
 description: 東京都の一般世帯の平均人員は1.848人で47位、単独世帯割合は53％で1位でした。2025年の47都道府県で、2つの指標の結びつきと例外的な県を読み解きます。
 slug: average-persons-per-general-household-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

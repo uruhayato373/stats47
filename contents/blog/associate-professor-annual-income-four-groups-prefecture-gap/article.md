@@ -4,7 +4,7 @@ seoTitle: "大学准教授の平均年収 都道府県ランキング｜高校�
 description: 大学准教授の年収が高い県は、高校教員の年収も高いのでしょうか。2023年の47都道府県を比べると、正の関係はあるものの、和歌山県や秋田県のように大きく食い違う県もあります。
 slug: associate-professor-annual-income-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

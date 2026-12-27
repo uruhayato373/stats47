@@ -4,7 +4,7 @@ seoTitle: "建物火災出火件数 都道府県ランキング 件数が近い�
 description: 建物火災の件数が並ぶ県でも、1件当たりの損害額は百数十万円、最大で857万円開きます。2023年の47都道府県で、件数が近い組の損害額の差を調べました。
 slug: building-fire-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

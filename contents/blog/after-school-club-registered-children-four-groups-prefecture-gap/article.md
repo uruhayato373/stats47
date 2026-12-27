@@ -4,7 +4,7 @@ seoTitle: "放課後児童クラブの登録児童数 都道府県ランキン�
 description: 登録児童数が最も少ない高知県で、待機児童数は2位でした。放課後児童クラブの登録児童数と待機児童数を2025年の47都道府県で比べ、規模と待機のずれが大きい県を読み解きます。
 slug: after-school-club-registered-children-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

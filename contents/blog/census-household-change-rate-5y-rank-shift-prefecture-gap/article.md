@@ -4,7 +4,7 @@ seoTitle: "5年間の世帯増減率 都道府県ランキング｜人口増減�
 description: 世帯が増えても人口は減ることがあります。5年間の世帯増減率と人口増減率を2025年の国勢調査で比べ、1位の沖縄県の実態と、順位が大きくずれる山形県などを読み解きます。
 slug: census-household-change-rate-5y-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

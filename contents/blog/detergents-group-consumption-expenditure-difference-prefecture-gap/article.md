@@ -4,7 +4,7 @@ seoTitle: "洗剤への支出 都道府県ランキング 洗濯用との差と�
 description: 洗剤への支出が多い都市は洗濯用も多いのか。2025年の家計調査から、洗剤全体と洗濯用洗剤の差を円で比べ、順位が食い違う沖縄県・大阪府・熊本県の金額も読み解きます。
 slug: detergents-group-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

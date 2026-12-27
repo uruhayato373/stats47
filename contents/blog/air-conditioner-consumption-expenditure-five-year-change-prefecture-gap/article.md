@@ -4,7 +4,7 @@ seoTitle: "エアコンへの支出 都道府県ランキング 2020年→2025�
 description: 2025年のエアコンへの支出は京都市が32,062円で1位、長崎市は570円でした。2020年からの5年で増えた市と減った市が分かれ、買い替えの年ごとの振れ幅も見えてきます。
 slug: air-conditioner-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

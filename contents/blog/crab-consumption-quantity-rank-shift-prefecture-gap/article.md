@@ -4,7 +4,7 @@ seoTitle: "かに消費量 都道府県ランキング 購入量0gでも支出�
 description: かにの購入量で首位の和歌山市は支出でも1位です。2025年の家計調査で、購入量が0gなのに支出が20位の熊本市など、順位が食い違う市を数字で確かめます。
 slug: crab-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

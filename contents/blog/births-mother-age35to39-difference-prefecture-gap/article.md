@@ -4,7 +4,7 @@ seoTitle: "母が35〜39歳の出生数 都道府県ランキング｜25〜29歳
 description: 47都道府県のうち、母が35〜39歳の出生数が25〜29歳を上回るのは東京都、神奈川県、沖縄県の3地域だけです。2024年の差と倍率、順位の食い違いを読み解きます。
 slug: births-mother-age35to39-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

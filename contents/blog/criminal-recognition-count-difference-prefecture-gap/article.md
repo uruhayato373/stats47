@@ -4,7 +4,7 @@ seoTitle: "刑法犯認知件数 都道府県ランキング｜検挙件数と�
 description: 認知された刑法犯に対し、検挙件数は47都道府県のすべてで下回っています。2023年の刑法犯認知件数と検挙件数の差が最大なのは、認知件数1位の東京都ではなく大阪府でした。差の大きさと倍率の開きを読み解きます。
 slug: criminal-recognition-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

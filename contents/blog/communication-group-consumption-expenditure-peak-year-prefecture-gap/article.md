@@ -4,7 +4,7 @@ seoTitle: "通信への支出 推移 都道府県ランキング 通信消費支
 description: 2020年に中央値が168,539円まで上がった家計の通信費は、2025年に144,342円へ下がりました。2000年からの25年と、減り方が地域で違う点を調べます。
 slug: communication-group-consumption-expenditure-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

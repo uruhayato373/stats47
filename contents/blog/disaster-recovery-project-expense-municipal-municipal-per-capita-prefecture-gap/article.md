@@ -4,7 +4,7 @@ seoTitle: "災害復旧事業費の市区町村ランキング｜人口1人当�
 description: 災害復旧事業費が最も大きい市と、住民1人当たりで最も重い町は別でした。2022年度の1212市区町村を総数と人口当たりの二つの物差しで比べ、順位が入れ替わる様子を読み解きます。
 slug: disaster-recovery-project-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数 市区町村ランキング|人口1,000人�
 description: 同じ県の中でも、1981〜1990年築の住宅の多さが最大124.6戸も違う県があります。県内の最大と最小の市区町村を比べ、差の大きい県と小さい県の分布から読み方を解説します。
 slug: dwellings-built-1981-1990-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

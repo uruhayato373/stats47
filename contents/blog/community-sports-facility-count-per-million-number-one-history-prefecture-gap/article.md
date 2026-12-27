@@ -4,7 +4,7 @@ seoTitle: "社会体育施設数 推移 都道府県ランキング: 山梨県�
 description: 社会体育施設数の1位は、1987年の山梨県から長野県と鳥取県を経て、2021年に秋田県へ移りました。1987年から2021年の推移と、上位と下位の開きを読み解きます。
 slug: community-sports-facility-count-per-million-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

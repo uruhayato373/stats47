@@ -4,7 +4,7 @@ seoTitle: "ごぼう消費量 都道府県ランキング2025年｜れんこん�
 description: ごぼうの上位10市は、れんこんの上位10市と1つも重なりません。2025年の家計調査から、2つの消費量の相関係数がごく小さいことと、傾向から外れる市、外れない市を読み解きます。
 slug: burdock-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

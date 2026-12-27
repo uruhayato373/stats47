@@ -4,7 +4,7 @@ seoTitle: "平均初婚年齢（妻）の都道府県ランキング｜第1子�
 description: 妻の初婚年齢が最も高い東京都は30.7歳、第1子出生時の母は32.5歳です。2023年の47都道府県で、2つの平均年齢の差が地域によってどこまで開くのかを読み解きます。
 slug: average-age-of-first-marriage-wife-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

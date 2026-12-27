@@ -4,7 +4,7 @@ seoTitle: "指定施設の入館者数 都道府県ランキング｜類似施�
 description: 指定施設の入館者数が博物館類似施設を上回るのは47都道府県のうち4地域にとどまります。2023年度の社会教育調査から、大阪府の逆転と神奈川県・埼玉県の大きな差を読み解きます。
 slug: designated-museum-visitors-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

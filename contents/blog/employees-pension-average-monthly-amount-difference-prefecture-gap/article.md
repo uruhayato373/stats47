@@ -4,7 +4,7 @@ seoTitle: "厚生年金の平均受給月額 都道府県ランキング｜国�
 description: 厚生年金と国民年金の平均受給月額の差は、全47都道府県で7万円以上あります。2026年の神奈川県1位をはじめ、差が大きい県と小さい県、上位が重ならない県の顔ぶれを読み解きます。
 slug: employees-pension-average-monthly-amount-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

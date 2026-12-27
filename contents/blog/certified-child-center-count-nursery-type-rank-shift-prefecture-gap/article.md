@@ -4,7 +4,7 @@ seoTitle: "認定こども園数 都道府県ランキング|保育所等数と�
 description: 認定こども園数で2位の石川県が、保育所等数では39位に下がります。2023年の47都道府県で、保育所型認定こども園の数と保育所等の総数の順位がどれだけ違うかを比べます。
 slug: certified-child-center-count-nursery-type-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

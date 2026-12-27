@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 推移 都道府県 ランキング|1975
 description: 第2次産業で働く人の割合が最も高い県は、1975年の愛知県から2020年の富山県へ移りました。1975年から2020年の45年間で1位が3回交代した経緯と、地域ごとの違いを読み解きます。
 slug: employed-people-ratio-secondary-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

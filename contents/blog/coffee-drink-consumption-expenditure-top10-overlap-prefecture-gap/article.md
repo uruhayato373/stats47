@@ -4,7 +4,7 @@ seoTitle: "コーヒー飲料への支出 都道府県ランキング: コーヒ
 description: コーヒー飲料に多く使う市と、コーヒーを多く買う市はほぼ重なりません。2025年の家計調査をもとに、青森市や福井市、神戸市など上位と下位が食い違う市を実数で確かめます。
 slug: coffee-drink-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

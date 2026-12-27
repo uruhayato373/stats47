@@ -4,7 +4,7 @@ seoTitle: "災害復旧事業費 都道府県ランキング 額と歳出割合�
 description: 災害復旧事業費の額で1位の熊本県は、割合でも1位でした。一方で鳥取県は額25位から割合10位へ上がり、福岡県は11位から25位へ下がります。2022年度の額と割合を比べます。
 slug: disaster-recovery-project-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "エンゲル係数 都道府県ランキング 2025年｜長崎県・
 description: 食費の重さは地域で同じように動いたわけではありません。2020年から2025年にエンゲル係数が大きく上がった県と下がった県を比べ、増加上位に九州が目立つ様子と、年ごとの振れやすさを読み解きます。
 slug: engel-coefficient-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "キャベツへの支出 都道府県ランキング 2020年から202
 description: キャベツへの支出は5年で31地域が増え、16地域が減りました。岡山市の大幅増と静岡市の大幅減から、県庁所在市ごとの動きの違いを読み解きます。
 slug: cabbage-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

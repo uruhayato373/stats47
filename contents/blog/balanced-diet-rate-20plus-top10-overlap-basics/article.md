@@ -4,7 +4,7 @@ seoTitle: "バランスのとれた食事をしている人の割合 都道府�
 description: 食事に気を配る県は、たばこから遠いのでしょうか。2022年の都道府県別データで、バランスのとれた食事をしている人の割合と喫煙率の上位10地域が重ならない実態を確かめます。
 slug: balanced-diet-rate-20plus-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

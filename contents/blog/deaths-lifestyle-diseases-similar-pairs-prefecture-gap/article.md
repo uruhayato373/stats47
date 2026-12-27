@@ -4,7 +4,7 @@ seoTitle: "生活習慣病による死亡者数 都道府県ランキング｜�
 description: 生活習慣病による死亡者数が近い県どうしでも、高血圧性疾患の死亡者数が大きく食い違う組があります。2023年の47都道府県で、近い組の差の中央値と最大の組を確かめます。
 slug: deaths-lifestyle-diseases-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

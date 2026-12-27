@@ -4,7 +4,7 @@ seoTitle: "えのきたけへの支出 都道府県ランキング｜消費量�
 description: えのきたけの支出が多い市と、買う量が多い市は同じではありません。2025年の家計調査で、福島市の支出8位と消費量39位の食い違いなど、47市の順位差を読み解きます。
 slug: enoki-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

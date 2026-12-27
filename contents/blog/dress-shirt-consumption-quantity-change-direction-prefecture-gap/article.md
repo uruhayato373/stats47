@@ -4,7 +4,7 @@ seoTitle: "ワイシャツ購入数量 都道府県ランキング 2020年→202
 description: 購入枚数が減ったのに支出は増えた市がある。2020年から2025年の変化を47市で比べ、同じ方向に動いた市と逆に動いた市を福岡市や宮崎市などの例で読み解きます。
 slug: dress-shirt-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "建設業従業者数（民営）の市区町村ランキング｜総
 description: 総数1位の大阪市は人口当たりでは100位でした。建設業従業者数（民営）を市区町村別に、総数と人口1,000人当たりの2つの物差しで比べ、上位の顔ぶれの違いを読み解きます。
 slug: construction-private-employees-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

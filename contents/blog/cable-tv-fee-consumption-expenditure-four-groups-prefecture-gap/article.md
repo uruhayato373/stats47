@@ -4,7 +4,7 @@ seoTitle: "ケーブルテレビ放送受信料への支出 都道府県ラン�
 description: ケーブルテレビ放送受信料への支出で首位の福井市は、NHK放送受信料への支出では16位でした。2025年の家計調査から、2つの支出の関係が弱いことと、順位が大きく食い違う市を読み解きます。
 slug: cable-tv-fee-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

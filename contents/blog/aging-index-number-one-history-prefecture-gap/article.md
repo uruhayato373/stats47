@@ -4,7 +4,7 @@ seoTitle: "老年化指数 推移 都道府県ランキング|1975年から2022�
 description: 1975年に57.1指数だった1位の値は、2022年に417.4指数へ。老年化指数の1位が高知県・島根県から秋田県へ移った年と、上がり方の地域差を明らかにします。
 slug: aging-index-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

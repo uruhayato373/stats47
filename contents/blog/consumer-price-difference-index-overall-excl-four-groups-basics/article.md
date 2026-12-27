@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数（家賃を除く総合）都道府県
 description: 物価全体が高い県は、光熱・水道も高いとは限りません。2025年の地域差指数で、東京都や京都府、群馬県の食い違いと、移住前に確かめたい読み方を整理します。
 slug: consumer-price-difference-index-overall-excl-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

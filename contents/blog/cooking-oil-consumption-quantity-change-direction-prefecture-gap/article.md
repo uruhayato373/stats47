@@ -4,7 +4,7 @@ seoTitle: "食用油消費量 都道府県ランキング 2020年→2025年の�
 description: 食用油の購入量は47市のうち45市で減ったのに、支出は34市で増えました。2020年から2025年の変化が量と金額で逆向きになった市はどこか、2025年の1位と合わせて確かめます。
 slug: cooking-oil-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

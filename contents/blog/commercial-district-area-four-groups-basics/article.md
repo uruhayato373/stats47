@@ -4,7 +4,7 @@ seoTitle: "商業地域面積 都道府県ランキング｜工業地域面積�
 description: 商業地域が広い県は工業地域も広いのでしょうか。2023年度の商業地域面積と工業地域面積を47都道府県で比べ、両方が広い県と片方だけが広い県を整理し、食い違いの読み方を示します。
 slug: commercial-district-area-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

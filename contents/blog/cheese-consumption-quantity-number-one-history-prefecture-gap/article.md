@@ -4,7 +4,7 @@ seoTitle: "チーズ消費量 推移 都道府県ランキング 2007年から20
 description: チーズ消費量の1位は2007年から2025年に16回入れ替わり、2025年は長野市が首位になりました。札幌市から長野市までの変化と、都市ごとの動きの違いを読み解きます。
 slug: cheese-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

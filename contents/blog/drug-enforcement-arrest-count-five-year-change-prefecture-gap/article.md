@@ -4,7 +4,7 @@ seoTitle: "覚醒剤取締検挙件数 都道府県ランキング 2018年から
 description: 覚醒剤の検挙は減っているのに、一部の県では増えています。2023年の覚醒剤取締検挙件数は東京都が1位で、2018年から2023年にかけて44地域で減り、長野県と福井県が増えた様子を読み解きます。
 slug: drug-enforcement-arrest-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

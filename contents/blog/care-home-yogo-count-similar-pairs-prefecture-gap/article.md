@@ -4,7 +4,7 @@ seoTitle: "養護老人ホーム数 都道府県ランキング|施設数が近�
 description: 養護老人ホーム数が近い県どうしでも、在所者数が1,348人違う組があります。2023年の47都道府県で、施設数1位の北海道から、近い組の在所者数の差までを読み解きます。
 slug: care-home-yogo-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

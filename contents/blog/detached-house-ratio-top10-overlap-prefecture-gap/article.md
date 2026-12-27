@@ -4,7 +4,7 @@ seoTitle: "一戸建住宅比率 都道府県ランキング｜木造住宅率�
 description: 一戸建住宅比率が高い県は木造住宅率も高いのでしょうか。2023年の47都道府県で、両方の上位10位に入る6県と、和歌山県・岐阜県・福井県のように食い違う県を数字で確かめます。
 slug: detached-house-ratio-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

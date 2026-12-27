@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数（2006～2010年）都道府県ランキン�
 description: 新しい家の数がほぼ同じでも、古い家の数は兵庫県と北海道で65,700戸も違います。2006〜2010年築の住宅数が近い県どうしを並べ、1970年以前築の住宅数の差を読み解きます。
 slug: dwellings-built-2006-2010-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "年間降水日数 都道府県ランキング｜降水量と順位�
 description: 雨の日が多い県が、雨量でも上位とは限りません。2024年の年間降水日数と降水量を47都道府県で比べ、北海道や静岡県など順位が大きく食い違う県から降り方の違いを読み解きます。
 slug: annual-precipitation-days-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

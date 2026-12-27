@@ -4,7 +4,7 @@ seoTitle: "高齢夫婦のみの世帯の割合 市区町村ランキング｜�
 description: 人口が同じくらいの市でも、高齢夫婦のみの世帯の割合は最大3.1倍も開きます。人口10万人以上15万人未満の97市区を、上位と下位、規模別の分布から読み解きます。
 slug: elderly-couple-only-household-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

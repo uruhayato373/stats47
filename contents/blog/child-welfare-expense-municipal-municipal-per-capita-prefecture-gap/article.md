@@ -4,7 +4,7 @@ seoTitle: "児童福祉費 市区町村ランキング｜人口1人当たりの�
 description: 児童福祉費の総額1位は横浜市、人口当たりの1位は千代田区でした。総数と人口1人当たりの上位がどれだけ入れ替わるかを、2022年度の市区町村データで確かめます。
 slug: child-welfare-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

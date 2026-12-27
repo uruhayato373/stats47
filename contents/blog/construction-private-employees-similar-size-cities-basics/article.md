@@ -4,7 +4,7 @@ seoTitle: "建設業従業者数（民営）の市区町村ランキング｜人
 description: 同じ人口規模の市でも、建設業で働く人の多さは最大5.8倍開きます。人口10万人以上15万人未満の99市区を人口当たりの建設業従業者数（民営）で比べ、上位と下位の違いを読み解きます。
 slug: construction-private-employees-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

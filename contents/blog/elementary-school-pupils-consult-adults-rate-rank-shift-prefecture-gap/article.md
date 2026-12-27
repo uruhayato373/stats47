@@ -4,7 +4,7 @@ seoTitle: "学校の大人にいつでも相談できる小学生の割合 都�
 description: 小学生の1位は和歌山県でも、中学生では順位が大きく動く県があります。2025年度の小6と中3の順位を比べ、順位差が最大の奈良県や逆に上がった香川県を読み解きます。
 slug: elementary-school-pupils-consult-adults-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

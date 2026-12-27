@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数 都道府県ランキング 2025年 �
 description: 住居の物価水準で1位の東京都は上昇率では12位タイです。2025年の47都道府県で、水準と上昇率がそろう県と食い違う県を実数で確かめます。
 slug: consumer-price-difference-index-housing-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

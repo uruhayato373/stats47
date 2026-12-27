@@ -4,7 +4,7 @@ seoTitle: "教育公務員平均給与月額 都道府県ランキング 警察�
 description: 教員の給与が下がる一方で警察職は上がる県が目立ちます。教育公務員平均給与月額の1位と2024年の順位、2019年から2024年の増減を警察職と比べ、同じ向きに動いた県と逆に動いた県を読み解きます。
 slug: avg-salary-education-prefecture-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

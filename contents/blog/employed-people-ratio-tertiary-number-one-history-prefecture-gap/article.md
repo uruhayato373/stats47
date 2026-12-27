@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者比率 推移 都道府県別 1975年から2020
 description: 第3次産業で働く人の割合の1位は、1975年から2020年の45年間で7回入れ替わりました。沖縄県と東京都が先頭を分け合った推移と、都道府県の差の変化を読み解きます。
 slug: employed-people-ratio-tertiary-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

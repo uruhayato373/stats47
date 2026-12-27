@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減数 都道府県ランキング｜世帯増減�
 description: 人口が減っても世帯が増える県と、世帯も減る県は分かれます。2025年の国勢調査で5年間の人口増減数と世帯増減率を並べ、静岡県や高知県など食い違う県を読み解きます。
 slug: census-population-change-5y-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

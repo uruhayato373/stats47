@@ -4,7 +4,7 @@ seoTitle: "クレジット購入借入金 都道府県別ランキング 2025年
 description: 勤労者世帯のクレジット購入借入金は東京都が1位でも、返済との差が最も大きいのは埼玉県でした。借入と返済の県ごとのずれを2025年の数字で読み解きます。
 slug: credit-purchase-borrowing-worker-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

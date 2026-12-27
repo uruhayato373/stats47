@@ -4,7 +4,7 @@ seoTitle: "きゅうり消費量 推移 都道府県 家計調査で見る1位�
 description: 首位の前橋市が14,519gだった2007年から、宮崎市が1位に立った2025年へ。きゅうり消費量の1位は19回分のデータで16回入れ替わり、7つの市が首位に立ちました。
 slug: cucumber-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

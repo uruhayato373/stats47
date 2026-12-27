@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者比率 市区町村ランキング｜人口10�
 description: 同じ人口規模でも、両端の2市では農林漁業で働く人の割合が97.4倍開きます。人口10万以上15万未満の103市区を2020年の第1次産業就業者比率で比べ、就農や移住を考える人が見るべき値を示します。
 slug: employed-people-ratio-primary-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

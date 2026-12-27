@@ -4,7 +4,7 @@ seoTitle: "商業年間商品販売額（総額）の市区町村ランキング
 description: 仙台市が県内の商業販売額の約8割を占める一方、大津市は2割に届きません。2020年の卸売・小売の販売額の合計から、県内で最大の市区町村が占める割合の差と、県庁所在市が最大でない県を読み解きます。
 slug: annual-sales-amount-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

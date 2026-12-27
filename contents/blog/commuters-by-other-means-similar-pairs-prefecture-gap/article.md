@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数 都道府県ランキング|他県へ�
 description: 順位が隣り合う県でも、他県へ通う人数が大きく開く組があります。2020年の自宅外通勤・通学者数が近い39組で、他県への通勤・通学者数の差を比べ、愛知県と神奈川県の開きを読みます。
 slug: commuters-by-other-means-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

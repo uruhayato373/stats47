@@ -4,7 +4,7 @@ seoTitle: "自転車が関係する交通事故の割合 都道府県ランキ�
 description: 自転車が関係する交通事故の割合は東京都が45.88％で最も高い一方、夜間事故の割合は別の顔ぶれが並びます。2025年の47都道府県で2つの指標の重なりと食い違う県を読み解きます。
 slug: bicycle-involved-traffic-accident-share-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

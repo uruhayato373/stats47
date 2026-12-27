@@ -4,7 +4,7 @@ seoTitle: "他県への通勤・通学者数 市区町村ランキング|人口1
 description: 人口がほぼ同じ市でも、他県へ通う人の多さは大きく違います。人口10万人以上15万人未満の103市区を、2020年の人口1,000人当たりの他県への通勤・通学者数で比べ、四分位で開きを読みます。
 slug: commuters-to-other-prefecture-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

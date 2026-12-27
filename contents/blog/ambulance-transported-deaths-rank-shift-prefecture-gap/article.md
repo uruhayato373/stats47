@@ -4,7 +4,7 @@ seoTitle: "救急搬送人員（初診時死亡）の都道府県ランキング
 description: 初診時死亡の搬送人員が最多の大阪府は、病院収容所要時間では35位でした。2024年の47都道府県で、搬送人員の順位と収容時間の順位が重なる県と食い違う県を確かめます。
 slug: ambulance-transported-deaths-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

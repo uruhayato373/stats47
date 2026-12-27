@@ -4,7 +4,7 @@ seoTitle: "コーヒー・ココアへの支出 都道府県ランキング｜�
 description: コーヒー・ココアへの支出で中位の市が、コーヒーそのものでは最下位になります。2025年の家計調査から、那覇市・青森市・横浜市など2つの指標で順位が食い違う県庁所在市を読み解きます。
 slug: coffee-cocoa-group-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

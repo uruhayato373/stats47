@@ -4,7 +4,7 @@ seoTitle: "自動車購入への支出 都道府県ランキング｜維持費�
 description: 自動車の購入費が高い市は維持費も高いのか。2025年の家計調査で、購入費1位の鳥取市と維持費の順位、片方だけ高い市の食い違いを調べました。
 slug: car-purchase-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

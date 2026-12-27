@@ -4,7 +4,7 @@ seoTitle: "共同住宅数 市区町村ランキング|人口1,000人当たり�
 description: 木造の共同住宅は大都市に集まるのか、人口当たりで多い地方の市なのか。2023年の1055市区町村を総数と人口1,000人当たりで比べ、上位10のうち北海道が7市町を占める一方、大都市の順位が大きく割れる様子を読みます。
 slug: apartment-dwellings-wooden-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

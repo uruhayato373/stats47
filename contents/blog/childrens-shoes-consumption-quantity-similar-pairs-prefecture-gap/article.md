@@ -4,7 +4,7 @@ seoTitle: "子供用靴・サンダル購入数量 都道府県別ランキン�
 description: 子供用靴・サンダルの購入数量が近い都市でも、年間支出に最大1,223円の開きが出る組があります。ただし近い70組の差の中央値は266円です。2025年の47市で数量と支出の食い違いを読み解きます。
 slug: childrens-shoes-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

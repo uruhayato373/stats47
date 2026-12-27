@@ -4,7 +4,7 @@ seoTitle: "ビールへの支出 都道府県別|ビール消費支出額と消�
 description: ビールへの支出と消費量の順位は、多くの県庁所在市でほぼ同じです。2025年の家計調査から、順位差が最大の大阪市など傾向から外れる市を挙げ、1リットルあたりの概算単価との関係と自分の地域の読み方を示します。
 slug: beer-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

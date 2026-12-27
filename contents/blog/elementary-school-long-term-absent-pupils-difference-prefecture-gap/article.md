@@ -4,7 +4,7 @@ seoTitle: "小学校長期欠席児童数（病気）都道府県ランキング
 description: 小学生の長期欠席は、病気より不登校が多いのが全47都道府県の姿です。2023年度の病気と不登校を倍率と人数差で比べ、茨城県や島根県など両端の県を読み解きます。
 slug: elementary-school-long-term-absent-pupils-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

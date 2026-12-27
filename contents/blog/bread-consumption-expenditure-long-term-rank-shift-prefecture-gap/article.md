@@ -4,7 +4,7 @@ seoTitle: "パンへの支出 推移 都道府県ランキング: 2000年から2
 description: パンへの支出は2000年から2025年で46地域が増えた一方、順位は大きく入れ替わりました。千葉市は2位から36位へ、宮崎市は47位から29位へ動いた25年間を、県庁所在市の値で読み解きます。
 slug: bread-consumption-expenditure-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

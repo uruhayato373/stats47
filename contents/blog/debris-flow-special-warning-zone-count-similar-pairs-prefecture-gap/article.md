@@ -4,7 +4,7 @@ seoTitle: "土石流の特別警戒区域数 都道府県ランキング: 近い
 description: 土石流の特別警戒区域数がほぼ同じでも、土砂災害全体の特別警戒区域数は大きく違います。2026年の47都道府県を、近い順位の組で比べて確かめます。
 slug: debris-flow-special-warning-zone-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

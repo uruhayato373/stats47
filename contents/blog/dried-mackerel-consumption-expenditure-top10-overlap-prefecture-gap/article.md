@@ -4,7 +4,7 @@ seoTitle: "干しあじへの支出 都道府県ランキング(干しあじ消�
 description: 干しあじを多く買う市と多く支払う市は食い違うのか。2025年の家計調査で、支出と購入量の上位10市は9市が重なり、東京都区部と津市が入れ替わります。散布図で順位がずれる市も読み解きます。
 slug: dried-mackerel-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

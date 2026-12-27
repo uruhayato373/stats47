@@ -4,7 +4,7 @@ seoTitle: "パン消費量 都道府県ランキング 食パンと他のパン�
 description: パン消費量1位は京都市の52,404gですが、食パンに絞ると順位が入れ替わる市があります。高知市は食パン8位でパン全体は31位、長崎市は逆の動きです。両指標の関係と食い違う市を読み解きます。
 slug: bread-group-consumption-quantity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

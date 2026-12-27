@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数（1991～2000年）の市区町村ランキ�
 description: 人口がほぼ同じなのに、1991〜2000年築の住宅は人口1,000人当たりで最大2.8倍も違います。人口10万人以上15万人未満の100市区で、多い市と少ない市の並びと、数字の読み方を確かめます。
 slug: dwellings-built-1991-2000-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

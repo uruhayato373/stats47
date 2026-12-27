@@ -4,7 +4,7 @@ seoTitle: "理美容サービスへの支出 推移 都道府県ランキング|
 description: 2005年の1位は岐阜市、2025年は名古屋市でした。理美容サービスへの支出の1位は2005年から2025年に19回交代しています。上位の差が小さい市の入れ替わりを読み解きます。
 slug: beauty-services-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

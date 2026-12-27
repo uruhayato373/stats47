@@ -4,7 +4,7 @@ seoTitle: "耕地面積（畑）の都道府県ランキング 畑と田で順�
 description: 畑は広いのに田はほとんどない県があります。耕地面積（畑）で1位の北海道は917,300haです。畑と田の2024年の広さを比べ、両方とも広い県と食い違う県を読み解きます。
 slug: cultivated-land-area-field-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

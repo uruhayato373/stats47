@@ -4,7 +4,7 @@ seoTitle: "理髪料消費量 都道府県ランキング 2025年｜理髪料へ
 description: 理髪料消費量1位の盛岡市は、支出では6位でした。回数と年間支出が上位10位以内で8市重なる一方、順位が食い違う市もあります。2025年の47市で、回数から支出をどこまで読めるかを調べます。
 slug: barbershop-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

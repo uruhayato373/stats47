@@ -4,7 +4,7 @@ seoTitle: "パンへの支出 都道府県ランキング2025|パン消費支出
 description: パンにお金を使う市と量を買う市は、ほぼ重なるのに食い違いも残ります。相関係数0.94の中で、岐阜市や東京都区部など順位が大きくずれた市を2025年の家計調査から読み解きます。
 slug: bread-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

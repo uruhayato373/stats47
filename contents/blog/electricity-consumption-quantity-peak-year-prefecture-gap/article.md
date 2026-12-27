@@ -4,7 +4,7 @@ seoTitle: "電気使用量 推移 都道府県別 2007年から2025年の転換�
 description: 家庭の電気使用量は2010年に頂点を迎え、その後は減少に転じました。2007年から2025年の推移で、ピークから大きく減った市と、ほとんど減らなかった市の違いを県庁所在市の値で読み解きます。
 slug: electricity-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口割合の市区町村ランキング・市区町村�
 description: 同じ県の中でも高齢化の進み方は大きく違います。福島県では最大と最小の差が47.21ポイントに達します。65歳以上人口割合の県内差が大きい県と小さい県を、市区町村の値で比べます。
 slug: elderly-population-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

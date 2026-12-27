@@ -4,7 +4,7 @@ seoTitle: "キャンプ場数 都道府県ランキング｜体育館数と重�
 description: キャンプ場が多い県は体育館も多いのか。2021年の公共キャンプ場数と公共体育館数を47都道府県で比べ、重なる県と食い違う県を整理します。
 slug: campsite-public-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

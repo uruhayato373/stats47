@@ -4,7 +4,7 @@ seoTitle: "建設業の女性就業者数 都道府県ランキング｜就業�
 description: 建設業の女性就業者数の上位10県は、建設業就業者数の上位10県と全て重なっていました。2020年の国勢調査から、上位の一致と、順位がずれる富山県・石川県・青森県・沖縄県を読み解きます。
 slug: construction-employed-female-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

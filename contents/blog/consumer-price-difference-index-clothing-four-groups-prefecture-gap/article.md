@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数 都道府県ランキング 2024年 �
 description: 衣類・靴の物価水準で1位の石川県は112.2、値上がり率では24位にとどまります。水準と変化率の両方が高い地域と、片方だけ高い地域を2024年のデータで比べます。
 slug: consumer-price-difference-index-clothing-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

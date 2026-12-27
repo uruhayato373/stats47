@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数 都道府県ランキング 規模が�
 description: 規模が近くても、県境を越えて通う人数は大きく違う組があります。2020年の奈良県と沖縄県を軸に、近い組の差の中央値と最大の食い違いを比べます。
 slug: commuters-total-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

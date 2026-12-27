@@ -4,7 +4,7 @@ seoTitle: "かつおへの支出 都道府県ランキング｜購入量との�
 description: かつおへの支出1位は高知市の7,509円で、購入量でも1位でした。ただし奈良市は支出10位に対し購入量32位と22位も食い違います。2025年の家計調査から順位のずれを読み解きます。
 slug: bonito-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

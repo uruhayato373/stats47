@@ -4,7 +4,7 @@ seoTitle: "市区議会議員数 推移 都道府県別｜2005年から2024年�
 description: 市区議会議員数は2005年と2024年を比べると47都道府県すべてで減りました。減り方は県によって大きく違い、秋田県は最大の減少率でした。2005年から2024年の変化を県ごとに読み解きます。
 slug: city-ward-assembly-members-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

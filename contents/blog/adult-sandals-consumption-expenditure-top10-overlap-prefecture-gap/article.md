@@ -4,7 +4,7 @@ seoTitle: "大人用サンダルへの支出 都道府県ランキング|購入�
 description: 大人用サンダルは、たくさん買う街ほど支出も多いとは限りません。2025年の県庁所在市の支出額と購入数量を比べ、大津市など順位が食い違う街を読み解きます。
 slug: adult-sandals-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

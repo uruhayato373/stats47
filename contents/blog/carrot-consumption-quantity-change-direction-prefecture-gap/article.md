@@ -4,7 +4,7 @@ seoTitle: "にんじん消費量 都道府県ランキング 2025年｜だいこ
 description: 5年間で多くの市が購入量を減らす中、にんじんだけを増やした山口市がありました。2020年から2025年の増減をだいこんと並べ、同じ方向と逆方向に動いた市を区別します。
 slug: carrot-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

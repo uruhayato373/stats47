@@ -4,7 +4,7 @@ seoTitle: "一般行政職期末・勤勉手当（ボーナス）都道府県ラ
 description: ボーナス1位は東京都で1,863,900円、警察職の給与月額も1位です。ただし山梨県や千葉県のように順位が大きくずれる県もあります。2024年の47都道府県で2つの指標の関係を読み解きます。
 slug: bonus-admin-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "だいこんへの支出 都道府県ランキング｜消費量と�
 description: だいこんを多く買う都市と多く払う都市は同じではありません。2025年の家計調査で、福井市や熊本市など順位が大きくずれる県庁所在市を、支出と消費量の両面から読みます。
 slug: daikon-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

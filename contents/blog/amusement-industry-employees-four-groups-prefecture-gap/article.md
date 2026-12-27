@@ -4,7 +4,7 @@ seoTitle: "娯楽業の従業者数 都道府県ランキング 従業者数と�
 description: 娯楽業の従業者数は東京都が112,174人で1位ですが、順位は従業者数と必ずしも一致しません。2021年の47都道府県で、中央値を軸に千葉県や沖縄県のずれを読みます。
 slug: amusement-industry-employees-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

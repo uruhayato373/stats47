@@ -4,7 +4,7 @@ seoTitle: "栄養士の平均年収 都道府県ランキング｜医師の平�
 description: 栄養士の年収が全国1位でも、医師の年収は44位という県があります。2023年の47都道府県で2つの職種の年収を比べ、順位がどれだけ食い違うかを読み解きます。
 slug: dietitian-annual-income-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

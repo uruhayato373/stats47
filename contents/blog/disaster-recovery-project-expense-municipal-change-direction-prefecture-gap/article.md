@@ -4,7 +4,7 @@ seoTitle: "災害復旧事業費 都道府県ランキング|2017→2022年度�
 description: 災害復旧事業費の1位は熊本県でした。2017年度から2022年度の増減を災害救助費と比べると、向きがそろう県と逆に動く県に分かれます。群馬県と埼玉県の食い違いも確かめます。
 slug: disaster-recovery-project-expense-municipal-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

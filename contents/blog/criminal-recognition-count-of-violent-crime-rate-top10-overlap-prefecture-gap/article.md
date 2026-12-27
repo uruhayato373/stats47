@@ -4,7 +4,7 @@ seoTitle: "刑法犯認知件数に占める粗暴犯の割合 都道府県ラ�
 description: 粗暴犯の割合が高い県は、検挙率も高いのでしょうか。2023年の47都道府県で、上位10県の重なりと、兵庫県・秋田県など順位が大きく食い違う県を確かめます。
 slug: criminal-recognition-count-of-violent-crime-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

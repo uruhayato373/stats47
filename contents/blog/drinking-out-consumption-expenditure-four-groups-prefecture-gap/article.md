@@ -4,7 +4,7 @@ seoTitle: "飲酒代への支出の都道府県ランキング 2025年 飲酒代
 description: 飲酒代は22位でも外食費は42位という市があります。2025年の家計調査で、県庁所在市の飲酒代と外食費の重なりと食い違いを47市で比べました。
 slug: drinking-out-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

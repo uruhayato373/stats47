@@ -4,7 +4,7 @@ seoTitle: "カップ麺消費量 都道府県別ランキング2025｜量と支�
 description: 2020年から2025年にカップ麺の購入量が減ったのに支出は増えた市が14地域ありました。47市の増減を量と支出で分けて読み、自分の地域の位置を確かめる方法を示します。
 slug: cup-noodles-consumption-quantity-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

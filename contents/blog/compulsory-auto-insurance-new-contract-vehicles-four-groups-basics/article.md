@@ -4,7 +4,7 @@ seoTitle: "自動車損害賠償責任保険新契約台数 都道府県ラン�
 description: 契約台数が多い県ほど任意保険の対人普及率も高いとは限りません。2023年度の47都道府県で、台数の割に普及率が低い長野県などと、台数は少なくても普及率が高い奈良県などを比べます。
 slug: compulsory-auto-insurance-new-contract-vehicles-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

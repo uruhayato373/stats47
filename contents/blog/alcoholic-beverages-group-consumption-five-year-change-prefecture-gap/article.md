@@ -4,7 +4,7 @@ seoTitle: "酒類への支出 都道府県別ランキング2025年と5年間の
 description: 酒類への支出は5年で増えた市と減った市に割れました。2020年から2025年にかけて和歌山市が大きく増え、甲府市や横浜市が減った様子を、県庁所在市の二人以上世帯の家計調査から読み解きます。
 slug: alcoholic-beverages-group-consumption-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

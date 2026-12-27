@@ -4,7 +4,7 @@ seoTitle: "分娩取扱一般診療所数 都道府県ランキング｜病院�
 description: 分娩を扱う診療所が病院の5.00倍にのぼる大分県のような地域があります。ただし倍率の中央値は1.00倍で、多くの地域では二つの数が近い水準です。2023年の施設数から、診療所と病院の差と倍率を地域ごとに比べます。
 slug: delivery-clinic-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

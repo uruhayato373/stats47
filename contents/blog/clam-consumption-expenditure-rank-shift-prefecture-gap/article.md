@@ -4,7 +4,7 @@ seoTitle: "あさりへの支出 都道府県別ランキング2025｜購入量�
 description: あさりを多く買う街と多く支払う街は同じとは限りません。2025年の家計調査から、あさりへの支出の1位と、購入量との順位のずれが大きい岐阜市・大津市・松山市を読み解きます。
 slug: clam-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "建設業の30歳未満就業者数 都道府県ランキング｜55�
 description: 建設業の若手が多い県は高齢層も多いのか。2020年の47都道府県で、30歳未満と55歳以上の順位がどこでどれだけ動くかを、相関係数と順位差から確かめます。
 slug: construction-employed-under30-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "議会費 都道府県ランキング 2022年度：36地域で減少�
 description: 議会費は2017年度から2022年度に47都道府県のうち36地域で減りました。それでも最大と最小の差は開き、増減の向きは同じ地方の中でも分かれています。2022年度の分布と変化を読み解きます。
 slug: assembly-expenses-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

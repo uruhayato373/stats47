@@ -4,7 +4,7 @@ seoTitle: "児童福祉費 都道府県ランキング｜近い県どうしの�
 description: 児童福祉費が隣り合う県でも、社会福祉費が大きく食い違う組があります。2022年度の市町村財政で、多くの組は差が小さい一方、神奈川県と大阪府が例外になることを実際の値で確かめます。
 slug: child-welfare-expense-municipal-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

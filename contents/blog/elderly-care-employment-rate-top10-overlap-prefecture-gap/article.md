@@ -4,7 +4,7 @@ seoTitle: "介護をしている人の就業率 都道府県ランキング｜�
 description: 介護中の就業率1位は福井県の63.4％でも、育児中の上位はそのまま重なりません。2022年の47都道府県で、上位10位の共通は4県にとどまる様子と、愛知県などの食い違いを読み解きます。
 slug: elderly-care-employment-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

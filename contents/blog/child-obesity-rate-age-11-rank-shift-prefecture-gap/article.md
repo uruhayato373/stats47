@@ -4,7 +4,7 @@ seoTitle: "肥満傾向の子どもの割合（11歳（小学6年生））都道
 description: 小6で全国2位だった茨城県は、中3では20位に下がります。2025年度の肥満傾向の子どもの割合を小6と中3で比べ、順位が重なる県と大きくずれる県を読み解きます。
 slug: child-obesity-rate-age-11-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

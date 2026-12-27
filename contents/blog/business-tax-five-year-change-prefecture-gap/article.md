@@ -4,7 +4,7 @@ seoTitle: "事業税 都道府県ランキング｜2017年度→2022年度の全
 description: 事業税は2017年度から2022年度に47都道府県すべてで増えましたが、最大と最小の差も広がりました。東京都と鳥取県を軸に、伸びの地域差を読み解きます。
 slug: business-tax-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

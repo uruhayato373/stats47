@@ -4,7 +4,7 @@ seoTitle: "不登校による小学校長期欠席児童比率 推移 都道府�
 description: 小学生の不登校の比率は、1991年度から2023年度の32年間で47都道府県すべてが増えました。県の差は縮んだのか広がったのか、中央値と中央50%の幅の両方から確かめます。
 slug: elementary-school-long-absence-ratio-nonattendance-over-30days-per-1000-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

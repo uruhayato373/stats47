@@ -4,7 +4,7 @@ seoTitle: "病床利用率 都道府県ランキング｜利用率が近い県�
 description: 病床利用率が近い県どうしでも、病院病床数には大きな差が残ります。2024年の47都道府県で、利用率1位の県と、近い組の病床数の差を確かめます。
 slug: bed-utilization-rate-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

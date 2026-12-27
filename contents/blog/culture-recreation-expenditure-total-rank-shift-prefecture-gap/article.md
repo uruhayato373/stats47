@@ -4,7 +4,7 @@ seoTitle: "教養娯楽費 都道府県ランキング 2025年｜消費支出総
 description: 教養娯楽費が多い市は暮らし全体の支出も多いのでしょうか。2025年の家計調査で、2つの順位の食い違いが大きい神戸市や富山市を確かめ、自分の地域の読み方を示します。
 slug: culture-recreation-expenditure-total-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

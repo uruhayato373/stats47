@@ -4,7 +4,7 @@ seoTitle: "高齢夫婦のみの世帯の割合 都道府県ランキング｜20
 description: 高齢夫婦のみの世帯の割合は、5年で中心がわずかに上がる一方、最大と最小の差は開きました。2020年から2025年の47都道府県で、山形県の最大の増加と地域ごとの動きの違いを読みます。
 slug: elderly-couple-only-household-ratio-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

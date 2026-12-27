@@ -4,7 +4,7 @@ seoTitle: "離婚件数 都道府県ランキング2022年｜離婚率との順�
 description: 離婚件数で1位の東京都は、離婚率では29位に下がります。2022年の離婚件数と離婚率の順位を47都道府県で比べ、順位が大きく入れ替わる高知県や香川県の例から、2つの指標の読み分け方を示します。
 slug: divorces-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

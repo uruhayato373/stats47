@@ -4,7 +4,7 @@ seoTitle: "えのきたけ消費量 都道府県ランキング｜しめじと�
 description: 長野市のえのきたけ購入量はしめじを1,275g上回りますが、水戸市では逆にしめじが711g多くなります。2025年の県庁所在市47都市で、2種類のきのこの大小関係が入れ替わる地域を探します。
 slug: enoki-consumption-quantity-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

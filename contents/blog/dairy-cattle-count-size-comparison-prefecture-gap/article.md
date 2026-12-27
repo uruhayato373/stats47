@@ -4,7 +4,7 @@ seoTitle: "乳用牛飼養頭数 都道府県ランキング 肉用牛飼養頭�
 description: 乳用牛が多い県は肉用牛も多いのでしょうか。2025年の乳用牛飼養頭数と肉用牛飼養頭数を47都道府県で比べると、多くの県は肉用牛が上回ります。北海道の1位、鹿児島県の大きな差、順位が食い違う県を読み解きます。
 slug: dairy-cattle-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

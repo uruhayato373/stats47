@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者比率 都道府県ランキング｜高齢就�
 description: 第3次産業で働く人の割合が高い県ほど、高齢就業者の割合は低いのでしょうか。2020年の47都道府県を比べ、東京都や島根県など傾向から外れる地域も値と順位で読み解きます。
 slug: employed-people-ratio-tertiary-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

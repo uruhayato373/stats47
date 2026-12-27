@@ -4,7 +4,7 @@ seoTitle: "歯科技工士率（人口10万対）都道府県ランキング｜�
 description: 岩手県は歯科技工士率で5位なのに、歯科衛生士率では44位です。2020年の47都道府県で、2つの職種の人数がそろう県とずれる県を中央値で分けて比べます。
 slug: dental-technician-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

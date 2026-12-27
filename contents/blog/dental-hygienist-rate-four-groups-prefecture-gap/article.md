@@ -4,7 +4,7 @@ seoTitle: "歯科衛生士率（人口10万対）の都道府県ランキング�
 description: 歯科衛生士が多い県は看護師も多いのか。2020年の都道府県別データで、徳島県が1位の歯科衛生士率と看護師数の関係を確かめ、食い違う県も読み解きます。
 slug: dental-hygienist-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

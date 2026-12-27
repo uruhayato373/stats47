@@ -4,7 +4,7 @@ seoTitle: "清掃費 都道府県ランキング:環境衛生費と順位が最�
 description: 清掃費で2位の栃木県は、環境衛生費では36位まで下がります。2022年度の2つの費目で、順位が大きく入れ替わる県と、ほとんど動かない県を確かめます。
 slug: cleaning-expenses-prefecture-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

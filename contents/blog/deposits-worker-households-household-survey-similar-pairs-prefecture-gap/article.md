@@ -4,7 +4,7 @@ seoTitle: "預貯金 都道府県ランキング 2025年｜預貯金が近い県
 description: 預貯金が並んでいても、経常収入が143,488円開く組があります。2025年の勤労者世帯で、預貯金の順位が近い県どうしの経常収入の差の大きさと分布を整理します。
 slug: deposits-worker-households-household-survey-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

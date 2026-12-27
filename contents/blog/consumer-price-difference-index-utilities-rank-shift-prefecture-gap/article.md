@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数（光熱・水道）都道府県ラン
 description: 光熱・水道の物価が高い県が、総合の物価も高いとは限りません。2025年は東京都が光熱・水道46位で総合1位でした。2つの指数の順位の食い違いを47都道府県で読み解きます。
 slug: consumer-price-difference-index-utilities-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

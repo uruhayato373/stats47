@@ -4,7 +4,7 @@ seoTitle: "児童福祉施設等従事者数 都道府県ランキング 施設�
 description: 児童福祉施設等従事者数は沖縄県が1位で、施設数でも1位です。一方で、鹿児島県や福井県のように2つの順位が大きくずれる県もあります。2023年の47都道府県で、両方高い地域と片方だけ高い地域を対比します。
 slug: child-welfare-facility-staff-per-100k-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

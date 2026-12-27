@@ -4,7 +4,7 @@ seoTitle: "老人福祉費 都道府県ランキング｜金額1位の東京都�
 description: 老人福祉費が1位の東京都は、老人福祉費割合では46位です。2022年度の金額と割合で順位がどう入れ替わるかを、香川県や奈良県の例と、順位が同じ大分県の例であわせて確かめます。
 slug: elderly-welfare-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

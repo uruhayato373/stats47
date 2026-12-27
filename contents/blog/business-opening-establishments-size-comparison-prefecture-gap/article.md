@@ -4,7 +4,7 @@ seoTitle: "保険関係新規成立事業所数 都道府県ランキング｜�
 description: 東京都の新規成立は17,509所で1位ですが、新規が消滅を上回るのは47都道府県のうち18地域だけです。2024年度の成立数と消滅数の差から、地域ごとの向きの違いを読み解きます。
 slug: business-opening-establishments-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

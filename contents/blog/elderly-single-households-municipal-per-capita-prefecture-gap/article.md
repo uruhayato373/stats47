@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯数 市区町村ランキング【
 description: 高齢単独世帯が最も多い市は、人口当たりでは中位以下に沈みます。2025年の人口1万人以上の1198市区町村を、総数と人口1,000人当たりの二つの見方で比べ、上位の顔ぶれがどれだけ違うかを示します。
 slug: elderly-single-households-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

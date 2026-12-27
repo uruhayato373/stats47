@@ -4,7 +4,7 @@ seoTitle: "自動車整備費への支出 都道府県別ランキング｜購�
 description: 整備にお金をかける市は、購入にも使うとは限りません。2025年の自動車整備費への支出と自動車購入への支出を県庁所在市で比べ、宮崎市や新潟市など食い違う市を読み解きます。
 slug: car-maintenance-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

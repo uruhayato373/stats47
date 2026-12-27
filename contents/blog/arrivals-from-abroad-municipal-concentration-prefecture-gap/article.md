@@ -4,7 +4,7 @@ seoTitle: "国外からの転入者数（日本人と外国人の合計）市区
 description: 国外から来る人は、県内のどこに届け出るのでしょうか。2025年の住民基本台帳人口移動報告から、県内で最大の市区町村が県合計に占める割合を比べ、京都府と東京都で大きく分かれる実態を明らかにします。
 slug: arrivals-from-abroad-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

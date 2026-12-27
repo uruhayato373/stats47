@@ -4,7 +4,7 @@ seoTitle: "准看護師数 推移 都道府県 ランキング|1975年から2022
 description: 准看護師の人数は1975年から増えたあと減りました。中央値の山は1998年で、県ごとのピークは1994年から2012年に分かれ、多くは山より後です。2022年の1位は福岡県です。
 slug: assistant-nurse-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

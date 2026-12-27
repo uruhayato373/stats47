@@ -4,7 +4,7 @@ seoTitle: "小学校教員数 都道府県ランキング｜近い県で幼稚�
 description: 小学校教員数が近い県どうしでも、幼稚園教員数が大きく開く組があります。2024年度の47都道府県で、神奈川県と愛知県の差を軸に、近い組の差の分布を確かめます。
 slug: elementary-school-teachers-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

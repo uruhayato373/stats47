@@ -4,7 +4,7 @@ seoTitle: "人口集中地区面積 都道府県ランキング｜面積が近�
 description: 面積が近くても人口が大きく開く組はあるのか。2020年の47都道府県で、面積が近い36組の人口差を調べると、愛知県が絡む2組が突出していました。
 slug: densely-populated-area-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

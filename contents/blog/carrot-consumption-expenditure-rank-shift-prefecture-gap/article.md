@@ -4,7 +4,7 @@ seoTitle: "にんじんへの支出 都道府県ランキング｜購入量と�
 description: にんじんへの支出が多い市と、たくさん買う市は一致しません。2025年の家計調査から、支出と購入量の順位が大きくずれる県庁所在市を挙げ、量と金額を並べて単価の違いがうかがえる市を読み解きます。
 slug: carrot-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "清掃費 都道府県ランキング 2022年度｜清掃費が近い
 description: 清掃費がほぼ並ぶ県どうしでも、住宅費は大きく開くことがあります。2022年度の市町村財政から、清掃費が近い47組の住宅費の差と、北海道と千葉県の食い違いを読み解きます。
 slug: cleaning-expense-municipal-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

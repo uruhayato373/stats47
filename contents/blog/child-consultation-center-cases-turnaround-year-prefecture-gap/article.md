@@ -4,7 +4,7 @@ seoTitle: "児童相談所受付件数 推移 都道府県別 2000年度から20
 description: 児童相談所の受付件数は2023年度に大阪府が53,634件で1位でした。2000年度から2023年度の中央値の底と、県ごとに増え方が大きく異なる点を読み解きます。
 slug: child-consultation-center-cases-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

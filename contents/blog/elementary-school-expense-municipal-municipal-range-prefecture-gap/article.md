@@ -4,7 +4,7 @@ seoTitle: "小学校費 市区町村ランキング: 人口1人当たりの小�
 description: 同じ県の中でも、住民1人当たりの小学校費は市区町村で大きく違います。2022年度の県内の最大と最小の差を比べ、差が大きい県と小さい県を読み解きます。
 slug: elementary-school-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "チーズへの支出 都道府県ランキング｜購入量との�
 description: チーズにお金をかける都市と、たくさん買う都市は多くが重なります。2025年の家計調査から支出額と購入量の上位10地域を比べ、札幌市と津市の食い違いを読み解きます。
 slug: cheese-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "児童福祉施設等数 市区町村ランキング|人口1万人当
 description: 人口がほぼ同じなのに、児童福祉施設の数は大きく違います。人口10万人以上15万人未満の100市区で、人口1万人当たりの児童福祉施設等数の差と、上位・下位の顔ぶれを読み解きます。
 slug: child-welfare-facility-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

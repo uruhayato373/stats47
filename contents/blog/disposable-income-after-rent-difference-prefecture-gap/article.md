@@ -4,7 +4,7 @@ seoTitle: "家賃差引の参考額（月額）｜都道府県ランキングと
 description: 家賃を引いた後の額は、ほぼ全県で物価補正後の所得を下回ります。2025年の家賃差引の参考額（月額）と実質可処分所得の差を、47都道府県で比べます。
 slug: disposable-income-after-rent-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

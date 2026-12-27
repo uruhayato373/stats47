@@ -4,7 +4,7 @@ seoTitle: "母が25歳未満の出生数 都道府県ランキング 40歳以上
 description: 母が25歳未満の出生数が40歳以上を下回る地域は少数派です。2024年の実数から、逆転する6地域の内訳と、傾向から外れる県を読み解きます。
 slug: births-mother-under25-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

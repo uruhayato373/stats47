@@ -4,7 +4,7 @@ seoTitle: "警察職平均給与月額 都道府県ランキング 全職種と�
 description: 警察職の給与は46県で全職種平均を上回りますが、長野県だけは下回ります。2024年の都道府県別の差を、滋賀県や岩手県の実数とともに確かめます。
 slug: avg-salary-police-prefecture-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

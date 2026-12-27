@@ -4,7 +4,7 @@ seoTitle: "居住室の畳数別住宅数（48.0畳以上）の市区町村ラ�
 description: 居住室48畳以上の住宅は、総数の上位と人口当たりの上位でまったく別の顔ぶれになります。総数1位と人口当たり1位の市区町村を比べ、その読み方を整理します。
 slug: dwellings-tatami-48-plus-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

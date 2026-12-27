@@ -4,7 +4,7 @@ seoTitle: "歯科健診受診延人員 都道府県ランキング｜歯科予�
 description: 歯科健診が多い県は予防処置も多いとは限りません。2023年度の歯科健診受診延人員と歯科予防処置延人員を47都道府県で比べ、秋田県や神奈川県など順位が大きくずれる県を読み解きます。
 slug: dental-checkup-persons-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "教養娯楽費 都道府県ランキング 2025年｜住居費との
 description: 教養娯楽費が1位でも住居費は41位という県があります。2025年の家計調査から、2つの順位が大きく食い違う県と、順位が同じ三重県の位置を読み解きます。
 slug: culture-recreation-expenditure-multi-person-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

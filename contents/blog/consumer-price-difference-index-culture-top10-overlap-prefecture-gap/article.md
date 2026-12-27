@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数 都道府県ランキング 教養娯�
 description: 水準で上位の県は上昇率でも上位とは限りません。教養娯楽の物価水準と前年比の上位を2025年の47都道府県で突き合わせ、食い違う県を実数で確かめます。
 slug: consumer-price-difference-index-culture-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

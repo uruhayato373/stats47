@@ -4,7 +4,7 @@ seoTitle: "幼保連携型認定こども園教育費 都道府県ランキン�
 description: 5年前に0円だった佐賀県が1位に躍り出て、京都府は1位から7位へ下がりました。2017年度から2022年度の分布の中心と広がり、増減が大きい地域を比べます。
 slug: certified-childcare-center-education-cost-per-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

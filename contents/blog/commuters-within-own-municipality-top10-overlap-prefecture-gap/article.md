@@ -4,7 +4,7 @@ seoTitle: "自市区町村内通勤・通学者数 都道府県ランキング�
 description: 市内で通う人が多い県は、他県へ出る人も多いのでしょうか。2020年の47都道府県で、北海道と奈良県の正反対の順位を中心に、2つの通勤・通学者数の重なりと食い違いを読み解きます。
 slug: commuters-within-own-municipality-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

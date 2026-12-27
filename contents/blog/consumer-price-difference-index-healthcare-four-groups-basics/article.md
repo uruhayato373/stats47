@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数 都道府県ランキング 保健医�
 description: 保健医療の物価は水準が高い県ほど上がっているとは限りません。2024年の地域差指数と変化率を47都道府県で比べ、片方だけ高い地域を探します。
 slug: consumer-price-difference-index-healthcare-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

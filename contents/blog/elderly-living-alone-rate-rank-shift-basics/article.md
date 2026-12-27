@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口に占める一人暮らしの割合 都道府県ラ
 description: 一人暮らしの高齢者が最も多い東京都は、高齢夫婦のみの世帯の割合では47位でした。2020年の2指標で47地域の順位がどれだけ入れ替わるかを読み解きます。
 slug: elderly-living-alone-rate-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "教育費 推移 都道府県 1975年度から2022年度のピーク�
 description: 教育費の中央値は1996年度の1,998億円をピークに2022年度は1,490億円へ下がりました。ピークの年と減り方が県でどう違うかを、北海道・佐賀県・新潟県の推移とあわせて読み解きます。
 slug: education-expenses-prefecture-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

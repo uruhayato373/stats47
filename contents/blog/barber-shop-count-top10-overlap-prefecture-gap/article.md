@@ -4,7 +4,7 @@ seoTitle: "理容所数 都道府県ランキング2020年｜美容所数との�
 description: 理容所数の上位から美容所数の上位はどこまで当てられるのか。2020年の47都道府県で、上位10県が完全に重なる一方、順位が大きくずれる県も確認します。
 slug: barber-shop-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

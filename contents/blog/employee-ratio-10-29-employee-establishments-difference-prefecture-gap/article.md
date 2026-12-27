@@ -4,7 +4,7 @@ seoTitle: "10〜29人事業所の従業者割合 都道府県ランキング｜�
 description: 従業者の3割近くが10〜29人の職場で働く県でも、事業所の数では多数派とは限りません。2021年の従業者割合と事業所割合の差が地域でどこまで開くかを調べます。
 slug: employee-ratio-10-29-employee-establishments-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

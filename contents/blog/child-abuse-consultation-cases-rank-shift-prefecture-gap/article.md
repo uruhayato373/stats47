@@ -4,7 +4,7 @@ seoTitle: "児童相談所における児童虐待相談の対応件数 都道�
 description: 児童虐待の相談対応件数は東京都が27,755件で1位。民生委員の相談・支援件数と照らすと、山口県や沖縄県のように順位が大きくずれる県もあります。2023年度の47都道府県で、2つの件数の関係を読み解きます。
 slug: child-abuse-consultation-cases-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

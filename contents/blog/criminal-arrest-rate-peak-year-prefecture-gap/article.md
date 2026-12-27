@@ -4,7 +4,7 @@ seoTitle: "刑法犯検挙率 推移 都道府県別 1985年の頂点から2023�
 description: 刑法犯検挙率は1985年ごろの頂点から2004年の底まで大きく下がり、2023年は島根県が1位、大阪府が最下位です。1975年から2023年の推移と、ピークからの減り方の違いを読み解きます。
 slug: criminal-arrest-rate-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

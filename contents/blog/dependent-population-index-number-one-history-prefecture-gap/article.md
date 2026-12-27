@@ -4,7 +4,7 @@ seoTitle: "従属人口指数 推移 都道府県ランキング: 沖縄県か�
 description: 従属人口指数の1位は、1975年は沖縄県、1986年から島根県、2018年から秋田県でした。1975年から2025年の50年間で2回入れ替わった経緯と、県ごとに上がり方が違う様子を数値で読み解きます。
 slug: dependent-population-index-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

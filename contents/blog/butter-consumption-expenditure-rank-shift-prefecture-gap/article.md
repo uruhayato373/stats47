@@ -4,7 +4,7 @@ seoTitle: "バターへの支出 都道府県ランキング|バター消費支�
 description: バターにお金をかける街と、量を買う街は同じとは限りません。2025年の家計調査から、支出の1位が奈良市である一方、福岡市や岡山市で順位が食い違う様子を読み解きます。
 slug: butter-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

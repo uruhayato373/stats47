@@ -4,7 +4,7 @@ seoTitle: "最終学歴人口 都道府県ランキング｜大学・大学院�
 description: 卒業者の人数も大学・大学院卒の割合も1位は東京都ですが、その下では順位が大きくずれます。2020年の最終学歴人口と大卒割合を47都道府県で比べ、北海道や徳島県の食い違いを読み解きます。
 slug: education-attainment-university-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

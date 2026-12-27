@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数 都道府県ランキング｜教育�
 description: 教育費目の物価水準が高くても、前年からの上がり方が大きいとは限りません。2024年の水準と前年比を並べ、和歌山県や東京都など食い違う地域を読み解きます。
 slug: consumer-price-difference-index-education-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

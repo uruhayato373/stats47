@@ -4,7 +4,7 @@ seoTitle: "放課後児童クラブの待機児童数（総数）都道府県ラ
 description: 学童の待機児童は、総数と登録児童100人当たりで順位が入れ替わります。2025年の47都道府県で、高知県や北海道など順位が大きく動く県を読み解きます。
 slug: after-school-club-waiting-children-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

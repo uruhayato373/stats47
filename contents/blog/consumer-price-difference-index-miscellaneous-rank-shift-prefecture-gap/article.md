@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数（諸雑費）の都道府県ランキ
 description: 諸雑費で3位なのに総合では37位という県があります。2025年の諸雑費の物価を総合と比べ、順位が大きくずれる県と、引っ越し前に見るべき点を整理します。
 slug: consumer-price-difference-index-miscellaneous-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

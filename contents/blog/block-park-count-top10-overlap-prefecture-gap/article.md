@@ -4,7 +4,7 @@ seoTitle: "街区公園数 都道府県ランキング｜近隣公園数との�
 description: 街区公園が多い県は近隣公園も多いのか。2023年度の47都道府県で、上位10位の重なりと、順位が大きく開く県を確かめます。
 slug: block-park-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

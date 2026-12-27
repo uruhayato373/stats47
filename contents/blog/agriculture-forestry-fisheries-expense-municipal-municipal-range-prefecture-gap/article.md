@@ -4,7 +4,7 @@ seoTitle: "農林水産業費の市区町村ランキング|人口1人当たり�
 description: 同じ県の中でも、住民1人当たりの農林水産業費は市区町村で大きく開きます。2022年度の人口1万人以上の1212市区町村から、県内の最大と最小の差が大きい県と小さい県を読み解きます。
 slug: agriculture-forestry-fisheries-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

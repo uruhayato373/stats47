@@ -4,7 +4,7 @@ seoTitle: "介護職員の平均年収 都道府県ランキング｜保育士�
 description: 介護職員と保育士の年収は、県によって上下が入れ替わります。2023年の47都道府県で差の符号と大きさを比べ、和歌山県や山形県など開きの大きい地域を読み解きます。
 slug: care-worker-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

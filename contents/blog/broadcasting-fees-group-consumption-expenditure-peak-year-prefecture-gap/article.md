@@ -4,7 +4,7 @@ seoTitle: "放送受信料への支出 推移 都道府県ランキング|2000�
 description: 放送受信料への支出の中央値は2017年にピークを迎え、2025年は下がりました。ただし市ごとのピークは2004年から2024年に散らばっています。福井市の1位や熊本市の落ち込みから、25年の変化の地域差を読み解きます。
 slug: broadcasting-fees-group-consumption-expenditure-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

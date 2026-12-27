@@ -4,7 +4,7 @@ seoTitle: "販売農家数の市区町村ランキング|人口1,000人当たり
 description: 同じ県の中で、人口1,000人当たりの販売農家数が99.39戸も開く県があります。2019年の販売農家数を市区町村別に比べ、県内の差が大きい県と小さい県、数字の読み違えやすい点を解説します。
 slug: commercial-farm-households-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

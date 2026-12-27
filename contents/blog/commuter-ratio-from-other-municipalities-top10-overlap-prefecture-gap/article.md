@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者比率 都道府県ランキング �
 description: 流入の1位は東京都で93.6％と大きく離れていますが、流出は上位が接戦です。2020年の流入と流出の上位10位を比べ、順位がずれる県を読み解きます。
 slug: commuter-ratio-from-other-municipalities-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

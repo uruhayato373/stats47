@@ -4,7 +4,7 @@ seoTitle: "県内就業者数 推移 都道府県 ランキング|1975年から2
 description: 県内で働く人の数は、全国一斉に減り始めたわけではありません。1975年から2020年の県内就業者数の推移から、増加から減少への転換の時期が県ごとにどう違うかを読み解きます。
 slug: employed-persons-within-prefecture-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

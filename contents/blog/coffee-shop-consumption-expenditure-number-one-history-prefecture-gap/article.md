@@ -4,7 +4,7 @@ seoTitle: "喫茶代への支出 推移 都道府県ランキング｜1位交代
 description: 岐阜市の長い首位が揺らぎ、2025年は名古屋市が1位になりました。2000年から2025年の喫茶代への支出で1位が10回入れ替わった経緯と、東京都区部を含む3市の動きを家計調査から読み解きます。
 slug: coffee-shop-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

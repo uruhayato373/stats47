@@ -4,7 +4,7 @@ seoTitle: "一般病院の1日平均在院患者数 推移 都道府県別 1975�
 description: 1975年に高知県が1位だった一般病院の1日平均在院患者数は、48年間でどう変わったのでしょうか。中央値のピークと、ピーク後の減り方が県ごとに違う点を、1975年から2023年の推移で確かめます。
 slug: avg-daily-inpatients-general-hospital-per-100k-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

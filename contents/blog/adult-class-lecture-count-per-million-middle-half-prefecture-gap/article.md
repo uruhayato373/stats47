@@ -4,7 +4,7 @@ seoTitle: "成人一般学級・講座数 都道府県ランキング｜青少�
 description: 成人一般学級・講座数は1位の鳥取県と最下位の神奈川県で大きく開きますが、両端は例外的な値です。中央50%の幅を青少年向けと比べ、地域差の広さを確かめます。
 slug: adult-class-lecture-count-per-million-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

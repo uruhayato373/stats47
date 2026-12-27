@@ -4,7 +4,7 @@ seoTitle: "建築中住宅数 市区町村ランキング｜人口20万〜30万�
 description: 同じ人口規模でも建築中の住宅の数は大きく違います。人口20万人以上30万人未満の48市区で、人口1万人当たりの建築中住宅数がどこで多く、どこで少ないかを2023年の値で明らかにします。
 slug: dwellings-under-construction-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

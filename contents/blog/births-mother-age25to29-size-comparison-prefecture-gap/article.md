@@ -4,7 +4,7 @@ seoTitle: "母が25〜29歳の出生数 都道府県ランキング｜30〜34歳
 description: 全国どこでも25〜29歳の母の出生数は30〜34歳より少ないのでしょうか。2024年の47都道府県を比べ、差が最大の東京都から最小の徳島県まで、差の幅を読み解きます。
 slug: births-mother-age25to29-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "小学校教員数の市区町村ランキング 人口1,000人当た
 description: 人口1,000人当たりの小学校教員数が多い上位100市区町村は、一部の県に偏っていました。鹿児島県の10市区町村を軸に、県内の割合と上位の顔ぶれを読み解きます。
 slug: elementary-school-teachers-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

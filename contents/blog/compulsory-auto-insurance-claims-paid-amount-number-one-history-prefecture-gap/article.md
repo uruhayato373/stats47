@@ -4,7 +4,7 @@ seoTitle: "自動車損害賠償責任保険保険金支払金額 推移 都道�
 description: 自賠責の保険金支払額は、1994年度から2023年度の間に1位が東京都から大阪府へ1回だけ替わりました。交代の年と、東京都と愛知県が並んだ経緯、初年から減った46都道府県の姿を読み解きます。
 slug: compulsory-auto-insurance-claims-paid-amount-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "えだまめの収穫量 都道府県ランキング|トマトの上�
 description: えだまめの上位10県とトマトの上位10県で重なるのは3道県だけです。2022年の収穫量を比べ、熊本県や東京都など順位が食い違う地域を実数で読み解きます。
 slug: edamame-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

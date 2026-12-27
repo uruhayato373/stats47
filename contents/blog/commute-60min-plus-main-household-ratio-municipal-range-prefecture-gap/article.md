@@ -4,7 +4,7 @@ seoTitle: "通勤時間が1時間以上の世帯の割合 市区町村ランキ�
 description: 同じ県の中で、長時間通勤の世帯が半数近い市と、ほとんどいない市が並ぶ県があります。通勤時間が1時間以上の世帯の割合を2023年の市区町村別に比べ、県内の差が大きい県と小さい県を、住む場所を探す人向けに読み解きます。
 slug: commute-60min-plus-main-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

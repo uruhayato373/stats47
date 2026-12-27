@@ -4,7 +4,7 @@ seoTitle: "老人福祉費 市区町村ランキング｜人口1人当たりの�
 description: 人口が同じ規模の市区でも、住民1人当たりの老人福祉費は最大で2.5倍の開きがあります。人口20万人以上30万人未満の47市区の2022年度の値から、差の大きさと位置を明らかにします。
 slug: elderly-welfare-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

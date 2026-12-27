@@ -4,7 +4,7 @@ seoTitle: "高齢夫婦のみの世帯の割合 市区町村ランキング【20
 description: 高齢夫婦のみの世帯の割合が高い市区町村は、一部の県に偏っているのでしょうか。2025年の上位100市区町村を県別に数え、奈良県や北海道への集まり方と、県内での差を読み解きます。
 slug: elderly-couple-only-household-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

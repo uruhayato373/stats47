@@ -4,7 +4,7 @@ seoTitle: "教育費 都道府県別 2025年：県庁所在市で見る補習教
 description: 教育費の中で補習教育はどれほどの重みを持つのか。2025年の県庁所在市では、教育費が補習教育への支出の2.58倍から10.46倍までばらつき、中央値は4.15倍でした。傾向から外れる市も読み解きます。
 slug: education-expenditure-total-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

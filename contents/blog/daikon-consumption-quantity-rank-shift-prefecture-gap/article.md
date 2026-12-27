@@ -4,7 +4,7 @@ seoTitle: "だいこん消費量 都道府県ランキング｜だいこん漬�
 description: だいこん消費量1位のさいたま市は、だいこん漬消費量では46位でした。2025年の家計調査で、生と漬物の順位がどこまで食い違うかを、宮崎市や京都市の例とともに読み解きます。
 slug: daikon-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

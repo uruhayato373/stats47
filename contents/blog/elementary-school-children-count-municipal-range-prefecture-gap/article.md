@@ -4,7 +4,7 @@ seoTitle: "小学校児童数 市区町村ランキング|人口1,000人当た�
 description: 同じ県でも人口当たりの小学校児童数は大きく違います。福岡県と福井県を中心に、市区町村別の県内の最大と最小の差を2024年度の数字で読み解きます。
 slug: elementary-school-children-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

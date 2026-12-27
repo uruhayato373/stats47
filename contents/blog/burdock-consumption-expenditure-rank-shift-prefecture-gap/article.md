@@ -4,7 +4,7 @@ seoTitle: "ごぼうへの支出の都道府県ランキング｜ごぼう消費
 description: ごぼうへの支出1位は大分市の1,341円ですが、購入量1位は山形市です。2025年の県庁所在市の二人以上世帯で、支出額と購入量の順位がどこでずれるかを比べます。
 slug: burdock-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

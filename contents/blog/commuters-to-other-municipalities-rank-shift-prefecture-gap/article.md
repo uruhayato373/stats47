@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者数 都道府県ランキング|他市�
 description: 通勤で市区町村をまたぐ人の数と比率は、同じ順序では並びません。2020年の他市区町村への通勤者数で1位は東京都です。山梨県や北海道など順位が大きくずれる県を、47都道府県の実データで読み解きます。
 slug: commuters-to-other-municipalities-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

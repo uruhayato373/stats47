@@ -4,7 +4,7 @@ seoTitle: "高齢者対応型共同住宅数 都道府県ランキング｜設�
 description: 高齢者対応型共同住宅数が近い県どうしなのに、設備のある住宅数が560,900戸開く組があります。2023年の47都道府県で、愛知県と福岡県の差を中心に読み解きます。
 slug: elderly-friendly-apartment-dwellings-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

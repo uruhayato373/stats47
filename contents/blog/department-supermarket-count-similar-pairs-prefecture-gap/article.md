@@ -4,7 +4,7 @@ seoTitle: "百貨店、総合スーパー数 都道府県ランキング 近い�
 description: 百貨店・総合スーパーの数がほぼ同じでも、大型小売店数の差は組によって0事業所から419事業所まで開きます。2021年の47都道府県で、数が近い組の差の大きさと中央値を確かめます。
 slug: department-supermarket-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

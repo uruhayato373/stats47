@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯数（男）都道府県ランキ�
 description: 高齢の一人暮らしは男女でどれだけ違うのか。65歳以上の単独世帯数（男）は東京都が1位で、全47都道府県で女性を下回ります。男女の差と倍率を2025年の数値で読み解きます。
 slug: elderly-single-households-male-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

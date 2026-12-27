@@ -4,7 +4,7 @@ seoTitle: "消費支出に占める教養娯楽の割合 都道府県ランキ�
 description: 教養娯楽の割合が3位でも、用品への支出は39位という市があります。2025年の家計調査をもとに、教養娯楽の割合と用品への支出の関係を47市で調べ、傾向から外れる市を読み解きます。
 slug: culture-recreation-budget-share-kakei-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

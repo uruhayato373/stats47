@@ -4,7 +4,7 @@ seoTitle: "離婚件数の市区町村ランキング|人口1,000人当たりと
 description: 離婚件数が最も多い市でも、人口当たりでは中位にとどまります。2023年の人口1万人以上の市区町村で、総数と人口1,000人当たりの順位がどれだけ食い違うかを、具体的な市区町村名で読み解きます。
 slug: divorces-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

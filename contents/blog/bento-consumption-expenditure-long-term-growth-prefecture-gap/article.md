@@ -4,7 +4,7 @@ seoTitle: "弁当への支出 推移 都道府県 弁当消費支出額で見る
 description: 弁当への支出は2000年から2025年に47地域すべてで増えましたが、伸びは最大135.6%から最小14.7%まで開き、1位は那覇市から高知市へ移りました。25年の変化と地域差を比べます。
 slug: bento-consumption-expenditure-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

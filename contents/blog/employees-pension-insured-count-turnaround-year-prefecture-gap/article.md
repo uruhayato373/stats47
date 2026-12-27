@@ -4,7 +4,7 @@ seoTitle: "厚生年金保険被保険者数 推移 都道府県別 底の年と
 description: 厚生年金の加入者数は、中央値で見ると2001年度を底に増加へ転じました。ただし県の底は2001年度に集まる一方で2012年度まで散り、増え方にも差があります。1997年度から2022年度の推移を47都道府県で比べます。
 slug: employees-pension-insured-count-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

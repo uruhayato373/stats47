@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率 都道府県ランキング2020｜流入人口�
 description: 昼夜間人口比率で東京都は116.1％の1位ですが、流入人口比率との相関係数は0.48にとどまります。2020年の47都道府県で、両方が中央値を超える県と片方だけ超える県を比べます。
 slug: day-time-population-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

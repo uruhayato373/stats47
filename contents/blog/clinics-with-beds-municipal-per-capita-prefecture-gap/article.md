@@ -4,7 +4,7 @@ seoTitle: "有床一般診療所数の市区町村ランキング 人口10万人
 description: 有床診療所が総数で最も多い札幌市は、人口当たりでは313位です。人口10万人当たりと総数の二つの順位を比べ、上位の市区町村がどれだけ違うかを2023年のデータで明らかにします。
 slug: clinics-with-beds-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "小学校教育費 都道府県ランキング｜高等学校教育�
 description: 小学校教育費は47都道府県のすべてで高等学校教育費を下回ります。2022年度の差と比を表計算で再現する手順を示し、京都府や山梨県など開きの違う県を答え合わせの数値つきで読み解きます。
 slug: elementary-school-education-cost-per-student-difference-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

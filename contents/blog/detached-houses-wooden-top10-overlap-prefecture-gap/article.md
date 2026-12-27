@@ -4,7 +4,7 @@ seoTitle: "一戸建住宅数（木造）都道府県ランキング｜非木造
 description: 木造の一戸建ては東京都が最多、一方で沖縄県は最下位なのに非木造では4位。2023年の都道府県別データから、木造と非木造で上位の顔ぶれがどこで食い違うのかを読み解きます。
 slug: detached-houses-wooden-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

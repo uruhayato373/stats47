@@ -4,7 +4,7 @@ seoTitle: "卵消費量 都道府県別ランキング 購入量が近い市の�
 description: 卵の購入量がほぼ同じでも、家計の支出は大きく食い違います。2025年の家計調査から、購入量の順位が近い市どうしで卵への支出がどれだけ離れるかを読み解きます。
 slug: eggs-group-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

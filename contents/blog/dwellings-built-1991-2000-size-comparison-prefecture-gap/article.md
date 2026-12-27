@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数（1991～2000年）都道府県ランキン�
 description: 築30年前後の住宅は築古より多いのが当たり前なのでしょうか。1991～2000年築と1970年以前築の住宅数を47都道府県で比べ、逆転する島根県の姿を2023年の数字で読み解きます。
 slug: dwellings-built-1991-2000-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

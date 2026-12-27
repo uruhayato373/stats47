@@ -4,7 +4,7 @@ seoTitle: "自動車保険普及率（人身傷害定額払）都道府県ラン
 description: 定額払の普及率は47都道府県のすべてで実損払を下回りました。2023年度の定額払の1位は兵庫県の38.1％です。実損払との開きが最大の福井県と最小の沖縄県を比べ、傾向から外れる県も読みます。
 slug: auto-insurance-penetration-bodily-injury-fixed-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

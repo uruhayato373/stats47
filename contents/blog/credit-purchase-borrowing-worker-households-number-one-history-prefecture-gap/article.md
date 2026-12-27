@@ -4,7 +4,7 @@ seoTitle: "クレジット購入借入金 推移 都道府県 1999年から2025�
 description: 1999年に1位だった兵庫県は2025年に35位まで下がりました。クレジット購入借入金の1位が1999年から2025年に21回交代し、東京都に移るまでの変化と地域差を、勤労者世帯の値で読み解きます。
 slug: credit-purchase-borrowing-worker-households-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "養護老人ホーム定員数 都道府県ランキング｜有料�
 description: 養護老人ホームの定員が多い県は、有料老人ホームも多いのでしょうか。2023年の47都道府県を比べると、正の関係はあるものの、沖縄県や青森県のように順位が大きく食い違う県もあります。
 slug: care-home-yogo-capacity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

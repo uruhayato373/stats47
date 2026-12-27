@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口に占める一人暮らしの割合 推移 都道�
 description: 最大と最小の開きは6.03倍から2.16倍に縮みましたが、ポイントで測った幅は1980年より広がっています。1980年から2020年の65歳以上の一人暮らしの割合について、県による差の変化を読み解きます。
 slug: elderly-living-alone-rate-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

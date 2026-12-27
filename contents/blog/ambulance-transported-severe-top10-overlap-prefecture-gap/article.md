@@ -4,7 +4,7 @@ seoTitle: "救急搬送人員（重症）都道府県ランキング｜病院収
 description: 重症の救急搬送が最も多い東京都は、病院収容までの時間も最長でした。2024年の47都道府県で上位10同士の重なりを調べると、重なるのは関東の5都県で、関東以外の上位は入れ替わっていました。
 slug: ambulance-transported-severe-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

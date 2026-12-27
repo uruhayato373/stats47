@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数 都道府県ランキング｜水準�
 description: 交通・通信の物価で、水準が高い県ほど上がっているとは限りません。2024年の地域差指数と変化率を47都道府県で比べ、片方だけ高い県と両方高い県の違いを読み解きます。
 slug: consumer-price-difference-index-transport-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "干ししいたけ消費量 都道府県別ランキング 2025年｜
 description: 干ししいたけは新潟市の93gから滋賀市の0gまで開く一方、生しいたけの中央50%は狭く収まります。2025年の県庁所在市の分布を、両端に頼らず比べます。
 slug: dried-shiitake-consumption-quantity-middle-half-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

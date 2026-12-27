@@ -4,7 +4,7 @@ seoTitle: "子供用シャツ・セーター類への支出 都道府県ラン�
 description: 子供用シャツ・セーター類への支出で1位の山形市は、購入量では首位に届きません。2025年の県庁所在市の支出額と購入量を重ね、上位が重なる都市と食い違う都市を読み解きます。
 slug: childrens-shirts-sweaters-group-consumption-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

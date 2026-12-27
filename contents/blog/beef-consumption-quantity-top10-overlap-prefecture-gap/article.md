@@ -4,7 +4,7 @@ seoTitle: "牛肉消費量 都道府県ランキング 2025年｜購入量と支
 description: 牛肉を多く買う市は、多くお金も使っているのか。2025年の家計調査で、購入量3位の大阪市が支出では10位に下がる食い違いと、上位10市が両方で共通する点を読み解きます。
 slug: beef-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

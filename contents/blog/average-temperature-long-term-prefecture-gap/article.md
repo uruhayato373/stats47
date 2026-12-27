@@ -4,7 +4,7 @@ seoTitle: "年平均気温 推移 都道府県ランキング 1975年から2024�
 description: 沖縄県と北海道の差は今も13.9℃あります。年平均気温の県による差が1975年から2024年でどう変わったか、倍率と中央50%の幅は縮み、両端の差は変わらなかった点を読み解きます。
 slug: average-temperature-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

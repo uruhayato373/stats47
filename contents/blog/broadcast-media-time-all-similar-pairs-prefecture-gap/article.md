@@ -4,7 +4,7 @@ seoTitle: "テレビ・ラジオ・新聞・雑誌の総平均時間 都道府�
 description: 総平均時間が近い県どうしでも、有業男性の平均時間は最大16分開きます。2021年の47都道府県で、近い組の差の大きさと、2つの指標の傾向から外れる県を読み解きます。
 slug: broadcast-media-time-all-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

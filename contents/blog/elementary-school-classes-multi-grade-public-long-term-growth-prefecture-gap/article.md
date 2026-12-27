@@ -4,7 +4,7 @@ seoTitle: "小学校学級数（複式学級） 推移 都道府県 1975年度�
 description: 複式学級は多くの県で減る一方、鹿児島県や大阪府では増えています。公立小学校の1975年度から2024年度の49年間の増減を、県ごとに比べます。
 slug: elementary-school-classes-multi-grade-public-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "経常収支比率（市町村財政）の市区町村ランキング
 description: 同じ県の中で、財政の余裕度を示す経常収支比率が大きく食い違う地域があります。2024年度の1741市区町村を県ごとに見て、県内の差の大きさと読み方を明らかにします。
 slug: current-balance-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

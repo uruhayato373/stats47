@@ -4,7 +4,7 @@ seoTitle: "二重サッシ・複層ガラスの窓のある住宅数 市区町�
 description: 同じ県の中でも、窓の断熱仕様には思いのほか大きな開きがあります。人口1,000人当たりの二重サッシ・複層ガラスの窓のある住宅数について、県内の市区町村の最大と最小の差を2023年の値で比べ、差が大きい県と小さい県の違いを読み解きます。
 slug: double-glazed-dwellings-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

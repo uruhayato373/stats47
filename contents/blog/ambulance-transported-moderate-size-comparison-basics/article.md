@@ -4,7 +4,7 @@ seoTitle: "救急搬送人員（中等症）都道府県ランキング：軽症
 description: 救急搬送の軽症が中等症を上回る地域は19あります。2024年の都道府県別データで、大阪府と東京都の実数を手がかりに、中等症と軽症の大小の入れ替わりを確かめます。
 slug: ambulance-transported-moderate-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

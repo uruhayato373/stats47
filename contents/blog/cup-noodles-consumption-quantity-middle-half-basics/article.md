@@ -4,7 +4,7 @@ seoTitle: "カップ麺消費量 都道府県ランキング｜即席麺と比�
 description: カップ麺は青森市が6,389gで首位ですが、両端の値だけでは地域差の広さは測れません。中央50%の幅を即席麺と比べ、中央値からの距離で市の位置を読む目安を示します。
 slug: cup-noodles-consumption-quantity-middle-half-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

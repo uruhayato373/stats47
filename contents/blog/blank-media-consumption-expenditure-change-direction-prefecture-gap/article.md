@@ -4,7 +4,7 @@ seoTitle: "音楽・映像用未使用メディアへの支出 都道府県ラ�
 description: 録画・録音用メディアへの支出は2020年から2025年に36市で減りました。一方、岡山市や新潟市では収録済みメディアが2020年比で倍増に見えます。県庁所在市の増減を並べ、食い違いを読み解きます。
 slug: blank-media-consumption-expenditure-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

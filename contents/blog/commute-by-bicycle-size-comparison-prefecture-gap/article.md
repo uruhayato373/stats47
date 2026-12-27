@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自転車）の都道府県別ラン
 description: 自転車通勤・通学者数で1位の大阪府でさえ、自家用車の数は全国13位でした。2020年の2指標を47都道府県で比べ、自転車が自家用車を上回る地域の少なさを読み解きます。
 slug: commute-by-bicycle-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

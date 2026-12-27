@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者比率 市区町村ランキング 上位100の
 description: 第1次産業で働く人の割合が高い上位100市区町村のうち、北海道が54市区町村を占めます。2020年の国勢調査をもとに、上位の顔ぶれと、県内の市区町村のうち上位に入る割合の違いを読み解きます。
 slug: employed-people-ratio-primary-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者比率 推移 都道府県別 1975年から2020
 description: 全国で第1次産業の就業者比率が下がるなか、県の差は縮んだのか広がったのか。1975年から2020年の45年間を、青森県・岩手県・高知県・東京都の値から読み解きます。
 slug: employed-people-ratio-primary-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

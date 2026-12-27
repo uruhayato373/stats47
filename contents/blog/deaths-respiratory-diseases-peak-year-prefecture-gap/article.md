@@ -4,7 +4,7 @@ seoTitle: "呼吸器系の疾患による死亡者数 推移 都道府県 中央
 description: 呼吸器系の疾患による死亡者数は、47地域の中央値では2011年がピークです。それでも1995年と2023年を比べると全47地域で増えています。県ごとのピークの年のずれと、ピークからの減り方の差を読み解きます。
 slug: deaths-respiratory-diseases-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口割合の市区町村ランキング｜人口20万�
 description: 同じ人口規模の市区でも、高齢化の進み方は大きく違います。人口20万人以上30万人未満の48市区で、65歳以上人口割合が高い市と低い区を比べます。
 slug: elderly-population-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

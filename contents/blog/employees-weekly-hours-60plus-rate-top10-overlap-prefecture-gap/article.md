@@ -4,7 +4,7 @@ seoTitle: "週60時間以上就業する雇用者割合 都道府県ランキン
 description: 週60時間以上働く雇用者の割合で1位の北海道は、人数では7位です。割合と人数の上位10位は7地域が重なる一方、山梨県や新潟県のように大きくずれる県もあります。2022年の47都道府県で比べます。
 slug: employees-weekly-hours-60plus-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

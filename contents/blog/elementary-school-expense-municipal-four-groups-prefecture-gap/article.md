@@ -4,7 +4,7 @@ seoTitle: "小学校費 都道府県ランキング|高等学校費との比較�
 description: 小学校費で全国1位の東京都は、高等学校費では30位にとどまります。2022年度の市町村財政で、小学校費が高い県と高等学校費が高い県の重なりと食い違いを確かめます。
 slug: elementary-school-expense-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

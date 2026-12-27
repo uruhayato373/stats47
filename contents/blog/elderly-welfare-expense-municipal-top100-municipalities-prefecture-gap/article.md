@@ -4,7 +4,7 @@ seoTitle: "老人福祉費 市区町村ランキング|人口1人当たりの老
 description: 老人福祉費が高い市区町村は一部の県に偏るのでしょうか。2022年度の上位100市区町村を県別に数え、件数が多い北海道と、県内の割合が高い島根県の違いを読み解きます。
 slug: elderly-welfare-expense-municipal-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ベーコン消費量 都道府県ランキング|購入量と支出�
 description: 購入量が多い街で支出も多いとは限りません。2025年の家計調査から、ベーコンの購入量と支出額で順位が大きく食い違う県庁所在市を、岐阜市・那覇市・東京都区部などの実数で読み解きます。
 slug: bacon-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

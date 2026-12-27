@@ -4,7 +4,7 @@ seoTitle: "廃業率 都道府県ランキング2024年度｜開業率との重�
 description: 廃業率の上位に並ぶ県が、開業率でも上位とは限りません。2024年度の廃業率と開業率を47都道府県で比べ、重なる3府県と食い違う県を実数で読み解きます。
 slug: business-closure-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

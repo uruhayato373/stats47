@@ -4,7 +4,7 @@ seoTitle: "ごぼう消費量 推移 都道府県 ランキング｜2007年か�
 description: ごぼうの購入量は47地域すべてで減り、最大と最小の比は2.18倍から2.78倍へ開きました。2007年から2025年の水準と地域差の変化を読み解きます。
 slug: burdock-consumption-quantity-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

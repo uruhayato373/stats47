@@ -4,7 +4,7 @@ seoTitle: "発電電力量 都道府県ランキング2023年度｜電力需要�
 description: 発電電力量1位の千葉県は電力需要量で7位にとどまります。東京都は需要1位で発電35位です。2023年度の発電と需要の差から、使う以上に発電する県と不足する県を読み解きます。
 slug: electricity-generation-capacity-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

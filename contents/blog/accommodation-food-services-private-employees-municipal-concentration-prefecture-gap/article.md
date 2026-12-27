@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・宿泊業、飲食サービス業）の市区
 description: 京都府では宿泊・飲食業の従業者の74.1%が京都市に集まる一方、東京都では県内で最大の港区でも9.3%です。2021年の市区町村別の従業者数から、県内の集中度の違いを明らかにします。
 slug: accommodation-food-services-private-employees-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

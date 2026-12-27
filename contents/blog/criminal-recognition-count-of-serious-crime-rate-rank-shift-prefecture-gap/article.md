@@ -4,7 +4,7 @@ seoTitle: "刑法犯認知件数に占める凶悪犯の割合 都道府県ラ�
 description: 凶悪犯の割合で3位の長崎県は、窃盗犯の割合では47位です。2023年の47都道府県で、2つの構成比の順位がどこまで食い違うかを、関東や九州の例で読み解きます。
 slug: criminal-recognition-count-of-serious-crime-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

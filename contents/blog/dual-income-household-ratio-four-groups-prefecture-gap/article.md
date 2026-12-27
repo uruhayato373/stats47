@@ -4,7 +4,7 @@ seoTitle: "共働き世帯割合の都道府県ランキング｜女性の労働
 description: 共働き世帯が多い県は、女性が働く割合も高いのでしょうか。2020年の47都道府県を比べると、福井県は両方で1位です。一方、秋田県や鹿児島県、愛知県では順位が大きくずれます。
 slug: dual-income-household-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "チューハイ・カクテル消費量 都道府県ランキング�
 description: チューハイが多い市と清酒が多い市は、思ったほど重なりません。2025年の家計調査から、両方の上位10位に入る市と、片方だけ上位の市を比べます。
 slug: chuhai-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "書籍への支出 都道府県ランキング 2025年｜書籍・他
 description: 書籍への支出で1位の千葉市は、雑誌や新聞を含む支出でも3位に入ります。一方で長野市のように書籍では11位でも1位になる市もあります。2025年の家計調査で2つの順位の重なりと食い違いを読み解きます。
 slug: books-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

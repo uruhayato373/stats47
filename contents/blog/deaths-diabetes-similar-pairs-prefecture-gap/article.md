@@ -4,7 +4,7 @@ seoTitle: "糖尿病による死亡者数 都道府県ランキング｜生活�
 description: 糖尿病の死亡者数が近い県どうしでも、生活習慣病の死亡者数は最大7,192人開きます。2023年の47都道府県で、近い組の差と神奈川県・埼玉県の実数、相関の読み方を確かめます。
 slug: deaths-diabetes-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

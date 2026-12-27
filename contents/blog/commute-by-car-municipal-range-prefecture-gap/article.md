@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自家用車）市区町村別 県�
 description: 同じ県なのに、車で通う人の割合が町ごとに大きく割れる県があります。2020年の自家用車通勤・通学者数を人口1,000人当たりで比べ、県内の差が大きい県と小さい県を市区町村名で示します。
 slug: commute-by-car-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "歯科保健指導延人員 都道府県ランキング｜歯科健�
 description: 歯科保健指導の順位が25位なのに、歯科健診は41位に沈む県があります。2023年度の歯科保健指導延人員と歯科健診受診延人員を47都道府県で比べ、順位差の多くは小さい中で大きく外れる県を読み解きます。
 slug: dental-guidance-persons-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

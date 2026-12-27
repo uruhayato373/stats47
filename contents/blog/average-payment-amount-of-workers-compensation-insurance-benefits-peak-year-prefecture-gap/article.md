@@ -4,7 +4,7 @@ seoTitle: "労働者災害補償保険給付平均支給額 推移 都道府県 
 description: 労災保険の平均支給額は1996年度に中央値が8.55万円でピークとなり、2023年度は6.39万円です。1978年度からの長い変化と、山梨県など県ごとの違いを読み解きます。
 slug: average-payment-amount-of-workers-compensation-insurance-benefits-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

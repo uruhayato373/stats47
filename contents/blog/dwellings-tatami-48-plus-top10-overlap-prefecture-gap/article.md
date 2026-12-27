@@ -4,7 +4,7 @@ seoTitle: "居住室の畳数別住宅数（48.0畳以上）都道府県ラン�
 description: 広い住宅が多い県には、狭い住宅も多いのでしょうか。2023年の48.0畳以上と5.9畳以下を比べ、上位10地域の重なりと、静岡県・京都府のように片方だけ上位に入る地域を読み解きます。
 slug: dwellings-tatami-48-plus-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "老人デイサービスセンターまで500m未満の世帯の割�
 description: 最寄りのデイサービスまで500m未満の世帯が100％の市区町村があります。上位100市区町村がどの県に集まり、どの県には1つも入らないのかを、2023年の住宅・土地統計調査の推計から読み解きます。
 slug: elderly-day-service-within-500m-household-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

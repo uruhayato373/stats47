@@ -4,7 +4,7 @@ seoTitle: "高齢者学級・講座数 推移 都道府県別 1983年度から20
 description: 高齢者学級・講座数は2004年度をピークに減り、2020年度の1位は島根県でした。1983年度からの長い推移と、県ごとの減り方の違いを読み解きます。
 slug: elderly-class-lecture-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "実支出 都道府県ランキング 2024年｜可処分所得との
 description: 勤労者世帯の可処分所得が全国2位でも、実支出は25位にとどまる県があります。実支出と可処分所得の水準差を47都道府県で比べ、差が大きい県と小さい県の違いを読み解きます。
 slug: actual-expenditure-worker-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

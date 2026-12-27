@@ -4,7 +4,7 @@ seoTitle: "販売農家数 都道府県ランキング 2019年: 農家総数と�
 description: 販売農家数は2014年から2019年に47都道府県すべてで減りました。農家総数と比べ、減り方の差と地域の違いを都道府県別に読み解きます。
 slug: commercial-farm-households-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

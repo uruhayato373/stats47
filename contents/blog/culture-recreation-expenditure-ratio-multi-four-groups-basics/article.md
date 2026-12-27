@@ -4,7 +4,7 @@ seoTitle: "教養娯楽費割合 都道府県ランキング｜割合と金額�
 description: 教養娯楽費割合の1位は埼玉県の13.2％で、最下位の沖縄県は6.9％です。割合と金額を並べ、両方が高い県と食い違う県を2025年のデータで確かめます。
 slug: culture-recreation-expenditure-ratio-multi-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

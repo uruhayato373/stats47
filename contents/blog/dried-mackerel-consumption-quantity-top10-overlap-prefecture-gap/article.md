@@ -4,7 +4,7 @@ seoTitle: "干しあじ消費量 都道府県ランキング 2025年｜生のあ
 description: 干しあじを多く買う街と、生のあじを多く買う街は重なるのでしょうか。2025年の県庁所在市の二人以上世帯の値で、両方の上位10に入る市は2つだけでした。甲府市や水戸市、金沢市や鹿児島市の食い違いを読み解きます。
 slug: dried-mackerel-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

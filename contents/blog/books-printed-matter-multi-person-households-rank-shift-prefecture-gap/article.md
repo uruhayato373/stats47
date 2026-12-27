@@ -4,7 +4,7 @@ seoTitle: "書籍・他の印刷物 都道府県ランキング 消費支出と�
 description: 書籍・他の印刷物の支出が多い県は、消費支出も多いのでしょうか。2025年の家計調査をもとに、秋田県や愛知県など、2つの順位が大きく食い違う県を数字で読み解きます。
 slug: books-printed-matter-multi-person-households-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

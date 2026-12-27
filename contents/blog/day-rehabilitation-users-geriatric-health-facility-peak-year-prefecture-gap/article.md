@@ -4,7 +4,7 @@ seoTitle: "通所リハビリテーション利用者数 推移 都道府県｜2
 description: 通所リハビリの利用者数は2005年ごろに中央値のピークをつけ、2021年も届いていません。2000年から2021年の推移と、増えた県・減った県の違いを都道府県別に読み解きます。
 slug: day-rehabilitation-users-geriatric-health-facility-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

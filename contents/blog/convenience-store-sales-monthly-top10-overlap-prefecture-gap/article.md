@@ -4,7 +4,7 @@ seoTitle: "コンビニの年間販売額 都道府県ランキング｜商業�
 description: 東京都のコンビニ販売額は鳥取県の38.07倍です。上位10地域のうち9地域は商業全体の販売額でも上位に入りますが、静岡県と広島県は入れ替わります。ずれる県を2023年の数字で確かめます。
 slug: convenience-store-sales-monthly-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

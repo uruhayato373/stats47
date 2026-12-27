@@ -4,7 +4,7 @@ seoTitle: "子供用靴下購入数量 都道府県ランキング｜長崎市�
 description: 足数が多い街でも、支出が多いとは限りません。2025年の家計調査で、子供用靴下の購入数量と支出額の順位が重なる市とずれる市を比べ、長崎市と仙台市の逆転を読み解きます。
 slug: childrens-socks-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

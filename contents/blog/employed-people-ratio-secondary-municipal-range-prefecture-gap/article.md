@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率の市区町村ランキング: 県内差
 description: 同じ県でも、製造業や建設業で働く人の割合は市区町村で大きく変わります。2020年の1740市区町村を使い、県内の差が大きい県と小さい県を比べ、数字の読み方を示します。
 slug: employed-people-ratio-secondary-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

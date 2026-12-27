@@ -4,7 +4,7 @@ seoTitle: "チョコレート菓子への支出 都道府県ランキング 菓�
 description: チョコレート菓子の支出が上位でも、菓子類全体では下位になる都市があります。2025年の家計調査をもとに、宮崎市や東京都区部など順位が大きくずれる県庁所在市を読み解きます。
 slug: chocolate-snack-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

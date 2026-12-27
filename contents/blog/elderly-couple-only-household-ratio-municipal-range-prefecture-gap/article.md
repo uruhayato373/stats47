@@ -4,7 +4,7 @@ seoTitle: "高齢夫婦のみの世帯の割合 市区町村ランキング|県�
 description: 同じ県の中で、高齢夫婦のみの世帯の割合が25ポイントも開く県があります。2025年の1741市区町村を比べ、県内の差が大きい県と小さい県、分布の形、数字の読み方を整理します。
 slug: elderly-couple-only-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

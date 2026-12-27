@@ -4,7 +4,7 @@ seoTitle: "小学校児童数の市区町村ランキング|人口1,000人当た
 description: 小学校児童数は総数の上位と人口当たりの上位で顔ぶれが大きく変わります。2024年度の人口1万人以上の1198市区町村を、総数と人口1,000人当たりの両面から比べます。
 slug: elementary-school-children-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

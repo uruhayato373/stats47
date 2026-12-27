@@ -4,7 +4,7 @@ seoTitle: "ブロードバンドサービス契約数 都道府県ランキン�
 description: 東京都の契約数は5年で79.3%増える一方、4県では減少しました。2019年度から2024年度の分布の中心と広がりの変化を、地域差とあわせて読み解きます。
 slug: broadband-contract-count-excluding-39-4g-five-year-change-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

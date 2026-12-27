@@ -4,7 +4,7 @@ seoTitle: "大腸がん検診を受けた人の割合 都道府県ランキン�
 description: 大腸がん検診と健診の受診率の開きは、山形県の19.9ポイントから三重県の32.1ポイントまで県で違います。2022年の値で、差の大小と順位の食い違いを読み解きます。
 slug: colorectal-cancer-screening-rate-40plus-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

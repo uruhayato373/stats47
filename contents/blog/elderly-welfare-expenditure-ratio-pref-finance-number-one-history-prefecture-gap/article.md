@@ -4,7 +4,7 @@ seoTitle: "老人福祉費割合 推移 都道府県 1975年度から2022年度�
 description: 老人福祉費割合の1位は、1975年度の東京都から2022年度の神奈川県まで17回入れ替わりました。大阪府・福岡県・東京都の長い推移から、県ごとの違いを読み解きます。
 slug: elderly-welfare-expenditure-ratio-pref-finance-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

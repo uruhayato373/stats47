@@ -4,7 +4,7 @@ seoTitle: "ビール消費量 都道府県別ランキング2025｜牛乳消費�
 description: ビールの街と牛乳の街は重なるのでしょうか。2025年の家計調査をもとに、ビール消費量1位の盛岡市と牛乳消費量の順位を比べ、那覇市や岡山市など食い違いの大きい都市を読み解きます。
 slug: beer-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

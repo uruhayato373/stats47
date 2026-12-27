@@ -4,7 +4,7 @@ seoTitle: "災害復旧事業費（市町村財政）の市区町村ランキン
 description: 災害復旧事業費は特定の市町村に偏るのか、県内に分散するのか。2022年度の1741市区町村を比べ、県内で最大の市区町村が県内合計に占める割合を県ごとに読み解きます。
 slug: disaster-recovery-project-expense-municipal-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

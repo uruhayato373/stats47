@@ -4,7 +4,7 @@ seoTitle: "乾うどん・そばへの支出 都道府県ランキング 消費�
 description: 乾うどん・そばへの支出が1位の秋田市は消費量も1位ですが、盛岡市・札幌市・熊本市は支出と消費量の順位が22も開きます。2025年の県庁所在市の二人以上世帯で、支出と量の関係を読み解きます。
 slug: dried-udon-soba-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

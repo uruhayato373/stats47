@@ -4,7 +4,7 @@ seoTitle: "一般行政職平均給与月額 都道府県ランキング｜ボ�
 description: 給与月額5位の石川県は、ボーナスでは26位に下がります。2024年の都道府県の一般行政職で、給与月額の上位からボーナスの上位をどこまで予想できるか、重なりと食い違いの実数で比べます。
 slug: avg-salary-admin-prefecture-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

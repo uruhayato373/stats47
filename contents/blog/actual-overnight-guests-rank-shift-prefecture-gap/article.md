@@ -4,7 +4,7 @@ seoTitle: "実宿泊者数 都道府県ランキング|外国人延べ宿泊者�
 description: 宿泊者数の順位が高い県が外国人の宿泊でも上位とは限りません。2024年の実宿泊者数と外国人延べ宿泊者数を47都道府県で比べ、三重県や福島県など順位が大きく食い違う県を明らかにします。
 slug: actual-overnight-guests-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

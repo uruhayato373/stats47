@@ -4,7 +4,7 @@ seoTitle: "災害救助費 都道府県ランキング｜復旧費との順位�
 description: 災害救助費が少なくても、復旧費は多い県があります。2022年度の災害救助費1位は福島県で、島根県や大阪府など順位が大きくずれた県を、災害復旧費と並べて確かめます。
 slug: disaster-relief-expense-municipal-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

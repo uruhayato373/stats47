@@ -4,7 +4,7 @@ seoTitle: "理美容用品への支出の都道府県ランキング 近い市�
 description: 理美容用品への支出がほぼ同じ市でも、理美容サービスへの支出は最大 2.3万円開きます。2025年の家計調査をもとに、用品と散髪・パーマ代の食い違いを県庁所在市の値で読み解きます。
 slug: beauty-products-group-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

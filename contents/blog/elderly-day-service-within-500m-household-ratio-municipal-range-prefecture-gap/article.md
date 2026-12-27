@@ -4,7 +4,7 @@ seoTitle: "老人デイサービスセンターまで500m未満の世帯の割�
 description: 同じ県の中でも、デイサービスセンターが歩いて行ける距離にある世帯の割合は市区町村で大きく違います。県内の差が大きい県と小さい県を、2023年の市区町村別データで読み解きます。
 slug: elderly-day-service-within-500m-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

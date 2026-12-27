@@ -4,7 +4,7 @@ seoTitle: "出生数 市区町村ランキング|人口1,000人当たりの出�
 description: 人口がほぼ同じ市区でも、人口当たりの出生数は2.4倍開きます。人口20万人以上30万人未満の48市区を人口1,000人当たりの出生数で並べ、上位と下位の顔ぶれ、値の読み方を示します。
 slug: births-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

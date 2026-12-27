@@ -4,7 +4,7 @@ seoTitle: "就業異動率の都道府県ランキング｜転職率との関係
 description: 就業異動率の1位は東京都の9.7％です。転職率とは強い正の関係がある一方、片方だけ中央値を超える県もあります。2022年のデータで食い違いの中身を確かめます。
 slug: employment-mobility-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

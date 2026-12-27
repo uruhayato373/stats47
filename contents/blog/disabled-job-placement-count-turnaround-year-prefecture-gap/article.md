@@ -4,7 +4,7 @@ seoTitle: "障害者就職件数 推移 都道府県ランキング｜1997年度
 description: 障害者就職件数は2001年度ごろの底から、47都道府県の中央値で381件から1,823件へ増えました。1997年度から2024年度の長い変化と、県ごとに増え方が大きく違う様子を、底の件数に着目して読み解きます。
 slug: disabled-job-placement-count-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

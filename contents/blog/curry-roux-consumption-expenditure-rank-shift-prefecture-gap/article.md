@@ -4,7 +4,7 @@ seoTitle: "カレールウへの支出 都道府県ランキング 2025年と購
 description: 支出41位の水戸市が購入量では5位に入ります。カレールウへの支出と消費量の順位を県庁所在市で比べ、順位が食い違う都市を確かめます。
 slug: curry-roux-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

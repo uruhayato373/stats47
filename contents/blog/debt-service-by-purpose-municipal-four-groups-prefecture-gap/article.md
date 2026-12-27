@@ -4,7 +4,7 @@ seoTitle: "公債費の都道府県ランキング｜人件費との比較で見
 description: 公債費が大きい県は人件費も大きいのでしょうか。2022年度の市町村財政で、公債費1位の神奈川県を起点に、人件費との相関0.88と、順位が食い違う東京都や中央値をまたぐ4県を読み解きます。
 slug: debt-service-by-purpose-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

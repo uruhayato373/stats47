@@ -4,7 +4,7 @@ seoTitle: "建設業従業者数（民営）の市区町村ランキング 県�
 description: 建設業で働く人の多さは、同じ県の中でここまで違います。2021年の人口1,000人当たりの建設業従業者数（民営）を市区町村別に比べ、県内の差が大きい県と小さい県を明らかにします。
 slug: construction-private-employees-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

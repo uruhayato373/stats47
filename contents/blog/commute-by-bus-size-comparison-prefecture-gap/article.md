@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（乗合バス）都道府県ランキ
 description: 乗合バスで通勤・通学する人は、どの県でも自家用車の利用者を下回っていました。2020年の都道府県別データで、バスの多い県と差の大きい県を比べます。
 slug: commute-by-bus-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

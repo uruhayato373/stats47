@@ -4,7 +4,7 @@ seoTitle: "老人福祉施設数 都道府県ランキング｜老健との差�
 description: 老人福祉施設数は東京都が363所で1位ですが、老健より少ない県も8県あります。2023年の都道府県別データから、老人福祉施設と介護老人保健施設の多寡が県で入れ替わる様子を読み解きます。
 slug: elderly-welfare-facility-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

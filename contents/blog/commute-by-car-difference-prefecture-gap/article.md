@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自家用車）都道府県ランキ
 description: 自家用車で通勤・通学する人が最も多いのは愛知県でも、東京都は全体で1位なのに22位です。2020年の47都道府県を、通勤・通学者全体との差から読み解きます。
 slug: commute-by-car-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

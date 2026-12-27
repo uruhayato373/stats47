@@ -4,7 +4,7 @@ seoTitle: "離婚率 推移 都道府県ランキング: 1975年から2022年の
 description: 離婚率は1975年から上昇し、2000年代初めに頂点を迎えて下がりました。47年間の推移とピークの年、県ごとの減り方の違いを読み解きます。
 slug: divorces-per-total-population-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

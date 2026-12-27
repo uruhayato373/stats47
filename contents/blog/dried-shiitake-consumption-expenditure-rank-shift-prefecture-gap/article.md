@@ -4,7 +4,7 @@ seoTitle: "干ししいたけへの支出 都道府県ランキング: 支出額
 description: 干ししいたけへの支出で3位の佐賀市は、消費量では24位にとどまります。2025年の家計調査から、支出額と消費量の順位が食い違う市を読み解きます。
 slug: dried-shiitake-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

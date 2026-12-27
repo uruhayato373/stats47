@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者比率の市区町村ランキング｜県内�
 description: 同じ県の中で、農林漁業で働く人の割合が大きく開く県があります。2020年の1740市区町村を比べ、県内の差が大きい県と小さい県の違い、差の読み方を解説します。
 slug: employed-people-ratio-primary-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "男子用学校制服購入数量 都道府県別ランキングと�
 description: 男子用学校制服の購入数が最も多いのは福井市の世帯で0.179着です。購入数と支出の相関係数は0.89ですが、宮崎市や松山市のように順位が大きく食い違う市もあります。2025年の47市の比較から、新入学の保護者が自分の地域を読む手がかりを示します。
 slug: boys-school-uniform-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

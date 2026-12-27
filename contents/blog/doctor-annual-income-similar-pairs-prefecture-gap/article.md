@@ -4,7 +4,7 @@ seoTitle: "医師の平均年収 都道府県ランキング｜近い県どう�
 description: 医師の年収が近い県なら薬剤師の年収も近いとは限りません。2023年の47都道府県で、医師の平均年収が近い84組の薬剤師の平均年収の差を調べ、高知県と広島県の例を読み解きます。
 slug: doctor-annual-income-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

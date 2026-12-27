@@ -4,7 +4,7 @@ seoTitle: "共働き世帯割合 推移 都道府県別 1980年から2020年の�
 description: 共働き世帯割合は1980年から2020年に47都道府県すべてで下がりました。県の差は縮んだのか、福井県・山形県・東京都の動きとあわせて読み解きます。
 slug: dual-income-household-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

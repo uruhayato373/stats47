@@ -4,7 +4,7 @@ seoTitle: "小学5年女子の体力合計点 都道府県ランキング｜男�
 description: 小学5年女子の体力合計点は2025年度に福井県が1位でした。男子との点数差は青森県で2.12点、沖縄県では逆転します。県ごとの差の違いを実数で読み解きます。
 slug: elementary5-fitness-score-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

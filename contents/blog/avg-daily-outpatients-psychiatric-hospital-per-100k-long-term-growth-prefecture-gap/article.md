@@ -4,7 +4,7 @@ seoTitle: "精神科病院の1日平均外来患者数 推移 都道府県別 19
 description: 熊本県が105.4人で1位でも、47都道府県すべてで増えた48年の増え方は県ごとに大きく違います。1975年から2023年までの長い変化と増減率の差を、中央値と4県の軌跡から読みます。
 slug: avg-daily-outpatients-psychiatric-hospital-per-100k-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

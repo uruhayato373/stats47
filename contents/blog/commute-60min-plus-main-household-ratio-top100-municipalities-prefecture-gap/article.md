@@ -4,7 +4,7 @@ seoTitle: "通勤時間が1時間以上の世帯の割合 市区町村ランキ�
 description: 通勤に片道1時間以上かかる世帯が最も多い市区町村は神奈川県逗子市の49.5％でした。上位100市区町村の県別の偏りと、同じ県の中での差の読み方を示します。
 slug: commute-60min-plus-main-household-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

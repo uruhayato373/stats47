@@ -4,7 +4,7 @@ seoTitle: "商業・近隣商業地域面積比率 都道府県ランキング�
 description: 商業系の用途地域が広い県は、近隣商業だけで見ても上位なのでしょうか。2023年度の47都道府県で2つの順位を比べ、長崎県や大分県のように大きく動く県と、ほとんど動かない県を整理します。
 slug: commercial-and-neighborhood-commercial-area-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

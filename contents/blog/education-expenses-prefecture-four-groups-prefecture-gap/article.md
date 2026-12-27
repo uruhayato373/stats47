@@ -4,7 +4,7 @@ seoTitle: "教育費 都道府県ランキング 2022年度 総額と歳出割�
 description: 教育費が全国1位でも、歳出に占める割合では47位になる県があります。2022年度の都道府県財政で、教育費の総額と割合の関係を整理し、東京都や大阪府、鳥取県の位置を読み解きます。
 slug: education-expenses-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

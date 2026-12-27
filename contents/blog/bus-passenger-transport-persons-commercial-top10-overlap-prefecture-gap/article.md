@@ -4,7 +4,7 @@ seoTitle: "旅客輸送人員（営業用・バス）の都道府県ランキン
 description: バスの利用が多い県はタクシー・ハイヤーの利用も多いのでしょうか。2023年度の旅客輸送人員（営業用）を比べ、上位10地域の重なりと、千葉県・沖縄県など順位が食い違う地域を実数で確かめます。
 slug: bus-passenger-transport-persons-commercial-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

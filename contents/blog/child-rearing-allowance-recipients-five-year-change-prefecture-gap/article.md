@@ -4,7 +4,7 @@ seoTitle: "児童扶養手当受給者数 都道府県ランキング 人数の�
 description: 児童扶養手当の受給者数は2018年度から2023年度に47都道府県すべてで減りました。人数の差は縮んだのに倍率では縮んでいない点と、減り方の地域差を整理します。
 slug: child-rearing-allowance-recipients-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

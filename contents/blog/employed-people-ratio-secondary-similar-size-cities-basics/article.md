@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 市区町村ランキング 人口10万�
 description: 人口がほぼ同じでも、製造業などで働く人の割合は最大3.6倍も開きます。人口10万〜15万人の103市区を2020年の値で比べ、上位と下位の顔ぶれと読み方を整理します。
 slug: employed-people-ratio-secondary-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

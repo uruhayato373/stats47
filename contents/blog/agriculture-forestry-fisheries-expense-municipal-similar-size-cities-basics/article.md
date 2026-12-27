@@ -4,7 +4,7 @@ seoTitle: "農林水産業費（市町村財政）の市区町村ランキング
 description: 人口がほぼ同じ市でも、住民1人当たりの農林水産業費は最大で1274.8倍も開きます。人口10万人以上15万人未満の99市区を2022年度の決算で比べ、上位と下位の特徴や読み方を整理します。
 slug: agriculture-forestry-fisheries-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

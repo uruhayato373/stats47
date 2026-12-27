@@ -4,7 +4,7 @@ seoTitle: "もやし消費量 都道府県ランキング: 量と支出で順位
 description: もやしを多く買う市が、支払う金額も多いとは限りません。2025年の家計調査で、量では山形市が1位、支出では鳥取市が1位でした。量と支出の順位が大きくずれる那覇市・前橋市・徳島市の例から、自分の地域の読み方を示します。
 slug: bean-sprouts-consumption-quantity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

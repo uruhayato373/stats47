@@ -4,7 +4,7 @@ seoTitle: "災害被害額の都道府県ランキング2023年｜近い県で�
 description: 災害被害額が近い県どうしでも、水害の被害額は同じ規模とは限りません。2023年の47都道府県で、近い組16組の水害被害額合計の差と、秋田県と福岡県の開きを確かめます。
 slug: disaster-damage-amount-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

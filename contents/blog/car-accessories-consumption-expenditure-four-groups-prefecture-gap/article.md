@@ -4,7 +4,7 @@ seoTitle: "自動車等関連用品への支出 都道府県ランキング 岐�
 description: 自動車用品への支出が全国1位の岐阜市も、自動車関係費では13位です。2025年の家計調査から、用品と関係費の関係と、傾向から外れる鳥取市や青森市を読み解きます。
 slug: car-accessories-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

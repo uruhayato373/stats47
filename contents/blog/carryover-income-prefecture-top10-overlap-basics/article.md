@@ -4,7 +4,7 @@ seoTitle: "繰入金 都道府県ランキング：国庫支出金との上位10
 description: 繰入金で1位の東京都は国庫支出金でも1位です。上位10位の7地域が重なる一方、宮城県は繰入金6位で国庫支出金20位と食い違います。片方だけ上位の県を読み解きます。
 slug: carryover-income-prefecture-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

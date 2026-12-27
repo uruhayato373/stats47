@@ -4,7 +4,7 @@ seoTitle: "最終学歴人口の都道府県ランキング｜高校・旧中卒
 description: 高校・旧中卒の人数で1位の東京都は、割合では最下位でした。2020年の47都道府県で、人数の順位と割合の順位がどれだけ食い違うかを、順位差と散布図から読み解きます。
 slug: education-attainment-high-school-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

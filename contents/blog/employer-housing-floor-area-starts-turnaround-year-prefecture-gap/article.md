@@ -4,7 +4,7 @@ seoTitle: "着工新設給与住宅床面積 推移 都道府県別 2000年度�
 description: 社宅など給与住宅の着工面積は、2000年度と2024年度を比べると42地域で減りました。中央値の底は2015年度で、県ごとの底の年と戻り方の違いを読み分けます。
 slug: employer-housing-floor-area-starts-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

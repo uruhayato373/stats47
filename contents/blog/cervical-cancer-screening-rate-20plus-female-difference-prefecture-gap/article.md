@@ -4,7 +4,7 @@ seoTitle: "子宮頸がん検診を受けた人の割合 都道府県ランキ�
 description: 子宮頸がん検診の受診率1位は山形県の46.9％で、乳がん検診でも2位でした。37地域で乳がん検診のほうが高く、山梨県は7.8ポイントの開きです。2022年の都道府県差を読み解きます。
 slug: cervical-cancer-screening-rate-20plus-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

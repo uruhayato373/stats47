@@ -4,7 +4,7 @@ seoTitle: "小学校費の市区町村ランキング 人口1人当たりの小�
 description: 小学校費は総数と人口当たりで顔ぶれが大きく変わります。2022年度の人口1万人以上の1212市区町村を比べ、福岡県嘉麻市の18.61万円など上位の違いを読み解きます。
 slug: elementary-school-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

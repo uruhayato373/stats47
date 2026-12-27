@@ -4,7 +4,7 @@ seoTitle: "乾うどん・そば消費量 都道府県ランキング2025｜生�
 description: 乾麺をよく買う街が、生麺でも上位とは限りません。2025年の家計調査から、乾うどん・そばと生うどん・そばの購入量を県庁所在市で比べ、青森市や京都市など順位が大きく食い違う街を探ります。
 slug: dried-udon-soba-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

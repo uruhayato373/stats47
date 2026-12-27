@@ -4,7 +4,7 @@ seoTitle: "年間降水量 都道府県ランキング2024｜降水日数との�
 description: 雨の量が多い県は雨の日も多いのでしょうか。2024年の年間降水量1位の静岡県は降水日数で19位でした。2019年から2024年の変化も含め、量と日数の食い違いを47都道府県で比べます。
 slug: annual-precipitation-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

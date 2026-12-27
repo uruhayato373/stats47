@@ -4,7 +4,7 @@ seoTitle: "航空貨物輸送量 都道府県ランキング｜航空輸送人�
 description: 航空貨物輸送量の1位は東京都で227,236,915ｋｇです。5位以内は航空輸送人員と同じ顔ぶれですが、兵庫県のように大きくずれる県もあります。2023年度の47都道府県で重なりとずれを読み解きます。
 slug: air-cargo-transport-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

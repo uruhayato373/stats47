@@ -4,7 +4,7 @@ seoTitle: "児童福祉施設等従事者数 推移 都道府県別 2002年か�
 description: 児童福祉施設等の従事者数で、1位は2002年から2023年に11回入れ替わりました。2018年から沖縄県が続く経緯と、急伸の読み方を整理します。
 slug: child-welfare-facility-staff-per-100k-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

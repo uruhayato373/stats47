@@ -4,7 +4,7 @@ seoTitle: "給与住宅数 都道府県ランキング｜着工新設給与住�
 description: 給与住宅の戸数が全国2位の神奈川県でも、新しく着工された戸数は16位にとどまります。ストックの多い県とフローの多い県がどれだけ重なり、どこがずれるのかを2023年の47都道府県で確かめます。
 slug: employer-provided-dwellings-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

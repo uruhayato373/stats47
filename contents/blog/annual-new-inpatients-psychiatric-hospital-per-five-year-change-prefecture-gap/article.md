@@ -4,7 +4,7 @@ seoTitle: "精神科病院年間新入院患者数 都道府県ランキング 2
 description: 熊本県は人口10万人当たり454.9人で1位、奈良県は84.3人で最下位でした。2018年から2023年の5年で、中央値はほぼ同じでも、県ごとの増減の向きが分かれた様子を読み解きます。
 slug: annual-new-inpatients-psychiatric-hospital-per-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

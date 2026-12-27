@@ -4,7 +4,7 @@ seoTitle: "一般行政職平均給与月額 都道府県ランキング｜時�
 description: 一般行政職の平均給与月額は東京都が1位でも、時間外勤務手当の1位は石川県です。2024年の47都道府県で、両方が高い県と片方だけ高い県を中央値で分けて比べます。
 slug: avg-salary-admin-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

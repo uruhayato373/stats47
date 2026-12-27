@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口割合 市区町村ランキング 上位100の県�
 description: 高齢化率が高い市区町村は、特定の県に偏って集まっています。65歳以上人口割合の上位100市区町村を県別に数え、県内で占める割合と上位10市区町村の顔ぶれを読みます。
 slug: elderly-population-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

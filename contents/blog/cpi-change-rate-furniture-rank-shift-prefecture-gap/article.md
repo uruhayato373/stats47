@@ -4,7 +4,7 @@ seoTitle: "消費者物価指数変化率 都道府県ランキング|家具・�
 description: 家具・家事用品の値上がりが大きい県は、物価水準も高いとは限りません。2024年の変化率と地域差指数を47都道府県で比べ、愛知県や埼玉県の食い違いを読み解きます。
 slug: cpi-change-rate-furniture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

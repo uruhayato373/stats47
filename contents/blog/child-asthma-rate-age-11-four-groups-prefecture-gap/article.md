@@ -4,7 +4,7 @@ seoTitle: "ぜん息の子どもの割合 都道府県ランキング｜アト�
 description: ぜん息1位の千葉県でも、アトピー性皮膚炎は5位タイでした。小学6年生の2025年度データで、両方多い県と片方だけ多い県を比べます。
 slug: child-asthma-rate-age-11-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

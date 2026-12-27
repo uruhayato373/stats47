@@ -4,7 +4,7 @@ seoTitle: "野球場・ソフトボール場数 都道府県ランキング 2015
 description: 東京都は578施設で1位でも、2015年から減った地域は28に上ります。野球場・ソフトボール場数の分布の中心と広がりが6年でどう動いたかを、増減の大きい県とともに読み解きます。
 slug: baseball-field-public-change-since-2015-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

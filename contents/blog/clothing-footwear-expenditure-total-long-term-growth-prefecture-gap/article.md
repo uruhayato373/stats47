@@ -4,7 +4,7 @@ seoTitle: "被服及び履物費 推移 都道府県|2001年から2025年の減�
 description: 衣料や履物への支出は、2001年から2025年の24年間で47地域すべてが減りました。減り幅は市によって大きく違い、順位も入れ替わっています。長期の変化と市ごとの差を読み解きます。
 slug: clothing-footwear-expenditure-total-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

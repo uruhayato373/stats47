@@ -4,7 +4,7 @@ seoTitle: "肉用牛飼養頭数 都道府県ランキング|生乳生産量と�
 description: 肉用牛の産地と酪農の産地は重なるのでしょうか。2025年の肉用牛飼養頭数と生乳生産量を47都道府県で比べ、北海道が1位で重なる一方、佐賀県など順位が大きくずれる県も確かめます。
 slug: beef-cattle-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

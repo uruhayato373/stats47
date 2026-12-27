@@ -4,7 +4,7 @@ seoTitle: "教育費の市区町村ランキング: 人口1人当たりの教育
 description: 人口が同じ規模の市でも、住民1人当たりの教育費は最大で4.1倍開きます。人口10万人以上15万人未満の99市区を比べ、上位と下位の差と数字の読み方を整理します。
 slug: education-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

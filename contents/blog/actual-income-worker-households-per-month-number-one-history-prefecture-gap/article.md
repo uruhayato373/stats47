@@ -4,7 +4,7 @@ seoTitle: "実収入 推移 都道府県 1975年から2025年の1位交代と地
 description: 実収入の1位は1975年から2025年のデータのある年で35回入れ替わりました。初年の鳥取県から2025年の埼玉県まで、首位の移り変わりと地域ごとの変化の違いを読み解きます。
 slug: actual-income-worker-households-per-month-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

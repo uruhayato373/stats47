@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・建設業）の都道府県ランキング｜
 description: 建設業の事業所数が近い県どうしでも、製造業の事業所数には大きな開きが出ます。2021年の民営事業所数を47都道府県で比べ、大阪府と愛知県などの組から差の幅を読み解きます。
 slug: construction-private-establishments-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

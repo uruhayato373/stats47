@@ -4,7 +4,7 @@ seoTitle: "バターへの支出 推移 都道府県 バター消費支出額の
 description: 全47地域で増えたバターへの支出でも、順位は19年で最大23動きました。2006年から2025年の長い変化から、順位を上げた市と下げた市の違いを家計調査で読み解きます。
 slug: butter-consumption-expenditure-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

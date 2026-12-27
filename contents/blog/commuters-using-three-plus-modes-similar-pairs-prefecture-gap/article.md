@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数 都道府県ランキング|近い県�
 description: 自宅外通勤・通学者数が近い県どうしでも、千葉県と大阪府のように他県への通勤・通学者数が54万人超開く組があります。2020年の47都道府県で、近い30組の差の大きさを読み解きます。
 slug: commuters-using-three-plus-modes-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

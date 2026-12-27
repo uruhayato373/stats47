@@ -4,7 +4,7 @@ seoTitle: "救急出動件数 都道府県ランキング 総数と人口千人�
 description: 救急出動件数の1位は東京都でも、人口千人当たりでは大阪府が1位です。総数と千人当たりで順位が大きく食い違う高知県・和歌山県・愛知県を、2023年の47都道府県で比べます。
 slug: ambulance-dispatch-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

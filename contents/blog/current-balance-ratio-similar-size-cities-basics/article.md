@@ -4,7 +4,7 @@ seoTitle: "経常収支比率（市町村財政）の市区町村ランキング
 description: 同じ人口規模でも下位5は東京都の区が占めていました。人口20万〜30万人の48市区で経常収支比率の差を読み解き、自分の市区の位置を確かめる手順を示します。
 slug: current-balance-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

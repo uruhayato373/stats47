@@ -4,7 +4,7 @@ seoTitle: "災害復旧費 都道府県ランキング|2017年度と2022年度�
 description: 災害復旧費の1位は2017年度も2022年度も熊本県ですが、増減の中身は県ごとに大きく違います。市町村の災害復旧費を2017年度と2022年度で比べ、増えた県と減った県の偏りを読み解きます。
 slug: disaster-recovery-expense-municipal-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

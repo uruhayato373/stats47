@@ -4,7 +4,7 @@ seoTitle: "商業年間商品販売額 市区町村ランキング｜人口20万
 description: 同じ人口規模の市区なのに、人口1人当たりの商業年間商品販売額には最大で13,468万円の差があります。2020年の48市区を比べ、値が大きく出る市区と小さく出る市区の読み方を整理します。
 slug: annual-sales-amount-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

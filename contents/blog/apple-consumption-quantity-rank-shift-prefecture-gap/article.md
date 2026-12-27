@@ -4,7 +4,7 @@ seoTitle: "りんご消費量 都道府県ランキング：購入量と支出�
 description: りんごを多く買う都市は、支出でも上位とは限りません。2025年の家計調査で、りんご消費量とりんごへの支出の順位差を県庁所在市ごとに比べ、傾向から外れる市を読み解きます。
 slug: apple-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

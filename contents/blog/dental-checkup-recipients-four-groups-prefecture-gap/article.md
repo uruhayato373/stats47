@@ -4,7 +4,7 @@ seoTitle: "歯科健診・保健指導受診延人員 都道府県別｜生活�
 description: 歯科健診が多い県は生活習慣病健診も多いのでしょうか。2020年度の47都道府県で相関係数は0.66でしたが、山梨県や沖縄県など順位が大きく食い違う県もありました。両方が多い県と片方だけ多い県を整理します。
 slug: dental-checkup-recipients-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

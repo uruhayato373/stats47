@@ -4,7 +4,7 @@ seoTitle: "就業者数 都道府県ランキング 2020年と第1次産業就�
 description: 就業者数の多い県が農林水産業も多いとは限りません。2020年の女性の就業者数と第1次産業就業者数を47都道府県で比べ、両者の関係と傾向から外れる県を読み解きます。
 slug: employed-persons-female-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

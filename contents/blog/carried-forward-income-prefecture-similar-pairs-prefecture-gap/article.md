@@ -4,7 +4,7 @@ seoTitle: "繰越金 都道府県ランキング 2022年度|近い県の国庫�
 description: 繰越金がほぼ同じでも、国庫支出金が大きく開く組があります。2022年度の都道府県財政で、繰越金が近い41組の差の出方と、大阪府など傾向から外れる県を読み解きます。
 slug: carried-forward-income-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

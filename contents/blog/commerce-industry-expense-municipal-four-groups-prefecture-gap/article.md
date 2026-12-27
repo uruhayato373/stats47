@@ -4,7 +4,7 @@ seoTitle: "商工費 都道府県ランキング 2022年度：住宅費との偏
 description: 商工費の1位は福岡県、住宅費の1位は大阪府と、顔ぶれが分かれます。2022年度の市町村財政で、両方が多い県と片方に偏る県を整理します。
 slug: commerce-industry-expense-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

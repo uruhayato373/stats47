@@ -4,7 +4,7 @@ seoTitle: "勤労者世帯の可処分所得 推移 都道府県ランキング 
 description: 勤労者世帯の可処分所得で、1位の県は1975年から2025年の50年間に31回替わりました。1975年の1位だった鳥取県は2025年に33位、2025年の1位は埼玉県です。1位の移り変わりと県ごとの順位の動きを読み解きます。
 slug: disposable-income-worker-households-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

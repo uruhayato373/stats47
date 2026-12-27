@@ -4,7 +4,7 @@ seoTitle: "まちづくり活動をした人の割合 都道府県ランキン�
 description: 全47都道府県でまちづくり活動の行動者率はボランティア活動を下回ります。2021年の2指標の差と、島根県・東京都・青森県の違いを読み解きます。
 slug: community-building-volunteer-participation-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

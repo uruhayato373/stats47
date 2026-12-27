@@ -4,7 +4,7 @@ seoTitle: "一般診療所病床数の都道府県ランキング｜有床一般
 description: 病床数の差は15.40倍、施設数の差は13.71倍でした。2023年の一般診療所病床数と有床一般診療所数を47都道府県で比べ、京都府や高知県など順位が食い違う県を読み解きます。
 slug: clinic-bed-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

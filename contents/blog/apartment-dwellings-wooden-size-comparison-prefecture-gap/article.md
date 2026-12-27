@@ -4,7 +4,7 @@ seoTitle: "共同住宅数 都道府県ランキング 木造は全47都道府�
 description: 木造の共同住宅は、どの県でも一戸建てに届きません。2023年の共同住宅数1位は東京都で、47都道府県すべてで一戸建住宅数を下回る実態を、差の大きい県と小さい県から読み解きます。
 slug: apartment-dwellings-wooden-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

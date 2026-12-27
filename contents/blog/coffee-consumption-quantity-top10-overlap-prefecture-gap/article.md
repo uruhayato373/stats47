@@ -4,7 +4,7 @@ seoTitle: "コーヒー消費量 都道府県ランキング 2025年｜紅茶消
 description: コーヒーの購入量が多い街は、紅茶も多いのでしょうか。2025年の家計調査で、県庁所在市の二人以上世帯について両方の上位を照らし、共通する街とずれる街を明らかにします。
 slug: coffee-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

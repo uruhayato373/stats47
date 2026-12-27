@@ -4,7 +4,7 @@ seoTitle: "理美容サービスへの支出 都道府県ランキング｜教�
 description: 理美容に使う都市が、娯楽にも使うとは限りません。2025年の家計調査から、両方で上位10位に入る5市と、福島市・高知市・鹿児島市のように順位が大きく食い違う市を実数で確かめます。
 slug: beauty-services-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

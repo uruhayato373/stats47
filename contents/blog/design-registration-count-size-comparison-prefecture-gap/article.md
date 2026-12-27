@@ -4,7 +4,7 @@ seoTitle: "意匠登録件数 都道府県ランキング｜特許登録件数�
 description: 意匠登録件数の1位は東京都の6,901件ですが、特許登録件数と比べると全47都道府県で下回ります。岐阜県の差は3件です。2024年の2指標を並べ、県ごとの食い違いを読み解きます。
 slug: design-registration-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

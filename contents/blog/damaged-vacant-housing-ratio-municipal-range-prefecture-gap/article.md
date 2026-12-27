@@ -4,7 +4,7 @@ seoTitle: "腐朽・破損のある空き家の割合 市区町村ランキン�
 description: 同じ県の中でも、傷んだ空き家の割合は市区町村ごとに大きく開きます。腐朽・破損のある空き家の割合を2023年の市区町村別データで比べ、県内の差が大きい県と小さい県、数字の読み方を整理します。
 slug: damaged-vacant-housing-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

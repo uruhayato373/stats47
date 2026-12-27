@@ -4,7 +4,7 @@ seoTitle: "国外への転出者数 都道府県ランキング 2025年｜転入
 description: 国外へ出る人より入ってくる人が多い状態は、全国どこでも変わりませんでした。国外への転出者数1位の東京都から、差が最も小さい宮城県まで、2025年の47都道府県を比べます。
 slug: departures-abroad-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

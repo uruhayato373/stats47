@@ -4,7 +4,7 @@ seoTitle: "就業者数 都道府県ランキング 2020年｜第1次産業就�
 description: 就業者数が最多の東京都は、第1次産業就業者数では37位にとどまります。2020年の47都道府県で、就業者の多さと農林漁業の人数の多さが重なる県と食い違う県を整理します。
 slug: employed-persons-mainly-working-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

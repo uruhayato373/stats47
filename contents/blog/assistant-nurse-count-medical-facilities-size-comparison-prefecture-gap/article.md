@@ -4,7 +4,7 @@ seoTitle: "医療施設准看護師数 都道府県ランキング|看護師数�
 description: 医療施設の准看護師数は全47都道府県で看護師数を下回ります。2022年の福岡県の10,987人を起点に、准看護師数が看護師数に最も近い佐賀県の0.29倍と、福岡県の0.19倍との違いを比べます。
 slug: assistant-nurse-count-medical-facilities-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

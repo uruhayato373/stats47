@@ -4,7 +4,7 @@ seoTitle: "実支出 都道府県ランキング 2025年｜経常収入との差
 description: 実支出は全47地域で経常収入を下回っています。2025年の勤労者世帯で、差が最も小さい兵庫県と最も大きい埼玉県を、実支出と経常収入の実数で比べます。
 slug: actual-expenditure-worker-households-kakei-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

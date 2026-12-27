@@ -4,7 +4,7 @@ seoTitle: "児童福祉費 都道府県ランキング｜額と割合で順位�
 description: 児童福祉費は額の順位と割合の順位で大きく食い違う県があります。2022年度の47都道府県で、順位が動く地域と、ほとんど動かない地域を確かめます。
 slug: child-welfare-expenses-prefecture-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

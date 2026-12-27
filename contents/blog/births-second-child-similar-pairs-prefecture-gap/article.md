@@ -4,7 +4,7 @@ seoTitle: "第2子の出生数 都道府県別ランキング｜近い県どう�
 description: 第2子の出生数が近い県の組でも、第3子以降の差は最大1,820人に開きます。2024年の47都道府県で、近い34組の差の中央値と、傾向から外れる県を確かめます。
 slug: births-second-child-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "評価総地積（畑）の都道府県ランキング｜田より畑
 description: 田より畑が広いのは15地域にとどまります。2023年度の評価総地積（畑）は北海道が1位で、沖縄県は畑が田の37.62倍に達する一方、多くの県では田のほうが広いことを確かめます。
 slug: assessed-total-land-area-field-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

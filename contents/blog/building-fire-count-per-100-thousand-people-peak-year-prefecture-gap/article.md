@@ -4,7 +4,7 @@ seoTitle: "火災出火件数 推移 都道府県 中央値のピークと県ご
 description: 火災は減っていても、全国で同じペースではありません。1975年から2023年の火災出火件数の推移を追い、中央値のピークと、大阪府・大分県・青森県の対照的な動きから、都道府県ごとの減り方の差を読みます。
 slug: building-fire-count-per-100-thousand-people-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

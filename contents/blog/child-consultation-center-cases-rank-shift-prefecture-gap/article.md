@@ -4,7 +4,7 @@ seoTitle: "児童相談所受付件数 都道府県ランキング｜小学校�
 description: 児童相談所の受付件数は大阪府が1位で、最下位の大分県と31.38倍の差があります。小学校児童数との順位のずれを2023年度の47都道府県で比べ、傾向から外れる県を読み解きます。
 slug: child-consultation-center-cases-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

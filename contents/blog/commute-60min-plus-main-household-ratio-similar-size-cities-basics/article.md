@@ -4,7 +4,7 @@ seoTitle: "通勤時間が1時間以上の世帯の割合 市区町村ランキ�
 description: 人口50万人以上の市でも、通勤が片道1時間以上かかる世帯の割合には9.2倍の開きがあります。2023年の35市区を比べ、上位と下位の顔ぶれ、人口が近い市どうしの差、規模別の分布を読み解きます。
 slug: commute-60min-plus-main-household-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

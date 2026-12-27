@@ -4,7 +4,7 @@ seoTitle: "寄附金（市町村財政）の市区町村ランキング 県内�
 description: 寄附金が県内の1つの市に偏る県と、複数の市町に分かれる県には大きな開きがあります。2022年度の寄附金（市町村財政）を市区町村別に見て、県内で最大の市区町村が占める割合を比べます。
 slug: donations-received-municipal-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

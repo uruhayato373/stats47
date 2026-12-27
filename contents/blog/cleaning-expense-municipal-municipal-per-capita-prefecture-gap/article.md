@@ -4,7 +4,7 @@ seoTitle: "清掃費の市区町村ランキング2022年度｜人口1人当た�
 description: 清掃費の総数1位でも住民1人当たりでは1136位という落差があります。2022年度の人口1万人以上1212市区町村で、総数と人口当たりの上位がどれだけ入れ替わるかを読み解きます。
 slug: cleaning-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

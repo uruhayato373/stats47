@@ -4,7 +4,7 @@ seoTitle: "就業者数の市区町村ランキング 人口1,000人当たりの
 description: 人数で見れば大都市、人口当たりで見れば小さな町が上に来て、高齢で働く人の多い市区町村の顔ぶれは一変します。2020年の1219市区町村を比べ、総数の上位10市と人口当たりの上位10の違い、数字の読み方を示します。
 slug: employed-persons-65plus-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

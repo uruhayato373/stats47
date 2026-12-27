@@ -4,7 +4,7 @@ seoTitle: "都市ガスへの支出 都道府県ランキング｜都市ガス�
 description: ガス代が高い都市でも、都市ガスへの支出は少ないことがあります。2025年の家計調査をもとに、都市ガスへの支出とガス代への支出の差と倍率を県庁所在市ごとに比べ、京都市と最下位の青森市の位置を確かめました。
 slug: city-gas-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

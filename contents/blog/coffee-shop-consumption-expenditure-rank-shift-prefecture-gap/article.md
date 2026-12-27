@@ -4,7 +4,7 @@ seoTitle: "喫茶代への支出 都道府県ランキング 外食への支出�
 description: 喫茶代への支出が多い都市は外食への支出も多いのか。2025年の家計調査で正の関係を確かめつつ、熊本市や甲府市のように順位が大きく食い違う都市を示します。
 slug: coffee-shop-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "救急告示病院数 推移 都道府県ランキング 1983年か�
 description: 救急告示病院数の中央値は2002年の67施設をピークに下がり始めました。1983年から2023年の40年間で、愛知県や富山県のようにピークから大きく減った県と、大分県のようにほぼ変わらない県の違いを読み解きます。
 slug: designated-emergency-hospital-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

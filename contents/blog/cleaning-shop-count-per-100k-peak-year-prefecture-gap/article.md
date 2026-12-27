@@ -4,7 +4,7 @@ seoTitle: "クリーニング業数 推移 都道府県|1999年度の山から20
 description: 47地域の中央値は1999年度の131.3所から2023年度は58.4所へ縮みました。クリーニング業数が1975年度から2023年度にどう動き、県ごとの減り方がどう違うかを読み解きます。
 slug: cleaning-shop-count-per-100k-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "児童福祉施設等数 都道府県ランキング 沖縄県と老�
 description: 児童福祉施設等数で1位の東京都は老人福祉施設数でも1位です。多くの県は順位が近い一方、沖縄県は14位と47位に分かれます。2023年の2指標を47都道府県で比べます。
 slug: child-welfare-facility-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

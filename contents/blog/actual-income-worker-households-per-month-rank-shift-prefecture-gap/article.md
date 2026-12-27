@@ -4,7 +4,7 @@ seoTitle: "実収入 都道府県ランキング 警察職の給与月額との�
 description: 実収入が高い県は警察職の給与も高いとは限りません。実収入6位の富山県は警察職平均給与月額で44位、37位の大阪府は2位でした。2024年の47都道府県で順位のずれを読み解きます。
 slug: actual-income-worker-households-per-month-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

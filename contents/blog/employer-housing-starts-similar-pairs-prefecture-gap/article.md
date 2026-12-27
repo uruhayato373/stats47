@@ -4,7 +4,7 @@ seoTitle: "着工新設給与住宅数 都道府県ランキング｜給与住�
 description: 給与住宅の着工数が近い県どうしでも、住宅全体の着工戸数は最大48,226戸開きます。2024年度の47都道府県で、愛知県の1位から埼玉県と福井県の食い違いまでを読み解きます。
 slug: employer-housing-starts-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

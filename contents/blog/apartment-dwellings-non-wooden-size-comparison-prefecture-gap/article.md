@@ -4,7 +4,7 @@ seoTitle: "共同住宅数（非木造）都道府県ランキング｜木造と
 description: 非木造が多いはずの共同住宅で、木造のほうが多い県が2つあります。2023年の47都道府県を戸数の差と倍率で比べ、逆転する県と相関の読み方を整理します。
 slug: apartment-dwellings-non-wooden-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

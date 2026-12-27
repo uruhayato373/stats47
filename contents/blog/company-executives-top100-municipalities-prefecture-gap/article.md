@@ -4,7 +4,7 @@ seoTitle: "役員数の市区町村ランキング|人口1,000人当たりの役
 description: 役員の多い町は都心に偏るのか、それとも全国に散らばるのか。人口1,000人当たりの役員数の上位100市区町村を県別に数え、集まる地域と1つも入らない県を明らかにします。
 slug: company-executives-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

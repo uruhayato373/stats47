@@ -4,7 +4,7 @@ seoTitle: "精神科病院の1日平均外来患者数 都道府県ランキン�
 description: 熊本県は人口10万人当たりの精神科病院の外来患者数で1位なのに、常勤医師1人当たりでは39位です。2023年の47都道府県を比べ、順位が食い違う県と、両方で上位に入る県を整理します。
 slug: avg-daily-outpatients-psychiatric-hospital-per-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

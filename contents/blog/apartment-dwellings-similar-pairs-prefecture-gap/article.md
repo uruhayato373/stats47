@@ -4,7 +4,7 @@ seoTitle: "共同住宅数（総数）の都道府県ランキング｜総数が
 description: 総数がほぼ並ぶ県どうしでも、木造の共同住宅数には最大251,000戸の開きがあります。多くの近い組では差が小さい中で、例外の神奈川県と大阪府を2023年のデータで確かめました。
 slug: apartment-dwellings-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

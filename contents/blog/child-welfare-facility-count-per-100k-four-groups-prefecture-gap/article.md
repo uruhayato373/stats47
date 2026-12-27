@@ -4,7 +4,7 @@ seoTitle: "児童福祉施設等数 都道府県ランキング｜民生委員�
 description: 児童福祉施設が多い県で民生委員も多いとは限りません。2023年の児童福祉施設等数で1位の沖縄県は、民生委員数が45位でした。両指標の重なりと食い違いを47都道府県で比べます。
 slug: child-welfare-facility-count-per-100k-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

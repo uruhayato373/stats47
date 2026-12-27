@@ -4,7 +4,7 @@ seoTitle: "雇用保険基本手当受給者実人員 都道府県ランキン�
 description: 失業手当を受け取る人が最も多いのは東京都の43,999人です。被保険者数との相関は0.86と強い一方、富山県や山口県のように順位が食い違う県もあります。その差を読み解きます。
 slug: employment-insurance-basic-allowance-recipients-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

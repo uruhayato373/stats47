@@ -4,7 +4,7 @@ seoTitle: "卵消費量 都道府県別2025年 豆腐消費量と増減の向き
 description: 卵の購入量が減った市は47市中42市ありました。2020年から2025年の変化を豆腐と並べ、卵が増え豆腐が減った神戸市や、逆に卵が減り豆腐が増えた和歌山市の値を読み解きます。
 slug: eggs-group-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

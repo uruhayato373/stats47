@@ -4,7 +4,7 @@ seoTitle: "寄附金の市区町村ランキング｜人口1人当たりの寄�
 description: 人口1人当たりの寄附金が最も高い北海道紋別市は94.35万円でした。上位100市区町村を県別に数え、件数の多い県と県内割合の高い県の違いを2022年度のデータで確かめます。
 slug: donations-received-municipal-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

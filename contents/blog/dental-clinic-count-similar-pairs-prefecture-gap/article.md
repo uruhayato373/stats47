@@ -4,7 +4,7 @@ seoTitle: "歯科診療所数 都道府県ランキング｜近い県の歯科�
 description: 歯科診療所の数がほぼ並ぶ県どうしでも、歯科医師の人数が大きく離れる組があります。2022年の47都道府県で、近い33組の差を調べました。
 slug: dental-clinic-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

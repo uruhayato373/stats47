@@ -4,7 +4,7 @@ seoTitle: "不慮の事故による死亡者数 推移 都道府県ランキン�
 description: 不慮の事故による死亡者数は、1975年と2023年を比べると39地域で増え、8地域で減りました。中央値は1986年の486人を底に658人へ戻っています。県ごとの底の年と増え方の差を読みます。
 slug: death-accident-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

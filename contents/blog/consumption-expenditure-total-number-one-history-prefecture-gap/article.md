@@ -4,7 +4,7 @@ seoTitle: "消費支出総額 推移 都道府県ランキング: 2000年から2
 description: 家計の消費支出で1位は2000年から2025年に15回入れ替わりました。富山市から名古屋市までの変化と、都市ごとに動きが違う様子を家計調査のデータで読みます。
 slug: consumption-expenditure-total-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

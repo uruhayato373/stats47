@@ -4,7 +4,7 @@ seoTitle: "刑法犯認知件数に占める窃盗犯の割合 推移 都道府�
 description: 窃盗が刑法犯に占める割合は、1989年ごろの中央値89.01％から2023年は66.54％へ下がりました。1975年から2023年の推移と、下がり方に差がある県を読み解きます。
 slug: criminal-recognition-count-of-theft-crime-rate-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

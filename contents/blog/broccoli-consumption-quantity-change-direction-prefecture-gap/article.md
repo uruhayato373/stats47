@@ -4,7 +4,7 @@ seoTitle: "ブロッコリー消費量 都道府県ランキング 2020年→202
 description: ブロッコリーの購入量が減っても、支出は増えていました。2020年から2025年の5年間で、購入量が減り支出が増えた市は29地域あります。購入量と支出の増減の組み合わせから、動きが分かれた市を確かめます。
 slug: broccoli-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

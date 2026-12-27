@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数（1970年以前）都道府県ランキン�
 description: 東京都は1970年以前の住宅が全国1位ですが、近年築の住宅はさらに多く、27地域では古い住宅が新しい住宅を上回ります。2023年の都道府県別の戸数を比べます。
 slug: dwellings-built-1970-or-earlier-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

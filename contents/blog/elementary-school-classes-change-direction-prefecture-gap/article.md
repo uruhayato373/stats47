@@ -4,7 +4,7 @@ seoTitle: "小学校学級数 都道府県ランキング 2024年度と教員数
 description: 学級が減っているのに教員は増えている県があります。2019年度から2024年度の47都道府県で、小学校学級数と教員数が同じ向きに動いた地域と逆に動いた地域を比べます。
 slug: elementary-school-classes-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

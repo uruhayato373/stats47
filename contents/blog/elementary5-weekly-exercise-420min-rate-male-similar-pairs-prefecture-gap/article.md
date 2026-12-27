@@ -4,7 +4,7 @@ seoTitle: "小学5年男子の週420分以上運動割合 都道府県ランキ�
 description: 運動時間が同じ水準でも体力合計点が大きく離れる県があります。小学5年男子の週420分以上運動割合が近い90組で、体力合計点の差を2025年度の47都道府県から確かめます。
 slug: elementary5-weekly-exercise-420min-rate-male-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

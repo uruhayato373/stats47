@@ -4,7 +4,7 @@ seoTitle: "就職率 推移 都道府県 1975年度から2021年度の1位交代
 description: 就職率の1位は1975年度から2021年度の間に10回入れ替わりました。2021年度の1位は福井県の9.5％です。1位経験県の水準が下がるなか、福井県が後半に上がった長い変化を読み解きます。
 slug: employment-rate-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

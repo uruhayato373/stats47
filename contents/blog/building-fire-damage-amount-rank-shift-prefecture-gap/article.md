@@ -4,7 +4,7 @@ seoTitle: "建物火災損害額（総数）都道府県ランキング｜1件�
 description: 建物火災の損害額で東京都は総数3位なのに1件当たりは47位です。2023年の総数と1件当たりの順位がどこでずれるかを、47都道府県で読み解きます。
 slug: building-fire-damage-amount-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "基幹的農業従事者に占める65歳以上の割合 都道府県
 description: 農業の担い手の高齢化は全国一律ではありません。2020年から2025年に65歳以上の割合が上がったのは20地域、下がったのは27地域で、最も上がったのは沖縄県でした。都道府県別の増減を読み解きます。
 slug: core-farm-worker-aged-65-plus-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

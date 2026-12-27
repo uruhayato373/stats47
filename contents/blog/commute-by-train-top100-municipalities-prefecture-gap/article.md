@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（鉄道・電車）市区町村ラン
 description: 電車で通う人が多い街はどこに固まっているのか。人口1,000人当たりの鉄道・電車通勤・通学者数を市区町村別に比べ、上位100の県別の偏りと、自分の街の調べ方を明らかにします。
 slug: commute-by-train-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

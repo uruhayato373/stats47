@@ -4,7 +4,7 @@ seoTitle: "建設業の55歳以上就業者数 都道府県ランキング｜30�
 description: 建設業の高齢化は全国で同じ強さなのでしょうか。2020年の国勢調査で、55歳以上の就業者数が30〜54歳の何倍かを都道府県別に比べ、秋田県だけが逆転している様子を読み解きます。
 slug: construction-employed-age55plus-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

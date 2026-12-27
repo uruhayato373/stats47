@@ -4,7 +4,7 @@ seoTitle: "脳梗塞による死亡者数 都道府県ランキング｜心疾�
 description: 脳梗塞による死亡者数が最も多いのは秋田県の95.7人です。2018年から2023年に脳梗塞は30地域で減り17地域で増えた一方、心疾患は47地域すべてで増えました。県ごとの動きを比べます。
 slug: deaths-cerebral-infarction-per-100k-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

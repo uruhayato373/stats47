@@ -4,7 +4,7 @@ seoTitle: "商業事業所数 市区町村ランキング|人口1,000人当た�
 description: 総数の1位は大阪市、人口当たりの1位は千代田区です。卸売業と小売業の事業所数を、総数と人口1,000人当たりの2つの見方で市区町村ごとに比べ、順位がどう入れ替わるかを読み解きます。
 slug: commercial-establishments-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

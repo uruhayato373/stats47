@@ -4,7 +4,7 @@ seoTitle: "人口集中地区人口比率 推移 都道府県ランキング｜1
 description: 東京都は1975年から2020年まで1位を保ちましたが、その下では順位が大きく入れ替わりました。人口集中地区人口比率の45年の変化を、滋賀県や和歌山県、山梨県の動きから読み解きます。
 slug: densely-inhabited-district-population-ratio-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

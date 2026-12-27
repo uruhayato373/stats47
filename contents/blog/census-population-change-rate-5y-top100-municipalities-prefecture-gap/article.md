@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減率（2020年から2025年（国勢調査））
 description: 人口が減る市区町村が多いなか、増えた上位100市区町村はどの県に集まるのでしょうか。2020年から2025年の国勢調査をもとに、県別の件数と県内の割合、上位10市区町村の読み方を整理します。
 slug: census-population-change-rate-5y-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

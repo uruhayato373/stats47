@@ -4,7 +4,7 @@ seoTitle: "離婚件数の市区町村ランキング 県内の差が大きい�
 description: 同じ県の中でも離婚の多さは大きく違います。人口1,000人当たりの離婚件数を市区町村で比べ、県内の差が大きい県と小さい県を明らかにします。
 slug: divorces-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

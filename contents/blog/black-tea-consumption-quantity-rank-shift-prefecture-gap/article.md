@@ -4,7 +4,7 @@ seoTitle: "紅茶消費量 都道府県ランキング｜購入量と紅茶消�
 description: 紅茶を多く買う街と多く支出する街は、必ずしも同じではありません。2025年の家計調査から、購入量と支出額の順位が食い違う県庁所在市と、両方で上位に入る県を比べます。
 slug: black-tea-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

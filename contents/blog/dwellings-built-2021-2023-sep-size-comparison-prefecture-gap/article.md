@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数 都道府県ランキング｜総住宅数�
 description: 東京都の建築時期別住宅数は322,500戸で、鳥取県の48.13倍です。総住宅数との相関は強い一方、熊本県・和歌山県・佐賀県は順位が食い違います。2023年の47都道府県で、総住宅数に対する割合から読み解きます。
 slug: dwellings-built-2021-2023-sep-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

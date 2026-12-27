@@ -4,7 +4,7 @@ seoTitle: "たらこ消費量 推移 都道府県ランキング|2007年から20
 description: 福岡市が最多の11回首位に立つたらこ消費は、2007年から2025年に1位が12回入れ替わりました。県庁所在市の二人以上世帯の値で、首位争いの動きを読みます。
 slug: cod-roe-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

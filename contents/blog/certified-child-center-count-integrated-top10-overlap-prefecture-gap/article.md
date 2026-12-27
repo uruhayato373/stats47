@@ -4,7 +4,7 @@ seoTitle: "認定こども園数（幼保連携型）都道府県ランキング
 description: 認定こども園の幼保連携型は大阪府が688園で1位です。総数が同じ園数でも幼保連携型が大きく違う県を、2024年の都道府県別データで比べます。
 slug: certified-child-center-count-integrated-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

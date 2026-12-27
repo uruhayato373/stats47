@@ -4,7 +4,7 @@ seoTitle: "児童福祉施設等数の市区町村ランキング｜人口1万�
 description: 同じ県でも、人口当たりの児童福祉施設等数は市区町村で大きく違います。県内の最大と最小の差が大きい県と小さい県を、2023年の数字で読み解きます。
 slug: child-welfare-facility-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

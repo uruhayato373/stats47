@@ -4,7 +4,7 @@ seoTitle: "小学校数の市区町村ランキング｜人口1万人当たり�
 description: 人口当たりの小学校数が多い上位100市区町村は、どの県に集まっているのでしょうか。三重県熊野市の12.68校を最高に、鹿児島県・高知県・長崎県の数と県内の割合を市区町村別に読み解きます。
 slug: elementary-school-count-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

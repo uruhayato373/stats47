@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング 人口1,000人当たりの
 description: 人口が同じ規模なのに、宿泊・飲食業の従業者の多さは市によって大きく違います。人口10万人以上15万人未満の99市区を2021年のデータで比べ、上位と下位の顔ぶれ、ばらつきの大きさ、読み方の注意点を整理します。
 slug: accommodation-food-services-private-employees-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

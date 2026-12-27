@@ -4,7 +4,7 @@ seoTitle: "小学校まで1km未満の世帯の割合 市区町村ランキン�
 description: 小学校が近い暮らしは、ごく一部の都府県に偏っています。2023年の上位100市区町村のうち東京都が42、大阪府が20を占める偏りと、県内での広がりの違いを読み解きます。
 slug: elementary-school-within-1km-household-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

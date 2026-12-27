@@ -4,7 +4,7 @@ seoTitle: "学習塾事業所数 都道府県ランキング｜学習塾が近�
 description: 学習塾の数がほぼ並んでも、事業所数は最大68,954事業所開きます。2021年の47都道府県で学習塾の数が近い37組を比べ、傾向から外れる県も読み解きます。
 slug: cram-school-establishment-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "乳用牛飼養戸数 都道府県ランキング 肉用牛飼養頭�
 description: 乳用牛が多い県は肉用牛も多いのでしょうか。2025年の乳用牛飼養戸数1位は北海道の4,970戸です。肉用牛飼養頭数との関係と、傾向から外れる県を整理します。
 slug: dairy-cattle-holdings-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "農林水産業費割合 推移 都道府県 1975年度から2022年�
 description: 県の歳出に占める農林水産業費は、1970年代末をピークに大きく縮みました。1975年度から2022年度の中央値の動きと、秋田県と東京都の下がり方の違いを読み解きます。
 slug: agriculture-forestry-fisheries-expenditure-ratio-pref-finance-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

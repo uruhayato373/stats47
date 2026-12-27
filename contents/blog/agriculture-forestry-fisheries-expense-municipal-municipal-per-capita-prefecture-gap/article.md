@@ -4,7 +4,7 @@ seoTitle: "農林水産業費（市町村財政）の市区町村ランキング
 description: 農林水産業費の総数1位の岡山市は人口当たりで729位。人口1万人以上の1212市区町村を、総数と住民1人当たりの二つの物差しで比べ、上位がどう入れ替わるかを明らかにします。
 slug: agriculture-forestry-fisheries-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

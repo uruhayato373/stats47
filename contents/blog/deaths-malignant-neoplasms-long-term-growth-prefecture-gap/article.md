@@ -4,7 +4,7 @@ seoTitle: "悪性新生物（腫瘍）による死亡者数 推移 都道府県�
 description: 全国でがんによる死亡者数は増えましたが、増え方は県で大きく違いました。1975年から2023年の48年間で、埼玉県は5倍近く、山形県は1.9倍強にとどまった実態を読み解きます。
 slug: deaths-malignant-neoplasms-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "障害者就職率 都道府県ランキング 2024年度|就職件�
 description: 障害者就職率の1位は鳥取県の60.3％ですが、就職件数では43位にとどまります。2024年度の47都道府県で、率と件数の順位がどこで食い違うのかを比べます。
 slug: disabled-employment-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

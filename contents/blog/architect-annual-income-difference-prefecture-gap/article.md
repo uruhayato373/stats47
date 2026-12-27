@@ -4,7 +4,7 @@ seoTitle: "建築技術者の平均年収 都道府県ランキング|電気工�
 description: 北海道は建築技術者の年収が2位なのに、電気工事従事者は38位です。2023年の47都道府県で2職種の差を比べると、差の絶対値の中央値は49.83万円で、多くの県は小幅にとどまります。
 slug: architect-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

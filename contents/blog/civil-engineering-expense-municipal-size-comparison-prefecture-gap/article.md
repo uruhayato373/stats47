@@ -4,7 +4,7 @@ seoTitle: "土木費（市町村財政）の都道府県ランキング｜県財
 description: 土木費は市町村と県のどちらが大きいかで、地域の姿が入れ替わります。2022年度の土木費（市町村財政）と土木費（都道府県財政）を比べ、神奈川県や東京都など差の大きい地域を読み解きます。
 slug: civil-engineering-expense-municipal-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "子供服購入数量 都道府県ランキング 2020年→2025年�
 description: 子供服の購入数量は47市のうち40市で減りました。その中で鹿児島市は2025年に5.13着で1位です。2020年から2025年の数量と支出の動きを、同じ向きの市と逆向きの市に分けて読みます。
 slug: childrens-clothes-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

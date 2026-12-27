@@ -4,7 +4,7 @@ seoTitle: "菓子類への支出 都道府県ランキング 2025年｜アイス
 description: 菓子類にたくさん使う市がアイスにも多く使うとは限りません。菓子類消費支出額の上位10地域とアイスクリーム・シャーベットの上位10地域を比べ、共通する4地域と食い違う地域を示します。
 slug: confectionery-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

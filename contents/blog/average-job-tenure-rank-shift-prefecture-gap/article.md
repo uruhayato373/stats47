@@ -4,7 +4,7 @@ seoTitle: "平均勤続年数 都道府県ランキング｜男女間賃金格�
 description: 勤続年数が長ければ男女の賃金差も小さいのでしょうか。2023年の平均勤続年数と男女間賃金格差を47都道府県で比べ、順位が大きくずれる県と、その読み方を解説します。
 slug: average-job-tenure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

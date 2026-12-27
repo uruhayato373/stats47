@@ -4,7 +4,7 @@ seoTitle: "昼間人口 推移 都道府県別ランキング｜1980年から202
 description: 昼間人口の47地域の中央値は1995年をピークに減りました。1980年から2020年の40年で、秋田県は減り、滋賀県は増えた違いを読みます。
 slug: day-time-population-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

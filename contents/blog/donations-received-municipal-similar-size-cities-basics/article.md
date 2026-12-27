@@ -4,7 +4,7 @@ seoTitle: "寄附金の市区町村ランキング｜人口1人当たりの寄�
 description: 人口がほぼ同じ市でも、住民1人当たりの寄附金は大きく開きます。人口20万〜30万人の47市区で、山形県山形市から東京都荒川区までの差を読み解きます。
 slug: donations-received-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

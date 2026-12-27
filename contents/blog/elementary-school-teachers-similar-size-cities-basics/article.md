@@ -4,7 +4,7 @@ seoTitle: "小学校教員数 市区町村ランキング 人口10万〜15万人
 description: 人口がほぼ同じなのに、小学校教員数の人口当たりの値が大きく違う市があります。人口10万人以上15万人未満の97市区で、2024年度の差と上位・下位の顔ぶれを読み解きます。
 slug: elementary-school-teachers-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

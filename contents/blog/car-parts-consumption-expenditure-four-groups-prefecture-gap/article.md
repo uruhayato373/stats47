@@ -4,7 +4,7 @@ seoTitle: "自動車等部品への支出 都道府県ランキング2025年｜�
 description: 部品代が高い市は維持費も高いのか。2025年の家計調査で、自動車等部品への支出と維持費を県庁所在市ごとに比べ、横浜市のように順位が大きく食い違う市を探します。
 slug: car-parts-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

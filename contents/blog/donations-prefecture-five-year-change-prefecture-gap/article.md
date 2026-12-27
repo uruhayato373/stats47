@@ -4,7 +4,7 @@ seoTitle: "寄附金 都道府県ランキング 2022年度 山形県が1位、5
 description: 寄附金は県ごとに年ごとの振れが大きい指標です。2022年度の1位は山形県で、2017年度から2022年度の変化を中央値・中央50%の幅・増減で確かめます。
 slug: donations-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

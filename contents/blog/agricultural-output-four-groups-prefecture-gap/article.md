@@ -4,7 +4,7 @@ seoTitle: "農業産出額 都道府県ランキング 2024年：木材生産産
 description: 農業の大産地は木材の産地でもあるのでしょうか。2024年の農業産出額と木材生産産出額を47都道府県で比べ、重なる県と食い違う県を読み解きます。
 slug: agricultural-output-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

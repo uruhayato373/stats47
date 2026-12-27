@@ -4,7 +4,7 @@ seoTitle: "小学5年女子の週420分以上運動割合 都道府県ランキ�
 description: 小学5年女子の週420分以上運動割合は、47都道府県のすべてで男子を下回りました。2025年度の1位は秋田県の36.5％で、男女差が最小の福井県から最大の島根県までを比べます。
 slug: elementary5-weekly-exercise-420min-rate-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

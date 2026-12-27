@@ -4,7 +4,7 @@ seoTitle: "公債費 市区町村ランキング|人口1人当たりの公債費
 description: 人口10万〜15万人の市でも、住民1人当たりの公債費は最大と最小で8.8倍開きます。99市区の2022年度の値から、極端な2市の差と真ん中の半数の幅を分けて確かめます。
 slug: debt-service-by-purpose-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

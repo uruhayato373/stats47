@@ -4,7 +4,7 @@ seoTitle: "炭酸飲料への支出 都道府県ランキング｜飲料全体�
 description: 炭酸飲料への支出が多い市は、飲料全体の支出も多いとは限りません。2025年の家計調査から、炭酸飲料だけが多い7市と、その開きが大きい熊本市などを読み解きます。
 slug: carbonated-drink-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

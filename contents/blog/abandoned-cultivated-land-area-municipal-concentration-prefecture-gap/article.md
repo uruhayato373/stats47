@@ -4,7 +4,7 @@ seoTitle: "耕地放棄面積の市区町村ランキング｜県内の集中と
 description: 耕地放棄は一つの市に偏るのか、それとも県内に広がるのか。2014年の耕地放棄面積を市区町村別に比べ、県内で最大の市区町村が占める割合から集中と分散の差を読み解きます。
 slug: abandoned-cultivated-land-area-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "勤労者世帯の可処分所得 都道府県ランキング｜消�
 description: 可処分所得が高い県ほど消費も多いとは限りません。2024年の勤労者世帯で、可処分所得と消費支出の差が最大の埼玉県と最小の兵庫県を比べ、差の大きさの違いを読み解きます。
 slug: disposable-income-worker-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

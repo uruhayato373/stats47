@@ -4,7 +4,7 @@ seoTitle: "実支出 推移 都道府県 1975年から2025年の差の変化"
 description: 家計の実支出は全地域で増えたのに、地域の差は縮まりませんでした。最大と最小の比は1975年の1.24倍から2025年の1.71倍へ。50年の変化と、2025年に両端にいる東京都・沖縄県の歩みを読みます。
 slug: actual-expenditure-worker-households-kakei-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

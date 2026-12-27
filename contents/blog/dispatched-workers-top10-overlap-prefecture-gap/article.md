@@ -4,7 +4,7 @@ seoTitle: "雇用者数（派遣社員）の都道府県ランキング｜パー
 description: 派遣社員の上位10県は、パート・アルバイトの上位10県と1県も入れ替わりません。一方で富山県・長崎県・鹿児島県は順位の差が大きい県です。2020年の47都道府県を比べ、重なる県と離れる県を読みます。
 slug: dispatched-workers-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

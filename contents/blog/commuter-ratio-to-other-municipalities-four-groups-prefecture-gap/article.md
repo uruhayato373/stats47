@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者比率 都道府県ランキング|通�
 description: 他市区町村への通勤者比率の1位は東京都の58.9％です。比率が高い県は通勤者数も多い傾向がありますが、奈良県・北海道・徳島県は食い違います。中央値で四つに分けて読み解きます。
 slug: commuter-ratio-to-other-municipalities-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

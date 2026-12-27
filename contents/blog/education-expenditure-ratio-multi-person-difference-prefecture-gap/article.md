@@ -4,7 +4,7 @@ seoTitle: "教育費割合（複数人世帯）の都道府県ランキング|�
 description: 家計の教育費割合が高い県は、県の財政でも高いとは限りません。埼玉県が1位の家計の割合と財政の割合を比べ、東京都や神奈川県、香川県の順位の食い違いを読み解きます。
 slug: education-expenditure-ratio-multi-person-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

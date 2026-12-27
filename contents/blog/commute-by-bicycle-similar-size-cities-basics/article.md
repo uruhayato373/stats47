@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自転車）の市区町村ランキ
 description: 人口がほぼ同じなのに、自転車で通う人の多さは14.4倍も違います。人口20万〜30万人の48市区を2020年の人口1,000人当たりの値で比べ、差の読み方を整理します。
 slug: commute-by-bicycle-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

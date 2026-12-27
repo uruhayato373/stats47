@@ -4,7 +4,7 @@ seoTitle: "教育費 市区町村ランキング｜人口1人当たりの教育�
 description: 同じ県の中で、住民1人当たりの教育費はここまで違うのか。2022年度の市区町村財政から、県内の差が大きい県と小さい県を、福岡県と福井県を軸に読み解きます。
 slug: education-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

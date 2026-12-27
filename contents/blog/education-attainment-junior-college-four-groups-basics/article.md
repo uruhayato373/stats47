@@ -4,7 +4,7 @@ seoTitle: "最終学歴人口 都道府県ランキング 短大・高専卒の�
 description: 人数1位の東京都は、短大・高専卒の割合では36位にとどまります。2020年の最終学歴人口と割合を47都道府県で並べ、人数と割合で順位がどう食い違うかを読み解きます。
 slug: education-attainment-junior-college-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

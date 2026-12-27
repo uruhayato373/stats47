@@ -4,7 +4,7 @@ seoTitle: "建設業従業者数（民営）の都道府県ランキング｜従
 description: 従業者数がほぼ同じ県を並べても、建設業者数が同じとは限りません。2021年の建設業従業者数（民営）と2021年度の建設業者数を比べ、近い県どうしの差は多くが小さい一方で組によって開きがあることを、宮城県と新潟県の実数で読み解きます。
 slug: construction-private-employees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数（2016～2020年）の市区町村ランキ�
 description: 2016〜2020年築の住宅は、県内で最大の市区町村にどこまで偏るのか。京都府京都市の64.7%から東京都世田谷区の6.7%まで、県による集中度の開きを、値がある市区町村の合計との比で読み解きます。
 slug: dwellings-built-2016-2020-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

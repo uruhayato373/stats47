@@ -4,7 +4,7 @@ seoTitle: "なすへの支出 推移 都道府県 ― なす消費支出額で�
 description: 2000年に1位だった山形市の世帯は、2025年に20位まで後退しました。なすへの支出の1位は25年間で18回入れ替わり、9市が1位を分け合っています。長い変化と県庁所在市ごとの違いを読み解きます。
 slug: eggplant-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

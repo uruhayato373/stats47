@@ -4,7 +4,7 @@ seoTitle: "街区公園面積 都道府県ランキング|面積が近い県で�
 description: 街区公園の面積がほぼ同じでも、箇所数は大きく食い違うことがあります。2023年度の47都道府県を比べ、面積の近い組で公園の数がどれだけ違うかを明らかにします。
 slug: block-park-area-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

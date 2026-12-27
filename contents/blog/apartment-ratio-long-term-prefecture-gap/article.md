@@ -4,7 +4,7 @@ seoTitle: "共同住宅比率 推移 都道府県別 1978年から2023年の地�
 description: 全47都道府県で共同住宅比率が上がっても、県の差が縮んだとは限りません。住宅のうち共同住宅が占める割合を1978年から2023年で追い、倍率と幅の動きを確かめます。
 slug: apartment-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

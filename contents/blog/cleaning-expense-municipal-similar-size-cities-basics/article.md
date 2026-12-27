@@ -4,7 +4,7 @@ seoTitle: "清掃費の市区町村ランキング｜人口1人当たりの清�
 description: 人口がほぼ同じでも、住民1人当たりの清掃費には大きな開きがあります。人口20万人以上30万人未満の47市区を2022年度の値で比べ、差の大きさと読み方を整理します。
 slug: cleaning-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

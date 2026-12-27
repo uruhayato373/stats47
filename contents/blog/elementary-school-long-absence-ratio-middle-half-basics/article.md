@@ -4,7 +4,7 @@ seoTitle: "不登校による小学校長期欠席児童比率 都道府県ラ�
 description: 沖縄県と福井県の間には2.25倍の開きがありますが、多くの県はその間の狭い範囲に集まっています。2023年度の不登校による小学校長期欠席児童比率を、両端に頼らず分布の幅から読み解きます。
 slug: elementary-school-long-absence-ratio-middle-half-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

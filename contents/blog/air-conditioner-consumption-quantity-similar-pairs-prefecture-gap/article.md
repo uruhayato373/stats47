@@ -4,7 +4,7 @@ seoTitle: "エアコン購入数量 都道府県別ランキング|台数が近�
 description: エアコンを同じ台数買っていても、支払う金額は同じとは限りません。2025年の県庁所在市47市で、購入数量が近い組のエアコンへの支出の差を調べました。
 slug: air-conditioner-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

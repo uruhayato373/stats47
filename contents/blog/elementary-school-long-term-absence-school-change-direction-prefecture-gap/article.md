@@ -4,7 +4,7 @@ seoTitle: "小学校長期欠席児童数（不登校）都道府県別｜小中
 description: 小学生の不登校は、2018年度から2023年度に47都道府県のすべてで増えました。中学生も同じ向きでしたが、増え方は県ごとに違います。愛媛県などの小学校の伸びを読み解きます。
 slug: elementary-school-long-term-absence-school-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

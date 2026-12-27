@@ -4,7 +4,7 @@ seoTitle: "分娩取扱病院数 都道府県ランキング｜精神科病院�
 description: 分娩取扱病院数がほぼ同じでも、精神科病院数は最大34施設も違います。近い組56組の差は中央値6施設と多くは小さく、2023年の47都道府県で傾向から外れる県を読み解きます。
 slug: delivery-hospital-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

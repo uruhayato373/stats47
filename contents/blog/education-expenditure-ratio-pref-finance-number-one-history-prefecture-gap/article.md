@@ -4,7 +4,7 @@ seoTitle: "教育費割合 推移 都道府県ランキング 1975年度から20
 description: 教育費割合の1位は1975年度から2022年度までに12回入れ替わりました。40.5％で1位だった神奈川県が2022年度に35位となるまでの動きと、中央値が32.71％から17.26％へ下がった47年間を、いつ・どれだけ動いたかで整理します。
 slug: education-expenditure-ratio-pref-finance-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

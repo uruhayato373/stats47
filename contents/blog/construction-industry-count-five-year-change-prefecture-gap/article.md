@@ -4,7 +4,7 @@ seoTitle: "建設業者数 都道府県ランキング 2023年度と2018年度�
 description: 建設業者数の1位は東京都で30,438業者です。2018年度から2023年度に47都道府県すべてで増えましたが、増え方には大きな差がありました。2020年度に段差が重なった県の推移も合わせて読み解きます。
 slug: construction-industry-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

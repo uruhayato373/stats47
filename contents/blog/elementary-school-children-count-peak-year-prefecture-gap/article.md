@@ -4,7 +4,7 @@ seoTitle: "小学校児童数 推移 都道府県別 1975年度から2024年度�
 description: 小学校児童数は1975年度から2024年度の49年間で、全47地域が減少しました。ピークは1980年代前半に集中し、減り方には県ごとの差があります。
 slug: elementary-school-children-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

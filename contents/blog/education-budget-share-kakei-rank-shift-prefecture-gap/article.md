@@ -4,7 +4,7 @@ seoTitle: "消費支出に占める教育の割合 都道府県ランキング �
 description: 教育費の割合が高い市ほど光熱・水道費の割合は低いのか。2025年の家計調査で、埼玉県の1位と青森県の最下位を軸に、47市の二つの割合の向きと、傾向から外れる市を確かめます。
 slug: education-budget-share-kakei-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

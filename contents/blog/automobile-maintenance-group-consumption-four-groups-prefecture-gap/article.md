@@ -4,7 +4,7 @@ seoTitle: "自動車等維持への支出の都道府県ランキング 維持�
 description: 車の維持費が上位でも購入費は下位という市があります。2025年の家計調査から県庁所在市の維持費と購入費を比べ、傾向から外れる市を順位差の大きさで読み解きます。
 slug: automobile-maintenance-group-consumption-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

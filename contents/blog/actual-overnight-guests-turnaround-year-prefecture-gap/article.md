@@ -4,7 +4,7 @@ seoTitle: "実宿泊者数 推移 都道府県 2009年から2024年の底と戻�
 description: 2021年に底を打った実宿泊者数は、2024年に中央値で2018年に近い水準まで戻りました。2009年から2024年の推移をたどり、図に出した4県の戻り方の違いと、底からの増え方の差を読みます。
 slug: actual-overnight-guests-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

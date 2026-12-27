@@ -4,7 +4,7 @@ seoTitle: "娯楽業の事業所数 都道府県ランキング｜従業者数�
 description: 娯楽業の事業所数で東京都は7,547事業所の1位です。従業者数との相関係数は0.98で、上位10位の顔ぶれも一致しますが、千葉県のように順位が食い違う県もあります。
 slug: amusement-industry-establishments-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

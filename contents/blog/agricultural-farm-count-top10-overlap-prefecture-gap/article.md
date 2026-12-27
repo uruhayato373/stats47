@@ -4,7 +4,7 @@ seoTitle: "農家数 都道府県ランキング 2019年:農業産出額との�
 description: 農家数が多い県が産出額も大きいとは限りません。2019年の農家数1位は長野県ですが、農業産出額では12位です。47都道府県の2つの指標を比べ、重なる県と食い違う県を読み解きます。
 slug: agricultural-farm-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

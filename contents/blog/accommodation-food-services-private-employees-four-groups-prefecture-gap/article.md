@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・宿泊業、飲食サービス業）都道府
 description: 東京都は宿泊・飲食サービス業の従業者が最多なのに、製造業では3位です。2021年の47都道府県を比べ、両方が多い県と食い違う県を読み解きます。
 slug: accommodation-food-services-private-employees-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

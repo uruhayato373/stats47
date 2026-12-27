@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者比率 市区町村別ランキング:�
 description: 同じ県の中で、他の市区町村へ通う人の割合はどれだけ開くのでしょうか。奈良県内の差は73ポイント、島根県内は31.5ポイントでした。2020年の1740市区町村から県内の差と分布を読み解きます。
 slug: commuter-ratio-to-other-municipalities-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

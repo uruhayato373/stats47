@@ -4,7 +4,7 @@ seoTitle: "電気代への支出 推移 都道府県ランキング|2000年か�
 description: 電気代への支出の1位は、2000年から2025年の間に18回入れ替わりました。徳島市から福井市へ、県庁所在市の二人以上世帯の値で首位の移り変わりをたどります。
 slug: electricity-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

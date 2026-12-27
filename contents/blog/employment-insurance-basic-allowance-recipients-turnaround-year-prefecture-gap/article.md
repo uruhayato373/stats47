@@ -4,7 +4,7 @@ seoTitle: "雇用保険基本手当受給者実人員 推移 都道府県 2009�
 description: 失業手当を受ける人は、2009年度から2023年度の比較で47都道府県すべてで減りました。底の年は県ごとにずれており、その食い違いを推移から読み解きます。
 slug: employment-insurance-basic-allowance-recipients-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

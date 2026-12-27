@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（オートバイ）都道府県ラン
 description: 沖縄県と長崎県はオートバイで中位以上なのに自転車は下位に沈みます。2020年の47都道府県で、順位差の中央値は4と小さい中、例外の地域を明らかにします。
 slug: commute-by-motorcycle-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "年平均気温の都道府県ランキング｜2024年の最低気�
 description: 暖かい県は冬も暖かいのか。2024年の年平均気温と最低気温を47都道府県で比べると、相関係数は0.92と強い正の関係でしたが、差は山梨県の17.5℃から沖縄県の9.1℃まで開きました。
 slug: average-temperature-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

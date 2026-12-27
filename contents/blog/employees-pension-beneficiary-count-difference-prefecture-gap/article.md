@@ -4,7 +4,7 @@ seoTitle: "厚生年金保険受給権者数 都道府県ランキング｜被�
 description: 厚生年金の受給権者が現役の被保険者を上回る県は47都道府県のうち43あります。東京都など4都府県が逆転する様子と、2022年度の県ごとの違いを数字で読み解きます。
 slug: employees-pension-beneficiary-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

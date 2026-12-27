@@ -4,7 +4,7 @@ seoTitle: "生活保護被保護高齢者数 都道府県ランキング|老人�
 description: 被保護高齢者が最も多いのは沖縄県ですが、5年間の変化を見ると全47都道府県で老人ホームの定員は増えていました。2017年から2022年の動きを比べ、傾向から外れる地域を読み解きます。
 slug: elderly-on-public-assistance-per-1000-65plus-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "雇用保険基本手当支給額 推移 都道府県ランキング 
 description: 失業給付の総額は2009年度から2023年度に全都道府県で減りました。中央値の底は2018年度で、底からの戻りは沖縄県の32.6%から徳島県の5.4%まで開きます。底の年のずれと戻り方の差を読み解きます。
 slug: employment-insurance-basic-allowance-amount-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

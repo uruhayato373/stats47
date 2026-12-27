@@ -4,7 +4,7 @@ seoTitle: "粗死亡率 推移 都道府県別ランキング:1982年の底か�
 description: 粗死亡率は1982年を底に上昇へ向かい、2023年には全都道府県が1975年を上回りました。秋田県が最も高い2023年の姿と、県ごとに異なる増え方を整理します。
 slug: crude-death-rate-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

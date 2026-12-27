@@ -4,7 +4,7 @@ seoTitle: "公債費 市区町村ランキング 人口1人当たりの公債費
 description: 公債費の総数で上位の大都市は、人口1人当たりでは上位に入りません。2022年度の市区町村を総数と住民1人当たりで比べ、順位の入れ替わりを読み解きます。
 slug: debt-service-by-purpose-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

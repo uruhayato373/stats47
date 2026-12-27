@@ -4,7 +4,7 @@ seoTitle: "小学校児童数 都道府県ランキング｜児童数が近い�
 description: 小学校児童数がほぼ同じなのに、長期欠席の人数が3,253人も食い違う組があります。児童数が近い40組を比べ、差の大きい組と小さい組を実数で確かめます。
 slug: elementary-school-children-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

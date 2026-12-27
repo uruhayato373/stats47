@@ -4,7 +4,7 @@ seoTitle: "母が30〜34歳の出生数 都道府県ランキング｜25歳未�
 description: 母が30〜34歳の出生数は東京都が32,995人で1位です。25歳未満の母と比べると、30〜34歳の順位を基準に長野県は13下がり、佐賀県は8上がります。2024年の47都道府県で食い違いを確かめます。
 slug: births-mother-age30to34-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

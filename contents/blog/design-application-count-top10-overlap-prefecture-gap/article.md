@@ -4,7 +4,7 @@ seoTitle: "意匠出願件数 都道府県ランキング 登録件数との上�
 description: 意匠の出願が多い県は、登録でも本当に上位に並ぶのでしょうか。2024年の47都道府県を比べ、上位10県が完全に重なる一方で、福井県や大分県の順位がずれる点を読み解きます。
 slug: design-application-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

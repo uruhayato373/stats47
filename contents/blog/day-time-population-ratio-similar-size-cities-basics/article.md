@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率（社会・人口統計体系）の市区町村
 description: 同じ人口規模でも、昼に人が集まる街と昼に人が出ていく街は大きく分かれます。人口10万以上15万未満の103市区で、2020年の昼夜間人口比率の開きを読み解きます。
 slug: day-time-population-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

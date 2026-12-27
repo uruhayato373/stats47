@@ -4,7 +4,7 @@ seoTitle: "平均消費性向 都道府県ランキング｜平均貯蓄率と�
 description: 平均消費性向が高い県は平均貯蓄率が低い傾向があります。2024年の47都道府県で、2つの合計と100の差が最大8.4ポイントになる愛媛県など、差の大きさと順位の食い違いを確かめます。
 slug: avg-propensity-to-consume-worker-households-share-check-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

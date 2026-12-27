@@ -4,7 +4,7 @@ seoTitle: "はくさい消費量 推移 都道府県 ランキング｜2007年�
 description: 家庭のはくさい購入量は、2007年から2025年にかけてどう動いたのでしょうか。47地域の中央値の推移と、盛岡市・福井市など市ごとの違いを家計調査から読み解きます。
 slug: chinese-cabbage-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

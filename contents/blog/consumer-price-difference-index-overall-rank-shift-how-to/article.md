@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数（総合）の都道府県ランキン
 description: 総合1位の東京都は、家賃を除くと3位に下がります。2025年の総合と家賃を除く総合を比べ、順位がどこまで動くかを表計算の手順で再現できるように示します。
 slug: consumer-price-difference-index-overall-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "刑法犯検挙率 都道府県ランキング｜率が近い県で�
 description: 検挙率がほぼ同じでも、検挙件数に最大18,999件の差がつく組があります。2023年の刑法犯検挙率の1位と、率が近い74組の件数差の実態を読み解きます。
 slug: criminal-arrest-rate-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

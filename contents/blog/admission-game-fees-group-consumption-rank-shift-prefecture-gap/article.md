@@ -4,7 +4,7 @@ seoTitle: "入場・観覧・ゲーム代への支出 都道府県ランキン�
 description: 入場・観覧・ゲーム代で全国5位の奈良市が、内訳の他の入場・ゲーム代では32位に下がります。2025年の県庁所在市47市で、2つの支出の順位がどこでずれるかを比べました。
 slug: admission-game-fees-group-consumption-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一戸建住宅数 都道府県ランキング 2023年｜共同住宅
 description: 一戸建住宅数で1位の東京都は、共同住宅数ではさらに大きな数字です。2023年の47都道府県を比べ、共同住宅のほうが多い5地域と、多くの県で一戸建てが上回る実態を読み解きます。
 slug: detached-houses-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

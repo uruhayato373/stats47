@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減率 都道府県ランキング(2025年)と増�
 description: 人口が増えた割合の順位と、増えた人数の順位は大きくずれます。2025年の国勢調査で、増減率と増減数の順位が食い違う県を、島根県や兵庫県の実数で読み解きます。
 slug: census-population-change-rate-5y-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

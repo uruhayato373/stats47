@@ -4,7 +4,7 @@ seoTitle: "炊事用電気器具購入数量 都道府県ランキング 支出�
 description: 購入数量で4位の熊本市が、支出では37位まで下がります。47市の順位を照合すると、差が5以内の市が19ある一方、20以上動く市も4あります。ずれの大きい市と小さい市を整理します。
 slug: cooking-appliance-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

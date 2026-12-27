@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・農林漁業）都道府県ランキング｜
 description: 農林漁業の売上で1位の北海道は、卸売・小売業では6位です。2020年の47都道府県を中央値で4つに分け、両方に強い地域と食い違う地域を読み解きます。
 slug: agriculture-forestry-fisheries-private-sales-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

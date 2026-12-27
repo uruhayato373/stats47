@@ -4,7 +4,7 @@ seoTitle: "預貯金引出 都道府県ランキング 2025年｜預貯金残高
 description: 引出額が多い県ほど残高との差が縮むとは限りません。2025年の勤労者世帯で、福岡県・鹿児島県・福井県の食い違いを47都道府県の比較から読み解きます。
 slug: deposit-withdrawals-worker-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

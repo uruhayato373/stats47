@@ -4,7 +4,7 @@ seoTitle: "給与住宅家賃への支出 都道府県別 支出が近い市の�
 description: 給与住宅の家賃支出が近い県庁所在市でも、給与住宅家賃消費量には最大5.6畳の差が出ます。2025年の支出と畳数を比べ、熊本市と福岡市の食い違いを読み解きます。
 slug: company-housing-rent-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "心疾患による死亡者数 推移 都道府県ランキング 197
 description: 1975年に1位だった徳島県は、2023年には9位でした。心疾患による死亡者数の1位が48年間で22回入れ替わり、山口県に至るまでの変化を、中央値と4県の推移から読み解きます。
 slug: deaths-heart-disease-excl-hypertensive-per-100k-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "コーヒーへの支出 都道府県別ランキング 2025年｜購
 description: コーヒーへの支出1位の広島市でも購入量は3位に下がり、福岡市では支出32位が購入量10位へ上がります。2025年の家計調査から、金額と量の順位のずれと1gあたりの支出の目安を読み解きます。
 slug: coffee-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

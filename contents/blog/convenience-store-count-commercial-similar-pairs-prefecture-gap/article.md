@@ -4,7 +4,7 @@ seoTitle: "コンビニエンスストア店舗数 都道府県ランキング �
 description: 店舗数が近い県どうしでも販売額は同じとは限りません。2024年の東京都の7,055店を起点に、店舗数の順位が近い39組で年間販売額の差がどこまで開くかを確かめます。
 slug: convenience-store-count-commercial-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

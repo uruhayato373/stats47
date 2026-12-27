@@ -4,7 +4,7 @@ seoTitle: "小学校数の市区町村ランキング|人口1万人当たりの�
 description: 同じ県の中でも小学校数の多さは大きく違います。人口1万人当たりの小学校数を市区町村別に比べ、県内の差が大きい県と小さい県、差の現れ方の違いを明らかにします。
 slug: elementary-school-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

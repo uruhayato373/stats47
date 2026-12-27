@@ -4,7 +4,7 @@ seoTitle: "国外からの転入者数 市区町村ランキング2025｜人口1
 description: 人数では大都市が並ぶのに、人口当たりでは小さな町が上位に並びます。2025年の人口1万人以上の1198市区町村を、総数と人口1,000人当たりの二つの物差しで比べます。
 slug: arrivals-from-abroad-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

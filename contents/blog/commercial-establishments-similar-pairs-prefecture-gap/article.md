@@ -4,7 +4,7 @@ seoTitle: "商業事業所数 都道府県ランキング｜近い県同士の�
 description: 商業事業所数がほぼ同じなのに、製造業事業所数は5,030事業所も違う県があります。2021年の卸売・小売の事業所数と製造業事業所数を47都道府県で比べ、近い組の差を読み解きます。
 slug: commercial-establishments-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

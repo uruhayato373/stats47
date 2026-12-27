@@ -4,7 +4,7 @@ seoTitle: "自市区町村内通勤・通学者数の市区町村ランキング
 description: 同じ市の中で通う人の半分以上が一つの市に集まる県もあれば、ほとんど集まらない県もあります。2020年の1741市区町村から、香川県高松市と茨城県水戸市の差を読み解きます。
 slug: commuters-within-own-municipality-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

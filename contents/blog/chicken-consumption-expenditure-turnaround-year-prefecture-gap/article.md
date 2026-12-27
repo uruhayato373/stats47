@@ -4,7 +4,7 @@ seoTitle: "鶏肉への支出 推移 都道府県ランキング｜鶏肉消費�
 description: 鶏肉への支出が下がっていた時期は、確かにありました。2000年から2025年の鶏肉消費支出額で、中央値の底と、長野市や大津市など地域ごとの動きの違いを読み解きます。
 slug: chicken-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

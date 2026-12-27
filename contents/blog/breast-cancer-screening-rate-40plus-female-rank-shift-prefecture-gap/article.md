@@ -4,7 +4,7 @@ seoTitle: "乳がん検診を受けた人の割合 都道府県ランキング�
 description: 乳がん検診の受診率が高い県は、健診や人間ドックの受診率も高いのか。2022年の47都道府県で相関と、沖縄県・島根県など順位が大きく食い違う県を確かめます。
 slug: breast-cancer-screening-rate-40plus-female-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数 都道府県ランキング 2016〜2020年�
 description: 2016〜2020年築の住宅数は、全47都道府県で一戸建住宅数の総数を下回っています。東京都の736,900戸から鳥取県の16,500戸まで、県ごとの差と傾向から外れる地域を読み解きます。
 slug: dwellings-built-2016-2020-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

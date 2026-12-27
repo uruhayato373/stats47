@@ -4,7 +4,7 @@ seoTitle: "県内他市区町村への通勤・通学者数 市区町村ラン�
 description: 総数で1位の街が、人口当たりでは608位にとどまります。2020年の市区町村別データから、県内の別の市区町村へ通勤・通学する人が多い街の顔ぶれが、総数と人口当たりでどう違うかを読み解きます。
 slug: commuters-to-other-municipality-same-prefecture-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

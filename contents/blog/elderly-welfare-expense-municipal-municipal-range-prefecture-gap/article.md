@@ -4,7 +4,7 @@ seoTitle: "老人福祉費 市区町村ランキング 人口1人当たりの老
 description: 同じ県の中でも、住民1人当たりの老人福祉費は市区町村で大きく開きます。県内の最大と最小の差が大きい県と小さい県を、2022年度の市区町村データから読み解きます。
 slug: elderly-welfare-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

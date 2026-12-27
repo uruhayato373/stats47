@@ -4,7 +4,7 @@ seoTitle: "国外からの転入者数 市区町村ランキング|人口20万�
 description: 同じ人口規模なのに、国外からの転入は人口1,000人当たりで1.51人から31.71人まで開きます。2025年の人口20万人以上30万人未満の48市区を比べ、上位と下位の違い、読み違えやすい点を整理します。
 slug: arrivals-from-abroad-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

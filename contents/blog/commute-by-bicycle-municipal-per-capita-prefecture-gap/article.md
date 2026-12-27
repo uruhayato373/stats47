@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自転車）の市区町村ランキ
 description: 総数1位の大阪市は、人口当たりでは14位に下がります。2020年の市区町村データで、自転車通勤・通学の総数と人口1,000人当たりの順位がどれだけ入れ替わるかを比べます。
 slug: commute-by-bicycle-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

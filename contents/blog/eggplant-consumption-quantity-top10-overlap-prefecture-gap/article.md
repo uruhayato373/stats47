@@ -4,7 +4,7 @@ seoTitle: "なす消費量 都道府県ランキング 2025年とピーマン消
 description: なす消費量で奈良市が5,895gの1位でも、ピーマンの上位まで重なるとは限りません。2025年の47市を比べ、上位10位の共通6地域と食い違う都市を読み解きます。
 slug: eggplant-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

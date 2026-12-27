@@ -4,7 +4,7 @@ seoTitle: "有効求人倍率 都道府県ランキング｜障害者就職率�
 description: 求人が多い県ほど障害者も就職しやすいとは限りません。2022年度の有効求人倍率1位の福井県は障害者就職率で27位、倍率45位の沖縄県は11位でした。47都道府県の順位のずれを読み解きます。
 slug: active-job-opening-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

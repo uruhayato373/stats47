@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者比率 都道府県ランキング 2020年: 第
 description: 第1次産業就業者比率の上位10県は、第2次産業就業者比率の上位10県と1県も重なりません。2020年の47都道府県で、高知県や青森県、愛知県の食い違いと相関係数を確かめます。
 slug: employed-people-ratio-primary-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

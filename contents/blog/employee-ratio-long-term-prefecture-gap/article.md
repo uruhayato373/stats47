@@ -4,7 +4,7 @@ seoTitle: "雇用者比率 推移 都道府県ランキング 1975年から2020�
 description: 県による働き方の差は消えたのでしょうか。雇用者比率の最大と最小の比は1975年の1.57倍から2020年に1.14倍へ。45年間の変化と、いまも残る差を読み解きます。
 slug: employee-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

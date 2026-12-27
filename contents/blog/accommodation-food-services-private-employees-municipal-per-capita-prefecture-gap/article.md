@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング 人口1,000人当たり（
 description: 総数1位の大阪府大阪市は、人口当たりでは43位に下がります。2021年の民営の宿泊業、飲食サービス業の従業者を総数と人口1,000人当たりの2通りで比べ、大都市と観光地の違いを読み解きます。
 slug: accommodation-food-services-private-employees-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

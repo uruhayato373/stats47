@@ -4,7 +4,7 @@ seoTitle: "教育費の市区町村ランキング｜人口1人当たりの教�
 description: 教育費の総額が最も大きい市と、住民1人当たりで最も多く使う市は同じ顔ぶれではありません。人口1万人以上の1212市区町村で、総数と人口当たりの順位がどう食い違うかを読み解きます。
 slug: education-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

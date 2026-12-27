@@ -4,7 +4,7 @@ seoTitle: "教養娯楽用耐久財修理代への支出｜都道府県ランキ
 description: 修理代1位のさいたま市は購入額でも2位でしたが、佐賀市や福井市は購入額が下位でも修理代が上位でした。教養娯楽用耐久財の修理代と購入額の順位の食い違いを、2025年の家計調査から読み解きます。
 slug: entertainment-durables-repair-consumption-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

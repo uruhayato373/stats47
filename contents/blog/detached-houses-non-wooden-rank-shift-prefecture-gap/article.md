@@ -4,7 +4,7 @@ seoTitle: "一戸建住宅数 都道府県ランキング 非木造と木造の�
 description: 沖縄県は一戸建住宅数が4位なのに長屋建住宅数は47位です。2023年の非木造の一戸建てと木造の長屋を47都道府県で比べ、順位が食い違う県を読み解きます。
 slug: detached-houses-non-wooden-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

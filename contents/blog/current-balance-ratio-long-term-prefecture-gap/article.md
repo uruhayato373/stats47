@@ -4,7 +4,7 @@ seoTitle: "経常収支比率 推移 都道府県別 1975年度から2024年度�
 description: 東京都は1975年度の2位から2024年度の47位へ動きました。経常収支比率の県の差が49年でどう縮み、どこで戻ったのかを、中央値と中央50％の幅で読み解きます。
 slug: current-balance-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

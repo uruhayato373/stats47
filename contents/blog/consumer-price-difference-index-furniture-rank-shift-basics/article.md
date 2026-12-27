@@ -4,7 +4,7 @@ seoTitle: "消費者物価地域差指数（家具・家事用品）都道府県
 description: 家具・家事用品の物価が高い県は、総合の物価も高いのでしょうか。2025年の47都道府県で、順位が大きくずれる県を栃木県や神奈川県などの実例で確かめます。
 slug: consumer-price-difference-index-furniture-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

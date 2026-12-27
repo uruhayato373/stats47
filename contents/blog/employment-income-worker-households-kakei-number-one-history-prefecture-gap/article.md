@@ -4,7 +4,7 @@ seoTitle: "勤め先収入 推移 都道府県ランキング 1975年から2025�
 description: 勤め先収入の1位は1975年から2025年に38回入れ替わりました。1975年の1位だった鳥取県は2025年に34位となり、埼玉県が1位です。順位の動き方と1位と最下位の開きを都道府県別に読みます。
 slug: employment-income-worker-households-kakei-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

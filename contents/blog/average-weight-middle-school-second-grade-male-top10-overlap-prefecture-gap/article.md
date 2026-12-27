@@ -4,7 +4,7 @@ seoTitle: "平均体重（中学2年・男子）都道府県ランキング｜�
 description: 中学2年男子の体重で7位の愛媛県が、高校2年では47位まで下がります。2023年度の47都道府県で、中2と高2の体重順位がどこまで重なり、どこで食い違うかを読み解きます。
 slug: average-weight-middle-school-second-grade-male-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

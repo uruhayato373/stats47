@@ -4,7 +4,7 @@ seoTitle: "農林水産業費 都道府県ランキング: 金額と割合で順
 description: 農林水産業費の金額で3位の兵庫県は、割合では38位に沈みます。2022年度の都道府県財政で、金額と割合の順位が最大35動く実態を整理します。
 slug: agriculture-forestry-fisheries-expenses-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

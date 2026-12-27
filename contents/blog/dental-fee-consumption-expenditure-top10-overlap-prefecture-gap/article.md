@@ -4,7 +4,7 @@ seoTitle: "歯科診療代への支出 都道府県ランキング 医科診療�
 description: 歯科診療代への支出が上位の都市は、医科診療代への支出も多いのでしょうか。2025年の家計調査から、両方の上位10地域に入る市は3つだけという結果と、片方だけ上位の市を読み解きます。
 slug: dental-fee-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

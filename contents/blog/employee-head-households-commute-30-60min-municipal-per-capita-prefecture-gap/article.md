@@ -4,7 +4,7 @@ seoTitle: "家計を主に支える者が雇用者である世帯数（通勤30�
 description: 同じ通勤30〜60分でも、住民に対する多さと世帯の総数では上位の顔ぶれが変わります。2018年の1083市区町村を人口当たりと総数の2つの順位で比べ、差の読み方を明らかにします。
 slug: employee-head-households-commute-30-60min-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

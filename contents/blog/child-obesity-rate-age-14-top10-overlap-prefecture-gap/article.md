@@ -4,7 +4,7 @@ seoTitle: "肥満傾向の子どもの割合 都道府県ランキング 中3の
 description: 中学3年生の肥満傾向が最も多い岩手県は、やせ傾向では46位でした。2025年度の47都道府県を比べ、両方が多い県や少ない県があるのかを確かめます。
 slug: child-obesity-rate-age-14-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

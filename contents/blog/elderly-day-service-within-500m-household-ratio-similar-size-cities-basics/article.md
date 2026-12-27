@@ -4,7 +4,7 @@ seoTitle: "老人デイサービスセンターまで500m未満の世帯の割�
 description: 人口がほぼ同じでも、デイサービスセンターが500m未満にある世帯の割合は大きく離れます。人口10万人以上15万人未満の99市区で、最大と最小の差と分布を読み解きます。
 slug: elderly-day-service-within-500m-household-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

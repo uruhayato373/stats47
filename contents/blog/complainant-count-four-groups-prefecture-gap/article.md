@@ -4,7 +4,7 @@ seoTitle: "有訴者率 都道府県ランキング｜通院者率との食い�
 description: 自覚症状を訴える人が多い県と、通院している人が多い県は同じではありません。2022年の有訴者率と通院者率を47都道府県で比べ、片方だけ高い地域を読み解きます。
 slug: complainant-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

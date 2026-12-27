@@ -4,7 +4,7 @@ seoTitle: "議会費 都道府県ランキング 2022年度：消防費との順
 description: 議会費の1位は東京都、消防費の1位は北海道と、首位は食い違います。それでも上位10位の9地域は共通です。2022年度の市町村財政の県内合算で、茨城県と静岡県の差を読み解きます。
 slug: assembly-expense-municipal-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "配偶者暴力相談支援センターの相談件数（人口10万�
 description: 人口当たりの1位と総数の1位は別の県です。2024年度の配偶者暴力相談支援センターの相談件数を人口10万人当たりと総数で比べ、順位が大きく入れ替わる県を読み解きます。
 slug: domestic-violence-consultations-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

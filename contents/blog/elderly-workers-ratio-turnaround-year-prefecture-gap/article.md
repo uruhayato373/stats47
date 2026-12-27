@@ -4,7 +4,7 @@ seoTitle: "高齢就業者割合 推移 都道府県ランキング｜2000年か
 description: 高齢者の就業割合は一度下がってから上がりました。2000年から2020年の5時点で、中央値の底は2010年の20.2％で、2020年は25.3％です。県ごとの回復の差も読み解きます。
 slug: elderly-workers-ratio-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

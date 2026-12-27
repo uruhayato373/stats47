@@ -4,7 +4,7 @@ seoTitle: "救急出動件数 推移 都道府県 | 1976年から2023年の増�
 description: 救急出動件数は1976年から2023年の47年間で、全ての都道府県が2倍以上に増えました。増加率が最大の宮城県と最小の青森県を、推移と順位の動きで比べます。
 slug: ambulance-dispatch-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

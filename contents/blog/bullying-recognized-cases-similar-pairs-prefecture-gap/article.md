@@ -4,7 +4,7 @@ seoTitle: "都道府県別いじめ認知件数等 都道府県ランキング �
 description: いじめ認知件数がほぼ並ぶ県どうしでも、小学校児童数が大きく違う組があります。2023年度の都道府県別データから、近い組の児童数の差と、傾向から外れる県を読み解きます。
 slug: bullying-recognized-cases-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

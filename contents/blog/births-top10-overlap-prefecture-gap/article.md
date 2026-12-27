@@ -4,7 +4,7 @@ seoTitle: "出生数 都道府県ランキング｜合計特殊出生率との�
 description: 出生数の上位10地域は、合計特殊出生率の上位10地域に1つも入っていません。2023年の47都道府県を比べ、東京都や沖縄県など食い違う地域を読み解きます。
 slug: births-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

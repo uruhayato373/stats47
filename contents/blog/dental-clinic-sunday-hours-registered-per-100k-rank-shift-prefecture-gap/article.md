@@ -4,7 +4,7 @@ seoTitle: "日曜の診療時間を登録した歯科診療所数 都道府県�
 description: 日曜の診療時間を登録した歯科が多い県でも、一般診療所の登録が多いとは限りません。歯科1位の東京都を起点に、一般診療所との相関と、奈良県・北海道など順位が大きく食い違う県を読み解きます。
 slug: dental-clinic-sunday-hours-registered-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

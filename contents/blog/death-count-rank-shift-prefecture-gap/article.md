@@ -4,7 +4,7 @@ seoTitle: "死亡数 都道府県ランキング｜外来受療率との順位�
 description: 死亡数が多い県ほど外来受療率も高いとは限りません。2023年の死亡数と外来受療率を47都道府県で比べ、和歌山県や神奈川県など順位が大きく食い違う県を読み解きます。
 slug: death-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

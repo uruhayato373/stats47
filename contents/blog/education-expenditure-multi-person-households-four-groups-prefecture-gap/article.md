@@ -4,7 +4,7 @@ seoTitle: "教育費 都道府県ランキング 2025年｜消費支出と比べ
 description: 教育費が高い市は、暮らし全体の支出も高いのでしょうか。2025年の教育費と消費支出を県庁所在市の二人以上世帯で比べ、両方高い市と、教育費だけ高い市の食い違いを示します。
 slug: education-expenditure-multi-person-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

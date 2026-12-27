@@ -4,7 +4,7 @@ seoTitle: "きゅうり消費量 都道府県別｜近い街どうしのトマ�
 description: きゅうりの購入量が同じ水準の街でも、トマトの購入量は揃いません。2025年の家計調査から、きゅうりが近い83組のトマト消費量の差を、中央値と最大の組で比べました。
 slug: cucumber-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

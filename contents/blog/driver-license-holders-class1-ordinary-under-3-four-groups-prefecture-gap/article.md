@@ -4,7 +4,7 @@ seoTitle: "運転免許保有者数（第一種免許・普通・車両総重量
 description: 普通免許の保有者数で1位の東京都は、75歳以上では12位です。2024年の47都道府県で、全体と75歳以上の順位がどこで食い違うかを、京都府・福井県・鹿児島県の実数とともに読み解きます。
 slug: driver-license-holders-class1-ordinary-under-3-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

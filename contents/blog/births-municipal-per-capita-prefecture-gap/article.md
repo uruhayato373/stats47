@@ -4,7 +4,7 @@ seoTitle: "出生数 市区町村ランキング 人口1,000人当たりの出�
 description: 出生数の総数が1位の市は、人口当たりでは354位でした。総数と人口当たりで顔ぶれが入れ替わる市区町村の違いを、2023年の人口動態統計から読み解きます。
 slug: births-municipal-per-capita-vs-total
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

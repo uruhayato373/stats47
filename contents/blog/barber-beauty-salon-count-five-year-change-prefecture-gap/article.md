@@ -4,7 +4,7 @@ seoTitle: "理容・美容所数 都道府県ランキング 2018年度→2023�
 description: 東京都の35,102所に対し、鳥取県は2,307所です。2018年度から2023年度に31地域で増え15地域で減る中、増減の大きかった顔ぶれと年ごとの推移の違いを読み解きます。
 slug: barber-beauty-salon-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

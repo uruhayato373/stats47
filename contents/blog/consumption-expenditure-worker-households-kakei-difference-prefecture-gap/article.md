@@ -4,7 +4,7 @@ seoTitle: "消費支出 都道府県ランキング 2025年｜勤め先収入に
 description: 勤労者世帯の消費支出は勤め先収入を47地域すべてで下回りました。中央値では収入の0.58倍です。愛知県が1位の2025年の消費支出を、勤め先収入との差と倍率で読み解きます。
 slug: consumption-expenditure-worker-households-kakei-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

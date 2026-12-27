@@ -4,7 +4,7 @@ seoTitle: "被服及び履物費 都道府県ランキング 消費支出総額�
 description: 被服費が高い市は、暮らし全体の支出も大きいのでしょうか。2025年の家計調査で、被服及び履物費1位のさいたま市と消費支出総額の関係を調べ、順位が食い違う松山市や松江市も取り上げます。
 slug: clothing-footwear-expenditure-total-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

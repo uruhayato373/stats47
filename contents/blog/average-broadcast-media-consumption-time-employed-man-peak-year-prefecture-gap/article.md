@@ -4,7 +4,7 @@ seoTitle: "テレビ・ラジオ・新聞・雑誌の平均時間 推移 都道�
 description: 40年で全47地域が減少しました。男性有業者がテレビ・ラジオ・新聞・雑誌に使う時間の中央値は1996年の141分から2021年の99分へ。減り方の地域差を読み解きます。
 slug: average-broadcast-media-consumption-time-employed-man-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

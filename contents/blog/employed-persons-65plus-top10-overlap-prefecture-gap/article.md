@@ -4,7 +4,7 @@ seoTitle: "就業者数 都道府県ランキング2020｜65歳以上と第1次�
 description: 就業者数の上位と第1次産業の上位は、思ったほど重なりません。2020年の47都道府県で、65歳以上の就業者数と第1次産業就業者数の上位10地域を比べ、共通が4地域にとどまることを読み解きます。
 slug: employed-persons-65plus-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "オートロック付共同住宅率 都道府県ランキング｜�
 description: 共同住宅比率は2位なのにオートロック付共同住宅率は34位という沖縄県があります。2023年の2指標を中央値で分け、片方だけ高い5県と両方高い20都道府県を比べます。
 slug: autolock-apartment-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

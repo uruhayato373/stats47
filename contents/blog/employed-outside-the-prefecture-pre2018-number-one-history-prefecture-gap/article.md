@@ -4,7 +4,7 @@ seoTitle: "県外就職者比率 推移 都道府県 ランキング|2000〜2018
 description: 沖縄県の41.5％から千葉県の33.5％へ。県外就職者比率の1位は2000年度から2018年度の間に5回入れ替わりました。長い変化と県ごとの違いを読み解きます。
 slug: employed-outside-the-prefecture-pre2018-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

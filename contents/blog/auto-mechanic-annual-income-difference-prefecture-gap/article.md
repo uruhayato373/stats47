@@ -4,7 +4,7 @@ seoTitle: "自動車整備・修理従事者の平均年収｜都道府県ラン
 description: 差が最小でも8.97万円、最大で203万円。自動車整備・修理従事者の平均年収は、飲食物調理従事者を47都道府県すべてで上回ります。2023年の県別データから、差の大きい県と小さい県、2つの年収の関係を読み解きます。
 slug: auto-mechanic-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

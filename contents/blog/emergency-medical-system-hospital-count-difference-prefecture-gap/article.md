@@ -4,7 +4,7 @@ seoTitle: "救急医療体制病院数 都道府県ランキング 救急告示�
 description: 救急医療体制病院数が最も多いのは東京都の637施設です。救急告示病院数との差は47都道府県すべてでプラスでした。2023年の差が21施設から328施設まで開く様子と、順位が食い違う県を読み解きます。
 slug: emergency-medical-system-hospital-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

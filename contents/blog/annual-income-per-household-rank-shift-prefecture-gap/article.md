@@ -4,7 +4,7 @@ seoTitle: "年間収入 都道府県ランキング2019年|実収入との順位
 description: 年間収入で4位の愛知県は、実収入では32位にとどまります。2019年の年間収入と二人以上の勤労者世帯の実収入を並べ、順位が大きく動く県と、傾向から外れる地域を読み解きます。
 slug: annual-income-per-household-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

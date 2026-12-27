@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数（1970年以前）の市区町村ランキ�
 description: 総数で1位の大阪府大阪市は、人口当たりでは557位まで下がります。1970年以前に建てられた住宅を二つの物差しで比べ、顔ぶれがどれだけ入れ替わるかを読み解きます。
 slug: dwellings-built-1970-or-earlier-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "娯楽業の企業売上高 都道府県ランキング｜純付加�
 description: 娯楽業の売上高の順位と純付加価値額の順位は、滋賀県で16も食い違います。2020年の47都道府県で、順位が動く地域と、多くの県で順位がほとんど動かない実態を比べました。
 slug: amusement-industry-revenue-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

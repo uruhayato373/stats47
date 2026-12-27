@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯数 都道府県ランキング｜
 description: 高齢の一人暮らしが多い県はどこか。数は東京都が1位、割合は高知県が1位と食い違います。2025年の2つの指標を比べ、自分の地域の読み方を示します。
 slug: elderly-single-households-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "小学校数 市区町村ランキング 人口10万人以上15万人
 description: 人口が近い市でも小学校数には大きな開きがあります。人口10万人以上15万人未満の97市区で、人口1万人当たりの小学校数がどれだけ違うか、どこが上位かを2024年度の値で確かめます。
 slug: elementary-school-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

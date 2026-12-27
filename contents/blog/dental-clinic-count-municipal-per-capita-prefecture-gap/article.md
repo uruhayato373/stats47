@@ -4,7 +4,7 @@ seoTitle: "歯科診療所数の市区町村ランキング 人口1万人当た�
 description: 歯科診療所が最も多い市区町村は、人口当たりでは1位になりません。総数と人口1万人当たりの2つの物差しで、1209市区町村の歯科診療所の違いを読み解きます。
 slug: dental-clinic-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "給与住宅数の市区町村ランキング|人口1,000人当たり
 description: 給与住宅の総数で上位の大都市が、人口当たりでは順位を大きく下げます。総数の上位と人口1,000人当たりの上位を比べ、住まい探しで見るべき値を明らかにします。
 slug: employer-provided-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

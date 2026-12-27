@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 都道府県ランキング 近い県で
 description: 第2次産業で働く人の割合がほぼ同じでも、第3次産業で働く人の割合が大きく開く県があります。2020年の47都道府県を比べ、近い組の差の実態と、自分の地域の読み方を整理します。
 slug: employed-people-ratio-secondary-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

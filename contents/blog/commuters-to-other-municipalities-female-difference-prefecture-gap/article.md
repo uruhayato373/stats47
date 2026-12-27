@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者数 都道府県別 女性の地元就�
 description: 女性の他市区町村への通勤者数が自市区町村で働く就業者数を上回るのは、47都道府県のうち4地域だけです。2020年のデータで倍率と差を比べ、通勤に出る度合いが高い県と低い県を読み解きます。
 slug: commuters-to-other-municipalities-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

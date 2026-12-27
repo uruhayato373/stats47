@@ -4,7 +4,7 @@ seoTitle: "だいこん消費量 推移 都道府県別 2007年から2025年の�
 description: 2007年に1位だった盛岡市は、2025年に10位まで下がりました。だいこん消費量が18年間で47都市すべて減るなか、減り方に大きな差があることを増減率から読み解きます。
 slug: daikon-consumption-quantity-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

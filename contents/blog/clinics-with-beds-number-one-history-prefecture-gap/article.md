@@ -4,7 +4,7 @@ seoTitle: "有床一般診療所数 推移 都道府県 2000年から2023年の�
 description: 有床一般診療所は2000年から2023年に全47都道府県で減少しました。首位が東京都から福岡県へ1回だけ交代した経緯と、減り方の違いを施設数で読み解きます。
 slug: clinics-with-beds-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

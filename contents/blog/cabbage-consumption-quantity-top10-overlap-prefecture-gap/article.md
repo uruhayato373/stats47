@@ -4,7 +4,7 @@ seoTitle: "キャベツ消費量 都道府県ランキング 2025年｜購入量
 description: キャベツ消費量の上位10地域のうち、支出額でも上位10位に入るのは半分の5地域だけです。2025年の家計調査をもとに、購入量と支出額が食い違う県庁所在市と、相関係数0.55の読み方を整理します。
 slug: cabbage-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

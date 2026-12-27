@@ -4,7 +4,7 @@ seoTitle: "県外就職者比率 都道府県ランキング｜高卒の県外�
 description: 県外就職者比率の1位は埼玉県と千葉県の32.6％ですが、高卒の県外就職割合では順位が大きく入れ替わります。鹿児島県や滋賀県の食い違いから、2つの指標の読み方を整理します。
 slug: employed-outside-the-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

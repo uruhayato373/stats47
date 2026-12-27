@@ -4,7 +4,7 @@ seoTitle: "高齢者等用設備住宅数 都道府県ランキング|一戸建�
 description: 東京都の高齢者等用設備住宅は一戸建ての2.06倍に達しますが、36地域では一戸建てのほうが多い結果でした。2023年の都道府県別の戸数を比べ、傾向から外れる地域を読み解きます。
 slug: elderly-equipment-dwellings-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

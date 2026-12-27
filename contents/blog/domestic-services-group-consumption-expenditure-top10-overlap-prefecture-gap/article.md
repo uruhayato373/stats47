@@ -4,7 +4,7 @@ seoTitle: "家事サービスへの支出 都道府県ランキング 2025年|�
 description: 家事サービスへの支出で1位の和歌山市は、理美容サービスへの支出では44位でした。2025年の家計調査で、両方の上位10位に入る市は長野市と東京都区部の2地域です。食い違いの実数と散布図から読みます。
 slug: domestic-services-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "養護老人ホーム在所者数 都道府県ランキング｜有�
 description: 養護老人ホーム在所者数の1位は北海道の3,679人です。有料老人ホームと順位を並べると、2023年の47都道府県で最大31も開く県があります。順位差の大きい県と2つの指標の関係を読み解きます。
 slug: care-home-yogo-residents-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

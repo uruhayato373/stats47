@@ -4,7 +4,7 @@ seoTitle: "生活保護被保護高齢者数 推移 都道府県別 1975年度�
 description: 生活保護を受ける高齢者の数は、中央値で見ると1992年度を底に増加へ向かいました。1975年度から2022年度の47年間を都道府県別にたどり、底の年のずれと増え方の地域差を読み解きます。
 slug: elderly-public-assistance-recipients-age-65plus-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

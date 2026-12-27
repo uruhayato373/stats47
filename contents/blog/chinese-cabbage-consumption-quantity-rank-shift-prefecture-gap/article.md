@@ -4,7 +4,7 @@ seoTitle: "はくさい消費量 都道府県ランキング 2025年｜購入量
 description: はくさいを買う量が少ない側の高知市が、支出額では8位に上がります。購入量と支出額の順位が最大31ずれる市を、県庁所在市の二人以上世帯の2025年の値で比べます。
 slug: chinese-cabbage-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

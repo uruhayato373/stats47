@@ -4,7 +4,7 @@ seoTitle: "雇用保険基本手当平均支給額 推移 都道府県 ランキ
 description: 失業手当の1位は、1975年度から2023年度の48年間で神奈川県と東京都の間を5回入れ替わりました。2023年度の東京都177.98万円を起点に、47都道府県の順位の変化を推移と上位・下位の図で読み解きます。
 slug: employment-insurance-basic-benefit-average-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

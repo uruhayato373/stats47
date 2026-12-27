@@ -4,7 +4,7 @@ seoTitle: "小学校数 推移 都道府県 1975年度から2024年度の1位交
 description: 小学校数の1位は49年の間に一度だけ入れ替わりました。1975年度の北海道から2006年度に東京都へ替わるまでの変化と、都道府県ごとの偏りを数字で読みます。
 slug: elementary-school-count-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

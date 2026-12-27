@@ -4,7 +4,7 @@ seoTitle: "国内遊学仕送り金への支出 都道府県ランキング 2025
 description: 国内遊学の仕送り金が仕送り金全体の何倍にあたるかは、市によって0.10倍から0.95倍まで開きます。2025年の家計調査から、1位の山口市と、全体との差が大きい市・小さい市を読み解きます。
 slug: domestic-student-remittance-consumption-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

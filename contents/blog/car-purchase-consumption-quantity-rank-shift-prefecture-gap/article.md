@@ -4,7 +4,7 @@ seoTitle: "自動車購入購入数量 都道府県ランキング 台数と支�
 description: 自動車購入購入数量で1位の鳥取市は、支出でも1位でした。2025年の家計調査から、台数と支出の順位が食い違う甲府市や岐阜市を読み解き、自分の地域の見方を示します。
 slug: car-purchase-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

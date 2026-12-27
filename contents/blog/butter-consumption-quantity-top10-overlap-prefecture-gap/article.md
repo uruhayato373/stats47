@@ -4,7 +4,7 @@ seoTitle: "バター消費量 都道府県ランキング2025｜パン消費量�
 description: バター消費量の上位の市は、パンでも上位なのでしょうか。2025年の家計調査をもとに、奈良市のパンの順位や、札幌市・松山市など順位が食い違う市も取り上げ、バターとパンの上位10位の重なりを読み解きます。
 slug: butter-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

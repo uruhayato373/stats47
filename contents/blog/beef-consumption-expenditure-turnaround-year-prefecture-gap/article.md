@@ -4,7 +4,7 @@ seoTitle: "牛肉への支出 推移 都道府県別 牛肉消費支出額の200
 description: 牛肉への支出は2000年から落ち込み、中央値は2011年に底を打ちました。2025年までの25年間の推移と、底の年や回復の幅が地域でそろわない様子を家計調査から読み解きます。
 slug: beef-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

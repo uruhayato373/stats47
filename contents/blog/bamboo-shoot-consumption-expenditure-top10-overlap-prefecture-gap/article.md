@@ -4,7 +4,7 @@ seoTitle: "たけのこへの支出 都道府県ランキング｜消費量と�
 description: たけのこにお金を使う市と、たくさん買う市は同じではありません。2025年の家計調査で、支出と消費量の上位10が重なる5市と、片方だけ上位の10市を実数で比べます。
 slug: bamboo-shoot-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

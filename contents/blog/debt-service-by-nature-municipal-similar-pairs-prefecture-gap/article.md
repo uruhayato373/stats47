@@ -4,7 +4,7 @@ seoTitle: "公債費 都道府県ランキング 2022年度：近い県で民生
 description: 公債費がほぼ同じなのに、民生費が大きく食い違う県があります。新潟県と東京都の組を中心に、市町村財政の公債費と民生費の関係を2022年度の47都道府県で読み解きます。近い組の多くは差が小さいことも示します。
 slug: debt-service-by-nature-municipal-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

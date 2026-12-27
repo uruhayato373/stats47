@@ -4,7 +4,7 @@ seoTitle: "都市ガスへの支出 推移 都道府県別|2000年から2025年�
 description: 家庭の都市ガス支出は2006年の山から下がり、2025年は京都市が1位でも多くの市で25年前より減りました。2000年から2025年の推移と、ピークからの減り方の違いを読み解きます。
 slug: city-gas-consumption-expenditure-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

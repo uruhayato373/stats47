@@ -4,7 +4,7 @@ seoTitle: "国内銀行貸出残高 都道府県ランキング｜預金残高�
 description: 東京都の貸出残高は2位の大阪府を大きく引き離します。預金残高と順位を並べると、奈良県と鹿児島県が最大の11ずれます。2024年度の47都道府県で、順位が動く県と動かない県を読み解きます。
 slug: bank-loan-balance-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自動車損害賠償責任保険保険金支払件数 推移 都道�
 description: 2023年度の1位は大阪府の57,646件ですが、47都道府県の中央値は2013年度の15,698件から10,800件へ下がりました。1994年度から2023年度の推移と、県ごとのピーク年の違いを読み解きます。
 slug: compulsory-auto-insurance-claims-paid-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

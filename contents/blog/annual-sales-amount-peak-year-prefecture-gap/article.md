@@ -4,7 +4,7 @@ seoTitle: "商業年間商品販売額 推移 都道府県 1975年から2023年�
 description: 商業の年間商品販売額は1990年ごろを境に下がった県が多い一方、2023年に最高となった県もあります。1975年から2023年の推移で、転換の年が県ごとにどう違うかを読み解きます。
 slug: annual-sales-amount-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

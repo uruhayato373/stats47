@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率 市区町村ランキング 上位100の分布�
 description: 昼間に人が集まる市区町村は、一部の都道府県に偏っています。2020年の昼夜間人口比率で上位100市区町村の都道府県別の数を調べ、同じ都道府県の中でも市区町村の値が大きく開く様子と、読むときの注意点を整理します。
 slug: day-time-population-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

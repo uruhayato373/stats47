@@ -4,7 +4,7 @@ seoTitle: "消費者物価指数変化率 都道府県ランキング 光熱・�
 description: 光熱・水道の物価上昇率が高い県は、水準も高いとは限りません。2025年の上昇率と地域差指数を47都道府県で比べ、島根県や兵庫県など順位が大きく食い違う県を確かめます。
 slug: cpi-change-rate-utilities-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

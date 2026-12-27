@@ -4,7 +4,7 @@ seoTitle: "消費者物価指数変化率（コアCPI）都道府県ランキン
 description: 2024年は47地域すべてでコアCPIがコアコアCPIを下回りました。差が最大の奈良県は1.1ポイント、最小は0.3ポイントです。差の開き方と順位の入れ替わりを読み解きます。
 slug: cpi-change-rate-excl-food-energy-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

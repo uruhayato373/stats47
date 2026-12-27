@@ -4,7 +4,7 @@ seoTitle: "人口集中地区人口比率 都道府県ランキング:面積比�
 description: 都市に人が集まる県は、土地も市街地が広いのでしょうか。2020年の人口集中地区の人口比率と面積比率を47都道府県で比べ、片方だけ中央値を超える8地域と両方高い19地域を対比します。
 slug: densely-inhabited-district-population-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

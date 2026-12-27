@@ -4,7 +4,7 @@ seoTitle: "老人福祉費 都道府県ランキング 2022年度|児童福祉�
 description: 老人福祉費の1位は東京都で、児童福祉費でも1位です。多くの県は2指標で同じ側に入る一方、沖縄県のように児童福祉費だけ高い県もあります。2022年度の2指標を比べます。
 slug: elderly-welfare-expense-municipal-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

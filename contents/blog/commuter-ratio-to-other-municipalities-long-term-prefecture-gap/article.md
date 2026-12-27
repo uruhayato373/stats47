@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者比率 推移 都道府県別 1975年�
 description: 他の市区町村へ通勤する人の割合は、1975年から2020年で47都道府県すべてが上昇しました。県の差は縮んだのか広がったのか、中央値と中央50%の幅、東京都・神奈川県・青森県・島根県の動きから読み解きます。
 slug: commuter-ratio-to-other-municipalities-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

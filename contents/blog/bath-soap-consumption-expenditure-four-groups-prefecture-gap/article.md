@@ -4,7 +4,7 @@ seoTitle: "浴用・洗顔石けんへの支出 都道府県ランキング 石�
 description: 浴用・洗顔石けんの支出が高い都市は、化粧品まで含めた支出も高いとは限りません。2025年の県庁所在市47市で、横浜市や長野市など食い違う都市と相関係数0.65の関係を読み解きます。
 slug: bath-soap-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

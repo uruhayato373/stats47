@@ -4,7 +4,7 @@ seoTitle: "事業税の都道府県ランキング｜地方税との順位差を
 description: 事業税で東京都が1位でも、地方税に替えると順位が動く県があります。47都道府県の順位差は最大9で、多くは小さい差にとどまることを2022年度のデータで確かめます。
 slug: business-tax-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

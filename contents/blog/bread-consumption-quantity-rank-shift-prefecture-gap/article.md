@@ -4,7 +4,7 @@ seoTitle: "パン消費量 都道府県ランキング 2025年|購入量と支�
 description: 買う量が多い都市ほど、パンにお金も使っているのでしょうか。2025年の家計調査で購入量と支出額の順位を比べ、東京都区部と岐阜市の食い違いと全体の傾向を読み解きます。
 slug: bread-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

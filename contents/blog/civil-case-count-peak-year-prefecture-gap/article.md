@@ -4,7 +4,7 @@ seoTitle: "民事事件件数 推移 都道府県 ランキング｜2000年か�
 description: 民事事件は2003年ごろをピークに、ほとんどの県で大きく減りました。2000年から2023年の推移と、東京都だけが増えている地域差を、実際の件数で読み解きます。
 slug: civil-case-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

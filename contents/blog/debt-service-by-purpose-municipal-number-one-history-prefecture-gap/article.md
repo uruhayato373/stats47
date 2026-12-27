@@ -4,7 +4,7 @@ seoTitle: "公債費 推移 都道府県 ランキング|2000年度から2022年
 description: 公債費の1位は2000年度から2022年度の間に6回入れ替わり、2022年度は神奈川県が初めて首位に立ちました。ただし6回のうち2回は集計の扱いによる可能性があり、1位の移り変わりを読み解きます。
 slug: debt-service-by-purpose-municipal-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

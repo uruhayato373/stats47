@@ -4,7 +4,7 @@ seoTitle: "女性の歩数（20〜64歳・年齢調整値）都道府県ラン�
 description: 女性の歩数は神奈川県が8,861歩/日で首位ですが、多くの県は中央値の近くに集まっています。男女の地域差の広さを比べ、京都府・徳島県・和歌山県で順位が食い違う姿を読み解きます。
 slug: daily-steps-female-20to64-age-adjusted-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

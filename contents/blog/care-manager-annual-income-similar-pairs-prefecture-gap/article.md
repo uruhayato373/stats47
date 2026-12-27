@@ -4,7 +4,7 @@ seoTitle: "ケアマネージャーの平均年収 都道府県ランキング�
 description: ケアマネージャーの年収が近い県でも、看護助手の年収は大きく開くことがあります。2023年の47都道府県を並べ、近い組の差の幅と傾向から外れる県を読み解きます。
 slug: care-manager-annual-income-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

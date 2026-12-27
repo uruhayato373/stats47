@@ -4,7 +4,7 @@ seoTitle: "歯科用CTがある歯科診療所の割合 都道府県ランキン
 description: 歯科用CTの割合が高くてもインプラントを手がける歯科診療所が多いとは限りません。2023年の47都道府県を比べ、広島県など食い違う県と、両方が高い佐賀県・熊本県を読み解きます。
 slug: dental-ct-clinic-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

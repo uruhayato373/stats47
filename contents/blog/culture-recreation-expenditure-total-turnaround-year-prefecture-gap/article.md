@@ -4,7 +4,7 @@ seoTitle: "教養娯楽費 推移 都道府県 2000年から2025年の底と回�
 description: 25年で教養娯楽への支出は大きく動きました。2000年から2025年の県庁所在市の推移から、中央値が底を打った年と、戻り方に地域差がある様子を明らかにします。
 slug: culture-recreation-expenditure-total-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

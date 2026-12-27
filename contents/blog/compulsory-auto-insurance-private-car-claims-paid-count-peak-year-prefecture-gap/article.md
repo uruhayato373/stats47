@@ -4,7 +4,7 @@ seoTitle: "自動車損害賠償責任保険自家用乗用車保険金支払件
 description: 東京都は1992年度、愛知県は2013年度と、1位を占めた2都県の山は中央値の2003年度とずれています。1975年度から2023年度の自賠責の自家用乗用車の支払件数の推移を、都道府県別に読みます。
 slug: compulsory-auto-insurance-private-car-claims-paid-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

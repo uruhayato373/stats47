@@ -4,7 +4,7 @@ seoTitle: "はり・きゅう師数 都道府県ランキング｜人数が近�
 description: はり・きゅう師の数が近い県でも、あんま・マッサージ師の数は大きく食い違うことがあります。2022年の47都道府県を比べ、埼玉県と兵庫県の組など、開業前に知りたい違いを読み解きます。
 slug: acupuncture-moxibustion-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

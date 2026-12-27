@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・宿泊業、飲食サービス業）の市区
 description: 売上が最も多い大阪市は、人口当たりでは47位にとどまります。宿泊・飲食業の売上金額を総数と人口当たりで比べ、市区町村の上位がどれだけ入れ替わるかを明らかにします。
 slug: accommodation-food-services-private-sales-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

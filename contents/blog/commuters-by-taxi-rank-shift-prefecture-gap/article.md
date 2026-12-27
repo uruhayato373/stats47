@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数 都道府県ランキング｜他県�
 description: タクシー通勤が多い北海道や沖縄県は、他県への通勤では下位に沈みます。多くの県は小さな値にとどまる中で、自宅外通勤・通学者数と他県への通勤・通学者数を2020年で比べ、順位が食い違う県を読み解きます。
 slug: commuters-by-taxi-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

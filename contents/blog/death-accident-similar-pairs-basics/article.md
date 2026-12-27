@@ -4,7 +4,7 @@ seoTitle: "不慮の事故による死亡者数 都道府県ランキング|近�
 description: 不慮の事故による死亡者数がほぼ同じでも、老衰による死亡者数は大きく食い違うことがあります。2023年の47都道府県で、事故の順位が近い44組の老衰の差を調べました。
 slug: death-accident-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

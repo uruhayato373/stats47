@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者数 都道府県ランキング|男性�
 description: 相関は強いのに、通勤者数がほぼ同じ県で市内勤務の男性数は最大283,060人違います。2020年の都道府県別データから、奈良県と新潟県の差と、傾向から外れる県を読み解きます。
 slug: commuters-to-other-municipalities-male-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

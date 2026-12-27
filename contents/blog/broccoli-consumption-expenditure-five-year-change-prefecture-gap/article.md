@@ -4,7 +4,7 @@ seoTitle: "ブロッコリーへの支出 都道府県別ランキング 2020年
 description: 5年間でブロッコリーへの支出が最も増えたのは長崎市でした。2020年から2025年の変化を県庁所在市の二人以上世帯で比べ、増えた地域と減った3地域の違いを読み解きます。
 slug: broccoli-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

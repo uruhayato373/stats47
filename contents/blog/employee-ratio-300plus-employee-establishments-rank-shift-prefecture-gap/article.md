@@ -4,7 +4,7 @@ seoTitle: "300人以上事業所の従業者割合 都道府県ランキング 1
 description: 東京都は300人以上事業所の従業者割合が29.06％で1位なのに、1〜4人事業所では47位です。2021年の47都道府県で、大規模と小規模の事業所で働く人の割合がどう対応するかを確かめます。
 slug: employee-ratio-300plus-employee-establishments-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

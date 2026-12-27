@@ -4,7 +4,7 @@ seoTitle: "平均貯蓄率 都道府県ランキング｜消費支出との県�
 description: 貯蓄率が高い県は消費支出が少ないとは言い切れません。2025年の平均貯蓄率と二人以上世帯の消費支出を47都道府県で突き合わせ、福井県など食い違う県を読み解きます。
 slug: avg-savings-rate-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

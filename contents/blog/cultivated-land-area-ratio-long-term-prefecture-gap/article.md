@@ -4,7 +4,7 @@ seoTitle: "耕地面積比率 推移 都道府県ランキング 1975年から20
 description: 耕地は減り、県の差は開きました。1975年から2024年の49年間で、耕地面積比率の最大と最小の倍率は5.63倍から9.29倍になりました。茨城県や東京都の動きから読み解きます。
 slug: cultivated-land-area-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

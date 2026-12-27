@@ -4,7 +4,7 @@ seoTitle: "就業者比率 都道府県ランキング 2020年｜雇用者比率
 description: 就業者比率の上位が雇用者比率でも上位とは限りません。2020年の47都道府県で、長野県や宮城県など順位が大きく入れ替わる県を比べ、勤務先を考える手がかりを整理します。
 slug: employed-people-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

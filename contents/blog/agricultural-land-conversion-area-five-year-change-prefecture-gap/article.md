@@ -4,7 +4,7 @@ seoTitle: "農地の転用面積 都道府県ランキング 2022年：2017年�
 description: 2022年の農地転用が最も広いのは茨城県の1,025ｈａです。2017年から2022年に分布の中心と広がりがどう動き、長野県や京都府の増減がどれほど違ったかを整理します。
 slug: agricultural-land-conversion-area-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

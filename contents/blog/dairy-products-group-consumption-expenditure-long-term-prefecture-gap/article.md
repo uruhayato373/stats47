@@ -4,7 +4,7 @@ seoTitle: "乳製品への支出 推移 都道府県｜乳製品消費支出額�
 description: 47地域すべてで乳製品への支出が増えても、県庁所在市の差の動きは物差しで分かれます。中央値に対する割合は縮み、最大と最小の倍率は1.8倍から1.91倍へ広がりました。2000年から2025年の変化を確かめます。
 slug: dairy-products-group-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

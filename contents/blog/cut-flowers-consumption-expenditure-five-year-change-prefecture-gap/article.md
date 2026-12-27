@@ -4,7 +4,7 @@ seoTitle: "切り花への支出 都道府県ランキング｜福島市は減�
 description: 福島市は5年で2,240円減ってもなお1位です。2020年から2025年にかけて20地域で増え、27地域で減った切り花への支出を、県庁所在市の二人以上世帯で比べます。
 slug: cut-flowers-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

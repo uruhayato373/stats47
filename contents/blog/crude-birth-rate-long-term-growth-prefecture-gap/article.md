@@ -4,7 +4,7 @@ seoTitle: "粗出生率 推移 都道府県別 1980年から2023年の下がり�
 description: 粗出生率は43年間で47都道府県のすべてが下がりましたが、その速さは県で大きく違います。1980年から2023年の増減率と、東京都・熊本県・青森県・秋田県の推移から、どこで特に急だったのかを読みます。
 slug: crude-birth-rate-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

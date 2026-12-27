@@ -4,7 +4,7 @@ seoTitle: "雇人のある業主数 推移 都道府県ランキング｜1980年
 description: 雇人のある業主は47都道府県すべてで減りました。1980年から2020年の40年間で、47地域の中央値は半分近くまで下がり、山口県や熊本県の順位も入れ替わりました。その減り方の違いを実数で読み解きます。
 slug: employers-with-employees-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

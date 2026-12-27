@@ -4,7 +4,7 @@ seoTitle: "自動車保険料(任意)への支出 都道府県ランキング|�
 description: 任意保険の支出が高い市は、自賠責も高いのでしょうか。2025年の家計調査で県庁所在市の二人以上世帯を比べ、奈良市や松山市のように順位が大きく食い違う市も確かめます。
 slug: car-insurance-voluntary-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

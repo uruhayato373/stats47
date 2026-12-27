@@ -4,7 +4,7 @@ seoTitle: "ココア・ココア飲料への支出 都道府県ランキング|�
 description: ココア支出で1位の那覇市が、コーヒー・ココアでは中位にとどまります。2025年の家計調査から、2つの支出で上位10位に重なる市と食い違う市を比べ、相関の弱さと読み方を整理します。
 slug: cocoa-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "5年間の世帯増減率（2020年から2025年（国勢調査））
 description: 同じ県の中でも、世帯数の5年間の増減は市区町村でこれほど違います。県内の最大と最小の差が大きい福島県と小さい滋賀県を軸に、市区町村別の開きを読み解きます。
 slug: census-household-change-rate-5y-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

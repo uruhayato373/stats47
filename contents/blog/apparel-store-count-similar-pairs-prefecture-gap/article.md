@@ -4,7 +4,7 @@ seoTitle: "織物・衣服・身の回り品小売店数 都道府県ランキ�
 description: 衣料品の店数が近い県でも、各種商品小売店数が38事業所離れる組があります。2021年の47都道府県で、近い県どうしの差の大きさと例外を読み解きます。
 slug: apparel-store-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "かばん類への支出 都道府県ランキング｜かばん類�
 description: かばん類で1位でも、通学用かばんでは中位に落ち着く市があります。2025年の家計調査から、両方の支出が高い14市と、片方だけ高い市の違いを整理します。
 slug: bags-group-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

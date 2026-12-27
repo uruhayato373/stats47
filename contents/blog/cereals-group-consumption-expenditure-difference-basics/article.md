@@ -4,7 +4,7 @@ seoTitle: "穀類への支出 都道府県別ランキング 他の穀類との�
 description: 穀類への支出が多い市ほど他の穀類も多いとは限りません。2025年の家計調査で、品目が特定されない他の穀類との差と倍率の順位がどうずれるかを県庁所在市で読み解きます。
 slug: cereals-group-consumption-expenditure-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

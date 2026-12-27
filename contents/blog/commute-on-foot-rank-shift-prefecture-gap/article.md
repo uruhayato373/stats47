@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（徒歩）都道府県ランキング
 description: 徒歩で16位の長崎県が、自転車では最下位の47位です。2020年の徒歩と自転車の自宅外通勤・通学者数を比べ、順位が大きく動く県と、順位がほぼ変わらない県の両方を値つきで整理します。
 slug: commute-on-foot-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

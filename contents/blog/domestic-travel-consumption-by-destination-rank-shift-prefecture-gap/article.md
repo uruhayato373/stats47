@@ -4,7 +4,7 @@ seoTitle: "日本人旅行者の県内消費額 都道府県別ランキング�
 description: 日本人旅行者の消費で13位の三重県は、訪日客では33位まで下がります。2025年の都道府県別データで、順位差が最大20に及ぶ県と、順位がほぼ動かない県を値つきで示します。
 slug: domestic-travel-consumption-by-destination-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

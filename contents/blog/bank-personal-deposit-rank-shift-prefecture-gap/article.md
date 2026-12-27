@@ -4,7 +4,7 @@ seoTitle: "国内銀行個人預金残高 都道府県ランキング 預金総�
 description: 個人預金と預金総額で並べ替えても、47地域の順位は最大4つしか動きません。2024年度の個人預金で奈良県と三重県が大きく動いた点を中心に、散布図の傾向から読み方を整理します。
 slug: bank-personal-deposit-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

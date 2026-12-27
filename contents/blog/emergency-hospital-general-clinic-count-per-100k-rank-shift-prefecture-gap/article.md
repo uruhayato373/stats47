@@ -4,7 +4,7 @@ seoTitle: "救急告示病院・一般診療所数 都道府県ランキング �
 description: 救急施設が多い県ほど入院も多いと思いきや、福井県は施設数1位でも入院受療率は21位です。2023年の2指標を47都道府県で比べ、順位が食い違う県を読み解きます。
 slug: emergency-hospital-general-clinic-count-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

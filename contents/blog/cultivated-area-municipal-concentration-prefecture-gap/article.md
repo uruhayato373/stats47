@@ -4,7 +4,7 @@ seoTitle: "耕地面積（総面積）の市区町村ランキング｜県内の
 description: 県内の耕地は一つの市区町村に偏るのか、広く分散するのか。2024年の耕地面積（総面積）を市区町村別に見て、県内で最大の市区町村が占める割合が高い県と低い県を明らかにします。
 slug: cultivated-area-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

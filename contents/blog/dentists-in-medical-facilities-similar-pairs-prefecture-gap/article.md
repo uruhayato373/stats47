@@ -4,7 +4,7 @@ seoTitle: "歯科医師数 都道府県ランキング 2022年｜近い県どう
 description: 歯科医師数がほぼ並ぶ県でも、医療施設の看護師数には大きな開きが出る組があります。2022年の歯科医師数が近い38組を比べ、北海道と兵庫県の8,700人差などから、実数で見るときの読み方を示します。
 slug: dentists-in-medical-facilities-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

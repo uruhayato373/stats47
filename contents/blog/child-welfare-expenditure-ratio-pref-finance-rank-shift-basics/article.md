@@ -4,7 +4,7 @@ seoTitle: "児童福祉費割合 都道府県ランキング｜教育費割合�
 description: 児童福祉費割合で4位の東京都は、教育費割合では47位に沈みます。2022年度の都道府県財政で、2つの割合の関係と順位の食い違いを読み解きます。
 slug: child-welfare-expenditure-ratio-pref-finance-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

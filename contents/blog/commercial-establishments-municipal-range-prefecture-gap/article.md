@@ -4,7 +4,7 @@ seoTitle: "商業事業所数 市区町村ランキング｜人口1,000人当た
 description: 同じ東京都の中でも、人口1,000人当たりの商業事業所数は東京都千代田区と東京都日野市で82.15事業所も開きます。県内の差と中央の幅から、2021年の市区町村間の違いを読み解きます。
 slug: commercial-establishments-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

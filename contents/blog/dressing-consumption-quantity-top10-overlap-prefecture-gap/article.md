@@ -4,7 +4,7 @@ seoTitle: "ドレッシング消費量 都道府県ランキング｜購入量�
 description: 購入量が多い街が支出でも上位とは限りません。2025年の家計調査から、ドレッシングの購入量と支出額の上位10市の重なりと、甲府市・鹿児島市・東京都区部など順位が食い違う地域を読み解きます。
 slug: dressing-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

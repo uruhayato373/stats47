@@ -4,7 +4,7 @@ seoTitle: "中華麺への支出 都道府県ランキング 中華食との順�
 description: 中華麺への支出で1位の秋田市は、中華食への支出では34位にとどまります。2025年の家計調査から、2つの順位が大きく食い違う県庁所在市と、同じ東北でも順位が揃わない点を読み解きます。
 slug: chinese-noodles-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

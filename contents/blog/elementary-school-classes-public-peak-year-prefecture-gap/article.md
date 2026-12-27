@@ -4,7 +4,7 @@ seoTitle: "小学校学級数 推移 都道府県 1975年度から2024年度の�
 description: 2024年度の小学校学級数は東京都が21,294学級で1位です。1975年度から2024年度の推移で、減少へ転じた年と減り方が県ごとにどう違うかを読み解きます。
 slug: elementary-school-classes-public-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

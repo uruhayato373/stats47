@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者数 市区町村ランキング 県�
 description: 京都府では他市区町村からの通勤者の約7割が1つの市に集まり、茨城県では1割にとどまります。他市区町村からの通勤者数を市区町村別に見て、県内の集中と分散の差を読み解きます。
 slug: commuters-from-other-municipalities-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

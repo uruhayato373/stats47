@@ -4,7 +4,7 @@ seoTitle: "耕地面積 都道府県ランキング｜耕地面積比率で見�
 description: 耕地面積1位の北海道は、耕地面積比率では11位でした。2024年の47都道府県で、面積の上位から比率の上位がどこまで読めるかを調べました。
 slug: cultivated-area-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

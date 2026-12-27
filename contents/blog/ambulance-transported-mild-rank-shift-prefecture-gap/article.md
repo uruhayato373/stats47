@@ -4,7 +4,7 @@ seoTitle: "救急搬送人員（軽症）の都道府県ランキング｜収容
 description: 軽症の救急搬送が最も多い東京都は、病院収容までの時間も最長でした。2024年の47都道府県で2つの順位を重ね、関東の重なりと大阪府・愛知県の食い違いを読み解きます。
 slug: ambulance-transported-mild-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

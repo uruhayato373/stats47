@@ -4,7 +4,7 @@ seoTitle: "カップ麺への支出 都道府県ランキング 2020年から202
 description: 青森県の県庁所在市が2025年のカップ麺への支出で首位に立つ一方、2020年から2025年にかけて40地域が増え、減ったのは7地域でした。秋田市や松山市の急増と山形市の微減を、実数で読み解きます。
 slug: cup-noodles-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

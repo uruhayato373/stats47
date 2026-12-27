@@ -4,7 +4,7 @@ seoTitle: "他県への通勤・通学者数 都道府県ランキング 県内�
 description: 他県へ通う人が最も多い神奈川県でも、県内他市区町村へ通う人の方が多くなっています。2020年の47都道府県で、他県への通勤・通学が相対的に厚い県と薄い県を比べます。
 slug: commuters-to-other-prefecture-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

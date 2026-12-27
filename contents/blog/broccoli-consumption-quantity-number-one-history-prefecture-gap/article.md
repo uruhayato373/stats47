@@ -4,7 +4,7 @@ seoTitle: "ブロッコリー消費量 推移 都道府県ランキング｜1位
 description: 2007年から2025年にかけて、ブロッコリー購入量の1位は17回入れ替わりました。秋田市からさいたま市まで、1位の移り変わりと都市ごとの動きの違いを読み解きます。
 slug: broccoli-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

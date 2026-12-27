@@ -4,7 +4,7 @@ seoTitle: "扶助費 都道府県ランキング 2022年度：額と割合で順
 description: 扶助費の額で9位の兵庫県は、歳出に占める割合では41位に下がります。額の順位と割合の順位を47都道府県で比べ、大きく食い違う県と近い県を整理します。
 slug: assistance-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "むし歯のある子どもの割合（11歳（小学6年生））都
 description: 小6で7位だった愛媛県は、中3では36位まで下がります。2025年度のむし歯のある子どもの割合を小6と中3で比べ、順位が動いた県と変わらなかった県を整理します。
 slug: child-dental-caries-rate-age-11-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "なすへの支出の都道府県ランキング 購入量との順�
 description: なすへの支出が最も多い富山市は、購入量では11位にとどまります。2025年の家計調査をもとに、なすへの支出となす消費量の順位がどこで食い違うのかを県庁所在市ごとに読み解きます。
 slug: eggplant-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "小学校数 都道府県ランキング 2024年度|近い県でも�
 description: 学校の数が近くても、通う子どもの数は大きく違います。小学校数が近い組の児童数の差を、大阪府と北海道など2024年度の実数で読み解きます。
 slug: elementary-school-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

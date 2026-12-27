@@ -4,7 +4,7 @@ seoTitle: "コーヒーへの支出 推移 都道府県 2000年から2025年の�
 description: 2004年に底を打ったコーヒーへの支出は、2025年に中央値9,449円へ。底から約1.9倍に増えた25年の変化と、県庁所在市ごとの伸びの差を読み解きます。
 slug: coffee-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

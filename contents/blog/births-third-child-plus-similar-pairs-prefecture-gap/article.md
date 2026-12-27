@@ -4,7 +4,7 @@ seoTitle: "第3子以降の出生数 都道府県ランキング｜順位が近�
 description: 第3子以降の出生数で順位が近い県どうしは、第1子の出生数も近いのでしょうか。2024年の47都道府県で近い組を条件で絞って比べ、傾向から外れる県も読み解きます。
 slug: births-third-child-plus-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

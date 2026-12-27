@@ -4,7 +4,7 @@ seoTitle: "教育費 都道府県ランキング 2022年度：民生費と比べ
 description: 教育費の上位10地域は民生費でも全て10位以内に入ります。東京都が1位の教育費を民生費と並べ、鹿児島県や石川県など順位に開きが出る県を2022年度の市町村財政の合計で確かめます。
 slug: education-expense-municipal-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

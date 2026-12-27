@@ -4,7 +4,7 @@ seoTitle: "昼間人口 都道府県別ランキング(2020年)と人口の順�
 description: 昼間人口1位の東京都は最下位の鳥取県の29.53倍ですが、人口に替えても順位差は最大3にとどまります。奈良県や大阪府など順位が動く県を挙げ、散布図で傾向から外れる県も読みます。
 slug: day-time-population-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

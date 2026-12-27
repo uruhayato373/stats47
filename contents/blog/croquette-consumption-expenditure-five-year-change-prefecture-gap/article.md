@@ -4,7 +4,7 @@ seoTitle: "コロッケへの支出 都道府県ランキング|コロッケ消�
 description: 5年でコロッケへの支出が減ったのは、2020年に1位だった福井市など3市だけでした。2020年から2025年に44地域で増えた県庁所在市の動きを、増減の大きい市と年ごとの振れから読み解きます。
 slug: croquette-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

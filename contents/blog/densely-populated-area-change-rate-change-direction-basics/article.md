@@ -4,7 +4,7 @@ seoTitle: "人口集中地区面積の変化率 都道府県ランキング｜20
 description: 人口集中地区が最も広がったのは佐賀県で、面積比率は低い側でした。2015年から2020年の変化率と2020年の面積比率を重ねて、都市化の動きの偏りを読み解きます。
 slug: densely-populated-area-change-rate-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

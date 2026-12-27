@@ -4,7 +4,7 @@ seoTitle: "バナナ消費量 都道府県ランキング 2025年｜購入量と
 description: バナナを多く買う市が多く払うとは限らず、順位の入れ替わりが目立つのは一部の市です。2025年の家計調査から和歌山市や福島市の食い違いを読み、購入量と支出の関係を整理します。
 slug: banana-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "精神科病院の1日平均在院患者数 推移 都道府県別 19
 description: 中央値は1987年をピークに下がっても、県ごとのピークは1976年から2010年まで散らばります。精神科病院の1日平均在院患者数が1975年から2023年にどう動き、県でどう違うかを示します。
 slug: avg-daily-inpatients-psychiatric-hospital-per-100k-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

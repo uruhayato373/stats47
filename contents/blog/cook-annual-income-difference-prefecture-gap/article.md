@@ -4,7 +4,7 @@ seoTitle: "飲食物調理従事者の平均年収 都道府県ランキング�
 description: 調理職の年収は全47都道府県で管理職を下回ります。2023年の都道府県別データから、差の大きい県と小さい県、倍率の幅、2つの年収の関係を読み解きます。
 slug: cook-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

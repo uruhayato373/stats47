@@ -4,7 +4,7 @@ seoTitle: "豆類への支出 都道府県別ランキング 2020年→2025年�
 description: 豆類への支出で2025年に最も多いのは松江市の790円でした。2020年から2025年に金沢市は倍増し、大阪市は大きく減りました。減少側は近畿に偏る点も読み解きます。
 slug: beans-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

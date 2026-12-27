@@ -4,7 +4,7 @@ seoTitle: "雇用者数 都道府県ランキング 農林漁業の雇用者と�
 description: 雇用者数で4位の大阪府は、農林漁業の雇用者では46位にとどまります。2020年の47都道府県で、雇用者数の多さと農林漁業の雇用者の多さがどこで食い違うかを読み解きます。
 slug: employees-census-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

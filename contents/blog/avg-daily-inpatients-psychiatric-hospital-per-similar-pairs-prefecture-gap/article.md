@@ -4,7 +4,7 @@ seoTitle: "精神科病院の1日平均在院患者数 都道府県ランキン�
 description: 在院患者数が近い県でも、年間の新入院患者数は最大168.3人も開きます。精神科病院の1日平均在院患者数の1位と、新入院との関係、食い違う県を2023年のデータで読み解きます。
 slug: avg-daily-inpatients-psychiatric-hospital-per-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

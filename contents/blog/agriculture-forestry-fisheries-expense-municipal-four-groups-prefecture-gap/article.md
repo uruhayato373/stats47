@@ -4,7 +4,7 @@ seoTitle: "農林水産業費 都道府県ランキング 2022年度｜消防費
 description: 農林水産業費が最も多いのは北海道で、消防費も1位です。ただし大阪府のように両者が大きく食い違う府県もあります。2022年度の市町村分の値で、重なる県と片方だけ多い県を整理します。
 slug: agriculture-forestry-fisheries-expense-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

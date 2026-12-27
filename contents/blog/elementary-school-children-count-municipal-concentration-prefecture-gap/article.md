@@ -4,7 +4,7 @@ seoTitle: "小学校児童数 市区町村ランキング: 県内最大の市区
 description: 小学校児童の半数以上が県内の1市に集まる県は、2県だけです。2024年度の小学校児童数を市区町村別に比べ、県内で最大の市区町村が占める割合の差と、2番手との距離を読み解きます。
 slug: elementary-school-children-count-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

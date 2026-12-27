@@ -4,7 +4,7 @@ seoTitle: "自市区町村内通勤・通学者数の市区町村ランキング
 description: 総数1位の神奈川県横浜市は、人口1,000人当たりでは1077位にとどまります。自市区町村内に通勤・通学先がある人の総数と人口当たりで、上位の顔ぶれがどれだけ違うかを2020年の市区町村データで明らかにします。
 slug: commuters-within-own-municipality-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

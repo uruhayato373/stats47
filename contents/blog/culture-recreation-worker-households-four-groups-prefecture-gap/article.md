@@ -4,7 +4,7 @@ seoTitle: "教養娯楽 都道府県ランキング2024｜可処分所得との�
 description: 教養娯楽の1位は香川県ですが、手取りが上位でも支出が伸びない県があります。2024年の勤労者世帯の可処分所得と並べ、山形県や宮城県などの食い違いを調べます。
 slug: culture-recreation-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

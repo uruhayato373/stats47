@@ -4,7 +4,7 @@ seoTitle: "離婚件数の市区町村ランキング 人口20万人台48市区�
 description: 同じ人口規模なのに、離婚件数は市区によって約2倍も開いています。人口20万人以上30万人未満の48市区を2023年の人口1,000人当たりの離婚件数で比べ、上位と下位の顔ぶれ、人口がほぼ同じ組の差、人口規模別の分布を読み解きます。
 slug: divorces-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 
