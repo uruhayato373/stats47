@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "induced-housing-standard-households",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "誘導居住面積水準以上の主世帯数",
+  "source": "r2:app/ranking/induced-housing-standard-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug induced-housing-standard-households-rank-shift-prefecture-gap --keys induced-housing-standard-households --year 2023"
+}

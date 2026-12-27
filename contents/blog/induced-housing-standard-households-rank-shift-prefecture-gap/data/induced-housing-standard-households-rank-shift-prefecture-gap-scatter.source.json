@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "induced-housing-standard-households",
+  "yKey": "rooms-per-main-household",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "世帯 × 室",
+  "source": "r2:app/ranking/induced-housing-standard-households/values.json × r2:app/ranking/rooms-per-main-household/values.json",
+  "label": "誘導居住面積水準以上の主世帯数と1世帯当たり居住室数",
+  "pearsonR": -0.703976740779148,
+  "axes": {
+    "x": {
+      "metricKey": "induced-housing-standard-households",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "rooms-per-main-household",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
