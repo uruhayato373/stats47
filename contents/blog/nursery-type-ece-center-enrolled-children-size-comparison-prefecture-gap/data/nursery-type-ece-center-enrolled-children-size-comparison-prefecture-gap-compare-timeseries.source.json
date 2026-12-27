@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "nursery-type-ece-center-enrolled-children",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "integrated-ece-center-enrolled-children",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "認定こども園在所児数（保育所型）と認定こども園在所児数（幼保連携型）",
+  "unit": "人",
+  "year": "2022"
+}

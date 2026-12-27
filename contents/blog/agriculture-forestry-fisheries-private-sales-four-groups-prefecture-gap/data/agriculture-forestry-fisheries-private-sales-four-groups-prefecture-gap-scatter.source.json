@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "agriculture-forestry-fisheries-private-sales",
+  "yKey": "wholesale-retail-private-sales",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/agriculture-forestry-fisheries-private-sales/values.json × r2:app/ranking/wholesale-retail-private-sales/values.json",
+  "label": "売上金額（民営・農林漁業）と売上金額（民営・卸売業、小売業）",
+  "pearsonR": -0.012087238193734947,
+  "axes": {
+    "x": {
+      "metricKey": "agriculture-forestry-fisheries-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "wholesale-retail-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

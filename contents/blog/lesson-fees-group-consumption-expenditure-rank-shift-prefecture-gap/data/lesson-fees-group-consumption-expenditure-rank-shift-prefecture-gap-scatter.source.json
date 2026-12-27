@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "lesson-fees-group-consumption-expenditure",
+  "yKey": "music-lesson-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/lesson-fees-group-consumption-expenditure/values.json × r2:app/ranking/music-lesson-consumption-expenditure/values.json",
+  "label": "月謝類への支出と音楽月謝への支出",
+  "pearsonR": 0.44733560164361325,
+  "axes": {
+    "x": {
+      "metricKey": "lesson-fees-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "music-lesson-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

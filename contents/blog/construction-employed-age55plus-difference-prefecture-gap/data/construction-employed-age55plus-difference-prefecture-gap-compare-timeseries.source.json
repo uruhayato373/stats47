@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "construction-employed-age55plus",
+      "year": "2020",
+      "sourceName": "総務省「令和2年国勢調査」就業状態等基本集計 第4表",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "construction-employed-age30to54",
+      "year": "2020",
+      "sourceName": "総務省「令和2年国勢調査」就業状態等基本集計 第4表",
+      "unit": "人"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "建設業の55歳以上就業者数と建設業の30〜54歳就業者数",
+  "unit": "人",
+  "year": "2020"
+}
