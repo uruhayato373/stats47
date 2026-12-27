@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "precipitation-annual",
+      "year": "1979",
+      "sourceName": "社会・人口統計体系",
+      "unit": "mm"
+    },
+    {
+      "rankingKey": "precipitation-annual",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "mm"
+    }
+  ],
+  "formula": "(2024 − 1979) ÷ 1979 × 100",
+  "label": "降水量の増減率",
+  "unit": "％",
+  "year": "2024"
+}

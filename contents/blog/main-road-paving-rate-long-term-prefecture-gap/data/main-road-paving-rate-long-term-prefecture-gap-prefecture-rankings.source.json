@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "main-road-paving-rate",
+  "year": "2023",
+  "unit": "％",
+  "label": "主要道路舗装率",
+  "source": "r2:app/ranking/main-road-paving-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug main-road-paving-rate-long-term-prefecture-gap --keys main-road-paving-rate --year 2023"
+}

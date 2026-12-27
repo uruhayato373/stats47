@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-phone-count",
+  "year": "2024",
+  "unit": "個",
+  "label": "公衆電話設置台数",
+  "source": "r2:app/ranking/public-phone-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-phone-count-peak-year-prefecture-gap --keys public-phone-count --year 2024"
+}

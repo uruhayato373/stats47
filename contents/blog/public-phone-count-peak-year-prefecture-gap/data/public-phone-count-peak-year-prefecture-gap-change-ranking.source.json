@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-phone-count",
+      "year": "1976",
+      "sourceName": "社会・人口統計体系",
+      "unit": "個"
+    },
+    {
+      "rankingKey": "public-phone-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "個"
+    }
+  ],
+  "formula": "(2024 − 1976) ÷ 1976 × 100",
+  "label": "公衆電話設置台数の増減率",
+  "unit": "％",
+  "year": "2024"
+}

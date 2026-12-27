@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "high-school-graduates-out-of-prefecture-job-ratio",
+      "year": "1975",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "high-school-graduates-out-of-prefecture-job-ratio",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2023 − 1975",
+  "label": "高等学校卒業者に占める県外就職者の割合の増減",
+  "unit": "ポイント",
+  "year": "2023"
+}

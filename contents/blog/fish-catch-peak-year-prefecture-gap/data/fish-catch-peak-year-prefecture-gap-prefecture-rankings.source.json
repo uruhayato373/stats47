@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fish-catch",
+  "year": "2022",
+  "unit": "トン",
+  "label": "漁獲量",
+  "source": "r2:app/ranking/fish-catch/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fish-catch-peak-year-prefecture-gap --keys fish-catch --year 2022"
+}
