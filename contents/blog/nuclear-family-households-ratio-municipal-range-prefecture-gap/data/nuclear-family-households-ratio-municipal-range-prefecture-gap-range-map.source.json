@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "県内の最大 − 県内の最小",
+  "label": "核家族世帯割合の県内の差",
+  "unit": "ポイント",
+  "year": "2025"
+}
