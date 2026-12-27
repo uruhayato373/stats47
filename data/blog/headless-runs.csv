@@ -4897,3 +4897,15 @@ fix-blog2000-fix9-12272032,2026-12-27,births-similar-size-cities-basics,claude-s
 fix-blog2000-fix9-12272032,2026-12-27,retail-annual-sales-municipal-concentration-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,31931,24183,0.3695,pass,REVISE,176
 fix-blog2000-fix9-12272032,2026-12-27,primary-industry-workers-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,31903,27728,0.4049,pass,PASS,213
 fix-blog2000-fix9-12272032,2026-12-27,restaurant-count-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,50363,29676,0.4982,pass,PASS,210
+fix-blog2000-fix8-12272024,2026-12-27,births-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,15125,8536,0.1459,pass,PASS,62
+fix-blog2000-fix8-12272024,2026-12-27,integrated-kindergarten-enrollment-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,2,2,35566,18198,0.3242,pass,PASS,131
+fix-blog2000-fix8-12272024,2026-12-27,commute-by-bicycle-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,31626,19691,0.3234,pass,PASS,140
+fix-blog2000-fix8-12272024,2026-12-27,commute-by-bicycle-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,2,2,33377,19101,0.3245,pass,PASS,134
+fix-blog2000-fix8-12272024,2026-12-27,owner-occupied-housing-ratio-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,33900,21184,0.3474,pass,PASS,141
+fix-blog2000-fix8-12272024,2026-12-27,manufacturing-shipment-amount-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,51186,35410,0.5588,pass,PASS,244
+fix-blog2000-fix8-12272024,2026-12-27,elderly-single-households-municipal-per-capita-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,15962,8289,0.1467,pass,PASS,63
+fix-blog2000-fix8-12272024,2026-12-27,commute-by-car-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,49965,45653,0.6564,pass,PASS,325
+fix-blog2000-fix8-12272024,2026-12-27,septic-tank-flush-rate-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,30956,11249,0.2363,pass,REVISE,75
+fix-blog2000-fix8-12272024,2026-12-27,employed-people-ratio-primary-municipal-range-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,47338,31409,0.5034,pass,PASS,222
+fix-blog2000-fix8-12272024,2026-12-27,day-time-population-ratio-top100-municipalities-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,15539,8730,0.1494,pass,PASS,63
+fix-blog2000-fix8-12272024,2026-12-27,vacant-houses-similar-size-cities-basics,claude-sonnet,claude-sonnet,medium,2,2,33461,18795,0.3218,pass,PASS,139
