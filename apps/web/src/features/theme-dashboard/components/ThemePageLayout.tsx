@@ -17,6 +17,7 @@ import { ChartErrorBoundary } from '@/components/charts/ChartErrorBoundary';
 import { FaqSection } from '@/components/content/FaqSection';
 import { PageShell, PanelGrid } from '@/components/layout';
 import { THEME_HEROES } from '@/components/layout/page-heroes';
+import { FinanceGuideLink } from '@/components/navigation/FinanceGuideLink';
 import {
   LinkRowFrame,
   linkRowItemClass,
@@ -218,7 +219,7 @@ export async function ThemePageLayout({
       if (!areaContext && isAreaTheme(theme.themeKey) && PREFECTURE_ONLY_SECTIONS.has(key)) return [];
       const Section = THEME_SECTION_REGISTRY[key];
       return Section
-        ? [[key, <ChartErrorBoundary key={key}><Suspense fallback={null}><Section /></Suspense></ChartErrorBoundary>]]
+        ? [[key, <ChartErrorBoundary key={key}><Suspense fallback={null}><Section areaCode={areaContext?.areaCode} /></Suspense></ChartErrorBoundary>]]
         : [];
     })
   );
@@ -288,6 +289,7 @@ export async function ThemePageLayout({
           )}
 
           {toolbar}
+          {theme.themeKey === 'local-finance' && !areaContext && <FinanceGuideLink from="theme" />}
 
           {/* 地域単位・テーマ・地域を 1 行の操作群にまとめ、その下に章のリンク列を 1 行で置く。
           テーマは今のテーマ名のボタン 1 つで、押すと Sheet でテーマの一覧が開く (2026-10-29。旧: Select + テーマ一覧ボタン)。
@@ -325,7 +327,7 @@ export async function ThemePageLayout({
           />
 
           {(themeMetrics.length > 0 || themeSurveys.length > 0) && (
-            <div className="mt-8">
+            <div id="theme-metrics" className="mt-8 scroll-mt-32">
               <RailCard title="全指標・出典調査" collapsible bodyClassName="p-0">
                 <div className="grid gap-5 px-4 pb-3 sm:grid-cols-2">
                   {themeMetrics.length > 0 && (

@@ -18,7 +18,7 @@ import { PageHeader, PageShell, PanelGrid } from '@/components/layout';
 import { SectionHeader } from '@/components/section';
 
 import { getCityRouteContext } from '@/features/area-profile';
-import { CITY_FINANCE_NATIONAL_LABEL, CityFinanceTrendChart, cityFinanceTrendView, cityFinanceTypeLabel } from '@/features/municipalities';
+import { CITY_FINANCE_NATIONAL_LABEL, CityFinanceExercise, CityFinanceTrendChart, cityFinanceTrendView, cityFinanceTypeLabel } from '@/features/municipalities';
 import { getSpecialWardCodes, readCityFinanceTrend, readMunicipalityRanking } from '@/features/municipalities/server';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
 import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/region.server';
@@ -159,6 +159,16 @@ export default async function CityThemePage({ params }: PageProps) {
           </p>
         )}
 
+        {themeSlug === 'local-finance' && (
+          <CityFinanceExercise
+            areaCode={areaCode}
+            cityCode={cityCode}
+            cityName={context.cityShortName}
+            specialWard={specialWardCodes.has(cityCode)}
+            trend={trend}
+          />
+        )}
+
         {metrics.length === 0 ? (
           <p role="status" className="p-4 text-sm text-muted-foreground">
             {context.cityShortName}の値を準備しています。しばらくしてから再度ご確認ください。
@@ -194,7 +204,7 @@ export default async function CityThemePage({ params }: PageProps) {
                       className="px-4"
                     />
                     <p className="px-4 text-xs text-muted-foreground">
-                      推移の線は 2020〜2024 年度の決算カードの値です。中央値は、その年度に値のある団体だけで数えています。
+                      推移の線は {trend?.years[0]}〜{trend?.years.at(-1)} 年度の決算カードの値です。中央値は、その年度に値のある団体だけで数えています。
                     </p>
                   </>
                 )}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "profile": "finance-allocation",
+  "sourceKey": "finance-allocation",
+  "edition": "unknown",
+  "input": {
+    "documents": 1,
+    "pages": 90,
+    "extractionComplete": true,
+    "internalCropCount": 0
+  },
+  "itemCount": 90,
+  "resolvedCount": 90,
+  "resolutionCoverage": 1,
+  "actionableCount": 90,
+  "blockedCount": 0,
+  "byResolution": {
+    "context-only": 90
+  },
+  "byKind": {
+    "page": 90
+  },
+  "publicOriginalReuse": "forbidden"
+}

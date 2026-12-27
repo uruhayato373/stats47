@@ -247,3 +247,22 @@ npm run docs:check
 生成stateの正典は`data/source-inventory/<sourceKey>/<edition>/{inventory,summary}.json`、資料別の
 authored方針とガイド採択結果は`packages/data-configs/src/evidence-inventory/`である。生成stateはOCR本文、
 書籍内の数値、画像pathを保持せず、全ページへ解決結果と再開条件だけを残す。
+
+## 地方財政講座の資料ごとの取扱い（LOCAL-FINANCE-COURSE-01）
+
+担当は open-data-curator。下記は入手ファイルの表題で、書誌や版の未確認分を推定しない。各版の入力は source.pdf。例外を除き本書の処理・復元契約を適用する。
+
+| sourceKey | 資料と版 | private Drive 内の配置 | 対応する講義 |
+|---|---|---|---|
+| finance-local-tax | 税金の使われ方 地方財政のすべて（版不明） | 参考文献/税金の使われ方 地方財政のすべて/版不明 | 01〜06 歳入と歳出 |
+| finance-assembly | 市議会議員必読！議員として「最低限」知っておきたい自治体の財政知識（版不明） | 参考文献/市議会議員必読！議員として「最低限」知っておきたい自治体の財政知識/版不明 | 13〜19 議会の決算審査 |
+| finance-allocation | 議員が知っておきたい地方交付税（版不明） | 参考文献/議員が知っておきたい地方交付税/版不明 | 07〜09 交付税の算定 |
+| finance-system | 財政のしくみがわかる本（版不明） | 参考文献/財政のしくみがわかる本/版不明 | 01〜03 国と地方の役割 |
+| finance-primer | 30分でわかる！財政学入門（版不明） | 参考文献/30分でわかる！財政学入門/版不明 | 01〜06 公共サービスの分担 |
+| finance-whitepaper | 地方財政白書（令和８年度）（2026年版） | 参考文献/地方財政白書（令和８年度）/2026年版 | 01〜24 全国動向と制度の定義 |
+| finance-plan | 200201 令和２年度地方財政計画の概要(抜粋)（2020年版） | 参考文献/200201 令和２年度地方財政計画の概要(抜粋)/2020年版 | 02 予算と計画の違い |
+| finance-measures | 201212 令和３年度地方財政対策の概要（2021年版） | 参考文献/201212 令和３年度地方財政対策の概要/2021年版 | 08 交付税の歴史的背景 |
+
+- 設定は config/source-vault.json の各 profile、manifest は data/source-inventory/<sourceKey>/<edition>/source-bundle-manifest.json。版不明の edition は unknown。復元先は OS 一時領域 stats47-source-vault/work/<sourceKey>/<edition>/<資料名>/。全ページを対象に PDF のページ数を照合する。
+- 民間書籍は読者の論点整理に限る。政府資料も版・個別の権利を確認できない部分は rights-hold。いずれも画像・本文・抽出値を転載しない。総務省の現行決算カード、地方財政状況調査とデジタル庁の財政項目の定義を開き直し、対象年度・会計と単位を確かめ、講座と local-finance テーマの比較演習に独自の解説を載せる。旧年度の制度説明を現行扱いしない。
+- 原本照合後、共通 extract のページ画像・テキスト層を優先。画像ページは日本語 NDLOCR-Lite で補う。機械文字起こしは未校正と区別し、無文字・読取不能・表はページ番号で戻れるようにする。OCR 数列は配信に使わない。文字起こしの件数と台帳 coverage の双方を検査。画像と本文は私的保管、公開側は出典・処理ハッシュ・採否のみ。
