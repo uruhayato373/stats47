@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "late-stage-elderly-medical-expenses-per-person",
+  "year": "2023",
+  "unit": "円",
+  "label": "1人当たり後期高齢者医療費",
+  "source": "r2:app/ranking/late-stage-elderly-medical-expenses-per-person/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug late-stage-elderly-medical-expenses-per-person-turnaround-year-prefecture-gap --keys late-stage-elderly-medical-expenses-per-person --year 2023"
+}

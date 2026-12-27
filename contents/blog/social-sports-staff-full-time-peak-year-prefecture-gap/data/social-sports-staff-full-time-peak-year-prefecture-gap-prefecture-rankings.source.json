@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "social-sports-staff-full-time",
+  "year": "2021",
+  "unit": "人",
+  "label": "社会体育担当職員数",
+  "source": "r2:app/ranking/social-sports-staff-full-time/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug social-sports-staff-full-time-peak-year-prefecture-gap --keys social-sports-staff-full-time --year 2021"
+}

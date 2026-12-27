@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "late-stage-elderly-medical-expenses-per-person",
+      "year": "1996",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "late-stage-elderly-medical-expenses-per-person",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "(2023 − 1996) ÷ 1996 × 100",
+  "label": "1人当たり後期高齢者医療費の増減率",
+  "unit": "％",
+  "year": "2023"
+}
