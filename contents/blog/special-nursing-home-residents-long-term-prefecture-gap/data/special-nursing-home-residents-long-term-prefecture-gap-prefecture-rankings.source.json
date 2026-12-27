@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "special-nursing-home-residents",
+  "year": "2023",
+  "unit": "人",
+  "label": "介護老人福祉施設在所者数",
+  "source": "r2:app/ranking/special-nursing-home-residents/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug special-nursing-home-residents-long-term-prefecture-gap --keys special-nursing-home-residents --year 2023"
+}

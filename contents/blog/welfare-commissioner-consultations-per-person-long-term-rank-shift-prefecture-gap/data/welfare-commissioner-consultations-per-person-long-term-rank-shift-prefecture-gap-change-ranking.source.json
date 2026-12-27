@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "welfare-commissioner-consultations-per-person",
+      "year": "2002",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "welfare-commissioner-consultations-per-person",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "(2023 − 2002) ÷ 2002 × 100",
+  "label": "民生委員1人当たり相談・支援件数の増減率",
+  "unit": "％",
+  "year": "2023"
+}

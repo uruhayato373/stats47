@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "noodles-group-consumption-expenditure",
+  "year": "2000",
+  "unit": "円",
+  "label": "麺類消費支出額",
+  "source": "r2:app/ranking/noodles-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug noodles-group-consumption-expenditure-number-one-history-prefecture-gap --keys noodles-group-consumption-expenditure --year 2000"
+}
