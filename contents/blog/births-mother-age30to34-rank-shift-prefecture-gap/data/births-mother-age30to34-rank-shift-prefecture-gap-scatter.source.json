@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "births-mother-age30to34",
+  "yKey": "births-mother-under25",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/births-mother-age30to34/values.json × r2:app/ranking/births-mother-under25/values.json",
+  "label": "母が30〜34歳の出生数と母が25歳未満の出生数",
+  "pearsonR": 0.8769864781648722,
+  "axes": {
+    "x": {
+      "metricKey": "births-mother-age30to34",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "births-mother-under25",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

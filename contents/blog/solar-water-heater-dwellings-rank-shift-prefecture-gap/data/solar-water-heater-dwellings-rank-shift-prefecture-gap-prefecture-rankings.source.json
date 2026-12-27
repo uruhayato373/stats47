@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "solar-water-heater-dwellings",
+  "year": "2023",
+  "unit": "戸",
+  "label": "太陽熱温水機器等のある住宅数",
+  "source": "r2:app/ranking/solar-water-heater-dwellings/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug solar-water-heater-dwellings-rank-shift-prefecture-gap --keys solar-water-heater-dwellings --year 2023"
+}

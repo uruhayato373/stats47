@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "single-person-household-ratio",
+  "year": "2025",
+  "unit": "％",
+  "label": "単独世帯割合",
+  "source": "r2:app/ranking/single-person-household-ratio/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug nuclear-family-households-ratio-rank-shift-basics --keys single-person-household-ratio --year 2025"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "solar-water-heater-dwellings",
+  "yKey": "solar-power-housing",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/solar-water-heater-dwellings/values.json × r2:app/ranking/solar-power-housing/values.json",
+  "label": "太陽熱温水機器等のある住宅数と太陽光を利用した発電機器のある住宅数",
+  "pearsonR": 0.8823950627148952,
+  "axes": {
+    "x": {
+      "metricKey": "solar-water-heater-dwellings",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "solar-power-housing",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

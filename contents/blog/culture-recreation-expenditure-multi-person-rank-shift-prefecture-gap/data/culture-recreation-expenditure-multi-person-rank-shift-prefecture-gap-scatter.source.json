@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "culture-recreation-expenditure-multi-person-households-kakei",
+  "yKey": "housing-expenditure-multi-person-households-kakei",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/culture-recreation-expenditure-multi-person-households-kakei/values.json × r2:app/ranking/housing-expenditure-multi-person-households-kakei/values.json",
+  "label": "教養娯楽費と住居費",
+  "pearsonR": 0.10906780090625108,
+  "axes": {
+    "x": {
+      "metricKey": "culture-recreation-expenditure-multi-person-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "housing-expenditure-multi-person-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
