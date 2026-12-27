@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "green-beans-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "さやまめ消費量",
+  "source": "r2:app/ranking/green-beans-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug green-beans-consumption-quantity-long-term-prefecture-gap --keys green-beans-consumption-quantity --year 2025"
+}
