@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "welfare-office-public-assistance-applications-per-1000-households",
+  "year": "2023",
+  "unit": "件",
+  "label": "福祉事務所生活保護申請件数",
+  "source": "r2:app/ranking/welfare-office-public-assistance-applications-per-1000-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug welfare-office-public-assistance-applications-per-1000-households-turnaround-year-prefecture-gap --keys welfare-office-public-assistance-applications-per-1000-households --year 2023"
+}
