@@ -1,0 +1,38 @@
+<!-- data-source: moped-count-municipal-range-prefecture-gap-boxplot.json | generated: 2026-12-27T04:01:37.742Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="原動機付自転車台数の県内の分布" data-theme="dark" data-image-template="boxplot" data-groups="4">
+    <rect width="1080" height="1350" fill="#262626"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#F5F5F5">
+      <text x="64" y="120" font-size="63" font-weight="700">原動機付自転車台数の県内の分布</text>
+      <text x="64" y="184" font-size="32" fill="#B5B5B5">2024年度 · 人口1,000人当たり · 単位：台</text>
+      
+      <g data-group="千葉県" data-median="47.17"><rect x="64" y="266" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="308" font-size="30" font-weight="700">千葉県</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 47.17</text>
+      <line x1="95.3" y1="384" x2="815.5" y2="384" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="95.3" y1="368" x2="95.3" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="815.5" y1="368" x2="815.5" y2="400" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="170.8" y="356" width="47.4" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="193.5" y1="356" x2="193.5" y2="412" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="和歌山県" data-median="129.4">
+      <text x="84" y="488" font-size="30" font-weight="700">和歌山県</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 129.40</text>
+      <line x1="325.6" y1="564" x2="996.0" y2="564" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="325.6" y1="548" x2="325.6" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="996.0" y1="548" x2="996.0" y2="580" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="478.4" y="536" width="244.2" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="582.8" y1="536" x2="582.8" y2="592" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="佐賀県" data-median="41.14"><rect x="64" y="626" width="952" height="180" fill="#272b3c"/>
+      <text x="84" y="668" font-size="30" font-weight="700">佐賀県</text>
+      <text x="996" y="668" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 41.14</text>
+      <line x1="149.0" y1="744" x2="233.3" y2="744" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="149.0" y1="728" x2="149.0" y2="760" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="233.3" y1="728" x2="233.3" y2="760" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="156.3" y="716" width="25.7" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="165.0" y1="716" x2="165.0" y2="772" stroke="#8d9ce0" stroke-width="7"/></g><g data-group="鳥取県" data-median="29.63">
+      <text x="84" y="848" font-size="30" font-weight="700">鳥取県</text>
+      <text x="996" y="848" text-anchor="end" font-size="30" font-weight="700" fill="#8d9ce0">中央値 29.63</text>
+      <line x1="84.0" y1="924" x2="143.7" y2="924" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="84.0" y1="908" x2="84.0" y2="940" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="143.7" y1="908" x2="143.7" y2="940" stroke="#8d9ce0" stroke-width="3"/>
+      <rect x="101.0" y="896" width="15.8" height="56" rx="6" fill="#8d9ce0" fill-opacity="0.45" stroke="#8d9ce0" stroke-width="3"/>
+      <line x1="110.5" y1="896" x2="110.5" y2="952" stroke="#8d9ce0" stroke-width="7"/></g><line x1="84" y1="1022" x2="996" y2="1022" stroke="#525252" stroke-width="2"/><text x="206.9" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">50</text><text x="443.6" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">100</text><text x="680.4" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">150</text><text x="917.1" y="1056" text-anchor="middle" font-size="30" fill="#B5B5B5">200</text>
+      <text x="64" y="1310" font-size="30" fill="#B5B5B5">出典：社会・人口統計体系・住民基本台帳</text>
+    </g></svg>
