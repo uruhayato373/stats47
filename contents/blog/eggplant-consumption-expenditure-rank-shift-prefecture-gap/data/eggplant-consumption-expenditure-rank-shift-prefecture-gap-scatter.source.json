@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "eggplant-consumption-expenditure",
+  "yKey": "eggplant-consumption-quantity",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × g",
+  "source": "r2:app/ranking/eggplant-consumption-expenditure/values.json × r2:app/ranking/eggplant-consumption-quantity/values.json",
+  "label": "なすへの支出となす消費量",
+  "pearsonR": 0.7643384679682489,
+  "axes": {
+    "x": {
+      "metricKey": "eggplant-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "eggplant-consumption-quantity",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
