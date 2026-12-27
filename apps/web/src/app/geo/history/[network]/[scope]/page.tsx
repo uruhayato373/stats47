@@ -10,6 +10,7 @@ import {
   loadAirportNearest,
   loadInfraHistoryEvidence,
   loadInfraHistorySummary,
+  loadStationOutlook,
   resolveInfraScope,
   seriesForScope,
 } from '@/features/infra-history';
@@ -44,10 +45,11 @@ export default async function InfraHistoryScopePage({ params }: Props) {
   const network = findInfraNetwork(networkKey);
   const scope = network ? resolveInfraScope(network.key, scopeSlug) : null;
   if (!network || !scope) notFound();
-  const [summary, evidence, nearest] = await Promise.all([
+  const [summary, evidence, nearest, stations] = await Promise.all([
     loadInfraHistorySummary(network.key),
     loadInfraHistoryEvidence(network.key),
     loadAirportNearest(network.key, scopeSlug),
+    loadStationOutlook(network.key, scopeSlug),
   ]);
-  return <InfraHistoryPage network={network} scope={scope} summary={summary} evidence={evidence} nearest={nearest} />;
+  return <InfraHistoryPage network={network} scope={scope} summary={summary} evidence={evidence} nearest={nearest} stations={stations} />;
 }

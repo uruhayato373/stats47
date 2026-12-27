@@ -57,6 +57,8 @@ jobs:
       # 計算は geo-analysis/growth が持つ。検算を通った記事の evidence (原稿か公開 R2) から県別の答えだけを作る
       - name: Build nearest airports by prefecture
         run: node --import tsx packages/gis/src/infra-history/scripts/build-airport-nearest.ts
+      - name: Build station outlook by prefecture
+        run: node --import tsx packages/gis/src/infra-history/scripts/build-station-outlook.ts
       - name: Dry-run exact publish per network
         run: |
           for network in expressway railway airport; do
@@ -81,3 +83,4 @@ jobs:
             done
           done
           curl -sf -o /dev/null "${R2_PUBLIC_FETCH_URL}/app/geo/history/airport/nearest.json"
+          curl -sf -o /dev/null "${R2_PUBLIC_FETCH_URL}/app/geo/history/railway/outlook.json"

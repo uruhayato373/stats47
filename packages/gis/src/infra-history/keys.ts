@@ -10,6 +10,7 @@ import type { InfraNetworkKey } from "./types";
  * - `region/<regionCode>.topojson` 地方表示用
  * - `pref/<NN>.topojson`          都道府県表示用 (県境で分割した区間だけ)
  * - `nearest.json`                県ごとの最寄りの空港 (空港だけ)
+ * - `outlook.json`                駅の周りの人口の2020年と2050年 (鉄道だけ)
  * - `joints.topojson`             接合部 (IC・JCT) の点。全国 1 ファイル (高速道路だけ。主題 expressway-joints)
  */
 export const INFRA_HISTORY_PREFIX = "app/geo/history/";
@@ -28,6 +29,7 @@ export const infraHistoryKeys = {
     infraHistoryKey(network, `pref/${prefCode}.topojson`),
   joints: (network: InfraNetworkKey) => infraHistoryKey(network, "joints.topojson"),
   nearest: (network: InfraNetworkKey) => infraHistoryKey(network, "nearest.json"),
+  outlook: (network: InfraNetworkKey) => infraHistoryKey(network, "outlook.json"),
 } as const;
 
 /** key が属する路線網。`app/geo/history/` 以外は null */

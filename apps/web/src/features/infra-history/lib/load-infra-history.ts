@@ -6,10 +6,13 @@ import {
   infraHistoryKeys,
   parseAirportNearest,
   parseInfraHistorySummary,
+  parseStationOutlook,
   type AirportNearest,
   type InfraHistoryManifest,
   type InfraHistorySummary,
   type InfraNetworkKey,
+  type StationOutlook,
+  type StationOutlookFile,
 } from '@stats47/gis/infra-history';
 import { logger } from '@stats47/logger/server';
 import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
@@ -46,6 +49,22 @@ export const loadAirportNearest = cache(async (
     return null;
   }
 });
+
+/** 駅の周りの人口の見通し。鉄道の県のページだけが読む。読めないときは null (答えの節を出さない) */
+export async function loadStationOutlook(
+  network: InfraNetworkKey,
+  prefCode: string,
+): Promise<{ readonly outlook: StationOutlook; readonly national: StationOutlookFile['national'] } | null> {
+  if (network !== 'railway') return null;
+  try {
+    const file = parseStationOutlook(await fetchFromR2AsJson<unknown>(infraHistoryKeys.outlook(network)));
+    const outlook = file?.prefectures[prefCode];
+    return file && outlook ? { outlook, national: file.national } : null;
+  } catch (error) {
+    logger.error({ error, prefCode }, '駅の周りの人口の見通しを読めませんでした');
+    return null;
+  }
+}
 
 /** manifest のうち画面に出す項目 (県帰属・保存則・年不明の除外) だけを確かめて返す */
 export type InfraHistoryEvidence = Pick<

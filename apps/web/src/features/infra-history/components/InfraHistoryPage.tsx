@@ -6,6 +6,8 @@ import {
   type AirportNearest,
   type InfraHistorySummary,
   type InfraNetworkDefinition,
+  type StationOutlook,
+  type StationOutlookFile,
 } from '@stats47/gis/infra-history';
 import { Layers } from 'lucide-react';
 
@@ -31,6 +33,7 @@ import { buildInfraHistoryStructuredData, seriesForScope } from '../lib/infra-hi
 import { AirportNearestSection } from './AirportNearestSection';
 import { InfraHistoryDetailsSheet } from './InfraHistoryDetailsSheet';
 import { InfraHistoryExplorer } from './InfraHistoryExplorer';
+import { StationOutlookSection } from './StationOutlookSection';
 
 
 import type { InfraHistoryEvidence } from '../lib/load-infra-history';
@@ -42,9 +45,11 @@ interface InfraHistoryPageProps {
   readonly evidence: InfraHistoryEvidence | null;
   /** 県ごとの最寄りの空港 (空港の県のページだけ) */
   readonly nearest?: AirportNearest | null;
+  /** 駅の周りの人口の見通し (鉄道の県のページだけ) */
+  readonly stations?: { readonly outlook: StationOutlook; readonly national: StationOutlookFile['national'] } | null;
 }
 
-export function InfraHistoryPage({ network, scope, summary, evidence, nearest = null }: InfraHistoryPageProps) {
+export function InfraHistoryPage({ network, scope, summary, evidence, nearest = null, stations = null }: InfraHistoryPageProps) {
   const series = summary ? seriesForScope(summary, scope) : null;
   const structuredData = buildInfraHistoryStructuredData({
     network,
@@ -216,6 +221,8 @@ export function InfraHistoryPage({ network, scope, summary, evidence, nearest = 
         )}
 
         {nearest?.airports !== 0 && nearestSection}
+
+        {stations && <StationOutlookSection name={scope.name} {...stations} />}
 
         {network.currentDataId && (
           <SectionCard title="あわせて見る" icon={<Layers />} headingAs="h2">
