@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "地価公示(L01-26)の住宅地のうち、2026年の価格が2025年より低い地点の数 ÷ 両方の年に価格がある地点の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-rising-residential-land)",
+  "inputs": "contents/blog/geo-rising-residential-land/data/evidence/prefectures.csv",
+  "inputSha256": "75ff702652ef6cddd5b4818a84dd3dbd8f63aa4aea55c90635837543595ab5cc",
+  "derived": "地価公示(L01-26)の住宅地のうち、2026年の価格が2025年より低い地点の数 ÷ 両方の年に価格がある地点の数。"
+}

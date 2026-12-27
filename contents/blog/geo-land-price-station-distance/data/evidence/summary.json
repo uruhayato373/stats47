@@ -1,0 +1,35 @@
+{
+  "national": {
+    "points": 17890,
+    "unknownDistance": 11,
+    "medianPrice": 74400,
+    "pairs": 1246,
+    "farNearPct": 57.2,
+    "farCheaper": 1155,
+    "farCheaperPct": 92.7
+  },
+  "note": "最寄り駅の名前には、駅でなくバス停の名前が入っている地点がある (原典の属性の説明)。距離は道路に沿った距離。",
+  "sensitivity": [
+    {
+      "nearM": 500,
+      "farM": 1500,
+      "stations": 690,
+      "farNearPct": 58.6,
+      "farCheaperPct": 95.1
+    },
+    {
+      "nearM": 1000,
+      "farM": 2000,
+      "stations": 1246,
+      "farNearPct": 57.2,
+      "farCheaperPct": 92.7
+    },
+    {
+      "nearM": 1000,
+      "farM": 3000,
+      "stations": 739,
+      "farNearPct": 46.1,
+      "farCheaperPct": 94.9
+    }
+  ]
+}

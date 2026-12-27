@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "国土数値情報の鉄道 (N02-25) の駅を、同じ駅とみなすグループコードでまとめ、駅の位置が入る市区町村で数えた値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-municipalities-without-railway-station)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "国土数値情報の鉄道 (N02-25) の駅を、同じ駅とみなすグループコードでまとめ、駅の位置が入る市区町村で数えた値。"
+}

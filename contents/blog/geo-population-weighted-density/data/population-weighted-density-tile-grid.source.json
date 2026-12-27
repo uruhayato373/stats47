@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "500m区画の人口密度を、その区画の人口で重みづけて平均した値 (2020年)。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-population-weighted-density)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "500m区画の人口密度を、その区画の人口で重みづけて平均した値 (2020年)。"
+}

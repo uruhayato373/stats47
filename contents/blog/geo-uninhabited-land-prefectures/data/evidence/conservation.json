@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "passed": 9,
+  "total": 9,
+  "checks": [
+    {
+      "name": "2020年の総人口 = 令和2年国勢調査 126,146,099 人",
+      "ok": true
+    },
+    {
+      "name": "名簿に無いコードは所属未定地 (県コード) だけ",
+      "ok": true,
+      "detail": [
+        "12000",
+        "13000",
+        "23000",
+        "40000",
+        "46000",
+        "47000"
+      ]
+    },
+    {
+      "name": "市区町村の和 = 県 (全県)",
+      "ok": true
+    },
+    {
+      "name": "県の和 = 全国",
+      "ok": true
+    },
+    {
+      "name": "中心が海に出て市区町村に付かない区画の人口が全国の 1% 未満",
+      "ok": true,
+      "detail": {
+        "pct": 0.39
+      }
+    },
+    {
+      "name": "区画を足した面積が、公表の総面積と全県で 3% 以内",
+      "ok": true,
+      "detail": {
+        "year": "2024",
+        "unit": "ｈａ",
+        "worst": [
+          {
+            "name": "東京都",
+            "published": 2199.94,
+            "computed": 2191,
+            "diffPct": -0.4
+          },
+          {
+            "name": "神奈川県",
+            "published": 2416.55,
+            "computed": 2410,
+            "diffPct": -0.3
+          },
+          {
+            "name": "長崎県",
+            "published": 4131.2,
+            "computed": 4120,
+            "diffPct": -0.3
+          },
+          {
+            "name": "宮城県",
+            "published": 7282.3,
+            "computed": 7269,
+            "diffPct": -0.2
+          },
+          {
+            "name": "富山県",
+            "published": 4247.54,
+            "computed": 4254,
+            "diffPct": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
+      "ok": true,
+      "detail": {
+        "municipalities": 146,
+        "spanning": 0,
+        "unnamed": 0
+      }
+    },
+    {
+      "name": "uninhabited-land-share: 47 県と市区町村の値が 0 以上 (割合は 100% まで) に入る",
+      "ok": true
+    },
+    {
+      "name": "uninhabited-land-share: 地図は 47 県",
+      "ok": true
+    }
+  ]
+}

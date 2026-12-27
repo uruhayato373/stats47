@@ -1,0 +1,111 @@
+{
+  "metricKey": "elementary-school-population-halving-share",
+  "national": {
+    "schools": 18872,
+    "schoolsHalf": 1862,
+    "schoolsHalfPct": 9.9,
+    "schoolsChildHalf": 2739,
+    "schoolsChildHalfPct": 14.5,
+    "schoolsGrow": 1724,
+    "hospitals": 8269,
+    "hospitalsHalf": 387,
+    "hospitalsHalfPct": 4.7,
+    "hospitalsGrow": 888,
+    "clinics": 104183,
+    "clinicsHalf": 3541,
+    "clinicsHalfPct": 3.4,
+    "clinicsGrow": 20290
+  },
+  "sensitivity": [
+    {
+      "metres": 2000,
+      "schoolHalfPct": 9.9,
+      "hospitalHalfPct": 4.7,
+      "clinicHalfPct": 3.4,
+      "childHalfPct": 14.5,
+      "empty": 3,
+      "top5": [
+        {
+          "name": "高知県",
+          "value": 38.1
+        },
+        {
+          "name": "秋田県",
+          "value": 32.4
+        },
+        {
+          "name": "愛媛県",
+          "value": 32
+        },
+        {
+          "name": "岩手県",
+          "value": 30.7
+        },
+        {
+          "name": "山口県",
+          "value": 30.7
+        }
+      ]
+    },
+    {
+      "metres": 1000,
+      "schoolHalfPct": 9.9,
+      "hospitalHalfPct": 7,
+      "clinicHalfPct": 4.3,
+      "childHalfPct": 15.2,
+      "empty": 3,
+      "top5": [
+        {
+          "name": "高知県",
+          "value": 36.8
+        },
+        {
+          "name": "秋田県",
+          "value": 34.7
+        },
+        {
+          "name": "岩手県",
+          "value": 31.9
+        },
+        {
+          "name": "愛媛県",
+          "value": 31.3
+        },
+        {
+          "name": "山口県",
+          "value": 30.7
+        }
+      ]
+    },
+    {
+      "metres": 4000,
+      "schoolHalfPct": 9.1,
+      "hospitalHalfPct": 3.9,
+      "clinicHalfPct": 3.1,
+      "childHalfPct": 13.7,
+      "empty": 1,
+      "top5": [
+        {
+          "name": "高知県",
+          "value": 34.5
+        },
+        {
+          "name": "愛媛県",
+          "value": 30.6
+        },
+        {
+          "name": "秋田県",
+          "value": 29
+        },
+        {
+          "name": "岩手県",
+          "value": 27.8
+        },
+        {
+          "name": "山口県",
+          "value": 27.6
+        }
+      ]
+    }
+  ]
+}

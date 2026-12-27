@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "75歳以上の区域内の割合 − 総人口の区域内の割合 (どちらも2025年)。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-flood-zone-elderly-children)",
+  "inputs": "contents/blog/geo-flood-zone-population-municipalities/data/evidence/prefectures.csv",
+  "inputSha256": "e182abc09c20208a9dc46c673308cfb5d1944d4e05911e52adc56ceb815a091c",
+  "derived": "75歳以上の区域内の割合 − 総人口の区域内の割合 (どちらも2025年)。"
+}

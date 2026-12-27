@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "500m区画の中心から最寄りの定期便のある空港までの直線距離を、2020年人口で重みづけて平均した値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-prefectures-without-airport-nearest)",
+  "inputs": "contents/blog/geo-airport-distance-prefectures/data/evidence/prefectures.csv",
+  "inputSha256": "1e4a76391290f4e5798285a481fe54ffcab96123835c70d35cf2aad79311c5bc",
+  "derived": "500m区画の中心から最寄りの定期便のある空港までの直線距離を、2020年人口で重みづけて平均した値。"
+}

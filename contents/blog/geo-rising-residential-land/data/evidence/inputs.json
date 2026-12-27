@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    {
+      "id": "item.json",
+      "url": "https://storage.stats47.jp/app/geo/datasets/L01/item.json",
+      "bytes": 202,
+      "sha256": "40e1aa76669cb9f7601bf4bd3237fa427e7d895bf482a64e200641d5779e1d48",
+      "retrievedAt": "2026-12-27T03:55:09.440Z"
+    },
+    {
+      "id": "national.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/L01/26/national.topojson",
+      "bytes": 74673426,
+      "sha256": "c64df72a4e4fb40fc9e75412231f90b68990833c859b79b52880123fb867d0be",
+      "retrievedAt": "2026-12-27T03:55:10.129Z"
+    }
+  ]
+}

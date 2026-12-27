@@ -1,0 +1,133 @@
+{
+  "metricKey": "high-elevation-population-share",
+  "formula": "平均標高(G04-a-11)が300m以上の1km区画の2020年人口 ÷ 県の2020年人口。",
+  "national": {
+    "base": 126146099,
+    "over": 4515173,
+    "overPct": 3.6,
+    "mean": 60.4,
+    "overPct_100": 15.3,
+    "overPct_200": 6.5,
+    "overPct_500": 1.6,
+    "over2050": 3019699,
+    "overPct2050": 2.9,
+    "old75Over2025": 954913,
+    "old75OverPct2025": 4.4,
+    "allOverPct2025": 3.4
+  },
+  "unnamedCodePopulation": 452452,
+  "sensitivity": [
+    {
+      "line": 300,
+      "unit": "m",
+      "population": 4515173,
+      "pct": 3.6,
+      "top5": [
+        {
+          "name": "長野県",
+          "value": 100
+        },
+        {
+          "name": "山梨県",
+          "value": 52.4
+        },
+        {
+          "name": "福島県",
+          "value": 15.9
+        },
+        {
+          "name": "岐阜県",
+          "value": 15
+        },
+        {
+          "name": "群馬県",
+          "value": 9.8
+        }
+      ]
+    },
+    {
+      "line": 100,
+      "unit": "m",
+      "population": 19351137,
+      "pct": 15.3,
+      "top5": [
+        {
+          "name": "山梨県",
+          "value": 100
+        },
+        {
+          "name": "長野県",
+          "value": 100
+        },
+        {
+          "name": "山形県",
+          "value": 65.6
+        },
+        {
+          "name": "福島県",
+          "value": 62.6
+        },
+        {
+          "name": "岩手県",
+          "value": 57.1
+        }
+      ]
+    },
+    {
+      "line": 200,
+      "unit": "m",
+      "population": 8187860,
+      "pct": 6.5,
+      "top5": [
+        {
+          "name": "長野県",
+          "value": 100
+        },
+        {
+          "name": "山梨県",
+          "value": 99.2
+        },
+        {
+          "name": "福島県",
+          "value": 54.5
+        },
+        {
+          "name": "山形県",
+          "value": 22.4
+        },
+        {
+          "name": "岐阜県",
+          "value": 19.3
+        }
+      ]
+    },
+    {
+      "line": 500,
+      "unit": "m",
+      "population": 2010232,
+      "pct": 1.6,
+      "top5": [
+        {
+          "name": "長野県",
+          "value": 65.5
+        },
+        {
+          "name": "山梨県",
+          "value": 22.4
+        },
+        {
+          "name": "岐阜県",
+          "value": 7.2
+        },
+        {
+          "name": "福島県",
+          "value": 3.4
+        },
+        {
+          "name": "群馬県",
+          "value": 3.3
+        }
+      ]
+    }
+  ]
+}

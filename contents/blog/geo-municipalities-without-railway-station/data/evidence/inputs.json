@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    {
+      "id": "N02-25_Station.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit-ksj/N02/25/N02-25_Station.topojson",
+      "bytes": 3172240,
+      "sha256": "05fe6b9c1cf3fd425b21b3693770317593fab9e2387983100f3e277102e4b125",
+      "retrievedAt": "2026-12-27T02:25:05.769Z"
+    },
+    {
+      "id": "jp_city.topojson",
+      "url": "https://storage.stats47.jp/gis/mlit/20240101/jp_city.topojson",
+      "bytes": 6210870,
+      "sha256": "659b60e170437c8d61779ac377254221485cab2de4ebaa0bae5ed0c3d22ee65b",
+      "retrievedAt": "2026-12-27T02:25:06.157Z"
+    }
+  ]
+}

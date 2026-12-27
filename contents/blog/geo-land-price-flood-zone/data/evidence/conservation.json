@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "name": "地価公示の版が 26 で、ファイルが 1 つ",
+      "ok": true
+    },
+    {
+      "name": "価格の年がすべて 2026 年",
+      "ok": true,
+      "detail": {
+        "points": 25565
+      }
+    },
+    {
+      "name": "最後の価格の列 = 公示価格 (列と年の対応)",
+      "ok": true
+    },
+    {
+      "name": "前年の価格から計算した変動率 = 原典の変動率",
+      "ok": true,
+      "detail": {
+        "continuing": 17422,
+        "newPoints": 468
+      }
+    },
+    {
+      "name": "標準地の番号が重ならない",
+      "ok": true
+    },
+    {
+      "name": "承認済みの洪水 ZIP をすべて読んだ",
+      "ok": true,
+      "detail": {
+        "archives": 201,
+        "features": 16513541
+      }
+    },
+    {
+      "name": "市区町村の和 = 県 (全県)",
+      "ok": true
+    },
+    {
+      "name": "県の和 = 全国",
+      "ok": true
+    },
+    {
+      "name": "区域の中 + 区域の外 = 全地点",
+      "ok": true
+    },
+    {
+      "name": "同じ市区町村の中で比べられる組が 200 以上",
+      "ok": true,
+      "detail": {
+        "cities": 388,
+        "stations": 1403
+      }
+    },
+    {
+      "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
+      "ok": true,
+      "detail": {
+        "municipalities": 2,
+        "spanning": 0,
+        "unnamed": 0
+      }
+    },
+    {
+      "name": "flood-zone-land-point-share: 地図は 47 県",
+      "ok": true
+    }
+  ]
+}

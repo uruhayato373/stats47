@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "代表点から2km以内の500m区画の人口が、2050年に2020年の半分以下になる公立小学校の数 ÷ 県内の公立小学校の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-halving-area-elementary-schools)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "代表点から2km以内の500m区画の人口が、2050年に2020年の半分以下になる公立小学校の数 ÷ 県内の公立小学校の数。"
+}

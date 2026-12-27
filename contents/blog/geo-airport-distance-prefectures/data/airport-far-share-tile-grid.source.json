@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "500m区画の中心から最寄りの定期便のある空港(N08-21)が50km超の区画の2020年人口 ÷ 県の2020年人口。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-airport-distance-prefectures)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "500m区画の中心から最寄りの定期便のある空港(N08-21)が50km超の区画の2020年人口 ÷ 県の2020年人口。"
+}

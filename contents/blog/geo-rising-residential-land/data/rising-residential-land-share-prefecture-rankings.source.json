@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "地価公示(L01-26)の住宅地のうち、2026年の価格が2025年より高い地点の数 ÷ 両方の年に価格がある地点の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-rising-residential-land)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "地価公示(L01-26)の住宅地のうち、2026年の価格が2025年より高い地点の数 ÷ 両方の年に価格がある地点の数。"
+}

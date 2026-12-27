@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "国有林野(A45-19)の小班のうち、面積の割合がいちばん大きい樹種がヒノキのものの面積の合計。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-national-forest-cedar-or-cypress)",
+  "inputs": "contents/blog/geo-national-forest-cedar-age/data/evidence/prefectures.csv",
+  "inputSha256": "a6a8f4e0f83fdfbfa7dfef0b8ce7711ce9e6af6aab78fbc71c7c331594cc4455",
+  "derived": "国有林野(A45-19)の小班のうち、面積の割合がいちばん大きい樹種がヒノキのものの面積の合計。"
+}

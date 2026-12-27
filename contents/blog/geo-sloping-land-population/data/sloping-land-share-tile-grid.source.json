@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "平均傾斜角度(G04-a-11)が5度以上の1km区画の2020年人口 ÷ 県の2020年人口。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-sloping-land-population)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "平均傾斜角度(G04-a-11)が5度以上の1km区画の2020年人口 ÷ 県の2020年人口。"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "代表点から2km以内の人口が2050年に2020年の半分以下になる公立小学校の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-halving-area-schools-municipalities)",
+  "inputs": "contents/blog/geo-halving-area-elementary-schools/data/evidence/municipalities.csv",
+  "inputSha256": "f7e576f94f9d648db6abaa399802dff485c05317fc1c0fc4d022a7aa2ce9b2c8",
+  "derived": "代表点から2km以内の人口が2050年に2020年の半分以下になる公立小学校の数。"
+}

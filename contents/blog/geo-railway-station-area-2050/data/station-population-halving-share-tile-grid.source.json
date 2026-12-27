@@ -1,0 +1,8 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "駅(N02-25)から1km以内の500m区画の人口が2050年に2020年の半分以下になる駅の数 ÷ 2020年に1km以内に200人以上が住む駅の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/ (geo-railway-station-area-2050)",
+  "inputs": "data/evidence/inputs.json",
+  "derived": "駅(N02-25)から1km以内の500m区画の人口が2050年に2020年の半分以下になる駅の数 ÷ 2020年に1km以内に200人以上が住む駅の数。"
+}

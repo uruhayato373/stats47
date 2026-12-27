@@ -1,0 +1,70 @@
+{
+  "metricKey": "railway-station-population-halving-share",
+  "national": {
+    "stations": 9046,
+    "compared": 8588,
+    "half": 881,
+    "halfPct": 10.3,
+    "grow": 1037,
+    "growPct": 12.1
+  },
+  "minimumPopulation": 200,
+  "sensitivity": [
+    {
+      "metres": 1000,
+      "compared": 8588,
+      "halfPct": 10.3,
+      "growPct": 12.1,
+      "top5": [
+        {
+          "name": "秋田県",
+          "value": 52
+        },
+        {
+          "name": "岩手県",
+          "value": 44.5
+        },
+        {
+          "name": "青森県",
+          "value": 43.2
+        },
+        {
+          "name": "徳島県",
+          "value": 32.4
+        },
+        {
+          "name": "山形県",
+          "value": 26.2
+        }
+      ]
+    },
+    {
+      "metres": 2000,
+      "compared": 8855,
+      "halfPct": 11,
+      "growPct": 10.8,
+      "top5": [
+        {
+          "name": "秋田県",
+          "value": 49.3
+        },
+        {
+          "name": "青森県",
+          "value": 44.8
+        },
+        {
+          "name": "岩手県",
+          "value": 42.8
+        },
+        {
+          "name": "山口県",
+          "value": 29.3
+        },
+        {
+          "name": "徳島県",
+          "value": 29.2
+        }
+      ]
+    }
+  ]
+}

@@ -210,6 +210,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:airport-over-50km-population-share",
+      "kind": "municipality-ranking",
+      "key": "airport-over-50km-population-share",
+      "title": "定期便のある空港まで50km超に住む人口の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/airport-over-50km-population-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:annual-income",
       "kind": "municipality-ranking",
       "key": "annual-income",
@@ -2050,6 +2058,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:elementary-school-population-halving-share",
+      "kind": "municipality-ranking",
+      "key": "elementary-school-population-halving-share",
+      "title": "周りの人口が将来半分以下になる小学校の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/elementary-school-population-halving-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:elementary-school-students-per-school-city",
       "kind": "municipality-ranking",
       "key": "elementary-school-students-per-school-city",
@@ -2850,6 +2866,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:flood-zone-population-share",
+      "kind": "municipality-ranking",
+      "key": "flood-zone-population-share",
+      "title": "洪水浸水想定区域に住む人口の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-zone-population-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:floor-area-per-dwelling-owner",
       "kind": "municipality-ranking",
       "key": "floor-area-per-dwelling-owner",
@@ -3322,6 +3346,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:high-elevation-population-share",
+      "kind": "municipality-ranking",
+      "key": "high-elevation-population-share",
+      "title": "標高300m以上の土地に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/high-elevation-population-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:high-school-count",
       "kind": "municipality-ranking",
       "key": "high-school-count",
@@ -3344,6 +3376,14 @@
       "title": "高等学校費の市区町村ランキング",
       "href": "/municipalities/ranking/high-school-expense-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:high-school-over-5km-teen-share",
+      "kind": "municipality-ranking",
+      "key": "high-school-over-5km-teen-share",
+      "title": "高校まで5km超に住む15〜19歳の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/high-school-over-5km-teen-share",
+      "published": false
     },
     {
       "id": "municipality-ranking:high-school-students",
@@ -3895,6 +3935,22 @@
       "key": "laptop-pc-ownership-multi-person-households",
       "title": "パソコン（ノート型（モバイル・ネットブックを含む））所有数量の市区町村ランキング",
       "href": "/municipalities/ranking/laptop-pc-ownership-multi-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:large-embankment-population-share",
+      "kind": "municipality-ranking",
+      "key": "large-embankment-population-share",
+      "title": "大規模盛土造成地に住む人口の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/large-embankment-population-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:large-hospital-over-10km-population-share",
+      "kind": "municipality-ranking",
+      "key": "large-hospital-over-10km-population-share",
+      "title": "200床以上の病院まで10km超に住む人口の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/large-hospital-over-10km-population-share",
       "published": false
     },
     {
@@ -4712,6 +4768,14 @@
       "title": "国庫支出金の市区町村ランキング",
       "href": "/municipalities/ranking/national-treasury-disbursements-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:nearest-large-hospital-outside-prefecture-share",
+      "kind": "municipality-ranking",
+      "key": "nearest-large-hospital-outside-prefecture-share",
+      "title": "最寄りの大きな病院が県外にある人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/nearest-large-hospital-outside-prefecture-share",
+      "published": false
     },
     {
       "id": "municipality-ranking:neighborhood-commercial-district-area",
@@ -6490,6 +6554,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:population-weighted-density",
+      "kind": "municipality-ranking",
+      "key": "population-weighted-density",
+      "title": "住民から見た人口密度の市区町村ランキング",
+      "href": "/municipalities/ranking/population-weighted-density",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:population-working-studying-in-own-municipality",
       "kind": "municipality-ranking",
       "key": "population-working-studying-in-own-municipality",
@@ -6504,6 +6576,14 @@
       "title": "郵便局・銀行まで500m未満の世帯の割合の市区町村ランキング",
       "href": "/municipalities/ranking/post-office-bank-within-500m-household-ratio",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:prefectural-capital-over-50km-population-share",
+      "kind": "municipality-ranking",
+      "key": "prefectural-capital-over-50km-population-share",
+      "title": "県庁所在地まで50km超に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/prefectural-capital-over-50km-population-share",
+      "published": false
     },
     {
       "id": "municipality-ranking:prefectural-disbursements-municipal",
@@ -6992,6 +7072,30 @@
       "title": "準工業地域面積の市区町村ランキング",
       "href": "/municipalities/ranking/quasi-industrial-district-area",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:railway-station-group-count",
+      "kind": "municipality-ranking",
+      "key": "railway-station-group-count",
+      "title": "鉄道の駅の数（乗換駅は1駅）の市区町村ランキング",
+      "href": "/municipalities/ranking/railway-station-group-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:railway-station-over-5km-population-share",
+      "kind": "municipality-ranking",
+      "key": "railway-station-over-5km-population-share",
+      "title": "鉄道の駅まで5km超に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/railway-station-over-5km-population-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:railway-station-population-halving-share",
+      "kind": "municipality-ranking",
+      "key": "railway-station-population-halving-share",
+      "title": "周りの人口が将来半分以下になる駅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/railway-station-population-halving-share",
+      "published": false
     },
     {
       "id": "municipality-ranking:ratio-65-plus",
@@ -7490,6 +7594,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:rising-residential-land-point-share",
+      "kind": "municipality-ranking",
+      "key": "rising-residential-land-point-share",
+      "title": "地価が前年より上がった住宅地の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/rising-residential-land-point-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:road-bridge-expense-municipal",
       "kind": "municipality-ranking",
       "key": "road-bridge-expense-municipal",
@@ -7778,6 +7890,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:shinkansen-station-over-30km-population-share",
+      "kind": "municipality-ranking",
+      "key": "shinkansen-station-over-30km-population-share",
+      "title": "新幹線の駅まで30km超に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/shinkansen-station-over-30km-population-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:shop-combined-dwellings",
       "kind": "municipality-ranking",
       "key": "shop-combined-dwellings",
@@ -7986,6 +8106,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:sloping-land-population-share",
+      "kind": "municipality-ranking",
+      "key": "sloping-land-population-share",
+      "title": "平均の傾きが5度以上の土地に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/sloping-land-population-share",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:social-education-expense-municipal",
       "kind": "municipality-ranking",
       "key": "social-education-expense-municipal",
@@ -8031,6 +8159,14 @@
       "key": "special-income-worker-households",
       "title": "特別収入の市区町村ランキング",
       "href": "/municipalities/ranking/special-income-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:special-needs-school-over-10km-child-share",
+      "kind": "municipality-ranking",
+      "key": "special-needs-school-over-10km-child-share",
+      "title": "特別支援学校まで10km超に住む5〜19歳の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/special-needs-school-over-10km-child-share",
       "published": false
     },
     {
@@ -8591,6 +8727,14 @@
       "key": "unemployment-relief-expenditure-municipal-finance",
       "title": "失業対策事業費の市区町村ランキング",
       "href": "/municipalities/ranking/unemployment-relief-expenditure-municipal-finance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:uninhabited-land-share",
+      "kind": "municipality-ranking",
+      "key": "uninhabited-land-share",
+      "title": "人が住んでいない土地の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/uninhabited-land-share",
       "published": false
     },
     {

@@ -1,0 +1,33 @@
+{
+  "label": "国有林のスギの年齢ごとの面積",
+  "year": "2019",
+  "subtitle": "国有林野データ 2019年版",
+  "unit": "ha",
+  "data": [
+    {
+      "areaName": "41年生〜60年生",
+      "value": 437440,
+      "rank": 1
+    },
+    {
+      "areaName": "21年生〜40年生",
+      "value": 161854,
+      "rank": 2
+    },
+    {
+      "areaName": "61年生〜80年生",
+      "value": 92853,
+      "rank": 3
+    },
+    {
+      "areaName": "1年生〜20年生",
+      "value": 30192,
+      "rank": 4
+    },
+    {
+      "areaName": "81年生以上",
+      "value": 27583,
+      "rank": 5
+    }
+  ]
+}

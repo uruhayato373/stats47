@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "人口密度が1km²あたり4,000人以上の500m区画の2020年人口 ÷ 県の2020年人口。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-population-weighted-density)",
+  "inputs": "contents/blog/geo-population-weighted-density/data/evidence/prefectures.csv",
+  "inputSha256": "1d0fa793ce196a4f7889038ee596a3e56dcd9dee801f10e1c5450be065b6cd61",
+  "derived": "人口密度が1km²あたり4,000人以上の500m区画の2020年人口 ÷ 県の2020年人口。"
+}

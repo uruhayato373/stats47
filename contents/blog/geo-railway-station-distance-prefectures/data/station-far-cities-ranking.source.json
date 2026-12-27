@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "最寄りの鉄道の駅まで5km超の区画の2020年人口の合計。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-railway-station-distance-prefectures)",
+  "inputs": "contents/blog/geo-railway-station-distance-prefectures/data/evidence/municipalities.csv",
+  "inputSha256": "7ee806613aebb671f62725d383a7138f6be203e8e071dbc5b513b7a42fbc7131",
+  "derived": "最寄りの鉄道の駅まで5km超の区画の2020年人口の合計。"
+}

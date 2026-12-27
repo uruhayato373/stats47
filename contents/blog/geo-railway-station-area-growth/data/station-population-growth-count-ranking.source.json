@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "1km以内の人口が2050年に2020年以上になる駅の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-railway-station-area-growth)",
+  "inputs": "contents/blog/geo-railway-station-area-2050/data/evidence/prefectures.csv",
+  "inputSha256": "f7a56878f190946ae2b41f20e6693489ba8c6d87f038b83d0d42121ca0b598d4",
+  "derived": "1km以内の人口が2050年に2020年以上になる駅の数。"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "いちばん高い地点の価格が、いちばん安い地点の10倍以上ある市区町村の数。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-land-price-gap-within-city)",
+  "inputs": "contents/blog/geo-rising-residential-land/data/evidence/municipalities.csv",
+  "inputSha256": "66d503db0097557ee407a5096a8a3f3f039e6baf154ab8ce890cb5d775a1f1a7",
+  "derived": "いちばん高い地点の価格が、いちばん安い地点の10倍以上ある市区町村の数。"
+}

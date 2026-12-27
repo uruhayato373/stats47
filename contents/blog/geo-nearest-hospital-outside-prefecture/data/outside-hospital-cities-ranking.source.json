@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "いちばん近い200床以上の病院が別の都道府県にある区画の2020年人口の合計。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-nearest-hospital-outside-prefecture)",
+  "inputs": "contents/blog/geo-nearest-hospital-outside-prefecture/data/evidence/municipalities.csv",
+  "inputSha256": "889a1b73509a5a9398dad9718aef1e9f4bf62f663bbe6166ef7bd39fa24704c1",
+  "derived": "いちばん近い200床以上の病院が別の都道府県にある区画の2020年人口の合計。"
+}

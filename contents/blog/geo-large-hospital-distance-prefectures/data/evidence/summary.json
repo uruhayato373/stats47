@@ -1,0 +1,125 @@
+{
+  "metricKey": "large-hospital-over-10km-population-share",
+  "formula": "500m区画の中心から最寄りの200床以上の病院(P04-20)が10km超の区画の2020年人口 ÷ 県の2020年人口。",
+  "facilities": 2483,
+  "populatedCells": 466792,
+  "national": {
+    "base": 126146099,
+    "far": 7190244,
+    "farPct": 5.7,
+    "meanKm": 3.2,
+    "farPct_5km": 14.3,
+    "farPct_20km": 1.5,
+    "PTN_2050": 104686386,
+    "far_PTN_2050": 3901283,
+    "farPct_PTN_2050": 3.7,
+    "PTD_2025": 21546558,
+    "far_PTD_2025": 1678580,
+    "farPct_PTD_2025": 7.8,
+    "PTD_2050": 24331533,
+    "far_PTD_2050": 1298663,
+    "farPct_PTD_2050": 5.3
+  },
+  "sensitivity": [
+    {
+      "metres": 10000,
+      "far_PTN_2020": 7190244,
+      "farPct_PTN_2020": 5.7,
+      "far_PTN_2050": 3901283,
+      "farPct_PTN_2050": 3.7,
+      "far_PTD_2025": 1678580,
+      "farPct_PTD_2025": 7.8,
+      "far_PTD_2050": 1298663,
+      "farPct_PTD_2050": 5.3,
+      "top5": [
+        {
+          "name": "岩手県",
+          "value": 22.7
+        },
+        {
+          "name": "大分県",
+          "value": 22.5
+        },
+        {
+          "name": "秋田県",
+          "value": 21.8
+        },
+        {
+          "name": "鹿児島県",
+          "value": 21.6
+        },
+        {
+          "name": "鳥取県",
+          "value": 20.5
+        }
+      ]
+    },
+    {
+      "metres": 5000,
+      "far_PTN_2020": 18074855,
+      "farPct_PTN_2020": 14.3,
+      "far_PTN_2050": 11234976,
+      "farPct_PTN_2050": 10.7,
+      "far_PTD_2025": 3902430,
+      "farPct_PTD_2025": 18.1,
+      "far_PTD_2050": 3388071,
+      "farPct_PTD_2050": 13.9,
+      "top5": [
+        {
+          "name": "島根県",
+          "value": 42.8
+        },
+        {
+          "name": "秋田県",
+          "value": 42
+        },
+        {
+          "name": "岩手県",
+          "value": 40.3
+        },
+        {
+          "name": "鹿児島県",
+          "value": 36.7
+        },
+        {
+          "name": "鳥取県",
+          "value": 35.8
+        }
+      ]
+    },
+    {
+      "metres": 20000,
+      "far_PTN_2020": 1856389,
+      "farPct_PTN_2020": 1.5,
+      "far_PTN_2050": 942986,
+      "farPct_PTN_2050": 0.9,
+      "far_PTD_2025": 438114,
+      "farPct_PTD_2025": 2,
+      "far_PTD_2050": 319483,
+      "farPct_PTD_2050": 1.3,
+      "top5": [
+        {
+          "name": "北海道",
+          "value": 9.5
+        },
+        {
+          "name": "高知県",
+          "value": 8
+        },
+        {
+          "name": "島根県",
+          "value": 7.9
+        },
+        {
+          "name": "岩手県",
+          "value": 7.7
+        },
+        {
+          "name": "大分県",
+          "value": 7.1
+        }
+      ]
+    }
+  ],
+  "unnamedCodePopulation": 452489
+}

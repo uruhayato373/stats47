@@ -1,0 +1,9 @@
+{
+  "kind": "derived",
+  "surveyScope": "not-applicable",
+  "surveyScopeReason": "500m区画の中心から最寄りの新幹線の駅までの直線距離を、2020年人口で重みづけて平均した値。 統計調査の集計表ではなく、国土数値情報を重ねた独自の派生値。",
+  "source": "script:packages/gis/src/geo-analysis/growth/article-data.ts (geo-shinkansen-distance-prefectures)",
+  "inputs": "contents/blog/geo-shinkansen-distance-prefectures/data/evidence/prefectures.csv",
+  "inputSha256": "9bd17865b1c7ee969b262f598ec731b51940bae1bb55875b0befdd62ff6abd22",
+  "derived": "500m区画の中心から最寄りの新幹線の駅までの直線距離を、2020年人口で重みづけて平均した値。"
+}

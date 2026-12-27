@@ -1,0 +1,116 @@
+{
+  "metricKey": "high-school-over-5km-teen-share",
+  "formula": "500m区画の中心から最寄りの高校(P29-23の高等学校・中等教育学校)が5km超の区画の15〜19歳推計人口(2025年) ÷ 県の15〜19歳推計人口(2025年)。",
+  "facilities": 5000,
+  "populatedCells": 466792,
+  "national": {
+    "base": 5441772,
+    "far": 239573,
+    "farPct": 4.4,
+    "meanKm": 1.7,
+    "farPct_3km": 12.7,
+    "farPct_10km": 0.7,
+    "PT04_2050": 3931935,
+    "far_PT04_2050": 124044,
+    "farPct_PT04_2050": 3.2,
+    "PTN_2020": 126146099,
+    "far_PTN_2020": 7304728,
+    "farPct_PTN_2020": 5.8
+  },
+  "sensitivity": [
+    {
+      "metres": 5000,
+      "far_PT04_2025": 239573,
+      "farPct_PT04_2025": 4.4,
+      "far_PT04_2050": 124044,
+      "farPct_PT04_2050": 3.2,
+      "far_PTN_2020": 7304728,
+      "farPct_PTN_2020": 5.8,
+      "top5": [
+        {
+          "name": "島根県",
+          "value": 19.8
+        },
+        {
+          "name": "秋田県",
+          "value": 18.7
+        },
+        {
+          "name": "福島県",
+          "value": 15.1
+        },
+        {
+          "name": "青森県",
+          "value": 14.8
+        },
+        {
+          "name": "岩手県",
+          "value": 14.1
+        }
+      ]
+    },
+    {
+      "metres": 3000,
+      "far_PT04_2025": 690366,
+      "farPct_PT04_2025": 12.7,
+      "far_PT04_2050": 392672,
+      "farPct_PT04_2050": 10,
+      "far_PTN_2020": 18089549,
+      "farPct_PTN_2020": 14.3,
+      "top5": [
+        {
+          "name": "島根県",
+          "value": 34.3
+        },
+        {
+          "name": "福井県",
+          "value": 33.5
+        },
+        {
+          "name": "栃木県",
+          "value": 31.5
+        },
+        {
+          "name": "秋田県",
+          "value": 30.9
+        },
+        {
+          "name": "福島県",
+          "value": 30.7
+        }
+      ]
+    },
+    {
+      "metres": 10000,
+      "far_PT04_2025": 36593,
+      "farPct_PT04_2025": 0.7,
+      "far_PT04_2050": 16578,
+      "farPct_PT04_2050": 0.4,
+      "far_PTN_2020": 1395906,
+      "farPct_PTN_2020": 1.1,
+      "top5": [
+        {
+          "name": "秋田県",
+          "value": 5.7
+        },
+        {
+          "name": "青森県",
+          "value": 5.3
+        },
+        {
+          "name": "島根県",
+          "value": 4.3
+        },
+        {
+          "name": "福井県",
+          "value": 3.5
+        },
+        {
+          "name": "大分県",
+          "value": 3.2
+        }
+      ]
+    }
+  ],
+  "unnamedCodePopulation": 15648
+}

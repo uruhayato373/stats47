@@ -1,0 +1,11 @@
+{
+  "note": "途中成果物 (区画・施設の行) は git に置かない。同じ入力で再実行すると同じ SHA-256 になる。",
+  "script": "packages/gis/src/geo-analysis/growth/",
+  "artifacts": [
+    {
+      "name": "points.json",
+      "bytes": 554952,
+      "sha256": "d86ce2d6a350762b87f7fe0d3ac1014452f0437af7431489217c924ce8c9d19b"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "passed": 11,
+  "total": 11,
+  "checks": [
+    {
+      "name": "2020年の総人口 = 令和2年国勢調査 126,146,099 人",
+      "ok": true
+    },
+    {
+      "name": "駅の行がすべて駅名とグループコードを持つ",
+      "ok": true,
+      "detail": {
+        "rows": 10234
+      }
+    },
+    {
+      "name": "名簿に無いコードは所属未定地 (県コード) だけ",
+      "ok": true,
+      "detail": [
+        "12000",
+        "13000",
+        "23000",
+        "40000",
+        "46000",
+        "47000"
+      ]
+    },
+    {
+      "name": "市区町村の和 = 県 (全県)",
+      "ok": true
+    },
+    {
+      "name": "県の和 = 全国",
+      "ok": true
+    },
+    {
+      "name": "1000m: 4 つの分類の和 = 全駅",
+      "ok": true,
+      "detail": {
+        "stations": 9046
+      }
+    },
+    {
+      "name": "2000m: 4 つの分類の和 = 全駅",
+      "ok": true,
+      "detail": {
+        "stations": 9046
+      }
+    },
+    {
+      "name": "圏内の人口が総当たりと一致 (7 駅)",
+      "ok": true
+    },
+    {
+      "name": "市区町村 + またがる区画 + 名称の無い合算コード = 全国",
+      "ok": true,
+      "detail": {
+        "municipalities": 0,
+        "spanning": 0,
+        "unnamed": 0
+      }
+    },
+    {
+      "name": "railway-station-population-halving-share: 47 県と市区町村の値が 0 以上 (割合は 100% まで) に入る",
+      "ok": true
+    },
+    {
+      "name": "station-population-halving-share: 地図は 47 県",
+      "ok": true
+    }
+  ]
+}
