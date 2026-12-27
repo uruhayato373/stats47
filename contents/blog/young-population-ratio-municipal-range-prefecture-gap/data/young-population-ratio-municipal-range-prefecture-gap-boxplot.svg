@@ -1,0 +1,38 @@
+<!-- data-source: young-population-ratio-municipal-range-prefecture-gap-boxplot.json | generated: 2026-12-27T03:39:06.165Z -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="15歳未満人口割合の県内の分布" data-theme="light" data-image-template="boxplot" data-groups="4">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="67" font-weight="700">15歳未満人口割合の県内の分布</text>
+      <text x="64" y="184" font-size="32" fill="#475569">2025年 · 単位：％</text>
+      
+      <g data-group="鹿児島県" data-median="11.96"><rect x="64" y="266" width="952" height="180" fill="#ecf0f9"/>
+      <text x="84" y="308" font-size="30" font-weight="700">鹿児島県</text>
+      <text x="996" y="308" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 11.96</text>
+      <line x1="214.2" y1="384" x2="996.0" y2="384" stroke="#304BC6" stroke-width="3"/>
+      <line x1="214.2" y1="368" x2="214.2" y2="400" stroke="#304BC6" stroke-width="3"/>
+      <line x1="996.0" y1="368" x2="996.0" y2="400" stroke="#304BC6" stroke-width="3"/>
+      <rect x="329.4" y="356" width="138.1" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="406.1" y1="356" x2="406.1" y2="412" stroke="#304BC6" stroke-width="7"/></g><g data-group="沖縄県" data-median="15.04">
+      <text x="84" y="488" font-size="30" font-weight="700">沖縄県</text>
+      <text x="996" y="488" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 15.04</text>
+      <line x1="109.6" y1="564" x2="760.3" y2="564" stroke="#304BC6" stroke-width="3"/>
+      <line x1="109.6" y1="548" x2="109.6" y2="580" stroke="#304BC6" stroke-width="3"/>
+      <line x1="760.3" y1="548" x2="760.3" y2="580" stroke="#304BC6" stroke-width="3"/>
+      <rect x="486.1" y="536" width="124.6" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="549.3" y1="536" x2="549.3" y2="592" stroke="#304BC6" stroke-width="7"/></g><g data-group="秋田県" data-median="7.28"><rect x="64" y="626" width="952" height="180" fill="#ecf0f9"/>
+      <text x="84" y="668" font-size="30" font-weight="700">秋田県</text>
+      <text x="996" y="668" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 7.28</text>
+      <line x1="84.0" y1="744" x2="316.0" y2="744" stroke="#304BC6" stroke-width="3"/>
+      <line x1="84.0" y1="728" x2="84.0" y2="760" stroke="#304BC6" stroke-width="3"/>
+      <line x1="316.0" y1="728" x2="316.0" y2="760" stroke="#304BC6" stroke-width="3"/>
+      <rect x="144.9" y="716" width="89.7" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="188.6" y1="716" x2="188.6" y2="772" stroke="#304BC6" stroke-width="7"/></g><g data-group="香川県" data-median="10.41">
+      <text x="84" y="848" font-size="30" font-weight="700">香川県</text>
+      <text x="996" y="848" text-anchor="end" font-size="30" font-weight="700" fill="#304BC6">中央値 10.41</text>
+      <line x1="209.0" y1="924" x2="440.1" y2="924" stroke="#304BC6" stroke-width="3"/>
+      <line x1="209.0" y1="908" x2="209.0" y2="940" stroke="#304BC6" stroke-width="3"/>
+      <line x1="440.1" y1="908" x2="440.1" y2="940" stroke="#304BC6" stroke-width="3"/>
+      <rect x="246.7" y="896" width="126.0" height="56" rx="6" fill="#304BC6" fill-opacity="0.22" stroke="#304BC6" stroke-width="3"/>
+      <line x1="334.1" y1="896" x2="334.1" y2="952" stroke="#304BC6" stroke-width="7"/></g><line x1="84" y1="1022" x2="996" y2="1022" stroke="#CBD5E1" stroke-width="2"/><text x="315.0" y="1056" text-anchor="middle" font-size="30" fill="#475569">10</text><text x="547.4" y="1056" text-anchor="middle" font-size="30" fill="#475569">15</text><text x="779.9" y="1056" text-anchor="middle" font-size="30" fill="#475569">20</text>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：社会・人口統計体系</text>
+    </g></svg>

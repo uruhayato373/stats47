@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rice-harvest-volume",
+      "year": "2024",
+      "sourceName": "作物統計調査",
+      "unit": "t"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2024",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "水稲収穫量の県内の分布",
+  "unit": "t",
+  "year": "2024"
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "quasi-industrial-district-area",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｈａ"
+    }
+  ],
+  "formula": "県内1位 ÷ 県内合計 × 100",
+  "label": "準工業地域面積の県内1位の割合",
+  "unit": "％",
+  "year": "2023"
+}
