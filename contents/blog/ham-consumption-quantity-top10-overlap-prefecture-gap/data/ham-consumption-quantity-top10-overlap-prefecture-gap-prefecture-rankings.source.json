@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "ham-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "ハム消費量",
+  "source": "r2:app/ranking/ham-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ham-consumption-quantity-top10-overlap-prefecture-gap --keys ham-consumption-quantity --year 2025"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "flavor-seasoning-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "風味調味料消費支出額",
+  "source": "r2:app/ranking/flavor-seasoning-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug flavor-seasoning-consumption-expenditure-four-groups-prefecture-gap --keys flavor-seasoning-consumption-expenditure --year 2025"
+}

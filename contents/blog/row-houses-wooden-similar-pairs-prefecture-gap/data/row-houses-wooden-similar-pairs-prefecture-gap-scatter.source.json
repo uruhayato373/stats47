@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "row-houses-wooden",
+  "yKey": "row-houses-non-wooden",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "戸 × 戸",
+  "source": "r2:app/ranking/row-houses-wooden/values.json × r2:app/ranking/row-houses-non-wooden/values.json",
+  "label": "長屋建住宅数（木造）と長屋建住宅数（非木造）",
+  "pearsonR": 0.8821308622254012,
+  "axes": {
+    "x": {
+      "metricKey": "row-houses-wooden",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "row-houses-non-wooden",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "smartphone-usage-rate-by-sex",
+  "year": "2021",
+  "unit": "％",
+  "label": "スマートフォン・パソコン使用者の趣味・娯楽行動者率（10歳以上・週全体・総数）",
+  "source": "r2:app/ranking/smartphone-usage-rate-by-sex/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug smartphone-usage-rate-by-sex-top10-overlap-prefecture-gap --keys smartphone-usage-rate-by-sex --year 2021"
+}

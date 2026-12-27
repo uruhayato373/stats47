@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-pension-payment-rate",
+  "yKey": "national-pension-category1-insured-count",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "% × 人",
+  "source": "r2:app/ranking/national-pension-payment-rate/values.json × r2:app/ranking/national-pension-category1-insured-count/values.json",
+  "label": "国民年金保険料納付率と国民年金第1号被保険者数",
+  "pearsonR": -0.5298159653110268,
+  "axes": {
+    "x": {
+      "metricKey": "national-pension-payment-rate",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-pension-category1-insured-count",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

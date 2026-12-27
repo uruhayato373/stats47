@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "clinic-bed-count",
+  "yKey": "clinics-with-beds",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "床 × 施設",
+  "source": "r2:app/ranking/clinic-bed-count/values.json × r2:app/ranking/clinics-with-beds/values.json",
+  "label": "一般診療所病床数と有床一般診療所数",
+  "pearsonR": 0.983895902701318,
+  "axes": {
+    "x": {
+      "metricKey": "clinic-bed-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "clinics-with-beds",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}
