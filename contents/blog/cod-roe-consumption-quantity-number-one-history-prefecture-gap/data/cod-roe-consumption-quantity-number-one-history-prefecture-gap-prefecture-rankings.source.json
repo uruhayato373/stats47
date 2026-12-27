@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cod-roe-consumption-quantity",
+  "year": "2025",
+  "unit": "g",
+  "label": "たらこ消費量",
+  "source": "r2:app/ranking/cod-roe-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cod-roe-consumption-quantity-number-one-history-prefecture-gap --keys cod-roe-consumption-quantity --year 2025"
+}

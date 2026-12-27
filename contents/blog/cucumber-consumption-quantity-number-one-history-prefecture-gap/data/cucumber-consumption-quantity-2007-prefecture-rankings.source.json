@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cucumber-consumption-quantity",
+  "year": "2007",
+  "unit": "g",
+  "label": "きゅうり消費量",
+  "source": "r2:app/ranking/cucumber-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cucumber-consumption-quantity-number-one-history-prefecture-gap --keys cucumber-consumption-quantity --year 2007"
+}
