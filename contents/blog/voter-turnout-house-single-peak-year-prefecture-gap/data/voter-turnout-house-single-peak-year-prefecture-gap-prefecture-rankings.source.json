@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "voter-turnout-house-single",
+  "year": "2021",
+  "unit": "％",
+  "label": "衆議院議員選挙投票率（小選挙区）",
+  "source": "r2:app/ranking/voter-turnout-house-single/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug voter-turnout-house-single-peak-year-prefecture-gap --keys voter-turnout-house-single --year 2021"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "apartment-ratio",
+      "year": "1978",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "apartment-ratio",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2023 − 1978",
+  "label": "共同住宅比率の増減",
+  "unit": "ポイント",
+  "year": "2023"
+}

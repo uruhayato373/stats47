@@ -3115,3 +3115,15 @@ b1000-g23-a2-12271448,2026-12-27,apparel-store-count-similar-pairs-prefecture-ga
 b1000-g23-a2-12271448,2026-12-27,education-worker-households-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,46315,16426,0.3495,pass,PASS,119
 b1000-g23-a2-12271448,2026-12-27,medical-expenses-per-capita-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36363,12965,0.2751,pass,PASS,94
 b1000-g23-a2-12271448,2026-12-27,media-production-employees-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37357,13435,0.2838,pass,PASS,98
+b2000-gL02-a1-12271457,2026-12-27,voter-turnout-house-single-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,31119,10074,0.2252,pass,PASS,75
+b2000-gL02-a1-12271457,2026-12-27,general-hospital-avg-length-of-stay-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32500,13590,0.2659,pass,REVISE,98
+b2000-gL02-a1-12271457,2026-12-27,junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,33852,13094,0.2663,pass,REVISE,100
+b2000-gL02-a1-12271457,2026-12-27,food-self-sufficiency-rate-production-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34524,13857,0.2767,pass,REVISE,107
+b2000-gL02-a1-12271457,2026-12-27,tuna-consumption-expenditure-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,34097,17952,0.3159,pass,PASS,131
+b2000-gL02-a1-12271457,2026-12-27,average-persons-per-general-household-long-term-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,31702,11847,0.2453,pass,PASS,87
+b2000-gL02-a1-12271457,2026-12-27,workers-in-other-prefecture-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,30660,12188,0.2445,pass,REVISE,89
+b2000-gL02-a1-12271457,2026-12-27,intellectual-crime-per-100k-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,51390,19246,0.3980,pass,PASS,141
+b2000-gL02-a1-12271457,2026-12-27,persons-on-public-assistance-turnaround-year-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,49104,18375,0.3801,pass,PASS,135
+b2000-gL02-a1-12271457,2026-12-27,investment-expenditure-ratio-pref-finance-peak-year-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,31937,11564,0.2434,pass,REVISE,85
+b2000-gL02-a1-12271457,2026-12-27,apartment-ratio-long-term-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32066,12045,0.2487,pass,PASS,89
+b2000-gL02-a1-12271457,2026-12-27,municipal-road-paving-rate-number-one-history-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,60884,31808,0.5616,pass,PASS,230

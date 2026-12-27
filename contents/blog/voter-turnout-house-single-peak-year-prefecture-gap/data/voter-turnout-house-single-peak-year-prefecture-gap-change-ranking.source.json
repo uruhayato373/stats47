@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "voter-turnout-house-single",
+      "year": "1996",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "voter-turnout-house-single",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2021 − 1996",
+  "label": "衆議院議員選挙投票率（小選挙区）の増減",
+  "unit": "ポイント",
+  "year": "2021"
+}
