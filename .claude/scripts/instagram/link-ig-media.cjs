@@ -30,7 +30,8 @@ if (!args.includes("--media") || !mediaFile) {
 const media = JSON.parse(fs.readFileSync(mediaFile, "utf8"));
 const { datasetPath } = require("../../../config/datasets.mjs");
 const { reelSlots } = require("../../../packages/ops/src/sns/lib/shopping-reels.cjs");
-const { weeklyProof, pilotDay } = require("../../../packages/ops/src/sns/lib/ig-pilot.cjs");
+const { isMotion, motionSlot } = require("../../../packages/ops/src/sns/lib/motion-trial.cjs");
+const { weeklyProof, pilotDay, confirmReel } = require("../../../packages/ops/src/sns/lib/ig-pilot.cjs");
 const posts = store.loadAll();
 // 投稿と計測は別の実行。CIは金曜JSTの朝（CSVのフォルダは前日UTC）。
 const day = new Date().toISOString().slice(0,10);
@@ -52,6 +53,14 @@ if (active && fs.existsSync(accountFile)) {
   }
   patches.push(...proof.patches);
   for(const error of proof.errors) console.warn("::warning::"+error);
+}
+
+// 見せ方の実験のリールは、受付だけ記録された行を公開一覧の本文・時刻で確定する。
+for (const p of posts.filter((q) => isMotion(q) && q.post_type === "reel" && q.status === "scheduled")) {
+  const patch = confirmReel(motionSlot(p), media, posts, Date.now());
+  if (!patch) continue;
+  mediaToId.set(patch.external_id, p.id);
+  patches.push({ id: p.id, patch });
 }
 
 console.log(`media ${media.length} 件 / 台帳と結び付いた media ${mediaToId.size} 件 / 台帳の更新 ${patches.length} 行`);

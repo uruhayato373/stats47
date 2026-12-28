@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "SNS 投稿台帳 (完全DBレス doc12 Phase E)。SQLite から移行。書込専用運用ログ。store: packages/ops/src/sns/sns-posts-store.cjs",
-    "count": 1032,
-    "nextId": 1218
+    "count": 1088,
+    "nextId": 1274
   },
   "posts": [
     {
@@ -43919,6 +43919,2334 @@
           "bytes": 797472,
           "mime": "video/mp4",
           "source": ".local/r2/sns/ig-dec26/mochi-consumption-quantity.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1218,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:05.938Z",
+      "updated_at": "2026-12-28T09:44:21.665Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-gone",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-gone.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "消えた線路",
+        "preview_only": false,
+        "note": "出典：国土数値情報「鉄道時系列データ」を加工"
+      },
+      "caption": "ピンクの線は、1950年より後に消えた線路です。\n乗ったことがある路線、ありますか？\nhttps://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-gone&utm_content=jan27\n#鉄道 #廃線 #地図",
+      "utm_url": "https://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-gone&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-04T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1218/image-1/247b2f9e40b3d055daa3c5d9d265f87e060bedc0661ccb6d4ab3364fb8cd90d0.png"
+          },
+          "sha256": "247b2f9e40b3d055daa3c5d9d265f87e060bedc0661ccb6d4ab3364fb8cd90d0",
+          "bytes": 200670,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-gone.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1219,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:05.952Z",
+      "updated_at": "2026-12-28T09:32:15.943Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-peaks",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-peaks.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "立体の人口",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "人口を山の高さにすると、日本はこう見えます。\n2050年の推計では、いま人が住む1km四方の区画の17%で人口が0に。あなたの地元の山は残っていますか？\nhttps://stats47.jp/geo/population-flood-risk?utm_source=x&utm_medium=social&utm_campaign=map-motion-peaks&utm_content=jan27\n#人口 #地図 #2050年",
+      "utm_url": "https://stats47.jp/geo/population-flood-risk?utm_source=x&utm_medium=social&utm_campaign=map-motion-peaks&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-04T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1219/video-1.mp4",
+          "sha256": "50e7278209223e683fba6b023f16add16caf81c56e0cc996d0fbf6e79931d078",
+          "bytes": 8756837,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-peaks.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1220,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:05.961Z",
+      "updated_at": "2026-12-28T09:44:22.262Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-sizes-farm",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-sizes-farm.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "円の大きさの日本",
+        "preview_only": false,
+        "note": "出典：農林水産省「生産農業所得統計」2024年"
+      },
+      "caption": "農業産出額の大きさで日本を描き直しました。\n北海道だけで全国の約14%。地元はどのくらいの大きさですか？\nhttps://stats47.jp/ranking/agricultural-output?utm_source=x&utm_medium=social&utm_campaign=map-motion-sizes-farm&utm_content=jan27\n#農業 #北海道 #地図",
+      "utm_url": "https://stats47.jp/ranking/agricultural-output?utm_source=x&utm_medium=social&utm_campaign=map-motion-sizes-farm&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-05T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1220/image-1/ae55fa5c47a88f30a5d315b76b955898e3d4ae307c11d1a2e49ce4313765cf8b.png"
+          },
+          "sha256": "ae55fa5c47a88f30a5d315b76b955898e3d4ae307c11d1a2e49ce4313765cf8b",
+          "bytes": 253058,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-sizes-farm.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1221,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:05.969Z",
+      "updated_at": "2026-12-28T09:43:33.633Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-flow",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-flow.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "人の流れ",
+        "preview_only": false,
+        "note": "出典：総務省「住民基本台帳人口移動報告」2025年"
+      },
+      "caption": "2025年に東京都へ引っ越してきた人は45万人、出た人は39万人。\n東京から出る方が多い相手は、46道府県のうち2県だけでした。どこだと思いますか？\nhttps://stats47.jp/areas/13000?utm_source=x&utm_medium=social&utm_campaign=map-motion-flow&utm_content=jan27\n#東京 #引っ越し #地図",
+      "utm_url": "https://stats47.jp/areas/13000?utm_source=x&utm_medium=social&utm_campaign=map-motion-flow&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-05T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1221/video-1.mp4",
+          "sha256": "38ba29b16ef1c43d1c4a339a94c9dadd69b83e82034b91fff3dd0e8ac559ec78",
+          "bytes": 4279847,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-flow.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1222,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:05.982Z",
+      "updated_at": "2026-12-28T09:43:33.804Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-quiz",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-quiz.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "地図クイズ",
+        "preview_only": false,
+        "note": "出典：総務省「市町村決算カード」2024年度。東京23区を除く"
+      },
+      "caption": "この77市町村の共通点は何でしょう？\nヒントは、軽井沢町、豊田市、六ヶ所村です。\nhttps://stats47.jp/municipalities/ranking/fiscal-strength-index?utm_source=x&utm_medium=social&utm_campaign=map-motion-quiz&utm_content=jan27\n#地図クイズ #軽井沢 #豊田市",
+      "utm_url": "https://stats47.jp/municipalities/ranking/fiscal-strength-index?utm_source=x&utm_medium=social&utm_campaign=map-motion-quiz&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-06T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1222/video-1.mp4",
+          "sha256": "c24c6b951c39101a5e445bed03a3d7b8e21044af341e078fac5265e7619dfc7c",
+          "bytes": 1356269,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-quiz.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1223,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:05.994Z",
+      "updated_at": "2026-12-28T09:43:34.222Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-aerial",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-aerial.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "廃線の空撮",
+        "preview_only": false,
+        "note": "出典：国土地理院「全国最新写真（シームレス）」、国土数値情報「鉄道時系列データ」を加工。Landsat8画像などの表記は映像の中"
+      },
+      "caption": "北海道の海沿いを走っていた日高線。\n鵡川から様似までの約116kmは、2021年に廃止されました。写真の上に線路をたどります。\nhttps://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-aerial&utm_content=jan27\n#日高線 #廃線 #北海道",
+      "utm_url": "https://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-aerial&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-06T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1223/video-1.mp4",
+          "sha256": "6b32ef4870313f2784f68701d2a5ac1722f4e4cde6832b6d49c404d4055a7432",
+          "bytes": 16203588,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-aerial.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1224,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.001Z",
+      "updated_at": "2026-12-28T09:44:25.397Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-half",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-half.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "人口の半分",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "日本の人口の半分は、国土の約1.8%に住んでいます。\n1km四方の区画を、人の多い順に足した結果です。\nhttps://stats47.jp/geo/population-flood-risk?utm_source=x&utm_medium=social&utm_campaign=map-motion-half&utm_content=jan27\n#人口 #地図 #国土",
+      "utm_url": "https://stats47.jp/geo/population-flood-risk?utm_source=x&utm_medium=social&utm_campaign=map-motion-half&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-07T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1224/image-1/4987790bcbe57e66ae79524c4f5a477386c5ddf4bf28fe9eb040a226a8c6e81d.png"
+          },
+          "sha256": "4987790bcbe57e66ae79524c4f5a477386c5ddf4bf28fe9eb040a226a8c6e81d",
+          "bytes": 230334,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-half.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1225,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.008Z",
+      "updated_at": "2026-12-28T09:43:34.616Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-flood",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-flood.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "病院と洪水",
+        "preview_only": false,
+        "note": "出典：国土数値情報「洪水浸水想定区域」（2025年度）「医療機関」（2020年度）を加工"
+      },
+      "caption": "富山県の病院106のうち80は、想定最大規模の洪水で浸水する区域の中にあります。\n区域の外なら安全、という意味ではありません。\nhttps://stats47.jp/blog/geo-flood-zone-hospitals-schools?utm_source=x&utm_medium=social&utm_campaign=map-motion-flood&utm_content=jan27\n#富山 #防災 #地図",
+      "utm_url": "https://stats47.jp/blog/geo-flood-zone-hospitals-schools?utm_source=x&utm_medium=social&utm_campaign=map-motion-flood&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-07T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1225/video-1.mp4",
+          "sha256": "f6a0922e7eb65374bc3e04208c05e4407dd48a2d1edf7773af66603d0859e86e",
+          "bytes": 858011,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-flood.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1226,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.020Z",
+      "updated_at": "2026-12-28T09:43:34.812Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-versus",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-versus.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "県の対決",
+        "preview_only": false,
+        "note": "出典：e-Statの各統計。対象年は映像の中"
+      },
+      "caption": "埼玉と千葉を6つの数字で比べたら、3対3の引き分けでした。\n次は何で比べますか？\nhttps://stats47.jp/areas/11000?utm_source=x&utm_medium=social&utm_campaign=map-motion-versus&utm_content=jan27\n#埼玉 #千葉 #都道府県",
+      "utm_url": "https://stats47.jp/areas/11000?utm_source=x&utm_medium=social&utm_campaign=map-motion-versus&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-08T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1226/video-1.mp4",
+          "sha256": "46a278ac580b406925d8efb5a48f1904beebdfe8d69a8ffa009a5e8208a583a3",
+          "bytes": 493137,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-versus.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1227,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.032Z",
+      "updated_at": "2026-12-28T09:43:34.994Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-zoom",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-zoom.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "県へ寄る地図",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "2050年までに人口が増える都道府県は東京だけ、という推計があります。\nでも1km四方で見ると、その東京でも56%の区画は減ります。\nhttps://stats47.jp/areas/13000?utm_source=x&utm_medium=social&utm_campaign=map-motion-zoom&utm_content=jan27\n#東京 #人口 #2050年",
+      "utm_url": "https://stats47.jp/areas/13000?utm_source=x&utm_medium=social&utm_campaign=map-motion-zoom&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-08T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1227/video-1.mp4",
+          "sha256": "09af3843dd9b9fdc02f7510735d527e40d42eb151b4e3832a459a14a4b09dde8",
+          "bytes": 2668829,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-zoom.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1228,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.039Z",
+      "updated_at": "2026-12-28T09:43:35.167Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-networks",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-networks.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "線路と高速道路",
+        "preview_only": false,
+        "note": "出典：国土数値情報「鉄道時系列」「高速道路時系列」を加工"
+      },
+      "caption": "日本の線路は、1950年から2024年で増えた？ 減った？\n長さはほぼ同じですが、場所は大きく入れ替わりました。\nhttps://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-networks&utm_content=jan27\n#鉄道 #高速道路 #地図",
+      "utm_url": "https://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-networks&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-09T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1228/video-1.mp4",
+          "sha256": "1598cceedf099f10ba319f0dab8beb251b929a78fb53f1cc0e6ee63999f15e28",
+          "bytes": 942717,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-networks.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1229,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.048Z",
+      "updated_at": "2026-12-28T09:43:35.357Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-terrain-fuji",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-terrain-fuji.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "立体の地形",
+        "preview_only": false,
+        "note": "出典：国土地理院「全国最新写真（シームレス）」と「標高タイル」を加工"
+      },
+      "caption": "写真と標高のデータで、富士山を立体にしました。\n形が見やすいように、高さは1.5倍にしています。どの方角の富士山が好きですか？\nhttps://stats47.jp/areas/22000?utm_source=x&utm_medium=social&utm_campaign=map-motion-terrain-fuji&utm_content=jan27\n#富士山 #地形 #静岡",
+      "utm_url": "https://stats47.jp/areas/22000?utm_source=x&utm_medium=social&utm_campaign=map-motion-terrain-fuji&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-09T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1229/video-1.mp4",
+          "sha256": "15dfe47c6ade0b46d513d649d4e03d315926019893d207f4fb38b50f3d52fa7f",
+          "bytes": 12577282,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-terrain-fuji.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1230,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.058Z",
+      "updated_at": "2026-12-28T09:43:35.526Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-village",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-village.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "100にして数える",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "もし日本が100人の村だったら、関東に34人、四国に3人。\n2050年の推計では、村は83人になります。\nhttps://stats47.jp/ranking/total-population?utm_source=x&utm_medium=social&utm_campaign=map-motion-village&utm_content=jan27\n#人口 #日本 #2050年",
+      "utm_url": "https://stats47.jp/ranking/total-population?utm_source=x&utm_medium=social&utm_campaign=map-motion-village&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-10T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1230/video-1.mp4",
+          "sha256": "17f7452912d541c5ea244b29b2600f9f72523b89dd44e761440af27df0009e72",
+          "bytes": 1611840,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-village.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1231,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.071Z",
+      "updated_at": "2026-12-28T09:43:35.720Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-stations",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-stations.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "駅の光",
+        "preview_only": false,
+        "note": "出典：国土数値情報「駅別乗降客数」を加工"
+      },
+      "caption": "首都圏の駅を使う人の数を、光の高さにしました。\n2020年に31%減り、2023年は2019年の89%まで戻っています。\nhttps://stats47.jp/themes/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-stations&utm_content=jan27\n#駅 #首都圏 #鉄道",
+      "utm_url": "https://stats47.jp/themes/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-stations&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-10T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1231/video-1.mp4",
+          "sha256": "04e011403ce6df43edc46dd770f27593dabd2cdc16edcf73f673083e59c61285",
+          "bytes": 14210465,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-stations.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1232,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.080Z",
+      "updated_at": "2026-12-28T09:43:35.894Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-local-34",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-local-34.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "立体の人口",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "広島県の人口を山の高さにしました。\n2050年の推計では、いま人が住む1km四方の区画の21%で人口が0になります。\nhttps://stats47.jp/areas/34000?utm_source=x&utm_medium=social&utm_campaign=map-motion-local-34&utm_content=jan27\n#広島 #人口 #地図",
+      "utm_url": "https://stats47.jp/areas/34000?utm_source=x&utm_medium=social&utm_campaign=map-motion-local-34&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-11T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1232/video-1.mp4",
+          "sha256": "1b8a4d2efc3d9b73f4f7b8d0ff8780bb440396344671e2a664a2a73f73fa3edf",
+          "bytes": 6413510,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-local-34.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1233,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.088Z",
+      "updated_at": "2026-12-28T09:44:26.365Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-region-kinki",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-region-kinki.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "消えた線路",
+        "preview_only": false,
+        "note": "出典：国土数値情報「鉄道時系列データ」を加工"
+      },
+      "caption": "江若鉄道、篠山線、淡路交通。\n近畿で1950年より後に消えた線路です。名前を覚えている路線はありますか？\nhttps://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-region-kinki&utm_content=jan27\n#近畿 #廃線 #鉄道",
+      "utm_url": "https://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-region-kinki&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-11T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1233/image-1/b1467fa6f21fe9de17263ec6461da1ff092d48ca8d5140604547cbd042deeaf8.png"
+          },
+          "sha256": "b1467fa6f21fe9de17263ec6461da1ff092d48ca8d5140604547cbd042deeaf8",
+          "bytes": 278685,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-region-kinki.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1234,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.096Z",
+      "updated_at": "2026-12-28T09:43:36.207Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-flow-27",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-flow-27.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "人の流れ",
+        "preview_only": false,
+        "note": "出典：総務省「住民基本台帳人口移動報告」2025年"
+      },
+      "caption": "2025年に大阪府へ来た人は18万人、出た人は17万人。\n出ていく人の行き先1位は、お隣の兵庫県でした。\nhttps://stats47.jp/areas/27000?utm_source=x&utm_medium=social&utm_campaign=map-motion-flow-27&utm_content=jan27\n#大阪 #兵庫 #引っ越し",
+      "utm_url": "https://stats47.jp/areas/27000?utm_source=x&utm_medium=social&utm_campaign=map-motion-flow-27&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-12T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1234/video-1.mp4",
+          "sha256": "0ae52a57bb83268db276b933d2af8fdf53f8bc26c7f343dd1380e19e04d28e63",
+          "bytes": 3172039,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-flow-27.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1235,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.104Z",
+      "updated_at": "2026-12-28T09:44:27.054Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-sizes-visitor",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-sizes-visitor.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "円の大きさの日本",
+        "preview_only": false,
+        "note": "出典：e-Stat「社会・人口統計体系」2024年"
+      },
+      "caption": "外国人の宿泊者数で日本を描き直しました。\n東京都だけで全国の約27%。京都、大阪、北海道、福岡も大きくなります。\nhttps://stats47.jp/ranking/foreign-actual-overnight-guests?utm_source=x&utm_medium=social&utm_campaign=map-motion-sizes-visitor&utm_content=jan27\n#旅行 #京都 #地図",
+      "utm_url": "https://stats47.jp/ranking/foreign-actual-overnight-guests?utm_source=x&utm_medium=social&utm_campaign=map-motion-sizes-visitor&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-12T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1235/image-1/88fdf8545b17e51f34fbed0d7bbacefa2a325917d42683c34382a09526cb9114.png"
+          },
+          "sha256": "88fdf8545b17e51f34fbed0d7bbacefa2a325917d42683c34382a09526cb9114",
+          "bytes": 212062,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-sizes-visitor.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1236,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.115Z",
+      "updated_at": "2026-12-28T09:43:36.565Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-aerial-sanko",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-aerial-sanko.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "廃線の空撮",
+        "preview_only": false,
+        "note": "出典：国土地理院「全国最新写真（シームレス）」、国土数値情報「鉄道時系列データ」を加工。Landsat8画像などの表記は映像の中"
+      },
+      "caption": "島根と広島を結んでいた三江線。\n約108kmの線路は、2018年に廃止されました。写真の上に線路をたどります。\nhttps://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-aerial-sanko&utm_content=jan27\n#三江線 #廃線 #島根",
+      "utm_url": "https://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-aerial-sanko&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-13T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1236/video-1.mp4",
+          "sha256": "c7c47a8615dbf0fe2a4c17823dfb77503bc188da197f2fba4180bd5d719015ff",
+          "bytes": 21428445,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-aerial-sanko.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1237,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.127Z",
+      "updated_at": "2026-12-28T09:43:36.728Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-quiz-small",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-quiz-small.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "地図クイズ",
+        "preview_only": false,
+        "note": "出典：総務省「国勢調査」2025年。東京23区を除く"
+      },
+      "caption": "この45市町村の共通点は何でしょう？\nヒントは、沖縄の多良間村、高知の馬路村、北海道の神恵内村です。\nhttps://stats47.jp/municipalities/ranking/total-population?utm_source=x&utm_medium=social&utm_campaign=map-motion-quiz-small&utm_content=jan27\n#地図クイズ #馬路村 #多良間村",
+      "utm_url": "https://stats47.jp/municipalities/ranking/total-population?utm_source=x&utm_medium=social&utm_campaign=map-motion-quiz-small&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-13T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1237/video-1.mp4",
+          "sha256": "812cfdb140d98b06bf12edd2f27f2cacf753b2885b18bd7117a61e236248b4e1",
+          "bytes": 1232678,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-quiz-small.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1238,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.139Z",
+      "updated_at": "2026-12-28T09:43:36.889Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-flood-33",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-flood-33.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "病院と洪水",
+        "preview_only": false,
+        "note": "出典：国土数値情報「洪水浸水想定区域」（2025年度）「医療機関」（2020年度）を加工"
+      },
+      "caption": "岡山県の病院161のうち115は、想定最大規模の洪水で浸水する区域の中にあります。\n区域の外なら安全、という意味ではありません。\nhttps://stats47.jp/blog/geo-flood-zone-hospitals-schools?utm_source=x&utm_medium=social&utm_campaign=map-motion-flood-33&utm_content=jan27\n#岡山 #防災 #地図",
+      "utm_url": "https://stats47.jp/blog/geo-flood-zone-hospitals-schools?utm_source=x&utm_medium=social&utm_campaign=map-motion-flood-33&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-14T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1238/video-1.mp4",
+          "sha256": "393da6985d28b65b278e220ecbe2c341e6aaa0f4ba9cbf684c5b5194b056ce5c",
+          "bytes": 960955,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-flood-33.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1239,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.148Z",
+      "updated_at": "2026-12-28T09:44:27.661Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-dense-39",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-dense-39.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "人口の半分",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "高知県の人口の半分は、県の面積の約1.3%に住んでいます。\n1km四方の区画を、人の多い順に足した結果です。\nhttps://stats47.jp/areas/39000?utm_source=x&utm_medium=social&utm_campaign=map-motion-dense-39&utm_content=jan27\n#高知 #人口 #地図",
+      "utm_url": "https://stats47.jp/areas/39000?utm_source=x&utm_medium=social&utm_campaign=map-motion-dense-39&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-14T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/x/1239/image-1/61371612dde68e70f1bf72ba4987dae539069e89360934efe14e062d8d27cc09.png"
+          },
+          "sha256": "61371612dde68e70f1bf72ba4987dae539069e89360934efe14e062d8d27cc09",
+          "bytes": 157974,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-dense-39.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1240,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.155Z",
+      "updated_at": "2026-12-28T09:43:37.196Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-zoom-47",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-zoom-47.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "県へ寄る地図",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "沖縄県の2050年の人口は、2020年より5.2%少ない推計です。\nそれでも、1km四方で見ると220の区画では増えます。\nhttps://stats47.jp/areas/47000?utm_source=x&utm_medium=social&utm_campaign=map-motion-zoom-47&utm_content=jan27\n#沖縄 #人口 #2050年",
+      "utm_url": "https://stats47.jp/areas/47000?utm_source=x&utm_medium=social&utm_campaign=map-motion-zoom-47&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-15T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1240/video-1.mp4",
+          "sha256": "3b6ab2bfa5cecd8ea251bcbcc5be961fcdd70ed4982b455928636b488bb99d80",
+          "bytes": 1358981,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-zoom-47.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1241,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.171Z",
+      "updated_at": "2026-12-28T09:43:37.361Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-versus-19-22",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-versus-19-22.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "県の対決",
+        "preview_only": false,
+        "note": "出典：e-Statの各統計。対象年は映像の中"
+      },
+      "caption": "富士山をはさむ山梨と静岡を、6つの数字で比べました。\n5対1で静岡。山梨が勝ったのは何でしょう？\nhttps://stats47.jp/areas/19000?utm_source=x&utm_medium=social&utm_campaign=map-motion-versus-19-22&utm_content=jan27\n#山梨 #静岡 #富士山",
+      "utm_url": "https://stats47.jp/areas/19000?utm_source=x&utm_medium=social&utm_campaign=map-motion-versus-19-22&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-15T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1241/video-1.mp4",
+          "sha256": "c2969be2cc7cd8fffc9b2365247473e58a6e90a2bb4de31064e5f1261ceac77b",
+          "bytes": 515204,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-versus-19-22.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1242,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.181Z",
+      "updated_at": "2026-12-28T09:43:37.548Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-terrain-pref20",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-terrain-pref20.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "立体の地形",
+        "preview_only": false,
+        "note": "出典：国土地理院「全国最新写真（シームレス）」と「標高タイル」を加工"
+      },
+      "caption": "47都道府県の庁舎で、いちばん高い場所に建つのは長野県庁。\n標高は約373mで、すぐ後ろに山が迫ります。\nhttps://stats47.jp/areas/20000?utm_source=x&utm_medium=social&utm_campaign=map-motion-terrain-pref20&utm_content=jan27\n#長野 #地形 #県庁",
+      "utm_url": "https://stats47.jp/areas/20000?utm_source=x&utm_medium=social&utm_campaign=map-motion-terrain-pref20&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-16T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1242/video-1.mp4",
+          "sha256": "1aa4f1d75d7f1eb1972490e1f247278cdd1a8f38bc8b4ee004db34fd62fd7259",
+          "bytes": 16021408,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-terrain-pref20.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1243,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.191Z",
+      "updated_at": "2026-12-28T09:43:37.716Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-networks-hokkaido",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-networks-hokkaido.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "線路と高速道路",
+        "preview_only": false,
+        "note": "出典：国土数値情報「鉄道時系列」「高速道路時系列」を加工"
+      },
+      "caption": "北海道の線路は、1950年から2024年までに53%短くなりました。\n同じ間に、高速道路は1,245kmまで延びています。\nhttps://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-networks-hokkaido&utm_content=jan27\n#北海道 #鉄道 #廃線",
+      "utm_url": "https://stats47.jp/geo/history/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-networks-hokkaido&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-16T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1243/video-1.mp4",
+          "sha256": "f566898801d0ddf20f2f5dab93050a0a121993ead28470ffbb061cba431dd59c",
+          "bytes": 717802,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-networks-hokkaido.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1244,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.198Z",
+      "updated_at": "2026-12-28T09:43:37.897Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-stations-kansai",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-stations-kansai.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "駅の光",
+        "preview_only": false,
+        "note": "出典：国土数値情報「駅別乗降客数」を加工"
+      },
+      "caption": "関西の駅を使う人の数を、光の高さにしました。\n2020年に23%減り、2023年は2019年の90%まで戻っています。\nhttps://stats47.jp/themes/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-stations-kansai&utm_content=jan27\n#関西 #駅 #鉄道",
+      "utm_url": "https://stats47.jp/themes/railway?utm_source=x&utm_medium=social&utm_campaign=map-motion-stations-kansai&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-17T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1244/video-1.mp4",
+          "sha256": "fd9032ecd4cc5bcb0e450c6412a148cc475006998f24f98fa3f2bc93a0d0e992",
+          "bytes": 13085997,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-stations-kansai.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1245,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.210Z",
+      "updated_at": "2026-12-28T09:43:38.063Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-hundred-commute",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-hundred-commute.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "100にして数える",
+        "preview_only": false,
+        "note": "出典：総務省「国勢調査」2020年。その他は2種類以上の利用などを含む"
+      },
+      "caption": "通勤・通学する人を100人にすると、車だけで通う人は47人、電車だけの人は17人。\nあなたの街ではどうですか？\nhttps://stats47.jp/ranking/commute-by-car?utm_source=x&utm_medium=social&utm_campaign=map-motion-hundred-commute&utm_content=jan27\n#通勤 #車 #電車",
+      "utm_url": "https://stats47.jp/ranking/commute-by-car?utm_source=x&utm_medium=social&utm_campaign=map-motion-hundred-commute&utm_content=jan27",
+      "has_link": 1,
+      "scheduled_at": "2027-01-17T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1245/video-1.mp4",
+          "sha256": "0e6adbc66cd01585874c5353fb887331feca4bc4dbcd84259ba9bc1a5ce8b870",
+          "bytes": 1435471,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-hundred-commute.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1246,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.219Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-local-34",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-local-34.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "立体の人口",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "広島県の人口を山の高さにしました。\n2050年の推計では、いま人が住む1km四方の区画の21%で人口が0になります。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「将来推計人口」を加工\n#広島 #人口 #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-04T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1246/video-1.mp4",
+          "sha256": "1b8a4d2efc3d9b73f4f7b8d0ff8780bb440396344671e2a664a2a73f73fa3edf",
+          "bytes": 6413510,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-local-34.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1247,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.231Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-region-kinki",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-region-kinki.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "消えた線路",
+        "preview_only": false,
+        "note": "出典：国土数値情報「鉄道時系列データ」を加工"
+      },
+      "caption": "江若鉄道、篠山線、淡路交通。\n近畿で1950年より後に消えた線路です。名前を覚えている路線はありますか？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「鉄道時系列データ」を加工\n#近畿 #廃線 #鉄道 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-04T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/instagram/1247/image-1/b1467fa6f21fe9de17263ec6461da1ff092d48ca8d5140604547cbd042deeaf8.png"
+          },
+          "sha256": "b1467fa6f21fe9de17263ec6461da1ff092d48ca8d5140604547cbd042deeaf8",
+          "bytes": 278685,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-region-kinki.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1248,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.245Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-flow-27",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-flow-27.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "人の流れ",
+        "preview_only": false,
+        "note": "出典：総務省「住民基本台帳人口移動報告」2025年"
+      },
+      "caption": "2025年に大阪府へ来た人は18万人、出た人は17万人。\n出ていく人の行き先1位は、お隣の兵庫県でした。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：総務省「住民基本台帳人口移動報告」2025年\n#大阪 #兵庫 #引っ越し #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-05T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1248/video-1.mp4",
+          "sha256": "0ae52a57bb83268db276b933d2af8fdf53f8bc26c7f343dd1380e19e04d28e63",
+          "bytes": 3172039,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-flow-27.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1249,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.254Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-sizes-visitor",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-sizes-visitor.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "円の大きさの日本",
+        "preview_only": false,
+        "note": "出典：e-Stat「社会・人口統計体系」2024年"
+      },
+      "caption": "外国人の宿泊者数で日本を描き直しました。\n東京都だけで全国の約27%。京都、大阪、北海道、福岡も大きくなります。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：e-Stat「社会・人口統計体系」2024年\n#旅行 #京都 #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-05T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/instagram/1249/image-1/88fdf8545b17e51f34fbed0d7bbacefa2a325917d42683c34382a09526cb9114.png"
+          },
+          "sha256": "88fdf8545b17e51f34fbed0d7bbacefa2a325917d42683c34382a09526cb9114",
+          "bytes": 212062,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-sizes-visitor.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1250,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.264Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-aerial-sanko",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-aerial-sanko.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "廃線の空撮",
+        "preview_only": false,
+        "note": "出典：国土地理院「全国最新写真（シームレス）」、国土数値情報「鉄道時系列データ」を加工。Landsat8画像などの表記は映像の中"
+      },
+      "caption": "島根と広島を結んでいた三江線。\n約108kmの線路は、2018年に廃止されました。写真の上に線路をたどります。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土地理院「全国最新写真（シームレス）」、国土数値情報「鉄道時系列データ」を加工。Landsat8画像などの表記は映像の中\n#三江線 #廃線 #島根 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-06T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1250/video-1.mp4",
+          "sha256": "c7c47a8615dbf0fe2a4c17823dfb77503bc188da197f2fba4180bd5d719015ff",
+          "bytes": 21428445,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-aerial-sanko.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1251,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.271Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-quiz-small",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-quiz-small.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "地図クイズ",
+        "preview_only": false,
+        "note": "出典：総務省「国勢調査」2025年。東京23区を除く"
+      },
+      "caption": "この45市町村の共通点は何でしょう？\nヒントは、沖縄の多良間村、高知の馬路村、北海道の神恵内村です。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：総務省「国勢調査」2025年。東京23区を除く\n#地図クイズ #馬路村 #多良間村 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-06T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1251/video-1.mp4",
+          "sha256": "812cfdb140d98b06bf12edd2f27f2cacf753b2885b18bd7117a61e236248b4e1",
+          "bytes": 1232678,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-quiz-small.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1252,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.278Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-flood-33",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-flood-33.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "病院と洪水",
+        "preview_only": false,
+        "note": "出典：国土数値情報「洪水浸水想定区域」（2025年度）「医療機関」（2020年度）を加工"
+      },
+      "caption": "岡山県の病院161のうち115は、想定最大規模の洪水で浸水する区域の中にあります。\n区域の外なら安全、という意味ではありません。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「洪水浸水想定区域」（2025年度）「医療機関」（2020年度）を加工\n#岡山 #防災 #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-07T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1252/video-1.mp4",
+          "sha256": "393da6985d28b65b278e220ecbe2c341e6aaa0f4ba9cbf684c5b5194b056ce5c",
+          "bytes": 960955,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-flood-33.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1253,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.285Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-dense-39",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-dense-39.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "人口の半分",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "高知県の人口の半分は、県の面積の約1.3%に住んでいます。\n1km四方の区画を、人の多い順に足した結果です。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「将来推計人口」を加工\n#高知 #人口 #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-07T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/instagram/1253/image-1/61371612dde68e70f1bf72ba4987dae539069e89360934efe14e062d8d27cc09.png"
+          },
+          "sha256": "61371612dde68e70f1bf72ba4987dae539069e89360934efe14e062d8d27cc09",
+          "bytes": 157974,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-dense-39.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1254,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.293Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-zoom-47",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-zoom-47.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "県へ寄る地図",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "沖縄県の2050年の人口は、2020年より5.2%少ない推計です。\nそれでも、1km四方で見ると220の区画では増えます。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「将来推計人口」を加工\n#沖縄 #人口 #2050年 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-08T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1254/video-1.mp4",
+          "sha256": "3b6ab2bfa5cecd8ea251bcbcc5be961fcdd70ed4982b455928636b488bb99d80",
+          "bytes": 1358981,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-zoom-47.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1255,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.300Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-versus-19-22",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-versus-19-22.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "県の対決",
+        "preview_only": false,
+        "note": "出典：e-Statの各統計。対象年は映像の中"
+      },
+      "caption": "富士山をはさむ山梨と静岡を、6つの数字で比べました。\n5対1で静岡。山梨が勝ったのは何でしょう？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：e-Statの各統計。対象年は映像の中\n#山梨 #静岡 #富士山 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-08T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1255/video-1.mp4",
+          "sha256": "c2969be2cc7cd8fffc9b2365247473e58a6e90a2bb4de31064e5f1261ceac77b",
+          "bytes": 515204,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-versus-19-22.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1256,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.307Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-terrain-pref20",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-terrain-pref20.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "立体の地形",
+        "preview_only": false,
+        "note": "出典：国土地理院「全国最新写真（シームレス）」と「標高タイル」を加工"
+      },
+      "caption": "47都道府県の庁舎で、いちばん高い場所に建つのは長野県庁。\n標高は約373mで、すぐ後ろに山が迫ります。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土地理院「全国最新写真（シームレス）」と「標高タイル」を加工\n#長野 #地形 #県庁 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-09T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1256/video-1.mp4",
+          "sha256": "1aa4f1d75d7f1eb1972490e1f247278cdd1a8f38bc8b4ee004db34fd62fd7259",
+          "bytes": 16021408,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-terrain-pref20.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1257,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.315Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-networks-hokkaido",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-networks-hokkaido.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "線路と高速道路",
+        "preview_only": false,
+        "note": "出典：国土数値情報「鉄道時系列」「高速道路時系列」を加工"
+      },
+      "caption": "北海道の線路は、1950年から2024年までに53%短くなりました。\n同じ間に、高速道路は1,245kmまで延びています。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「鉄道時系列」「高速道路時系列」を加工\n#北海道 #鉄道 #廃線 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-09T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1257/video-1.mp4",
+          "sha256": "f566898801d0ddf20f2f5dab93050a0a121993ead28470ffbb061cba431dd59c",
+          "bytes": 717802,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-networks-hokkaido.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1258,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.324Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-stations-kansai",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-stations-kansai.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "駅の光",
+        "preview_only": false,
+        "note": "出典：国土数値情報「駅別乗降客数」を加工"
+      },
+      "caption": "関西の駅を使う人の数を、光の高さにしました。\n2020年に23%減り、2023年は2019年の90%まで戻っています。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「駅別乗降客数」を加工\n#関西 #駅 #鉄道 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-10T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1258/video-1.mp4",
+          "sha256": "fd9032ecd4cc5bcb0e450c6412a148cc475006998f24f98fa3f2bc93a0d0e992",
+          "bytes": 13085997,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-stations-kansai.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1259,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.334Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-hundred-commute",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-hundred-commute.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "100にして数える",
+        "preview_only": false,
+        "note": "出典：総務省「国勢調査」2020年。その他は2種類以上の利用などを含む"
+      },
+      "caption": "通勤・通学する人を100人にすると、車だけで通う人は47人、電車だけの人は17人。\nあなたの街ではどうですか？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：総務省「国勢調査」2020年。その他は2種類以上の利用などを含む\n#通勤 #車 #電車 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-10T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1259/video-1.mp4",
+          "sha256": "0e6adbc66cd01585874c5353fb887331feca4bc4dbcd84259ba9bc1a5ce8b870",
+          "bytes": 1435471,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-hundred-commute.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1260,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.341Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-gone",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-gone.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "消えた線路",
+        "preview_only": false,
+        "note": "出典：国土数値情報「鉄道時系列データ」を加工"
+      },
+      "caption": "ピンクの線は、1950年より後に消えた線路です。\n乗ったことがある路線、ありますか？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「鉄道時系列データ」を加工\n#鉄道 #廃線 #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-11T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/instagram/1260/image-1/247b2f9e40b3d055daa3c5d9d265f87e060bedc0661ccb6d4ab3364fb8cd90d0.png"
+          },
+          "sha256": "247b2f9e40b3d055daa3c5d9d265f87e060bedc0661ccb6d4ab3364fb8cd90d0",
+          "bytes": 200670,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-gone.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1261,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.350Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-peaks",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-peaks.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "立体の人口",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "人口を山の高さにすると、日本はこう見えます。\n2050年の推計では、いま人が住む1km四方の区画の17%で人口が0に。あなたの地元の山は残っていますか？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「将来推計人口」を加工\n#人口 #地図 #2050年 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-11T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1261/video-1.mp4",
+          "sha256": "50e7278209223e683fba6b023f16add16caf81c56e0cc996d0fbf6e79931d078",
+          "bytes": 8756837,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-peaks.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1262,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.360Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-sizes-farm",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-sizes-farm.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "円の大きさの日本",
+        "preview_only": false,
+        "note": "出典：農林水産省「生産農業所得統計」2024年"
+      },
+      "caption": "農業産出額の大きさで日本を描き直しました。\n北海道だけで全国の約14%。地元はどのくらいの大きさですか？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：農林水産省「生産農業所得統計」2024年\n#農業 #北海道 #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-12T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/instagram/1262/image-1/ae55fa5c47a88f30a5d315b76b955898e3d4ae307c11d1a2e49ce4313765cf8b.png"
+          },
+          "sha256": "ae55fa5c47a88f30a5d315b76b955898e3d4ae307c11d1a2e49ce4313765cf8b",
+          "bytes": 253058,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-sizes-farm.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1263,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.367Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-flow",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-flow.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "人の流れ",
+        "preview_only": false,
+        "note": "出典：総務省「住民基本台帳人口移動報告」2025年"
+      },
+      "caption": "2025年に東京都へ引っ越してきた人は45万人、出た人は39万人。\n東京から出る方が多い相手は、46道府県のうち2県だけでした。どこだと思いますか？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：総務省「住民基本台帳人口移動報告」2025年\n#東京 #引っ越し #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-12T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1263/video-1.mp4",
+          "sha256": "38ba29b16ef1c43d1c4a339a94c9dadd69b83e82034b91fff3dd0e8ac559ec78",
+          "bytes": 4279847,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-flow.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1264,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.374Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-quiz",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-quiz.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "地図クイズ",
+        "preview_only": false,
+        "note": "出典：総務省「市町村決算カード」2024年度。東京23区を除く"
+      },
+      "caption": "この77市町村の共通点は何でしょう？\nヒントは、軽井沢町、豊田市、六ヶ所村です。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：総務省「市町村決算カード」2024年度。東京23区を除く\n#地図クイズ #軽井沢 #豊田市 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-13T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1264/video-1.mp4",
+          "sha256": "c24c6b951c39101a5e445bed03a3d7b8e21044af341e078fac5265e7619dfc7c",
+          "bytes": 1356269,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-quiz.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1265,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.381Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-aerial",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-aerial.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "廃線の空撮",
+        "preview_only": false,
+        "note": "出典：国土地理院「全国最新写真（シームレス）」、国土数値情報「鉄道時系列データ」を加工。Landsat8画像などの表記は映像の中"
+      },
+      "caption": "北海道の海沿いを走っていた日高線。\n鵡川から様似までの約116kmは、2021年に廃止されました。写真の上に線路をたどります。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土地理院「全国最新写真（シームレス）」、国土数値情報「鉄道時系列データ」を加工。Landsat8画像などの表記は映像の中\n#日高線 #廃線 #北海道 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-13T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1265/video-1.mp4",
+          "sha256": "6b32ef4870313f2784f68701d2a5ac1722f4e4cde6832b6d49c404d4055a7432",
+          "bytes": 16203588,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-aerial.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1266,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.388Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-half",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-half.png",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "人口の半分",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "日本の人口の半分は、国土の約1.8%に住んでいます。\n1km四方の区画を、人の多い順に足した結果です。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「将来推計人口」を加工\n#人口 #地図 #国土 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-14T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "image",
+          "order": 1,
+          "state": "archived",
+          "r2": {
+            "bucket": "stats47-private",
+            "key": "sns-assets/instagram/1266/image-1/4987790bcbe57e66ae79524c4f5a477386c5ddf4bf28fe9eb040a226a8c6e81d.png"
+          },
+          "sha256": "4987790bcbe57e66ae79524c4f5a477386c5ddf4bf28fe9eb040a226a8c6e81d",
+          "bytes": 230334,
+          "mime": "image/png",
+          "source": ".local/r2/sns/motion-2027-01/motion-half.png",
+          "width": 1080,
+          "height": 1350
+        }
+      ]
+    },
+    {
+      "id": 1267,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.395Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-flood",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-flood.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "病院と洪水",
+        "preview_only": false,
+        "note": "出典：国土数値情報「洪水浸水想定区域」（2025年度）「医療機関」（2020年度）を加工"
+      },
+      "caption": "富山県の病院106のうち80は、想定最大規模の洪水で浸水する区域の中にあります。\n区域の外なら安全、という意味ではありません。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「洪水浸水想定区域」（2025年度）「医療機関」（2020年度）を加工\n#富山 #防災 #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-14T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1267/video-1.mp4",
+          "sha256": "f6a0922e7eb65374bc3e04208c05e4407dd48a2d1edf7773af66603d0859e86e",
+          "bytes": 858011,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-flood.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1268,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.402Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-versus",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-versus.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "県の対決",
+        "preview_only": false,
+        "note": "出典：e-Statの各統計。対象年は映像の中"
+      },
+      "caption": "埼玉と千葉を6つの数字で比べたら、3対3の引き分けでした。\n次は何で比べますか？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：e-Statの各統計。対象年は映像の中\n#埼玉 #千葉 #都道府県 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-15T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1268/video-1.mp4",
+          "sha256": "46a278ac580b406925d8efb5a48f1904beebdfe8d69a8ffa009a5e8208a583a3",
+          "bytes": 493137,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-versus.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1269,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.411Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-zoom",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-zoom.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "県へ寄る地図",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "2050年までに人口が増える都道府県は東京だけ、という推計があります。\nでも1km四方で見ると、その東京でも56%の区画は減ります。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「将来推計人口」を加工\n#東京 #人口 #2050年 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-15T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1269/video-1.mp4",
+          "sha256": "09af3843dd9b9fdc02f7510735d527e40d42eb151b4e3832a459a14a4b09dde8",
+          "bytes": 2668829,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-zoom.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1270,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.423Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-networks",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-networks.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "線路と高速道路",
+        "preview_only": false,
+        "note": "出典：国土数値情報「鉄道時系列」「高速道路時系列」を加工"
+      },
+      "caption": "日本の線路は、1950年から2024年で増えた？ 減った？\n長さはほぼ同じですが、場所は大きく入れ替わりました。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「鉄道時系列」「高速道路時系列」を加工\n#鉄道 #高速道路 #地図 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-16T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1270/video-1.mp4",
+          "sha256": "1598cceedf099f10ba319f0dab8beb251b929a78fb53f1cc0e6ee63999f15e28",
+          "bytes": 942717,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-networks.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1271,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.435Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-terrain-fuji",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-terrain-fuji.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "立体の地形",
+        "preview_only": false,
+        "note": "出典：国土地理院「全国最新写真（シームレス）」と「標高タイル」を加工"
+      },
+      "caption": "写真と標高のデータで、富士山を立体にしました。\n形が見やすいように、高さは1.5倍にしています。どの方角の富士山が好きですか？\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土地理院「全国最新写真（シームレス）」と「標高タイル」を加工\n#富士山 #地形 #静岡 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-16T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1271/video-1.mp4",
+          "sha256": "15dfe47c6ade0b46d513d649d4e03d315926019893d207f4fb38b50f3d52fa7f",
+          "bytes": 12577282,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-terrain-fuji.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1272,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.445Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-village",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-village.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "100にして数える",
+        "preview_only": false,
+        "note": "出典：国土数値情報「将来推計人口」を加工"
+      },
+      "caption": "もし日本が100人の村だったら、関東に34人、四国に3人。\n2050年の推計では、村は83人になります。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「将来推計人口」を加工\n#人口 #日本 #2050年 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-17T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1272/video-1.mp4",
+          "sha256": "17f7452912d541c5ea244b29b2600f9f72523b89dd44e761440af27df0009e72",
+          "bytes": 1611840,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-village.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1273,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-28T09:31:11.213Z",
+        "via": "approve-posts",
+        "note": "2026-12-28 オーナーがチャットで1月4〜17日の投稿案56本すべてを承認。X・Instagram 各1日2本。"
+      },
+      "created_at": "2026-12-28T09:31:06.451Z",
+      "updated_at": "2026-12-28T09:44:32.230Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-stations",
+      "media_path": ".local/r2/sns/motion-2027-01/motion-stations.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-01-04",
+        "title": "駅の光",
+        "preview_only": false,
+        "note": "出典：国土数値情報「駅別乗降客数」を加工"
+      },
+      "caption": "首都圏の駅を使う人の数を、光の高さにしました。\n2020年に31%減り、2023年は2019年の89%まで戻っています。\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：国土数値情報「駅別乗降客数」を加工\n#駅 #首都圏 #鉄道 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-01-17T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1273/video-1.mp4",
+          "sha256": "04e011403ce6df43edc46dd770f27593dabd2cdc16edcf73f673083e59c61285",
+          "bytes": 14210465,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-2027-01/motion-stations.mp4"
         }
       ]
     }
