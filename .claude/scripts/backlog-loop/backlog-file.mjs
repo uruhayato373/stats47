@@ -9,6 +9,7 @@
  *                           [--new-because 違い] [--reopen-because 理由] [--critical] [--dry-run]
  *   npm run backlog -- observe --id X --note 見えたこと
  *   npm run backlog -- update --id X --reason 実測か決定 [--tier high|mid|low|hold] [--due D] [--wip on|off] [--waits 観測|none] [--executor 対話]
+ *                           [--step '[M] `担当名` 最初の工程'] 既存の担当工程または引継ぎを1行だけ更新
  *                           待ちの理由が時期・観測なら年間計画へ、それ以外は backlog へ、置き場も移す
  *   npm run backlog -- merge --id 旧 --into 親 --reason 理由 [--evidence 根拠]
  *   npm run backlog -- drop --id X --reason 理由 --reopen-when 日付か条件 [--evidence 根拠]
@@ -29,7 +30,7 @@ const lib = require('../../../packages/ops/src/management/backlog-lib.cjs');
 const { closureOf, resolveMergedId, TIER_EMOJI } = require('../../../packages/ops/src/management/backlog-intake.cjs');
 
 const HELD_EXIT = 3;
-const STRING_OPTIONS = ['id', 'title', 'body-file', 'category', 'kind', 'executor', 'lane', 'tier', 'due', 'waits', 'verify',
+const STRING_OPTIONS = ['id', 'title', 'body-file', 'category', 'kind', 'executor', 'lane', 'tier', 'due', 'waits', 'verify', 'step',
   'source', 'new-because', 'reopen-because', 'note', 'into', 'reason', 'reopen-when', 'evidence', 'wip',
   'class', 'outcome', 'gate-commands', 'model', 'effort', 'run-id', 'turns', 'cost-usd', 'follow-ups'];
 
@@ -73,6 +74,11 @@ function draftOf(values) {
 
 function changeOf(values) {
   const change = {};
+  if (values.step !== undefined) {
+    change.step = values.step;
+    change.agents = new Set(fs.readdirSync(new URL('../../agents/', import.meta.url))
+      .filter((name) => name.endsWith('.md') && name !== 'README.md').map((name) => name.slice(0, -3)));
+  }
   if (values.tier) { oneOf('tier', values.tier, Object.keys(TIER_EMOJI)); change.tier = values.tier; }
   if (values.due) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(values.due)) throw new Error(`--due は YYYY-MM-DD: ${values.due}`);

@@ -129,3 +129,22 @@ test('優先段・期日・待ちの変更は置き場ごと移し、ほかの�
   assert.equal(stay.backlog.split('\n').length, texts.backlog.split('\n').length + 1);
   assert.throws(() => intake.updateCard(texts, 'A-01', { waits: ['観測'] }, 'x'), /期日が要る/);
 });
+
+test('担当の書式を直すときに他のカード・引継ぎの種類・コード例を変えない', () => {
+  const example = '```\n- **担当工程** 例\n```';
+  const step = '[M] `todo-curator` 実例を照合する。';
+  const agents = new Set(['todo-curator']);
+  for (const label of ['担当工程', '引継ぎ']) {
+    const line = '- **' + label + '** 未整形';
+    const texts = { backlog: backlog(card('A-01', 'a', example + '\n' + line), card('B-01', 'b', line)), annual: '' };
+    const result = intake.updateCard(texts, 'A-01', { step, agents }, '理由');
+    assert.equal(result.backlog, texts.backlog.replace(line, line.replace('未整形', step) + '\n理由'));
+    for (const invalid of ['未整形', '[S] `unknown` 照合', step + '\n追記']) {
+      assert.throws(() => intake.updateCard(texts, 'A-01', { step: invalid, agents }, '理由'));
+    }
+    for (const body of [example, line + '\n' + line]) {
+      const ambiguous = { ...texts, backlog: backlog(card('A-01', 'a', body)) };
+      assert.throws(() => intake.updateCard(ambiguous, 'A-01', { step, agents }, '理由'), /1行/);
+    }
+  }
+});
