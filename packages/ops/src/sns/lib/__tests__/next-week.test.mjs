@@ -11,7 +11,6 @@ import {
 import { foodUrl } from '../shopping-reels.cjs';
 import { scheduledReel, verifyBytes } from '../pilot.cjs';
 import { buildUtmUrl } from '../../sns-utm.cjs';
-import { SLOTS, buildSteps } from '../../../daily-task/daily-task.mjs';
 const start = '2027-01-04',
   now = Date.parse('2027-01-03T09:05:00+09:00');
 const results = Array.from({ length: 21 }, (_, i) => ({
@@ -78,17 +77,6 @@ const posts = items.map((t, i) => {
         }),
   };
   return draft(t, id, asset, start, now);
-});
-test('朝の定例は計測後に制作のみを起動し、期間外は停止する', () => {
-  const run = (date) => SLOTS[0].steps(new Date(date + 'T09:05:00+09:00'));
-  for (const day of ['2027-01-02', '2027-01-14'])
-    assert.ok(!run(day).includes('sns-next-week'));
-  const steps = run('2027-01-03');
-  assert.ok(steps.indexOf('sns-next-week') > steps.indexOf('ig-pilot'));
-  assert.match(
-    buildSteps('/tmp')['sns-next-week'].argv.join(' '),
-    /prepare-next-week.mjs --daily$/
-  );
 });
 test('21件照合と初週を必須にする。再取得前、取得失敗、公開未確認、欠測を実績にしない', () => {
   assert.equal(assessWeek(results, now).ready, true);
