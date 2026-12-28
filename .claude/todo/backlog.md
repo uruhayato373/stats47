@@ -1760,6 +1760,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 成長キュー: 品質検査に、図の件数と代替テキストの食い違い・同じ値の県の順位違いを足した (figure-count-lint.mjs)。地図で最も濃い区分の県の一部だけを「特に濃い」と書く誤り (3本で観測) は、まだ検査に無い
 - **観測 (2026-12-26)** 2026-12-26: data/metrics/suicides-per-100k.ts の題が「自殺者数」のため、率の図が件数の題で作られる。population-migration の未使用 social-vs-natural-scatter.json は縦軸が人口増減率なのに自然増減率と表示。overnight-guests-inbound-recovery に本文で使わない accommodation-type-trend.svg が残る
 - **観測 (2026-12-27)** 未公開2,800本の一括検査: 本文の金額が「1,091,434,717千円」のように統計の単位のまま残り、億円で描いた図と食い違う原稿が176本あった (機械で換算して修正済み)。執筆プロンプトにも quality-gate にも、桁の大きい千円・百万円表記を止める決まりが無いので、同じ書き方が再発しうる
+- **観測 (2026-12-29)** 12/26 の note の表紙計測が記事 0 件で終わっていた (cover-metrics-latest.json は status incomplete・metrics_invalid)。元の data/note/dashboard/latest.json は、台帳にある記事 8 件が一覧に無い (catalog_article_missing) のと、件数が null (invalid_count: null) の 2 種類の指摘を持つ。前回 12/19 の表紙の値は 1200270355 の版に残る。次の土曜の計測で再発するかを見て、読み取り側の null の扱いを直す
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
