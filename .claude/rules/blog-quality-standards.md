@@ -74,8 +74,7 @@ stats47.jp の `/blog/{slug}` 記事を新規作成または brushup する際�
   実測 (2026-10-28・5 本): 1 本 (書き直し 1 周込み) 1.8〜4.9 万トークン・$0.10〜0.27、基準を揃えた後は 2/4 PASS・PASS 1 本 $0.32
   (Pro/Max の OAuth では実請求ではない)。残る差し戻しは地理の誤り (隣接県・地方区分) と題の約束不足が多い
   (`.claude/todo/backlog.md` の BLOG-HEADLESS-AUTHOR-01)
-- Gemini の無料枠 (`--author gemini-api`) と NotebookLM の調査材料 (`contents/blog/<slug>/research.md`) は同じバッチに
-  入る。白書の数値は factual gate の外なので本文に書かせない
+- NotebookLM の調査材料 (`contents/blog/<slug>/research.md`) は同じバッチに入る。白書の数値は factual gate の外なので本文に書かせない
 
 ### 量産バッチ (`npm run blog:batch`・2026-11-04〜)
 

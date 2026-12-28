@@ -9,7 +9,7 @@
  *   - 指摘が "overall" を含む、または全節にかかるときは全体を作り直す (どこを直すか決められない)
  *   - 書き直した節は残した節と合わせてから、監査と意味レビューを最初から通す (ゲートは緩めない)
  */
-import type { GeminiJsonSchema } from "./gemini-content-schemas";
+import type { JsonSchema } from "./ai-content-schemas";
 
 export const REVISABLE_SECTIONS = ["faq", "regionalAnalysis", "insights"] as const;
 export type RevisableSection = (typeof REVISABLE_SECTIONS)[number];
@@ -76,12 +76,12 @@ export function mergeRevisedSections<T extends Record<string, unknown>>(
   return { ...previous, ...Object.fromEntries(sections.map((section) => [section, revised[section]])) };
 }
 
-/** 書き直す節だけを持つ応答の形 (Gemini の structured output 用) */
-export function pickResponseSchema(schema: GeminiJsonSchema, sections: RevisableSection[]): GeminiJsonSchema {
+/** 書き直す節だけを持つ応答の形 (--json-schema 用) */
+export function pickResponseSchema(schema: JsonSchema, sections: RevisableSection[]): JsonSchema {
   const properties = (schema as { properties: Record<string, unknown> }).properties;
   return {
     ...schema,
     properties: Object.fromEntries(sections.map((section) => [section, properties[section]])),
     required: [...sections],
-  } as GeminiJsonSchema;
+  } as JsonSchema;
 }

@@ -1,22 +1,15 @@
-import {
-  generateContentText,
-  type GeminiTokenUsage,
-} from "./gemini-text-client";
 import { REGIONS, fetchPrefectures } from "@stats47/area";
 import { formatRankingValue, type RankingValueDisplay } from "@stats47/ranking";
-import { GEMINI_CRITIC_RESPONSE_SCHEMA } from "./gemini-content-schemas";
 
-interface GeminiCriticIssue {
+interface AiContentCriticIssue {
   section: "faq" | "regionalAnalysis" | "insights" | "overall";
   severity: "BLOCK" | "MAJOR" | "MINOR";
   message: string;
 }
 
-export interface GeminiCriticVerdict {
+export interface AiContentCriticVerdict {
   verdict: "PASS" | "REVISE";
-  issues: GeminiCriticIssue[];
-  attempts: number;
-  usage: GeminiTokenUsage;
+  issues: AiContentCriticIssue[];
 }
 
 /** 照合表に使う観測値の行 (生成の入力と同じ。県別解説は生成しないので、ここから順位と値を渡す) */
@@ -83,7 +76,7 @@ function buildCandidateConsistencyTable(
   return `${summary}\n${detail}`;
 }
 
-export function buildGeminiCriticPrompt(
+export function buildAiContentCriticPrompt(
   rankingKey: string,
   candidate: unknown,
   observed?: readonly CriticObservedRow[],
@@ -146,44 +139,16 @@ rankingKey: ${rankingKey}
 ${JSON.stringify(candidate)}`;
 }
 
-export function parseGeminiCriticVerdict(
-  text: string,
-): Omit<GeminiCriticVerdict, "attempts" | "usage"> {
-  const parsed = JSON.parse(text) as Partial<GeminiCriticVerdict>;
+export function parseAiContentCriticVerdict(text: string): AiContentCriticVerdict {
+  const parsed = JSON.parse(text) as Partial<AiContentCriticVerdict>;
   if (parsed.verdict !== "PASS" && parsed.verdict !== "REVISE") {
     throw new Error("critic verdict が PASS / REVISE ではありません");
   }
   if (!Array.isArray(parsed.issues)) throw new Error("critic issues が配列ではありません");
-  const issues = parsed.issues as GeminiCriticIssue[];
+  const issues = parsed.issues as AiContentCriticIssue[];
   // モデルが PASS と書いても BLOCK / MAJOR を同時に返したら決定的に REVISE。
   const hasBlockingIssue = issues.some(
     (issue) => issue.severity === "BLOCK" || issue.severity === "MAJOR",
   );
   return { verdict: hasBlockingIssue ? "REVISE" : parsed.verdict, issues };
-}
-
-export async function reviewAiContentWithGemini(options: {
-  rankingKey: string;
-  candidate: unknown;
-  observed?: readonly CriticObservedRow[];
-  display?: RankingValueDisplay | null;
-  facts?: string;
-  apiKey: string;
-  model?: string;
-  maxAttempts?: number;
-}): Promise<GeminiCriticVerdict> {
-  const generated = await generateContentText({
-    prompt: buildGeminiCriticPrompt(options.rankingKey, options.candidate, options.observed, options.display, options.facts),
-    apiKey: options.apiKey,
-    model: options.model,
-    responseJsonSchema: GEMINI_CRITIC_RESPONSE_SCHEMA,
-    temperature: 0.1,
-    maxOutputTokens: 2_048,
-    maxAttempts: options.maxAttempts,
-  });
-  return {
-    ...parseGeminiCriticVerdict(generated.text),
-    attempts: generated.attempts,
-    usage: generated.usage,
-  };
 }

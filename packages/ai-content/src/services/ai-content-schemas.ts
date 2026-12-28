@@ -1,13 +1,13 @@
 /**
- * Gemini API の structured output に渡す JSON Schema。
+ * 解説の生成と意味レビューの応答の形 (claude CLI の --json-schema に渡す)。
  *
- * JSON の構文と FAQ の件数を API 応答時点で固定する。意味・数値の正しさは audit-ai-content.mjs が別に判定する。
+ * JSON の構文と FAQ の件数を応答の時点で固定する。意味・数値の正しさは audit-ai-content.mjs が別に判定する。
  * 県別解説 (prefectureCommentary) はサイトに表示していないので生成しない (2026-12-08 オーナー決定)。
  */
 
-export type GeminiJsonSchema = Record<string, unknown>;
+export type JsonSchema = Record<string, unknown>;
 
-export function buildAiContentResponseSchema(): GeminiJsonSchema {
+export function buildAiContentResponseSchema(): JsonSchema {
   return {
     type: "object",
     additionalProperties: false,
@@ -44,7 +44,7 @@ export function buildAiContentResponseSchema(): GeminiJsonSchema {
   };
 }
 
-export const GEMINI_CRITIC_RESPONSE_SCHEMA: GeminiJsonSchema = {
+export const CRITIC_RESPONSE_SCHEMA: JsonSchema = {
   type: "object",
   additionalProperties: false,
   properties: {

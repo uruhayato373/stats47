@@ -3,7 +3,7 @@ paths:
   - "packages/ai-content/**"
   - ".claude/{scripts/ai-content,skills/content}/**"
   - "data/ai-content/**"
-  - ".github/workflows/{ai-content-gemini-daily,publish-ai-content}.yml"
+  - ".github/workflows/publish-ai-content.yml"
   - ".claude/agents/ranking-content-*.md"
 ---
 # ランキングページ コンテンツ標準 (ranking-content-standards)
@@ -205,10 +205,10 @@ ai-content は「この ranking ページに解説を付けられるか」(ペ�
 
 ```
 R2 values.json + correlation + metric config
-  → Gemini API structured JSON (author)
+  → headless claude CLI (author。run-claude-batch.sh)
   → 決定的 gate (audit-ai-content.mjs。落ちたら有界の全体再生成)
-  → 別リクエストの Gemini critic (REVISE なら指摘付きで 1 回再生成)
-  → outbox → publish-ai-content.yml を明示 dispatch
+  → 別プロセスの Claude critic (REVISE なら指摘付きで 1 回再生成)
+  → outbox → develop へ push → publish-ai-content.yml
   → R2 app/ranking/<key>/ai-content.json + CDN purge
 ```
 
@@ -272,47 +272,33 @@ quarantine は持たない。
 
 再発防止テスト: `packages/ops/src/ai-content/__tests__/generation-outcome.test.mjs`
 (quarantine の積み上げ・PASS でのリセット) / `packages/ai-content/src/services/__tests__/`
-(Gemini API・structured output・preflight・生成 0 件 gate)。
+(応答の形・critic の判定・節だけの書き直し・生成 0 件 gate)。
 
-### Gemini 無料枠の日次 CI を正典にする
+### 作り直しの起点と手順 (定期実行は無い)
 
-> **2026-11-01 のオーナー指示で無料枠経路を再採用。** 以前のキーは 48 run 中 44 run が billing / HTTP 402 で止まり、
-> 解説を 1 件も生成していなかった (`data/ai-content/history.csv`)。新しい無料枠キーで1件の実生成・監査・審査が通るまで、
-> 日次 job は repository variable `GEMINI_FREE_TIER_VERIFIED` で skip する。手動確認は `verify_only=true` で行い、git/R2 へ公開しない。
+作り直し待ちが新しく生まれるのは、観測値の更新 (新しい年 → `stale-year`) とランキングの公開 (解説なし → `missing`) のときだけである。
+その作業の最後に `bash .claude/scripts/ai-content/run-claude-batch.sh` で対象だけを作る (手順は `data-ingester`・`ranking-publisher` の agent 定義。2026-12-07〜)。
+Gemini API の経路 (日次 CI・Mac の予備スクリプト・preflight) は、使っていた Google Cloud のプロジェクトを 2026-12-28 に停止したので撤去した。
 
-**2026-12-07 から、毎朝の生成はしない。** Claude の一括生成 (`run-claude-batch.sh`) で作り直し待ちを全部作った後は、作り直し待ちが新しく生まれるのは観測値の更新 (新しい年 → `stale-year`) とランキングの公開 (解説なし → `missing`) のときだけなので、その作業の最後に `bash .claude/scripts/ai-content/run-claude-batch.sh` で対象だけを作る (手順は `data-ingester`・`ranking-publisher` の agent 定義)。Gemini の経路 (`scripts/scheduled/ai-content-daily.sh`) は手で回すときのために残した。以下は 12-03〜12-06 の形の記録。
+1. `build-ai-content-queue.mjs --scope all` で R2 から対象を再導出する。並びは、解説の無いページ (`missing`) が先、年が古いだけのページ (`stale-year`) が後で、それぞれの中は表示回数の順 (`packages/ops/src/ai-content/lib/generation-order.mjs`)。
+2. 最小のプロンプト 1 回で claude CLI の認証を確かめる。
+3. author は FAQ 5 件と faq / regionalAnalysis / insights の 3 節を書く (県別解説は出力させない)。
+4. 監査の前に、プロンプトの呼び名に反して書かれた「全国平均」を呼び名 (「N都道府県の単純平均」) へ置き換える。置き換えるのは文が崩れない箇所だけで、崩れる箇所は残して監査に落とさせる (`packages/ai-content/src/services/national-average-fix.ts`)。
+5. 決定的監査に落ちた候補は公開しない。
+6. 生成と別のプロセスの critic が意味品質を `PASS | REVISE` で審査する。照合表 (平均・平均の上下の県数・上位 5 県の合計・地方内の番手) は、生成に渡した観測値 (build-input の `allPrefectures`) から作る (`packages/ai-content/src/services/ai-content-critic.ts` の `observed`)。
+7. `REVISE` は指摘付きで再生成する。指摘が一部の節だけなら、その節だけを書き直させて前回の候補に重ね、監査と審査を最初から通す (`overall` を含む指摘と全節への指摘は全体を作り直す。`packages/ai-content/src/services/critic-revision.ts`)。
+8. PASS 分だけ outbox へ書き、develop へ push する。人間 / セッションの push は `publish-ai-content.yml` を発火する。CI の既定 `GITHUB_TOKEN` による push は後続 workflow を発火しないので、CI から公開するときは明示 dispatch する。
+9. 件数・通過率・author/critic リクエスト数・トークン数を `data/ai-content/` へ記録する。生成本文と prompt は記録しない。
 
-2026-12-03 から、毎朝の生成は Mac の日次タスクの段 `ai-content` (`scripts/scheduled/ai-content-daily.sh`。Claude のスケジュール済みタスク `stats47-daily` が起こす) が行う。** 生成・監査・審査・記録は下の CI と同じスクリプトで、専用 clone `~/stats47-measurement` で動かし、通過分を送り箱に置いて develop へ push する (push を受けた `publish-ai-content.yml` が R2 へ出す)。鍵は作業フォルダの `.env.local` の `GEMINI_API_KEY`。`ai-content-gemini-daily.yml` は定期実行を外し、`keys` を指定した作り直しと確認のための手動の起動だけに残した。以下の段の説明は両方に共通する。
+**1 件も出せなければ run を失敗にする** (`packages/ai-content/src/services/generation-outcome.ts` の `decideOutcome`)。部分的な失敗 (OK ≥ 1) は成功扱いで、残りは次回のキューが拾う。
 
-`ai-content-gemini-daily.yml` は 2026-12-02 まで日次 07:15 JST に実行していた (無料枠確認までは skip)。既定 10 件 (2026-12-03 に 3 件から上げた。根拠は手動の 10 件の run で quota の失敗 0・費用 $0。落ちた 3 件は Gemini の HTTP 503。手動の起動は今も 1〜10 件)、並列数 1、Mac の日次タスクは既定 20 件 (2026-12-04 に 10 件から上げた。根拠は 12-02 に計 約 26 件・約 59 リクエストを回して quota の失敗 0。gemini-3.5-flash-lite の無料枠の 1 日の上限は公式の上限ページ https://aistudio.google.com/docs/rate-limits に載っておらず未確認)、
-`gemini-3.5-flash-lite` 固定。件数をさらに上げるのは、`history.csv` の `quota_failures` が 0 のままであることを確かめてから。2026-11-01 の無料枠キーでは `gemini-2.5-flash-lite` が structured 実生成で HTTP 404 だったため切り替えた。実行経路は次の通り。
-
-1. `build-ai-content-queue.mjs --scope all` で R2 から対象を再導出する。
-2. 極小の structured generateContent で preflight する。ListModels は失敗時の候補提示にしか使わない。
-3. author は response schema で FAQ 5 件と faq / regionalAnalysis / insights の 3 節を固定する (県別解説は出力させない)。既存の決定的監査に落ちた候補は公開しない。
-3a. 監査の前に、プロンプトの呼び名に反して書かれた「全国平均」を呼び名 (「N都道府県の単純平均」) へ置き換える。置き換えるのは文が崩れない箇所だけで、崩れる箇所は残して監査に落とさせる (`packages/ai-content/src/services/national-average-fix.ts`。2026-12-03)。
-3c. 意味レビューの照合表 (平均・平均の上下の県数・上位 5 県の合計・地方内の番手) は、生成に渡した観測値 (build-input の `allPrefectures`) から作る。以前は県別解説の項目の順位と値から作っていたので、県別解説をやめても FAQ の数の照合は残す (`gemini-content-critic.ts` の `observed`)。
-3b. 対象の並びは、解説の無いページ (`missing`) が先、年が古いだけのページ (`stale-year`) が後。それぞれの中は表示回数の順 (`packages/ops/src/ai-content/lib/generation-order.mjs`。2026-12-03)。
-4. 生成と別の Gemini リクエストが意味品質を `PASS | REVISE` で審査する。`REVISE` は指摘付きで最大 1 回だけ再生成する。指摘が一部の節だけなら、その節だけを書き直させて前回の候補に重ね、監査と審査を最初から通す (`overall` を含む指摘と全節への指摘は全体を作り直す。`packages/ai-content/src/services/critic-revision.ts`。2026-12-08)。
-5. PASS 分だけ outbox へ書き、develop へコミットする。CI からの push は後続 workflow を発火しないため、`publish-ai-content.yml` を明示 dispatch し、run 成功まで待つ。
-6. 件数・通過率・author/critic リクエスト数・トークン数を `data/ai-content/` へ記録する。生成本文と prompt は記録しない。
-
-**無料運用のゲート**: `GEMINI_API_KEY` は課金を有効化していない専用 Google AI Studio
-project から発行する。API は認証・quota/billing エラーを返すが、キーの project で
-billing が OFF かどうかを応答から事前証明できない。コードでの「無料保証」は不可能なので、
-Secret 発行元の課金無効を人間が保証する。無料 tier の入出力は Google のサービス改善に
-使われ得るため、秘密・個人情報を prompt に入れない。ranking 公開観測値と公開用解説だけを扱う。
-
-Claude Code/OAuth を使う日次 CI は復活させない。**Agent tool 経路** (`ranking-content-author` /
-`ranking-content-critic` を Agent tool で起動する) の Claude は、Gemini 自動経路で 3 回 quarantine に
-入った高流入 key など、例外的な手動是正にだけ使う。**headless `claude -p` 経路**によるローカル量産は
-次節のとおり別扱いにする (2026-09-05)。
+Claude Code/OAuth を CI の cron で無人実行しない。**Agent tool 経路** (`ranking-content-author` /
+`ranking-content-critic` を Agent tool で起動する) は、一括生成で 3 回 quarantine に入った高流入 key など、
+例外的な手動是正にだけ使う。
 
 ### ローカル量産は headless `claude -p` 経路 (Agent tool は使わない)
 
-Gemini 日次 CI は 2026-08-30 から鍵の前払いクレジット枯渇 (`preflight_status=billing`) で 8 run 連続
-PASS 0 のまま止まり、残 1,445 件 (2026-09-04 キュー) の在庫を消化する経路が無かった。
-「Opus / Sonnet に分業して Agent tool で回す」は解にならない — Agent tool 経路は **1 件 $16-18**
+Agent tool 経路は **1 件 $16-18**
 (`claude-usage/history.csv`: 10 件で $120.89、5 件で $79-90) で、原因はサブエージェントが
 CLAUDE.md+rules ≈150K トークンを毎ターン読みながら 46-144 ターン回ることにある。モデルを変えても
 1 桁しか変わらない。
@@ -327,7 +313,7 @@ headless `claude -p` を子プロセスで呼ぶ。prompt は約 5,000 字 (dry-
 | lean 化 | cwd を repo 外に固定 (CLAUDE.md / `.claude/rules` / project hooks / `.mcp.json` を読ませない)、`--tools ""`、`--strict-mcp-config`、`--no-session-persistence`、`--setting-sources local` (user hook `sync-memory.sh` を毎 call 走らせない・実測で抑止確認)、独自 `--system-prompt`、子 env から `CLAUDE_*` を除去 (継ぐと Keychain を読まず「Not logged in」)。`--bare` は OAuth 不可なので使わない |
 | 費用を決める 2 つ | **author は `--json-schema` を使わない** (構造化出力は CLI 内部が 2 ターンになり input 4.3K → 32K。構造は監査が見る)。**`--effort low` 既定** (同一 prompt・Sonnet 5 で $0.54/148 秒/出力 19.7K → $0.23/69 秒/7.5K。`MAX_THINKING_TOKENS=1024` は $0.33)。critic だけは `--json-schema` を使う (schema なしだと section 欠落や平文が返り parse 失敗で author 分が無駄になる。出力 ~1K なので追加 ≈$0.02) |
 | model alias | `claude-haiku` / `claude-sonnet` / `claude-opus` の allowlist のみ (`claude-cli-output.ts`)。typo が黙って haiku に倒れない |
-| 品質ゲート | Gemini 経路と同一: `audit-ai-content.mjs` (機械フロア) → 別プロセスの Claude critic (`buildGeminiCriticPrompt` / `parseGeminiCriticVerdict` を transport 非依存で流用) → REVISE は 1 回再生成。**ゲートは緩めない** |
+| 品質ゲート | `audit-ai-content.mjs` (機械フロア) → 別プロセスの Claude critic (`buildAiContentCriticPrompt` / `parseAiContentCriticVerdict`) → REVISE は 1 回再生成。**ゲートは緩めない** |
 | 公開 | outbox → **1 push = 1 commit ≤ 35 件** → develop → `publish-ai-content.yml` (人間 / セッションの push は発火する)。公開確認は R2 の内容一致で行う |
 | 記録 | `--output-format json` の usage / `total_cost_usd` を `history.csv` (`cost_usd` 列・末尾追加) と report に残す。inputTokens は cache を含む合算 = **1 request で 40K を超えたら rules が漏れ込んでいる**合図 |
 | quarantine | `failed` に載せるのは `status=rejected` (ゲート / critic 落ち) のみ。skip や CLI 障害・429 を数えると 3 run で大量 quarantine になる |
@@ -395,145 +381,6 @@ $ は約 1/17、トークンは約 1/120。本日通算 (実験込み・10 run):
 08-20 の run は `rate_limit_event: 1` を記録し、turns も cost も平常の 1/3 で途中終了した
 (最終メッセージ「I'll wait for it to complete before proceeding」)。
 
-**当時の暫定運用** (現在は無料枠確認後の Gemini 日次 CI が正典):
-
-1. **月次計画 (`.claude/todo/monthly.md`) が月間の本数目標を持つ。** 対話セッションの
-   1 件あたり消費は測っていないので、控えめに置いて翌月に実績で見直す。
-2. **週次計画 (`.claude/todo/weekly.md`) が「今週 N 件」を Must として割り当てる。**
-   未達を翌週へ積み増さない (Must が形骸化するため)。足りなければ月次の目標側を下げる。
-3. 生成は対話セッションが `/generate-ai-content` で行う。キュー
-   (`build-ai-content-queue.mjs --next N`) が対象を出し、`audit-ai-content.mjs` が機械の床、
-   `ranking-content-critic` が意味レビューを担う。
-4. **push すれば公開される。** `contents/ai-content/<key>.json` を develop へ push すると
-   `publish-ai-content.yml` が push トリガーで発火し、R2 反映前に
-   `audit-ai-content.mjs` を再実行する。CI の既定 `GITHUB_TOKEN` による push は
-   後続 workflow を発火させないが、人間 / セッションからの push は発火する。
-
-**当時は critic PASS の機械強制が無くなった。** CI は `.local/ci/ai-content-reviews/<key>.json` の
-`verdict == PASS` を照合していたが、これは CI 専用パスで publish 側に無い。blog と違い
-ai-content には `review.md` 相当の永続成果物が無い。**critic を通してから push すること**を
-`/generate-ai-content` の手順で担保する。機械の床 (`audit-ai-content.mjs`) は publish 側に
-残るので、捏造・NG ワード・欠落は引き続き止まった。現在は Gemini critic の PASS も生成スクリプト内で強制する。
-
-以下は 2026-07-30〜07-31 の旧 Gemini 運用の記録。配送・429・preflight の教訓は現行実装に引き継ぐが、件数・モデルは上の現行契約が優先する。
-
-### (撤去済) 全件量産の日次ループ (Gemini・2026-07-30〜2026-07-31)
-
-Claude のトークンを使わず全 active ranking (実測 2,179 件) を完成させるための無人ループ。
-**`.github/workflows/ai-content-generate-daily.yml`** (JST 03:00) が以下を回す:
-
-```
-モデル preflight (極小の実生成で使用可否を確認)
-  → キュー再構築 (--scope all) → needs-regen 上位 N → Gemini API 生成 (--model gemini-api)
-  → 決定的ゲート → outbox (--outbox) → develop へ push
-  → publish-ai-content.yml を dispatch (gate 再検証 → R2 → CDN purge → outbox 削除)
-  → キュー再構築して進捗を commit-back
-```
-
-**★outbox の配送は push トリガー任せにしない (2026-07-31 実測)**。GitHub Actions は
-**既定の `GITHUB_TOKEN` で push した場合、後続 workflow を発火させない**(無限ループ防止の仕様)。
-日次 cron の commit-back は既定トークンで push するため、`publish-ai-content.yml` の
-push トリガーは**発火しない**。初めて生成が成功した回に 2 件が outbox へ滞留してこれが露見した
-(生成が常に 0 件だったため、それまで一度も露見しなかった)。日次 cron は `actions: write` を持ち
-**明示的に dispatch し、run が生まれたことを実測してから成功**とする。push 失敗も握り潰さない。
-
-| 要素 | 実装 |
-|---|---|
-| 生成 | `--model gemini-api` (`packages/ai-content/src/services/gemini-text-client.ts`)。**CLI 非依存**。CLI (`--model gemini`) は認証・バージョンが実行環境に依存するため CI では使わない |
-| 認証 | `GEMINI_API_KEY` (GitHub Secrets 専任。画像生成と共用) |
-| **モデル** | 日次 CI は workflow 内の pinned `GEMINI_TEXT_MODEL`。手動 CLI は `gemini-text-client.ts` の既定値を使い、環境変数で上書きできる。変更時はモデル名を review し、同じ無料枠キーで実生成 preflight と1件審査を通す |
-| 件数上限 | 既定 40 = `publish-ai-content.yml` の `MAX_PUBLISH` と同数。超過分は次回に繰り越す。**★この 40 はクォータ実測に基づいていない** (下記) |
-| 失敗の扱い | 429/5xx/timeout は client がバックオフ再試行 (429 は 15s 起点)、`truncated`/4xx は再試行しない |
-| 費用 | flash 系に無料 tier があるが、**キーが有料課金に紐づく場合は 1 件あたり入力 ~5K / 出力 ~8K トークン相当が課金される**。件数で管理する |
-
-#### 件数はクォータ実測で決める
-
-**既定 40 件/日はクォータを測らずに置いた数字で、成り立つ保証がない。**
-
-実測: 01:58 UTC の dispatch で 10 件生成に成功した後、**3 時間後の 04:56 / 05:15 UTC に
-preflight が 429** で落ちた。1 日 10 件強で枯れているなら 40 件は成立しない。ブログ生成
-(1 記事 = 本文 + critic の 2 回) も同じキーを共有するので、先に走った方が後を枯らす。
-
-原因を切り分けられなかったのは、client が **429 の本文を丸ごと読み捨てていた**ため。
-安全のため本文をログに出さない規律は正しいが、そのせいで「分あたりで詰まったのか、
-日あたりを使い切ったのか」「上限がいくつか」が一切見えなかった。
-
-→ `extractQuotaDetails` を追加し、**構造化された 3 項目だけ**を取り出して preflight が出す
-(`quotaMetric` / `quotaValue` / `retryDelay`)。自由文もキーも触らない。次の 429 で実測値が出る。
-
-**実測が出るまで件数を上げない。** 40 と 2 は暫定値で、`quotaValue` を見てから
-「ai-content と blog の合計が 1 日の上限に収まる」ように配分し直す。
-
-#### 429 には対処が正反対の 2 種が同居する
-
-本文を出して分かったのは、**この 429 はレート制限ではなかった**ということ:
-
-```json
-{ "error": { "code": 429, "status": "RESOURCE_EXHAUSTED",
-  "message": "Your prepayment credits are depleted. Please go to AI Studio ... billing." } }
-```
-
-| 429 の種類 | 意味 | 正しい対処 | 誤った対処 |
-|---|---|---|---|
-| レート制限 (RPM/RPD) | いま混んでいる | 時間をおいて再実行 | — |
-| **前払いクレジット枯渇** | **課金が尽きた** | **人がクレジットを補充する** | 待つ / モデルを変える (どちらも効かない) |
-
-`error.details` が無いので `extractQuotaDetails` が undefined を返したのは**パーサの不具合ではない**。
-Google はこのクラスで構造化 quota を返さず、判別材料は `error.message` の自由文しかない。
-
-- クライアントは `isBillingExhausted` で 429 を 2 分し、`billing` は **再試行しない**
-  (人が補充するまで同じ 429 が返るので、15s→30s→60s の待ちは純粋な浪費)。
-- preflight も分けて案内する。分ける前は「時間をおいて再実行」「lite 系候補で回避できる」と
-  出していたが、**課金はプロジェクト単位なのでモデルを変えても同じ 429 が返る**。効かない回避策を
-  出さないことをテストで固定した。
-- 判定は狭く取る (`credits are depleted` 等)。`billing` の語だけで見るとレート制限本文の
-  「billing を有効にすると上限が上がる」案内で誤爆する。迷ったら rate-limit のままにする。
-
-**preflight の終了コードで「壊れている」と「判定できなかった」を分ける**:
-
-| exit | 意味 | PR gate (`ai-content-preflight.yml`) | 日次 cron |
-|---|---|---|---|
-| 0 | モデルが使える | pass | 生成へ進む |
-| 1 | **モデルが使えない** (提供終了・権限) | **fail** (この gate の本来の目的) | 停止 |
-| 3 | **判定不能** (クレジット枯渇・レート制限) | warning で pass | 停止 (生成できないので) |
-
-exit 3 で PR を止めると、モデルが健全でも課金が尽きている間は該当ファイルに触る PR が
-すべて通らなくなる。**モデルまで到達していないのに「モデルが壊れている」と報告するのは、
-合格を装うのと同じくらい誤り**なので、判定不能は判定不能として出す (止めるかは呼び出し側が決める)。
-
-**したがって「1 日何件回せるか」はまだ実測できていない。** クレジット補充後に初めて
-`quotaValue` が観測できる。40 / 2 は依然として根拠のない暫定値。
-
-#### モデル提供終了と silent green の再発防止
-
-日次 cron の初回実行は **40 件すべて HTTP 404** で失敗し、生成 0 件で終わった。原因はキーでも
-配線でもなく「設定モデルが API に存在しない」ことだった。しかも `generate-parallel.ts` が
-全件失敗でも exit 0 を返すため **workflow は success** となり、毎晩失敗し続けても気づけなかった。
-モデルは提供終了するので、コードに焼いたモデル名はいつか必ず 404 になる。二重に守る:
-
-| 層 | 実装 | 効果 |
-|---|---|---|
-| ① 事前 (preflight) | `packages/ai-content/src/scripts/preflight-gemini.ts` — **極小の生成を 1 回試す**。落ちたときだけ ListModels を呼び候補付きで exit 1。日次 cron の生成前 step + `ai-content-preflight.yml` (モデル設定に触る PR) | 全件 404 を「生成前に 1 回」で止める |
-| ② 事後 (exit gate) | `packages/ai-content/src/services/generation-outcome.ts` の `decideOutcome` — **1 件も出せなければ exit 1**。部分的な失敗 (OK ≥ 1) は成功扱いで運用を止めない | 原因を問わず「何も出ていない」を必ず赤くする |
-
-**★ListModels に載っていることは「使える」証明にならない (2026-07-31 CI 実測)**。preflight を最初
-ListModels の一覧照合だけで作ったところ、`gemini-2.5-flash` は**一覧に載り
-`supportedGenerationMethods` に `generateContent` を持つのに、実際に叩くと 404** だった。
-一覧は代理指標にならず、そのゲートは壊れたパイプラインを素通りさせる。**合否は実生成でだけ判定する**
-(一覧は失敗時の候補出しにのみ使う)。
-
-**モデル選定 (2026-07-31 に `gemini-2.5-flash` → `gemini-3.5-flash`)**: 既定は **pinned なモデル名**にする。
-`gemini-flash-latest` のような浮動 alias は 404 を避けられる代わりに**品質もコストも黙って変わる**。
-提供終了は preflight が実生成で必ず検出するので、pinned でも気づけないまま止まることはない。
-47 県の解説を含むため、lite の品質が足りなければ独立審査の REVISE 率を見て flash を再検討する。preview / experimental は使わない。
-
-候補は**提案であって自動選択ではない** (勝手に別モデルへ切り替えると品質もコストも黙って変わる)。
-復旧は pinned `GEMINI_TEXT_MODEL` を更新し、実生成 preflight と1件審査を再実行する。
-
-**HTTP status での切り分け** (実測 2026-07-30): 無効キーは **400** (`API_KEY_INVALID`) を返す。
-したがって **404 が出たらキーではなくモデル名**を疑う。400 / 401 / 403 のときはキーか
-Generative Language API の有効化を確認する。
-
 **進捗管理**: `build-ai-content-queue.mjs --scope all` が実行のたびに
 `data/ai-content/remediation/progress-history.csv` へ 1 行追記し (同日同 scope は上書き)、
 `LATEST.md` に **消化ペース (件/日) と完了見込み日数**を出す。R2 が真実源でキューは毎回再導出する
@@ -554,8 +401,8 @@ node .claude/scripts/ai-content/build-ai-content-queue.mjs --no-build --next 40 
 | 工程 | 担当 | 成果物 |
 |---|---|---|
 | 仕様・基準設計 / effect 判定 | ranking-content-author / improvement-triage | 仕様・判定 |
-| 日次解説生成 | Gemini API author (`gemini-3.5-flash-lite`) | ai-content.json 候補 |
-| 日次意味レビュー | 別リクエストの Gemini critic | PASS / REVISE JSON |
+| 解説の一括生成 | headless claude CLI の author (`run-claude-batch.sh`) | ai-content.json 候補 |
+| 意味レビュー | 別プロセスの Claude critic | PASS / REVISE JSON |
 | quarantine ・高流入キーの例外是正 | `ranking-content-author` + `ranking-content-critic` | ai-content.json・手動レビュー |
 | 数値照合・文字数床・リンク数 | 決定的スクリプト (audit-ai-content.mjs) | gate 結果 |
 

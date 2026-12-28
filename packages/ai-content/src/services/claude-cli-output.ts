@@ -14,7 +14,12 @@
  */
 import { StringDecoder } from "node:string_decoder";
 
-import type { GeminiTokenUsage } from "./gemini-text-client";
+export interface TokenUsage {
+  inputTokens: number;
+  outputTokens: number;
+  totalTokens: number;
+  thinkingTokens: number;
+}
 
 /**
  * 子プロセスの stdout / stderr を UTF-8 として正しく結合する collector。
@@ -66,8 +71,8 @@ interface ClaudeCliUsageBreakdown {
 export interface ClaudeCliParsed {
   /** モデルの本文。structured_output があればそれを JSON 文字列化したもの、無ければ result のテキスト */
   text: string;
-  /** Gemini 経路と同じ形に揃えた usage。inputTokens は cache を含む処理済み prompt トークン総量 (下記) */
-  usage: GeminiTokenUsage;
+  /** トークンの使用量。inputTokens は cache を含む処理済み prompt トークン総量 (下記) */
+  usage: TokenUsage;
   breakdown: ClaudeCliUsageBreakdown;
   /** CLI が返す API 換算費用。Pro/Max OAuth では実請求ではない */
   costUsd: number;
@@ -138,7 +143,7 @@ export function parseClaudeCliOutput(stdout: string): ClaudeCliParsed {
   //   rules が漏れ込むと (cache read として) ここが 7-8K → 150K 超になるので検知できる。
   //   費用換算は total_cost_usd をそのまま使い、cacheRead の割引を自前で掛けない。
   const inputTokens = breakdown.input + breakdown.cacheWrite + breakdown.cacheRead;
-  const usage: GeminiTokenUsage = {
+  const usage: TokenUsage = {
     inputTokens,
     outputTokens: breakdown.output,
     totalTokens: inputTokens + breakdown.output,
