@@ -4,7 +4,7 @@ seoTitle: "県内他市区町村で従業している就業者数 市区町村�
 description: 県内で他の市区町村へ通勤に出る人の住まいは、一つの市にどこまで偏っているのでしょうか。県内他市区町村で従業している就業者数を市区町村別に見て、県内で最大の市区町村が占める割合の差を明らかにします。
 slug: workers-in-other-municipality-same-prefecture-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

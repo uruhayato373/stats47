@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業している就業者数 都道府県ラン�
 description: 地元で働く女性が多い北海道は、他県で従業する就業者数では44位まで下がります。2020年の47都道府県で、地元就業と他県通勤の順位が重なる県と食い違う県を読みます。
 slug: workers-in-own-municipality-female-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

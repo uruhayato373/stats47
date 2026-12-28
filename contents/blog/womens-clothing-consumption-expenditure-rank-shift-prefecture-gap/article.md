@@ -4,7 +4,7 @@ seoTitle: "婦人用洋服への支出 都道府県ランキング｜名古屋�
 description: 婦人用洋服への支出で1位の名古屋市は、スカートへの支出では34位です。2025年の家計調査で、2つの支出の順位が食い違う市と、相関係数0.31の読み方を整理します。
 slug: womens-clothing-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

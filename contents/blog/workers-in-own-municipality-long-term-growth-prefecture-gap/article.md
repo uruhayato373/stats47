@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業している就業者数 推移 都道府県�
 description: 地元で働く人は40年で43地域が減り、増えたのは4地域です。自市区町村で従業している就業者数の1980年から2020年の変化を、高知県・徳島県・滋賀県・神奈川県で読み比べます。
 slug: workers-in-own-municipality-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

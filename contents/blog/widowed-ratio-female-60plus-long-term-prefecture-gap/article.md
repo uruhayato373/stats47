@@ -4,7 +4,7 @@ seoTitle: "死別者割合 推移 都道府県 1975年から2020年の県の差�
 description: 60歳以上の女性で配偶者と死別した人の割合は、1975年から2020年に47都道府県すべてで下がりました。最大と最小の比は1.2倍から1.51倍へ広がっています。45年の変化と県ごとの違いを読み解きます。
 slug: widowed-ratio-female-60plus-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口割合（男女計）の市区町村ランキング 
 description: 子どもの割合が高い市区町村は、全国のどこに集まっているのでしょうか。2025年の上位100市区町村を県別に数え、沖縄県への集まり方と、人口の小さな村の読み方、同じ県の中の差を明らかにします。
 slug: young-population-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

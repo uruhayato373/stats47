@@ -4,7 +4,7 @@ seoTitle: "上水道年間給水量 都道府県ランキング｜下水道水�
 description: 給水量の順位と水洗化人口の順位が大きく食い違う県があります。上水道年間給水量と下水道によるトイレ水洗化人口を2021年度の47都道府県で比べ、鹿児島県、和歌山県、富山県のずれを順位差から読み解きます。
 slug: water-supply-annual-volume-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

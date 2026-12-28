@@ -4,7 +4,7 @@ seoTitle: "他県で従業している就業者数 都道府県ランキング|�
 description: 他県へ通勤する人が最も多いのは神奈川県の981,353人です。県外通勤と県内の市区町村間通勤を2020年の47都道府県で比べ、北海道や新潟県、沖縄県のように順位が大きく食い違う県を読み解きます。
 slug: workers-in-other-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

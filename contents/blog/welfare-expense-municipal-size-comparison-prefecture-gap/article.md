@@ -4,7 +4,7 @@ seoTitle: "民生費（市町村財政）都道府県ランキング 県分と�
 description: 民生費は市町村の財政と都道府県の財政のどちらが大きいのでしょうか。2022年度の47都道府県すべてで市町村分が上回り、倍率は2.04倍から3.20倍に収まることを、東京都や鳥取県などの実数で確かめます。
 slug: welfare-expense-municipal-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

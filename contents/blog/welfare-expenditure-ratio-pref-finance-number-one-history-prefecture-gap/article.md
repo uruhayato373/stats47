@@ -4,7 +4,7 @@ seoTitle: "民生費割合 推移 都道府県ランキング|1975年度から20
 description: 民生費割合の1位は、1975年度から2022年度の間に8回入れ替わりました。福岡県が36回で最多を占め、福島県や神奈川県が奪ってきた経緯を、都道府県の歳出データから読み解きます。
 slug: welfare-expenditure-ratio-pref-finance-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

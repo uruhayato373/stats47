@@ -4,7 +4,7 @@ seoTitle: "婦人用セーターへの支出 都道府県別 県庁所在市の�
 description: 婦人用セーターに多く支出する都市と、多く買う都市は一致しません。2025年の県庁所在市の二人以上世帯の値で、前橋市や東京都区部など、支出と購入数量の順位が大きく食い違う都市を読み解きます。
 slug: womens-sweater-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

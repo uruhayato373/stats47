@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業している就業者数 都道府県ラン�
 description: 地元で働く人が多い県ほど、県内の他市区町村へ通う人も多いのか。2020年の47都道府県で相関係数0.91の関係と、鹿児島県や熊本県など傾向から外れる県を読み解きます。
 slug: workers-in-own-municipality-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

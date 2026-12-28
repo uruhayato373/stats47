@@ -4,7 +4,7 @@ seoTitle: "洋服への支出 都道府県ランキング｜子供用洋服消�
 description: 洋服への支出が5位の千葉市は、子供用洋服では33位にとどまります。2025年の家計調査をもとに、洋服全体と子供用洋服の上位10地域の重なりと食い違いを読み解きます。
 slug: western-clothing-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

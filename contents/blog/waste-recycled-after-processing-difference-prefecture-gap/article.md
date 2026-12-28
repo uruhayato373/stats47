@@ -4,7 +4,7 @@ seoTitle: "中間処理後再生利用量 都道府県ランキング｜最終�
 description: ごみの再生利用量は、1位の東京都と最下位の福井県で24.98倍も開きます。2023年度の47都道府県で、中間処理後再生利用量とごみ最終処分量の差が県ごとにどう違うのかを読み解きます。
 slug: waste-recycled-after-processing-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "民生委員数 推移 都道府県 1975年度から2023年度の差�
 description: 民生委員数の県の差は、最大と最小の比で見ると1994年度の3.51倍まで縮んだあと、2023年度は5.11倍に広がりました。人口10万人当たりの値で、1975年度から2023年度の48年間の変化を読み解きます。
 slug: welfare-commissioner-count-per-100k-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

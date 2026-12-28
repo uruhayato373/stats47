@@ -4,7 +4,7 @@ seoTitle: "ワインへの支出 都道府県ランキング｜購入量との�
 description: ワインへの支出と購入量の順位は多くの市で近い一方、福島市は支出11位に対して購入量32位と大きく食い違います。2025年の県庁所在市の値から、食い違う市と読み方を整理します。
 slug: wine-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

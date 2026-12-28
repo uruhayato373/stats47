@@ -4,7 +4,7 @@ seoTitle: "女性用シャツ・セーター類への支出 都道府県ラン�
 description: 女性用シャツ・セーター類の支出が近い市どうしでも、婦人用セーターの支出は3,547円も開くことがあります。2025年の家計調査をもとに、近い組81組の差と散布図から外れる市を読み解きます。
 slug: womens-shirts-sweaters-group-consumption-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口割合（男女計）の市区町村ランキング 
 description: 同じ人口規模でも、子どもの割合には大きな開きがあります。人口20万〜30万人の48市区で、15歳未満人口割合がどれほど違い、どこが上位かを読み解きます。
 slug: young-population-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

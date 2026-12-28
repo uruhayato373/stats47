@@ -4,7 +4,7 @@ seoTitle: "県内他市区町村で従業している就業者数 都道府県�
 description: 県内で働く人が多い県は、他県から通う人も多いのでしょうか。2020年の県内他市区町村で従業する就業者数と他県に常住する就業者数を比べ、北海道や京都府など順位が食い違う県を実数で読み解きます。
 slug: workers-in-other-municipality-same-prefecture-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

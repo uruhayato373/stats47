@@ -4,7 +4,7 @@ seoTitle: "青少年学級・講座数 推移 都道府県 1983年度から2020�
 description: 青少年学級・講座数は2007年度に中央値が899.3学級･講座まで増えた後、2020年度は372.9学級･講座まで下がりました。1983年度から2020年度の推移と、県ごとの減り方の差を読み解きます。
 slug: youth-class-lecture-count-per-million-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

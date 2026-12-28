@@ -4,7 +4,7 @@ seoTitle: "ごみ処理量の都道府県ランキング｜集団回収量との
 description: 処理量が多い県ほど集団回収も多いとは限りません。2023年度の47都道府県で、集団回収量に対する処理量の倍率が最小の神奈川県と最大の沖縄県を比べ、順位が食い違う県を読み解きます。
 slug: waste-treated-total-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

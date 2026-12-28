@@ -4,7 +4,7 @@ seoTitle: "婦人用スラックス購入数量 都道府県ランキング｜�
 description: 婦人用スラックスは多く買う市ほど支出も多いのか。2025年の家計調査で、福島市の購入数量15位と支出43位という食い違いなど、本数と支出額の順位のずれを県庁所在市の値で読み解きます。
 slug: womens-pants-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

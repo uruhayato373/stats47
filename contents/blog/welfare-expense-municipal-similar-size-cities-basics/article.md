@@ -4,7 +4,7 @@ seoTitle: "民生費の市区町村ランキング｜人口20万〜30万人の�
 description: 同じ人口規模の市区でも、住民1人当たりの民生費には2倍の開きがあります。人口20万人以上30万人未満の47市区を2022年度の値で比べ、上位と下位の違いと読み方を整理します。
 slug: welfare-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

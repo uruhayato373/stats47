@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口割合（男女計）の市区町村ランキング�
 description: 同じ県の中でも、子どもの割合は市区町村によって大きく開きます。2025年の15歳未満人口割合をもとに、県内の差が大きい県と小さい県を市区町村単位で読み解きます。
 slug: young-population-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

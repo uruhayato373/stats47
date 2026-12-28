@@ -4,7 +4,7 @@ seoTitle: "木造住宅数 市区町村ランキング|人口1,000人当たり�
 description: 木造住宅の総数で1位でも、人口1,000人当たりでは973位という市区町村があります。1055市区町村を人口当たりで並べ、総数の上位と顔ぶれがどれだけ違うかを読み解きます。
 slug: wooden-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

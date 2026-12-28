@@ -4,7 +4,7 @@ seoTitle: "婦人用ストッキング購入数量 都道府県ランキング�
 description: 婦人用ストッキングは買う足数が多い市でも、支出額では順位が大きく下がることがあります。2024年の購入数量と支出の順位差から、長野市・新潟市・福井市など食い違う市を読み解きます。
 slug: womens-stockings-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

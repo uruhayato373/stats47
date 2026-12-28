@@ -4,7 +4,7 @@ seoTitle: "保護施設数 都道府県ランキング 2023年度｜後期高齢
 description: 保護施設数1位の長野県は、後期高齢者医療費では35位です。2023年度の47都道府県を比べ、2つの順位が大きく食い違う県と、相関係数から読めることを整理します。
 slug: welfare-facilities-count-per-100k-on-assistance-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

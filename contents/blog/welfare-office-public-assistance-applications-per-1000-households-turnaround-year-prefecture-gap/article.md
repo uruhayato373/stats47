@@ -4,7 +4,7 @@ seoTitle: "福祉事務所生活保護申請件数 推移 都道府県 1975年�
 description: 生活保護の申請件数は1975年度から47都道府県すべてで減りました。中央値の底は2017年度で、県ごとの底の年は大きくばらつきます。富山県など底からの戻り幅が大きい県も読み解きます。
 slug: welfare-office-public-assistance-applications-per-1000-households-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業している就業者数 都道府県別ラ�
 description: 地元で働く男性が多い県ほど、他県で働く男性も多いとは限りません。北海道や奈良県の食い違いから、2020年の就業者の働き先を読み解きます。
 slug: workers-in-own-municipality-male-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

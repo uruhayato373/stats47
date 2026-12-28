@@ -4,7 +4,7 @@ seoTitle: "従業地による就業者数 推移 都道府県 1980年から2020�
 description: 働く人の数は、どの県でも同じように増え続けたわけではありません。1980年から2020年の従業地による就業者数を47都道府県で比べ、中央値が減り始めた時期と、県ごとに分かれた変化を読み解きます。
 slug: workers-by-place-of-work-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

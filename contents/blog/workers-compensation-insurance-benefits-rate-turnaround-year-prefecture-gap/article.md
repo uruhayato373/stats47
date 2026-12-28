@@ -4,7 +4,7 @@ seoTitle: "労働者災害補償保険給付率 推移 都道府県別 1975〜20
 description: 2023年度の1位は高知県の14.3％ですが、1975年度の18.2％には届きません。47地域の中央値は1998年度の底から戻ったのか、県ごとの差はどう動いたのかを、1975年度から2023年度の長い変化で読み解きます。
 slug: workers-compensation-insurance-benefits-rate-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

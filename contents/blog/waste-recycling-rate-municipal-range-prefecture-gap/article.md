@@ -4,7 +4,7 @@ seoTitle: "ごみのリサイクル率 市区町村ランキング｜県内の�
 description: 同じ県の中でごみのリサイクル率が90ポイント近く開くことがあります。1718市区町村の2023年度のデータから、県内の差が大きい県と小さい県の違いを読み解きます。
 slug: waste-recycling-rate-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ウイスキー消費量 都道府県ランキング｜購入量と�
 description: 秋田市は購入量も支出も1位ですが、仙台市や高松市は順位が大きく動きます。2025年の家計調査から、ウイスキーの購入量と支出額の順位差を読み解きます。
 slug: whisky-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

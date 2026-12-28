@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業している就業者数 市区町村ラン�
 description: 同じ県の中でも、地元で働く住民の多さは市区町村で大きく食い違います。人口1,000人当たりの自市区町村で従業している就業者数について、県内の開きが大きい県と小さい県を2020年の市区町村別の値で読み解きます。
 slug: workers-in-own-municipality-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

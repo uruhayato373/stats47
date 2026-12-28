@@ -4,7 +4,7 @@ seoTitle: "ぶり消費量 都道府県ランキング｜購入量が近い市�
 description: ぶりの購入量がほぼ同じでも、支払う金額は大きく違うことがあります。2025年の家計調査から、購入量が近い県庁所在市どうしの支出額の差を読み解きます。
 slug: yellowtail-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

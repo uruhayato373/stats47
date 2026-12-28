@@ -4,7 +4,7 @@ seoTitle: "上下水道料への支出 推移 都道府県ランキング|2000�
 description: 上下水道料への支出は25年で都市の顔ぶれが大きく入れ替わりました。2000年から2025年の推移から、津市や長野市の上昇と東京都区部の下降を読み解きます。
 slug: water-sewer-consumption-expenditure-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

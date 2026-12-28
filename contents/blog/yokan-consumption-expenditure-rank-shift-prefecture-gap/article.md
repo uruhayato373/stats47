@@ -4,7 +4,7 @@ seoTitle: "ようかんへの支出 都道府県ランキング｜ようかん�
 description: ようかん支出5位の佐賀市はみかんで46位、ようかん46位の和歌山市はみかんで2位です。2025年の家計調査から、2つの支出の順位が食い違う県庁所在市を実数で読み解きます。
 slug: yokan-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

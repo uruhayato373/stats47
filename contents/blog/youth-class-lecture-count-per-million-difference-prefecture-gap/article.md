@@ -4,7 +4,7 @@ seoTitle: "青少年学級・講座数 都道府県ランキング 高齢者向�
 description: 青少年向けの講座が多い県は、高齢者向けとの差も大きいのでしょうか。鳥取県と福井県は差が開き、島根県はほぼ並びます。2020年度の47都道府県で、差の符号と大きさを読み解きます。
 slug: youth-class-lecture-count-per-million-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

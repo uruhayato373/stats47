@@ -4,7 +4,7 @@ seoTitle: "民生費の市区町村ランキング 人口1人当たりの民生�
 description: 同じ県の中でも、住民1人当たりの民生費は市区町村で大きく違います。福岡県では最大と最小で21.05万円開き、富山県は3.05万円にとどまる様子を2022年度の値で読み解きます。
 slug: welfare-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

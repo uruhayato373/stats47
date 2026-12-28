@@ -4,7 +4,7 @@ seoTitle: "女性用下着類への支出 都道府県ランキング｜男性�
 description: 女性用下着の支出が多い都市は男性用でも多いのか。2025年の県庁所在市の家計調査から、福井市や山口市など順位が大きく食い違う都市と、両方で上位に入る都市を読み解きます。
 slug: womens-underwear-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

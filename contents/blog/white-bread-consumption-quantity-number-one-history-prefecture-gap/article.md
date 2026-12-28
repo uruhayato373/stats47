@@ -4,7 +4,7 @@ seoTitle: "食パン消費量 推移 都道府県 2007年から2025年の1位交
 description: 食パンの首位は2007年から2025年の18年間で14回も入れ替わりました。家計調査をもとに、京都市・奈良市・広島市・鳥取市の動きと、全体の水準の変化を読み解きます。
 slug: white-bread-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

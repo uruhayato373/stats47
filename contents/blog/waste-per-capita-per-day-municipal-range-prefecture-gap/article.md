@@ -4,7 +4,7 @@ seoTitle: "1人1日当たりのごみ排出量 市区町村別ランキングと
 description: 同じ県の中でも、1人1日当たりのごみ排出量は市区町村によって大きく違います。県内の最大と最小の差が大きい県と小さい県を、2023年度の1718市区町村から読み解きます。
 slug: waste-per-capita-per-day-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

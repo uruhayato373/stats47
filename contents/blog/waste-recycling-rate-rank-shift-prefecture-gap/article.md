@@ -4,7 +4,7 @@ seoTitle: "ごみのリサイクル率 都道府県ランキング 埋立率と�
 description: リサイクル率が高い県ほど埋め立てが少ないとは限りません。2023年度の47都道府県で、リサイクル率と埋立率の関係と、順位が大きく食い違う県を確かめます。
 slug: waste-recycling-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

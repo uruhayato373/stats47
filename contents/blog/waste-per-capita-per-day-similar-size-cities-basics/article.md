@@ -4,7 +4,7 @@ seoTitle: "1人1日当たりのごみ排出量 市区町村ランキング｜人
 description: 人口が近い市でも、ごみの量には大きな開きがあります。人口10万人以上15万人未満の100市区を比べ、1人1日当たりのごみ排出量の差と、自分の市の値を読む手順を2023年度の値で確かめます。
 slug: waste-per-capita-per-day-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "婦人服購入数量 都道府県ランキング｜支出の順位�
 description: 同じ婦人服でも、買った着数の順位と使った金額の順位が31もずれる市があります。順位差の中央値は7で、多くの市は大きくは動きません。2025年の47市で、順位が動く市と動かない市を比べます。
 slug: womens-dress-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

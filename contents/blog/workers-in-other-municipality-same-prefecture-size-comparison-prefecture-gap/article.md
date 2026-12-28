@@ -4,7 +4,7 @@ seoTitle: "県内他市区町村で従業している就業者数 都道府県�
 description: 男性の通勤先は県内か他県か。県内他市区町村で従業している就業者数は東京都が1位で、多くの県で他県を上回りますが、奈良県・千葉県・埼玉県は逆です。2020年の47都道府県で比べます。
 slug: workers-in-other-municipality-same-prefecture-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

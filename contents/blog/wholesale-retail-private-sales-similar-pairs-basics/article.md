@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・卸売業、小売業）都道府県ランキ
 description: 合計売上が並んでいても、小売業の売上は大きく開く県があります。2020年の卸売業・小売業の売上を比べ、神奈川県と福岡県の食い違いを実数で読み解きます。
 slug: wholesale-retail-private-sales-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

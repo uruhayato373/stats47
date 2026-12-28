@@ -4,7 +4,7 @@ seoTitle: "売上金額 市区町村ランキング｜人口1人当たりの売�
 description: 同じ人口規模の市なのに、住民1人当たりの卸売・小売業の売上は最大で最小の6.6倍に開きます。103市区の2020年の値から、差の大きさと読み方を整理します。
 slug: wholesale-retail-private-sales-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

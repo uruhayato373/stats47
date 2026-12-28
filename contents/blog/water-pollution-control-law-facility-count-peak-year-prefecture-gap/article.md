@@ -4,7 +4,7 @@ seoTitle: "水質汚濁防止法上の特定事業場数 推移 都道府県ラ�
 description: 水質汚濁防止法の届出事業場は、いつ増加から減少に転じたのか。1986年度から2023年度の37年間の推移を追い、47都道府県の中央値の山と、県ごとに山の年も減り方も違う点を読み解きます。
 slug: water-pollution-control-law-facility-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ヨーグルトへの支出 推移 都道府県ランキング|2000�
 description: 25年間で全47都市のヨーグルトへの支出が増える一方、都市の差は縮んだのでしょうか。2000年から2025年の推移と、福島市・さいたま市・那覇市・和歌山市の動きから、差の縮み方を金額と割合の両面で確かめます。
 slug: yogurt-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

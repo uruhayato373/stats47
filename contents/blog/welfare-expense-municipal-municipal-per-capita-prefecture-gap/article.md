@@ -4,7 +4,7 @@ seoTitle: "民生費 市区町村ランキング 人口1人当たりの民生費
 description: 福祉・子育ての費用は、総額で多い市と人口当たりで多い市とで顔ぶれが変わります。2022年度の民生費を市区町村別に、総数と人口1人当たりの両面から読み解きます。
 slug: welfare-expense-municipal-municipal-per-capita-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

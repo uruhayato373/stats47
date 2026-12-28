@@ -4,7 +4,7 @@ seoTitle: "県内他市区町村で従業している就業者数 市区町村�
 description: 大都市に住む人ほど県内の別の街へ通うと思いきや、人口当たりで上位に並んだのは周辺の町や村でした。人口1,000人当たりの県内他市区町村で従業している就業者数を市区町村別に比べ、総数との違いと数字の読み方を示します。
 slug: workers-in-other-municipality-same-prefecture-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

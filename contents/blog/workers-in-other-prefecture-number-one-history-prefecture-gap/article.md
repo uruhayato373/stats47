@@ -4,7 +4,7 @@ seoTitle: "他県で従業している就業者数 推移 都道府県別 2000�
 description: 他県で働く就業者数の1位は、2000年の埼玉県から2005年に神奈川県へ入れ替わりました。2000年から2020年の5時点で、上位3県の推移と47都道府県の差を読み解きます。
 slug: workers-in-other-prefecture-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

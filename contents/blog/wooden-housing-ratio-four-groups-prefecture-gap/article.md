@@ -4,7 +4,7 @@ seoTitle: "木造住宅率の都道府県ランキング2023年｜空き家率�
 description: 木造住宅率3位の山形県は空き家率37位、空き家率1位の徳島県は木造住宅率29位です。2023年の47都道府県で、2つの指標がどこで重なりどこでずれるかを確かめます。
 slug: wooden-housing-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "しらす干し消費量 都道府県ランキング｜購入量と�
 description: しらす干しを多く買う街は、お金もかけているのか。2025年の家計調査で購入量と支出額の上位10地域を突き合わせ、仙台市と東京都区部の食い違いや1gあたりの支出額の差を読み解きます。
 slug: whitebait-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

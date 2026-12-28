@@ -4,7 +4,7 @@ seoTitle: "森林面積 市区町村ランキング|県内最大の市区町村�
 description: 県内の森林は1つの市区町村に偏るのでしょうか。2019年の森林面積を市区町村別に比べ、県内で最大の市区町村の割合が最大でも41.8%にとどまることを示し、集中度の県ごとの違いを読み解きます。
 slug: woodland-area-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

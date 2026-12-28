@@ -4,7 +4,7 @@ seoTitle: "ごみのリサイクル率 市区町村ランキング 人口10万�
 description: 同じ人口規模でも、ごみのリサイクル率には49.5ポイントの開きがあります。人口10万人以上15万人未満の100市区を比べ、上位と下位の顔ぶれ、人口規模別の分布、数字の読み方を整理します。
 slug: waste-recycling-rate-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

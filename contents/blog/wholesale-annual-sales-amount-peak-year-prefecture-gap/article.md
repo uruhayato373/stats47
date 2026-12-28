@@ -4,7 +4,7 @@ seoTitle: "卸売業年間商品販売額 推移 都道府県 1975年から2023�
 description: 卸売業の販売額は1990年のピークに届かない都道府県が多くあります。1975年から2023年の推移を、中央値、ピークからの減り方、秋田県・沖縄県・東京都の動きで読み解きます。
 slug: wholesale-annual-sales-amount-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

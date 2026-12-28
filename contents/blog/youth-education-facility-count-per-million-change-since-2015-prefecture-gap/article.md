@@ -4,7 +4,7 @@ seoTitle: "青少年教育施設数 都道府県ランキング2021年と2015年
 description: 青少年教育施設数は人口100万人当たりで鳥取県が20所の1位です。2015年から2021年に28地域で減る中、佐賀県や秋田県が増えた地域差を読み解きます。
 slug: youth-education-facility-count-per-million-change-since-2015-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

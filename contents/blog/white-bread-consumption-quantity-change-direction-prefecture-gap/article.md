@@ -4,7 +4,7 @@ seoTitle: "食パン消費量 都道府県ランキング 2025年｜他のパン
 description: 食パンが増えた市は12市、他のパンが増えた市は7市にとどまります。2020年から2025年に二つのパンが同じ向きと逆向きに動いた県庁所在市を、長野市・松山市などの実数で読み解きます。
 slug: white-bread-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "上水道給水人口 都道府県ランキング｜簡易水道と�
 description: 上水道給水人口の1位は東京都、簡易水道給水人口の1位は北海道です。2023年度の47都道府県で、両方が多い県と片方だけ多い県の違いを読み解きます。
 slug: water-supply-population-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

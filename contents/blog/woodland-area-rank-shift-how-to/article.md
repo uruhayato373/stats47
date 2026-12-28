@@ -4,7 +4,7 @@ seoTitle: "森林面積 都道府県ランキング：面積順位と割合順�
 description: 森林面積で北海道が1位でも、割合では22位に下がります。2019年の47都道府県を表計算で並べ、順位が大きく動く県と動かない県を答え合わせの数値つきで確かめます。
 slug: woodland-area-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

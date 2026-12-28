@@ -4,7 +4,7 @@ seoTitle: "卸売業年間商品販売額の都道府県ランキング 事業�
 description: 東京都は卸売業の販売額も事業所数も1位ですが、全県が同じ並びとは限りません。2021年の都道府県別データから、相関係数0.90の関係と、事業所の割に販売額が大きい県・小さい県を読み解きます。
 slug: wholesale-annual-sales-amount-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

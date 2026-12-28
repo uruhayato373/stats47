@@ -4,7 +4,7 @@ seoTitle: "1人1日当たりのごみ排出量 市区町村ランキング 上�
 description: 1人1日当たりのごみ排出量が多い上位100市区町村のうち、北海道は23市区町村で最多です。件数と県内の割合で顔ぶれが変わる点や、上位10の読み方を2023年度のデータで確かめます。
 slug: waste-per-capita-per-day-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

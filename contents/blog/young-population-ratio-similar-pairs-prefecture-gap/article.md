@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口割合 都道府県ランキング｜単独世帯割
 description: 子どもの割合がほぼ同じでも、単独世帯割合は最大16.9ポイント違います。15歳未満人口割合が近い県どうしを比べ、2025年の47都道府県で相関と例外を読み解きます。
 slug: young-population-ratio-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

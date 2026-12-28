@@ -4,7 +4,7 @@ seoTitle: "業種別の純付加価値額（民営・卸売業、小売業）都
 description: 小売業の付加価値額が高い県は運輸業も高いのか。2020年の47都道府県を比べると、両方が中央値を超える県が22県、両方以下が23県で、片方だけ高い県は熊本県と山口県の2県でした。
 slug: wholesale-retail-private-net-value-added-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

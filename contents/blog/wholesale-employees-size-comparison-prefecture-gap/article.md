@@ -4,7 +4,7 @@ seoTitle: "卸売業従業者数 都道府県ランキング:小売業との差�
 description: 卸売業の従業者数が小売業を上回るのは47都道府県のうち東京都だけです。2021年の差を県ごとに比べ、神奈川県や鳥取県の位置を読み解きます。
 slug: wholesale-employees-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

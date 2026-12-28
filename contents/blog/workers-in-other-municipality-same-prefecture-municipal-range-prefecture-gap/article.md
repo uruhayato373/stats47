@@ -4,7 +4,7 @@ seoTitle: "県内他市区町村で従業している就業者数の市区町村
 description: 同じ宮城県の中でも、他市区町村で働く就業者は人口1,000人当たり14.21人から348.8人まで開きます。2020年の1219市区町村を比べ、県内の差が大きい県と小さい県の違いを読み解きます。
 slug: workers-in-other-municipality-same-prefecture-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

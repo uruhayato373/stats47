@@ -4,7 +4,7 @@ seoTitle: "ぶり消費量 推移 都道府県 ランキング 2007年から2025
 description: 2025年、ぶり消費量の1位は金沢市に移りました。2007年から2025年の18年間で1位は3回交代し、47地域すべてで減少しています。富山市と金沢市の差も読み解きます。
 slug: yellowtail-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

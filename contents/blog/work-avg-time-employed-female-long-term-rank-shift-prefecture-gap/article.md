@@ -4,7 +4,7 @@ seoTitle: "仕事の平均時間 推移 都道府県別｜1981年から2021年�
 description: 全県で短くなったのに、順位は最大28も入れ替わりました。女性・有業者の仕事の平均時間を1981年から2021年で比べ、出発点の位置から順位の動きを読みます。
 slug: work-avg-time-employed-female-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

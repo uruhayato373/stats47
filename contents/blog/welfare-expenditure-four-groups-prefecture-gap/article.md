@@ -4,7 +4,7 @@ seoTitle: "民生費（歳出決算）の都道府県ランキング｜地方債
 description: 民生費の1位は東京都で、最下位の鳥取県の23.78倍です。地方債との関係を47都道府県で比べ、片方だけ高い沖縄県や佐賀県など、傾向から外れる県を読み解きます。
 slug: welfare-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

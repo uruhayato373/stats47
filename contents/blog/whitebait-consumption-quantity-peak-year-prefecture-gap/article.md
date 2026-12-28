@@ -4,7 +4,7 @@ seoTitle: "しらす干し消費量 推移 都道府県 2007年から2025年、�
 description: 2015年に2,951gあった静岡市のしらす干し購入量は、2025年に803gまで減りました。2007年から2025年の家計調査で、中央値が山を迎えた年と、減り方が大きい市のピークの高さを確かめます。
 slug: whitebait-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

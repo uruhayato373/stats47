@@ -4,7 +4,7 @@ seoTitle: "すいか消費量 都道府県ランキング｜購入量2位と支�
 description: すいかを多く買う都市が、多く支出する都市とは限りません。2025年の家計調査で、購入量2位の徳島市は支出40位、購入量38位の水戸市は支出9位です。順位が食い違う市の地域差を読み解きます。
 slug: watermelon-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

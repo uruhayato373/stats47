@@ -4,7 +4,7 @@ seoTitle: "ごみのリサイクル率 市区町村ランキング上位100の�
 description: 99%台の自治体が並ぶ一方で、上位100位の値は38.3％にとどまります。ごみのリサイクル率が高い市区町村がどの県に集まるのかを、2023年度の1718市区町村から読み解きます。
 slug: waste-recycling-rate-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

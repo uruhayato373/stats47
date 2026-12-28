@@ -4,7 +4,7 @@ seoTitle: "他県に常住している就業者数 都道府県ランキング�
 description: 他県から働きに来る人の数がほぼ並ぶ県でも、地元に住む就業者数が数十万人から二百万人超まで食い違う組があります。2020年の47都道府県で、東京都の1位と近い組の差を読み解きます。
 slug: workers-living-in-other-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

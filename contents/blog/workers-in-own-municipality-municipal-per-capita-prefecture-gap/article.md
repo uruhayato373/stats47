@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業している就業者数 市区町村ラン�
 description: 就業者の総数で1位の神奈川県横浜市は、人口1,000人当たりでは1095位でした。総数と人口当たりで上位の顔ぶれがどれだけ違うかを、2020年の市区町村データで確かめます。
 slug: workers-in-own-municipality-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

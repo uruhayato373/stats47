@@ -4,7 +4,7 @@ seoTitle: "婦人用ソックス購入数量 都道府県ランキング 支出�
 description: 婦人用ソックスの購入数量が多い市が、支出も多いとは限りません。2025年の家計調査で、購入数量と支出の上位10位がどこまで重なるかを、さいたま市や青森市の実数で読み解きます。
 slug: womens-socks-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

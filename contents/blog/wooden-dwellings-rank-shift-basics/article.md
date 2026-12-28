@@ -4,7 +4,7 @@ seoTitle: "木造住宅数 都道府県ランキング 東京都は1位でも率
 description: 木造住宅の戸数で上位の都市部が、割合では下位に回ります。2023年の47都道府県で、戸数と割合の順位がどれだけ入れ替わるかを実例で読み解きます。
 slug: wooden-dwellings-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

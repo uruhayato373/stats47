@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング：人口1,000人当たり�
 description: 卸売・小売業の従業者が人口の何倍にも達する区があります。人口1,000人当たりの従業者数が多い上位100市区町村が、どの県に集まるのかを2021年のデータで明らかにします。
 slug: wholesale-retail-private-employees-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "民生委員1人当たり相談・支援件数 都道府県ランキ�
 description: 民生委員が多い県ほど1人当たりの相談は少ないのでしょうか。2023年度の47都道府県を比べ、福岡県の37件と群馬県の12.8件の開きから、負担が重い地域の傾向を読み解きます。
 slug: welfare-commissioner-consultations-per-person-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

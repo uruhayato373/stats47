@@ -4,7 +4,7 @@ seoTitle: "婦人用上着購入数量 都道府県ランキング｜購入数�
 description: 婦人用上着は買う数が多い市と使うお金が多い市が一致しません。2025年の家計調査で、購入数量と支出額の順位が最大26動く県庁所在市を比べ、食い違いの出方を読み解きます。
 slug: womens-jacket-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

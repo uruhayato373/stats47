@@ -4,7 +4,7 @@ seoTitle: "1人1日当たりのごみ排出量 都道府県別ランキング｜
 description: 1人1日当たりで見ると順位は大きく入れ替わります。鳥取県は4位から47位、神奈川県は45位から3位へ動きます。表計算での再現手順と、47地域の順位の動きを2023年度のデータで確かめます。
 slug: waste-per-capita-per-day-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

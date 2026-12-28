@@ -4,7 +4,7 @@ seoTitle: "他県で従業している就業者数 市区町村ランキング 2
 description: 他県への通勤者が最も多い横浜市は、人口当たりでは68位にとどまります。2020年の総数と人口1,000人当たりの2つの順位を、人口1万人以上の市区町村で比べ、和光市など住民当たりで上位の市との違いと読み違えやすい点を示します。
 slug: workers-in-other-prefecture-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

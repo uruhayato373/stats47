@@ -4,7 +4,7 @@ seoTitle: "やきとりへの支出 推移 都道府県ランキング 2000年�
 description: やきとりへの支出の1位は、2000年から2025年の間に9回入れ替わりました。福井市と青森市が首位を分け合ってきた25年の変化と、首位の独走度の違いを家計調査から読みます。
 slug: yakitori-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "婦人服への支出｜都道府県ランキングと婦人用上着
 description: 婦人服への支出が近い市どうしでも、婦人用上着への支出は最大2,296円も開きます。2025年の家計調査をもとに、近い組56組の差と散布図から外れる市を読み解きます。
 slug: womens-dress-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

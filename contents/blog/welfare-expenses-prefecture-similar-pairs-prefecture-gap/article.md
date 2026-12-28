@@ -4,7 +4,7 @@ seoTitle: "民生費 都道府県ランキング 2022年度：近い県どうし
 description: 民生費の順位が並んでいても、公債費が大きく離れる県があります。2022年度の北海道と埼玉県など、近い組の公債費の差を決算額で読み解きます。
 slug: welfare-expenses-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

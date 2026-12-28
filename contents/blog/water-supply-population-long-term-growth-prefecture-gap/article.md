@@ -4,7 +4,7 @@ seoTitle: "上水道給水人口 推移 都道府県 1975年度から2023年度�
 description: 水道を使う人口は48年で全47地域が増えましたが、伸びには大きな差があります。茨城県は146.8%増、和歌山県は6.8%増にとどまりました。増え方の違いと頭打ちの県を読み解きます。
 slug: water-supply-population-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

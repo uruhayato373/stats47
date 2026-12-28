@@ -4,7 +4,7 @@ seoTitle: "仕事の平均時間（女性・有業者）都道府県ランキン
 description: 女性の仕事時間は、どの県でも男性を下回っています。2021年の有業者で、青森県の327分から奈良県の257分までの差と、男女の開きが最大の滋賀県・最小の島根県を読み解きます。
 slug: work-avg-time-employed-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

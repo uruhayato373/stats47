@@ -4,7 +4,7 @@ seoTitle: "年少人口指数 推移 都道府県別 1975年から2025年の差�
 description: 子どもの比率は全47都道府県で下がりました。1975年から2025年の年少人口指数で、県の差が縮んだのか広がったのかを、沖縄県・東京都・鹿児島県の動きとあわせて読み解きます。
 slug: young-population-index-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

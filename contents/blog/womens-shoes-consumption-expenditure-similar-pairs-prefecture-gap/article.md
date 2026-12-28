@@ -4,7 +4,7 @@ seoTitle: "婦人靴への支出 都道府県ランキング 支出が近い都�
 description: 婦人靴にお金をかける街ほど、たくさん買っているとは限りません。2025年の家計調査から、支出が近い都市どうしの購入数量の差と、静岡市とさいたま市の食い違いを読み解きます。
 slug: womens-shoes-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

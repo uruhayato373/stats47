@@ -4,7 +4,7 @@ seoTitle: "しらす干しへの支出 都道府県ランキング｜干しあ�
 description: しらす干しで上位の都市が、干しあじでも上位とは限りません。2025年の家計調査から、和歌山市や宮崎市など順位が食い違う都市と、両方で上位に入る6都市を読み解きます。
 slug: whitebait-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

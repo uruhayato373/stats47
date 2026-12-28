@@ -4,7 +4,7 @@ seoTitle: "ごみのリサイクル率 推移 都道府県ランキング|1999�
 description: 24年で北海道は42位から6位へ上がり、福井県は8位から44位へ下がりました。ごみのリサイクル率を1999年度から2023年度まで追い、伸びた県と順位を落とした県を比べます。
 slug: waste-recycling-rate-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

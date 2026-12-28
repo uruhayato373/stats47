@@ -4,7 +4,7 @@ seoTitle: "婦人用セーター購入数量 都道府県ランキング 男子�
 description: 婦人用セーターをよく買う市は男子用もよく買うのか。2025年の家計調査で、両方が多い12市と、神戸市や青森市のように食い違う市を比べ、傾向の弱さを読み解きます。
 slug: womens-sweater-consumption-quantity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

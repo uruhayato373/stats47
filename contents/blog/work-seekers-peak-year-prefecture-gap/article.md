@@ -4,7 +4,7 @@ seoTitle: "就業希望者数 推移 都道府県ランキング｜1977年から
 description: 働きたいのに仕事に就いていない人は、どこで減り始めたのでしょうか。1977年から2022年の就業希望者数を、中央値の動きと都道府県ごとのピーク年から読み解きます。
 slug: work-seekers-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

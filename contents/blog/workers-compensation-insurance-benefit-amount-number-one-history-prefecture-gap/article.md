@@ -4,7 +4,7 @@ seoTitle: "労働者災害補償保険給付支給額 推移 都道府県 東京
 description: 労災保険の給付額で長く首位だった大阪府と東京都の入れ替わりを追います。1976年度から2023年度の推移で、1位が3回交代し、2002年度から東京都が続いている経緯と、各都道府県の伸びの違いを読み解きます。
 slug: workers-compensation-insurance-benefit-amount-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

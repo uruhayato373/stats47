@@ -4,7 +4,7 @@ seoTitle: "事業所数 都道府県ランキング 2021年|卸売・小売業�
 description: 事業所数がほぼ同じ県どうしでも、働く人の数が開く組があります。卸売・小売業の事業所数が近い県で、従業者数の差が中央値と最大でどれだけ違うかを、2021年の47都道府県の実データで確かめます。
 slug: wholesale-retail-private-establishments-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

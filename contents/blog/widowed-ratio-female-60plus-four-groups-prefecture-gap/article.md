@@ -4,7 +4,7 @@ seoTitle: "死別者割合 都道府県ランキング｜65歳以上の単独世
 description: 死別者割合の1位は秋田県の37.1％です。女性60歳以上の死別者割合と65歳以上の単独世帯の割合を47都道府県で比べ、重なる県と食い違う県を読み解きます。
 slug: widowed-ratio-female-60plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

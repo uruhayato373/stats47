@@ -4,7 +4,7 @@ seoTitle: "他県で従業している就業者数 都道府県ランキング 2
 description: 他県へ通う女性の数が全国で最も多い神奈川県は、他県から来て働く人でも3位でした。2020年の47都道府県で、通勤の出し手と受け手の分かれ方を読み解きます。
 slug: workers-in-other-prefecture-female-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

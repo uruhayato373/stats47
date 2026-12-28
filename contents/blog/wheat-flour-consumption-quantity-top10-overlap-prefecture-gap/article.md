@@ -4,7 +4,7 @@ seoTitle: "小麦粉消費量 都道府県ランキング 2025年｜購入量と
 description: 小麦粉をたくさん買う街と、お金をかける街は同じとは限りません。2025年の県庁所在市の家計調査から、購入量と支出額の上位10地域のずれを、千葉市や宇都宮市の実数で読み解きます。
 slug: wheat-flour-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

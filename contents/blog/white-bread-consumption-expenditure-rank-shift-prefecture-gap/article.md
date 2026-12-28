@@ -4,7 +4,7 @@ seoTitle: "食パンへの支出 都道府県ランキング 2025年｜パン全
 description: 食パンの支出が高い市は、パン全体でも高い傾向があります。2025年の家計調査では相関係数が0.80でした。一方で高知市や鳥取市のように順位が大きく食い違う市があり、その内訳を整理します。
 slug: white-bread-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

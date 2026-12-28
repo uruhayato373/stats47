@@ -4,7 +4,7 @@ seoTitle: "年少人口指数 都道府県ランキング｜老年人口指数�
 description: 年少人口指数が高い県は、老年人口指数も高いとは限りません。2025年の47都道府県を中央値で4グループに分け、沖縄県や秋田県など順位が食い違う地域を読み解きます。
 slug: young-population-index-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

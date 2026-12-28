@@ -4,7 +4,7 @@ seoTitle: "民生委員1人当たり相談・支援件数 推移 都道府県ラ
 description: 全47都道府県で民生委員1人当たり相談・支援件数が減りました。2002年度から2023年度の21年間の推移と、和歌山県や富山県など順位が大きく動いた県を読み解きます。
 slug: welfare-commissioner-consultations-per-person-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "婦人靴購入数量 都道府県ランキング 男子靴との上�
 description: 婦人靴の購入数が多い街は、男子靴でも多いとは限りません。2025年の県庁所在市47市で、上位10位の重なりが4市にとどまることと、福島市・仙台市・津市の食い違いを調べました。
 slug: womens-shoes-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

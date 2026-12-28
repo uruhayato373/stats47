@@ -4,7 +4,7 @@ seoTitle: "他県で従業している就業者数 都道府県ランキング�
 description: 神奈川県は他県で従業している就業者数が644,662人で1位ですが、他県に常住している就業者数は3位です。2020年の47都道府県で2つの指標の関係を調べ、順位が近い県どうしの差と傾向から外れる県を示します。
 slug: workers-in-other-prefecture-male-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

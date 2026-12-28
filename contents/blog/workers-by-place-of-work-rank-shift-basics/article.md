@@ -4,7 +4,7 @@ seoTitle: "従業地による就業者数 都道府県ランキング｜他県�
 description: 県内で働く人が多い県と、県外へ働きに出る人が多い県は同じではありません。2020年の奈良県や北海道を例に、2つの順位のずれを読み解きます。
 slug: workers-by-place-of-work-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

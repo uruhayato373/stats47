@@ -4,7 +4,7 @@ seoTitle: "水質汚濁防止法上の特定事業場数 都道府県ランキ�
 description: 水質汚濁の届出施設で全国1位の長野県は、ばい煙では13位にとどまります。2023年度の都道府県別データから、2つの届出施設数の正の関係と、東京都や大阪府の食い違いを読みます。
 slug: water-pollution-control-law-facility-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

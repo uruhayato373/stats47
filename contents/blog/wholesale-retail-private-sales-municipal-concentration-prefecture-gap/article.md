@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・卸売業、小売業）の市区町村ラン
 description: 同じ卸売・小売業でも、売上が県庁所在市1つに偏る県と、複数の市に分かれる県があります。2020年の市区町村別の売上金額から、県内で最大の市区町村が占める割合の差を読み解きます。
 slug: wholesale-retail-private-sales-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 
