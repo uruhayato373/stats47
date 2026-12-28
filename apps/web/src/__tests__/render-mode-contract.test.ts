@@ -53,7 +53,6 @@ const FORCE_DYNAMIC_PAGES: readonly string[] = [
   "geo/map/page.tsx",
   "geo/page.tsx",
   "geo/shinkansen-population/page.tsx",
-  "municipalities/ranking/[rankingKey]/[prefCode]/page.tsx",
   "municipalities/themes/[themeSlug]/page.tsx",
   "page.tsx",
   "ranking/page.tsx",
@@ -120,7 +119,14 @@ describe("page.tsx の描画方式の契約", () => {
   });
 
   it("CPU の大きい route は実行時 ISR の形になっている", () => {
-    for (const file of ["ranking/[rankingKey]/page.tsx", "areas/[areaCode]/page.tsx", "areas/[areaCode]/[themeSlug]/page.tsx"]) {
+    for (const file of [
+      "ranking/[rankingKey]/page.tsx",
+      "areas/[areaCode]/page.tsx",
+      "areas/[areaCode]/[themeSlug]/page.tsx",
+      "municipalities/ranking/[rankingKey]/page.tsx",
+      // 2026-12-28: force-dynamic のまま約 2.7 万 URL を毎回描き、CPU の 66% を占めていた (CF-CPU-FOLLOWUP-01)
+      "municipalities/ranking/[rankingKey]/[prefCode]/page.tsx",
+    ]) {
       const page = pages.find((p) => p.file === file);
       expect(page, file).toBeDefined();
       expect(hasRevalidate(page!.code), file).toBe(true);

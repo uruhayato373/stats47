@@ -63,9 +63,17 @@ interface Params {
  * 全国版 (`/municipalities/ranking/<key>`) はクエリを読まず 1 指標 1 URL で revalidate する。旧 `?pref=` のリンクは
  * middleware が県別ページ (対象の指標) か全国版へ 301 する。県名を含む検索に届くよう、
  * 対象の指標 (MUNICIPALITY_PREFECTURE_RANKING_KEYS) だけ県ごとの独立ページにして canonical を自分に向ける。
- * 本文は配信値からテンプレートで組む (LLM で書かない)。この県別ページは R2 を読むので force-dynamic。
+ * 本文は配信値からテンプレートで組む (LLM で書かない)。
+ *
+ * オンデマンド ISR（24時間）。generateStaticParams は **空配列** を返す (キー列を返さない)。2026-12-28 まで
+ * force-dynamic で、同じ URL を毎回約 1.2 秒かけて描き直し、Workers CPU の約 3 分の 2 を占めていた (CF-CPU-FOLLOWUP-01)。
+ * 理由の全文は ranking/[rankingKey]/page.tsx、契約は __tests__/render-mode-contract.test.ts (CF-CPU-ISR-01)。
  */
-export const dynamic = 'force-dynamic';
+export async function generateStaticParams(): Promise<Array<{ rankingKey: string; prefCode: string }>> {
+  return [];
+}
+
+export const revalidate = 86400;
 
 function findPrefecture(prefCode: string) {
   return fetchPrefectures().find((prefecture) => prefecture.prefCode === prefCode);
@@ -76,7 +84,11 @@ async function loadPrefectureRanking({ rankingKey, prefCode }: Params) {
   const prefecture = findPrefecture(prefCode);
   if (!prefecture) return null;
   const { item, values } = await readMunicipalityRanking(rankingKey);
-  if (!item || !values) return null;
+  // 台帳で公開している指標なので、配信値が読めないのは一時的な失敗か配信漏れ。notFound にすると ISR が
+  // 「見つかりません」を 24 時間保存するので投げる (500 は保存されない)
+  if (!item || !values) {
+    throw new Error(`市区町村ランキングの配信値を読めませんでした: ${rankingKey}/${prefCode}`);
+  }
   const ranking = buildMunicipalityPrefectureRanking(values.values, prefCode, getSpecialWardCodes());
   // 比べる相手が少なすぎる県はページを作らない (薄いページにしない)
   if (!ranking || ranking.rows.length < MIN_MUNICIPALITIES_PER_PREFECTURE_RANKING) return null;
