@@ -4,7 +4,7 @@ seoTitle: "郵便局・銀行まで500m未満の世帯の割合 市区町村ラ�
 description: 同じ人口規模の市でも、郵便局・銀行が500m未満にある世帯の割合は79.2％から16.8％まで開きます。人口10万人以上15万人未満の100市区で、差の大きさと読み方を確かめます。
 slug: post-office-bank-within-500m-household-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

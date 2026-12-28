@@ -4,7 +4,7 @@ seoTitle: "看護助手の平均年収 都道府県ランキング｜幼稚園�
 description: 看護助手の年収で首位の埼玉県は、幼稚園教員・保育教諭では16位でした。2023年の47都道府県で、両方が高い県と片方だけ高い県を比べて分かったことをまとめます。
 slug: nursing-assistant-annual-income-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

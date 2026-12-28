@@ -4,7 +4,7 @@ seoTitle: "転入超過率 都道府県ランキング2024年｜転出率が下�
 description: 転入超過率で1位の東京都も、転出率が下がったのに転入超過率が下がった地域に入ります。2019年から2024年の増減を転出率と組み合わせ、転入側の動きが分かれ目になる地域を読み解きます。
 slug: moving-in-excess-rate-japanese-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

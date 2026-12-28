@@ -4,7 +4,7 @@ seoTitle: "精神病床数 都道府県ランキング｜一般病床数との�
 description: 精神病床数が一般病床数を上回る県は、2023年の47都道府県に1つもありません。東京都の20,665床を起点に、一般病床数との差と倍率の幅、順位のずれが大きい県を読み解きます。
 slug: psychiatric-bed-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "無店舗小売店数 都道府県ランキング｜2016→2021年の
 description: 飲食店数は47地域すべてで減ったのに、無店舗小売店数は35地域で増えました。2016年から2021年の増減を東京都など具体的な県の値で比べ、地域ごとの読み方を示します。
 slug: non-store-retailer-count-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

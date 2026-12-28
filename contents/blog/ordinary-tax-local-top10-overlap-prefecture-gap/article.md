@@ -4,7 +4,7 @@ seoTitle: "普通税 都道府県ランキング 2022年度：目的税の上位
 description: 普通税の上位10都道府県は、目的税でも同じ顔ぶれでした。2022年度の地方税を比べ、上位から目的税をどこまで読めるか、食い違う沖縄県や青森県も含めて確かめます。
 slug: ordinary-tax-local-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

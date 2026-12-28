@@ -4,7 +4,7 @@ seoTitle: "転入超過数（65歳以上）の都道府県ランキング｜20�
 description: 65歳以上の転入超過は埼玉県が1位、20代は東京都が1位です。2つの順位は最大46位ずれますが、多くの県では順位が近いままです。2025年のデータで偏りを読み解きます。
 slug: net-migration-aged-65-plus-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

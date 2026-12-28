@@ -4,7 +4,7 @@ seoTitle: "無業者数 推移 都道府県|1977年から2022年の転換と県�
 description: 無業者数は1977年から2022年にかけて45地域で増えましたが、中央値は2012年を境に下がりました。転換の時期と、県ごとにピークの年が異なる点を読み解きます。
 slug: non-workers-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

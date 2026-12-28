@@ -4,7 +4,7 @@ seoTitle: "中学校教員割合 都道府県ランキング｜小学校との�
 description: 中学校の女性教員割合は、47地域のすべてで小学校を下回ります。2024年度の都道府県別に、差が9.8ポイントの長崎県から22.2ポイントの岐阜県まで開く様子を、中央値18ポイントを基準に比べます。
 slug: middle-school-teachers-ratio-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

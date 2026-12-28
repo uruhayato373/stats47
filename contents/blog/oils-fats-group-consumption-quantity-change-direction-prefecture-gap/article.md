@@ -4,7 +4,7 @@ seoTitle: "油脂消費量 都道府県ランキング 2025年｜購入量は減
 description: 油脂の購入量は46市で減ったのに、支出は33市で増えました。2020年から2025年の変化を47市で比べ、同じ方向に動いた市と逆に動いた市を分けて読みます。
 slug: oils-fats-group-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

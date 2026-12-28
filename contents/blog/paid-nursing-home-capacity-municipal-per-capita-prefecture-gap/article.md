@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム定員数 市区町村ランキング 人口1,00
 description: 定員が最も多い神奈川県横浜市は、人口1,000人当たりでは362位です。人口1万人以上の1209市区町村で、人口当たりの上位の町と、総人口を分母にした値の読み方を整理します。
 slug: paid-nursing-home-capacity-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

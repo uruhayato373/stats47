@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者1人当たり診療費 都道府県ラ�
 description: 国保の診療費が高い県は、75歳以上の医療費も高いのでしょうか。2023年度の47都道府県で2つの指標を比べ、両方が高い県と、片方だけ高い県を明らかにします。
 slug: national-health-insurance-treatment-cost-per-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

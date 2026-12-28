@@ -4,7 +4,7 @@ seoTitle: "まんじゅうへの支出 推移 都道府県ランキング｜2000
 description: 25年で43地域が減ったまんじゅうへの支出。中央値は2020年に底を打ち、2025年に戻りました。長野市・盛岡市・福井市の違いから、変化が地域ごとに揃わない様子を読み解きます。
 slug: manju-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

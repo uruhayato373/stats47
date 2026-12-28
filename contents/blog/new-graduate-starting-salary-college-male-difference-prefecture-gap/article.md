@@ -4,7 +4,7 @@ seoTitle: "新規学卒者初任給（短大卒・男性）都道府県ランキ
 description: 男性の短大卒の初任給は、2019年は全47都道府県で大卒を下回りました。差が最も大きい青森県、最も小さい沖縄県と茨城県、順位が食い違う岡山県や熊本県まで、短大卒と大卒の位置関係を実数で読み解きます。
 slug: new-graduate-starting-salary-college-male-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

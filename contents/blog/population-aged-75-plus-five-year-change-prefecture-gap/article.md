@@ -4,7 +4,7 @@ seoTitle: "75歳以上人口 都道府県ランキング|2020年から2025年の
 description: 75歳以上人口は5年間で47都道府県すべてが増えましたが、増え方には大きな差があります。2025年の順位と2020年からの変化を、人数と増減率の両面から比べます。
 slug: population-aged-75-plus-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

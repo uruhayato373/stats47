@@ -4,7 +4,7 @@ seoTitle: "中高年齢者就職率 推移 都道府県ランキング|1979年�
 description: 中高年の就職率は長く沈み、47都道府県の中央値の底は1998年度でした。県別の底は1982年度から2009年度に散らばり、増え幅の上位5県と下位側の4県では底の年が分かれていました。1979年度から2018年度の変化を県別に読みます。
 slug: middle-aged-employment-rate-45plus-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

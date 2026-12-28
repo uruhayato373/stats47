@@ -4,7 +4,7 @@ seoTitle: "事業所数 市区町村ランキング｜人口1,000人当たりの
 description: 製造業の事業所が最も多い大阪府大阪市は、住民1,000人当たりでは159位にとどまります。2014年の人口1万人以上の1250市区町村で、総数と人口当たりの順位がどれだけ食い違うかを読み解きます。
 slug: number-of-establishments-manufacturing-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

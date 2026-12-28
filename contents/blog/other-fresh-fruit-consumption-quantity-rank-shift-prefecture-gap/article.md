@@ -4,7 +4,7 @@ seoTitle: "他の果物消費量 都道府県ランキング｜購入量と支�
 description: 他の果物は購入量の多い市と支出額の多い市が一致しません。2025年の家計調査から、仙台市・和歌山市・山形市など順位が大きくずれた市を比べます。
 slug: other-fresh-fruit-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

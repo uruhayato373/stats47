@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等 推移 都道府県|1977年から愛知県が�
 description: 1975年の製造品出荷額は大阪府が首位でしたが、2024年は愛知県が593,144億円で1位です。1975年から2024年の推移で、首位交代の年と、神奈川県・大阪府・静岡県の順位の入れ替わりを読みます。
 slug: manufacturing-shipment-amount-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

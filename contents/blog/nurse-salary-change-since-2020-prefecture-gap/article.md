@@ -4,7 +4,7 @@ seoTitle: "看護師の所定内給与（月額）都道府県ランキング｜
 description: 看護師の月給は3年で全体に上がったのでしょうか。2023年は神奈川県が1位ですが、47地域のうち13地域は下がっています。中央値と地域差の動きを2020年と比べて読み解きます。
 slug: nurse-salary-change-since-2020-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

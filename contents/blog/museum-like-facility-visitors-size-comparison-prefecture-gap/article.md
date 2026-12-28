@@ -4,7 +4,7 @@ seoTitle: "博物館類似施設の入館者数 都道府県ランキング｜�
 description: 博物館類似施設の入館者数は、47都道府県のうち38地域で登録博物館を上回ります。福岡県や沖縄県など逆転する9地域の顔ぶれと、東京都の差の大きさを2023年度のデータで読み解きます。
 slug: museum-like-facility-visitors-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "映像・音声・文字情報制作業の従業者数 都道府県�
 description: 映像・音声・文字情報制作業の従業者が最も多いのは東京都の152,189人です。娯楽業との相関と、2指標の順位が大きくずれる三重県・茨城県・石川県の姿を2021年のデータで読み解きます。
 slug: media-production-employees-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

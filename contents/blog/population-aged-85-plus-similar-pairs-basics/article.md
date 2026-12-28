@@ -4,7 +4,7 @@ seoTitle: "85歳以上人口 都道府県ランキング 北海道と千葉県�
 description: 85歳以上人口がほぼ並ぶ県どうしでも、15歳以上人口が大きく離れる組があります。2025年の47都道府県で、近い組の差を比べ、読み方を示します。
 slug: population-aged-85-plus-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "月間有効求人数（一般） 推移 都道府県ランキング�
 description: 有効求人数は全国で同じ時期に増減したわけではありません。1975年度から2024年度の49年間で、ピークの年は地域ごとに大きく分かれました。長野県・佐賀県・北海道の推移から読み解きます。
 slug: monthly-active-job-openings-general-annual-total-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

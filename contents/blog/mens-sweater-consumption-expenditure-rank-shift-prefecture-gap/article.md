@@ -4,7 +4,7 @@ seoTitle: "男子用セーターへの支出 都道府県別｜消費支出額�
 description: 男子用セーターに多く支出する市が、多く買っているとは限りません。2025年の家計調査で、支出額と購入枚数の順位が大きくずれる松山市や青森市を、1枚あたりの金額の目安から読み解きます。
 slug: mens-sweater-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

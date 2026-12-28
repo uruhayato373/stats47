@@ -4,7 +4,7 @@ seoTitle: "県外の病院や診療所に通っている患者の割合 都道�
 description: 神奈川県は県外の病院や診療所に通っている患者の割合が16.8％で1位なのに、県外から入院している患者の割合は5.8％で10位です。2023年の外来と入院の食い違いを読み解きます。
 slug: outpatients-treated-outside-prefecture-rate-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

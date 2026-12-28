@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業・通学している人口 都道府県ラ�
 description: 自市区町村で従業・通学する人は東京都が最多でも、他県へ通う人の順位は別の顔を見せます。2020年の47都道府県で、北海道や奈良県の食い違いから通勤通学圏の違いを読み解きます。
 slug: population-working-studying-in-own-municipality-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

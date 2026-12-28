@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・従業者1～4人）都道府県ランキン�
 description: 小規模事業所で働く人の数が近い県どうしでも、民営全体の従業者数が30万人超開く組があります。2021年の47都道府県で、多くの組は差が小さい中、茨城県と長野県などの例外を読み解きます。
 slug: private-employees-size-1-4-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "非農林漁業の企業従業者数（会社・個人）都道府県
 description: 従業者数の順位と企業数の順位は、ほとんどの県でほぼ重なります。その中で富山県と長崎県は食い違います。2021年の非農林漁業の企業従業者数と企業数を47都道府県で比べ、順位差が小さい県と大きい県を整理します。
 slug: nonprimary-enterprises-employees-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

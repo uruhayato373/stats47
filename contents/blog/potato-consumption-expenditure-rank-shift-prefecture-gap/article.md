@@ -4,7 +4,7 @@ seoTitle: "じゃがいもへの支出 都道府県ランキング｜さつま�
 description: じゃがいもの支出1位の横浜市は、さつまいもでは22位に下がります。2025年の家計調査から、2つのいも類の支出順位がどこで食い違うのかを読み解きます。
 slug: potato-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

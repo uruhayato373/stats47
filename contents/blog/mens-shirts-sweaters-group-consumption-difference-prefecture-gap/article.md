@@ -4,7 +4,7 @@ seoTitle: "男性用シャツ・セーター類への支出 都道府県ラン�
 description: 男性用シャツ・セーター類への支出が女性用を上回る地域は一つもありませんでした。2025年の家計調査をもとに、広島県の1位や岡山市の差12,222円など、男女の差と地域の違いを読み解きます。
 slug: mens-shirts-sweaters-group-consumption-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

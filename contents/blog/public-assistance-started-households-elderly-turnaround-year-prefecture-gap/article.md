@@ -4,7 +4,7 @@ seoTitle: "保護開始世帯数 推移 都道府県 1990年度の底から2023�
 description: 高齢者世帯の生活保護の新規開始は、1990年度を底に中央値が13世帯から67世帯へ増えました。1975年度から2023年度までの長い変化と、増え方の地域差を読み解きます。
 slug: public-assistance-started-households-elderly-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

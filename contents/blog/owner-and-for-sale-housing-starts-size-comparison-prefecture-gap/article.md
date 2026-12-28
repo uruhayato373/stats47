@@ -4,7 +4,7 @@ seoTitle: "着工新設持家・分譲住宅数 都道府県ランキング｜�
 description: 新築の分譲住宅は持家より多いのか。2024年度は東京都で持家の4.50倍、秋田県で1.15倍と開き、分譲側の厚みが持家を上回る県は大都市圏に偏ります。持家との差から県の違いを読み解きます。
 slug: owner-and-for-sale-housing-starts-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

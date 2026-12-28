@@ -4,7 +4,7 @@ seoTitle: "新規就業率 都道府県ランキング 2022年：2017年から�
 description: 新規就業率は5年で上位と下位の差が縮まりました。2022年の1位は沖縄県で、2017年から地域ごとに中央値や広がり、増減がどう動いたかを読み解きます。
 slug: new-employment-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

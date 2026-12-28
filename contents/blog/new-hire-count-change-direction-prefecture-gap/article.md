@@ -4,7 +4,7 @@ seoTitle: "入職者数 都道府県ランキング|就業者数の増減と逆�
 description: 就業者数が減るなかで入職者数が増えた都道府県は22ありました。2020年の入職者数1位と、2015年から2020年の増減が逆向きになった県を、散布図と実数で読み解きます。
 slug: new-hire-count-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "看護師・准看護師数 都道府県ランキング:看護師数�
 description: 看護師・准看護師数で1位の高知県が、看護師数では42位に下がります。東京都は逆に44位から1位へ上がります。2つの指標で順位がどう入れ替わるかを47都道府県で読み解きます。
 slug: nurses-in-medical-facilities-per-100k-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

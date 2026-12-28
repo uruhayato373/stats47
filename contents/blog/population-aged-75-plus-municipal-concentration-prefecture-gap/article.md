@@ -4,7 +4,7 @@ seoTitle: "75歳以上人口の市区町村ランキング 県内最大市の集
 description: 75歳以上の人は県内のどこに集まっているのでしょうか。2025年の市区町村別の人数から、県内で最大の市区町村が占める割合を比べ、集中する府県と分散する都県の違いを明らかにします。
 slug: population-aged-75-plus-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

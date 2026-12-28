@@ -4,7 +4,7 @@ seoTitle: "公債費 都道府県ランキング 額と実質公債費比率の�
 description: 公債費が3位の東京都は、負担の重さを示す比率では47位です。2022年度の47都道府県で、返済額の大小と比率の高低がどれだけずれるかを順位差で読み解きます。
 slug: public-bond-expenses-purpose-prefecture-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

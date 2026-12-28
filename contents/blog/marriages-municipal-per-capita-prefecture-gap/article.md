@@ -4,7 +4,7 @@ seoTitle: "婚姻件数 市区町村ランキング2023｜人口1,000人当た�
 description: 婚姻件数の総数1位と人口当たり1位は別の自治体です。人口1万人以上の1209市区町村で、総数と人口1,000人当たりの順位がどれだけ入れ替わるかを明らかにします。
 slug: marriages-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

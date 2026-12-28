@@ -4,7 +4,7 @@ seoTitle: "人口10万人あたり薬局数 都道府県ランキング｜可住
 description: 人口10万人あたり薬局数の1位は佐賀県の64.5所ですが、薬局数(可住地面積100km²当たり)の上位と重なるのは福岡県だけです。順位が食い違う県と、表計算での再現手順を示します。
 slug: pharmacy-count-per-100k-top10-overlap-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

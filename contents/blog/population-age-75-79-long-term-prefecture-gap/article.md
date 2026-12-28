@@ -4,7 +4,7 @@ seoTitle: "75～79歳人口 推移 都道府県 1975年から2024年で差は広
 description: 75～79歳人口は全県で増えましたが、県の差は縮まりませんでした。1975年から2024年の推移を、東京都・大阪府・鳥取県を軸に読み解きます。
 slug: population-age-75-79-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

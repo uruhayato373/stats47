@@ -4,7 +4,7 @@ seoTitle: "公営の借家数 市区町村ランキング 人口1,000人当た�
 description: 公営借家の戸数が最多の大阪市は、人口当たりでは44位にとどまります。総数と人口1,000人当たりの2つの物差しで、人口1万人以上の市区町村の違いを読み解きます。
 slug: public-rented-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

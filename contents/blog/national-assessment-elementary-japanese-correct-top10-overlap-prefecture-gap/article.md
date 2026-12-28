@@ -4,7 +4,7 @@ seoTitle: "小学生の国語平均正答率 都道府県別：国語上位と�
 description: 国語が上位なら算数も上位とは限りません。2025年度の小6で、国語15位の岩手県が算数45位に沈む食い違いと、上位10位の重なりを47都道府県で確かめます。
 slug: national-assessment-elementary-japanese-correct-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

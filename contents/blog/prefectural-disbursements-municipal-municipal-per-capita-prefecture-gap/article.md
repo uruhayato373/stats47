@@ -4,7 +4,7 @@ seoTitle: "県支出金の市区町村ランキング｜人口1人当たりの�
 description: 総数1位の大阪府大阪市は、人口1人当たりでは533位です。2022年度の県支出金を総数と人口当たりの二つの物差しで市区町村別に比べ、上位の顔ぶれがどれだけ入れ替わるかを読み解きます。
 slug: prefectural-disbursements-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

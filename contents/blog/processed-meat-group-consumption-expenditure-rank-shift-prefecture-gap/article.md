@@ -4,7 +4,7 @@ seoTitle: "加工肉への支出 都道府県ランキング 津市と那覇市�
 description: 加工肉への支出が4位の津市は、他の加工肉への支出では36位まで下がります。2025年の県庁所在市47市で、2つの順位が逆向きにずれる市を調べました。
 slug: processed-meat-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

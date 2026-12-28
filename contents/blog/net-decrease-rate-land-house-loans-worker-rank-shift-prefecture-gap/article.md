@@ -4,7 +4,7 @@ seoTitle: "土地家屋借金純減率 都道府県ランキング｜消費支�
 description: 土地家屋借金の純減率が最も高い大阪府は、消費支出では39位にとどまります。2024年の47都道府県で、借金の減り方と家計の支出水準が結びつくかを順位のずれから確かめます。
 slug: net-decrease-rate-land-house-loans-worker-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

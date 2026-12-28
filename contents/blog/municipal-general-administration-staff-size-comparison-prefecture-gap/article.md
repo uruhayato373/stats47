@@ -4,7 +4,7 @@ seoTitle: "一般行政部門職員数（市町村）の都道府県ランキン
 description: 市町村の職員数が県庁を下回る県は一つもありません。2024年の一般行政部門職員数を市町村と都道府県で比べ、全47都道府県の差の幅と、順位がずれる県を読み解きます。
 slug: municipal-general-administration-staff-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

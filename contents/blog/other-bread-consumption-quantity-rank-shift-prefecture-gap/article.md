@@ -4,7 +4,7 @@ seoTitle: "他のパン消費量 都道府県ランキング｜購入量と支�
 description: パンを多く買う市は、支出でも上位なのでしょうか。2025年の家計調査で購入量と支出額を比べると、東京都区部は購入量31位に対し支出13位と、18位の開きがありました。47市の関係を読み解きます。
 slug: other-bread-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

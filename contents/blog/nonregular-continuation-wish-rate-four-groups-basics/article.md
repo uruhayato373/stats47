@@ -4,7 +4,7 @@ seoTitle: "非正規雇用者の継続就業希望割合 都道府県ランキ�
 description: 非正規で働く人が「今の仕事を続けたい」と答える割合は、大分県の76.8％から沖縄県の68.7％まで開きます。転職希望割合と並べて、両方高い地域と片方だけ高い地域を読み分けます。
 slug: nonregular-continuation-wish-rate-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

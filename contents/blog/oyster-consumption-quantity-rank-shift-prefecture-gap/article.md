@@ -4,7 +4,7 @@ seoTitle: "かき(貝)消費量 都道府県ランキング｜他の貝消費量
 description: かきで1位の奈良市が、他の貝では35位にとどまります。2025年の家計調査から、かき(貝)消費量と他の貝消費量の順位がどれだけ食い違うかを県庁所在市ごとに読み解きます。
 slug: oyster-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

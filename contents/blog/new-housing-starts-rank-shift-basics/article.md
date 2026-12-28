@@ -4,7 +4,7 @@ seoTitle: "着工新設住宅戸数 都道府県ランキング｜着工新設�
 description: 戸数38位の佐賀県が、比率では13位に上がります。順位差は25でも、比率の値は中央値より0.3ポイント高いだけです。2024年度の着工新設住宅戸数と着工新設住宅比率を比べ、順位が動く県と動かない県を整理します。
 slug: new-housing-starts-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "40歳未満の医療施設従事医師数 都道府県ランキング
 description: 東京都の若手医師は15,556人で、鳥取県の31.24倍です。40歳未満と60歳以上の医師数は上位が大きく重なる一方、多くの県は小さな規模にとどまります。静岡県・広島県・栃木県などの順位の食い違いも読み解きます。
 slug: medical-physicians-under-40-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

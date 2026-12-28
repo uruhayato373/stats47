@@ -4,7 +4,7 @@ seoTitle: "3～5歳人口 推移 都道府県別｜2000年から2025年の減り
 description: 3～5歳人口は2000年から2025年の25年間で47都道府県すべてが減りました。東京都は5.3%減にとどまり、秋田県は57.3%減です。県ごとの減り方の差を実数で読み解きます。
 slug: population-aged-3-5-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "15～64歳人口割合 推移 都道府県別 2005年から2025年で
 description: 働く世代の割合は20年で47都道府県すべてが下がりました。それでも県どうしの差は広がっています。2005年から2025年の15～64歳人口割合の推移を、中央値と県の差から読み解きます。
 slug: production-age-population-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "通院者率 都道府県ランキング 2022年｜通院者数との
 description: 通院者率の上位と通院者数の上位はほとんど重なりません。2022年の通院者率が1位の秋田県と、通院者数が1位の東京都を比べ、率と実数の違いを読み解きます。
 slug: outpatient-count-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

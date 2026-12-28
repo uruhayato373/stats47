@@ -4,7 +4,7 @@ seoTitle: "肺がん検診を受けた人の割合 都道府県別ランキン�
 description: 肺がん検診の受診率1位は山形県の63.5％です。乳がん検診と上位10地域のうち共通は4地域にとどまり、片方だけ上位の県もあります。2022年の47都道府県で両者のずれを読み解きます。
 slug: lung-cancer-screening-rate-40plus-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

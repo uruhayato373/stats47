@@ -4,7 +4,7 @@ seoTitle: "し尿処理量 都道府県ランキング｜非水洗化人口と�
 description: し尿処理量1位の愛知県は、非水洗化人口では23位にとどまります。2022年度の47都道府県で、2つの指標の順位がどこで食い違うのかを読み解きます。
 slug: night-soil-treatment-volume-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

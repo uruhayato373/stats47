@@ -4,7 +4,7 @@ seoTitle: "人件費 都道府県ランキング2022年度｜人件費割合と�
 description: 人件費が最も多い東京都は、歳出に占める割合では47都道府県の最下位でした。2022年度の人件費と人件費割合を並べ、金額の上位から割合の上位をどこまで予想できるかを読み解きます。
 slug: personnel-expenses-prefecture-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

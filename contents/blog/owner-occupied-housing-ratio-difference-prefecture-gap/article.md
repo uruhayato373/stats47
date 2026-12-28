@@ -4,7 +4,7 @@ seoTitle: "持ち家比率 都道府県ランキング 2023年｜民営借家比
 description: 持ち家が多い県は民営借家が少なく、沖縄県だけが逆転しています。2023年の持ち家比率と民営借家比率を47都道府県で比べ、差の大きさと読み方を整理します。
 slug: owner-occupied-housing-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

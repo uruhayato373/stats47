@@ -4,7 +4,7 @@ seoTitle: "都道府県指定等文化財件数 都道府県ランキング｜�
 description: 文化財が最も多い岐阜県は、発掘を担う専門職員では32位にとどまります。2025年の都道府県指定等文化財件数と埋蔵文化財専門職員数を47都道府県で比べ、上位が重なる県と食い違う県を整理します。
 slug: prefecture-designated-cultural-property-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

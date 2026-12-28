@@ -4,7 +4,7 @@ seoTitle: "幼児教育費用への支出 都道府県ランキング|保育費�
 description: 幼児教育費も保育費もさいたま市が1位です。ただし徳島市や岐阜市のように片方だけ高い市もあります。2025年の家計調査で、県庁所在市ごとに2つの費用の重なりと食い違いを整理します。
 slug: preschool-fee-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

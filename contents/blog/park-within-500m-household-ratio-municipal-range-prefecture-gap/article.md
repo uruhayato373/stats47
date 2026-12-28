@@ -4,7 +4,7 @@ seoTitle: "公園まで500m未満の世帯の割合|市区町村ランキング�
 description: 同じ県の中で、公園まで徒歩圏の世帯がほぼ全員の町と、ほとんどいない町が並んでいます。2023年の市区町村別データから、県内の差が大きい県と小さい県を読み解きます。
 slug: park-within-500m-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

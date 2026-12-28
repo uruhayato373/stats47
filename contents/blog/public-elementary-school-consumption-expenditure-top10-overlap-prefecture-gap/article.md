@@ -4,7 +4,7 @@ seoTitle: "国公立小学校への支出 都道府県別の県庁所在市｜�
 description: 国公立小学校への支出が多い市は、学校給食への支出も多いのでしょうか。2025年の家計調査から、上位10位に両方入る6市と、佐賀市や札幌市のように片方だけ高い市の食い違いを読み解きます。
 slug: public-elementary-school-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

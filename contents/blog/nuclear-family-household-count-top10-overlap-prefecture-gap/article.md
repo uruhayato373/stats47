@@ -4,7 +4,7 @@ seoTitle: "核家族世帯数 都道府県ランキング 2020年｜東京都は
 description: 核家族世帯数で1位の東京都は、世帯に占める割合では47位です。数の上位と割合の上位がどの県で重なり、どの県で食い違うのかを、2020年の47都道府県で読み解きます。
 slug: nuclear-family-household-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

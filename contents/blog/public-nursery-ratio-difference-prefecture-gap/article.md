@@ -4,7 +4,7 @@ seoTitle: "公営保育所等割合 都道府県ランキング 2020年 在所�
 description: 公営保育所等割合の1位は長野県の63.6％。公営の施設が多い県ほど公営に通う子の割合も高い傾向があり、和歌山県のように差が12.3ポイントまで開く地域もあります。2020年の47都道府県で2つの指標の差を比べます。
 slug: public-nursery-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

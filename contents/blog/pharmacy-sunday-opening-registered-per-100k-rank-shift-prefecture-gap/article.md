@@ -4,7 +4,7 @@ seoTitle: "日曜に開店時間を登録している薬局数 都道府県別�
 description: 日曜に開いている薬局は、日曜に診療する診療所と同じ県に多いのでしょうか。2026年の薬局数の1位と最下位の差や、鳥取県・福岡県など順位が大きくずれる県を、47都道府県で確かめます。
 slug: pharmacy-sunday-opening-registered-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

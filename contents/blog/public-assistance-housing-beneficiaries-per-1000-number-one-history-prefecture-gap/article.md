@@ -4,7 +4,7 @@ seoTitle: "生活保護住宅扶助人員 推移 都道府県ランキング|197
 description: 住宅扶助を受ける人が最も多い県は、1975年度から2023年度の間に2回入れ替わりました。福岡県、北海道、大阪府と移った1位の変遷と、地域による偏りを読み解きます。
 slug: public-assistance-housing-beneficiaries-per-1000-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "0～15歳人口 推移 都道府県ランキング 男子の2000年�
 description: 25年で男子の子どもは46地域で減りました。それでも沖縄県は10順位上がり、福島県は9順位下がっています。2000年と2025年の男子の0～15歳人口を比べ、順位が動いた県を実数で読み解きます。
 slug: population-aged-0-15-male-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

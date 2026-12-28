@@ -4,7 +4,7 @@ seoTitle: "郵便局数 都道府県ランキング 2024年度 5年間の減少�
 description: 郵便局数の1位は東京都の1,504局です。2019年度から2024年度に43地域が減り、福島県が11局減と最大でした。減り方の違いを整理します。
 slug: post-office-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

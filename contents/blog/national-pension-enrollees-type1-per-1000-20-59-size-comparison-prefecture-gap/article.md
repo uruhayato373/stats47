@@ -4,7 +4,7 @@ seoTitle: "第1号国民年金被保険者数 都道府県ランキング｜第3
 description: 第1号と第3号の国民年金被保険者数の差が最大なのは沖縄県の216.5人です。20〜59歳人口千人当たり・2022年度の値で、47都道府県すべてで第1号が多く、差の幅がどれだけ違うかを比べます。
 slug: national-pension-enrollees-type1-per-1000-20-59-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

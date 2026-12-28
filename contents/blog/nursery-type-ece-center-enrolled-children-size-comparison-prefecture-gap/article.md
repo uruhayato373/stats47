@@ -4,7 +4,7 @@ seoTitle: "認定こども園在所児数（保育所型）都道府県ランキ
 description: 保育所型が幼保連携型を上回るのは島根県と東京都だけで、45地域は逆です。2022年の47都道府県で、東京都・長野県・福岡県の順位の食い違いと弱い正の関係を読み解きます。
 slug: nursery-type-ece-center-enrolled-children-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

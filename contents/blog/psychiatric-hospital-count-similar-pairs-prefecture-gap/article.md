@@ -4,7 +4,7 @@ seoTitle: "精神科病院数 都道府県ランキング｜近い県どうし�
 description: 精神科病院数が同じ39施設なのに、病院全体の数は300施設も違う県があります。2023年の47都道府県で、精神科病院数が近い県どうしの病院数の差を比べました。
 slug: psychiatric-hospital-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

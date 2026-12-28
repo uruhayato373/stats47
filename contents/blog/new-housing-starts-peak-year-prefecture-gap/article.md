@@ -4,7 +4,7 @@ seoTitle: "着工新設住宅戸数 推移 都道府県別｜1975年度から202
 description: 新築住宅の着工戸数は、1975年度と2024年度を比べると47都道府県すべてで減りました。ピークの年と減り方が県で違う様子を、秋田県・熊本県などの推移から読み解きます。
 slug: new-housing-starts-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

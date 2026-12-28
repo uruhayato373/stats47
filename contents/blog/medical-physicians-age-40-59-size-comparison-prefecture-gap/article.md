@@ -4,7 +4,7 @@ seoTitle: "40〜59歳の医療施設従事医師数 都道府県ランキング�
 description: 40〜59歳の医師数は40歳未満を全47都道府県で上回っていました。東京都の差3,493人から和歌山県の53人、倍率1.80倍の熊本県まで、2024年のデータで差の幅を読み解きます。
 slug: medical-physicians-age-40-59-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

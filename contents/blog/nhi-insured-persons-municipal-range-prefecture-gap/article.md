@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者数 市区町村ランキング: 人口
 description: 同じ県の中でも国保加入者の多さは大きく違います。人口1,000人当たりの国民健康保険被保険者数について、県内の最大と最小の差が大きい県と小さい県を市区町村の値から読み解きます。
 slug: nhi-insured-persons-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

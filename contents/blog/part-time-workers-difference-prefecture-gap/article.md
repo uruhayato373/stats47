@@ -4,7 +4,7 @@ seoTitle: "雇用者数（パート・アルバイト・その他）都道府県
 description: パート・アルバイト等が正規雇用を上回る県は、47都道府県のどこにもありませんでした。2020年の人数の差と0.37倍から0.57倍の範囲、順位が食い違う奈良県を実数で読み解きます。
 slug: part-time-workers-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

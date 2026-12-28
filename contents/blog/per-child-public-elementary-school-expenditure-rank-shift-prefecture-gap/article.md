@@ -4,7 +4,7 @@ seoTitle: "公立小学校費 都道府県ランキング 2022年度と幼稚園
 description: 公立小学校費が1位の岩手県は、児童1人当たり幼稚園費では20位でした。2022年度の47都道府県で、2つの順位がどこで食い違うのかを散布図と順位差から読み解きます。
 slug: per-child-public-elementary-school-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

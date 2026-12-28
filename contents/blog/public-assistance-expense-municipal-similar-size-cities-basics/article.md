@@ -4,7 +4,7 @@ seoTitle: "扶助費 市区町村ランキング|人口1人当たりの扶助費
 description: 人口が同じ規模の大都市でも、住民1人当たりの扶助費には2.3倍の開きがあります。人口50万人以上の35市区で2022年度の上位と下位を読み、数字の見方を整理します。
 slug: public-assistance-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

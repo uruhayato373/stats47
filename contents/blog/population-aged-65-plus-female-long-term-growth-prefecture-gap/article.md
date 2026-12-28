@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口 推移 都道府県 女性の増減率を2000年か
 description: 女性の65歳以上人口は2000年から2025年で47都道府県すべてが増えました。ただし増え方は埼玉県の120.6%から島根県の11.4%まで大きく違います。増減率と途中の推移で比べます。
 slug: population-aged-65-plus-female-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

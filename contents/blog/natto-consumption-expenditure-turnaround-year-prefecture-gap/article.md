@@ -4,7 +4,7 @@ seoTitle: "納豆への支出 推移 都道府県別｜納豆消費支出額を2
 description: 納豆への支出は底を打った後、本当に増えたのでしょうか。2000年から2025年の家計調査をもとに、県庁所在市の中央値の動きと、増え方が大きい市・小さい市の違いを読み解きます。
 slug: natto-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "各種学校生徒数 都道府県ランキング｜高校生徒数�
 description: 各種学校生徒数の1位は東京都で25,077人です。高校生徒数との順位差が最大31になる富山県をはじめ、2つの順位が食い違う県を2024年度のデータで確かめます。
 slug: miscellaneous-school-students-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

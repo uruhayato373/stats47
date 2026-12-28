@@ -4,7 +4,7 @@ seoTitle: "無店舗小売店数の市区町村ランキング|県内最大の�
 description: 無店舗小売店は同じ県の中でも一つの市に偏る県があります。2021年の市区町村別データから、県内で最大の市区町村が県の合計の何割かを比べ、京都府と東京都の違いを読みます。
 slug: non-store-retailer-count-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

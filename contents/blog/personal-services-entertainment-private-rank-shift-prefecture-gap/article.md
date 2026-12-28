@@ -4,7 +4,7 @@ seoTitle: "従業者数 都道府県ランキング 2021年|事業所数との�
 description: 従業者数が多いのに事業所数では順位が沈む県があります。生活関連サービス業・娯楽業の従業者数と事業所数の順位差を、滋賀県や山形県の実数で読み解きます。
 slug: personal-services-entertainment-private-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

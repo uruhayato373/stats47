@@ -4,7 +4,7 @@ seoTitle: "総面積1km²当たり人口密度 都道府県ランキング｜15�
 description: 人口密度が最も高い東京都は、15歳未満人口割合では37位にとどまります。2024年の47都道府県を比べ、人口密度の高低と子どもの割合にどんな関係があるのかを読み解きます。
 slug: population-density-per-km2-total-area-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

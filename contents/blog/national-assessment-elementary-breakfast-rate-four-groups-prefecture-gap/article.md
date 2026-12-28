@@ -4,7 +4,7 @@ seoTitle: "朝食を毎日食べている小学生の割合 都道府県ラン�
 description: 朝食を毎日食べる小学生が最も多いのは島根県ですが、学習塾・家庭教師で教わる割合は43位です。2025年度の47都道府県を比べ、相関係数と傾向から外れる地域を読み解きます。
 slug: national-assessment-elementary-breakfast-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

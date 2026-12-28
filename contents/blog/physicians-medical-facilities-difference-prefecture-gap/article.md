@@ -4,7 +4,7 @@ seoTitle: "医療施設医師数 都道府県別ランキング 看護師数と�
 description: 看護師数が医師数を下回る県は1つもありません。医療施設医師数と看護師数の差と比率を47都道府県で比べ、東京都と岩手県の開きを読みます。
 slug: physicians-medical-facilities-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

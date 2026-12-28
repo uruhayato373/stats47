@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム定員数 都道府県ランキング｜施設�
 description: 定員数で13位の東京都が、施設数では32位まで下がります。2023年の有料老人ホーム定員数と施設数を65歳以上人口当たりで比べ、順位が大きく動く地域と、ほとんど動かない地域を整理します。
 slug: paid-nursing-home-capacity-per-1000-65plus-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

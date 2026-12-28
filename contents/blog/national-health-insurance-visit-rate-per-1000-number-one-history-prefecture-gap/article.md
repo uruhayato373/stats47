@@ -4,7 +4,7 @@ seoTitle: "国民健康保険受診率 推移 都道府県ランキング|1985�
 description: 国民健康保険の受診率で1位の座は、広島県から山口県へ移りました。1985年度から2023年度の38年間で、1位の交代は3回。受診率の推移と県ごとの順位の動きを読み解きます。
 slug: national-health-insurance-visit-rate-per-1000-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

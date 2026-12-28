@@ -4,7 +4,7 @@ seoTitle: "維持補修費 都道府県ランキング|投資的経費と片方�
 description: 維持補修費が東京都で1位でも、中央値を超えるのは片方だけという県があります。2022年度の47都道府県で、維持補修費だけが高い県と投資的経費だけが高い県の顔ぶれを、両方高い県と比べて読み解きます。
 slug: maintenance-repair-expenses-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

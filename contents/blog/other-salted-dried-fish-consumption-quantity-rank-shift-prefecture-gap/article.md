@@ -4,7 +4,7 @@ seoTitle: "他の塩干魚介消費量 都道府県ランキング｜生鮮魚�
 description: 干物をよく買う街が、鮮魚もよく買うとは限りません。2025年の家計調査で他の塩干魚介と生鮮魚介の順位を比べ、和歌山市や山形市など大きく食い違う市を値と順位で読み解きます。
 slug: other-salted-dried-fish-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

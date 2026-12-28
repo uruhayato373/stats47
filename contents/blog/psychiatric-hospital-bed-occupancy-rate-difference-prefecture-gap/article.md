@@ -4,7 +4,7 @@ seoTitle: "精神科病院病床利用率 都道府県ランキング｜一般�
 description: 精神科病院の病床が最も埋まる県と、一般病院の埋まり方は同じ順に並ぶのでしょうか。2023年の47都道府県を比べ、岐阜県の20ポイント差や和歌山県の逆転を読み解きます。
 slug: psychiatric-hospital-bed-occupancy-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

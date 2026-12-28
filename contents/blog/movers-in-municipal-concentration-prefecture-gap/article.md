@@ -4,7 +4,7 @@ seoTitle: "転入者数（外国人移動者を含む）の市区町村ランキ
 description: 転入者が県庁所在市に集まる県もあれば、複数の市に分かれる県もあります。2024年の転入者数を市区町村別に比べ、県内で最も多い市区町村が占める割合の差を明らかにします。
 slug: movers-in-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

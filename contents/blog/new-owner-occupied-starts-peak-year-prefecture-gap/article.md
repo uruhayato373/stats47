@@ -4,7 +4,7 @@ seoTitle: "着工新設持家数 推移 都道府県ランキング|1975年度�
 description: 持ち家の新築着工は、どこまで減ったのでしょうか。1975年度から2024年度の50年近い推移を、47都道府県の中央値と秋田県・愛知県・佐賀県の動きから読み解きます。
 slug: new-owner-occupied-starts-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

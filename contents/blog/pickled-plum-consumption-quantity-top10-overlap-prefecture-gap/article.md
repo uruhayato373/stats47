@@ -4,7 +4,7 @@ seoTitle: "梅干し消費量 都道府県ランキング:購入量と支出額�
 description: 梅干しを多く買う市と多くお金を使う市は、完全には重ならない。2025年の家計調査で、消費量と支出額の上位10市が8市共通で、水戸市や東京都区部が片方だけに入る様子を読み解きます。
 slug: pickled-plum-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

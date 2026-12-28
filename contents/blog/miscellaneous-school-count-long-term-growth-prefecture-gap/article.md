@@ -4,7 +4,7 @@ seoTitle: "各種学校数 推移 都道府県 1976年度から2024年度の減�
 description: 各種学校は1976年度から2024年度の48年間で、47都道府県のすべてで数が減りました。減り方は県によって大きく違います。鳥取県や佐賀県など、減少の幅が分かれた県を数字で比べます。
 slug: miscellaneous-school-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

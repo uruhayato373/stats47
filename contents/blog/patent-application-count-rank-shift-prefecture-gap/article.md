@@ -4,7 +4,7 @@ seoTitle: "特許出願件数 都道府県ランキング｜特許登録件数�
 description: 出願で1位の東京都は131,223件。登録に替えても順位は多くの県でほぼ動きませんが、山梨県と山口県は8位分動きます。47都道府県の順位差を比べます。
 slug: patent-application-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

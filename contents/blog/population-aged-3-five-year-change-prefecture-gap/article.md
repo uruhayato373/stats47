@@ -4,7 +4,7 @@ seoTitle: "3歳人口 都道府県ランキング(2025年)と2020年からの減
 description: 47都道府県のすべてで3歳人口が減りました。人数では東京都、率では岩手県のマイナス28%が最大です。2025年の1位は東京都の86,737人で、地域ごとの減り方の違いを整理します。
 slug: population-aged-3-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自主財源額 推移 都道府県別 2000年度から2022年度の�
 description: 2022年度の自主財源額は東京都が1位ですが、2000年度から2022年度の中央値は2010年度に底を付けました。県ごとの底の年は2000年度から2021年度まで分かれており、徳島県や新潟県など転換が見える県と、沖縄県など見えない県の動きを確かめます。
 slug: own-source-revenue-municipal-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

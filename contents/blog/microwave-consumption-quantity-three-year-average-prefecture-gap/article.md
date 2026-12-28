@@ -4,7 +4,7 @@ seoTitle: "電子レンジ購入数量 都道府県ランキング 2025年1位�
 description: 単年の1位は、3年平均に置き換えると残るのか。2025年に電子レンジ購入数量が最多だった高松市を軸に、県庁所在市の二人以上世帯で順位の入れ替わりを確かめます。
 slug: microwave-consumption-quantity-three-year-average-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

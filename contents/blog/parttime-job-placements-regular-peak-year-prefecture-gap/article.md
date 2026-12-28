@@ -4,7 +4,7 @@ seoTitle: "パートタイム就職件数 推移 都道府県:1977年度から20
 description: 1位は東京都の33,513件です。47都道府県の中央値は2013年度に山を迎えましたが、県ごとの山は2010年度に16地域が集まるなど年がずれていました。山からの減り方の差を整理します。
 slug: parttime-job-placements-regular-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "新規学卒者初任給（大卒・女性）都道府県ランキン
 description: 大卒の初任給は、女性の方が低い県が圧倒的に多数です。2019年の女性1位は東京都で、男性との差が最も大きかったのは山梨県でした。男女差の大きい県と小さい県を比べます。
 slug: new-graduate-starting-salary-university-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

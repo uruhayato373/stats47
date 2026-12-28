@@ -4,7 +4,7 @@ seoTitle: "普通税 推移 都道府県|1975年度から2022年度、中央は�
 description: 普通税は東京都が1位で58,018億円です。1975年度から2022年度の47年間に、中央付近の県は中央値に対して寄り合い、最大と最小の両端は離れました。県による差の変化を、金額の幅ではなく倍率と中央値比で読みます。
 slug: ordinary-tax-prefectural-tax-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

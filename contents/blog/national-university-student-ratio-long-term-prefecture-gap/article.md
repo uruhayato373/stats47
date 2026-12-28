@@ -4,7 +4,7 @@ seoTitle: "国立大学学生数割合 推移 都道府県別 1975年度から20
 description: 国立大学生の割合は、49年で県の差が縮んだのか広がったのか。1975年度から2024年度の国立大学学生数割合を、中央値と県ごとの動きから読み解きます。
 slug: national-university-student-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

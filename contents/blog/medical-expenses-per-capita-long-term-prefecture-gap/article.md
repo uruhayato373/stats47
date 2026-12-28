@@ -4,7 +4,7 @@ seoTitle: "1人当たりの医療費 推移 都道府県ランキング|1999年�
 description: 1人当たりの医療費が最も多いのは高知県の47.9万円です。1999年度から2022年度の23年間で都道府県の差が縮んだのかを、最大と最小の倍率や中央値の動きから確かめます。
 slug: medical-expenses-per-capita-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

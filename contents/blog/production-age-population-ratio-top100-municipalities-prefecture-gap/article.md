@@ -4,7 +4,7 @@ seoTitle: "15～64歳人口割合（男女計）の市区町村ランキング 2
 description: 働き盛りの世代が多い市区町村はどこに集まっているのか。2025年の15～64歳人口割合を1741市区町村で比べ、上位100の県別の偏りと、県内での入りやすさの違いを読み解きます。
 slug: production-age-population-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

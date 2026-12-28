@@ -4,7 +4,7 @@ seoTitle: "15～17歳人口の市区町村ランキング 県内で最大の市�
 description: 高校世代の子どもが県内の1つの市に半分も集まる県がある一方、1割ほどにとどまる県もあります。2025年の15～17歳人口から、県内で最大の市区町村が占める割合の違いを読み解きます。
 slug: population-aged-15-17-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "みそへの支出 都道府県ランキング｜2020年から2025年
 description: 長野市が3,152円で1位でも、5年前の並びは大きく崩れました。みそへの支出を県庁所在市の二人以上世帯で比べ、2020年から2025年の増減と地域の偏りを読み解きます。
 slug: miso-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

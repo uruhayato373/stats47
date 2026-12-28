@@ -4,7 +4,7 @@ seoTitle: "課税対象所得（所得割の納税義務者1人当たり）の�
 description: 所得の高い市区町村は全国に散らばっているのでしょうか。2024年度の上位100市区町村を県別に数えると、東京都が36、上位3県だけで55を占め、1つも入らない県が29ありました。県内の割合も読み解きます。
 slug: per-taxpayer-taxable-income-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

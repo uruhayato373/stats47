@@ -4,7 +4,7 @@ seoTitle: "転入超過数（0〜14歳）都道府県ランキング 30〜39歳�
 description: 子どもの転入超過が多い県は、30代も転入超過なのでしょうか。2025年の0〜14歳と30〜39歳を47都道府県で比べ、茨城県や神奈川県など食い違う県を読み解きます。
 slug: net-migration-aged-0-14-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

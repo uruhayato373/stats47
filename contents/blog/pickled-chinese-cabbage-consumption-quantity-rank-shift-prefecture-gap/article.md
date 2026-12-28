@@ -4,7 +4,7 @@ seoTitle: "はくさい漬消費量 都道府県ランキング｜生はくさ�
 description: はくさい漬を多く買う市が、生のはくさいも多く買うとは限りません。2025年の家計調査で、甲府市は漬物3位・生の支出41位、高松市は漬物41位・生の支出1位と食い違います。47市の順位のずれを読み解きます。
 slug: pickled-chinese-cabbage-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "特許登録件数 都道府県ランキング 2024年｜2019年か�
 description: 2024年の特許登録件数は東京都が75,652件で1位です。2019年からの5年間で増えた地域と減った地域が分かれ、群馬県や青森県は大きく減りました。分布の中心と広がりの動きを読み解きます。
 slug: patent-registration-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

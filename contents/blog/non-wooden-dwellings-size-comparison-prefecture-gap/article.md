@@ -4,7 +4,7 @@ seoTitle: "非木造住宅数 都道府県ランキング｜木造との差で�
 description: 非木造住宅数の1位は東京都ですが、木造より多いのは47都道府県のうち7地域だけです。2023年の木造との差と倍率から、構造の偏りと傾向から外れる県を読み解きます。
 slug: non-wooden-dwellings-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

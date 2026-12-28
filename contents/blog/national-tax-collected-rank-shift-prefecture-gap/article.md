@@ -4,7 +4,7 @@ seoTitle: "国税収納済額 都道府県ランキング|地方交付税との�
 description: 国税を最も納める東京都は、地方交付税の順位では47位でした。国税収納済額と地方交付税を47都道府県で比べ、順位が大きく食い違う県と、両方で上位に入る県を整理します。
 slug: national-tax-collected-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

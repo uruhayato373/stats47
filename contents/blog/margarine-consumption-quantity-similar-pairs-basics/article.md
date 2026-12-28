@@ -4,7 +4,7 @@ seoTitle: "マーガリン消費量 都道府県ランキング 購入量が近�
 description: マーガリンを同じくらい買っていても、支払う金額は同じとは限りません。2025年の県庁所在市で購入量が近い75組を比べ、支出の差が最大164円になる組と、ほぼ差がない組を読み解きます。
 slug: margarine-consumption-quantity-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

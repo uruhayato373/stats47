@@ -4,7 +4,7 @@ seoTitle: "国税徴収決定済額 都道府県ランキング｜課税対象�
 description: 国税徴収額と所得は、おおむね同じ向きに並びます。それでも奈良県のように大きくずれる県があります。2023年度の国税徴収決定済額と課税対象所得を47都道府県で比べます。
 slug: per-capita-national-tax-collected-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

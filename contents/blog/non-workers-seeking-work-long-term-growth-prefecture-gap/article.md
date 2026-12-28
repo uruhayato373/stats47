@@ -4,7 +4,7 @@ seoTitle: "非就業希望者数 推移 都道府県 1977年から2022年の増�
 description: 非就業希望者数は1977年から2022年の比較で47都道府県すべてが増えました。ただし増加率は埼玉県の142.5%から長崎県の4.4%まで開いています。45年の変化の地域差と、2012年以降に道筋が分かれた県を読み解きます。
 slug: non-workers-seeking-work-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

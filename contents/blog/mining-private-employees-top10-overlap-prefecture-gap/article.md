@@ -4,7 +4,7 @@ seoTitle: "従業者数 都道府県ランキング 2021年：鉱業の事業所
 description: 鉱業の従業者数で1位の東京都は、事業所数では11位にとどまります。2021年の民営・鉱業、採石業、砂利採取業を47都道府県で比べ、順位が食い違う県を示します。
 slug: mining-private-employees-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

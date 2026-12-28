@@ -4,7 +4,7 @@ seoTitle: "精神科病院病床数 都道府県ランキング｜病床利用�
 description: 病床数の多い県ほど病床が埋まっているとは限りません。精神科病院病床数が2023年に最も多い福岡県と、富山県や兵庫県など病床利用率との順位が大きく食い違う県を、47都道府県で比べます。
 slug: psychiatric-hospital-bed-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "0～4歳人口 推移 都道府県 1975年から2024年の減り方�
 description: 幼い子どもの数は49年で全47都道府県が減りました。0～4歳人口の1975年から2024年の変化を、減り方が最も小さい沖縄県と最も大きい秋田県などで比べます。
 slug: population-age-0-4-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

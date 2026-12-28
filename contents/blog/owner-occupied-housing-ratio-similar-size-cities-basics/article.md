@@ -4,7 +4,7 @@ seoTitle: "持ち家比率の市区町村ランキング｜人口10万〜15万�
 description: 人口がほぼ同じなのに、持ち家に住む世帯の割合は大きく開きます。人口10万人以上15万人未満の100市区を比べ、最大と最小の差や「ふつうの幅」の読み方を、住宅購入を考える人向けに整理します。
 slug: owner-occupied-housing-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

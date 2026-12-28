@@ -4,7 +4,7 @@ seoTitle: "PM2.5の一般環境大気測定局数 都道府県ランキング �
 description: 測定局を置いても有効局に数えられないことがあります。2024年度は47都道府県のうち5都道府県で差が出ました。設置局数と有効局数の差の符号と大きさを分けて読み解きます。
 slug: pm25-general-station-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

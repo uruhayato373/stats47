@@ -4,7 +4,7 @@ seoTitle: "もちへの支出 推移 都道府県 もち消費支出額 1位の�
 description: 2025年のもちへの支出は福井市が1位でしたが、2000年から2025年の26回で1位は18回入れ替わりました。金沢市・富山市・福井市の移り変わりと、地域差の広がりを読みます。
 slug: mochi-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "新規学卒者初任給 推移 都道府県 1975年から2019年の�
 description: 2019年の初任給1位は滋賀県の17.81万円です。1975年から2019年の44年間で、県の差は中央値に対する割合では縮み、金額の幅では広がったのか。どの県がどう動いたかを読み解きます。
 slug: new-graduate-starting-salary-highschool-male-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

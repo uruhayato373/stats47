@@ -4,7 +4,7 @@ seoTitle: "60～64歳人口 推移 都道府県ランキング｜1975年から20
 description: 60～64歳人口は1975年と比べると全47都道府県で増えているのに、多くの県は2011年に頂点を過ぎています。ピークの年と減り方が県でどう違うかを読み解きます。
 slug: population-age-60-64-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "6～11歳人口の市区町村ランキングと市区町村別の県
 description: 小学生年代の子どもが県内の1つの市に半数近く集まる県がある一方、東京都の最大の区は7.2%にとどまります。6～11歳人口の市区町村別の値から、県内の集まり方の差と数え方の違いを読み解きます。
 slug: population-aged-6-11-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

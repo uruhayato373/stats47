@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（技能者）の市区町村ランキング｜
 description: 同じ県の中でも、技能者の割合は市区町村で大きく違います。人口1,000人当たりの職業別就業者数（技能者）の県内の差を2020年のデータで比べ、差が大きい県と小さい県を読み解きます。
 slug: occupation-skilled-workers-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "男子用コート購入数量 都道府県ランキング｜単年�
 description: 札幌市の男子用コートは2025年の単年で37位なのに、3年平均では4位でした。単年と3年平均で10位以内に共通するのは6都市で、順位の動きは中央値で7位です。順位が大きく動く都市と婦人用との食い違いを読み解きます。
 slug: mens-coat-consumption-quantity-three-year-average-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

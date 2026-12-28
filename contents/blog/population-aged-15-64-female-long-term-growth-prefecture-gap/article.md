@@ -4,7 +4,7 @@ seoTitle: "15～64歳人口 推移 都道府県ランキング|女性の2000年�
 description: 女性の15～64歳人口は多くの県で減っています。2000年から2025年の25年間で、増えた2地域と、4割ほど減った県との差を比べます。
 slug: population-aged-15-64-female-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

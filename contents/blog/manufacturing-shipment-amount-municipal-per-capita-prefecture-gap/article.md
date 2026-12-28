@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等の市区町村ランキング｜人口1人当�
 description: 出荷額が最大の市が、人口当たりでは首位になりません。製造品出荷額等を総額と人口1人当たりで並べ、市区町村の順位がどう入れ替わるかを2023年の値で明らかにします。
 slug: manufacturing-shipment-amount-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

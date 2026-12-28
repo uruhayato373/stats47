@@ -4,7 +4,7 @@ seoTitle: "維持補修費の市区町村ランキング｜人口1人当たり�
 description: 総数1位の札幌市は人口当たりでは119位でした。維持補修費を総数と人口当たりで市区町村別に並べ、上位の顔ぶれがどれだけ入れ替わるかを明らかにします。
 slug: maintenance-repair-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

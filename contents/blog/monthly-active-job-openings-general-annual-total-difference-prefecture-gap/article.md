@@ -4,7 +4,7 @@ seoTitle: "月間有効求人数（一般）の都道府県ランキング｜求
 description: 求人数が求職者数を下回るのは千葉県・滋賀県・神奈川県の3県で、多くの都道府県は上回っています。2024年度の求人数と求職者数の差と倍率から、神奈川県の不足の大きさを読み解きます。
 slug: monthly-active-job-openings-general-annual-total-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

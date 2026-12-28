@@ -4,7 +4,7 @@ seoTitle: "私立高校への支出 都道府県別ランキング｜私立高�
 description: 私立高校への支出で1位の大津市は、大学では9位です。2025年の家計調査をもとに、高校だけ多い9市と大学だけ多い9市、相関係数0.42の読み方を整理します。
 slug: private-high-school-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

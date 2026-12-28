@@ -4,7 +4,7 @@ seoTitle: "旅客船輸送人員 都道府県ランキング 2023年度 広島�
 description: 旅客船の利用は5年前より多くの地域で減りました。2023年度の1位は広島県で14,415.4千人です。2018年度からの増減と、回復が地域ごとに揃わない様子を整理します。
 slug: passenger-ship-transport-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自主財源額 市区町村ランキング|人口1人当たりの自
 description: 同じ人口10万人以上15万人未満でも、住民1人当たりの自主財源額は最大で最小の3.7倍に開きます。99市区の2022年度の値から、差の読み方を整理します。
 slug: own-source-revenue-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

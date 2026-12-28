@@ -4,7 +4,7 @@ seoTitle: "新規学卒者所定内給与額（高卒・女性）都道府県ラ
 description: 高卒女性の所定内給与額は広島県が1位ですが、男性との差は地域で大きく違います。2024年の47都道府県で、女性が男性を上回る4地域と、男性が大きく上回る県を比べます。
 slug: new-graduate-scheduled-salary-highschool-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

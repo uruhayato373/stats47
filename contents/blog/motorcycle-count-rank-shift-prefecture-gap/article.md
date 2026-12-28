@@ -4,7 +4,7 @@ seoTitle: "二輪の小型自動車台数 都道府県ランキング 原付と�
 description: 二輪の小型自動車台数で下位でも、原付では上位に入る県があります。2024年度の47都道府県で順位が同じ地域は6、差が5以内は28と多くは小さい一方、和歌山県は最大28動きます。そのずれを実数で読みます。
 slug: motorcycle-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "身体障害者就職件数 推移 都道府県ランキング|1位�
 description: 東京都が長く守った1位は、2014年度に大阪府へ移りました。身体障害者就職件数の1975年度から2018年度の推移と、都道府県ごとに変化が揃っていない様子を読み解きます。
 slug: physically-disabled-job-placement-count-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

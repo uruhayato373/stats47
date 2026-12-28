@@ -4,7 +4,7 @@ seoTitle: "他の学習用文房具への支出 都道府県ランキング｜�
 description: 松山市や福島市は他の学習用文房具で上位なのに、文房具全体では10位圏外です。2025年の家計調査から、2つの支出で上位の顔ぶれがどこで食い違うかを読み解きます。
 slug: other-school-stationery-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

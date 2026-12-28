@@ -4,7 +4,7 @@ seoTitle: "地方債 市区町村ランキング｜人口1人当たりの地方�
 description: 人口がほぼ同じなのに、住民1人当たりの地方債は0万円から7.12万円まで開きます。人口20万人以上30万人未満の47市区で、典型的な幅と両端の差の読み方を確かめます。
 slug: municipal-bonds-outstanding-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

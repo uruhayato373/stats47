@@ -4,7 +4,7 @@ seoTitle: "婚姻件数 都道府県ランキング|離婚件数に替えた順�
 description: 件数の多い県は婚姻でも離婚でも上位に並びます。では順位は入れ替わるのでしょうか。2024年の婚姻件数と離婚件数を47都道府県で比べ、順位差の大きさと傾向から外れる地域を確かめます。
 slug: marriages-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "柿への支出 都道府県ランキング 2025年｜柿消費量と
 description: 柿への支出が多い市は買う量も多いのか。2025年の家計調査から、柿への支出と柿消費量の順位が大きくずれる県庁所在市を、鳥取市・宮崎市・富山市を例に読み解きます。
 slug: persimmon-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

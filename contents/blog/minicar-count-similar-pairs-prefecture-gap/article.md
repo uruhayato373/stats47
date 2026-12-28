@@ -4,7 +4,7 @@ seoTitle: "ミニカー台数 都道府県ランキング 近い県どうしの�
 description: ミニカー台数が近い県でも、原付の差が93,409台に開く組があります。2024年度の47都道府県で、近い組の差の幅と順位が食い違う県を読み解きます。
 slug: minicar-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

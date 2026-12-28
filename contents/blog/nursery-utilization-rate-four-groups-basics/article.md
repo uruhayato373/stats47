@@ -4,7 +4,7 @@ seoTitle: "保育所等利用率 都道府県ランキング 2020年：在所児
 description: 利用率が高くても保育士1人当たりの在所児数は少ない県があります。2020年の47都道府県で、2つの指標が中央値の上下に分かれる地域を地方ごとに比べました。
 slug: nursery-utilization-rate-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

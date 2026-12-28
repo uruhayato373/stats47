@@ -4,7 +4,7 @@ seoTitle: "0～3歳人口 推移 都道府県別 女性の2000年から2025年�
 description: 女性(女児)の0～3歳人口は、2000年から2025年に47都道府県すべてで減りました。東京都は11.3%減、秋田県は63.3%減と開きがあります。25年の変化を県ごとに読み解きます。
 slug: population-aged-0-3-female-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "居住世帯あり住宅数 都道府県ランキング｜居住世�
 description: 東京都の居住世帯あり住宅数は鳥取県の32.96倍です。2023年の47都道府県で、居住世帯なし住宅数との差と倍率、順位のずれが大きい県を読み解きます。
 slug: occupied-dwellings-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

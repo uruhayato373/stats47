@@ -4,7 +4,7 @@ seoTitle: "公営の借家数 都道府県ランキング｜近い県どうし�
 description: 公営の借家数がほぼ同じでも、空き家数は大きく開く県があります。2023年の公営の借家数で近い組を比べ、熊本県と千葉県の差を中心に、地域の読み方を整理します。
 slug: public-rented-dwellings-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

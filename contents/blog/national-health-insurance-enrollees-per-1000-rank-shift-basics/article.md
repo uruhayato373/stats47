@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者数 都道府県ランキングと診�
 description: 国保の加入者が最も多い沖縄県は、1人当たり診療費では44位です。2023年度の47都道府県で2つの順位を並べ、大きく入れ替わる県と動かない県、傾向から外れる県を読み解きます。
 slug: national-health-insurance-enrollees-per-1000-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

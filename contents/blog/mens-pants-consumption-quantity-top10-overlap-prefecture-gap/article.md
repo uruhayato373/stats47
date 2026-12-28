@@ -4,7 +4,7 @@ seoTitle: "男子用ズボン購入数量 都道府県ランキング｜洋服�
 description: ズボンをよく買う市が、洋服にもお金をかけるとは限りません。2025年の県庁所在市で、男子用ズボン購入数量1位の水戸市と洋服への支出の順位を比べ、上位が重なる市と食い違う市を整理します。
 slug: mens-pants-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

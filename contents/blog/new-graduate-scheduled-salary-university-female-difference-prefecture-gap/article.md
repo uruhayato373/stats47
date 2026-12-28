@@ -4,7 +4,7 @@ seoTitle: "新規学卒者所定内給与額（大卒・女性）都道府県ラ
 description: 大卒女性の初任給は、男性より低い地域が多数を占めます。2024年の新規学卒者所定内給与額を47都道府県で比べ、女性が男性を上回る地域と、差が9.36万円に開く群馬県までを確かめます。
 slug: new-graduate-scheduled-salary-university-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

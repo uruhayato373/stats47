@@ -4,7 +4,7 @@ seoTitle: "医療施設推計入院患者数（脳血管疾患・施設所在地
 description: 県内の病院で数えた脳血管疾患の入院患者数は、住民で数えた値を全47都道府県で下回ります。2023年の東京都や大阪府の差、倍率の幅、順位が食い違う県を読み解きます。
 slug: patient-survey-inpatients-cerebrovascular-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

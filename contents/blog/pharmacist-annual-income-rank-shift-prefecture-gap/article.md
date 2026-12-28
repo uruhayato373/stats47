@@ -4,7 +4,7 @@ seoTitle: "薬剤師の平均年収 都道府県ランキング｜年収と薬�
 description: 薬剤師の平均年収で1位の宮崎県は、薬剤師数では39位にとどまります。2022年の47都道府県を比べ、年収の高さと薬剤師数の多さがどれほど結びつくのかを確かめます。
 slug: pharmacist-annual-income-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "都道府県行政のオンライン化対象手続数 都道府県�
 description: 対象手続が最多の徳島県は、済との差も9手続で最大でした。2023年の47都道府県では、未了の手続がゼロの県は1つもなく、差は9手続から1手続まで開きます。差の上位5県の地方も確かめます。
 slug: prefectural-dx-applicable-procedure-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・製造業）の都道府県ランキング｜
 description: 製造業の事業所は大阪府が最多でも、全産業では東京都が首位です。2021年の2つの事業所数を比べ、福井県や沖縄県など順位が食い違う県を読み解きます。
 slug: manufacturing-private-establishments-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

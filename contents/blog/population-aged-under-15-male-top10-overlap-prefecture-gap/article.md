@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口の都道府県ランキング｜男子の人数と�
 description: 子どもの人数が多い県と、子どもの割合が高い県は同じではありません。15歳未満の男子の人数と子どもの割合で上位10を並べ、重なる2地域と大きく食い違う県を2025年のデータで確かめます。
 slug: population-aged-under-15-male-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

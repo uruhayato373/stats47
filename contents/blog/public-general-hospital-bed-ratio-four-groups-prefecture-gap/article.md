@@ -4,7 +4,7 @@ seoTitle: "公立一般病院病床数の割合 都道府県ランキング｜�
 description: 公立一般病院病床数の割合が高い県は病床もよく埋まっているのか。2023年の47都道府県で、病床利用率との関係がほとんど見られないことと、順位が大きく食い違う県を確かめます。
 slug: public-general-hospital-bed-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "NPO法人認証数 推移 都道府県別 2004年度から2024年度�
 description: 東京都が最多でも、20年の伸びが大きかったのは別の県でした。NPO法人認証数は2004年度から2024年度に全47都道府県で増え、増減率は鹿児島県の391.8%が最大、福井県の75.4%が最小です。中央値の動きと県ごとの推移の形から、伸び方の違いを読み解きます。
 slug: npo-certified-corporation-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "じゃがいも消費量 都道府県ランキング 2025年｜神戸
 description: たまねぎは47市すべてで減る中、じゃがいもが増えたのは神戸市・福岡市・山口市の3市でした。多くの市は同じ向きに減っています。逆行した3市と大きく減った市を数字で読みます。
 slug: potato-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

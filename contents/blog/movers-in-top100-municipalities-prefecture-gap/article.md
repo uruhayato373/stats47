@@ -4,7 +4,7 @@ seoTitle: "転入者数の市区町村ランキング2024｜人口1,000人当た
 description: 転入者が多い市区町村は一部の県に偏っているのか。2024年の人口1,000人当たりの転入者数で上位100市区町村を県別に数え、同じ県の中の差の読み方を整理します。
 slug: movers-in-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "最寄りの老人デイサービスセンターまでの距離が2,0
 description: 介護施設まで遠い世帯が最も多いのは千葉県です。保育所まで遠い世帯数との相関係数0.74を手がかりに、神奈川県や大阪府など傾向から外れる地域を2023年の数字で読み解きます。
 slug: main-households-nearest-elderly-day-service-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

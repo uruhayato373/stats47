@@ -4,7 +4,7 @@ seoTitle: "6～11歳人口 都道府県ランキング 2020年から2025年の�
 description: 小学生年代の人口は、5年間で全47都道府県が減りました。2025年の6～11歳人口の1位は東京都ですが、減り方には大きな差があります。減少率の小さい県と大きい県を比べます。
 slug: population-aged-6-11-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

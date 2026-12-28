@@ -4,7 +4,7 @@ seoTitle: "事業所数（金融業、保険業）の市区町村ランキング
 description: 金融業・保険業の事業所は、県内の1つの市にどこまで偏るのでしょうか。2014年の1740市区町村を比べ、京都府京都市や東京都千代田区など、集中度の違いを読み解きます。
 slug: number-of-establishments-finance-insurance-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

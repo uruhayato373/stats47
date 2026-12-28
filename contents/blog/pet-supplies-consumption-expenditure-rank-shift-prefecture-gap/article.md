@@ -4,7 +4,7 @@ seoTitle: "ペット・他のペット用品への支出 都道府県ランキ�
 description: ペット用品の支出が低い市が、ペット関連サービスでは上位に入ることがあります。2025年の家計調査から、盛岡市や前橋市など用品とサービスで順位が大きくずれる県庁所在市を実数で読み解きます。
 slug: pet-supplies-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "公立高等学校割合 推移 都道府県ランキング 1975年�
 description: 公立高校の割合で1位が秋田県から沖縄県、徳島県へ2回入れ替わりました。1975年度から2024年度の推移と、47都道府県の中央値の動きを読み解きます。
 slug: public-high-school-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "婚姻率 推移 都道府県 1975年から2022年で順位が動い�
 description: 婚姻率は1975年から2022年にかけて47都道府県のすべてで下がりました。それでも順位を27段上げた熊本県と、25段下げた青森県がいます。値と増減率から、動いた県の違いを読み解きます。
 slug: marriages-per-total-population-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

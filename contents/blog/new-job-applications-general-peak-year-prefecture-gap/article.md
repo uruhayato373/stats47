@@ -4,7 +4,7 @@ seoTitle: "新規求職申込件数 推移 都道府県 ランキング｜中央
 description: 仕事を探す人の動きは、全国で同時に山を迎えたわけではありません。1975年度から2024年度の新規求職申込件数を、中央値のピークと地域ごとのピーク年から読み解きます。
 slug: new-job-applications-general-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

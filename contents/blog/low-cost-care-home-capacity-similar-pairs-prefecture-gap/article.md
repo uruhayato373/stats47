@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム定員数 都道府県ランキング 定員が�
 description: 定員は38人しか違わないのに、施設数は62所違う県の組があります。2023年の軽費老人ホーム定員数と施設数を47都道府県で比べ、定員が近い県で施設数の差が大きく出る組の中身を調べました。
 slug: low-cost-care-home-capacity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

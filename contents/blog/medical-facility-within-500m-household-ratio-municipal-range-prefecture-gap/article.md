@@ -4,7 +4,7 @@ seoTitle: "医療機関まで500m未満の世帯の割合 市区町村ランキ�
 description: 同じ県の中でも、医療機関まで500m未満に住む世帯の割合は最大93.8ポイント開きます。兵庫県や静岡県、山口県など県内の市区町村差を読み解き、住まい選びで見る値を整理します。
 slug: medical-facility-within-500m-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

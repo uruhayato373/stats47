@@ -4,7 +4,7 @@ seoTitle: "みそ消費量 都道府県ランキング|購入量と支出額の�
 description: みそをたくさん買う市と、お金をたくさん使う市は大半で重なります。2025年の家計調査で購入量と支出額の順位を比べ、青森市や京都市の食い違いを読み解きます。
 slug: miso-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

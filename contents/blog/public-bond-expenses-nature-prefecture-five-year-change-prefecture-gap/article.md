@@ -4,7 +4,7 @@ seoTitle: "公債費 都道府県ランキング2022年度｜東京都の減少�
 description: 公債費は2022年度、大阪府が最も多い結果でした。2017年度からの5年で東京都が大きく減り、福岡県や神奈川県が増え、分布の中心と広がりがどう動いたかを読み解きます。
 slug: public-bond-expenses-nature-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

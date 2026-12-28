@@ -4,7 +4,7 @@ seoTitle: "学校に行くのが楽しいと思う小学生の割合 都道府�
 description: 学校が楽しい小学生が多い県は、友達関係にも満足しているのでしょうか。2025年度の都道府県別データで、両方高い県と片方だけ高い県を比べ、島根県や岩手県の食い違いも読み解きます。
 slug: national-assessment-elementary-school-enjoyment-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

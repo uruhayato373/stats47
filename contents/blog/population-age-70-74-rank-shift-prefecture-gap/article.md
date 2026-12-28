@@ -4,7 +4,7 @@ seoTitle: "70～74歳人口 都道府県ランキング｜0～4歳人口との�
 description: 70～74歳人口と0～4歳人口の順位は多くの県でほぼ重なります。その中で沖縄県は17位も上がります。2024年の人数を比べ、福島県・秋田県の下落や相関を読み解きます。
 slug: population-age-70-74-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

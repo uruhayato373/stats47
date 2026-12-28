@@ -4,7 +4,7 @@ seoTitle: "持ち家数 推移 都道府県ランキング 持ち家数の県差
 description: 持ち家数の1位は2023年も東京都で、40年たっても県同士の差は縮んでいません。1983年から2023年の推移から、差の広がり方と地域ごとの違いを読み解きます。
 slug: owner-occupied-dwellings-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

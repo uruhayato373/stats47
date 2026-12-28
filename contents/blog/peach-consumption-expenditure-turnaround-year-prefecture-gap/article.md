@@ -4,7 +4,7 @@ seoTitle: "桃への支出 推移 都道府県別 2003年から2025年の変化�
 description: 桃への支出は22年で中央値が1,225円から988円へ下がり、甲府市のように増えた街と前橋市のように減った街に分かれました。2003年から2025年の変化と地域差を読み解きます。
 slug: peach-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

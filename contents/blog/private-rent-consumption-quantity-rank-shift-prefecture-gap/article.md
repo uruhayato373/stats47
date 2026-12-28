@@ -4,7 +4,7 @@ seoTitle: "民営家賃消費量 都道府県別|県庁所在市の畳数順位�
 description: 東京都区部は民営家賃の畳数で23位なのに、支出では5位です。2025年の家計調査から、畳数の順位と支出の順位がどの市で重なり、どの市で大きくずれるのかを読み解きます。
 slug: private-rent-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

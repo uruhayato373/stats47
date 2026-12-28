@@ -4,7 +4,7 @@ seoTitle: "業種別の純付加価値額 都道府県ランキング|売上金�
 description: 売上が大きくても、手元に残る付加価値は小さいのか。2020年の生活関連サービス業・娯楽業で、純付加価値額が売上金額の何倍かを47都道府県で比べ、茨城県と沖縄県の位置を読みます。
 slug: personal-services-entertainment-private-net-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

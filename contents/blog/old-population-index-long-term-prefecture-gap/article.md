@@ -4,7 +4,7 @@ seoTitle: "老年人口指数 推移 都道府県 1975年から2025年の差の�
 description: 全県で上昇した老年人口指数の50年。1975年から2025年で県の差は縮んだのか広がったのかを、中央値と最大・最小の倍率で確かめます。
 slug: old-population-index-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

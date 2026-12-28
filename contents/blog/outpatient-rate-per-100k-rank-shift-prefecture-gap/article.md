@@ -4,7 +4,7 @@ seoTitle: "外来受療率 都道府県ランキング｜入院受療率との�
 description: 外来受療率が全国1位の和歌山県は、入院受療率では19位です。2023年の47都道府県で、外来と入院の順位がどこで大きくずれるのかを、愛知県や高知県、北海道の例とともに比べます。
 slug: outpatient-rate-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

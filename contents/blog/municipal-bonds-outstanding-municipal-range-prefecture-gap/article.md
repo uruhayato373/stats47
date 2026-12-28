@@ -4,7 +4,7 @@ seoTitle: "地方債 市区町村ランキング 人口1人当たりの地方債
 description: 同じ県に住んでいても、地方債の重さは市区町村で大きく違います。人口1人当たりの地方債の県内の差が大きい県と小さい県を、2022年度の市区町村の値から読み解きます。
 slug: municipal-bonds-outstanding-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

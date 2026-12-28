@@ -4,7 +4,7 @@ seoTitle: "新規学卒者初任給 推移 都道府県 1975年から2019年の1
 description: 初任給の1位は定位置ではありませんでした。短大卒・女性の新規学卒者初任給を1975年から2019年まで追うと、1位の交代は30回あり、2019年に東京都が1位になりました。県ごとの順位の動きも読みます。
 slug: new-graduate-starting-salary-college-female-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "人件費の市区町村ランキング｜人口1人当たりの人�
 description: 同じ県でも住民1人当たりの人件費は大きく開きます。2022年度の市区町村別の値から、県内の差が最も大きい神奈川県と小さい佐賀県を比べ、最大と最小の差と中央50%の幅で見え方が変わることを確かめます。
 slug: personnel-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

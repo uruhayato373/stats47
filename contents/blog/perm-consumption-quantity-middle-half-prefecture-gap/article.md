@@ -4,7 +4,7 @@ seoTitle: "パーマネント代消費量 都道府県ランキング｜回数�
 description: 富山市の世帯は年0.777回、那覇市は0.108回と7.19倍の開きがあります。先頭1市を外した場合や支出との比較から、両端に頼らない地域差の広さを読み解きます。
 slug: perm-consumption-quantity-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

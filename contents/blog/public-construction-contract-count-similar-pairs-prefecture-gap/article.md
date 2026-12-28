@@ -4,7 +4,7 @@ seoTitle: "公共工事の請負契約件数 都道府県ランキング 件数�
 description: 公共工事の請負契約件数が1位の北海道は20,410件です。件数が近い県どうしでも契約額に差が残るのか、中央値と最大の組を分けて確かめ、傾向から外れる県も読み解きます。
 slug: public-construction-contract-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

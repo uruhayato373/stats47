@@ -4,7 +4,7 @@ seoTitle: "地方税申告手続（eLTAX）のオンライン申請率 都道府
 description: 税の電子申告で2位の青森県は、職員採用試験申込では43位でした。2022年度の47都道府県で、2つのオンライン申請率の上位が重ならない様子と、読み方を整理します。
 slug: prefectural-eltax-online-application-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

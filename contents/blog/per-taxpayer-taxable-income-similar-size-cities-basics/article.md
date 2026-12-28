@@ -4,7 +4,7 @@ seoTitle: "課税対象所得（所得割の納税義務者1人当たり）の�
 description: 人口がほぼ同じ市区でも、納税義務者1人当たりの課税対象所得は最大5.7倍開きます。人口20万人以上30万人未満の48市区を、上位と下位、規模別の分布から読み解きます。
 slug: per-taxpayer-taxable-income-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

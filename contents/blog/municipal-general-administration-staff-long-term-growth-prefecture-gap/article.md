@@ -4,7 +4,7 @@ seoTitle: "一般行政部門職員数 推移 都道府県 1998年から2024年�
 description: 一般行政部門の職員数は1998年から2024年にかけて全47都道府県で減りました。ただし秋田県の35%減に対し埼玉県は2%減にとどまります。県ごとの減り方の差を読み解きます。
 slug: municipal-general-administration-staff-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

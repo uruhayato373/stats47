@@ -4,7 +4,7 @@ seoTitle: "刑法犯検挙人員 推移 都道府県ランキング｜1984年の
 description: 東京都は2023年も検挙人員が全国1位ですが、中央値のピークは1984年で、2004年に再び高い水準へ戻りました。1975年から2023年の推移と、都道府県ごとのピーク年の違いを読み解きます。
 slug: penal-code-offense-arrestees-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

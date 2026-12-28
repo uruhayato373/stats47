@@ -4,7 +4,7 @@ seoTitle: "生活保護扶助世帯数 都道府県ランキング|被保護実�
 description: 介護扶助を受ける世帯は、全47都道府県で被保護世帯より少なく、倍率の中央値は0.25倍でした。扶助世帯数の1位は大阪府、被保護実世帯数の1位は東京都です。2023年度の倍率の幅と、順位がずれる県を確かめます。
 slug: public-assistance-aided-households-nursing-care-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

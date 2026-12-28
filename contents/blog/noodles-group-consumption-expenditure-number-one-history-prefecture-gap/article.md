@@ -4,7 +4,7 @@ seoTitle: "麺類への支出 推移 都道府県｜麺類消費支出額の1位
 description: 麺類への支出の首位は、2000年から2025年のデータがある26回分で13回入れ替わりました。高松市、山形市、秋田市が競り合った経緯と、4市の順位の動きを読み解きます。
 slug: noodles-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

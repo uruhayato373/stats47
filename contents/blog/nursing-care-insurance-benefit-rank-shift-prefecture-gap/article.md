@@ -4,7 +4,7 @@ seoTitle: "介護保険給付費用額 都道府県ランキング|協会けん�
 description: 介護保険給付費用額1位の東京都は協会けんぽの給付金額でも1位でした。2023年度の47都道府県を比べ、順位が12ずれた沖縄県や10ずれた奈良県を読み解きます。
 slug: nursing-care-insurance-benefit-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

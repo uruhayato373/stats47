@@ -4,7 +4,7 @@ seoTitle: "生活保護扶助世帯数 推移 都道府県 1975年度から2023�
 description: 生活保護を受ける世帯数の1位は、1975年度から2023年度の間に福岡県から東京都、大阪府、再び東京都へ替わりました。48年間の推移と2023年度の都道府県差を読み解きます。
 slug: public-assistance-aided-households-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

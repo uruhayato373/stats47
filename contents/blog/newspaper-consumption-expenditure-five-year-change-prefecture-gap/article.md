@@ -4,7 +4,7 @@ seoTitle: "新聞への支出 都道府県別ランキング 2025年｜2020年�
 description: 新聞への家計支出は5年で47地域のうち36地域が減る中、鳥取市は大きく伸びました。2020年から2025年の変化と地域差を、県庁所在市の二人以上世帯の値で読み解きます。
 slug: newspaper-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "かぼちゃ消費量 都道府県ランキング｜さつまいも�
 description: かぼちゃの購入量が多い市は、さつまいもも多いのでしょうか。2025年の家計調査では両方の10位以内に入る市は2市だけで、5位以内の共通はありませんでした。食い違う市を読み解きます。
 slug: pumpkin-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

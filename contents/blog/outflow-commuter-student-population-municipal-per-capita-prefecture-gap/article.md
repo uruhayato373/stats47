@@ -4,7 +4,7 @@ seoTitle: "流出人口（他県で従業・通学している人口）の市区
 description: 他県へ通う人が最も多い市は、人口当たりで見ると首位ではありません。2020年の人口1万人以上の1219市区町村を、総数と人口1,000人当たりの両面から比べ、住まい探しでの読み方を整理します。
 slug: outflow-commuter-student-population-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

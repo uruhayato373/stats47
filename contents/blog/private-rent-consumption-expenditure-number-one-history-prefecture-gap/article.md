@@ -4,7 +4,7 @@ seoTitle: "民営家賃への支出 推移 都道府県 | 2000年から2025年�
 description: 民営家賃への支出の1位は、2000年から2025年のデータのある年で12回入れ替わりました。大阪市が2000年の1位から2025年の13位へ下がり、那覇市が2022年から1位を続ける変化を読み解きます。
 slug: private-rent-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

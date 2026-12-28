@@ -4,7 +4,7 @@ seoTitle: "生活保護施設在所者数 都道府県ランキング｜定員�
 description: 在所者数が定員数を下回るのは34都道府県、上回るのは11都道府県です。2023年度の都道府県別データで、長野県の1位から徳島県の大きな食い違いまで、差の符号と大きさを読み解きます。
 slug: public-assistance-facility-residents-per-1000-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

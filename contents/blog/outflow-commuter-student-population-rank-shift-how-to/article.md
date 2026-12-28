@@ -4,7 +4,7 @@ seoTitle: "流出人口（他県で従業・通学している人口）の都道
 description: 人数1位は神奈川県、割合1位は埼玉県です。2020年の県外通勤・通学者を人数と割合で並べると、多くの県は大きく動かず、動きが最大の鳥取県と島根県は16位上がります。表計算での再現手順も示します。
 slug: outflow-commuter-student-population-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

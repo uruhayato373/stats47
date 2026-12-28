@@ -4,7 +4,7 @@ seoTitle: "5年前に別の市区町村に住んでいた人の割合 市区町�
 description: 5年前と住所が違う人の割合が100％に達する町があります。2025年の国勢調査から、上位100市区町村がどの都道府県に集まるかを整理し、福島県の町や北海道、東京都の並び方の読み方を示します。
 slug: moved-in-from-other-municipality-5y-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

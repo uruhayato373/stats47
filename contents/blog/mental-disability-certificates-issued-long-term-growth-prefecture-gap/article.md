@@ -4,7 +4,7 @@ seoTitle: "精神障害者保健福祉手帳交付件数 推移 都道府県別 
 description: 全47都道府県で精神障害者保健福祉手帳の交付件数が増えました。1997年度から2023年度の26年間で、増減率が最大の滋賀県と最小の熊本県の差を、中央値の推移とあわせて読み解きます。
 slug: mental-disability-certificates-issued-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

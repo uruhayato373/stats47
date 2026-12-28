@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者数の市区町村ランキング|人口1,000�
 description: 人口1,000人当たりで見ると、第1次産業で働く人が最も多い市区町村は北海道別海町の217.4人でした。上位100市区町村がどの県に集まり、県内でどこまで広がっているのかを、2020年の値で確かめます。
 slug: primary-industry-workers-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

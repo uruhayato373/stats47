@@ -4,7 +4,7 @@ seoTitle: "最低居住面積水準以上の主世帯数 市区町村ランキ�
 description: 人口がほぼ同じ市でも、最低限の広さの基準を満たす世帯の多さには開きがあります。人口10万人以上15万人未満の100市区で、人口1,000人当たりの該当世帯数がどこで多く、どこで少ないかを読み解きます。
 slug: minimum-housing-standard-households-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

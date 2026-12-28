@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる主世帯数の市区町村ランキ�
 description: 総数1位の市は人口当たりでは819位でした。65歳以上の世帯員のいる主世帯数を市区町村別に総数と人口1,000人当たりで比べ、上位の顔ぶれがどれだけ入れ替わるかを明らかにします。
 slug: main-households-with-65plus-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

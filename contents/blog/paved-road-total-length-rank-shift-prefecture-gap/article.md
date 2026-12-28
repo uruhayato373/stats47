@@ -4,7 +4,7 @@ seoTitle: "舗装道路実延長 都道府県ランキング｜道路実延長�
 description: 道路全体では13位の岩手県が、舗装済みの長さに絞ると21位に下がります。舗装道路実延長と道路実延長の2023年度の順位を47都道府県で照らし、動く県と動かない県を読み解きます。
 slug: paved-road-total-length-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

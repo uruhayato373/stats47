@@ -4,7 +4,7 @@ seoTitle: "物件費の都道府県ランキング 2022年度と公債費の順�
 description: 物件費が9位でも公債費は44位という県があります。2022年度の都道府県決算で、物件費と公債費の順位がどこまで食い違うかを比べます。
 slug: property-expenses-prefecture-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

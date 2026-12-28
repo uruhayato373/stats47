@@ -4,7 +4,7 @@ seoTitle: "地方債の都道府県ランキング｜地方税との倍率で見
 description: 地方債が地方税を上回る県は1つもありません。2022年度の県内市町村の合計で、倍率が最大の高知県と最小の東京都を比べ、借入と税収の釣り合いの違いを読み解きます。
 slug: municipal-bonds-outstanding-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

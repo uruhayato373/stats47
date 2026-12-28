@@ -4,7 +4,7 @@ seoTitle: "果物加工品への支出 都道府県ランキング｜果物へ�
 description: 果物加工品への支出で1位の長野市は、果物への支出では13位にとどまります。2025年の家計調査から、2つの支出の上位がどこで重なり、どこで食い違うのかを県庁所在市ごとに調べました。
 slug: processed-fruits-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

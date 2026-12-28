@@ -4,7 +4,7 @@ seoTitle: "桃への支出 都道府県ランキング 2025年｜桃消費支出
 description: 桃への支出が多い市は購入量も多いのか。2025年の県庁所在市の二人以上世帯で、支出額と購入量の上位10の重なりと、山形市・青森市など量で上位に入る市を確かめます。
 slug: peach-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

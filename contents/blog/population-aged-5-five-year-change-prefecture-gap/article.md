@@ -4,7 +4,7 @@ seoTitle: "5歳人口の都道府県ランキング 2020年から2025年の減�
 description: 5年間で5歳人口が増えた都道府県はひとつもありません。2025年の1位東京都から減少率の大きい愛媛県まで、人数と率で違う地域ごとの減り方を読み解きます。
 slug: population-aged-5-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "牛乳への支出 都道府県ランキング｜牛乳消費支出�
 description: 牛乳の支出が多い市は、朝食のパンにもお金をかけているのでしょうか。2025年の家計調査をもとに、牛乳とパンの支出の両方が多い市と、片方だけ多い市を47市で比べます。
 slug: milk-group-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "他の婦人用下着への支出 都道府県ランキング 近い�
 description: 他の婦人用下着への支出がほぼ同じでも、女性用下着類への支出は大きく開く組があります。多くの近い組では差は小さいことも含め、2025年の家計調査から近い組の差と散布図の傾向を読み解きます。
 slug: other-womens-underwear-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

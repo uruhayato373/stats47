@@ -4,7 +4,7 @@ seoTitle: "牛乳消費量 都道府県ランキング 2025年｜購入量と支
 description: 牛乳の購入量と支出の順位は多くの市で近い一方、札幌市は13位も下がります。2025年の家計調査から、順位がずれる市を値で読み解きます。
 slug: milk-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "保健師数 都道府県ランキング｜看護師数と上位10位
 description: 保健師数の1位は東京都の4,821人です。看護師数と並べると上位10位は同じ10都道府県で、順位の食い違いは中位から下位に集まっていることを確かめます。
 slug: public-health-nurse-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

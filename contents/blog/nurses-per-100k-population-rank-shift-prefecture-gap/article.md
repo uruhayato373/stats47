@@ -4,7 +4,7 @@ seoTitle: "人口10万対看護師数 都道府県ランキング｜看護師数
 description: 看護師数が最多の東京都は、人口10万対看護師数では43位です。2020年の47都道府県で、総数と人口あたりの順位がどれだけ食い違うかを読み解きます。
 slug: nurses-per-100k-population-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

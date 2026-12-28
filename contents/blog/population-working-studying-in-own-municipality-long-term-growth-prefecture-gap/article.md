@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業・通学している人口 推移 都道府�
 description: 地元で働き、通う人は1980年から2020年の40年で47都道府県すべてで減りました。減少率は滋賀県の-4.6%から高知県の-43%まで開いており、その差を推移の形と地域の偏りから読み解きます。
 slug: population-working-studying-in-own-municipality-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

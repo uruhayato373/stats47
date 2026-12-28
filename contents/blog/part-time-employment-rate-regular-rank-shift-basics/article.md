@@ -4,7 +4,7 @@ seoTitle: "パートタイム就職率 都道府県ランキング｜就職率�
 description: パートで就職しやすい県が、一般の就職でも同じとは限りません。2021年度の47都道府県で、パートタイム就職率と就職率の順位が食い違う県を、奈良県・山梨県・宮崎県などの実例で比べます。
 slug: part-time-employment-rate-regular-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

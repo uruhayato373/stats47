@@ -4,7 +4,7 @@ seoTitle: "ネクタイ購入数量 都道府県ランキング 2024年｜支出
 description: ネクタイをよく買う街が、よくお金を使う街とは限りません。2024年の家計調査で購入本数と支出額を比べ、横浜市・大分市・広島市など順位が食い違う県庁所在市を読み解きます。
 slug: necktie-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

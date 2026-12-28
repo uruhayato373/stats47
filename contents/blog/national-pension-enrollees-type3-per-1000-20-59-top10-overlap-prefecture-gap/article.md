@@ -4,7 +4,7 @@ seoTitle: "第3号国民年金被保険者数 都道府県ランキング|人口
 description: 人口当たりで1位の奈良県は、実数では23位にとどまります。第3号国民年金被保険者数を20～59歳人口千人当たりと実数で比べ、上位10地域の重なりと食い違いを2022年度のデータで確かめます。
 slug: national-pension-enrollees-type3-per-1000-20-59-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

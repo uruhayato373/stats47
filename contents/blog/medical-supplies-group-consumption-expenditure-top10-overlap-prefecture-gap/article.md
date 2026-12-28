@@ -4,7 +4,7 @@ seoTitle: "保健医療用品・器具への支出｜都道府県ランキング
 description: 保健医療用品・器具への支出で最下位の神戸市が、保健医療サービスでは6位に入ります。2025年の47市で2つの順位を比べ、両方で10位以内に入る3市と、片方だけ上位の市を読み解きます。
 slug: medical-supplies-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

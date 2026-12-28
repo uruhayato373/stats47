@@ -4,7 +4,7 @@ seoTitle: "流出人口（他県で従業・通学している人口）の市区
 description: 他県へ通う人が1つの市に集まる県と、いくつもの市に分かれる県があります。2020年の流出人口を市区町村別に見て、県内で最大の市区町村が占める割合がどれだけ違うかを明らかにします。
 slug: outflow-commuter-student-population-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

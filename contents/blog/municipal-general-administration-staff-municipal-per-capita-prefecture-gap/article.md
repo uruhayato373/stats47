@@ -4,7 +4,7 @@ seoTitle: "一般行政部門職員数 市区町村ランキング 2024年 人�
 description: 総数1位の横浜市は人口当たりでは1144位でした。一般行政部門職員数を市区町村別に総数と人口1,000人当たりで比べ、上位の顔ぶれがどう入れ替わるかを明らかにします。
 slug: municipal-general-administration-staff-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

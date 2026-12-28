@@ -4,7 +4,7 @@ seoTitle: "生活保護介護扶助人員 都道府県ランキング|医療扶�
 description: 介護扶助を受ける人は大阪府で人口千人当たり7.6人、長野県は0.95人と8.00倍の開きがあります。両端に頼らず、中央の県の幅と医療扶助との関係、傾向から外れる県を確かめます。
 slug: public-assistance-nursing-beneficiaries-per-1000-middle-half-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

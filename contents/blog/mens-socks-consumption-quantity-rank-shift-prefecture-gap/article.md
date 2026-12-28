@@ -4,7 +4,7 @@ seoTitle: "男子用靴下購入数量 都道府県ランキング 婦人用ソ�
 description: 男子用靴下で1位の宇都宮市が、婦人用ソックスでは40位に下がります。2025年の47都市では順位差の中央値は11で、5以内の地域も13あります。大きく食い違う都市と、ほぼ揃う都市を比べます。
 slug: mens-socks-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

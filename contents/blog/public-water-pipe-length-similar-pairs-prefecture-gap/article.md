@@ -4,7 +4,7 @@ seoTitle: "水道管路の総延長 都道府県ランキング｜近い県同�
 description: 総延長が近くても、老朽化した水道管の長さが大きく違う組があります。2024年度の都道府県別データから、近い組の多くは差が小さいことと、差が開く組、散布図で外れる県を読み解きます。
 slug: public-water-pipe-length-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

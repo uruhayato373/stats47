@@ -4,7 +4,7 @@ seoTitle: "民鉄輸送人員 都道府県ランキング|ＪＲ輸送人員と�
 description: 民鉄輸送人員の1位は東京都で6,112,042.7千人です。民鉄の上位10地域からＪＲ輸送人員の上位10地域をどこまで予想できるか、2023年度の47都道府県で確かめます。
 slug: private-railway-passenger-transport-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "着工新設持家数 都道府県ランキング 持家と貸家の�
 description: 持ち家が貸家より多い都道府県は2019年度の31から2024年度の28に減りました。着工新設持家数の1位と最下位の開き、大小が入れ替わった5都道府県の中身を比べます。
 slug: new-owner-occupied-starts-sign-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

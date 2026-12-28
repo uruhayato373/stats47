@@ -4,7 +4,7 @@ seoTitle: "新入院患者数 都道府県ランキング2023年｜総数と人�
 description: 新入院患者数で1位の東京都は、人口10万人当たりの一般病院年間新入院患者数では39位です。総数と人口当たりの順位がどの県でどれだけずれるかを、47都道府県で確かめます。
 slug: new-inpatients-general-hospital-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

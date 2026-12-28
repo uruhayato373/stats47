@@ -4,7 +4,7 @@ seoTitle: "ペットフードへの支出 都道府県ランキング｜用品�
 description: ペットフードに多く使う市が、ペット用品にも多く使うとは限りません。2025年の家計調査で、両方が多い16市と、福島市や名古屋市のように食い違う市を比べます。
 slug: pet-food-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

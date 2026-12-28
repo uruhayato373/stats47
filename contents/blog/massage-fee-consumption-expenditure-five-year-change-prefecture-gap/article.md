@@ -4,7 +4,7 @@ seoTitle: "マッサージ料金等(診療外)への支出 都道府県ランキ
 description: 同じ5年間で、名古屋市は2,321円から9,154円へ増え、鳥取市は7,187円から1,729円へ減りました。県庁所在市の二人以上世帯で、診療外マッサージ代の増減を読みます。
 slug: massage-fee-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

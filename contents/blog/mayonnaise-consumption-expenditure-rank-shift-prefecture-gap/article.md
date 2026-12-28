@@ -4,7 +4,7 @@ seoTitle: "マヨネーズ・マヨネーズ風調味料への支出 都道府�
 description: 支出で6位の金沢市は、消費量では42位まで下がります。2025年の家計調査をもとに、マヨネーズへの支出と消費量の順位がどこでずれるのかを、県庁所在市の二人以上世帯で確かめます。
 slug: mayonnaise-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

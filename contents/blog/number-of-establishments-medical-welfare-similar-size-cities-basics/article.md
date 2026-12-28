@@ -4,7 +4,7 @@ seoTitle: "事業所数 市区町村ランキング 人口1,000人当たりの�
 description: 人口がほぼ同じ市区でも、医療・福祉の事業所数は最大で4.4倍開きます。2014年の人口10万人以上15万人未満の106市区を人口1,000人当たりで比べ、市区町村の差の読み方を解説します。
 slug: number-of-establishments-medical-welfare-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

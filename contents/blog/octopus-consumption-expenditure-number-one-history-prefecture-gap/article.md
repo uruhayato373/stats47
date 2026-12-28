@@ -4,7 +4,7 @@ seoTitle: "たこへの支出 推移 都道府県ランキング｜2000年から
 description: 2000年に3,031円で1位だった神戸市は、2025年に4位でした。2000年から2025年のたこへの支出で1位は22回交代し、47地域すべてが減った姿を読み解きます。
 slug: octopus-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

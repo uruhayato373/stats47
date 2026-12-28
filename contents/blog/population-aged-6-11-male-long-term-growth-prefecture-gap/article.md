@@ -4,7 +4,7 @@ seoTitle: "6～11歳人口 推移 都道府県 2000年から2025年の増減と�
 description: 小学校に通う年代の男子人口は、2000年から2025年の25年間で46県が減りました。増えたのは東京都だけで、秋田県は半分以下に。減り方の差を6時点の推移で確かめます。
 slug: population-aged-6-11-male-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

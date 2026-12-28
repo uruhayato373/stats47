@@ -4,7 +4,7 @@ seoTitle: "他の生鮮肉への支出 都道府県ランキング：購入量(g
 description: 他の生鮮肉への支出で上位でも、購入量では下位に沈む市があります。2025年の家計調査から、熊本市の1位と青森市・山形市の食い違い、金沢市・津市・鹿児島市の逆転を読み解きます。
 slug: other-meat-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

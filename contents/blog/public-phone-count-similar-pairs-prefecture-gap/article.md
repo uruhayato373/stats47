@@ -4,7 +4,7 @@ seoTitle: "公衆電話設置台数 都道府県別ランキング｜台数が�
 description: 公衆電話の数がほぼ同じ県でも、郵便局数は大きく食い違います。2024年度の公衆電話設置台数と郵便局数を47都道府県で比べ、近い組の差と傾向から外れる県を読み解きます。
 slug: public-phone-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

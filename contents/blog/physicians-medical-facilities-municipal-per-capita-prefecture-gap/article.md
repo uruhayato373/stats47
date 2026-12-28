@@ -4,7 +4,7 @@ seoTitle: "医療施設医師数 市区町村ランキング 人口1,000人当�
 description: 医師の総数1位の大阪市は、人口当たりでは127位にとどまります。人口1万人以上の1212市区町村で、総数と人口当たりの上位がどう入れ替わるかを読み解きます。
 slug: physicians-medical-facilities-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

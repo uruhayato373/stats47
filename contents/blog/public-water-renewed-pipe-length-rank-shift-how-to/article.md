@@ -4,7 +4,7 @@ seoTitle: "年度内に更新した水道管路延長 都道府県ランキン�
 description: 延長4位の北海道が更新率では37位に下がります。2024年度の延長1位は愛知県の339.28kmで、順位差が5以内の地域は22、10以上は14です。表計算での再現手順も示します。
 slug: public-water-renewed-pipe-length-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

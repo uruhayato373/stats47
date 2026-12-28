@@ -4,7 +4,7 @@ seoTitle: "老人ホーム在所者数 都道府県ランキング|生活保護�
 description: 老人ホームの在所者が最も多いのは宮崎県ですが、生活保護を受ける高齢者の多さとは必ずしも重なりません。2つの指標を47都道府県で比べ、食い違う県を探します。
 slug: nursing-home-residents-per-1000-65plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

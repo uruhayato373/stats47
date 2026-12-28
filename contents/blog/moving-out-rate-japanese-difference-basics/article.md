@@ -4,7 +4,7 @@ seoTitle: "転出率 都道府県ランキング 2024年｜転入率との差で
 description: 人が出ていく率が全国で最も高いのは東京都ですが、転入がそれを上回ります。転出率と転入率の差から、人が流入しやすい県と流出しやすい県を2024年のデータで読み分けます。
 slug: moving-out-rate-japanese-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

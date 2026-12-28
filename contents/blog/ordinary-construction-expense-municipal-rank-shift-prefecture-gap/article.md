@@ -4,7 +4,7 @@ seoTitle: "普通建設事業費 都道府県ランキング 災害復旧事業�
 description: 普通建設事業費で全国1位の東京都は、災害復旧事業費では40位にとどまります。2022年度の市町村財政で、2つの費用の大きい県がどれだけ入れ替わるかを47都道府県で確かめます。
 slug: ordinary-construction-expense-municipal-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

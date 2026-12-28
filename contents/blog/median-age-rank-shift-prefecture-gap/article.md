@@ -4,7 +4,7 @@ seoTitle: "年齢中位数 都道府県ランキング2025｜人口の多さと�
 description: 人口が多い県ほど年齢中位数は低いのか。2025年の47都道府県で、東京都と高知県の食い違い、傾向から外れる沖縄県などを数値で読み解きます。
 slug: median-age-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

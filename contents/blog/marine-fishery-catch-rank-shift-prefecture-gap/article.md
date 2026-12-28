@@ -4,7 +4,7 @@ seoTitle: "海面漁業漁獲量 都道府県ランキング｜産出額に替�
 description: 海面漁業の1位は北海道で動きませんが、漁獲量を産出額に替えると順位が変わる県もあります。44都道府県の順位差と、福島県・兵庫県の違いを2023年のデータで読み解きます。
 slug: marine-fishery-catch-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

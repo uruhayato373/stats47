@@ -4,7 +4,7 @@ seoTitle: "保育所等数 都道府県ランキング｜公営保育所等在�
 description: 保育所が多ければ公営の在所児も多いのか。2023年の47都道府県で比べると正の関係がある一方、沖縄県や熊本県は保育所等数が上位でも公営在所児数は下位です。
 slug: nursery-facility-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

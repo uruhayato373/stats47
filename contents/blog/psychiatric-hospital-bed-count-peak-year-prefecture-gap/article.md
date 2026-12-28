@@ -4,7 +4,7 @@ seoTitle: "精神科病院病床数 推移 都道府県ランキング 1975年�
 description: 精神科病院の病床は増え続けたわけではありません。1975年から2023年の48年間で、47都道府県の中央値がいつ頂点を迎え、各県のピークがどれほどずれたかを読み解きます。
 slug: psychiatric-hospital-bed-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

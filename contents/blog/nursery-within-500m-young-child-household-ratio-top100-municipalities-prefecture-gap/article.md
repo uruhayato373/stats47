@@ -4,7 +4,7 @@ seoTitle: "保育所まで500m未満の子育て世帯の割合 市区町村ラ�
 description: 保育所が徒歩圏にある子育て世帯の割合は、市区町村で大きく開いています。1002市区町村の2023年のデータから、上位100市区町村がどの都道府県に集まるのか、上位の中の幅まで読み解きます。
 slug: nursery-within-500m-young-child-household-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

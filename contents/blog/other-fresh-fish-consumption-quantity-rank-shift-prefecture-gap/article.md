@@ -4,7 +4,7 @@ seoTitle: "他の鮮魚消費量 都道府県別ランキング 量と支出の�
 description: 他の鮮魚を多く買う都市と多くお金を使う都市は同じなのか。2025年の家計調査をもとに、消費量と支出額の順位のずれを千葉市や鳥取市の実数で確かめます。
 slug: other-fresh-fish-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

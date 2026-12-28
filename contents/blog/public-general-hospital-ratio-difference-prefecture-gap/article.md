@@ -4,7 +4,7 @@ seoTitle: "公立一般病院数の割合 都道府県ランキング｜病院�
 description: 公立病院の割合は病院数より病床数で高く出ます。2023年の47都道府県で、富山県の24.6ポイントを最大とする差の開き方と、傾向から外れる県を読み解きます。
 slug: public-general-hospital-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

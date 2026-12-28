@@ -4,7 +4,7 @@ seoTitle: "身体障害者手帳交付数 都道府県ランキング｜更生�
 description: 身体障害者手帳交付数の1位は東京都の486,907人です。上位10地域のうち8地域は更生相談所の取扱実人員でも上位に入り、埼玉県や沖縄県など食い違う地域もあります。2023年度の47都道府県で確かめます。
 slug: physical-disability-certificates-issued-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

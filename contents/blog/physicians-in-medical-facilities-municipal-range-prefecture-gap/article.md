@@ -4,7 +4,7 @@ seoTitle: "医師数の市区町村ランキング｜人口1,000人当たりの�
 description: 同じ県の中でも、人口当たりの医師数には大きな開きがあります。2022年の市区町村別の値から、県内の差が大きい県と小さい県を比べ、差の大きさと中央値の違いを読み解きます。
 slug: physicians-in-medical-facilities-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

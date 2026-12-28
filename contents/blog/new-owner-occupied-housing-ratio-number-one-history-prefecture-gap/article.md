@@ -4,7 +4,7 @@ seoTitle: "着工新設持ち家比率 推移 都道府県 1975年度から2024�
 description: 1975年度の最高値は富山県の81.7％でしたが、2024年度の最高値は山梨県の64.7％です。新築着工に占める持ち家の割合で、1位が49年間に25回交代した経緯と、県ごとの変化の違いを読み解きます。
 slug: new-owner-occupied-housing-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

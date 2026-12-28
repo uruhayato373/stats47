@@ -4,7 +4,7 @@ seoTitle: "商業従業者数 推移 都道府県別 1976年から2021年の変�
 description: 商業で働く人の数は1990年代の終わりを頂点に減る方向へ転じました。1976年から2021年の推移と、ピークからの減り方が県ごとにどう違うのかを読み解きます。
 slug: number-of-commercial-employees-wholesale-retail-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

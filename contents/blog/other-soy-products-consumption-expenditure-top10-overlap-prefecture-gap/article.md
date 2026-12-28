@@ -4,7 +4,7 @@ seoTitle: "他の大豆製品への支出 都道府県ランキング 2025年｜
 description: 他の大豆製品への支出で全国1位の奈良市は、大豆加工品への支出では14位でした。両方で上位10に入る市は3地域にとどまります。2025年の家計調査から、2つの指標の順位が食い違う市を読み解きます。
 slug: other-soy-products-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

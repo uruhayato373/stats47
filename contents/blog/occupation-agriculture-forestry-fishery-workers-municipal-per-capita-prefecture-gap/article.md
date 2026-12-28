@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（農林漁業者）の市区町村ランキン
 description: 農林漁業者が最も多い市と、住民当たりで最も多い町は同じではありません。2020年の市区町村別データで、総数と人口当たりの上位がどれだけ入れ替わるかを明らかにします。
 slug: occupation-agriculture-forestry-fishery-workers-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

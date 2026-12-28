@@ -4,7 +4,7 @@ seoTitle: "舗装道路実延長（市町村道）の都道府県ランキング
 description: 市町村道の舗装が長い県は県道も長いのか。2023年度の47都道府県で正の関係はありますが、神奈川県は市町村道15位でも県道は47位です。順位の食い違いを読み解きます。
 slug: paved-road-municipal-length-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

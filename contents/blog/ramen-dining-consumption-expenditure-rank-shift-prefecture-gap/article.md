@@ -4,7 +4,7 @@ seoTitle: "中華そばへの支出 都道府県ランキング(家計調査2025
 description: 中華そばへの支出が多い市は、中華麺への支出も多いとは限りません。2025年の家計調査をもとに、山形市の首位と、那覇市・千葉市など順位が大きく食い違う市を比べ、2つの支出の関係を読み解きます。
 slug: ramen-dining-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

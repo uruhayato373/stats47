@@ -4,7 +4,7 @@ seoTitle: "国公立高校への支出 都道府県ランキング|私立高校�
 description: 国公立高校への支出が多い都市は、私立高校への支出も多いのでしょうか。2025年の家計調査をもとに、前橋市や秋田市、岡山市、東京都区部の食い違いと、両方で上位に入る岐阜市を比べます。
 slug: public-high-school-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

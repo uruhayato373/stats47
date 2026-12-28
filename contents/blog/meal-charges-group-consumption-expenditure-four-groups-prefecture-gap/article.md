@@ -4,7 +4,7 @@ seoTitle: "食事代への支出の都道府県ランキング｜外食の食事
 description: 食事代が多い都市ほどすしを食べるとは限りません。2025年の家計調査で、食事代への支出が多いのにすし(外食)への支出が少ない県庁所在市と、その逆の市を比べて確かめます。
 slug: meal-charges-group-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

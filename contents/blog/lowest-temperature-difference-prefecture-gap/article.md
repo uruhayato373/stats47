@@ -4,7 +4,7 @@ seoTitle: "最低気温 都道府県ランキング 2024年｜最高気温との
 description: 最も寒い月と最も暑い月の差は、どの県でも30℃前後に開くのでしょうか。2024年の最低気温と最高気温を47都道府県で比べ、差が最大の長野県と最小の沖縄県を読み解きます。
 slug: lowest-temperature-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

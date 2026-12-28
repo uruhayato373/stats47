@@ -4,7 +4,7 @@ seoTitle: "民間体育施設数 都道府県ランキング｜公共テニス�
 description: 民間体育施設数の1位は東京都、公共テニスコートの1位は北海道です。2021年の47都道府県で、2つの施設数の重なりと食い違いを読み解きます。
 slug: private-sports-facility-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "携帯電話契約数 都道府県ランキング｜電話加入数�
 description: 富山県は携帯電話契約数で8位なのに、電話加入数では43位まで下がります。2023年度の47都道府県で、2つの順位がどれだけ食い違うかを、順位差の件数と実例で確かめます。
 slug: mobile-phone-contract-count-per-1000-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

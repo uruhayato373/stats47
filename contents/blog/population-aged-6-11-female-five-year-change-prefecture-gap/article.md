@@ -4,7 +4,7 @@ seoTitle: "6～11歳人口 都道府県ランキング 東京都と東北・四�
 description: 6～11歳の女子人口は5年間で全47都道府県が減りました。東京都の減少率は-2.6%と小さく、愛媛県は-17.8%でした。人数と率の両面から地域差を読み解きます。
 slug: population-aged-6-11-female-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

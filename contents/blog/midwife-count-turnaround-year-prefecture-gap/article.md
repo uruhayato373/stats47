@@ -4,7 +4,7 @@ seoTitle: "助産師数 推移 都道府県 2002年に底を打った中央値�
 description: 助産師数は減り続けているのか、それとも反転したのか。1975年から2022年の47年間の中央値と、地域ごとの底の年から、増加へ転じた時期とそのばらつきを確かめます。
 slug: midwife-count-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

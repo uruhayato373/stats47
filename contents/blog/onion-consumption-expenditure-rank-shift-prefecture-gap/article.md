@@ -4,7 +4,7 @@ seoTitle: "たまねぎへの支出 都道府県ランキング｜那覇市と�
 description: たまねぎにお金をかける都市が、たくさん買っているとは限りません。2025年の家計調査をもとに、たまねぎへの支出と消費量の順位のずれを、那覇市や札幌市の例で読み解きます。
 slug: onion-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

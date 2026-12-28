@@ -4,7 +4,7 @@ seoTitle: "人口増減率 都道府県ランキング 2024年｜自然増減率
 description: 人口が増えたのは東京都と埼玉県の2都県だけでした。2024年の人口増減率と自然増減率の差から、自然増減以外の影響が大きい県を読み解きます。
 slug: population-growth-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

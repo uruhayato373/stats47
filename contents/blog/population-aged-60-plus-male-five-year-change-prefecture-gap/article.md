@@ -4,7 +4,7 @@ seoTitle: "60歳以上人口 都道府県ランキング 2020→2025年の増減
 description: 60歳以上の男性人口が増えたのは47都道府県のうち18地域にとどまります。2020年から2025年の増減を、人数と増減率の両面から読み解きます。
 slug: population-aged-60-plus-male-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

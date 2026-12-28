@@ -4,7 +4,7 @@ seoTitle: "転入超過数（0〜14歳）の市区町村ランキング 2025年�
 description: 子ども世代の転入が転出を上回る市区町村は、一部の都府県に偏っています。2025年の0〜14歳の転入超過数を1741市区町村で比べ、上位100の県別の数と、東京都内の上位5の値の違いを確かめます。
 slug: net-migration-aged-0-14-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

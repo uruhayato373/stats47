@@ -4,7 +4,7 @@ seoTitle: "鍋・やかん購入数量の都道府県ランキング 購入数�
 description: 鍋・やかんを最も多く買う市と、最も多く支出する市は同じではありません。2025年の購入数量と支出の分布の広さを比べ、順位が入れ替わる横浜市などの例を読み解きます。
 slug: pots-kettles-consumption-quantity-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

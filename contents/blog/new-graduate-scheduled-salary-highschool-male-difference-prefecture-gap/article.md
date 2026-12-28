@@ -4,7 +4,7 @@ seoTitle: "新規学卒者所定内給与額（高卒・男性）都道府県ラ
 description: 高卒男性の初任給で全国1位の大阪府でも、大卒との差は県ごとに大きく異なります。2024年の47都道府県で、高卒と大卒の差が10.9万円に達する群馬県から2.3万円の大分県までを比べます。
 slug: new-graduate-scheduled-salary-highschool-male-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

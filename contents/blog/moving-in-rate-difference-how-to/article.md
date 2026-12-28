@@ -4,7 +4,7 @@ seoTitle: "転入率（外国人移動者を含む）都道府県ランキング
 description: 外国人を含めると転入率は全47都道府県で上がります。上がり幅は群馬県の0.56ポイントから秋田県の0.07ポイントまで開きます。表計算での再現手順とあわせて、2024年の差を読み解きます。
 slug: moving-in-rate-difference-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

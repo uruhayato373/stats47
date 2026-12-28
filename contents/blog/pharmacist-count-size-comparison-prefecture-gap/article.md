@@ -4,7 +4,7 @@ seoTitle: "薬剤師数 都道府県ランキング 2022年｜医師数との差
 description: 薬剤師数が医師数を上回る県は少数派です。2022年の薬剤師数1位は東京都の53,527人で、医療施設医師数との差を47都道府県で比べ、順位が食い違う県を明らかにします。
 slug: pharmacist-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

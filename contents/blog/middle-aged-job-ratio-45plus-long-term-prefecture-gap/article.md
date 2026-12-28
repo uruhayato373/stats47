@@ -4,7 +4,7 @@ seoTitle: "就職者に占める中高年齢者の比率 推移 都道府県ラ�
 description: 就職者の中高年比率は、1975年度に最大3.69倍あった県の差が2018年度には1.42倍まで縮みました。43年の推移と、順位が大きく入れ替わった県を読み解きます。
 slug: middle-aged-job-ratio-45plus-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

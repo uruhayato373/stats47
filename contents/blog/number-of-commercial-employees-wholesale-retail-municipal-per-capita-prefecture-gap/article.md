@@ -4,7 +4,7 @@ seoTitle: "商業従業者数 市区町村ランキング|人口1,000人当た�
 description: 総数で大阪府大阪市が1位でも、人口当たりでは11位です。人口1万人以上の1218市区町村で、総数と人口当たりの上位がどう入れ替わるかを明らかにします。
 slug: number-of-commercial-employees-wholesale-retail-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

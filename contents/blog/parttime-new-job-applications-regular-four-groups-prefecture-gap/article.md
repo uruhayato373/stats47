@@ -4,7 +4,7 @@ seoTitle: "パートタイム新規求職申込件数 都道府県ランキン�
 description: パート求職の申込が最も多い東京都は、最低賃金も全国1位です。2024年度の47都道府県で、申込件数と最低賃金が重なる県と、順位が食い違う県を確かめます。
 slug: parttime-new-job-applications-regular-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

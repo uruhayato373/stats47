@@ -4,7 +4,7 @@ seoTitle: "舗装道路実延長（主要道路）の都道府県ランキング
 description: 主要道路の舗装延長は2023年度、47都道府県のすべてで市町村道を下回ります。1位の北海道、倍率が最小の神奈川県、差が最大の愛知県を比べ、道路網の中身の違いを読みます。
 slug: paved-road-main-length-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

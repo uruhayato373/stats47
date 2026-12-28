@@ -4,7 +4,7 @@ seoTitle: "れんこん消費量 都道府県ランキング2025｜購入量と�
 description: れんこんを最も多く買う街が、最も多く支出する街とは限りません。2025年の家計調査から、佐賀市や水戸市など購入量と支出額の順位が食い違う県庁所在市を読み解きます。
 slug: lotus-root-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

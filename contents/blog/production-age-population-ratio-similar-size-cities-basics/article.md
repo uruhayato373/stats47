@@ -4,7 +4,7 @@ seoTitle: "15～64歳人口割合（男女計）市区町村ランキング｜�
 description: 人口がほぼ同じ市でも、15～64歳の割合には18.25ポイントの開きがあります。人口10万人以上15万人未満の97市区で、どこが上位でどこが下位か、2025年のデータで読み解きます。
 slug: production-age-population-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

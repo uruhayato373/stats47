@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者数 市区町村ランキング|人口1
 description: 総数1位の市は人口当たりでは1116位でした。2023年度の国民健康保険被保険者数を総数と人口1,000人当たりの2つで市区町村別に比べ、上位の顔ぶれがどう違うかを明らかにします。
 slug: nhi-insured-persons-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

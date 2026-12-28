@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・個人事業所）都道府県ランキング
 description: 個人事業所の従業者数が多い県は、法人事業所でも多いのでしょうか。2021年の47都道府県で相関係数0.93の正の関係を確かめ、沖縄県と和歌山県、奈良県の順位の開きを読みます。
 slug: private-employees-individual-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

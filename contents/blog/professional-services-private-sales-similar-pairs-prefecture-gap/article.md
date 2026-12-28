@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・学術研究、専門・技術サービス業
 description: 専門・技術サービス業の売上が近い県どうしでも、娯楽業の売上は大きく開く組があります。2020年の47都道府県で、兵庫県と茨城県の食い違いと、差が小さい組の読み方を確かめます。
 slug: professional-services-private-sales-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

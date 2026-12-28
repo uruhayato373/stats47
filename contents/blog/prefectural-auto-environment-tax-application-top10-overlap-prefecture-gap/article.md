@@ -4,7 +4,7 @@ seoTitle: "自動車税環境性能割の申告納付の申請総件数 都道�
 description: 申請件数が多い県ほどオンライン申請が進んでいるとは限りません。2023年度の自動車税環境性能割の申告納付で、件数の上位10県とオンライン申請率の上位10県が重なったのは東京都だけでした。食い違う県を実数で読み解きます。
 slug: prefectural-auto-environment-tax-application-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

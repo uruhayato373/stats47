@@ -4,7 +4,7 @@ seoTitle: "生活保護費 都道府県ランキング 総額3位の東京都が
 description: 生活保護費で3位の東京都が、生活保護費割合では30位に下がります。2022年度の47都道府県で総額と割合の順位が食い違う県と、両方で上位に入る県を示します。
 slug: public-assistance-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

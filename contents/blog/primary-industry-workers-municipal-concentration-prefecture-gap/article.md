@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者数 市区町村ランキング: 県内最大�
 description: 県内で第1次産業就業者が最も多い市区町村は、県内の合計の何割を占めるのでしょうか。2020年の1741市区町村から、割合が最も高い富山県富山市と最も低い北海道札幌市の違いを読み解きます。
 slug: primary-industry-workers-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

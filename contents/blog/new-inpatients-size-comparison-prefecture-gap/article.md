@@ -4,7 +4,7 @@ seoTitle: "新入院患者数 都道府県ランキング｜退院患者数と�
 description: 東京都の新入院患者数は1,615,503人で1位です。退院患者数との差が最大の大阪府でも2,401人にとどまり、全地域で2つの人数はほぼ並びます。2023年の47都道府県で、差の大きさと符号を確かめます。
 slug: new-inpatients-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

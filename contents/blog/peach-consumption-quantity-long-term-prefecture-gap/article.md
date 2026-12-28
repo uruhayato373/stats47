@@ -4,7 +4,7 @@ seoTitle: "桃消費量 推移 都道府県ランキング 2007年から2025年�
 description: 桃の購入量が減る中、福島市は1位、那覇市は最下位でした。2007年から2025年の桃消費量の推移から、県庁所在市の差が相対的には広がり、幅は縮んだ点を読み解きます。
 slug: peach-consumption-quantity-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

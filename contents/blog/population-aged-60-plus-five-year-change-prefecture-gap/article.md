@@ -4,7 +4,7 @@ seoTitle: "60歳以上人口 都道府県ランキング 2020年から2025年の
 description: 60歳以上人口は2020年から2025年に19地域で増え、28地域で減りました。2025年の値をそのまま使うと増加数は神奈川県、増減率は沖縄県が最大です。数と率のずれと終点の年の扱いを読み解きます。
 slug: population-aged-60-plus-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

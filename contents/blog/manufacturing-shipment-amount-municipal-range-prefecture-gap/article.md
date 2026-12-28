@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等の市区町村ランキング 人口1人当た�
 description: 同じ県の中でも、住民1人当たりの製造品出荷額等は市区町村で大きく違います。2023年の県内の最大と最小の差を比べ、差が最大の福岡県を中心に、差が最大値と最小値のどちらで決まるかを読み解きます。
 slug: manufacturing-shipment-amount-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

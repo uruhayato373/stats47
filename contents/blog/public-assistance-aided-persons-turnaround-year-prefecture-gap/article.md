@@ -4,7 +4,7 @@ seoTitle: "生活保護扶助人員 推移 都道府県 1975年度から2023年�
 description: 生活保護を受ける人の数は、中央値で見ると1995年度に底を打ちました。底の年も増え方も県で大きく異なります。1975年度から2023年度の推移で、県ごとの転換の違いを読み解きます。
 slug: public-assistance-aided-persons-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

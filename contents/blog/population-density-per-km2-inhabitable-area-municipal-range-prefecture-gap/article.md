@@ -4,7 +4,7 @@ seoTitle: "可住地面積1km²当たり人口密度の市区町村ランキン�
 description: 東京都内では、人が住める土地あたりの人口密度が最大と最小で23,129人も開きます。2020年の1741市区町村から、県内の差が大きい県と小さい県、分布の形、尺度で並びが変わる点を整理します。
 slug: population-density-per-km2-inhabitable-area-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

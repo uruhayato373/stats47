@@ -4,7 +4,7 @@ seoTitle: "パートタイム就職率 都道府県別ランキング(2021年度
 description: 2016年度から2021年度にかけて、パートタイム就職率は47地域すべてで下がりました。1位の秋田県と福井県・大阪府の動きを比べ、分布の中心と広がりの変化を読み解きます。
 slug: part-time-employment-rate-regular-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

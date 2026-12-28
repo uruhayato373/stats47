@@ -4,7 +4,7 @@ seoTitle: "民営家賃（3.3m²当たり月額）都道府県ランキング｜
 description: 家賃が高い県ほど持ち家は少ないのか。民営家賃（3.3m²当たり月額）の1位は東京都の8,800円です。持ち家比率との関係を2023年の47都道府県で比べ、傾向から外れる県も確かめます。
 slug: private-rental-housing-rent-per-3-3m2-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "転出者数 都道府県ランキング｜転入率との関係と�
 description: 転出者数が多い県は、転入率も高いのでしょうか。2024年の転出者数と転入率を47都道府県で比べ、両方で上位に入る7都府県と、北海道や山梨県のように順位が大きく食い違う県を読み解きます。
 slug: movers-out-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

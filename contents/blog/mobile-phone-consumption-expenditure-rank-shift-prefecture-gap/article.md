@@ -4,7 +4,7 @@ seoTitle: "携帯電話機への支出 都道府県ランキング 端末代と�
 description: 端末代の1位が通信料では40位まで下がります。携帯電話機への支出と通信料への支出が県庁所在市でどれだけ食い違うかを、2025年の家計調査から読み解きます。
 slug: mobile-phone-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

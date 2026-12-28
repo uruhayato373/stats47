@@ -4,7 +4,7 @@ seoTitle: "民営借家数 市区町村ランキング|人口1,000人当たり�
 description: 借家の数が最も多い街と、住民1,000人当たりで最も多い街は同じではありません。民営借家数の総数と人口当たりの値を市区町村別に比べ、賃貸で住まいを探す人が両方の順位をどう読めばよいかを整理します。
 slug: private-rented-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

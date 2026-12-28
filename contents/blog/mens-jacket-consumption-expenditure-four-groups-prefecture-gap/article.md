@@ -4,7 +4,7 @@ seoTitle: "男子用上着への支出 都道府県ランキング 2025年｜支
 description: 男子用上着への支出が最も多いのは広島市の5,259円です。一方で鳥取市のように、支出は24位でも購入数量は9位という市があります。2025年の家計調査から、支出と購入数量の一致と食い違いを読み解きます。
 slug: mens-jacket-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

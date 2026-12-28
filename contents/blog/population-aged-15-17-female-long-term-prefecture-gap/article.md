@@ -4,7 +4,7 @@ seoTitle: "15～17歳人口 推移 都道府県｜2000年から2025年の県差�
 description: 15～17歳人口は2000年から2025年に47都道府県すべてで減りました。最大と最小の比は13.58倍から22.57倍へ開き、中央値との比でも差は広がりましたが、人数の幅は縮みました。
 slug: population-aged-15-17-female-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "商業従業者数 市区町村別 県内最大の集中度 (2021年)
 description: 商業で働く人が県内の1つの市に半分以上集まる県があります。2021年の商業従業者数を市区町村別に比べ、県内で最大の市区町村が占める割合の差を明らかにします。
 slug: number-of-commercial-employees-wholesale-retail-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

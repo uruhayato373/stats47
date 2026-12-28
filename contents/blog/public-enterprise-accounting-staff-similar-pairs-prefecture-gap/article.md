@@ -4,7 +4,7 @@ seoTitle: "公営企業等会計部門職員数 都道府県ランキング｜�
 description: 公営企業等会計部門の職員数がほぼ同じでも、都道府県の一般行政部門職員数は大きく開くことがあります。2024年の47都道府県で、近い組どうしの差を北海道と兵庫県などの実数で確かめます。
 slug: public-enterprise-accounting-staff-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "保育所等数 市区町村ランキング 2023年｜県内1位の�
 description: 保育所等の数は県内で最大の市区町村にどこまで集まるのか。2023年の保育所等数を市区町村別に比べ、県内1位の占める割合の差と2番手との開きを読み解きます。
 slug: nursery-facility-count-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

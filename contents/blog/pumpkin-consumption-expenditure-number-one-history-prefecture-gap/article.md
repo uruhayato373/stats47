@@ -4,7 +4,7 @@ seoTitle: "かぼちゃへの支出 推移 都道府県ランキング: 家計�
 description: 2000年は札幌市、2025年は奈良市。かぼちゃへの支出の1位は2000年から2025年のデータのある年で18回入れ替わりました。中央値の動きと、順位が大きく動いた都市を読み解きます。
 slug: pumpkin-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "パートタイム新規求職申込件数 推移 都道府県 2004�
 description: パートの新規求職申込は2011年度の山から減りましたが、2004年度と比べると増えた地域が多数派です。2004年度から2024年度の20年間を、青森県・熊本県・徳島県の推移から読みます。
 slug: parttime-new-job-applications-regular-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

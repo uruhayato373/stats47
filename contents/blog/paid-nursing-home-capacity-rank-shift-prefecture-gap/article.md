@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム定員数の都道府県ランキング｜軽費
 description: 定員の多い県は施設の種類で顔ぶれが変わります。2023年の有料老人ホーム定員数は大阪府が1位です。軽費老人ホームとの順位の食い違いを、沖縄県や新潟県を例に読み解きます。
 slug: paid-nursing-home-capacity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

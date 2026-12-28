@@ -4,7 +4,7 @@ seoTitle: "0～17歳人口 都道府県ランキング 2020年から2025年の�
 description: 0～17歳人口は2020年から2025年にかけて47都道府県のすべてで減りました。1位の東京都の値と、減少率が大きい秋田県・愛媛県・青森県の姿を整理します。
 slug: population-aged-0-17-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

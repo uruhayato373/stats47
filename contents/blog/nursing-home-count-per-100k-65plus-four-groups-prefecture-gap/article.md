@@ -4,7 +4,7 @@ seoTitle: "老人ホーム数 都道府県ランキング 2023年｜宮崎県は
 description: 老人ホームが多い県が特養も多いとは限りません。2023年の65歳以上人口10万人当たりで47都道府県を比べ、宮崎県の位置と沖縄県・佐賀県・茨城県のずれを読み解きます。
 slug: nursing-home-count-per-100k-65plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

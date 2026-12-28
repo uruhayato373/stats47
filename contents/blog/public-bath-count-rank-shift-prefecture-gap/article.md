@@ -4,7 +4,7 @@ seoTitle: "一般公衆浴場数 都道府県ランキング｜理容・美容�
 description: 銭湯が多い県は理容・美容所も多いのでしょうか。2023年度の一般公衆浴場数と理容・美容所数を47都道府県で比べ、青森県や茨城県など順位が大きくずれる県を読み解きます。
 slug: public-bath-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "従業者数 都道府県ランキング 2021年|近い県どうし�
 description: 従業者数がほぼ同じでも事業所数が6,263事業所開く組があります。近い34組の差の中央値は245.5事業所で、多くは小さな差です。2021年の民営事業所で、1事業所当たりの規模の違いまで調べました。
 slug: professional-services-private-employees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般行政部門職員数 都道府県ランキング 近い県で�
 description: 一般行政部門職員数がほぼ並ぶ県でも、教育部門職員数には2万人超の開きが出ます。2024年の47都道府県で、近い組の違いと散布図から外れる県を読み解きます。
 slug: prefectural-general-administration-staff-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

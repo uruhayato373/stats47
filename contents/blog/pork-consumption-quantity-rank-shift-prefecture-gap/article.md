@@ -4,7 +4,7 @@ seoTitle: "豚肉消費量 都道府県ランキング 2025年｜購入量と支
 description: 豚肉を多く買う市と、お金を多く使う市は同じとは限りません。2025年の家計調査で、豚肉消費量1位の新潟市と支出1位の秋田市、順位差が最大23の京都市を読み解きます。
 slug: pork-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "人件費 市区町村ランキング｜人口1人当たりの人件�
 description: 人口がほぼ同じでも、住民1人当たりの人件費は市によって2.6倍開きます。人口10万人以上15万人未満の99市区で、2022年度の差の大きさと偏りを確かめます。
 slug: personnel-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

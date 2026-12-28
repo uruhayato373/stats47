@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・医療、福祉）都道府県ランキング
 description: 医療・福祉の売上は東京都が69兆384億円で、最下位の鳥取県の107.61倍です。小売業の売上と並べ、上位10地域の重なりと順位の開きが大きい県を2020年のデータで確かめます。
 slug: medical-welfare-private-sales-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

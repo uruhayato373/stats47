@@ -4,7 +4,7 @@ seoTitle: "公営保育所等在所児数の市区町村ランキング|人口1,
 description: 公営保育所に通う子の多さは、市区町村によって大きく偏ります。2017年の人口1,000人当たりの在所児数を人口1万人以上の1232市区町村で比べ、上位100と上位10がどの県に多いか、県内の値の幅まで読み解きます。
 slug: public-nursery-enrolled-children-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

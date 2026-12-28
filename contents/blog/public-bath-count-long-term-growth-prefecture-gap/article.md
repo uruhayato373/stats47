@@ -4,7 +4,7 @@ seoTitle: "一般公衆浴場数 推移 都道府県｜1975年度から2023年�
 description: 全47地域で銭湯が減った48年間でも、減り方は地域でまるで違います。一般公衆浴場数の1975年度から2023年度の推移で、青森県の30.5%減と山形県の0所を比べます。
 slug: public-bath-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

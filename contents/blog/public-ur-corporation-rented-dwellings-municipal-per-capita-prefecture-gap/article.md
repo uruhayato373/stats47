@@ -4,7 +4,7 @@ seoTitle: "公的借家数の市区町村ランキング 人口1,000人当たり
 description: 公的借家の総数で1位の大阪市は、人口当たりでは36位にとどまります。公営・UR・公社の借家を総数と人口1,000人当たりで比べ、住まい探しで見る値の違いを市区町村別に読み解きます。
 slug: public-ur-corporation-rented-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

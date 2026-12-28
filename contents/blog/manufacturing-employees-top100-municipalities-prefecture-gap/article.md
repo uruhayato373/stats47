@@ -4,7 +4,7 @@ seoTitle: "製造業従業者数の市区町村ランキング 人口1,000人当
 description: 人口1,000人当たりの製造業従業者数が多い上位100市区町村は、どの県に集まっているのか。愛知県の14市町村を軸に、県別の偏りと県内の差を2024年のデータで読み解きます。
 slug: manufacturing-employees-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

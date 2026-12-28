@@ -4,7 +4,7 @@ seoTitle: "保育所まで500m未満の子育て世帯の割合 市区町村ラ�
 description: 人口がほぼ同じでも、保育所まで500m未満に住む子育て世帯の割合は最大で7.2倍開きます。人口20万人以上30万人未満の48市区を比べ、区と市の分かれ方と読み方を整理します。
 slug: nursery-within-500m-young-child-household-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

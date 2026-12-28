@@ -4,7 +4,7 @@ seoTitle: "保育所等在所児数 都道府県ランキング|総数と公営�
 description: 保育所に通う子どもが多い県でも、公営の人数は大きく違います。2023年の保育所等在所児数と公営の内数を47都道府県で比べ、総数と公営の順位が食い違う県を読み解きます。
 slug: nursery-enrolled-children-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

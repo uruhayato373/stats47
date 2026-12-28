@@ -4,7 +4,7 @@ seoTitle: "薬局・医療施設薬剤師数 市区町村ランキング 人口1
 description: 人口が同じくらいの市でも、薬局や医療施設で働く薬剤師の人口当たりの数には3.7倍の開きがあります。人口10万〜15万人未満の99市区を2022年の値で比べ、上位と下位の傾向、差の大きさ、数字の読み方を整理します。
 slug: pharmacists-pharmacies-medical-facilities-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

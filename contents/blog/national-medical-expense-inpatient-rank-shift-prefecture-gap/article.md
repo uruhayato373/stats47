@@ -4,7 +4,7 @@ seoTitle: "国民医療費 都道府県ランキング|国民年金保険料納�
 description: 国民医療費で1位の東京都は、国民年金保険料納付率では44位でした。2022年度の47都道府県で、入院医療費の多さと年金の納付率にどんな関係があるのかを順位の食い違いから読み解きます。
 slug: national-medical-expense-inpatient-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

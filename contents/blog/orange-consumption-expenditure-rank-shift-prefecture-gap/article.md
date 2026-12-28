@@ -4,7 +4,7 @@ seoTitle: "オレンジへの支出 都道府県ランキング｜オレンジ�
 description: オレンジへの支出で1位の富山市は、電子レンジ購入数量では34位でした。2025年の家計調査から、値の幅が狭く同順位の多い電子レンジの順位が、どこまで食い違いを生むのかを読み解きます。
 slug: orange-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

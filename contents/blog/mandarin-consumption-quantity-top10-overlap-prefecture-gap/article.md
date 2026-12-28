@@ -4,7 +4,7 @@ seoTitle: "みかん消費量 都道府県ランキング 2025年｜購入量と
 description: みかんを最も多く買う奈良市は、支出額では13位です。消費量と支出額の上位10市で重なるのは3市だけです。2025年の県庁所在市の二人以上世帯のデータで、食い違う市を確かめます。
 slug: mandarin-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

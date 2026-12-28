@@ -4,7 +4,7 @@ seoTitle: "公衆電話設置台数 推移 都道府県別 1976年度から2024�
 description: 公衆電話は1976年度から2024年度までに47都道府県すべてで減りました。中央値の山は1984年度、個別の地域では1981年度ごろが最多です。山の時期と減り方の地域差を読み解きます。
 slug: public-phone-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

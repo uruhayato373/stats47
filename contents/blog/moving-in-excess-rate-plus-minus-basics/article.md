@@ -4,7 +4,7 @@ seoTitle: "転入超過率（外国人移動者を含む）都道府県別：日
 description: 転入超過か転出超過かは、数える対象で変わるのでしょうか。2024年の47都道府県で、外国人を含めて初めて転入超過になる県は山梨県だけでした。順位が動く県も読み解きます。
 slug: moving-in-excess-rate-plus-minus-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

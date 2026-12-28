@@ -4,7 +4,7 @@ seoTitle: "核家族世帯割合の市区町村ランキング｜人口10万〜1
 description: 人口がほぼ同じでも、核家族世帯の割合は市によって大きく開きます。人口10万人以上15万人未満の97市区で、上位と下位の顔ぶれと分布の幅を確かめます。
 slug: nuclear-family-households-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

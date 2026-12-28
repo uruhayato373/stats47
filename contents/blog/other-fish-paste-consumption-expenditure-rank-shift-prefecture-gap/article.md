@@ -4,7 +4,7 @@ seoTitle: "他の魚肉練製品への支出 都道府県ランキング｜魚�
 description: 他の魚肉練製品への支出1位は静岡市の2,693円でした。魚肉練製品全体の支出が高い市と重なるのか、鹿児島市や前橋市の食い違いから2025年の家計調査で読み解きます。
 slug: other-fish-paste-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "18歳人口 推移 都道府県｜1980年から2020年の中央値は
 description: 都道府県の中央値で見ると、大学進学期の18歳人口は1990年を境に減っています。1980年から2020年の推移と、減り方が大きい都道府県・小さい都道府県の違いを読み解きます。
 slug: population-age-18-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

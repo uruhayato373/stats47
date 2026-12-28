@@ -4,7 +4,7 @@ seoTitle: "医療施設推計外来患者数（糖尿病・施設所在地）都
 description: 糖尿病の外来患者数は東京都が22.1千人で1位です。糖尿病の施設所在地順位と、糖尿病に限らない外来患者全体の患者住所地順位を2023年の47都道府県で比べ、上位10地域は共通でも兵庫県と埼玉県は5位以内で食い違う点を読みます。
 slug: patient-survey-outpatients-diabetes-facility-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

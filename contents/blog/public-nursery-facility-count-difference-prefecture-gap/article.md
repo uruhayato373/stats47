@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 都道府県ランキング｜2023年の公営�
 description: 公営保育所等数が1位の愛知県と2位の東京都は10所差ですが、公営以外まで含めると県の間で大きく開きます。2023年の47都道府県で、保育所等数との差から公営以外の数を比べます。
 slug: public-nursery-facility-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

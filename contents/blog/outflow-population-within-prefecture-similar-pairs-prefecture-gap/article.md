@@ -4,7 +4,7 @@ seoTitle: "県内他市区町村への流出人口 都道府県ランキング �
 description: 県内で他の市区町村へ通う人が同じ規模でも、地元で働く人は大きく違うのか。2020年の流出人口が近い県の組で、地元就業・通学の差が最大51万人以上になる例を読み解きます。
 slug: outflow-population-within-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

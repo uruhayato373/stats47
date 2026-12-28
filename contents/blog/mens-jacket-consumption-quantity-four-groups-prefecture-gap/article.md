@@ -4,7 +4,7 @@ seoTitle: "男子用上着購入数量 都道府県ランキング 上着とズ�
 description: 上着の購入数量が最も少ない水戸市が、ズボンでは1位でした。2025年の家計調査から、男子用上着とズボンの購入数量が片方だけ多い県庁所在市を比べ、両方が多い市と少ない市の地方別の偏りも確かめます。
 slug: mens-jacket-consumption-quantity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

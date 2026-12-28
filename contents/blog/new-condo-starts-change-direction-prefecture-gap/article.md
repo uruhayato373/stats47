@@ -4,7 +4,7 @@ seoTitle: "着工新設分譲住宅数 都道府県ランキング|持家と逆�
 description: 持家の着工が47都道府県すべてで減る中、分譲は11地域で増えました。2019年度から2024年度の変化を比べ、京都府や富山県など逆向きに動いた地域を読み解きます。
 slug: new-condo-starts-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

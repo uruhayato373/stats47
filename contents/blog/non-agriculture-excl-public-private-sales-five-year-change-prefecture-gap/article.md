@@ -4,7 +4,7 @@ seoTitle: "売上金額 都道府県ランキング 2015年から2020年の増�
 description: 東京都の2020年の売上金額は、最下位の鳥取県の114.17倍に達しました。2015年から2020年にかけて47都道府県のうち22地域が増え、25地域が減った動きを、額と率の両面から読み解きます。
 slug: non-agriculture-excl-public-private-sales-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

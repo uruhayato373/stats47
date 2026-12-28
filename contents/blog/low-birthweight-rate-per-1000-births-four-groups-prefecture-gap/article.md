@@ -4,7 +4,7 @@ seoTitle: "2,500g未満の出生率 都道府県ランキング｜出生数と�
 description: 低体重児の出生率が高いのは出生数の多い県とは限りません。2023年の2,500g未満の出生率と出生数を47都道府県で比べ、鳥取県や高知県、大阪府の食い違いを読み解きます。
 slug: low-birthweight-rate-per-1000-births-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "月間平均実労働時間数（女性）都道府県ランキング
 description: 女性の月間労働時間は全47都道府県で男性より短い結果でした。群馬県が1位の2024年データから、男性との差が最大14時間の京都府と最小6時間の東京都まで、地域差の開き方を読み解きます。
 slug: monthly-average-actual-working-hours-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

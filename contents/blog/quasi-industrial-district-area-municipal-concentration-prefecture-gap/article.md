@@ -4,7 +4,7 @@ seoTitle: "準工業地域面積 市区町村ランキング: 県内で最大の
 description: 準工業地域の面積は、県内の一つの市に偏る県と、複数の市に分かれる県があります。2023年度の市区町村別の値から、県内で最大の市の割合と、集中度を決める1位と2位の差を読み解きます。
 slug: quasi-industrial-district-area-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

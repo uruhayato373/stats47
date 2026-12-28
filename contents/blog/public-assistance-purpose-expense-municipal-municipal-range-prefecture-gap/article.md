@@ -4,7 +4,7 @@ seoTitle: "生活保護費 市区町村ランキング 人口1人当たりの生
 description: 最大は10万円台、最小は0万円という県が並びます。2022年度の人口1人当たりの生活保護費を市区町村別に比べ、県内の差が大きい県と小さい県の違い、0万円の読み方を整理します。
 slug: public-assistance-purpose-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

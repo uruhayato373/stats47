@@ -4,7 +4,7 @@ seoTitle: "普通建設事業費の市区町村ランキング｜人口1人当�
 description: 道路や公共施設への投資は、総数では大都市が並んでも、人口で割ると小さな町が上位に入れ替わります。2022年度の普通建設事業費を総数と人口1人当たりの両面から市区町村別に比べ、順位の入れ替わりを確かめます。
 slug: ordinary-construction-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

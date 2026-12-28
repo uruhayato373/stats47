@@ -4,7 +4,7 @@ seoTitle: "着工新設持家数 都道府県ランキング｜着工数が近�
 description: 着工数が近い県どうしでも、1住宅当たりの床面積が10m2違う組があります。2024年度の着工新設持家数と床面積を47都道府県で比べ、近い組の差の大きさを調べます。
 slug: new-owner-occupied-starts-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "労働災害度数率 都道府県ランキング2024年｜5年で上
 description: 青森県の労災の度数率は2019年の1.46から2024年の3.48へ急上昇しました。5年で47都道府県の中心は上がり、県どうしの開きはほぼ変わらず、上位の顔ぶれは入れ替わっています。その動きを都道府県の値で読み解きます。
 slug: occupational-accident-frequency-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

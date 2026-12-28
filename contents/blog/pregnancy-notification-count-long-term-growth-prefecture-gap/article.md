@@ -4,7 +4,7 @@ seoTitle: "妊娠の届出数 推移 都道府県ランキング: 1975年度か�
 description: 47都道府県すべてで妊娠の届出数が減りました。1975年度から2023年度の48年間で、減少率が最も小さい沖縄県と最も大きい秋田県の差を、増減率と順位の変化から読み解きます。
 slug: pregnancy-notification-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

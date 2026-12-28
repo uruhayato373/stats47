@@ -4,7 +4,7 @@ seoTitle: "転入率 都道府県ランキング 2024年｜転出率の上位と
 description: 転入率の上位は転出率の上位でもあるのでしょうか。2024年は東京都が3.25％で1位です。両指標の上位10位の重なりと、順位が大きくずれる大阪府・福岡県・三重県を比べます。
 slug: moving-in-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

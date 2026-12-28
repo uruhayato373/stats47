@@ -4,7 +4,7 @@ seoTitle: "警察費 都道府県ランキング 2022年度：額と割合で順
 description: 警察費の額で18位の福島県は、警察費割合では46位まで下がります。2022年度の47都道府県で、額と割合の順位がどれだけ食い違うかを比べます。
 slug: police-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

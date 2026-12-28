@@ -4,7 +4,7 @@ seoTitle: "公共工事の請負契約額 都道府県ランキング｜元請�
 description: 公共工事の受注が多くても、元請の完成工事高が同じように多いとは限りません。2023年度の47都道府県で、公共工事の請負契約額と元請完成工事高の順位がどの県で食い違うかを読み解きます。
 slug: public-construction-contract-amount-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

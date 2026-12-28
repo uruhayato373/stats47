@@ -4,7 +4,7 @@ seoTitle: "だいこん漬消費量 都道府県ランキング：購入量と�
 description: 購入量が多い市は支出も多いのか。だいこん漬消費量の1位は岩手県の盛岡市の世帯ですが、札幌市のように購入量23位でも支出43位に下がる市があります。2025年の47市で順位のずれを読みます。
 slug: pickled-daikon-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "精神科病院平均在院日数 推移 都道府県別 1975年か�
 description: 精神科病院の平均在院日数は、47都道府県の中央値で1985年の613.7日から2023年は306.2日へほぼ半分になりました。それでも富山県は2023年に1位です。48年間の推移と県ごとの違いを読みます。
 slug: psychiatric-hospital-avg-length-of-stay-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "かき(貝)への支出 推移 都道府県 2000年から2025年の�
 description: 25年間で、かきへの家計支出は47地域すべてで減りました。2025年の1位は広島県の1,485円ですが、減り方は県庁所在市ごとに大きく異なります。津市や和歌山市の急減と、大分市の小さな減少を比べます。
 slug: oyster-consumption-expenditure-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム定員数 市区町村別の県内差|人口1,00
 description: 同じ県の中で、有料老人ホームの人口当たり定員が大きく開く県と、開きにくい県があります。2023年の市区町村別データから、最大の差が35.56人の奈良県と、4.23人の滋賀県を比べ、親の入居先を探す見方を説明します。
 slug: paid-nursing-home-capacity-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

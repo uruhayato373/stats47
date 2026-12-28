@@ -4,7 +4,7 @@ seoTitle: "医療施設推計入院患者数 都道府県ランキング 外来�
 description: 入院患者数の1位は東京都の94.6千人ですが、2023年は47都道府県すべてで外来が入院を上回ります。住民の受診を外来と比べ、倍率が最大の高知県と最小の愛知県、順位がずれる県を読み解きます。
 slug: patient-survey-inpatients-total-patient-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

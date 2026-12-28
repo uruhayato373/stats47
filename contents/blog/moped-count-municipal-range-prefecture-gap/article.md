@@ -4,7 +4,7 @@ seoTitle: "原動機付自転車台数 市区町村ランキング|人口1,000�
 description: 同じ県でも原付の台数は市区町村でこれだけ違います。人口1,000人当たりの原動機付自転車台数の県内の差を、千葉県と鳥取県の対比で読み解きます。
 slug: moped-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "じゃがいも消費量 推移 都道府県ランキング 1位の�
 description: じゃがいも消費量の1位は2007年から2025年に17回入れ替わりました。長崎市が2025年に1位となるまでの変化と、47地域すべてで減った長期の姿を読み解きます。
 slug: potato-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

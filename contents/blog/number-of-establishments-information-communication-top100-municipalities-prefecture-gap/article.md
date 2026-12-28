@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング｜人口1万人当たり�
 description: 情報通信業の事業所は人口当たりで見ると、一部の区に極端に偏っています。2014年の上位100市区町村を県別に数え、東京都と長野県などの件数と県内の割合を比べます。
 slug: number-of-establishments-information-communication-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

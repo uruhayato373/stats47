@@ -4,7 +4,7 @@ seoTitle: "国民医療費（医科診療）都道府県ランキング｜入院
 description: 東京都は入院外でも入院でも1位なのに、北海道は入院外が8位、入院が4位と食い違います。2022年度の都道府県別データで、入院外と入院の医療費が県によって入れ替わるかを確かめます。
 slug: national-medical-expenses-medical-outpatient-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

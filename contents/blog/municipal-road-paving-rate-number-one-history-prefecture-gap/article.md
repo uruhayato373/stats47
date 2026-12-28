@@ -4,7 +4,7 @@ seoTitle: "市町村道舗装率 推移 都道府県｜1975年度から2023年�
 description: 市町村道舗装率の1位は、48年で3回入れ替わり、東京都から大阪府を経て佐賀県へ移りました。1975年度から2023年度の推移と、縮んだ差・残った差を都道府県別に読み解きます。
 slug: municipal-road-paving-rate-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

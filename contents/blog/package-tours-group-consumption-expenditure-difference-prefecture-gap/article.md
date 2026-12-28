@@ -4,7 +4,7 @@ seoTitle: "パック旅行費への支出 都道府県ランキング 国内と�
 description: パック旅行費の1位は福岡市ですが、国内分に限ると21位まで下がります。2025年の家計調査をもとに、国内旅行が大半の都市と海外などの比重が大きい都市を比べます。
 slug: package-tours-group-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

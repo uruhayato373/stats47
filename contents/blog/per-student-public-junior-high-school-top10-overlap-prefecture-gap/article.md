@@ -4,7 +4,7 @@ seoTitle: "公立中学校費 都道府県ランキング 2022年度|幼稚園�
 description: 公立中学校費の上位10地域のうち、児童1人当たり幼稚園費でも上位10位に入るのは2県でした。東京都や滋賀県など、順位が大きく食い違う地域の実数を比べます。
 slug: per-student-public-junior-high-school-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

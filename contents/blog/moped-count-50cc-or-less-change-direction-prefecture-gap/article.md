@@ -4,7 +4,7 @@ seoTitle: "50cc以下の原動機付自転車台数 都道府県ランキング�
 description: 50cc以下の原付は2019年度から2024年度に全47地域で減りました。一方、50cc超90cc以下は23地域で増えています。大阪府の1位から宮崎県や茨城県の逆向きの動きまで、数字で読み解きます。
 slug: moped-count-50cc-or-less-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

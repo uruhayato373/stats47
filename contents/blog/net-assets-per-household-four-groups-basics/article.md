@@ -4,7 +4,7 @@ seoTitle: "純資産額 都道府県ランキング｜住宅・土地の負債�
 description: 純資産額が多い県は、住宅・土地の負債も多いのでしょうか。2024年の47都道府県を比べ、純資産が多いのに負債が少ない徳島県などの食い違いを読み解きます。
 slug: net-assets-per-household-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "婚姻件数の市区町村ランキング|人口1,000人当たりの
 description: 人口がほぼ同じでも、人口1,000人当たりの婚姻件数は市区によって大きく開きます。人口20万人以上30万人未満の48市区を2023年の値で比べ、差の大きさと読み方を整理します。
 slug: marriages-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

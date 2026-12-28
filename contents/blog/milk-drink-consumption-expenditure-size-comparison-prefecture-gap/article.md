@@ -4,7 +4,7 @@ seoTitle: "乳飲料への支出 都道府県別 2025年|乳飲料消費支出�
 description: 乳飲料への支出で1位の鳥取市も、コーヒー飲料には届きません。2025年の家計調査で、47の県庁所在市すべてが乳飲料のほうが少なく、倍率は0.31倍から0.92倍に分かれます。差が小さい仙台市と大きい青森市を読み解きます。
 slug: milk-drink-consumption-expenditure-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

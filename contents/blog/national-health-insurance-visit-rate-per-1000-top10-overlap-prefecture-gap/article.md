@@ -4,7 +4,7 @@ seoTitle: "国民健康保険受診率 都道府県ランキング｜診療費�
 description: 受診率が高い県は診療費も高いとは限りません。2023年度の国民健康保険受診率で1位の山口県を起点に、診療費との上位10位の重なりと、食い違う県を47都道府県で確かめます。
 slug: national-health-insurance-visit-rate-per-1000-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

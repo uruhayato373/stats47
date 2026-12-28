@@ -4,7 +4,7 @@ seoTitle: "年齢中位数の市区町村ランキング 県内の差が大き�
 description: 同じ県の中に、年齢中位数が約30歳も離れた自治体が並ぶ県があります。2025年の市区町村別データから、県内の差が大きい県と小さい県、その読み方を明らかにします。
 slug: median-age-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

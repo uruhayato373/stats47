@@ -4,7 +4,7 @@ seoTitle: "着工新設持家床面積 都道府県ランキング 貸家との�
 description: 持家の新築が多い県は貸家も多いのでしょうか。2024年度の着工新設持家床面積は愛知県が1位で、上位10地域のうち9地域が貸家でも上位に入ります。上位10の入れ替わりと、順位が大きく開く県を数字で確かめます。
 slug: owner-housing-floor-area-starts-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

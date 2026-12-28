@@ -4,7 +4,7 @@ seoTitle: "健診受診者のメタボ該当割合 都道府県ランキング�
 description: メタボ該当割合が高い県ほど保健指導も進んでいるとは限りません。2024年度の健診受診者のメタボ該当割合と特定保健指導実施率を47都道府県で比べ、群馬県と北海道など食い違う県を読み解きます。
 slug: metabolic-syndrome-prevalence-among-checkup-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

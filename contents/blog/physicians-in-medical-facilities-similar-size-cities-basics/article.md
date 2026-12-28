@@ -4,7 +4,7 @@ seoTitle: "医師数の市区町村ランキング 人口1,000人当たりの医
 description: 同じ人口規模の市区で、医師数が最大22.5倍も開きます。人口20万人以上30万人未満の47市区を、2022年の人口1,000人当たりの医師数で比べ、差の読み方を説明します。
 slug: physicians-in-medical-facilities-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "最低居住面積水準以上の主世帯数 都道府県ランキ�
 description: 順位が近い県どうしでも、広めの基準を満たす世帯数が大きく開く組があります。2023年の47都道府県で、茨城県と京都府の食い違いがどれほどかを読み解きます。
 slug: minimum-housing-standard-households-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

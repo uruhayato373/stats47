@@ -4,7 +4,7 @@ seoTitle: "3～5歳人口の市区町村ランキング: 県内最大の市区�
 description: 保育園・幼稚園に通う年代の子どもは、1つの市に半分が集まる県もあれば、複数の市に分かれる県もあります。3～5歳人口を市区町村別に見て、県内で最大の市区町村が占める割合の差を読み解きます。
 slug: population-aged-3-5-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

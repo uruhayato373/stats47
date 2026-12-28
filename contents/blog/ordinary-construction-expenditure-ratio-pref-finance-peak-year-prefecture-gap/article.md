@@ -4,7 +4,7 @@ seoTitle: "普通建設事業費割合 推移 都道府県ランキング｜1975
 description: 都道府県の歳出に占める普通建設事業費の割合は、1975年度と2022年度を比べると全47都道府県で下がりました。中央値の頂点と、下がり方や順位の動きが地域で違う様子を読み解きます。
 slug: ordinary-construction-expenditure-ratio-pref-finance-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

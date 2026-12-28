@@ -4,7 +4,7 @@ seoTitle: "NHK放送受信料への支出 都道府県ランキング｜放送�
 description: NHK放送受信料への支出は、2020年から2025年で47市中42市が減りました。放送受信料全体と向きが食い違った市の動きが、実質的な差か標本のぶれかを、千葉市や仙台市の例で読み解きます。
 slug: nhk-fee-consumption-expenditure-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

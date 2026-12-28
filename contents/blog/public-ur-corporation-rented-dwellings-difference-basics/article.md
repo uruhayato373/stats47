@@ -4,7 +4,7 @@ seoTitle: "公的借家数 都道府県ランキング｜借家数に対する�
 description: 公的借家は借家全体の中でどれほどの重みを持つのでしょうか。2023年の公的借家数と借家数を47都道府県で比べ、借家数に対する倍率が最大の兵庫県と最小の三重県を軸に、傾向から外れる県の読み方を示します。
 slug: public-ur-corporation-rented-dwellings-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

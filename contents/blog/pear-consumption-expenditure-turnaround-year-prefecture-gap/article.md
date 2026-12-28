@@ -4,7 +4,7 @@ seoTitle: "梨への支出 推移 都道府県ランキング 梨消費支出額
 description: 梨への支出は2000年と比べて44地域で減りました。減り止まった年は1つに決められず、2010年以降は横ばい圏です。2025年の1位の鳥取市と、動きが違う3市を読み解きます。
 slug: pear-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "男子靴購入数量 都道府県ランキング 2025年|支出上�
 description: 男子靴を最も多く買う市は千葉市ですが、支出の1位は東京都区部です。購入数量と支出の上位10位がどこまで重なり、どの市で食い違うのかを2025年の家計調査で確かめます。
 slug: mens-shoes-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

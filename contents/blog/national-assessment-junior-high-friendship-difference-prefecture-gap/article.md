@@ -4,7 +4,7 @@ seoTitle: "友達関係に満足する中学生の割合 都道府県別：沖�
 description: 友達関係に満足する中学生は全国で9割前後でも、学校が楽しい割合との差は沖縄県で9.1ポイントまで開きます。2025年度の公立中学校3年生の回答から、差の大きさと順位の食い違う県を確かめます。
 slug: national-assessment-junior-high-friendship-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

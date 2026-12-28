@@ -4,7 +4,7 @@ seoTitle: "非水洗化人口 推移 都道府県別｜1999年度から2023年�
 description: 水洗化していない人口は24年間で47都道府県すべてが減りました。ただし減少幅は沖縄県の-56.4%から東京都の-92%まで開いています。1999年度から2023年度の県差を読み解きます。
 slug: non-flush-toilet-population-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

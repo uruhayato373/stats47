@@ -4,7 +4,7 @@ seoTitle: "かき(貝)への支出の都道府県ランキング｜購入量と�
 description: 支出額1位の広島市と購入量1位の奈良市は別の市です。2025年の家計調査から、2つの順位が大きくずれる佐賀市と前橋市を軸に、かきの単価の違いを読みます。
 slug: oyster-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（技能者）の市区町村ランキング|�
 description: 人口が同じ規模でも、技能者の比率は6.5倍も開きます。人口10万人以上15万人未満の103市区で、人口1,000人当たりの技能者数がどれだけ違い、どこが上位かを示します。
 slug: occupation-skilled-workers-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "現に保護を受けた医療扶助単給世帯数 都道府県別�
 description: 医療扶助だけを受ける世帯は、扶助世帯全体の中では小さな部分です。2023年度の47都道府県で単給世帯数と扶助世帯数を比べ、傾向から外れる県を確かめます。
 slug: public-assistance-medical-aid-only-households-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第3号国民年金被保険者数 推移 都道府県 1986年度か�
 description: 第3号被保険者の数は、1986年度と2022年度を比べると47都道府県すべてで減っています。中央値は示された年の中で1993年度が最大で、県ごとのピークの年と減り方は大きく分かれます。
 slug: national-pension-enrollees-type3-per-1000-20-59-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

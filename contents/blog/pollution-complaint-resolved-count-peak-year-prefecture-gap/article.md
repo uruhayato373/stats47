@@ -4,7 +4,7 @@ seoTitle: "公害苦情処理件数 推移 都道府県別 1975年度から2021�
 description: 公害苦情の件数は減り続けているのでしょうか。1975年度から2021年度の公害苦情処理件数を都道府県別に追い、中央値が転じた時期と、減り方が地域でそろわない様子を読み解きます。
 slug: pollution-complaint-resolved-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

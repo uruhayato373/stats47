@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる主世帯数 推移 都道府県 2003
 description: 65歳以上の世帯員のいる主世帯数は、2003年から2023年の20年で全47都道府県が増えました。増減率は埼玉県が最大、秋田県が最小で、増え方に大きな地域差があります。
 slug: main-households-with-65plus-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

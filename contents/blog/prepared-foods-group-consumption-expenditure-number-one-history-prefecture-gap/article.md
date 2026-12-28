@@ -4,7 +4,7 @@ seoTitle: "調理食品への支出 推移 都道府県ランキング 2000年�
 description: 調理食品への支出の1位は2000年から2025年に19回入れ替わりました。福井市から東京都区部へ首位が動いた長い変化と、東京都区部が85.1%増となった一方で福井市は31.1%増にとどまった差を、県庁所在市の値で読み解きます。
 slug: prepared-foods-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

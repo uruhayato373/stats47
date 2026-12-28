@@ -4,7 +4,7 @@ seoTitle: "保育所等在所児数 都道府県ランキング 保育所等数�
 description: 保育所が多い県で保育士1人の担当児童も多いとは限りません。2020年の保育所等在所児数は福井県が13.58人で1位です。保育所等数との組み合わせで、47都道府県の食い違いを読み解きます。
 slug: nursery-children-per-nursery-teacher-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

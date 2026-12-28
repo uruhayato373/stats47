@@ -4,7 +4,7 @@ seoTitle: "国定公園面積 都道府県ランキング｜国立公園面積�
 description: 国定公園面積は北海道が1位でも、国立公園面積との大小は県ごとに入れ替わります。2024年度の47都道府県で、滋賀県や栃木県など順位が食い違う県と、その差の幅を読み解きます。
 slug: quasi-national-park-area-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

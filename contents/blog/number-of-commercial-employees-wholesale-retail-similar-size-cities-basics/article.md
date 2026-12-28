@@ -4,7 +4,7 @@ seoTitle: "商業従業者数 市区町村ランキング｜人口1,000人当た
 description: 人口がほぼ同じ市でも、商業で働く人の多さは3.4倍も開きます。人口10万人以上15万人未満の99市区で、人口1,000人当たりの商業従業者数の幅と、上位・下位の顔ぶれを読み解きます。
 slug: number-of-commercial-employees-wholesale-retail-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

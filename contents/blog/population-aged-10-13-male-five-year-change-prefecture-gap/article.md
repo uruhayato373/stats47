@@ -4,7 +4,7 @@ seoTitle: "10～13歳人口 都道府県ランキング 2020年から2025年の�
 description: 10～13歳の男子人口は5年で46地域が減りました。増えたのは東京都だけで、減り方には大きな地域差があります。2025年の1位と2020年からの増減を読み解きます。
 slug: population-aged-10-13-male-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

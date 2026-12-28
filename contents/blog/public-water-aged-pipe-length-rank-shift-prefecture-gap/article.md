@@ -4,7 +4,7 @@ seoTitle: "法定耐用年数を経過した水道管路延長 都道府県ラ�
 description: 古い水道管の長さで1位の北海道は、経年化率では21位でした。2024年度の47都道府県で2つの順位がどれだけずれるかを確かめ、そのずれを管路全体の長さから読み解きます。
 slug: public-water-aged-pipe-length-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "1次活動の平均時間（女性）都道府県ランキング｜�
 description: 女性の睡眠や食事の時間は男性より長いのが普通なのか。2021年の都道府県データで、女性のほうが短くなる県の存在と、男女の差が地域によってどこまで開くかを確かめます。
 slug: primary-activity-avg-time-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

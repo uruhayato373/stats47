@@ -4,7 +4,7 @@ seoTitle: "一般行政部門職員数 市区町村ランキング 人口10万�
 description: 人口がほぼ同じ市どうしでも、人口1,000人当たりの一般行政部門職員数には最大2.7倍の開きがあります。人口10万人以上15万人未満の97市区で、上位と下位の顔ぶれと読み方を整理します。
 slug: municipal-general-administration-staff-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

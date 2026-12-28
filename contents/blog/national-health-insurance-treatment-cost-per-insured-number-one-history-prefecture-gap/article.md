@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者1人当たり診療費 推移 都道府
 description: 国保の1人当たり診療費で1位の座は安定していませんでした。1985年度から2023年度の39回分のデータで、1位が10回入れ替わった経緯と、47都道府県すべてで金額が増えるなかの順位の動きを読み解きます。
 slug: national-health-insurance-treatment-cost-per-insured-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

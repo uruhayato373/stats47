@@ -4,7 +4,7 @@ seoTitle: "転入超過率（日本人移動者）の市区町村別ランキン
 description: 同じ県の中でも、人が増える町と減る町の開きは県によって大きく違います。2020年の1740市区町村の転入超過率から、県内の差が大きい県と小さい県の違いと、市区町村の値の読み方を整理します。
 slug: moving-in-excess-rate-japanese-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

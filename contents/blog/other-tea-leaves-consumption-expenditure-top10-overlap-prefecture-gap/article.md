@@ -4,7 +4,7 @@ seoTitle: "他の茶葉への支出 都道府県ランキング 支出額と消�
 description: 支出が多い市は購入量も多いとは限りません。2025年の家計調査で、他の茶葉への支出1位の広島市が消費量34位にとどまる一方、千葉市は支出45位で消費量2位でした。上位10地域の重なりと食い違いを読み解きます。
 slug: other-tea-leaves-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "5～9歳人口 推移 都道府県 ランキング｜1975年から202
 description: 5～9歳人口の47都道府県の中央値は、1981年の山から半分ほどまで減りました。1975年から2024年の推移で、転換の年と県ごとの減り方の差を確かめます。
 slug: population-age-5-9-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

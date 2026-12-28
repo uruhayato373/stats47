@@ -4,7 +4,7 @@ seoTitle: "ミネラルウォーターへの支出 都道府県ランキング 2
 description: 首位の入れ替わりは5年で起きていました。県庁所在市のミネラルウォーター支出を2020年と2025年で比べ、増えた34地域と減った13地域、徳島市や鳥取市の動きを読み解きます。
 slug: mineral-water-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

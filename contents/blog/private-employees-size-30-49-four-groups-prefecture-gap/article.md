@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・従業者30～49人）都道府県ランキ�
 description: 従業者数（民営・従業者30～49人）で東京都は860,411人と1位でしたが、農林業の従業者数は38位でした。2021年の47都道府県で、中規模事業所と農林業の重なりを調べました。
 slug: private-employees-size-30-49-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "公立小学校費 推移 都道府県ランキング 1975年度か�
 description: 1975年度の1位は高知県、2022年度は岩手県でした。公立小学校費の1位は1975年度から2022年度の間に16回入れ替わっています。長い変化と県ごとの違いを、中央値と4県の推移から読み解きます。
 slug: per-child-public-elementary-school-expenditure-pref-municipal-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "友達関係に満足する中学生の割合 都道府県ランキ�
 description: 友達関係に満足する中学生は、新潟県と福井県が93％で並んで1位です。両端の差は小6より狭い一方、中央50%の幅はほぼ同じという2025年度の結果を、石川県や徳島県の食い違いとともに確かめます。
 slug: national-assessment-junior-high-friendship-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

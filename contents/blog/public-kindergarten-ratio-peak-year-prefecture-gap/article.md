@@ -4,7 +4,7 @@ seoTitle: "公立幼稚園割合 推移 都道府県 中央値は1997年度に�
 description: 公立幼稚園割合は、中央値で見ると1997年度にピークを迎えて2024年度まで下がりました。1975年度から2024年度の長い変化を、高さを保つ県と大きく下げた県に分けて読み解きます。
 slug: public-kindergarten-ratio-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

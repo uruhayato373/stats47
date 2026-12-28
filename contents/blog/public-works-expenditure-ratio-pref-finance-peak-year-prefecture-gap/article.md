@@ -4,7 +4,7 @@ seoTitle: "土木費割合 推移 都道府県別 1975年度から2022年度の�
 description: 土木費割合の中央値は1993年度の23.89％から2022年度の11.37％へ下がりました。1975年度から2022年度までの長い変化と、県ごとに下がり方が大きく異なる点を読み解きます。
 slug: public-works-expenditure-ratio-pref-finance-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

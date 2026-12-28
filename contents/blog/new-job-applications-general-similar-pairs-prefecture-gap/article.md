@@ -4,7 +4,7 @@ seoTitle: "新規求職申込件数 都道府県ランキング|他県への就�
 description: 求職申込件数がほぼ同じなのに、他県への就職件数は4,125件も違う県があります。2024年度の47都道府県で、申込件数が近い組の他県就職件数の違いを比べました。
 slug: new-job-applications-general-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

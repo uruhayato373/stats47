@@ -4,7 +4,7 @@ seoTitle: "無店舗小売店数の市区町村ランキング｜総数と人口
 description: 総数1位の大阪府大阪市は人口当たりでは31位でした。無店舗小売店数を総数と人口1万人当たりで比べ、上位に並ぶ市区町村の顔ぶれの違いを読み解きます。
 slug: non-store-retailer-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

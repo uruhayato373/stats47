@@ -4,7 +4,7 @@ seoTitle: "郵便局・銀行まで500m未満の世帯の割合 市区町村ラ�
 description: 同じ県でも郵便局や銀行まで歩ける世帯の割合は大きく違い、福岡県では県内の差が88.3ポイントに達します。2023年の市区町村別データから県内の差を比べ、移住や高齢の家族の住まい探しでの読み方を整理します。
 slug: post-office-bank-within-500m-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "他の男子用シャツへの支出 都道府県ランキング 購�
 description: 買う枚数が多い街と、お金を使う街は同じとは限りません。2025年の他の男子用シャツへの支出と購入数量を県庁所在市で比べ、京都市や前橋市など順位が大きく食い違う街を読み解きます。
 slug: other-mens-shirt-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

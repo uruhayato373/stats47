@@ -4,7 +4,7 @@ seoTitle: "生活保護費 市区町村ランキング 人口20万人台47市区
 description: 人口が近い市区でも、人口1人当たりの生活保護費は最大で最小の12.3倍に開きます。2022年度の47市区を並べ、どこが高くどこが低いか、規模別の分布とあわせて読み解きます。
 slug: public-assistance-purpose-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

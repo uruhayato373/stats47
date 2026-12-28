@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる核家族世帯数 都道府県ラン
 description: 核家族世帯数がほぼ並んでも、高齢の単独世帯数は北海道と兵庫県で44,066世帯開きます。2025年の47都道府県で、規模が近い県どうしの違いを読み解きます。
 slug: nuclear-family-households-with-65plus-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "厚生年金受給権者年金総額 都道府県ランキング｜�
 description: 受給総額が多い県は現役の加入者も多いのでしょうか。2022年度の厚生年金受給権者年金総額と被保険者数を47都道府県で比べ、中央値で分けたとき片方だけ超える山口県・熊本県と、順位の開きが大きい沖縄県・奈良県を読み解きます。
 slug: pension-benefit-total-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

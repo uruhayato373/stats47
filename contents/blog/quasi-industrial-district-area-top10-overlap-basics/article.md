@@ -4,7 +4,7 @@ seoTitle: "準工業地域面積 都道府県ランキング｜工業地域面�
 description: 準工業地域の上位10地域のうち、工業地域でも上位に入るのは6地域だけです。東京都や福島県など片方だけ広い県を2023年度の面積で確かめ、読み方を示します。
 slug: quasi-industrial-district-area-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

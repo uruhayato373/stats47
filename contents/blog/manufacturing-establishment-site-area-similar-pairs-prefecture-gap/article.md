@@ -4,7 +4,7 @@ seoTitle: "製造業事業所敷地面積 都道府県ランキング 近い県�
 description: 製造業の敷地面積がほぼ同じでも、事業所数は大きく食い違います。2025年の都道府県別データで、山口県と大阪府の差など、近い組の違いと散布図で傾向から外れる県を読み解きます。
 slug: manufacturing-establishment-site-area-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

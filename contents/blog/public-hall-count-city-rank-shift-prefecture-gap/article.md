@@ -4,7 +4,7 @@ seoTitle: "公民館数 都道府県ランキング｜図書館数との順位�
 description: 公民館が多い県は図書館も多いとは限りません。2021年の公民館数1位の長野県を起点に、図書館数との相関係数0.09と、東京都や宮城県など順位が食い違う県を読み解きます。
 slug: public-hall-count-city-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "都道府県立自然公園数 都道府県ランキング｜島根�
 description: 都道府県立自然公園は数が多い県ほど広いとは限りません。2024年度の数で1位は高知県の18箇所ですが、面積では20位です。数と面積の両方が高い県、片方だけ高い県を比べます。
 slug: prefectural-natural-park-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

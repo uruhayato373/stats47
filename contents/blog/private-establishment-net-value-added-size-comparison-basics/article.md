@@ -4,7 +4,7 @@ seoTitle: "民営事業所の純付加価値額 都道府県別｜卸売業・�
 description: 東京都の民営事業所の純付加価値額は112兆7,291億円で最下位の鳥取県の128.14倍です。全体が卸売業・小売業の何倍かを2020年の都道府県別に読み解きます。
 slug: private-establishment-net-value-added-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "財産収入（市町村財政）都道府県ランキング｜県財
 description: 財産収入は県より市町村の方が大きい地域が大半です。2022年度の47都道府県で、市町村が県を下回る5都県と、差が最大の神奈川県を実数で確かめます。
 slug: property-income-municipal-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

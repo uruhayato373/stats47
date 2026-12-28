@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等（総額）の市区町村ランキング｜県
 description: 製造品出荷額等は県内の1市に偏る県と、横に広がる県に分かれます。2023年の1684市区町村を比べ、大分県大分市の69.9%から埼玉県狭山市の8.5%までの開きを読み解きます。
 slug: manufacturing-shipment-amount-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般病院外来患者数 都道府県ランキング｜入院患�
 description: 常勤医師1人当たりの外来患者数は北海道が8.3人で1位です。入院患者数と両方が中央値を超える県はどこか、岐阜県や福岡県など食い違う県も含めて2023年のデータで確かめます。
 slug: outpatients-per-fulltime-physician-per-day-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "精神科病院在院患者数 都道府県ランキング 医師当�
 description: 医師1人当たりの在院患者が最も多いのは高知県の53.4人です。人口10万人当たりの入院患者数と並べ、多い県は両方で多いのか、医師が少ないだけなのかを2023年の47都道府県で確かめます。
 slug: psychiatric-inpatients-per-fulltime-physician-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

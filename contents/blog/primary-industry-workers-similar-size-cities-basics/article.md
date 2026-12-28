@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者数の市区町村ランキング|人口1,000�
 description: 人口がほぼ同じでも、農林水産業で働く人の多さは大きく開きます。人口20万人以上30万人未満の48市区を人口1,000人当たりで比べ、上位と下位の差の読み方を整理します。
 slug: primary-industry-workers-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

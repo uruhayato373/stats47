@@ -4,7 +4,7 @@ seoTitle: "加工肉への支出 推移 都道府県ランキング｜加工肉�
 description: 加工肉への支出の1位は、2000年から2025年の25年間で18回入れ替わりました。札幌市から青森市まで、県庁所在市の顔ぶれと順位の動き方を追います。
 slug: processed-meat-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

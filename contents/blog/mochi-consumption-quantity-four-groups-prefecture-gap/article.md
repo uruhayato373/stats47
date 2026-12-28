@@ -4,7 +4,7 @@ seoTitle: "もち消費量の都道府県ランキング2025年 パン消費量�
 description: もち消費量1位は宇都宮市、パン消費量1位は京都市と別の市でした。2025年の家計調査から、もちが多い県庁所在市がパンでも上位とは限らない実態を読み解きます。
 slug: mochi-consumption-quantity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

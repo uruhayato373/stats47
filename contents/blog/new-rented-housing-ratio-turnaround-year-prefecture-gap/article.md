@@ -4,7 +4,7 @@ seoTitle: "着工新設貸家比率 推移 都道府県 1975年度から2024年�
 description: 新築着工に占める貸家の割合は、中央値で見ると1980年度の20.4％が底でした。1975年度から2024年度の推移と、県ごとに動き方が違う様子を、実際の値で確かめます。
 slug: new-rented-housing-ratio-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "水道管路の更新率 都道府県ランキング｜経年化率�
 description: 水道管路は古いほど更新が進むとは限りません。2024年度の更新率で東京都が1位、大阪府が経年化率で1位という結果から、47都道府県の2つの指標の重なりと食い違いを読み解きます。
 slug: public-water-pipe-renewal-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

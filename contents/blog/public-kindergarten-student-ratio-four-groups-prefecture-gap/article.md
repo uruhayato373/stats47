@@ -4,7 +4,7 @@ seoTitle: "公立幼稚園在園者比率 都道府県ランキング｜幼稚�
 description: 公立幼稚園に通う子の割合が8割を超える県があります。2024年度の47都道府県で、公立の比率と幼稚園数がどう重なり、どの県が傾向から外れるのかを読み解きます。
 slug: public-kindergarten-student-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

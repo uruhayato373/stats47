@@ -4,7 +4,7 @@ seoTitle: "都道府県議会議員数 都道府県ランキング｜議員数�
 description: 議員数が同じ40人でも、女性の割合は10%と22.5%に分かれます。2024年の都道府県議会議員数が近い県どうしを比べ、女性割合の差がどこまで残るかを確かめます。
 slug: prefectural-assembly-members-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

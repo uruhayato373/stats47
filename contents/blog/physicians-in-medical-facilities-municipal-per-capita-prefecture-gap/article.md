@@ -4,7 +4,7 @@ seoTitle: "医師数の市区町村ランキング2022｜人口1,000人当たり
 description: 医師の総数が最も多い大阪市は、人口当たりでは125位です。総数と人口当たりで上位の顔ぶれがどう入れ替わるかを、2022年の市区町村データで読み解きます。
 slug: physicians-in-medical-facilities-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

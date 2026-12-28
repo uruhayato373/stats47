@@ -4,7 +4,7 @@ seoTitle: "生活保護被保護実人員 推移 都道府県 1975年度から20
 description: 受給者数の減少は続きませんでした。1975年度から2023年度の生活保護被保護実人員を追い、中央値の底と県ごとの底の集まり方、増え方の差を明らかにします。
 slug: persons-on-public-assistance-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

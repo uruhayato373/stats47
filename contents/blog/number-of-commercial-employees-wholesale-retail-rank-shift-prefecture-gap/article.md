@@ -4,7 +4,7 @@ seoTitle: "商業従業者数 都道府県ランキング｜製造業事業所�
 description: 商業の中心と工場の広さは同じ場所にあるのでしょうか。2021年の商業従業者数と製造業事業所敷地面積を47都道府県で比べ、東京都や茨城県など順位が大きくずれる県を読み解きます。
 slug: number-of-commercial-employees-wholesale-retail-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

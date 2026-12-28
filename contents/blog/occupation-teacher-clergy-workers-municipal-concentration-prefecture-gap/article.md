@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（教員・宗教家）の市区町村別ラン
 description: 県内の教員・宗教家は一つの市に集まっているのでしょうか。2020年の市区町村別データから、県内で最大の市区町村が占める割合を比べ、集中する県と分散する県の違いを読み解きます。
 slug: occupation-teacher-clergy-workers-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

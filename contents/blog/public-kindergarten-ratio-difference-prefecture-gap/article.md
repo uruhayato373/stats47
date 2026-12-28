@@ -4,7 +4,7 @@ seoTitle: "公立幼稚園割合 都道府県ランキング｜在園者比率�
 description: 公立幼稚園は園の数と通う子どもの数で見え方が変わります。2024年度の公立幼稚園割合と公立幼稚園在園者比率を比べ、地域ごとの差の大きさと向きを確かめます。
 slug: public-kindergarten-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "海面漁業漁獲量 都道府県ランキング｜養殖業収獲�
 description: 漁獲量が多い県が養殖でも上位とは限りません。2023年の海面漁業漁獲量と海面養殖業収獲量を比べ、上位10位の重なりと、漁獲に偏る県・養殖に偏る県の違いを読み解きます。
 slug: marine-fishery-catch-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

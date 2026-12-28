@@ -4,7 +4,7 @@ seoTitle: "製造業事業所数 都道府県ランキング 商業年間商品�
 description: 製造業の事業所が多い県は商業の販売額も大きいのか。2023年の47都道府県で、両方が上位の県と、順位が食い違う宮城県や岐阜県を確かめます。
 slug: manufacturing-establishments-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

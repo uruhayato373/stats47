@@ -4,7 +4,7 @@ seoTitle: "民間生命保険保有契約件数 都道府県ランキング|保�
 description: 契約件数で1位の東京都は、1契約当たりの保険金額では47位です。2024年度の47都道府県で、契約の多さと金額の大きさがどう食い違うかを、中央値と散布図から読み解きます。
 slug: private-life-insurance-contracts-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

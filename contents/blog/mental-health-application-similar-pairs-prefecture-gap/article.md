@@ -4,7 +4,7 @@ seoTitle: "精神障害に関する申請・通報・届出件数 都道府県�
 description: 精神障害の申請・通報・届出件数が近い県どうしでも、手帳の交付件数は大きく離れることがあります。2020年度の47都道府県で、近い組の差と傾向から外れる県を読み解きます。
 slug: mental-health-application-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "男子用靴下購入数量 都道府県別ランキング 2020年→
 description: 足数が減ったのに支出が増えた市は10あり、長崎市のように増加が小幅な市と高松市のように1割を超える市に分かれます。2025年の1位と、数量と支出の動きが揃った市・逆向きの市を整理します。
 slug: mens-socks-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "市町村税収納済額の市区町村ランキング｜人口1人�
 description: 人口が近い市区でも、住民1人当たりの市町村税収は最大で3.7倍開きます。人口20万人以上30万人未満の46市区を並べ、差の大きさと自分の市区との比べ方を整理します。
 slug: municipal-tax-collected-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

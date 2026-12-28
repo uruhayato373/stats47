@@ -4,7 +4,7 @@ seoTitle: "水泳プール数 推移 都道府県ランキング 1987年から20
 description: 水泳プールの数は、いつ増加から減少に転じたのでしょうか。1987年から2021年の水泳プール数を、47都道府県の中央値と県ごとのピークで読み解き、減り方に地域差があることを示します。
 slug: public-swimming-pool-count-per-million-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

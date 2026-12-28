@@ -4,7 +4,7 @@ seoTitle: "1人当たりの国民医療費 都道府県ランキング｜国民�
 description: 医療費が高い県は、国保の診療費も高いのでしょうか。1人当たりの国民医療費と国民健康保険診療費を2022年度の47都道府県で並べ、相関と、順位が大きくずれる県を読み解きます。
 slug: national-medical-expense-per-person-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "パスタへの支出 都道府県ランキング｜パスタ消費�
 description: パスタへの支出が1位でも、買う量では14位に下がる都市があります。2025年の家計調査から、支出と消費量の順位が最も食い違う都市と、その傾向を読み解きます。
 slug: pasta-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

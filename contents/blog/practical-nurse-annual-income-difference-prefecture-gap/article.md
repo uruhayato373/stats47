@@ -4,7 +4,7 @@ seoTitle: "准看護師の平均年収 都道府県ランキング｜医師と�
 description: 准看護師の年収は47都道府県すべてで医師を下回ります。2023年のデータで、差が最大の沖縄県と最小の石川県を比べ、自分の地域の読み方を示します。
 slug: practical-nurse-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

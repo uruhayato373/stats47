@@ -4,7 +4,7 @@ seoTitle: "40歳以上人口 都道府県ランキング 2020→2025年の増減
 description: 40歳以上人口は2020年から2025年に36地域で減り、増えたのは11地域でした。沖縄県の増減率4%と愛媛県の-6%を軸に、人数と率で変わる地域差を読み解きます。
 slug: population-aged-40-plus-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

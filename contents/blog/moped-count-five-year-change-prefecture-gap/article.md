@@ -4,7 +4,7 @@ seoTitle: "原動機付自転車台数 都道府県ランキング 2019年度→
 description: 原付の台数は5年で全国の県が減りましたが、減り方は一様ではありません。台数で最も減った大阪府と、率で最も減った島根県の違いから、地域差を読み解きます。
 slug: moped-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

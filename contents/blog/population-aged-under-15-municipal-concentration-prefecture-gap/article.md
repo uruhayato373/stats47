@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口の市区町村ランキング 県内1位が占め�
 description: 子どもの人口は一つの市に集まるのか、県内に散らばるのか。2025年の15歳未満人口を市区町村別に見て、県内で最大の市区町村が占める割合から集中度の違いを読み解きます。
 slug: population-aged-under-15-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

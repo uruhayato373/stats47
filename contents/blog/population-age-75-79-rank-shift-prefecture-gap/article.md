@@ -4,7 +4,7 @@ seoTitle: "75～79歳人口の都道府県ランキング｜5～9歳人口との
 description: 高齢層と子ども世代の人口順位はほぼ重なりますが、沖縄県は大きくずれます。75～79歳人口と5～9歳人口の2024年の順位を比べ、食い違いの大きい県を読み解きます。
 slug: population-age-75-79-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

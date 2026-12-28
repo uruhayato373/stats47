@@ -4,7 +4,7 @@ seoTitle: "パーマネント代への支出 推移 都道府県ランキング|
 description: 2025年の1位は富山市の7,160円です。2000年から2025年の間に1位の市は17回入れ替わり、2000年と2025年を比べると47地域すべてで支出が減りました。1位の移り変わりと市ごとの違いを読み解きます。
 slug: perm-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

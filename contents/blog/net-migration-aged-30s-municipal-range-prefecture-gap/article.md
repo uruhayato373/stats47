@@ -4,7 +4,7 @@ seoTitle: "転入超過数（30〜39歳）の市区町村ランキング 県内�
 description: 同じ県でも30代の転入超過数は市区町村で大きく割れます。2025年の住民基本台帳人口移動報告から、県内の最大と最小の差が大きい県と小さい県を比べ、住まい選びでの読み方を整理します。
 slug: net-migration-aged-30s-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "梅干しへの支出 都道府県ランキング｜しらす干し�
 description: しらす干しが日本一の静岡市は、梅干しへの支出では最下位です。2025年の家計調査から、2つの食品の順位がどれほど食い違うのかを県庁所在市ごとに読み解きます。
 slug: pickled-plum-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

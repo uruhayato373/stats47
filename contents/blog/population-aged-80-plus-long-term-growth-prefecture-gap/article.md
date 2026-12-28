@@ -4,7 +4,7 @@ seoTitle: "80歳以上人口 推移 都道府県 2000年から2025年の増減�
 description: 80歳以上人口は2000年から2025年の25年間で、47都道府県すべてが増えました。増減率は埼玉県の291.8%から島根県の71.1%まで開き、途中で伸びが止まった県もあります。県ごとの増え方の差を読み解きます。
 slug: population-aged-80-plus-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "薬局・医療施設薬剤師数 市区町村ランキング 2022年
 description: 京都府京都市は県内の薬剤師の65.1%を占め、東京都世田谷区は5.4%です。2022年の薬局・医療施設薬剤師数から、県内で最大の市区町村への集中がどれだけ違うかを読み解きます。
 slug: pharmacists-pharmacies-medical-facilities-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

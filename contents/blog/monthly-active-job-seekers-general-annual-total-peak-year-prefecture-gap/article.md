@@ -4,7 +4,7 @@ seoTitle: "月間有効求職者数（一般） 推移 都道府県 1975年度�
 description: 東京都は2024年度も1位を保つ一方、47都道府県の中央値は2002年度のピークから大きく下がりました。ピークの年が2001〜2002年度に集中する様子と、減り方の差を読み解きます。
 slug: monthly-active-job-seekers-general-annual-total-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

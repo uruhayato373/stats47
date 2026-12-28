@@ -4,7 +4,7 @@ seoTitle: "普通建設事業費の市区町村ランキング｜人口1人当�
 description: 人口がほぼ同じでも、1人当たりの普通建設事業費は最大で10.1倍開きます。人口10万人以上15万人未満の99市区を2022年度の値で比べ、上位と下位の顔ぶれ、分布の幅、読み違えやすい点を整理します。
 slug: ordinary-construction-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

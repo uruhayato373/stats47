@@ -4,7 +4,7 @@ seoTitle: "郵便局・銀行まで500m未満の世帯の割合 市区町村ラ�
 description: 窓口まで歩いて行ける街は、一部の都道府県に固まっています。2023年の住宅・土地統計調査から、郵便局・銀行まで500m未満の世帯の割合が高い上位100市区町村の都道府県別の偏りと、県内で上位に入る市区町村の割合を読み解きます。
 slug: post-office-bank-within-500m-household-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

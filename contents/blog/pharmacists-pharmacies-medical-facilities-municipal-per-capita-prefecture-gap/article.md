@@ -4,7 +4,7 @@ seoTitle: "薬局・医療施設薬剤師数 市区町村ランキング【2022�
 description: 薬剤師が最も多い市と、住民1人当たりの勤務薬剤師数が最も多い区は同じではありません。人口1万人以上の1212市区町村で、総数と人口1,000人当たりの上位がどう入れ替わるかを読み解きます。
 slug: pharmacists-pharmacies-medical-facilities-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

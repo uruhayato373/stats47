@@ -4,7 +4,7 @@ seoTitle: "流出人口比率 推移 都道府県別 1975年から2020年の差�
 description: 他の市区町村へ通勤・通学する人の割合は、県によって桁違いに異なります。1975年から2020年の流出人口比率の推移をたどり、県の差が縮んだのか広がったのかを確かめます。
 slug: outflow-population-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

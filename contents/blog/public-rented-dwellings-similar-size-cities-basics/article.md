@@ -4,7 +4,7 @@ seoTitle: "公営の借家数 市区町村ランキング 人口1,000人当た�
 description: 同じ20万人台の市でも、公営借家の数は大きく開きます。人口1,000人当たりの公営の借家数を48市区で比べ、上位と下位の分布の形、人口規模ごとの広がり、読み方の注意を整理します。
 slug: public-rented-dwellings-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "麺類への支出 都道府県ランキング 2025年｜支出と消
 description: 麺類にお金を使う街が、麺をたくさん買っているとは限りません。2025年の家計調査で麺類への支出と消費量の順位を比べ、宇都宮市や奈良市など食い違う都市を読み解きます。
 slug: noodles-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "じゃがいも消費量 都道府県ランキング｜長崎市は�
 description: じゃがいも消費量で1位の長崎市は、支出では12位に下がります。購入量と支出額の相関係数は0.88で上位の多くは重なる一方、順位が食い違う市もあります。2025年の47市のデータで、どこまで予想できるかを確かめます。
 slug: potato-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

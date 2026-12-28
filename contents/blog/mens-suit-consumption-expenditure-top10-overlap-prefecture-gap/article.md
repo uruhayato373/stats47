@@ -4,7 +4,7 @@ seoTitle: "背広服への支出 都道府県ランキング 男子用洋服と�
 description: 背広服で上位の市が、男子用洋服でも上位とは限りません。2025年の家計調査から、6市が重なり、佐賀市や東京都区部が食い違う様子を読み解きます。
 slug: mens-suit-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

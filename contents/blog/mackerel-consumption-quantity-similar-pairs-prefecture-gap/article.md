@@ -4,7 +4,7 @@ seoTitle: "さば消費量 都道府県ランキング 2025年｜購入量が近
 description: さばの購入量がほぼ同じなのに、年間の支出が382円も開く市の組があります。2025年の家計調査から、購入量が近い組の支出差と、傾向から外れる市を読み解きます。
 slug: mackerel-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

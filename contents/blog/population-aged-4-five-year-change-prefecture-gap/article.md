@@ -4,7 +4,7 @@ seoTitle: "4歳人口 都道府県ランキング2025年|2020年からの5年で
 description: 4歳の子どもは5年間で全47都道府県が減りました。人数の減少が最大の東京都と、減少率が最大の青森県で顔ぶれが分かれる点を整理します。
 slug: population-aged-4-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

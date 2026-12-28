@@ -4,7 +4,7 @@ seoTitle: "自主財源額（市町村財政）都道府県ランキング｜県
 description: 東京都では自主財源額が県財政のほうが大きく、市町村財政は0.36倍にとどまります。2022年度の県財政と市町村財政を比べ、市町村が上回る30地域と県が上回る17地域の違いを整理します。
 slug: own-source-revenue-municipal-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

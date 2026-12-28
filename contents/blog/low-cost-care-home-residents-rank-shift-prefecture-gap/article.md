@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム在所者数 都道府県ランキング｜有�
 description: 軽費老人ホームの1位は北海道、有料老人ホームの1位は大阪府です。2023年の47都道府県で、青森県や沖縄県など順位が大きく食い違う県を確かめます。
 slug: low-cost-care-home-residents-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

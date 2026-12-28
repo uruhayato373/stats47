@@ -4,7 +4,7 @@ seoTitle: "持ち家比率の市区町村ランキング 上位100の県別分�
 description: 持ち家比率が高い市区町村は全国にまんべんなくあるわけではありません。2023年の上位100市区町村を県別に数え、茨城県や秋田県への集まり方と、1つも入らない県を読み解きます。
 slug: owner-occupied-housing-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

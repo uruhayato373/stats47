@@ -4,7 +4,7 @@ seoTitle: "舗装道路実延長（市町村道） 推移 都道府県 1977年�
 description: 市町村道の舗装延長で長く首位だった愛知県は、2004年度に北海道へ1位を譲りました。1977年度から2023年度の推移と、全県が伸びた中での順位の変化を読み解きます。
 slug: paved-road-municipal-length-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

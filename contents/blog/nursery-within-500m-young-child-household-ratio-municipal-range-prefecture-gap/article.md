@@ -4,7 +4,7 @@ seoTitle: "保育所まで500m未満の子育て世帯の割合 市区町村ラ�
 description: 同じ県の中で、保育所が近い子育て世帯の割合は最大85.1ポイントも開きます。兵庫県尼崎市と加東市を軸に、県内の差が大きい県と小さい県を市区町村単位で読み解きます。
 slug: nursery-within-500m-young-child-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

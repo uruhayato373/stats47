@@ -4,7 +4,7 @@ seoTitle: "警察官数 都道府県ランキング：災害被害額との順�
 description: 警察官数1位の東京都は災害被害額で47位でした。2023年の47都道府県で、警察官数の多さと災害被害額の大きさがどこで食い違うかを読み解きます。
 slug: police-officer-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

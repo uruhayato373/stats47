@@ -4,7 +4,7 @@ seoTitle: "映画・演劇等入場料への支出 都道府県ランキング�
 description: 映画・演劇で8位の札幌市が、文化施設では最下位の47位です。2025年の県庁所在市47市で、2つの入場料支出の重なりとずれを読み解きます。
 slug: movie-theater-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

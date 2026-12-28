@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口割合 推移 都道府県ランキング 2005年か
 description: 高齢化の先頭は島根県から秋田県へ、20年間で一度だけ入れ替わりました。65歳以上人口割合の2005年から2025年の推移と、順位を大きく動かした県を読み解きます。
 slug: ratio-65-plus-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "民営借家数の市区町村ランキング 人口1,000人当たり
 description: 同じ県の中でも、民営借家の多さは市区町村で大きく食い違います。人口1,000人当たりの民営借家数の県内の最大と最小の差を、差が大きい県と小さい県で比べ、市区町村の値の読み方を説明します。
 slug: private-rented-dwellings-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

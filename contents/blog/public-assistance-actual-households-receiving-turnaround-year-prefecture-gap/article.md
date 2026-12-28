@@ -4,7 +4,7 @@ seoTitle: "現に保護を受けた生活保護被保護実世帯数 推移 都�
 description: 生活保護を受ける世帯数は、いつ底を打って増え始めたのでしょうか。1975年度から2023年度の都道府県の動きから、中央値の底と、増え方が地域で大きく異なる様子を読み解きます。
 slug: public-assistance-actual-households-receiving-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

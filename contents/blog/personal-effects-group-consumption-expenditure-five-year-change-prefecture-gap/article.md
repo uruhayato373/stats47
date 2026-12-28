@@ -4,7 +4,7 @@ seoTitle: "身の回り用品への支出 都道府県ランキング 2025年 �
 description: 身の回り用品への支出は、2020年から2025年に36地域で増える一方、11地域で減りました。高知市は12,216円から70,157円に急増しており、増減の地域差を県庁所在市の値で読み解きます。
 slug: personal-effects-group-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

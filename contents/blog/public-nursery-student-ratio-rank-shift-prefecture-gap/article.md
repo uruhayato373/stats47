@@ -4,7 +4,7 @@ seoTitle: "公営保育所等在所児比率 都道府県ランキング｜保�
 description: 公営保育所等在所児比率が最も高い長野県は、保育所等利用率では44位でした。2020年の2指標を47都道府県で比べ、順位が大きく食い違う県を読み解きます。
 slug: public-nursery-student-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

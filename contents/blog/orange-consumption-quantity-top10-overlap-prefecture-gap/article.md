@@ -4,7 +4,7 @@ seoTitle: "オレンジ消費量 都道府県ランキング｜購入量と支�
 description: オレンジを多く買う市と多く支払う市は同じなのか。2025年の家計調査で購入量と支出額の上位10地域の重なりを調べ、那覇市など片方だけ上位の市と1gあたり単価を確かめます。
 slug: orange-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "理学療法士等の平均年収 都道府県ランキング: 医師
 description: 理学療法士等の年収が全国2位でも、医師の年収は45位という県があります。2023年の47都道府県で、両職種の年収差がどこまで開くのかと、順位が大きく食い違う県を読み解きます。
 slug: physical-therapist-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

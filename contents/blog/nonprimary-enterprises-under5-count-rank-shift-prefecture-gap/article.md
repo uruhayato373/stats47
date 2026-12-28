@@ -4,7 +4,7 @@ seoTitle: "常用雇用者0〜4人の企業数 都道府県ランキング｜従
 description: 企業数では上なのに、働く人の数では下に回る県があります。岩手県は2021年の常用雇用者0〜4人の企業数で滋賀県を上回りながら、従業者数では下回ります。47都道府県の順位差は最大でも4で、多くの県は同じ順位です。ずれの大きさと読み方を確かめます。
 slug: nonprimary-enterprises-under5-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

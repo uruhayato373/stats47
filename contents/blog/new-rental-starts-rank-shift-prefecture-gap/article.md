@@ -4,7 +4,7 @@ seoTitle: "着工新設貸家数 都道府県ランキング 戸数と比率で�
 description: 貸家の着工戸数が少ない県でも、新設住宅に占める割合は高いことがあります。2024年度の着工新設貸家数と比率を比べ、和歌山県や長野県など順位が大きく動く県を読み解きます。
 slug: new-rental-starts-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

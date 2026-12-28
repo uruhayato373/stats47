@@ -4,7 +4,7 @@ seoTitle: "公立一般病院病床数の割合 推移 都道府県ランキン�
 description: 山形県は1975年から2023年まで1位でも、値は69.3％から53.5％へ下がりました。公立一般病院病床数の割合は多くの県で下がり、県の差は測り方で結論が分かれます。
 slug: public-general-hospital-bed-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

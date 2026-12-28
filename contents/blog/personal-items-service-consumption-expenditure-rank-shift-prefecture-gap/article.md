@@ -4,7 +4,7 @@ seoTitle: "身の回り用品関連サービスへの支出 都道府県ラン�
 description: 身の回り用品関連サービスへの支出が1位の岡山市は、用品の購入額では19位でした。2025年の家計調査から、購入額とサービス支出の順位のずれと相関を読み解きます。
 slug: personal-items-service-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

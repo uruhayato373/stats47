@@ -4,7 +4,7 @@ seoTitle: "固定資産税 都道府県ランキング 2022年度：課税対象
 description: 固定資産税が高い県は、所得も高いのでしょうか。2022年度の人口1人当たりの固定資産税と課税対象所得を47都道府県で比べ、奈良県や福井県など順位が食い違う県を読み解きます。
 slug: per-capita-fixed-asset-tax-pref-municipal-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

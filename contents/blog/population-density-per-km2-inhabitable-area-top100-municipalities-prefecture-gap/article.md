@@ -4,7 +4,7 @@ seoTitle: "可住地面積1km²当たり人口密度 市区町村ランキング
 description: 人が住める土地1km²当たりの人口が多い街は、どの県に集まっているのでしょうか。可住地面積1km²当たり人口密度の上位100市区町村について、県ごとの偏りを2020年のデータで明らかにします。
 slug: population-density-per-km2-inhabitable-area-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

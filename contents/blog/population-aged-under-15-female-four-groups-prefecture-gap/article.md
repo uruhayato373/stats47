@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口 都道府県ランキング｜女子の人数と割
 description: 女子の15歳未満人口が全国で最も少ない県でも、割合は上位に入ります。2025年の人数と割合を中央値で四つに分け、食い違う県を示します。
 slug: population-aged-under-15-female-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "原動機付自転車台数 市区町村ランキング|人口1,000�
 description: 総数1位の市は、人口当たりでは352位にとどまります。2024年度の市区町村別データで、原付の総数と人口1,000人当たりの順位がどう食い違うかを読み解きます。
 slug: moped-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

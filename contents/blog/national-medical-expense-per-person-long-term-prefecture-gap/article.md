@@ -4,7 +4,7 @@ seoTitle: "1人当たりの国民医療費 推移 都道府県 1999年度から2
 description: 高知県は1人当たりの国民医療費で、確認できた全ての年が1位のままでした。最大と最小の差は1.8倍から1.44倍へ縮んで見えますが、1999年度は定義が異なります。1999年度から2022年度の差を、倍率と中央50%の幅で確かめます。
 slug: national-medical-expense-per-person-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "かぼちゃへの支出 都道府県別｜県庁所在市のかぼ�
 description: かぼちゃにお金を使う市と、たくさん買う市は必ずしも同じではありません。2025年の家計調査で、支出と購入量の順位が大きく食い違う市を実数で読み解きます。多くの市は近い順位に収まります。
 slug: pumpkin-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

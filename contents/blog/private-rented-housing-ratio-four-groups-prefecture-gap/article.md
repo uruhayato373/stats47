@@ -4,7 +4,7 @@ seoTitle: "民営借家比率 都道府県ランキング2023年と家賃の食�
 description: 民営借家比率が最も高い沖縄県でも、家賃は東京都や神奈川県に届きません。2023年の47都道府県で借家の多さと家賃の高さがどこまで重なり、どの県で食い違うのかを散布図と中央値で読み解きます。
 slug: private-rented-housing-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

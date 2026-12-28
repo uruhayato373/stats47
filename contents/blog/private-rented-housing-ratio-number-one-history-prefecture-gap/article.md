@@ -4,7 +4,7 @@ seoTitle: "民営借家比率 推移 都道府県ランキング｜1978年から
 description: 民営借家比率の1位は長く東京都でしたが、いまは沖縄県です。1978年から2023年の45年間で、1位がいつ入れ替わったのか、東京都の下落と沖縄県の上昇のどちらが効いたのかを読み解きます。
 slug: private-rented-housing-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

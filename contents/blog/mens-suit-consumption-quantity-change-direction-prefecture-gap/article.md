@@ -4,7 +4,7 @@ seoTitle: "背広服購入数量 都道府県ランキング 2020年→2025年�
 description: 背広服の購入数量が減っても支出が増えた都市があります。2025年に1位の千葉市を起点に、2020年から2025年に数量と支出が同じ向き・逆向きに動いた都市を整理します。
 slug: mens-suit-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

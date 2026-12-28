@@ -4,7 +4,7 @@ seoTitle: "0～3歳人口 都道府県ランキング 2020年から2025年の減
 description: 0～3歳人口は2020年から2025年にかけて47都道府県のすべてで減りました。減少率の大きい上位には岩手県・青森県・秋田県が並びます。人数と増減率の両面から、地域差を読み解きます。
 slug: population-aged-0-3-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

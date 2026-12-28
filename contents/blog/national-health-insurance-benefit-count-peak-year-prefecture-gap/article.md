@@ -4,7 +4,7 @@ seoTitle: "国民健康保険給付件数 推移 都道府県別｜2000年度か
 description: 国民健康保険の給付件数は右肩上がりではありませんでした。2000年度から2023年度の推移を都道府県別に追い、中央値が減少に転じた時期と、減り方が大きい県・小さい県の違いを読み解きます。
 slug: national-health-insurance-benefit-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "普通建設事業費 推移 都道府県|1975年度から2022年度�
 description: 普通建設事業費の中央値は1995年度の2,951億円から2022年度の1,384億円へ下がりました。1975年度から2022年度の47年間で、県ごとの減り方の違いを確かめます。
 slug: ordinary-construction-expenses-prefecture-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

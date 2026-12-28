@@ -4,7 +4,7 @@ seoTitle: "だいこん漬への支出の都道府県ランキング｜だいこ
 description: だいこん漬に最も支出する盛岡市と、だいこんを最も買うさいたま市は別の地域でした。2025年の家計調査から、漬物への支出と生鮮だいこんの購入量の順位が地域でどれだけずれるかを確かめます。
 slug: pickled-daikon-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

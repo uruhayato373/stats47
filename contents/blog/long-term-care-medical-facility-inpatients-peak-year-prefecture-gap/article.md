@@ -4,7 +4,7 @@ seoTitle: "介護療養型医療施設在院者数 推移 都道府県ランキ�
 description: 2000年に中央値1,621人だった介護療養型医療施設の在院者数は、2023年に68人まで減りました。47地域すべてが減少し、ピークからの減り方に差がある様子を読み解きます。
 slug: long-term-care-medical-facility-inpatients-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

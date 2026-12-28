@@ -4,7 +4,7 @@ seoTitle: "転出率（外国人移動者を含む）の市区町村ランキン
 description: 転出率が3割を超える町がある一方、中央値は3.39％です。2020年の転出率（外国人移動者を含む）で上位100に入る市区町村が、どの都道県に集まるかを比べます。
 slug: moving-out-rate-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

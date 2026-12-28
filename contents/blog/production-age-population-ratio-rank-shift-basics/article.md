@@ -4,7 +4,7 @@ seoTitle: "15～64歳人口割合 都道府県ランキング｜従属人口指�
 description: 東京都は15～64歳人口割合で1位なのに、従属人口指数では47位です。2025年の47都道府県で2つの順位がどこまで鏡像になり、どこでずれるかを確かめ、資料ではどちらを使えばよいかを整理します。
 slug: production-age-population-ratio-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

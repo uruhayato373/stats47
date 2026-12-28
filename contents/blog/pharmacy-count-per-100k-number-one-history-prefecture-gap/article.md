@@ -4,7 +4,7 @@ seoTitle: "人口10万人あたり薬局数 推移 都道府県ランキング 1
 description: 1975年度に1位だった沖縄県は2023年度に47位まで下がりました。人口10万人あたり薬局数の48年間の推移と、1位の交代2回、県ごとの伸び方の違いを確かめます。
 slug: pharmacy-count-per-100k-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

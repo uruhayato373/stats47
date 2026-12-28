@@ -4,7 +4,7 @@ seoTitle: "他の貝消費量 都道府県ランキング 購入量と支出額�
 description: 購入量が42位の宮崎市は、支出では21位でした。2025年の家計調査から、他の貝の購入量と支出額の順位が大きくずれた市と、多くの市では順位が近い全体像を示します。
 slug: other-shellfish-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

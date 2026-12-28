@@ -4,7 +4,7 @@ seoTitle: "民間生命保険保険金額 推移 都道府県別 1975年度か�
 description: 1契約あたりの生命保険金額は増え続けたわけではありません。47地域の中央値は2000年度に1,003万円でピークを迎え、2024年度は394.7万円です。1975年度から2024年度の変化と地域差を読みます。
 slug: private-life-insurance-amount-per-contract-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者数 都道府県ランキング 加入�
 description: 加入者が多い県ほど1人当たりの診療費が高いとは限りません。2023年度の国民健康保険被保険者数が1位の東京都は診療費で46位、被保険者数46位の島根県は2位でした。食い違う県を実数で確かめます。
 slug: nhi-insured-persons-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

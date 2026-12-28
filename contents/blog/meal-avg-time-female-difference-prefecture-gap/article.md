@@ -4,7 +4,7 @@ seoTitle: "食事の平均時間（女性）都道府県ランキング｜男性
 description: 食事の平均時間は全47都道府県で女性が男性を上回ります。2021年の差は千葉県の8分から岡山県の1分まで開き、男女の関係と傾向から外れる県を読み解きます。
 slug: meal-avg-time-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

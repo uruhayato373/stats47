@@ -4,7 +4,7 @@ seoTitle: "0～15歳人口 推移 都道府県ランキング｜2000年から202
 description: 東京都は2025年も1位、鳥取県は47位のままです。2000年から2025年の0～15歳人口を比べ、県の差が縮んだ面と広がった面を読みます。
 slug: population-aged-0-15-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

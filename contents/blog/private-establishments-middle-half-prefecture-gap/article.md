@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営）の都道府県ランキング｜漁業との
 description: 東京都の民営事業所は628,239事業所で1位でも、漁業では45位です。2021年の事業所数全体と漁業の偏りの大きさを、47都道府県で比べます。
 slug: private-establishments-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

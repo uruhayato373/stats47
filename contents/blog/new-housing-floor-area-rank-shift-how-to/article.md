@@ -4,7 +4,7 @@ seoTitle: "着工新設住宅床面積 都道府県ランキング｜戸数に�
 description: 床面積から戸数に替えると長崎県は35位から27位へ8つ動きます。2024年度の47都道府県で、順位が動く県の多くは差が小さいこと、動く理由の手がかりが一戸あたりの広さにあることを表計算の手順で確かめます。
 slug: new-housing-floor-area-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

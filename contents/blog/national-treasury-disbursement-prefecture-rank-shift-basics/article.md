@@ -4,7 +4,7 @@ seoTitle: "国庫支出金 都道府県ランキング｜金額と割合で順�
 description: 国庫支出金が1位の東京都は、歳入に占める割合では47位です。2022年度の金額と割合の順位を比べ、47地域のうち順位が動く地域の多さと、差が小さい例も読み解きます。
 slug: national-treasury-disbursement-prefecture-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

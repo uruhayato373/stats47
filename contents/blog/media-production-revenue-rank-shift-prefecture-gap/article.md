@@ -4,7 +4,7 @@ seoTitle: "映像・音声・文字情報制作業の企業売上高 都道府�
 description: 東京都の売上高は2位の大阪府の約17倍に迫る規模です。映像・音声・文字情報制作業の売上高と純付加価値額で順位が動く地域を、47都道府県で確かめます。
 slug: media-production-revenue-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

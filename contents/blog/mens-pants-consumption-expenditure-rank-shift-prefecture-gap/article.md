@@ -4,7 +4,7 @@ seoTitle: "男子用ズボンへの支出 都道府県ランキング｜購入�
 description: 男子用ズボンへの支出が多い市で、買う本数も多いとは限りません。2025年の家計調査をもとに、支出額と購入本数の相関係数0.84と、順位が大きく食い違う市を読み解きます。
 slug: mens-pants-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

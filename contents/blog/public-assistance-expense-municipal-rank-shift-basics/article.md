@@ -4,7 +4,7 @@ seoTitle: "扶助費 都道府県ランキング2022年度｜生活保護費と�
 description: 扶助費が41位の高知県は、生活保護費では25位に上がります。2022年度の47都道府県で2つの順位を並べ、順位がずれる県と変わらない県を確かめます。
 slug: public-assistance-expense-municipal-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

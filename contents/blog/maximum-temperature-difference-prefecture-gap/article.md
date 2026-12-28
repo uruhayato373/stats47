@@ -4,7 +4,7 @@ seoTitle: "最高気温 都道府県ランキング2024｜年平均気温との�
 description: 夏の暑さと一年の暖かさは別物です。2024年の最高気温は熊本県が36.2℃で1位でしたが、年平均気温との差は山形県と長野県が19.1℃で最大、沖縄県が9.5℃で最小でした。
 slug: maximum-temperature-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

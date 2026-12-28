@@ -4,7 +4,7 @@ seoTitle: "15～64歳人口割合（男女計）の市区町村別ランキン�
 description: 同じ県の中でも、働く世代の割合は市区町村で大きく開きます。2025年の15～64歳人口割合を市区町村別に比べ、県内の差が大きい県と小さい県で、差を作っているのは中央部か両端かを分布から読み解きます。
 slug: production-age-population-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

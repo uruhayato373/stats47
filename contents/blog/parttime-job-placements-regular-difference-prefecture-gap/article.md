@@ -4,7 +4,7 @@ seoTitle: "パートタイム就職件数 都道府県ランキング 新規求�
 description: 東京都のパートタイム就職件数は33,513件で1位でも、新規求職申込件数は267,427件です。2024年度の47都道府県で、就職件数が申込件数の何倍かを比べ、福井県と北海道の違いを読みます。
 slug: parttime-job-placements-regular-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

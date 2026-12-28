@@ -4,7 +4,7 @@ seoTitle: "転出率 推移 都道府県 1975年から2024年の県ごとの差�
 description: 転出率は全国で下がりましたが、県どうしの差はどう変わったのでしょうか。1975年から2024年の49年間を、最大と最小の比と中央50%の幅の2つの物差しで読み解きます。
 slug: moving-out-rate-japanese-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "はくさい漬への支出 都道府県ランキング｜はくさ�
 description: はくさい漬への支出が高い市は、購入量も多いのでしょうか。2025年の家計調査をもとに、支出額と消費量の順位が食い違う宇都宮市や山形市など、47市の関係を読み解きます。
 slug: pickled-chinese-cabbage-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

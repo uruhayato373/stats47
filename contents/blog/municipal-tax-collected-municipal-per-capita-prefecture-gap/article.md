@@ -4,7 +4,7 @@ seoTitle: "市町村税収納済額 市区町村ランキング|人口1人当た
 description: 市町村税の総数で並べると大都市が並び、人口1人当たりでは人口1万人ほどの村や町が先頭に立ちます。2018年度の1229市区町村で、2つの順位がどれだけ違うかを確かめます。
 slug: municipal-tax-collected-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

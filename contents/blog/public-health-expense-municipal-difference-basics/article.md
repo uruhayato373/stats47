@@ -4,7 +4,7 @@ seoTitle: "保健衛生費 都道府県ランキング 2022年度：衛生費に
 description: 保健衛生費が多い県ほど衛生費も多い一方、衛生費に占める比重には幅があります。2022年度の47都道府県で、0.44倍から0.65倍の範囲と読み方を整理します。
 slug: public-health-expense-municipal-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

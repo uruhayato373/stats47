@@ -4,7 +4,7 @@ seoTitle: "携帯電話通信料への支出 推移 都道府県 2002年から20
 description: 携帯電話の通信料への支出は、2002年から2020年まで中央値が上がり、2025年には下がりました。県庁所在市ごとのピークの年と、ピークからの減り方の違いを追います。
 slug: mobile-phone-bill-consumption-expenditure-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

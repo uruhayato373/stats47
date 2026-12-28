@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム定員数 市区町村ランキング 人口1万
 description: 軽費老人ホームの定員の総数が最も多い神戸市は、人口当たりでは324位にとどまります。人口1万人以上の1209市区町村を総数と人口当たりで比べ、親の住まい探しでどちらの値を見るべきかを整理します。
 slug: low-cost-care-home-capacity-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "国庫支出金 都道府県ランキング｜県支出金との差�
 description: 市町村の歳入では、国庫支出金が県支出金を下回る県は1つもありませんでした。2022年度の47都道府県で、倍率は1.95倍から4.14倍の幅に収まります。大阪府や鳥取県の実数で読み方を示します。
 slug: national-treasury-disbursements-municipal-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

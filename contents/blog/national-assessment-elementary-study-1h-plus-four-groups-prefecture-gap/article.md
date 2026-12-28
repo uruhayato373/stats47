@@ -4,7 +4,7 @@ seoTitle: "平日に1時間以上勉強する小学生の割合 都道府県ラ�
 description: 平日に1時間以上勉強する小学生の割合で1位の岩手県は、朝食でも上位に入ります。ただし両者の関係は弱く、長野県や福井県のように食い違う県もあります。2025年度の47都道府県で比べます。
 slug: national-assessment-elementary-study-1h-plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

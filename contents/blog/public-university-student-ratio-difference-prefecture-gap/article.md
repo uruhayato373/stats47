@@ -4,7 +4,7 @@ seoTitle: "公立大学学生数割合 都道府県ランキング｜国立大�
 description: 公立大学が0％でも、国立は75.7％。佐賀県では2つの割合の差が-75.7ポイントに開きます。2024年度の47都道府県で、差の符号と大きさ、地域の偏りを確かめます。
 slug: public-university-student-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

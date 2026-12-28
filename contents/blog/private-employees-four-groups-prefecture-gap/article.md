@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営）都道府県ランキング｜製造業との
 description: 民営の従業者数で東京都が1位でも、製造業では3位です。2021年の47都道府県で、規模から外れる県を中央値で探します。
 slug: private-employees-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

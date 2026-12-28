@@ -4,7 +4,7 @@ seoTitle: "製造業従業者数 推移 都道府県 1975年から2025年のピ�
 description: 製造業従業者数の中央値は1991年に頂点を迎えましたが、東京都や大阪府は1976年がピークでした。1975年から2025年の47都道府県を比べ、ピーク年と減り方の違いを読みます。
 slug: manufacturing-employees-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

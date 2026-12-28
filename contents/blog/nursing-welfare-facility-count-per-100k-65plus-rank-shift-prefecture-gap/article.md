@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設数（65歳以上人口10万人当たり）�
 description: 東京都は介護老人福祉施設数の総数で1位なのに、65歳以上人口10万人当たりでは45位です。分母を替えると順位がどこまで入れ替わるかを、2023年の47都道府県で比べます。
 slug: nursing-welfare-facility-count-per-100k-65plus-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

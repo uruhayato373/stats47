@@ -4,7 +4,7 @@ seoTitle: "メロン消費量 都道府県ランキング 2025年｜購入量と
 description: 購入量が多い街は支出も多いのか。2025年の家計調査で、メロン消費量1位は水戸市の3,446gでした。富山市や佐賀市など、購入量と支出額の順位が大きく食い違う街を単価の面から読み解きます。
 slug: melon-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

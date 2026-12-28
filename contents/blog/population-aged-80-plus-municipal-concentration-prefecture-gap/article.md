@@ -4,7 +4,7 @@ seoTitle: "80歳以上人口 市区町村ランキング:県内最大の市区�
 description: 80歳以上の人口は、県内の特定の市にどれだけ偏っているのでしょうか。2025年の市区町村別の値から、県内で最大の市区町村が占める割合を比べ、京都府と東京都の違いを読みます。
 slug: population-aged-80-plus-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

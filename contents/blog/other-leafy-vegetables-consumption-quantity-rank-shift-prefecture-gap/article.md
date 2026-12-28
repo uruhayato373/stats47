@@ -4,7 +4,7 @@ seoTitle: "他の葉茎菜消費量 都道府県ランキング 量と支出の�
 description: 買う量が1位でも、葉茎菜への支出は27位の市があります。2025年の家計調査から、他の葉茎菜消費量と葉茎菜への支出の順位差が大きい市と、その読み方を示します。
 slug: other-leafy-vegetables-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

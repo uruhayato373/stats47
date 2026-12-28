@@ -4,7 +4,7 @@ seoTitle: "国民健康保険給付金額 都道府県ランキング｜1人当�
 description: 国保の給付額が最も多い東京都は、1人当たり診療費では46位です。給付金額の都道府県別の順位と診療費の順位を比べ、食い違いの大きい県と負の関係の読み方を整理します。
 slug: national-health-insurance-benefits-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

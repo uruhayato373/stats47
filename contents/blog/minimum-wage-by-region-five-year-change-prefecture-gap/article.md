@@ -4,7 +4,7 @@ seoTitle: "地域別最低賃金 都道府県ランキング｜2019年度から2
 description: 2024年度の地域別最低賃金は東京都が1位でした。2019年度から47都道府県すべてが上がるなか、増え方の大きい県と小さい県で地域差がどう動いたのかを確かめます。
 slug: minimum-wage-by-region-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

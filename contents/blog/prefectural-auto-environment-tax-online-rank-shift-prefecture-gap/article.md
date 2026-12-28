@@ -4,7 +4,7 @@ seoTitle: "自動車税環境性能割の申告納付のオンライン申請件
 description: 件数で上位でも申請率では下位に沈む県があります。2023年度の自動車税環境性能割のオンライン申請件数と申請率を比べ、岐阜県や奈良県など順位が大きく動く県を読み解きます。
 slug: prefectural-auto-environment-tax-online-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

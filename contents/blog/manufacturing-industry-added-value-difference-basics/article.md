@@ -4,7 +4,7 @@ seoTitle: "製造業付加価値額 都道府県ランキング 出荷額等と�
 description: 製造業付加価値額は47都道府県のすべてで製造品出荷額等を下回ります。2024年の倍率の幅と順位のずれから、県ごとの違いをどこまで読めるかを確かめます。
 slug: manufacturing-industry-added-value-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

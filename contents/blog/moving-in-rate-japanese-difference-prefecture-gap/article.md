@@ -4,7 +4,7 @@ seoTitle: "転入率 都道府県ランキング 2024年｜転出率との差で
 description: 転入率の1位は東京都で、転出率との差がプラスになるのも東京都だけです。2024年の転入率と転出率を並べ、三重県や大阪府など順位が食い違う県を読み解きます。
 slug: moving-in-rate-japanese-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "主要道路舗装率 都道府県ランキング 市町村道との�
 description: 主要道路はほぼ舗装済みなのに、生活道路では60％台の地域が残ります。2023年度の主要道路舗装率と市町村道舗装率の差を47都道府県で比べ、差が大きい県と小さい県を明らかにします。
 slug: main-road-paving-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

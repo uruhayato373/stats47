@@ -4,7 +4,7 @@ seoTitle: "預貯金純増率の都道府県ランキング|土地家屋借金�
 description: 預貯金が増えても借金が減るとは限りません。2024年の預貯金純増率1位は埼玉県で42.3％ですが、石川県は土地家屋借金純減率で最下位です。両指標を47都道府県で比べます。
 slug: net-increase-rate-deposits-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

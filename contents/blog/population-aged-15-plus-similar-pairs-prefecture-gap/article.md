@@ -4,7 +4,7 @@ seoTitle: "15歳以上人口 都道府県ランキング 近い県どうしの75
 description: 15歳以上人口がほぼ並ぶ県でも、75歳以上人口に14万人超の開きが出る組があります。2025年の47都道府県で、近い県どうしの差の大きさと傾向から外れる県を読み解きます。
 slug: population-aged-15-plus-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

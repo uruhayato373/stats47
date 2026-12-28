@@ -4,7 +4,7 @@ seoTitle: "特許出願の延べ発明者数 都道府県ランキング｜特�
 description: 特許出願の延べ発明者数は東京都が1位で、件数に替えても1位は変わりません。2024年の47都道府県で、山口県や熊本県など順位が大きくずれる県を整理し、原因の候補を示します。
 slug: patent-inventor-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

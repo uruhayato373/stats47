@@ -4,7 +4,7 @@ seoTitle: "国民年金保険料納付率 推移 都道府県 1997年度から20
 description: 国民年金の納付率は、中央値で見ると2011年度に62.1%まで落ち込みました。1997年度から2022年度までの底と回復を、沖縄県や大阪府など県ごとの違いとあわせて読み解きます。
 slug: national-pension-payment-rate-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

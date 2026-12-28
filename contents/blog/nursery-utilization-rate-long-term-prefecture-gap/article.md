@@ -4,7 +4,7 @@ seoTitle: "保育所等利用率 推移 都道府県ランキング 1975年か�
 description: 1975年と比べると、保育所等の利用率の県の差は中央値に対する割合で開きました。ただし2020年は1984年や2002年より小さい水準です。東京都・奈良県・鹿児島県・高知県の動きと合わせて読み解きます。
 slug: nursery-utilization-rate-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

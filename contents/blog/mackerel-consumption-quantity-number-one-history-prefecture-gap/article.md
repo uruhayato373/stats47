@@ -4,7 +4,7 @@ seoTitle: "さば消費量 推移 都道府県別 1位の交代と全地域の�
 description: さばの買い方は18年で大きく変わりました。2007年から2025年に47地域すべてで減り、1位は13回入れ替わっています。鹿児島市や松江市の動きから、その変化を読み解きます。
 slug: mackerel-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

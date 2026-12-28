@@ -4,7 +4,7 @@ seoTitle: "博物館数 都道府県ランキング 2021年｜図書館数との
 description: 人口当たりの博物館数は長野県が40.8館で、埼玉県の3.5館の11.66倍です。図書館数との相関係数0.77と、片方だけ多い県の食い違いを整理します。
 slug: museum-count-per-million-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

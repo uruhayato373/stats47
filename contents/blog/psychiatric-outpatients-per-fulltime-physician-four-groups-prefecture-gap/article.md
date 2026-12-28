@@ -4,7 +4,7 @@ seoTitle: "精神科病院外来患者数 都道府県ランキング｜平均�
 description: 精神科の外来患者数が最も多い高知県は、平均在院日数では45位でした。2023年の47都道府県で、外来の多さと入院の長さが結びつくのかを確かめます。
 slug: psychiatric-outpatients-per-fulltime-physician-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

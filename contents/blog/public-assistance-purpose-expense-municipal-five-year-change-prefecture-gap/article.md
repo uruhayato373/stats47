@@ -4,7 +4,7 @@ seoTitle: "生活保護費 都道府県ランキング 2022年度:大阪府は�
 description: 生活保護費の1位は東京都ですが、2017年度から2022年度に減った地域は33、増えた地域は14でした。大阪府の減少と千葉県の増加、富山県の増減率から分布の変化を読みます。
 slug: public-assistance-purpose-expense-municipal-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

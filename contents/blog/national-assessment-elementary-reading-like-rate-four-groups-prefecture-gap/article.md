@@ -4,7 +4,7 @@ seoTitle: "読書が好きな小学生の割合 都道府県ランキング｜�
 description: 読書好きが多い県は、家庭学習の時間も長いのでしょうか。2025年度の読書が好きな小学生の割合と、平日に1時間以上勉強する小学生の割合を47都道府県で比べ、一致する県と食い違う県を読み解きます。
 slug: national-assessment-elementary-reading-like-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "住宅に住む母子世帯数 推移 都道府県ランキング 198
 description: 住宅に住む母子世帯数は1980年から2020年で46地域が増えたのに、ピークを過ぎて減りました。転換の時期と、ピークの年や減り方が県ごとに異なる点を読み解きます。
 slug: mother-child-households-in-dwellings-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

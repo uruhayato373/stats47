@@ -4,7 +4,7 @@ seoTitle: "扶助費の市区町村ランキング 人口1人当たりの扶助�
 description: 同じ県の中でも、住民1人当たりの福祉費には大きな開きがあります。2022年度の扶助費を市区町村ごとに比べ、県内の差が最も大きい大阪府と、差が小さい岩手県の違いを読み解きます。
 slug: public-assistance-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

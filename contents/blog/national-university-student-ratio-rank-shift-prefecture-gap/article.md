@@ -4,7 +4,7 @@ seoTitle: "国立大学学生数割合 都道府県ランキング｜私立大�
 description: 国立大学学生数割合が1位の鳥取県は、私立大学学生数割合では46位です。2024年度の47都道府県で2つの順位を比べ、順位がほぼ逆転する地域が多い一方、差が小さい県も残ることを確かめます。
 slug: national-university-student-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

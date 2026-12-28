@@ -4,7 +4,7 @@ seoTitle: "保育所等数の市区町村ランキング 人口20万〜30万人�
 description: 人口20万人以上30万人未満の48市区で、人口1万人当たりの保育所等数は最大と最小で10.9倍の開きがありました。同じ規模の市区の差と読み方を整理します。
 slug: nursery-facility-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

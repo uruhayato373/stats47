@@ -4,7 +4,7 @@ seoTitle: "携帯電話通信料への支出 都道府県ランキング 通信�
 description: 携帯電話通信料は47市すべてで通信費より少なく、差の幅は市によって大きく違います。2025年の家計調査から、山形市と那覇市の差を実数で読み解きます。
 slug: mobile-phone-bill-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

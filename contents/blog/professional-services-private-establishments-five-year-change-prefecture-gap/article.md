@@ -4,7 +4,7 @@ seoTitle: "事業所数 都道府県ランキング 2021年 専門・技術サ�
 description: 東京都は事業所数50,886事業所で1位、最下位の鳥取県の53.01倍です。2016年から2021年に46地域で増え、1地域だけ減った専門・技術サービス業の地域差を読み解きます。
 slug: professional-services-private-establishments-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

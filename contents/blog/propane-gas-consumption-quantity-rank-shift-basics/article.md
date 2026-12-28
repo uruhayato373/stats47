@@ -4,7 +4,7 @@ seoTitle: "プロパンガス消費量 都道府県ランキング｜灯油消�
 description: 暖房の燃料なら順位は揃うはずが、高知市はプロパンガス1位で灯油40位でした。2025年の県庁所在市47市で、2つの燃料の順位がどこで食い違うかを読み解きます。
 slug: propane-gas-consumption-quantity-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

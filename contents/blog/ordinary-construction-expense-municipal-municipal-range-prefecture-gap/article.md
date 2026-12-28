@@ -4,7 +4,7 @@ seoTitle: "普通建設事業費 市区町村ランキング 人口1人当たり
 description: 同じ県でも住民1人当たりの普通建設事業費は市区町村で大きく違います。2022年度の県内の最大と最小の差が大きい県と小さい県を、福島県と神奈川県を軸に読み解きます。
 slug: ordinary-construction-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

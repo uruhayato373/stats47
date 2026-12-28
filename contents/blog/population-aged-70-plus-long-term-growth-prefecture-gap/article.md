@@ -4,7 +4,7 @@ seoTitle: "70歳以上人口 推移 都道府県ランキング｜2000年から2
 description: 70歳以上人口は25年で47都道府県すべてが増えましたが、増え方の速さには大きな開きがあります。2000年から2025年の増減率で、最も速く増えた県と最も緩やかな県を比べ、増え方の違いを読みます。
 slug: population-aged-70-plus-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

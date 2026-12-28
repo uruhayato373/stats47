@@ -4,7 +4,7 @@ seoTitle: "生活保護費 市区町村ランキング 人口1人当たりの生
 description: 総額が大きい市と住民1人当たりで大きい市は同じなのか。2022年度の市区町村別の生活保護費を総数と人口当たりで比べ、上位10と上位100での重なり方の違いを確認します。
 slug: public-assistance-purpose-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

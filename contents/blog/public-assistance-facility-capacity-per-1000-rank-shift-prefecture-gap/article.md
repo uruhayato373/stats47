@@ -4,7 +4,7 @@ seoTitle: "生活保護施設定員数 都道府県ランキング｜医療扶�
 description: 生活保護施設の定員が最も多い長野県は、医療扶助人員では46位にとどまります。2023年度の47都道府県で、2つの指標の向きと順位の食い違いを読み解きます。
 slug: public-assistance-facility-capacity-per-1000-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

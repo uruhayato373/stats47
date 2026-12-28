@@ -4,7 +4,7 @@ seoTitle: "国民年金第1号被保険者数の都道府県ランキング｜�
 description: 国民年金第1号被保険者数は2022年度、全47都道府県で厚生年金保険被保険者数を下回りました。2つの数を比べ、第1号が厚生年金に最も迫る県と、順位が食い違う県を探します。
 slug: national-pension-category1-insured-count-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

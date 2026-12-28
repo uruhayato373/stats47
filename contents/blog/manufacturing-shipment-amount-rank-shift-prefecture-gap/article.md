@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等 都道府県ランキング｜製造業従業�
 description: 製造品出荷額等の1位は愛知県で、従業者数も1位です。両者は強く連動する一方、大分県や新潟県のように順位が大きくずれる県もあります。2024年の47都道府県で、ずれの大きさと向きを確かめます。
 slug: manufacturing-shipment-amount-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

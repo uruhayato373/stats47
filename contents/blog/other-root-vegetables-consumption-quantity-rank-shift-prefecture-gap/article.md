@@ -4,7 +4,7 @@ seoTitle: "他の根菜消費量 都道府県ランキング｜購入量と支�
 description: 他の根菜を多く買う市と多く支払う市は重なるのでしょうか。2025年の家計調査をもとに、購入量3位の新潟市と支出8位の奈良市など、順位の食い違いを実数で読み解きます。
 slug: other-root-vegetables-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

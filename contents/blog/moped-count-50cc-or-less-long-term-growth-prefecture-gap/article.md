@@ -4,7 +4,7 @@ seoTitle: "50cc以下の原動機付自転車台数 推移 都道府県別 2010�
 description: 50cc以下の原動機付自転車台数は、2010年度から2024年度の14年間で47都道府県すべてが減りました。沖縄県の-30.9%から島根県の-58.5%まで、減り方の差を読み解きます。
 slug: moped-count-50cc-or-less-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

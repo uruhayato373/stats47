@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者数 市区町村ランキング 人口1
 description: 人口がほぼ同じなのに、人口1,000人当たりの国保加入者は最大で1.9倍も開きます。人口10万人以上15万人未満の100市区を比べ、差の読み方を解説します。
 slug: nhi-insured-persons-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

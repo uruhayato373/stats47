@@ -4,7 +4,7 @@ seoTitle: "公立高等学校割合 都道府県ランキング 学校数と生�
 description: 公立高校の多さは、学校数で見るか生徒数で見るかで姿が変わります。2024年度の47都道府県で、山形県や鹿児島県など差が開く地域を、実数で確かめます。
 slug: public-high-school-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

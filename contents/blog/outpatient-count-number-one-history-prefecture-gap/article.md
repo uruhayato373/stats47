@@ -4,7 +4,7 @@ seoTitle: "通院者率 推移 都道府県ランキング: 1989年から2022年
 description: 通院者率の1位は1989年から2022年のあいだに6回入れ替わりました。2022年の1位は秋田県です。47都道府県すべてで上昇した33年の変化と、県ごとの差を読み解きます。
 slug: outpatient-count-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

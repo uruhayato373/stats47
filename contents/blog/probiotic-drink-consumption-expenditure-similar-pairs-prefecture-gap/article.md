@@ -4,7 +4,7 @@ seoTitle: "乳酸菌飲料への支出 都道府県ランキング｜近い市�
 description: 乳酸菌飲料への支出がほぼ同じでも、乳飲料への支出は2,333円も開く組があります。2025年の家計調査をもとに、鹿児島市の1位や仙台市と津市の食い違いを読み解きます。
 slug: probiotic-drink-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

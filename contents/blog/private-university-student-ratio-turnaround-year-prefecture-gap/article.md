@@ -4,7 +4,7 @@ seoTitle: "私立大学学生数割合 推移 都道府県 1975年度から2024�
 description: 私立大学の学生割合は、中央値で見ると1984年度に底を打って戻りましたが、県ごとの動きは大きく分かれます。1975年度から2024年度の推移を、中央値と県別の変化で読みます。
 slug: private-university-student-ratio-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

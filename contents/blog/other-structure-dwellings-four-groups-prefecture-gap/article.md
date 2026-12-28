@@ -4,7 +4,7 @@ seoTitle: "その他の構造住宅数 都道府県ランキング: 木造住宅
 description: 木造住宅が多い県ほど、その他の構造の住宅も多いのでしょうか。2023年の都道府県別データから、北海道の25,700戸という1位と、沖縄県のように傾向から外れる県を読み解きます。
 slug: other-structure-dwellings-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

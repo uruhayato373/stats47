@@ -4,7 +4,7 @@ seoTitle: "たこ消費量 都道府県別ランキング2025年と量・支出�
 description: たこを買う量は減ったのに、支払う金額は増えた市があります。2025年のたこ消費量1位の奈良県を起点に、2020年からの量と支出の動きが食い違った松江市・水戸市・津市・金沢市を読み解きます。
 slug: octopus-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

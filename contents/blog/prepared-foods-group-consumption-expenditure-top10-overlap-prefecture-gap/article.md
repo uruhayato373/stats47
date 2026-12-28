@@ -4,7 +4,7 @@ seoTitle: "調理食品への支出の都道府県ランキング｜調理食品
 description: 調理食品全体で上位の市が、すし弁当でも上位とは限りません。2025年の家計調査で、両方の上位10位に入る4地域と、片方だけ上位の地域を数字で確かめます。
 slug: prepared-foods-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

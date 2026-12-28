@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・医療、福祉）都道府県ランキング
 description: 医療・福祉で働く人の数がほぼ同じなのに、民営全体の従業者数は150万人以上も違う県があります。2021年の47都道府県で、近い組の差と散布図の傾向を読み解きます。
 slug: medical-welfare-private-employees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

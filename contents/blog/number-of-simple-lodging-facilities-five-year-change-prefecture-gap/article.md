@@ -4,7 +4,7 @@ seoTitle: "簡易宿所営業施設数 都道府県ランキング 2018年度か
 description: 簡易宿所営業施設数は2023年度に長野県が4,231施設で1位でした。38地域で増え9地域で減った5年間の広がりと、増減が地域でそろわない様子を読み解きます。
 slug: number-of-simple-lodging-facilities-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

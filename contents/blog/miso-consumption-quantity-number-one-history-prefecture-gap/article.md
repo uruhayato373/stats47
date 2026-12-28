@@ -4,7 +4,7 @@ seoTitle: "みそ消費量 推移 都道府県 ランキング｜2007年から20
 description: 2007年に1位だった福島市は2025年に13位へ。みそ消費量の1位は2007年から2025年に13回入れ替わりました。長野市が返り咲くまでの変化と、47地域すべてが減った姿を読み解きます。
 slug: miso-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

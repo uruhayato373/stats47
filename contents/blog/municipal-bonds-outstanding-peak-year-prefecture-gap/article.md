@@ -4,7 +4,7 @@ seoTitle: "地方債 推移 都道府県別 1993年度から2022年度のピー�
 description: 地方債の中央値は1995年度の1,037億円から2022年度に601.1億円へ下がりました。1993年度から2022年度の推移で、ピークの年と減り方の地域差を読み解きます。
 slug: municipal-bonds-outstanding-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

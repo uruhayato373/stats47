@@ -4,7 +4,7 @@ seoTitle: "財産収入 都道府県ランキング 2022年度：地方債との
 description: 財産収入1位の東京都は地方債では3位でした。2022年度の47都道府県で財産収入と地方債の順位を比べ、香川県や岐阜県など食い違う県を読み解きます。
 slug: property-income-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

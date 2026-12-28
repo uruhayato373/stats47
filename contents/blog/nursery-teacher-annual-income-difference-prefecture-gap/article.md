@@ -4,7 +4,7 @@ seoTitle: "保育士の平均年収 都道府県ランキング|看護師との�
 description: 保育士の平均年収は、比べた47地域のすべてで看護師を下回っていました。差が最も小さい宮崎県と最も大きい山形県を軸に、2023年の2つの年収の開きと順位のずれを読み解きます。
 slug: nursery-teacher-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "1人当たりの医療費 都道府県ランキング｜国保の診�
 description: 医療費が最も高い県は、国保の診療費でも1位とは限りません。2022年度の1人当たりの医療費と国民健康保険被保険者1人当たり診療費を比べ、上位が重なる県と食い違う県を整理します。
 slug: medical-expenses-per-capita-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

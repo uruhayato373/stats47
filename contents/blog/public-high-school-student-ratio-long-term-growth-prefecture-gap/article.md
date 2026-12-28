@@ -4,7 +4,7 @@ seoTitle: "公立高等学校生徒比率 推移 都道府県別 1975年度か�
 description: 公立高校に通う生徒の比率は、半世紀で下がった県が多い一方、上がった県もあります。1975年度から2024年度の推移を都道府県別に比べ、下がり方の違いを読みます。
 slug: public-high-school-student-ratio-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

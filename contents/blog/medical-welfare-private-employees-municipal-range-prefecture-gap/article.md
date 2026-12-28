@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング|人口1,000人当たりの
 description: 同じ県の中でも、医療・福祉で働く人の多さは市区町村で大きく違います。人口1,000人当たりの従業者数の県内の差を、東京都と富山県などの例から読み解きます。
 slug: medical-welfare-private-employees-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

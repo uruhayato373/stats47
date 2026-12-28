@@ -4,7 +4,7 @@ seoTitle: "児童1人当たり幼稚園費 都道府県ランキング｜在園�
 description: 児童1人当たり幼稚園費1位の長野県は、在園者1人当たりの幼稚園教育費では42位でした。2022年度の47都道府県で、両方の上位10位に入る県は長崎県と富山県の2県です。
 slug: per-child-kindergarten-expenditure-pref-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

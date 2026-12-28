@@ -4,7 +4,7 @@ seoTitle: "各種学校数 都道府県ランキング｜数が近い県で生�
 description: 各種学校の数が同じでも、生徒数が3,493人も違う県があります。2024年度の各種学校数1位は東京都の153校です。数が近い県どうしの生徒数の差を比べました。
 slug: miscellaneous-school-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

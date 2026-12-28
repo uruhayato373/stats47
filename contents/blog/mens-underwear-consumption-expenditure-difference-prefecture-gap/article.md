@@ -4,7 +4,7 @@ seoTitle: "男子用下着への支出 都道府県ランキング｜男性用�
 description: 男子用下着への支出は、全47地域で男性用下着類より少ない結果でした。1位の長野市の値と、大阪市やさいたま市で差が開く様子を2025年の家計調査から読み解きます。
 slug: mens-underwear-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

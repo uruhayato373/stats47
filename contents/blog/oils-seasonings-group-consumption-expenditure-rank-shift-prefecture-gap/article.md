@@ -4,7 +4,7 @@ seoTitle: "油脂・調味料への支出 都道府県ランキング|マヨネ�
 description: 支出が1位でもマヨネーズの購入量は36位という食い違いがあります。2025年の家計調査から、油脂・調味料への支出とマヨネーズ類の購入量の順位がどれだけ違うかを読み解きます。
 slug: oils-seasonings-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

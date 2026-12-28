@@ -4,7 +4,7 @@ seoTitle: "普通建設事業費 都道府県ランキング｜額と割合で�
 description: 東京都は普通建設事業費の額で1位でも、割合では44位です。2022年度の額と割合の順位を比べ、鳥取県や高知県のように順位が上がる県と、大阪府のように下がる県を整理します。
 slug: ordinary-construction-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

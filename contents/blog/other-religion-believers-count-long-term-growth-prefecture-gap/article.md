@@ -4,7 +4,7 @@ seoTitle: "諸教信者数 推移 都道府県別 2005年から2023年の減少�
 description: 諸教信者数は2005年から2023年の18年間で47都道府県のうち44で減りました。増減率の最大と最小を分けた京都府と奈良県の段差に注目し、減り方の幅を読み解きます。
 slug: other-religion-believers-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

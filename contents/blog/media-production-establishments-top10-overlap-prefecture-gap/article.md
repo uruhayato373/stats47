@@ -4,7 +4,7 @@ seoTitle: "映像・音声・文字情報制作業の事業所数 都道府県�
 description: 東京都の事業所数は8,976事業所で、2位の大阪府の1,549事業所を大きく引き離します。事業所数の上位10地域が従業者数の上位10地域とどこまで重なるかを、2021年の47都道府県で確かめます。
 slug: media-production-establishments-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

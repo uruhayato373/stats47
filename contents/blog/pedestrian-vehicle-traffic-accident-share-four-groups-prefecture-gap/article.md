@@ -4,7 +4,7 @@ seoTitle: "人対車両の交通事故の割合 都道府県ランキング｜�
 description: 歩行者が絡む事故の割合が高い県は、夜の事故も多いのでしょうか。2025年の人対車両の交通事故の割合と夜間に起きた交通事故の割合を47都道府県で比べ、一致する県と食い違う県を読み解きます。
 slug: pedestrian-vehicle-traffic-accident-share-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

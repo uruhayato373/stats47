@@ -4,7 +4,7 @@ seoTitle: "製造業の付加価値率 都道府県ランキング｜従業者�
 description: 付加価値率1位の徳島県は従業者数では43位でした。2023年の47都道府県で、製造業の付加価値率と従業者数を中央値で4グループに分け、規模が大きくても付加価値率が中央値を超える県を読み解きます。
 slug: manufacturing-value-added-ratio-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

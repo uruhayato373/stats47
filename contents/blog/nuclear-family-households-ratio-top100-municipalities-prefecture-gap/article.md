@@ -4,7 +4,7 @@ seoTitle: "核家族世帯割合の市区町村ランキング 2025年 上位100
 description: 核家族世帯の割合が高い市区町村は、一部の県に偏っているのでしょうか。2025年の核家族世帯割合の上位100市区町村を県別に数え、奈良県など集まる県と1つも入らない県の差を読み解きます。
 slug: nuclear-family-households-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

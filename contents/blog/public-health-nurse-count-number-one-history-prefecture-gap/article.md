@@ -4,7 +4,7 @@ seoTitle: "保健師数 推移 都道府県|1975年の北海道から1976年の�
 description: 保健師数の1位は1975年の北海道から1976年に東京都へ移り、2022年まで続いています。1975年から2022年の47年間の変化を、中央値と東京都・北海道・愛知県の推移から読み解きます。
 slug: public-health-nurse-count-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

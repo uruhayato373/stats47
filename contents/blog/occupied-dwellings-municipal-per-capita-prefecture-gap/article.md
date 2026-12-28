@@ -4,7 +4,7 @@ seoTitle: "居住世帯あり住宅数の市区町村ランキング 総数と�
 description: 総数の1位は神奈川県横浜市なのに、人口当たりでは103位にとどまります。居住世帯あり住宅数を総数と人口1,000人当たりで比べ、上位の顔ぶれがどれだけ違うかを市区町村別に読み解きます。
 slug: occupied-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

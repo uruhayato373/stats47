@@ -4,7 +4,7 @@ seoTitle: "扶助費の市区町村ランキング｜人口1人当たりの扶�
 description: 扶助費の総額が最大の市は、人口1人当たりでも重いのか。2022年度の人口1万人以上の1212市区町村を、総数と住民1人当たりの両面から読み比べます。
 slug: public-assistance-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

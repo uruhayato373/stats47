@@ -4,7 +4,7 @@ seoTitle: "民営借家数の市区町村ランキング 人口1,000人当たり
 description: 人口がほぼ同じでも、民営借家の多さは最大14.7倍も違います。人口10万人以上15万人未満の100市区で、人口1,000人当たりの民営借家数の上位・下位と人口規模ごとの分布を読み解きます。
 slug: private-rented-dwellings-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

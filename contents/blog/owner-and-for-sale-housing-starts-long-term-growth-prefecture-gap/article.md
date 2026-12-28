@@ -4,7 +4,7 @@ seoTitle: "着工新設持家・分譲住宅数 推移 都道府県ランキン�
 description: 新築の持家・分譲住宅の着工は、2000年度と比べて47都道府県すべてで減りました。2024年度の1位東京都を示したうえで、減り方が県によってどれだけ違うかを確認します。
 slug: owner-and-for-sale-housing-starts-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

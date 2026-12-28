@@ -4,7 +4,7 @@ seoTitle: "郵便貯金残高 都道府県ランキング｜国内銀行個人�
 description: 郵便貯金が多い県は、銀行の個人預金も多いのでしょうか。2024年度の都道府県別データから、両者の強い関係と、郵便貯金だけが中央値を超える福島県・熊本県の例外を読み解きます。
 slug: postal-savings-balance-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

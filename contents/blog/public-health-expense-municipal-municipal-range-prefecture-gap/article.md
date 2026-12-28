@@ -4,7 +4,7 @@ seoTitle: "保健衛生費 市区町村ランキング 人口1人当たりの保
 description: 同じ県の中でも、住民1人当たりの保健衛生費は市区町村で大きく違います。2022年度の県内の最大と最小の差を比べ、差の大きい県と小さい県の分布の違いを読み解きます。
 slug: public-health-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

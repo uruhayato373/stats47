@@ -4,7 +4,7 @@ seoTitle: "人口1人当たりの自主財源額（市町村財政）の市区�
 description: 人口1人当たりの自主財源額が最も大きいのは福島県大熊町の206.5万円です。人口1万人以上の1212市区町村を比べ、総数上位との違いと読み方を整理します。
 slug: own-source-revenue-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

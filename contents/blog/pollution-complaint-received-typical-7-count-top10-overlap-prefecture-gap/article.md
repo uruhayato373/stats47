@@ -4,7 +4,7 @@ seoTitle: "公害苦情受付件数（典型7公害）都道府県ランキン�
 description: 公害苦情が最も多いのは東京都でも、人口当たりでは12位にとどまります。2023年度の件数と人口10万人当たりを比べ、上位10地域が3地域しか重ならない実態を読み解きます。
 slug: pollution-complaint-received-typical-7-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

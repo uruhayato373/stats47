@@ -4,7 +4,7 @@ seoTitle: "国公立中学校への支出 都道府県ランキング｜国公�
 description: 国公立中学校への支出で上位なのに、国公立高校では下位に回る市があります。2025年の家計調査から、中学校だけ高い7市と高校だけ高い7市を比べ、両方の水準がそろう市が多いことと、相関係数0.44の読み方を解説します。
 slug: public-junior-high-school-consumption-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

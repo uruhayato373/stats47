@@ -4,7 +4,7 @@ seoTitle: "転入率 推移 都道府県ランキング｜1位は千葉県から
 description: 千葉県が1位だった1975年から、東京都が続く1994年以降まで。転入率の1位の入れ替わりと、47都道府県の値がすべて下がった長い変化を読み解きます。
 slug: moving-in-rate-japanese-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

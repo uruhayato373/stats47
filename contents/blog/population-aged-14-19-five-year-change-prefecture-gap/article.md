@@ -4,7 +4,7 @@ seoTitle: "14～19歳人口 都道府県ランキング 2020年から2025年の�
 description: 14〜19歳人口は5年間で44都道府県が減り、増えたのは3都道府県でした。人数では大阪府、率では青森県が最も減っています。減少の大きさの違いを読み解きます。
 slug: population-aged-14-19-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

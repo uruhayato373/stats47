@@ -4,7 +4,7 @@ seoTitle: "市町村民税 都道府県ランキング|地方交付税と順位�
 description: 市町村民税が最も多い東京都は、地方交付税では46位です。2022年度の47都道府県を比べ、順位がそろう県と食い違う県を整理します。
 slug: municipal-resident-tax-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

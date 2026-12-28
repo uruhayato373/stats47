@@ -4,7 +4,7 @@ seoTitle: "老人ホーム従事者数 都道府県ランキング｜施設数�
 description: 老人ホーム従事者数の1位は宮崎県ですが、施設数が少ないのに人手は多い県もあります。2023年の47都道府県を、中央値を基準に4つのグループへ分けて比べます。
 slug: nursing-home-staff-per-100k-65plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

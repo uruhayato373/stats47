@@ -4,7 +4,7 @@ seoTitle: "非水洗化人口 都道府県ランキング|水洗化率との順�
 description: 非水洗化人口が最も多い福岡県は、水洗化率では35位にとどまります。2023年度の47都道府県で、2つの指標の順位がどこで食い違うかを、北海道や徳島県の例とあわせて読み解きます。
 slug: non-flush-toilet-population-city-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

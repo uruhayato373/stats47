@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・会社事業所）都道府県ランキング
 description: 会社事業所の従業者が最も多いのは東京都ですが、製造業では愛知県が1位です。2021年の47都道府県を比べ、会社事業所の従業者が多い県のうち製造業が厚い県を読み解きます。
 slug: private-employees-company-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

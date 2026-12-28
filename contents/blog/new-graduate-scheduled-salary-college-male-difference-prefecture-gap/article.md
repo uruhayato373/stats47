@@ -4,7 +4,7 @@ seoTitle: "新規学卒者所定内給与額（短大卒・男性）都道府県
 description: 男性の初任給は短大卒が大卒を上回る県が8地域にとどまり、群馬県では大卒が短大卒を12.3万円上回りました。2024年の短大卒と大卒の差を47都道府県で比べます。
 slug: new-graduate-scheduled-salary-college-male-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・会社以外の法人）都道府県ランキ
 description: 会社以外の法人の従業者数は東京都が1位でも、個人事業所との倍率が最大になるのは北海道です。2021年の47都道府県で、差と倍率、順位の食い違う県を読み解きます。
 slug: private-employees-non-company-corporation-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

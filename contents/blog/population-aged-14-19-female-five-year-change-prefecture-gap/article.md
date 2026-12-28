@@ -4,7 +4,7 @@ seoTitle: "14～19歳人口 都道府県ランキング 2020年から2025年の�
 description: 5年で増えた地域は47都道府県のうち4地域にとどまりました。2025年の14～19歳の女性人口は東京都が1位です。人数と率で減り方の顔ぶれが違う点を、地域差とあわせて読み解きます。
 slug: population-aged-14-19-female-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

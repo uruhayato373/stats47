@@ -4,7 +4,7 @@ seoTitle: "公害苦情受付件数 推移 都道府県|1995年度の底から20
 description: 公害苦情の件数は底を打ったあと、増え続けたとは言えません。1975年度から2023年度までの48年間の推移と、都道府県ごとに異なる底の年を読み解きます。
 slug: pollution-complaints-received-per-100k-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

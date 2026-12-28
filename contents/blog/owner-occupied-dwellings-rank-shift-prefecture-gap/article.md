@@ -4,7 +4,7 @@ seoTitle: "持ち家数 都道府県ランキング｜持ち家比率との順�
 description: 持ち家数が全国1位でも、持ち家比率は下位に沈む県があります。2023年の持ち家数と持ち家比率を比べ、順位が大きく入れ替わる県と、住まいを調べるときの読み方を整理します。
 slug: owner-occupied-dwellings-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

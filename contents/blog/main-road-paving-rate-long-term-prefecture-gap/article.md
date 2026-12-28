@@ -4,7 +4,7 @@ seoTitle: "主要道路舗装率 推移 都道府県別｜1975年度から2023�
 description: 1975年度は最大96.4％、最小41.6％と2.32倍の開きがありました。主要道路舗装率の都道府県差が48年でどう縮んだかを、岐阜県や東京都、岩手県の歩みから読み解きます。
 slug: main-road-paving-rate-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

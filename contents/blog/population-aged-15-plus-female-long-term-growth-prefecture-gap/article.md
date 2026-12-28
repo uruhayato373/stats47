@@ -4,7 +4,7 @@ seoTitle: "15歳以上人口 推移 都道府県 ― 2000年から2025年で増�
 description: 女性の15歳以上人口は、2000年から2025年の25年間で東京都が17.6%増え、秋田県は22.3%減りました。増えた県と減った県の差を都道府県別に比べて読み解きます。
 slug: population-aged-15-plus-female-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

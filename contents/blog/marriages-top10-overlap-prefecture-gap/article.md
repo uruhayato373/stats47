@@ -4,7 +4,7 @@ seoTitle: "婚姻件数 都道府県ランキング2022年と婚姻率の順位�
 description: 婚姻件数で9位の北海道は、婚姻率では25位まで下がります。2022年の件数と人口千人当たりの率を47都道府県で比べ、10位以内で重なる6地域と入れ替わる8地域を読み解きます。
 slug: marriages-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

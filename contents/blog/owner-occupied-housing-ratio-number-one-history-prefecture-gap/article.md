@@ -4,7 +4,7 @@ seoTitle: "持ち家比率 推移 都道府県ランキング 1978年から2023�
 description: 持ち家比率の1位は、1978年から2023年の10回分の調査で富山県と秋田県の間を3回入れ替わりました。長い変化の中で、都道府県の差が縮んだのかも確かめます。
 slug: owner-occupied-housing-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

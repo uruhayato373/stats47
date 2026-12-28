@@ -4,7 +4,7 @@ seoTitle: "2,500g未満の出生率 推移 都道府県 1980年から2023年の�
 description: 2,500g未満で生まれる赤ちゃんの割合は、1980年から2023年に47地域すべてで上がりました。県の差は縮んだのか、沖縄県や徳島県はどう動いたのかを長期の推移で確かめます。
 slug: low-birthweight-rate-per-1000-births-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

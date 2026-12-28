@@ -4,7 +4,7 @@ seoTitle: "流出人口（他県で従業・通学している人口）の市区
 description: 同じ人口規模の市でも、他県へ通う人の多さは大きく開きます。人口20万〜30万人未満の48市区を2020年の値で比べ、上位と下位が中ほどの範囲からどれだけ外れるかを整理します。
 slug: outflow-commuter-student-population-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

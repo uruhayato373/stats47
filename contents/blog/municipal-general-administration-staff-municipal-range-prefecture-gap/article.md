@@ -4,7 +4,7 @@ seoTitle: "一般行政部門職員数 市区町村別 県内の差｜人口1,00
 description: 同じ都道府県の中でも、住民1,000人当たりの役所の職員数は市区町村で大きく開きます。2024年の1198市区町村を比べ、県内の差が最大の県と最小の県、その差を作る町を読み解きます。
 slug: municipal-general-administration-staff-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

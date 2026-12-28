@@ -4,7 +4,7 @@ seoTitle: "公的借家数の市区町村ランキング｜人口1,000人当た�
 description: 人口1,000人当たり132.1戸の町と0戸の町が同じ福岡県に並びます。公営・UR・公社の借家が県内でどれだけ偏っているのかを、1055市区町村の比較から、差の大きい県と小さい県に分けて読み解きます。
 slug: public-ur-corporation-rented-dwellings-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

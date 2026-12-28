@@ -4,7 +4,7 @@ seoTitle: "降水量 都道府県ランキング2024｜降水日数との関係�
 description: 降水量が最も多い静岡県は、降水日数では19位にとどまります。2024年の降水量と降水日数を47都道府県で比べ、量と日数が食い違う県を読み解きます。
 slug: precipitation-annual-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

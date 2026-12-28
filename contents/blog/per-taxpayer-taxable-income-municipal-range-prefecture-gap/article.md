@@ -4,7 +4,7 @@ seoTitle: "課税対象所得（所得割の納税義務者1人当たり）の�
 description: 同じ県の中でも、納税義務者1人当たりの課税対象所得は市区町村で大きく開きます。県内の最大と最小の差が大きい県と小さい県を、2024年度の1741市区町村で比べます。
 slug: per-taxpayer-taxable-income-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "着工新設分譲住宅数 推移 都道府県別 2009年度から20
 description: 分譲住宅の着工は増え続けたわけではありません。2009年度から2024年度の推移を都道府県別にたどり、中央値のピークは2018年度でも県ごとに転換の年が分かれることを明らかにします。
 slug: new-condo-starts-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

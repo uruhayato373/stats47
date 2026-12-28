@@ -4,7 +4,7 @@ seoTitle: "0～15歳人口の市区町村ランキングと県内集中度【202
 description: 子どもは県内の1つの市に集中しているのか、各地に分散しているのか。2025年の0～15歳人口を市区町村別に比べ、県内で最大の市区町村が占める割合の差を明らかにします。
 slug: population-aged-0-15-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "保健衛生費 市区町村ランキング|人口1人当たりの保
 description: 総額で大きい市と、住民1人当たりで大きい町は同じではありません。人口1万人以上の1212市区町村を、総数と人口当たりの二つの物差しで比べ、順位がどれだけ入れ替わるかを読み解きます。
 slug: public-health-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

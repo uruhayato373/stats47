@@ -4,7 +4,7 @@ seoTitle: "男子用洋服への支出 都道府県ランキング｜婦人用�
 description: 男子用洋服への支出が婦人用を上回るのは47地域のうち3地域だけです。2025年の家計調査から、千葉市が1位の男子用洋服への支出と婦人用との差を県庁所在市ごとに読み解きます。
 slug: mens-clothing-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "可住地面積1km²当たり人口密度 推移 都道府県ラン�
 description: 中央値は1998年の888.9人から2024年の750.5人へ下がりました。可住地面積1km²当たり人口密度の1975年から2024年の推移を、県ごとのピーク年の違いから読み解きます。
 slug: population-density-per-km2-inhabitable-area-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

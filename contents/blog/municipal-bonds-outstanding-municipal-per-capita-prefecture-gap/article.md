@@ -4,7 +4,7 @@ seoTitle: "地方債 市区町村ランキング 人口1人当たりの地方債
 description: 総数1位の神奈川県横浜市は、人口当たりでは442位でした。地方債の総数と住民1人当たりの額が市区町村でどれだけ違うかを、2022年度の値で読み解きます。
 slug: municipal-bonds-outstanding-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

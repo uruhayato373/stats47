@@ -4,7 +4,7 @@ seoTitle: "有訴者数 都道府県ランキング 東京都は数1位でも率
 description: 有訴者数で1位の東京都は、有訴者率では47位です。数と率で順位が大きく入れ替わる様子と、自分の地域の読み方を2022年の47都道府県で確かめます。
 slug: persons-with-subjective-symptoms-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

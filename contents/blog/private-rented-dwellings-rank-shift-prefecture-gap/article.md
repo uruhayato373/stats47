@@ -4,7 +4,7 @@ seoTitle: "民営借家数 都道府県ランキング｜戸数と比率の順�
 description: 民営借家数は東京都が2,868,500戸で1位ですが、比率では沖縄県が1位です。戸数と比率の順位が大きく食い違う高知県や新潟県を、2023年のデータから読み解きます。
 slug: private-rented-dwellings-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

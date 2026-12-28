@@ -4,7 +4,7 @@ seoTitle: "男性パートタイム労働者数 都道府県ランキング｜�
 description: 男性パートが最も多い東京都でも時給は4位にとどまります。2024年の男性パートタイム労働者数と男性パートタイムの給与を47都道府県で比べ、人数の多さと時給の高さがずれる地域を整理します。
 slug: male-parttime-workers-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

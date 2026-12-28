@@ -4,7 +4,7 @@ seoTitle: "水道管路の経年化率の都道府県ランキング｜近い県
 description: 水道管路の経年化率が近い県でも、年度内に更新した延長は最大289.4km違いました。2024年度の47都道府県で、愛知県と青森県の組を中心に、近い組の差と散布図から外れる県を読み解きます。
 slug: public-water-pipe-aging-rate-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

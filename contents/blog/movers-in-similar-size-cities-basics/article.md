@@ -4,7 +4,7 @@ seoTitle: "転入者数の市区町村ランキング|人口1,000人当たりの
 description: 人口がほぼ同じ市でも、住民1,000人当たりの転入者数には大きな開きがあります。人口10万人以上15万人未満の97市区を比べ、上位と下位の顔ぶれ、読み違えやすい点を確かめます。
 slug: movers-in-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

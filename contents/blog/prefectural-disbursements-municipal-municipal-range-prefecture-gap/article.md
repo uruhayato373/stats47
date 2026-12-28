@@ -4,7 +4,7 @@ seoTitle: "県支出金 市区町村ランキング｜人口1人当たりの県�
 description: 同じ県の中で、住民1人当たりの県支出金が何倍も違う町があります。2022年度の市区町村別データから、県内の差が大きい県と小さい県を明らかにします。
 slug: prefectural-disbursements-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

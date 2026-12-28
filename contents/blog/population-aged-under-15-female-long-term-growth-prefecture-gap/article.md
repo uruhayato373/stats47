@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口 推移 都道府県｜2000年から2025年の女性
 description: 2000年から2025年に15歳未満の女性人口が増えたのは東京都だけで、46地域は減りました。秋田県は54%減です。県による減り方の差を読み解きます。
 slug: population-aged-under-15-female-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

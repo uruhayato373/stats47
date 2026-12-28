@@ -4,7 +4,7 @@ seoTitle: "着工新設貸家数 推移 都道府県別 1975年度から2024年�
 description: 貸家の新築着工は、県の間で開いたのか縮んだのか。1975年度から2024年度の着工新設貸家数を47都道府県で比べ、倍率が一度縮んでから広がった動きを読み解きます。
 slug: new-rental-starts-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

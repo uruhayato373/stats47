@@ -4,7 +4,7 @@ seoTitle: "身体障害者手帳交付数 推移 都道府県別｜中央値は2
 description: 身体障害者手帳の交付数は1975年度と比べて全47都道府県で増えましたが、中央値は2009年度を頂点に下がりました。県ごとのピークの年が広くずれる様子を、推移と増減率から読み解きます。
 slug: physical-disability-certificates-issued-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

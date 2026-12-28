@@ -4,7 +4,7 @@ seoTitle: "課税対象所得 都道府県ランキング 東京都と住民税�
 description: 課税対象所得も住民税も東京都が1位なのに、倍率では最小の20.71倍です。2022年度の47都道府県で倍率と順位のずれを読み、傾向から外れる県を確かめます。
 slug: per-taxpayer-taxable-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

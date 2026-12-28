@@ -4,7 +4,7 @@ seoTitle: "中学生の国語平均正答率 都道府県ランキング 数学�
 description: 国語が上位なら数学も上位と思われがちですが、実際はどうでしょうか。2025年度の中3の国語と数学を47都道府県で比べ、重なる県と食い違う県を数字で確かめます。
 slug: national-assessment-junior-high-japanese-correct-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

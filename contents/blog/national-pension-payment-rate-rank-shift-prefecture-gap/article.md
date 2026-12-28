@@ -4,7 +4,7 @@ seoTitle: "国民年金保険料納付率 都道府県ランキング｜第1号�
 description: 国民年金の納付率は島根県が1位、大阪府が最下位でした。第1号被保険者が多い県ほど納付率が低いのかを、2022年度の47都道府県の順位と散布図で確かめます。
 slug: national-pension-payment-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

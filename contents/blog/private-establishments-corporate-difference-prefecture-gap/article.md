@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・法人事業所）都道府県ランキング
 description: 法人事業所が個人事業所を下回る県は、47都道府県のどこにもありません。2021年の民営事業所について、差が最も小さい和歌山県を軸に、県ごとの開き方の違いを読み解きます。
 slug: private-establishments-corporate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

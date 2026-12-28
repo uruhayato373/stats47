@@ -4,7 +4,7 @@ seoTitle: "核家族世帯割合 推移 都道府県ランキング|1980年か�
 description: 核家族世帯割合の1位は2025年に奈良県の61.5％でしたが、1980年と比べると順位は大きく入れ替わりました。大阪府の2位から45位への下落と、富山県の44位から12位への上昇を読み解きます。
 slug: nuclear-family-households-ratio-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "原動機付自転車台数 市区町村ランキング|人口1,000�
 description: 人口規模が近い市どうしでも、原付の人口当たり台数には10倍を超える差があります。人口10万人以上15万人未満の97市区で、上位・下位の顔ぶれと中央の幅を明らかにします。
 slug: moped-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

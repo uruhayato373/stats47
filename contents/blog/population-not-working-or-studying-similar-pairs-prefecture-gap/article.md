@@ -4,7 +4,7 @@ seoTitle: "従業も通学もしていない人口の都道府県ランキング
 description: 従業も通学もしていない人口が近い県どうしでも、他県へ通勤通学に出る人口は最大で931,769人も食い違います。2020年の47都道府県で、近い県の差の大きさと、傾向から外れる北海道・新潟県・佐賀県を読み解きます。
 slug: population-not-working-or-studying-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

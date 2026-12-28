@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム数 都道府県ランキング｜軽費老人�
 description: 有料老人ホームが多い県でも、低所得者向けの軽費老人ホームは少ないことがあります。2023年の47都道府県を比べ、沖縄県・宮崎県・大分県の食い違いを読み解きます。
 slug: paid-nursing-home-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

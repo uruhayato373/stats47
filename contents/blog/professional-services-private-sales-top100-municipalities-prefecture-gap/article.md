@@ -4,7 +4,7 @@ seoTitle: "売上金額の市区町村ランキング｜人口1人当たりの�
 description: 住民1人当たりの専門・技術サービス業の売上は、最も高い東京都千代田区で9,348万円に達します。人口1万人以上の1193市区町村を比べ、上位100市区町村が県別にどれだけ偏るかを読み解きます。
 slug: professional-services-private-sales-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

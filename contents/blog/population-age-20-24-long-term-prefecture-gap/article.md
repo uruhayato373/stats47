@@ -4,7 +4,7 @@ seoTitle: "20～24歳人口 推移 都道府県ランキング|1975年から2024
 description: 46地域で減った20代前半の人口。1975年を起点にすると県の差は広がり、1995年を起点にすると縮みます。1975年から2024年の推移で、物差しごとの違いを確かめます。
 slug: population-age-20-24-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

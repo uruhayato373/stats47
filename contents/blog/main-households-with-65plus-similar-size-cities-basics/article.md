@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる主世帯数 市区町村ランキン
 description: 同じ人口規模の市なのに、高齢者のいる世帯の多さは最大2.2倍開きます。人口10万人以上15万人未満の100市区を人口1,000人当たりで比べ、上位と下位の顔ぶれ、両端と中央の差、読み方を整理します。
 slug: main-households-with-65plus-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

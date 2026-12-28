@@ -4,7 +4,7 @@ seoTitle: "核家族世帯割合 都道府県ランキング｜単独世帯割�
 description: 核家族世帯割合が高い県は単独世帯割合が低いのか。2025年の47都道府県で奈良県と東京都の両端を比べ、相関係数-0.72と順位の食い違いから読み方を整理します。
 slug: nuclear-family-households-ratio-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

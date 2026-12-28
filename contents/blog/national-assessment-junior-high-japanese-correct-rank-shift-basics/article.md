@@ -4,7 +4,7 @@ seoTitle: "中学生の国語平均正答率 都道府県別ランキング 小6
 description: 小6では上位でも中3では下位に沈む県があります。2025年度の国語平均正答率で、小学生と中学生の順位が33位動いた和歌山県を含め、食い違いの大きい地域を確かめます。
 slug: national-assessment-junior-high-japanese-correct-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

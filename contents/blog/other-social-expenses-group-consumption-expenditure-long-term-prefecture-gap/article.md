@@ -4,7 +4,7 @@ seoTitle: "他の交際費への支出 推移 都道府県 ランキング｜200
 description: 他の交際費への支出は中央値が下がる中、2015年以降に都市間の差が広がりました。2000年は札幌市、2025年はさいたま市が1位です。25年の変化と地域差を読み解きます。
 slug: other-social-expenses-group-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

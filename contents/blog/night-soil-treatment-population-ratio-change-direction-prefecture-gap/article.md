@@ -4,7 +4,7 @@ seoTitle: "し尿処理人口比率 都道府県別 上水道給水人口比率�
 description: し尿処理人口比率は2018年度から2023年度に46地域で下がり、増えた地域はありませんでした。上水道給水人口比率の増減との組み合わせと地域差を、47都道府県で確かめます。
 slug: night-soil-treatment-population-ratio-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

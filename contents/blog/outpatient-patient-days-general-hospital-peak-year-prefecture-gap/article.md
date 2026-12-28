@@ -4,7 +4,7 @@ seoTitle: "外来患者延数 推移 都道府県ランキング|2000年ピー�
 description: 外来患者延数の中央値は2000年に9,093,077人でピークを迎え、その後は減っています。1975年から2023年の推移と、岩手県や千葉県など県ごとの減り方の違いを読み解きます。
 slug: outpatient-patient-days-general-hospital-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

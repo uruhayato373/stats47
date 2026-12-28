@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング 人口1,000人当たりの
 description: 個人経営の事業所が多い町と少ない町は、同じ県の中でどれほど離れているのでしょうか。2021年の人口1,000人当たり個人事業所数を市区町村別に比べ、県内の差が大きい県と小さい県を読み解きます。
 slug: private-establishments-individual-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

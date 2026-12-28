@@ -4,7 +4,7 @@ seoTitle: "人件費 都道府県ランキング 2022年度｜民生費との比
 description: 人件費の1位は東京都で、民生費との相関は0.96と強い一方、沖縄県は人件費25位に対し民生費15位です。中央値で分けて、規模から外れる県を探します。
 slug: personnel-expense-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

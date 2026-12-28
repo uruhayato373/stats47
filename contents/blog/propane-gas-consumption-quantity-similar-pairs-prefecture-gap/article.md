@@ -4,7 +4,7 @@ seoTitle: "プロパンガス消費量 都道府県ランキング｜使用量�
 description: 使用量がほぼ同じなのに、年間の支出が16,279円も違う街があります。2025年の家計調査から、近い組の支出差の多くは小さいことと、傾向から外れる街を読み解きます。
 slug: propane-gas-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

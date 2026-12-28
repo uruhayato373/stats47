@@ -4,7 +4,7 @@ seoTitle: "転出率（外国人移動者を含む）都道府県ランキング
 description: 転出率は外国人移動者を含めるかで順位が大きく入れ替わります。2024年の都道府県別に、茨城県・群馬県・青森県の食い違いと、順位差が小さい地域の多さを読み解きます。
 slug: moving-out-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

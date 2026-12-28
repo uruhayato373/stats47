@@ -4,7 +4,7 @@ seoTitle: "持ち家比率の市区町村ランキング 県内の差が大き�
 description: 同じ県の中でも、持ち家に住む世帯の割合は市区町村でここまで違います。2023年の持ち家比率を1059市区町村で比べ、県内の差が大きい5県と小さい5県を明らかにします。
 slug: owner-occupied-housing-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

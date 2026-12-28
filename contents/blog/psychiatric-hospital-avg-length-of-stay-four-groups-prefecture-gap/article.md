@@ -4,7 +4,7 @@ seoTitle: "精神科病院平均在院日数 都道府県ランキング｜入�
 description: 精神科の入院日数が最も長い富山県は603.5日で、最短の大阪府の2.82倍です。入院日数と人口当たり入院患者数が重なる県と食い違う県を2023年の47都道府県で比べます。
 slug: psychiatric-hospital-avg-length-of-stay-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

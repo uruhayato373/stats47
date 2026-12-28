@@ -4,7 +4,7 @@ seoTitle: "一般行政職時間外勤務手当 都道府県ランキング 2019
 description: 石川県の一般行政職の時間外勤務手当は2019年から2024年に27,566円増えました。多くの県は小さな変化にとどまる中、中央値と広がり、増減した県を読み解きます。
 slug: overtime-pay-admin-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

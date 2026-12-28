@@ -4,7 +4,7 @@ seoTitle: "1人当たり県民所得 都道府県ランキング｜課税対象�
 description: 奈良県は1人当たり県民所得で44位なのに、課税対象所得では9位に入ります。2021年度の2つの指標で県の順位がどれだけ食い違うかを、分母と範囲の違いに注意して読み解きます。
 slug: per-capita-prefectural-income-h27-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

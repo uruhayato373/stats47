@@ -4,7 +4,7 @@ seoTitle: "降水量 推移 都道府県 1979年から2024年の中央値は1994
 description: 2024年の降水量1位は静岡県の3,753.5mmでした。1979年から2024年の長い変化を追い、47都道府県の中央値が最も低かった1994年と、その後の県ごとの違いを読み解きます。
 slug: precipitation-annual-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

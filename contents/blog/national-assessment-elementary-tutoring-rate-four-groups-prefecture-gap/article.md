@@ -4,7 +4,7 @@ seoTitle: "学習塾・家庭教師で教わっている小学生の割合 都�
 description: 塾に通う子が多い県ほど、家庭での勉強時間も長いとは限りません。2025年度の47都道府県で、塾・家庭教師の割合と平日1時間以上の勉強の割合を比べ、岩手県や秋田県など食い違う県を読み解きます。
 slug: national-assessment-elementary-tutoring-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

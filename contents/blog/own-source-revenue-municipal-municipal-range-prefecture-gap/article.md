@@ -4,7 +4,7 @@ seoTitle: "自主財源額 市区町村ランキング｜人口1人当たりの�
 description: 同じ県の中でも、住民1人当たりの自主財源額が最大と最小で189.3万円開く県があります。2022年度の市区町村別データで、県内の差が大きい県と小さい県を読み解きます。
 slug: own-source-revenue-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

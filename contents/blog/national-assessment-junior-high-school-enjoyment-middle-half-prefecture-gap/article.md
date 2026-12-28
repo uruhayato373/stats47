@@ -4,7 +4,7 @@ seoTitle: "学校に行くのが楽しいと思う中学生の割合 都道府�
 description: 1位でも2位とほぼ差がない中学生の「学校が楽しい」。両端を外した中央50%の幅で、小学生より地域差が狭いかを2025年度の47都道府県で確かめます。
 slug: national-assessment-junior-high-school-enjoyment-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

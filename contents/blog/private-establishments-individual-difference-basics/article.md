@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・個人事業所）都道府県ランキング
 description: 個人事業所は多い県ほど民営事業所の総数も多く、相関係数は0.98です。ただ総数に対する倍率は東京都の0.22倍から和歌山県の0.47倍まで開き、順位のずれが目立つ県もあります。
 slug: private-establishments-individual-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

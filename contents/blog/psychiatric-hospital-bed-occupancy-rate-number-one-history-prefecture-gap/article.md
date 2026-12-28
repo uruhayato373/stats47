@@ -4,7 +4,7 @@ seoTitle: "精神科病院病床利用率 推移 都道府県ランキング|197
 description: 1975年に118.7％で1位だった香川県は、2023年に9位まで下がりました。精神科病院病床利用率の1位は48年間で32回入れ替わり、富山県が最多の25回です。中間の年の顔ぶれも含めてたどります。
 slug: psychiatric-hospital-bed-occupancy-rate-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

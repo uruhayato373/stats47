@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる主世帯数 都道府県ランキン
 description: 高齢者のいる世帯が多い県ほどオートロック住宅も多いのか。2023年の65歳以上の世帯員のいる主世帯数とオートロック式共同住宅に住む世帯数を47都道府県で比べ、傾向から外れる県を読み解きます。
 slug: main-households-with-65plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

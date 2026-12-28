@@ -4,7 +4,7 @@ seoTitle: "男子用コートへの支出 都道府県別ランキング 購入�
 description: 男子用コートへの支出で1位の大津市は、購入数量では21位にとどまります。2025年の家計調査から、支出額の上位と購入数量の上位がどこで食い違うのかを読み解きます。
 slug: mens-coat-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

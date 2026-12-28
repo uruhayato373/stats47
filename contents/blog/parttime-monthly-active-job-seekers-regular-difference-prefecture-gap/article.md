@@ -4,7 +4,7 @@ seoTitle: "パートタイム月間有効求職者数（常用）の都道府県
 description: パート求職者数は、一般の求人数をどの県でも下回っていました。2024年度は東京都が求職者数1位で差も最大です。一般求人数との比と、差が小さい県を比べます。
 slug: parttime-monthly-active-job-seekers-regular-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

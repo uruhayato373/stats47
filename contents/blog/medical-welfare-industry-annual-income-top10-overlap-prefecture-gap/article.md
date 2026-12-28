@@ -4,7 +4,7 @@ seoTitle: "医療・福祉で働く人の平均年収 都道府県ランキン�
 description: 医療・福祉の年収が高い県は、製造業でも高いとは限りません。2023年の47都道府県で、両方の上位10位に入る4府県と、順位が大きく食い違う山梨県などを読み解きます。
 slug: medical-welfare-industry-annual-income-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

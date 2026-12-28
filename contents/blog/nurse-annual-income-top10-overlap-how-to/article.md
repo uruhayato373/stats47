@@ -4,7 +4,7 @@ seoTitle: "看護師の平均年収 都道府県ランキング｜所定内給�
 description: 年収で上位の県が、月額では中位以下になることがあります。看護師の平均年収と所定内給与（月額）を2023年の47都道府県で比べ、上位の重なりと順位差の大きい県を、表計算の手順つきで確かめます。
 slug: nurse-annual-income-top10-overlap-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

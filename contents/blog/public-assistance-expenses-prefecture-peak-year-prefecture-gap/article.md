@@ -4,7 +4,7 @@ seoTitle: "生活保護費 推移 都道府県 1975年度から2022年度の転�
 description: 生活保護費の中央値は1984年度の56.92億円を山に下がり、2022年度は32.59億円でした。県ごとのピークは1978年度から2021年度までばらつきます。1975年度からの長い推移で転換の年の違いを読み解きます。
 slug: public-assistance-expenses-prefecture-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "医薬品販売業数 都道府県別ランキング 2018年度から
 description: 医薬品販売業数は2018年度から2023年度に35地域が減り、増えたのは12地域だけでした。東京都が1位の2023年度の水準と、青森県の増加・熊本県の減少を読み解きます。
 slug: pharmaceutical-sales-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

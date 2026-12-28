@@ -4,7 +4,7 @@ seoTitle: "製造業で働く人の平均年収 都道府県ランキング｜�
 description: 製造業の年収が高い県は介護職員の年収も高いのか。2023年の2つの年収を47都道府県で比べると、相関係数は0.74で正の関係がある一方、熊本県と鹿児島県のように食い違う県もあります。
 slug: manufacturing-industry-annual-income-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

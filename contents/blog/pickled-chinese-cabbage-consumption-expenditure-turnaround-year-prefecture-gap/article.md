@@ -4,7 +4,7 @@ seoTitle: "はくさい漬への支出 推移 都道府県 2000年から2025年�
 description: 25年で41地域が減らしたはくさい漬への支出。中央値は2013年に446円と最も低く、2020年まで500円台で推移し、2025年に679円へ持ち直しました。2000年からの推移と地域差を読み解きます。
 slug: pickled-chinese-cabbage-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

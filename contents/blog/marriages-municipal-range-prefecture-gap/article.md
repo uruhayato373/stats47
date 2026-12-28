@@ -4,7 +4,7 @@ seoTitle: "婚姻件数の市区町村ランキング|人口1,000人当たりの
 description: 同じ県の中でも、婚姻件数の多い区や町と少ない町には大きな開きがあります。人口1,000人当たりの婚姻件数を市区町村別に比べ、県内の差が大きい県と小さい県、東京都の分布の広さを明らかにします。
 slug: marriages-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

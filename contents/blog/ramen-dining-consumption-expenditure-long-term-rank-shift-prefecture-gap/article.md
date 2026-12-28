@@ -4,7 +4,7 @@ seoTitle: "中華そばへの支出 推移 都道府県ランキング|2000年�
 description: 山形市は2000年から2025年の6時点すべてで1位でしたが、大阪市と長崎市の順位は25年で大きく入れ替わりました。一方、順位の差が5以内の市は22あります。県庁所在市の二人以上世帯で、順位を上げた市と下げた市を読みます。
 slug: ramen-dining-consumption-expenditure-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

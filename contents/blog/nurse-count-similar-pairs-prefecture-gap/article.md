@@ -4,7 +4,7 @@ seoTitle: "看護師数 都道府県ランキング 2022年｜准看護師数と
 description: 看護師数がほぼ同じなのに、准看護師数には5,030人もの開きが出る県があります。看護師数の1位から、近い県どうしの准看護師数の違いまでを2022年のデータで確かめます。
 slug: nurse-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

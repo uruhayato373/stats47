@@ -4,7 +4,7 @@ seoTitle: "人口1,000人当たりの65歳以上の世帯員のいる主世帯�
 description: 同じ県の中でも、高齢者のいる世帯の多さは市区町村でここまで違います。2023年の人口1,000人当たりの値で、県内の差が大きい県と小さい県を市区町村名と数字で読み解き、差の読み方も説明します。
 slug: main-households-with-65plus-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

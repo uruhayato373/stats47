@@ -4,7 +4,7 @@ seoTitle: "温泉地の年度延宿泊利用人員 推移 都道府県 中央値
 description: 温泉地の宿泊は24年で本当に減ったのでしょうか。2000年度から2024年度の年度延宿泊利用人員を都道府県別に追い、中央値の山と、減少の大きい県を中心に、県ごとの違いを読みます。
 slug: onsen-annual-overnight-guest-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

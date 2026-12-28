@@ -4,7 +4,7 @@ seoTitle: "可住地面積1km²当たり人口密度 市区町村ランキング
 description: 同じ大都市でも、可住地1km²に暮らす人の数は大きく開きます。人口50万人以上の35市区を、2020年の可住地面積1km²当たり人口密度で比べ、上位と下位の顔ぶれ、人口が同じでも値が離れる組、人口規模別の分布を読み解きます。
 slug: population-density-per-km2-inhabitable-area-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

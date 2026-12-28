@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム在所者数 都道府県ランキング 定員�
 description: 有料老人ホームでは、47都道府県のすべてで在所者数が定員数を下回りました。差が最大の福岡県は6.13人、最小の山梨県は0.85人です。表計算で差と倍率を再現する手順と、傾向から外れる県の読み方を示します。
 slug: paid-nursing-home-residents-per-1000-65plus-difference-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

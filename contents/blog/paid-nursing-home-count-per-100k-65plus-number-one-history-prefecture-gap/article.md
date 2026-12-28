@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム数 推移 都道府県ランキング｜2007年
 description: 大分県から沖縄県、そして宮崎県へ。有料老人ホーム数の1位は2007年から2023年の間に2回入れ替わりました。上位県の推移と、地域による差の広がりを読み解きます。
 slug: paid-nursing-home-count-per-100k-65plus-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

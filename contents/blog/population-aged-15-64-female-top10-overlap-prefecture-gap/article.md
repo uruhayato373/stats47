@@ -4,7 +4,7 @@ seoTitle: "15～64歳人口 都道府県ランキング｜女性の人数と男�
 description: 女性の15～64歳人口は東京都の4,500,526人が1位です。人数と男女計の割合で上位10地域は6地域が重なり、北海道や沖縄県のように順位が離れる地域もあります。人数と割合の食い違い方と読み方を整理します。
 slug: population-aged-15-64-female-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

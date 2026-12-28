@@ -4,7 +4,7 @@ seoTitle: "第1号国民年金被保険者数 推移 都道府県ランキング
 description: 青森県が1位だった1975年度から、沖縄県が1位の2022年度へ。第1号国民年金被保険者数の県の差が47年でどう縮んだのかを、最大と最小の倍率や中央50%の幅から読み解きます。
 slug: national-pension-enrollees-type1-per-1000-20-59-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

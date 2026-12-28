@@ -4,7 +4,7 @@ seoTitle: "男子用セーター購入数量 都道府県ランキング 2025年
 description: 男子用セーターで4位の静岡市は、婦人用の支出では42位に沈みます。2025年の家計調査から、両者の順位が食い違う市と重なる市を読み解きます。
 slug: mens-sweater-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

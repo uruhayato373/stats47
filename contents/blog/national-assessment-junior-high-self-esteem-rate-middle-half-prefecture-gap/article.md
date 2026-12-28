@@ -4,7 +4,7 @@ seoTitle: "自分によいところがあると思う中学生の割合 都道�
 description: 自分によいところがあると思う中学生の割合は秋田県が89.3％で1位です。中央50%の幅は中学生2.05ポイント、小学生1.75ポイントで、両端に頼らず地域差の広さを比べます。
 slug: national-assessment-junior-high-self-esteem-rate-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

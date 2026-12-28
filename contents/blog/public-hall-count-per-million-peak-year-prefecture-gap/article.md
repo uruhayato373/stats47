@@ -4,7 +4,7 @@ seoTitle: "公民館数 推移 都道府県 1975年から2021年の中央値と�
 description: 公民館数の中央値は2005年の205.1館から2021年の145.5館へ下がりました。1975年から2021年の46年間で、減った県と減らなかった県がどう分かれたのかを、静岡県・愛媛県・富山県の推移も交えて読みます。
 slug: public-hall-count-per-million-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

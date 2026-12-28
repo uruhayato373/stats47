@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム定員数の市区町村ランキング|人口1�
 description: 同じ県の中でも、軽費老人ホームの定員は市町村で大きく開きます。人口1万人当たりの定員で県内の最大と最小の差を比べ、差が大きい県と小さい県の違い、親の施設を探すときの見方を示します。
 slug: low-cost-care-home-capacity-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

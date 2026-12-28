@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口 市区町村ランキング 2025年｜県内の集�
 description: 高齢者が一つの市に集まる県と、複数の市区町村に分かれる県があります。65歳以上人口を市区町村別に比べ、県内で最大の市区町村が占める割合がどれだけ違うかを明らかにします。
 slug: population-aged-65-plus-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

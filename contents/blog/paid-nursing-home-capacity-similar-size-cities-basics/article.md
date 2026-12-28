@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム定員数の市区町村ランキング｜人口
 description: 人口がほぼ同じでも、有料老人ホームの定員は市によって大きく違います。人口10万〜15万人未満の100市区で、人口1,000人当たりの定員数の差と上位・下位の市を調べました。
 slug: paid-nursing-home-capacity-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

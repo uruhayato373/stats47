@@ -4,7 +4,7 @@ seoTitle: "生活保護医療扶助人員 推移 都道府県|1975〜2023年度�
 description: 中央値で見た医療扶助の人数は1993年度に4.41人まで下がり、2023年度は11.36人でした。1975年度から2023年度の変化と、県ごとの底と増え方の違いを読み解きます。
 slug: public-assistance-medical-beneficiaries-per-1000-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "将来の夢や目標を持つ中学生の割合 都道府県ラン�
 description: 中学生で将来の夢や目標を持つ割合は、小学生より県ごとの開きが大きいのでしょうか。2025年度の47都道府県を、両端に頼らず中央50%の幅で比べ、秋田県の1位や小中で順位が食い違う県も確かめます。
 slug: national-assessment-junior-high-future-goal-rate-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

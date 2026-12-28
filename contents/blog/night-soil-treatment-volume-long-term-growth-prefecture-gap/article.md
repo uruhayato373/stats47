@@ -4,7 +4,7 @@ seoTitle: "し尿処理量 推移 都道府県 ランキング|2005年度から2
 description: 2022年度のし尿処理量1位は愛知県ですが、2005年度からの17年間で46地域が減りました。東京都は-66.7%、沖縄県は1.4%増と、減り方の差を実数で読み解きます。
 slug: night-soil-treatment-volume-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

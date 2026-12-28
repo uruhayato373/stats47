@@ -4,7 +4,7 @@ seoTitle: "転入者数 都道府県ランキング 2025年｜転出者数との
 description: 転入者数1位の東京都は転出者数でも1位でした。2025年の47都道府県で上位10位が完全に重なる一方、中位では順位が入れ替わります。その食い違いを読み解きます。
 slug: movers-in-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "もちへの支出 都道府県ランキング｜消費量との順�
 description: もちにお金を使う市と、量を多く買う市は半分しか重なりません。2025年の家計調査から、支出と消費量の上位10地域の重なりと、片方だけ上位の市を読み解きます。
 slug: mochi-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

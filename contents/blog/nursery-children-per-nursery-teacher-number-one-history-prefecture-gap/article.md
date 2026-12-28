@@ -4,7 +4,7 @@ seoTitle: "保育所等在所児数 推移 都道府県ランキング｜2002年
 description: 保育士1人が受け持つ園児数の1位は、2002年から2020年の間に4回入れ替わりました。福井県が13.58人で首位に立つまでの変化と、県ごとの違いを整理します。
 slug: nursery-children-per-nursery-teacher-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

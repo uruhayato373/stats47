@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（農林漁業者）の都道府県ランキン
 description: 農林漁業の就業者は、自営を含めると雇用者の何倍にのぼるのでしょうか。2020年の都道府県別データから、北海道の1位と和歌山県の8.63倍を手がかりに、地域ごとの雇用者の厚みの違いを読み解きます。
 slug: occupation-agriculture-forestry-fishery-workers-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

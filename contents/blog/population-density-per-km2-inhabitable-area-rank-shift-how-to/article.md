@@ -4,7 +4,7 @@ seoTitle: "可住地面積1km²当たり人口密度 都道府県ランキング
 description: 東京都の可住地人口密度は9,923.8人で1位ですが、総面積に替えると順位が動く県があります。佐賀県の18位差など、順位の食い違いと表計算での再現手順を2024年のデータで示します。
 slug: population-density-per-km2-inhabitable-area-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険普及率 推移 都道府県別 1976年度か�
 description: 全国で加入率が上がる中、県どうしの差も縮んだのか。任意自動車保険普及率の1976年度から2023年度の推移を、中央値、最大と最小の倍率、東京都や鹿児島県の順位変化から読み解きます。
 slug: private-auto-insurance-penetration-rate-object-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "事業所数 都道府県ランキング 2021年｜医療・福祉の
 description: 民営の医療・福祉の事業所数は、2016年から2021年に47都道府県すべてで増えました。1位は東京都ですが、増減率は沖縄県と新潟県で大きく開き、件数の多さと伸びの速さは別物だと分かります。
 slug: medical-welfare-private-establishments-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

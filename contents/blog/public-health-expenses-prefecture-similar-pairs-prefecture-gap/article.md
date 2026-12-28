@@ -4,7 +4,7 @@ seoTitle: "公衆衛生費 都道府県ランキング|順位が近い県の衛�
 description: 公衆衛生費の順位が隣り合う岐阜県と高知県で、衛生費は18位と43位に分かれます。順位と金額が近い県どうしの衛生費の差を、2022年度の決算額で比べます。
 slug: public-health-expenses-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

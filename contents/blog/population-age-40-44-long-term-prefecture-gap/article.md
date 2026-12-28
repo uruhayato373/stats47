@@ -4,7 +4,7 @@ seoTitle: "40～44歳人口 推移 都道府県 1975年から2024年の県の差
 description: 40代前半の人口は、2024年に東京都が994,000人、鳥取県が32,000人と、31.06倍の開きがあります。1975年から2024年の49年間で、県の差が縮んだのか広がったのかを確かめます。
 slug: population-age-40-44-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

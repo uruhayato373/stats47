@@ -4,7 +4,7 @@ seoTitle: "公立高等学校費 都道府県ランキング 県・市町村合�
 description: 公立高校費で全国1位の高知県は、県財政の高校費では40位です。2022年度の2つの指標を比べ、順位が大きく入れ替わる県と地域差の出方、自分の県の読み方を整理します。
 slug: per-student-public-high-school-expenditure-pref-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

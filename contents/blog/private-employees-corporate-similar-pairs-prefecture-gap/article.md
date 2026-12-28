@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・法人事業所）都道府県ランキング
 description: 法人事業所の従業者数がほぼ同じでも、小売業の従業者数が最大3万人以上開く県の組があります。2021年の47都道府県を比べ、近い組の多くでは差が小さいことも確かめます。
 slug: private-employees-corporate-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

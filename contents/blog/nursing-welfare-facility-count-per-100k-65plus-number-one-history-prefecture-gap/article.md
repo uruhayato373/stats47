@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設数 推移 都道府県ランキング｜1位
 description: 1997年に1位だった沖縄県は、2023年には46位まで下がりました。特別養護老人ホームの施設数が26年間で都道府県ごとにどう変わったかを、1位の交代を軸に読み解きます。
 slug: nursing-welfare-facility-count-per-100k-65plus-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

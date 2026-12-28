@@ -4,7 +4,7 @@ seoTitle: "維持補修費 都道府県ランキング｜2017年度→2022年度
 description: 2022年度の維持補修費は東京都が1位ですが、5年間で大きく増えた県の顔ぶれは別でした。2017年度から2022年度の47都道府県で、中央値と広がり、増え方の偏りを読みます。
 slug: maintenance-repair-expenses-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

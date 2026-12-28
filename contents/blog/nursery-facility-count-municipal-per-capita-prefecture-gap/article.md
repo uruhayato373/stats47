@@ -4,7 +4,7 @@ seoTitle: "保育所等数 市区町村ランキング 人口1万人当たりの
 description: 保育所等が多い市区町村と聞いて大都市を思い浮かべると、人口当たりでは外れます。総数と人口1万人当たりで順位がどう入れ替わるのかを、2023年の市区町村の値で明らかにします。
 slug: nursery-facility-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

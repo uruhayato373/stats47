@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者数 都道府県ランキング 比率との順
 description: 就業者数の多い県が、就業者に占める比率でも上位とは限りません。2020年の第1次産業就業者数と比率の順位を比べ、愛知県や鳥取県の食い違いから地域の読み方を示します。
 slug: primary-industry-workers-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

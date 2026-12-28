@@ -4,7 +4,7 @@ seoTitle: "梨消費量 都道府県ランキング｜購入量と支出額で�
 description: 梨の購入量が多い都市は、支出でも上位とは限りません。2025年の家計調査で、鳥取市を先頭とする購入量と支出額の上位10地域の重なりと、食い違う6市を読み解きます。
 slug: pear-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

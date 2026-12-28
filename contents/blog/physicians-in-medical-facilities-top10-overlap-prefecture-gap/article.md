@@ -4,7 +4,7 @@ seoTitle: "医師数 都道府県ランキング 2022年｜歯科医師数との
 description: 医師数の上位10位と歯科医師数の上位10位は、9地域まで重なります。入れ替わるのは京都府と広島県だけです。2022年の47都道府県で、医師数から歯科医師数をどこまで予想できるかを確かめます。
 slug: physicians-in-medical-facilities-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

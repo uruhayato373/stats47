@@ -4,7 +4,7 @@ seoTitle: "土木費 都道府県ランキング｜金額上位と土木費割�
 description: 土木費が最も多い東京都は、歳出に占める土木費割合では36位でした。2022年度の都道府県財政で、金額の上位と割合の上位がどこまでずれるかを、福島県や鳥取県、大阪府の実数で確かめます。
 slug: public-works-expenses-prefecture-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

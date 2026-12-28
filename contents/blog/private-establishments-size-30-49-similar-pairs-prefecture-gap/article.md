@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・従業者30～49人）の都道府県ラン�
 description: 従業者30〜49人の事業所数がほぼ同じなのに、個人事業所は1万以上離れる県があります。2021年の47都道府県で、近い県どうしの個人事業所の差を比べました。
 slug: private-establishments-size-30-49-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

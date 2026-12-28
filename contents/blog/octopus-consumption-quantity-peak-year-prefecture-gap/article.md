@@ -4,7 +4,7 @@ seoTitle: "たこ消費量 推移 都道府県別｜2007年から2025年の減�
 description: 家庭のたこ消費量は2007年と2025年を比べると46地域で減りました。減り方の地域差と、数年で値が大きく動く長野市・山形市、一方向に下がる松山市の違いを読み解きます。
 slug: octopus-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 
