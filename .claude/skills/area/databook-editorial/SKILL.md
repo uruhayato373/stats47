@@ -92,7 +92,7 @@ error 0 になるまで是正 (件数 5-9 / description 60-160 字 / sourceUrl h
 
 ## Stage 5: イラスト依頼 (品目確定後・Phase 3 で配線)
 
-品目 slug が確定したら Gemini 生成リクエスト (task `area-specialty`) に積む。欠損時は UI が
+品目 slug が確定したら、オーナーの Codex セッションでの画像生成を依頼する (`.claude/rules/area-databook-standards.md` §5)。欠損時は UI が
 テキストカードに degrade するため、editorial の commit をイラスト完成まで待つ必要はない。
 
 ## 分冊 → 県コードの対応 (参考)

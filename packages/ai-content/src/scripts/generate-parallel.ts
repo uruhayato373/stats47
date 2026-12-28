@@ -6,16 +6,14 @@ import "dotenv/config";
  * 旧版 (7569bd5c で削除) は D1 (`metrics` 読み + `upsertRankingAiContent` 書き) に依存していた。
  * 本版は **完全DBレス**:
  *   入力  : R2 観測値 + ranking item.json (build-input.ts)
- *   生成  : Gemini API 直接呼び出し (日次 CI) / headless claude CLI (ローカル量産) / gemini CLI
+ *   生成  : headless claude CLI (ローカル量産) / NotebookLM
  *
- * ★定期運用 (無人 CI) は --model gemini-api --critic gemini-api で、生成と意味レビューを
- *   別リクエストに分離する。
  * ★ローカル量産 (人が量と時期を決めるセッション運転) は --model claude-sonnet --critic claude-sonnet。
  *   headless `claude -p` を repo 外 cwd・tools 無し・独自 system prompt で spawn するため、
  *   prompt ≈7K + 出力 ≈7K トークンで 1 件が終わる (Agent tool 経路は CLAUDE.md+rules ≈150K を
  *   毎ターン読み 1 件 $16-18 だった。量産に Agent tool を使わない理由)。
  *   Claude を CI cron で無人実行しない規約は不変 (ranking-content-standards.md)。
- *   NotebookLM: Gemini 停止中の代わりの書き手 (--model notebooklm・critic 既定 none・並列 1)。
+ *   NotebookLM: Claude を使わない書き手 (--model notebooklm・critic 既定 none・並列 1)。
  *           入口は .claude/scripts/ai-content/run-notebooklm.sh (出力は .local/notebooklm-seo/ai-content)
  *   ゲート: 生成物を audit-ai-content.mjs に通し blocker 0 のものだけ採用 (★旧版に無かった品質ゲート)
  *   出力  : staging dir に AiContentSnapshotRow を書き出す (R2 直書きしない)
@@ -28,8 +26,8 @@ import "dotenv/config";
  * CLI:
  *   NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=https://storage.stats47.jp \
  *     tsx packages/ai-content/src/scripts/generate-parallel.ts \
- *       [--model gemini-api|claude-haiku|claude-sonnet|claude-opus|gemini] \
- *       [--critic none|gemini-api|claude-haiku|claude-sonnet|claude-opus] [--concurrency N] \
+ *       [--model claude-sonnet|claude-haiku|claude-opus|notebooklm] \
+ *       [--critic claude-sonnet|claude-haiku|claude-opus|none] [--concurrency N] \
  *       [--cli-json-schema] [--cli-max-thinking N] [--cli-effort low|medium|high|xhigh|max] \
  *       [--limit N] [--area prefecture] [--force] [--out <dir>] [--dry-run] [--keys k1,k2] \
  *       [--retries N] [--outbox] [--report <file>]
@@ -80,14 +78,10 @@ import {
 } from "../services/prompts/ranking-content-prompt";
 import { decideOutcome } from "../services/generation-outcome";
 import {
-  GEMINI_CRITIC_RESPONSE_SCHEMA,
+  CRITIC_RESPONSE_SCHEMA,
   buildAiContentResponseSchema,
-} from "../services/gemini-content-schemas";
-import {
-  buildGeminiCriticPrompt,
-  parseGeminiCriticVerdict,
-  reviewAiContentWithGemini,
-} from "../services/gemini-content-critic";
+} from "../services/ai-content-schemas";
+import { buildAiContentCriticPrompt, parseAiContentCriticVerdict } from "../services/ai-content-critic";
 import {
   CLAUDE_CLI_MODELS,
   ClaudeCliError,
@@ -95,6 +89,7 @@ import {
   isClaudeCliAlias,
   parseClaudeCliOutput,
   type ClaudeCliAlias,
+  type TokenUsage,
 } from "../services/claude-cli-output";
 import { NotebookLmError, askNotebookLm } from "../services/notebooklm-text-client";
 import { fixNationalAverageWording } from "../services/national-average-fix";
@@ -107,13 +102,6 @@ import {
   planCriticRevision,
   type RevisableSection,
 } from "../services/critic-revision";
-import {
-  GeminiTextError,
-  generateContentText,
-  resolveTextModel,
-  type GeminiQuotaDetails,
-  type GeminiTokenUsage,
-} from "../services/gemini-text-client";
 import { datasetDir } from "../../../../config/datasets.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -124,14 +112,9 @@ const AUDIT_SCRIPT = path.join(
   ".claude/scripts/ai-content/audit-ai-content.mjs",
 );
 
-type CriticChoice = "none" | "gemini-api" | ClaudeCliAlias;
-const MODEL_CHOICES: readonly string[] = [
-  "gemini-api",
-  "gemini",
-  "notebooklm",
-  ...Object.keys(CLAUDE_CLI_MODELS),
-];
-const CRITIC_CHOICES: readonly string[] = ["none", "gemini-api", ...Object.keys(CLAUDE_CLI_MODELS)];
+type CriticChoice = "none" | ClaudeCliAlias;
+const MODEL_CHOICES: readonly string[] = ["notebooklm", ...Object.keys(CLAUDE_CLI_MODELS)];
+const CRITIC_CHOICES: readonly string[] = ["none", ...Object.keys(CLAUDE_CLI_MODELS)];
 
 interface Options {
   model: string;
@@ -165,12 +148,12 @@ function parseArgs(): Options {
     const i = a.indexOf(flag);
     return i >= 0 ? a[i + 1] : undefined;
   };
-  const model = get("--model") ?? "gemini-api";
+  const model = get("--model") ?? "claude-sonnet";
   if (!MODEL_CHOICES.includes(model)) {
     throw new Error(`--model は ${MODEL_CHOICES.join(" | ")} のいずれかです: ${model}`);
   }
-  // NotebookLM は Gemini 停止中の書き手なので、critic の既定も Gemini API にしない
-  const critic = get("--critic") ?? (model === "notebooklm" ? "none" : "gemini-api");
+  // NotebookLM は Claude を使わずに書く経路なので、critic も既定では呼ばない
+  const critic = get("--critic") ?? (model === "notebooklm" ? "none" : "claude-sonnet");
   if (!CRITIC_CHOICES.includes(critic)) {
     throw new Error(`--critic は ${CRITIC_CHOICES.join(" | ")} のいずれかです: ${critic}`);
   }
@@ -214,20 +197,15 @@ function parseArgs(): Options {
   if (!Number.isInteger(options.retries) || options.retries < 0 || options.retries > 3) {
     throw new Error("--retries は 0〜3 の整数です");
   }
-  if ((options.model === "gemini-api" || options.critic === "gemini-api") && !options.dryRun) {
-    if (!process.env.GEMINI_API_KEY?.trim()) {
-      throw new Error("GEMINI_API_KEY が未設定です");
-    }
-  }
   return options;
 }
 
 // ============================================================
-// AI 呼び出し (Gemini API が定期運用。CLI は手動フォールバック)
+// AI 呼び出し (claude CLI / NotebookLM)
 // ============================================================
 
-/** Gemini の usage に API 換算費用を足したもの。cacheRead の割引を自前で掛けず、CLI の total_cost_usd を使う */
-interface RunUsage extends GeminiTokenUsage {
+/** トークンの使用量に API 換算費用を足したもの。cacheRead の割引を自前で掛けず、CLI の total_cost_usd を使う */
+interface RunUsage extends TokenUsage {
   costUsd: number;
 }
 
@@ -312,42 +290,34 @@ function callCliOnce(
   useJsonSchema: boolean,
 ): Promise<ModelCallResult> {
   return new Promise((resolve, reject) => {
-    let cmd: string;
-    let args: string[];
-    let cwd: string | undefined;
-    if (isClaudeCliAlias(model)) {
-      cmd = process.env.CLAUDE_CLI_BIN?.trim() || "claude";
-      mkdirSync(CLAUDE_CLI_CWD, { recursive: true });
-      cwd = CLAUDE_CLI_CWD;
-      args = [
-        "-p",
-        "",
-        "--output-format",
-        "json",
-        "--model",
-        CLAUDE_CLI_MODELS[model],
-        // lean 化: ツール・MCP・session file・user/project settings (hooks) を全部切る。
-        // --bare は OAuth を読まない (API key 必須) ので使わず、個別 flag で同等にする。
-        "--tools",
-        "",
-        "--strict-mcp-config",
-        "--no-session-persistence",
-        "--setting-sources",
-        "local",
-        "--system-prompt",
-        CLAUDE_CLI_SYSTEM_PROMPT,
-      ];
-      if (jsonSchema && useJsonSchema) {
-        args.push("--json-schema", JSON.stringify(jsonSchema));
-      }
-      if (cliEffort) args.push("--effort", cliEffort);
-    } else if (model === "gemini") {
-      cmd = "gemini";
-      args = ["-p", "", "-o", "text"];
-    } else {
+    if (!isClaudeCliAlias(model)) {
       reject(new Error(`unsupported CLI model: ${model}`));
       return;
     }
+    const cmd = process.env.CLAUDE_CLI_BIN?.trim() || "claude";
+    mkdirSync(CLAUDE_CLI_CWD, { recursive: true });
+    const args = [
+      "-p",
+      "",
+      "--output-format",
+      "json",
+      "--model",
+      CLAUDE_CLI_MODELS[model],
+      // lean 化: ツール・MCP・session file・user/project settings (hooks) を全部切る。
+      // --bare は OAuth を読まない (API key 必須) ので使わず、個別 flag で同等にする。
+      "--tools",
+      "",
+      "--strict-mcp-config",
+      "--no-session-persistence",
+      "--setting-sources",
+      "local",
+      "--system-prompt",
+      CLAUDE_CLI_SYSTEM_PROMPT,
+    ];
+    if (jsonSchema && useJsonSchema) {
+      args.push("--json-schema", JSON.stringify(jsonSchema));
+    }
+    if (cliEffort) args.push("--effort", cliEffort);
     // 子に親 Claude Code セッションの文脈 (CLAUDECODE / CLAUDE_CODE_* / CLAUDE_*) を継がせない。
     // 継ぐと CLI は host 管理の認証を待って Keychain を読まず「Not logged in」になる (2026-09-05 実測)。
     // ANTHROPIC_* は残す (利用者が意図して置く proxy / provider 設定を壊さない)。
@@ -357,11 +327,11 @@ function callCliOnce(
       childEnv[key] = value;
     }
     // thinking の上限。生成タスクは書式順守が主で長考の効果が薄く、output トークン (費用の主因) を直接減らす。
-    if (cwd && cliMaxThinking > 0) childEnv.MAX_THINKING_TOKENS = String(cliMaxThinking);
+    if (cliMaxThinking > 0) childEnv.MAX_THINKING_TOKENS = String(cliMaxThinking);
     const proc = spawn(cmd, args, {
       stdio: ["pipe", "pipe", "pipe"],
       env: childEnv,
-      ...(cwd ? { cwd } : {}),
+      cwd: CLAUDE_CLI_CWD,
     });
     // ★chunk ごとに toString しない (境界で割れたマルチバイト文字が U+FFFD になる。2026-09-05 に文字化けで critic BLOCK)
     const outCollector = createUtf8Collector();
@@ -375,7 +345,7 @@ function callCliOnce(
         // ★claude CLI はレート制限・未ログイン等を exit 1 + stdout の wrapper (is_error / result) で返し、
         //   stderr は空のことが多い (batch1 で 26 件が「CLI failed (code 1):」だけになり原因不明だった)。
         //   stdout を wrapper として読めれば ClaudeCliError (subtype 付き) にして原因を残す。
-        if (isClaudeCliAlias(model) && stdout.trim()) {
+        if (stdout.trim()) {
           try {
             parseClaudeCliOutput(stdout);
           } catch (e) {
@@ -390,10 +360,6 @@ function callCliOnce(
             `${model} CLI failed (code ${code}): ${stderr.slice(0, 300) || stdout.slice(0, 300)}`,
           ),
         );
-        return;
-      }
-      if (!isClaudeCliAlias(model)) {
-        resolve({ text: stdout, attempts: 1, usage: { ...ZERO_USAGE } });
         return;
       }
       try {
@@ -429,18 +395,7 @@ async function callAI(options: {
     const text = await askNotebookLm(options.prompt);
     return { text, attempts: 1, usage: { ...ZERO_USAGE } };
   }
-  if (options.model !== "gemini-api") {
-    return callCli(options.model, options.prompt, options.responseJsonSchema, "author");
-  }
-  const generated = await generateContentText({
-    prompt: options.prompt,
-    apiKey: process.env.GEMINI_API_KEY ?? "",
-    model: resolveTextModel(),
-    responseJsonSchema: options.responseJsonSchema,
-    // 無料枠の日次上限を内部retryで消費しない。再生成は外側の有界loopだけ。
-    maxAttempts: 1,
-  });
-  return { ...generated, usage: { ...generated.usage, costUsd: 0 } };
+  return callCli(options.model, options.prompt, options.responseJsonSchema, "author");
 }
 
 function stripCodeFence(text: string): string {
@@ -535,10 +490,9 @@ interface KeyResult {
   authorRequests: number;
   criticRequests: number;
   usage: RunUsage;
-  quota?: GeminiQuotaDetails;
 }
 
-function addUsage(target: RunUsage, usage: GeminiTokenUsage & { costUsd?: number }): void {
+function addUsage(target: RunUsage, usage: TokenUsage & { costUsd?: number }): void {
   target.inputTokens += usage.inputTokens;
   target.outputTokens += usage.outputTokens;
   target.totalTokens += usage.totalTokens;
@@ -554,7 +508,6 @@ function pushResult(
   authorRequests: number,
   criticRequests: number,
   usage: RunUsage,
-  quota?: GeminiQuotaDetails,
 ): void {
   results.push({
     rankingKey,
@@ -563,7 +516,6 @@ function pushResult(
     authorRequests,
     criticRequests,
     usage: { ...usage },
-    ...(quota ? { quota } : {}),
   });
 }
 
@@ -658,7 +610,7 @@ async function processOne(
     }
 
     // ★生成 → 品質ゲート、失敗したら同じ prompt でやり直す。
-    //   安いモデル (haiku / gemini) は JSON 崩れ・ルール違反を一定率で出すため、品質を
+    //   安いモデル (haiku) は JSON 崩れ・ルール違反を一定率で出すため、品質を
     //   下げる代わりに実行回数で払う。ゲートを緩めて通すことは絶対にしない。
     const maxAttempts = Math.max(1, opts.retries + 1);
     let lastFailure: { kind: "parse" | "gate" | "critic"; detail: string } | null = null;
@@ -793,35 +745,24 @@ async function processOne(
         continue;
       }
 
-      // 意味レビュー (author と別リクエスト)。transport が違うだけで prompt / 判定 / REVISE 再生成は共通。
+      // 意味レビュー (author と別リクエスト)
       let reviewed: {
         verdict: "PASS" | "REVISE";
         issues: Array<{ section: string; severity: string; message: string }>;
         attempts: number;
-        usage: GeminiTokenUsage & { costUsd?: number };
+        usage: TokenUsage & { costUsd?: number };
       } | null = null;
-      if (opts.critic === "gemini-api") {
-        reviewed = await reviewAiContentWithGemini({
-          rankingKey,
-          candidate: parsed,
-          observed: meta.input.allPrefectures,
-          display: meta.input.display,
-          facts: buildIndicatorFacts(meta.input),
-          apiKey: process.env.GEMINI_API_KEY ?? "",
-          model: resolveTextModel(),
-          maxAttempts: 1,
-        });
-      } else if (isClaudeCliAlias(opts.critic)) {
+      if (isClaudeCliAlias(opts.critic)) {
         // critic は常に --json-schema。schema なしだと section 欠落や平文「判定: REVISE」が返り parse 失敗で
         // author の費用が無駄になる (2026-09-05 実測)。出力 ~600 トークンなので 2 ターン化の追加は ≈$0.02。
         const called = await callCli(
           opts.critic,
-          buildGeminiCriticPrompt(rankingKey, parsed, meta.input.allPrefectures, meta.input.display, buildIndicatorFacts(meta.input)),
-          GEMINI_CRITIC_RESPONSE_SCHEMA,
+          buildAiContentCriticPrompt(rankingKey, parsed, meta.input.allPrefectures, meta.input.display, buildIndicatorFacts(meta.input)),
+          CRITIC_RESPONSE_SCHEMA,
           "critic",
           true,
         );
-        const verdict = parseGeminiCriticVerdict(stripCodeFence(called.text.trim()));
+        const verdict = parseAiContentCriticVerdict(stripCodeFence(called.text.trim()));
         reviewed = { ...verdict, attempts: called.attempts, usage: called.usage };
       }
       if (reviewed) {
@@ -886,7 +827,6 @@ async function processOne(
       );
     }
   } catch (err) {
-    const geminiError = err instanceof GeminiTextError ? err : null;
     const cliError = err instanceof ClaudeCliError ? err : null;
     const notebookError = err instanceof NotebookLmError ? err : null;
     process.stdout.write(
@@ -905,17 +845,14 @@ async function processOne(
       results,
       rankingKey,
       "fail",
-      geminiError
-        ? `gemini-${geminiError.classification}`
-        : cliError
-          ? `claude-${cliError.subtype}`
-          : notebookError
-            ? `notebooklm-${notebookError.kind}`
-            : "generation-error",
+      cliError
+        ? `claude-${cliError.subtype}`
+        : notebookError
+          ? `notebooklm-${notebookError.kind}`
+          : "generation-error",
       authorRequests,
       criticRequests,
       usage,
-      geminiError?.quota,
     );
   }
 }
@@ -977,17 +914,13 @@ function writeRunReport(options: {
     completedAt: new Date().toISOString(),
     model: options.opts.model,
     resolvedModel:
-      options.opts.model === "gemini-api"
-        ? resolveTextModel()
-        : isClaudeCliAlias(options.opts.model)
-          ? (observedClaudeModelId ?? CLAUDE_CLI_MODELS[options.opts.model])
-          : options.opts.model,
+      isClaudeCliAlias(options.opts.model)
+        ? (observedClaudeModelId ?? CLAUDE_CLI_MODELS[options.opts.model])
+        : options.opts.model,
     resolvedCritic:
-      options.opts.critic === "gemini-api"
-        ? resolveTextModel()
-        : isClaudeCliAlias(options.opts.critic)
-          ? CLAUDE_CLI_MODELS[options.opts.critic]
-          : options.opts.critic,
+      isClaudeCliAlias(options.opts.critic)
+        ? CLAUDE_CLI_MODELS[options.opts.critic]
+        : options.opts.critic,
     critic: options.opts.critic,
     dryRun: options.opts.dryRun,
     targets: options.targets,

@@ -4,13 +4,13 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
-import { recordGeminiRun } from "../record-gemini-run.mjs";
+import { recordAiContentRun } from "../record-ai-content-run.mjs";
 
 const report = {
   version: 1,
   completedAt: "2026-08-30T01:00:00.000Z",
-  model: "gemini-api",
-  resolvedModel: "gemini-2.5-flash-lite",
+  model: "claude-sonnet",
+  resolvedModel: "claude-sonnet-5-5",
   targets: 3,
   counters: { ok: 2, rejected: 1, fail: 0, skip: 0 },
   requests: { author: 4, critic: 3, total: 7 },
@@ -19,12 +19,12 @@ const report = {
 };
 
 test("history を run_id で upsert し LATEST を更新する", () => {
-  const dir = mkdtempSync(join(tmpdir(), "record-gemini-run-"));
+  const dir = mkdtempSync(join(tmpdir(), "record-ai-content-run-"));
   try {
     const historyPath = join(dir, "history.csv");
     const latestPath = join(dir, "LATEST.md");
-    recordGeminiRun({ report, runId: "123", historyPath, latestPath });
-    recordGeminiRun({
+    recordAiContentRun({ report, runId: "123", historyPath, latestPath });
+    recordAiContentRun({
       report: { ...report, counters: { ...report.counters, ok: 3, rejected: 0 } },
       runId: "123",
       historyPath,
@@ -33,7 +33,7 @@ test("history を run_id で upsert し LATEST を更新する", () => {
 
     const history = readFileSync(historyPath, "utf8").trim().split("\n");
     assert.equal(history.length, 2, "header + 1 run only");
-    assert.match(history[1], /123,gemini-2\.5-flash-lite,3,3,0/);
+    assert.match(history[1], /123,claude-sonnet-5-5,3,3,0/);
     assert.match(readFileSync(latestPath, "utf8"), /PASS: 3/);
     assert.doesNotMatch(readFileSync(latestPath, "utf8"), /prompt.*\{/);
   } finally {
@@ -41,31 +41,15 @@ test("history を run_id で upsert し LATEST を更新する", () => {
   }
 });
 
-test("preflight の quota 停止だけでも履歴へ記録する", () => {
-  const dir = mkdtempSync(join(tmpdir(), "record-gemini-preflight-"));
+test("過去の Gemini 経路だけが使った列は残し、新しい行では空欄にする", () => {
+  const dir = mkdtempSync(join(tmpdir(), "record-ai-content-run-"));
   try {
     const historyPath = join(dir, "history.csv");
-    const latestPath = join(dir, "LATEST.md");
-    recordGeminiRun({
-      preflightReport: {
-        version: 1,
-        completedAt: "2026-08-30T02:00:00.000Z",
-        resolvedModel: "gemini-2.5-flash-lite",
-        targets: 3,
-        ok: false,
-        classification: "rate-limit",
-        requests: 1,
-        usage: { inputTokens: 0, outputTokens: 0, thinkingTokens: 0, totalTokens: 0 },
-      },
-      runId: "quota-1",
-      historyPath,
-      latestPath,
-    });
-
-    const latest = readFileSync(latestPath, "utf8");
-    assert.match(latest, /SKIP: 3/);
-    assert.match(latest, /Preflight: rate-limit/);
-    assert.match(latest, /quota\/billing 停止: 1/);
+    recordAiContentRun({ report, runId: "123", historyPath, latestPath: join(dir, "LATEST.md") });
+    const [header, row] = readFileSync(historyPath, "utf8").trim().split("\n").map((line) => line.split(","));
+    for (const name of ["quota_failures", "preflight_requests", "preflight_status"]) {
+      assert.equal(row[header.indexOf(name)], "", name);
+    }
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

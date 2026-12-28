@@ -1033,6 +1033,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「data/affiliate/ledger/placements.json を data/affiliate/ledger/ へ移し、呼び出し元の参照と旧パスを書いたカード行を同じ差分で直し、RETIRED に宣言する (npm run check-datasets 通過まで)」。確かめ方: git ls-files data/affiliate/ledger/placements.json が空で、npm run check-datasets が通る (データ 3 件・スクリプト・本番確認を別カードに分けた後の各完了条件)
 - **観測 (2026-12-17)** 広告の枠の台帳を data/affiliate/ledger へ移し、1 本だけの置き場のスクリプト 5 本をまとめた (6dda8f064)。AI 解説の公開待ち (contents/ai-content への移動) は、main の定期実行が旧い置き場を名指ししているため枝 feat/state-r2-cutover に置いた。次の本番リリースの直前に develop へ入れる
 - **変更 (2026-12-17)** 残りの移動は枝 feat/state-r2-cutover にあり、次の本番リリースの直前に develop へ入れる。リリース後に workflow 4 本を手で流して新しい置き場へ書くことを確かめる
+- **観測 (2026-12-28)** ai-content-gemini-daily.yml は 2026-12-28 に削除した (Gemini API のプロジェクト停止)。この workflow の git add の直しと手動起動での確認は不要になり、AI 解説で確かめるのは publish-ai-content だけ
 
 ### [POPULATION-MUNICIPAL-COVERAGE-01] 既存配信の一般世帯人員の市区町村欠落と取得表の記録を是正する
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-12] [領域:サイト] [待ち:承認]
@@ -2784,13 +2785,3 @@ updated: 2026-12-15
 - **禁止**: 事業戦略の方針の段落を承認なしに変えない。配線の残るスクリプト・skill を、参照を確かめずに消さない。
 - ②③は統合しない。済みの①と土曜の取得・広告指標・rulesの対応は履歴を参照。A8機能の停止は維持し、窓口のみaffiliate-operatorに統合。⑥の比較はAGENT-EFFORT-PIN-01で行う。
 - **観測 (2026-12-20)** 2026-12-20 Muse #1407: 事業戦略の YouTube の撤退理由「収益化の見込みが無い」を「市場はあるが、勝つための投稿量と表現が事業戦略と両立しない」に書き換えるかを、事業戦略の整理と一緒にオーナーが決める
-
-### [BLOG-GEMINI-AUTHOR-01] Gemini 無料枠でブログ下書き3本を小試験し、型別の通過率を比べる
-タグ: [コンテンツ品質] [種類:制作] [実行:ユーザー] [起票:2026-10-28] [領域:サイト] [待ち:ログイン]
-
-- **担当工程** [S] `blog-editor` ログイン完了後に先頭の下書き1本の型と通過条件を確認。
-- **2026-11-01 オーナー判断**: Gemini を量産手段として再採用する。新しい無料枠キーを登録する。ブログは当面 author=Gemini、critic=Claude headless で3本を小試験し、型別の PASS 率・事実誤り・費用を既存の Claude author と比べる。品質ゲートは緩めない。
-- **用意済み (branch `claude/determined-newton-2d077c`)**: `write-blog-headless.ts --author gemini-api` で既存の `gemini-text-client.ts` を使って下書きを書き、決定的ゲートと Claude の critic に通す。run の最初に極小の実生成で鍵を確かめ、HTTP 402 / クレジット枯渇は billing として止まる (以前は 402 を bad-request に分類していたので直し、単体テストを足した)。手元の `.env.local` に `GEMINI_API_KEY` は無い (GitHub Secrets 専任) ので、実際の生成は試していない。
-- **根拠**: 公式料金表 (https://ai.google.dev/gemini-api/docs/pricing・2026-10-28 確認) では 2.5 Pro / 2.5 Flash / 2.5 Flash-Lite / 3.x Flash / 3.5 Flash-Lite に無料枠があり、3.1 Pro Preview と画像系には無い。無料枠の入出力は Google の製品改善に使われうるので、公開データ (R2 の観測値と記事) だけを渡す。今の鍵は課金 project の前払いクレジット枯渇で 402 (ランキング解説の日次 run で 48 run 中 44)。2026-10-26 にオーナー判断で Gemini の経路は中止した。
-- **次**: キーを `.env.local` に置くか、コマンド実行時の環境変数として渡す。`--author gemini-api --critic claude-sonnet` で3本試し、`headless-runs.csv` で Claude author と通過率を比べる。GitHub Secret だけでは手元の blog CLI は鍵を読めない。
-

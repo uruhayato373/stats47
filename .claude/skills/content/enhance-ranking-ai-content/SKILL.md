@@ -21,7 +21,7 @@ primary_agent: ranking-content-author
 
 **棲み分け**:
 - 本スキル: **リライト専用** (既存 ai-content.json が存在する前提)、NotebookLM 出典で内容深化
-- `/generate-ai-content`: **初回生成専用** (未生成 → 値。日次の定期経路は Gemini、手動の量産は headless `claude -p`)
+- `/generate-ai-content`: **初回生成専用** (未生成 → 値。量産は headless `claude -p`)
 - `/notebooklm-research`: **公開済ブログ記事 (`article.md`) 補強専用** (対象が異なる)
 - `/brushup-blog --target article`: **GSC ベース seoTitle / description 改訂** (メタ改訂、内容深化とは別軸)
 

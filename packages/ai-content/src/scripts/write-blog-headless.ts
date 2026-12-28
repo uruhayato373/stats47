@@ -1,13 +1,13 @@
 import "dotenv/config";
 
 /**
- * write-blog-headless.ts — ブログ記事の本文を headless `claude -p` (または Gemini API) で書き、
+ * write-blog-headless.ts — ブログ記事の本文を headless `claude -p` で書き、
  * 決定的ゲートと別プロセスの critic まで通すバッチ。
  *
  * generate-blog-article.ts が用意した `contents/blog/<slug>/article.prompt.txt` を入力にする
  * (接地・データ健全性ゲート・SVG・prompt はそちらの決定的な準備段が持つ)。ここは:
  *
- *   1. author: prompt → article.md            (claude-sonnet effort low 既定 / gemini-api)
+ *   1. author: prompt → article.md            (claude-sonnet effort low 既定)
  *      research.md (NotebookLM の調査材料) があれば prompt に足す。数値は書かせない
  *   2. 決定的ゲート: quality-gate.mjs + ci-factual-gate.mjs。落ちたら blocker を添えて --retries 回まで書き直す
  *   3. critic: 記事本文だけを別プロセスで審査 → review.md (buildBlogCriticPrompt。執筆時の文脈は渡さない)
@@ -24,8 +24,8 @@ import "dotenv/config";
  *
  * CLI:
  *   npx tsx packages/ai-content/src/scripts/write-blog-headless.ts \
- *     [--slugs a,b] [--author claude-sonnet|claude-haiku|claude-opus|gemini-api] \
- *     [--critic claude-sonnet|claude-haiku|claude-opus|gemini-api|none] [--effort low] \
+ *     [--slugs a,b] [--author claude-sonnet|claude-haiku|claude-opus] \
+ *     [--critic claude-sonnet|claude-haiku|claude-opus|none] [--effort low] \
  *     [--retries 1] [--revise-rounds 1] [--limit 3] [--concurrency 1] [--run-id ID] [--from-review] [--dry-run]
  *
  *   --slugs 省略時は article.prompt.txt があり article.md が無い slug を名前順に --limit 件
@@ -45,7 +45,6 @@ import { REGIONS } from "@stats47/area";
 
 import { isClaudeCliAlias, type ClaudeCliAlias } from "../services/claude-cli-output";
 import { callClaudeCli } from "../services/claude-cli-runner";
-import { GeminiTextError, generateContentText, resolveTextModel } from "../services/gemini-text-client";
 import {
   MATERIALS_HEADING,
   buildBlogCriticPrompt,
@@ -74,8 +73,6 @@ const AUTHOR_SYSTEM_PROMPT =
 const CRITIC_SYSTEM_PROMPT =
   "あなたは統計記事の編集者です。ユーザーメッセージの指示だけに従い、指定された形式の審査結果だけを出力してください。";
 
-type Engine = ClaudeCliAlias | "gemini-api";
-
 /** モデルが ```markdown で包んだ場合に剥がす (generate-blog-article.ts は import すると main が走るので複製) */
 function stripFence(text: string): string {
   const t = text.trim();
@@ -88,8 +85,8 @@ const getArg = (f: string) => {
   const i = args.indexOf(f);
   return i >= 0 ? args[i + 1] : null;
 };
-const AUTHOR = (getArg("--author") ?? "claude-sonnet") as Engine;
-const CRITIC = (getArg("--critic") ?? "claude-sonnet") as Engine | "none";
+const AUTHOR = (getArg("--author") ?? "claude-sonnet") as ClaudeCliAlias;
+const CRITIC = (getArg("--critic") ?? "claude-sonnet") as ClaudeCliAlias | "none";
 const EFFORT = getArg("--effort") ?? "low";
 const RETRIES = Number(getArg("--retries") ?? "1");
 const LIMIT = Number(getArg("--limit") ?? "3");
@@ -103,10 +100,6 @@ const FIX_MAJORS = args.includes("--fix-majors");
 const RUN_ID = getArg("--run-id") ?? `blog-${new Date().toISOString().slice(0, 19).replace(/[-:T]/g, "")}`;
 /** thinking の上限。ランキング解説の実測で output (費用の主因) を直接減らした値 */
 const MAX_THINKING = 1024;
-
-function isEngine(value: string): value is Engine {
-  return value === "gemini-api" || isClaudeCliAlias(value);
-}
 
 interface Usage {
   input: number;
@@ -126,46 +119,12 @@ interface SlugResult {
   error?: string;
 }
 
-async function callEngine(engine: Engine, prompt: string, systemPrompt: string): Promise<{ text: string; usage: Usage }> {
-  if (engine === "gemini-api") {
-    // 無料枠の鍵だけを使う前提 (課金を付けていない project)。費用は 0 として記録し、トークンは残す。
-    const r = await generateContentText({
-      prompt: `${systemPrompt}\n\n${prompt}`,
-      apiKey: process.env.GEMINI_API_KEY ?? "",
-      model: resolveTextModel(),
-      maxAttempts: 3,
-    });
-    return { text: r.text, usage: { input: r.usage.inputTokens, output: r.usage.outputTokens, costUsd: 0 } };
-  }
+async function callEngine(engine: ClaudeCliAlias, prompt: string, systemPrompt: string): Promise<{ text: string; usage: Usage }> {
   const r = await callClaudeCli({ model: engine, prompt, systemPrompt, effort: EFFORT, maxThinking: MAX_THINKING });
   process.stdout.write(
     `  [${engine}] turns=${r.numTurns} in=${r.usage.inputTokens} out=${r.usage.outputTokens} cost=$${r.costUsd.toFixed(3)}\n`,
   );
   return { text: r.text, usage: { input: r.usage.inputTokens, output: r.usage.outputTokens, costUsd: r.costUsd } };
-}
-
-/** Gemini を使う run の最初に 1 回だけ極小の実生成で鍵を確かめる。402 / クレジット枯渇は billing で止める */
-async function preflightGemini(): Promise<void> {
-  if (!process.env.GEMINI_API_KEY?.trim()) {
-    throw new Error("GEMINI_API_KEY が未設定です (課金を付けていない project の鍵を .env.local に置く)");
-  }
-  try {
-    await generateContentText({
-      prompt: "「ok」とだけ返してください。",
-      apiKey: process.env.GEMINI_API_KEY,
-      model: resolveTextModel(),
-      maxAttempts: 1,
-      maxOutputTokens: 16,
-    });
-  } catch (e) {
-    if (e instanceof GeminiTextError && e.classification === "billing") {
-      throw new Error(
-        `Gemini preflight: billing (HTTP ${e.status})。鍵の project の前払いクレジットが枯渇している。` +
-          "待機やモデル変更では復旧しない。課金を付けていない project で鍵を作り直す",
-      );
-    }
-    throw new Error(`Gemini preflight 失敗: ${e instanceof Error ? e.message : String(e)}`);
-  }
 }
 
 /**
@@ -412,7 +371,7 @@ function appendHistory(results: SlugResult[]) {
       r.slug,
       AUTHOR,
       CRITIC,
-      AUTHOR === "gemini-api" ? "" : EFFORT,
+      EFFORT,
       r.authorCalls,
       r.criticCalls,
       r.usage.input,
@@ -427,8 +386,8 @@ function appendHistory(results: SlugResult[]) {
 }
 
 async function main() {
-  if (!isEngine(AUTHOR)) throw new Error(`--author は claude-haiku|claude-sonnet|claude-opus|gemini-api: ${AUTHOR}`);
-  if (CRITIC !== "none" && !isEngine(CRITIC)) throw new Error(`--critic が不正: ${CRITIC}`);
+  if (!isClaudeCliAlias(AUTHOR)) throw new Error(`--author は claude-haiku|claude-sonnet|claude-opus: ${AUTHOR}`);
+  if (CRITIC !== "none" && !isClaudeCliAlias(CRITIC)) throw new Error(`--critic が不正: ${CRITIC}`);
   if (!Number.isInteger(RETRIES) || RETRIES < 0 || RETRIES > 2) throw new Error("--retries は 0〜2");
   if (!Number.isInteger(CONCURRENCY) || CONCURRENCY < 1 || CONCURRENCY > 6) throw new Error("--concurrency は 1〜6");
   if (!Number.isInteger(REVISE_ROUNDS) || REVISE_ROUNDS < 0 || REVISE_ROUNDS > 2) {
@@ -441,7 +400,6 @@ async function main() {
     return;
   }
   log(`対象 ${slugs.length} 本: ${slugs.join(" ")} / author ${AUTHOR} / critic ${CRITIC} / effort ${EFFORT}`);
-  if (!DRY_RUN && (AUTHOR === "gemini-api" || CRITIC === "gemini-api")) await preflightGemini();
 
   // 既定は直列。並列にすると一時スロットリングで author 分を捨てることがある (ランキング解説 batch1 の実測)。
   // claude-cli-runner が一時スロットリングを待って再試行するので、量産バッチは 3 本まで並べる。

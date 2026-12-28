@@ -90,8 +90,8 @@ export function readAiContentQueue(root: string) {
         reviewTier:
           e.reviewTier === "opus"
             ? "manual-escalation"
-            : e.reviewTier === "sonnet"
-              ? "gemini-auto"
+            : e.reviewTier === "sonnet" || e.reviewTier === "gemini-auto"
+              ? "batch"
               : (e.reviewTier ?? null),
       }));
     let latestRun: Record<string, string | number> | null = null;

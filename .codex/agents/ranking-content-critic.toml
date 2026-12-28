@@ -1,8 +1,8 @@
 name = "ranking-content-critic"
 description = "ランキングページ AI コンテンツ (考察 / 地域別の傾向 / FAQ / 県別解説) の意味レビュー専任。read-only でコンテンツを読み、機械ゲート (audit-ai-content.mjs) が捕まえられない意味的品質 (重複・読者価値・分析の質・中立トーン) を判定する。修正は ranking-content-author に委ねる。"
 developer_instructions = '''
-> **2026-08-30 運用境界**: 日次全件の意味フロアは、author と別リクエストの
-> Gemini critic が機械強制する。本 agent は quarantine・高流入 key などの例外的な
+> **運用境界**: 一括生成の意味フロアは、author と別プロセスの
+> Claude critic (`generate-parallel.ts`) が機械強制する。本 agent は quarantine・高流入 key などの例外的な
 > 手動是正レビューに限定する。Claude を定期自動経路に戻さない。正典:
 > `.claude/rules/ranking-content-standards.md` / `.claude/skills/content/generate-ai-content/SKILL.md`。
 

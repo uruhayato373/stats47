@@ -288,12 +288,11 @@ async function buildQueue(scope = "gsc") {
   const doneUnhealthy = done.filter((e) => e.dataBlockers?.length);
   const byReason = needs.reduce((acc, e) => ((acc[e.reason] = (acc[e.reason] ?? 0) + 1), acc), {});
 
-  // 自動量産は Gemini 日次 CI (author + 別リクエスト critic) か、ローカルの headless claude CLI
-  // (run-claude-batch.sh。同じ監査・critic を通す)。GSC 流入上位 N 件だけ、自動失敗が続いたときの
-  // 手動 agent (Agent tool 経路・高コスト) 是正候補として機械表示する。reviewTier の値名は互換のため維持。
+  // 量産はローカルの headless claude CLI (run-claude-batch.sh。監査と別プロセスの critic を通す)。GSC 流入上位 N 件だけ、自動失敗が続いたときの
+  // 手動 agent (Agent tool 経路・高コスト) 是正候補として機械表示する。
   const MANUAL_ESCALATION_TOP_N = 30;
   needs.forEach((e, i) => {
-    e.reviewTier = i < MANUAL_ESCALATION_TOP_N ? "manual-escalation" : "gemini-auto";
+    e.reviewTier = i < MANUAL_ESCALATION_TOP_N ? "manual-escalation" : "batch";
   });
 
   const queue = {
@@ -321,7 +320,6 @@ async function buildQueue(scope = "gsc") {
       doneImpressions: done.reduce((s, e) => s + e.impressions, 0),
       needsImpressions: needs.reduce((s, e) => s + e.impressions, 0),
       manualEscalationTier: needs.filter((e) => e.reviewTier === "manual-escalation").length,
-      geminiDailyLimit: 3,
     },
     entries,
   };
@@ -503,11 +501,10 @@ function writeLatestMd(queue, progress = null) {
     ``,
     `| impressions | key | reason | review | blockers |`,
     `|---|---|---|---|---|`,
-    ...top.map((e) => `| ${e.impressions} | ${e.rankingKey} | ${e.reason} | ${e.reviewTier === "manual-escalation" ? "🟠手動是正候補" : "Gemini自動"} | ${(e.blockers || []).join(",") || "-"} |`),
+    ...top.map((e) => `| ${e.impressions} | ${e.rankingKey} | ${e.reason} | ${e.reviewTier === "manual-escalation" ? "🟠手動是正候補" : "一括生成"} | ${(e.blockers || []).join(",") || "-"} |`),
     ``,
-    `> 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、`,
-    `> 既定 ${queue.summary.geminiDailyLimit ?? 3}件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、`,
-    `> 生成は Gemini の日次 run (author + critic + 監査) が回す。定型文の経路は 2026-12-03 に削除した。Agent tool 経路の Claude は例外是正のみ。`,
+    `> 作り直しは \`bash .claude/scripts/ai-content/run-claude-batch.sh\` (Claude の author → 決定的監査 → 別プロセスの critic) で、`,
+    `> データ更新とランキング公開のあとに対象だけを回し、outbox 経由で R2 へ公開する。定期実行は無い。Agent tool 経路の Claude は例外是正のみ。`,
     `> 🟠手動是正候補は GSC 流入上位${queue.summary.manualEscalationTier ?? 30}件。自動失敗が続いた場合だけ agent で是正する。`,
   ];
   writeFileSync(LATEST_MD, lines.join("\n") + "\n");
