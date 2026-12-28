@@ -37,11 +37,10 @@ const DANGEROUS_PATTERNS = [
 
   // 並行エージェント / branch-workflow (コマンド先頭のみ照合し、commit メッセージ中の言及では止めない)
   { pattern: /(?:^|[;&|(\n]\s*)git\s+add\s+(?:[^\s;&|()]+\s+)*(?:-A|--all|\.)(?=\s|$|[;&|)])/, reason: "git add -A / --all / . は禁止です (並行エージェントの WIP 混入防止)。対象ファイルを明示して add してください" },
-  { pattern: /(?:^|[;&|(\n]\s*)git\s+push\b[^;&|\n]*\s(?:\S*:)?main(?=\s|$|[;&|)])/, reason: "main への直接 push は禁止です。develop→main は PR 経由のみ (.claude/rules/branch-workflow.md)" },
+  { pattern: /(?:^|[;&|(\n]\s*)git\s+push\b[^;&|\n]*\s\+?(?:\S*:)?(?:refs\/heads\/)?main(?=\s|$|[;&|)])/, reason: "main への直接 push は禁止です。develop→main は PR 経由のみ (.claude/rules/branch-workflow.md)" },
   // git commit / push の出力をパイプに流すと、成否が最終段 (tail 等) の exit に化ける。pre-commit が止めたコミットを
   // 成功と取り違えた事故がある (memory feedback-exit-code-not-via-pipe。記録だけでは守られなかったので 2026-11-16 に機械で止める)
   { pattern: /(?:^|[;&|(\n]\s*)git\s+(?:-[Cc]\s+\S+\s+)*(?:commit|push)\b(?:[^;&|\n]|>&)*\|(?!\|)/, reason: "git commit / git push の出力をパイプ (| tail 等) に流さないでください。成否が最終段の exit に化けて隠れます。`git push ... > /tmp/x.log 2>&1; echo \"EXIT=$?\"` の形でファイルに書き、後から読んでください (コミットメッセージの中の | で止まった場合は -F でファイルから渡す)" },
-  { pattern: /(?:^|[;&|(\n]\s*)gh\s+pr\s+(?:merge\b|create\b[^;&|\n]*--base[=\s]+main(?=\s|$|[;&|)]))/, reason: "main へのマージは本番反映の判断で、オーナーの明示の指示が要ります。npm run release:status で状況を報告して確認してください。指示があるときは OWNER_APPROVED_RELEASE=1 を先頭に付けて実行します (.claude/rules/branch-workflow.md)" },
 
   // シークレット漏洩
   { pattern: /cat\s+\.env/, reason: ".env ファイルの内容がコンソールに出力されます" },
@@ -65,7 +64,7 @@ const ADVISORY_PATTERNS = [
     context: [
       "[branch-workflow] develop→main は PR 経由のみ。main 直 push 禁止。",
       "commit 件名に skip-ci 系トークンを引用しない (run が 0 件になる)。merge 後に rebase しない。",
-      "main マージは本番反映の判断。オーナーの指示なしに PR を開かない・merge しない。本番に効く変更は 1 日 1 回にまとめる。PR が開いている間は develop へ push しない。状況は npm run release:status。",
+      "本番反映はオーナー本人が「本番反映OK」と書いたときだけ (フックが会話の記録で確かめる)。自分から勧めない。変更は develop に溜めて最後に 1 回。PR が開いている間は develop へ push しない。状況は npm run release:status。",
       "正典: .claude/rules/branch-workflow.md (Read すると全文が載る)",
     ].join("\n"),
   },
@@ -204,7 +203,7 @@ async function main() {
   }
 
   try {
-    const { tool_input, session_id, cwd } = JSON.parse(input);
+    const { tool_input, session_id, cwd, transcript_path } = JSON.parse(input);
     const command = tool_input?.command || "";
 
     for (const { pattern, allow, reason } of DANGEROUS_PATTERNS) {
@@ -220,6 +219,20 @@ async function main() {
         );
         return;
       }
+    }
+
+    // 本番反映 (main へのマージ・手動デプロイ) は、オーナー本人の発言があるときだけ通す。判定に失敗したら止める
+    let release;
+    try {
+      const { pathToFileURL } = require("node:url");
+      const approval = await import(pathToFileURL(require("node:path").join(__dirname, "../../packages/ops/src/ci/release-approval.mjs")).href);
+      release = approval.checkRelease(approval.releaseActions(command), transcript_path);
+    } catch (error) {
+      if (/\bgh\b/.test(command)) release = `本番反映の承認を判定できないので止めました: ${error.message}`;
+    }
+    if (release) {
+      console.log(JSON.stringify({ hookSpecificOutput: { hookEventName: "PreToolUse", permissionDecision: "deny", permissionDecisionReason: release } }));
+      return;
     }
 
     let foreign = [];
