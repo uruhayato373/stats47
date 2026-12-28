@@ -24,7 +24,8 @@ const FOOTER_LINKS = [
   { href: "/terms", label: "利用規約" },
 ] as const;
 
-const LINK_CLASS = "text-xs text-muted-foreground transition-colors hover:text-foreground";
+// 押せる高さを 24px 確保する (文字だけだと 12px で、上下の行と指が重なる)
+const LINK_CLASS = "inline-flex min-h-6 items-center text-xs text-muted-foreground transition-colors hover:text-foreground";
 
 /**
  * 全ページ共通のフッター (2026-10-28 2 巡目: テンプレートに合わせて縮めた)。
@@ -49,7 +50,7 @@ export function Footer() {
         )}
       >
         <nav aria-label="サイトの案内">
-          <ul className="flex flex-wrap gap-x-4 gap-y-1">
+          <ul className="flex flex-wrap gap-x-4">
             {FOOTER_LINKS.map((link) => (
               <li key={link.href}>
                 <Link href={link.href} className={LINK_CLASS}>

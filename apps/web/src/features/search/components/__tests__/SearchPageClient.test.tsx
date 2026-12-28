@@ -29,6 +29,16 @@ describe("SearchPageClient の操作と計測", () => {
     expect(trackSearch).not.toHaveBeenCalled();
   });
 
+  it("見出しは h1 の次が h2 で、段を飛ばさない", () => {
+    render(page("人口", [result, { ...result, id: "2", type: "blog", title: "人口の記事", url: "/blog/x" }]));
+    const levels = screen.getAllByRole("heading").map((heading) => Number(heading.tagName[1]));
+    expect(levels.length).toBeGreaterThan(3);
+    levels.reduce((previous, level) => {
+      expect(level).toBeLessThanOrEqual(previous + 1);
+      return level;
+    }, 1);
+  });
+
   it("検索欄からの検索は件数が決まってから 1 回、0 件のページは別のイベントで 1 回記録する", () => {
     const { rerender } = render(page("人口", [result]));
     fireEvent.change(screen.getByRole("textbox"), { target: { value: "該当なし" } });
@@ -37,6 +47,56 @@ describe("SearchPageClient の操作と計測", () => {
     rerender(page("該当なし", []));
     expect(trackSearch).toHaveBeenCalledExactlyOnceWith({ searchTerm: "該当なし", resultsCount: 0 });
     expect(trackSearchNoResults).toHaveBeenCalledExactlyOnceWith({ searchTerm: "該当なし" });
+  });
+
+  it("検索語を消した後、遷移が終わっても入力欄にフォーカスが残り、戻ると欄も URL の検索語に戻る", () => {
+    const { rerender } = render(page("人口", [result]));
+    fireEvent.click(screen.getByRole("button", { name: "検索語を消す" }));
+    rerender(page("", []));
+    const input = screen.getByRole<HTMLInputElement>("textbox");
+    expect(document.activeElement).toBe(input);
+    expect(input.value).toBe("");
+    rerender(page("人口", [result]));
+    expect(input.value).toBe("人口");
+  });
+
+  it("0 件のときは一覧への道を出し、地域のページがあれば 0 件として数えない", () => {
+    const props = { query: "豊田市", results: [], filters: EMPTY_SEARCH_FILTERS, filterMeta: { categories: [], blogTags: [], blogYears: [] } };
+    const { rerender } = render(<SearchPageClient {...props} areas={[{ code: "23211", name: "豊田市", level: "municipality", prefectureCode: "23000", prefectureName: "愛知県" }]} />);
+    expect(screen.getByRole("link", { name: "豊田市（愛知県）" }).getAttribute("href")).toBe("/areas/23000/cities/23211");
+    expect(trackSearchNoResults).not.toHaveBeenCalled();
+    rerender(<SearchPageClient {...props} query="該当なし" />);
+    expect(screen.getByRole("link", { name: "市区町村の統計" }).getAttribute("href")).toBe("/municipalities");
+    expect(trackSearchNoResults).toHaveBeenCalledOnce();
+  });
+
+  it("絞り込みが原因の 0 件では、外すと見つかる結果と、検索語を保って外すボタンを出す", () => {
+    render(
+      <SearchPageClient
+        query="人口"
+        results={[]}
+        nearby={[result]}
+        filters={{ ...EMPTY_SEARCH_FILTERS, type: "ranking", category: "tourism" }}
+        filterMeta={{ categories: [], blogTags: [], blogYears: [] }}
+      />,
+    );
+    expect(screen.getByRole("link", { name: /総人口/ })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "絞り込みを外す" }));
+    expect(push).toHaveBeenCalledWith(`/search?q=${encodeURIComponent("人口")}`, { scroll: false });
+  });
+
+  it("使わなかった年と、県内の順位へ進む結果を示す", () => {
+    render(
+      <SearchPageClient
+        query="熊本 犯罪 1950年"
+        results={[{ ...result, type: "municipality-ranking", regionName: "熊本県" }]}
+        ignoredYear="1950年"
+        filters={EMPTY_SEARCH_FILTERS}
+        filterMeta={{ categories: [], blogTags: [], blogYears: [] }}
+      />,
+    );
+    expect(screen.getByText("熊本県内の順位")).toBeTruthy();
+    expect(screen.getByText(/1950年では絞り込んでいません/)).toBeTruthy();
   });
 
   it("記事とランキングの概要の ％ を、ほかの画面と同じ半角で書く", () => {

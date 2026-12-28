@@ -23,9 +23,12 @@ export type MetricTimeseriesSource = "national" | "average" | "area" | "none";
 export interface MetricTimeseriesResult {
   points: MetricTimeseriesPoint[];
   source: MetricTimeseriesSource;
+  /** 読み取りに失敗した (データが無いのではない)。取り直しの判定と画面の文言に使う */
+  unavailable?: true;
 }
 
 export const EMPTY_TIMESERIES: MetricTimeseriesResult = { points: [], source: "none" };
+export const UNAVAILABLE_TIMESERIES: MetricTimeseriesResult = { ...EMPTY_TIMESERIES, unavailable: true };
 
 /**
  * 集約が必要とする最小の行形。e-Stat の生応答と R2 正典 (StatsValuesPayload.rows) の

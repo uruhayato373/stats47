@@ -8,14 +8,14 @@ import {
   municipalityMetricKeysForPrefectureTheme,
   scopeHrefsForPrefectureTheme,
 } from '@stats47/data-configs/geo-scope';
-import { readMunicipalityRankingItem } from '@stats47/ranking/server';
+import { readCityIndustryLeaders, readMunicipalityRankingItem } from '@stats47/ranking/server';
 import { ChartNoAxesColumnIncreasing } from 'lucide-react';
 
 import { MiniDistributionBars } from '@/components/charts/MiniDistributionBars';
 import { PageHeader, PageShell } from '@/components/layout';
 
 import { AdRow, composeAdRows } from '@/features/ads';
-import { TrackedMunicipalityThemeLink } from '@/features/municipalities';
+import { CityIndustryLeadersTable, TrackedMunicipalityThemeLink } from '@/features/municipalities';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
 import {
   buildThemeDescription,
@@ -31,6 +31,9 @@ import { generateOGMetadata } from '@/lib/metadata/og-generator';
 import { DEFAULT_OGP_IMAGE_PATH } from '@/config/site';
 
 import type { Metadata } from 'next';
+
+/** 産業ごとに割合が高い市区町村の表を出すテーマ */
+const INDUSTRY_LEADERS_THEME = 'local-economy';
 
 interface Params {
   themeSlug: string;
@@ -88,6 +91,7 @@ export default async function MunicipalityThemePage({
   const items = (
     await Promise.all(municipalityMetricKeysForPrefectureTheme(theme.themeKey).map((key) => readMunicipalityRankingItem(key)))
   ).filter((item) => item !== null);
+  const industryLeaders = theme.themeKey === INDUSTRY_LEADERS_THEME ? await readCityIndustryLeaders() : null;
 
   // 広告の段 (2026-11-12 オーナー決定): アフィリエイトを止め、AdSense 1 つを本文の幅いっぱい (上限 580px) に出す。
   // ユニットは都道府県のテーマのページの最後と同じテーマ専用の stats47-theme-end (1 ページに 1 回だけ使う)
@@ -106,6 +110,8 @@ export default async function MunicipalityThemePage({
       <PageHeader
         title={`市区町村別の${theme.title}`}
       />
+
+      {industryLeaders && <CityIndustryLeadersTable snapshot={industryLeaders} />}
 
       {items.length === 0 ? (
         <div

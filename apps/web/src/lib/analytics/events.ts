@@ -138,6 +138,8 @@ export const UI_ACTIONS = [
   'filter',
   // ランキングの地図・表で県を押して詳細パネルを開く (2026-10-28 値追加。登録済み dimension の値追加)
   'detail_open',
+  // 表のページ送りのボタン (2026-12-26 値追加。登録済み dimension の値追加)
+  'page_change',
 ] as const;
 export type UiAction = (typeof UI_ACTIONS)[number];
 
@@ -151,6 +153,8 @@ export const UI_TARGETS = [
   'search',
   // 詳細パネルの中の前後送り (2026-10-28 値追加。登録済み dimension の値追加)
   'detail_sheet',
+  // 見ていた県のボタンから詳細を開く (2026-12-26 値追加。登録済み dimension の値追加)
+  'remembered',
 ] as const;
 export type UiTarget = (typeof UI_TARGETS)[number];
 
@@ -530,10 +534,9 @@ export type NavSurface =
   | 'geo_layer_list'
   | 'geo_map_control'
   // 本番の合成クリックで unlabeled と確かめた部品 (2026-11-23 値追加・NAV-CLICK-COVERAGE-01。登録済み dimension の値追加):
-  // 県・市区町村ページの「◯◯県の市区町村」一覧 / ランキングの右レール「同じ調査のランキング」 /
+  // 県・市区町村ページの「◯◯県の市区町村」一覧 /
   // 地域単位の切り替え (都道府県・市区町村・日本) / カテゴリの注目ランキングのカルーセル
   | 'area_cities'
-  | 'ranking_same_survey'
   | 'scope_nav'
   | 'category_featured'
   // 合成クリックで残った unlabeled (2026-11-24 値追加・NAV-CLICK-COVERAGE-01 ①。登録済み dimension の値追加なので GA4 側の作業は不要):

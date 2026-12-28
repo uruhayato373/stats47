@@ -6,6 +6,7 @@ import { render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 
 import { DEFAULT_METRIC_PRESENTATION } from '../../../../../../../data/metrics/defaults/presentation';
+import { themeMetricAnchorId } from '../../anchors';
 import { ALL_THEMES } from '../../config/all-themes';
 import { ThemeMetricsDashboard } from '../ThemeMetricsDashboard';
 
@@ -23,19 +24,22 @@ import type { ThemeConfig, ThemeIndicatorData } from '../../types';
 
 vi.mock('../MetricSwitcherPanel', () => ({
   MetricSwitcherPanel: ({
+    id,
     metrics,
   }: {
+    id?: string;
     metrics: { metricKey: string }[];
   }) => (
     <div
+      id={id}
       data-testid="switcher-panel"
       data-keys={metrics.map((m) => m.metricKey).join(',')}
     />
   ),
 }));
 vi.mock('../SingleMetricCard', () => ({
-  SingleMetricCard: ({ metric }: { metric: { metricKey: string } }) => (
-    <div data-testid="single-card" data-keys={metric.metricKey} />
+  SingleMetricCard: ({ id, metric }: { id?: string; metric: { metricKey: string } }) => (
+    <div id={id} data-testid="single-card" data-keys={metric.metricKey} />
   ),
 }));
 vi.mock('@/components/surface', async (importOriginal) => ({
@@ -138,6 +142,13 @@ describe.each(ALL_THEMES.map((theme) => [theme.themeKey, theme] as const))(
         expect(el.getAttribute('data-testid')).toBe(expectedKind);
         expect(el.getAttribute('data-keys')).toBe(group.rankingKeys.join(','));
       });
+
+      // ランキングのページからの行き先 (hash) が、実際に描いた id を指すこと。ずれると指標の場所に着かない
+      for (const rankingKey of (catalog.metricGroups ?? []).flatMap((group) => group.rankingKeys)) {
+        const anchor = themeMetricAnchorId(catalog, rankingKey);
+        expect(anchor, rankingKey).toBeDefined();
+        expect(container.querySelector(`[id="${anchor}"]`), `${rankingKey} -> #${anchor}`).not.toBeNull();
+      }
     });
   }
 );

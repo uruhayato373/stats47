@@ -23,18 +23,20 @@ test('all reference inventories have 100% resolution coverage', async () => {
     { cwd: PROJECT_ROOT }
   );
   const checked = JSON.parse(stdout);
-  assert.equal(checked.length, 16);
+  assert.equal(checked.length, 24);
   // S4 台帳に到達した profile は coverage 100%、未到達 (S0〜S3) は pending として列挙される
   const built = checked.filter((profile) => profile.inventory !== 'pending');
   const pending = checked.filter((profile) => profile.inventory === 'pending');
   assert.deepEqual(
     built.map((profile) => profile.profile).sort(),
-    ['amusement-shop-density', 'average-income-ranking', 'capital-city-guide', 'claude-skills-guide-2026', 'gis-business-guide', 'japan-zue', 'kakei-marketing-2015', 'money-health-ranking', 'prefecture-databook-2021', 'prefecture-deviation', 'prefecture-ranking-consumption', 'yabai-kenmin-ranking']
+    ['amusement-shop-density', 'average-income-ranking', 'capital-city-guide', 'claude-skills-guide-2026', 'finance-allocation', 'finance-assembly', 'finance-local-tax', 'finance-measures', 'finance-plan', 'finance-primer', 'finance-system', 'finance-whitepaper', 'gis-business-guide', 'japan-zue', 'kakei-marketing-2015', 'money-health-ranking', 'prefecture-databook-2021', 'prefecture-deviation', 'prefecture-ranking-consumption', 'yabai-kenmin-ranking']
   );
   assert.deepEqual(
     pending.map((profile) => profile.profile).sort(),
     ['color-japan-map', 'folktales-encyclopedia', 'tokyo-kakusa-data', 'visual-japan-data']
   );
+  const finance = built.filter(({ profile }) => profile.startsWith('finance-'));
+  assert.equal(finance.reduce((sum, { items }) => sum + items, 0), 609);
   for (const profile of built) {
     assert.equal(profile.valid, true);
     assert.equal(profile.coverage, 1);

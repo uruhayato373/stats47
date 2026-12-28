@@ -61,6 +61,7 @@ import { loadFailureState, quarantinedKeys } from "../../../packages/ops/src/ai-
 import { orderForGeneration } from "../../../packages/ops/src/ai-content/lib/generation-order.mjs";
 import { isAnchorRow } from "../../../packages/ops/src/gsc/analyze-ctr-seesaw.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..", "..", "..");
@@ -106,7 +107,7 @@ function latestGscPagesCsv() {
 }
 
 function parseRankingKeysFromGsc(csvPath) {
-  const lines = readFileSync(csvPath, "utf8").trim().split("\n");
+  const lines = readCsvParts(csvPath).trim().split("\n");
   const out = new Map(); // key -> {impressions, clicks, position}
   for (let i = 1; i < lines.length; i++) {
     const cols = lines[i].split(",");
@@ -174,14 +175,12 @@ async function fetchValueHealth(key) {
  * .mjs から直接 fetch する。TS パッケージを import できないための再実装なので、
  * **条件を変えるときは両方を合わせる**こと。
  */
-async function fetchActiveRankingKeys(areaType = "prefecture") {
+async function fetchActiveRankingItems(areaType = "prefecture") {
   const res = await fetch(`${RANKING_ITEMS_URL}?cb=${Date.now()}`);
   if (!res.ok) throw new Error(`ranking_items snapshot 取得失敗 ${res.status}: ${RANKING_ITEMS_URL}`);
   const snapshot = await res.json();
   const items = snapshot?.items ?? [];
-  return items
-    .filter((it) => it.areaType === areaType && it.isActive)
-    .map((it) => it.rankingKey);
+  return items.filter((it) => it.areaType === areaType && it.isActive);
 }
 
 /**
@@ -208,7 +207,7 @@ function applyValueHealth(entry, valueHealth) {
   return entry;
 }
 
-function classify(key, gsc, fetched) {
+function classify(key, gsc, fetched, names) {
   const base = {
     rankingKey: key,
     impressions: gsc.impressions,
@@ -218,7 +217,7 @@ function classify(key, gsc, fetched) {
   if (!fetched.present) {
     return { ...base, status: "needs-regen", reason: fetched.fetchError ? `fetch-error:${fetched.fetchError}` : "missing", blockers: [] };
   }
-  const audit = auditRow(fetched.row);
+  const audit = auditRow(fetched.row, { names });
   if (audit.ok) {
     // lastModified = R2 上で「いつ修正/反映されたか」(ISO でなく HTTP-date)。updatedAt は content 自己申告 (null の場合あり)
     return {
@@ -248,11 +247,13 @@ async function buildQueue(scope = "gsc") {
   if (!gsc) throw new Error(`GSC pages.csv が見つかりません (${GSC_SNAP_DIR})`);
   const keyMap = parseRankingKeysFromGsc(gsc.path);
 
+  // 指標名にある「7～12歳」などを数値の挿入と読まないよう、監査に名前を渡す (公開の監査と判定をそろえる)
+  const active = await fetchActiveRankingItems();
+  const namesOf = new Map(active.map((it) => [it.rankingKey, { title: it.title, subtitle: it.subtitle }]));
   let keys;
   if (scope === "all") {
     // 全件スコープ: active 全キー。GSC に無いキーは impressions 0 で末尾に並ぶ
-    const active = await fetchActiveRankingKeys();
-    keys = active;
+    keys = active.map((it) => it.rankingKey);
     process.stderr.write(
       `[build-queue] scope=all: active ${keys.length} 件 (GSC 流入あり ${keys.filter((k) => keyMap.has(k)).length} 件) を R2 で判定中…\n`,
     );
@@ -270,7 +271,7 @@ async function buildQueue(scope = "gsc") {
         // ai-content (生成物) と values (接地データ) を同時に取る。直列にすると倍の時間がかかる。
         const [content, valueHealth] = await Promise.all([fetchAiContent(k), fetchValueHealth(k)]);
         // 解説の年が values の最新年より古ければ作り直す (新しい年が取り込まれたあとに古い年を語らせない)
-        const fresh = applyYearFreshness(classify(k, gscOf(k), content), {
+        const fresh = applyYearFreshness(classify(k, gscOf(k), content, namesOf.get(k)), {
           contentYear: content.row?.yearCode,
           dataYear: valueHealth?.yearCode,
         });
@@ -287,12 +288,11 @@ async function buildQueue(scope = "gsc") {
   const doneUnhealthy = done.filter((e) => e.dataBlockers?.length);
   const byReason = needs.reduce((acc, e) => ((acc[e.reason] = (acc[e.reason] ?? 0) + 1), acc), {});
 
-  // 自動量産は Gemini 日次 CI (author + 別リクエスト critic) か、ローカルの headless claude CLI
-  // (run-claude-batch.sh。同じ監査・critic を通す)。GSC 流入上位 N 件だけ、自動失敗が続いたときの
-  // 手動 agent (Agent tool 経路・高コスト) 是正候補として機械表示する。reviewTier の値名は互換のため維持。
+  // 量産はローカルの headless claude CLI (run-claude-batch.sh。監査と別プロセスの critic を通す)。GSC 流入上位 N 件だけ、自動失敗が続いたときの
+  // 手動 agent (Agent tool 経路・高コスト) 是正候補として機械表示する。
   const MANUAL_ESCALATION_TOP_N = 30;
   needs.forEach((e, i) => {
-    e.reviewTier = i < MANUAL_ESCALATION_TOP_N ? "manual-escalation" : "gemini-auto";
+    e.reviewTier = i < MANUAL_ESCALATION_TOP_N ? "manual-escalation" : "batch";
   });
 
   const queue = {
@@ -320,7 +320,6 @@ async function buildQueue(scope = "gsc") {
       doneImpressions: done.reduce((s, e) => s + e.impressions, 0),
       needsImpressions: needs.reduce((s, e) => s + e.impressions, 0),
       manualEscalationTier: needs.filter((e) => e.reviewTier === "manual-escalation").length,
-      geminiDailyLimit: 3,
     },
     entries,
   };
@@ -502,11 +501,10 @@ function writeLatestMd(queue, progress = null) {
     ``,
     `| impressions | key | reason | review | blockers |`,
     `|---|---|---|---|---|`,
-    ...top.map((e) => `| ${e.impressions} | ${e.rankingKey} | ${e.reason} | ${e.reviewTier === "manual-escalation" ? "🟠手動是正候補" : "Gemini自動"} | ${(e.blockers || []).join(",") || "-"} |`),
+    ...top.map((e) => `| ${e.impressions} | ${e.rankingKey} | ${e.reason} | ${e.reviewTier === "manual-escalation" ? "🟠手動是正候補" : "一括生成"} | ${(e.blockers || []).join(",") || "-"} |`),
     ``,
-    `> 日次は **Gemini API** が author 生成 → 決定的監査 → 別リクエストの Gemini critic を通し、`,
-    `> 既定 ${queue.summary.geminiDailyLimit ?? 3}件を outbox 経由で R2 へ公開する。個別の独自考察改善はローカルの headless author+critic、`,
-    `> 生成は Gemini の日次 run (author + critic + 監査) が回す。定型文の経路は 2026-12-03 に削除した。Agent tool 経路の Claude は例外是正のみ。`,
+    `> 作り直しは \`bash .claude/scripts/ai-content/run-claude-batch.sh\` (Claude の author → 決定的監査 → 別プロセスの critic) で、`,
+    `> データ更新とランキング公開のあとに対象だけを回し、outbox 経由で R2 へ公開する。定期実行は無い。Agent tool 経路の Claude は例外是正のみ。`,
     `> 🟠手動是正候補は GSC 流入上位${queue.summary.manualEscalationTier ?? 30}件。自動失敗が続いた場合だけ agent で是正する。`,
   ];
   writeFileSync(LATEST_MD, lines.join("\n") + "\n");

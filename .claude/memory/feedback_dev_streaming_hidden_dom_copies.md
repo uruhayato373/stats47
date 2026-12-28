@@ -17,4 +17,4 @@ metadata:
 
 **How to apply:** localhost の画面検査で件数を数えるときは、可視の木 `document.querySelector('body > div.relative')` を root にする。
 重複を疑ったら、写しの祖先が `body > div[hidden][id^="S:"]` か (`hidden` 属性・高さ 0) を先に確かめ、同じ現象が既存ページにもあるかを比べる。
-関連: [[feedback-dev-server-web-only]]
+関連: [[feedback_dev_server_web_only]]

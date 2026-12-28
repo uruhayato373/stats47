@@ -100,3 +100,11 @@ test("★置換後の行は audit-ai-content の床を通る (置換前に通っ
     "置換で national-average-wording だけが消え、ほかの blocker は増えも減りもしない",
   );
 });
+
+test("指数の基準 (全国平均を100とする) は公表元の全国の値なので、単純平均へ言い換えない", () => {
+  const base = "全国平均の物価水準を100として比べた指数です。";
+  assert.equal(replaceReplaceable(base, "47都道府県の単純平均").text, base);
+  assert.equal(classifyOccurrence("全国平均=100の指数です。", 0), "official");
+  // 量としての 100 は基準ではない
+  assert.equal(classifyOccurrence("全国平均を100万円以上上回ります。", 0), "replaceable");
+});

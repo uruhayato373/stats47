@@ -1,0 +1,40 @@
+{
+  "sourceKey": "finance-primer",
+  "edition": "unknown",
+  "reviewedAt": "2026-12-27",
+  "publicOriginalReuse": "forbidden",
+  "analyses": [
+    {
+      "id": "finance-primer-unknown-a01",
+      "chapter": 0,
+      "question": "公共サービスを提供する主体と財源を負担する主体は同じか",
+      "thesis": "学校を例に市・県・国の役割を切り分ける。",
+      "pages": [
+        1,
+        50
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第1講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "文部科学省",
+          "publicationOrDataset": "文部科学省「県費負担教職員制度」",
+          "url": "https://www.mext.go.jp/a_menu/shotou/kyuyo/1394392.htm",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第1講と地域の実習で参照する原典を更新時に再照合する。"
+    }
+  ]
+}

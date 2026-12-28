@@ -15,7 +15,7 @@ vi.mock("@stats47/r2-storage/server", () => ({
 
 import { fetchFromR2AsJson } from "@stats47/r2-storage/server";
 import { readStatsValues } from "@stats47/stats-r2";
-import { ok } from "@stats47/types";
+import { ok, unwrap } from "@stats47/types";
 
 import { readRankingItemFromR2 } from "../../repositories/ranking-item";
 import { listRankingValuesAllYears } from "../../repositories/ranking-value";
@@ -82,7 +82,7 @@ describe("配布ファイルの参考値と別系列 (RANKING-DOWNLOAD-PARITY-01
 
   it("2021 年の岩手県を順位 0 にせず、順位なし・参考値の印付きで渡す", async () => {
     vi.mocked(fetchFromR2AsJson).mockResolvedValue(snapshotOf("school-teacher-annual-income", rows));
-    const [series] = await getRankingDownloadSeries("school-teacher-annual-income", "prefecture", "original");
+    const [series] = unwrap(await getRankingDownloadSeries("school-teacher-annual-income", "prefecture", "original"));
     expect(series.values.map((v) => [v.areaCode, v.value, v.rank, v.reference ?? false])).toEqual([
       ["23000", 800, 1, false],
       ["13000", 700, 2, false],
@@ -95,14 +95,14 @@ describe("配布ファイルの参考値と別系列 (RANKING-DOWNLOAD-PARITY-01
     vi.mocked(readRankingItemFromR2).mockResolvedValue(ok(item) as never);
     vi.mocked(fetchFromR2AsJson).mockImplementation(async (path: string) =>
       path.includes("/x-per-1000/") ? snapshotOf("x-per-1000", [row("13000", "東京都", 1.5, { rank: 1 })]) : snapshotOf("x", rows));
-    const registered = await getRankingDownloadSeries("x", "prefecture", "x-per-1000");
+    const registered = unwrap(await getRankingDownloadSeries("x", "prefecture", "x-per-1000"));
     expect(registered).toMatchObject([{ basisKey: "x-per-1000", basisLabel: "人口千人当たり", sourceMetricKey: "x-per-1000" }]);
     expect(registered[0].values.map((v) => v.value)).toEqual([1.5]);
-    expect((await getRankingDownloadSeries("x", "prefecture", "all-bases")).map((s) => s.basisKey)).toEqual(["original", "x-per-1000"]);
-    expect(await getRankingDownloadSeries("x", "prefecture", "other-metric")).toEqual([]);
+    expect(unwrap(await getRankingDownloadSeries("x", "prefecture", "all-bases")).map((s) => s.basisKey)).toEqual(["original", "x-per-1000"]);
+    expect(unwrap(await getRankingDownloadSeries("x", "prefecture", "other-metric"))).toEqual([]);
 
     vi.mocked(fetchFromR2AsJson).mockImplementation(async (path: string) => (path.includes("/x-per-1000/") ? null : snapshotOf("x", rows)));
-    expect(await getRankingDownloadSeries("x", "prefecture", "x-per-1000")).toEqual([]);
+    expect(unwrap(await getRankingDownloadSeries("x", "prefecture", "x-per-1000"))).toEqual([]);
   });
 
   it("観測値を直接読む経路も参考値を除き、順位の無い年は 0 ではなく値から順位を付ける", async () => {

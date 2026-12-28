@@ -20,7 +20,7 @@ import { lookupArea, PREFECTURE_AREA_CODE_RE } from '@stats47/area';
 import { CATEGORY_KEYS, type CategoryKey } from '@stats47/data-configs/categories';
 import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,
-  isMunicipalityPrefectureRankingKey,
+  isMunicipalityPrefectureRankingPage,
   isMunicipalityThemePageSlug,
 } from '@stats47/data-configs/geo-scope/edge-keys';
 
@@ -168,11 +168,13 @@ export const UrlPolicy = {
     isKnownRanking: (key: string): boolean =>
       KNOWN_MUNICIPALITY_RANKING_KEYS.has(key),
     /**
-     * 県名×市区町村ランキング (`/municipalities/ranking/<key>/<県コード>`) を持つ指標 (MUNI-PREF-RANKING-ROUTE-01)。
-     * この指標の `?pref=<県コード>` 絞り込みは県別ページへ 301 する。
+     * 県名×市区町村ランキング (`/municipalities/ranking/<key>/<県コード>`) がある指標と県の組か (MUNI-PREF-RANKING-ROUTE-01)。
+     * 組があるときだけ `?pref=<県コード>` の絞り込みを県別ページへ 301 する。値のある自治体が少ない県の組は無い。
      */
-    hasPrefectureRanking: (key: string): boolean =>
-      KNOWN_MUNICIPALITY_RANKING_KEYS.has(key) && isMunicipalityPrefectureRankingKey(key),
+    hasPrefectureRanking: (key: string, prefCode: string): boolean =>
+      KNOWN_MUNICIPALITY_RANKING_KEYS.has(key) &&
+      isValidPrefCode(prefCode) &&
+      isMunicipalityPrefectureRankingPage(key, prefCode),
   },
   blog: {
     isKnownPublished: (slug: string): boolean =>

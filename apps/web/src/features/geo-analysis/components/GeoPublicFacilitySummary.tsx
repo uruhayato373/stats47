@@ -185,7 +185,7 @@ export function GeoPublicFacilitySummary({
                 <Link
                   key="area"
                   className="inline-flex min-h-11 items-center text-primary underline"
-                  href={hrefFor('geo-stage', { analysisSlug: slug, prefCode: to2DigitPrefCode(row.areaCode), stage: 'overlap' })}
+                  href={`${hrefFor('geo', { analysisSlug: slug })}?pref=${to2DigitPrefCode(row.areaCode)}`}
                   {...navSurfaceProps('geo_pref_table')}
                 >
                   {row.areaName}

@@ -89,6 +89,7 @@
           "additionalProperties": false,
           "properties": { "first": { "type": "integer" }, "last": { "type": "integer" } }
         },
+        "commonNames": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}, "description": "原典の正式名 → 読者に通じる通称 (画面で括弧に添える)。根拠は notes に書く"},
         "cautions": { "type": "array", "items": { "type": "string", "minLength": 1 } }
       }
     }

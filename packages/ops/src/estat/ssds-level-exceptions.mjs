@@ -1,9 +1,9 @@
 // 県版候補の例外の判断 (data/estat/ssds-level-exceptions/decisions.json) を読む。
-// merge / hold は拡充の次バッチから外し、independent の単位表記差だけ検査の単位差異から外す。
+// merge / hold / exclude (確かめたうえで載せない) は拡充の次バッチから外し、independent の単位表記差だけ検査の単位差異から外す。
 
 const FINANCE_ISSUE = "県集計の純計・総計を確認";
 
-/** 次バッチに出さない候補 ID (統合先がある・保留)。 */
+/** 次バッチに出さない候補 ID (統合先がある・保留・対象外)。 */
 export function excludedIds(ledger) {
   return new Set(ledger.decisions.filter(d => d.decision !== "independent").map(d => d.id));
 }
@@ -21,7 +21,7 @@ export function unitAccepted(ledger, id, observed, city) {
  * - merge は統合先が実在する metric key、hold は再検査条件を持つ
  * - 根拠は 1 件以上で、取得日付き
  * - 判断時の検査の issues が、今の検査結果と食い違えば再判断が要る
- * - merge / hold が検査を通過扱い (verifiedProposal) になっていない
+ * - merge / hold / exclude が検査を通過扱い (verifiedProposal) になっていない
  * settledIds: 候補でなくなった (定義にして公開した) 項目の ID。検査は候補だけを対象にするので、検査結果が無くてよい
  */
 export function validateLedger(ledger, { queueIds, audit, metricKeys, verifiedProposal, settledIds = new Set() }) {
@@ -64,6 +64,7 @@ export function validateLedger(ledger, { queueIds, audit, metricKeys, verifiedPr
     if (f.decision === "noted" && !f.comparison) errors.push(`${at}: 市区町村の合計と突き合わせずに採用可にしている`);
     if (f.decision === "noted" && flagged.has(f.id)) errors.push(`${at}: 検査の結果が古い (npm run estat:expansion-audit)`);
     if (f.decision === "hold" && (!f.reason || !f.recheck?.condition)) errors.push(`${at}: 保留に理由か再検査条件が無い`);
+    if (f.decision === "exclude" && !f.reason) errors.push(`${at}: 対象外に理由が無い`);
     if (f.decision === "hold" && audit.checks[f.id] && !flagged.has(f.id)) errors.push(`${at}: 保留なのに検査の指摘が無い`);
   }
   for (const id of flagged) if (!classified.has(id)) errors.push(`財政 ${id}: 未分類`);

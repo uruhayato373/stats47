@@ -77,3 +77,33 @@ export function selectContentRecommendations(
     .slice(0, context.limit ?? CONTENT_NAVIGATION.limit)
     .map(({ score: _score, focus: _focus, ...page }) => page);
 }
+
+/**
+ * 市区町村ランキングから、同じテーマの隣の市区町村ランキングへの導線。
+ * 市区町村テーマの指標の並び (編集者が決めた章の順) で近いものから選ぶ。複数のテーマにあるときは、
+ * 話題の絞られた (指標の少ない) テーマを先に使い、足りない分だけ次のテーマから補う。
+ */
+export function selectNeighborMunicipalityRankings(
+  pages: readonly ContentPage[],
+  { rankingKey, limit, isAvailable = () => true }: { rankingKey: string; limit: number; isAvailable?: (key: string) => boolean },
+): ContentPage[] {
+  const rankings = new Map(pages.filter((page) => page.kind === 'municipality-ranking' && page.published).map((page) => [page.key, page]));
+  const themes = pages
+    .filter((page) => page.kind === 'municipality-theme' && page.published && page.rankingKeys?.includes(rankingKey))
+    .map((page) => ({ key: page.key, keys: page.rankingKeys ?? [] }))
+    .sort((a, b) => a.keys.length - b.keys.length || a.key.localeCompare(b.key));
+  const selected = new Map<string, ContentPage>();
+  for (const { keys } of themes) {
+    const origin = keys.indexOf(rankingKey);
+    const nearest = keys
+      .map((key, index) => ({ key, distance: Math.abs(index - origin), index }))
+      .sort((a, b) => a.distance - b.distance || a.index - b.index);
+    for (const { key } of nearest) {
+      const page = rankings.get(key);
+      if (key === rankingKey || !page || !isAvailable(key)) continue;
+      selected.set(key, page);
+      if (selected.size === limit) return [...selected.values()];
+    }
+  }
+  return [...selected.values()];
+}

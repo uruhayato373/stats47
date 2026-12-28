@@ -40,7 +40,7 @@ stats47.jp の **OGP 画像 / note カバー画像 / サイト内リンクカー
 |---|---|---|
 | 1. AI で作る絵・写真風の画像 | **Codex built-in imagegen** | ブログ背景 (新規は写真風)・note 表紙・リンクカード背景・Kindle 表紙・特産品イラスト |
 | 2. データから作る図 | **プログラム (Remotion・Satori・SVG)** | SNS の図とサムネイル・OGP・グラフ・地図。図の型は `data/content-operations/image-templates.json` |
-| 3. 文章 | Claude (ランキング解説の日次処理だけ Gemini) | 記事・紹介文・解説 |
+| 3. 文章 | Claude | 記事・紹介文・解説 |
 
 経路の正本は **`config/image-generation-routes.json`** で、種類 1 の入口・正本の置き場所・制作記録をここに登録する。
 画像 API を直接呼ぶコードは `check-image-generation-routes.mjs` (`preflight`・CI) が止める。撤去待ちの既存コードは
@@ -57,6 +57,7 @@ stats47.jp の **OGP 画像 / note カバー画像 / サイト内リンクカー
 4. ライトとダークは同じ絵を使い、暗くしない。OGP は共通の外部カードのまま変えない。
 5. 絵の置き場は `assets/blog/fullbleed-backgrounds/`。ここに絵がある記事だけが全面の経路に乗る。旧来の絵の記事は `blog-article-background.ts` の経路のままで、プロンプトと指紋を変えない。旧経路の版を上げると全記事の指紋が変わり、週次の修復が全件を作り直す。
 6. 公開前に人が見る。条件を書いても、2026-11-06 の試作では実在のチェーンに似た店舗や職業の固定観念が出た。
+7. 専用の写真が無い記事は、題材の近い記事の写真を借りてよい (2026-12-27 オーナー決定)。どの記事の写真を借りるかは `data/blog/ledger/background-reuse.json` だけに書く。よく読まれる記事から専用の写真を足し、足した記事は自動で専用の写真に切り替わる。
 
 視覚方針の正典は [`デザインシステム`](../../docs/01_技術設計/04_デザインシステム.md) の「地域のデータアトラス」。本規約は画像種別・配信・生成方式を担当する。既存の個別 renderer や画像プロンプトを更新するときは、以下を満たす。
 
@@ -96,7 +97,7 @@ stats47.jp の **OGP 画像 / note カバー画像 / サイト内リンクカー
   生成済みは再生成しない。元画像・実際の入力/参照画像・完成版・目視記録をprivate R2へimmutableに保存してread-back照合する。
   公開は `update-note-branding.mjs --reviewed-covers --keys ... --commit`。account・公開URL・採用SHAを照合し、名前と説明を維持する。
   upload途中の不明な結果は自動再投稿しない。note配信画像は1200×628へ変換された実測があるため、公開原寸・正方形を再確認する。
-- サイト: `LinkCardOgp.tsx` / `external-card-render.ts` / `link-card-copy.ts`。長い記事名は原文の完全一致で編集見出しへ対応付ける。対象条件は切り捨てない。
+- サイト: `LinkCardOgp.tsx` / `external-card-render.ts` / `link-card-copy.ts`。長い記事名は原文の完全一致で編集見出しへ対応付ける。対象条件は切り捨てない。題の折り返しは `word-break: break-word` に任せる (句読点・小書きの行頭と、数字の途中の改行を防ぐ。`break-all` に戻さない)。行が増えて枠を超える題は `resolveLinkCardTitleLayout` が64pxまで小さくする。
   主題64px以上・中央630pxの安全域。不透明な明色面で文字を支え、補助説明より主題を優先する。
 - ranking/areas/products/themes/default: `generate-ogp-images.ts` → exact publisher。themeも静的R2とし旧URLは互換redirect。
 - ブログの外部OGPのみ更新: `refresh-blog-ogp.ts`。既存manifestと内部サムネイル/背景のSHAを照合して同じbundleへ保持する。

@@ -162,6 +162,22 @@
       "published": true
     },
     {
+      "id": "ranking:farm-successor-secured-rate",
+      "kind": "ranking",
+      "key": "farm-successor-secured-rate",
+      "title": "後継者を確保している農業経営体の割合",
+      "href": "/ranking/farm-successor-secured-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:farmers-market-sales-amount",
+      "kind": "ranking",
+      "key": "farmers-market-sales-amount",
+      "title": "農産物直売所の販売金額",
+      "href": "/ranking/farmers-market-sales-amount",
+      "published": true
+    },
+    {
       "id": "ranking:farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha",
       "kind": "ranking",
       "key": "farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha",
@@ -407,6 +423,14 @@
       "key": "financial-assets-balance-savings-balance-worker-households",
       "title": "金融資産残高",
       "href": "/ranking/financial-assets-balance-savings-balance-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:financial-assets-per-household",
+      "kind": "ranking",
+      "key": "financial-assets-per-household",
+      "title": "金融資産残高",
+      "href": "/ranking/financial-assets-per-household",
       "published": true
     },
     {
@@ -1295,7 +1319,7 @@
       "key": "flood-zone-population-share",
       "title": "洪水浸水想定区域に住む人口の割合",
       "href": "/ranking/flood-zone-population-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:floor-area-new-owner-dwelling",
@@ -1711,6 +1735,14 @@
       "key": "food-self-sufficiency-rate-calorie",
       "title": "食料自給率（カロリーベース）",
       "href": "/ranking/food-self-sufficiency-rate-calorie",
+      "published": true
+    },
+    {
+      "id": "ranking:food-self-sufficiency-rate-production",
+      "kind": "ranking",
+      "key": "food-self-sufficiency-rate-production",
+      "title": "生産額ベースの食料自給率",
+      "href": "/ranking/food-self-sufficiency-rate-production",
       "published": true
     },
     {
@@ -2130,6 +2162,14 @@
       "published": true
     },
     {
+      "id": "ranking:fresh-shiitake-production",
+      "kind": "ranking",
+      "key": "fresh-shiitake-production",
+      "title": "生しいたけの生産量",
+      "href": "/ranking/fresh-shiitake-production",
+      "published": true
+    },
+    {
       "id": "ranking:fresh-udon-soba-consumption-expenditure",
       "kind": "ranking",
       "key": "fresh-udon-soba-consumption-expenditure",
@@ -2231,6 +2271,30 @@
       "key": "full-time-farms-commercial-farms",
       "title": "専業農家数",
       "href": "/ranking/full-time-farms-commercial-farms",
+      "published": true
+    },
+    {
+      "id": "ranking:full-time-workers-aged-45-plus",
+      "kind": "ranking",
+      "key": "full-time-workers-aged-45-plus",
+      "title": "一般労働者数",
+      "href": "/ranking/full-time-workers-aged-45-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:full-time-workers-aged-55-plus",
+      "kind": "ranking",
+      "key": "full-time-workers-aged-55-plus",
+      "title": "一般労働者数",
+      "href": "/ranking/full-time-workers-aged-55-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:full-time-workers-aged-65-plus",
+      "kind": "ranking",
+      "key": "full-time-workers-aged-65-plus",
+      "title": "一般労働者数",
+      "href": "/ranking/full-time-workers-aged-65-plus",
       "published": true
     },
     {
@@ -2346,6 +2410,14 @@
       "published": true
     },
     {
+      "id": "ranking:furusato-donation-amount-city",
+      "kind": "ranking",
+      "key": "furusato-donation-amount-city",
+      "title": "ふるさと納税受入額",
+      "href": "/ranking/furusato-donation-amount-city",
+      "published": false
+    },
+    {
       "id": "ranking:furusato-donation-amount-prefecture",
       "kind": "ranking",
       "key": "furusato-donation-amount-prefecture",
@@ -2384,6 +2456,14 @@
       "title": "ふるさと納税返礼品送付費",
       "href": "/ranking/furusato-return-gift-shipping-cost-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:furusato-tax-deduction-city",
+      "kind": "ranking",
+      "key": "furusato-tax-deduction-city",
+      "title": "ふるさと納税の住民税控除額",
+      "href": "/ranking/furusato-tax-deduction-city",
+      "published": false
     },
     {
       "id": "ranking:furusato-tax-deduction-municipal-prefecture",
@@ -2535,6 +2615,14 @@
       "key": "gardening-supplies-consumption-expenditure",
       "title": "園芸用品消費支出額",
       "href": "/ranking/gardening-supplies-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:garlic-harvest-volume",
+      "kind": "ranking",
+      "key": "garlic-harvest-volume",
+      "title": "にんにくの収穫量",
+      "href": "/ranking/garlic-harvest-volume",
       "published": true
     },
     {
@@ -3087,6 +3175,14 @@
       "key": "general-clinic-physician-count-fulltime",
       "title": "一般診療所医師数",
       "href": "/ranking/general-clinic-physician-count-fulltime",
+      "published": true
+    },
+    {
+      "id": "ranking:general-clinic-sunday-hours-registered-per-100k",
+      "kind": "ranking",
+      "key": "general-clinic-sunday-hours-registered-per-100k",
+      "title": "日曜の診療時間を登録した一般診療所数",
+      "href": "/ranking/general-clinic-sunday-hours-registered-per-100k",
       "published": true
     },
     {
@@ -3954,6 +4050,14 @@
       "published": true
     },
     {
+      "id": "ranking:generic-drug-dispensing-share",
+      "kind": "ranking",
+      "key": "generic-drug-dispensing-share",
+      "title": "後発医薬品の使用割合",
+      "href": "/ranking/generic-drug-dispensing-share",
+      "published": true
+    },
+    {
       "id": "ranking:geothermal-power-plant-count",
       "kind": "ranking",
       "key": "geothermal-power-plant-count",
@@ -4330,6 +4434,14 @@
       "published": true
     },
     {
+      "id": "ranking:grape-harvest-volume",
+      "kind": "ranking",
+      "key": "grape-harvest-volume",
+      "title": "ぶどうの収穫量",
+      "href": "/ranking/grape-harvest-volume",
+      "published": true
+    },
+    {
       "id": "ranking:grassland-area-non-forest",
       "kind": "ranking",
       "key": "grassland-area-non-forest",
@@ -4351,6 +4463,14 @@
       "key": "green-beans-consumption-quantity",
       "title": "さやまめ消費量",
       "href": "/ranking/green-beans-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:green-onion-harvest-volume",
+      "kind": "ranking",
+      "key": "green-onion-harvest-volume",
+      "title": "ねぎの収穫量",
+      "href": "/ranking/green-onion-harvest-volume",
       "published": true
     },
     {
@@ -5258,6 +5378,22 @@
       "published": true
     },
     {
+      "id": "ranking:handball-throw-junior-high2-female",
+      "kind": "ranking",
+      "key": "handball-throw-junior-high2-female",
+      "title": "ハンドボール投げの平均記録",
+      "href": "/ranking/handball-throw-junior-high2-female",
+      "published": false
+    },
+    {
+      "id": "ranking:handball-throw-junior-high2-male",
+      "kind": "ranking",
+      "key": "handball-throw-junior-high2-male",
+      "title": "ハンドボール投げの平均記録",
+      "href": "/ranking/handball-throw-junior-high2-male",
+      "published": true
+    },
+    {
       "id": "ranking:happoshu-consumption-expenditure",
       "kind": "ranking",
       "key": "happoshu-consumption-expenditure",
@@ -5410,6 +5546,22 @@
       "published": true
     },
     {
+      "id": "ranking:health-checkup-heart-disease-history-rate",
+      "kind": "ranking",
+      "key": "health-checkup-heart-disease-history-rate",
+      "title": "心臓病の既往がある人の割合",
+      "href": "/ranking/health-checkup-heart-disease-history-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:health-checkup-kidney-disease-history-rate",
+      "kind": "ranking",
+      "key": "health-checkup-kidney-disease-history-rate",
+      "title": "慢性腎臓病・腎不全の既往がある人の割合",
+      "href": "/ranking/health-checkup-kidney-disease-history-rate",
+      "published": true
+    },
+    {
       "id": "ranking:health-checkup-late-dinner-rate",
       "kind": "ranking",
       "key": "health-checkup-late-dinner-rate",
@@ -5538,6 +5690,14 @@
       "published": true
     },
     {
+      "id": "ranking:health-checkup-stroke-history-rate",
+      "kind": "ranking",
+      "key": "health-checkup-stroke-history-rate",
+      "title": "脳卒中の既往がある人の割合",
+      "href": "/ranking/health-checkup-stroke-history-rate",
+      "published": true
+    },
+    {
       "id": "ranking:health-checkup-sufficient-sleep-rate",
       "kind": "ranking",
       "key": "health-checkup-sufficient-sleep-rate",
@@ -5567,6 +5727,14 @@
       "key": "health-impairment-teachers-public",
       "title": "病弱・身体虚弱担当教員数",
       "href": "/ranking/health-impairment-teachers-public",
+      "published": true
+    },
+    {
+      "id": "ranking:health-insurance-association-medical-cost-gap",
+      "kind": "ranking",
+      "key": "health-insurance-association-medical-cost-gap",
+      "title": "協会けんぽの1人当たり医療費",
+      "href": "/ranking/health-insurance-association-medical-cost-gap",
       "published": true
     },
     {
@@ -5770,6 +5938,14 @@
       "published": true
     },
     {
+      "id": "ranking:high-elevation-population-share",
+      "kind": "ranking",
+      "key": "high-elevation-population-share",
+      "title": "標高300m以上の土地に住む人の割合",
+      "href": "/ranking/high-elevation-population-share",
+      "published": true
+    },
+    {
       "id": "ranking:high-school-advancement-rate",
       "kind": "ranking",
       "key": "high-school-advancement-rate",
@@ -5919,6 +6095,14 @@
       "key": "high-school-expenses-prefecture",
       "title": "高等学校費",
       "href": "/ranking/high-school-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:high-school-graduate-job-placement-rate",
+      "kind": "ranking",
+      "key": "high-school-graduate-job-placement-rate",
+      "title": "高校卒業者の就職率",
+      "href": "/ranking/high-school-graduate-job-placement-rate",
       "published": true
     },
     {
@@ -6095,6 +6279,14 @@
       "key": "high-school-new-graduates-job-seekers",
       "title": "新規学卒者求職者数",
       "href": "/ranking/high-school-new-graduates-job-seekers",
+      "published": true
+    },
+    {
+      "id": "ranking:high-school-over-5km-teen-share",
+      "kind": "ranking",
+      "key": "high-school-over-5km-teen-share",
+      "title": "高校まで5km超に住む15〜19歳の割合",
+      "href": "/ranking/high-school-over-5km-teen-share",
       "published": true
     },
     {
@@ -7786,6 +7978,14 @@
       "published": true
     },
     {
+      "id": "ranking:inbound-travel-spending-per-visitor-by-destination",
+      "kind": "ranking",
+      "key": "inbound-travel-spending-per-visitor-by-destination",
+      "title": "訪日外国人1人の県内消費額",
+      "href": "/ranking/inbound-travel-spending-per-visitor-by-destination",
+      "published": true
+    },
+    {
       "id": "ranking:inbound-visit-sample-by-destination",
       "kind": "ranking",
       "key": "inbound-visit-sample-by-destination",
@@ -7863,6 +8063,14 @@
       "key": "induced-housing-standard-households",
       "title": "誘導居住面積水準以上の主世帯数",
       "href": "/ranking/induced-housing-standard-households",
+      "published": true
+    },
+    {
+      "id": "ranking:induced-stillbirth-rate",
+      "kind": "ranking",
+      "key": "induced-stillbirth-rate",
+      "title": "人工死産率",
+      "href": "/ranking/induced-stillbirth-rate",
       "published": true
     },
     {
@@ -8082,6 +8290,14 @@
       "published": true
     },
     {
+      "id": "ranking:influenza-cumulative-reports-per-sentinel",
+      "kind": "ranking",
+      "key": "influenza-cumulative-reports-per-sentinel",
+      "title": "インフルエンザの累積報告数",
+      "href": "/ranking/influenza-cumulative-reports-per-sentinel",
+      "published": false
+    },
+    {
       "id": "ranking:information-communication-coefficient",
       "kind": "ranking",
       "key": "information-communication-coefficient",
@@ -8151,6 +8367,14 @@
       "key": "inland-fishery-catch",
       "title": "内水面漁業漁獲量",
       "href": "/ranking/inland-fishery-catch",
+      "published": true
+    },
+    {
+      "id": "ranking:inland-fishery-management-entity-count",
+      "kind": "ranking",
+      "key": "inland-fishery-management-entity-count",
+      "title": "内水面漁業の経営体数",
+      "href": "/ranking/inland-fishery-management-entity-count",
       "published": true
     },
     {
@@ -8914,6 +9138,14 @@
       "published": false
     },
     {
+      "id": "ranking:japanese-pear-harvest-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-harvest-volume",
+      "title": "梨（日本なし）の収穫量",
+      "href": "/ranking/japanese-pear-harvest-volume",
+      "published": true
+    },
+    {
       "id": "ranking:japanese-population",
       "kind": "ranking",
       "key": "japanese-population",
@@ -9314,6 +9546,14 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-full-school-lunch-rate",
+      "kind": "ranking",
+      "key": "junior-high-full-school-lunch-rate",
+      "title": "完全給食を受けている中学生の割合",
+      "href": "/ranking/junior-high-full-school-lunch-rate",
+      "published": true
+    },
+    {
       "id": "ranking:junior-high-school-advancement-rate",
       "kind": "ranking",
       "key": "junior-high-school-advancement-rate",
@@ -9610,6 +9850,22 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-school-students-bullying-disapproval-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-students-bullying-disapproval-rate",
+      "title": "いじめはいけないと思う中学生の割合",
+      "href": "/ranking/junior-high-school-students-bullying-disapproval-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-consult-adults-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-students-consult-adults-rate",
+      "title": "学校の大人にいつでも相談できる中学生の割合",
+      "href": "/ranking/junior-high-school-students-consult-adults-rate",
+      "published": true
+    },
+    {
       "id": "ranking:junior-high-school-students-count",
       "kind": "ranking",
       "key": "junior-high-school-students-count",
@@ -9640,6 +9896,14 @@
       "title": "中学校生徒数（複式学級）",
       "href": "/ranking/junior-high-school-students-multi-grade-public",
       "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-per-school-city",
+      "kind": "ranking",
+      "key": "junior-high-school-students-per-school-city",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-per-school-city",
+      "published": false
     },
     {
       "id": "ranking:junior-high-school-students-per-teacher",
@@ -10186,6 +10450,22 @@
       "published": true
     },
     {
+      "id": "ranking:kiwifruit-harvest-volume",
+      "kind": "ranking",
+      "key": "kiwifruit-harvest-volume",
+      "title": "キウイフルーツの収穫量",
+      "href": "/ranking/kiwifruit-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:komatsuna-harvest-volume",
+      "kind": "ranking",
+      "key": "komatsuna-harvest-volume",
+      "title": "こまつなの収穫量",
+      "href": "/ranking/komatsuna-harvest-volume",
+      "published": true
+    },
+    {
       "id": "ranking:konbu-consumption-expenditure",
       "kind": "ranking",
       "key": "konbu-consumption-expenditure",
@@ -10466,6 +10746,22 @@
       "published": true
     },
     {
+      "id": "ranking:large-embankment-population-share",
+      "kind": "ranking",
+      "key": "large-embankment-population-share",
+      "title": "大規模盛土造成地に住む人口の割合",
+      "href": "/ranking/large-embankment-population-share",
+      "published": true
+    },
+    {
+      "id": "ranking:large-hospital-over-10km-population-share",
+      "kind": "ranking",
+      "key": "large-hospital-over-10km-population-share",
+      "title": "200床以上の病院まで10km超に住む人口の割合",
+      "href": "/ranking/large-hospital-over-10km-population-share",
+      "published": true
+    },
+    {
       "id": "ranking:large-retail-store-count",
       "kind": "ranking",
       "key": "large-retail-store-count",
@@ -10527,6 +10823,14 @@
       "key": "laspeyres-index-prefecture",
       "title": "ラスパイレス指数",
       "href": "/ranking/laspeyres-index-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:late-elderly-insurance-premium-per-person",
+      "kind": "ranking",
+      "key": "late-elderly-insurance-premium-per-person",
+      "title": "後期高齢者医療の1人当たり保険料",
+      "href": "/ranking/late-elderly-insurance-premium-per-person",
       "published": true
     },
     {
@@ -10719,6 +11023,14 @@
       "key": "lettuce-consumption-quantity",
       "title": "レタス消費量",
       "href": "/ranking/lettuce-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:lettuce-harvest-volume",
+      "kind": "ranking",
+      "key": "lettuce-harvest-volume",
+      "title": "レタスの収穫量",
+      "href": "/ranking/lettuce-harvest-volume",
       "published": true
     },
     {
@@ -11010,6 +11322,14 @@
       "published": true
     },
     {
+      "id": "ranking:local-allocation-tax-ratio-municipal",
+      "kind": "ranking",
+      "key": "local-allocation-tax-ratio-municipal",
+      "title": "歳入に占める地方交付税の割合",
+      "href": "/ranking/local-allocation-tax-ratio-municipal",
+      "published": false
+    },
+    {
       "id": "ranking:local-allocation-tax-ratio-pref-finance",
       "kind": "ranking",
       "key": "local-allocation-tax-ratio-pref-finance",
@@ -11032,6 +11352,14 @@
       "title": "地方債現在高",
       "href": "/ranking/local-bond-balance-municipal",
       "published": true
+    },
+    {
+      "id": "ranking:local-bond-balance-per-capita-municipal",
+      "kind": "ranking",
+      "key": "local-bond-balance-per-capita-municipal",
+      "title": "地方債現在高",
+      "href": "/ranking/local-bond-balance-per-capita-municipal",
+      "published": false
     },
     {
       "id": "ranking:local-bonds-prefecture",
@@ -11143,6 +11471,14 @@
       "key": "long-absence-primary-school-illness-per-1000",
       "title": "病気による小学校長期欠席児童比率",
       "href": "/ranking/long-absence-primary-school-illness-per-1000",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-certification-rate",
+      "kind": "ranking",
+      "key": "long-term-care-certification-rate",
+      "title": "要介護・要支援の認定率",
+      "href": "/ranking/long-term-care-certification-rate",
       "published": true
     },
     {
@@ -11810,6 +12146,14 @@
       "published": true
     },
     {
+      "id": "ranking:mandarin-orange-harvest-volume",
+      "kind": "ranking",
+      "key": "mandarin-orange-harvest-volume",
+      "title": "みかんの収穫量",
+      "href": "/ranking/mandarin-orange-harvest-volume",
+      "published": true
+    },
+    {
       "id": "ranking:manju-consumption-expenditure",
       "kind": "ranking",
       "key": "manju-consumption-expenditure",
@@ -11991,6 +12335,14 @@
       "key": "marine-fishery-catch",
       "title": "海面漁業漁獲量",
       "href": "/ranking/marine-fishery-catch",
+      "published": true
+    },
+    {
+      "id": "ranking:marine-fishery-management-entity-count",
+      "kind": "ranking",
+      "key": "marine-fishery-management-entity-count",
+      "title": "海面漁業の経営体数",
+      "href": "/ranking/marine-fishery-management-entity-count",
       "published": true
     },
     {
@@ -12735,6 +13087,14 @@
       "key": "melon-consumption-quantity",
       "title": "メロン消費量",
       "href": "/ranking/melon-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:melon-harvest-volume",
+      "kind": "ranking",
+      "key": "melon-harvest-volume",
+      "title": "メロンの収穫量",
+      "href": "/ranking/melon-harvest-volume",
       "published": true
     },
     {
@@ -13522,6 +13882,14 @@
       "published": true
     },
     {
+      "id": "ranking:moved-in-from-other-municipality-5y-ratio",
+      "kind": "ranking",
+      "key": "moved-in-from-other-municipality-5y-ratio",
+      "title": "5年前に別の市区町村に住んでいた人の割合",
+      "href": "/ranking/moved-in-from-other-municipality-5y-ratio",
+      "published": true
+    },
+    {
       "id": "ranking:movers-in",
       "kind": "ranking",
       "key": "movers-in",
@@ -13783,6 +14151,14 @@
       "key": "musical-instrument-consumption-expenditure",
       "title": "楽器消費支出額",
       "href": "/ranking/musical-instrument-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:napa-cabbage-harvest-volume",
+      "kind": "ranking",
+      "key": "napa-cabbage-harvest-volume",
+      "title": "はくさいの収穫量",
+      "href": "/ranking/napa-cabbage-harvest-volume",
       "published": true
     },
     {
@@ -14063,6 +14439,14 @@
       "key": "national-park-area",
       "title": "国立公園面積",
       "href": "/ranking/national-park-area",
+      "published": true
+    },
+    {
+      "id": "ranking:national-pension-average-monthly-amount",
+      "kind": "ranking",
+      "key": "national-pension-average-monthly-amount",
+      "title": "国民年金の平均受給月額",
+      "href": "/ranking/national-pension-average-monthly-amount",
       "published": true
     },
     {
@@ -14450,6 +14834,14 @@
       "published": true
     },
     {
+      "id": "ranking:nearest-large-hospital-outside-prefecture-share",
+      "kind": "ranking",
+      "key": "nearest-large-hospital-outside-prefecture-share",
+      "title": "最寄りの大きな病院が県外にある人の割合",
+      "href": "/ranking/nearest-large-hospital-outside-prefecture-share",
+      "published": true
+    },
+    {
       "id": "ranking:necktie-consumption-expenditure",
       "kind": "ranking",
       "key": "necktie-consumption-expenditure",
@@ -14519,6 +14911,14 @@
       "key": "neonatal-mortality-rate-per-1000-births",
       "title": "新生児死亡率",
       "href": "/ranking/neonatal-mortality-rate-per-1000-births",
+      "published": true
+    },
+    {
+      "id": "ranking:net-assets-per-household",
+      "kind": "ranking",
+      "key": "net-assets-per-household",
+      "title": "純資産額",
+      "href": "/ranking/net-assets-per-household",
       "published": true
     },
     {
@@ -15186,6 +15586,14 @@
       "published": true
     },
     {
+      "id": "ranking:night-traffic-accident-share",
+      "kind": "ranking",
+      "key": "night-traffic-accident-share",
+      "title": "夜間に起きた交通事故の割合",
+      "href": "/ranking/night-traffic-accident-share",
+      "published": true
+    },
+    {
       "id": "ranking:noise-regulation-rate",
       "kind": "ranking",
       "key": "noise-regulation-rate",
@@ -15842,6 +16250,14 @@
       "published": true
     },
     {
+      "id": "ranking:nursery-capacity",
+      "kind": "ranking",
+      "key": "nursery-capacity",
+      "title": "保育所等の定員数",
+      "href": "/ranking/nursery-capacity",
+      "published": true
+    },
+    {
       "id": "ranking:nursery-children-per-nursery-teacher",
       "kind": "ranking",
       "key": "nursery-children-per-nursery-teacher",
@@ -15895,6 +16311,14 @@
       "key": "nursery-teacher-annual-income",
       "title": "保育士の平均年収",
       "href": "/ranking/nursery-teacher-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:nursery-teacher-count",
+      "kind": "ranking",
+      "key": "nursery-teacher-count",
+      "title": "保育所等の保育士数",
+      "href": "/ranking/nursery-teacher-count",
       "published": true
     },
     {

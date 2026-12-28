@@ -7,7 +7,7 @@ export const riceYieldPer10a: MetricConfig = {
   "subtitle": "水稲の10aあたり収穫量",
   "unit": "kg",
   "category": "agriculture",
-  "note": "農林水産省「作物統計」収穫量累年統計（水稲）の都道府県別の値。年は年産（収穫年の暦年）。水稲（子実用）は青刈り（飼料用米・WCS用稲等）を除く。10a当たり収量・収穫量は1.70mmのふるい目幅で選別した玄米の値で、令和2年産以降も同じ基準の列を使う（令和2年産から生産者が使用するふるい目幅ベースになったのは平年収量・作況指数・平均収量で、本指標の列ではない）。",
+  "note": "農林水産省「作物統計」収穫量累年統計（水稲）の都道府県別の値。年は年産（収穫年の暦年）。水稲（子実用）は青刈り（飼料用米・WCS用稲等）を除く。10a当たり収量・収穫量は1.70mmのふるい目幅で選別した玄米の値で、令和2年産以降も同じ基準の列を使う（令和2年産から生産者が使用するふるい目幅ベースになったのは平年収量・作況指数・平均収量で、本指標の列ではない）。市町村の値は「作物統計」の市町村別データで、2021〜2024年産。作付けの無い市町村と、調査対象が少なく公表されない市町村には値が無い。",
   "source": {
     "kind": "external",
     "fetcherKey": "manual",
@@ -34,13 +34,87 @@ export const riceYieldPer10a: MetricConfig = {
     "url": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/"
   },
   "surveyId": "crop-statistics",
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004039028",
+    "cdCat02": "1006",
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "seq-municipality"
+    },
+    "displayName": "作物統計調査（市町村別データ）",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004039028"
+  },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "from": 2019,
     "to": 2025,
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2021
+      ],
+      "entities": [
+        "city"
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001994876",
+        "cdCat02": "1006",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "seq-municipality"
+        },
+        "displayName": "作物統計調査（市町村別データ）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001994876"
+      },
+      "reason": "市町村別の値は1年ごとに別の表で公表される。2021年産の水稲の10a当たり収量。"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "entities": [
+        "city"
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002111964",
+        "cdCat02": "1006",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "seq-municipality"
+        },
+        "displayName": "作物統計調査（市町村別データ）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002111964"
+      },
+      "reason": "市町村別の値は1年ごとに別の表で公表される。2022年産の水稲の10a当たり収量。"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "entities": [
+        "city"
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002112120",
+        "cdCat02": "1006",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "seq-municipality"
+        },
+        "displayName": "作物統計調査（市町村別データ）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002112120"
+      },
+      "reason": "市町村別の値は1年ごとに別の表で公表される。2023年産の水稲の10a当たり収量。"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

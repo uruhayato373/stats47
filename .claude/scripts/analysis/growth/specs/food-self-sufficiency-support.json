@@ -1,0 +1,21 @@
+{
+  "question": "M02-2 日本の食料自給率はなぜ低いのか、県で見るとどこが支えているのか",
+  "metrics": [
+    {
+      "alias": "rate",
+      "key": "food-self-sufficiency-rate-calorie",
+      "years": [
+        2019,
+        2023
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2019,
+        2023
+      ]
+    }
+  ]
+}

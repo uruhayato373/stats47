@@ -22,7 +22,6 @@ name: 📤 AI Content Publish (develop → R2)
 #   - **CI からの push (既定 GITHUB_TOKEN による commit-back) → 発火しない**。
 #     GitHub Actions は既定の GITHUB_TOKEN による push で後続 workflow を起動しない仕様のため。
 #     CI 側から起こす場合は actions: write を持たせて本 workflow を明示 dispatch する
-#     `ai-content-gemini-daily.yml` は actions:write で本 workflow を明示 dispatch し、完了まで待つ。
 # 正典: .claude/rules/ranking-content-standards.md §生成パイプライン / .claude/todo/backlog.md [AICONTENT-DBLESS-REBUILD]
 
 on:
@@ -142,12 +141,14 @@ jobs:
         # ai-content.json は R2 が正本。監査ゲートを通した作り直しの解説で置き換えるのが目的なので上書きを許す
         run: npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix app/ranking
 
-      - name: 🧹 Purge CDN (公開した ranking ページのみピンポイント)
+      - name: 🧹 Purge ISR + CDN (公開した ranking ページのみピンポイント)
         if: ${{ env.PUBLISHED != '' }}
         run: |
           # URLS は配列で組む ("$URLS" 単一引数渡しは purge-cache の URL filter が 0 件になる — ARG_VECTOR_QUOTED)
-          URLS=()
-          for KEY in $PUBLISHED; do URLS+=("https://stats47.jp/ranking/$KEY"); done
+          # ISR の保存版は revalidate (1 日) まで旧い解説を返すので、CDN より先に消す (2026-12-25 に 201 件の公開で残った)
+          URLS=(); ROUTES=()
+          for KEY in $PUBLISHED; do URLS+=("https://stats47.jp/ranking/$KEY"); ROUTES+=("/ranking/$KEY"); done
+          npx tsx packages/r2-storage/src/scripts/purge-isr-routes.ts --routes "${ROUTES[@]}" --apply
           echo "purge: ${URLS[*]}"
           npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}" || true
           npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
@@ -177,7 +178,7 @@ jobs:
           [ "$PUSHED" = true ] || { echo "::error::outbox cleanup push failed"; exit 1; }
 
       # 是正キューは R2 の解説から作り直す派生の台帳で、管理画面の「AI 解説の是正待ち」が読む。
-      # R2 の解説を書き換えるのはこの workflow だけなので、書いた直後に作り直す。日次の Gemini 生成を
+      # R2 の解説を書き換えるのはこの workflow だけなので、書いた直後に作り直す。毎朝の生成を
       # 止めたあと書き手がいなくなり、12-08 に約 400 件を公開してもキューが前日のまま残った。
       # 公開そのものは済んでいるので、ここが失敗しても公開は赤にしない (警告だけ)。
       - name: 🔁 Rebuild remediation queue from R2
@@ -246,10 +247,11 @@ jobs:
         # ai-content.json は R2 が正本。オーナーの承認を得た置き換えで上書きするため許す
         run: npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix app/ranking
 
-      - name: 🧹 Purge CDN (書き換えた ranking ページ)
+      - name: 🧹 Purge ISR + CDN (書き換えた ranking ページ)
         run: |
-          URLS=()
-          while read -r KEY; do [ -n "$KEY" ] && URLS+=("https://stats47.jp/ranking/$KEY"); done < "$RUNNER_TEMP/count-unit-keys.txt"
+          URLS=(); ROUTES=()
+          while read -r KEY; do [ -n "$KEY" ] && URLS+=("https://stats47.jp/ranking/$KEY") && ROUTES+=("/ranking/$KEY"); done < "$RUNNER_TEMP/count-unit-keys.txt"
+          npx tsx packages/r2-storage/src/scripts/purge-isr-routes.ts --routes "${ROUTES[@]}" --apply
           npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}" || true
           npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
 

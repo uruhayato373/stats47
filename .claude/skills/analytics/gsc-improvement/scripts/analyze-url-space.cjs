@@ -20,6 +20,7 @@ const https = require("https");
 const { URL } = require("url");
 const { SITE_ORIGIN } = require("../../../../../packages/types/mirror/site-config.cjs");
 const { datasetDir } = require("../../../../../config/datasets.mjs");
+const { readCsvParts } = require("../../../../../packages/ops/src/metrics/lib/csv-parts.cjs");
 
 const PROJECT_ROOT = path.resolve(__dirname, "../../../../..");
 const SITE_URL = SITE_ORIGIN;
@@ -163,7 +164,7 @@ async function main() {
   console.log(`  sitemap URL count: ${sitemapSet.size}`);
 
   console.log(`[url-space-diff] reading pages.csv`);
-  const pages = parseCSV(fs.readFileSync(pagesCsv, "utf-8"));
+  const pages = parseCSV(readCsvParts(pagesCsv));
   const googleUrlData = new Map();
   for (const row of pages) {
     const norm = normalizeUrl(row.page);

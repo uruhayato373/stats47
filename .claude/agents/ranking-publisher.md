@@ -49,7 +49,7 @@ ranking の middleware は、転送の台帳 (`data/site/url-history/ranking-red
                                        develop に一覧の記録が入ってから develop→main の PR を開けば、1 回のリリースで 200 になる。
                                        値のある指標の取り直しは data-ingester (/page-data-batch --metric <key>) に委譲・確認
 1. 派生の作り直しを CI で確かめる    → 値の取り込み (data-refresh.yml) のあと、同じ workflow が
-                                       .claude/scripts/sync-snapshots/run.sh で派生 snapshot (ranking-items・
+                                       .claude/skills/db/sync-snapshots/run.sh で派生 snapshot (ranking-items・
                                        calculated-stats・ranking-values 等) を自動で作り直す。
                                        同じ run の job sync-ranking-keys (sync-ranking-keys.yml。sync-snapshots.yml も
                                        同じものを呼ぶ) が公開の一覧 (KNOWN / SITEMAP とその lastmod / 掲載の重み /
@@ -73,13 +73,14 @@ ranking の middleware は、転送の台帳 (`data/site/url-history/ranking-red
                                        ★release PR (develop→main) が開いていると、記録は develop 宛ての PR
                                        (chore/ranking-keys-deferred) に退避される。release のマージ後にそれをマージする
 3. KNOWN_RANKING_KEYS 確認          → CI (sync-ranking-keys) が apps/web/scripts/generate-known-ranking-keys.ts を実行する
-                                       (isActive + R2 item.json 200 を KNOWN に。手動時は要 R2_PUBLIC_FETCH_URL)
+                                       (isActive + R2 の item.json と値 (app/ranking・app/stats の values.json) が 200 のキーを KNOWN に。手動時は要 R2_PUBLIC_FETCH_URL)
                                        出力: packages/ranking/src/config/known-ranking-keys.ts → 要 git commit
 3.5 AI 解説を作る                    → bash .claude/scripts/ai-content/run-claude-batch.sh --keys <公開した key>
                                        (解説の無い key は missing で作り直し待ちになる。毎朝の自動生成は
                                        2026-12-07 に外したので、公開のときに作らないと解説の無いまま残る)
                                        ★1 回のリリースには含めない (2026-12-21)。解説の無いページも 200 を返すので、
                                        リリースの後に端末でこのコマンドを回す (Claude を CI で無人実行しない)
+                                       作り忘れは `npm run release:status` の「解説の無い・古いランキング」に件数で出る
 4. SITEMAP 確認                     → apps/web/src/config/sitemap-ranking-keys.ts が CI の再生成で整合しているか確かめる
                                        (落ちていれば上の手動手順)。indexable-ranking-keys.ts は生成器が無く CI も作らない
                                        (ファイル冒頭の注記)。新しいキーは KNOWN 経由で sitemap に載るので、INDEXABLE を足す必要は無い

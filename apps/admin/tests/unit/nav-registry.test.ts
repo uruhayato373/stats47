@@ -4,7 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { CHANNELS, channelsOf } from "@/lib/channel-registry";
-import { NAV_GROUPS, isBranch, isNavItemActive, navHrefs, navTrail } from "@/lib/nav-registry";
+import { NAV_GROUPS, WORK_ENTRIES, isBranch, isNavItemActive, isWorkScreenActive, navHrefs, navTrail, openGroupTitle } from "@/lib/nav-registry";
 
 import domainsConfig from "../../../../data/business/domains.json";
 
@@ -108,5 +108,42 @@ describe("nav-registry (左メニューの SSOT)", () => {
       const [p, q] = href.split("?");
       expect(navTrail(p, params(q)).at(-1)?.href, href).toBe(href);
     }
+  });
+});
+
+describe("作業の入口", () => {
+  it("5 つの入口を作業の順に置き、どの画面も実在する", () => {
+    expect(WORK_ENTRIES.map((e) => e.label)).toEqual(["今日の判断", "アクセスを調べる", "記事とデータを作る", "公開と配信を確かめる", "結果を残す"]);
+    for (const { href } of WORK_ENTRIES.flatMap((e) => [e, ...e.screens])) {
+      const route = href.split("?")[0];
+      expect(existsSync(path.join(APP_DIR, route === "/" ? "" : route, "page.tsx")), href).toBe(true);
+    }
+  });
+
+  it("入口の最初の画面は、その入口の一覧の先頭にある (押した先で現在地を見失わない)", () => {
+    for (const entry of WORK_ENTRIES) expect(entry.screens[0]?.href).toBe(entry.href);
+  });
+
+  it("同じ画面の別タブは、query まで一致した入口だけを現在地にする", () => {
+    expect(isWorkScreenActive("/site/page-audit", params("tab=decline&url=/blog/a"), "/site/page-audit?tab=decline")).toBe(true);
+    expect(isWorkScreenActive("/site/page-audit", params("tab=technical"), "/site/page-audit?tab=decline")).toBe(false);
+    expect(isWorkScreenActive("/site/blog", params(), "/")).toBe(false);
+  });
+});
+
+describe("領域の開閉", () => {
+  it("作業の入口に出ている画面では、領域を全部畳む", () => {
+    for (const { href } of WORK_ENTRIES.flatMap((e) => e.screens)) {
+      const [path, query] = href.split("?");
+      expect(openGroupTitle(path, params(query)), href).toBeNull();
+    }
+  });
+
+  it("入口に無い画面では、その画面の領域だけを開いて現在地を見失わせない", () => {
+    expect(openGroupTitle("/strategy/lanes", params())).toBe("戦略");
+    expect(openGroupTitle("/site/page-audit", params("tab=technical"))).toBe("サイト");
+    expect(openGroupTitle("/channel/note/covers", params())).toBe("チャネル");
+    expect(openGroupTitle("/domains/ops", params())).toBe("管理");
+    expect(openGroupTitle("/no-such-page", params())).toBeNull();
   });
 });

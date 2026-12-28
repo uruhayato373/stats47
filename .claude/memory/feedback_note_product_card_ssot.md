@@ -43,7 +43,7 @@ note記事の販売カードは `data/note/magazines.json` の `paidProductId`�
 
 **対策**: 全画像の公開SHAと本番metadataを確認後、`card-image-refresh.mjs`で所有する外部カードURLの`s47_ogp`だけを版更新する。native応答の画像URLが採用版と一致することを公開前・公開後に検査する。本文・有料境界・既存UTM・リンク先ページは保持する。正典は`.claude/rules/ogp-image-standards.md`。
 
-**証拠**: `data/note/evidence/note-card-image-cache-probe.json`（同一URL/画像版URLの比較）。回帰検査は`.claude/scripts/note/__tests__/card-image-refresh.test.mjs`。
+**証拠**: `data/note/evidence/note-card-image-cache-probe.json`（同一URL/画像版URLの比較）。回帰検査は`packages/ops/src/note/__tests__/card-image-refresh.test.mjs`。
 
 ## 公開OGPの小さな補足文（2026-10-27）
 

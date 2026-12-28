@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-25",
   "themes": [
     {
       "themeKey": "aging-society",
@@ -12,10 +12,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 8,
-      "contextMetricCount": 14,
+      "contextMetricCount": 19,
       "selectionMissingCount": 0,
       "chartCount": 1,
-      "officialSourceReviewedAt": "2026-12-12",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -72,14 +72,16 @@
         "data/themes/reviews/2026-07-11-theme-aging-society.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 24,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 29,
         "oldestLatestDataYear": "2019",
         "ageReviewKeys": [
           "social-increase-rate",
           "household-ratio-with-65plus",
           "elderly-living-alone-rate",
-          "elderly-workers-ratio"
+          "elderly-workers-ratio",
+          "divorced-ratio-male-age-40-49",
+          "elderly-single-households-in-dwellings-age-65plus"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -230,10 +232,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 10,
-      "contextMetricCount": 0,
+      "contextMetricCount": 16,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-24",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -319,18 +321,21 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 11,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 27,
         "oldestLatestDataYear": "2014",
         "ageReviewKeys": [
           "agricultural-output-per-employed-person",
           "agricultural-farm-count",
-          "core-agricultural-workers"
+          "core-agricultural-workers",
+          "rice-harvest-volume",
+          "rice-yield-per-10a",
+          "subsistence-farm-households"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
         "missingKeyList": [],
-        "latestYearPrefCoverageMin": 47
+        "latestYearPrefCoverageMin": 35
       },
       "metricsAllRoutes": {
         "gsc": {
@@ -424,10 +429,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 9,
-      "contextMetricCount": 1,
+      "contextMetricCount": 3,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -513,8 +518,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 11,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 13,
         "oldestLatestDataYear": "2021",
         "ageReviewKeys": [
           "nonprimary-enterprises-count",
@@ -522,7 +527,9 @@
           "nonprimary-enterprises-employees",
           "nonprimary-enterprises-under5-employees",
           "establishment-ratio-1-4-employees-private",
-          "employee-ratio-1-4-employee-establishments-private"
+          "employee-ratio-1-4-employee-establishments-private",
+          "establishment-ratio-300plus-employees-private",
+          "employee-ratio-300plus-employee-establishments-private"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -623,10 +630,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 1,
+      "contextMetricCount": 6,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -701,13 +708,14 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 8,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 13,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
           "nursery-count-per-100k-0-5",
           "nursery-children-per-nursery-teacher",
-          "nursery-utilization-rate"
+          "nursery-utilization-rate",
+          "unlicensed-nursery-children-count"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -811,10 +819,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 5,
-      "contextMetricCount": 3,
+      "contextMetricCount": 4,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-09",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -866,8 +874,8 @@
         "data/themes/reviews/2026-07-13-theme-climate.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 10,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 11,
         "oldestLatestDataYear": "2007",
         "ageReviewKeys": [
           "annual-clear-days",
@@ -1000,10 +1008,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 2,
+      "contextMetricCount": 4,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -1078,8 +1086,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 9,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 11,
         "oldestLatestDataYear": "2006",
         "ageReviewKeys": [
           "broadband-service-contract-count",
@@ -1170,13 +1178,13 @@
       "reviewStatus": "reviewed",
       "reviewGate": "implemented-pending-release",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-community-participation.md",
-      "latestDataYear": "2021",
+      "latestDataYear": "2023",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 7,
-      "contextMetricCount": 0,
+      "contextMetricCount": 5,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -1262,8 +1270,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 8,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 13,
         "oldestLatestDataYear": "2019",
         "ageReviewKeys": [
           "volunteer-activity-annual-participation-rate-10plus",
@@ -1273,7 +1281,10 @@
           "library-books",
           "library-lending-books",
           "voter-turnout-mayor",
-          "voter-turnout-pref-assembly"
+          "voter-turnout-pref-assembly",
+          "voter-turnout-house-single",
+          "voter-turnout-city-assembly",
+          "hobby-leisure-annual-participation-rate"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -1361,10 +1372,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 10,
-      "contextMetricCount": 3,
+      "contextMetricCount": 4,
       "selectionMissingCount": 0,
       "chartCount": 1,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -1450,8 +1461,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 15,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 16,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
           "construction-private-employees",
@@ -1609,7 +1620,7 @@
         "data/themes/reviews/2026-07-11-theme-consumer-prices.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
+        "observedAt": "2026-12-25T21:10:28.321Z",
         "keysChecked": 14,
         "oldestLatestDataYear": "2024",
         "ageReviewKeys": [],
@@ -1739,10 +1750,10 @@
       "latestDataYear": "2023",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 11,
-      "contextMetricCount": 11,
+      "contextMetricCount": 20,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -1828,8 +1839,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 23,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 32,
         "oldestLatestDataYear": "2015",
         "ageReviewKeys": [
           "hobby-participation-rate-art-appreciation",
@@ -1853,7 +1864,16 @@
           "hobby-participation-rate-knitting",
           "museum-count-per-million",
           "library-books",
-          "library-registered-users"
+          "library-registered-users",
+          "hobby-participation-rate-cinema",
+          "hobby-participation-rate-popular-music",
+          "hobby-participation-rate-japanese-music",
+          "hobby-participation-rate-chorus",
+          "hobby-participation-rate-japanese-dance",
+          "hobby-participation-rate-western-dance",
+          "hobby-participation-rate-pottery",
+          "hobby-participation-rate-writing",
+          "theater-music-hall"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -1939,10 +1959,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 11,
-      "contextMetricCount": 9,
+      "contextMetricCount": 25,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -2028,8 +2048,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 21,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 37,
         "oldestLatestDataYear": "2021",
         "ageReviewKeys": [
           "sleep-avg-time-female",
@@ -2049,7 +2069,23 @@
           "meal-avg-time-male",
           "primary-school-commute-time-weekday",
           "relaxation-avg-time-female",
-          "relaxation-avg-time-male"
+          "relaxation-avg-time-male",
+          "tertiary-activity-avg-time-employed-male",
+          "tertiary-activity-avg-time-employed-female",
+          "secondary-activity-avg-time-employed-male",
+          "secondary-activity-avg-time-employed-female",
+          "childcare-avg-time-male-employed",
+          "commute-avg-time-male",
+          "hobby-leisure-avg-time-male",
+          "media-avg-time-male",
+          "medical-care-avg-time-male",
+          "personal-care-avg-time-male",
+          "schoolwork-avg-time-male",
+          "shopping-avg-time-male-employed",
+          "socializing-avg-time-male",
+          "sports-avg-time-male",
+          "self-study-avg-time-male",
+          "work-avg-time-male"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -2141,10 +2177,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 0,
+      "contextMetricCount": 3,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -2219,8 +2255,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 7,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 10,
         "oldestLatestDataYear": "2011",
         "ageReviewKeys": [
           "intellectual-disability-support-facility-count-per-1m",
@@ -2322,10 +2358,10 @@
       "latestDataYear": "2026",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 3,
-      "contextMetricCount": 0,
+      "contextMetricCount": 1,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -2387,8 +2423,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 4,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 5,
         "oldestLatestDataYear": "2008",
         "ageReviewKeys": [
           "earthquake-retrofit-housing"
@@ -2476,13 +2512,13 @@
       "reviewStatus": "reviewed",
       "reviewGate": "proposal-ready",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-education-culture.md",
-      "latestDataYear": "2025",
+      "latestDataYear": "2026",
       "primaryMetricCount": 3,
       "secondaryMetricCount": 14,
-      "contextMetricCount": 25,
+      "contextMetricCount": 41,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -2535,8 +2571,8 @@
         ".claude/skills/theme/manage-theme-portfolio/reference/theme-taxonomy-reorganization.md#education-culture-split--parent-hub候補"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 42,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 58,
         "oldestLatestDataYear": "2007",
         "ageReviewKeys": [
           "library-count-per-million",
@@ -2688,10 +2724,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 2,
+      "contextMetricCount": 4,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -2766,8 +2802,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 9,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 11,
         "oldestLatestDataYear": "2019",
         "ageReviewKeys": [
           "bod-pollution-load",
@@ -2860,10 +2896,10 @@
       "latestDataYear": "2026",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 15,
-      "contextMetricCount": 10,
+      "contextMetricCount": 15,
       "selectionMissingCount": 0,
       "chartCount": 1,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-24",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -2915,8 +2951,8 @@
         "data/themes/reviews/2026-07-13-theme-fishery-marine.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 27,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 32,
         "oldestLatestDataYear": "2016",
         "ageReviewKeys": [
           "fishery-output-value"
@@ -3049,10 +3085,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 4,
-      "contextMetricCount": 7,
+      "contextMetricCount": 13,
       "selectionMissingCount": 0,
       "chartCount": 2,
-      "officialSourceReviewedAt": "2026-09-09",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -3104,8 +3140,8 @@
         "data/themes/reviews/2026-07-13-theme-foreign-residents.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 12,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 18,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
           "foreign-resident-count-per-100k",
@@ -3256,10 +3292,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 9,
-      "contextMetricCount": 4,
+      "contextMetricCount": 7,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -3334,8 +3370,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 15,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 18,
         "oldestLatestDataYear": "2007",
         "ageReviewKeys": [
           "woodland-area",
@@ -3345,7 +3381,7 @@
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
         "missingKeyList": [],
-        "latestYearPrefCoverageMin": 47
+        "latestYearPrefCoverageMin": 44
       },
       "metricsAllRoutes": {
         "gsc": {
@@ -3446,10 +3482,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 1,
+      "contextMetricCount": 3,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -3524,17 +3560,18 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 8,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 10,
         "oldestLatestDataYear": "2007",
         "ageReviewKeys": [
           "number-of-freight-cars",
-          "airport-count"
+          "airport-count",
+          "road-heavy-vehicle-share"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
         "missingKeyList": [],
-        "latestYearPrefCoverageMin": 39
+        "latestYearPrefCoverageMin": 33
       },
       "metricsAllRoutes": {
         "gsc": {
@@ -3699,7 +3736,7 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
+        "observedAt": "2026-12-25T21:10:28.321Z",
         "keysChecked": 10,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
@@ -3797,10 +3834,10 @@
       "latestDataYear": "2026",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 0,
+      "contextMetricCount": 2,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -3875,8 +3912,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 7,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 9,
         "oldestLatestDataYear": "2007",
         "ageReviewKeys": [
           "bus-operators",
@@ -3970,13 +4007,13 @@
       "reviewStatus": "reviewed",
       "reviewGate": "implemented-pending-release",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-health-checkups.md",
-      "latestDataYear": "2024",
+      "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 9,
-      "contextMetricCount": 10,
+      "contextMetricCount": 37,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-23",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -4062,8 +4099,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 20,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 47,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
           "health-checkup-recipients"
@@ -4155,15 +4192,15 @@
       "catalogStatus": "catalog",
       "lifecycleStatus": "improve",
       "reviewStatus": "reviewed",
-      "reviewGate": "proposal-ready",
+      "reviewGate": "implemented-pending-release",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-healthcare.md",
       "latestDataYear": "2026",
       "primaryMetricCount": 3,
-      "secondaryMetricCount": 19,
-      "contextMetricCount": 37,
+      "secondaryMetricCount": 14,
+      "contextMetricCount": 75,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-23",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -4215,19 +4252,21 @@
         "data/themes/reviews/2026-07-11-theme-healthcare.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 59,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 92,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
           "average-life-expectancy-female-20",
           "average-life-expectancy-female-65",
           "life-expectancy-0-male",
-          "life-expectancy-0-female"
+          "life-expectancy-0-female",
+          "standardized-mortality-rate-per-1000",
+          "life-expectancy-65-male"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
         "missingKeyList": [],
-        "latestYearPrefCoverageMin": 47
+        "latestYearPrefCoverageMin": 42
       },
       "metrics28d": {
         "gsc": {
@@ -4355,10 +4394,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 3,
       "secondaryMetricCount": 8,
-      "contextMetricCount": 2,
+      "contextMetricCount": 6,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-02",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -4420,8 +4459,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 13,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 17,
         "oldestLatestDataYear": "2014",
         "ageReviewKeys": [
           "financial-assets-balance-multi-person-households",
@@ -4430,7 +4469,8 @@
           "current-life-insurance-balance-ratio-multi-person-households",
           "current-securities-balance-ratio-multi-person-households",
           "housing-land-liabilities-ratio-multi-person-households",
-          "securities-balance"
+          "securities-balance",
+          "housing-land-liabilities-two-or-more-person-households-national-household-survey"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -4614,7 +4654,7 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
+        "observedAt": "2026-12-25T21:10:28.321Z",
         "keysChecked": 199,
         "oldestLatestDataYear": "2025",
         "ageReviewKeys": [],
@@ -4799,7 +4839,7 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
+        "observedAt": "2026-12-25T21:10:28.321Z",
         "keysChecked": 6,
         "oldestLatestDataYear": "2021",
         "ageReviewKeys": [
@@ -4894,10 +4934,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 0,
+      "contextMetricCount": 1,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-09",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -4972,8 +5012,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 7,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 8,
         "oldestLatestDataYear": "2024",
         "ageReviewKeys": [],
         "freshnessStatus": "requires-official-release-check",
@@ -5055,15 +5095,15 @@
       "catalogStatus": "catalog",
       "lifecycleStatus": "improve",
       "reviewStatus": "reviewed",
-      "reviewGate": "proposal-ready",
+      "reviewGate": "implemented-pending-release",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-labor-mobility.md",
       "latestDataYear": "2024",
       "primaryMetricCount": 2,
-      "secondaryMetricCount": 11,
-      "contextMetricCount": 6,
+      "secondaryMetricCount": 13,
+      "contextMetricCount": 14,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -5115,15 +5155,18 @@
         "data/themes/reviews/2026-07-11-theme-labor-mobility.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 19,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 29,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
           "unemployment-rate",
           "employment-rate",
           "day-time-population-ratio",
           "day-time-population",
-          "commuter-ratio-to-other-municipalities"
+          "dual-income-household-ratio",
+          "commuter-ratio-to-other-municipalities",
+          "annual-paid-leave-11-days-or-more-ratio",
+          "fulfillment-rate"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -5256,10 +5299,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 9,
-      "contextMetricCount": 10,
+      "contextMetricCount": 18,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-09",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -5311,14 +5354,16 @@
         "data/themes/reviews/2026-07-11-theme-labor-wages.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 20,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 28,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
           "unemployment-rate",
           "employment-rate",
           "employed-people-ratio",
-          "labor-force-population-ratio-woman"
+          "labor-force-population-ratio-woman",
+          "professional-technical-worker-rate",
+          "clerical-worker-rate"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -5453,10 +5498,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 4,
-      "contextMetricCount": 2,
+      "contextMetricCount": 4,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -5531,8 +5576,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 8,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 10,
         "oldestLatestDataYear": "2022",
         "ageReviewKeys": [],
         "freshnessStatus": "requires-official-release-check",
@@ -5708,7 +5753,7 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
+        "observedAt": "2026-12-25T21:10:28.321Z",
         "keysChecked": 8,
         "oldestLatestDataYear": "2026",
         "ageReviewKeys": [],
@@ -5797,15 +5842,15 @@
       "catalogStatus": "catalog",
       "lifecycleStatus": "improve",
       "reviewStatus": "reviewed",
-      "reviewGate": "proposal-ready",
+      "reviewGate": "implemented-pending-release",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-living-housing.md",
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
-      "secondaryMetricCount": 13,
-      "contextMetricCount": 25,
+      "secondaryMetricCount": 14,
+      "contextMetricCount": 33,
       "selectionMissingCount": 0,
       "chartCount": 1,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -5854,14 +5899,13 @@
         "data/themes/reviews/2026-07-11-theme-living-housing.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 39,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 48,
         "oldestLatestDataYear": "2019",
         "ageReviewKeys": [
           "densely-inhabited-district-population-density",
           "single-households-age65plus-male",
           "single-households-age65plus-female",
-          "housing-land-debt-per-household",
           "current-liabilities-balance-multi-person-households-per-household",
           "three-generation-household-members"
         ],
@@ -6000,10 +6044,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 10,
-      "contextMetricCount": 6,
+      "contextMetricCount": 7,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-10-07",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -6055,8 +6099,8 @@
         "data/themes/reviews/2026-07-11-theme-local-economy.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 18,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 19,
         "oldestLatestDataYear": "2014",
         "ageReviewKeys": [
           "total-production-in-the-prefecture",
@@ -6071,7 +6115,8 @@
           "employment-location-quotient-health-welfare",
           "enterprise-net-value-added-all-industries",
           "private-establishment-net-value-added",
-          "unemployment-rate"
+          "unemployment-rate",
+          "private-employees"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -6215,10 +6260,10 @@
       "latestDataYear": "2026",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 36,
+      "contextMetricCount": 47,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -6267,8 +6312,8 @@
         ".claude/skills/analytics/gsc-improvement/reference/snapshots/2026-W28/pages.csv"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 44,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 55,
         "oldestLatestDataYear": "2022",
         "ageReviewKeys": [],
         "freshnessStatus": "requires-official-release-check",
@@ -6403,13 +6448,13 @@
       "reviewStatus": "reviewed",
       "reviewGate": "implemented-pending-release",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-local-government-digital.md",
-      "latestDataYear": "2024",
+      "latestDataYear": "2026",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 7,
-      "contextMetricCount": 2,
+      "contextMetricCount": 3,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -6495,8 +6540,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 10,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 11,
         "oldestLatestDataYear": "2022",
         "ageReviewKeys": [],
         "freshnessStatus": "requires-official-release-check",
@@ -6585,10 +6630,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 9,
-      "contextMetricCount": 12,
+      "contextMetricCount": 13,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -6663,8 +6708,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 22,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 23,
         "oldestLatestDataYear": "2006",
         "ageReviewKeys": [
           "restaurant-count-per-1000",
@@ -6770,13 +6815,13 @@
       "reviewStatus": "reviewed",
       "reviewGate": "implemented-pending-release",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-long-term-care.md",
-      "latestDataYear": "2024",
+      "latestDataYear": "2025",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 0,
+      "contextMetricCount": 16,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -6851,11 +6896,13 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 8,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 24,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
-          "elderly-living-alone-rate"
+          "elderly-living-alone-rate",
+          "day-service-capacity",
+          "short-stay-care-capacity"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -6952,10 +6999,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 8,
-      "contextMetricCount": 4,
+      "contextMetricCount": 9,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-09",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -7007,17 +7054,20 @@
         "data/themes/reviews/2026-07-12-theme-manufacturing.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 13,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 18,
         "oldestLatestDataYear": "2015",
         "ageReviewKeys": [
           "industrial-water-usage",
-          "factory-location-area-annual"
+          "factory-location-area-annual",
+          "factory-establishment-count",
+          "factory-industrial-park-rate",
+          "production-process-worker-rate"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
         "missingKeyList": [],
-        "latestYearPrefCoverageMin": 42
+        "latestYearPrefCoverageMin": 38
       },
       "metrics28d": {
         "gsc": {
@@ -7156,10 +7206,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 4,
-      "contextMetricCount": 1,
+      "contextMetricCount": 5,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-09",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -7234,8 +7284,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 6,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 10,
         "oldestLatestDataYear": "2007",
         "ageReviewKeys": [
           "woodland-area",
@@ -7387,7 +7437,7 @@
         "data/themes/reviews/2026-07-11-theme-occupation-salary.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
+        "observedAt": "2026-12-25T21:10:28.321Z",
         "keysChecked": 39,
         "oldestLatestDataYear": "2023",
         "ageReviewKeys": [],
@@ -7524,10 +7574,10 @@
       "latestDataYear": "2050",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 9,
-      "contextMetricCount": 23,
+      "contextMetricCount": 32,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -7582,15 +7632,17 @@
         "data/themes/reviews/2026-07-11-theme-population-dynamics.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 34,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 43,
         "oldestLatestDataYear": "2019",
         "ageReviewKeys": [
           "social-increase-rate",
           "day-time-population-ratio",
           "five-year-residence-same-address",
           "five-year-residence-other-prefecture",
-          "sex-ratio-age-20-39"
+          "sex-ratio-age-20-39",
+          "never-married-population-male",
+          "married-population-male"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -7744,10 +7796,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 3,
-      "contextMetricCount": 4,
+      "contextMetricCount": 5,
       "selectionMissingCount": 0,
       "chartCount": 1,
-      "officialSourceReviewedAt": "2026-09-08",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -7793,14 +7845,14 @@
         "data/themes/reviews/2026-07-13-theme-ports.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 9,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 10,
         "oldestLatestDataYear": "2023",
         "ageReviewKeys": [],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
         "missingKeyList": [],
-        "latestYearPrefCoverageMin": 39
+        "latestYearPrefCoverageMin": 33
       },
       "metrics28d": {
         "gsc": {
@@ -7905,10 +7957,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 4,
-      "contextMetricCount": 0,
+      "contextMetricCount": 13,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-09",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -7994,8 +8046,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 5,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 18,
         "oldestLatestDataYear": "2022",
         "ageReviewKeys": [],
         "freshnessStatus": "requires-official-release-check",
@@ -8090,10 +8142,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 1,
+      "contextMetricCount": 2,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -8145,8 +8197,8 @@
         "data/themes/reviews/2026-07-13-theme-railway.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 8,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 9,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
           "commute-by-train"
@@ -8264,10 +8316,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 7,
-      "contextMetricCount": 21,
+      "contextMetricCount": 23,
       "selectionMissingCount": 0,
       "chartCount": 2,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -8319,14 +8371,12 @@
         "data/themes/reviews/2026-07-11-theme-real-income.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 30,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 32,
         "oldestLatestDataYear": "2019",
         "ageReviewKeys": [
           "per-capita-prefectural-income-h27",
           "annual-income-per-household",
-          "gini-coefficient-disposable-income",
-          "gini-coefficient-financial-assets",
           "current-liabilities-balance-multi-person-households-per-household"
         ],
         "freshnessStatus": "requires-official-release-check",
@@ -8455,10 +8505,10 @@
       "latestDataYear": "2026",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 15,
-      "contextMetricCount": 5,
+      "contextMetricCount": 10,
       "selectionMissingCount": 0,
       "chartCount": 2,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -8538,8 +8588,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 21,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 26,
         "oldestLatestDataYear": "2017",
         "ageReviewKeys": [
           "wind-power-capacity"
@@ -8636,10 +8686,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 2,
       "secondaryMetricCount": 6,
-      "contextMetricCount": 4,
+      "contextMetricCount": 10,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -8727,8 +8777,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 12,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 18,
         "oldestLatestDataYear": "2013",
         "ageReviewKeys": [
           "car-ownership-multi-person-households-per-1000",
@@ -8736,7 +8786,9 @@
           "commute-by-bus",
           "commute-by-train",
           "bus-operators",
-          "commuters-total"
+          "commuters-total",
+          "commute-by-bicycle",
+          "commute-on-foot"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -8837,10 +8889,10 @@
       "latestDataYear": "2024",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 7,
-      "contextMetricCount": 0,
+      "contextMetricCount": 6,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -8926,15 +8978,17 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 8,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 14,
         "oldestLatestDataYear": "2021",
         "ageReviewKeys": [
           "retail-establishments-by-prefecture",
           "retail-sales-area-by-class",
           "retail-sales-amount-by-prefecture",
           "retail-employees",
-          "department-supermarket-count-per-100k"
+          "department-supermarket-count-per-100k",
+          "food-store-count",
+          "non-store-retailer-count"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -9049,10 +9103,10 @@
       "latestDataYear": "2026",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 11,
-      "contextMetricCount": 8,
+      "contextMetricCount": 11,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -9104,11 +9158,13 @@
         "data/themes/reviews/2026-07-13-theme-roads.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 20,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 23,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
-          "average-road-traffic-volume"
+          "average-road-traffic-volume",
+          "road-traffic-congestion",
+          "road-peak-travel-speed"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -9223,10 +9279,10 @@
       "latestDataYear": "2026",
       "primaryMetricCount": 3,
       "secondaryMetricCount": 14,
-      "contextMetricCount": 29,
+      "contextMetricCount": 41,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-16",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -9273,8 +9329,8 @@
         ".claude/skills/theme/manage-theme-portfolio/reference/theme-taxonomy-reorganization.md#safety-split--parent-hub候補"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 46,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 58,
         "oldestLatestDataYear": "2022",
         "ageReviewKeys": [],
         "freshnessStatus": "requires-official-release-check",
@@ -9481,7 +9537,7 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
+        "observedAt": "2026-12-25T21:10:28.321Z",
         "keysChecked": 12,
         "oldestLatestDataYear": "2020",
         "ageReviewKeys": [
@@ -9600,10 +9656,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 10,
-      "contextMetricCount": 25,
+      "contextMetricCount": 36,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -9689,8 +9745,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 36,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 47,
         "oldestLatestDataYear": "2021",
         "ageReviewKeys": [
           "sports-annual-participation-rate-10plus",
@@ -9706,7 +9762,17 @@
           "sports-participation-rate-fishing",
           "sports-participation-rate-hiking",
           "golf-course-public",
-          "private-sports-facility"
+          "private-sports-facility",
+          "sports-participation-rate-walking",
+          "sports-participation-rate-jogging",
+          "sports-participation-rate-gym-training",
+          "sports-participation-rate-yoga",
+          "sports-participation-rate-swimming",
+          "sports-participation-rate-baseball",
+          "sports-participation-rate-soccer",
+          "sports-participation-rate-tennis",
+          "sports-participation-rate-table-tennis",
+          "sports-participation-rate-badminton"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -9798,10 +9864,10 @@
       "latestDataYear": "2025",
       "primaryMetricCount": 3,
       "secondaryMetricCount": 4,
-      "contextMetricCount": 11,
+      "contextMetricCount": 22,
       "selectionMissingCount": 0,
       "chartCount": 1,
-      "officialSourceReviewedAt": "2026-10-08",
+      "officialSourceReviewedAt": "2026-12-24",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -9853,8 +9919,8 @@
         "data/themes/reviews/2026-07-12-theme-tourism.md"
       ],
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 18,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 29,
         "oldestLatestDataYear": "2007",
         "ageReviewKeys": [
           "travel-participation-rate-domestic-tourism",
@@ -9863,7 +9929,8 @@
           "travel-participation-rate-day-trip",
           "number-of-hotel-facilities",
           "number-of-hotel-rooms",
-          "airport-count"
+          "airport-count",
+          "travel-annual-participation-rate"
         ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
@@ -9991,10 +10058,10 @@
       "latestDataYear": "2026",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 2,
-      "contextMetricCount": 0,
+      "contextMetricCount": 1,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -10080,10 +10147,12 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 3,
-        "oldestLatestDataYear": "2023",
-        "ageReviewKeys": [],
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 4,
+        "oldestLatestDataYear": "2020",
+        "ageReviewKeys": [
+          "low-elevation-population-ratio-5m"
+        ],
         "freshnessStatus": "requires-official-release-check",
         "missingKeys": 0,
         "missingKeyList": [],
@@ -10172,10 +10241,10 @@
       "latestDataYear": "2023",
       "primaryMetricCount": 1,
       "secondaryMetricCount": 2,
-      "contextMetricCount": 0,
+      "contextMetricCount": 4,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-09-09",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -10261,8 +10330,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 3,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 7,
         "oldestLatestDataYear": "2023",
         "ageReviewKeys": [],
         "freshnessStatus": "requires-official-release-check",
@@ -10359,13 +10428,13 @@
       "reviewStatus": "reviewed",
       "reviewGate": "implemented-pending-release",
       "reviewDocRef": "data/themes/reviews/2026-11-14-theme-water-services.md",
-      "latestDataYear": "2024",
+      "latestDataYear": "2025",
       "primaryMetricCount": 3,
       "secondaryMetricCount": 8,
-      "contextMetricCount": 0,
+      "contextMetricCount": 1,
       "selectionMissingCount": 0,
       "chartCount": 0,
-      "officialSourceReviewedAt": "2026-11-14",
+      "officialSourceReviewedAt": "2026-12-22",
       "gscSnapshotRef": "data/gsc/snapshots/2026-W50/pages.csv",
       "ga4SnapshotRef": "data/ga4/snapshots/2026-W50/pages-clean.csv",
       "metrics": {
@@ -10440,8 +10509,8 @@
         }
       },
       "dataQuality": {
-        "observedAt": "2026-12-20T07:17:35.279Z",
-        "keysChecked": 11,
+        "observedAt": "2026-12-25T21:10:28.321Z",
+        "keysChecked": 12,
         "oldestLatestDataYear": "2021",
         "ageReviewKeys": [
           "sewerage-penetration-rate-2012on"

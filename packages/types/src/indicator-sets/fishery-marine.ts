@@ -154,6 +154,21 @@ export const FISHERY_MARINE_SET: IndicatorSet = {
       "rankingKey": "seafood-processing-workers",
       "shortLabel": "水産加工場で働く人の数",
       "role": "context"
+    },
+    {
+      "rankingKey": "marine-fishery-management-entity-count",
+      "shortLabel": "海面漁業の経営体数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "inland-fishery-management-entity-count",
+      "shortLabel": "内水面漁業の経営体数",
+      "role": "context"
+    },
+    {
+      "rankingKey": "cold-storage-plant-count",
+      "shortLabel": "冷凍・冷蔵工場の数",
+      "role": "context"
     }
   ],
   "keywords": [

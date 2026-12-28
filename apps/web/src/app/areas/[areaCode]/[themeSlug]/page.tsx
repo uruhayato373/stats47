@@ -92,7 +92,8 @@ export default async function AreaThemePage({ params }: PageProps) {
   ]);
   // テーマと県は実在するので、データが 1 件も読めないのは R2 の読み取り失敗。notFound にすると
   // ISR が「見つかりません」を保存するので投げる (CF-CPU-ISR-01)
-  if (!data) throw new Error(`area theme data unavailable: ${areaCode}/${themeSlug}`);
+  // 取り直しても読めない指標が残ったときも同じ。欠けた画面を ISR に 1 日保存しない
+  if (!data || data.hasFailedReads) throw new Error(`area theme data unavailable: ${areaCode}/${themeSlug}`);
 
   return (
     <ThemePageLayout

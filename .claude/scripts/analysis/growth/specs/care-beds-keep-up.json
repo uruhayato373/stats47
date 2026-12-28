@@ -1,0 +1,21 @@
+{
+  "question": "G06-2 特養の定員は、75歳以上の増加に追いついたのか",
+  "metrics": [
+    {
+      "alias": "old",
+      "key": "population-aged-75-plus",
+      "years": [
+        2018,
+        2023
+      ]
+    },
+    {
+      "alias": "beds",
+      "key": "special-nursing-home-capacity",
+      "years": [
+        2018,
+        2023
+      ]
+    }
+  ]
+}

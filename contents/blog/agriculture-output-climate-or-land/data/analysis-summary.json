@@ -1,0 +1,116 @@
+{
+  "n": 47,
+  "year": 2017,
+  "climateFrom": 2008,
+  "climateTo": 2017,
+  "riceLand": 0.76,
+  "riceTemp": -0.39,
+  "riceSun": -0.53,
+  "riceClimate": 0.53,
+  "fruitSun": 0.22,
+  "fruitTemp": 0.01,
+  "vegTemp": 0.22,
+  "liveTemp": 0.02,
+  "liveLand": -0.11,
+  "rows": [
+    {
+      "label": "米",
+      "land": 0.76,
+      "climate": 0.53
+    },
+    {
+      "label": "野菜",
+      "land": 0.23,
+      "climate": 0.44
+    },
+    {
+      "label": "果実",
+      "land": 0.3,
+      "climate": 0.31
+    },
+    {
+      "label": "畜産",
+      "land": 0.11,
+      "climate": 0.06
+    }
+  ],
+  "detail": [
+    {
+      "product": "米",
+      "paddy": 0.76,
+      "temperature": -0.39,
+      "sunshine": -0.53,
+      "precipitation": 0.11,
+      "strongestClimate": "日照時間"
+    },
+    {
+      "product": "野菜",
+      "paddy": -0.23,
+      "temperature": 0.22,
+      "sunshine": 0.44,
+      "precipitation": 0.02,
+      "strongestClimate": "日照時間"
+    },
+    {
+      "product": "果実",
+      "paddy": -0.3,
+      "temperature": 0.01,
+      "sunshine": 0.22,
+      "precipitation": -0.31,
+      "strongestClimate": "降水量"
+    },
+    {
+      "product": "畜産",
+      "paddy": -0.11,
+      "temperature": 0.02,
+      "sunshine": -0.06,
+      "precipitation": 0.06,
+      "strongestClimate": "降水量"
+    }
+  ],
+  "baseline": {
+    "riceShareMean": 22.7,
+    "paddyMean": 63.1
+  },
+  "robustness": [
+    {
+      "case": "米の割合と田の割合 (47県)",
+      "value": 0.76
+    },
+    {
+      "case": "米の割合と田の割合 (北海道を除く)",
+      "value": 0.76
+    },
+    {
+      "case": "米の割合と田の割合 (順位の相関)",
+      "value": 0.88
+    }
+  ],
+  "counter": [
+    {
+      "name": "岐阜県",
+      "paddy": 77,
+      "rice": 19.5
+    },
+    {
+      "name": "福岡県",
+      "paddy": 80,
+      "rice": 19.4
+    },
+    {
+      "name": "大分県",
+      "paddy": 71,
+      "rice": 19.4
+    },
+    {
+      "name": "香川県",
+      "paddy": 83,
+      "rice": 14.6
+    },
+    {
+      "name": "高知県",
+      "paddy": 75,
+      "rice": 10.5
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,
   MUNICIPALITY_PREFECTURE_RANKING_KEYS,
+  isMunicipalityPrefectureRankingPage,
 } from '@stats47/data-configs/geo-scope';
 import { GEO_INDEXABLE_ROUTES } from '@stats47/data-configs/geo';
 import { publishedGeoQuestionPaths } from '@stats47/gis/geo-questions';
@@ -59,6 +60,7 @@ export function revenueCatalog(root: string) {
     )
       continue;
     for (const prefCode of PREFECTURE_AREA_CODES) {
+      if (!isMunicipalityPrefectureRankingPage(p.key, prefCode)) continue;
       const name = areas.get(prefCode);
       if (name)
         add(

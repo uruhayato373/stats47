@@ -1,7 +1,4 @@
-"use client";
-
-import { type ReactNode, useMemo } from "react";
-
+import type { ReactNode } from "react";
 
 import {
     Table,
@@ -335,6 +332,10 @@ function makeMdComponents(
     };
 }
 
+/**
+ * 記事の本文。サーバーで描き、markdown の変換器 (react-markdown・rehype-raw) をブラウザへ送らない (TRAFFIC-WEB-PERF-01)。
+ * 操作や状態を持つ部品 (画像の切替・ランキングのカード・広告) だけがそれぞれ client component になっている。
+ */
 export function MDContent({
     source,
     slug,
@@ -343,23 +344,10 @@ export function MDContent({
     adRows,
     figureSources,
 }: MDContentProps) {
-    const mdComponents = useMemo(
-        () =>
-            makeMdComponents(
-                slug,
-                affiliateVertical,
-                adRows,
-                figureSources,
-            ),
-        [slug, affiliateVertical, adRows, figureSources],
-    );
+    const mdComponents = makeMdComponents(slug, affiliateVertical, adRows, figureSources);
     const endRow = adRows?.[adRows.length - 1];
-    const processed = useMemo(
-        () =>
-            // 最後の 1 段は記事の末尾 (下) に置くので、本文には残りを差し込む
-            injectAdRows(preprocessCallouts(source, relatedArticleTitles), Math.max(0, (adRows?.length ?? 0) - 1)),
-        [source, relatedArticleTitles, adRows],
-    );
+    // 最後の 1 段は記事の末尾 (下) に置くので、本文には残りを差し込む
+    const processed = injectAdRows(preprocessCallouts(source, relatedArticleTitles), Math.max(0, (adRows?.length ?? 0) - 1));
     return (
         <article
             className="blog-news-article prose prose-zinc dark:prose-invert max-w-none prose-pre:my-4 prose-pre:bg-muted prose-pre:text-foreground prose-pre:border prose-pre:border-border prose-pre:shadow-xs prose-pre:p-4 prose-code:before:content-none prose-code:after:content-none"

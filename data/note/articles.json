@@ -538,6 +538,7 @@
       "series": "B",
       "title": "自力で稼ぐ県、国に頼る県｜「地方税」と「地方交付税」で見える47都道府県の自立度",
       "magazine": null,
+      "nextBestArticle": "h-practice-p-04",
       "isPaid": false,
       "status": "published",
       "noteUrl": "https://note.com/stats47/n/ne8f39a64c5f0",
@@ -9229,6 +9230,771 @@
           "savedAt": "2026-12-21T05:51:21.606Z"
         },
         "verifiedAt": "2026-12-21T05:51:21.606Z"
+      }
+    },
+    {
+      "key": "h-practice-p-01",
+      "vertical": "stats47-note",
+      "title": "高齢化率の地図から、高齢者の多い県を探せる？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-01",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "bd29234c43b5bd2faeaa534af3fba8e1cfec8f61243c7300036c5ee961218987",
+          "files": 4,
+          "bytes": 126831,
+          "savedAt": "2026-12-26T23:30:40.034Z"
+        },
+        "verifiedAt": "2026-12-26T23:30:40.034Z"
+      },
+      "stats47Targets": [
+        "/ranking/ratio-65-plus",
+        "/ranking/total-population"
+      ],
+      "noteUrl": "https://note.com/stats47/n/nb62629255976",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:05:14.301Z"
+    },
+    {
+      "key": "h-practice-p-02",
+      "vertical": "stats47-note",
+      "title": "有効求人倍率が上がっても、求人が増えたとは限らないのはなぜ？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-02",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "d233dad1130fa279e1fdad7ba703d16f5988ef12eb47f1e2582dad3071930bc0",
+          "files": 4,
+          "bytes": 148899,
+          "savedAt": "2026-12-26T23:30:51.188Z"
+        },
+        "verifiedAt": "2026-12-26T23:30:51.188Z"
+      },
+      "stats47Targets": [
+        "/ranking/active-job-opening-ratio",
+        "/ranking/monthly-active-job-openings-general-annual-total",
+        "/ranking/monthly-active-job-seekers-general-annual-total"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n3ef0dc01cd55",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:06:19.528Z"
+    },
+    {
+      "key": "h-practice-p-03",
+      "vertical": "stats47-note",
+      "title": "宿泊者が多い県ほど、空いている部屋は少ない？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-03",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "15248b8c1554170785c9da1812bf3126cbfd570578c26d63192bd0e5f8ebbf0b",
+          "files": 4,
+          "bytes": 121073,
+          "savedAt": "2026-12-26T23:31:03.111Z"
+        },
+        "verifiedAt": "2026-12-26T23:31:03.111Z"
+      },
+      "stats47Targets": [
+        "/ranking/total-overnight-guests",
+        "/ranking/room-utilization-rate"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n7f7df14b4de0",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:05:04.992Z"
+    },
+    {
+      "key": "h-practice-p-04",
+      "vertical": "stats47-note",
+      "title": "財政力指数を見たあと、借入返済の重さはどの表で確かめる？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-04",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "e1a270cea43679f78f61912de026f41d057dd2c9665cb9a5021f67abbf6543d7",
+          "files": 4,
+          "bytes": 127876,
+          "savedAt": "2026-12-26T23:51:51.587Z"
+        },
+        "verifiedAt": "2026-12-26T23:51:51.587Z"
+      },
+      "stats47Targets": [
+        "/ranking/fiscal-strength-index-prefecture",
+        "/ranking/real-public-debt-service-ratio"
+      ],
+      "noteUrl": "https://note.com/stats47/n/ncca32bfeb818",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:04:33.007Z"
+    },
+    {
+      "key": "h-practice-p-05",
+      "vertical": "stats47-note",
+      "title": "人口当たりの施設数、隣の列と分母は同じ？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-05",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "2216783c2bfc5b9a9786907874f862ac7e4144f15276a1e46b5a65fad2a8997c",
+          "files": 4,
+          "bytes": 134362,
+          "savedAt": "2026-12-26T23:31:25.509Z"
+        },
+        "verifiedAt": "2026-12-26T23:31:25.509Z"
+      },
+      "stats47Targets": [
+        "/ranking/nursing-welfare-facility-count-per-100k-65plus",
+        "/ranking/special-nursing-home-count",
+        "/ranking/physicians-in-medical-facilities"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n7fd73d827bda",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:05:35.410Z"
+    },
+    {
+      "key": "h-practice-p-06",
+      "vertical": "stats47-note",
+      "title": "教員1人当たりの児童数と、教室の子どもの数が違う理由",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-06",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "c51e855191a24a1736db2903161821af1c400c18dce60a98cec5d608bf51600f",
+          "files": 4,
+          "bytes": 131766,
+          "savedAt": "2026-12-26T23:31:36.898Z"
+        },
+        "verifiedAt": "2026-12-26T23:31:36.898Z"
+      },
+      "stats47Targets": [
+        "/ranking/elementary-school-children-count",
+        "/ranking/elementary-school-classes",
+        "/ranking/elementary-school-teachers"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n132496288965",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:06:28.076Z"
+    },
+    {
+      "key": "h-practice-p-07",
+      "vertical": "stats47-note",
+      "title": "全国を100とする物価の指数、去年と比べて高いという意味？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-07",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "a6658ed86aa89086ed30efe9064c0ec220f489f80d13196d4eb17b475ee2f5f7",
+          "files": 4,
+          "bytes": 120501,
+          "savedAt": "2026-12-26T23:31:47.979Z"
+        },
+        "verifiedAt": "2026-12-26T23:31:47.979Z"
+      },
+      "stats47Targets": [
+        "/ranking/consumer-price-difference-index-overall",
+        "/ranking/consumer-price-difference-index-housing"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n170b2b054829",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:05:44.165Z"
+    },
+    {
+      "key": "h-practice-p-08",
+      "vertical": "stats47-note",
+      "title": "商業の年間販売額を事業所数で割ると、何が見える？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-08",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "f466dc410878b9bdca0cbd0d8619eabd985357360081277c441e5d572ab7c83f",
+          "files": 4,
+          "bytes": 138116,
+          "savedAt": "2026-12-26T23:31:57.925Z"
+        },
+        "verifiedAt": "2026-12-26T23:31:57.925Z"
+      },
+      "stats47Targets": [
+        "/ranking/annual-sales-amount",
+        "/ranking/commercial-establishments"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n6f8f5ed5ba89",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:06:10.561Z"
+    },
+    {
+      "key": "h-practice-p-09",
+      "vertical": "stats47-note",
+      "title": "製造業の規模を紹介するなら、出荷額と働く人の数のどちらを使う？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-09",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "f995638511faf473eea556a301f1d5409f2ee520493e6e638b2ba75ac8025c0c",
+          "files": 4,
+          "bytes": 116002,
+          "savedAt": "2026-12-27T06:48:04.065Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:04.065Z"
+      },
+      "stats47Targets": [
+        "/ranking/manufacturing-shipment-amount",
+        "/ranking/manufacturing-employees"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n458bf0a2fdcb",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:04:56.221Z"
+    },
+    {
+      "key": "h-practice-p-10",
+      "vertical": "stats47-note",
+      "title": "整備率と過去の被害額、2つの図をどう説明する？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-10",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "81331a116905dcc72f00ba49a67308485a260996300261b6fd81377303ae3744",
+          "files": 4,
+          "bytes": 123548,
+          "savedAt": "2026-12-26T23:32:19.734Z"
+        },
+        "verifiedAt": "2026-12-26T23:32:19.734Z"
+      },
+      "stats47Targets": [
+        "/ranking/sewerage-penetration-rate-2012on",
+        "/ranking/disaster-damage-amount"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n14cbc66ee727",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:06:01.261Z"
+    },
+    {
+      "key": "h-practice-p-11",
+      "vertical": "stats47-note",
+      "title": "会議で白黒印刷しても読める地図を作るには？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-11",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "4de8c79f10367502b0cade90a15b3bf40dba2fb1278524d279f91175da795d21",
+          "files": 6,
+          "bytes": 451757,
+          "savedAt": "2026-12-26T23:32:29.366Z"
+        },
+        "verifiedAt": "2026-12-26T23:32:29.366Z"
+      },
+      "stats47Targets": [
+        "/ranking/active-job-opening-ratio"
+      ],
+      "noteUrl": "https://note.com/stats47/n/neb81d4c1e4e8",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:05:24.649Z"
+    },
+    {
+      "key": "h-practice-p-12",
+      "vertical": "stats47-note",
+      "title": "異動初日の県勢説明、年が違う図をどう並べる？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-12",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "4b746544aa9804abf61773077da0946537ee1bed45ccaec9d87515206074dbf0",
+          "files": 4,
+          "bytes": 144888,
+          "savedAt": "2026-12-26T23:32:43.152Z"
+        },
+        "verifiedAt": "2026-12-26T23:32:43.152Z"
+      },
+      "stats47Targets": [
+        "/ranking/total-population",
+        "/ranking/total-overnight-guests",
+        "/ranking/manufacturing-shipment-amount"
+      ],
+      "noteUrl": "https://note.com/stats47/n/nb6beb890d701",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:06:36.471Z"
+    },
+    {
+      "key": "h-practice-p-14",
+      "vertical": "stats47-note",
+      "title": "牛肉に多くのお金を使う街は、買う量も多い？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-p-14",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "af93d33491a77b748ea8eac7b097aff6925f25680c56ac735312bc6d74f6f54d",
+          "files": 4,
+          "bytes": 116087,
+          "savedAt": "2026-12-26T23:32:53.436Z"
+        },
+        "verifiedAt": "2026-12-26T23:32:53.436Z"
+      },
+      "stats47Targets": [
+        "/ranking/beef-consumption-expenditure",
+        "/ranking/beef-consumption-quantity"
+      ],
+      "noteUrl": "https://note.com/stats47/n/nd312c837495c",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:05:52.519Z"
+    },
+    {
+      "key": "h-practice-sunshine-rank",
+      "vertical": "stats47-note",
+      "title": "日照時間1位の県を資料に書く前に。1年だけの順位は、どれくらい入れ替わる？",
+      "magazine": null,
+      "isPaid": false,
+      "status": "published",
+      "r2Path": "note/stats47-note/h-practice-sunshine-rank",
+      "body": {
+        "store": "r2-public",
+        "manifest": {
+          "sha256": "4ffaa3c81014529035072c6018d10ab04b802d824d60d8d54f974d2a06ea33e3",
+          "files": 4,
+          "bytes": 151645,
+          "savedAt": "2026-12-26T23:33:04.623Z"
+        },
+        "verifiedAt": "2026-12-26T23:33:04.623Z"
+      },
+      "stats47Targets": [
+        "/ranking/annual-sunshine-duration"
+      ],
+      "noteUrl": "https://note.com/stats47/n/n679e70ba5a1d",
+      "publishedAt": "2026-12-27",
+      "publicationVerifiedAt": "2026-12-27T00:04:47.920Z"
+    },
+    {
+      "key": "h-startup-sales-evidence",
+      "vertical": "stats47-note",
+      "title": "創業計画書の「売上の根拠」を家計調査で作る ── 最初に、世帯の種類をそろえる",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/stats47-note/h-startup-sales-evidence",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "adcc5ea94b995cd23e3f88f46ec80dc49bb67d1d279f5dc44764fd76da4f859a",
+          "files": 3,
+          "bytes": 32460,
+          "savedAt": "2026-12-26T23:29:51.495Z"
+        },
+        "verifiedAt": "2026-12-26T23:29:51.495Z"
+      }
+    },
+    {
+      "key": "membership-estat-02-setup",
+      "vertical": "membership",
+      "title": "準備は3つだけ。その前に、使う端末を決める ── e-StatのID、Node.js、Claude Code",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-02-setup",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "5bf8030e9ff63221af7de88517ba84fb4cc2d8149746bac26d4179ea7209e14d",
+          "files": 1,
+          "bytes": 9333,
+          "savedAt": "2026-12-26T23:29:58.420Z"
+        },
+        "verifiedAt": "2026-12-26T23:29:58.420Z"
+      }
+    },
+    {
+      "key": "membership-estat-03-first-table",
+      "vertical": "membership",
+      "title": "設定フォルダを置いて、最初の1表を出典つきで仕上げる ── 都道府県別の人口",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-03-first-table",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "adad09e91777dfe7eb7aa4692d08c392dbba419f61ee643c212fb67cc3fe70d5",
+          "files": 1,
+          "bytes": 7844,
+          "savedAt": "2026-12-26T23:30:05.109Z"
+        },
+        "verifiedAt": "2026-12-26T23:30:05.109Z"
+      }
+    },
+    {
+      "key": "membership-estat-04-search",
+      "vertical": "membership",
+      "title": "似た名前の統計表から、使う1つを選ぶ ── 選ばなかった理由を残す選定表",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-04-search",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "dea5f971ef6c14bab42b10ff25c68c467eb53d41fb9ad5d6ad3c7f7d54feffb2",
+          "files": 1,
+          "bytes": 7533,
+          "savedAt": "2026-12-26T23:30:11.127Z"
+        },
+        "verifiedAt": "2026-12-26T23:30:11.127Z"
+      }
+    },
+    {
+      "key": "membership-estat-05-csv",
+      "vertical": "membership",
+      "title": "CSVの地域コードと集計行を点検する ── 並べ替えの前と後で照らす検算票",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-05-csv",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "398ce35897a920a4beef9ff119691aaf7da9bbeb48d26ae99fabd5c803bb8d02",
+          "files": 1,
+          "bytes": 10844,
+          "savedAt": "2026-12-26T23:30:15.918Z"
+        },
+        "verifiedAt": "2026-12-26T23:30:15.918Z"
+      }
+    },
+    {
+      "key": "membership-estat-06-source",
+      "vertical": "membership",
+      "title": "出典と加工の書き方 ── 転載、並べ替え、割合の計算で一行を変える",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-06-source",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "0781847fb5c0ab634b0927a286a1139e648f021d03bbb550fe9293f6fadbe6b6",
+          "files": 1,
+          "bytes": 8402,
+          "savedAt": "2026-12-26T23:30:20.493Z"
+        },
+        "verifiedAt": "2026-12-26T23:30:20.493Z"
+      }
+    },
+    {
+      "key": "membership-estat-07-prompts",
+      "vertical": "membership",
+      "title": "頼み方10本 ── 入力例、断らせる条件、人が検算する列をセットにする",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-07-prompts",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "bd4cbac66a877ba3fe52be15aa8d91e61d57148f5a2e2f76ac6fc45f9411600c",
+          "files": 1,
+          "bytes": 7582,
+          "savedAt": "2026-12-26T23:30:25.278Z"
+        },
+        "verifiedAt": "2026-12-26T23:30:25.278Z"
+      }
+    },
+    {
+      "key": "membership-estat-08-rules",
+      "vertical": "membership",
+      "title": "次の担当者が一人で作れる集計手順を残す ── 決まり、更新の点検、やめるときの戻し方",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-estat-08-rules",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "8767be0e2dea79aeb52fcf7e8f8f59620d8c6a409900d86221235d0a12adc00f",
+          "files": 1,
+          "bytes": 8668,
+          "savedAt": "2026-12-26T23:30:30.831Z"
+        },
+        "verifiedAt": "2026-12-26T23:30:30.831Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-04",
+      "vertical": "membership",
+      "title": "財政の説明文を一文ずつ赤入れする ── AIの下書きと、根拠の列の照合表",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-04",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "6443261caa044a55ef1b7728bdc3813273f17900c04fb04f0b56d0a4d75f8502",
+          "files": 1,
+          "bytes": 5817,
+          "savedAt": "2026-12-27T06:48:33.141Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:33.141Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-01",
+      "vertical": "membership",
+      "title": "高齢化率の説明文で、分母を一文ずつ確かめる ── 割り算が公表値とずれたときの確認票",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-01",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "c7dcea3582af491bdae14522472bc98fe3bffe4740e3e8705ac8f9c11bdc6791",
+          "files": 1,
+          "bytes": 5484,
+          "savedAt": "2026-12-27T06:48:34.397Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:34.397Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-02",
+      "vertical": "membership",
+      "title": "求人倍率の説明文から、分子と分母の数字だけを抜き出す ── 足りないときの答え方つき",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-02",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "e97ebe39f1c1152853606a15658a1995e181198802c762cf2351326a4101eed3",
+          "files": 1,
+          "bytes": 7008,
+          "savedAt": "2026-12-27T06:48:35.215Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:35.215Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-03",
+      "vertical": "membership",
+      "title": "宿泊統計の2つの表をAIに照合させる ── 施設の規模と期間をそろえる検算票",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-03",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "48bb889f61f6c29f55ab4c19e0160e6b3abb9567379323676c212d24cbe0d932",
+          "files": 1,
+          "bytes": 5819,
+          "savedAt": "2026-12-27T06:48:36.190Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:36.190Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-05",
+      "vertical": "membership",
+      "title": "「人口当たり」の説明文を一文ずつ赤入れする ── 分母・倍率・調査年の一覧表",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-05",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "b718abc26262766adcd4be306de9707a0a26f89ca92d81bc3a7378566da97fcb",
+          "files": 1,
+          "bytes": 6006,
+          "savedAt": "2026-12-27T06:48:37.052Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:37.052Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-06",
+      "vertical": "membership",
+      "title": "教員・学級・学校を混ぜた見出しを直す ── 学校基本調査の注記と照らす演習",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-06",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "b02f5943d86ed16b63c04d84b37cc6cd03432866a95615ef08bf2a0e2fd7e651",
+          "files": 1,
+          "bytes": 5774,
+          "savedAt": "2026-12-27T06:48:37.909Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:37.909Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-07",
+      "vertical": "membership",
+      "title": "物価の指数の要約を一文ずつ赤入れする ── 比較の基準を冒頭に書く図注の型",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-07",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "a4d56de04a9ba36d20f740cedb7c7e01ab1636967d916198d03552f35b3e3364",
+          "files": 1,
+          "bytes": 5727,
+          "savedAt": "2026-12-27T06:48:38.735Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:38.735Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-08",
+      "vertical": "membership",
+      "title": "販売額の説明文を列対応表で確かめる ── 事業所と店舗、平均と1軒の売上を分ける",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-08",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "408801659fe6871208d7f01178e2261689d964afba6964ed9f2b42da54472dc8",
+          "files": 1,
+          "bytes": 7036,
+          "savedAt": "2026-12-27T06:48:39.762Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:39.762Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-09",
+      "vertical": "membership",
+      "title": "出荷額と従業者数の比較表を作る ── AIが計算してよい列の組を先に決める",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-09",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "9e4c64ce43a91013b765fdf10f42536f5372dafd05c19e38954bbaaac504ff8a",
+          "files": 1,
+          "bytes": 5584,
+          "savedAt": "2026-12-27T06:48:42.580Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:42.580Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-10",
+      "vertical": "membership",
+      "title": "地図の説明文を観察と推測に分ける ── 整備率と被害額のあいだに因果を書かない校正",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-10",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "3cef4174f0244d048e97b291c12e94eed3546e8326aa60cca233cc0d7d5efc7d",
+          "files": 1,
+          "bytes": 7135,
+          "savedAt": "2026-12-27T06:48:43.509Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:43.509Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-11",
+      "vertical": "membership",
+      "title": "地図の代替テキストを一文ずつ校正する ── 年・単位・県名を原表に戻す校正シート",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-11",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "9e1b6251c6cefb3dfd30d13a30b9d5a35e5acaf4483b5925fe72785f457adbbc",
+          "files": 1,
+          "bytes": 6022,
+          "savedAt": "2026-12-27T06:48:44.372Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:44.372Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-12",
+      "vertical": "membership",
+      "title": "年の違う3つの図の引継ぎ台帳を作る ── 来年差し替える図をAIと見分ける",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-12",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "07c7fb5afd50eef0218f6eb4e8c2317493b90d81d4e1e4c028b48a7b7abed602",
+          "files": 1,
+          "bytes": 6017,
+          "savedAt": "2026-12-27T06:48:45.310Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:45.310Z"
+      }
+    },
+    {
+      "key": "membership-practice-p-14",
+      "vertical": "membership",
+      "title": "支出額と購入数量の2表をつなぐ ── 円とグラムを逆にしたときに気付く検算",
+      "magazine": null,
+      "isPaid": true,
+      "status": "draft",
+      "r2Path": "note/membership/membership-practice-p-14",
+      "body": {
+        "store": "r2-private",
+        "manifest": {
+          "sha256": "82333e607ed4ecf5725cc7bc0729cdd28d87c03620f5fadd7955965527832735",
+          "files": 1,
+          "bytes": 7148,
+          "savedAt": "2026-12-27T06:48:46.443Z"
+        },
+        "verifiedAt": "2026-12-27T06:48:46.443Z"
       }
     }
   ]

@@ -50,6 +50,12 @@ describe("AreaTileMap", () => {
     expect(TILE_FONT_SIZE_CLASS).toMatch(/,11px\)\]$/);
   });
 
+  it("タイルの行の高さは 24px を下回らない (幅 320px で 19.6px になり、指で押しにくかった)", () => {
+    renderMap();
+    const grid = screen.getByRole("group", { name: "地図から都道府県を選ぶ" });
+    expect(grid.style.gridTemplateRows).toBe(`repeat(${data.gridRows}, minmax(24px, 1fr))`);
+  });
+
   it("凡例に地方名を表示する (色のみに依存しない)", () => {
     renderMap();
     expect(screen.getByLabelText("地方区分の凡例")).toBeInTheDocument();

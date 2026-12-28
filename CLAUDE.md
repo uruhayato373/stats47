@@ -23,6 +23,8 @@
 
 ## 運用規約
 
+- **収益化の継続運用・Claudeへの引き継ぎ** は [実行指示](.claude/prompts/local/stats47-monetization.md) から始める。企画発掘・審査だけの依頼は [共通手順](.claude/prompts/local/stats47-ideas.md) を使う。Codex と Claude Code の担当は固定せず、同じ版の提案者と審査者を分ける。
+
 - **対象指定のない「次」「優先順で進めて」** は毎回 `npm run backlog:next` で現在の最上位を選ぶ。前のセッションや引継ぎの有無は優先理由にしない。質問なら候補を報告し、実行依頼なら原票を確認して着手する。複数件は1件ごとに再選定する → `.claude/rules/todo-standards.md` §5
 
 - **rules は `paths:` 条件付き読み込み**: 常時は `agent-output-contract.md` / `evidence-based-judgment.md` の 2 本のみ (CLAUDE.md 込み 600 行上限・DG070)。新規 rule は必ず `paths:` を付ける。チャット直打ちの git push / R2 push / SNS 投稿は `pre-bash-safety.js` の advisory が要約を返す → `docs-vs-issues.md`「rules の読み込み条件」
@@ -45,17 +47,17 @@
 - **Geo分析は結論だけ作らない**: Geo/GIS掛け合わせコンテンツは、計算入力・決定的空間演算・補助レイヤー・県別途中artifact・保存則・最終集計を同じcanonical着地で辿れることを必須とする。X・ブログ・noteもこのlineageへ接続し、単一指標ランキングと混在させない → `.claude/rules/geo-analysis-standards.md`
 - **browser-use は終了時に必ず daemon 停止 + Chrome タブクローズ** → `.claude/rules/local-environment.md`「browser-use の後片付け」
 - **ログインが要る計測値はブラウザで取りに行かない**: A8・楽天・note・KDP・GSC/GA4/AdSense の画面の数字は、毎週土曜の週次レビューの最初に Mac で取得 (`npm run weekly:collect`) して記録した `data/` から読む。読むための管理画面と読み取りスクリプトは hook が止める (例外はオーナーが会話で頼んだときだけ) → `.claude/rules/recorded-measurement-first.md`
-- **main へのマージは本番反映の判断・勝手にしない**: オーナーの明示の指示なしに develop→main の PR を開かず、マージしない (hook が止める)。作業が終わったら `npm run release:status` を報告して止まる。本番に効く変更はまとめて 1 日 1 回、急ぐ障害の修正だけその場で出す。UI/ロジックの反復は localhost (`npm run dev:web`) で確認する。PR が開いている間は develop へ push しない → `.claude/rules/branch-workflow.md`
+- **main へのマージは本番反映の判断・勝手にしない**: デプロイは必要最小限にし、更新を全部済ませてから最後に 1 回だけ出す。オーナー本人が会話で「本番反映OK」と書くまで develop→main の PR を開かず、マージせず、反映を勧めない (hook が本人の発言を確かめて止める)。作業が終わったら `npm run release:status` を報告して止まる。急ぐ障害の修正だけその場で出す。UI/ロジックの反復は localhost (`npm run dev:web`) で確認する。PR が開いている間は develop へ push しない → `.claude/rules/branch-workflow.md`
 - **並行エージェント (Codex 等) と SSOT を共有する**: このファイル `CLAUDE.md` が指示の単一ソース。**`AGENTS.md` は `CLAUDE.md` への symlink**（OpenAI Codex は `AGENTS.md` を読む）なので、Codex も Claude も同じ規約 (`.claude/rules/`) に従う。プロジェクト固有の恒常事実は **`.claude/memory/MEMORY.md`**（git 共有）を読む。**Codex を使う経路は 2 つあり、規律が違う**:
   - **① Claude Code から MCP 経由** (`mcp__codex__codex`) — Claude のツールコールとして**同期実行**されるため HEAD/index の奪い合いは構造的に起きない。既定は `sandbox:"read-only"`。規約は **`.claude/rules/codex-mcp.md`**
   - **② standalone Codex** (VSCode 拡張 / `codex` TUI) — 独立プロセス。**⚠️ git 競合注意**: 同一作業ツリーで同時編集すると commit 混在・WIP 混入・型/lock 不整合が起きる（実例: 2026-06-21 に Codex の zod schema 型エラー + package-lock 未更新で CI 2回 fail）。同時に走らせない、または git worktree を分ける
   - **編集開始前に `npm run agent:session -- --status`** で共通の作業状況を確認し、`--register` / 節目の `--note` / 完了時の `--release` を使う。引数と保持条件は `.claude/rules/local-environment.md`「Codex / Claude の作業共有」。
-  - どちらの経路でも `git add -A` 厳禁・取り込み後は `npm run type-check` (全パッケージ)。検知補助: `.claude/hooks/session-guard.js`（Claude セッション間のみ）。詳細: memory `feedback_shared_working_copy_git_race`
+  - どちらの経路でも `git add -A` 厳禁・取り込み後の検査は下記「検証コマンドの粒度」に従い、横断の型不整合を見逃さない。検知補助: `.claude/hooks/session-guard.js`（Claude セッション間のみ）。詳細: memory `feedback_shared_working_copy_git_race`
 
 ## 作業の節目で記録する
 
 完了時に以下を更新する。コミットメッセージ・セッション内メモリだけに閉じ込めない (次エージェントは git log と下記ファイルしか見られない)。
-検証コマンドの粒度 (変更規模に応じた検査範囲・重複回避・依存関係操作の排他) は `.claude/rules/local-environment.md`「検証コマンドの粒度」が正典。詳細をここに複製しない。
+検証コマンドの粒度 (変更規模に応じた検査範囲・重複回避・依存関係操作の排他) は `.claude/rules/local-environment.md`「検証コマンドの粒度」が正典。複数工程では開始時の HEAD を控え、`npm run check:plan -- 開始SHA` を使って検査を分担する。
 
 | 種別 | 記録先 |
 |---|---|

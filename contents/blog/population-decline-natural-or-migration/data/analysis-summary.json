@@ -1,0 +1,134 @@
+{
+  "naturalDownMan": 181.4,
+  "domesticInflowNames": "大阪府",
+  "n": 47,
+  "declined": 39,
+  "naturalMain": 39,
+  "total": -95,
+  "natural": -221,
+  "social": 126,
+  "naturalShare": 73,
+  "socialShare": 27,
+  "domesticTotal": 65.8,
+  "domesticShare": 73.4,
+  "offset": 61.3,
+  "residual": 4.5,
+  "domesticInflow": 1,
+  "domesticOverNatural": 0,
+  "socialUp": 21,
+  "socialUpDown": 13,
+  "rows": [
+    {
+      "label": "秋田県",
+      "natural": -5.1,
+      "social": -1.1
+    },
+    {
+      "label": "岩手県",
+      "natural": -3.8,
+      "social": -1.6
+    },
+    {
+      "label": "青森県",
+      "natural": -3.9,
+      "social": -1.5
+    },
+    {
+      "label": "高知県",
+      "natural": -3.9,
+      "social": -1.1
+    },
+    {
+      "label": "山形県",
+      "natural": -3.8,
+      "social": -1.2
+    },
+    {
+      "label": "徳島県",
+      "natural": -3.4,
+      "social": -1.4
+    },
+    {
+      "label": "長崎県",
+      "natural": -2.7,
+      "social": -2
+    },
+    {
+      "label": "新潟県",
+      "natural": -3.3,
+      "social": -1.2
+    }
+  ],
+  "shares": {
+    "自然減": 73.4,
+    "日本人の国内の転出超過": 26.6
+  },
+  "baseline": {
+    "medianNaturalPct": -2.3,
+    "medianSocialPct": 0
+  },
+  "robustness": [
+    {
+      "case": "人口が減った全県の合計",
+      "value": 73.4
+    },
+    {
+      "case": "減り方の大きい8県",
+      "value": 66.8
+    },
+    {
+      "case": "減り方の小さい8県",
+      "value": 85.4
+    }
+  ],
+  "counter": [
+    {
+      "name": "埼玉県",
+      "natural": -1.1,
+      "social": 2.2,
+      "change": 1.1
+    },
+    {
+      "name": "千葉県",
+      "natural": -1.4,
+      "social": 2.4,
+      "change": 1
+    },
+    {
+      "name": "東京都",
+      "natural": -0.5,
+      "social": 4.4,
+      "change": 3.9
+    },
+    {
+      "name": "神奈川県",
+      "natural": -0.9,
+      "social": 2.1,
+      "change": 1.2
+    },
+    {
+      "name": "愛知県",
+      "natural": -0.5,
+      "social": 1.3,
+      "change": 0.8
+    },
+    {
+      "name": "滋賀県",
+      "natural": -0.6,
+      "social": 0.7,
+      "change": 0
+    },
+    {
+      "name": "福岡県",
+      "natural": -1.1,
+      "social": 1.8,
+      "change": 0.7
+    },
+    {
+      "name": "沖縄県",
+      "natural": 1.2,
+      "social": 1.1,
+      "change": 2.4
+    }
+  ]
+}

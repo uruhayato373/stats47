@@ -1,0 +1,12 @@
+{
+  "kind": "derived",
+  "source": "総務省の家計調査 貯蓄・負債編の年間収入五分位階級別の表 (e-Stat 0002210012)",
+  "transform": "年間収入五分位ごとの1世帯当たりの貯蓄現在高と負債現在高の公表値を並べる",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "家計調査（貯蓄・負債編）",
+      "surveyId": "kakei-chousa"
+    }
+  ]
+}

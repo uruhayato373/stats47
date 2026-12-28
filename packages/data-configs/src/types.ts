@@ -131,6 +131,8 @@ export interface EstatSource {
    *   `1002=全国農業地域_北海道`)。全国・地域ブロックは落とす。
    * - `compound-name`: CLASS 名が年・地域・分類を区切り文字で連結した形の表用
    *   (`CompoundNameAreaAxis`)。県と市区町村の両方を名前の地域コードで解決する。
+   * - `seq-municipality`: 市町村名だけを地域コード順に並べた表用 (作物統計の市町村別データ)。並び順と名前で
+   *   マスタと 1 対 1 に照合し、1 件でもずれれば fail する。県の行を持たないので `entities` は city だけ。
    */
   areaAxis?:
     | {
@@ -142,6 +144,7 @@ export interface EstatSource {
          */
         coverage?: 'coastal';
       }
+    | { axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05'; scheme: 'seq-municipality' }
     | CompoundNameAreaAxis;
   /**
    * 時間軸の粒度を年計に限定する。

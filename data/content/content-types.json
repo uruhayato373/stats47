@@ -54,7 +54,9 @@
       "-consumption-quantity": "type:reference",
       "-food-culture": "type:reference",
       "-migration-flow": "type:reference",
-      "-municipal-finance": "type:reference"
+      "-municipal-finance": "type:reference",
+      "-basics": "type:textbook",
+      "-how-to": "type:howto"
     },
     "noteVerticals": {
       "koumuin-claude-code": "type:howto",
@@ -95,6 +97,11 @@
     }
   },
   "assignments": [
+    {
+      "id": "blog:municipality-industry-concentration",
+      "type": "type:reference",
+      "reason": "問いの台帳に結びつかない。全市区町村の産業の偏りを引いて比べる記事"
+    },
     {
       "id": "blog:academic-achievement-lifestyle-habits",
       "type": "type:reference",
@@ -2059,6 +2066,626 @@
       "id": "blog:geo-flood-zone-hospitals-schools",
       "type": "type:reference",
       "reason": "洪水浸水想定区域にある病院と学校の割合を県別に示す。問いの台帳に結びつかない"
+    },
+    {
+      "id": "blog:junior-high-students-per-school-cities",
+      "type": "type:paper",
+      "reason": "中学生の減少と1校当たり生徒数の増加が同じ市で起きるかを790市で検証する。問い E07 は小学校の統廃合と子育て世帯の転出入を問うもので、本記事では答えにならない"
+    },
+    {
+      "id": "blog:students-per-school-vs-per-class",
+      "type": "type:textbook",
+      "reason": "1校当たりと1学級当たりの生徒数の違いと使い分けを説明する"
+    },
+    {
+      "id": "blog:manufacturing-shipment-vs-per-establishment-cities",
+      "type": "type:reference",
+      "reason": "市区町村の出荷額の総額と1事業所当たりの順位を示し、付加価値額と従業者数との違いを添える"
+    },
+    {
+      "id": "blog:household-survey-capital-city-vs-prefecture",
+      "type": "type:textbook",
+      "reason": "家計調査の県別の値が県庁所在市の値であることと、読むときのずれを説明する"
+    },
+    {
+      "id": "blog:rice-bread-noodle-price-or-quantity",
+      "type": "type:paper",
+      "reason": "米・パン・麺類の支出の増加が量と平均価格のどちらから来たかを分解する。問いの台帳に同じ問いは無い"
+    },
+    {
+      "id": "blog:local-allocation-tax-total-per-capita-ratio",
+      "type": "type:reference",
+      "reason": "地方交付税の総額・1人当たり・歳入に占める割合の順位を並べる"
+    },
+    {
+      "id": "blog:travel-visitors-nights-spending-difference",
+      "type": "type:textbook",
+      "reason": "実宿泊者数・延べ宿泊者数・旅行消費額の違いと使い分けを説明する"
+    },
+    {
+      "id": "blog:same-size-cities-expenditure-mix",
+      "type": "type:paper",
+      "reason": "人口が近い25市で歳出に占める経費の割合が違うかを調べる。問いの台帳に同じ問いは無い"
+    },
+    {
+      "id": "blog:accommodation-peak-month-by-prefecture",
+      "type": "type:howto",
+      "reason": "観光庁の推移表から、県ごとの混む月と空く月を調べる手順と例を示す"
+    },
+    {
+      "id": "blog:semiconductor-electronics-regional-map",
+      "type": "type:reference",
+      "reason": "電子部品の出荷額と割合を県別に確かめる。工場が集まった理由には答えない"
+    },
+    {
+      "id": "blog:minimum-wage-raise-employment-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 D02 に答える。引き上げ率と雇用保険の被保険者数の変化を県で比べる"
+    },
+    {
+      "id": "blog:construction-workers-public-works-contracts",
+      "type": "type:paper",
+      "reason": "問いの台帳 M03 に答える。建設業の就業者の割合と1人当たりの公共工事の請負額を県で比べる"
+    },
+    {
+      "id": "blog:port-cargo-manufacturing-shipment-coastal",
+      "type": "type:paper",
+      "reason": "問いの台帳 M04 に答える。海のある39県の港湾貨物と出荷額を比べ、海の無い8県を分けて示す"
+    },
+    {
+      "id": "blog:foreign-residents-increase-crime-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 B01 に答える。外国人の増え方と刑法犯認知件数の変化を都道府県で比べる"
+    },
+    {
+      "id": "blog:foreign-residents-vacant-housing-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 B13 に答える。市区町村の外国人の割合と空き家率を比べる"
+    },
+    {
+      "id": "blog:taxable-income-crime-rate-prefectures",
+      "type": "type:paper",
+      "reason": "問いの台帳 C03 に答える。県の課税対象所得と刑法犯認知件数を比べる"
+    },
+    {
+      "id": "blog:aging-public-assistance-change-prefectures",
+      "type": "type:paper",
+      "reason": "問いの台帳 G09 に答える。高齢化の速さと保護の変化を2つの期間で比べ、65歳以上の保護の割合と年金・持ち家・貯蓄の差を並べる"
+    },
+    {
+      "id": "blog:furusato-donation-resident-income-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 H08-1 に答える。受入額の多い町と少ない町で住民の課税対象所得の伸びを比べる"
+    },
+    {
+      "id": "blog:public-assistance-share-city-finance",
+      "type": "type:paper",
+      "reason": "問いの台帳 I13 に答える。生活保護の扶助費の歳出に占める割合と財政力、国の負担と市の一般財源を比べる"
+    },
+    {
+      "id": "blog:child-welfare-spending-family-migration",
+      "type": "type:paper",
+      "reason": "問いの台帳 B08 に答える。子ども1人当たりの児童福祉費と子育て世代の転入超過を比べる"
+    },
+    {
+      "id": "blog:physicians-per-capita-life-expectancy-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 F02 に答える。市区町村の医師数と男性の平均寿命を比べる"
+    },
+    {
+      "id": "blog:farm-households-decline-agricultural-output",
+      "type": "type:paper",
+      "reason": "農家の減少と産出額の変化を同じ期間で県ごとに比べる"
+    },
+    {
+      "id": "blog:population-decline-food-store-closures",
+      "type": "type:paper",
+      "reason": "市区町村の人口の増減と飲食料品の店の増減を比べる"
+    },
+    {
+      "id": "blog:population-decline-road-bridge-spending",
+      "type": "type:paper",
+      "reason": "問いの台帳 I15 に答える。人口の増減と1人当たりの道路橋りょう費を比べ、2050年の人口で割り直す"
+    },
+    {
+      "id": "blog:disaster-recovery-cost-outmigration",
+      "type": "type:paper",
+      "reason": "問いの台帳 J03 に答える。災害復旧費の多い町と少ない町で転入超過率の変化を比べる"
+    },
+    {
+      "id": "blog:young-women-outflow-birth-rate-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 A07 に答える。若い女性の人数の増減と女性当たりの出生数の変化を町で比べる"
+    },
+    {
+      "id": "blog:three-generation-households-children-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 A08 に答える。市区町村の三世代世帯の割合と女性当たりの乳幼児の数を比べる"
+    },
+    {
+      "id": "blog:young-women-outflow-local-jobs-daytime",
+      "type": "type:paper",
+      "reason": "問いの台帳 B06-1 に答える。町で働く人の多さと20代女性の転入超過率を比べる"
+    },
+    {
+      "id": "blog:bmi-car-commute-prefectures",
+      "type": "type:paper",
+      "reason": "問いの台帳 F08 に答える。特定健診のBMI25以上の割合と通勤の車の割合を県で比べる"
+    },
+    {
+      "id": "blog:food-self-sufficiency-which-prefectures-support",
+      "type": "type:paper",
+      "reason": "問いの台帳 M02-2 に答える。県の自給率を人口で重み付け、国産の熱量をどの地域が担うかを出す"
+    },
+    {
+      "id": "blog:elderly-driver-accident-rate-and-share",
+      "type": "type:paper",
+      "reason": "問いの台帳 C06 に答える。年齢層ごとの免許保有者当たりの事故件数と件数の構成を10年で比べる"
+    },
+    {
+      "id": "blog:city-food-spending-convergence",
+      "type": "type:paper",
+      "reason": "問いの台帳 K11 に答える。食料費の12区分の構成比が都市の間でどれだけ違うかを2時点で比べる"
+    },
+    {
+      "id": "blog:volunteer-firefighters-working-age-decline",
+      "type": "type:paper",
+      "reason": "消防団の担い手の減少を、15〜64歳人口の減少と県ごとに並べて比べる"
+    },
+    {
+      "id": "blog:thirties-children-migration-municipalities",
+      "type": "type:paper",
+      "reason": "子育て世代の移動が家族で起きているかを町ごとの30代と0〜14歳の移動で確かめる"
+    },
+    {
+      "id": "blog:elderly-migration-nursing-home-capacity",
+      "type": "type:paper",
+      "reason": "高齢者の移動と特別養護老人ホームの定員を町ごとに比べる"
+    },
+    {
+      "id": "blog:doctors-increase-population-75-plus",
+      "type": "type:paper",
+      "reason": "医療の需要の増え方と医師の増え方を町ごとに比べる"
+    },
+    {
+      "id": "blog:nursing-home-capacity-population-75-growth",
+      "type": "type:paper",
+      "reason": "75歳以上の増え方と特別養護老人ホームの定員の増え方を県ごとに比べる"
+    },
+    {
+      "id": "blog:ambulance-calls-increase-aging",
+      "type": "type:paper",
+      "reason": "救急出動の増え方と65歳以上の割合の上がり方の関係を、件数と人口当たり、終点の年を変えて比べる"
+    },
+    {
+      "id": "blog:hokkaido-owner-occupancy-sapporo",
+      "type": "type:paper",
+      "reason": "問いの台帳 H06-2 に答える。札幌市とそれ以外、大都市の比率に分けて持ち家率の低さがどこから来るかを出す"
+    },
+    {
+      "id": "blog:furusato-donation-deduction-balance-municipalities",
+      "type": "type:paper",
+      "reason": "問いの台帳 H08 に答える。受入額と住民税の控除額を市区町村ごとに差し引いて比べる"
+    },
+    {
+      "id": "blog:fire-death-rate-incidents-or-severity",
+      "type": "type:paper",
+      "reason": "火災の死亡率を出火率と出火1件当たりの死者数に分けて県の差を説明する"
+    },
+    {
+      "id": "blog:births-decline-women-or-rate",
+      "type": "type:paper",
+      "reason": "出生数の減少を女性の人数の変化と女性1人当たりの出生の変化に分ける"
+    },
+    {
+      "id": "blog:population-decline-natural-or-migration",
+      "type": "type:paper",
+      "reason": "2015〜2020年の人口の変化を出生と死亡の差と、それ以外の移動に分ける"
+    },
+    {
+      "id": "blog:prefecture-welfare-expense-growth-by-field",
+      "type": "type:paper",
+      "reason": "都道府県の民生費の増加を分野ごとに分ける"
+    },
+    {
+      "id": "blog:car-commute-share-change-prefectures",
+      "type": "type:paper",
+      "reason": "2010年と2020年の通勤・通学手段の構成を県ごとに比べる"
+    },
+    {
+      "id": "blog:prefecture-average-temperature-rise",
+      "type": "type:paper",
+      "reason": "10年平均の気温の変化を県ごとに比べる"
+    },
+    {
+      "id": "blog:lodging-growth-young-people-migration",
+      "type": "type:paper",
+      "reason": "問いの台帳 B10-1 に答える。感染症の前の宿泊者の増加と20代の転入超過の変化を県で比べる"
+    },
+    {
+      "id": "blog:obstetric-facility-decline-births",
+      "type": "type:paper",
+      "reason": "問いの台帳 F11 に答える。二次医療圏の分娩を扱う施設の増減で分けて、住所地の出生数の増減を比べる"
+    },
+    {
+      "id": "blog:young-adults-retention-population-change",
+      "type": "type:paper",
+      "reason": "問いの台帳 B11 に答える。2014年の20代の移動とその後の2020〜2025年の人口の増減を町で比べる"
+    },
+    {
+      "id": "blog:income-quintile-savings-and-debt",
+      "type": "type:paper",
+      "reason": "問いの台帳 D13-1 に答える。年間収入の5区分ごとの貯蓄と負債を比べる"
+    },
+    {
+      "id": "blog:tokyo-area-net-inflow-by-age",
+      "type": "type:paper",
+      "reason": "東京圏の転入超過を年齢の区分に分け、感染症の前後で比べる"
+    },
+    {
+      "id": "blog:agriculture-output-climate-or-land",
+      "type": "type:paper",
+      "reason": "問いの台帳 M02 のうち農業を扱う。品目ごとの産出額の割合が田の割合と気候のどちらに対応するかを比べる"
+    },
+    {
+      "id": "blog:nursery-waiting-children-fertility-rate",
+      "type": "type:paper",
+      "reason": "問いの台帳 A05 に答える。市の待機児童の値が無いため、県の待機児童の割合と合計特殊出生率を比べる"
+    },
+    {
+      "id": "blog:public-assistance-rate-household-types",
+      "type": "type:paper",
+      "reason": "問いの台帳 D09-1 に答える。受給の理由の県別の表を取り込んでいないため、受けている世帯の類型の違いを保護率の高い県と低い県で比べる"
+    },
+    {
+      "id": "blog:tutoring-cost-university-advancement-gap",
+      "type": "type:paper",
+      "reason": "高校生の塾代と進学率の相関を調べる。学力と国公立大学の値は無く、問いの台帳の E02・E02-1 は根拠として扱う"
+    },
+    {
+      "id": "note:h-practice-p-01",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-02",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-03",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-04",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-05",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-06",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-07",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-08",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-09",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-10",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-11",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-12",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-p-14",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-practice-sunshine-rank",
+      "type": "type:howto",
+      "reason": "公表値を自分で確かめ、資料へ移すまでの手順を示す"
+    },
+    {
+      "id": "note:h-startup-sales-evidence",
+      "type": "type:howto",
+      "reason": "公的統計から売上の根拠を計算する手順と計算シートを渡す"
+    },
+    {
+      "id": "note:membership-estat-02-setup",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-estat-03-first-table",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-estat-04-search",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-estat-05-csv",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-estat-06-source",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-estat-07-prompts",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-estat-08-rules",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-04",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-01",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-02",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-03",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-05",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-06",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-07",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-08",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-09",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-10",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-11",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-12",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "note:membership-practice-p-14",
+      "type": "type:howto",
+      "reason": "e-Stat と AI を使う作業の手順・点検票・頼み方を渡す会員実習"
+    },
+    {
+      "id": "blog:geo-large-hospital-distance-prefectures",
+      "type": "type:reference",
+      "reason": "200床以上の病院まで10km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-large-hospital-distance-municipalities",
+      "type": "type:reference",
+      "reason": "全住民が200床以上の病院から10km超になる市区町村を県ごとに数え、値を引く記事"
+    },
+    {
+      "id": "blog:geo-large-hospital-distance-elderly",
+      "type": "type:reference",
+      "reason": "200床以上の病院まで10km超に住む割合を75歳以上と全年齢で並べる記事。問いの台帳には結びつかない"
+    },
+    {
+      "id": "blog:geo-high-school-distance-prefectures",
+      "type": "type:reference",
+      "reason": "高校まで5km超に住む15〜19歳の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-high-school-distance-municipalities",
+      "type": "type:reference",
+      "reason": "15〜19歳の全員が高校から5km超になる市区町村を県ごとに数え、値を引く記事"
+    },
+    {
+      "id": "blog:geo-airport-distance-prefectures",
+      "type": "type:reference",
+      "reason": "定期便のある空港まで50km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-prefectures-without-airport-nearest",
+      "type": "type:reference",
+      "reason": "空港のない11府県について最寄りの空港と平均距離を引く記事"
+    },
+    {
+      "id": "blog:geo-flood-zone-population-municipalities",
+      "type": "type:reference",
+      "reason": "浸水想定区域に住む人の割合を市区町村で並べ、県の中の差を引く記事"
+    },
+    {
+      "id": "blog:geo-flood-zone-elderly-children",
+      "type": "type:reference",
+      "reason": "浸水想定区域に住む割合を75歳以上・子ども・総人口で並べる記事。問いの台帳には結びつかない"
+    },
+    {
+      "id": "blog:geo-embankment-population-prefectures",
+      "type": "type:reference",
+      "reason": "大規模盛土造成地に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-embankment-population-municipalities",
+      "type": "type:reference",
+      "reason": "大規模盛土造成地に住む人の割合と人数を市区町村で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-embankment-schools",
+      "type": "type:reference",
+      "reason": "大規模盛土造成地にある学校の数を県で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-halving-area-elementary-schools",
+      "type": "type:reference",
+      "reason": "2050年に周りの人口が半分以下になる小学校の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-halving-area-hospitals",
+      "type": "type:reference",
+      "reason": "2050年に周りの人口が半分以下になる病院の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-halving-area-schools-municipalities",
+      "type": "type:reference",
+      "reason": "2050年に周りの人口が半分以下になる小学校の数を市区町村で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-nearest-hospital-outside-prefecture",
+      "type": "type:reference",
+      "reason": "いちばん近い大きな病院が県外にある人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-shinkansen-distance-prefectures",
+      "type": "type:reference",
+      "reason": "新幹線の駅から30km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-special-needs-school-distance-prefectures",
+      "type": "type:reference",
+      "reason": "特別支援学校から10km超に住む5〜19歳の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-prefectural-capital-distance",
+      "type": "type:reference",
+      "reason": "県庁所在地から50km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-railway-station-distance-prefectures",
+      "type": "type:reference",
+      "reason": "鉄道の駅から5km超に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-sloping-land-population",
+      "type": "type:reference",
+      "reason": "平均の傾きが5度以上の土地に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-high-elevation-population",
+      "type": "type:reference",
+      "reason": "標高300m以上の土地に住む人の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-population-weighted-density",
+      "type": "type:reference",
+      "reason": "人口で重みづけた人口密度を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-municipalities-without-railway-station",
+      "type": "type:reference",
+      "reason": "鉄道の駅が無い市区町村の数と割合を県で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-uninhabited-land-prefectures",
+      "type": "type:reference",
+      "reason": "人が住んでいない土地の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-land-price-station-distance",
+      "type": "type:reference",
+      "reason": "最寄り駅からの距離の帯ごとに住宅地の地価を並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-rising-residential-land",
+      "type": "type:reference",
+      "reason": "前年より地価が上がった住宅地の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-land-price-gap-within-city",
+      "type": "type:reference",
+      "reason": "市区町村の中の住宅地の価格の差を倍率で並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-land-price-since-1991",
+      "type": "type:reference",
+      "reason": "1991年を100とした住宅地の地価を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-land-price-flood-zone",
+      "type": "type:reference",
+      "reason": "浸水想定区域の中と外の住宅地の地価を比べ方ごとに並べ、値を引く記事"
+    },
+    {
+      "id": "blog:geo-railway-station-area-2050",
+      "type": "type:reference",
+      "reason": "周りの人口が2050年に半分以下になる駅の割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-railway-station-area-growth",
+      "type": "type:reference",
+      "reason": "周りの人口が2050年に増える駅の数と割合を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-national-forest-cedar-age",
+      "type": "type:reference",
+      "reason": "国有林のスギの面積を年齢と県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:geo-national-forest-cedar-or-cypress",
+      "type": "type:reference",
+      "reason": "国有林のスギとヒノキの面積を県で並べ、値と順位を引く記事"
     }
   ]
 }

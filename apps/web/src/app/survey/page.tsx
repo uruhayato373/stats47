@@ -64,14 +64,15 @@ export default async function SurveyIndexPage() {
     surveys.map(async (s) => {
       if (s.itemCount !== undefined) return [s.id, s.itemCount] as const;
       const result = await readRankingItemsBySurveyFromR2(s.id);
-      return [s.id, isOk(result) ? result.data.length : 0] as const;
+      return [s.id, isOk(result) ? result.data.length : null] as const;
     }),
   );
+  const isIncomplete = !isOk(surveysResult) || counts.some(([, count]) => count === null);
   // 同じ調査の別 ID の件数はハブ側へ足し、別 ID のカードは出さない (家計調査のハブを 1 つにまとめた。2026-11-02)
   const countMap = new Map<string, number>();
   for (const [id, count] of counts) {
     const hub = canonicalSurveyHubKey(id);
-    countMap.set(hub, (countMap.get(hub) ?? 0) + count);
+    countMap.set(hub, (countMap.get(hub) ?? 0) + (count ?? 0));
   }
 
   const directSurveys = municipalitySurveysWithoutHub(new Set(countMap.keys()));
@@ -119,6 +120,12 @@ export default async function SurveyIndexPage() {
         <div data-cell="flush" className="sticky top-14 z-10 bg-background px-4 py-2 rail:hidden">
           <SurveyMinistryNav items={ministryItems} variant="chips" />
         </div>
+      )}
+
+      {isIncomplete && (
+        <p role="alert" data-page-unavailable="survey-index" className="p-4 text-sm text-muted-foreground">
+          調査の一覧の一部または全部を読み込めませんでした。時間をおいて再読み込みしてください。
+        </p>
       )}
 
       {groups.map((group, position) => {

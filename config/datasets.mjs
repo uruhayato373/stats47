@@ -99,6 +99,7 @@ export const IMAGE_EXT = /\.(?:png|jpe?g|webp|gif|avif|svg|ico)$/i;
  * `.claude/state/` を指す台帳の行がここに無いと check-datasets が止める。足すときは理由を書く。
  */
 export const AGENT_STATE = {
+  "agent.growth-queue": "成長施策の担当・中断点・検収コミットを復元する実行履歴",
   "agent.backlog-loop": "バックログ自動処理の completion gate の証拠",
   "agent.consistency": "Stop hook が読む整合性監査の印",
   "agent.triggers": "RemoteTrigger の登録記録",
@@ -309,6 +310,15 @@ export const DATASETS = [
       { field: "seriesByTheme.$keys", to: "products.packs", key: "packs.*.theme" },
     ],
   }),
+  d("note.rollout", "data/note/rollout.json", "ledger", "channel", "data", "無料noteの題材と商品見本・会員実習の対応、連載順と開始条件。記事の公開状態は note.articles から読む", {
+    schema: "config/schema/note.rollout.schema.json",
+    refs: [
+      { field: "campaigns[].productId", to: "products.landings", key: "productId" },
+      { field: "campaigns[].exampleId", to: "products.landings", key: "examples[].id" },
+      { field: "campaigns[].sourceKey", to: "note.articles", key: "articles[].key" },
+      { field: "specials[].sourceKey", to: "note.articles", key: "articles[].key" },
+    ],
+  }),
   d("note.articles", "data/note/articles.json", "ledger", "channel", "data", "note 記事の ID 台帳 (編集メタ・本文の所在とマニフェストの SHA)。本文と画像の実体は R2", { schema: "data/note/articles.schema.json" }),
   d("note.articles-schema", "data/note/articles.schema.json", "schema", "channel", "data", "上の台帳の JSON Schema"),
   d("note.body-figures", "data/note/body-figures.json", "ledger", "channel", "data", "note 本文の図の台帳。記事ごとの図・指標・年と今の R2 との照合 (build-note-figure-ledger.mjs の生成物。有料本文は書かない)", { schema: "data/note/body-figures.schema.json", refs: [
@@ -462,6 +472,10 @@ export const DATASETS = [
       { field: "figures[].destinations[].postId", to: "sns.posts", key: "posts[].id" },
     ],
   }),
+  d("themes.local-finance-lessons", "data/themes/local-finance-lessons.json", "master", "data", "data", "地方財政講座の本文・演習・出典", { schema: "data/themes/schema/local-finance-lessons.schema.json" }),
+  d("themes.local-finance-lessons-schema", "data/themes/schema/local-finance-lessons.schema.json", "schema", "data", "data", "地方財政講座の本文・演習・出典の JSON Schema"),
+  d("themes.local-finance-guide", "data/themes/local-finance-guide.json", "master", "data", "data", "地方財政講座の用語・質問・図表", { schema: "data/themes/schema/local-finance-guide.schema.json" }),
+  d("themes.local-finance-guide-schema", "data/themes/schema/local-finance-guide.schema.json", "schema", "data", "data", "地方財政講座の用語・質問・図表の JSON Schema"),
   d("themes.composition-sets", "data/themes/compositions/sets.json", "state", "data", "data", "足すと全体になる指標の組。テーマのカタログの積み上げから作る生成物 (build-composition-ledger.ts)", { schema: "data/themes/schema/composition-sets.schema.json" }),
   d("themes.composition-sets-schema", "data/themes/schema/composition-sets.schema.json", "schema", "data", "data", "上の台帳の JSON Schema"),
   d("themes.catalog-schema", "data/themes/schema/theme-catalog.schema.json", "schema", "data", "data", "上の定義の JSON Schema"),
@@ -863,6 +877,7 @@ export const DATASETS = [
   }),
   d("sns.drafts", "data/sns/{name}-drafts.md", "state", "channel", "data", "SNS シリーズの下書き"),
   d("gsc.index-watch", "data/gsc/coverage-remediation/index-watch.json", "evidence", "site", "data", "未登録の固定URLと登録状況の推移、公開ページの検査記録", { schema: "config/schema/gsc.index-watch.schema.json" }),
+  d("gsc.growth-pages", "data/gsc/growth-pages.json", "ledger", "site", "data", "成長キューで直したページと変更前の検索実績 (npm run growth:pages が公開後28日と比べる)", { schema: "config/schema/gsc.growth-pages.schema.json" }),
   d("gsc.coverage-queue", "data/gsc/coverage-remediation/coverage-remediation-queue.json", "state", "site", "data", "GSC カバレッジ是正キュー", { schema: "config/schema/gsc.coverage-queue.schema.json" }),
   d("gsc.coverage-queue-latest", "data/gsc/coverage-remediation/LATEST.md", "report", "site", "data", "是正キューの要約"),
   d("gsc.coverage-backlog-batches", "data/gsc/coverage-remediation/backlog-batches/{**}", "state", "site", "data", "是正キューを backlog カードへ束ねた URL の一覧"),
@@ -892,6 +907,8 @@ export const DATASETS = [
   d("blog.operations", "data/blog/{name}", "state", "site", "data", "ブログの週次指標・是正キュー・トピックキュー・図の系譜と監査・勝ち要因"),
   d("blog.non-template-charts", "data/blog/ledger/non-template-chart-allowlist.json", "ledger", "site", "data", "型から作られていない旧形式の図のうち、公開前の検査が止めない図の一覧 (縮小専用)", { schema: "data/blog/ledger/non-template-chart-allowlist.schema.json" }),
   d("blog.non-template-charts-schema", "data/blog/ledger/non-template-chart-allowlist.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
+  d("blog.background-reuse", "data/blog/ledger/background-reuse.json", "ledger", "site", "data", "専用の写真が無い記事が、どの記事の全面構図の写真を借りるか (サムネイル生成が読む)", { schema: "data/blog/ledger/background-reuse.schema.json" }),
+  d("blog.background-reuse-schema", "data/blog/ledger/background-reuse.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
   d("blog.critic-finding-gates", "data/blog/ledger/critic-finding-gates.json", "ledger", "site", "data", "critic の指摘の型ごとに、機械の検査があるか、無いなら理由", { schema: "data/blog/ledger/critic-finding-gates.schema.json" }),
   d("blog.critic-finding-gates-schema", "data/blog/ledger/critic-finding-gates.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
   d("blog.articles", "data/blog/ledger/articles.json", "ledger", "site", "data", "ブログ記事の ID 台帳 (slug・題・状態・公開日・更新日・使う指標・タグ・本文の所在)。記事の一覧の正本で、ページの索引 (content.pages の blog) はここから作る。本文と図の実体は R2。sync-content-catalog が R2 の app/blog/all.json を読んだときだけ upsert し、一覧から消えた記事は消さず状態を gone にする", {
@@ -903,7 +920,7 @@ export const DATASETS = [
   }),
   d("blog.articles-schema", "data/blog/ledger/articles.schema.json", "schema", "site", "data", "上の台帳の JSON Schema"),
   d("blog.winning-pattern-reports", "data/blog/winning-pattern-reports/{date}.md", "report", "site", "data", "ブログの勝ち要因の比較用レポート (analyze-winning-patterns.mjs が書く。最新の状態は data/blog/winning-patterns.json)"),
-  d("blog.critic-findings", "data/blog/critic-findings/{date}.jsonl", "series", "site", "data", "ブログの審査 (critic) の BLOCK・MAJOR の指摘。日付ごとに追記し、型ごとに数えて規約・gate への格上げに使う", { retain: "blog-critic-findings" }),
+  d("blog.critic-findings", "data/blog/critic-findings/{name}.jsonl", "series", "site", "data", "ブログの審査 (critic) の BLOCK・MAJOR の指摘。日付ごとに追記し (大きい日は -02 などの続きへ分ける)、型ごとに数えて規約・gate への格上げに使う", { retain: "blog-critic-findings" }),
   d("ci.health", "data/ci/r2-freshness.json", "state", "ops", "data", "R2 配信データの鮮度 (audit-r2-freshness.mjs が書く)"),
   d("content.quality", "data/content-operations/quality.json", "ledger", "product", "data", "記事と画像の改善方針・目視確認・候補の参照", { schema: "data/content-operations/quality.schema.json" }),
   d("content.quality-schema", "data/content-operations/quality.schema.json", "schema", "product", "data", "記事と画像の改善台帳のJSON Schema"),
@@ -940,7 +957,7 @@ export const DATASETS = [
   d("estat.ssds-year-format-decisions", "data/estat/ssds-year-format/decisions.json", "ledger", "data", "data", "SSDS の指標の年の区切り (暦年 / 年度) の判断。期間で決まらない調査の年の呼び方・定義ページの誤りの上書き・都道府県の指標と同じ定義だと確かめた市区町村の指標・判定できない指標の一覧 (理由付き・縮小専用)。検査は npm run estat:ssds-year-format:check", { schema: "data/estat/ssds-year-format/decisions.schema.json", refs: [
       { field: "undetermined[].key", to: "registry:metrics" },
     ] }),
-  d("estat.table-decisions", "data/estat/table-decisions/decisions.json", "ledger", "data", "data", "e-Stat の一般の表と小地域の表 42,433 件の採否 (2026-12-22 に調べた母集団)。区分ごとの件数と理由、比較の軸を確かめた 847 表ごとの判断 (指標にした / 公開中の指標で見られる / 保留 / 使わない) を持つ。同じ表を調べ直す前に引く", { schema: "data/estat/table-decisions/decisions.schema.json", refs: [
+  d("estat.table-decisions", "data/estat/table-decisions/decisions.json", "ledger", "data", "data", "e-Stat の一般の表と小地域の表の全件の採否。区分ごとの件数と理由、県か市区町村を比べられる最新の表への調査ごとの規則 (題の正規表現で対象の表番号を再生できる)、軸を確かめた表ごとの判断、ファイルだけで提供される調査の採否を持つ。同じ表を調べ直す前に引く。件数は npm run estat:tables が実物と照合する", { schema: "data/estat/table-decisions/decisions.schema.json", refs: [
       { field: "tables[].metricKeys[]", to: "registry:metrics" },
     ] }),
   d("estat.table-decisions-schema", "data/estat/table-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
@@ -1158,6 +1175,7 @@ export const DATASETS = [
       { field: "waves[].commentaryKeys[]", to: "registry:metrics" },
       { field: "queue[]", to: "registry:metrics" },
       { field: "notes.$keys", to: "municipalities.prefecture-ranking", key: "waves[].keys[]" },
+      { field: "missingPrefectures[].keys[]", to: "municipalities.prefecture-ranking", key: "waves[].keys[]" },
     ],
   }),
   d("areas.prefectures", "data/areas/master/prefectures.json", "master", "data", "data", "都道府県のマスタ (5 桁の都道府県コード・名前・ローマ字。JIS 順の 47 件)。読み込みは packages/area/src/data/index.ts (PREFECTURES)", {
@@ -1381,6 +1399,7 @@ export const DATASETS = [
   d("themes.live-audit", "data/themes/charts/live-audit.json", "state", "data", "data", "テーマのチャートの本番監査 (全チャートの依存を R2 の配信値で実測した結果。theme-chart-live-audit.mjs が週次で書く)"),
 
   // ── .claude/state : エージェント運用の状態 (エージェントの運用をやめたら不要になるものだけ) ──
+  d("agent.growth-queue", ".claude/state/growth-queue/ledger.json", "ledger", "ops", "state", "成長施策の再開と検収に使う実行履歴", { schema: "config/schema/agent.growth-queue.schema.json" }),
   d("agent.backlog-loop", ".claude/state/backlog-loop/ledger.json", "ledger", "ops", "state", "バックログ自動処理の実行台帳 (gate の証拠)", { schema: "config/schema/agent.backlog-loop.schema.json" }),
   d("agent.consistency", ".claude/state/consistency/audited.json", "state", "ops", "state", "整合性監査の印 (Stop hook が読む)"),
   d("agent.triggers", ".claude/state/triggers.json", "state", "ops", "state", "RemoteTrigger の記録"),
@@ -1436,14 +1455,15 @@ export const DATASETS = [
   d("improvement.log-archives", "data/improvement/{name}/archive/{**}", "ledger", "strategy", "data", "改善ログの過去分"),
   d("improvement.closed-waves", "data/improvement/gsc-improvement/closed-waves.json", "ledger", "strategy", "data", "効果判定を判定不能のまま終了したブログ是正 wave (オーナー判断・理由付き)。閾値エンジンの対象から外す", { schema: "config/schema/improvement.closed-waves.schema.json" }),
   d("improvement.budgets", ".claude/config/budgets/{name}/budgets{name}", "config", "site", "agent-config", "計測値の警告閾値"),
-  d("gsc.snapshots", "data/gsc/snapshots/{week}/{**}", "series", "site", "data", "GSC の週次生 CSV。長期の需要推移に使うため削除しない (2026-10-29 オーナー判断)"),
-  d("ga4.snapshots", "data/ga4/snapshots/{week}/{**}", "series", "site", "data", "GA4 の週次生 CSV", { retain: "analytics-ga4" }),
+  d("gsc.snapshots", "data/gsc/snapshots/{week}/{**}", "series", "site", "data", "GSC の週次生 CSV。長期の需要推移に使うため削除しない (2026-10-29 オーナー判断)。1 冊が 90 万バイトを超える CSV は .partN.csv に続く (読み書きは packages/ops/src/metrics/lib/csv-parts.cjs)"),
+  d("ga4.snapshots", "data/ga4/snapshots/{week}/{**}", "series", "site", "data", "GA4 の週次生 CSV (大きい CSV の分冊は gsc.snapshots と同じ)", { retain: "analytics-ga4" }),
   d("ga4.admin-audits", "data/google-admin/audits/{week}.json", "series", "site", "data", "GA4 Admin の週次監査の記録 (custom dimension・キーイベント。前の週との差分は計測の記録に出る。履歴なので削除しない)"),
   d("adsense.snapshots", "data/adsense/snapshots/{week}/{**}", "series", "ads", "data", "AdSense の週次生 CSV", { retain: "analytics-adsense" }),
   d("cloudflare.cost-snapshots", "data/cloudflare/{name}-snapshots/{name}", "series", "ops", "data", "Cloudflare の月次・週次コストの snapshot"),
   d("psi.metric-snapshots", "data/psi/metric-snapshots/{date}/{name}", "series", "site", "data", "性能指標の snapshot"),
   d("sns.metric-snapshots", "data/sns/metric-snapshots/{date}/{name}", "series", "channel", "data", "SNS 投稿の指標の時系列", { retain: "sns-metric-snapshots" }),
   d("business.nsm-weekly", "data/nsm/weekly-snapshots/{name}.json", "series", "strategy", "data", "週次収益 (NSM) の snapshot", { schema: "config/schema/business.nsm-weekly.schema.json" }),
+  d("business.ideas", "data/reviews/ideas.json", "ledger", "strategy", "data", "収益化企画の提案、別担当の審査、制作への引き継ぎ。公開承認を含まない", { schema: "config/schema/business.ideas.schema.json" }),
   d("business.analyses", "data/reviews/analyses/{date}-{name}.md", "evidence", "strategy", "data", "再利用する分析・提案の判断根拠。領域別の証拠と原票IDを結ぶ。進捗は持たない"),
   d("business.weekly-reviews", "data/reviews/weekly/{week}.md", "report", "strategy", "data", "週次レビュー"),
   d("business.monthly-reviews", "data/reviews/monthly/{month}.md", "report", "strategy", "data", "月次レビュー"),

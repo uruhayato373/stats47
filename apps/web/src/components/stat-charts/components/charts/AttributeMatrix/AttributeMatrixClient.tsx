@@ -38,6 +38,7 @@ export const AttributeMatrixClient: React.FC<AttributeMatrixClientProps> = ({
 
   return (
     <ValueTable
+      scrollRegion
       columns={[
         { key: "__label", header: null, rowHeader: true, className: "whitespace-nowrap!" },
         ...columns.map((col) => ({ key: col, header: col, className: "whitespace-nowrap" })),

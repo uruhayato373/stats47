@@ -13,6 +13,57 @@ GSC（Google Search Console）の継続的追跡と改善施策の記録。
 - **想定効果は必ず根拠を併記**（過去事例 / Google 公式ガイド / 計算式）
 - **実測値は取得コマンドへのリンク併記**
 
+## [LOCAL-FINANCE-GUIDE-OBS-01] 地方財政講座を検索で見つけた人が地元の決算まで読めるか
+
+2026-12-27 に [PR #1510](https://github.com/uruhayato373/stats47/pull/1510) を main に統合（8b736d1e44）。[配信処理](https://github.com/uruhayato373/stats47/actions/runs/52076107550) で講座を配信し、[23 URLのキャッシュ更新](https://github.com/uruhayato373/stats47/actions/runs/52077865958) を実施。
+
+「地方交付税が一番多い県」を調べる人は、総額、住民1人当たり、歳入比で首位が変わることを見落としやすい。第7講で三つの計算を示し、選んだ地域の数字で無料で試せるようにした。学習（A）の需要を扱い、購入意図は仮定しない。講座は1つの正規URLに集約し、全国テーマ、ランキング6件、記事7件、地域の決算ページと用語検索から該当箇所に案内する。
+
+- **公開確認（2026-12-27 JST）**　curl で本番113 URL（県47・市区町村49・記事7・ランキング6・テーマと講座・サイトマップ2）を検査し、すべて HTTP 200。県の交付税額・人口当たり額・歳入比、市区町村の経常収支比率と全国中央値を照合した。別途 `node --import tsx apps/web/scripts/audit-local-finance-exercises.ts <取得先のR2ルート>` で実習用の47県・1,741市区町村を確認した。Playwright で検索と歳入比ランキングから第7講へ遷移し、島根県の実習に進めた。初回訪問の全国版と、地域を記憶した再訪の県別版を分けて確認した。
+- **検索への掲載**　Googlebot の User-Agent で取得した講座HTMLは `index, follow`、自己参照の canonical、本文24講、ページ内リンク244件の参照先あり。サイトマップの第0分割に正規URLが1件。16時56分に `/submit-sitemap` 相当の Search Console API でサイトマップの送信が受理された（HTTP 204）。直後の `/inspect-url` 相当の結果はGoogle未認識。登録完了と流入増加は未確認。
+- **検索流入の基準**　GSCの確定7日分を2026-W48〜W51の4週で合算（11月20日〜12月17日）。講座を除く14 URL中、記録がある10 URLで254クリック、41,519表示、CTR 0.61%。残る4 URLの値は不明。W51だけで183クリック、39,700表示を占め、地方交付税の歳入比ランキングは103クリック、23,268表示。公開前から需要が急増している。
+- **検証**　2027-02-06に2027-W01〜W04（1月1日〜28日）の確定日を確認し、講座単独と同じ14 URLを含む計15 URLを別々に集計する。28日で合計280クリック（基準254の10%を切り上げて26増）を運用目標とする。これは予測値ではない。公開前後の記録範囲、交付税に関する検索需要、順位、既存ページからの流入の移動を確認する。年末年始や需要変化が重なるため、合計の増減だけで因果を判定しない。講座単独の記録がなければインデックス状態と内部リンクを確認する。地域実習への遷移はGA4の計測記録がある場合に別集計し、検索クリックとは混ぜない。
+- **再集計**　リポジトリ直下で実行する。正規URLの完全一致のみ数え、フラグメントや県選択パラメータの付いた行は除外する。未取得の週は集計を止める。
+
+```bash
+python3 - <<'PY'
+import csv, json
+from pathlib import Path
+urls = {'https://stats47.jp'+p for p in '''/blog/local-allocation-tax-total-per-capita-ratio
+/blog/allocation-tax-area
+/blog/fiscal-health-50years-trend
+/blog/fiscal-strength-vs-current-balance-municipal
+/blog/nagano-municipal-finance
+/blog/ishikawa-municipal-finance
+/blog/settlement-card-five-numbers-municipal
+/ranking/local-allocation-tax-prefecture
+/ranking/local-allocation-tax-ratio-pref-finance
+/ranking/fiscal-strength-index-prefecture
+/ranking/current-balance-ratio
+/ranking/real-public-debt-service-ratio
+/ranking/future-burden-ratio
+/themes/local-finance
+/themes/local-finance/guide'''.split()}
+guide = 'https://stats47.jp/themes/local-finance/guide'
+for year, first in [(2026, 48), (2027, 1)]:
+    rows = []
+    for week in range(first, first+4):
+        root = Path(f'data/gsc/snapshots/{year}-W{week:02d}')
+        if not (root/'pages-finalized7d.csv').exists():
+            print(root, '未取得')
+            break
+        period = json.loads((root/'summary.json').read_text())['finalized7d']
+        assert period['isFinalized']
+        with (root/'pages-finalized7d.csv').open() as f:
+            weekrows = [r for r in csv.DictReader(f) if r['page'] in urls]
+        print(period['periodStart'], period['periodEnd'], len(weekrows), sum(int(r['clicks']) for r in weekrows))
+        rows.extend(weekrows)
+    else:
+        for label, group in [('合計', rows), ('講座', [r for r in rows if r['page']==guide])]:
+            print(year, label, len({r['page'] for r in group}), [sum(int(r[k]) for r in group) for k in ['clicks','impressions']] if group else '記録なし')
+PY
+```
+
 ## [AREA-THEME-RELEASE-2026-12-09-2] 都道府県×テーマ 45 テーマ・県のトップ・テーマのトップの解説を本番に出した (OBS-02 の反映)
 
 - **反映**: 2026-12-09 (PR #1336 → main `0581d2315`、deploy-workers run 48313634849 success)。公開の段 (`generate-area-theme-commentary.ts`) は 2,332 件を監査して 2,332 件公開・0 件止め (run のログ `{"files":2332,"written":2332,"blocked":0}`)。
@@ -1159,6 +1210,37 @@ clicks 930 は期間最高。週次計画の「CTR -0.42pp」はこのピーク�
 node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-18 --end 2026-12-19 --dims date
 node .claude/scripts/metrics/gsc-query.mjs --start 2026-11-22 --end 2026-12-19 --dims page --limit 25000
 node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-22 --end 2026-12-19 --dims landingPage --metrics sessions,screenPageViews --japan --limit 25000
+```
+
+### 2026-12-26　28日分の照合 (週次 snapshot で代用。クリック・表示の増加は確認できず、原因は未確定。effect/* は付けない)
+
+`gsc-query.mjs`・`ga4-query.mjs` の鍵は CI だけにあり手元で動かないので、GSC の週次 snapshot の28日集計で代用した。850キーは固定し、`/ranking/<key>` を末尾の `?`・`#` 付きも含めて足した。
+
+| 対象 (都道府県ランキング) | W47 (10-23〜11-19) | W51 (11-20〜12-17) | 変化 |
+|---|---:|---:|---:|
+| 家計調査の850キー | 750 URL・3,187クリック・51,026表示 | 757 URL・2,010クリック・39,118表示 | クリック -36.9%・表示 -23.3% |
+| それ以外 | 1,355 URL・5,109クリック・133,034表示 | 1,420 URL・3,204クリック・127,483表示 | クリック -37.3%・表示 -4.2% |
+
+| ほかの対象 (クリック / 表示) | W47 | W51 |
+|---|---:|---:|
+| /survey/kakei-chousa | 6 / 122 | 2 / 79 |
+| /themes/real-income | 1 / 11 | 2 / 14 |
+| 記事 laundry-detergent | 行なし | 8 / 81 |
+| 記事 other-mushroom-quantity | 行なし | 4 / 112 |
+| 記事 rent-group | 行なし | 0 / 5 |
+
+- **予定の窓とのずれ**: 予定は公開前 10-25〜11-21、公開後 11-22〜12-19。W47 の窓は2日早い。W51 の窓には公開前の 11-20・11-21 が入り、最後の 12-18・12-19 が無い。12-20 の暫定値 (27日分で 1,890クリック・37,828表示) も、比較期間の 3,190・50,026 との差 1,300・12,198 が残り1日で埋まる量ではない。
+- **判定**: 850キーのクリックと表示は増えていない。effect/* は付けない (効果判定エンジン対象外で、下の交絡があり年値更新の寄与を分けられない)。
+- **原因**: 未確定。クリックの減り幅は家計調査とそれ以外でほぼ同じで、表示の減り幅は家計調査のほうが大きい。この差の理由は確かめていない。
+- **交絡**: サイト全体の表示の段差 (`SEARCH-IMPRESSIONS-STEP-1112-01`、原因未確定)。Google のコアアップデートが 12-16 に始まり窓の最後に重なる (`data/reviews/analyses/2026-12-22-growth-inventory.md`、status.search.google.com/incidents.json を 12-22 閲覧)。季節による需要の変化は分けていない。
+- **2ページ目到達率**: 訪問単位の記録が無いので判定不能。
+- **最終クロール日 (両方増えない場合の手順)**: 未取得。週次の `data/gsc/url-inspection/` は集計だけで URL 別の日付が無い。
+- **次の期日と判定**: 2027-01-16 に、下の20 URL の lastCrawlTime を URL Inspection API で取る (鍵のある環境が要る)。11-22 より前が11件以上なら [仮説] 再クロール待ちで2025年値が検索に反映されていない、を支持するので次の28日窓を取り直す。10件以下ならこの仮説を棄却し、原因未確定のまま行を閉じる。この日までに日付を取れなければ、原因は判定不能として行を閉じる。
+- **20 URL** (今回決めた選び方。850キーのうち W47 の表示が多い順、`/ranking/` を省略): natto-consumption-expenditure, bread-consumption-quantity, icecream-consumption-expenditure, rice-consumption-quantity, soba-udon-dining-consumption-expenditure, cup-noodles-consumption-expenditure, table-salt-consumption-quantity, pork-consumption-quantity, gasoline-consumption-quantity, beef-consumption-quantity, sugar-consumption-quantity, miso-consumption-quantity, tuna-consumption-quantity, tissue-paper-consumption-expenditure, fresh-seafood-consumption-quantity, dining-out-consumption-expenditure, cup-noodles-consumption-quantity, coffee-consumption-quantity, wedding-expense-consumption-expenditure, green-tea-consumption-quantity
+- **再現コマンド** (ランキングの表。リポジトリの root で実行):
+
+```sh
+node -e 'const fs=require("fs");const keys=new Set(require("./data/surveys/kakei-coverage.json").rows.map(r=>r.key));for(const w of ["2026-W47","2026-W51"]){const s={kakei:[0,0,0],other:[0,0,0]};for(const l of fs.readFileSync(`data/gsc/snapshots/${w}/pages.csv`,"utf8").trim().split("\n").slice(1)){const c=l.split(",");const m=c[0].match(/^https:\/\/stats47\.jp\/ranking\/([^\/?#]+)\/?([?#].*)?$/);if(!m)continue;const b=keys.has(m[1])?s.kakei:s.other;b[0]++;b[1]+=+c[1];b[2]+=+c[2]}console.log(w,JSON.stringify(s))}'
 ```
 
 ## [BLOG-SEO-TYPES-01] 記事型のポートフォリオ (A・B・D2・F・G) の検索の表示とクリックの型別比較 (2026-11-23)

@@ -139,6 +139,11 @@ export const AGRICULTURE_PRODUCTION_SET: IndicatorSet = {
       "rankingKey": "hilly-area-direct-payment-area",
       "shortLabel": "中山間地域の直接支払の交付面積",
       "role": "context"
+    },
+    {
+      "rankingKey": "agricultural-management-entity-count",
+      "shortLabel": "農業経営体数",
+      "role": "context"
     }
   ],
   "keywords": [

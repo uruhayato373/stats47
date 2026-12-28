@@ -83,4 +83,13 @@ describe("download CSV citation", () => {
   it("家計調査の表は見出しを県庁所在市名にできる", () => {
     expect(buildSingleSeriesCsv(values, undefined, "県庁所在市名")).toContain("都道府県コード,県庁所在市名,2025年");
   });
+
+  it("全基準まとめの列見出しは、その系列自身の年の呼び方で書く (暦年の列を「年度」にしない)", () => {
+    const row = (yearName: string) => ({ areaCode: "13000", areaName: "東京都", yearCode: "2023100000", yearName, value: 1, unit: "件", rank: 1 });
+    const csv = buildAllBasesCsv([
+      { basisKey: "original", basisLabel: "総数", values: [row("2023年")] },
+      { basisKey: "per-km", basisLabel: "1kmあたり", values: [row("2023年度")] },
+    ] as never);
+    expect(csv.split("\n")[0]).toContain("総数_2023年,1kmあたり_2023年度");
+  });
 });

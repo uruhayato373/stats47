@@ -21,6 +21,7 @@ import { StatTileGrid, ValueTable } from '@/components/surface';
 
 import { AdRow, type AdRowCell } from '@/features/ads';
 
+import { themeChapterId, themePanelId, themeTilePanelKey } from '../anchors';
 import { metricSourceGroups } from '../lib/metric-source-groups';
 import { buildMetricTableRows } from '../lib/metric-table-rows';
 import { buildSectionAnswer } from '../lib/section-answer';
@@ -312,7 +313,7 @@ export function ThemeMetricsDashboard({
       // 数値タイルを切り替えボタンにしたチャート (MetricSwitcherPanel) は使わない (空きマス・凡例のずれ。2026-11-03)
       if (group.view === 'tiles') {
         return metrics.map((metric) => ({
-          key: `${group.key}--${metric.metricKey}`,
+          key: themeTilePanelKey(group.key, metric.metricKey),
           groupKey: group.key,
           view: group.view,
           title: undefined,
@@ -387,7 +388,7 @@ export function ThemeMetricsDashboard({
     return (
       <ChartPanel
         key={panel.key}
-        id={`theme-${themeConfig.themeKey}-panel-${panel.key}`}
+        id={themePanelId(themeConfig.themeKey, panel.key)}
         title={panel.title}
         action={<SourcesSheet trigger="icon" groups={metricSourceGroups(panel.metrics, tabLabels)} />}
         contentClassName="p-0!"
@@ -402,7 +403,7 @@ export function ThemeMetricsDashboard({
   ) : isSingleMetricGroup(panel.metrics) ? (
     <SingleMetricCard
       key={panel.key}
-      id={`theme-${themeConfig.themeKey}-panel-${panel.key}`}
+      id={themePanelId(themeConfig.themeKey, panel.key)}
       summaryOnly={summaryOnly}
       annotation={annotation}
       title={panel.title}
@@ -414,7 +415,7 @@ export function ThemeMetricsDashboard({
   ) : (
     <MetricSwitcherPanel
       key={panel.key}
-      id={`theme-${themeConfig.themeKey}-panel-${panel.key}`}
+      id={themePanelId(themeConfig.themeKey, panel.key)}
       summaryOnly={summaryOnly}
       title={panel.title === sectionTitle ? undefined : panel.title}
       metrics={panel.metrics}
@@ -619,7 +620,7 @@ export function ThemeMetricsDashboard({
     <PanelGrid
       as="section"
       key={chapter.key}
-      id={`theme-section-${chapter.key}`}
+      id={themeChapterId(chapter.key)}
       aria-label={chapter.title}
       className="scroll-mt-32"
     >

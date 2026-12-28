@@ -8,6 +8,7 @@ import {
   parseInfraHistorySummary,
   type InfraNetworkDefinition,
 } from '@stats47/gis/infra-history';
+import { logger } from '@stats47/logger/server';
 import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 import { readStatsValues } from '@stats47/stats-r2/readers';
 
@@ -84,7 +85,10 @@ async function loadFeatureLayer(
   if (!isInfraNetworkPublishable(network)) return { id: subject.id, label: subject.label, reason: 'not-published' };
   const summary = await fetchFromR2AsJson<unknown>(infraHistoryKeys.summary(network.key))
     .then((raw) => parseInfraHistorySummary(raw, network.key))
-    .catch(() => null);
+    .catch((error: unknown) => {
+      logger.error({ error, network: network.key }, '地図の路線網の要約を読めませんでした');
+      return null;
+    });
   if (!summary) return { id: subject.id, label: subject.label, reason: 'load-failed' };
   const classes = subject.style.kind === 'category' ? subject.style.classes.map(({ code, label, color }) => ({ code, label, color })) : [];
   return {

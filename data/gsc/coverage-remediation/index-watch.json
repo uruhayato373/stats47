@@ -962,12 +962,25 @@
       "indexed": 3,
       "fixedChecked": 50,
       "fixedIndexed": 0
+    },
+    {
+      "day": "2026-12-26",
+      "checked": 58,
+      "indexed": 5,
+      "fixedChecked": 50,
+      "fixedIndexed": 5,
+      "pair": {
+        "from": "2026-12-19",
+        "matched": 214,
+        "gained": 5,
+        "lost": 0
+      }
     }
   ],
   "live": {
-    "day": "2026-12-19",
-    "sitemapSize": 39431,
-    "queueDate": "2026-11-21",
+    "day": "2026-12-26",
+    "sitemapSize": 46708,
+    "queueDate": "2026-12-17",
     "checks": [
       {
         "path": "/ranking/artificial-forest-area",
@@ -2470,55 +2483,133 @@
         "issues": []
       },
       {
-        "path": "/blog/engel-coefficient-living-standard-myth",
+        "path": "/blog/mothers-age-at-first-birth-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
       },
       {
-        "path": "/blog/income-quintile-share-shift",
+        "path": "/blog/child-abuse-consultation-cases-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
       },
       {
-        "path": "/blog/education-spending-income-quintile-decade",
+        "path": "/blog/hobby-participation-rate-video-games-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
       },
       {
-        "path": "/blog/fresh-seafood-east-west-boundary",
+        "path": "/blog/infant-deaths-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
       },
       {
-        "path": "/blog/beer-happoshu-liquor-tax-steps-household-response",
+        "path": "/blog/serious-crime-per-100k-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
       },
       {
-        "path": "/blog/university-advancement-rate-definitions",
+        "path": "/blog/hobby-participation-rate-reading-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
       },
       {
-        "path": "/blog/capital-city-buying-patterns-47",
+        "path": "/blog/sports-participation-rate-tennis-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
       },
       {
-        "path": "/blog/income-quintile-high-income-sales-check",
+        "path": "/blog/sewage-flush-toilet-population-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
       },
       {
-        "path": "/blog/local-production-local-consumption-meat",
+        "path": "/blog/municipal-resident-tax-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/employed-people-ratio-tertiary-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/theft-offenses-recognized-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/voter-turnout-mayor-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/child-consultation-center-cases-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/drug-enforcement-arrest-count-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/gini-coefficient-disposable-income-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/laspeyres-index-prefecture-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/pharmaceutical-sales-count-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/high-school-club-per100-rugby-male-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/meal-avg-time-male-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/railway-passengers-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/annual-minimum-relative-humidity-prefecture-gap",
+        "source": "not-found-404",
+        "status": 200,
+        "issues": []
+      },
+      {
+        "path": "/blog/beef-cattle-count-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
@@ -2530,37 +2621,7 @@
         "issues": []
       },
       {
-        "path": "/blog/single-household-spending-differences",
-        "source": "not-found-404",
-        "status": 200,
-        "issues": []
-      },
-      {
-        "path": "/blog/engel-coefficient-rise-hardship-2025",
-        "source": "not-found-404",
-        "status": 200,
-        "issues": []
-      },
-      {
-        "path": "/blog/kakei-number-one-city-rotation",
-        "source": "not-found-404",
-        "status": 200,
-        "issues": []
-      },
-      {
-        "path": "/blog/bread-city-ranking-kyoto-quiz",
-        "source": "not-found-404",
-        "status": 200,
-        "issues": []
-      },
-      {
         "path": "/blog/blanket-consumption-expenditure-prefecture-gap",
-        "source": "not-found-404",
-        "status": 200,
-        "issues": []
-      },
-      {
-        "path": "/blog/aquaculture-harvest-prefecture-gap",
         "source": "not-found-404",
         "status": 200,
         "issues": []
@@ -2620,6 +2681,14 @@
         "issues": []
       },
       {
+        "path": "/areas/03000/household-food-spending",
+        "source": "server-error-5xx",
+        "status": 0,
+        "issues": [
+          "取得不能"
+        ]
+      },
+      {
         "path": "/areas/20000/household-food-spending",
         "source": "server-error-5xx",
         "status": 0,
@@ -2630,8 +2699,10 @@
       {
         "path": "/areas/44000/household-food-spending",
         "source": "server-error-5xx",
-        "status": 200,
-        "issues": []
+        "status": 0,
+        "issues": [
+          "取得不能"
+        ]
       },
       {
         "path": "/areas/40000/household-food-spending",

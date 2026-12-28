@@ -1,0 +1,136 @@
+{
+  "sourceKey": "finance-system",
+  "edition": "unknown",
+  "reviewedAt": "2026-12-27",
+  "publicOriginalReuse": "forbidden",
+  "analyses": [
+    {
+      "id": "finance-system-unknown-a01",
+      "chapter": 0,
+      "question": "議会が議決した当初予算と決算を直接比べてよいか",
+      "thesis": "補正や繰越を含む予算現額と支出済額を比べる。",
+      "pages": [
+        1,
+        70
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第2講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "越前市",
+          "publicationOrDataset": "越前市「令和6年度 予算の収入・支出状況」会計別予算額",
+          "url": "https://www.city.echizen.lg.jp/office/030/060/jijyo_d/fil/R6jijou2.pdf",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第2講と地域の実習で参照する原典を更新時に再照合する。"
+    },
+    {
+      "id": "finance-system-unknown-a02",
+      "chapter": 0,
+      "question": "国税と市税の扱いをどう分けるか",
+      "thesis": "市の歳入に計上される税目と課税対象を特定する。",
+      "pages": [
+        71,
+        105
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第4講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "宇都宮市",
+          "publicationOrDataset": "宇都宮市「税の種類」市税の種類",
+          "url": "https://www.city.utsunomiya.lg.jp/kurashi/zei-info/shiryo/1003700.html",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第4講と地域の実習で参照する原典を更新時に再照合する。"
+    },
+    {
+      "id": "finance-system-unknown-a03",
+      "chapter": 0,
+      "question": "国債の議論を地方債に移せるか",
+      "thesis": "自治体単位で借入・元金償還・年度末残高を照合する。",
+      "pages": [
+        106,
+        140
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第16講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "デジタル庁",
+          "publicationOrDataset": "デジタル庁「地方財政に関するダッシュボードで扱う財政項目の説明」 4.5・7.3 地方債と公債費",
+          "url": "https://www.digital.go.jp/resources/japandashboard/local-finance-introduction",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第16講と地域の実習で参照する原典を更新時に再照合する。"
+    },
+    {
+      "id": "finance-system-unknown-a04",
+      "chapter": 0,
+      "question": "市町村の事業をだれが負担するか",
+      "thesis": "補助対象経費と対象外の経費を分けて市の負担を読む。",
+      "pages": [
+        141,
+        186
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "機械抽出した範囲の論点整理。第6講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "デジタル庁",
+          "publicationOrDataset": "デジタル庁「地方財政に関するダッシュボードで扱う財政項目の説明」 4.5・5.3 地方債と特定財源",
+          "url": "https://www.digital.go.jp/resources/japandashboard/local-finance-introduction",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第6講と地域の実習で参照する原典を更新時に再照合する。"
+    }
+  ]
+}

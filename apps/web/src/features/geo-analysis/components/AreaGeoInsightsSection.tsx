@@ -1,7 +1,7 @@
 
 import { to2DigitPrefCode } from '@stats47/area';
 import { cn } from '@stats47/components';
-import { GEO_CONTENT_LIFECYCLE } from '@stats47/data-configs/geo';
+import { GEO_CONTENT_LIFECYCLE, geoPrefectureHref } from '@stats47/data-configs/geo';
 
 import Link from '@/components/atoms/SiteLink';
 import { PanelGrid } from '@/components/layout/PageShell';
@@ -62,7 +62,7 @@ export async function AreaGeoInsightsSection({ areaCode, areaName }: Props) {
             <div className="mt-4 space-y-1 text-sm">
               <Link
                 className="block font-medium text-primary underline"
-                href={`${item.free.canonicalPath}/${prefCode2}/overlap`}
+                href={geoPrefectureHref(item.analysisSlug, prefCode2)}
                 {...navSurfaceProps("geo_analysis_list")}
               >
                 地図と結論を見る

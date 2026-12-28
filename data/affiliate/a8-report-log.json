@@ -3,14 +3,14 @@
   "_comment": "A8 レポート CSV（fetch-a8-ui-csv.mjs）の正規化 SSOT。A8 は確定処理で過去分が遡及変化するため upsert 運用（最新 fetch が正）。手で編集しない。",
   "_siteScopeNote": "siteSummary のみ対象サイトに完全分離された実績（真実源）。monthly / daily / programPeriod は **口座横断**（doboku-note 込み）で、programPeriod は programIdMap の allowlist で対象サイト分だけを抽出したもの。crossCheck が siteSummary との突合結果。",
   "site": "統計で見る都道府県",
-  "updatedAt": "2026-11-27T23:46:47.387Z",
-  "lastRun": "2026-11-27T23-46-30Z",
+  "updatedAt": "2026-12-25T22:36:49.164Z",
+  "lastRun": "2026-12-25T22-36-37Z",
   "period": {
-    "raw": "202611-202611",
-    "start": "2026-11",
-    "end": "2026-11",
+    "raw": "202612-202612",
+    "start": "2026-12",
+    "end": "2026-12",
     "granularity": "month",
-    "singleMonth": "2026-11"
+    "singleMonth": "2026-12"
   },
   "siteSummary": [
     {
@@ -72,6 +72,21 @@
       "pendingRevenueYen": 0,
       "fetchedAt": "2026-11-27T23:46:30.800Z",
       "period": "202611-202611"
+    },
+    {
+      "site": "統計で見る都道府県",
+      "impressions": 10,
+      "clicks": 8,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
     }
   ],
   "monthly": [
@@ -6489,6 +6504,186 @@
       "pendingRevenueYen": 0,
       "fetchedAt": "2026-11-27T23:46:30.800Z",
       "period": "202611-202611"
+    },
+    {
+      "programId": "s00000012624009",
+      "programRaw": "TVCM放映で知名度UP★ココナラ｜Webサイト・デザイン・動画・イラストなど発注者 募集",
+      "program": "af_tvcm-up-web_a8_001+af_tvcm-up-web_a8_text_001",
+      "accountWide": true,
+      "impressions": 31050,
+      "clicks": 19,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000018427001",
+      "programRaw": "第二/既卒/フリーター/中退/高卒の就職・転職支援【第二新卒エージェントneo】",
+      "program": "af_neo_a8_002+af_neo_a8_text_002",
+      "accountWide": true,
+      "impressions": 27809,
+      "clicks": 66,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000020062001",
+      "programRaw": "施工管理技士資格試験の受験対策通信教育講座「独学サポート事務局」",
+      "program": "af_s00000020062001_a8_001+af_s00000020062001_a8_text_001",
+      "accountWide": true,
+      "impressions": 5,
+      "clicks": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000021947001",
+      "programRaw": "施工管理・建設業界に強い転職エージェント【RSG建設転職】転職・求職者募集",
+      "program": null,
+      "accountWide": true,
+      "impressions": 14674,
+      "clicks": 148,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000022413004",
+      "programRaw": "コンサル・DX・スタートアップへ。CxO直結の非公開求人で年収を最大化【Groovement Agent】",
+      "program": null,
+      "accountWide": true,
+      "impressions": 14832,
+      "clicks": 55,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000023057002",
+      "programRaw": "日本最大級 施工管理・建設業界の転職サイト「建設JOBs」",
+      "program": "af_jobs_a8_001",
+      "accountWide": true,
+      "impressions": 17110,
+      "clicks": 22,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000024757004",
+      "programRaw": "ビルドジョブ｜建設業界特化の転職エージェントの無料キャリア面談",
+      "program": "af_buildjob_construction_001+af_s00000024757004_a8_text_001",
+      "accountWide": true,
+      "impressions": 32551,
+      "clicks": 26,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000024824001",
+      "programRaw": "完全無料で転職のプロをパーソナルマッチング【転職AGENT Navi】",
+      "program": "af_agent-navi_a8_001+af_agent-navi_a8_text_001+af_tenshoku_agent_navi_laborwage_001",
+      "accountWide": true,
+      "impressions": 4,
+      "clicks": 3,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000026465002",
+      "programRaw": "ワンキャリア転職｜次のキャリアが見える転職サービス",
+      "program": "af_s00000026465002_a8_001+af_s00000026465002_a8_text_001",
+      "accountWide": true,
+      "impressions": 0,
+      "clicks": 2,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "programId": "s00000027186001",
+      "programRaw": "すべての人に最高の教材を【eラーニング現場系・国家資格】",
+      "program": "af_e_a8_001+af_e_a8_text_001",
+      "accountWide": true,
+      "impressions": 4,
+      "clicks": 1,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0,
+      "cancelledCount": 0,
+      "cancelledYen": 0,
+      "pendingCount": 0,
+      "pendingRevenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
     }
   ],
   "crossCheck": {
@@ -6502,56 +6697,56 @@
     },
     "deltas": {
       "clicks": {
-        "site": 278,
-        "picked": 525,
-        "exclusive": 354,
-        "shared": 171,
-        "lowerBound": 354,
-        "upperBound": 525,
-        "delta": 247,
+        "site": 8,
+        "picked": 139,
+        "exclusive": 72,
+        "shared": 67,
+        "lowerBound": 72,
+        "upperBound": 139,
+        "delta": 131,
         "toleranceBasis": "other-site-clicks",
-        "otherSiteClicks": 424,
-        "unmappedClicks": 177,
-        "tolerance": 76
+        "otherSiteClicks": 334,
+        "unmappedClicks": 203,
+        "tolerance": 64
       },
       "conversions": {
         "site": 0,
-        "picked": 1,
+        "picked": 0,
         "exclusive": 0,
-        "shared": 1,
+        "shared": 0,
         "lowerBound": 0,
-        "upperBound": 1,
-        "delta": 1
+        "upperBound": 0,
+        "delta": 0
       },
       "grossRevenueYen": {
         "site": 0,
-        "picked": 100,
+        "picked": 0,
         "exclusive": 0,
-        "shared": 100,
+        "shared": 0,
         "lowerBound": 0,
-        "upperBound": 100,
-        "delta": 100
+        "upperBound": 0,
+        "delta": 0
       },
       "approved": {
         "site": 0,
-        "picked": 1,
+        "picked": 0,
         "exclusive": 0,
-        "shared": 1,
+        "shared": 0,
         "lowerBound": 0,
-        "upperBound": 1,
-        "delta": 1
+        "upperBound": 0,
+        "delta": 0
       },
       "revenueYen": {
         "site": 0,
-        "picked": 100,
+        "picked": 0,
         "exclusive": 0,
-        "shared": 100,
+        "shared": 0,
         "lowerBound": 0,
-        "upperBound": 100,
-        "delta": 100
+        "upperBound": 0,
+        "delta": 0
       }
     },
-    "period": "202611-202611"
+    "period": "202612-202612"
   },
   "unmapped": [],
   "notAttributable": [
@@ -6559,26 +6754,26 @@
       "program": "af_tvcm-up-web_a8_001+af_tvcm-up-web_a8_text_001",
       "programId": "s00000012624009",
       "programRaw": "TVCM放映で知名度UP★ココナラ｜Webサイト・デザイン・動画・イラストなど発注者 募集",
-      "period": "202611-202611",
+      "period": "202612-202612",
       "reason": "両サイト共用プログラムのためstats47単独成果へ配賦できない"
     },
     {
       "program": "af_jobs_a8_001",
       "programId": "s00000023057002",
       "programRaw": "日本最大級 施工管理・建設業界の転職サイト「建設JOBs」",
-      "period": "202611-202611",
+      "period": "202612-202612",
       "reason": "両サイト共用プログラムのためstats47単独成果へ配賦できない"
     },
     {
       "program": "af_buildjob_construction_001+af_s00000024757004_a8_text_001",
       "programId": "s00000024757004",
       "programRaw": "ビルドジョブ｜建設業界特化の転職エージェントの無料キャリア面談",
-      "period": "202611-202611",
+      "period": "202612-202612",
       "reason": "両サイト共用プログラムのためstats47単独成果へ配賦できない"
     }
   ],
   "missingProgramCandidates": [],
-  "unmappedCount": 3,
+  "unmappedCount": 2,
   "otherSiteSummary": [
     {
       "site": "KAZU（X @uruhayato373）",
@@ -6651,6 +6846,33 @@
       "revenueYen": 0,
       "fetchedAt": "2026-11-27T23:46:30.800Z",
       "period": "202611-202611"
+    },
+    {
+      "site": "KAZU（kazu-note）",
+      "clicks": 2,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "revenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "site": "doboku-note",
+      "clicks": 329,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "revenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
+    },
+    {
+      "site": "doboku-note（note）",
+      "clicks": 3,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "revenueYen": 0,
+      "fetchedAt": "2026-12-25T22:36:37.325Z",
+      "period": "202612-202612"
     }
   ]
 }

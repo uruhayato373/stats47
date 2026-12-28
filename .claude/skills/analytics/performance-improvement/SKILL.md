@@ -109,26 +109,11 @@ Chrome DevTools MCP のモバイル再現条件を固定する。
 - TopoJSON候補が150KB以下、47 geometries、`N03_001` / `N03_007`を保持
 - モバイル地図の見た目・選択・tile LCPが悪化しない
 
-### 3. `PERF-AREA-DOM-01` — area railのDOMを制限する
+### 3. `PERF-AREA-DOM-01` — area railのDOMを制限する (実装済・対象の部品は撤去済)
 
-対象:
-
-- `apps/web/src/features/area-profile/components/AreaProfileSidebar.tsx`
-- `apps/web/src/app/areas/[areaCode]/page.tsx`
-- 関連テスト
-
-変更:
-
-1. sidebarのstrengths / weaknessesを各12件までに制限する。定数を1か所に置き、`map` 前にsliceする。
-2. `PageShell` / `ArticleShell` のresponsive rail全体はこの施策で再設計しない。
-3. Tooltip、ranking link、全国上位/下位の意味を維持する。
-4. 12件超を渡しても描画リンク数が上限を超えないテストを追加する。
-
-完了条件:
-
-- `/areas/13000` のDOM 9,101から70%以上削減
-- rail内単一`nav`の873 childrenが再発しない
-- LCP・CLS・desktop/mobile配置に回帰がない
+strengths / weaknesses を各 12 件に制限する変更は実装済みで、対象だった `AreaProfileSidebar.tsx` はその後のページ改修で
+無くなった。経緯と計測は `data/improvement/performance-improvement/improvement-log.md` の同じ ID を読む。
+地域ページの DOM を再び削るときは、いまの `apps/web/src/app/areas/[areaCode]/page.tsx` を測り直してから対象を決める。
 
 ### 4. `PERF-STATIC-CACHE-01` — hashed static assetのブラウザ再検証を止める (2026-08-05 実装済)
 

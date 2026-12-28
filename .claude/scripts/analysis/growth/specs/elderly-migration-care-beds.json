@@ -1,0 +1,35 @@
+{
+  "question": "G06-1 高齢者は、介護施設の多い町へ移っているのか",
+  "metrics": [
+    {
+      "alias": "beds",
+      "key": "special-nursing-home-capacity",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "old",
+      "key": "ratio-65-plus",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "move",
+      "key": "net-migration-aged-65-plus",
+      "years": [
+        2021,
+        2022,
+        2023
+      ]
+    }
+  ]
+}

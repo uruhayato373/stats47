@@ -15,7 +15,8 @@ describe('恒久終了ブログの公開前ゲート', () => {
   ]) {
     it(`${slug} はslug指定でも旧原稿path指定でも再公開を拒否する`, () => {
       for (const arg of [slug, path.join(root, 'contents/blog', slug, 'article.md')]) {
-        const result = spawnSync(process.execPath, [gate, arg], { cwd: root, encoding: 'utf8' });
+        // ゲートは .ts を読む。型を外せない Node (22.14 など) でも動くよう tsx を通す
+        const result = spawnSync(process.execPath, ['--import', 'tsx', gate, arg], { cwd: root, encoding: 'utf8' });
         assert.equal(result.status, 1, result.stderr);
         const report = JSON.parse(result.stdout);
         assert.equal(report.pass, false);

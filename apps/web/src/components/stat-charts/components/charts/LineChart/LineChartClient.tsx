@@ -8,14 +8,14 @@ import { ChartLegend } from "@stats47/components";
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import { formatValueWithPrecision, resolveValuePrecision } from "@stats47/utils";
 
-import { ChartLoadingCard } from "@/components/charts/ChartState";
+import { ChartLoading } from "@/components/charts/ChartState";
 
 import type { LineChartData } from "../../../types/visualization";
 import type { TimeSeriesDataNode } from "@stats47/visualization/d3";
 
 const D3LineChart = dynamic(
   () => import("@stats47/visualization/d3").then((mod) => mod.D3LineChart),
-  { ssr: false, loading: () => <ChartLoadingCard /> }
+  { ssr: false, loading: () => <ChartLoading viewBox={[800, 280]} /> }
 );
 
 interface LineChartClientProps {

@@ -2806,27 +2806,27 @@
       "channel": "adsense",
       "start": "2026-12-07",
       "end": "2026-12-13",
-      "status": "partial",
+      "status": "ok",
       "expectedDays": 7,
-      "coveredDays": 6,
-      "revenueYen": null,
+      "coveredDays": 7,
+      "revenueYen": 1371,
       "orders": null,
       "provisional": true,
       "kinds": {
         "clicks": {
-          "quantity": 119,
+          "quantity": 151,
           "amountYen": 0
         },
         "earnings": {
           "quantity": 0,
-          "amountYen": 971
+          "amountYen": 1371
         },
         "impressions": {
-          "quantity": 20381,
+          "quantity": 24214,
           "amountYen": 0
         },
         "page-views": {
-          "quantity": 8390,
+          "quantity": 10183,
           "amountYen": 0
         }
       },
@@ -2890,14 +2890,45 @@
     },
     {
       "period": "2026-W51",
-      "channel": "note",
+      "channel": "adsense",
       "start": "2026-12-14",
       "end": "2026-12-20",
       "status": "partial",
       "expectedDays": 7,
-      "coveredDays": 5,
+      "coveredDays": 6,
       "revenueYen": null,
       "orders": null,
+      "provisional": true,
+      "kinds": {
+        "clicks": {
+          "quantity": 100,
+          "amountYen": 0
+        },
+        "earnings": {
+          "quantity": 0,
+          "amountYen": 856
+        },
+        "impressions": {
+          "quantity": 18303,
+          "amountYen": 0
+        },
+        "page-views": {
+          "quantity": 7324,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-W51",
+      "channel": "note",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "status": "ok",
+      "expectedDays": 7,
+      "coveredDays": 7,
+      "revenueYen": 0,
+      "orders": 0,
       "provisional": false,
       "kinds": {},
       "products": {}
@@ -2907,11 +2938,11 @@
       "channel": "kdp",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "status": "partial",
+      "status": "ok",
       "expectedDays": 7,
-      "coveredDays": 5,
-      "revenueYen": null,
-      "orders": null,
+      "coveredDays": 7,
+      "revenueYen": 0,
+      "orders": 0,
       "provisional": false,
       "kinds": {},
       "products": {}
@@ -2921,10 +2952,10 @@
       "channel": "a8",
       "start": "2026-12-14",
       "end": "2026-12-20",
-      "status": "partial",
+      "status": "ok",
       "expectedDays": 7,
-      "coveredDays": 5,
-      "revenueYen": null,
+      "coveredDays": 7,
+      "revenueYen": 0,
       "orders": null,
       "provisional": false,
       "kinds": {},
@@ -2935,6 +2966,67 @@
       "channel": "rakuten",
       "start": "2026-12-14",
       "end": "2026-12-20",
+      "status": "ok",
+      "expectedDays": 7,
+      "coveredDays": 7,
+      "revenueYen": 0,
+      "orders": null,
+      "provisional": false,
+      "kinds": {
+        "clicks": {
+          "quantity": 1,
+          "amountYen": 0
+        }
+      },
+      "products": {}
+    },
+    {
+      "period": "2026-W52",
+      "channel": "note",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "status": "partial",
+      "expectedDays": 7,
+      "coveredDays": 5,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-W52",
+      "channel": "kdp",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "status": "partial",
+      "expectedDays": 7,
+      "coveredDays": 5,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-W52",
+      "channel": "a8",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "status": "partial",
+      "expectedDays": 7,
+      "coveredDays": 5,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2026-W52",
+      "channel": "rakuten",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
       "status": "partial",
       "expectedDays": 7,
       "coveredDays": 5,

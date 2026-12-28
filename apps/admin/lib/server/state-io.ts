@@ -3,6 +3,7 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 
+import { readCsvParts } from "@stats47/ops/metrics/lib/csv-parts.cjs";
 import { parseCsv } from "@stats47/ops/metrics/lib/measurement-cycle.mjs";
 import { projectRoot } from "./project-root";
 
@@ -41,9 +42,9 @@ export function readJson<T = unknown>(rel: string): T {
   return JSON.parse(readText(rel)) as T;
 }
 
-/** ヘッダ行付き csv → オブジェクト配列 (数値セルは Number 化)。 */
+/** ヘッダ行付き csv → オブジェクト配列 (数値セルは Number 化)。週次の計測の分冊 (.partN.csv) もつないで読む。 */
 export function readCsv(rel: string): Array<Record<string, string | number>> {
-  return parseCsv(readText(rel).trim()).map((cells: Record<string,string>) =>
+  return parseCsv(readCsvParts(statePath(rel)).trim()).map((cells: Record<string,string>) =>
     Object.fromEntries(Object.entries(cells).map(([key, value]) =>
       [key, value.trim() !== "" && Number.isFinite(Number(value)) ? Number(value) : value]
     ))

@@ -38,22 +38,21 @@ effort: high
 
 ### A. 汎用テーマ（hideMap=true・既定で全テーマ）
 
-`app/themes/[themeSlug]/page.tsx`（`local-finance` 専用ページを除く全テーマ）:
+`app/themes/[themeSlug]/page.tsx`（`local-finance` を含む全テーマ）:
 
 - `export const dynamic = "force-dynamic"`（SSG にすると build 時 R2 を読めず error fallback。memory `feedback_home_pure_ssg_r2_empty` / `feedback_cloudflare_workers_env_r2_skip`）。
 - レイアウト（2026-10-28〜・サイドバー型）: `page.tsx` は `<ThemePageLayout>` を返すだけで **`PageShell` を重ねない**。
-  Shell は `ThemePageLayout` が持ち、`ThemePrefectureProvider` → `PageShell`（`leftRail` なし）→ h1 → 切替行 →
-  章のリンク列 → 関連記事 → `ThemeDashboardClient` の順に並べる（都道府県セレクタが Provider の内側でないと動かないため、
-  この入れ子を崩さない）。サイト全体のナビ（テーマの系統別一覧を含む）はルートレイアウトの `AppSidebar` が持つ。
-  旧 左レール `ThemeSideNav` はサイドバーと重複するため 2026-10-28 にページから外した（ページ内に 2 本目の列を作らない）。
-- **切替行**: 地域単位のリンク列（`StatisticsScopeNav`）+ `ThemeSwitcher` + `PrefectureSelect` + 「テーマ一覧」ボタン。
-  狭い幅ではテーマと地域のセレクトを地域単位のリンク列と別の行に置き、選択中の名前を読める幅にする。
+  Shell は `ThemePageLayout` が持ち、`ThemePrefectureProvider` → `PageShell`（`leftRail` なし）→ `ThemeRegionNav` →
+  h1 → 章のリンク列 → `ThemeDashboardClient` → 関連記事の順に並べる（地域の選択が Provider の内側でないと動かないため、
+  この入れ子を崩さない）。サイト全体のナビはルートレイアウトの `AppSidebar` が持ち、ページ内に 2 本目の列を作らない。
+- **地域・テーマの選択 `ThemeRegionNav`**（2026-10-31〜 IA-REGION-THEME-01）: パンくずの各段と右端のアイコンから Sheet を開く。
+  旧: 地域単位のリンク・テーマのボタン・県の Select を並べた帯。
   章のリンク列（`ThemeChapterLinks`）はタブの見た目にせず、ボタン ghost の並び（`LinkRowFrame`）で 1 行に保ち、
-  はみ出す分は右端のフェード付きの横スクロールにする。
+  はみ出す分は右端のフェード付きの横スクロールにする。ヘッダーの下に固定し、項目が 1 つなら出さない。
 - **見出し `ThemeAreaHeader`**: エリア連動 H1（全国時「{テーマ名}」/ 県選択時「{県名}の{テーマ名}」）。
   **eyebrow は付けない**（「テーマダッシュボード」等の固定ラベル禁止）。
-- **セレクタは同時に 1 つだけ見える状態にする**。都道府県セレクタは切替行の `PrefectureSelect` だけで、どの幅でも同じ位置。
-  `ThemeDashboardTabbed` の hideMap 分岐に本体側 `prefectureSelector` を**二重に出さない**。デフォルト全国・`?pref=` 同期。
+- **セレクタは同時に 1 つだけ見える状態にする**。都道府県を選ぶのは `ThemeRegionNav` だけで、どの幅でも同じ位置。
+  ダッシュボード本体の側に 2 つ目のセレクタを**出さない**。デフォルト全国・`?pref=` 同期。
 - **ダッシュボード本体 `ThemeMetricsDashboard`**: 指標カードのグリッド + page-components チャート +
   考察 (markdown)。**1 グループ = 1 カードだが、選択 UI と中身は生存指標の実件数で分岐する**（2026-09-17〜。
   カタログ定義件数ではなく観測不足フィルタ後の件数で判定）:
@@ -74,12 +73,11 @@ effort: high
   フローの焦点県はページの県選択に追従し、全国時は「全国表示中 — 代表例」バッジ + `?flow=` で個別指定
   （正典: `features/theme-dashboard/lib/useFlowFocusPrefecture.ts`。`?pref=` はページ側 5 桁専用）。
 
-### B. local-finance（例外・bespoke）
+### B. local-finance
 
-`app/themes/local-finance/page.tsx` は **bespoke `LocalFinanceDashboard`**（主要指標テーブル + チャート付き
-財政 stats-card + 財政フロー Sankey）。汎用 `ThemeMetricsDashboard` に統合しない（ユーザー指定 2026-06-20）。
-左ナビ（`ThemeSideNav`）は付けるが、本ページは `ThemePrefectureProvider` を持たないため
-`showRegion={false}`（地域ブロックを出さない）。`local-finance/cities` は汎用 `ThemePageLayout`（市区町村）に
+`/themes/local-finance` は 2026-12 時点で汎用の `[themeSlug]/page.tsx` が描く。財政の章は
+`EMBEDDED_SECTIONS` の `finance-overview`・`finance-sustainability`・`finance-flow` で足す（専用の `page.tsx` と
+`LocalFinanceDashboard` は無い）。`local-finance/cities` だけが専用ページで、汎用 `ThemePageLayout`（市区町村）に
 `toolbar` で表示単位切替を渡す。
 
 ### C. コピー（説明文・SEO）
@@ -94,10 +92,10 @@ effort: high
 ## 監査チェックリスト（grep ベース・決定的）
 
 ```bash
-cd /Users/minamidaisuke/stats47
-# 1. 重複セレクタ: hideMap 分岐に prefectureSelector が残っていないか
-grep -n "prefectureSelector" apps/web/src/features/theme-dashboard/components/ThemeDashboardTabbed.tsx
-#    → hideMap 分岐 (if (themeConfig.hideMap)) の中に {prefectureSelector} があれば DRIFT。
+# 1. 重複セレクタ: 地域の選択を置くのは ThemePageLayout の ThemeRegionNav 1 つだけか
+grep -c "<ThemeRegionNav" apps/web/src/features/theme-dashboard/components/ThemePageLayout.tsx   # → 1 が正
+grep -nE "<(PrefectureSelect|ThemeSideNav)" apps/web/src/features/theme-dashboard/components/{ThemePageLayout,ThemeDashboardClient,ThemeMetricsDashboard}.tsx
+#    → 1 件でもあれば DRIFT。
 # 2. eyebrow 固定ラベル
 grep -rn 'eyebrow="テーマダッシュボード"' apps/web/src/features/theme-dashboard/components/
 #    → 1 件でもあれば DRIFT (eyebrow は付けない)。
@@ -113,7 +111,7 @@ grep -n "fetchFormattedStats\|getEstatCacheStorage" apps/web/src/features/theme-
 grep -rln "地図" packages/types/src/indicator-sets/*.ts
 #    → 説明文に地図への言及があれば是正対象。
 # 6. force-dynamic 欠落
-grep -L 'dynamic = "force-dynamic"' apps/web/src/app/themes/[themeSlug]/page.tsx apps/web/src/app/themes/local-finance/page.tsx apps/web/src/app/themes/local-finance/cities/page.tsx
+grep -L 'dynamic = "force-dynamic"' 'apps/web/src/app/themes/[themeSlug]/page.tsx' apps/web/src/app/themes/local-finance/cities/page.tsx
 #    → 出力されたファイルは force-dynamic 欠落 = DRIFT。
 # 7. Theme chart header への説明文再混入 → 0 が正
 grep -n 'description={chart.description}' apps/web/src/features/theme-dashboard/components/ThemeMetricsDashboard.tsx

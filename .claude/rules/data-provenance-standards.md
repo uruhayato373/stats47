@@ -121,7 +121,7 @@ SHA-256 によって、同じ原本を再取得・照合できるものも含め
 
 - 型: `packages/data-configs/src/types.ts` (`SourceProvenance` / `KNOWN_FETCHER_KEYS` / `ExternalSource`)
 - lint: `packages/data-configs/scripts/validate-metric-config.ts`
-- queue: `.claude/scripts/provenance/audit-provenance-queue.mjs` → `data/provenance/`
+- queue: `.claude/scripts/provenance/audit-provenance-queue.ts` → `data/provenance/`
 - skill: `.claude/skills/db/audit-provenance/SKILL.md`
 - 定期実行: `.claude/scripts/management/weekly-audits/provenance.sh` (週次レビューの `npm run weekly:audits`。2026-10-26 に CI から移した)
 - 手本 (blog lineage): `.claude/scripts/blog/build-lineage-queue.mjs` / `.claude/rules/blog-data-schema.md` §1.5/1.7

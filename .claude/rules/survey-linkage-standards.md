@@ -76,7 +76,7 @@ config.surveyId (手動オーバーライド・先頭固定)
 
 | 場所 | 表示 | データ源 |
 |---|---|---|
-| ranking サイドバー `SurveyCard` | 「**この統計の出典調査**」(1-2件) + 同調査の関連ランキング5件 | item.json の `originalSurveys` (追加 fetch なし) |
+| ranking サイドバー `SurveyCard` | 「**この統計の出典調査**」(1-2件)。同じ調査のランキングの一覧は 2026-12-25 に外し、調査のページが全件を持つ | item.json の `originalSurveys` (追加 fetch なし) |
 | `/category/<key>` サイドバー `SurveyCard` | そのカテゴリの active item の出典調査のみ | `app/category/<key>/items.json` の `sourceSurveys` 焼き込み (exporter が survey バケットと同じ導出で集計。**全調査リストを出さない** — 旧実装が all.json 全件を無関係に表示していた 2026-07-14 是正) |
 | `/themes/<key>` 本文 | 「このテーマの出典調査」 | ThemeCatalog 全 chart + indicator item の lineage から request 時に派生 |
 | `/blog/<slug>` 右レール | 「この記事の出典調査」 | `all.json.surveyIds`、旧 snapshot は chart source.json を fallback 解決 |

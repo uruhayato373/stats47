@@ -16,6 +16,7 @@ import {
   aggregateByType,
   cardIdForType,
   parseReview,
+  appendLedgerRows,
   ledgerFileFor,
   planPatternCards,
   readLedgerRows,
@@ -146,5 +147,19 @@ test("台帳は日付ごとのファイルに分かれ、readLedgerRows が全�
   }
   assert.deepEqual(readLedgerRows(blogDir).map((row) => row.slug), ["x", "y"]);
   assert.equal(path.basename(ledgerFileFor(blogDir, "2026-10-29")), "2026-10-29.jsonl");
+  fs.rmSync(blogDir, { recursive: true, force: true });
+});
+
+test("1 日の記録が上限を超えたら続きのファイルへ分け、追記は最後のファイルから続ける", () => {
+  const blogDir = fs.mkdtempSync(path.join(os.tmpdir(), "critic-ledger-"));
+  const rows = (from, count) => Array.from({ length: count }, (_, i) => ({ key: `k${from + i}`, text: "あ".repeat(30) }));
+  appendLedgerRows(blogDir, "2026-12-27", rows(0, 10), 500);
+  appendLedgerRows(blogDir, "2026-12-27", rows(10, 3), 500);
+  const dir = path.dirname(ledgerFileFor(blogDir, "2026-12-27"));
+  const names = fs.readdirSync(dir).sort();
+  assert.ok(names.length > 1);
+  assert.ok(names.includes("2026-12-27.jsonl") && names.includes("2026-12-27-02.jsonl"));
+  assert.ok(names.every((name) => fs.statSync(path.join(dir, name)).size <= 500));
+  assert.deepEqual(readLedgerRows(blogDir).map((row) => row.key).sort(), rows(0, 13).map((row) => row.key).sort());
   fs.rmSync(blogDir, { recursive: true, force: true });
 });

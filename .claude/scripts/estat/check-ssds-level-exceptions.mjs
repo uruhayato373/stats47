@@ -10,7 +10,7 @@ import { validateLedger } from "../../../packages/ops/src/estat/ssds-level-excep
 const read = id => JSON.parse(fs.readFileSync(datasetPath(id), "utf8"));
 const dir = datasetDir("metrics.definitions");
 const metricKeys = new Set(fs.readdirSync(dir).filter(f => f.endsWith(".ts") && f !== "index.ts")
-  .map(f => /"key":\s*"([^"]+)"/.exec(fs.readFileSync(path.join(dir, f), "utf8"))?.[1]).filter(Boolean));
+  .map(f => /^\s*["']?key["']?:\s*["']([^"']+)["']/m.exec(fs.readFileSync(path.join(dir, f), "utf8"))?.[1]).filter(Boolean));
 const ledger = read("estat.ssds-level-exceptions");
 const queue = read("estat.expansion-queue").queue;
 const errors = validateLedger(ledger, {
@@ -20,4 +20,4 @@ const errors = validateLedger(ledger, {
 for (const e of errors) console.error("✗ " + e);
 if (errors.length) process.exit(1);
 const by = Object.groupBy(ledger.decisions, d => d.decision);
-console.log(`✓ 県版候補の例外 ${ledger.decisions.length} 件 (統合 ${by.merge?.length ?? 0}・独立 ${by.independent?.length ?? 0}・保留 ${by.hold?.length ?? 0}) と指標候補 ${ledger.indicatorCandidates.length} 件`);
+console.log(`✓ 県版候補の例外 ${ledger.decisions.length} 件 (統合 ${by.merge?.length ?? 0}・独立 ${by.independent?.length ?? 0}・保留 ${by.hold?.length ?? 0}・対象外 ${by.exclude?.length ?? 0}) と指標候補 ${ledger.indicatorCandidates.length} 件`);

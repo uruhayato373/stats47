@@ -18,6 +18,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -134,7 +135,7 @@ for (const e of history.entries || []) {
 }
 
 // pages.csv 読み込み + filter
-const csv = fs.readFileSync(pagesCsv, "utf8");
+const csv = readCsvParts(pagesCsv);
 const lines = csv.split(/\r?\n/).filter((l) => l.trim());
 const candidates = [];
 for (let i = 1; i < lines.length; i++) {

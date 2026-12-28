@@ -45,6 +45,7 @@ import {
 import { R2_PUBLIC_BASE_URL } from "../../../packages/types/mirror/site-config.cjs";
 import { rankingR2Key } from "../../../packages/r2-storage/mirror/r2-keys.mjs";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -234,7 +235,7 @@ function loadPagesCsv(week) {
     "pages.csv",
   );
   if (!fs.existsSync(csv)) return { ranking, areas };
-  const lines = fs.readFileSync(csv, "utf8").split(/\r?\n/).filter((l) => l.trim());
+  const lines = readCsvParts(csv).split(/\r?\n/).filter((l) => l.trim());
   for (let i = 1; i < lines.length; i++) {
     const cols = lines[i].split(",");
     if (cols.length < 5) continue;

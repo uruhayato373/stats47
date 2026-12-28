@@ -28,8 +28,7 @@ import { SectionHeader } from '@/components/section';
 import { SurfaceLinkCard, SurfaceSection } from '@/components/surface';
 
 import { AdRow, composeAdRows, InFeedAdSlot } from '@/features/ads';
-import { groupThemesForListing } from '@/features/theme-dashboard/listing.server';
-import { ALL_THEMES } from '@/features/theme-dashboard/server';
+import { ALL_THEMES, groupThemesForListing } from '@/features/theme-dashboard/listing.server';
 
 import { navSurfaceProps } from '@/lib/analytics/events';
 import { HUB_INCONTENT, MUNICIPALITIES_INDEX_INFEED } from '@/lib/google-adsense';

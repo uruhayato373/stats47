@@ -35,6 +35,10 @@ export const crudeDeathRate: MetricConfig = {
   },
   "calculation": {
     "isCalculated": false,
+    "normalizationOptions": [
+      { "type": "series", "metric": "crude-death-rate-male" },
+      { "type": "series", "metric": "crude-death-rate-female" },
+    ],
   },
   "isActive": true,
 };

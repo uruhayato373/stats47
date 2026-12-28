@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 import { parseCsv } from "../../../packages/ops/src/metrics/lib/measurement-cycle.mjs";
 import { applyMeasurement, prefectureRankingKey } from "../../../packages/ops/src/estat/expansion-tracking.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..", "..", "..");
@@ -41,7 +42,7 @@ if (!week) { console.error("GSC snapshot 週が見つかりません"); process.
 
 // pages.csv → key -> {imp,clk,ctr,pos}
 const period = JSON.parse(fs.readFileSync(path.join(SNAP_DIR, week, "summary.json"), "utf8")).rolling28d;
-const rows = parseCsv(fs.readFileSync(path.join(SNAP_DIR, week, "pages.csv"), "utf8"));
+const rows = parseCsv(readCsvParts(path.join(SNAP_DIR, week, "pages.csv")));
 const gscByKey = new Map();
 for (const row of rows) {
   const key = prefectureRankingKey(row.page);

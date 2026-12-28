@@ -77,7 +77,7 @@ describe("fetchFromR2 read tier priority", () => {
     expect(body?.toString("utf8")).toBe("from-public-url");
     expect(globalThis.fetch).toHaveBeenCalledWith(
       new URL("https://storage.example.test/app/stats/example/values.json"),
-      { redirect: "error" },
+      { redirect: "manual" },
     );
     expect(mocks.s3Send).not.toHaveBeenCalled();
     expect(mocks.bindingGet).not.toHaveBeenCalled();
@@ -136,6 +136,15 @@ describe("fetchFromR2 read tier priority", () => {
       await vi.advanceTimersByTimeAsync(600);
       await pending;
       expect(globalThis.fetch).toHaveBeenCalledTimes(3);
+    });
+
+    it("Workers は redirect: error を受け付けないので manual で読み、転送先は追わずに失敗にする", async () => {
+      vi.mocked(globalThis.fetch).mockImplementation(async (_url, init) => {
+        if (init?.redirect === "error") throw new TypeError("Invalid redirect value");
+        return new Response(null, { status: 302, headers: { Location: "https://evil.example/" } });
+      });
+      await expect(fetchFromR2("moved.json")).rejects.toThrow("HTTP 302");
+      expect(globalThis.fetch).toHaveBeenCalledTimes(1);
     });
 
     it("returns null for 404 without retrying", async () => {

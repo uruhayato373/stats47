@@ -140,7 +140,8 @@ for (const slug of slugs) {
   const articlePath = path.join(dir, "article.md");
   if (!fs.existsSync(articlePath)) {
     const r = run("node", [".claude/scripts/blog/refresh-article-data-years.mjs", "--slug", slug, "--pull", "--apply"]);
-    if (r.status !== 0 || !fs.existsSync(articlePath)) {
+    // exit 2 は単位が合わない図が残っただけで、記事は取り出せている
+    if ((r.status !== 0 && r.status !== 2) || !fs.existsSync(articlePath)) {
       console.log(`${slug}: 取り出し失敗 (${(r.stderr || r.stdout).trim().split("\n").at(-1)})`);
       continue;
     }

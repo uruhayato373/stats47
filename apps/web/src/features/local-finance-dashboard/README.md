@@ -1,18 +1,22 @@
 # local-finance-dashboard
 
-`/themes/local-finance`（地方財政｜財政状況）の専用ダッシュボード。総務省「決算カード（地方財政状況調査）」の実データで、デジタル庁 Japan Dashboard の財政状況ページを都道府県の会計について表示する。市区町村統計は `/municipalities` へ分離する。
+全国の `/themes/local-finance` と県の `/areas/<県>/local-finance` は共通の `ThemePageLayout` と章の登録簿を使う。講座は `/themes/local-finance/guide` にまとめ、県は `?pref=01000`、開く講は `#lesson-7` の形で渡す。URL の県を切り替えても講座の正規 URL は一つ。
 
-> 専用 `app/themes/local-finance/page.tsx` で render（汎用 `[themeSlug]` ではない）。`ThemePageLayout`（地図/相関/ランキングパネル）は使わない。
+## 講座と実習の更新
+
+- `data/themes/local-finance-lessons.json` の講番号が、出典・設問・解答を `data/themes/local-finance-guide.json` の表・用語・質問と結ぶ。講番号は共有リンクと記事内のリンクでも使う。教材の固定年度と、下記の実習で選ぶ年度は別々に明示する。
+- `FinanceExercises.tsx` は県ページで交付税額・歳入総額（千円）、人口（人）、公表歳入比（%）を照合する。47件を同じ年にそろえ、歳入比の差が0.005ポイント以内の直近年を使う。順位は同値を同順位とし、次の順位は自分を上回る件数に1を足す。比較相手は総額と人口当たりの大小が逆転するうち、総額の最も近い県。
+- 県内の市区町村別中央値と市区町村ページの実習は同じ `local-finance-trend.json` を使用。数値がある団体を等しく1件ずつ数える。欠測を0とみなさず、特別区の未収録項目を区別する。
+- 更新時は R2 の `app/stats` の4指標と `app/areas` の47県の推移を同じ一時ディレクトリに復元し、リポジトリ直下で `node --import tsx apps/web/scripts/audit-local-finance-exercises.ts <appの親ディレクトリ>` を実行する。団体の過不足、中央値、URL、順位と比較先を検査する。講座の例題を更新する際は同じ年度の原表も確認する。
 
 ## 構成
 
-- `ThemePrefectureProvider` の選択県を app 層から controlled prop として渡す。URL は `?pref=NN000`、Cookie と他テーマも同じ選択を引き継ぐ。旧2桁URLは初期解決時に変換する。
-- 章の順序・見出し・説明・章ナビは `LOCAL_FINANCE_CATALOG.sections` を消費する。`embeddedSectionKeys` の `finance-overview` / `finance-sustainability` / `finance-flow` が下記の専用ブロックへ対応する。`validateLocalFinanceSections` と到達性テストで、未対応キー・重複・配置漏れを止める。専用画面が読まない `charts` / `metricGroups` は定義しない。
+- 地域選択は `ThemePrefectureProvider` で共有する。決算カードの2章は `ThemeFinanceCardsSections.tsx` から、財政フローは章の登録簿から読み込む。
 - **規模と収支**: 実質収支 / 積立金（財政調整・減債・その他）/ 地方債。
 - **財源と将来負担**: 財政力指数 / 経常収支比率 / 実質公債費比率 / 将来負担比率。当該県の観測値を表示する。
 - **使途**: 選択県の財政フロー `finance-flow`（R2）。決算カードとフローの年度は独立し、それぞれの実年度を表示する。異なる県の初期フローは流用しない。
 - 未選択は規模と収支、財政指標それぞれの章に47都道府県の決算比較表を表示する。フローの章は地域選択へ案内する。全指標索引から定義・ランキングへ到達できる。
-- 市区町村セレクタと市区町村データのfetchをこのテーマに混在させない。
+- 全国ページでは市区町村別の推移を読み込まない。県内の集計は県本体の会計から分けて表示する。
 - 市区町村の財政の推移の図 (`/areas/<県>/cities/<市区町村>/local-finance`) は、この feature の写し (`public/finance-cards/cities`) を読まない。照合済みの `app/stats/<key>/cities.json` から作る派生 `app/areas/<県>/cities/local-finance-trend.json` を読む (`packages/ranking` の `generate-city-finance-trend.ts`。LOCAL-FINANCE-CITY-TREND-01)。写しから取るのは市町村類型の名前だけ。
 
 ## データ（完全DBレス: Reference = 総務省 Excel から再生成可能）

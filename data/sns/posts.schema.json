@@ -354,6 +354,7 @@
           "properties": {
             "start": {"type":"string","format":"date"},
             "input": {"type":"string","pattern":"^[a-f0-9]{64}$"},
+            "opening": {"enum":["predict","spoiler"],"description":"リールの冒頭の比較。予想 = predict、結末先出し = spoiler。Xには付けない"},
             "review": {"type":"string","pattern":"^[a-f0-9]{64}$"}
           }
         },

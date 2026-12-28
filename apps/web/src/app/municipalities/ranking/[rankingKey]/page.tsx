@@ -7,6 +7,7 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,
   isMunicipalityPrefectureRankingKey,
+  isMunicipalityPrefectureRankingPage,
 } from '@stats47/data-configs/geo-scope';
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import {
@@ -36,6 +37,7 @@ import { SectionHeader } from '@/components/section';
 import { STAT_VALUE_CLASS, ValueTable } from '@/components/surface';
 
 import { AdRow, composeAdRows, RailAdSlot } from '@/features/ads';
+import { NeighborMunicipalityRankings } from '@/features/content-navigation/NeighborMunicipalityRankings';
 import { RelatedContentNavigation } from '@/features/content-navigation/RelatedContentNavigation';
 import {
   MunicipalityNationalMap,
@@ -102,7 +104,8 @@ export async function generateMetadata({
   const { rankingKey } = await params;
   if (!KNOWN_MUNICIPALITY_RANKING_KEYS.has(rankingKey)) return {};
   const { item, values } = await readMunicipalityRanking(rankingKey);
-  if (!item || !values) return {};
+  // 配信ファイルがまだ無い間は「準備しています」の画面になるので、検索結果に出さない
+  if (!item || !values) return { robots: { index: false, follow: true } };
   const { title, description } = buildMunicipalityRankingMeta(item, values);
   return {
     title,
@@ -210,7 +213,11 @@ export default async function MunicipalityRankingPage({
   // クエリ付きのリンクは出さない。県での絞り込みは本文の MunicipalityRankingExplorer が URL を変えずに行う。
   // 狭い幅では右レールは本文の下に積まれ、右レールの AdSense は出ない (RailAdSlot は本文の横にあるときだけ)
   const hasPrefectureRankings = isMunicipalityPrefectureRankingKey(item.rankingKey);
-  const prefectureLinks = prefectures.map((prefecture) => ({
+  // 値のある自治体が少なく県別のページが無い県は、題が「都道府県別のランキング」のカードに載せない
+  const linkedPrefectures = hasPrefectureRankings
+    ? prefectures.filter(({ prefCode }) => isMunicipalityPrefectureRankingPage(item.rankingKey, prefCode))
+    : prefectures;
+  const prefectureLinks = linkedPrefectures.map((prefecture) => ({
     id: prefecture.prefCode,
     label: prefecture.prefName,
     href: hasPrefectureRankings
@@ -238,6 +245,7 @@ export default async function MunicipalityRankingPage({
         limit={4}
         surface="municipality_related"
       />
+      <NeighborMunicipalityRankings rankingKey={item.rankingKey} />
       <RailAdSlot slot={MUNICIPALITY_RAIL} />
       <RailLinksCard
         title={
@@ -277,6 +285,13 @@ export default async function MunicipalityRankingPage({
               <ShareButtons
                 title={headingTitle}
                 shareText={firstRow ? `${headingTitle}、1位は${listName(firstRow.areaName)}！ #stats47` : undefined}
+                citation={{
+                  title: headingTitle,
+                  scope: `全国${snapshot.count.toLocaleString('ja-JP')}市区町村`,
+                  yearName: snapshot.yearName,
+                  unit: displayUnit,
+                  sourceNames: [item.source.name],
+                }}
                 variant="menu"
               />
             }
@@ -314,7 +329,9 @@ export default async function MunicipalityRankingPage({
         }
         footer={
           <p className="-mx-4 border-t px-4 pt-3 text-xs text-muted-foreground">
-            全国は形を簡略化しています。都道府県で絞り込むと、県内の詳しい地図を表示します。灰色は比較対象外 (データなし) の地域です。
+            全国は形を簡略化しています。
+            {hasPrefectureRankings && '表で都道府県を選ぶと、県内の詳しい地図のページへ進めます。'}
+            灰色は比較対象外 (データなし) の地域です。
           </p>
         }
         className="gap-0!"
@@ -340,6 +357,7 @@ export default async function MunicipalityRankingPage({
                 total={snapshot.values.length}
                 initialCount={topRows.length}
                 prefectures={prefectures.map(({ prefCode, prefName }) => ({ prefCode, prefName }))}
+                prefecturePageCodes={hasPrefectureRankings ? linkedPrefectures.map(({ prefCode }) => prefCode) : []}
               >
                 <ValueTable
                   // 上位 10 件だけ見せ、残りは「上位50件まで見る」で開く (畳んだ行も HTML に残る)。

@@ -1,5 +1,6 @@
 import { fetchPrefectures } from '@stats47/area';
 import { hrefFor } from '@stats47/data-configs/content/href';
+import { isMunicipalityPrefectureRankingPage } from '@stats47/data-configs/geo-scope';
 
 import Link from '@/components/atoms/SiteLink';
 import { SectionHeader } from '@/components/section';
@@ -19,11 +20,13 @@ interface Props {
  * クリックは共通のクリック監視が nav_click (surface=municipality_prefecture) で数える。
  */
 export function MunicipalityPrefectureLinks({ rankingKey, title, currentPrefectureCode }: Props) {
+  // 県内ランキングの公開は指標と県の組で決まる。公開していない県へリンクすると 410 に着く
+  const prefectures = fetchPrefectures().filter(({ prefCode }) => isMunicipalityPrefectureRankingPage(rankingKey, prefCode));
   return (
     <nav aria-label={title} className="mt-8" {...navSurfaceProps('municipality_prefecture')}>
       <SectionHeader title={title} hideRule className="mb-2" />
       <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
-        {fetchPrefectures().map((prefecture) => (
+        {prefectures.map((prefecture) => (
           <li key={prefecture.prefCode}>
             {prefecture.prefCode === currentPrefectureCode ? (
               <span aria-current="page" className="font-semibold text-foreground">

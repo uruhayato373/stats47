@@ -14,6 +14,13 @@ describe("問いの台帳", () => {
     expect(validateQuestionLedger(ledger)).toEqual([]);
   });
 
+  it("試作の問いは不足している入力と解除条件を持つ", () => {
+    const missing = ledger.questions.filter(
+      (q) => q.publication.status === "prototype" && !(q as { blockers?: unknown[] }).blockers?.length,
+    );
+    expect(missing.map((q) => q.slug)).toEqual([]);
+  });
+
   it("試作 4 本すべてが台帳にあり、分析の型は 2 つ、公開する 1 本は ic-population", () => {
     expect(ledger.questions.map((q) => q.slug).sort()).toEqual(["airport-tourism", "ic-manufacturing", "ic-population", "shinkansen-population"]);
     expect(ledger.analysisTypes).toHaveLength(2);

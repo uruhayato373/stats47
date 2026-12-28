@@ -15,7 +15,8 @@ export function figureBaseOf(src: string): string | null {
 }
 
 function SourceName({ entry }: { entry: DataSourceEntry }) {
-    const linkClass = "underline underline-offset-2 hover:text-foreground";
+    // py-1.5 は行の高さを変えずに、押せる高さだけを 24px にする (inline の余白は行に効かない)
+    const linkClass = "py-1.5 underline underline-offset-2 hover:text-foreground";
     if (entry.surveyId && isLinkableSurveyId(entry.surveyId)) {
         return (
             <Link href={hrefFor("survey", { surveyKey: entry.surveyId })} className={linkClass}>

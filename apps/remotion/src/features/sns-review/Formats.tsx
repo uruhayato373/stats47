@@ -1,4 +1,5 @@
 // 内部比較専用。見る人の関わり方が違う型の見本 (レシート・実物の数・二択・1日1県・予想と実際・季節・語り)。生成は scripts/pipeline/formats.ts。
+import { PREFECTURE_COUNT } from '@stats47/area/area-code';
 import React from 'react';
 import { cancelRender, Composition, getInputProps, registerRoot, useCurrentFrame } from 'remotion';
 import { useBuzzMapFonts } from '../buzz-map/useBuzzMapFonts';
@@ -42,7 +43,7 @@ function Receipt({ data, t }: { data: ReceiptProps; t: number }) {
   const ink = '#2b2b2b';
   const start = 1.6;
   const step = 0.42;
-  const mark = (rank: number) => (rank === 1 ? ['#c8322b', '47都市で1位'] : rank === 47 ? ['#1f62b0', '47都市で最下位'] : rank <= 3 ? ['#a35a00', `47都市で${rank}位`] : [ink, '']);
+  const mark = (rank: number) => (rank === 1 ? ['#c8322b', '47都市で1位'] : rank === PREFECTURE_COUNT ? ['#1f62b0', '47都市で最下位'] : rank <= 3 ? ['#a35a00', `47都市で${rank}位`] : [ink, '']);
   const shown = data.items.filter((_, i) => t >= start + i * step).length;
   const done = start + data.items.length * step;
   const total = t >= done + 0.5;
@@ -182,7 +183,7 @@ function Daily({ data }: { data: DailyProps }) {
           </g>
         );
       })}
-      {Array.from({ length: 47 }, (_, i) => <circle key={i} cx={66 + i * 20.6} cy={1226} r={7.5} fill={i < data.no ? '#d9480f' : '#b7cfe2'} />)}
+      {Array.from({ length: PREFECTURE_COUNT }, (_, i) => <circle key={i} cx={66 + i * 20.6} cy={1226} r={7.5} fill={i < data.no ? '#d9480f' : '#b7cfe2'} />)}
       {data.sources.map((s, i) => <T key={s} x={56} y={1276 + i * 38} size={27} fill="#4c6076" w={400}>{s}</T>)}
     </>
   );

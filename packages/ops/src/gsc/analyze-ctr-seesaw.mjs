@@ -23,11 +23,12 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { datasetDir } from "../../../../config/datasets.mjs";
+import { readCsvParts } from '../metrics/lib/csv-parts.cjs';
 
 const SNAP = datasetDir("gsc.snapshots");
 
 function readCsv(path) {
-  const [head, ...rest] = readFileSync(path, 'utf8').trim().split(/\r?\n/);
+  const [head, ...rest] = readCsvParts(path).trim().split(/\r?\n/);
   const cols = head.split(',');
   return rest.map((line) => {
     const parts = line.split(',');

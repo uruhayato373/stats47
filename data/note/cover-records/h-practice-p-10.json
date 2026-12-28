@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "articleKey": "h-practice-p-10",
+  "production": {
+    "id": "NCI-00530",
+    "policyId": "NCP-007",
+    "policyVersion": 4,
+    "brief": {
+      "headline": "水害の備えと\n起きた被害",
+      "subline": "下水道の普及率と\n被害額は別の図に",
+      "subject": "青い傘と、横に置いた防水の書類ケースを大きく描く。画面と紙の表面は無地。地図・数字・グラフ・製品ロゴ・行政様式は描かない。人物・顔・手・動物・マスコットは描かない。",
+      "evidence": "docs/31_note記事原稿/stats47-note/h-practice-p-10/draft.md 本文確認2026-12-26。見出しと補足は本文が扱う作業だけを書き、数値と効果は載せない。"
+    }
+  },
+  "revisions": [
+    {
+      "sha256": "b9d20af72c7fcba2ac5527bf3e4b3447d7a521bb348f2e07c4b6b05d8a7235a3",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/h-practice-p-10/revisions/b9d20af72c7fcba2ac5527bf3e4b3447d7a521bb348f2e07c4b6b05d8a7235a3.png"
+      },
+      "bytes": 1877361,
+      "id": "b9d20af72c7fcba2ac5527bf3e4b3447d7a521bb348f2e07c4b6b05d8a7235a3",
+      "kind": "candidate",
+      "version": "pop-NCP-007-v4-57bd10eb5120",
+      "createdAt": "2026-12-26T23:28:12.252Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "20d42b3a5fcc3a12c65c31c512dd2b525869a2fdee2821137c1166255cf4cb89"
+      },
+      "review": {
+        "status": "pass",
+        "reason": "オーナーが2026-12-27に表紙つきの下書き作成を承認。原寸と幅320pxで文言・余白・題材を確認済み",
+        "reviewedAt": "2026-12-26T23:30:27.204Z"
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "20d42b3a5fcc3a12c65c31c512dd2b525869a2fdee2821137c1166255cf4cb89",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/h-practice-p-10/inputs/20d42b3a5fcc3a12c65c31c512dd2b525869a2fdee2821137c1166255cf4cb89.json"
+          },
+          "bytes": 8556
+        },
+        "production": {
+          "id": "NCI-00530",
+          "policyId": "NCP-007",
+          "policyVersion": 4,
+          "planSha256": "57bd10eb51208be101050b1b2ebde890d351db4e9952d92e498bce0a259cd3bf"
+        }
+      }
+    }
+  ]
+}

@@ -198,7 +198,7 @@ category → template の割付は §2-8 相性表。post-x-batch の select-can
 - **バズ地図カード（日本地図×統計）** → sns-renderer の `/buzz-map` が生成（型・仕様の SSOT は `.claude/rules/buzz-map-standards.md`）。本エージェントは co-owner として X 配信を担うが、**buzz-map を X 画像カタログ (§2-9 image_kind) に載せる改訂は §2-10 の人間承認ゲート経由**（未実施。現状 buzz-map は IG draft 在庫のみ）
 - **stats47 サイトの OGP** → 本エージェントは触らない（blog-editor / image-prompt-curator の領分）
 
-テンプレ一覧は `.claude/skills/image-prompt/reference/catalog.md`。Remotion 製 OGP / 動画素材の手順は `apps/remotion/src/features/ogp/README.md` を参照。
+テンプレ一覧は `.claude/skills/image-prompt/reference/catalog.md`。動画素材の描画は sns-renderer に渡す。
 
 ## ⚠️ 予約投稿の安全原則（2026-04-18 事故後の追加ルール）
 

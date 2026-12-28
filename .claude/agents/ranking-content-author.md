@@ -7,8 +7,8 @@ model: sonnet
 
 # Ranking Content Author Agent
 
-> **2026-08-30 運用境界**: 日次の新規量産は `ai-content-gemini-daily.yml` が
-> Gemini API author → 決定的監査 → 別リクエストの Gemini critic で行う。
+> **運用境界**: 解説の量産は headless `claude -p` の一括生成 (`.claude/scripts/ai-content/run-claude-batch.sh`) が
+> author → 決定的監査 → 別プロセスの critic で行う。
 > 本 agent は quarantine・高流入 key・根拠補強などの**例外的な手動是正**を所有する。
 > Claude を定期自動経路 (CI cron) に戻さない。正典: `.claude/rules/ranking-content-standards.md`。
 >
@@ -46,8 +46,7 @@ ai-content の生成パイプラインは完全DBレス移行（commit `7569bd5c
 |---|---|---|
 | `build-input.ts` | R2 観測値 + item.json → `RankingContentInput` + prompt 文字列（純 read。**AGENT はこれで prompt を得て生成**） | `ai:input -- <key>` |
 | `list-pending.ts` | R2 active keys → ai-content.json の missing / incomplete / complete 分類（ワークリスト） | `ai:list` |
-| `preflight-gemini.ts` | structured 実生成でモデル・認証・quota を切り分け | `ai:preflight` |
-| `generate-parallel.ts` | Gemini API author → audit → Gemini critic → outbox/report。CLI は手動 fallback | `ai:gen -- [--limit N]` / 検証 `ai:gen:dry` |
+| `generate-parallel.ts` | headless claude CLI の author → audit → critic → outbox/report | `ai:gen -- [--limit N]` / 検証 `ai:gen:dry` |
 
 実行 env 必須: `NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=https://storage.stats47.jp`（R2 公開 URL 読み・認証不要）。
 
@@ -71,10 +70,10 @@ ai-content の生成パイプラインは完全DBレス移行（commit `7569bd5c
 
 | スキル | 用途 |
 |---|---|
-| `/generate-ai-content` | ranking ai-content の Gemini 定期運用 / 手動是正 |
+| `/generate-ai-content` | ranking ai-content の一括生成 / 手動是正 |
 | `/enhance-ranking-ai-content` | 既存 ai-content の SEO リライト（月 5-10 件・1 セッション 1 件・バッチ禁止の規約）|
 
-> 大量生成を手動 agent で実行しない。定期量産は Gemini workflow、agent は 1〜数件の是正に限定する。
+> 大量生成を手動 agent で実行しない。量産は `run-claude-batch.sh`、agent は 1〜数件の是正に限定する。
 
 ## 生成後チェック（必須）
 

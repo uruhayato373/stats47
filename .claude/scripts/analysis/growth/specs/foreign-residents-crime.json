@@ -1,0 +1,21 @@
+{
+  "question": "B01 外国人が増えた地域で、犯罪は増えたか",
+  "metrics": [
+    {
+      "alias": "foreign",
+      "key": "foreign-resident-count-per-100k",
+      "years": [
+        2010,
+        2020
+      ]
+    },
+    {
+      "alias": "crime",
+      "key": "penal-code-offenses-recognized-per-1000",
+      "years": [
+        2010,
+        2020
+      ]
+    }
+  ]
+}

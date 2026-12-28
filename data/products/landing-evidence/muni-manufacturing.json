@@ -127,7 +127,7 @@
           2022,
           2023
         ],
-        "retrievedAt": "2026-12-15T22:46:07.586Z",
+        "retrievedAt": "2026-12-23T21:39:19.095Z",
         "tableTitle": "Ｃ　経済基盤",
         "rows": 3482,
         "areas": 1741,
@@ -156,7 +156,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "0c501271165166a2c4c4a04c7782a4e5e9b21135b5084c481b9b42578c83167d"
+        "inputSha256": "2d471cc6484f787c1018b78b99a100467618aad26417321f8187dafe70f158e5"
       }
     ],
     "results": 1745,
@@ -173,12 +173,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "96c4167ac8151fae26eb0834b3c572426bc429a33860a8b84480a1f8e88cc0aa",
+        "sha256": "5583fa5fbae0b2d9a68af25d8a4c272812b5b6703eb5a9986c5d35c11321a937",
         "bytes": 199811
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "e7deb3f98921225089eaa23b4d2ae65e59686921144525fedbd64ba362eb444a",
+        "sha256": "102fb457614dc00715e60fe529f0896321bb154d15f6848d3d0a6a8a03493654",
         "bytes": 984
       },
       {
@@ -223,7 +223,7 @@
       },
       {
         "file": "inputs/municipal-manufacturing.json",
-        "sha256": "0c501271165166a2c4c4a04c7782a4e5e9b21135b5084c481b9b42578c83167d",
+        "sha256": "2d471cc6484f787c1018b78b99a100467618aad26417321f8187dafe70f158e5",
         "bytes": 25629983
       },
       {
@@ -233,8 +233,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "f7a2a3a276f7c0e62d12304391ae32445271339a8957887887d7298e41ae1eb0",
-        "bytes": 1348257
+        "sha256": "e52b895296781c2ed89c9eb79e93848b211218e2ff6fe4f1a0ef21d21eba3609",
+        "bytes": 1348255
       }
     ]
   },

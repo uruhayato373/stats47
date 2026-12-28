@@ -15,15 +15,22 @@ const PAGE_SIZE_ITEMS = [10, 20, 30, 40, 50, 100].map((pageSize) => ({
 interface DataTablePaginationProps<TData> {
     table: Table<TData>;
     showRowCount?: boolean;
+    onPageButtonClick?: () => void;
 }
 
 export function DataTablePagination<TData>({
     table,
     showRowCount = true,
+    onPageButtonClick,
 }: DataTablePaginationProps<TData>) {
     const filteredRows = table.getFilteredRowModel().rows;
     const totalRows = table.getCoreRowModel().rows.length;
     const hasFilters = table.getState().columnFilters.length > 0;
+    // 押せないボタン (disabled) は click が起きないので、呼ぶのはページが実際に動くときだけ
+    const move = (change: () => void) => () => {
+        change();
+        onPageButtonClick?.();
+    };
 
     return (
         <div className="flex items-center justify-between space-x-2 py-2">
@@ -59,7 +66,7 @@ export function DataTablePagination<TData>({
                     <Button
                         variant="outline"
                         className="hidden h-6 w-6 p-0 text-xs lg:flex"
-                        onClick={() => table.setPageIndex(0)}
+                        onClick={move(() => table.setPageIndex(0))}
                         disabled={!table.getCanPreviousPage()}
                     >
                         <span className="sr-only">最初のページに移動</span>
@@ -68,7 +75,7 @@ export function DataTablePagination<TData>({
                     <Button
                         variant="outline"
                         className="h-6 w-6 p-0 text-xs"
-                        onClick={() => table.previousPage()}
+                        onClick={move(() => table.previousPage())}
                         disabled={!table.getCanPreviousPage()}
                     >
                         <span className="sr-only">前のページに移動</span>
@@ -77,7 +84,7 @@ export function DataTablePagination<TData>({
                     <Button
                         variant="outline"
                         className="h-6 w-6 p-0 text-xs"
-                        onClick={() => table.nextPage()}
+                        onClick={move(() => table.nextPage())}
                         disabled={!table.getCanNextPage()}
                     >
                         <span className="sr-only">次のページに移動</span>
@@ -86,7 +93,7 @@ export function DataTablePagination<TData>({
                     <Button
                         variant="outline"
                         className="hidden h-6 w-6 p-0 text-xs lg:flex"
-                        onClick={() => table.setPageIndex(table.getPageCount() - 1)}
+                        onClick={move(() => table.setPageIndex(table.getPageCount() - 1))}
                         disabled={!table.getCanNextPage()}
                     >
                         <span className="sr-only">最後のページに移動</span>

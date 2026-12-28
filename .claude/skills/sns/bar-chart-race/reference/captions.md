@@ -128,7 +128,7 @@ config.json + data.json を読み込み、上記の算出値をすべて計算�
 
 ## 参照
 
-- データ生成: `/generate-bar-chart-race`
-- 動画レンダリング: `/render-bar-chart-race`
+- データ生成: `/bar-chart-race --step generate`
+- 動画レンダリング: `/bar-chart-race --step render`
 - プレビュー: `/preview-remotion --type bar-chart-race`
 - UTM ルール: `.claude/rules/sns-content-standards.md` §4

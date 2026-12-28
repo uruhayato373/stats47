@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 2,
+  "profile": "finance-measures",
+  "sourceKey": "finance-measures",
+  "edition": "2021",
+  "revision": 2,
+  "sourceRootName": "201212 令和３年度地方財政対策の概要",
+  "storage": {
+    "provider": "google-drive",
+    "visibility": "private",
+    "layout": "expanded",
+    "folderPath": "参考文献/201212 令和３年度地方財政対策の概要/2021年版"
+  },
+  "contentSha256": "3a4865c98471871850626c8b3ba18e115ddd445e2d237724a3334c93012df2b9",
+  "fileCount": 17,
+  "componentCounts": {
+    "markdown": 5,
+    "figures": 0,
+    "pageImages": 5,
+    "ocrRaw": 0,
+    "transcripts": 5,
+    "pdfs": 1,
+    "auxiliary": 1
+  },
+  "createdAt": "2026-12-27T03:34:13.547Z",
+  "files": [
+    {
+      "path": "md/p0001.md",
+      "bytes": 1984,
+      "sha256": "70b9960585e016b8add98347d187b48d01b4ea0d6f345b7bd55f923562baa84b"
+    },
+    {
+      "path": "md/p0002.md",
+      "bytes": 2340,
+      "sha256": "1d4de5a68b03493c1d608bcd979520e0454c2db3a55af5f07dc2304a5c19481f"
+    },
+    {
+      "path": "md/p0003.md",
+      "bytes": 2188,
+      "sha256": "52cbc2bd3040d58776f12a61293e90afd742ddbc57fa1e9cd3d80b66e998b6f9"
+    },
+    {
+      "path": "md/p0004.md",
+      "bytes": 5618,
+      "sha256": "3150471362916923e229b2e7c3bac39448c1caad08d8a6c83dd1d952db326dfb"
+    },
+    {
+      "path": "md/p0005.md",
+      "bytes": 2654,
+      "sha256": "46d1d40c691ef2d8b74db2a6c39608ce9c1c255e6816a08ecb7038dbb8bdd8de"
+    },
+    {
+      "path": "page-dims.json",
+      "bytes": 532,
+      "sha256": "66c83a3ff60e58f45c07fdfdb1def4fa62b1769d4c978a60fcbbf00a7653bd60"
+    },
+    {
+      "path": "pages/p0001.jpg",
+      "bytes": 187004,
+      "sha256": "a153e4bfddabf982efc7262127b6bfd159c9e0c3895d2e5a788ea1cede9e4679"
+    },
+    {
+      "path": "pages/p0002.jpg",
+      "bytes": 236025,
+      "sha256": "899a19fd8d212823537c7755fe69cdaeb86f808a0f7efe28d80957059a58a0e5"
+    },
+    {
+      "path": "pages/p0003.jpg",
+      "bytes": 233015,
+      "sha256": "81dfabdbd5bb5b9b8e029e51d51165a19663c76b5151286c51aaf671a6eff21f"
+    },
+    {
+      "path": "pages/p0004.jpg",
+      "bytes": 350989,
+      "sha256": "5bda9c97d93de65e6512d0eeb70892d471bda3d89fafb565a5cf397601a63836"
+    },
+    {
+      "path": "pages/p0005.jpg",
+      "bytes": 297240,
+      "sha256": "41bcc015e12c5bb9fbd4f2ac890fe578796c23eb2ae4f26cc653ae263a973bc2"
+    },
+    {
+      "path": "source.pdf",
+      "bytes": 1838723,
+      "sha256": "c7a38afb5c5d74092dae68b58d3a4d7fc910d3096b31348f18cb908625a83f3d"
+    },
+    {
+      "path": "transcripts/p0001.txt",
+      "bytes": 1923,
+      "sha256": "3f4a58229fbb525ae52b522b0b44e774fc6acf4a343d6b08fa9e004e8ae8772e"
+    },
+    {
+      "path": "transcripts/p0002.txt",
+      "bytes": 2267,
+      "sha256": "a817a0b409e444cf03538fbe1554fc410475d1b4962ef2c1acff34a61ef9d696"
+    },
+    {
+      "path": "transcripts/p0003.txt",
+      "bytes": 2115,
+      "sha256": "ad04778f96b680a21ce3948384025983b1d59c4368a1a2826fdbedb0ddd08aaf"
+    },
+    {
+      "path": "transcripts/p0004.txt",
+      "bytes": 5568,
+      "sha256": "251b7dcca5f93b41fe6f31260d4640ee2602769023cca05b59ad9a4745a63e4d"
+    },
+    {
+      "path": "transcripts/p0005.txt",
+      "bytes": 2592,
+      "sha256": "93a12eceecc0d82e789d85cf7dd01594900ea7b071e36c09cc7c3e21cc2d97cb"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 
@@ -9,6 +9,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { BLOG_CODEX_BACKGROUND_BY_SLUG } from '../../data/blog-codex-background-catalog';
 import { articleBackgroundAssetPath } from '../blog-article-background';
 import {
+  BLOG_BACKGROUND_REUSE_PATH,
   blogBackgroundBlockMessage,
   decideBlogBackgroundStatus,
   hasGitBackground,
@@ -94,6 +95,47 @@ describe('resolveGitBackgroundSource', () => {
     const dir = root();
     put(dir, articleBackgroundAssetPath('example'), Buffer.from('bad image'));
     await expect(resolveGitBackgroundSource(dir, 'example', markdown)).rejects.toThrow();
+  });
+});
+
+// 2026-12-27 オーナー決定: 専用の写真が無い記事は、台帳で題材の近い記事の写真を借りる。
+describe('写真の使い回し', () => {
+  const ledger = (dir: string, backgrounds: Record<string, string>) =>
+    put(dir, BLOG_BACKGROUND_REUSE_PATH, Buffer.from(JSON.stringify({ backgrounds })));
+
+  it('台帳にある記事は借りた写真を全面構図として使い、専用の写真ができたらそちらを使う', async () => {
+    const dir = root();
+    put(dir, fullbleedBackgroundAssetPath('lender'), await jpeg());
+    ledger(dir, { example: 'lender' });
+    const lender = await resolveGitBackgroundSource(dir, 'lender', markdown);
+    const reused = await resolveGitBackgroundSource(dir, 'example', markdown);
+    expect(reused).toMatchObject({
+      kind: 'reused-asset',
+      motif: 'reuse:lender',
+      sha256: lender?.sha256,
+      promptVersion: lender?.promptVersion,
+    });
+    expect(hasGitBackground(dir, 'example')).toBe(true);
+    expect(await resolveGitBackgroundSource(dir, 'unlisted', markdown)).toBeNull();
+
+    put(dir, fullbleedBackgroundAssetPath('example'), await jpeg());
+    expect((await resolveGitBackgroundSource(dir, 'example', markdown))?.kind).toBe('fullbleed-asset');
+  });
+
+  it('台帳の写真が無いときは、背景なしとして飛ばさず例外で止める', async () => {
+    const dir = root();
+    ledger(dir, { example: 'lender' });
+    await expect(resolveGitBackgroundSource(dir, 'example', markdown)).rejects.toThrow('lender.jpg');
+  });
+
+  it('実際の台帳が指す写真はすべて git にある', () => {
+    const { backgrounds } = JSON.parse(
+      readFileSync(resolve(PROJECT_ROOT, BLOG_BACKGROUND_REUSE_PATH), 'utf8')
+    ) as { backgrounds: Record<string, string> };
+    const missing = [...new Set(Object.values(backgrounds))].filter(
+      (from) => !existsSync(resolve(PROJECT_ROOT, fullbleedBackgroundAssetPath(from)))
+    );
+    expect(missing).toEqual([]);
   });
 });
 

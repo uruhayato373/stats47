@@ -1,0 +1,19 @@
+{
+  "question": "B13 外国人が多い町は空き家が少なくなるのか",
+  "metrics": [
+    {
+      "alias": "foreign",
+      "key": "foreign-resident-count-per-100k",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "vacancy",
+      "key": "vacant-housing-ratio",
+      "years": [
+        2023
+      ]
+    }
+  ]
+}

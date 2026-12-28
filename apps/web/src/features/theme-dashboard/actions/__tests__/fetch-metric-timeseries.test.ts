@@ -155,6 +155,16 @@ describe("fetchMetricTimeseriesAction — データが無いとき", () => {
     expect(result.points).toHaveLength(0);
     expect(readStatsValues).not.toHaveBeenCalled();
   });
+
+  it("読み取りの失敗は「データ無し」と区別できる印を付ける", async () => {
+    const unavailable = { points: [], source: "none", unavailable: true };
+    readRankingItemFromR2.mockResolvedValueOnce({ success: false, error: new Error("R2 timeout") });
+    expect(await fetchMetricTimeseriesAction("total-population", "13000")).toEqual(unavailable);
+
+    readRankingItemFromR2.mockResolvedValue(item(ESTAT_CONFIG));
+    readStatsValues.mockRejectedValue(new Error("R2 timeout"));
+    expect(await fetchMetricTimeseriesAction("total-population", "13000")).toEqual(unavailable);
+  });
 });
 
 it('暦年の気象指標は旧snapshotの年度ラベルを補正する', async () => {

@@ -12,7 +12,7 @@ apps/web の部品 (例 `RankedKpiGrid`) の表記や route の依存 (例 ダ�
 
 **Why:** 2026-10-21、変更した部品・route のテストだけ回して push し、別ディレクトリにある既存テスト (`src/__tests__/download-indexing.test.ts` の vi.mock に新しい関数が無い、`RankedKpiGrid.test.tsx` が旧表記を期待) が develop-quality-gate の Unit Tests (web) で落ちた。全件でも 1〜2 分で終わる。
 
-**How to apply:** 表記・関数の呼び出しを変えたら、旧表記の文字列や mock 対象の import 元 (`@stats47/ranking/server` 等) を `grep -rn` で探し、最後に全件を回す。このマシンでは `eslint-dependency-compatibility.test.ts` の 1 件が環境由来で落ちる (CI では通る) ので、それ以外が 0 件かで判断する。関連: [[develop-had-no-ci-gate]]
+**How to apply:** 表記・関数の呼び出しを変えたら、旧表記の文字列や mock 対象の import 元 (`@stats47/ranking/server` 等) を `grep -rn` で探し、最後に全件を回す。このマシンでは `eslint-dependency-compatibility.test.ts` の 1 件が環境由来で落ちる (CI では通る) ので、それ以外が 0 件かで判断する。関連: [[feedback_develop_had_no_ci_gate]]
 
 **別ブランチの取り込みも同じ (2026-10-25)**: Codex の 68 コミットを develop へマージしたとき、変更ファイルが見えた admin の content-operations テスト 1 本だけを回して push し、admin の別テスト 2 件 (content route の fixture に新しい必須台帳 `data/note/cover-assets.json` が無い / M1 note の本文件数の期待値) が main 行き PR の Unit Tests で落ちた。取り込みの後は `git diff --name-only` に現れた workspace (apps/admin・packages/* 等) ごとに vitest を全件回す。
 

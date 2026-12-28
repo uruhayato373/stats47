@@ -110,6 +110,20 @@ hit していれば `effect/pending` に留まり、確定ラベルは付かな�
 - **再現コマンド**: `node .claude/scripts/metrics/ga4-query.mjs --start 2026-11-30 --end 2026-12-13 --dims isoYearIsoWeek --metrics eventCount --filter 'eventName==page_view' --filter 'pagePath^=/blog/' --filter 'pageReferrer*=stats47.jp/ranking/' --japan` (分子)。分母は pagePath を `^=/ranking/` にして pageReferrer の条件を外す。副指標は `--filter 'eventName==nav_click' --filter 'customEvent:nav_surface==ranking_blog'`。
 - **次の期日と判定基準**: 2026-12-21 に `--end 2026-12-20` で W49〜W51 を取り直す。3 週の主指標が 3.27% 以上に戻れば「位置が主因」と記録して行を閉じる。2.17% 前後のままなら位置は主因でなく、[仮説] 検索流入の構成変化を、分母のページ別内訳を W42 と比べて確かめる。中間なら pending のまま、次の窓を足す。
 
+#### 2026-12-26 終了 (判定不能。effect/* は付けない)
+
+- **使える窓**: 右レールへ戻したあとの ISO 週で、単独の値があるのは W49 94/4,300 = 2.19% と W50 126/4,123 = 3.06% (上の表)。W51 (12-14〜12-20) は手元で取れない (`ga4-query.mjs` の鍵は CI だけにある)。予定の3週に対して2週である。
+- **参考値 (定義が違うので上の基準と直接比べない)**: 週次 snapshot の28日集計で `internal-transitions.csv` の ranking→blog ÷ `content-group.csv` の ranking の PV。W45 803/22,658 = 3.54%、W46 714/23,766 = 3.00%、W47 616/23,686 = 2.60%、W48 507/21,868 = 2.32%、W49 456/20,836 = 2.19%、W50 457/18,530 = 2.47%、W51 (11-22〜12-19) 433/16,720 = 2.59%。窓は互いに重なり、W51 の窓には戻す前の 11-22〜11-24 が入る。
+- **判定**: 判定不能。週ごとに読むと、W49 が 3.27% 未満なので「3週が 3.27% 以上に戻る」は満たさず、W50 が 3.06% なので「2.17% 前後のまま」にも当たらない。W51 がどんな値でもこの読みは混在になる。3週の合計で読む場合は W51 が無いので決まらない。「位置が主因」は支持も棄却もできない。検索流入の構成変化の仮説は確かめていない。
+- **待たない理由**: 2026-12-25 の #1503 (ba7a4d50e0) で右レールの分野の一覧と同じ調査の一覧を外し、本文の一覧の中身も変えた。関連記事のカード自体は右レールに残るが、周りの導線が変わったので、以後の週は同じ条件の比較にならない。
+- **引き継ぎ**: ランキングページの次の観測は `RANKING-FIRST-VIEW-RELEASE-01` (`.claude/todo/annual.md`、期日 2027-01-22)。その判定指標はランキング→ランキングの遷移と LCP で、ranking→blog は条件に含まれていない。
+- **次の一手**: 右レールの配置は変えない。観測は終了。`improvements.md` には短い行を残す。週次レビュー 2026-W50 の申し送りがこの ID を振り分け先にしており、実行台帳 `.claude/state/backlog-loop/ledger.json` に完了の記録が無いまま行を消すと `npm run docs:check` が DG084 の error になるため。台帳に完了を記録できたら行を削除する。
+- **再現コマンド** (参考値):
+
+```sh
+node -e 'const fs=require("fs");const rd=f=>fs.readFileSync(f,"utf8").trim().split("\n").slice(1).map(l=>l.split(","));for(let i=45;i<=51;i++){const d=`data/ga4/snapshots/2026-W${i}/`;const n=rd(d+"internal-transitions.csv").filter(r=>r[0]==="ranking"&&r[1]==="blog").reduce((a,r)=>a+ +r[2],0);const p=rd(d+"content-group.csv").filter(r=>r[0]==="ranking").reduce((a,r)=>a+ +r[3],0);console.log("W"+i,n,p,(n/p*100).toFixed(2))}'
+```
+
 ### [BLOG-SRCLINK-01] 効果判定は行わず、ブログ→ランキング回遊の新定義 baseline を記録 (2026-10-27)
 
 - **判定**: 判定しない (行の手順どおり新 baseline の記録で閉じる)。07-24 の source-link 配置是正の効果は、2026-09-26 の二重計測是正をまたぐため before/after では判定できない (`data/releases/2026-09-26-ga4-measurement-v2.json` の `doNotCompareAcross`)。

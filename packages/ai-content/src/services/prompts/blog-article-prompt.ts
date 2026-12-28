@@ -365,7 +365,7 @@ export function buildBlogCriticPrompt(
 次の形式で出力してください。前置きは書きません。
 
 ---
-reviewer: gemini-critic
+reviewer: headless-critic
 verdict: PASS または REVISE
 date: <今日の日付 YYYY-MM-DD 形式>
 ---

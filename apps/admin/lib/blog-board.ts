@@ -6,7 +6,7 @@
 
 export type BlogStatus = "published" | "unpublished" | "gone";
 
-export type BlogArticle = { slug: string; title: string; status: BlogStatus; publishedAt?: string };
+export type BlogArticle = { slug: string; title: string; status: BlogStatus; publishedAt?: string; updatedAt?: string };
 export type Traffic = { clicks: number; impressions: number };
 
 /** 型が規則で決まらない記事のファセット値 */

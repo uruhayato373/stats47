@@ -1,5 +1,6 @@
 import 'server-only';
 
+import { logger } from '@stats47/logger/server';
 import { fetchFromR2AsJson } from '@stats47/r2-storage/server';
 
 /** build-geo-questions.ts の出力 (R2 app/geo/questions/<slug>.json) */
@@ -22,7 +23,8 @@ export async function loadGeoQuestionResult(slug: string): Promise<GeoQuestionRe
   try {
     const result = await fetchFromR2AsJson<GeoQuestionResult>(`app/geo/questions/${slug}.json`);
     return result?.slug === slug && Array.isArray(result.years) ? result : null;
-  } catch {
+  } catch (error) {
+    logger.error({ error, slug }, '地域分析の問いの結果を読めませんでした');
     return null;
   }
 }

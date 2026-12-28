@@ -30,8 +30,25 @@ export const denselyInhabitedDistrictPopulation: MetricConfig = {
       2010,
       2015,
       2020,
+      2025,
     ],
   },
+  "supplementalSources": [
+    {
+      "years": [2025],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004065863",
+        "cdTab": "2025_01",
+        "cdCat01": "0000A",
+        "cdCat02": "0",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065863",
+      },
+      "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の表（0004065863）から直接取る。人口集中地区符号「総数」・男女「総数」の人口。2020年は旧表 0003445079 の同じ分類で、社会・人口統計体系に値のある 984 市区町村（政令指定都市の区を含む）のすべてが一致することを確認済み (2026-12-26)。2025年は968件で、人口集中地区の無い市区町村は表に載らず欠測になる。都道府県の値は変えない。",
+      "entities": ["city"],
+    },
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -4,8 +4,10 @@ import { ContentNavigation } from '@/components/rail/ContentNavigation';
 import { railNavRowClassName } from '@/components/surface';
 
 import { RelatedArticles } from '@/features/content-navigation/RelatedArticles';
-import { readContentRecommendations } from '@/features/content-navigation/server';
+import { readRankingRelatedArticles } from '@/features/content-navigation/server';
 import { findKindleProductForBlog, TrackedProductLink } from '@/features/products';
+
+import { RankingThemeLinks } from './RankingThemeLinks';
 
 import type { AreaType } from '@stats47/types';
 
@@ -22,8 +24,9 @@ interface Props {
  */
 export async function RelatedArticlesCard({ rankingKey, areaType, placement }: Props) {
   if (areaType !== 'prefecture') return null;
-  const items = await readContentRecommendations({ sourceId: `ranking:${rankingKey}`, kinds: ['blog'], limit: 3 });
-  if (!items.length) return null;
+  const items = await readRankingRelatedArticles(rankingKey);
+  // 合う記事が無いとき、右レールは下のテーマのカードが先頭になる。本文の下に積む幅では、記事の枠にテーマを出す
+  if (!items.length) return placement === 'body' ? <RankingThemeLinks rankingKey={rankingKey} /> : null;
   const product = items.map(item => findKindleProductForBlog(item.key)).find(Boolean);
   const productLink = (className: string) => product && (
     <TrackedProductLink href={hrefFor('product', { slug: product.slug })} label={`${product.id}:${product.title}`} surface="ranking_product" product={product} className={className}>

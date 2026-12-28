@@ -49,6 +49,15 @@
             "command": "node \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/pre-browser-admin-read.mjs"
           }
         ]
+      },
+      {
+        "matcher": "mcp__.*__(create_pull_request|merge_pull_request|enable_pr_auto_merge|set_auto_merge)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/pre-mcp-release.mjs"
+          }
+        ]
       }
     ],
     "SessionStart": [

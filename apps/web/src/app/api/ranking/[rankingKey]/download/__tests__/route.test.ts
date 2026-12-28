@@ -9,7 +9,7 @@ const values = [
 ];
 
 vi.mock("@stats47/ranking/server", () => ({
-  getRankingDownloadSeries: vi.fn(async () => [{ basisKey: "original", basisLabel: "総数", values }]),
+  getRankingDownloadSeries: vi.fn(async () => ({ success: true, data: [{ basisKey: "original", basisLabel: "総数", values }] })),
   buildSingleSeriesCsv: vi.fn((_values: unknown, citation?: { title?: string; pageUrl: string }) =>
     `﻿都道府県コード,都道府県名,2025年\n13000,東京都,100\n\n指標,${citation?.title ?? ""}\n掲載ページ,${citation?.pageUrl ?? ""}`),
   buildAllBasesCsv: vi.fn(() => ""),
@@ -24,7 +24,7 @@ vi.mock("@stats47/visualization/server", () => ({
 }));
 
 const { GET } = await import("../route");
-const { getRankingDownloadSeries, readRankingItemFromR2 } = await import("@stats47/ranking/server");
+const { buildSingleSeriesCsv, getRankingDownloadSeries, readRankingItemFromR2 } = await import("@stats47/ranking/server");
 
 // テスト用の NextRequest (vitest.shims.ts) は nextUrl を持たないので、既存の route テストと同じく足す
 const call = (query: string) => {
@@ -76,7 +76,7 @@ describe("GET /api/ranking/[rankingKey]/download", () => {
   it("別の指標は元指標に登録したものだけを受け付け、題に系列の名前を添える (RANKING-DOWNLOAD-PARITY-01)", async () => {
     const item = { rankingKey: "total-population", title: "総人口", calculation: { normalizationOptions: [{ type: "series", metric: "population-per-x", label: "X当たり", unit: "人" }] } };
     vi.mocked(readRankingItemFromR2).mockResolvedValue({ success: true, data: item } as never);
-    vi.mocked(getRankingDownloadSeries).mockResolvedValueOnce([{ basisKey: "population-per-x", basisLabel: "X当たり", sourceMetricKey: "population-per-x", values }] as never);
+    vi.mocked(getRankingDownloadSeries).mockResolvedValueOnce({ success: true, data: [{ basisKey: "population-per-x", basisLabel: "X当たり", sourceMetricKey: "population-per-x", values }] } as never);
     const res = await call("format=geojson&basis=population-per-x");
     expect(res.status).toBe(200);
     expect((await res.json()).features[0].properties.title).toBe("総人口（X当たり）");
@@ -85,5 +85,65 @@ describe("GET /api/ranking/[rankingKey]/download", () => {
     const calls = vi.mocked(getRankingDownloadSeries).mock.calls.length;
     expect((await call("format=geojson&basis=unregistered-metric")).status).toBe(400);
     expect(vi.mocked(getRankingDownloadSeries).mock.calls).toHaveLength(calls);
+  });
+
+  describe("R2 の一時的な読み取り失敗を長期保存しない", () => {
+    const failure = { success: false, error: new Error("R2 unavailable") } as never;
+    const expectNotShared = (res: Response) => {
+      expect(res.headers.get("Cache-Control")).toContain("no-store");
+      expect(res.headers.has("Cloudflare-CDN-Cache-Control")).toBe(false);
+    };
+
+    it("値が読めなければ、欠けたファイルではなく 503 を返す", async () => {
+      vi.mocked(getRankingDownloadSeries).mockResolvedValueOnce(failure);
+      const res = await call("format=csv&basis=all-bases");
+      expect(res.status).toBe(503);
+      expect(res.headers.get("Retry-After")).toBeTruthy();
+      expectNotShared(res);
+    });
+
+    it("登録の確認に使う item が読めなければ、不正な指定 (400) と言わず 503 を返す", async () => {
+      vi.mocked(readRankingItemFromR2).mockResolvedValueOnce(failure);
+      const res = await call("format=csv&basis=population-per-x");
+      expect(res.status).toBe(503);
+      expectNotShared(res);
+    });
+
+    it("出典だけが読めないときはダウンロードを止めず、その回の応答を保存しない", async () => {
+      vi.mocked(readRankingItemFromR2).mockResolvedValueOnce(failure);
+      const res = await call("format=csv&basis=original");
+      expect(res.status).toBe(200);
+      expectNotShared(res);
+    });
+
+    it("別の指標の出典が読めないときも保存しない", async () => {
+      vi.mocked(getRankingDownloadSeries).mockResolvedValueOnce({
+        success: true,
+        data: [
+          { basisKey: "original", basisLabel: "総数", values },
+          { basisKey: "population-per-x", basisLabel: "X当たり", sourceMetricKey: "population-per-x", values },
+        ],
+      } as never);
+      vi.mocked(readRankingItemFromR2).mockImplementation(async (key) =>
+        (key === "population-per-x" ? failure : { success: true, data: { title: "総人口" } }) as never);
+      const res = await call("format=csv&basis=all-bases");
+      expect(res.status).toBe(200);
+      expectNotShared(res);
+    });
+
+    it("すべて読めたときは従来どおり edge に保存する", async () => {
+      vi.mocked(readRankingItemFromR2).mockResolvedValue({ success: true, data: { title: "総人口" } } as never);
+      const res = await call("format=csv&basis=original");
+      expect(res.status).toBe(200);
+      expect(res.headers.get("Cloudflare-CDN-Cache-Control")).toContain("max-age=2592000");
+    });
+  });
+
+  it("Shift_JIS に無い文字を「?」にせず、読める文字へ置き換える", async () => {
+    vi.mocked(buildSingleSeriesCsv).mockReturnValueOnce("都道府県コード,面積100km²あたり,㎡,2〜4,−5,𠮷");
+    const res = await call("format=csv&basis=original&encoding=sjis");
+    const iconv = (await import("iconv-lite")).default;
+    const text = iconv.decode(Buffer.from(await res.arrayBuffer()), "Shift_JIS");
+    expect(text).toBe("都道府県コード,面積100km2あたり,㎡,2～4,－5,?");
   });
 });

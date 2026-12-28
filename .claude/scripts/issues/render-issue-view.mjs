@@ -14,6 +14,7 @@ import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 import { classifyCoverage, computeReach, indexPages, parentIdOf, parseCsv, READ_THRESHOLD, sumTraffic } from "../../../packages/ops/src/issues/issue-graph-core.mjs";
 import { SITE_ORIGIN } from "../../../packages/types/mirror/site-config.cjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const PROJECT_ROOT = resolve(fileURLToPath(import.meta.url), "../../../..");
 const SITE = SITE_ORIGIN;
@@ -36,7 +37,7 @@ const snapDir = datasetDir("gsc.snapshots");
 const weeks = existsSync(join(PROJECT_ROOT, snapDir))
   ? readdirSync(join(PROJECT_ROOT, snapDir)).filter((w) => /^\d{4}-W\d{2}$/.test(w)).sort().slice(-4)
   : [];
-const traffic = sumTraffic(weeks.map((w) => join(PROJECT_ROOT, snapDir, w, "pages.csv")).filter(existsSync).map((f) => parseCsv(readFileSync(f, "utf8"))));
+const traffic = sumTraffic(weeks.map((w) => join(PROJECT_ROOT, snapDir, w, "pages.csv")).filter(existsSync).map((f) => parseCsv(readCsvParts(f))));
 const { byKind, orphanRead } = classifyCoverage({ pages, reach: computeReach({ issues, links, pages }), traffic });
 
 const ref = (id) => {

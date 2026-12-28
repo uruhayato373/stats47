@@ -62,4 +62,19 @@ describe('SiteLink', () => {
     expect(screen.getByText('ブログ')).toHaveAttribute('data-prefetch', 'null');
     expect(prefetch).not.toHaveBeenCalled();
   });
+
+  // テーマは覚えている県があると県のページへ転送する。画面内の移動は転送で hash を落とすので、通常の移動にする
+  it('hash 付きのテーマへのリンクは next/link を使わず、hash の無いテーマは従来どおり', () => {
+    render(
+      <>
+        <SiteLink href="/themes/labor-wages#theme-labor-wages-panel-minimum-wage">指標の場所</SiteLink>
+        <SiteLink href="/themes/labor-wages">テーマ</SiteLink>
+        <SiteLink href="/ranking#list">一覧</SiteLink>
+      </>,
+    );
+    expect(screen.getByText('指標の場所')).not.toHaveAttribute('data-prefetch');
+    expect(screen.getByText('指標の場所')).toHaveAttribute('href', '/themes/labor-wages#theme-labor-wages-panel-minimum-wage');
+    expect(screen.getByText('テーマ')).toHaveAttribute('data-prefetch', 'false');
+    expect(screen.getByText('一覧')).toHaveAttribute('data-prefetch', 'false');
+  });
 });

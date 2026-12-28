@@ -270,12 +270,7 @@ PPNNN
 
 ## 地図ページ
 
-**URL**: `/ports`（`apps/web/src/app/ports/page.tsx`）
-
-Leaflet バブルマップで表示。バブルサイズ = 値に比例（sqrt スケール）。
-- 指標切替: 海上出入貨物量 ↔ 入港船舶隻数
-- クリックで港湾詳細（輸出入内訳）表示
-- ダークモード対応
+`/ports` のページは廃止し、テーマのページへ 301 で転送している（`apps/web/src/config/legacy-theme-redirects.ts`）。
 
 ## 地図位置データソース
 

@@ -25,10 +25,10 @@ test('metric linkage reads every shard and rejects missing or duplicate metric I
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'stats47-metric-linkage-'));
   assert.throws(() => loadMetricLinkage(directory), /索引が無い/);
   const shard = (name, metricKey) => fs.writeFileSync(path.join(directory, name), JSON.stringify({version: 1, entries: [{metricKey, sources: [{statsDataId: 'TABLE'}]}]}));
-  shard('linkage-001.json', 'beta');
-  shard('linkage-000.json', 'alpha');
-  assert.deepEqual(loadMetricLinkage(directory).map((entry) => entry.metricKey), ['alpha', 'beta']);
+  shard('linkage-000.json', 'beta');
   shard('linkage-001.json', 'alpha');
+  assert.deepEqual(loadMetricLinkage(directory).map((entry) => entry.metricKey), ['alpha', 'beta']);
+  shard('linkage-000.json', 'alpha');
   assert.throws(() => loadMetricLinkage(directory), /重複または不正/);
 });
 import { PREFECTURES } from "../../../../area/mirror/prefectures.cjs";

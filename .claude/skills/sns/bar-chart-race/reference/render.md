@@ -6,7 +6,7 @@
 
 ## 前提条件
 
-- 各ディレクトリに `config.json` と `data.json` が存在すること（`/generate-bar-chart-race` で生成）
+- 各ディレクトリに `config.json` と `data.json` が存在すること（`/bar-chart-race --step generate` で生成）
 - Chrome がインストールされていること
 
 ## 引数
@@ -29,7 +29,7 @@
 
 ### Step 1: キャプション生成
 
-レンダリング前に `/post-bar-chart-race-captions` スキルの手順でキャプションを生成・保存する。
+レンダリング前に `/bar-chart-race --step captions`の手順でキャプションを生成・保存する。
 既にキャプションが存在する場合はスキップ可。
 
 ### Step 2: dry-run で確認
@@ -86,6 +86,6 @@ npm run pipeline:bar-chart-race --workspace remotion -- --platform x --dry-run
 - `apps/remotion/scripts/pipeline/render-bar-chart-race.ts` — レンダリングスクリプト
 - `.local/r2/sns/bar-chart-race/<key>/config.json` — 設定ファイル
 - `.local/r2/sns/bar-chart-race/<key>/data.json` — フレームデータ
-- `/generate-bar-chart-race` — データ生成スキル
-- `/post-bar-chart-race-captions` — キャプション生成スキル
+- `/bar-chart-race --step generate` — データ生成スキル
+- `/bar-chart-race --step captions` — キャプション生成スキル
 - `/preview-remotion --type bar-chart-race` — プレビュースキル

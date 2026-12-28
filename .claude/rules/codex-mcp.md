@@ -88,7 +88,7 @@ url: https://chatgpt.com/backend-api/codex/responses
 Claude Codeが生成要求JSONを組み立て直さず、
 `npm run blog-images:codex -- request --slug <slug>` の `mcp.arguments` をそのまま使う。
 
-1. `mcp__codex__codex` を `sandbox: read-only` / `approval-policy: never` / repo root `cwd` で呼ぶ。 `model_not_found` のときは `~/.codex/models_cache.json` の `visibility: list` のモデルを `model` に指定する (2026-11-06 は `gpt-6-astra`。`config.toml` の `gpt-6-sol` は ChatGPT アカウントで使えない)。`ingest-article` は公開前の記事なら `--article` も付ける
+1. `mcp__codex__codex` を `sandbox: read-only` / `approval-policy: never` / repo root `cwd` で呼ぶ。 `model_not_found` のときは `~/.codex/models_cache.json` の `visibility: list` のモデルを `model` に指定する (2026-11-06 は `gpt-6-astra`。`config.toml` の `gpt-6-sol` は ChatGPT アカウントで使えない。2026-12-25 の既定 `gpt-6.3-astra` も使えず、`gpt-6-astra` で通った)。`ingest-article` は公開前の記事なら `--article` も付ける
 2. Codexは組み込み `$imagegen` で1枚だけ生成し、repoを編集せず生成画像pathとprompt hashを返す。
 3. Claude側が `npm run blog-images:codex -- ingest ...` で1200×630 JPEGへ正規化してgit assetへ取り込む。
 4. `npm run check:blog-images` と画像pipeline testを通す。
@@ -129,8 +129,8 @@ MCP 経由は同期呼び出しなので、**別プロセス Codex で起きて�
    走らせたまま `workspace-write` の codex を呼ぶと、同時性の race が復活する
 2. **`git add -A` / `commit -a` 厳禁**。編集後は `git status --short` で touch されたパスを確認し、
    **明示パス add** → `git diff --cached --name-only` で混入チェックしてから commit
-3. **取り込み後の検証は `npm run type-check` (turbo 全パッケージ)**。
-   `apps/web` 単体 tsc では monorepo 横断の型不整合を検出できない (2026-06-21 に CI 2 回 fail した実例)
+3. **取り込み後の検証は `.claude/rules/local-environment.md`「検証コマンドの粒度」に従う**。
+   共通の型・依存が変わる場合に `apps/web` 単体 tsc だけで済ませない (2026-06-21 に CI 2 回 fail した実例)。
 4. `package.json` を触られた場合は `npm install --package-lock-only` で lock を同期する
    (同じく 2026-06-21 の `npm ci` 失敗原因)
 5. **codex の成果物はレビューしてから自分で commit する。** codex 自身に commit / push させない

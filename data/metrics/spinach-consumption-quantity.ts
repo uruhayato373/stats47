@@ -42,7 +42,6 @@ export const spinachConsumptionQuantity: MetricConfig = {
   "calculation": {
     "isCalculated": false,
   },
-  "seoTitle": "ほうれんそう消費量ランキング｜県庁所在市の二人以上世帯",
-  "seoDescription": "家計調査の二人以上世帯について、県庁所在市のほうれんそう消費量を比較。各都市の値、対象年、出典と集計上の注意を確認できます。",
+  "seoNote": "二人以上の世帯の値です。",
   "isActive": true,
 };

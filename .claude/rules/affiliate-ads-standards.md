@@ -840,8 +840,6 @@ banner 上位 1 + text 上位 2 で頭打ちだったため。
   `.claude/scripts/ads/audit-affiliate-compliance.ts` (直接配置・PR 表記)
 - 配置マップ (§12): `.claude/scripts/ads/build-placement-map.mjs` + `lib/placement-map-core.mjs` (+ `__tests__/`)
   → 週次 `affiliate-dashboard-refresh.yml` の artifact (読むときは `.claude/scripts/ads/fetch-placement-map.mjs`)
-- 楽天動的 (§12): `apps/web/src/features/ads/lib/rakuten-api.ts` /
-  `constants/{furusato-nozei,product-keywords}.ts` / `components/{FurusatoNozeiCard,RakutenItemsCard}.tsx`
 - 機械状態: `data/affiliate/{affiliate-operations-latest,inventory-latest,compliance-latest}.json` / 実験台帳 `data/affiliate/experiments.json`
   (生成: `build-affiliate-operations-state.ts` + 週次 CI。**在庫数・gap は state から読む — 文書に固定しない**)
 - GA4 計測: `.claude/scripts/ads/fetch-affiliate-ga4.cjs` / `apps/web/src/lib/analytics/events.ts`

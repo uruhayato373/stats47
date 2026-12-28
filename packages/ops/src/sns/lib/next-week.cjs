@@ -12,6 +12,8 @@ const dayPlus = (day, n) =>
   new Date(Date.parse(day + 'T00:00:00Z') + n * 86400000)
     .toISOString()
     .slice(0, 10);
+// リールの冒頭の比較。予想 = predict、結末先出し = spoiler。
+const OPENINGS = ['predict', 'spoiler'];
 function seal(p) {
   return digest([
     p.id,
@@ -31,6 +33,7 @@ function seal(p) {
     p.planning,
     p.next_week.start,
     p.next_week.input,
+    p.next_week.opening ?? null,
   ]);
 }
 function checked(p) {
@@ -49,6 +52,7 @@ function checked(p) {
     a.bytes < 1 ||
     !/^[a-f0-9]{64}$/.test(a.sha256) ||
     !/^[a-f0-9]{64}$/.test(w.input) ||
+    (ig ? !OPENINGS.includes(w.opening) : w.opening !== undefined) ||
     !Number.isInteger(p.parent_post_id) ||
     !/^[a-z0-9-]+$/.test(key) ||
     p.metric_keys.length !== 1 ||

@@ -46,7 +46,7 @@ export default function QualityPage() {
       </Grid>
 
       <Section title="キュー別" count={queues.length}>
-        <DataTable columns={["キュー", "対象", "欠陥", "内訳", "鮮度", "真実源"]}>
+        <DataTable columns={["キュー", "対象", "欠陥", "内訳", "鮮度", "記事数 (記録 → 現行)", "担当と作り直し方", "真実源"]}>
           {queues.map((q) => (
             <Row key={q.key}>
               <Cell nowrap>{q.label}</Cell>
@@ -66,7 +66,20 @@ export default function QualityPage() {
               </Cell>
               <Cell muted>{q.error ?? q.detail ?? ""}</Cell>
               <Cell nowrap>
-                <Freshness iso={q.generatedAt} />
+                {q.rebuild === null ? <span className="text-muted-foreground">その場で計算</span> : <Freshness iso={q.generatedAt} />}
+              </Cell>
+              <Cell nowrap>
+                {q.articles ? (
+                  <StatusBadge tone={q.articles.recorded === q.articles.current ? "good" : "warn"}>
+                    {q.articles.recorded.toLocaleString()} → {q.articles.current.toLocaleString()}
+                  </StatusBadge>
+                ) : (
+                  <span className="text-muted-foreground">—</span>
+                )}
+              </Cell>
+              <Cell muted>
+                {q.owner}
+                {q.rebuild ? <code className="block break-all font-mono text-xs">{q.rebuild}</code> : null}
               </Cell>
               <Cell muted>
                 <code className="font-mono text-xs">{q.file}</code>
@@ -75,7 +88,7 @@ export default function QualityPage() {
           ))}
         </DataTable>
         <p className="text-xs text-muted-foreground">
-          鮮度が古いキューの数字は「現在の欠陥数」ではありません (生成が止まっている可能性)。
+          鮮度が古いキューの数字は「現在の欠陥数」ではありません。記事数が現行と違うキューは、増えた記事をまだ調べていません。
           ブログ品質の詳細は{" "}
           <a href="/strategy/status" className="font-medium underline-offset-4 hover:underline">
             プロジェクト現況

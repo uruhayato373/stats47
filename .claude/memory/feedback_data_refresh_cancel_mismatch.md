@@ -9,4 +9,4 @@ metadata:
 
 **Why:** 工程の残り時間を過去の総所要時間から推定して「残り10分」と伝えたが、実際は約35分残っていた。
 
-**How to apply:** 止める提案の前にログの Progress で残件を読む。止めたら `npm run audit:public-data-contract` を実行し、`[year]` の指標を `snapshot_scope=ranking` で作り直す。あわせて [[feedback-r2-write-pending-replaced]] も確認する。
+**How to apply:** 止める提案の前にログの Progress で残件を読む。止めたら `npm run audit:public-data-contract` を実行し、`[year]` の指標を `snapshot_scope=ranking` で作り直す。あわせて [[feedback_r2_write_pending_replaced]] も確認する。

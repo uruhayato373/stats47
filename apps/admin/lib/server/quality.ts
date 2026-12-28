@@ -29,18 +29,87 @@ export interface QualityQueue {
   defectLabel: string;
   detail: string;
   error?: string;
+  /** 作り直すコマンド。null は保存した記録ではなく、画面を開くたびに計算する */
+  rebuild: string | null;
+  /** 作り直す担当 (週次レビューの監査名、または止まっている理由) */
+  owner: string;
+  /** 記事を母数にする監査で、記録の記事数と現行の記事数の差。比べられなければ null */
+  articles: { recorded: number; current: number } | null;
+}
+
+/**
+ * 監査ごとの作り直し方と担当。記録の中には書かれていないので、ここに 1 か所だけ置く。
+ * `weekly:audits -- --only <名前>` の名前は .claude/scripts/management/weekly-audits/ のファイル名。
+ */
+const weekly = (name: string) => ({ rebuild: `npm run weekly:audits -- --only ${name}`, owner: `週次レビュー (${name})` });
+const URL_AUDIT = `${datasetDir("site.link-audit")}/url-audit.json`;
+const STOPPED = "停止中 (入力だったローカルの記事の写しを廃止)";
+const REBUILD: Record<string, { rebuild: string | null; owner: string }> = {
+  "content-operations": { rebuild: null, owner: "画面を開くたびに計算" },
+  "catalog-audit": { rebuild: null, owner: "画面を開くたびに計算" },
+  "public-urls": {
+    rebuild: "npx tsx --tsconfig apps/web/tsconfig.json -r ./packages/ranking/src/scripts/setup-cli.js apps/web/scripts/audit-public-urls.ts --write",
+    owner: "公開範囲を変えたとき (手動)",
+  },
+  "blog-remediation": weekly("blog-remediation"),
+  "svg-lineage": weekly("blog-remediation"),
+  "chart-provenance": weekly("blog-remediation"),
+  "internal-link": weekly("internal-links"),
+  "ranking-integrity": weekly("ranking-integrity"),
+  provenance: weekly("provenance"),
+  "structure-audit": { rebuild: "node .claude/scripts/blog/audit-article-structure.mjs --base contents/blog", owner: STOPPED },
+  "chart-audit": { rebuild: "node .claude/scripts/blog/audit-chart-quality.mjs --base contents/blog", owner: STOPPED },
+  "page-quality": { rebuild: "npm run state:pull -- page-quality", owner: "週次の自動検査 (quality-suite-weekly。結果は R2)" },
+};
+
+/** 現行の公開記事数。全 URL の検査の記録から読む (無ければ比べない) */
+function currentArticleCount(): number | null {
+  const file = URL_AUDIT;
+  if (!fileExists(file)) return null;
+  const n = readJson<{ byType?: { blog?: { total?: number } } }>(file).byType?.blog?.total;
+  return typeof n === "number" ? n : null;
 }
 
 const Q = "data";
+
+/** 監査の記録のうち、この画面が読む項目。記録ごとに持つ項目が違うので、どれも無いことがある */
+interface QueueFile {
+  generatedAt?: string;
+  generated_at?: string;
+  mode?: string;
+  total?: number;
+  checked?: number;
+  defectCount?: number;
+  totalLinks?: number;
+  articles?: number;
+  metricTotal?: number;
+  needsWorkCount?: number;
+  articlesScanned?: number;
+  articlesViolating?: number;
+  articlesWithCharts?: number;
+  articlesWithErrors?: number;
+  totalSvgs?: number;
+  articlesDarkModeNonCompliant?: number;
+  totals?: Record<string, number>;
+  summary?: Record<string, number>;
+  byStatus?: Record<string, number>;
+  byVerdict?: Record<string, number>;
+  byClass?: Record<string, number>;
+  byType?: Record<string, { total?: number; broken?: number }>;
+  violations?: { severity?: string; url?: string }[];
+  results?: unknown[];
+}
 
 function q(
   key: string,
   label: string,
   file: string,
   defectLabel: string,
-  extract: (d: any) => { generatedAt?: string | null; total?: number | null; defects?: number | null; detail?: string },
+  extract: (d: QueueFile) => { generatedAt?: string | null; total?: number | null; defects?: number | null; detail?: string; articles?: number | null },
 ): QualityQueue {
   const base: QualityQueue = {
+    ...REBUILD[key]!,
+    articles: null,
     key,
     label,
     file,
@@ -52,7 +121,7 @@ function q(
     detail: "",
   };
   if (!base.exists) return base;
-  const r = wrap(() => extract(readJson<any>(file)));
+  const r = wrap(() => extract(readJson<QueueFile>(file)));
   if (typeof r === "object" && r !== null && "error" in r) {
     return { ...base, error: (r as { error: string }).error };
   }
@@ -62,7 +131,13 @@ function q(
     total: r.total ?? null,
     defects: r.defects ?? null,
     detail: r.detail ?? "",
+    articles: compareArticles(r.articles),
   };
+}
+
+function compareArticles(recorded: number | null | undefined): QualityQueue["articles"] {
+  const current = recorded == null ? null : currentArticleCount();
+  return recorded == null || current == null ? null : { recorded, current };
 }
 
 export function qualityQueues(): QualityQueue[] {
@@ -70,6 +145,8 @@ export function qualityQueues(): QualityQueue[] {
   const contentQueue: QualityQueue =
     typeof content === "object" && content !== null && "error" in content
       ? {
+          ...REBUILD["content-operations"]!,
+          articles: null,
           key: "content-operations",
           label: "コンテンツ・参考文献展開SSOT",
           file: "SNS / note / Kindle / source inventory の各SSOT",
@@ -82,6 +159,8 @@ export function qualityQueues(): QualityQueue[] {
           error: content.error,
         }
       : {
+          ...REBUILD["content-operations"]!,
+          articles: null,
           key: "content-operations",
           label: "コンテンツ・参考文献展開SSOT",
           file: "SNS / note / Kindle / source inventory の各SSOT",
@@ -99,6 +178,12 @@ export function qualityQueues(): QualityQueue[] {
         };
   return [
     contentQueue,
+    q("public-urls", "公開URLの全件検査", URL_AUDIT, "是正", (d) => ({
+      generatedAt: d.generatedAt,
+      total: d.totals?.total ?? null,
+      defects: d.totals?.fix ?? null,
+      detail: `正常 ${d.totals?.ok ?? "-"} / 未検証 ${d.totals?.unverified ?? "-"}`,
+    })),
     q(
       "blog-remediation",
       "ブログ品質 是正キュー",
@@ -149,6 +234,7 @@ export function qualityQueues(): QualityQueue[] {
           generatedAt: d.generatedAt,
           total: d.totalLinks ?? null,
           defects: broken,
+          articles: d.articles ?? null,
           detail: Object.entries(byType)
             .map(([k, v]) => `${k} ${v.broken ?? 0}/${v.total ?? 0}`)
             .join(" / "),
@@ -193,6 +279,7 @@ export function qualityQueues(): QualityQueue[] {
         generatedAt: d.generatedAt,
         total: d.articlesScanned ?? null,
         defects: d.articlesViolating ?? null,
+        articles: d.articlesScanned ?? null,
         detail: "",
       }),
     ),
@@ -216,7 +303,7 @@ export function qualityQueues(): QualityQueue[] {
       (d) => {
         const violations = Array.isArray(d.violations) ? d.violations : [];
         const errorUrls = new Set(
-          violations.filter((v: { severity?: string }) => v.severity === "error").map((v: { url?: string }) => v.url)
+          violations.filter((v) => v.severity === "error").map((v) => v.url)
         );
         return {
           generatedAt: d.generated_at,
@@ -238,6 +325,8 @@ export function qualityQueues(): QualityQueue[] {
 function catalogAuditQueue(): QualityQueue {
   const summary = catalogAuditSummary();
   return {
+    ...REBUILD["catalog-audit"]!,
+    articles: null,
     key: "catalog-audit",
     label: "テーマカタログ完全性 (選定根拠・HARM)",
     file: `${datasetDir("themes.catalogs")}/ (JSON SSOT)`,

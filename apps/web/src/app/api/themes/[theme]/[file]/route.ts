@@ -5,7 +5,8 @@
  *   /api/themes/population-dynamics/yoy-total-population.json
  *     → app/themes/population-dynamics/yoy-total-population.json
  */
-import { LONG_LIVED_DATA_CACHE_HEADERS, NO_STORE_CACHE_HEADERS } from "@/lib/cache-policy";
+import { NO_STORE_CACHE_HEADERS } from "@/lib/cache-policy";
+import { proxyR2Json } from "@/lib/fetch-r2-json-proxy";
 
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
 
@@ -26,17 +27,5 @@ export async function GET(
     return new Response("invalid path", { status: 400, headers: NO_STORE_CACHE_HEADERS });
   }
 
-  const res = await fetch(`${R2_BASE}/${theme}/${file}`, {
-    cache: "force-cache",
-  });
-  if (!res.ok) {
-    return new Response("not found", { status: 404, headers: NO_STORE_CACHE_HEADERS });
-  }
-
-  return new Response(res.body, {
-    headers: {
-      "content-type": "application/json; charset=utf-8",
-      ...LONG_LIVED_DATA_CACHE_HEADERS,
-    },
-  });
+  return proxyR2Json(`${R2_BASE}/${theme}/${file}`, "not found");
 }

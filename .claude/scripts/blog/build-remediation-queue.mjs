@@ -39,6 +39,7 @@ import { fileURLToPath } from "node:url";
 
 import { isAnchorRow } from "../../../packages/ops/src/gsc/analyze-ctr-seesaw.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -199,7 +200,7 @@ if (week) {
     "pages.csv",
   );
   if (fs.existsSync(pagesCsv)) {
-    const lines = fs.readFileSync(pagesCsv, "utf8").split(/\r?\n/).filter((l) => l.trim());
+    const lines = readCsvParts(pagesCsv).split(/\r?\n/).filter((l) => l.trim());
     for (let i = 1; i < lines.length; i++) {
       const cols = lines[i].split(",");
       if (cols.length < 5) continue;

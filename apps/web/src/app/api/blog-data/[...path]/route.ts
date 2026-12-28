@@ -35,9 +35,10 @@ export async function GET(
     }
     return await readFromR2(key);
   } catch {
+    // ファイルが無いとき (404) は読み取り側が返す。ここへ来るのは通信か解析の失敗
     return NextResponse.json(
-      { error: "ファイルが見つかりません" },
-      { status: 404, headers: NO_STORE_CACHE_HEADERS },
+      { error: "ファイルを読み込めませんでした" },
+      { status: 502, headers: NO_STORE_CACHE_HEADERS },
     );
   }
 }

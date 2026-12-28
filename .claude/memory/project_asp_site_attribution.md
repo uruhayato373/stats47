@@ -18,7 +18,7 @@ metadata:
 | afb | UIはChosen.js の**実クリック**、成果APIは必須指定した`partner_site_id`＋全行照合 | SID `959426` | `984453` |
 
 **Why:** 「切り替え忘れ」は静かに間違った数値を出すので、事後に気づけない。判定を
-`.claude/scripts/ads/lib/asp-site-guard.mjs` に集約し、**不一致は例外で停止**する設計にしてある
+`packages/ops/src/ads/lib/asp-site-guard.mjs` に集約し、**不一致は例外で停止**する設計にしてある
 (`--force` 相当の迂回手段は意図的に作っていない)。
 
 **How to apply:**
@@ -46,4 +46,4 @@ metadata:
 
 **対策**: native Chromeを終了してからbootstrapする。`measurement/native-profile.mjs`がSingletonLockの存在（dangling symlinkも含む）を検出してexportを停止する。`configured:true`はSecretの設定完了だけで、対象画面とデータ取得の成功ではない。再ログイン依頼の前に、専用Chromeの保存とexportを照合する。
 
-**証拠**: `.claude/scripts/measurement/__tests__/native-profile.test.mjs`、`bootstrap-session.mjs`。個々のCookie値は記録しない。
+**証拠**: `packages/ops/src/measurement/__tests__/native-profile.test.mjs`、`bootstrap-session.mjs`。個々のCookie値は記録しない。

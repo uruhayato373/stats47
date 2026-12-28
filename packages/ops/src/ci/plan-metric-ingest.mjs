@@ -58,7 +58,7 @@ export function changedMetricKeys({ base, head, cwd = process.cwd(), git = runGi
     .sort();
 }
 
-const EXTERNAL_SOURCE = /"?source"?\s*:\s*\{\s*"?kind"?\s*:\s*"external"/;
+const EXTERNAL_SOURCE = /["']?source["']?\s*:\s*\{\s*["']?kind["']?\s*:\s*["']external["']/;
 
 /** 指標の定義の source.kind が external か (ファイルが無ければ false。消した指標は上で除いている) */
 export function isExternalMetric(file, read = (path) => readFileSync(path, "utf8")) {

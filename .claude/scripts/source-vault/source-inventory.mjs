@@ -60,13 +60,21 @@ const PRIVATE_SOURCE_PATTERN =
 const analysesPath = (sourceKey, edition) => path.join(STATE_ROOT, sourceKey, edition, 'analyses.json');
 const KAKEI_MARKETING_ANALYSES_PATH = analysesPath('kakei-marketing', '2015');
 const PREFECTURE_DEVIATION_ANALYSES_PATH = analysesPath('prefecture-deviation', '2018');
-// 全ページを analyses.json のページ範囲で解決する単一PDFの資料 (Kindle 画面スキャン 7 冊)。
+// 全ページを analyses.json のページ範囲で解決する単一PDFの資料。
 // 2026-10-08 まで台帳が無く、重複・出典記述に当たらない本文ページまで既定の「判別不能」へ黙って落ちていた。
 // 再発防止として、台帳の範囲に入らないページがあれば既定値へ落とさず build を止める。
 const FULL_COVERAGE_ANALYSES_SOURCES = new Set([
   'amusement-shop-density',
   'average-income-ranking',
   'capital-city-guide',
+  'finance-allocation',
+  'finance-assembly',
+  'finance-local-tax',
+  'finance-measures',
+  'finance-plan',
+  'finance-primer',
+  'finance-system',
+  'finance-whitepaper',
   'gis-business-guide',
   'money-health-ranking',
   'prefecture-ranking-consumption',

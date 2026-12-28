@@ -6,16 +6,18 @@ import { fetchPrefectures } from '@stats47/area';
 import { isNationalAreaCode } from '@stats47/area/area-code';
 import { METRICS_REGISTRY } from '@stats47/data-configs';
 import { hrefFor } from "@stats47/data-configs/content/href";
-import { scopeHrefsForPrefectureTheme } from '@stats47/data-configs/geo-scope';
+import { forMunicipalityTheme, scopeHrefsForPrefectureTheme } from '@stats47/data-configs/geo-scope';
 import { MUNICIPALITY_THEME_FOR_PREFECTURE_THEME } from '@stats47/data-configs/geo-scope/scope-theme-map';
 import { THEME_CATALOGS } from '@stats47/data-configs/theme-catalog';
 import { normalizeUnitsInText } from '@stats47/data-configs/unit';
 import { NATIONAL_AREA_NAME, getRankingTitle, type AreaThemeCommentary } from '@stats47/ranking';
 import { getSurveyTaxonomyEntries, resolveThemeSurveyTaxonomy } from '@stats47/ranking/survey';
 
+import { ChartErrorBoundary } from '@/components/charts/ChartErrorBoundary';
 import { FaqSection } from '@/components/content/FaqSection';
 import { PageShell, PanelGrid } from '@/components/layout';
 import { THEME_HEROES } from '@/components/layout/page-heroes';
+import { FinanceGuideLink } from '@/components/navigation/FinanceGuideLink';
 import {
   LinkRowFrame,
   linkRowItemClass,
@@ -42,6 +44,7 @@ import { packIndicatorDataMap } from '../lib/indicator-transport';
 import { loadInitialThemeData } from '../lib/initial-theme-data';
 import { KAKEI_RANKING_DIRECTORY } from '../lib/kakei-ranking-directory.generated';
 import { prefectureCityOptions } from '../lib/prefecture-city-options';
+import { DEFAULT_THEME_PREFECTURE } from '../lib/theme-prefecture-preference';
 import {
   buildAreaThemeFaqItems,
   buildFaqStructuredData,
@@ -216,7 +219,7 @@ export async function ThemePageLayout({
       if (!areaContext && isAreaTheme(theme.themeKey) && PREFECTURE_ONLY_SECTIONS.has(key)) return [];
       const Section = THEME_SECTION_REGISTRY[key];
       return Section
-        ? [[key, <Suspense key={key} fallback={null}><Section /></Suspense>]]
+        ? [[key, <ChartErrorBoundary key={key}><Suspense fallback={null}><Section areaCode={areaContext?.areaCode} /></Suspense></ChartErrorBoundary>]]
         : [];
     })
   );
@@ -228,6 +231,8 @@ export async function ThemePageLayout({
   const [chapterRow1, chapterRow2, endRow] = isAdFree
     ? [[], [], []]
     : composeAdRows([['adsense'], ['adsense'], ['adsense']], [THEMES_CONTENT, THEME_ROW_2, THEME_END], []);
+  const hasMunicipalityPages =
+    isAreaTheme(theme.themeKey) && Object.hasOwn(MUNICIPALITY_THEME_FOR_PREFECTURE_THEME, theme.themeKey);
   const providerPrefecture = areaContext ?? initialPrefecture;
   // 指標カードの時系列と章の図の結果を初回描画で渡す (表示直後の POST を出さない。GSC-CRAWL-WASTE-01)
   const initialThemeData = await loadInitialThemeData({
@@ -240,6 +245,7 @@ export async function ThemePageLayout({
     <ThemePrefectureProvider
       initialAreaCode={providerPrefecture?.areaCode ?? null}
       initialAreaName={providerPrefecture?.areaName ?? null}
+      rememberInitial={providerPrefecture !== DEFAULT_THEME_PREFECTURE}
     >
       <PageShell>
         <PanelGrid className="text-foreground">
@@ -265,7 +271,7 @@ export async function ThemePageLayout({
               themes={THEME_SWITCHER_THEMES}
               areaContext={areaContext ? { areaCode: areaContext.areaCode } : undefined}
               hasAreaPages={isAreaTheme(theme.themeKey)}
-              hasMunicipalityPages={isAreaTheme(theme.themeKey) && Object.hasOwn(MUNICIPALITY_THEME_FOR_PREFECTURE_THEME, theme.themeKey)}
+              hasMunicipalityPages={hasMunicipalityPages}
               scopeHrefs={scopeHrefsForPrefectureTheme(theme.themeKey)}
               prefectureCities={areaContext ? prefectureCityOptions(areaContext.areaCode) : undefined}
             />
@@ -283,6 +289,7 @@ export async function ThemePageLayout({
           )}
 
           {toolbar}
+          {theme.themeKey === 'local-finance' && !areaContext && <FinanceGuideLink from="theme" />}
 
           {/* 地域単位・テーマ・地域を 1 行の操作群にまとめ、その下に章のリンク列を 1 行で置く。
           テーマは今のテーマ名のボタン 1 つで、押すと Sheet でテーマの一覧が開く (2026-10-29。旧: Select + テーマ一覧ボタン)。
@@ -320,7 +327,7 @@ export async function ThemePageLayout({
           />
 
           {(themeMetrics.length > 0 || themeSurveys.length > 0) && (
-            <div className="mt-8">
+            <div id="theme-metrics" className="mt-8 scroll-mt-32">
               <RailCard title="全指標・出典調査" collapsible bodyClassName="p-0">
                 <div className="grid gap-5 px-4 pb-3 sm:grid-cols-2">
                   {themeMetrics.length > 0 && (
@@ -450,6 +457,15 @@ export async function ThemePageLayout({
                     label: t.title,
                     href: hrefFor('area-theme', { areaCode: areaContext.areaCode, themeSlug: t.themeKey }),
                   }))}
+                  // 県内の市区町村を比べるページへの入口は地域の Sheet (押すまで HTML に無い) だけだったので、ここに 1 本置く (2026-12-25)
+                  moreLink={
+                    hasMunicipalityPages
+                      ? {
+                          href: hrefFor('area-theme-cities', { areaCode: areaContext.areaCode, themeSlug: theme.themeKey }),
+                          label: `${areaContext.areaName}の市区町村別の${forMunicipalityTheme(theme).title}`,
+                        }
+                      : undefined
+                  }
                   trackingSurface="theme_region"
                 />
               )}

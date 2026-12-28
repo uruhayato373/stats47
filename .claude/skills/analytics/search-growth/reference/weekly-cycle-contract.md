@@ -17,7 +17,7 @@ tags: [search-growth, weekly, gsc, ga4, measurement]
 - candidate・承認操作: `packages/ops/src/search-growth/lib/triage.mjs`
 - 運用入口: `../SKILL.md`
 - 未完了のCI/live確認: `.claude/todo/backlog.md` の `SEARCH-OBSERVABILITY-RELEASE-01`
-- 改善サイクルの効果状態: `.claude/todo/improvements.md#SEARCH-GROWTH-CYCLE-01`
+- 改善サイクルの効果状態: `.claude/todo/improvements.md` の検索の施策 (旧カード `SEARCH-GROWTH-CYCLE-01` は完了して台帳から消えた)
 
 本書は期間と承認の恒常契約だけを持ち、週ごとの数値や進捗を複製しない。
 

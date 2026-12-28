@@ -4,7 +4,7 @@ import { ChevronRight } from "lucide-react";
 import { usePathname, useSearchParams } from "next/navigation";
 
 import { Collapsible, CollapsibleContent, CollapsibleTrigger, SidebarGroup, SidebarGroupLabel, SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarMenuSub, SidebarMenuSubButton, SidebarMenuSubItem } from "@stats47/components";
-import { isBranch, isNavItemActive, navHrefs, type NavBranch, type NavGroup } from "@/lib/nav-registry";
+import { isBranch, isNavItemActive, isWorkScreenActive, navHrefs, openGroupTitle, type NavBranch, type NavGroup, type WorkEntry } from "@/lib/nav-registry";
 
 type IsActive = (href: string) => boolean;
 
@@ -38,29 +38,69 @@ function NavBranchItem({ branch, isActive }: { branch: NavBranch; isActive: IsAc
   );
 }
 
-/** メニュー本体 (公式 Sidebar の Group / Menu)。現在地の判定は lib/nav-registry の純関数。 */
-export function ConsoleNavLinks({ groups }: { groups: readonly NavGroup[] }) {
+/** 作業の入口。いま開いている画面を含む入口だけ、続けて使う画面を下に並べる */
+function WorkEntries({ entries, isActive }: { entries: readonly WorkEntry[]; isActive: IsActive }) {
+  return (
+    <SidebarGroup>
+      <SidebarGroupLabel className="font-semibold">作業の入口</SidebarGroupLabel>
+      <SidebarMenu>
+        {entries.map((entry) => {
+          const open = entry.screens.some((screen) => isActive(screen.href));
+          return (
+            <SidebarMenuItem key={entry.label}>
+              <SidebarMenuButton className={open ? "bg-primary/5 font-medium hover:bg-primary/5" : "hover:bg-primary/5"} render={<a href={entry.href} />}>
+                {entry.label}
+              </SidebarMenuButton>
+              {open ? (
+                <SidebarMenuSub>
+                  {entry.screens.map((screen) => (
+                    <SidebarMenuSubItem key={screen.href}>
+                      <SidebarMenuSubButton isActive={isActive(screen.href)} className={ITEM} render={<a href={screen.href} aria-current={isActive(screen.href) ? "page" : undefined} />}>
+                        {screen.label}
+                      </SidebarMenuSubButton>
+                    </SidebarMenuSubItem>
+                  ))}
+                </SidebarMenuSub>
+              ) : null}
+            </SidebarMenuItem>
+          );
+        })}
+      </SidebarMenu>
+    </SidebarGroup>
+  );
+}
+
+/**
+ * メニュー本体 (公式 Sidebar の Group / Menu)。現在地の判定は lib/nav-registry の純関数。
+ * 普段は作業の入口だけを開き、領域は見出しだけにする。いまの画面が入口に無いときだけ、その領域を開いて現在地を見せる。
+ */
+export function ConsoleNavLinks({ groups, work }: { groups: readonly NavGroup[]; work: readonly WorkEntry[] }) {
   const pathname = usePathname() ?? "";
   const searchParams = useSearchParams();
   const hrefs = navHrefs(groups);
   const isActive: IsActive = (href) => isNavItemActive(pathname, searchParams, href, hrefs);
 
+  const openTitle = openGroupTitle(pathname, searchParams, groups, work);
+
   return (
     <>
-      {groups.map((group, i) => (
-        <SidebarGroup key={group.title ?? `group-${i}`}>
-          {group.title ? (
-            group.href ? (
-              <SidebarGroupLabel
-                render={<a href={group.href} aria-current={pathname === group.href ? "page" : undefined} className="font-semibold hover:text-sidebar-foreground" />}
-              >
-                {group.title}
-              </SidebarGroupLabel>
-            ) : (
-              <SidebarGroupLabel className="font-semibold">{group.title}</SidebarGroupLabel>
-            )
-          ) : null}
-          <SidebarMenu>
+      <WorkEntries entries={work} isActive={(href) => isWorkScreenActive(pathname, searchParams, href)} />
+      {groups.map((group) => (
+        // 開閉の初期値は現在地で決まるので、現在地が別の領域へ移ったら作り直す
+        <Collapsible key={`${group.title}-${group.title === openTitle}`} defaultOpen={group.title === openTitle} render={<SidebarGroup />} className="group/domain py-0">
+          <SidebarGroupLabel render={<CollapsibleTrigger />} className="w-full gap-2 font-semibold hover:text-sidebar-foreground">
+            <ChevronRight aria-hidden="true" className="size-3.5 shrink-0 opacity-60 transition-transform group-data-[open]/domain:rotate-90" />
+            {group.title}
+          </SidebarGroupLabel>
+          <CollapsibleContent>
+            <SidebarMenu>
+            {group.href ? (
+              <SidebarMenuItem>
+                <SidebarMenuButton isActive={pathname === group.href} className={ITEM} render={<a href={group.href} aria-current={pathname === group.href ? "page" : undefined} />}>
+                  {group.title}の概要
+                </SidebarMenuButton>
+              </SidebarMenuItem>
+            ) : null}
             {group.items.map((entry) => {
               if (isBranch(entry)) return <NavBranchItem key={`${group.title}-${entry.label}`} branch={entry} isActive={isActive} />;
               const active = isActive(entry.href);
@@ -73,7 +113,8 @@ export function ConsoleNavLinks({ groups }: { groups: readonly NavGroup[] }) {
               );
             })}
           </SidebarMenu>
-        </SidebarGroup>
+          </CollapsibleContent>
+        </Collapsible>
       ))}
     </>
   );

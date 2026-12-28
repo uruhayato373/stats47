@@ -39,11 +39,19 @@ function heightStyle(height: number | null | undefined) {
   return height == null ? undefined : { height };
 }
 
-export function ChartLoading({ height, className }: ChartStateProps) {
+interface ChartLoadingProps extends ChartStateProps {
+  /**
+   * 図の描画領域の幅と高さ。幅に比例して縮む図 (viewBox を持つ SVG) では、固定の高さだとスマホで実物の 2 倍前後になり、
+   * 描いた瞬間に下の内容が持ち上がる。描く部品と同じ寸法を渡して、同じ比で場所を取る
+   */
+  viewBox?: readonly [width: number, height: number];
+}
+
+export function ChartLoading({ height, viewBox, className }: ChartLoadingProps) {
   return (
     <Skeleton
-      className={cn("w-full", height == null && "h-[200px]", className)}
-      style={heightStyle(height)}
+      className={cn("w-full", height == null && !viewBox && "h-[200px]", className)}
+      style={viewBox ? { aspectRatio: `${viewBox[0]} / ${viewBox[1]}` } : heightStyle(height)}
     />
   );
 }

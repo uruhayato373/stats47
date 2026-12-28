@@ -10,7 +10,7 @@ import { NavClickTracker, resolveNavClick } from '@/lib/analytics/components/Nav
 import { RelatedArticles } from '../RelatedArticles';
 
 const { recommend } = vi.hoisted(() => ({ recommend: vi.fn() }));
-vi.mock('../server', () => ({ readContentRecommendations: recommend }));
+vi.mock('../server', () => ({ readContentRecommendations: recommend, readRankingRelatedArticles: recommend }));
 vi.mock('@/features/products', () => ({ findKindleProductForBlog: () => undefined, TrackedProductLink: () => null }));
 
 const items = [{ id: 'blog:sunshine', key: 'sunshine', title: '日照時間の違い', href: '/blog/sunshine' }];
@@ -27,7 +27,7 @@ describe('本文の関連記事を共通化する契約', () => {
       expect(tree?.props.items).toBe(items);
     }
     expect(recommend).toHaveBeenCalledWith(expect.objectContaining({ sourceId: 'area:39000', rankingKeys: [], kinds: ['blog'] }));
-    expect(recommend).toHaveBeenCalledWith(expect.objectContaining({ sourceId: 'ranking:annual-sunshine-duration', kinds: ['blog'] }));
+    expect(recommend).toHaveBeenCalledWith('annual-sunshine-duration');
     expect(recommend).toHaveBeenCalledWith(expect.objectContaining({ sourceId: 'theme:climate', kinds: ['blog'] }));
   });
 

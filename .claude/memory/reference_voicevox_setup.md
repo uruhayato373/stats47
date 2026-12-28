@@ -47,7 +47,7 @@ xattr -dr com.apple.quarantine ~/voicevox_engine_dl/macos-arm64
 ## ハマりどころ
 
 - 「N 位」表記は「N くらい」に聞こえやすい (キュウイ→キュウクライ) → 「N 番目」推奨
-- speedScale はテキスト長と動画尺から計算する (`apps/remotion/scripts/pipeline/lib/voicevox-tts.ts` 参照)
+- speedScale はテキスト長と動画尺から計算する
 - バイナリは macOS 署名なし → `xattr -dr com.apple.quarantine` 必須
 - ディスク: バイナリ 1.7GB + 解凍後 2.1GB
 

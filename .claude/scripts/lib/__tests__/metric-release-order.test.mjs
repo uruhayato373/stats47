@@ -22,7 +22,7 @@ test('the release allowlist includes cards and municipal presentation, excludes 
   assert.ok(!/const allowed = \//.test(workflow));
   const { RELEASE_KEY_PATTERN: allowed } = await import(new URL('../../../../.github/scripts/metric-release-paths.mjs', import.meta.url));
   // 期待する種類はここに直接書く。定義から 1 種類消すと落ちる
-  for (const key of ['app/ranking/x/item.json', 'app/ranking-items/all.json', 'app/home/featured.json', 'app/municipalities/ranking/x/values.json', 'app/municipalities/ranking/x/item.json', 'app/municipalities/ranking/x/ai-content.json', 'app/areas/13000/cities/13101/databook.json', 'app/categories/all.json', 'app/categories/population/items.json', 'app/survey/all.json', 'app/survey/census/items.json', 'app/page-components/theme/climate.json']) assert.ok(allowed.test(key), key);
+  for (const key of ['app/ranking/x/item.json', 'app/ranking-items/all.json', 'app/home/featured.json', 'app/municipalities/ranking/x/values.json', 'app/municipalities/ranking/x/item.json', 'app/municipalities/ranking/x/ai-content.json', 'app/areas/13000/cities/13101/databook.json', 'app/areas/13000/cities/13101/profile.json', 'app/municipalities/industry-leaders.json', 'app/categories/all.json', 'app/categories/population/items.json', 'app/survey/all.json', 'app/survey/census/items.json', 'app/page-components/theme/climate.json']) assert.ok(allowed.test(key), key);
   for (const key of ['app/stats/x/values.json', 'app/ranking/x/values.json', 'app/blog/x/article.mdx', 'gis/x.json', 'app/page-components/../../secret.json']) assert.equal(allowed.test(key), false, key);
 });
 

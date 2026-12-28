@@ -35,7 +35,7 @@ export async function fetchChoroplethMapData(
     if (!prefRomaji) return null;
     const [topo, ratios] = await Promise.all([
       readJson(`gis/mlit/20240101/${prefCode}/${prefCode}_city.topojson`),
-      readJson(`blog/population-choropleth/data/population-ratio-${prefRomaji}.json`),
+      readJson(`app/blog/population-choropleth/data/population-ratio-${prefRomaji}.json`),
     ]);
     return [areaCode, { topo, ratios } as PrefChoroplethData];
   };

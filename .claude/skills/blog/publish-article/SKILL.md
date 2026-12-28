@@ -19,7 +19,7 @@ $ARGUMENTS — 公開する記事のスラッグ（ディレクトリ名）
 
 ## 前提
 
-- 事前に `/proofread-article` で校正チェックを済ませておくこと
+- 事前に `/blog-review` で校正チェックを済ませておくこと
 - **★ blog-critic の意味レビューを通していること**: `published:true` 記事は
   `contents/blog/<slug>/review.md` (別 agent `blog-critic` 生成、`verdict: PASS`・実体200字以上) が必須。
   無い / REVISE のままだと `quality-gate.mjs` が blocker で公開を止める (自己採点公開の構造的防止)。
@@ -97,7 +97,7 @@ date +%Y-%m-%d
 
 #### 5-2. 廃止フィールドの削除
 
-以下のフィールドが残っている場合は行ごと削除する（`/proofread-article` で検出された場合の自動修正として）:
+以下のフィールドが残っている場合は行ごと削除する（`/blog-review` で検出された場合の自動修正として）:
 
 - `rankingKeys:` セクション（キーのリストを含む複数行）
 - `seoKeywords:` セクション（キーワードのリストを含む複数行）

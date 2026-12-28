@@ -1,0 +1,26 @@
+{
+  "question": "M04 港が大きい県は製造業も強いのか",
+  "metrics": [
+    {
+      "alias": "port",
+      "key": "port-cargo-total",
+      "years": [
+        2022
+      ]
+    },
+    {
+      "alias": "ship",
+      "key": "manufacturing-shipment-amount",
+      "years": [
+        2022
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2022
+      ]
+    }
+  ]
+}

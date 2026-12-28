@@ -99,6 +99,10 @@ test("社会・人口統計体系の表は元の調査名で呼んでも止め�
   assert.deepStrictEqual(kinds("[e-Stat 家計調査](https://x/?sid=0000010212)"), []);
 });
 
+test("法令の URL にある番号を統計表 ID と読まない", () => {
+  assert.deepStrictEqual(kinds("[介護保険法](https://laws.e-gov.go.jp/law/409AC0000000123)の施設を数えます。"), []);
+});
+
 test("同じ ID の同じ食い違いは blocker を 1 件にまとめる", () => {
   const r = lintStatsTableIds("県民所得統計 0003445758。\n\n県民所得統計 0003445758。", deps);
   assert.strictEqual(r.blockers.length, 1);

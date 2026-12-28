@@ -59,7 +59,7 @@
 - [recurrence guard scripts](project_recurrence_guard_scripts.md)・[page quality ui review](project_page_quality_ui_review.md) — 過去事故由来の guard 一覧 / 週次ページ品質とスクショ確認
 - [city choropleth design](project_city_choropleth_design.md)・[sankey landing views](project_sankey_landing_views.md) — 市区町村コロプレスの設計結論 / Sankey 着地ビュー
 - [theme dashboard enhancement](project_theme_dashboard_enhancement.md)・[careerdata expansion](project_careerdata_expansion.md) — テーマページ強化計画 / CareerData.jp 展開
-- [redesign bundle](project_redesign_bundle.md)・[bundled CJS dataset paths](feedback_bundled_cjs_dataset_paths.md) — リデザイン案の取込と /apply-redesign / 管理画面の CJS は __dirname が /ROOT
+- [bundled CJS dataset paths](feedback_bundled_cjs_dataset_paths.md) — 管理画面の CJS は __dirname が /ROOT
 
 ## ブログ・ランキング解説
 - [blog publish cloud first](project_blog_publish_cloud_first.md)・[blog auto publish reconcile](project_blog_auto_publish_reconcile_limits.md) — 公開は publish-blog.yml、直列ディスパッチ / 公開の skip と停止の条件
@@ -68,6 +68,7 @@
 - [blog mass rewrite lessons](project_blog_mass_rewrite_lessons.md)・[blog brushup risk](project_blog_brushup_risk_2026_05_25.md) — 大量リライトは 15〜20 本ずつ / 自動 brushup は本文数値の突合が要る
 - [blog brushup dbless](project_blog_brushup_dbless_scaffold.md)・[blog svg lineage](project_blog_svg_lineage_enforcement.md) — brushup の DB レスの落とし穴 / 1 画像 = 1 設定ファイル
 - [blog topic queue](project_blog_topic_queue_seo_expansion.md)・[blog background codex only](feedback_blog_background_codex_only.md) — 次に書く記事は topic-queue.json / 背景は Codex で作り git に置く
+- [blog photo reuse](feedback_blog_photo_reuse.md) — 専用の写真が無い記事は、題材の近い写真を台帳で借りてよい (2026-12-27)
 - [blog photo thumbnail](project_blog_photo_thumbnail.md)・[chart ledger read first](feedback_chart_ledger_read_first.md) — 新規サムネイルは写真風・旧経路は触らない / 図の欠けを語る前に台帳を読む
 - [chart image copy](../rules/chart-image-copy.md)・[stat image type ledger](feedback_stat_image_type_ledger_first.md) — 画像内の説明文を最小にする規約 / 統計画像は描く前に型を引く
 - [ai content remediation](project_ai_content_remediation_queue.md)・[ai content headless batch](project_ai_content_headless_claude_batch.md) — ranking AI 解説は全量 done / 個別改善は headless author+critic

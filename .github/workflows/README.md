@@ -23,7 +23,6 @@ Repository Variables に置く。Workflow では前者を `secrets.*`、後者�
 | `AUTH_SECRET`                | NextAuth認証シークレット                                                                                                                                        | 32文字以上のランダム文字列                                |
 | `WORKER_CACHE_PURGE_SECRET`  | R2公開後にWorkers Cacheを全体/tag purgeする内部APIのBearer認証。deploy時に同名Worker secretへ同期する                                                           | `openssl rand -hex 32`。Variable やログへ出さない         |
 | `CLAUDE_CODE_OAUTH_TOKEN`    | `backlog-loop-daily.yml` の Claude Code 認証。ローカルで `claude setup-token` を実行して発行し、Repository Secret に登録する | OAuth token。Variable やログへ出さない                    |
-| `GEMINI_API_KEY`              | ranking ai-content 日次生成。**課金無効の専用 Google AI Studio project** から発行する | API key。Variable・URL・ログへ出さない |
 
 ### Repository Variables
 
@@ -39,7 +38,6 @@ Repository Variables に置く。Workflow では前者を `secrets.*`、後者�
 | `NEXT_PUBLIC_ESTAT_APP_ID`        | e-Stat API アプリケーションID             |
 | `NEXT_PUBLIC_BASE_URL_PRODUCTION` | 本番環境URL（例: https://stats47.jp）     |
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID`   | 本番環境 Google Analytics測定ID           |
-| `GEMINI_TEXT_MODEL`               | ranking ai-content の pinned text model。未設定は `gemini-3.7-flash`。提供終了時だけ preflight の候補を人が確認して更新 |
 
 移行中の `CLOUDFLARE_ZONE_ID` / `INSTAGRAM_BUSINESS_ACCOUNT_ID` /
 `GOOGLE_ADSENSE_CLIENT_ID` だけは、Variable 未登録時に同名の旧Secretへフォールバックする。
@@ -80,8 +78,8 @@ npx tsc --noEmit --skipLibCheck
 # ローカルでLintを実行
 npm run lint
 
-# 自動修正可能なエラーを修正
-npm run lint:fix
+# 自動修正可能なエラーを修正 (直したいワークスペースで)
+npm run lint --workspace apps/web -- --fix
 ```
 
 **よくある原因**:

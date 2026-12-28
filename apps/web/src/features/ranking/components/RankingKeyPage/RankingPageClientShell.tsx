@@ -71,6 +71,8 @@ export function RankingPageClientShell({
   );
   const trackingCategory = `ranking-${model.rankingItem.categoryKey ?? "general"}`;
 
+  const dataSources = resolveRankingItemDataSources(model.rankingItem);
+
   return (
     <RankingKeyPageClient
       rankingKey={rankingKey}
@@ -81,6 +83,7 @@ export function RankingPageClientShell({
       areaType={model.areaType}
       areaScope={model.areaScope}
       selectedYear={model.selectedYear}
+      citationSourceNames={dataSources.map((source) => source.label)}
       nowYear={new Date().getFullYear()}
       municipalityLink={model.areaType === "prefecture" ? (
         <Suspense fallback={null}>
@@ -114,7 +117,7 @@ export function RankingPageClientShell({
             areaType={model.areaType}
             rankingItem={model.rankingItem}
             surveys={model.originalSurveys}
-            surveyRelatedItems={model.surveyRelatedItems}
+            category={model.breadcrumbCategory}
           />
         ),
         correlation: (
@@ -129,7 +132,7 @@ export function RankingPageClientShell({
         dataSources: (
           <div key="data-sources" className="space-y-3">
             <DataSourceList
-              sources={[...resolveRankingItemDataSources(model.rankingItem), getReferenceDataSource("codh-historical-boundaries")]}
+              sources={[...dataSources, getReferenceDataSource("codh-historical-boundaries")]}
               surface="ranking_source"
             />
           </div>

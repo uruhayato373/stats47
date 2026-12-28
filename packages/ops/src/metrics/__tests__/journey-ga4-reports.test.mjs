@@ -113,6 +113,13 @@ test("referral-sources: 日本の Organic Social と Referral だけを媒体別
   assert.deepEqual(req.dimensions.map((d) => d.name), ["sessionSource", "sessionMedium", "sessionDefaultChannelGroup"]);
 });
 
+test("search-sources: 日本の検索エンジンと AI サービスの流入を媒体別に取る", async () => {
+  const { MEASUREMENT_REPORTS } = await import("../lib/journey-ga4-reports.mjs");
+  const [japan, channel] = MEASUREMENT_REPORTS["search-sources"].request(period).dimensionFilter.andGroup.expressions;
+  assert.equal(japan.filter.stringFilter.value, "Japan");
+  assert.deepEqual(channel.filter.inListFilter.values, ["Organic Search", "AI Assistant"]);
+});
+
 test("product-referrals / product-inbound: 商品の送客を両向きで取る (PRODUCT-REFERRAL-MEASURE-01)", async () => {
   const { MEASUREMENT_REPORTS } = await import("../lib/journey-ga4-reports.mjs");
   const out = MEASUREMENT_REPORTS["product-referrals"].request(period);

@@ -67,8 +67,9 @@ model: sonnet
 
 ### D. サイドバー構成（Composition Pattern）
 
-- 右サイドバーは Server Component を `page.tsx` で render し ReactNode 注入: AdSense / `RankingItemsSidebar` /
-  `SidebarPromoBanner` / `RelatedArticlesCard` / `AffiliateAdSlot` / `SurveyCard` / `PortStatisticsMapCard`。
+- 右サイドバーは Server Component を `page.tsx` で render し ReactNode 注入: AdSense / `RelatedArticlesCard` / `RelatedContentNavigation` /
+  `SurveyCard` / 分野の入口 (`RailLinksCard`) / `PortStatisticsMapCard`。ほかのランキングの一覧は本文の `RelatedRankingsGrid` だけが持つ
+  (2026-12-25 オーナー決定。右レールに並べない)。
 - **sticky aside には `max-h-[calc(100vh-5.5rem)]` + `overflow` 必須**（削除するとフッターが消える。
   必読: `.claude/rules/ui-components.md`「Sticky aside の max-h 必須ルール」/ memory `feedback_sticky_aside_max_h`）。
 

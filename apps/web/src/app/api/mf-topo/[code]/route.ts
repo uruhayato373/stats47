@@ -14,6 +14,7 @@
 import { fetchMunicipalityTopologyForWardMode } from "@stats47/gis/server";
 
 import { LONG_LIVED_DATA_CACHE_HEADERS, NO_STORE_CACHE_HEADERS } from "@/lib/cache-policy";
+import { proxyR2Json } from "@/lib/fetch-r2-json-proxy";
 
 import { R2_PUBLIC_BASE_URL } from "@/config/site";
 
@@ -28,7 +29,10 @@ export async function GET(
   const { code } = await params;
 
   if (/^\d{2}$/.test(code)) {
-    const topology = await fetchMunicipalityTopologyForWardMode(code, "merged").catch(() => null);
+    const topology = await fetchMunicipalityTopologyForWardMode(code, "merged").catch(() => undefined);
+    if (topology === undefined) {
+      return new Response("upstream read failed", { status: 502, headers: NO_STORE_CACHE_HEADERS });
+    }
     if (!topology) {
       return new Response("topojson not found", { status: 404, headers: NO_STORE_CACHE_HEADERS });
     }
@@ -39,15 +43,5 @@ export async function GET(
     return new Response("invalid code", { status: 400, headers: NO_STORE_CACHE_HEADERS });
   }
 
-  const res = await fetch(`${R2_BASE}/prefecture.topojson`, { cache: "force-cache" });
-  if (!res.ok) {
-    return new Response("topojson not found", { status: 404, headers: NO_STORE_CACHE_HEADERS });
-  }
-
-  return new Response(res.body, {
-    headers: {
-      "content-type": "application/json; charset=utf-8",
-      ...LONG_LIVED_DATA_CACHE_HEADERS,
-    },
-  });
+  return proxyR2Json(`${R2_BASE}/prefecture.topojson`, "topojson not found");
 }

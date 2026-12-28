@@ -9,10 +9,8 @@ import { PageShell } from "@/components/layout";
 
 export default function RankingError({
     error,
-    reset,
 }: {
     error: Error & { digest?: string };
-    reset: () => void;
 }) {
     useEffect(() => {
         // Error is already captured by Next.js error boundary
@@ -33,7 +31,7 @@ export default function RankingError({
                 <div className="flex gap-4">
                     <Button
                         variant="default"
-                        onClick={() => reset()}
+                        onClick={() => window.location.reload()}
                         className="flex items-center"
                     >
                         <RefreshCcw size={18} />

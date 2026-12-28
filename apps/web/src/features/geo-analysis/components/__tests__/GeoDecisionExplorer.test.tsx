@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 
+import { to2DigitPrefCode } from '@stats47/area/area-code';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 
@@ -53,6 +54,11 @@ describe('Geo比較の共有URL', () => {
         floodExposureShare: 30,
         stationAccessPopulation: 40,
         stationAccessShare: 40,
+        hrefs: {
+          landPrice: `/geo/population-land-price?pref=${to2DigitPrefCode(areaCode)}`,
+          floodRisk: `/geo/population-flood-risk?pref=${to2DigitPrefCode(areaCode)}`,
+          stationAccess: `/geo/population-station-access?pref=${to2DigitPrefCode(areaCode)}`,
+        },
       })
     );
     window.history.replaceState(
@@ -73,7 +79,7 @@ describe('Geo比較の共有URL', () => {
     ).toBeInTheDocument();
     expect(
       screen.getByRole('link', { name: 'この県の地点の重なりを見る →' })
-    ).toHaveAttribute('href', '/geo/population-land-price/28/overlap');
+    ).toHaveAttribute('href', '/geo/population-land-price?pref=28');
     view.unmount();
     render(
       <GeoDecisionExplorer

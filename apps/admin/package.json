@@ -15,7 +15,6 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
     "@stats47/components": "*",
     "@stats47/data-configs": "*",
     "@stats47/ops": "*",
@@ -24,8 +23,6 @@
     "@stats47/ui-theme": "*",
     "@tailwindcss/postcss": "^4.3.3",
     "@tanstack/react-table": "^8.21.3",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
     "d3-chord": "^3.0.1",
     "d3-shape": "^3.2.0",
     "geist": "^1.8.2",
@@ -38,12 +35,12 @@
     "remark-breaks": "^4.0.0",
     "remark-gfm": "^4.0.1",
     "server-only": "^0.0.1",
-    "tailwind-merge": "^3.7.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.58.1",
     "@stats47/svg-builder": "*",
+    "@testing-library/react": "^16.3.0",
     "@types/node": "20.19.20",
     "@types/react": "^19.2.5",
     "@types/react-dom": "^19.2.3",

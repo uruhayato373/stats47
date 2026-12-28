@@ -20,6 +20,7 @@ import { DEFAULT_THRESHOLDS } from "../../effect-verdict/thresholds.mjs";
 import { parseCsv } from "./measurement-cycle.mjs";
 import { PROJECT_ROOT } from "./auth.mjs";
 import { datasetDir, datasetPath } from "../../../../../config/datasets.mjs";
+import { readCsvParts } from "./csv-parts.cjs";
 
 const ACTIVE_STATUSES = new Set(["pending", "in-progress", "effect/pending"]);
 const PAGE_MARKER = /\[ga4-page:\s*([^\]\s]+)\s*\]/g;
@@ -127,7 +128,7 @@ export function loadGa4ImprovementsAdapter({ root = PROJECT_ROOT, minWeeks = DEF
   const loadPages = (week) => {
     if (!cache.has(week)) {
       const p = path.join(snapshotDir, week, "pages-clean.csv");
-      cache.set(week, fs.existsSync(p) ? parseCsv(fs.readFileSync(p, "utf8")) : []);
+      cache.set(week, fs.existsSync(p) ? parseCsv(readCsvParts(p)) : []);
     }
     return cache.get(week);
   };

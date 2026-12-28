@@ -19,4 +19,4 @@ metadata:
 - **ranking-download exporter は復活させない** (撤去済: exporter/script/sync-snapshots TASKS/SKILL)。bake を再導入しないこと。
 - 結果は決定的なので `Cache-Control: s-maxage=2592000` で CDN キャッシュ。
 
-関連: PR #391 (commit `bcaf567f`)。download UI は `apps/web/src/features/ranking/components/DataDownloadButton.tsx`。
+関連: PR #391 (commit `bcaf567f`)。download UI は `apps/web/src/features/ranking/components/DataUsageCard/DataUsageCard.tsx`。

@@ -18,6 +18,7 @@ import {
   KNOWN_MUNICIPALITY_RANKING_KEYS,
   MUNICIPALITY_THEME_PAGE_SLUGS,
   MUNICIPALITY_PREFECTURE_RANKING_KEYS,
+  isMunicipalityPrefectureRankingPage,
 } from '@stats47/data-configs/geo-scope';
 import { publishedGeoQuestionPaths } from '@stats47/gis/geo-questions';
 import { GIS_DATASETS, getKsjLicensePolicy } from '@stats47/gis/mlit-ksj/catalog';
@@ -43,6 +44,7 @@ import { MIN_INDEXABLE_TAG_ARTICLES, UrlPolicy } from '@/lib/url-policy';
 
 import { BLOG_SLUG_REDIRECTS } from '@/config/blog-redirects';
 import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
+import { FINANCE_GUIDE_PATH } from '@/config/local-finance-guide';
 import { SITE_ORIGIN } from '@/config/site';
 import {
   SITEMAP_BLOG_ENTRIES,
@@ -97,6 +99,9 @@ const STATIC_PAGES: MetadataRoute.Sitemap = [
   { url: `${BASE_URL}/ranking`, changeFrequency: 'weekly', priority: 0.8 },
   { url: `${BASE_URL}/areas`, changeFrequency: 'weekly', priority: 0.8 },
   { url: `${BASE_URL}/themes`, changeFrequency: 'weekly', priority: 0.8 },
+  { url: `${BASE_URL}${FINANCE_GUIDE_PATH}`, changeFrequency: 'monthly', priority: 0.6 },
+  // タグの一覧 (robots は index)。2026-12-25 まで載せ忘れていた
+  { url: `${BASE_URL}/blog/tags`, changeFrequency: 'weekly', priority: 0.4 },
   ...GEO_PAGES,
   // /gis-cross/* (廃止 2026-05-29) → /themes に統合。各ページは middleware で 301 転送:
   //  migration-flow → /themes/population-dynamics, depopulation-medical → /themes/healthcare,
@@ -147,11 +152,11 @@ const MUNICIPALITY_PAGES: MetadataRoute.Sitemap = [
     changeFrequency: 'monthly' as const,
     priority: 0.6,
   })),
-  // 県名×市区町村ランキング (MUNI-PREF-RANKING-ROUTE-01)。対象の指標は全 47 県で県内の値が下限以上ある (選定時に確認)
+  // 県名×市区町村ランキング (MUNI-PREF-RANKING-ROUTE-01)。県内の値が下限に満たない県は出さない
   ...[...MUNICIPALITY_PREFECTURE_RANKING_KEYS]
     .filter((key) => KNOWN_MUNICIPALITY_RANKING_KEYS.has(key))
     .flatMap((key) =>
-      PREFECTURE_AREA_CODES.map((prefCode) => ({
+      PREFECTURE_AREA_CODES.filter((prefCode) => isMunicipalityPrefectureRankingPage(key, prefCode)).map((prefCode) => ({
         url: `${BASE_URL}${hrefFor('municipality-pref-ranking', { rankingKey: key, prefCode })}`,
         changeFrequency: 'monthly' as const,
         priority: 0.5,
@@ -259,11 +264,17 @@ const REDIRECTED_BLOG_SLUGS: ReadonlySet<string> = new Set(Object.keys(BLOG_SLUG
 
 /**
  * sitemap に載せるブログ slug か (301 の転送元と 410 を除く)。
+ * R2 で公開済みでも、このビルドの公開一覧に無い記事は次のデプロイまで middleware が 410 を返すので載せない。
  * 通常経路・R2 が空のときの git 定数・例外時のフォールバックの 3 経路で同じ条件を使う
  * (2026-10-26 まで例外時だけ 301 元を除いていなかった)。
  */
 function isSitemapBlogSlug(slug: string): boolean {
-  return !REDIRECTED_BLOG_SLUGS.has(slug) && !UrlPolicy.blog.isGone(slug);
+  return (
+    UrlPolicy.blog.isKnownPublished(slug) &&
+    !UrlPolicy.blog.isUnpublished(slug) &&
+    !REDIRECTED_BLOG_SLUGS.has(slug) &&
+    !UrlPolicy.blog.isGone(slug)
+  );
 }
 
 function blogSitemapEntries(
@@ -371,7 +382,10 @@ async function getTagPages(): Promise<MetadataRoute.Sitemap> {
     });
     return tagPagesFromGit();
   }
-  const eligible = tagMeta.filter((t) => t.count >= MIN_INDEXABLE_TAG_ARTICLES);
+  // このビルドの known 集合に無いタグは次のデプロイまで middleware が 410 を返すので載せない (blog と同じ)
+  const eligible = tagMeta.filter(
+    (t) => t.count >= MIN_INDEXABLE_TAG_ARTICLES && UrlPolicy.tag.isKnown(t.tagKey) && !UrlPolicy.tag.isGone(t.tagKey),
+  );
   if (eligible.length === 0) {
     // eslint-disable-next-line no-console -- sitemap.ts は logger 未設定、空 0 検出のため console を使用
     console.warn('[sitemap/getTagPages] no eligible tags', {

@@ -61,6 +61,9 @@ test("出どころが external の指標は e-Stat の取り込みに渡さな�
   const estat = 'export const c = {\n  "source": {\n    "kind": "estat",\n    "config": { "kind": "external" }\n  }\n};';
   assert.equal(isExternalMetric("package.json", () => external), true);
   assert.equal(isExternalMetric("package.json", () => externalUnquoted), true);
+  // 単引用符の定義を見落とし、出典の URL を変えた訪日外国人の 2 指標でデプロイの後の取り込みが落ちた (2026-12-24)
+  const externalSingleQuoted = "export const d = {\n  source: {\n    kind: 'external',\n  },\n};";
+  assert.equal(isExternalMetric("package.json", () => externalSingleQuoted), true);
   assert.equal(isExternalMetric("package.json", () => estat), false);
   assert.equal(isExternalMetric("does-not-exist.ts", () => external), false);
   // 実物: 食料自給率は external、総人口は e-Stat

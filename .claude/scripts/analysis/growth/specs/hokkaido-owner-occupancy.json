@@ -1,0 +1,21 @@
+{
+  "question": "H06-2 北海道の持ち家率はなぜ低いのか",
+  "metrics": [
+    {
+      "alias": "own",
+      "key": "owner-occupied-dwellings",
+      "years": [
+        2018,
+        2023
+      ]
+    },
+    {
+      "alias": "occ",
+      "key": "occupied-dwellings",
+      "years": [
+        2018,
+        2023
+      ]
+    }
+  ]
+}

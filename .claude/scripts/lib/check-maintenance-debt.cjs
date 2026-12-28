@@ -157,9 +157,29 @@ const GOOGLE_AUTH_ALLOWED = new Map([
 const ANY_TYPE_RE = /:\s*any\b|\bas\s+any\b|<any\s*[,>]|,\s*any\s*>|\bany\[\]|\bany\s*\||\|\s*any\b/;
 const ANY_TYPE_SCOPE_RE = /^(?:apps|packages)\/.*\.[cm]?tsx?$/;
 const ANY_TYPE_EXEMPT_RE = /\.d\.ts$|(?:^|\/)vitest\.(?:setup|shims)\.[cm]?ts$/;
+// 小さい共通関数の自前定義 (2026-12-25 CODE-HELPERS-FOLLOWUP-01)。parseArgs 101・readJson 47・sha256 39・CSV の読み取り 18 か所に
+// 散っていたので、件数を baseline で止める (縮小専用)。既存は、別の用で触ったファイルから置き換える。
+// 値の代入 (const sha256 = createHash(…)…) は関数の定義ではないので数えない。
+const HELPER_DEF = (name) => new RegExp(`^\\s*(?:export\\s+)?(?:function\\s+${name}\\b|const\\s+${name}\\s*=\\s*(?:\\(|<|function\\b|[A-Za-z_$][\\w$]*\\s*=>))`);
+const SHARED_HELPER_RE = HELPER_DEF("(?:sha256|readJson)");
+const PARSE_ARGS_RE = HELPER_DEF("parseArgs");
+const PARSE_CSV_RE = HELPER_DEF("parseCsv(?:Line|Records|Rows|Table|Text)?");
+const NODE_UTIL_RE = /["'](?:node:)?util["']/;
+const SHARED_HELPER_HOME = "packages/ops/src/shared/node-io.mjs";
+// ops が依存する下位のパッケージ (gis・r2-storage・data-configs など) は、ops を読むと依存が循環するので sha256 / readJson を対象にしない。
+const SHARED_HELPER_SCOPE_RE = /^(?:apps|\.claude|packages\/ops)\//;
+function localHelperMessage(relative, line, source) {
+  if (relative === SHARED_HELPER_HOME) return null;
+  if (SHARED_HELPER_SCOPE_RE.test(relative) && SHARED_HELPER_RE.test(line)) return `sha256 / readJson の自前定義。${SHARED_HELPER_HOME} を使う`;
+  if (PARSE_CSV_RE.test(line)) return "CSV の読み取りの自前定義。csv-parse/sync の parse を使う (依存を入れない CI の job では既存の部品を共用する)";
+  // node:util の parseArgs を包んだだけの関数は自作の解析ではない
+  if (PARSE_ARGS_RE.test(line) && !NODE_UTIL_RE.test(source)) return "引数の解析の自前定義。node:util の parseArgs を使う";
+  return null;
+}
+
 // baseline にまだ 1 件も無い規則を初めて入れるときだけ、既存の件数を baseline へ書くことを許す。
 // その規則の件数が main の baseline に入ったら、以降は他の規則と同じく縮小専用になる (増加は拒否)。
-const BOOTSTRAP_CODES = new Set(["ANY_TYPE"]);
+const BOOTSTRAP_CODES = new Set(["ANY_TYPE", "LOCAL_HELPER"]);
 function codeOf(k) { return k.slice(0, k.indexOf(":")); }
 function isBootstrap(k, prev) {
   return BOOTSTRAP_CODES.has(codeOf(k)) && !Object.keys(prev).some((p) => codeOf(p) === codeOf(k));
@@ -170,7 +190,8 @@ function inspect(file) {
   const relative = rel(file);
   const isTest = /(?:^|\/)(?:__tests__|tests?|fixtures?)(?:\/|$)|\.(?:spec|test)\.[cm]?[jt]sx?$/.test(relative);
   const isMarkdown = /\.mdx?$/i.test(relative);
-  const lines = fs.readFileSync(file, "utf8").split(/\r?\n/);
+  const source = fs.readFileSync(file, "utf8");
+  const lines = source.split(/\r?\n/);
   lines.forEach((line, index) => {
     const number = index + 1;
     // debt markerはコメントで宣言する。コード内のmessage/UI文言/正規表現に現れる
@@ -257,6 +278,9 @@ function inspect(file) {
         !/^\s*(?:\/\/|\/\*|\*)/.test(line) && GOOGLE_AUTH_LOCAL_RE.test(line))
       results.push(finding("GOOGLE_AUTH_LOCAL", file, number,
         "Google API の認証の自前実装。packages/ops/src/google/google-client.cjs の create*Client を使う", line));
+
+    const helper = !isTest && /\.[cm]?[jt]sx?$/.test(relative) ? localHelperMessage(relative, line, source) : null;
+    if (helper) results.push(finding("LOCAL_HELPER", file, number, helper, line));
 
     if (!isTest && ANY_TYPE_SCOPE_RE.test(relative) && !ANY_TYPE_EXEMPT_RE.test(relative) &&
         !/^\s*(?:\/\/|\/\*|\*)/.test(line) && ANY_TYPE_RE.test(line))

@@ -75,7 +75,7 @@ export function SearchFilters({
         <div className="space-y-6">
             {/* コンテンツタイプフィルター */}
             <div>
-                <h3 className="text-sm font-semibold mb-3">コンテンツタイプ</h3>
+                <h2 className="text-sm font-semibold mb-3">コンテンツタイプ</h2>
                 <RadioGroup
                     value={selectedType}
                     onValueChange={(value) => onTypeChange(value as ContentType | "all")}
@@ -113,7 +113,7 @@ export function SearchFilters({
                     {/* ブログ用: タグフィルター */}
                     {blogTags.length > 0 && (
                         <div>
-                            <h3 className="text-sm font-semibold mb-3">タグ</h3>
+                            <h2 className="text-sm font-semibold mb-3">タグ</h2>
                             <div className="max-h-64 space-y-2 overflow-y-auto">
                                 {blogTags.map(({ tag, count }, index) => (
                                     <div key={tag} className="flex items-center space-x-2">
@@ -158,7 +158,7 @@ export function SearchFilters({
 
                     {/* ブログ用: 期間フィルター */}
                     <div>
-                        <h3 className="text-sm font-semibold mb-3">期間</h3>
+                        <h2 className="text-sm font-semibold mb-3">期間</h2>
                         <div className="space-y-2">
                             <Select
                                 value={selectedYear ?? "all"}
@@ -216,7 +216,7 @@ export function SearchFilters({
                 <>
                     {/* ランキング/全体用: カテゴリフィルター */}
                     <div>
-                        <h3 className="text-sm font-semibold mb-3">カテゴリ</h3>
+                        <h2 className="text-sm font-semibold mb-3">カテゴリ</h2>
                         <Select
                             value={selectedCategory ?? "all"}
                             onValueChange={(value) => {

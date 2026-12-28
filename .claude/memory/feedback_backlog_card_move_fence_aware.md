@@ -16,4 +16,4 @@ backlog.md のカードを tier 間で動かすとき、`\n### [` 〜 次の `\n
 **How to apply:** カードの移動・挿入はフェンス (```) の開閉を追う行単位の分割で行う。
 作業前に HEAD との差分を確認し (並行セッションが backlog.md を部分コミットしていることがある)、
 作業後は「カード ID の集合・各カード本文・カード以外の文章」が移動前と一致することを機械で確かめてから報告する。
-関連: [[feedback-shared-working-copy-git-race]]
+関連: [[feedback_shared_working_copy_git_race]]

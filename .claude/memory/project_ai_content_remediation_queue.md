@@ -15,11 +15,11 @@ ranking 詳細ページの AI コンテンツ (insights=考察 / regionalAnalysi
   `RankingContentInput` + prompt 文字列 (純 read)。`buildRankingContentInput` を export。
 - `verify-inputs.ts` (`ai:verify -- --stdin`): key 群が build-input 可能か一括判定 (再生成可否)。
   ★values.json が 200 でも item.latestYear 欠落で再生成不能なキーがある (例 public-phone-count)。agent に投げる前に弾く。
-- `generate-parallel.ts` (`ai:gen`): buildInput → claude/gemini CLI 生成 → audit ゲート (blocker 0 のみ採用) →
+- `generate-parallel.ts` (`ai:gen`): buildInput → claude CLI 生成 → audit ゲート (blocker 0 のみ採用) →
   staging `.local/r2/app/ranking/<key>/ai-content.json` 書込。**claude CLI は Claude Code セッション内で stdin 制限により
   動かない** → 大量バッチはユーザー端末/CI。少数はエージェント駆動 (ranking-content-author) でセッション内可。
 - 定型文で 4 セクションを埋める経路 (`generate-deterministic-backfill.ts`・`ai:backfill`) は 2026-12-03 のオーナー判断
-  「定型文はやめよう」で削除した。解説は LLM の author + critic 経路 (Gemini 日次・Claude ローカルバッチ) だけで作る。
+  「定型文はやめよう」で削除した。解説は LLM の author + critic 経路 (Claude のローカルバッチ。Gemini の経路は 2026-12-28 に撤去) だけで作る。
 - 実行 env: `NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=https://storage.stats47.jp`。
 - 出力 = `AiContentSnapshotRow` (faq/prefectureCommentary は **JSON 文字列**、insights/regionalAnalysis は Markdown)。
 
@@ -75,4 +75,4 @@ createdAtは保持し、県別解説は対象/平均ラベルだけを置換し�
 再構築し、active prefectureのTS/KNOWN集合とも突合する。2026-09-07に旧2154件のキューから3指標が欠落し、
 その3件はactive・最新47観測あり・AIは404だった。件数の足し算で全件完了とせず、集合差分と最新R2監査で判定する。
 
-関連: [[feedback_evidence_based_judgment]] [[project_ranking_publish_pipeline_gap]] [[feedback_shared_working_copy_git_race]]
+関連: `.claude/rules/evidence-based-judgment.md` [[project_ranking_publish_pipeline_gap]] [[feedback_shared_working_copy_git_race]]

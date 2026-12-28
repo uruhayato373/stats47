@@ -9,10 +9,10 @@
  *
  * 他の端末が先に保存していれば (R2 の実体が台帳の記録と違えば) 上書きせずに止まる。
  */
-import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { sha256 } from '../shared/node-io.mjs';
 import { createR2Store } from './cover-storage.mjs';
 
 const require = createRequire(import.meta.url);
@@ -23,7 +23,7 @@ export const ARCHIVE_PREFIX = 'note-archive';
 /** 有料記事の公開 R2 に置いてよい唯一のファイル (販売用のメタ。publish-paid の時代からの形) */
 export const PAID_PUBLIC_META = 'public.json';
 
-export const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
+export { sha256 };
 export const manifestKey = (key, sha) => `${ARCHIVE_PREFIX}/manifests/${key}/${sha}.json`;
 export const blobKey = (sha) => `${ARCHIVE_PREFIX}/blobs/${sha}`;
 

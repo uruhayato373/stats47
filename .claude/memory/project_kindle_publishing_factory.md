@@ -61,7 +61,7 @@ S1論点読み物12 + S2テーマ別データブック11 + S3地域別8 + S4ラ�
 ## 設計契約と是正の実績 (2026-09-19 後半)
 
 - **`KindleBook.design` (編集設計) を必須化**: 共通事業方針の判断の問い 5 つ (読者の悩み / HARM / 支払う理由 / 需要の証拠 / 次の検証) + STRUCTURE.md のタイトル 5 型 (異なる 2 型で 2 案・`title` はどちらかと一致) + 本文 9 型。`generate` は design 無しを拒否。S1-01 のみ設計済み (問い型「年収が高い県は、暮らしも豊かなのか」)。表紙は読点でも主題を折る。
-- **指標定義シート** `npx tsx .claude/scripts/blog/build-metric-definition-sheet.ts --slug <slug>|--keys a,b` を執筆 (article-writer Phase 1-8) と審査 (blog-critic「定義整合」BLOCK) の共通入力にした。K-S1-01 の BLOCK 8 / MAJOR 19 は大半が「定義」の種類 (年次不一致・名目/実質・世帯範囲・相関→因果) で、旧 rubric に項目が無かったのが根本原因。シートは家計調査由来 metric の yearFormat が fiscal/calendar で割れていることも即座に露出した (backlog `METRIC-YEARFORMAT-KAKEI-01`)。
+- **指標定義シート** `npx tsx packages/ops/src/blog/build-metric-definition-sheet.ts --slug <slug>|--keys a,b` を執筆 (article-writer Phase 1-8) と審査 (blog-critic「定義整合」BLOCK) の共通入力にした。K-S1-01 の BLOCK 8 / MAJOR 19 は大半が「定義」の種類 (年次不一致・名目/実質・世帯範囲・相関→因果) で、旧 rubric に項目が無かったのが根本原因。シートは家計調査由来 metric の yearFormat が fiscal/calendar で割れていることも即座に露出した (backlog `METRIC-YEARFORMAT-KAKEI-01`)。
 - **S1-01 の是正手順 (再利用可)**: critic の findings は「章テキストの逐語 before」で受け取る → plain→raw 写像 (太字 `**`・リンク `[..](..)` の境界を span に含める) → `editorial-corrections.ts` に exact-once で入れる。**校訂ファイルを再生成するとき、既存の校訂を落とすと critic の delta が「校訂の逆行」として検出する** (r3 で実際に 3 段落が旧文へ戻った)。Web 回遊行の除去 (`stripWebNavigation`) は「本記事→本章」の書き換え**より前**に行う。矛盾は導入・まとめ・見出しにも残るので、本文 1 文だけ直して終わらせない。
 - 販売中 v1 と同じ誤りは公開ブログ 9 本にも残る → blog remediation へ引き渡し (backlog `PRODUCT-SALES-READINESS-01`)。R2 暗号化保全はこの Mac に鍵が無く未実施 (オーナー環境で `kindle:archive --push`)。
 

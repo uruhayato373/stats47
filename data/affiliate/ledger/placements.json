@@ -396,7 +396,7 @@
         "source": "apps/web/src/features/ranking/components/RankingKeyPage/RankingPageSidebarSection.tsx",
         "marker": "<RailAdSlot slot={RANKING_SIDEBAR_TOP} />",
         "adsenseSlot": "RANKING_SIDEBAR_TOP",
-        "condition": "2026-10-29 に分野のランキング一覧を下へ移したため上に上がった。デスクトップでは最初の画面に入ることがある (共通のルール noFirstView の例外。オーナー判断)"
+        "condition": "2026-10-29 に分野のランキング一覧を下へ移したため上に上がった (一覧は 2026-12-25 に外し、分野の入口の 1 行だけを残した)。デスクトップでは最初の画面に入ることがある (共通のルール noFirstView の例外。オーナー判断)"
       },
       {
         "slot": "adsense-rail-rect",
@@ -410,7 +410,7 @@
       {
         "slot": "adsense-rail-sticky",
         "region": "rail",
-        "position": "右レールの最後 (分野のランキング一覧の後)",
+        "position": "右レールの最後 (分野の入口の後)",
         "source": "apps/web/src/features/ranking/components/RankingKeyPage/RankingKeyPageClient.tsx",
         "marker": "<RailAdSlot slot={RANKING_PAGE_TABLE_SIDE} sticky />",
         "adsenseSlot": "RANKING_PAGE_TABLE_SIDE",

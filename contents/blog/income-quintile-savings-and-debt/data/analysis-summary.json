@@ -1,0 +1,124 @@
+{
+  "household": [
+    {
+      "q": 1,
+      "age": 71.8,
+      "own": 88.4
+    },
+    {
+      "q": 2,
+      "age": 66.9,
+      "own": 88.8
+    },
+    {
+      "q": 3,
+      "age": 57.1,
+      "own": 85.9
+    },
+    {
+      "q": 4,
+      "age": 52.3,
+      "own": 84.3
+    },
+    {
+      "q": 5,
+      "age": 52.4,
+      "own": 87.8
+    }
+  ],
+  "n": 5,
+  "year": 2025,
+  "early": 2015,
+  "quintiles": 5,
+  "low": {
+    "income": 268,
+    "savings": 1552,
+    "debt": 77,
+    "net": 1475,
+    "savingsPerIncome": 5.79,
+    "debtPerIncome": 0.29
+  },
+  "high": {
+    "income": 1324,
+    "savings": 2878,
+    "debt": 1335,
+    "net": 1543,
+    "savingsPerIncome": 2.17,
+    "debtPerIncome": 1.01
+  },
+  "incomeRatio": 4.9,
+  "savingRatio": 1.9,
+  "debtRatio": 17.3,
+  "rows": [
+    {
+      "label": "268万円",
+      "savings": 1552,
+      "debt": 77
+    },
+    {
+      "label": "416万円",
+      "savings": 1917,
+      "debt": 241
+    },
+    {
+      "label": "588万円",
+      "savings": 2009,
+      "debt": 683
+    },
+    {
+      "label": "809万円",
+      "savings": 1939,
+      "debt": 1037
+    },
+    {
+      "label": "1324万円",
+      "savings": 2878,
+      "debt": 1335
+    }
+  ],
+  "baseline": {
+    "savingsEarlyHigh": 2717,
+    "savingsEarlyLow": 1373
+  },
+  "robustness": [
+    {
+      "case": "2025年の貯蓄の倍率",
+      "value": 1.9
+    },
+    {
+      "case": "2015年の貯蓄の倍率",
+      "value": 2
+    },
+    {
+      "case": "2015年の負債の倍率",
+      "value": 10.2
+    }
+  ],
+  "counter": [
+    {
+      "q": 1,
+      "net": 1475,
+      "debtPerIncome": 0.29
+    },
+    {
+      "q": 2,
+      "net": 1676,
+      "debtPerIncome": 0.58
+    },
+    {
+      "q": 3,
+      "net": 1326,
+      "debtPerIncome": 1.16
+    },
+    {
+      "q": 4,
+      "net": 902,
+      "debtPerIncome": 1.28
+    },
+    {
+      "q": 5,
+      "net": 1543,
+      "debtPerIncome": 1.01
+    }
+  ]
+}

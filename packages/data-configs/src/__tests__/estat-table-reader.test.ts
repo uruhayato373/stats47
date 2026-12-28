@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { mkdtempSync, readFileSync, writeFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import ledger from "../../../../data/estat/table-snapshots.json";
 import { gzipSync } from "node:zlib";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -304,8 +304,8 @@ describe("table-scoped manual equivalence audit", () => {
     expect(selectTableSnapshotTargets(table, [wage], listAllMetrics())).toHaveLength(40);
   });
   it("parses a required table and optional output directory, rejecting ambiguous arguments", () => {
-    expect(parseAuditArgs(["--table", primary, "--out", "/private/tmp/equivalence"])).toEqual({ table: primary, markVerified: false, out: "/private/tmp/equivalence" });
-    expect(parseAuditArgs(["--table", primary]).out).toContain(`stats47-table-snapshot-equivalence/${primary}`);
+    expect(parseAuditArgs(["--table", primary, "--out", "/private/tmp/equivalence"])).toEqual({ table: primary, markVerified: false, out: resolve("/private/tmp/equivalence") });
+    expect(parseAuditArgs(["--table", primary]).out).toContain(join("stats47-table-snapshot-equivalence", primary));
     for (const args of [[], ["--table", "123"], ["--table", primary, "--table", city], ["--table", primary, "--push"], ["--out", "--table", primary]]) {
       expect(() => parseAuditArgs(args)).toThrow();
     }

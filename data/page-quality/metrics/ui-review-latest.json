@@ -1,199 +1,209 @@
 {
-  "generatedAt": "2026-12-12T09:52:45.869Z",
-  "auditGeneratedAt": "2026-12-12T08:14:54.844Z",
-  "reviewStatus": "reviewed",
+  "generatedAt": "2026-12-25T23:27:13.230Z",
+  "auditGeneratedAt": "2026-12-25T21:16:58.650Z",
+  "reviewStatus": "blocked",
   "reviewError": null,
   "reviewedPages": [
     "home",
+    "ranking--index",
     "prefecture-list",
+    "theme--index",
     "geo-analysis",
-    "geo-analysis--layer",
-    "geo-analysis--analysis",
-    "other--privacy",
-    "other--terms",
+    "geo-analysis--compare",
+    "other--products",
     "theme",
     "prefecture-detail",
-    "prefecture-detail--theme-geo",
-    "ranking--long-title",
+    "prefecture-detail--okinawa",
+    "ranking--old-2years",
     "ranking",
     "blog",
     "blog-article",
+    "blog-article--charts",
     "category",
-    "survey--index",
     "survey",
     "municipality",
-    "other--japan",
-    "other",
-    "other--municipalities-pref-ranking-tokyo"
+    "municipality--village",
+    "other--municipalities",
+    "other--municipalities-ranking-product",
+    "other"
   ],
   "readCoverage": {
-    "expectedTiles": 204,
-    "readTiles": 204,
+    "expectedTiles": 211,
+    "readTiles": 211,
     "unreadScreens": [],
     "fullyReadPages": [
       "home",
+      "ranking--index",
       "prefecture-list",
+      "theme--index",
       "geo-analysis",
-      "geo-analysis--layer",
-      "geo-analysis--analysis",
-      "other--privacy",
-      "other--terms",
+      "geo-analysis--compare",
+      "other--products",
       "theme",
       "prefecture-detail",
-      "prefecture-detail--theme-geo",
-      "ranking--long-title",
+      "prefecture-detail--okinawa",
+      "ranking--old-2years",
       "ranking",
       "blog",
       "blog-article",
+      "blog-article--charts",
       "category",
-      "survey--index",
       "survey",
       "municipality",
-      "other--japan",
-      "other",
-      "other--municipalities-pref-ranking-tokyo"
+      "municipality--village",
+      "other--municipalities",
+      "other--municipalities-ranking-product",
+      "other"
     ]
   },
-  "summary": "読んだ枚数 100 / 204 枚。リクエスト上限で最初の 104 枚（home・prefecture-list・geo 系・privacy・terms・theme・prefecture-detail 系・ranking--long-title の大半）は画像が差し替わり見られていない。確認できたのは ranking、blog、blog-article、category、survey--index、survey、municipality、other--japan、other(tag)、municipality 県別ランキングの各ページ。広告風の「詳細を見る」ブロックが記事一覧や調査一覧の途中に入り込む点、同じラベルの重複、説明のない大きな空白、単位表記の食い違いが主な指摘。見られなかったページは再実行で確認が必要。",
+  "summary": "読んだ枚数 106/211。home・ranking--index・prefecture-list・theme--index・geo-analysis(2種)・other--products・theme・prefecture-detail(2種)・ranking--old-2years の全タイルと ranking の 10 枚中 3 枚は、画像が表示されず内容を確認できていません。そのため全件確認の条件を満たさず blocked です。確認できた ranking(一部)・blog 系・category・survey・municipality 系・municipalities 系・tag ページからは、下記 18 件を指摘します。最も多いのは、節の間に約 300px の空白が出る問題(6 テンプレート)です。",
   "findings": [
     {
-      "template": "survey--index",
-      "device": "mobile-390",
-      "severity": "high",
-      "location": "スマホ 3 枚目の下部、「健康保険事業年報」と「国民医療費」の間",
-      "issue": "「詳細を見る」とラベルされたリンクチップ群（集客ツールを試す・世論調査を見る・診断テストを試す等）が一覧の行の間に割り込み、区切り線もなく、リストの一部のように見える。広告なのか調査なのか分からず、一覧の流れも途切れる。",
-      "suggestion": "リストの外に余白と区切りを付けて置き、広告ならPR表記を付けるか、一覧の途中への差し込みをやめる。"
-    },
-    {
-      "template": "blog",
-      "device": "mobile-390",
-      "severity": "medium",
-      "location": "スマホ 3 枚目の下部〜4 枚目の上部、記事カードの間の「詳細を見る」ボックス",
-      "issue": "記事カードの間に「地図を見る／ブログ作成を始める／ブログ／stats」という文脈と関係のない項目の箱が入り、記事の流れを遮る。項目名の「stats」「ブログ」は何に飛ぶのか分からない。",
-      "suggestion": "記事一覧の途中への差し込みをやめるか、意味の分かるラベルとPR表記を付けて一覧の外に置く。"
-    },
-    {
-      "template": "survey--index",
+      "template": "ranking",
       "device": "desktop-1440",
       "severity": "medium",
-      "location": "デスクトップ 2〜3 枚目、「生命表」「平均余命」ほかの調査カード内",
-      "issue": "「平均余命・平均余命・平均余命」「事業所数×3」「消費者物価指数変化率×3」「政府管掌健康保険受診金額×2」など、同じ名前の指標が並び、何が違うのか分からない。スマホ・タブレットでも同じ。",
-      "suggestion": "指標名に性別・年齢・区分などの違いを付けるか、重複を 1 件にまとめて件数表示にする。"
-    },
-    {
-      "template": "ranking",
-      "device": "mobile-390",
-      "severity": "medium",
-      "location": "スマホ 3 枚目、「総人口の推移」のグラフと見出し右の「2025年」",
-      "issue": "推移グラフに縦軸・横軸の目盛りや年がなく、いつからいつまでの推移か読み取れない。見出し右は「2025年」のみで、「合計：12,297万人 平均：262万人」も推移グラフで何を合計・平均した値か分かりにくい。タブレットでも同様。",
-      "suggestion": "横軸に開始年と終了年を表示し、合計・平均が何の値かをラベルで補う。"
-    },
-    {
-      "template": "ranking",
-      "device": "mobile-390",
-      "severity": "medium",
-      "location": "スマホ 4 枚目、「データの考察 AI生成」の直下〜「総人口についてよくある質問」までの約 300px",
-      "issue": "アコーディオンの下に何も表示されない大きな白い空白が続く。タブレット 1〜2 枚目、デスクトップ 2 枚目の同じ位置にもある。読み込み前のプレースホルダーが残っているように見える。",
-      "suggestion": "高さを固定している要素を内容に合わせるか、空のときは領域ごと畳む。"
-    },
-    {
-      "template": "blog-article",
-      "device": "mobile-390",
-      "severity": "medium",
-      "location": "スマホ 4 枚目の上部、本文の直後から見出し「24年で入れ替わった酒の主役」までの約 300px",
-      "issue": "本文と次の見出しの間に何も表示されない大きな空白があり、記事が途切れたように見える。",
-      "suggestion": "空の要素の高さを除くか、グラフの読み込み完了までは高さを確保せず内容に合わせて詰める。"
+      "location": "デスクトップ 2 枚目「データの考察 AI生成」の下から FAQ 見出しまで約 300px、3 枚目「データ出典」の下にも約 300px の空白。スマホ 4 枚目の「データの考察」下、タブレット 3 枚目の出典下にも同様",
+      "issue": "節と節の間に何も表示されない大きな白い帯があり、ページが途切れたように見える。右レールにも同様の空白がある。",
+      "suggestion": "空白の正体(未描画の枠や予約領域)を調べ、内容が無いなら高さを詰める。"
     },
     {
       "template": "blog-article",
       "device": "tablet-768",
       "severity": "medium",
-      "location": "タブレット 1 枚目の下部、グラフの見出し「ビール支出額の月別パターン」と凡例",
-      "issue": "グラフ内の見出しや凡例が本文よりずっと大きく表示され、見出し・単位・凡例だけで 1 画面近くを占める。スマホやデスクトップとの比率も合っておらず、グラフ本体が下に押される。デスクトップでも見出しが大きい。",
-      "suggestion": "グラフ内の文字を幅に応じて縮め、見出しは本文より控えめなサイズにする。"
+      "location": "タブレット 3 枚目、本文最終段落「24年前とはまったく逆の形になったわけです。」の下から次の見出しまで約 350px。スマホ 4 枚目の上部、デスクトップ 3 枚目の本文下にも同様。blog-article--charts のスマホ 4 枚目・タブレット 3 枚目の見出し「47都道府県の分布を地図で…」前にもある",
+      "issue": "本文の途中に大きな空白があり、続きが読み込まれていないのか記事が終わったのか判断しにくい。",
+      "suggestion": "空白の枠を詰めるか、広告などの予約領域なら読者に見える形で区切る。"
+    },
+    {
+      "template": "blog-article",
+      "device": "tablet-768",
+      "severity": "medium",
+      "location": "タブレット 1〜2 枚目、グラフ画像内のタイトル「ビール支出額の月別パターン」と凡例。blog-article--charts でも同様(「地方債残高の歳出比ランキング」)",
+      "issue": "グラフ内のタイトル・凡例の文字が約 40px と大きく、記事見出しや本文より目立つ。直前の H2 と内容も重複する。",
+      "suggestion": "タブレット以上ではグラフ内タイトルを本文より小さくするか、H2 との重複を省く。"
+    },
+    {
+      "template": "category",
+      "device": "desktop-1440",
+      "severity": "medium",
+      "location": "デスクトップ 3 枚目「残り 305 件を名前の一覧で見る」の下から「47都道府県から探す」まで約 340px の空白。スマホ 3 枚目の「注目のランキング」後ろ、タブレット 1 枚目の下部にも同様",
+      "issue": "一覧の下と次の節の間に大きな空白があり、ページが壊れたように見える。",
+      "suggestion": "空白の原因の枠を詰める。"
+    },
+    {
+      "template": "survey",
+      "device": "tablet-768",
+      "severity": "medium",
+      "location": "タブレット 2 枚目の上部(ランキングカード最下段と「ブログ記事」の間、約 310px)。スマホ 3 枚目の「就業者数が最も多い県は？」下、デスクトップ 2 枚目の上部にも同様",
+      "issue": "ランキングカード一覧とブログ記事の間に大きな空白があり、区切りが分かりにくい。",
+      "suggestion": "空白の枠を詰める。"
+    },
+    {
+      "template": "other--municipalities-ranking-product",
+      "device": "mobile-390",
+      "severity": "medium",
+      "location": "スマホ 2 枚目、「1位 豊田市…」の下から「stats47の有料データ集」まで約 350px の空白。デスクトップ 2 枚目の中ほどにも同様",
+      "issue": "サマリー行と有料データ集の間に何も表示されない大きな空白がある。",
+      "suggestion": "空白の枠を詰める。"
+    },
+    {
+      "template": "other--municipalities",
+      "device": "desktop-1440",
+      "severity": "low",
+      "location": "デスクトップ 3 枚目、テーマカード最下段の下から「データ品質への取り組み」まで約 340px の空白。タブレット 3 枚目にも同様",
+      "issue": "カード一覧の後に大きな白い帯があり、フッター前でページが途切れたように見える。",
+      "suggestion": "空白の枠を詰める。"
+    },
+    {
+      "template": "other--municipalities-ranking-product",
+      "device": "mobile-390",
+      "severity": "medium",
+      "location": "スマホ 2 枚目「1,670位 渡名喜村 0円 ほか14市区町村が同順位」(タブレット 2 枚目・デスクトップ 2 枚目の最下位表記も同じ)",
+      "issue": "最下位が「0円」と表示されるが、実績の 0 なのか非公表・該当なしなのか注記がなく、読者が 0 円と誤読しうる。",
+      "suggestion": "0 の意味(該当なし/非公表など)を注記するか、対象外として別扱いにする。"
+    },
+    {
+      "template": "municipality",
+      "device": "tablet-768",
+      "severity": "medium",
+      "location": "タブレット 3 枚目「通勤の流れ」の図、中央「千代田区」下の赤字「差 +784,172」(引っ越しの図の「差 -51」も同様)",
+      "issue": "「差」が何と何の差なのか図の近くに説明がなく、意味が読み取れない。",
+      "suggestion": "「流入超過 +784,172人」のように差の中身を文言にする。"
+    },
+    {
+      "template": "municipality",
+      "device": "desktop-1440",
+      "severity": "low",
+      "location": "デスクトップ 1 枚目「千代田区の主な指標」2 段目、カードが 1 枚だけで右 3 マスが空白",
+      "issue": "指標カードが 5 枚で、2 段目に空の枠が 3 つ並び未完成に見える。",
+      "suggestion": "空マスの罫線を消すか、カードの幅を可変にする。"
+    },
+    {
+      "template": "other--municipalities-ranking-product",
+      "device": "mobile-390",
+      "severity": "low",
+      "location": "スマホ 1 枚目、「市区町村別ランキング」見出しの下で、「47都道府県 →」「市区町村」ボタンが右に寄り左が空白",
+      "issue": "切り替えボタンが見出しから離れて右寄せになり、何のボタンか分かりにくい。",
+      "suggestion": "見出しの下で左揃えにするか、見出しと同じ行に収める。"
+    },
+    {
+      "template": "other--municipalities-ranking-product",
+      "device": "tablet-768",
+      "severity": "low",
+      "location": "タブレット 1 枚目ランキング表、8位 大分市「4兆円」(6位 川崎市は「4.3兆円」)",
+      "issue": "小数の桁が行によって揃わず、「4兆円」が丸めた値か判断しにくい。",
+      "suggestion": "桁数を揃えて「4.0兆円」と表示する。"
+    },
+    {
+      "template": "other--municipalities",
+      "device": "desktop-1440",
+      "severity": "low",
+      "location": "デスクトップ 1 枚目「公開中のテーマ」右の「24テーマ ・ 並び順: 都道府県のテーマ一覧と同じ分野の順」",
+      "issue": "内部の並べ方の説明で、読者には何を意味するか分かりにくい。",
+      "suggestion": "読者に不要なら削るか、「分野別に並べています」と平易にする。"
+    },
+    {
+      "template": "blog",
+      "device": "mobile-390",
+      "severity": "low",
+      "location": "スマホ 1〜4 枚目、すべての記事カードの日付が「更新 2026.12.25」",
+      "issue": "全記事の日付が同じで、新しい記事とそうでない記事を日付で見分けられない。",
+      "suggestion": "公開日も併記するか、更新日の意味が分かる表示にする。"
+    },
+    {
+      "template": "category",
+      "device": "mobile-390",
+      "severity": "low",
+      "location": "スマホ 2 枚目「全325件のランキング」表、「1位」列の「東京都 86,348」の下に単位「人」だけが折り返す行が複数。分類列に「その他」が多数",
+      "issue": "狭い列で単位が値から離れて 1 行を占め、表が読みにくい。「その他」は何の分類か分からない。",
+      "suggestion": "値と単位を折り返さない幅にするか単位を列見出しに移す。「その他」の細分化を検討する。"
+    },
+    {
+      "template": "ranking",
+      "device": "desktop-1440",
+      "severity": "low",
+      "location": "デスクトップ 2 枚目、「総人口の推移」のグラフ(1975〜2025 のみ表示)とタイトル右の「2025年」",
+      "issue": "推移のグラフなのに縦軸の目盛りが無く、右上の「2025年」が期間を示すのか単年を示すのか紛らわしい。",
+      "suggestion": "縦軸の目盛りを足し、「1975〜2025年」と期間を明記する。"
     },
     {
       "template": "blog-article",
       "device": "mobile-390",
       "severity": "low",
-      "location": "スマホ 1 枚目の最下部、Cookie バーの直上",
-      "issue": "「地ビールを選ぶ」の浮かぶバナーが本文に重なり、Cookie バーとも近接して文字が読みにくい。タブレット・デスクトップでも右下で Cookie バーに半分隠れている。",
-      "suggestion": "Cookie バーの高さ分だけ浮動バナーの位置を上げるか、同意後に表示する。"
-    },
-    {
-      "template": "category",
-      "device": "mobile-390",
-      "severity": "medium",
-      "location": "スマホ 3 枚目、「全144件のランキング」の表",
-      "issue": "表が画面幅を超え、右端の「単位」列が途切れ、「分類」列は見えない。年・単位が欠けた状態で読むことになる。",
-      "suggestion": "スマホでは列を絞るか、各行をカード表示に切り替える。"
-    },
-    {
-      "template": "category",
-      "device": "desktop-1440",
-      "severity": "medium",
-      "location": "デスクトップ 2〜3 枚目、「全144件のランキング」の「1位」列と「単位」列",
-      "issue": "「人口（総数）　東京都 1,424万人」の単位列は「人」、「昼間人口 1,632万人」も「人」と、値は万人なのに単位列は人で食い違う。「認知症死亡率 40.6人」のように割合が人表記のものもある。",
-      "suggestion": "値の表示単位と単位列を一致させ、率は率の単位（人口10万対など）で表示する。"
-    },
-    {
-      "template": "survey",
-      "device": "desktop-1440",
-      "severity": "medium",
-      "location": "デスクトップ 2 枚目の上部（ランキングカードと「ブログ記事」の間）と 3 枚目下部（テーマ一覧と「全119件のランキング」の間）",
-      "issue": "どちらも約 200〜300px の何も表示されない空白が続き、コンテンツが途切れたように見える。モバイルでも「詳細を見る」の周辺に似た余白がある。",
-      "suggestion": "広告枠や遅延読み込み枠が空のときは高さを 0 にするか、枠の上下余白を詰める。"
-    },
-    {
-      "template": "survey",
-      "device": "mobile-390",
-      "severity": "low",
-      "location": "スマホ 1 枚目のヘッダー右、「出典・指標の定義」ボタンの本のアイコン",
-      "issue": "アイコンの左上に黒い点が重なり、汚れや表示崩れのように見える。タブレット・デスクトップでも同じ。テーマ一覧では「鉄道」に飛行機のアイコン、「保育の需給」に心臓のアイコンが付き、内容と合っていない。",
-      "suggestion": "点が通知バッジなら意味の分かる位置・色にし、テーマのアイコンを内容に合うものへ直す。"
-    },
-    {
-      "template": "municipality",
-      "device": "mobile-390",
-      "severity": "medium",
-      "location": "スマホ 4 枚目、「人口と世帯」の表",
-      "issue": "表の右端が切れ、「全国」列が「全」「/1,」と途中で欠けて、全国順位が読めない。横スクロールの手がかりもない。",
-      "suggestion": "スマホでは「全国」列を省くか折り返す。横に隠れる場合は影や矢印で分かるようにする。"
-    },
-    {
-      "template": "other--municipalities-pref-ranking-tokyo",
-      "device": "desktop-1440",
-      "severity": "medium",
-      "location": "デスクトップ 1〜2 枚目、冒頭の要約文と「東京都の順位」の表・「全国分布」のラベル",
-      "issue": "要約文は「1位は港区（1,781万円）」「中央値は…318万円」と万円表記だが、表は「17,808.0 千円」、分布の目盛りも「3,181.0千円」「2639千円 未満」と千円表記で、同じ値の単位がページ内で違う。",
-      "suggestion": "万円か千円のどちらかに統一する。"
-    },
-    {
-      "template": "other--municipalities-pref-ranking-tokyo",
-      "device": "mobile-390",
-      "severity": "low",
-      "location": "スマホ 3 枚目、「全国分布」のヒストグラム",
-      "issue": "棒が濃い灰色と薄い灰色に分かれているが、凡例も説明もなく、何を区別しているか分からない。",
-      "suggestion": "濃淡の意味（例：東京都の市区町村が入る階級）を凡例で示す。"
-    },
-    {
-      "template": "other--japan",
-      "device": "mobile-390",
-      "severity": "low",
-      "location": "スマホ 2〜4 枚目、各テーマカードの説明文",
-      "issue": "説明文が「事業所統計は2021年6月1日、県内総…」のように文の途中で省略され、重要な注記が読めない。カードにはリンクだとわかる矢印などもない。",
-      "suggestion": "説明文は完結する短さに整え、カードに遷移できることが分かる表示を足す。"
+      "location": "スマホ 2 枚目、グラフ「ビール支出額の月別パターン」の横軸の数字 1〜12",
+      "issue": "横軸に「月」の単位が無く、数字だけでは月だと分かりにくい。",
+      "suggestion": "「1月」〜「12月」と表記する。"
     },
     {
       "template": "other",
       "device": "mobile-390",
       "severity": "low",
-      "location": "スマホ 1 枚目、ページ見出し「人口」",
-      "issue": "見出しが「人口」だけで、これが記事のタグ一覧だと分からない（パンくずが「…」に省略されているため、スマホではなおさら）。",
-      "suggestion": "「「人口」タグの記事」のように見出しに種類を入れる。"
+      "location": "スマホ 3〜4 枚目「ほかのタグ」の約 100 個のタグ",
+      "issue": "タグが件数も強弱も無く並び、どれを選べばよいか分からない。",
+      "suggestion": "件数順で上位だけ表示するなどして選びやすくする。"
     }
   ],
   "rejected": [],
-  "newViolationCount": 89,
+  "newViolationCount": 658,
   "firstRun": false
 }

@@ -15,7 +15,7 @@ import {
 import { Skeleton } from '@stats47/components/atoms/ui/skeleton';
 import { AREA_DATABOOK_TEMPLATE, AREA_EDITORIALS, getMetricConfig } from '@stats47/data-configs';
 import { hrefFor } from '@stats47/data-configs/content/href';
-import { MUNICIPALITY_PREFECTURE_RANKING_KEYS } from '@stats47/data-configs/geo-scope';
+import { MUNICIPALITY_PREFECTURE_RANKING_KEYS, isMunicipalityPrefectureRankingPage } from '@stats47/data-configs/geo-scope';
 import { normalizeUnitsInText } from '@stats47/data-configs/unit';
 import { AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP, AREA_OVERVIEW_THEME_KEY, municipalityPrefectureAreaLabel } from '@stats47/ranking';
 
@@ -42,12 +42,12 @@ import {
   generateAreaProfileStructuredData,
 } from '@/features/area-profile';
 import { AreaGeoInsightsSection } from '@/features/geo-analysis/area';
-import { AREA_THEMES } from '@/features/theme-dashboard/listing.server';
 import {
+  AREA_THEMES,
   AreaThemeCommentarySection,
   buildFaqStructuredData,
   readAreaThemeCommentary,
-} from '@/features/theme-dashboard/server';
+} from '@/features/theme-dashboard/region.server';
 
 import {
   AREA_AFTER_DATABOOK,
@@ -321,7 +321,9 @@ export default async function AreaProfilePage({ params }: PageProps) {
               <RelatedAreas areaCode={areaCode} />
               <RailLinksCard
                 title={`${profile.areaName}の${municipalityPrefectureAreaLabel(areaCode === TOKYO_AREA_CODE)}ランキング`}
-                items={MUNICIPALITY_PREFECTURE_RANKING_LINKS.map((link) => ({
+                items={MUNICIPALITY_PREFECTURE_RANKING_LINKS.filter((link) =>
+                  isMunicipalityPrefectureRankingPage(link.rankingKey, areaCode)
+                ).map((link) => ({
                   id: link.rankingKey,
                   label: link.label,
                   href: hrefFor('municipality-pref-ranking', {
@@ -330,8 +332,9 @@ export default async function AreaProfilePage({ params }: PageProps) {
                   }),
                 }))}
                 layout="list"
-                // 約 560 本あり、開いたままだとスマホの高さの半分以上を占める。リンクは畳んでも HTML に残る
+                // 約 600〜720 本あり、開いたままだとスマホの高さの半分以上を占める。リンクは畳んでも HTML に残る
                 collapsible
+                chevron={false}
                 trackingSurface="municipality_prefecture"
               />
             </PanelGrid>

@@ -245,7 +245,8 @@ function HeaderedSurfaceCard({
   const headingClassName = cn(
     "min-w-0",
     HEADING_TEXT_CLASS,
-    variant === "rail" ? "truncate" : HEADING_WRAP_CLASS,
+    // 開閉できる見出しはボタンが 1 つの塊になり、切ると「…」も出ずに末尾 (件数など) が消えるので、折り返す
+    variant === "rail" && !collapsible ? "truncate" : HEADING_WRAP_CLASS,
   );
   // 本文は CardContent と同じ data-slot の要素で描く (.cn-card-content の px-4 に呼び出し側の px-0 が負けないように)
   const body = hasBody ? (

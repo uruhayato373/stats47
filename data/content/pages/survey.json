@@ -95,7 +95,7 @@
       "key": "broadcast-reception-contract-statistics",
       "title": "放送受信契約数統計要覧",
       "href": "/survey/broadcast-reception-contract-statistics",
-      "published": false
+      "published": true
     },
     {
       "id": "survey:building-demolition-statistics",
@@ -215,6 +215,14 @@
       "key": "cultural-property-designation-counts",
       "title": "国宝・重要文化財等都道府県別指定件数一覧",
       "href": "/survey/cultural-property-designation-counts",
+      "published": true
+    },
+    {
+      "id": "survey:doctorless-district-survey",
+      "kind": "survey",
+      "key": "doctorless-district-survey",
+      "title": "無医地区等調査",
+      "href": "/survey/doctorless-district-survey",
       "published": true
     },
     {
@@ -450,6 +458,14 @@
       "published": true
     },
     {
+      "id": "survey:high-school-graduate-employment-survey",
+      "kind": "survey",
+      "key": "high-school-graduate-employment-survey",
+      "title": "高等学校卒業（予定）者の就職（内定）状況に関する調査",
+      "href": "/survey/high-school-graduate-employment-survey",
+      "published": true
+    },
+    {
       "id": "survey:hilly-area-direct-payment-report",
       "kind": "survey",
       "key": "hilly-area-direct-payment-report",
@@ -535,7 +551,7 @@
       "key": "japanese-language-instruction-survey",
       "title": "日本語指導が必要な児童生徒の受入状況等に関する調査",
       "href": "/survey/japanese-language-instruction-survey",
-      "published": false
+      "published": true
     },
     {
       "id": "survey:job-placement-statistics",
@@ -591,6 +607,14 @@
       "key": "late-elderly-medical-annual-report",
       "title": "後期高齢者医療事業年報",
       "href": "/survey/late-elderly-medical-annual-report",
+      "published": true
+    },
+    {
+      "id": "survey:late-elderly-medical-insured-survey",
+      "kind": "survey",
+      "key": "late-elderly-medical-insured-survey",
+      "title": "後期高齢者医療制度被保険者実態調査",
+      "href": "/survey/late-elderly-medical-insured-survey",
       "published": true
     },
     {
@@ -847,6 +871,14 @@
       "key": "national-medical-expenditure",
       "title": "国民医療費",
       "href": "/survey/national-medical-expenditure",
+      "published": true
+    },
+    {
+      "id": "survey:national-migration-survey",
+      "kind": "survey",
+      "key": "national-migration-survey",
+      "title": "社会保障・人口問題基本調査（人口移動調査）",
+      "href": "/survey/national-migration-survey",
       "published": true
     },
     {
@@ -1135,6 +1167,14 @@
       "key": "school-ict-environment-survey",
       "title": "学校における教育の情報化の実態等に関する調査",
       "href": "/survey/school-ict-environment-survey",
+      "published": true
+    },
+    {
+      "id": "survey:school-lunch-survey",
+      "kind": "survey",
+      "key": "school-lunch-survey",
+      "title": "学校給食実施状況等調査",
+      "href": "/survey/school-lunch-survey",
       "published": true
     },
     {

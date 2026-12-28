@@ -163,7 +163,8 @@ function ShoppingRace({ food, unit, hook, answer, history }: ShoppingProps) {
       >
         <FoodMark food={food} />
       </g>
-      <text x={65} y={456} fill={accent} fontSize={61}>
+      {/* 冒頭の2案は同じ大きさで比べる。長い都市名でも収まる大きさに揃える */}
+      <text x={65} y={456} fill={accent} fontSize={i === 0 ? 50 : 61}>
         {i === 3
           ? answer
           : i === 0

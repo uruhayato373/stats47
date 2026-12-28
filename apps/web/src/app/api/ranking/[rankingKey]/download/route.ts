@@ -47,7 +47,19 @@ const ALLOWED_ENCODINGS = new Set(["utf8", "sjis"] as const);
 // robots.txt はこの公開配布ルートだけ取得を許可する。検索結果は説明のあるランキングページへ。
 const DOWNLOAD_ERROR_HEADERS = { ...NO_STORE_CACHE_HEADERS, "X-Robots-Tag": "noindex" };
 
+/** R2 の一時的な読み取り失敗。データなし (404) や不正な指定 (400) と区別し、保存させない */
+function temporarilyUnavailable(): NextResponse {
+  return NextResponse.json(
+    { error: "Data is temporarily unavailable. Please try again." },
+    { status: 503, headers: { ...DOWNLOAD_ERROR_HEADERS, "Retry-After": "5" } },
+  );
+}
+
 /** CSV の作成日を日本時間の暦日で書くためのずれ */
+/** Shift_JIS に無く iconv が例外なしに「?」へ変える文字の置き換え (面積100km²あたり → 面積100km2あたり) */
+const SJIS_SUBSTITUTES: Readonly<Record<string, string>> = { "²": "2", "³": "3", "〜": "～", "−": "－" };
+const SJIS_UNMAPPABLE = new RegExp(`[${Object.keys(SJIS_SUBSTITUTES).join("")}]`, "g");
+
 const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
 
 type Format = "csv" | "json" | "kml" | "geojson";
@@ -101,9 +113,9 @@ export async function GET(
   // 画面の「計算方法」で選べる別の指標 (series) は、元指標の item に登録があるものだけ受け付ける
   const isFixedBasis = (ALLOWED_BASES as Set<string>).has(basisParam);
   const registeredItem = isFixedBasis ? null : await readRankingItemFromR2(rankingKey, "prefecture");
+  if (registeredItem !== null && !isOk(registeredItem)) return temporarilyUnavailable();
   const isRegisteredSeries =
     registeredItem !== null &&
-    isOk(registeredItem) &&
     (registeredItem.data?.calculation?.normalizationOptions ?? []).some(
       (option) => option.type === "series" && option.metric === basisParam,
     );
@@ -132,7 +144,9 @@ export async function GET(
 
   // R2 の配信 snapshot からオンザフライで系列を取得 (47都道府県 × 全年)。家計調査は県庁所在市の名前にそろえる。
   const areaScope = rankingAreaScope(rankingKey);
-  const series = (await getRankingDownloadSeries(rankingKey, "prefecture", basisParam)).map((s) => ({
+  const seriesResult = await getRankingDownloadSeries(rankingKey, "prefecture", basisParam);
+  if (!isOk(seriesResult)) return temporarilyUnavailable();
+  const series = seriesResult.data.map((s) => ({
     ...s,
     values: withScopedAreaNames(s.values, areaScope),
   }));
@@ -144,9 +158,11 @@ export async function GET(
   }
 
   // 表示名と出典を item.json 1 件から取る。地図は文書名 (マイマップのレイヤ名)、CSV は末尾の出典表記に使う。
-  // 読めなければ地図はキーのまま、CSV は「掲載ページの出典欄を参照」で出す (ダウンロード自体は止めない)
+  // 読めなければ地図はキーのまま、CSV は「掲載ページの出典欄を参照」で出す (ダウンロード自体は止めない)。
+  // 出典の欠けたファイルが edge に残らないよう、その回の応答は保存しない
   const itemResult = await readRankingItemFromR2(rankingKey, "prefecture");
   const item = isOk(itemResult) ? itemResult.data : null;
+  let isCitationComplete = isOk(itemResult);
   // 1 つの基準だけのファイルは、画面の題と同じく基準の名前を添える
   const baseTitle = item?.title ?? null;
   const isSingleBasis = basisParam !== "all-bases" && basisParam !== "original";
@@ -172,6 +188,7 @@ export async function GET(
     const citationSeries = await Promise.all(
       series.map(async (s) => {
         const own = s.sourceMetricKey ? await readRankingItemFromR2(s.sourceMetricKey, "prefecture") : null;
+        if (own && !isOk(own)) isCitationComplete = false;
         const ownItem = own && isOk(own) ? own.data : null;
         return {
           label: s.basisLabel,
@@ -206,7 +223,12 @@ export async function GET(
     try {
       const iconv = (await import("iconv-lite")).default;
       // BOM は UTF-8 の Excel 対策で、Shift_JIS には表せず先頭が「?」になるので外す
-      responseBody = new Uint8Array(iconv.encode(bodyText.replace(/^\uFEFF/, ""), "Shift_JIS"));
+      responseBody = new Uint8Array(
+        iconv.encode(
+          bodyText.replace(/^\uFEFF/, "").replace(SJIS_UNMAPPABLE, (char) => SJIS_SUBSTITUTES[char]),
+          "Shift_JIS",
+        ),
+      );
     } catch {
       responseBody = bodyText; // fallback: UTF-8 文字列
       safeEncoding = "utf8"; // Content-Type / filename を UTF-8 に合わせる
@@ -232,7 +254,7 @@ export async function GET(
       "Content-Disposition": buildContentDisposition(filename),
       "X-Robots-Tag": "noindex",
       // オンザフライ生成だが結果は決定的なので edge に長めにキャッシュさせる
-      ...DOWNLOAD_DATA_CACHE_HEADERS,
+      ...(isCitationComplete ? DOWNLOAD_DATA_CACHE_HEADERS : NO_STORE_CACHE_HEADERS),
     },
   });
 }

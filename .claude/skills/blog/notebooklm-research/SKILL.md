@@ -15,7 +15,7 @@ primary_agent: trend-scout
 
 `.claude/scripts/notebooklm/notebooklm-cross-query.mjs` でノートブックを横断クエリし、根拠付きで stats47 のブログ記事 (`.local/r2/app/blog/<slug>/article.md`) を補強する。
 
-**構造・書式の修正** (frontmatter / chart placeholder / 出典) は `/proofread-article` で別途対応。本スキルは **白書・政府統計由来の概念・背景・事例を内容として追加すること** だけに集中する。
+**構造・書式の修正** (frontmatter / chart placeholder / 出典) は `/blog-review` で別途対応。本スキルは **白書・政府統計由来の概念・背景・事例を内容として追加すること** だけに集中する。
 
 > **本スキルは aggregator orchestrator。** Claude が NotebookLM の回答を解釈して記事に反映する。AI 生成感を避けるため、テキストをそのまま転記せず再構成すること。
 
@@ -239,7 +239,7 @@ node .claude/scripts/notebooklm/notebooklm-cross-query.mjs --notebooks "最新�
 
 - `/draft-from-trend` (新規記事 orchestrator、本スキルは公開済記事の補強用)
 - `/brushup-blog --target article` (GSC ベース brushup、本スキルは内容深化用、目的が異なる)
-- `/proofread-article` (構造・出典・リンク検証、本スキルと組合せ推奨)
+- `/blog-review` (構造・出典・リンク検証、本スキルと組合せ推奨)
 - `/md-syntax` (`<data-source>` `<source-link>` 記法)
 - 参考: `/Users/minamidaisuke/doboku-note/.claude/skills/authoring/notebooklm-research/SKILL.md` (原型)
 - ラッパー: `.claude/scripts/notebooklm/notebooklm-cross-query.mjs`

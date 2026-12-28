@@ -28,4 +28,4 @@ R2 とバイト一致し、Google Fonts 単体の描画とも同じ形だった 
 
 **How to apply:** テンプレートや共通レイアウトを直したら、予約中の SNS 素材の再レンダーも同時に考える
 (共通の見出し書体を替えたら、予約済みの全カルーセルを再レンダーして R2 を差し替える)。page-quality の結果を git に書く経路を増やさない。
-関連: [[feedback-mutation-test-passes-wrongly]]
+関連: [[feedback_mutation_test_passes_wrongly]]

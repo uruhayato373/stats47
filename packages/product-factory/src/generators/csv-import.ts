@@ -19,7 +19,7 @@ export interface CsvImportResult {
   readonly errors: string[];
 }
 
-function parseLine(line: string): string[] {
+export function parseLine(line: string): string[] {
   const out: string[] = [];
   let cur = "";
   let quoted = false;

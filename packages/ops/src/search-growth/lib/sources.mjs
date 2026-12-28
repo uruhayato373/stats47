@@ -18,6 +18,7 @@ import { redactString } from "./redaction.mjs";
 import { datasetDir, datasetPath } from "../../../../../config/datasets.mjs";
 import { findLatestPsiBatch } from "../../psi/lib/latest-batch.mjs";
 import { addDays, isoWeekRange } from '../../metrics/periods.mjs';
+import { readCsvParts } from "../../metrics/lib/csv-parts.cjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const PROJECT_ROOT = path.resolve(__dirname, "..", "..", "..", "..", "..");
@@ -136,7 +137,7 @@ const GSC = {
     if (!metadata) return { observedAt: null };
     const { observedAt, status, periodStart, periodEnd, isFinalized } = metadata;
     const freshness = freshnessForSource({ status, observedAt, now, staleAfterDays: this.staleAfterDays });
-    const { rows } = parseCsv(fs.readFileSync(file, "utf8"));
+    const { rows } = parseCsv(readCsvParts(file));
     const obs = [];
     for (const r of rows) {
       const page = toPathKey(r.page);
@@ -170,7 +171,7 @@ const GA4 = {
     if (!metadata) return { observedAt: null };
     const { observedAt, status, periodStart, periodEnd, isFinalized } = metadata;
     const freshness = freshnessForSource({ status, observedAt, now, staleAfterDays: this.staleAfterDays });
-    const { rows } = parseCsv(fs.readFileSync(file, "utf8"));
+    const { rows } = parseCsv(readCsvParts(file));
     const obs = [];
     for (const r of rows) {
       const page = toPathKey(r.pagePath);
@@ -287,7 +288,7 @@ const INSPECTION = {
     const dir = path.join(root, datasetDir("gsc.url-inspection"));
     const file = newestFile(dir, /^\d{4}-\d{2}-\d{2}\.csv$/);
     if (!file) return { observedAt: null };
-    const { header, rows } = parseCsv(fs.readFileSync(file, "utf8"));
+    const { header, rows } = parseCsv(readCsvParts(file));
     const dateFromName = path.basename(file, ".csv");
     const observedAt = dateFromName + "T00:00:00Z";
     const freshness = freshnessForSource({ status: "success", observedAt, now, staleAfterDays: this.staleAfterDays });

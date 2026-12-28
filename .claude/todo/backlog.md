@@ -22,36 +22,45 @@ updated: 2026-12-15
 
 ## 🔴 高 — 今月中に着手したい
 
-### [TRAFFIC-3D-01] 検索回復と地域比較の3日分を統合し、公開できる差分と観測待ちを切り分ける
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-25] [期日:2026-12-27] [領域:サイト]
+### [QUALITY-BASELINE-EXPIRY-01] 品質検査の例外37件が12月31日で期限切れになり、1月1日から全PRが落ちる
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-25] [期日:2026-12-31] [領域:サイト]
 
-- **引継ぎ** [M] `strategy-advisor` 原票と制作中の対象を照合し担当と除外範囲を確定する。
-- **手順** 親のみ。実装の担当を分ける前に、共有版と手元の差、既存の下書き33本、#1481の67本、既存実験を照合。12/25は母数と対象、26日は実装と再集計、27日は統合検証。日付を待たず空いた担当から次へ。
-- **停止条件** 同一ファイルを別担当が編集中ならその箇所だけ合流を待つ。公開権限を代行しない。
-- **完了条件** 下記手順の全工程に原票・成果物・検査結果があり、漏れと二重割当が0。実行可能な未完は残したまま閉じない。公開・観測待ちは原票、解除条件、確認日を分離。
-- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+品質検査の例外と猶予が 2026-12-31 で一斉に期限切れになり、2027-01-01 から全ての PR の検査が落ちる。
 
-### [TRAFFIC-CITY-01] 製造品出荷額の全国表で条件変更と実際の移動を分けて比較導線を直す
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-12-25] [期日:2026-12-26] [領域:サイト]
+- **対象** `.claude/config/quality-exceptions.json` 26 件、`.claude/config/quality-warning-baseline.json` 9 件、`.claude/config/money-unit-audit-baseline.json` 2 件。
+- **根拠** 3 つの検査 (`check-quality-exceptions.cjs`・`check-quality-warning-ratchet.cjs`・`check-money-unit-audit.cjs`) は、`expiresAt` の日の 23:59:59 UTC を過ぎた記録を誤りにする。
+- **最初の一手** 1 件ずつ、もう要らない例外は消し、残すものは理由を確かめて新しい期限を書く。`no-unit-on-pinned-axes` は実測 8 件なので 10 から 8 へ下げられる。
+- **完了条件** 期限切れの記録が 0 件で、日付を 2027-01-01 にして 3 つの検査が通る。
+- **起票元** content-week の検査 (2026-12-25)
+- **観測 (2026-12-26)** 2026-12-26 の調査結果 (書き換えは未着手。3 つの検査は今日の日付では全て合格)。**もう該当が無い (消す)**: backlog-loop-daily.yml の continue-on-error、product-factory の note-channel.test.ts の除外。**件数を下げる**: deploy-workers.yml 3→1、render-test-contract.mts 9→7、no-unit-on-pinned-axes 10→8。**設定の除外行ごと消せる**: category の integration の 2 行 (該当テスト 0 件)、gis の `**/integration.test.ts` (該当 0 件)、web の `**/tests/visual/**` (ディレクトリが無い)。**直せば消せる候補**: middleware-routing.spec.ts の飛ばし (廃止した D1 が前提。200 を必ず求める形に直す)、security-scan.yml の CodeQL (週次と手動だけになり、直近 4 回は成功)。**理由を確かめて期限を延ばす候補**: 残りの continue-on-error、admin の media.spec、responsive-layout、geoshape の実通信テスト、gis の `*.integration.test.ts` (手元の生成物が要る low-elevation も対象)、estat-api の manual-download、Playwright と描画テストの分担、meta-missing 7 件。**未確認**: 警告 9 件のうち no-adoption-criteria・polarity-unassigned・unit-vocab の今の実数 (検査は増加なしで合格)。検査は合計 3 分ほどかかるので背景で回す
 
-- **引継ぎ** [M] `ga4-analyst` 製造品出荷額の全国表で操作別のPV発火を再現する。
-- **手順** GA4-FULL-MEASUREMENT-01 の権限作業とは別に既存 pv_trigger をローカルで再現。全国版の検索440→406に対し国内PV1,835→695。初回・条件変更・県内版・別指標・戻る・再読込をPCとスマホで記録。REGIONAL-AD-YIELD-01 の区分で比較。
-- **停止条件** 本番計測・広告設定に触れず、端末構成と期間の差から因果を決めない。
-- **完了条件** 二重発火・参照元・表の取得失敗をテストし、再現した不具合を修正。同じ県を保ち比較でき、未計測と0を区別。挙動差がなければ未確定の要因と次の測定を残す。
-- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+### [CONTENT-WEEK-RELEASE-01] コンテンツ拡充の成果 (指標100件・県内ランキング6,420ページ) を R2 と本番へ反映する
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-24] [期日:2027-01-21] [領域:データ]
 
-### [AICONTENT-SCOPE-REGEN-01] 公開中のランキング解説のうち、指標の限定を書いていないものを作り直す
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
-
-公開中のランキング解説のうち、指標の限定 (副題) を書かずに全体の値のように読ませるものを作り直す。
-
-- 証拠: 2026-12-22 に公開中の解説を無作為に 211 件調べ、81 件で限定語が抜けていた (例: 女性だけの値を「就業者数が最も多いのは東京都」と書く)。原因は、生成の入力に副題を渡していなかったこと。
-- 直したもの: `packages/ai-content/src/scripts/build-input.ts` が副題と定義を渡し、`packages/ai-content/src/audit/claim-audit.mjs` が限定語の抜け・倍率の誤り・平均との上下の誤りを公開前に止める。新しく作る解説にはもう出ない。
-- 残り: 公開中の解説は `build-ai-content-queue.mjs` が観測値の照合なしで合格と数えるため、作り直しの列に入らない。
-- 手順: (1) 公開中の全件を `node .claude/scripts/ai-content/audit-ai-content.mjs <key>` と同じ判定で調べ、scope-missing / ratio-mismatch / average-side の一覧を作る。(2) GSC の表示が多い順に `run-claude-batch.sh --keys … --retries 2` で 35 件ずつ作り直して公開する。
-- 完了条件: 公開中の全件で 3 つの判定が 0 件。
-- 停止条件: 作り直しの合格率が 80% を下回ったら、指示文を直してから続ける。
-- **起票元** 2026-12-22 の抜き取り審査
+- **対象** 枝 `feat/content-week-1224` (手元だけ・未 push)。指標の定義は新規 99 (公開 97・公開待ち 2)・変更 8、県内ランキング 6,420 ページ、地区人口変化 49 ファイル、調査の説明、市区町村の導線、調査ページの 404 修正。対象キーは `git diff --name-status origin/develop...feat/content-week-1224 -- data/metrics` で出る。
+- **前提** PR #1482 が開いている間は develop へ push しない (`npm run release:status`)。develop へ指標を push すると `ingest-new-metrics.yml` が R2 への取り込みを始めるので、push の承認は R2 書き込みの承認を兼ねる。
+- **順番** ① PR #1482 の処理 (2026-12-24 マージ済み) ② 最新の develop を取り込み検査 ③ develop へ push し、`ingest-new-metrics.yml` が e-Stat の新しい都道府県の指標を取り込むのを待つ ④ 1 回目のリリース (定義・取り込みの台本・画面) ⑤ `external-metric-ingest` を `source-files`・`furusato-municipalities` で実行 (この workflow は main のコードで動くので、1 回目のリリースより前には動かない) ⑥ `data-refresh` の municipality で市区町村の値を入れ、`sync-snapshots` で一覧を作る ⑦ R2 の値を確かめ、市区町村の台帳を published へ、公開キーの一覧を作り直す ⑧ 2 回目のリリース ⑨ 県内ランキング wave-3 に `releasedAt` を書く。
+- **停止条件** 取り込み後の検証 (`verify-external-ingest.mjs`・47 県の行数) が落ちた指標は公開キーに入れない。入る前のページは 410 のままで、空のページは出ない。
+- **戻し方** main の反映は該当コミットの revert。R2 は追加したキーだけなので、公開キーの一覧から外せば画面に出ない。
+- **公開待ち 2 指標** `influenza-cumulative-reports-per-sentinel` は速報の原本の取得手順が第 44 週の URL に固定、`rural-settlement-hospital-transit-30min-share` は手順書に所要時間の指標が無い。どちらも直すまで isActive: false。
+- **完了条件** 公開した全キーが本番で 200 を返し、サイトマップに載り、代表ページの値が原表と一致する。反映から 4 週後に、新しい県内ページの登録数と表示を記録する。
+- **変更 (2026-12-24)** オーナーが R2 と本番への反映を承認した。`farm-business-entity-count` は、先に公開された `agricultural-management-entity-count` と同じ表・同じ項目なので取り下げた。
+- **観測 (2026-12-24)** 順番の①〜③が済み。`ingest-new-metrics` は 2 束 (50 件・7 件) とも成功し、e-Stat の都道府県 57 件が R2 と公開キーの一覧に入った。1 回目のリリースは PR #1493。残る 40 件のうち外部資料の県別 37 件・ふるさと納税 2 件は ⑤、着工建築物 1 件は ⑥ で値を入れる。
+- **観測 (2026-12-24)** PR #1493 を本番へ反映し、57 指標の 200・首位の県と値・県内 6,420 ページの sitemap 掲載を確認した。ふるさと納税 2 件は R2 に入った (run 51543575105)。`source-files` は反映前の検査が 47 県を一律に求め、11 歳の視力 (2021〜2025 年は 43〜46 県だけ公表) で止まった (run 51542136215)。報告が県の数を宣言した年だけ認める形に直し、手元で 38 指標が検査を通った。ワークフローは main のコードを使うので、この修正を main へ入れてから再実行する。デプロイ後の data-refresh (run 51531427187) は、値の無い外部 38 指標が理由で `ranking-values` が落ちた。外部資料が入るまで毎回落ちる。
+- **観測 (2026-12-24)** ⑤ の地区人口変化 49 ファイルが R2 に入り、47 県とマニフェストの 200 を確認した (run 51544916040)。市区町村の値は水田・着工建築物・標準財政規模が R2 に入った。残る 8 件 (米 3・居住期間など 4・通勤 1) は、`data-refresh` の municipality が公開済みの指標しか受け付けず止まった (run 51543967661)。外部資料が入ったあと、範囲 all で 8 件を指定して入れる。検査の修正は PR #1495 で main へ出す (オーナー承認済み。リリースは 2 回から 3 回になる)。
+- **観測 (2026-12-24)** 外部 38 指標 (run 51556109005) と市区町村の残り 8 件 (run 51557381180) が R2 に入り、`data-refresh` は全工程が成功した。外部 38 指標は全行を原本からの生成値と照合し、直接の表・割合は別コードの計算とも一致した (歯科・診療所の日曜診療、平年値、特定健診の既往歴、米、児童生徒の質問紙は台本内の全国値などの照合だけ)。市区町村 14 件 (731 → 745) と地区人口変化の分析を公開に変え、PR #1496 で出す。無医地区・高校就職・日本語指導の 3 調査は、main で公開済みになった後に `sync-snapshots` の master を流すまで調査ページが 404。
+- **観測 (2026-12-24)** PR #1496 を本番へ反映した (デプロイ run 51575952670・調査一覧の作り直し run 51580231158 とも成功)。外部 38 指標・市区町村 14 指標・地区人口変化・4 調査ページは本番で 200、52 指標と地区人口変化はサイトマップ掲載済み。首位の団体と値は R2 と一致し、公開待ち 2 指標は 410 のまま。食料自給率・ふるさと納税・地区人口変化・無医地区の画面も確認した。未実施: 市区町村 14 指標の値を原表と 1 件ずつ照合すること。残り: 2027-01-21 に県内ページ 6,420 件の登録数と表示を記録する (土曜の計測記録から読む)
+- **観測 (2026-12-25)** 公開中の市区町村 14 指標を、配信中の値と原表の全行で照合し、不一致は 0 件だった。e-Stat 由来の 11 指標は統計表の公開画面 (dbview) の値、ふるさと納税 2 指標は総務省の Excel と比べた。割合は原表の人数・世帯数から計算し直し、小数 1 桁の丸めの範囲で一致した。製造業の 1 事業所当たり出荷額は、配信中の出荷額と事業所数からの計算だけを確かめ、元の 2 指標は原表と照合していない。原表が 0 人で割合を 0 と計算できる浜通りの町 (例 双葉町 07546) は、配信では値なしになっている。残りは 2027-01-21 の登録数と表示の記録
+- **観測 (2026-12-25)** 残っていた保留を 0 にした。e-Stat のファイル提供 751 調査・一般の表・小地域、市区町村の候補 138 件のうち 128 件、国土数値情報 51 件に、理由つきの採否を書いた (`data/estat/table-decisions/decisions.json`・`data/municipalities/catalog/metric-availability.json`・`data/geo/ksj/license-policy.json`)。県別の新しい指標 9 件 (給食費の小・中、中学校の完全給食、Uターン率、70 歳以上の事業主、金融資産、純資産、農業の後継者、農業従事者の 65 歳以上) を定義し、4 件 (ジニ係数 2・住宅負債・農業経営体数) に 2024・2025 年を足した。給食費は 2021 年度まで保護者負担額で定義が違うため 2023・2025 年度だけ。市区町村の平均寿命は `life-expectancy-at-birth-*` で公開済みなので作らない。手元の枝 `content/issue-articles-publish` だけにあり、未 push・R2 未取り込み・本番未反映。
+- **次の手 (R2 と本番の承認が要る)** ① develop へ push (`ingest-new-metrics.yml` が e-Stat の 3 件を取り込む。年を足した e-Stat の 3 件は `data-refresh` で更新) ② main へ出した後に `external-metric-ingest` の `source-files` で 6 件を取り込む ③ 市区町村 10 件 (海外からの転入・転出 4、年齢別の転入超過 6) を `data-refresh` の municipality・範囲 all で取り込み、台帳を published にする ④ 本番で 200・首位の値・サイトマップを確かめる。
+- **観測 (2026-12-25)** 2026-12-25。R2 に市区町村10指標 (国外転出入4・年齢別の転入超過数6) と e-Stat 新規3指標を取り込み、e-Stat の統計表と全行照合して違い0件。1回目のリリースは PR #1503。残りはファイル由来7指標とジニ係数2件・住宅負債の取り込み、2回目のリリース
+- **観測 (2026-12-25)** 1 回目のリリース PR #1503 を反映し、新規 13 ページの 200・値・サイトマップを確認した。デプロイ run 51768199889 は `sole-proprietor-aged-70-plus-rate` の共有用画像の 404 でスモークが落ち、後続の取り込みが飛ばされた。原因は、一覧の同期の画像生成が上限 50 件を作り直し待ち (約 5,200 件) の名前順で埋めること。未公開で画像の無いキーを先に選ぶよう `sync-ranking-keys.yml` を直した。更新 3 件は手動の data-refresh (51771913684)、ファイル由来 7 件は sync-snapshots (51772922244・51775623857) で入れ、全行が原表と一致した。途中、`agricultural-management-entity-count` の item.json だけが 2025 年へ先に進み、ページが約 1 時間 500 になった。公開中の指標の app/stats を更新したら、別の取り込みを挟まず ranking-values まで続けて流す。
+- **観測 (2026-12-25)** 新規 3 件の AI 解説 (個人事業主の高齢化・金融資産・純資産) を R2 へ公開した (run 51779191638)。ファイル由来の新規 6 件は公開キーの一覧と共有用画像がそろい、2 回目のリリースで公開する。残りは反映後の本番確認と、旅行消費額 2018〜2025 年の取り込み。
+- **観測 (2026-12-25)** 2 回目のリリース PR #1504 (main a3300c9474) をデプロイした (run 51783669374 成功、最後のスモークも合格)。新規 6 ページと更新 4 件・前回の 3 件の計 13 ページで、200・最新年・1 位の県と値・サイトマップ・og:image を本番で確認し、R2 の値は原表と全行一致した。AI 解説 3 件も本番に出た。未完は、社会・人口統計体系の都道府県の細分 891 件 (`data/estat/expansion-queue.json` の candidate) と市区町村の保留 159 件の最終判定、公開待ち 2 指標、未執筆の問い 23 件。2027-01-21 に県内ページの登録数と表示を記録する。
+- **観測 (2026-12-25)** 2026-12-25 訂正: 前回『県の細分891件の最終判定が未完』と書いたのは誤り。区分は台帳に付いており、未確定だったのは83件。891件は23件を指標として定義し、868件は収録終了643・重複77・統合71・対象外58・詳細票の写し19 に分けた。市区町村の194項目は統合37・対象外157。未判定・保留は0。定義は手元のコミットだけで、R2 取り込みと公開は未実施 (オーナーの承認待ち)
+- **観測 (2026-12-25)** 2026-12-25 公開中の保育所等の指標 (nursery-facility-count・nursery-enrolled-children・public-nursery-facility-count・public-nursery-enrolled-children) は、2023年に幼保連携型認定こども園が集計から外れたことを注記していない。推移が実態の急減に見えるので、注記か系列の区切りを足す。根拠: https://www.mhlw.go.jp/toukei/saikin/hw/fukushi/23/dl/kekka-kihonhyou01.pdf (30,358 − 6,479 = 23,879 → 23,726)
+- **観測 (2026-12-26)** 2026-12-26 社会・人口統計体系の23項目を PR #1507 (main 80259c18c6) で公開した。デプロイ run 51874076069 とスモーク run 51876677679 は成功。新規11ページと県の値を足した2ページ・粗死亡率は 200、内訳11件は元のページの見方へ 301、R2 の配信値24指標は正本と全件一致、サイトマップ・共有用画像も確認済み。残りは解説の無い・古いランキング22件 (npm run release:status) と、公開中の保育所等4指標の2023年の注記
+- **観測 (2026-12-26)** 2026-12-26 訂正: PR #1507 の新規ページは 11 ではなく 10。このセッションは閉じるので、残りはここと BLOG-GROWTH-2026-01 を正本にする: 公開待ち 2 指標、未執筆の問い 23 件、解説の無い・古いランキング 22 件、保育所等 4 指標の注記、2027-01-21 に県内ページ 6,420 件の登録数と表示、2027-01-22 に新記事の効果を観測
 
 ### [BLOG-SAFE-DRIVING-REWRITE-01] 交通事故の記事 (5つの特徴) の、データと合わない主張を直して書き直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
@@ -77,6 +86,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22: 離別者割合 (divorced-ratio-*) 4本と死別者割合 (widowed-ratio-*-60plus) 2本も同じ算式で、分母に不詳が残る。東京都の順位は2005年から2020年まで47位のままで、値への影響の大きさは未確認。
 - **観測 (2026-12-23)** 2026-12-23 本番へ反映 (PR #1481・deploy run 51194575591・取り込み run 51198806800)。app/stats の値は 2025 年まで入ったが、app/ranking の values.json より先に item.json が 2025 年になり、作り直しが終わるまで 10 ページが 500 になった (load-ranking-page-model.ts の公表年の値なしの例外)。次: 年を増やす取り込みでは values を item より先に書く。あわせて人口の比較ページが旧パラメータから指標を引けず 500 になり、fetchEstatData の MOVED_RECIPES で直した
 - **観測 (2026-12-23)** 2026-12-23 取り込みの書き込み順を直した (develop)。run.sh は ranking-values と ranking-normalized-values を ranking-items より前に作り、diff-push-r2 は app/ranking の item.json を最後に送る。相関の一覧は 02:21Z に作り直し済み。残り: 記事3本と12本の解説。解説は2020年の古い値のまま
+- **観測 (2026-12-25)** TRAFFIC-3D-01 A2: unmarried-rate-40years-crisis・beef-unmarried-ratio を現行値で書き直した (635b1fecd8、審査待ち・非公開)。beef-consumption-quantity-vs-unmarried-ratio-male-45-49 は古い値のまま公開中で、統合の転送か訂正が要る
 
 ### [BLOG-GROWTH-2026-01] 審査済み原稿の公開・年の更新・新しい記事・解説・統合を、フェーズに分けて1月末までに進める
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-22] [期日:2027-01-31] [領域:サイト]
@@ -100,7 +110,19 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 公開後にやること: 問いから書いた14本を data/content/issue-links.json に answers で足す (公開してページの台帳に載る前に足すと check-datasets が参照切れで落ちる)。対応は topic-queue.json の topicKey が issue- で始まる行の evidence.issue と published_slug。足すと型は論文型に変わる。問い L03 (老後に車なしで暮らせる町) の答えは今 geo:population-public-facility-access (役場・集会所への距離) で、公開後に blog:geo-car-free-elderly へ替えるかを決める
 - **観測 (2026-12-23)** 2026-12-23 オーナーの指示 (他セッションの変更も含めてすべて反映) で、記事67本 (新規34・更新33) を blog-auto-publish run 51179585023、解説195件を publish-ai-content の6回の run で R2 へ公開した (送り箱の残り0)。1回目の run 51175051706 は household-income-tokyo-okinawa の見出しが長く画像生成で停止し、短い見出しを足してやり直した。新規の URL は main のデプロイ後に開く。残り: issue-links への14本の追加・28日観測の登録・P4・P5
 - **観測 (2026-12-23)** 2026-12-23 問いから書いた14本を issue-links.json に answers で足した (導出できる根拠9件は外した)。問い L03 の答えを blog:geo-car-free-elderly へ替えるかは未決
+- **観測 (2026-12-25)** 問い57件のうち33件の原稿を書き、審査 PASS・背景画像・公開直前の検査まで合格 (published: false の下書き)。24件は値が足りないなどの理由で書いていない (12-22 の分析に理由と書ける条件)。公開はオーナーの承認後で、1束25本の上限に合わせて2束に分ける。公開後に issue-links.json へ answers を足す。D03 の既存記事 gender-wage-gap-ranking は非公開だったので未回答のまま残し、新しく書く。
+- **観測 (2026-12-25)** 33本を25本と8本に分けて R2 へ公開し、一覧への掲載と記事本文・図の配信 200 を確認 (公開の run 51678442703・51682588180)。問い19件を answers で結んだ。残る14本は県の比較で問いの一部にしか答えないので結ばない。記事ページは次の main デプロイで開く。28日後の観測は 2027-01-22。D03 は未着手。
+- **観測 (2026-12-25)** PR #1498 をマージし本番へ反映 (デプロイ run 51692410235 成功)。33本とも本番で 200・図あり・正規URL一致・noindex なし・サイトマップ掲載・OGP画像 200 を確認。
+- **観測 (2026-12-25)** D03 (男女の賃金差) の下書きを作成: employment-location-quotient-manufacturing-vs-gender-wage。審査 PASS・背景画像・公開直前の検査まで合格 (published: false)。公開はオーナーの承認待ち。公開後に issue:D03 へ answers を足す。
+- **観測 (2026-12-25)** D03 の記事を R2 へ公開 (run 51702803142)。本文・図4枚・画像の配信 200 を確認し、issue:D03 へ answers を結んだ。記事ページは次の main デプロイで開く。
+- **観測 (2026-12-25)** PR #1499 をマージし本番へ反映 (デプロイ run 51707797684 成功)。D03 の記事が本番で 200・図あり・サイトマップ掲載。これで問い57件のうち34件の記事が公開済み、残り23件は分析記録に書ける条件を記載。
 - **観測 (2026-12-25)** TRAFFIC-3D-01 / P0 12/25〜27。全1,011記事と県表5,253件の鮮度・定義・図・類似性を再点検。提案§3の6分野×4型を既存稿・先行下書き33本と突合し全24案を新規・加筆・統合・理由付き保留に分類、可能な稿を審査まで進める。中学生数は TRAFFIC-SCHOOL-01 に一本化。#1481は効果台帳の新規29・更新38を採用。
+- **観測 (2026-12-25)** TRAFFIC-3D-01 A2/A4: 記事1,045/1,045本に処置を付けた (差し替え稿33・機械検査だけで要修正なし677・図の年が古い122 ほか)。24企画は新規8・加筆1・統合10・保留5。原稿41本は published: false、機械検査41/41 blocker 0。審査は執筆者と別の担当で実施中
+- **観測 (2026-12-25)** 2026-12-25 新しい記事 8 本の背景を作り、目で確かめた (95fea6e16e)。共通の指示文のままだと、学校と財政の題 4 本で食べ物など題と関係の薄い絵が出た。題材を名指しした 3 本は apps/web/scripts/lib/blog-fullbleed-background.ts に記録した
+- **観測 (2026-12-25)** 2026-12-25 .claude/scripts/blog/rerender-scatter-canonical.mts が統計表 0003448099 を 2020 年と固定している。中身は 2019 年実績なので、半導体の記事 (semiconductor-electronics-regional-map) の図を再描画すると年の誤りが戻る
+- **観測 (2026-12-25)** 2026-12-25 上の年の固定は直した (分子・分母とも 2019 年)
+- **観測 (2026-12-25)** 2026-12-25 公開中の overnight-guests-inbound-recovery は、値が従業者数10人以上の施設だけだと本文に書いていない (指標の説明にはある。全施設の公表値は 2024 年 約 6.59 億人泊で、記事の 5.4 億と違う)。contents/blog にある以前からの差し替え稿にも記載が無い。審査のときに対象の範囲を冒頭に足す
+- **観測 (2026-12-25)** 2026-12-25 公開中の long-commute-telework-potential が単位「普通世帯千世帯対」を%と取り違え、10 倍の値 (埼玉 38%。正しくは 3.8%) を載せている。差し替え稿を作成中。同じ取り違えを公開記事 1,070 本で調べ、ほかに見つからなかった (20 本は取得できず未確認)
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -152,6 +174,7 @@ updated: 2026-12-15
 - **観測 (2026-12-23)** 12/22 地図の本番反映は完了。オーナーの指示で 12/23 の予約をやめ、12/22 中に出した。PR #1477 (検査済みの develop b208a745c に固定した枝 release/2026-12-22-a31a。同じ頃に develop へ入ったデータ拡充を含めないため、先に作った #1476 は閉じた)、main 97f2356bd、deploy run 51035829706 success、Post-Deploy Smoke run 51042307611 success。本番確認: /geo/datasets/A31a に 1815 配布ファイルと福島県・その他の河川の区画名が出る。geo:rollout --production --render は 50 件すべて描画確認・failed 0。行72 の「残る1件 (07_20)」は公式の GeoJSON 版だけの破損で、同じ版のシェープ形式から作って追加済み。予約 stats47-release-a31a-once-20261223 は無効化した。後続の指標の反映 (PR #1480・main 36b91c6cc) の後も A31a の描画を確認。残り: 版24 の 71 件の削除は 12/29 10:30 JST の予約 (stats47-geo-v24-delete-once-20261229) のまま未実行。iPhone 実機と Google マップアプリの確認は GEO-KML-DEVICE-01
 - **観測 (2026-12-22)** 2026-12-22 GIS 記事の集計中に見つけた 2 件。(1) バス停留所 P11-22 は喜界町・久米島町など 98 市区町村で域内の停留所が 0 件。バスが無いのか収録漏れかを原典から区別できないので、P11 を使うページに欠けの注記を足す (一覧は contents/blog/geo-car-free-elderly/data/evidence/summary.json)。(2) 公開中の app/geo/data-catalog/items.json は N02・A31b の出典ページが版 25 なのに 2024 年版を指し、mesh500r6 の許諾区分が git の台帳 (cc-by-4.0) と違って commercial-ok になっている
 - **観測 (2026-12-22)** 2026-12-22: GIS の記事5本に、入力から集計までの流れを示す図が無い (文章で補った)。geo-analysis-standards の lineage を図で示すかは、公開後の改稿で決める。
+- **観測 (2026-12-24)** 2026-12-24。国土数値情報の未登録・保留 84 件を採用 7・保留 51・対象外 17・代替済み 9 に分けた。geo:check-data-catalog は A51・A53 を R2 未取得と出す。地区人口変化 49 ファイルの R2 反映は CONTENT-WEEK-RELEASE-01。国勢調査 500m の実績人口の変化は未着手
 
 ### [MEMBERSHIP-LAUNCH-01] 公務員×AI の note メンバーシップを作り、商品を設計する
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-21] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -180,62 +203,170 @@ updated: 2026-12-15
 - **観測 (2026-12-21)** 旧マガジン案内の差し替え (記事20本) はメンバーシップの公開後に回す (本人判断: 未公開のメンバーシップを埋め込むとカードが note の汎用画像・説明になり、リンク先も読者に見えないため)。公開後の手順: 旧マガジン案内の差し替え一覧.md に沿って20本を書き換えて更新する。カードは note エディタの「＋ → 埋め込み」で https://note.com/stats47/membership を入れる (URL を打って Enter ではカードにならない)。n455ec72c5d62 (Claude Code とは何か) は note 上に未公開の下書きの変更が残っている: 末尾の A の文は差し替え済みで、カードの代わりにメンバーシップの URL がリンクの段落で入っている。公開後はこのリンクの段落をカードに替えてから更新する
 - **観測 (2026-12-21)** 限定記事 第1回 (membership-estat-01-sokuhouchi・空白抜き約3,000字) を台帳に draft で登録し private R2 へ保存。【本人が書き足す】1か所あり。カバーは紺×緑・ロボットなしの新カテゴリ方針 NCP-009 (membership) で生成し、候補 (NCI-00520) を private R2 に登録 (採用は管理画面 /channel/note/covers で本人)。写しは Drive の note-membership/公務員AIノート/限定記事_第1回/
 - **観測 (2026-12-21)** 限定記事 第1回 (membership-estat-01-sokuhouchi) を note に下書きで保存した。note の記事番号は n4b3504c5e7c7 (編集: https://editor.note.com/notes/n4b3504c5e7c7/edit/)。タイトル・本文・採用カバー (NCI-00520) 入り。公開範囲 (メンバー限定) は公開手続きで設定する。台帳の note キーは公開時に記録する
+- **観測 (2026-12-26)** 連載第2〜8回・追加実習P-04・点検票・掲示板の文・開始告知の点検表を制作し審査済み。設定フォルダは割り算の列取り違えを直して rollout-1226c として作り直した (第3回の ZIP はこの版を使う。Windows の実機確認は未実施)。開始は職場の了解とプラン公開の確認待ち
 
 ## 🟡 中 — 2〜3ヶ月以内
 
-### [TRAFFIC-URL-AUDIT-01] 公開予定URLと内部リンクの全件突合を自動化し、検索で発見できない経路を検出する
-タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-12-25] [期日:2026-12-26] [領域:サイト]
+### [WEB-RELIABILITY-AUDIT-02] apps/web の監査で見つけた、影響が中以下の 28 件を確かめて直す
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-26] [領域:サイト]
 
-- **引継ぎ** [M] `gsc-analyst` 全ページ種別の公開母数と監査対象の差を照合する。
-- **手順** GSC-INTERNAL-DISCOVERY-01 等の個別是正を再起票せず、全ページ種別の機械検査を担当。既存の掲載・転送判定と内部リンク監査を使い、公開時期、正規化、到達経路、構造化データ、状態不一致を突合。
-- **停止条件** 掲載設定と実配信・登録を区別。全件ライブ巡回や一括送信・削除をしない。
-- **完了条件** 全URLを正常・是正・理由付き未検証に排他分類。数の保存、正常な廃止、孤立、別地域・クエリの誤転送をテストし、確定した配線漏れは担当へ渡して再検査。
-- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+2026-12-26 の `apps/web` 監査のうち、`WEB-RELIABILITY-AUDIT-01` に載せていない 28 件。[#n] は監査の通し番号。パスは特記なければ `apps/web/src/` から、行番号は監査した版 `ca2cb82204` のもの。最新の develop では確認し直していないので、着手時に該当コードが残っているかを先に見る。
 
-### [TRAFFIC-SCHOOL-01] 県内の中学生数と学校数から1校当たりの規模が逆に動いた市を確かめる
-タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-12-25] [期日:2026-12-26] [領域:サイト]
+**先に見る 2 件 (影響 中)**
+- [#19] `app/sitemap.ts:249` 本番に未反映の新記事を載せ、その URL は middleware が 410 を返す。
+- [#42・未確定] `lib/complete-page-response.ts:44` 500・404 にも 24 時間の共有キャッシュ指示が付いたまま返る。Workers Cache が実際に保存するかは未観測。
 
-- **引継ぎ** [M] `article-writer` 既存の教育記事と重複しないか両年の比較条件を含め照合する。
-- **手順** BLOG-GROWTH-2026-01 の24案の教育・論文型1件。先行33本と E07・E07-1 を照合して同じ問いがあればその稿に集約。2019・2024年の学校種・設置主体・行政界を照合し、自治体ごとに生徒数÷校数を計算する。
-- **停止条件** 校数0・合併・欠測を除外。比較不可なら生徒数の推移に限定し、学校別や学級規模と混同しない。
-- **完了条件** 両年比較の分母、該当市、除外理由、再計算手順と反証を確認。新規または既存の1稿で表・出典・県内表リンクと審査結果がそろう。
-- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+**読み取り失敗を「データなし」や別の値として見せる**
+- [#4] `app/api/blog-data/[...path]/route.ts:30` 通信失敗と壊れた JSON も 404。
+- [#7] `app/api/ranking-data/[rankingKey]/route.ts:31` item が読めないと年を 2024 に決め打ち。
+- [#15] `app/category/[categoryKey]/page.tsx:161` 分野・調査の詳細で、読めない節を黙って省き ISR に保存。
+- [#16] `app/geo/compare/page.tsx:44` 比較と県別データのページが 404 になる。
+- [#18] `app/municipalities/ranking/[rankingKey]/page.tsx:126` 公開済み指標のファイルが無いと「準備しています」を index 可能な 200 で 24 時間保存。
+- [#24] `components/stat-charts/components/charts/RadarChartDashboard/RadarChartDashboard.tsx:70` 読めない軸が 0 点 (最下位相当)。
+- [#26] `features/depopulation-medical/components/DepopulationMedicalMapClient.tsx:117` 県別の詳細に失敗すると読み込み中のまま。
+- [#27] `features/depopulation-medical/components/ThemeDepopulationMedicalSection.tsx:45` 最初の取得に失敗すると空の枠 (日照地図の節も同じ)。
+- [#29] `features/geo-analysis/lib/load-geo-source-catalog.ts:30` Geo と問いの読み込みが、解析・検証の例外を記録せず null にする。
+- [#30] `features/geo-questions/components/QuestionMap.tsx:70` 地形が読めないと説明のない空白の地図。
+- [#32] `features/ranking/actions/fetch-national-average-series.ts:56` 全国平均の推移の失敗を「系列なし」の成功で返す。
+- [#33] `features/ranking/actions/fetch-ranking-values.ts:75` 正規化値と代替計算の両方に失敗すると、空の表と地図に替わる。
+- [#36] `features/theme-dashboard/actions/fetch-metric-timeseries.ts:106` 時系列の失敗と系列なしが同じ空の結果。
+- [#37] `features/theme-dashboard/components/SingleMetricCard.tsx:91` 一度失敗すると開き直すまで再取得しない。
+- [#40] `features/theme-dashboard/lib/load-theme-data.ts:203` 県のテーマページが、指標の欠けたまま ISR に保存される (全国側は THEME-R2-FETCH-FANOUT-01)。
 
-### [TRAFFIC-READER-01] 地域と年度を保って検索から比較・引用まで往復できるようにする
-タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-25] [期日:2026-12-27] [領域:サイト]
+**消去しても古い内容が残る**
+- [#2] `.github/workflows/publish-blog.yml:171` 記事の載る `/sitemap/4.xml` を消さない。改稿日の反映が遅れる。
+- [#5] `app/api/flow/[feature]/[code]/route.ts:36` フロー・テーマ推移・県境の API が force-cache で、次のデプロイまで旧データを返す。
+- [#25] `features/commute-flow/components/ThemeCommuteFlowSection.tsx:22` 通勤・財政・移動の初期データが 24 時間の fetch キャッシュを通る。
 
-- **引継ぎ** [M] `site-ux-manager` 県内表から市を選び戻った時の条件を再現する。
-- **手順** SITE-SEARCH-PRECISION-01 の検索と TRAFFIC-CITY-01 の全国表を接続。提案§4の15場面を現行実装と照合し、トップ・県市・テーマ・表・記事・地図にまたがる欠落と戻る操作を修正。
-- **停止条件** 実験中の面を上書きしない。保存・埋め込み・全面改修は判断前に既定動作にしない。
-- **完了条件** スマホとPCで検索→県内→市→比較→戻ると、記事→表→共有URLの条件一致を確認。キーボード・明暗・JS失敗時の値を検証。既存の初画面・履歴保存・引用に関する判断は各原票へ。
-- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+**URL と転送**
+- [#20] `app/sitemap.ts:374` 410 のタグ URL を載せうる。
+- [#46・未確定] `middleware.ts:358` `/areas/13` のような値が通り抜け、200 の soft 404 になりうる。
+- [#47] `middleware.ts:484` 末尾スラッシュ付きの旧ランキング URL が 301 の 2 段。
+- [#48] `middleware.ts:629` `/areas/<県>?category=` が 301 の 2 段か、301 から 410。
+- [#49] `middleware.ts:654` `/compare/<未知の分野>` が 404 のページへ 301。
 
-### [TRAFFIC-WEB-PERF-01] 描画とデータ取得を実測し、画面外の図や重複リクエストを減らす
-タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-25] [期日:2026-12-27] [領域:サイト]
+**ダウンロードの表記・入力検査**
+- [#9] `app/api/ranking/[rankingKey]/download/route.ts:209` Shift_JIS で「²」が「?」になる。
+- [#52] `packages/ranking/src/utils/build-download-csv.ts:103` 全系列 CSV で暦年の指標の列名が「年度」になる。
+- [#6] `app/api/internal/worker-cache/purge/route.ts:111` 本文が JSON の null だと 400 でなく未処理の例外。
 
-- **引継ぎ** [M] `performance-auditor` 日照時間と県詳細で表示要素と遅い処理を実測する。
-- **手順** 変更前から日照時間・東京・大阪・県一覧を同条件で測る。提案§5、GSC-MOBILE-PERF-PLAN-01 の測定と THEME-R2-FETCH-FANOUT-01 を参照。テーマの切替・ブログ描画・図・地図・配信の各段で原因を分離。
-- **停止条件** ラボ値を実利用者の値に置換しない。主表・アンカー・印刷・広告枠が退行した変更は戻す。
-- **完了条件** 前後のLCP要素、長い処理、初期JS、通信回数と失敗時の表示を記録し、改善を再現できた差分と回帰テストだけを統合。CIの重複検査は BUILD-PERF-PHASE34 へ。
-- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+- **完了条件**: 28 件それぞれに、直した記録・直さない理由・最新版では解消済みのどれかが書いてある。
+- **似たカードとの違い** AUDIT-01 は優先して直す 4 件。こちらは未記録だった残りの一覧
+- **観測 (2026-12-26)** 2026-12-26 28件とも cbde8b16bf に残っているのを確認。25件を修正 (作業ブランチ fix/web-reliability-audit。回帰テスト付き、#29 の記録追加だけはテストなし): #4 #5 #6 #7 #9 #16 #18 #19 #20 #24 #26 #27 #29 #30 #32 #33 #36 #37 #40 #42 #46 #47 #48 #49 #52。補足: #18 は準備中の画面を残し noindex にした。#37 は 1 秒後に 1 回だけ自動で取り直し、続けて失敗したら次に地域などを選び直すまで再取得しない。#42 は 5xx と HTML の 404 から共有キャッシュの指示を外した (Workers Cache が実際に保存していたかは未観測のまま)。#9 は km² を km2 と書く。
+- **観測 (2026-12-26)** 2026-12-26 直さない3件: #2 は #19 の修正後、残る影響が改稿日の反映遅れ (最大 24 時間) だけで、sitemap の番号を workflow に直書きする方が壊れやすい。#15 は補助の節が最大 1 日消えるだけで、投げると主データまで 500 になる。#25 は元データが数年に 1 回の手動取り込みで、影響はその直後 24 時間の初期表示だけ。
+- **観測 (2026-12-26)** 上の #37 の補足を訂正: 自動の取り直し 1 回も失敗した場合、同じ地域の系列はページを開き直すまで再取得しない。続けて失敗する場合だけなので、これ以上は直さない。
+- **観測 (2026-12-26)** 25 件は develop に反映済み (7c1d301ddd・0ba75ca8b9、CI 合格)。残りは本番反映後の確認だけ: (1) 県のテーマページ /areas/<県>/<テーマ> の 500 が反映前より増えていない (読めない指標が残ると 500 を返すようにしたため)。(2) 存在しない URL の HTML の 404 を 2 回続けて取得し、Cache-Control が private, no-store で、共有キャッシュから返っていない。5xx は自然に起きたときだけ見る。両方問題が無ければ AUDIT-01 とともに閉じる。500 が増えていたら、県のテーマページの hasFailedReads の判定を見直す。
 
-### [TRAFFIC-ADMIN-01] 管理画面でアクセス減少の発見から対象URL・原票・判定日までをつなぐ
-タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-25] [期日:2026-12-27] [領域:管理]
+### [KNIP-OOM-01] knip がメモリ不足で落ち、未使用コードの検査が動かない
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-26] [領域:管理]
 
-- **引継ぎ** [M] `devops-runner` 現行の管理画面で1 URLの数値と原票を照合し操作数を測る。
-- **手順** REGIONAL-AD-YIELD-01 の既存集計を再利用。提案§6の5入口を既存8領域の上にまとめる。製造品出荷額で期間・地域・未照合を維持して詳細へ。記事・画像の編集と一覧を責務ごとに分ける。
-- **停止条件** 新しい進捗台帳や外部送信は作らない。既存権限・分母・期間を変えない。
-- **完了条件** 管理画面の全ルートを分類、既存URLを保持。原因候補特定・変更履歴・判定日確認の手数と誤りを前後比較。保存・取消・未保存警告・フィルタ復元のテストと admin-ui:check が通る。
-- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+`npm run knip` が 2026-12-26 の Mac mini で 2 回続けて exit 134 (`oxc_allocator/src/arena/utils.rs:112:5: out of memory`)。knip 6.39.0・Node v26.14.0・RAM 16GB・スワップ 15.4GB 中 14.5GB 使用。
 
-### [TRAFFIC-REUSE-01] 教材・地域向け引用例と更新案内を用意し、検索外の流入を比較できるようにする
-タグ: [SNS・マーケ] [種類:制作] [実行:対話] [起票:2026-12-25] [期日:2026-12-27] [領域:チャネル]
+- **[仮説]** 端末のメモリ不足。確かめ方: 他のアプリを閉じるか再起動した直後に `npm run knip` を実行する。通れば端末の負荷、落ちれば knip か解析対象の量を疑う。
+- **完了条件**: `npm run knip` が終了コード 134 以外で終わり、未使用コードの一覧が出る。
 
-- **引継ぎ** [M] `note-manager` 既存の教材・引用例の出典と着地先を照合する。
-- **手順** CITATION-KIT-01 の許可範囲を確認し、教育・自治体の資料見本、更新案内、訂正窓口をローカルで準備。提案§7の10案を既存note・SNS・広告・AI観測へ振り分け、入口から比較・保存までを検証。
-- **停止条件** 未確認の再配布・外部連絡・通知登録・投稿・広告変更はしない。購入や読者属性を推定しない。
-- **完了条件** 出典付き印刷見本と引用例、更新から再訪する経路、任意の質問案があり、UTMと着地・成果の照合を試せる。既存配信との重複なし。
-- **根拠** [3日間の工程と依存関係](../prompts/local/stats47-traffic-3d.md)・[アクセス分析](../../data/reviews/analyses/2026-12-25-traffic-growth.md)
+### [WEB-RELIABILITY-AUDIT-01] apps/web の監査で残した 4 件 (失敗の長期保存・R2 の代替・切り替えの失敗・Geo の 404) を直す
+タグ: [インフラ・計測] [種類:不具合] [実行:対話] [起票:2026-12-26] [領域:サイト]
+
+2026-12-26 の監査 (探索 5・反証 4 エージェント) で残した 4 件。同じ監査のうち、テーマページの共有キャッシュ・旧指標のダウンロードの転送・人口の 2 県比較の地図・旧 /dashboard の 301・復号できない /tag/ は `fix/web-reliability-audit` で直した。
+
+1. **一時的な読み取り失敗の結果が長く保存される**: 全系列ダウンロードは欠けた列のまま 30 日 (`packages/ranking/src/services/get-ranking-download-series.ts` が err を空配列にする)。/blog・/blog/tags・/survey・トップ・/geo/layers は `data-page-unavailable` の印が無く 24 時間。市区町村テーマ 2 ページ (`areas/**/cities`) は ISR に 24 時間。
+2. **R2 バインディング失敗時の公開 URL への代替が Workers で動かない見込み**: `packages/r2-storage/src/lib/operations/fetch.ts` の redirect: "error" を workerd が受け付けない (バイナリの文言で確認。実行での再現は未実施)。
+3. **年・計算方法の切り替えの通信失敗でページ全体がエラー画面になる**: `useRankingPageState.ts` の applyValuesAndSeries に catch が無い。
+4. **Geo 記事が R2 の一時失敗を 404 にする**: `GeoCrossAnalysisArticle.tsx`。
+
+- **関連**: `/api/ranking-card/<旧キー>` と `/api/ranking-data/<旧キー>` は見方の指定を受け取れず、統合先の総数へ転送したまま。監査時点で記事に見方付きの旧キーのカードは無かった。
+- **完了条件**: 1〜4 それぞれに、回帰テスト付きで直した記録か、残す理由が書いてある。
+- **観測 (2026-12-26)** 2026-12-26: 1 のうちダウンロード API を直した。1 系列でも読み取りに失敗したら 503 (no-store) を返し、出典だけの失敗は 200 のまま保存しない。既に edge に残った欠けたファイルは、本番のデプロイで版が変わるまで残りうる。1 の残りは /blog・/blog/tags・/survey・トップ・/geo/layers の印と、市区町村テーマ 2 ページ
+- **観測 (2026-12-26)** 2026-12-26: 残り 4 件を回帰テスト付きで直した。1=/blog・/blog/tags・/survey・トップ・注目のランキング・/geo/layers は失敗時に data-page-unavailable の印を出し、市区町村テーマ 2 ページは例外を投げて ISR に残さない (指標 1 つの読み取り失敗でもページは 500。保存済みの版があればそれが出る)。2=workerd の実行で redirect: error が必ず TypeError になることを再現し、manual に替えた (転送先は追わず 3xx は失敗)。3=通信の例外も元の表示と URL に戻す。4=公開中の分析は 404 でなく例外、未公開は 404 のまま。完了条件を満たした。本番は未反映
+- **観測 (2026-12-26)** 4 件とも develop に反映済み (4ea18b0da4)。残りは本番反映後の確認だけ。確認の内容は WEB-RELIABILITY-AUDIT-02 に書いた。問題が無ければ 2 枚とも閉じる。
+
+### [CODE-DESIGN-AUDIT-01] 可視化と Geo のコードを部品の分け方と領域の境界の観点で 1 回監査するかを決める
+タグ: [インフラ・計測] [種類:意思決定] [実行:対話] [起票:2026-12-26] [領域:サイト] [待ち:承認]
+
+今後のコンテンツ展開の土台になるコードを、部品の分け方 (アトミックデザイン) と領域の境界 (ドメイン駆動設計) の観点で 1 回だけ監査する案。オーナーが 2026-12-26 に有効性を尋ね、実施は未決定。
+
+- **推奨の範囲** `apps/web/src/features/{theme-dashboard,ranking,geo-analysis}` と `packages/visualization`。全体を対象にすると費用に対して所見が薄くなるため、4 領域に絞る。
+- **進め方** 複数の agent を使う監査 (ultracode / Workflow) はオーナーの明示の依頼があったときだけ始める。
+- **最初の一手** 実施するかと範囲をオーナーに確認する。
+- **完了条件** 実施しないと決めるか、証拠のある所見だけを優先度つきのカードにして全文は残さない。
+- **起票元** content-week のセッション (2026-12-26)
+- **似たカードとの違い** 設計の監査を扱うカードが無く、オーナーの判断待ちとして独立した完了条件を持つ
+
+### [UI-FIX-CAUSE-TITLE-CHANGED-20261226] UI 是正: `title_changed` (blog-article・geo-analysis・other・prefecture-detail・ranking) の週次 UI 検査の指摘 5 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CAUSE-TITLE-CHANGED-20261226.txt] [起票:2026-12-26] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-CAUSE-TITLE-CHANGED-20261226.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [blog-article mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-mobile-390.png) / [blog-article desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-desktop-1440.png) / [geo-analysis mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/geo-analysis-mobile-390.png) / [geo-analysis desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/geo-analysis-desktop-1440.png) / [other mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/other-mobile-390.png) / [other desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/other-desktop-1440.png) / [prefecture-detail mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-mobile-390.png) / [prefecture-detail desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-desktop-1440.png) / [ranking mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/ranking-mobile-390.png) / [ranking desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/ranking-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `machine|blog-article|title_changed` — title_changed: 87 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/blog/aging-rate-akita-vs-okinawa / https://stats47.jp/blog/aging-solo-living-crisis / https://stats47.jp/blog/agriculture-output-employment-productivity-gap
+    - 経緯: 再発 (2026-12-26 の週次で再検出)
+  - `machine|geo-analysis|title_changed` — title_changed: 1 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/geo/method
+    - 経緯: 再発 (2026-12-26 の週次で再検出)
+  - `machine|other|title_changed` — title_changed: 226 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/municipalities/ranking/assessed-residential-land-area / https://stats47.jp/municipalities/ranking/cultivated-area / https://stats47.jp/municipalities/ranking/cultivated-area/01000
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|prefecture-detail|title_changed` — title_changed: 8 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/areas/08000 / https://stats47.jp/areas/10000 / https://stats47.jp/areas/11000
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|ranking|title_changed` — title_changed: 318 URL (最大 1、閾値 <= 0)。例: https://stats47.jp/ranking/accountant-annual-income / https://stats47.jp/ranking/actual-overnight-guests / https://stats47.jp/ranking/adult-class-lecture-count-per-million
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+- **まとめ方**: 同じ検査項目の指摘を 1 枚にした。まず共通の原因 (部品・テンプレート・生成元) を探し、原因が分かれるときは原因ごとに直して、key ごとに記録する。
+- **表示の意味 (定義単位で直す)**: 箇所は週次 `latest.json` の `ui_findings`、全 URL は `violations`。直し方は `.claude/rules/page-quality-standards.md`「表示の意味の検査」の「直し方」。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-CAUSE-TITLE-CHANGED-20261226.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+
+### [UI-FIX-CAUSE-DEGRADED-IMAGES-20261226] UI 是正: `degraded_images` (blog-article) の週次 UI 検査の指摘 8 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CAUSE-DEGRADED-IMAGES-20261226.txt] [起票:2026-12-26] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-CAUSE-DEGRADED-IMAGES-20261226.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [blog-article mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-mobile-390.png) / [blog-article desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/blog-article-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `machine|https://stats47.jp/blog/depopulation-area-medical-facilities|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/household-spending-before-after-inflation|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/population-migration-tokyo-concentration|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/precipitation-snow-regional-gap|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/prefecture-salary-gap-career|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/prefecture-salary-remote-gap|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/public-phone-count-gap|degraded_images` — degraded_images = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/blog/purchasing-power-adjusted|degraded_images` — degraded_images = 2 (閾値 <= 0)
+- **まとめ方**: 同じ検査項目の指摘を 1 枚にした。まず共通の原因 (部品・テンプレート・生成元) を探し、原因が分かれるときは原因ごとに直して、key ごとに記録する。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-CAUSE-DEGRADED-IMAGES-20261226.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
+
+### [UI-FIX-CAUSE-LINE-GRID-ISSUES-20261226] UI 是正: `line_grid_issues` (municipality・prefecture-detail・other) の週次 UI 検査の指摘 10 件を直す
+
+タグ: [UI・UX] [種類:不具合] [実行:sweep] [検証:npx tsx .claude/scripts/page-quality/ui-findings.ts --assert-handled data/page-quality/backlog-batches/UI-FIX-CAUSE-LINE-GRID-ISSUES-20261226.txt] [起票:2026-12-26] [領域:サイト]
+
+- **自動起票**: 対象 `data/page-quality/backlog-batches/UI-FIX-CAUSE-LINE-GRID-ISSUES-20261226.txt`・状態 `data/page-quality/ui-findings-queue.json`・正典 `.claude/rules/page-quality-standards.md`「UI 指摘のループ」。
+- **スクショ (最新の週次)**: [municipality mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/municipality-mobile-390.png) / [municipality desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/municipality-desktop-1440.png) / [prefecture-detail mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-mobile-390.png) / [prefecture-detail desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/prefecture-detail-desktop-1440.png) / [other mobile-390](https://storage.stats47.jp/state/page-quality/screenshots/latest/other-mobile-390.png) / [other desktop-1440](https://storage.stats47.jp/state/page-quality/screenshots/latest/other-desktop-1440.png)。検査の詳細は `data/page-quality/metrics/LATEST.md`。
+- **対象**:
+  - `machine|https://stats47.jp/areas/01000/cities/01100|line_grid_issues` — line_grid_issues = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/areas/01000|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|https://stats47.jp/areas/02000/landslide-exposure|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+  - `machine|https://stats47.jp/areas/13000/cities/13101|line_grid_issues` — line_grid_issues = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/areas/13000/population-dynamics|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|https://stats47.jp/areas/13000|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-26 の週次で再検出)
+  - `machine|https://stats47.jp/areas/29000/cities/29363|line_grid_issues` — line_grid_issues = 1 (閾値 <= 0)
+  - `machine|https://stats47.jp/areas/47000/long-term-care|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|https://stats47.jp/areas/47000|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+    - 経緯: 再発 (2026-12-12 の週次で再検出)
+  - `machine|https://stats47.jp/municipalities/ranking/junior-high-school-count|line_grid_issues` — line_grid_issues = 2 (閾値 <= 0)
+  - (同じ検査項目の指摘は全部で 11 件。残りは queue にあり、原因を直せば次の週次で一緒に消える)
+- **まとめ方**: 同じ検査項目の指摘を 1 枚にした。まず共通の原因 (部品・テンプレート・生成元) を探し、原因が分かれるときは原因ごとに直して、key ごとに記録する。
+- **線の格子 (パネルの並べ方を直す)**: 指摘の `outside-grid` はパネルが格子の外にある (`gap-*`・`space-y-*` で空けて並べている等)、`mixed-cell` はパネルを含むセルが文章・見出しも直に持つ。パネルを並べる所は `PanelGrid` / `PageSections` (`@/components/layout`) にし、文章・見出しはパネルと別のセルにする。右レールは格子の外で対象外。`edge-double` は外枠の線 (ヘッダー下線・フッター上線・SidebarInset の outline) と本文の格子・右レールのカードの線が 1px ずれて 2 重に見える。`ShellColumn` の外枠 (p-0) と、Shell の右レールの外枠 (`SHELL_RAIL_FRAME_CLASS`) を確かめる。`rail-gap` は右レールと本文の間・右レールのカードや広告のセルの間に隙間が残っている (右レールは線だけで区切る)。規約は `.claude/rules/ui-components.md` の「本文の列は 1 本の線の格子」。直したあと `npm run ui-theme:line-grid -- <baseUrl>` で描いた結果を確かめる。
+- **次**: 原因をコードから特定して直し、関係する unit test と `npm run design-system:check -w apps/web` を通す (撮影による誤検知の扱いは正典「UI 指摘のループ」)。
+- **記録**: 直した指摘は `npx tsx .claude/scripts/page-quality/ui-findings.ts --mark-fixed <key> --note "<何を変えたか>"`、直さないと判断した指摘は `--mark-by-design <key> --note "<理由>"`。デザイン方針・画像制作・外部契約などオーナー判断が要る指摘は、決めてほしいことを書いた `[実行:対話]` のカードを backlog に起票してから `--mark-owner <key> --card <そのカード ID> --note "<何を決めてほしいか>"` (カードが閉じた後も残っていれば pending に戻る)。まとめて付けるときは `@data/page-quality/backlog-batches/UI-FIX-CAUSE-LINE-GRID-ISSUES-20261226.txt`。本番確認は release 後の週次監査が行い、再検出されたら pending に戻って再起票される。
+- **停止条件**: 本番 deploy・R2 push をしない。判断できない指摘は pending のまま残し、このカードを消さない。
+- **完了条件**: 検証コマンドが exit 0 (全対象が pending でなく、done 以外は理由 note 付き)。
 
 ### [GEO-KML-SCOPE-01] 地域・路線・メッシュ単位のKMLを配布可能なものから順番に追加する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト]
@@ -253,6 +384,25 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 12/22 全50種の配布可否を確定。KML 32種・Web限定18種で planned は0。A38 (1地物最大14.5MB)・A19 (1.84MB、264地物中4)・A24 (1.08MB、19,401地物中1) は1地物1MBの基準を超えるためWeb限定。理由は台帳 rollout.kmlReason に全18種分を書き、web-only で欠けると check-datasets が落ちる (1件消して落ちることを確認)
 - **観測 (2026-12-22)** 12/22 本番で配布32種の保存を全て実測。残り18種はWeb表示だけで、理由は台帳の kmlReason。A03・A16・W09 は件数内でも4MB超の区画があり、画面の案内どおり拡大すると保存できる。28日の取得率は2027-01-19に保存済み記録から判定
 
+### [NOTE-ROLLOUT-01] 無料の財政比較から作成例へ進めるかを試し、会員実習の題材を選ぶ
+タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-26] [領域:商品] [期日:2027-01-24]
+
+- **順序** note担当が `npm run -s note:rollout -- --key P-04` から無料記事を仕上げる。商品担当が現行版と作成例・出典を照合。公開前に本人が記事と配信日時を確認する。別枠で会員連載の第2回を非公開で準備し、開始は MEMBERSHIP-LAUNCH-01、地図実習は NOTE-KML-MEMBER-01 で扱う。
+- **停止条件** 既存記事との重複、出典・許諾の不一致、公開範囲や承認が未確定なら該当する配信を止める。価格・販売添付・プランは変更しない。
+- **完了条件** 公開URLと28日後の送客・見本利用・販売・対応時間、または見送り理由を記録し、次の題材を選ぶ。個別記事への帰属が分からない数は区別する。
+- **観測 (2026-12-26)** 無料13案・会員実習13案と連載8回・別枠1回を管理画面と週次手順に接続。11/28〜12/25の手元のnote記録（一部欠測）で地方税と交付税404閲覧。財政商品の実売は10/24〜12/25の売上明細で0件。閲覧は支払い意思の証拠にしない。
+- **観測 (2026-12-26)** 無料記事14本 (P-01〜P-12・P-14・日照時間) と会員・有料の原稿9本、点検票・計算シート・表紙23枚を制作し審査済み。公開・予約・R2保存・note下書きは未実施 (承認待ち)。原稿は公開Gitに無く .local/note-membership/koumuin-ai/rollout-1226 に控え。採否・配信案・測り方は data/reviews/analyses/2026-12-26-note-rollout.md。残り: 本人の採用判断 → R2保存 → P-04 から配信、28日後に判定
+- **観測 (2026-12-27)** 12/27 オーナーの承認で原稿23本 (無料14本=公開R2、会員・有料9本=非公開R2) と表紙23枚を保存し、読み戻しが一致。無料14本を note の下書きに入れ、題名・本文・表紙・図・リンクカードと非公開 (404) を照合した。下書きの番号は data/reviews/analyses/2026-12-26-note-rollout.md の配信計画。公開・予約は0件。残り: 公開日時の承認 (案は2027-01-05 P-04 から火・金07:30)、公開時のタグ入力、会員・有料9枚の表紙の採用、点検票と設定ZIPの保存先
+- **観測 (2026-12-27)** 12/27 オーナーが案の日程でのタグ入れと14本の予約を承認。予約はできなかった: stats47 はnoteプレミアム未加入 (is_premium=false) で、公開設定の「日時の設定」が契約を求める画面になる。14本は下書きのまま、公開・予約0件。残り: プレミアム加入 (本人が行う) の後に予約するか、当日に1本ずつ公開するかの判断
+- **変更 (2026-12-27)** オーナー決定 (12/27): note プレミアムには加入せず、予約を使わない。公開日ごとにオーナーが依頼し、その日の1本だけを公開する。初回は 2027-01-05 の P-04
+- **観測 (2026-12-27)** 12/27 公開はオーナーの当日の依頼を受けて1本ずつ行う (日程は承認の代わりにならず、依頼の無い日は出さない)。手順: 該当の下書きを開き、公開設定でタグ99個を入れて公開 → 未ログインでの表示とタグ数を照合 → articles.json に URL と公開日を記録 → 期日を次の公開日へ更新。下書きの番号と日程は data/reviews/analyses/2026-12-26-note-rollout.md
+- **観測 (2026-12-27)** 12/27 当日の公開は publish-draft.mjs --key <記事キー> --note <下書きの番号> で確認し、--commit で公開する。14本とも下書き・原稿・タグの一致を確認済み。コードは codex/note-rollout-1226 にだけあるので、当日はこの worktree で実行する
+- **変更 (2026-12-27)** オーナーの指示で無料14本を 2026-12-27 に一括公開した。次は公開から28日後の点検
+- **観測 (2026-12-27)** 12/27 無料14本を公開 (公開済み14・会員と有料は下書きのまま)。未ログインで14本とも HTTP 200、原稿・表紙・タグ30個と一致。URL は articles.json。残り: 2027-01-24 に note から stats47 への送客・作成例の利用・販売を記録し、次の題材を選ぶ。同じ日にまとめて出したので、公開日の違いによる比較はできない。membership-practice-p-04 の本文に無料記事の URL (n/ncca32bfeb818) を入れられるようになった
+- **観測 (2026-12-27)** 12/27 Claude Code が運用を引き継いだ。審査依頼と制作の引き継ぎは0件。新規に related-entry (地方税と交付税の記事 ne8f39a64c5f0 の空いている「次に読む」を h-practice-p-04 に向ける) を提案し、Codex の要修正→1本に絞った改訂→採用を経て制作・検収した。台帳 data/note/articles.json に nextBestArticle を設定、audit-only で追加は次に読む記事1件だけと確認。note への書き込みは未実施 (本人の承認後に update-published-navigation.mjs --slug b-local-tax-vs-allocation-tax --commit)。1/24 の14本の点検では h-practice-p-04 に印を付ける。membership-practice-p-04 の本文に無料記事の URL を入れる作業は R2 の保存の承認待ちで未実施
+- **観測 (2026-12-27)** 2026-12-27 地方税と交付税の記事 (b-local-tax-vs-allocation-tax) に h-practice-p-04 への案内1件を note へ反映した (本人承認・公開 API で確認)。会員の追加実習12本は本人が「原稿だけ先に作る」と決め、本体の .local/note-membership/koumuin-ai/rollout-1227/ に原稿を作って Codex 校閲に全数合格した。private R2 保存・台帳登録・配信は承認待ち。公開済みの h-practice-p-09 の「1人当たり約7,561万円」は本文の概数から計算すると約7,583万円になり検算が合わない (未修正)。毎日 6:30 のクラウド点検 trig_01Ai3Hq1C74HEqHdWh9Ec3k2 を登録した (読み取りと報告のみ)。詳細は data/reviews/analyses/2026-12-27-monetization-handoff.md。
+- **観測 (2026-12-27)** 2026-12-27 (同日・本人承認) 会員の追加実習12本を台帳に下書き登録して private R2 に保存、p-04 に無料記事の URL を入れて保存し直した。h-practice-p-09 に検算の注記を足して note へ反映した。案内文の型を「関連する記事は「記事名」です。」に変えた (既存の記事は次の更新時に変わる)。残り: 追加実習13本の表紙と配信 (掲示板の要望を見て決める)、2027-01-24 の無料14本の点検。
+
 ### [NOTE-KML-MEMBER-01] 八王子市の学校と公示地価を重ねる会員実習を検証し、公開準備を終える
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-21] [領域:チャネル]
 
@@ -268,6 +418,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 12/22 表紙 NCI-00519 を private R2 に登録し、オーナーの承認にもとづいて採用で確定 (版 06324aa5)。画像と入力の読み戻し照合も合格。残り: スマホの表示確認、会員限定範囲の設定、公開の承認
 - **観測 (2026-12-22)** 12/22 教材の2層はスマホのブラウザ相当で表示・切り替え・属性の表示まで再現。本文4の「Googleマップを開き保存したマイマップから探す」はアプリの手順で未確認。スマホのブラウザで地図を開く手順を主にすれば、確認済みの範囲だけで説明できる
 - **観測 (2026-12-22)** 12/22 本文4をスマホのブラウザで開く手順へ書き換え、private R2 に保存。手順3 (新しいレイヤに八王子駅を置き、ほかの層を外す) もマイマップで再現した。note に下書き n44381e4d4f7c を作成 (採用済みの表紙・見出し5・リンク9、未ログインでは404)。オーナーは会員限定での公開を承認したが、掲示板プランが未公開で入会できる人がいないため投稿は止めた。プランの公開後に、公開設定の「記事の追加→メンバーシップ→メンバー全員に公開」を追加し、無料範囲は「1　八王子市だけを取り出す」の直前までにして投稿し、未ログインで会員部分が読めないことを確かめる
+- **観測 (2026-12-26)** 配信案では会員プラン公開の7日目に置いた (data/reviews/analyses/2026-12-26-note-rollout.md)。原稿は変更していない。スマホ実機の確認と本人の採用判断が残る
 
 ### [GEO-KML-DEVICE-01] 全国概観と地点のKMLをマイマップで取り込み、スマホと共有範囲を確認する
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト]
@@ -322,18 +473,6 @@ updated: 2026-12-15
 - **変更 (2026-12-22)** 2026-12-22 依頼済み。Google の再ログイン待ち
 - **観測 (2026-12-22)** 2026-12-22 GSC の通知を読んだ (全 162 件・読む前の未読 3 件)。①12-14 404 の修正の検証が不合格 (一部のページが残る) → 意図的廃止が中心 (W47 仕分け)、内部の壊れリンクは BLOG-LINK-410-REMAP-01 ②12-02 11 月の検索実績 → 対応不要 ③11-26 Google が別の正規 URL を選んだ → GSC-CANONICAL-REDIRECT-01。残り: 分類の手順と保存先を週次の GSC 運用に書く
 - **変更 (2026-12-22)** 2026-12-22 通知の読み取りは済み。残りは分類手順を週次運用に書くことで、待ちは無い
-
-### [RANKING-AI-CONTENT-NEW-KEYS-01] 12-18 以降に公開したランキング 2,403 件に AI 解説が無く、公開のたびの生成も回っていない
-タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [検証:node .claude/scripts/ai-content/build-ai-content-queue.mjs --scope all] [起票:2026-12-21] [領域:サイト] [待ち:判断]
-
-- **担当工程** [S] `ranking-content-author` 是正キューの missing 2,403 件を公開日ごとに分け、`run-claude-batch.sh` で作る最初の 10 件を選ぶ。
-- **再現** 2026-12-21 に `build-ai-content-queue.mjs --scope all` を作り直すと、active 5,070 件のうち done 2,624・needs-regen 2,446 (missing 2,403・stale-year 43)。12-15 の前回は 2,667 件すべて done だった。12-20 公開の 188 件と 12-21 公開の 184 件は、R2 の `app/ranking/<key>/ai-content.json` が全件 404 (比較の total-population は 200)。
-- **原因** 毎朝の生成段は 2026-12-07 に外し (daily-task.test.mjs が再混入を止める)、Gemini の CI も 12-03 から schedule なし。公開のたびの手順 (ranking-publisher の 3.5) は手動で、12-18 の 1,994 件以降の公開で回っていない。キューは派生ビューで、作り直さないと台帳の数字が 12-15 のまま止まる。
-- **次** ① 公開の手順 3.5 を実行の対象と費用の上限つきで回す (12-15 の実績は 1 件あたり約 0.12 ドル。2,403 件なら約 290 ドル)。範囲と予算はオーナーが決める。② 公開のたびにキューを作り直し、missing の件数を release の報告に出す仕組みを足すかを決める。
-- **停止条件** 予算の決定前に一括生成しない。audit-ai-content.mjs の blocker が出たものは公開しない。R2 へは publish-ai-content.yml 経由だけで書く。
-- **完了条件** キューの missing が 0、または残す件数と理由が決まり、新しい公開で missing が増えたら気づける形になっている。
-- **起票元** session-2026-12-21
-- **観測 (2026-12-21)** 是正キュー data/ai-content/remediation/remediation-queue.json が 1.58MB で repo hygiene の上限 1MB を超え、PR #1470 で止まった。公開サイトは読まないので .claude/config/repo-hygiene-baseline.json に理由付きで例外を足した (2026-12-21 オーナー判断)。build-ai-content-queue.mjs を状態ごとなど数ファイルに分けて書く形に直し、読み手 (管理画面・sync/compose 系) を追従させたら例外の行を消す。1 ランキング 1 ファイルにはしない (5,070 ファイルになる)
 
 ### [DATA-PACK-ROLLOUT-01] 既存データ商品全件の販売準備と開発候補の採否を管理画面で検収する
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:商品]
@@ -427,19 +566,6 @@ updated: 2026-12-15
 - **完了条件**: 4 本が公開されるか見送りの理由が書かれ、公開した記事の 28 日後の判定の行が improvements にある。
 - **起票元** Muse 週次提案 (2026-12-19)
 - **観測 (2026-12-20)** 2026-12-20 このカードに Muse の #1452 と #1447 (老後の固定費・順位の変動・実質換算) を集めた。#1447 の P2 と季節の定番記事は題材のキューの候補に留める (2026-12-20)
-
-### [CITATION-KIT-01] 引用キット (出典のコピー・PNG・CSV・埋め込み) を試す前に、埋め込みの許可と有料データ集との線引きを決める
-タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [起票:2026-12-20] [領域:サイト]
-
-- **担当工程** [S] `site-ux-manager` 埋め込みの可否と既存の引用導線を照合する。
-- **起点**: Muse の週次提案 #1443・#1444・#1446・#1429 (2026-12-19) の引用キット (出典のコピー・図の PNG・CSV・埋め込み)。
-- **論点**: `apps/web/next.config.ts` の X-Frame-Options: DENY を残したまま、埋め込みだけを専用のルート (frame-ancestors) で許すか。無料の単一指標の CSV が、有料データ集の販売 (PRICE-DATA-PACK-REVIEW-01) とぶつからないか。
-- **次**: 2 つの論点の方針を決め、20 指標ほどで試すときに何を測るか (ダウンロード数・参照元のドメイン) と判定日を書く。
-- **禁止**: 方針が決まる前に、埋め込みの許可やダウンロードを本番に出さない。有料データ集の価格は PRICE-DATA-PACK-REVIEW-01 の見直しまで変えない。
-- **完了条件**: 方針が決まり、試験の指標と判定日が書かれている。
-- **起票元** Muse 週次提案 (2026-12-19)
-- **観測 (2026-12-20)** 2026-12-20 このカードに Muse の #1429 (CSV・PNG・出典のダウンロード)・#1443・#1444・#1446 (X-Frame-Options と埋め込み) を集めた (2026-12-20)
-- **観測 (2026-12-25)** TRAFFIC-3D-01 / P2 12/26。TRAFFIC-REUSE-01 の教材と資料見本に使える範囲を判定。統計名、年、対象、出典、URLのコピー・印刷と画像再配布・埋め込みを分け、許可不明の機能は非公開で保留。
 
 ### [LOCAL-FINANCE-CITY-TREND-01] 市区町村の財政のページに、照合済みの値から推移の図を出す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-19] [領域:データ]
@@ -535,19 +661,9 @@ updated: 2026-12-15
 - **観測 (2026-12-18)** 残りを詰めた (2026-12-18)。(1) 判定が confirmed から候補に変わった 3 表 16 指標に areaAxis の宣言は要らない。0003423613 (移動前の住所地) と 0004005665 (本所の所在地) は第 2 の地域らしい軸を持つだけで、指標は従来どおり area 軸で取り、表の写しの道具も area 軸を常に地域として扱う (table-partitions.ts:57)。0003130816 は港の表で県の表ではない。(2) 公開カタログは表が更新されたときしかメタを取り直さないので、旧規則の判定 (コード一致だけの 47 県) が残り続ける。buildPlan に「regionStatus を持たない保存済みメタを取り直す」順番待ち (rejudgeRows) を足した。新規・更新・再試行の後ろに並び、47 県と数えていた表 → 地域を読めなかった表 → 残りの順に、月次の時間予算の余りで数回に分けて進む。取得に失敗中・隔離中の表は並べない。月次 workflow (estat-catalog-monthly.yml) は develop を checkout するので、次の定期実行 (毎月 2 日 18:00 UTC) から動く。完了の確認: run のログの rejudge= が回を追って減り、公開カタログの表行に regionStatus が付く。(3) 通常・searchKind=2・ファイルの 3 母集団を分けた報告は未着手
 - **観測 (2026-12-22)** 回帰テスト43件は通過。公開カタログの最終更新は2026-12-03で、regionStatus の再判定は次の月次 run (2027-01-02 18:00 UTC) から。3つの母集団の件数を分ける報告は、その後に作る
 - **観測 (2026-12-22)** 2026-12-22。47 県が「青森」のような短い名前の軸 (例 0004025792) を summarizeMeta が none と判定する。漁業センサスなど、市区町村名が分類軸にある表を市区町村の値として取り込む経路が無い (area-axis.ts は県だけ)。該当の表は data/estat/table-decisions の hold
+- **観測 (2026-12-24)** 2026-12-24。一般の表 227,329 件・小地域 7,535 件・ファイル提供 751 調査に採否か保留の理由を付けた (npm run estat:tables)。保留は一般 2,880・小地域 1,208・ファイル 421。ファイルの 382 調査は表の題に県の語が無く中を開いていない。集落営農数は地域の形の検査に落ちたため保留
+- **観測 (2026-12-25)** 2026-12-25。公共工事の受注額 7 指標 (construction-contract-*、公開中・2023年) が参照する e-Stat の表 0003458635 は、公開画面が「お探しのページは見つかりません」になる。値は R2 にあるので表示は変わらないが、次の取り込みは失敗しうる。後継の表を探して差し替える
 - **観測 (2026-12-23)** 12/23 ファイル全16ページの751コードとR2保存版の通常DB294コードを照合、共通293・ファイルのみ458・DBのみ1。直近メッシュ453・小地域423は別枠。次の通常一覧更新後に版を合わせ、全表の地域軸とファイル独自の年・付表も含めて差分を再計算する。data/reviews/analyses/2026-12-23-content-coverage.md §3。
-
-### [SEARCH-EXISTING-PAGES-01] 検索流入が落ちた既存記事を表示回数・順位・比較対象に分けて見直す
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-15] [領域:サイト] [期日:2026-12-26]
-
-- **検索対象** /blog/automotive-industry-transformation-map
-- **引継ぎ** [S] `gsc-analyst` 製造業の既存記事と県・市の表の検索語を照合し、同じ需要の移動か表示減かを分ける。
-
-- **証拠 (12-15)** `rg '/(blog/automotive-industry-transformation-map|ranking/dual-income-household-ratio),' data/gsc/snapshots/2026-W{45,49}/pages.csv`。重ならない28日で製造業記事は484→170クリック、共働き世帯割合は平均6.11→18.59位。12-12のURL検査は両方PASS。製造業の記事は2023年、県ランキングは2024年で2位が静岡から大阪に変わる。
-- **次** 検索語と着地先を照合。製造業は推移・工業地帯・最新の県表・市区町村表の役割を分けて相互に案内し、共働きは分母と年を明記する。stale-data-years.json の麺類と製造業から図と本文を照合。年を固定する比較は根拠を明記し、別年の値で置き換えない。需要の一時変動だけなら題名変更を見送る。
-- **完了条件** SEO-CTR-CANDIDATES-01 の試験と重複させず、対象・比較先・公開日を記録。公開後28日と直前28日の同じ検索語・同じURL群の合計クリック、表示、順位、記事→表の遷移を比較。流入が移っただけなら横展開しない。
-- **変更 (2026-12-22)** 2026-12-22 照合: 製造業の記事は W45→W50 で 484→80 クリック、表示 14,289→3,695。記事と市区町村表の相互リンクが無い。共働きは順位 6.11→21.14。検索語×ページの照合後に直す
-- **観測 (2026-12-25)** TRAFFIC-3D-01 / P0 12/25〜26。付録268件（A177・B22・C69）と冒頭10例の和集合をURL単位で一度だけ調査。検索語・季節・移動先・再公開・対照を記録し、共働きと水稲から修正。待ちと根拠不足を別に数え、対象を編集とUIへ渡す。
 
 ### [SURVEY-SPEC-EXPAND-01] 統計調査ごとの仕様を台帳にまとめ、ランキング・ブログ・テーマ・調査ページへ展開する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [待ち:判断] [起票:2026-12-14] [領域:データ]
@@ -590,6 +706,7 @@ updated: 2026-12-15
 - 未決は宗教年鑑の時系列、温泉の1998・1999・2002年度の除外、施設の単位、東京の国宝の内訳と基準日、文化財タグ、図の副題と欠測。審査記録は公開後判断を優先。
 - **変更 (2026-12-17)** 東京の国宝の内訳・基準日・温泉の除外年・タグは解けた。残り: 国宝の記事の書き直し案 (contents/blog) を公開版へ反映する承認と、次の本番リリースの後に external-metric-ingest を流して観測値を CI 経由に置き換えること。宗教年鑑の時系列は平成22年版以降なら同じ表で取れる (7 年版を抜き取りで確認)
 - **観測 (2026-12-20)** 2026-12-20 Muse 由来: #1437 地名の統計化 (郵便番号データの読みの多様性・れきちめ CC BY 4.0 の歴史地名の件数。「難読」と断定しない定義が条件); #1438 国宝・重文・史跡・社寺数はこのカードで進行中。新しいのは国指定文化財等データベースの分類別の地図と ColBase の画像の権利確認の 2 点; #1439 難読地名のクイズと回遊は #1437 の判定の後 (県別の薄いページは作らない); #1440 重要無形民俗文化財 (342 件) を候補に足す; #1441 妖怪の伝承 (日文研 DB) は許諾が無いので保留 (問い合わせはオーナーが決める。民話は 47 記事にしない); #1442 寺社 POI・埋蔵文化財・御朱印・民謡・方言は着手の条件つきで保留
+- **観測 (2026-12-26)** 2026-12-26 TRAFFIC-3D-01 から引き継ぎ: 観光の早見表の企画 (国宝の記事への加筆) は、国宝の記事が 2027-01-24 まで観測中なので保留した。観測が終わったら、加筆するか、公開済みの travel-visitors-nights-spending-difference で足りるかを決める
 
 ### [MUNI-MOVERS-IN-DEF-01] 転入者数 (movers-in) の説明「外国人移動者」が値と合わない
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-12-09] [領域:サイト] [待ち:承認]
@@ -606,7 +723,7 @@ updated: 2026-12-15
 - **変更 (2026-12-17)** 定義の修正は develop で済み。転入者数の解説の生成器は公開 R2 の定義文を読むので、次の本番リリースの後に 1 回動かす
 
 ### [BLOG-CTR-TITLE-BATCH-04] 題名変更済み2本の効果測定と保留3本の採否を分ける
-タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-09] [領域:サイト] [期日:2026-12-28]
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-09] [領域:サイト] [期日:2027-01-09]
 
 - **担当工程** [S] `blog-editor` 12/14に反映した2本は測定へ。残り3本は別施策で同じ記事を変更していないか確認してから再判断。
 - **検索対象** /blog/municipality-count-prefecture-gap
@@ -636,6 +753,8 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 照合: 銭湯・市町村数の新しい題は本番に出ていて 12-28 に測定。残り 3 本は pending。推奨は 12-28 の結果まで変えない
 - **観測 (2026-12-22)** 2026-12-22 オーナー決定: 残り 3 本は 12-28 の測定まで変えない
 - **変更 (2026-12-22)** 2026-12-22 オーナー決定。12-28 の測定結果で残り 3 本の採否を決める
+- **観測 (2026-12-28)** 2026-12-28 の14日判定は「判定できない」。search-growth:measure は承認時の期間 (2026-11-20〜12-17) の値しか返さず、手元のGSCの確定値も 12-17 までで、起点 12-14 以降は4日分だけ (data/gsc/snapshots/2026-W51/pages-finalized7d.csv)。参考の7日値 (12-11〜12-17・変更前3日を含む・主URL) は、銭湯が表示174・クリック0・順位8.55、市町村数が表示363・クリック0・順位9.19。効果ラベルは付けない。次は 12-31 までの確定値が入る 2026-W53 の記録 (2027-01-09 の週次取得を予定) で12-14以降を測る。2本の差し替え稿 (published: false) は題も変わるため、公開すると測定中の題が消える。判定まで公開しない
+- **変更 (2026-12-28)** 2026-12-28 は変更後のGSC確定値が4日分だけで判定できない。12-31 までの確定値が入る週次取得のあとに測る
 
 ### [ADSENSE-AUTOADS-TOP-CLS-01] 上部広告の設定変更後にスマホの表示ずれと収益を検証する
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-12-06] [領域:広告] [待ち:ログイン]
@@ -656,6 +775,7 @@ updated: 2026-12-15
 - **停止条件**: 除外の後に 1,000 PV あたり収益が 20% 以上下がり、かつ CLS が 0.1 以下に下がっていないなら、除外を戻してほかの案 (広告の量の調整) を比べる。
 - **28日後の確認** 型ごとの代表ページのスマホの lab CLS が 0.1 以下で、28 日後の CrUX の CLS (p75) が 0.1 以下に向かっているか、向かっていない理由が記録されている。
 - **観測 (2026-12-17)** ADSENSE-FORMAT-EXPERIMENT-01 から引き継ぐ: スマホ (390px) で、幅いっぱいの本文の枠の描画の高さと CLS、自動広告込みの広告密度 (本文の高さに対する割合。Better Ads Standards の上限 30%) を同じ測定で記録する。台帳の高さの仮の値 (記事内 280px・インフィード 120px) も実測へ直す
+- **観測 (2026-12-25)** 2026-12-25 一覧の中の広告 (infeed) の予約の高さは 120px。模擬で 280px を入れると、幅 390 で県のページ 0.186・市 0.133 ずれる。実際の広告の高さは未計測。設定は変えていない。本番で高さを測ってから予約を決める
 
 ### [MAC-MINI-MIGRATION-01] Mac mini への移行を完走する（ログイン・launchd・予定タスク）
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [起票:2026-12-02] [領域:サイト]
@@ -691,6 +811,18 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** ② の再審査の指摘を直した: 県の並びを、半分以下になる区画に住む人口の割合 (秋田 31.0%・岩手 21.0%・高知 19.0%、最小は東京 0.2%) に替え、題に「2050年の推計で」を戻し、福島の 07999 と、またがる区画の多い市区町村を参考値にした。生成・監査 47/47・テスト通過。R2 へ送る書き手が無かったので geo-analysis-publish.yml を足した (手動・dry-run 既定)。④ 土砂災害警戒区域の県別ページは見送る: 条件付きで公開している県がどこかを原典から特定できておらず、県別の土砂災害のテーマページが既にあるため。許諾の条件が県ごとに確かめられたら再検討する
 - **変更 (2026-12-17)** 実装は済んだ。残りは本番反映の後に geo-analysis-publish.yml と external-metric-ingest.yml (flood-zone-population) を dry-run してから apply し、2 ページを公開にすること
 - **観測 (2026-12-20)** 2026-12-20 Muse 由来: #1408 人口ピラミッドの 2020 年と 2050 年の比較は、theme-population-pyramid・/geo/2050-population・このカードの 2050 年人口の Geo 分析の上に足す案 (社人研の推計表の利用条件を先に確かめる); #1427 国土数値情報の地価公示・駅別乗降客数を市区町村ごとに集計するランキング (集計の方法と途中の値の lineage を geo-analysis-standards に沿って決める)
+- **観測 (2026-12-27)** 地図データ×人口の指標6本を試作中 (未公開・ブランチ content/geo-metrics-trial)。200床以上の病院10km超・高校5km超・定期便のある空港50km超・大規模盛土造成地・2050年に周りの人口が半減する小学校を足し、flood-zone-population-share に市区町村を加えた。計算コード・定義・取り込み (external-metric-ingest.yml の geo-growth-metrics)・記事15本の図の指定まで済み、全県の値と記事は未完。駅は既出のため空港に、内水 A51 は対象市町村が限られるため盛土 A54 に替えた。A54 の R2 の写し (gis/mlit-ksj/A54/23) は簡略化で面が潰れ計算に使えず、公式 ZIP を原典にした。P04-20 は救急告示が山梨・島根・徳島・香川で0件、災害拠点が和歌山で0件なので県の比較に使わない
+- **観測 (2026-12-27)** ブランチ content/geo-metrics-trial に指標16本と記事25本がそろった (未公開・isActive false・published false・ローカルのコミットだけ)。追加の10本は 県外の病院が最寄り・新幹線30km超・特別支援学校10km超・県庁50km超・駅5km超・傾き5度以上・標高300m以上・住民から見た人口密度・駅の数 (300m以内の同名を1駅)・人の住まない土地。25本とも機械検査を通り審査は PASS。市区町村の順位から東京の区などが漏れていたので、境をまたぐ区画を中心のある側に数えて12指標を計算し直した (県の値は前と完全一致、比べる市区町村は1,490から1,692)
+- **観測 (2026-12-27)** 不採用と理由: 大学までの距離 (P29-23 に岡山理科大学の今治キャンパスが無く収録が不ぞろい)、土地利用 L03-a (公開 R2 の写しが121区画しかなく956万人分が欠ける)、高速の出入口 N06 (単体の配布が無い)、過疎 A17 (2017年版)、海岸線 C23 (非商用)、バス停 P11 (98市区町村が0件)
+- **観測 (2026-12-27)** 範囲外で見つけた問題 (直していない): 内部リンクの検査 apps/web/scripts/lib/internal-link-lint.mjs が本番で200の /geo/history/ を知らず記事に書けない。R2 の写しは L03-a が欠け A54 は簡略化で面が潰れている。既存の railway-station-count は路線別の数え方 (10,234) で、題から読む駅の数 (同じ場所を1駅にすると9,046) とずれる
+- **観測 (2026-12-27)** 公開する場合の順: 定義を isActive false のまま main へ入れる → external-metric-ingest.yml の geo-growth-metrics を dry run してから反映 → isActive true と極性・一覧の生成 → 本番の200を確認 → 記事を generate-blog-article.ts --ingest で確定して公開。公開後28日で 人口密度・空港・病院・駅の無い市町村 の検索語を見る。実行はオーナーの判断
+- **観測 (2026-12-27)** 公開はまとめて最後に1回とオーナーが決めた (12-27)。展開先の調べ (GSC W51 の28日): 「山梨県 空港」など空港の無い県の検索語が59種・表示762・クリック1で、着地は /geo/history/airport/<県>。このページに最寄りの空港と平均距離の答えを足すのが第一候補。市区町村ランキングは1指標あたり平均5.5クリック・中央値0で、割合と実数の差は無い
+- **観測 (2026-12-27)** 空港の県別ページ /geo/history/airport/<県> に「いちばん近い空港」を足した (12-27、未公開)。公開には main に入れたあと infra-history-publish.yml で app/geo/history/airport/nearest.json を R2 に置く。公開後28日に空港の無い県の検索語59種 (公開前28日で表示762・クリック1) を見る
+- **観測 (2026-12-27)** 次の展開先の調べ (試算のみ・未着手): ①市区町村ページに計算済みの地図の指標を載せる (検索に出ているのは992ページ・28日で表示39,964・クリック451) ②地価公示 L01-26 の25,565地点。住宅地の中央値は駅500m未満15万円/m2・10km以上1.3万円、同じ駅で比べても1,246駅の92.7%で遠いほうが安い ③駅から1km圏の人口が2050年に半分以下になる駅 (秋田65/124・富山8/180・愛媛15/142) ④国有林のスギの林齢 A45-19。駅別乗降客数の2019年と2024年の比較は、数え方の変化とみられる動きが混ざるので使わない
+- **観測 (2026-12-27)** 4つの展開をすべて作った (12-27、未公開・ローカルのみ、946cbbe3f2 まで)。①市区町村ページの距離と区域の表 (app/city-access、1,692市区町村) ②地価公示の指標2本と記事5本 ③鉄道の県別ページの駅の周りの2050年 (app/geo/history/railway/outlook.json)、指標1本、記事2本 ④国有林のスギの記事2本。指標は計19本、記事は計34本。公開の順: main に入れる → external-metric-ingest (geo-growth-metrics) → commute-flow-ingest の target=city-access → infra-history-publish → 指標を isActive true にして一覧を作り直す → 記事を確定して公開。どの workflow も先に書き込みなしで確かめる
+- **観測 (2026-12-28)** 地図データの記事34本を含む新しい記事2,834本を R2 へ送り、一覧とサイトマップに載せた。本番反映はオーナーの承認 (12-28) で行う。反映の後に external-metric-ingest.yml (geo-growth-metrics)・commute-flow-ingest.yml (city-access)・infra-history-publish.yml を dry run してから反映する。指標19本のランキングページは、値の取り込み後に isActive を true にして次の本番反映へ載せる
+- **観測 (2026-12-28)** 本番反映 (PR #1516) の後に、市区町村の距離表 1,692 件・最寄り空港・駅の周りの人口・指標 19 本の値を R2 へ反映し、ページの表示を確かめた。残りは 19 本のランキングページの公開。19 本は fetcherKey が manual なので ingest-new-metrics.yml の自動取り込みの対象外。isActive を true にして npm run metrics:regen-derived を流した後、data-refresh.yml を source_ref=develop・snapshot_scope=ranking で dry run し、manual の指標でも item.json が作れるかを先に確かめる (作れれば 1 回のリリースで公開できる。作れなければ定義のリリースと一覧の作り直しで 2 回要る)。洪水の指標は公開時に relatedRankingKey も入れる
+- **観測 (2026-12-28)** 19指標を isActive にして develop に入れた (c2db4a7fa)。配信用の値 app/ranking/<key>/values.json は sync-snapshots の only=ranking-values (main・キー指定なし) で19件だけ R2 に足した (run 52262772361)。手動の指標は data-refresh と ingest-new-metrics が受け付けないので、前に書いた data-refresh の dry run の手順は使えない。item.json は本番反映の工程が作り直す。手元で19ページとも200・47県の表と地図を確認。市区町村は 0% と 100% に値が並ぶため県別だけを公開し、理由は metric-availability.json。残りは本番反映の後に19ページの200を確かめ、解説を run-claude-batch.sh --keys で作ること
 - **観測 (2026-12-23)** 12/23 国土数値情報の候補126と登録72のID差55のうちm1kr6はmesh1000r6と同じ原典。残る54件と公式一覧との差8件（N13・A56・G09・土地利用ラスタ・旧推計4）を版と権利で判定。地図50件とGIS記事5本は掲載済み。地区人口変化から入力・途中値・保存則を検証。data/reviews/analyses/2026-12-23-content-coverage.md §3。
 
 ### [PUBLIC-REPO-CONTENT-DECISION-01] 公開リポジトリに残る有料原稿・秘密の扱いを 1 回で決める
@@ -769,6 +901,9 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16 幅1280pxで表の右端「偏差値」が12px切れる(表の枠348pxに対し列の合計360px)。県の指標でも同じ。RankingDataTable の列幅か MapTableSplit の表の幅を直す。
 - **観測 (2026-12-17)** ①②④と偏差値の列の切れは済み (develop)。所属漏れは全 active キーと 17 カテゴリの突合で 0 件。残り: ③ 転送済み 128 キーの R2 の ai-content.json・ogp 画像 (計 384 件) の削除の承認。item.json と values.json はテーマが使うので残す
 - **変更 (2026-12-17)** ①②④と偏差値の列の切れは develop で済み。残る③は、転送済み 128 キーの R2 の ai-content.json と OGP 画像 384 件の削除で、元に戻せないのでオーナーの承認が要る
+- **観測 (2026-12-25)** 2026-12-25 解説の照合中に見つけた分: ① monthly-average-actual-working-hours-female-pre2019 は副題が「女性（〜2018年）」なのに 2019 年の値まで持つ (years.to 2019)。副題か年の範囲のどちらかを直す ② 公開中の解説のうち 178 件は、指標名に付く限定 (酒類計・理容所の施設数など) が考察か FAQ に書かれていない。数字の誤りではないので直していない
+- **観測 (2026-12-25)** 2026-12-25 解説を公開した 4,015 件を本番で開くと、566 件は ?norm= 付きで親の指標へ 301 転送され、抜き取り 30 件の HTML はどれもその指標自身の解説を含まなかった (画面で見方を切り替えたときの表示は未確認)。是正キュー build-ai-content-queue.mjs は転送される key も対象に数えるので、解説を使わないなら対象から外す
+- **観測 (2026-12-26)** 指標の説明2件を note 記事の審査で発見。data/metrics/ratio-65-plus.ts の「総人口で除して」は公表値 (年齢不詳を除いた人口が分母) と合わない。annual-sales-amount-per-establishment.ts に、分母の事業所数が2021年である注記が無い
 
 ### [DATA-PACK-BUNDLE-01] 作り直したデータ集のパック 13 本を note の有料記事へ差し替える (数日に分ける)
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-05] [領域:商品] [待ち:ログイン]
@@ -796,6 +931,9 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** オーナー承認で note の添付を v5-20261222-boundary-r5 へ差し替え開始。1 日目 9 本 (P-01〜P-09) 済み・公開後の確認 11 項目すべて合格 (記録 data/products/note-pack-attachment-replacement-2026-12-22.json)。台帳 note-pack-deliveries.json と R2 の原稿も同じ日にそろえた。残り: ① 12-23 に P-10・P-11・P-12・P-14 を同じ手順で (node .claude/scripts/note/replace-pack-attachments.mjs update → record、--report data/products/note-pack-boundary-rebuild-2026-12-22.json --root <.local のある checkout> --commit。12-22 の添付アップロードは 9 回使用済み・上限 1 日 10 回)、その後 4 本の原稿を R2 へ保存 ② 本文の説明文で新しい ZIP と合わないもの (同梱 PNG を見本と同じとする文 = P-01・03・04・05・06・07・09・10・14、SOURCES.csv の行数が境界の 1 行分多い = 13 本、P-04 の見本の説明、P-14 の「2024年版の見本として、」の 5 回重複) の直しはオーナーの承認待ち ③ 商品ページの見本画像と landing-evidence は旧版のまま。作り直すと画像の SHA が変わるので、サイトの本番反映と同じ時に products:landing:assets で作り直す ④ 購入者としての受け取りは実購入が無く未確認
 - **観測 (2026-12-22)** オーナー承認で、新しい ZIP と合わない本文の説明 4 種類を直した。P-01〜P-09 は公開済み (公開後の確認 11 項目すべて合格・R2 の原稿も保存済み)。P-10・P-11・P-12・P-14 は replace-pack-attachments.mjs の update が添付と同時に直す (試し実行は 4 本とも合格)。上の残り ② はこれで済み。残りは ① の 4 本・③・④
 - **観測 (2026-12-23)** 2026-12-23 に P-10・P-11・P-12・P-14 の添付を v5-20261222-boundary-r5 へ差し替え、本文の説明も同時に直した (公開後の確認 11 項目は 4 本とも合格)。これで 13 本すべて差し替え済み。台帳 note-pack-deliveries.json は Office の実機確認日 2026-12-22 で更新、R2 の原稿 4 本も公開中の本文に合わせて保存した。価格・題名・タグは変えていない。残りは上の ③ 商品ページの見本画像と landing-evidence の作り直し (サイトの本番反映と同じ時) と ④ 購入者としての受け取りの確認 (実購入が無く未確認)
+- **観測 (2026-12-27)** 12/27 商品ページの作成例の記録 (data/products/landing-evidence/p-*.json) は v4-20261024-mac-r2 か v5-20261104-mac-r1 を指したままで、販売中の添付 v5-20261222-boundary-r5 と版が違う (npm run -s note:rollout -- --json の exampleVersion と version)。12/22 の差し替えで変わったのは地図の図形・出典・許諾だけと記録されているので数値の作成例は同じ内容だが、地図の作成例を販売版で照合したかは未確認。P-03・P-09 は 12/27 に商品ページ200・note の販売ページ公開中・980円・未ログインで添付の露出なしを確認
+- **観測 (2026-12-27)** 2026-12-27 商品 P-09 の作成例の記録 (data/products/landing-evidence) の製造品出荷額は2023年、無料記事 h-practice-p-09・p-12 と本番サイトのランキングは2024年 (千葉6位)。商品側が1年古い。販売中の添付の年は開いて確かめていない。
+- **観測 (2026-12-27)** 2026-12-27 販売版 P-09 (v5-20261222-boundary-r5) の SOURCES.csv で確認: 製造品出荷額等は基準年2023・抽出日2026-10-13。サイトのランキングと無料記事 h-practice-p-09・p-12 は2024年。商品を作り直すときに年を上げる (販売添付の変更にあたり本人の承認が要る)。
 
 ### [PRODUCT-REFERRAL-MEASURE-01] note の本文リンクに計測用の UTM を付け、商品への送客を販売まで測れるようにする
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:npm run products:sales --workspace=@stats47/product-factory -- validate] [起票:2026-11-03] [領域:商品] [待ち:ログイン]
@@ -805,6 +943,8 @@ updated: 2026-12-15
 - **残り**: EXP-013 の対象記事だけ、note の本文リンクに UTM を付ける (`node .claude/scripts/note/update-published-navigation.mjs --slug <key>`。note の 403 が解けてから、ログインは人手。全記事を一括で変えない)。Kindle の出典ページのリンクは次の再アップロード (`KDP-K-S1-08-REUPLOAD-01`) で入る。
 - **禁止**: アトリビューション分析はしない。欠測を 0 にしない。note の編集はオーナー承認の後。
 - **完了条件**: EXP-013 の対象記事の本文リンクに UTM が付き、公開 API の本文で確かめた。
+- **観測 (2026-12-27)** 12/27 EXP-013 の期日 (12/26) の観測。重ならない2つの28日 (GA4 2026-W47 と W51、計測開始 11/14〜12/19) で、kindle-k-s1-02 の表示は 64+170=234、workplace-blog-10 (note データ集 blog_product) は 57+26=83、どちらも product_click の行は無い。実験台帳の基準 (群ごとに300未満は判定不能) では2群とも判定不能。12/20〜12/26 は W52 の記録が origin/develop に無く未集計。KDP は 12/03 に撤退、workplace-blog-10 の案内は 12/05 に外したので表示は今後増えない。実験を閉じるか対象から外すかは本人の判断待ち。集計は data/reviews/analyses/2026-12-27-monetization-handoff.md
+- **観測 (2026-12-27)** 2026-12-27 EXP-013 の 11-14〜12-19 の観測を実験台帳と改善ログに記入し、期日を 2027-01-02 に延ばした (12-20〜12-26 が未取得)。2026-W52 の GA4 記録が入ったら W48 と W52 を足して6週の合計を出し、result を書いて閉じる。
 
 ### [GIT-PUSH-SSH-TIMEOUT-01] 会社の Windows PC で、push の前の検査が通った後に git が exit 141 で止まり push が届かない
 タグ: [インフラ・計測] [種類:不具合] [実行:windows] [起票:2026-11-16] [領域:管理]
@@ -815,16 +955,6 @@ updated: 2026-12-15
 - **次**: 仮説が支持されたら ② の設定を入れるか、検査を先に別で走らせてから push する手順を決める。支持されなければ git の trace (`GIT_TRACE=1 GIT_SSH_COMMAND="ssh -v"`) で止まる位置を見る。
 - **禁止**: 検査を毎回 `--no-verify` で飛ばす運用にしない (飛ばすのはオーナーの許可のあるときだけ)。
 - **完了条件**: この PC で検査ありの push が 3 回続けて届く。
-
-### [BACKLOG-LEDGER-PARALLEL-FLAKE-01] 台帳の並行記録のテストが Windows で 3 回に 1 回落ち、push を止める
-タグ: [インフラ・計測] [種類:不具合] [実行:windows] [検証:node --test .claude/scripts/backlog-loop/__tests__/record-backlog-outcome.test.cjs] [起票:2026-11-16] [領域:管理]
-
-- **担当工程** [M] `tdd-guide` Windowsで台帳の並行記録テスト1本を反復し失敗条件を分離。
-- **起点 (2026-11-16 観測)**: この会社の Windows PC で、`record-backlog-outcome.test.cjs` の「並行して記録しても 1 件も欠けない」が単独で 3 回中 1 回落ち、push の前の検査 (`pre-push-tests.mjs`) では 2 回続けて落ちて push が止まった。
-- **観測 (2026-11-24)**: 同じ PC の push の前の検査で再び落ちた (記録の 1 件が欠けた)。単独では 3 回中 1 回落ちた。同じ検査で `data-refresh-scoped-workflow.test.mjs` も Windows で必ず落ちる (`WINDOWS-LOCAL-GATES-01`) ので、この PC からは検査を飛ばさないと develop へ push できない。
-- **[仮説]** 同時に 24 本がロックを取り合い、待ちの上限で諦めたプロセスが 1 で終わる。負荷の高い push 前の検査で落ちやすい。**検証**: 失敗したプロセスの stderr を残すよう `stdio` を変えて再現し、理由を読む。
-- **次**: 理由を確かめてから、ロックの待ち方 (record-backlog-outcome.mjs) かテストの並列数のどちらを直すかを決める。テストを消したり並列数を 1 にしたりして通すのは禁止 (同時書き込みで欠けないことを守るテストのため)。
-- **完了条件**: 単独で 20 回続けて通り、push の前の検査でも落ちない。
 
 ### [NSM-REVENUE-INPUTS-01] 収益を日 × 商品の明細で持ち、土曜の週次レビューをスケジュール済みタスクで自動実行する
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/metrics/__tests__/revenue-rollup.test.mjs] [起票:2026-11-14] [領域:管理] [進行中] [期日:2026-12-26]
@@ -865,6 +995,7 @@ updated: 2026-12-15
 - **計画**: `/Users/minamidaisuke/.claude/plans/virtual-gathering-hopper.md`
 - **OPENDATA-RANKING-PILOT-01 から移した残り (2026-11-24)**: 台帳で商用可否が不明な 31 件の規約確定 / 値の無い公開中の external 指標を止める検査 / R2 push の 3 文書と `open-data-curator.md`・`ranking-publisher.md:64`・`data-provenance-standards.md:117` の記述ずれ。次の候補は管理画面 `/data/open-data`。
 - **2026-11-30 オーナー承認 (判断表・全部承認)**: 進める。外へ出るもの: R2 正本の上書き。理由: main で動作・鍵の要る 34 件は別扱い
+- **観測 (2026-12-24)** 2026-12-24。法人番号の全件ファイルは取得経路が無く保留、決算カードの追加は 2025 年度の公表待ち、不動産取引価格は API キーが無く保留。感染症週報の取得手順は第 44 週の URL に固定されている
 
 ### [CF-CPU-FOLLOWUP-01] Workers CPU 課金の削減の残り (ISR の本番確認・自前クローラー・課金の通知)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-21] [領域:サイト] [待ち:承認]
@@ -887,6 +1018,9 @@ updated: 2026-12-15
 - **(CF-RENDER-CPU-01) 2026-11-30 オーナー判断 (判断表)**: 計測で下がらなければやる。理由: 停止条件「計測なしに最適化しない」。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
 - **観測 (2026-12-20)** 2026-12-20 #1451 (Cloudflare Alert 12-18 UTC): Workers CPU 179,681,892 ms/日 (しきい値 8,000 万の 2.2 倍)、R2 Class B 2,405,662/日、請求サイクルの日割り見込み $8.408 (予算 $6.29)。12-18 は 1,994 ページの公開と、12-19 にかけての財政指標の作り直しが重なった日
 - **観測 (2026-12-20)** CF-CPU-URL-01を統合。12/18 UTC の記録で routeCpu は403、Zone Analytics は権限不足。CIの読み取り範囲とzone設定を確認し、再取得で当該パスのCPUが取れた後に前後比較。301・robots確認だけでは削減としない。
+- **観測 (2026-12-26)** 2026-12-26 TRAFFIC-3D-01 から引き継ぎ: 記事の一覧 app/blog/all.json を 09:56 に作り直し、09:57 に ISR・CDN・Workers Cache を消したあとも、2 記事の通常 URL は旧い題を返した (R2 の一覧は新しかった)。1 本は 2 回目の消去の直後、もう 1 本は 10:12〜10:30 の間に新しくなった。[仮説] 拠点の控え (regional cache、最大 30 分)。次に記事を公開するとき、消去の直後と 31 分後の x-nextjs-cache・cf-cache-status・題を並べて確かめる
+- **観測 (2026-12-28)** 2026-12-28 県別の市区町村ランキング (/municipalities/ranking/<key>/<県>) が force-dynamic のまま残り、直近24時間の CPU の 66% (67,517,747 ms・57,900 描画・約26,800 URL)。ブランチ fix/cf-cpu-muni-pref-isr で実行時 ISR に変更 (未反映)。次: 反映の3日後に、版の数あたりの描画回数・CPU・R2 の Class A と容量を改善ログの判定方法で比べる。版が1日2つだと削減は最悪 7% で、R2 の書き込み費用が打ち消しうるので、反映は1日1回にまとめる。/municipalities/themes/[themeSlug] も force-dynamic のまま (未対応)
+- **観測 (2026-12-28)** 新しい記事 2,834 本で app/blog/all.json が 1.8MB から 7.9MB になった。blog-snapshot-reader.ts はキャッシュの無い描画のたびに全体を読む (手元の JSON.parse は約 10ms)。本番反映の後に Worker の CPU を前と比べ、増えていれば記事ページ用に小さい索引へ分ける
 
 ### [DIR-PLACEMENT-CLEANUP-01] 置き場の規則から外れたスクリプト・データ・設定を正しい置き場へ移す
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-11-13] [領域:管理] [待ち:承認]
@@ -906,6 +1040,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「data/affiliate/ledger/placements.json を data/affiliate/ledger/ へ移し、呼び出し元の参照と旧パスを書いたカード行を同じ差分で直し、RETIRED に宣言する (npm run check-datasets 通過まで)」。確かめ方: git ls-files data/affiliate/ledger/placements.json が空で、npm run check-datasets が通る (データ 3 件・スクリプト・本番確認を別カードに分けた後の各完了条件)
 - **観測 (2026-12-17)** 広告の枠の台帳を data/affiliate/ledger へ移し、1 本だけの置き場のスクリプト 5 本をまとめた (6dda8f064)。AI 解説の公開待ち (contents/ai-content への移動) は、main の定期実行が旧い置き場を名指ししているため枝 feat/state-r2-cutover に置いた。次の本番リリースの直前に develop へ入れる
 - **変更 (2026-12-17)** 残りの移動は枝 feat/state-r2-cutover にあり、次の本番リリースの直前に develop へ入れる。リリース後に workflow 4 本を手で流して新しい置き場へ書くことを確かめる
+- **観測 (2026-12-28)** ai-content-gemini-daily.yml は 2026-12-28 に削除した (Gemini API のプロジェクト停止)。この workflow の git add の直しと手動起動での確認は不要になり、AI 解説で確かめるのは publish-ai-content だけ
 
 ### [POPULATION-MUNICIPAL-COVERAGE-01] 既存配信の一般世帯人員の市区町村欠落と取得表の記録を是正する
 タグ: [コンテンツ品質] [種類:不具合] [実行:対話] [起票:2026-11-12] [領域:サイト] [待ち:承認]
@@ -937,6 +1072,7 @@ updated: 2026-12-15
 - **2026-11-30 オーナー判断 (判断表)**: 進める。理由: 判定の数値が決まっている・公開は別承認
 - **2026-12-04 前提の変更**: ノウハウ商品はキット 1 本が本体になり、この記事は使い道別の単品の 1 つになった。使い道別の単品はキットの判定 (`EXP-015`) が出るまで作らないので、着手はその後 (`KNOWHOW-PRODUCT-PILOT-01` の 2026-12-04 の決定、事業戦略 §4.4)。判定の数値はこのカードと展開仕様 §8 が正本で、事業戦略には写していない。
 - **観測 (2026-12-21)** 前提の変更 (2026-12-21 オーナー決定): キットの単品販売は取りやめ、ノウハウ商品は公務員AIノートのメンバーシップ一本 (MEMBERSHIP-LAUNCH-01)。キットの判定 (EXP-015) を待つ前提は無くなった。行き先・時期はメンバーシップの形に合わせて決め直す
+- **観測 (2026-12-26)** 有料記事の原稿と計算シート (xlsx) を制作し審査済み (h-startup-sales-evidence・500円案)。文例は入れず、値・出典・計算表・調べ方に限った。未保存・未公開。残り: 単品500円か会員向けかの判断、公開前に補助金の次回要領を確認
 
 ### [KNOWHOW-FREE-COURSE-ENTRY-01] 無料の入口記事「統計局の講座で Excel でやった集計を、Claude Code で 5 分にする」を出し、有料記事へ流れる数を 4 週測る
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-11-11] [領域:商品] [待ち:判断]
@@ -979,6 +1115,12 @@ updated: 2026-12-15
 - **進捗 (2026-11-25・630386cf4)**: `.gitattributes` に `*.mjs *.cjs *.mts *.cts` の `eol=lf` を足し、`apps/web/postcss.config.mjs` を LF にし、tsx の起動を `node --import tsx` に、agent-models のパス比較を `/` にそろえた。残り: Windows 実機での確認 (全件未実施)、`gone-blog-publication.test.ts` と `blog-image-render` の EBUSY、`apps/web/src` のテスト。
 - **統合 (2026-11-30・WINDOWS-LOCAL-TEST-FAILURES-01)**: Windows の手元でだけ落ちるテスト 4 種 (時間切れ・一時パス長・空の snapshot・agent-models のパス区切り) も、このカードで CI と同じく通す。完了条件は「Windows で当該のテストと検査がすべて通る」
 - **変更 (2026-12-17)** 残りは Windows の実機でしか再現しない (EBUSY・改行・起動)。Mac では region-page-no-comparison.test.ts が通り、gone-blog-publication.test.ts は無くなっている
+- **観測 (2026-12-25)** 12/25 preflight:pr で 73 中 7 件が落ちた。r2-keys と year-code の鏡 4 件は作業ツリーだけ CRLF (取り直すと合格)。Sitemap / Tag Keys と seo-meta-facts は証明書とプロキシを渡すと合格。残り 1 件は main の先行 (取り込みで解消)。push 前のテスト measurement.test.mjs は python3 が Store の空コマンドで落ちたので、その場で直した
+- **観測 (2026-12-25)** 12/25 data-configs の vitest で estat-table-reader.test.ts の 1 件が、期待値の /private/tmp/… が C:\private\tmp\… になって落ちたので、その場で直した。recipe.test.ts の全指標のレシピの検査は単独で 138 秒かかり、ほかの検査と並行すると 180 秒の上限で時間切れになる
+- **観測 (2026-12-25)** 12/25 会社の PC で全件を流し、落ちた 6 件を直した。直した後に合格したのは theme:quality:test (583 件・失敗 0)、admin の ops-pages、web の right-rail-banner-contract。鏡の検査 4 本は、eol=lf なのに CRLF のまま残っていた 980 ファイルを LF に直して合格。apps/web の scripts 298 件は失敗 0。残り: data-refresh-scoped-workflow.test.mjs の全件の流し直し (本文を bash の引数で渡すと約 8,000 文字で切れるので、ファイルで渡す形にした。1 件約 50 秒で全体は約 38 分)、preflight:pr の通し、Node を 22.18 以上に上げるかの判断 (オーナー)
+- **観測 (2026-12-25)** 12/25 packages/ops/src/themes の ingest-bridge-inspection-age・ingest-cultural-heritage・ingest-property-prices も python3 を直接起動する。この PC の python3 は Store の空コマンドなので、取り込みは動かない見込み (未実行)
+- **観測 (2026-12-25)** 12/25 data-refresh-scoped-workflow.test.mjs は修正後に 58 件すべて合格 (約 52 分)。別に npm run test:claude-lib-contracts がこの PC で 532 件中 13 件落ちる (同じ一覧の CI の job は合格)。state-r2-migration.test.cjs 5 件・quality-gate.title-ng.test.mjs 6 件・quality-gate.content-followup.test.mjs 1 件・theme-weekly-workflow.test.mjs 1 件で、出ているエラーは --import への Windows の絶対パス、.ts の読み込み (Node 22.14)、パスの * が展開されないこと
+- **観測 (2026-12-25)** 12/25 上の 13 件を直し、この PC で test:claude-lib-contracts (535 件と 32 件) と packages/ops/src/blog のテスト 242 件の失敗が 0 になった。前半が落ちて流れていなかった後半の 5 件と、同じ起動方法の兄弟 5 ファイルも直した。本体の不具合が 2 つあった: 記事ゲート quality-gate.mjs は C:\ の形のフォルダを slug と取り違え、背景の検査を npx で呼ぶため Windows では動かず、背景の無い記事が警告だけで通っていた。残り: themes の取り込み 3 本の python3、preflight:pr の通し、Node を 22.18 以上に上げるかの判断 (オーナー)
 
 ### [PRODUCT-LP-SHOWCASE-01] 商品の LP (サイトの商品ページと note の記事) を、1 つの画像指定から全商品へ作れる仕組みとゲートにする
 タグ: [収益化] [種類:改善] [実行:対話] [検証:npx tsx apps/web/scripts/generate-product-storefront.ts --check] [起票:2026-11-10] [領域:商品] [待ち:ログイン]
@@ -1013,6 +1155,8 @@ updated: 2026-12-15
 - **観測 (2026-12-16)** 2026-12-16: オーナー承認で書き直した 9 本を公開した (製造業の愛知・医薬品・貯蓄・家計支出・通信費・国際協力ボランティア・エンゲル係数の 3 本)。8 本の run 49796784712 は、索引作りで R2 の読み取りが 1 件 409 を返して止まり、キャッシュの消去が飛んだ。8 本を指定して流し直し (run 49802588331)、409 は 3 回まで読み直すようにした
 - **観測 (2026-12-17)** 棚卸し: 最初の区切りは「contents/blog/per-capita-income-gap/review.md の判定を読み、PASS なら承認用の差分一覧を作る」。確かめ方: contents/blog に per-capita-income-gap が無く本番の本文が差し替え稿と一致し、beer-peak の扱いが記録されている
 - **変更 (2026-12-17)** 残るのは per-capita-income-gap (審査 PASS・未公開) の公開の承認と、beer-peak の年間値を年次表に直すかの判断。ほかの 2 本と移した 8 本は公開済み
+- **観測 (2026-12-25)** 2026-12-25 家計調査の対象 (都道府県庁所在市・二人以上の世帯) を書いていない公開記事は 131 本 (前の検査の 81 本は拾い漏れがあった)。124 本は決まった 1 文を機械で足せる (64a24dc107・fix-broken-internal-links.mjs。dry-run だけで R2 は未変更)。残る 7 本は人が直す: bank-deposit-balance-shikoku-anomaly・household-survey-clothing-footwear-expenditure-prefecture (対象の違う指標が混ざる)、microwave・pocket-money-group・recreational-services-group・social-expenses-group・gasoline-consumption-quantity-vs-public-assistance (単身世帯を含まない値なのに、単身世帯で差を説明している疑い)。反映は記事内リンクの置換と同じ 1 回で行い、オーナーの承認が要る
+- **観測 (2026-12-25)** 2026-12-25 上の 7 本を読んで確定。差し替え表 (broken-link-remap.json の textFixes) に 6 本を載せた: 単身世帯で差を説明していた 4 本、出典を家計調査と取り違えていた被服の 1 本 (正しくは全国家計構造調査・都道府県全域)、対象を足す gasoline-vs-public-assistance。bank-deposit は家計調査をリンクで紹介しているだけなので変えない。機械で 1 文を足すのは 126 本になった。残りは R2 への反映の承認だけ
 
 ### [MUNI-THEME-INDEX-STAGING-01] 市区町村×テーマのページを、人口の多い市から段階的に検索に出す
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-11-09] [領域:サイト] [待ち:承認]
@@ -1053,6 +1197,8 @@ updated: 2026-12-15
 - **観測 (2026-12-18)** 新着の経済構造実態調査 0004069480 全139,133行を照合。製造業計は公開1,741市町村のうち事業所数1,726、出荷額が数値1,669、非数値57、該当行なし15。2024年調査の事業所数は2024年6月1日、出荷額は2023年中。分母の年問題は残る。異年比を公開せず、まず既存市版の産業内訳と同期間の金額同士（粗付加価値額等）の定義を検証。data/reviews/analyses/2026-12-18-regional-coverage.md 参照。
 - **観測 (2026-12-18)** 市区町村版の候補 5 件 (data/estat/ssds-city-coverage/decisions.json) の現状 (2026-12-18)。卸売業事業所数 C350201・小売業事業所数 C350202・小売業従業者数 C350302 は表 0000020203 の 2021 年・1,741 市区町村で、市の定義は未作成。標準財政規模の 2 系列 (表 0000020204 の D2213 と 表 0000020304 の #D02213) は、表の写しで 15,304 行すべての地域・年・値が一致し (差 0・片側だけの行 0)、単位も千円で同じ。同じ値なので片方を統合済みにし、既存の standard-financial-scale-municipal (isActive:false・years 2022 のみ) を 2023 年度まで広げるのが次の手。表の定義文 (一次資料) の確認は未実施
 - **観測 (2026-12-18)** 経済構造実態調査 (製造業事業所調査) の 3 表の取得仕様を実物で確かめた (2026-12-18・getMetaInfo と getStatsData 8 回)。3 表とも time・area・tab の軸が無く、軸は cat01 (表章項目) と cat02 (複合軸) だけ。年と地域は cat02 のコードではなく名称に入る: 0004069480 と 0004069479 は「時間_年_地域コード_地域名_産業コード_産業名」、0004069458 は「時間_年_品目_品目名_地域_地域名」で順序が違う。市区町村を持つのは 0004069480 だけ (5 桁の地域 1,898 = 市区町村 1,704 + 政令市の区と東京 23 区 194。全コードが市区町村マスタにある。親の市と区は別行で、足すと二重)。0004069479 (細分類 548) と 0004069458 (品目 1,782) は県のみ。取り方: cdCat02 は 100 コードまでしか受けないので、cdCat01 を 4 項目 (事業所数 000004080010・従業者数 …040・製造品出荷額等 …070・粗付加価値額 …080) に絞って 1 回で取り (82,220 行)、名称を _ で分けて産業 00 かつ地域 5 桁の行を残す。単位は名称の【】内で万円 (既存は百万円)。記号は X (秘匿) だけで、出荷額と粗付加価値額は数値 1,841・秘匿 57・行なし 15。実値: 豊田市 23211 は事業所 928・従業者 118,520・出荷額 2,052,538,641 万円・粗付加価値額 530,219,735 万円。既存との突き合わせ: 事業所数は manufacturing-establishments (2024) と 1,898 件すべて一致するので新しく持たない。出荷額は既存 manufacturing-shipment-amount の 2023 年と同じ年だが完全一致は 6/1,841 件 (差の中央値 0.72%・最大 4.7 倍)、従業者数も一致 62/1,898 件で、差の原因は未確認。どちらを正とするか決まるまで同じキーに入れない。新しく持つ価値があるのは粗付加価値額と付加価値率 (同じ表・同じ期間どうしの比)、従業者 30 人以上の事業所数、産業中分類別。1 事業所当たり出荷額は時点の違う数 (出荷額 2023 年中 ÷ 事業所数 2024-06-01) で割ることになるので定義が未確定。足りない仕組み: 現行の areaAxis は 47 県専用 (packages/data-configs/src/types.ts:133-142) で、複合軸の名称を年・地域・産業に分けて市区町村コードへ写す取り込みが無い。別件: 既存 manufacturing-shipment-amount の定義の years は 1975〜2024 だが、R2 の市区町村の値は 1980〜2023 年で 2024 年が無い (県の側は未確認)
+- **観測 (2026-12-24)** 2026-12-24。定義を isActive: true にした (同じ年どうしで割る・2021〜2023年)。市区町村の台帳は candidate のまま。R2 の生成と公開は CONTENT-WEEK-RELEASE-01 で行う
+- **観測 (2026-12-24)** 市区町村の台帳を published にし、本番の /municipalities/ranking/manufacturing-shipment-amount-per-establishment-city が 200 を返すのを確認した (PR #1496)。残りは M01 の記事と問いの詳細からの案内
 
 ### [CONTENT-TYPE-FIT-01] 型に合っていない記事の処置を決めて反映する
 タグ: [コンテンツ品質] [種類:意思決定] [実行:対話] [検証:npm run content-types:check] [起票:2026-11-06] [領域:サイト] [待ち:承認]
@@ -1209,6 +1355,7 @@ updated: 2026-12-15
 - **観測 (2026-12-20)** 2026-12-20 e-Stat で確かめた (estat-researcher): 意匠・商標の出願件数は表 0003398336 で 2025 年まで延ばせる (同じ分類コード)。特許の出願件数は 2025 年の全国値が 237,169 から 287,582 (+21%) で、集計の基準が変わっていないかを確かめるまで延ばさない。5 年前の常住地は令和7年の表 0004069897 で 2025 年があるが、東京の同じコード 00213 が 928,211 から 1,434,410 で、コードの意味が同じかを確かめてから表を替える。有効求人倍率は e-Stat API に都道府県別の代わりの表が無い (厚労省の一般職業紹介状況は別の取得経路が要る)。漁業の個人経営体は 0002144687 で 2008〜2023 年の調査年があるが、単位が経営体 (指標は世帯) で内陸 8 県の扱いを決める必要がある。漁業管理組織は 2008 年以降は定義が違い、延ばせない
 - **観測 (2026-12-20)** 2026-12-20 追加の確認 (estat-researcher): 特許の出願件数は表 0003398336 の注 (筆頭出願人住所・PCT 国内移行の数え方) に基準の変更の記載が無いが、東京だけ 131,223 から 181,597 (+38%) で大阪・愛知は横ばい。jpo.go.jp は自動の取得で 403 になるので、ブラウザで特許行政年次報告書 2026 年版の本文を読んで理由を確かめるまで延ばさない。5 年前の常住地は 0004069897 が不詳補完値の参考表で令和2年の原数値の表と種類が違う。原数値の表 0004069856 (00213 他県から・001 現住所) なら東京 916,195 で令和2年 928,211 と続くので、こちらで延ばす。年ごとに表 ID を持てるかを定義側で確かめる。令和7年国勢調査の不詳補完値と原数値の取り違えを止める検査は未確認
 - **観測 (2026-12-20)** 2026-12-20 5 年前の常住地を 2025 年へ延ばすのは保留: 定義の EstatSource は statsDataId を 1 つしか持てず (packages/data-configs/src/types.ts)、令和2年の 0003447398 と令和7年の原数値の表 0004069856 を年で切り替えられない。進めるなら (a) 年ごとに表を持てる項目を型と取り込みに足す か (b) 2025 年だけの別の指標を作る。不詳補完値の表 0004069897 は使わない
+- **観測 (2026-12-26)** 延べ宿泊者数は観光庁が2025年確定値を公表済み (サイトは2024年まで)。商業事業所数は令和6年経済センサス‐基礎調査の確報がある (サイトは2021年まで)。取り込み可否を確認する
 
 ### [CHART-TYPE-ROLLOUT-01] 統計の図を種類ごとに 1 つの型から作り、サイト・note・SNS で同じ型を使う
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-11-04] [領域:サイト] [待ち:承認]
@@ -1242,6 +1389,10 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** 使われなくなった旧い描画を削除した (svg-builder のレーダー・積み上げ棒と、棒を旧形式 960×404 へ戻す台本 rerender-ranking-columns.mts。約 1,000 行)。大きさの検査の案内も、型から描き直す手順に変えた。散布図の rerender-scatter-canonical.mts は週次の検査が使うので残した
 - **観測 (2026-12-17)** 低出生体重の改稿は blog-critic が PASS。題名の「なぜ」に答えていない指摘を直した。残りは、公開中の散布図 53 記事の描き直しと低出生体重の差し替えの承認、家計の図の見せ方の判断、後回しと決まっている Instagram
 - **変更 (2026-12-17)** 散布図 53 記事の描き直し (公開中の図の上書き) と低出生体重の記事の差し替えの承認、家計の図を型へ移すかの判断を待つ
+- **観測 (2026-12-24)** 12/24 タイル地図のライト版で、最小の段のタイル (沖縄) が枠線なしで背景に溶けて見えず、神奈川のラベルが「神奈」になる。記事 municipality-industry-concentration の manufacturing-top-share-map.svg で観測。共通の描画 (packages/svg-builder/src/charts/choropleth.ts) 側の直しが要る
+- **観測 (2026-12-25)** 2026-12-25 型の制約で残した 3 点: 散布図は市名を描けず、県庁所在市の値 (家計調査) でも県名になる (savings-rate-gap・tuition-expenditure-ranking は本文に注記)。折れ線の始点のラベルが線に重なる (savings-rate-trend)。散布図の出典で「家計調査」が 2 回出る。散布図の labelPoints は優先の指定で、近い点と重なる県は描かれず本文に出る県へ回る (名前と点の対応は正しい)
+- **観測 (2026-12-25)** 2026-12-25 記事のランキング図は data の value から順位を付け直すので、値を丸めて保存すると公式と違う同点が出る (small-business-dominance-map の 3 枚。公式は小数 2 桁、保存は 1 桁)。差し替え稿 41 本の図 42 枚を公式の順位と照合し、読者に見えるずれはこの 3 枚だけだった。公開中の記事の図は未照合。quality-gate に、rankingKey を持つ図の値と R2 の値の桁を照合する検査を足す
+- **観測 (2026-12-25)** 2026-12-25 small-business-dominance-map の 3 枚は公式の小数 2 桁に戻して直した。計算で作った指標の図 5 枚 (business-tax・elderly-share-of-single・it-workers・it-workplace・nights-per-guest) は、表示の桁で同じ値を「同点」と出す。誤りではないが、丸める前の値で並べる方式にそろえるかを決める
 
 ### [BRAND-PROBLEM-FRAMING-FOLLOWUP-01] 「元県庁職員」を外した訴求の差し替えで残った後片付けと、本番への反映
 タグ: [コンテンツ品質] [種類:改善] [実行:ユーザー] [起票:2026-12-02] [領域:商品] [待ち:判断]
@@ -1413,6 +1564,7 @@ updated: 2026-12-15
 - **完了条件**: 2 記事で上の点が解消し、`quality-gate.mjs` が blocker 0・critic PASS。
 - **観測 (2026-12-16)** 2026-12-16: 自動車の記事を、題名どおり自動車の中身で書き直した (題「愛知の自動車、差がつくのは完成車より部品」・2024 年・図 5 枚)。送り箱 contents/blog/automotive-industry-transformation-map (published: false)、審査 PASS・blocker 0。再公開はオーナーの承認待ち。
 - **変更 (2026-12-16)** 差し替え稿ができた。公開してよいかをオーナーが決める
+- **観測 (2026-12-25)** 2026-12-25 出生と死亡の記事を、出生率 2024 年 (東京 0.96・沖縄 1.54) と母の年齢 2024 年へ更新した差し替え稿を feat/traffic-3d-1225 の contents/blog/birth-death-gap-decline に置いた (published: false・審査 PASS)。残りは公開の承認
 
 ### [NOTE-INS-IMG-HEADING-PLACEMENT-01] ins_img が見出し直前の段落をアンカーにすると画像が見出し直後へずれる
 タグ: [種類:不具合] [実行:対話] [起票:2026-09-16] [領域:チャネル] [待ち:ログイン]
@@ -1564,8 +1716,50 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 図の年の更新 (refresh-chart-year) で見つけた穴: (1) 図の source.json の rankingKey が本文・alt の指標と違っても止まらない (中華そばの図が生うどん・そば、労働生産性の図が出荷額の総額。2本とも修正済み)。alt と label の照合を quality-gate に足す。(2) 取り直した値の unit が元の data の unit と違っても元の unit を残す (実収入が 80,398万円 と表示。修正済み)。rebuildChartData で unit の不一致を止める。(3) 本文に残る「[仮説]」「実データ」「data」と、書き手向けの制約文を gate が検出しない
 - **観測 (2026-12-22)** 2026-12-22 本文の機械検査 STATS_TABLE_UNVERIFIED が、e-Gov の法令 URL の番号 (laws.e-gov.go.jp/law/333CO0000000189) の数字10桁を統計表 ID と取り違えて止める。geo-school-distance-children は法令へのリンクを外して回避した。URL の中の番号を対象から外す
 - **観測 (2026-12-22)** 2026-12-22: 浸水の記事 geo-flood-zone-hospitals-schools の順位図が、県ごとに年度の違う浸水想定区域データをまとめて「2025年」と示す。本文では断り済み。図の年の表示を複数年度に対応させる。
-- **観測 (2026-12-23)** 2026-12-23 地域の比較ページ (/category/<分野>/compare) の図のうち、停止済み・未登録の指標を旧パラメータで指すものがエラー表示になる: 経済 cmp-econ-gdp-industry・cmp-econ-income-percapita、雇用 cmp-labor-unemployment、エネルギー cmp-energy-water、農林水産 cmp-agri-output・cmp-agri-workers、鉱工業 cmp-mining-gdp・cmp-mining-sales・cmp-mining-land-price・cmp-mining-net-value。1 枚の失敗でページ全体が 500 になっていた点は CompareGridLayout で直した。次: apps/web/scripts/data/page-components/area-category/ の図を今の指標へ付け替えるか外す
-- **観測 (2026-12-23)** 2026-12-23 地域の比較ページの残りのエラー表示を直した (develop。本番は次の反映と、page-components の sync-snapshots が要る)。古い番号の図は登録済みの指標へ付け替え、県内総生産と1人当たり県民所得は平成23年基準 (2006〜2018年度) と題に書いた。上下水道は軸の上限100を東京都の値が超えていた。財政の2枚は年を足した指標 (ops.retained) を引き当てから外していた。平均年収の数値カード4枚は指標キーを読めなかった。外した図は6枚: cmp-ict-internet・cmp-mining-sales・cmp-mining-net-value・cmp-mining-land-price・kpi-mining-land-price (指標が410か、いまの値が無い) と cmp-mining-industry-mix (生の表を読む経路が無い)。手元で17分野ともエラー表示0。番号が引けない図はテスト (fetch-estat-data-r2-compat.test.ts) で止まる
+- **観測 (2026-12-23)** 2026-12-23 地域の比較ページの残りのエラー表示を直した (本番反映済み: PR #1487・main 0bc920498・sync-snapshots only=page-components の run 51351961724)。古い番号の図は登録済みの指標へ付け替え、県内総生産と1人当たり県民所得は平成23年基準 (2006〜2018年度) と題に書いた。上下水道は軸の上限100を東京都の値が超えていた。財政の2枚は年を足した指標 (ops.retained) を引き当てから外していた。平均年収の数値カード4枚は指標キーを読めなかった。外した図は6枚: cmp-ict-internet・cmp-mining-sales・cmp-mining-net-value・cmp-mining-land-price・kpi-mining-land-price (指標が410か、いまの値が無い) と cmp-mining-industry-mix (生の表を読む経路が無い)。手元で17分野ともエラー表示0。番号が引けない図はテスト (fetch-estat-data-r2-compat.test.ts) で止まる。本番の確認 (12-23 23:12): 17分野とも200で、図のエラー表示は反映前の19件 (雇用10・経済4・鉱工業2・社会保障2・エネルギー1) から0件。HbA1cのページの注記 (78.5%・青森県56.4%・石川県88.1%) も表示を確認
+- **観測 (2026-12-24)** 2026-12-24。記事 avg-height-high-school-2nd-male・home-ownership-rate-ranking・treatment-rate-hypertension-outpatient-prefecture-gap に根拠の無い原因の説明がある。次の指標候補は個人企業の後継者・中学校の完全給食率・農地集積率。問い 118 件のうち新しい記事 57 件は topic-queue に登録しただけで未執筆
+- **観測 (2026-12-25)** ブログの共有用画像 (ogp.png) で、題の折り返しの行頭に「、」が来る。day-time-population-ratio-vs-penal-code-offenses-recognized と general-hospital-avg-length-of-stay-vs-general-hospital-bed の2枚で確認。折り返しに行頭禁則が無い。
+- **観測 (2026-12-25)** 共有用画像の行頭の読点を直した (LinkCardOgp の折り返しを break-word に。テストは link-card-preview.test.ts)。公開中の題で測ると、行頭の崩れはブログ 117 本・ランキング 124 件、数字の途中の改行など折り返しが変わるのはブログ 67 本・ランキング 77 件。残りは画像の作り直し。main へ出してから generate-ogp-images (blog・external_only) を流す。先に作り直すと、main の古い描画で動く土曜の週次修復が元へ戻す。部品の変更で全種類が作り直しの対象になるが、折り返しの変わらない画像は同じバイトになる (灯油の記事で確認)。
+- **観測 (2026-12-25)** TRAFFIC-3D-01 A2: 図の題と描いた指標が食い違う公開記事が8本あり、差し替え稿を用意した (7ab9514993)。公開前の検査はこの食い違いを止めない。図の設定の指標キーと題・本文の指標名を照合する検査を quality-gate に足す。県の単純平均を「全国平均」と書く誤りも検査に掛からず、occupation-income-gap-pilot-vs-careworker・truck-driver-2024-crisis・working-hours-overtime-gap に残る。truck-driver-2024-crisis は図の元データが無く値を確かめられない。証拠 data/reviews/analyses/2026-12-25-article-audit.md
+- **観測 (2026-12-25)** 公開中の junior-high-school-students-count-prefecture-gap は、中学生の出生年の説明が誤っている (12〜15 年ほど前に生まれた 3 学年分が正しい)。直した稿を contents/blog に非公開で用意した。公開の上書きはオーナーの承認待ち
+- **観測 (2026-12-25)** 2026-12-25 差し替え稿の審査で見つけた検査の不足: (1) quality-gate の VALUE_MISMATCH が、県内の構成比や人口千人当たりの値を別の指標と突き合わせて誤検知する (foreign-residents 3件・junior-high-school-students-count 6件) (2) 法令の URL の末尾を統計表 ID と読んで blocker にする (3) 図の代わりの文と実物の食い違い、全病床と一般病床の取り違えは機械で見ていない (4) blog-critic.md は前回の指摘が未解消なら REVISE、critic-review-protocol.md は BLOCK がなければ PASS で、MAJOR の扱いが違う
+- **観測 (2026-12-25)** 2026-12-25 記事の是正で見つけた道具の不足: (1) 図の画像内の出典が、年ごとの補完元 (supplementalSources) を反映しない。food-price-regional-2026 と高齢単身世帯の 2025 年の値が「社会・人口統計体系」と出る (2) quality-gate の CORRELATION_MISMATCH が、図とは別の指標の相関を書いた文にも出る (nursing-care-shortage-2040・prefectural-debt-future-burden・small-business-dominance-map・chinese-noodles・energy・general-bed) (3) 散布図の型に、中央値や区分の境界線を引く設定が無い (annual-precipitation-rainy-season-gap)
+- **観測 (2026-12-25)** 2026-12-25 5 月から止まっていた記事構造の検査 (data/blog/structure-audit.json) を公開中 1,049 本で作り直した。違反は 64 本で、多くは案内の囲みの連続。直しは fix-source-link-placement.mjs (決定的) で、R2 の反映は承認後。chart-audit.json は 9/5 のまま (図の SVG 全件が要る。作り直しは audit-chart-quality.mjs)
+- **観測 (2026-12-25)** 共有用画像の折り返しの修正を本番へ反映 (PR #1500) し、ブログ全 1,045 本の画像を作り直した (run 51716965950・51717490447・51719821397・51722394952)。61 本で、公開中の画像と新しい描き方の画像の一致を確認。残り: (1) household-spending-before-after-inflation は題が 6 行になり上の帯に触れる。link-card-copy.ts に短い見出しを足す (全種類の画像が作り直しの対象になるので、次に部品を変えるときにまとめる)。(2) ランキングの画像は週次の自動修復で 500 件ずつ入れ替わる。
+- **観測 (2026-12-25)** 折り返しの変わるランキングの共有用画像 188 件を作り直した (run 51724371137・51724777254・51725209539・51725503267)。公開中 5,253 件の実際の題で測ると、行頭・行末の崩れは 160 件、数字の途中の改行などは 28 件 (前の 124 件・77 件は内部の指標名で数えた値)。188 件とも生成記録と公開画像の SHA が一致。残りのランキングは折り返しが変わらないので急がない。別の不具合: 同梱の Noto Sans JP に ₂ の字形が無く、CO₂ の題が四角に化ける。ランキング 6 件 (regional-*co2-emissions-estimate) とブログ 3 件 (food-manufacturing-establishments-vs-regional-transport-co2・manufacturing-shipment-amount-vs-regional-industry-co2・regional-co2-emissions-estimate-prefecture-gap)。直すには描く前に ₂ を 2 に置き換えて main へ出し、9 件だけ作り直す。household-spending-before-after-inflation の短い見出しも同じ変更にまとめる。
+- **観測 (2026-12-25)** CO₂ の文字化け (画像の中だけ下付き数字を普通の数字に) と、household-spending-before-after-inflation の短い見出しを develop に入れ、10 枚を手元で描いて確認した。本番は未反映。次のリリースの後に generate-ogp-images を 2 回流す: type=blog external_only=true slugs=food-manufacturing-establishments-vs-regional-transport-co2,manufacturing-shipment-amount-vs-regional-industry-co2,regional-co2-emissions-estimate-prefecture-gap,household-spending-before-after-inflation と、type=ranking ranking_keys=regional-co2-emissions-estimate,regional-household-co2-emissions-estimate,regional-industry-co2-emissions-estimate,regional-transport-co2-emissions-estimate,regional-business-co2-emissions-estimate,regional-waste-co2-emissions-estimate (どちらも apply=true)。リリース前に流しても直らない。
+- **観測 (2026-12-25)** 2026-12-25 quality-gate の VALUE_MISMATCH と CORRELATION_MISMATCH の誤検知を、さらに 5 本 (nursing・debt・road・it・heating) で確認。図に無い相関と、単位の違う値 (万人と人口千人当たり) を別の図と照合している
+- **観測 (2026-12-25)** 共有用画像の不具合は完了。PR #1501 を本番へ反映し、CO₂ の 9 枚と household-spending-before-after-inflation を作り直した (run 51733717505・51734126178)。公開中の 10 枚を目で確かめ、文字化けもはみ出しも無い。
+- **観測 (2026-12-25)** 2026-12-25 政令指定都市の「他市区町村への通勤者数」(commuters-to-other-municipalities、社会・人口統計体系 F2705) が、地域ページの通勤の流れ (app/city-flow) と 20 市すべてで合わない。横浜市は 1,080,277 人と 621,078 人。[仮説] 前者は市内の別の区への通勤を含む。検証: 国勢調査 0003454524 の横浜市の区どうしの就業者数を足し、差の 459,199 人と一致するか見る。一致したら指標の note に範囲を書く
+- **観測 (2026-12-25)** 2026-12-25 図の共通描画で、横軸の「1月〜12月」の月の字が落ちて「1〜12」になる (accommodation-peak-month-by-prefecture の図で観測)
+- **観測 (2026-12-25)** 2026-12-25 都道府県の財政力指数 (fiscal-strength-index-prefecture) は小数 5 桁で表示され、図も 5 桁になる。桁を減らすかは市区町村側と表示をそろえて決める
+- **観測 (2026-12-25)** 2026-12-25 2023・2024 年度の財政指標の図のデータを fetch-ranking-data-r2.mjs で取り直すと、出典が総務省の決算カードでなく社会・人口統計体系になる。指標定義の years ごとの source を読ませる。今の記事 3 本 (local-government-debt-burden・fiscal-self-reliance-gap・local-finance-theme-overview) は図のデータの source を手で直した
+- **観測 (2026-12-25)** 2026-12-25 agricultural-employment-population の値は 2015-02-01 現在 (2014 年度) だが、暦年の指標として「2014年」と表示される
+- **観測 (2026-12-25)** 2026-12-25 article-factual-check.mjs は地図の図 (*-map.json) の順位を索引せず、地図の指標の順位を本文に書くと別の指標と照らして RANK_MISMATCH になる (food-consumption-prefecture-battle)
+- **観測 (2026-12-25)** 2026-12-25 household-ratio-main-earner-employee-commute-90min の単位「普通世帯千世帯対」が%と読み違えられ、記事が 10 倍の値を載せた。表示の単位を見直す。同じ指標の埼玉県の時系列は 1993 年 68.2・1998 年 116.2・2003 年 88.4・2008 年 48.6・2018 年 38 と大きく動くので、推移に使う前に原典で確かめる
+- **観測 (2026-12-25)** 2026-12-25 順位の図は、表示する値から順位を付ける。値を丸めて持たせた図は、丸めて同じになった県が同順位になり、本文の順位と食い違う (semiconductor-electronics-regional-map の大阪府と静岡県)。図のデータは丸める前の値で持たせる。あわせて data/metrics/manufacturing-shipment-amount.ts の「2021年以降は全事業所」は、個人経営を除く点と合わない
+- **観測 (2026-12-25)** 2026-12-25 妻の平均初婚年齢 (average-age-of-first-marriage-wife) は 2023 年で止まっている。厚生労働省は 2024 年と 2025 年の都道府県別の値を公表しているので、取り込みを検討する
+- **観測 (2026-12-25)** 2026-12-25 品質ゲートは、県を除いて計算した相関係数を散布図全体の値と照らして CORRELATION_MISMATCH を出す (出生率の記事で 3 件の誤検知)。図のデータを先に 2 桁へ丸めると、描画の丸めと重なって値がずれる (高知県 0.6487 が 0.7 と表示)
+- **観測 (2026-12-26)** 成長キューA1・A3 (data/reviews/analyses/2026-12-26-growth-ctr.md、同 growth-search-loss.md): seo-hand-written-fact が「47都道府県2023」形の手書き年を通す。2指標を扱う記事の順位照合が指標を取り違え、国宝の記事が quality-gate を通らない。ランキングの題と説明の型が全国の総数・平均を持たない。見出しで始まる公開記事がある。sales-amount-private は副題を「民営」へ直したので公開中のAI解説の作り直しが要る。指標の表示名と出典の区分名を突き合わせる検査が無い
+- **観測 (2026-12-26)** 成長キューA2 (data/reviews/analyses/2026-12-26-growth-year-refresh.md): 図の描き直しは、ファイル名から型を判定できない図を黙って飛ばし成功扱いにする。物価の1本は本文2025年・図2024年でも quality-gate を通った。小数0桁の指標は1未満の購入数量が図で0に丸まる。出典が複数の指標は、図の下端が年と合わない最初の出典名になる。cc-estat-07-birthrate-line は API キーの無い環境で STATS_TABLE_UNVERIFIED になる
+- **観測 (2026-12-26)** 成長キューA2の審査: tutoring-cost-university-advancement-gap は issue:E02 と E02-1 の答えに配線されているが、本文に学力も国公立の値も無い。vacant-house-crisis などの data/*.source.json に無関係な世帯数の注記 (314,330 を含む) が混入している。inflation-rate-prefecture-gap と cpi-change-regional-pattern は題材がほぼ重なる (統合は成長キューA5で判断)
+- **観測 (2026-12-26)** 成長キューC2: 棒の図の型は区分名が重なって読めなくても検査で止まらない。4枚が重なったまま通り、名前を短くして個別に直した (62f2769658)
+- **観測 (2026-12-26)** 成長キューA2: 公開中の誤り2件。tuna-medical-expense は沖縄県を「高齢化率が全国で最も低い」とするが、最も低いのは東京都。cpi-change-regional-pattern は月額と年額の負担の計算が違う。どちらも直した下書きが codex/growth-a-1226 にあり、次の公開で差し替える。相関の出典JSONの partialRPopulation は総人口を統制した再計算と合わない (納豆 0.637 と 0.582、まぐろ -0.619 と -0.553)
+- **観測 (2026-12-26)** 成長キューB4・C2: 子育て記事の関連記事4件目に図の作り方の記事 (47本ラインの罠) が出る。平均気温の指標は東京の観測点移転 (2014年12月) の注記が無く、移転をまたいで比べている。ファイル形式の統計表は DB API の検索に出ないので「県別の値は無い」と書く前に e-Gov とファイル一覧も見る
+- **観測 (2026-12-26)** 成長キューA4: 公開中の abortion-rate-prefecture-gap は inline-chart-1 の json が無く括弧の併記30件、water-sewage-crisis は water-sewerage-timeseries の json が無く viewBox も正規でないため quality-gate で落ちる。図のデータを作り直してから改稿する
+- **観測 (2026-12-26)** 成長キュー: 公開中の図のうち133記事214枚で年・年度の書き方か出典が指標の定義と違う (一覧 data/blog/chart-axes-queue.json の definition)。改稿中の20記事は差し替え稿で直る。残り113記事が未着手。quality-gate は改稿で消えた /ranking/ リンクを止めない (blog:compare-published で見る)
+- **観測 (2026-12-26)** 成長キューA5: 公開中の誤り。precipitation-snow-regional-gap の降雪量 (青森567cm等) が出所の maximum-snow-depth と一致しない。pachinko-shop-density-per-10k-vs-high-school-education-cost は行政の高校教育費を通学費等を含む支出として説明。water-sewage-crisis の「更新に130年」「山梨県で約30%値上げ」は出典なし。public-phone-prefecture-vanishing の「19,894台→2,045台」は県平均。いずれも統合案の対象 (2026-12-26-growth-duplicates.md)
+- **観測 (2026-12-26)** 公開中の図の定義違い (残り113記事): 91本を機械で直し差し替え稿にした (align-figure-definition.mjs、審査は未実施)。18本は統合案・差別化の対象で別に扱う。年と年度の違いを本文で説明する agriculture-output-employment-productivity-gap・sixth-industry-direct-sales と、取り出しに失敗する pollution-complaints-regional-map は人が読んで直す
+- **観測 (2026-12-26)** quality-gate の順位の照合は、同じ値の県を連番で数えるため「4位タイ」「28位タイ」のような正しい順位を不整合と警告する (パチンコの記事の宮崎県・大阪府で観測)
+- **観測 (2026-12-26)** barber-beauty-salon-count-per-100k の宮城県は2010年度だけ114.2 (2009年度315.4、2011年度310.5)。公開R2の値で確認。原因は未確認で、この年の順位と全国の並びに影響する。元の統計の注記を確かめる
+- **観測 (2026-12-26)** quality-gate の VALUE_MISMATCH は、単位が「人（人口10万対）」の正しい値を10000倍の乖離と警告する。highway-japan-58years の動画と国土数値情報の集計は1962年度の約3.3kmを最初の区間とし、公式の1963年7月開通と違う (本文に注記済み)
+- **観測 (2026-12-26)** clam-consumption-quantity の兵庫県は2025年が0g (2024年は189g)。公開R2の値で確認。購入世帯が無かったのか欠測を0にしたのかを、家計調査の原表で確かめる
+- **観測 (2026-12-26)** 地方のくくりの検査 (region-claim-lint) が、宮崎県を含む5県を「東北の県」と書いた文を通した (bread-consumption-expenditure-vs-final-education-university の公開版)
+- **観測 (2026-12-26)** 2026-12-26 TRAFFIC-3D-01 から引き継ぎ: 単位「普通世帯千世帯対」を%と取り違える誤りは、読めた公開記事 1,070 本では long-commute-telework-potential だけだった (訂正済み)。読めなかった 20 本は未確認。R2 の article.md を読み直し、同じ単位の指標を%と書いていないかを見る
+- **観測 (2026-12-26)** 成長キュー: あさりの兵庫県2025年は支出額223円に対し数量が0gで、取り込みか原表の値が誤っている疑いがある (公開R2で確認)。work-accident-severity の単位「（日/時間）」は e-Stat の定義 (1,000延べ実労働時間あたり) と合わず、ランキングと図に出る。quality-gate は、割り算の図で分子と同じ年の分母があるのに別の年を使っても通し、代替テキストの「上位10」と図の上位5の食い違いも止めない
+- **観測 (2026-12-26)** 成長キュー: 品質検査に、図の件数と代替テキストの食い違い・同じ値の県の順位違いを足した (figure-count-lint.mjs)。地図で最も濃い区分の県の一部だけを「特に濃い」と書く誤り (3本で観測) は、まだ検査に無い
+- **観測 (2026-12-26)** 2026-12-26: data/metrics/suicides-per-100k.ts の題が「自殺者数」のため、率の図が件数の題で作られる。population-migration の未使用 social-vs-natural-scatter.json は縦軸が人口増減率なのに自然増減率と表示。overnight-guests-inbound-recovery に本文で使わない accommodation-type-trend.svg が残る
+- **観測 (2026-12-27)** 未公開2,800本の一括検査: 本文の金額が「1,091,434,717千円」のように統計の単位のまま残り、億円で描いた図と食い違う原稿が176本あった (機械で換算して修正済み)。執筆プロンプトにも quality-gate にも、桁の大きい千円・百万円表記を止める決まりが無いので、同じ書き方が再発しうる
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1587,11 +1781,34 @@ updated: 2026-12-15
 - **観測 (2026-12-19)** 2026-12-19 ISR の保存版を消しても旧版が残る: purge-cdn.yml に isr_routes を足し (d1a5c7358)、県のランキング 2 ページの R2 の保存版を消した (run 50465815966・削除 2・失敗 0)。31 分後に Workers Cache を消し直しても (2 回目の run) 2 ページは x-nextjs-cache: HIT のまま「最新 2022年度」。@opennextjs/cloudflare 1.20.19 の regional-cache.js の putToCache は long-lived の控えの寿命を entry.value.revalidate (ランキングは 86400 秒) にし、控えに当たると store から読み直して控えを更新するだけで、store に無いときは控えを残す。purge-cdn.yml と open-next.config.ts の注記「控えは最大 30 分」は revalidate を持つページには当たらない。即時に出すにはデプロイで buildId を変えるしかない。直す候補: ① 注記の訂正 ② defaultLongLivedTtlSec ではなく revalidate が効くことを踏まえ、データの作り直しの後の反映をデプロイか revalidate の短縮に寄せるかを決める
 - **観測 (2026-12-20)** 2026-12-20 子エージェントの worktree で: metrics:regen-derived の最後の分析パックの段が e-Stat の STATUS=100 (appId が無い) で止まる。新しい worktree には apps/web・apps/admin の node_modules が無く、全体の type-check が環境の理由で落ちる。worktree で動かす子エージェントには、この 2 段を手元の作業ツリーで回す前提を brief に書く
 - **観測 (2026-12-20)** 2026-12-20 worktree で apps/web の tsc が TS2688 で落ちる原因: apps/web/tsconfig.json の typeRoots が ../../node_modules/@types 固定で、.claude/worktrees/* の入れ子では親の node_modules を辿れない (再現: worktree 内で cd apps/web && npx tsc --noEmit)
-- **観測 (2026-12-20)** 2026-12-20 PR #1454 のデプロイ run 50580305785 は本番の経路の確認だけが落ちた (1/32: トップ / が前のビルドのスクリプト 2287-*.js などを 404 で参照 = stale asset)。デプロイ後 約 10 分で再確認すると 30 本とも 200 で、Cloudflare の写しが入れ替わる前に確かめた一時の失敗だった。確認の前の待ち (sleep 5) が短い可能性
+- **観測 (2026-12-20)** 2026-12-20 PR #1454 のデプロイ run 50580305785 は本番の経路の確認だけが落ちた (1/32: トップ / が前のビルドのスクリプト 2287-*.js などを 404 で参照 = stale asset)。デプロイ後 約 10 分で再確認すると 30 本とも 200 で、Cloudflare の写しが入れ替わる前に確かめた一時の失敗だった。確認の前の待ち (sleep 5) が短い可能性。2026-12-23 PR #1487 のデプロイ run 51347285491 でも同じ (1/33: /ranking が webpack-e1d2102e5e02ab76.js を 404 で参照)。配置は成功し、約4分後の日本からの取得は正常。purge-cdn の urls で2回消し、Post-Deploy Smoke run 51352239060 は79項目合格。この確認が落ちると、後ろの Sitemap の検査・変えた指標の取り込み・ISR の掃除・反映後の自動テストが飛ぶ (今回は手で補い、取り込みの対象は0件)。次: 参照ファイルの404だけのときは、写しを消して確かめ直してから判定する
 - **観測 (2026-12-22)** 2026-12-22 blog-auto-publish の main の run 50433982796 (12-19) が失敗。原因は未確認
 - **観測 (2026-12-22)** 本体の clone で git config core.hooksPath が空で、.husky/pre-commit が動かない (feature/stats47-data-expansion の commit 7db8f8c55 と eb4f8450e は無検査で通り、preflight:pr を手で実行した)。確かめ方: git config --get core.hooksPath。設定は変えていない
 - **観測 (2026-12-23)** ingest-new-metrics を 50 件ずつ回すと、各回の public-data-contract 点検が、まだ取り込んでいない残りの指標を欠落と数えて赤になる。12/22 は 14 回中 13 回が赤 (取り込みの失敗は 0 件)、sync-ranking-keys も飛び、全体も失敗で終わって Issue #1479 が立った。点検の対象を取り込み済みの指標に絞るか、最後の回だけで判定する
 - **観測 (2026-12-23)** 2026-12-23 ingest-new-metrics/data-refresh の複数束取り込みで、全体の公開データ契約監査(data-refresh.yml:555)が後続束の未公開キーに当たり前半束を赤にする。12-22 に Data Refresh 13件失敗。監査を REFRESH_METRIC の範囲に絞るか最終束だけで回す。#1479 は最終run成功後も残る(storedByFailedRunを再判定して自動で閉じる)
+- **観測 (2026-12-24)** 2026-12-24。core.hooksPath が未設定の環境では pre-commit が動かない。metrics:regen-derived が商品の data/products/landing-evidence を書き換える。model-usage:collect は worktree から実行すると記録を 0 本と数える
+- **観測 (2026-12-24)** 12/24 本体の node_modules/node_modules が自分自身を指すリンクになっている (12/21 から)。node_modules を複製した worktree では React が二重に読まれ、web のテストが 90 件落ちた。リンクを外すと通る
+- **観測 (2026-12-24)** 12/24 指標の追加作業で2件観測。(1) npm run metrics:regen-derived が最後の段 products:analysis:build で e-Stat の認証失敗 (STATUS=100) になり終了コード1で止まる (前の段は実行済み。worktree city-profile で観測、原因は未確認)。(2) build:estat-availability -- --table で一部の表だけ更新しても data/estat/availability/LATEST.md の集計が全体で変わる (対象2402件から5447件、台帳なし・取得失敗などが66件から3136件)。LATEST.md と diff.json は元に戻した
+- **観測 (2026-12-24)** 12/24 metrics:regen-derived は content:sync がテーマの型の生成より先に走るため、テーマの定義を変えた回は content:check が古いと言って落ちる。metrics:build-index と content:sync をやり直すと解消する
+- **観測 (2026-12-24)** 12/24 デプロイ後の自動取り込み (plan-metric-ingest.mjs) が、単引用符で書いた external の指標 73 件を除外できていなかったのを直した (run 51484233888 の失敗)。定義を別ファイルから読む 3 件 (agricultural-output・healthy-life-expectancy-male/female) は文字の照合では判定できず残る。また、手動の dispatch は r2-write で待っている run を取り消す (r2-isr-gc の 51484243366 を取り消したので手で流し直した)
+- **観測 (2026-12-25)** 2026-12-25 解説の公開 (publish-ai-content.yml) は ISR の保存版を消さず、201 件の公開で一部のページが旧い解説のまま残った。ISR の消去は足した。ブログと同じ 31 分後の 2 回目の消去は actions: write の追加が要るので入れていない (権限の変更はオーナーの判断)
+- **観測 (2026-12-25)** 2026-12-25 公開前の新しい記事の URL を開くと、410 が s-maxage=604800 で Cloudflare に 7 日残る。main のデプロイの後に、新しく一覧に載った記事の URL を CDN から消す手順が要る
+- **観測 (2026-12-26)** 成長キュー (worktreeでの実行): node_modules を symlink にした worktree で npm run dev が Turbopack の root エラーになり next dev --webpack が要る。apps/web/tsconfig の相対 typeRoots は依存の無い worktree の型検査を失敗させる。survey-prominence.generated.ts は再生成のたびに無関係な行が並び替わる
+- **観測 (2026-12-26)** 成長キューB2: 公開データの categories/all.json が2026-10-08生成のままで、読み込み時に30日超の鮮度警告が出る。生成の担当jobが動いているかを確かめる
+- **観測 (2026-12-26)** 成長キューB4: next dev --webpack の起動中に globals.css を編集すると tailwind.config.ts で require is not defined になりサーバーが落ちる (2回)
+- **観測 (2026-12-26)** 成長キューA2: 散布図の出典は generate-article-charts.ts が指標の定義の displayName から作るため、supplementalSources で取った年でも社会・人口統計体系と出る (household-spending、vacant-house 系4記事)。図の定義の検査も散布図は見ない
+- **観測 (2026-12-26)** 成長キューC3: build-expansion-queue.mjs は --help でも本処理が走り expansion-queue.json を書き換える。metrics:regen-derived は指標1件の追加でも data/products/landing-evidence の取得日時とハッシュを書き換える
+- **観測 (2026-12-26)** r2-overlay-server は観測値と県の values.json を手元から返さず、公開前の新しい指標の画面を確かめられない (metric-release-paths.mjs の METRIC_RELEASE_KINDS)。metrics:regen-derived は指標を足すだけでも data/products/landing-evidence の日時と data/surveys/portfolio.json の R2 の状態を書き換える
+- **観測 (2026-12-26)** 2026-12-26 週次レビューの振り分け先になっている improvements の行は、判定を終えて削除すると DG084 が error になる。完了を実行台帳に記録してから消す手順が improvement-triage に無い。KAKEI-REFLECT-EFFECT-01 (期日 2027-01-16) が要る 20 URL 指定の最終クロール日も、週次の url-inspection が集計しか残さないので取れない
+- **観測 (2026-12-26)** 2026-12-26 上限を超えた W50 の related-articles.csv は分冊にして例外から外した (METRICS-SNAPSHOT-SIZE-01)。残る恒久の直しは color-policies/policies.json。別件: develop の Visualization Render Golden が checkout だけで 10 分の制限を使い切り取り消しになった (run 51853555714・再実行で合格)
+- **観測 (2026-12-26)** 2026-12-26 seo-keyword-cycle-daily.yml の run 51874305505 が失敗。AI の提案の method と、実際に変えた項目が食い違い、packages/ops/src/search-growth/keyword-review.mjs:47 の検査が公開前に止めた (サイトへの変更なし)。直前の5回は成功4・skip1。次も同じ理由で落ちたら、json-schema で method と property の対応を縛るか、1回だけ再提案させる
+- **観測 (2026-12-26)** 2026-12-26: quality-gate の警告の誤検知。単位「人（人口10万対）」を10000倍の乖離と出し、偏相関を単純相関との不一致と出す (treatment-rate-diabetes、psychiatric-bed-count-vs-elementary-school-count)
+- **観測 (2026-12-26)** 2026-12-26: PR #1508 (5,637ファイル) で2件。(1) generate-article-charts.yml の validate は記事を1本ずつ見るため、312本では10分の制限で取り消しになった (49本まで)。手元の8並列では77秒で全件終わったので、並列化で収まる。(2) GitHub の paths は差分の先頭3,000ファイルだけを見るため、data/metrics の変更で動くはずの ingest-new-metrics.yml が起動しなかった。大きい取り込みの後は手で起動する
+- **観測 (2026-12-28)** 2026-12-28 release:status が main と develop の差を「0件・案 none」と誤表示した (実際は git diff --name-only で58,494件)。plan-deploy-scope.mjs の changedPaths が execFileSync の既定の出力上限を超えて null を返し (差分の一覧は約8.4MB)、release-status.mjs が ?? [] で0件に変える。直し: changedPaths に maxBuffer を足し、null は「差分を読めない」と出して止める。再現: npm run release:status
+- **観測 (2026-12-28)** GitHub Actions の文法検査 (actionlint) は main 宛ての PR だけで走り、develop の検査と preflight:pr には無い。blog-auto-publish.yml の指摘 2 件 (SC2129・SC2206) が develop では緑のまま通り、PR #1516 の Static Gates で初めて落ちた。develop-quality-gate に、workflow を変えた push のときだけ走る別 job として足す
+- **観測 (2026-12-28)** 公開一覧を作る generate-known-ranking-keys.ts は app/stats の値だけを確かめ、ページが読む app/ranking/<key>/values.json を確かめない。値が無いまま一覧に載るとページは例外で500になる (population-weighted-density を手元で開いて確認)。配信用の値の有無も条件に足す。あわせて ranking-ogp-new-keys.yml が 2026-12-26 11:39 に定期実行6本とまとめて手動停止されていて、公開一覧を develop に入れても画像が自動で作られない。停止の理由の記録は見つからず、19指標の画像は generate-ogp-images.yml で作った
+- **観測 (2026-12-28)** 公開一覧の検査漏れは直した。generate-known-ranking-keys.ts は、ページが読む配信用の値 (app/ranking/<key>/values.json) も無ければ載せない (判定は r2-presence.ts の checkRankingPublishable、テスト5件)。公開中の5,294件で作り直して増減0件。残りは ranking-ogp-new-keys.yml の手動停止の扱い
+- **観測 (2026-12-29)** 2026-12-29: 管理画面 /site/rankings の HTML が 14.7MB あり (開発サーバーを curl で実測)、admin の e2e を並列で流すと 90 秒の時間切れで落ちた。単独なら 2〜7 秒で通る。一覧の渡し方を軽くする
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
@@ -1605,6 +1822,7 @@ updated: 2026-12-15
 - **観測 (2026-12-21)** 2026-12-21 実行計画は MUNI の主な購入者を「受託調査の担当者が顧客へ出す資料」と置くが、MUNI の licenseId=single-corporate は clientWork:false (data/products/packs/licenses.json)。用途の文言・LP・noteの利用範囲を照合するまで受託用途を訴求しない (非公開原稿は社内資料の用途に限定)
 - **観測 (2026-12-22)** 2026-12-22 照合: 販売中 13 件の data.csv は、今の収録データにある指標では全県の値が一致。SOURCES は調査名・URL・加工式・注意事項が古い行があり、v5-20261222-boundary-r2 で直した (今の収録データに無い指標の行は販売中のまま: P-12 789 行・P-14 832 行ほか。うち調査名が指標名のままなのは「指定難病受給者証所持者数」「コンビニエンスストア販売額」の 2 種類)。許諾範囲は、P-06 (教育機関内に限定) と P-07 (購入者本人のみ) が添付・PDF・note 本文 (無料部分と有料部分の 2 か所ずつ) とも旧いまま。候補の添付は 1 法人に直したので、差し替えと同時に note 本文 2 本も直す (公開・ログインが要る)。P-11 は台帳どおりクライアントワーク可で本文も一致。画像の説明 (PNG と SVG が各 1 点・Excel なし) も実物と一致。MUNI は本文・LP・非公開原稿に受託用途の記述なし。有料部分は保存原稿で確かめ、公開中の有料部分は未確認。QGIS 4.4 (画面を使わない実行) で MUNI の候補を開き、秘匿 57 自治体の値が文字の NaN になり泊村が最も濃く塗られる不具合を見つけて直した (candidate-20261221T2222Z。結合 1,662 件・値なし 57 件)。販売中の版の CSV は空欄で正しい。同梱の境界 (販売中も同じ) は 19 自治体の図形に自己交差があり、描画と結合はできるがディゾルブなどの処理は未確認。Excel・PowerPoint は未確認
 - **観測 (2026-12-22)** 2026-12-22 オーナー承認 (会話で「同じ日に直す」): P-06 と P-07 の note 本文の許諾範囲を、添付の差し替えと同じ日に「1 法人」へ直す。添付の差し替え自体は PowerPoint の実機確認のあとに別に承認を取る。直すのは 2 本とも 2 か所 (無料部分と有料部分)。無料部分: P-06「授業・配布範囲を教育機関内に限定」・P-07「購入者本人のみ利用可」→「- 利用範囲は「購入した 1 法人内での業務利用可」です（LICENSE-ja.txt）。」。有料部分: →「- ライセンスは「1 法人ライセンス」、利用範囲は「購入した 1 法人内での業務利用可」です。色・数値・レイアウトの改変は可能です。」。ほかの文・価格・有料の境目は変えない。順番は、添付を替えてから本文を直し、保存原稿も同じ文にして R2 へ保存し、公開中の無料部分を読み直して確かめる。記事: P-06 n9f0be14ecc0c・P-07 n323af74c09cc
+- **観測 (2026-12-26)** データパックのExcelは、分野シートの指標名が隣の列と重なり、順位の数式に計算済みの値が無いため再計算しない表示では順位が空に見える (Quick Look で確認、Excel 実機は未確認。databook-xlsx.ts)。購入前のお試し版を出す前に実機で確かめる
 
 ### [NOTE-READINESS-20261024] note記事台帳の未公開レコード60件を整理する
 タグ: [コンテンツ品質] [種類:制作] [実行:対話] [起票:2026-10-24] [領域:チャネル] [待ち:承認]
@@ -1704,6 +1922,8 @@ updated: 2026-12-15
 - **実行**: `node .claude/scripts/note/update-published-hashtags.mjs --all --include-paid` (一致する記事は飛ばすので再実行でよい。1 件 約40秒)。Claude デスクトップアプリからは Chrome Profile 5 が macOS のプライバシー保護で読めないので、ログイン済み Playwright プロファイルの Chrome へ `NOTE_BU_CDP` で接続するか、Terminal.app からオーナーが実行する。有料で下書きが残った記事は自動では触らない。
 - **停止条件**: 3 件連続の失敗、本文・価格・有料/試し読み境界の変化、更新後のタグ集合が承認済みと一致しない場合はその記事で止まる。note は大文字小文字を既存タグに合わせて書き換え、ギリシャ文字などは黙って落とす (検査で除外済み)。
 - **完了条件**: `--audit-only` で 286 件すべてが compliant。
+- **観測 (2026-12-27)** 12/27 note の新規公開で99個のタグが HTTP 422 で拒否された。応答は「1つの記事につき、ハッシュタグは30個までのみ登録できます」。publish-draft.mjs は先頭30個に変えた。99個 (95個以上) を前提にしたほかの公開・更新スクリプトと監査 (publish-new-note.sh・note-publish-lib.sh・publish-kakei-*.sh・publish-product-paid-update.sh・fix-note-figure-split.sh・update-published-hashtags.mjs・audit-note-circulation.mjs・audit-note-figure-split.mjs・audit-kakei-note-content.mjs) は未対応。99個付きの公開済み記事を本文やカードの修正で更新するときも拒否されるかは未確認。このカードの「99個へ置き換える」目標は見直しが要る
+- **観測 (2026-12-27)** オーナーの希望は90個以上だが、新規公開では30個が note 側の上限で実現できない。公開中の374件から81件を匿名で数え、11-05 までの公開分67件は99〜100個、12-27 の14件は30個。公式ヘルプ (40810212577945・1年前更新) の記載は10個で、実際の応答の30個と食い違う。公式ヘルプ (62344323192857・12日前更新) によると、12-03 からブラウザのタグ検索はキーワードページになり、AI が内容から選んだ記事はタグ無しでも載り、人気順は1クリエイター1件。99個付きの既存記事は、更新が拒否されるか確かめるまでタグの更新を流さない (いまの99個を失わないため)
 
 ### [STATE-R2-LIFECYCLE-01] R2 `state/` prefix の object lifecycle rule (400 日) をオーナーが設定する
 タグ: [インフラ・計測] [種類:改善] [実行:ユーザー] [検証:Cloudflare ダッシュボード R2 → stats47 → Settings → Object lifecycle rules に prefix state/ の 400 日ルールがある] [起票:2026-09-14] [期日:2026-12-12] [領域:管理] [待ち:ログイン]
@@ -1736,43 +1956,6 @@ updated: 2026-12-15
 - **期日の引き直し (2026-11-24)**: オーナー作業で未着手 (2026-11-24 確認)。週次レビューの承認待ちの一覧に載せる
 - **期日の引き直し (2026-12-06)**: オーナー作業で未着手 (会社 PC の確認と古い PAT の revoke)。12-12 の週次レビューの承認待ちの一覧に載せる
 - **観測 (2026-12-22)** 2026-12-22 照合: この Mac の ~/.claude.json に github MCP の登録は無い。会社 PC と旧 PAT の revoke は未確認。推奨は会社 PC で gh auth login → MCP 削除 → revoke の順
-
-### [RANKING-FIRST-VIEW-RELEASE-01] ランキングページを「最初の画面で答えを出す」形に改修し、既存 3 件とまとめて 1 回のリリースで測る
-タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-09-25] [領域:サイト] [待ち:判断]
-
-- **担当工程** [S] `ranking-ui-manager` 代表ランキング1件のスマホ初画面で答えの位置と既存施策を確認。
-- **2026-11-30 の棚卸し**: 次の 1 段: RANKING-MAP-TABLE-CARD-01
-
-- **済み (2026-10-10)**: 指標SSOT・表示契約と最初の画面の要約UI (上位3件/最下位・単純平均線・推移) は本番確認済み ([PR #1116](https://github.com/uruhayato373/stats47/pull/1116)・[PR #1118](https://github.com/uruhayato373/stats47/pull/1118)、390/768/1440px の 17 ケースで 200・JSエラー0・横overflow0)。
-- **本カードで残る範囲**: 以下の地図/表統合・出典整理等と公開後の回遊/アクセス計測。SSOT・要約UI反映だけで完了扱いにしない。アクセス改善の効果は未計測。
-- **結論 (2026-09-25 オーナー合意)**: UI はランキングページを最優先にする (PV・検索クリックの最大の面)。
-- **範囲 (1 回のリリースにまとめる)**: ① 最初の画面に「1 位・最下位・値・年・単位」の要約 (済) ② `RANKING-MAP-TABLE-CARD-01` (地図と表を 1 枚に) ③ `RANKING-PAGE-STRUCTURE-01` (補足文・出典・関連一覧の整理) ④ `RANKING-SOURCE-TRIPLE-01` (出典 3 か所。推奨: 見出し直下の 1 行とページ末尾の詳細の 2 か所にし、サイドバーから外す)。同じページに変更を小分けに重ねると効果を分離できない (事業戦略 §7) ので 1 回で出す。データのページの最大幅 (`LAYOUT-MAX-WIDTH-DECISION-01`) はデスクトップ幅を見てこの中で判断する。
-- **守ること**: スマホの LCP を悪化させない (`PERF-RANKING-LCP-03`)。データの年は `DATA-QUALITY-LOOP-01` の基準 3 (調査終了の明示) と整合させる。
-- **測り方**: 基準値はランキングの 1 人あたり PV 2.00・ランキング→他ページの遷移 (`internal-transitions.csv`)。目標値は `NAV-CLICK-COVERAGE-01` で部品別のクリックが取れてから決める。
-- **完了条件**: 4 項目が 1 回のリリースで本番に出て、390 / 768 / 1440px の撮影で最初の画面に要約が見え、LCP が悪化していない。
-- **全面点検で追加した範囲 (2026-09-25 `UI-FULL-SWEEP-01`)**:
-  - 高: 1 年だけの `/ranking/junior-high-club-per100-swimming` の見出しに種目 (水泳部) が無い。
-  - 高: `/ranking/natto-consumption-expenditure` (世帯あたり) に人口・面積あたりの計算方法の切替が出る。県庁所在市の値なのに表・上位 3 県で県名で出る。
-  - 中: 「全国平均」が 47 都道府県の単純平均で、公式の全国値と誤解させる (`DATA-VALUE-ERRORS-01` でも扱う)。
-  - 中: 東京だけが濃く他県がほぼ同じ色になる線形の配色 (`/ranking/total-population`)。推移の無い指標で「推移データなし」だけの大きな枠。
-  - 中: 1440px の右レールで指標名が括弧の途中で切れ、同名に見える行を区別できない。
-  - 低: 出典の下に単独の「総数」ラベル / 同率で 47 位が無い理由が出ない / 長い指標名がパンくずで 2 行になる。
-- **相乗りした修正の本番確認 (2026-09-25 時点の記録)**: `/themes/population-dynamics?pref=13000` で `performance.getEntriesByType('resource')` の POST が 2〜3 件・グラフが 3 秒以内に描かれること (`THEME-CHART-LOAD-LATENCY-01`)。県データブックはデプロイ後に `sync-snapshots` で `app/areas/<code>/databook.json` を作り直す (`AREA-DATABOOK-LABEL-INTEGRITY-01`)。
-- **統合 (2026-10-26 オーナー判断): `RANKING-MAP-TABLE-CARD-01`** ランキングの地図と表を 1 枚のカードにし (1280px 以上は横並び・それ未満はタブ)、年と計算方法の切り替えをカードの見出しに集約する
-  - **本文の欠け (2026-11-13 確認)**: この統合のコミットで、元カード 35 行のうち 30 行 (字下げした続きの行と番号付きの手順) が落ちた。着手の前に `git show 47aa651d1^:.claude/todo/backlog.md` で `[RANKING-MAP-TABLE-CARD-01]` の全文を読み、今の実装と突き合わせて残りを決める。
-  - **次 (実行順)**:
-  - **停止条件・禁止**: `forceMount` を外さない (表が HTML から消えると検索に影響する)。h1 を DOM の先頭から動かさない。
-  - **完了条件**: localhost の 390/768/1024/1280/1440/1920px で、地図と表が 1 枚のカードに入り、1280px 以上は横並びで表の 4 列が
-- **統合 (2026-10-26 オーナー判断): `RANKING-PAGE-STRUCTURE-01`** ランキングページの補足文・出典・関連リストの置き方を整理し、重複と冗長を減らす
-  - **本文の欠け (2026-11-13 確認)**: この統合のコミットで、元カード 59 行のうち 53 行 (字下げした続きの行と番号付きの手順) が落ちた。着手の前に `git show 47aa651d1^:.claude/todo/backlog.md` で `[RANKING-PAGE-STRUCTURE-01]` の全文を読み、今の実装と突き合わせて残りを決める。
-  - **次の画面検討 (未採択・2026-10-08)**: ランキング・ブログ・テーマ・エリア・Geo のページ ID・タグ等のマスタ・ID 間の関係を `data/` で一元把握できる設計を先に具体化する。既存の関連付け SSOT と照合し、二重 SSOT を作らないことを検討する。その設計を踏まえ、関連記事を PC は右レール先頭・スマホは地図/順位表直後へ置く案を画面で比較し、採否を決める。
-  - **次 (実行順)**:
-  - **停止条件**: 関連リストや出典調査のカードを消す前に、クリックの計測値 (`rail_click` / `nav_click`、出典調査のカードは
-  - **完了条件**: 補足文・注記・出典がカードに入り、補足と注記が 1 か所にまとまっている / 関連リストが 2 つ以下 / `DataUsageCard` が
-- **観測 (2026-12-17)** 棚卸し: 最初の区切りは「git show 47aa651d1^:.claude/todo/backlog.md で元 2 カードの完了条件を読み、4 項目それぞれを本番の /ranking/natto-consumption-expenditure で済み・未済に分ける」。確かめ方: 4 項目の済み・未済が表になり、未済だけが子カードとして完了条件付きで起票されている
-- **観測 (2026-12-17)** 4 列の切れとスマホの DataUsageCard は直した (develop)。残り: 関連ランキングの一覧 3 か所のどれを残すかの判断 (W49 のクリック: 本文 166・同じ調査 55・右レール 57・出典調査 154)、スマホの高さ 8,696px、LCP の計測
-- **変更 (2026-12-17)** 実装の残りは関連ランキングの一覧の整理だけで、どれを残すかをオーナーが決める。推奨は本文の中の一覧 (4 週で 166 クリック) と出典の調査 (154) を残し、同じ調査 (55) と右レール (57) を外すこと。高さ 8,696px は今の上限 12,000px の内側。LCP は次のリリースの後に測る
-- **観測 (2026-12-20)** 2026-12-20 Muse #1448 の 1〜4 (H1 に指標名と年・直下に 1 位と平均と最下位・47 行の表をサーバーで描くことと「あなたの県」の強調・並び順・古い年のバッジ) を改修の範囲の確認項目にする
 
 ### [CHART-AXIS-READABILITY-01] グラフの軸・凡例・ラベルがスマホで読めない、欠ける、単位が無い
 タグ: [UI・UX] [種類:不具合] [実行:対話] [起票:2026-09-25] [領域:サイト] [待ち:承認]
@@ -1816,6 +1999,7 @@ updated: 2026-12-15
 - **観測 (2026-12-17)** AI 解説の作り直しは要らなくなった。人口密度の 2 指標に残る古い表記を数えると「総面積１km2当たり」(数字が全角) だけで、表示時の整形を全角の数字にも効くように広げて直した
 - **変更 (2026-12-17)** 実装は終わった。残りは次の本番リリースと、その後の週次 page-quality で unit_symbol_mixing が 0 ページになることの確認
 - **観測 (2026-12-20)** 2026-12-20 Muse #1448 の 5: テーマと地域に残る 7 桁の値 (「473,241,512千円」を「4,732億円」と書く) と「上位」を誤読させない表記を残りとして足す
+- **観測 (2026-12-26)** 2026-12-26 公開した health-insurance-association-medical-cost-gap (協会けんぽの 1 人当たり医療費の全国との差) が、ページと題に「0.106指数」と出て意味が伝わらない。0.106 は全国より 10.6% 高いという意味なので、% 表記にするかを決めて直す (表記を変えると値の換算・共有用画像・R2 の作り直しが要る)
 
 ### [GA4-FULL-MEASUREMENT-01] GA4 を全ページで使い切る (計測の是正 → 文脈・操作・成果 → API 登録 → 週次集計・BigQuery)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-09-26] [領域:管理] [待ち:ログイン]
@@ -2011,6 +2195,19 @@ updated: 2026-12-15
 - **観測 (2026-12-23)** 12/22〜23 に本番へ出した (#1480、main は 36b91c6cc。地図の #1477 を先に出した)。取り込み 655 件 (新設 571・都道府県版を足した既存 84) はすべて R2 にある。新しいページ 195 件は本番で 200・題名の年と 1 位が R2 の値と一致、内訳 460 件は元の指標へ 301、転送先 116 ページとテーマも 200。**残り**: 健診の 4 件 (health-checkup-bmi-25-plus-rate・health-checkup-glucose-medication-rate・health-checkup-hba1c-65-plus-rate・health-checkup-lipid-medication-rate) と pharmacy-sunday-opening-registered-per-100k は、値を R2 に入れ (run 51119116013・51119646743、各 47 県)、develop で isActive: true にした。公開の一覧に載せるには R2 の item.json が要り、それは main のコードからしか作れないので、定例の反映が 2 回要る。(1) 次の定例の反映でデプロイが item.json を作る → (2) sync-snapshots の ranking-items と ranking-values を順に走らせ、公開の一覧と OGP 画像を作る → (3) 健診の 4 件を health-checkups、薬局を healthcare のテーマと県ページの education-facility へ置く (先に置くと 410 のページへリンクする) → (4) その次の定例の反映で公開し、本番で 200 を確かめる。健診などの割合は公式報告書の公表値とまだ照合していない
 - **観測 (2026-12-23)** 上の 5 件も公開した (#1485・main aa7b73ae4・deploy run 51226143904)。本番で 5 ページとも 200、年と 1 位の県が R2 の値と一致。テーマ health-checkups・healthcare と 47 県のページにも表示を確認した。県ページは、テンプレに指標を足したあと sync-snapshots (only=area-profile・run 51230563370) と、先に保存されていた 14 県のページの消去 (purge-cdn の isr_routes・run 51232171664) が要った。ISR を消しても配信拠点の写しが古い版を返し続けたので、奥の版が替わったのを確かめてから CDN だけ 2 回消し直した (run 51240065074・51240553703)。テンプレを変えるときは、デプロイの直後、ページが開かれる前に area-profile を作り直す。**残り**: 健診 4 件などの割合を公式報告書の公表値と照合する
 - **観測 (2026-12-23)** 2026-12-23: 健診の割合を公表値と照合した。第11回NDBの原本から計算し直した値は、本番 R2 の5指標 (BMI・HbA1c・血糖/脂質/血圧の薬) と47県すべて一致。薬の3指標は、別に集計された厚労省「2023年度 特定健診・保健指導実施状況（都道府県別）」(content/12400000/001491845.xlsx、該当の薬を使う人÷服薬状況の全区分の合計) と47県で比べ、差は最大 血糖0.32・脂質0.21・血圧0.29ポイント、全国は6.09/6.08%・16.05/16.02%・21.97/21.94%、相関は0.989以上。1位は血糖 (青森)・脂質 (秋田) が一致し、血圧だけ鹿児島と秋田が入れ替わる (NDB 29.33/29.31、公表 29.15/29.29)。BMI と HbA1c はこの公表資料に項目が無く、別の公表値は見つかっていない。代わりに NDB の二次医療圏の表を足し上げ、割合の差は BMI 0.04・HbA1c 0.14ポイント以内。階層の人数が10未満の秘匿だけで説明できない所が18か所あり、すべて秘匿セルを含む (解説編1-5は、秘匿が1つだけのとき10以上の最小値も隠すと定める)。注意: HbA1c の値がある人は受診者の78.5%で、県では青森56.4%から石川88.1%まで違う (県の順位に影響しうるが、大きさは未確認)。この県差は HbA1c のページの注記に書いた (本番には次の定例の反映で出る)
+- **観測 (2026-12-26)** 成長キューC1 (data/reviews/analyses/2026-12-26-growth-municipalities.md): 国勢調査の「-」(0) が欠測になり父子・母子世帯の2025年を出せない。人口集中地区など6指標は市区町村だけ2025年で都道府県の2025年が未追加。新13指標は candidate で、main反映後に sync-snapshots only=calculated-stats、published化とテーマ追加、metrics:regen-derived の順で公開する。12-25追加の32指標はリリース後に sync-snapshots only=master と audit-public-urls で一覧の外れ32件が消えたかを見る
+- **観測 (2026-12-26)** 成長キューA2: R2の観測値の欠け。2025年のあさりは兵庫県が支出223円に対し数量0g、2024年の早期新生児死亡数は秋田県の行が無い。原表と照合して取り直す
+- **観測 (2026-12-26)** 成長キューC2: 指標 fire-deaths-per-100k はキー名が10万人当たりだが値は死者の実数 (unit は人、cdCat01 は K2110)。名前か値のどちらかを直す
+- **観測 (2026-12-26)** 成長キューA4: 消防庁が2025年の病院収容所要時間を2026-12-23に公表。ambulance-hospital-arrival-time の最新は2024年
+- **観測 (2026-12-26)** 成長キューA2審査: railway-station-count は駅でなく路線ごとの駅の記録を数えている (47県計10,235件、駅のまとまりは9,048件)。ランキングページも同じ値。名称か数え方を直す
+- **観測 (2026-12-26)** 成長キューA4審査: avg-salary-police-prefecture の長野県が2021年度433,991円から2022年度369,580円へ急落 (出典との照合が要る)。convenience-store-count-per-100k は2014年止まりで、2022〜2024年は convenience-store-count-commercial にある
+- **観測 (2026-12-26)** 成長キューA4: flush-toilet-population-ratio (水洗化人口比率) は下水道区域内の接続率で、環境省の水洗化率と別物 (和歌山県2021年度は76.5%対84.4%)。指標名か副題で区別する。R2の convenience-store-count-commercial は暦年の指標なのに yearName が2024年度
+- **観測 (2026-12-26)** 成長キューC3: ファイル取得が要る候補は、自主防災組織の活動カバー率 (消防白書 資料4-1)、地域子育て支援拠点 (こども家庭庁)、献血量 (日本赤十字社の年報PDF)。SSDSの拡充キューに、別の出典で公開済みの重要文化財・消防職員数が検査前の候補として残る。food-expenditure-ratio-multi-person-households の副題は社会・人口統計体系だが2025年の値は家計調査
+- **観測 (2026-12-26)** retail-sales-amount-by-prefecture は経済センサス活動調査 (2021) の値だが yearFormat が fiscal。暦年の売上か、定義と一次資料を照合する (公開中の記事の図の表記もこれに連動)
+- **観測 (2026-12-26)** 成長キューC3: stillbirth-rate は2023年までだが表0003411801に2024年がある。早期新生児死亡の率を探す検索語がある (表示27回、件数の指標だけ公開)。輸送用機械の出荷額 (関連語の表示557回) と酷暑日 (2,083回) はファイル取得が要るため保留。記録 2026-12-26-growth-new-indicators.md
+- **観測 (2026-12-26)** minimum-wage-by-region は2024年度まで。厚生労働省の全国一覧に2026年度の額 (東京1,280円・宮崎1,085円、2026-12-26 に確認) があり、2025・2026年度の値を足せば今の額にできる (このページの28日の表示は67回・平均36位)。年次の作業は MINIMUM-WAGE-2026-01
+- **観測 (2026-12-26)** 成長キューC5: 20のデータ源を審査し採用1 (気象庁の酷暑日)・保留7・不採用12。保留はファイル取得が要るもの: 風力ほか再エネ (FIT公表サイト、県・市町村、2026年6月末。wind-power-capacity は2017年まで)、下水道処理人口普及率 (令和7年度末。今は2023年度だけ)、空港一覧 (airport-count は2007年の値)、衆院選の県別投票率 (第50・51回。今は2021年まで)、市区町村別の自殺者数 (令和8年分まで)、普通交付税の不交付団体、救急の現場到着時間。定義の一致は未確認。記録 2026-12-26-growth-data-sources.md
+- **観測 (2026-12-26)** 酷暑日 (day-count-max-temperature-40c-plus) の公開手順: main → external-metric-ingest.yml の jma-hot-days (dry run → 値) → isActive:true と派生物 → main → sync-snapshots の ranking-items・ranking-values → 既知キーと sitemap・デプロイ。気象庁の画面は自動化ツールによる過度のアクセスを控えるよう求めており、1回の取得は125要求・1.5秒間隔・約14分。年1回の取得にとどめるかを公開前に決める
 - **観測 (2026-12-23)** 12/23 横断計画は data/reviews/analyses/2026-12-23-content-coverage.md。県有効5,730は掲載5,152＋転送先あり578。SSDS生成454は全て112掲載先に統合。まずMUNI-RANKING-EXPANSION-01の4件、並行して通常表の保留158とSSDS内訳98の原典を確認する。各母集団で未判定0と採用済み未反映0を別々に確認し、保留は解除条件を残す。
 - **観測 (2026-12-23)** 12/23 オーナー指定で全件展開を7日間へ短縮。2026/12/24〜30 JSTの工程は分析2026-12-23-content-coverage §5、実装指示は .claude/prompts/local/stats47-content-week.md。A市町村・B統計・C外部/GISを並行、親が統合。初日に権限・処理速度を確認。全母数の未判定、保留、採用後の本番未検証を残したまま完了にしない。公開の承認は本指示と分ける。
 
@@ -2108,15 +2305,6 @@ updated: 2026-12-15
 - **進捗 (2026-11-25・64940742a)**: 内閣府の PDF (令和 4〜6 年度) から 47 県の施設数と相談件数を抜くパーサ `parse-dv-consultations.mjs` を足した (47 県の和が全国と一致。令和 6 年度は 317 か所・127,796 件)。県の行が県設置だけか市町村設置を含むかは PDF から読めない。残り: 設置主体の確認、取り込み、人口 10 万人当たりの指標、R2 への投入と公開。
 - **変更 (2026-12-17)** 定義・取り込み・利用条件 (内閣府の利用規約 = 公共データ利用規約 1.0) の確認まで済んだ。県の行は県設置と市町村設置の合計 (317 か所に福祉事務所 116 などを含む)。残りは次の本番反映の承認の後に ingest-dv-consultations.mjs の 141 行を R2 へ置き、人口 10 万人当たりを計算して公開を確かめる
 
-### [SITE-RENEWAL-01] サイトをリニューアルする（Claude Design で検討した案を形にする）
-タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-10-19] [領域:サイト] [待ち:判断]
-
-- **担当工程** [S] `site-ux-manager` 承認された案1画面の差分を既存部品の責務と照合。
-Claude Design で検討済みの案がある。着手時に案の所在と範囲（トップ・一覧・詳細のどこまで変えるか）を決める。（出典: obsidian の TODO マスタ ^t-0004 から移管・2026-10-19）
-- **統合 (2026-10-26 オーナー判断)**: `BRAND-IMAGE-01` (色・トーン・見た目の約束を決める。)
-- **2026-10-26 追記 (配線監査・旧 BRAND-IMAGE-01 の論点)**: ブランドの主色が媒体で 2 つある。サイトの OGP は `apps/web/src/features/ogp/brand.ts` の `#304BC6`、動画は `apps/remotion/src/shared/themes/brand.ts` の `#1E40AF`。
-  色を決めたら、片方を packages に移してもう片方が import する (どちらを正にするかはこのカードで決める)。
-
 ### [AUTHOR-PROFILE-UPDATE-01] 著者プロフィールを「土木系公務員退職者」に更新する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-10-19] [領域:サイト] [待ち:判断]
 
@@ -2140,6 +2328,51 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 
 ## 🟢 低 — 再開条件を満たしたら着手する
 
+### [CODE-HELPERS-FOLLOWUP-01] 各ファイルで重複して定義している小さい関数を1か所にまとめ、増えるのを止める
+タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-12-25] [領域:管理]
+
+- **担当工程** [S] `code-reviewer` `sha256`・`readJson` の定義を読み、同じ動きのものと、違いに意味があるもの (無いときの既定値・BOM・エラー文) に分ける。
+- **現状 (2026-12-25 実測・テストを除く)**: 同じ名前の小さい関数を各ファイルで定義している。`parseArgs` 101・`readJson` 47・`sha256` 39 か所。CSV を読む自作の関数 (`parseCsv`・`parseCsvLine` など) は 18 か所あり、依存に入っている `csv-parse` を使わないものがある。`packages/ops/src` の中だけでも `sha256` を 7 ファイルが別々に export している。
+- **困ること**: 直しが 1 か所で済まない。CSV は引用符・改行・BOM の扱いがファイルごとに違い、同じ入力で結果が変わりうる (実害の有無は未確認)。
+- **次 / 順序**: ① 置き場を 1 つ決める (`packages/ops/src/` の下。素の node からも読める `.mjs`)。引数は Node 標準の `util.parseArgs`、CSV は `csv-parse/sync` を使い、自作を増やさない。② 新しい重複を止める検査を足す。既存の数を基準にした縮小専用で、`maintenance-debt` の検査に相乗りできるかを先に見る。③ 既存は、別の用で触ったファイルから置き換える。CSV は入力の実物で前後の結果を比べてから替える。
+- **一緒に片付ける小さいもの**: `apps/web` と `apps/remotion` の `better-sqlite3` の依存は、ソースに import が無い (`apps/web/next.config.ts` の外部化の設定だけが名前を持つ)。消す前に、`packages/gis` と `.claude/scripts/lib/local-resources.mjs` (root に入った実体を読む) が動くこと、Workers のビルドが通ることを確かめる。
+- **禁止**: 一括の置き換えをしない。依存を入れない CI の job で動くスクリプトに `csv-parse` などの外部の依存を足さない。
+- **完了条件**: 共通の置き場と縮小専用の検査が PR CI で動き、新しい重複を足すと落ちる。`better-sqlite3` の 2 か所は、消したか、残す理由が書かれている。残りの置き換えはこのカードで追わず、検査の基準の縮小に任せる。
+- 判断の経緯: `data/reviews/analyses/2026-12-25-repo-maintainability.md`
+- **起票元** リポジトリの整理の調査
+- **観測 (2026-12-25)** 実装済み (12/25・CI は未確認)。置き場は packages/ops/src/shared/node-io.mjs (sha256・readJson) で、5 ファイルを置き換えた。縮小専用の検査は maintenance-debt の LOCAL_HELPER に相乗りさせ、試しに重複を足すと止まることを確認した。better-sqlite3 は web・remotion から消し、型を使う gis に @types だけ足した。gis と local-resources のテスト、web の next build (CLOUDFLARE_WORKERS=true) は合格。残り: OpenNext がまとめる工程 (デプロイの CI) と、PR か develop の CI で検査が通ることを確かめて閉じる
+- **観測 (2026-12-25)** 12/25 develop の CI 51751049531 が合格し、縮小専用の検査も CI で動いた。取り込んだ別の変更の重複 1 件 (audit-public-urls.ts の readJson) をこの検査で見つけて直した。残りは、次のリリースの deploy-workers.yml で OpenNext がまとめる工程が better-sqlite3 なしで通ることの確認だけ
+
+### [AGRI-CENSUS-2025-01] 農業経営体数を 2025 年農林業センサスの値へ差し替える (県のランキングと市区町村ページ)
+タグ: [コンテンツ品質] [種類:改善] [実行:機械] [起票:2026-12-24] [領域:サイト]
+
+- **担当工程** [S] `data-ingester` 2025年農林業センサスの市町村別統計が e-Stat の API に載ったかを確かめ、載っていれば市区町村の生成器と県の指標を差し替える。
+- **起点**: 2026-12-24 に公開した農業経営体数は、県別ランキング (agricultural-management-entity-count・原表 0001926004) も市区町村ページの「農業と漁業の担い手」も 2020 年の値。同日に statsCode 00500209 を surveyYears=2025 と「経営体数」で引いて 0 件だった。
+- **対象**: `data/metrics/agricultural-management-entity-count.ts` と `packages/ranking/src/municipalities/build-city-producers.ts` (取り込みは `commute-flow-ingest.yml` の target=city)。
+- **停止条件**: 市町村別の表がまだ無ければ何も変えず、確かめた日を追記する。
+- **完了条件**: 県と市区町村の両方が 2025 年の値になり、47 県の合計が全国の行と一致し、本番のページに 2025 年と出る。
+- **起票元** REGION-PROFILE-ROLLOUT-01
+
+### [DEPS-DOMUTILS-4-01] domutils の脆弱性の警告 3 件を、cheerio の依存の衝突を解いて閉じる
+タグ: [インフラ・計測] [種類:不具合] [実行:機械] [起票:2026-12-24] [領域:サイト]
+
+- **担当工程** [S] `devops-runner` cheerio の新しい版か overrides で domutils を 4.1.0 以上に上げ、cheerio を使うスクリプトのテストを流す。
+- **起点**: 2026-12-24 の Dependabot の run 51473046771 が失敗した。cheerio 1.2.0 が domutils ^3.2.2 を要求するため、修正版 4.1.0 へ自動では上げられない。開いている警告は #271 (high)・#270 (medium)・#267 (medium) の 3 件で、どれも開発用の依存 (scope: development)。
+- **再現**: `npm ls domutils` で 3.2.2 が 1 本だけ入っていることが見える。
+- **注意**: domutils 4 は大きな版の更新なので、overrides で上げる場合は cheerio・css-select・htmlparser2 が動くことを確かめる。
+- **完了条件**: 3 件の警告が閉じ、cheerio を使うスクリプトのテストが通る。
+- **起票元** Dependabot run 51473046771
+
+### [BLOG-MUNI-ARTICLE-LINT-01] 市区町村の記事で出る照合の誤検知と、図の条件の行の桁区切りの崩れを直す
+タグ: [コンテンツ品質] [種類:不具合] [実行:機械] [起票:2026-12-24] [領域:サイト]
+
+- **担当工程** [S] `tdd-guide` 市町村の値を書いた記事で誤検知を再現するテストを足し、照合の対象から外す条件を決める。
+- **照合の誤検知**: `article-factual-check.mjs` は、市町村の値を直前に出た県名の値とみなして県別データと比べる。記事 municipality-industry-concentration で 7 件の警告が出たが、本文の値は市区町村の元データと一致していた (2026-12-24)。
+- **図の条件の行**: 図の見出しの括弧に「1,000人」と書くと、型の画像の条件の行が桁区切りの読点を区切りとみなし「1・000人」になる (同じ記事の作成中に観測)。
+- **完了条件**: 市町村の値だけの文で誤った警告が 0 件になり、県の値の書き間違いは今までどおり止まることをテストで確かめる。「1,000人」がそのまま出るテストが通る。
+- **起票元** municipality-industry-concentration
+- **変更 (2026-12-25)** backlog:waits の担当名欠落を補い、市町村記事の検証を再開できるようにする。
+
 ### [VIZ-CANDIDATES-01] Muse の比較・可視化の案 9 件 (RESAS 引継ぎ・市区町村カルテ・多タブ等) を既存の章と比べ、pilot 1 件に絞る
 タグ: [UI・UX] [種類:意思決定] [実行:対話] [起票:2026-12-20] [領域:サイト]
 
@@ -2152,6 +2385,9 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **起票元** Muse 週次提案 (2026-12-19)
 - **観測 (2026-12-20)** 2026-12-20 このカードに Muse の #1409・#1410・#1411・#1412・#1419・#1422・#1423・#1425・#1429 を集めた (2026-12-20)
 - **観測 (2026-12-20)** 2026-12-20 前提の確認: social-increase-rate は社会・人口統計体系 (A5301) の系列で 2019 年まで (ページに注記あり)、natural-increase-rate は 2024 年まで。#1409 の人口増減のウォーターフォールは、社会増減を 2020 年以降で出せる別の原典 (住民基本台帳人口移動報告など) を決めないと年がそろわない
+- **観測 (2026-12-24)** 12/24 #1422 市区町村カルテのうち、産業17区分の割合と全国との差・人口の推計・通勤と引っ越しの相手先・農漁業の経営体は REGION-PROFILE-ROLLOUT-01 で市区町村ページに公開済み。類似団体との比較と偏差値は未実装のまま
+- **観測 (2026-12-24)** 2026-12-24 RESAS の40分析を仕分けた (既にある14・公的統計で作れる10・今は作れない14・対象外2)。data/reviews/analyses/2026-12-24-resas-triage.md。pilot の推奨は市区町村ページの産業構成 (#1410・#1411 の市区町村版)。民営の純付加価値額17産業は配信・公開済みで、足りないのは並べて読み解く表示。着手前に、全産業合計・欠測の記号・計上のしかたを原表で確かめる。採否はオーナーの判断待ち
+- **観測 (2026-12-24)** 2026-12-24 上の推奨を改めた。純付加価値は市の原表に全産業合計が無く欠測もあるので主役にしない。民営の従業者数 (2021年) は公開中の1,741市区町村すべてで17産業がそろい、合計も公表値と全件一致。案は全市区町村ページへの『どんな仕事が集まる町か』の追加 (構成・全国との比較・推移・1文)。県は既存の18業種の章を使い、ブログは全国横断の問いに絞る。着手はオーナーの判断待ち
 
 ### [SITE-SEARCH-PRECISION-01] サイト内検索で、2 語以上のとき関連の低い結果まで 1,000 件以上並ぶ
 タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-17] [領域:サイト]
@@ -2165,6 +2401,8 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **起票元** #1357
 - **観測 (2026-12-20)** 2026-12-20 Muse #1444: サイト内検索の 0 件と言い換えの辞書 (週 10 件まで) を精度の改善の次の段にする
 - **観測 (2026-12-25)** TRAFFIC-3D-01 / P1 12/26。既存の一致度判定を維持し、複合語・地域・単位・同義語・0件復帰を固定例で試験。上位3件、再検索、表到達と条件復元を TRAFFIC-READER-01 に渡す。検索語の生データを追加収集しない。
+- **観測 (2026-12-25)** 実装済み・公開待ち (e245ef6a15・100e3bcb8c)。検索語を統計・地名・単位・年に分けて照らす。本番の索引 7,621 件で比べ、空き家 市区町村は 81 → 11 件 (上位 3 件は同じ)、製造品出荷額 市区町村の 1 位は総額、熊本 犯罪の 1 位は刑法犯認知件数。0 件は地域ページ・一覧・絞り込みの解除へ案内する。一人暮らし 家賃 東京の 1 位は肉と車の記事のままで、担当 B が確認中
+- **観測 (2026-12-25)** 2026-12-25 固定した検索語で上位 3 件を前後比較し、「製造品出荷額 市区町村」「熊本 犯罪」「一人暮らし 家賃 東京」「豊田」を直した (e245ef6a15・100e3bcb8c・855c948995)。公開待ち。検索からの到達率は公開後 28 日で見る
 
 ### [HARNESS-SMALL-COSTS-01] Stop hook 6 本の起動と、増え続ける運用の記録 (効果が小さいので、次に触るときにまとめて直す)
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:管理]
@@ -2256,7 +2494,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
 
 ### [NOTE-LEDGER-FOLLOWUP-01] note 記事台帳への移行の後片付けと、private R2 を含む照合の定期実行
-タグ: [エージェント・SSOT] [種類:改善] [実行:別環境] [検証:npm run note:article -- verify --deep] [起票:2026-10-13] [領域:チャネル]
+タグ: [エージェント・SSOT] [種類:改善] [実行:別環境] [検証:npm run note:article -- verify --deep] [起票:2026-10-13] [領域:チャネル] [期日:2027-01-24]
 
 - **担当工程** [S] `note-manager` 既存記事1本のIDを移行先と突合し記録漏れを確認。
 - **済み (2026-11-14・11128deff)**: 週次台本 `note-circulation.sh` に `run ledger-r2-verify npm run --silent note:article -- verify` を足した (`--deep` と `--record` は付けない)。
@@ -2264,6 +2502,10 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **追補 (2026-11-14・`5b254f9a8`)**: 旧雛形 2 本 (A-laborwage-paid-leave-utilization-prefecture・A-laborwage-wages-by-industry-prefecture) を台帳から外したので、R2 の `note/stats47-note/` の 2 つの置き場 (各 5 ファイル・約 100KB、原稿に実データ未記入の差し込み枠が 10 箇所) が台帳から辿れなくなった。R2 で実在を確かめて消す (R2 の書き込みなのでオーナーの承認後)。
 - **完了条件**: 週次の weekly:audits で ledger-r2-verify が合格として記録され、R2 の取り残しの件数と扱いが決まり、verify --deep の 2 回合格の後に控えが消えていて、provenance の source の食い違いが解消している。
 - **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
+- **観測 (2026-12-27)** 12/27 この Mac に browser-use が無く (~/.browser-use-env・~/.local/bin・homebrew に見つからない)、publish-new-note.sh と editor-helpers.sh が動かない。無料14本の下書きは既存の Playwright から専用ブラウザへ接続する一時スクリプトで入れた。導入手順がリポジトリに無いので、導入手順を書くか、下書き作成を Playwright 版へ置き換えるかを決める。公開の操作 (タグ・公開設定) も同じ経路なので、NOTE-ROLLOUT-01 の公開前に要る
+- **変更 (2026-12-27)** publish-new-note.sh が browser-use の不在で動かず、NOTE-ROLLOUT-01 の初回公開 (2027-01-05) までに既存の下書きを公開する手段が要る
+- **観測 (2026-12-27)** 12/27 無料記事の下書きを公開する道具 publish-draft.mjs を追加 (Playwright・browser-use 不要)。P-04 の実物で公開設定の画面まで通した。「投稿する」の送信は偽の画面でだけ確認し、本物の note への初回は 2027-01-05。残り: 新しい記事を下書きにする publish-new-note.sh は browser-use が要るまま。有料・会員の公開も未対応
+- **変更 (2026-12-27)** 初回の公開に要る道具 publish-draft.mjs は、本物の note で14本を公開して動作を確認した。1/4 の期日の理由が無くなり、残り (R2 照合の後片付けと publish-new-note.sh の browser-use 依存) は次の点検日に合わせる
 
 ### [KABEUCHI-AGENT-01] サイトと収益化をエージェント相手に「公開壁打ち」できる型を作り、1回目をやる
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-10-21] [領域:戦略]
@@ -2361,6 +2603,7 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **変更 (2026-12-15)** 2026-12-15 の棚卸しで 🟡 → 🟢。この作業で検索・収益・表示の誤りがどれだけ良くなるかの実測が本文に無く、実行待ちの上限 (30 枚) に入れる根拠が無い。戻す条件: 実測の根拠が付いたとき、ほかのカードの前提になったとき、月次計画で重点に選んだとき
 - **観測 (2026-12-15)** npm run docs:check:all は79テスト通過後に --fail-on-warn で停止。errors 0 / warnings 11。DG030、DG042（実装計画42〜47）、DG077、DG080、DG086、DG093。SNS文書のリンク・コード参照は通過。残り5の週報手動起動はSNS停止中のため再開判断後に限定。
 - **観測 (2026-12-25)** TRAFFIC-3D-01 / P1 12/25〜27。提案§6の7項目を docs・rules・スキル・担当定義・記憶から全件照合。古い掲載数の説明、監査日、参照先を生成元から修正。統合判断は DOCS-CONSOLIDATION-2026-12 に戻し、リンクと文書検査を通す。
+- **観測 (2026-12-25)** 消えたファイル・規約への参照と、D1 時代のスクリプトの説明を直した (ea68c5c8cc・c9ba2f821d・5c976dac9a)。削除の候補は .claude/memory/project_redesign_bundle.md と manage-theme-portfolio/reference/theme-guidance-implementation.md の 2 件で、消していない
 
 ### [STRATEGY-LEDGER-JSON-01] 戦略文書の表・値・決定を `data/` の JSON 台帳へ移し、管理画面が台帳を描く形にする (8 段)
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-11-13] [領域:戦略]
@@ -2497,6 +2740,15 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **完了条件**: 記事が公開され、表から推計ページ・有料記事への遷移が計測できる状態になっている。
 - **2026-11-30 オーナー判断 (判断表)**: 見送る。理由: 親カードが未決。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
 
+### [SNS-REEL-OPENING-01] 次週リールの自動制作で、冒頭の２案（予想・結末先出し）を交互に作れるようにする
+タグ: [SNS・マーケ] [種類:改善] [実行:対話] [検証:node --test packages/ops/src/sns/lib/__tests__/next-week.test.mjs] [起票:2026-12-24] [期日:2027-01-02] [領域:チャネル]
+
+- **背景**: 2026-12-24 のオーナー決定で、次の７日分のリールは冒頭の２案を比べる（[設計](../../docs/10_SNS戦略/01_SNSコンテンツ設計.md#次週リールの冒頭の比較)）。今の `apps/remotion/scripts/pipeline/next-week.ts` は見出しが `winners[0] + 'の次の首位は？'` の１種類だけで、このままだと比較にならない。自動制作は 2027-01-03 から動き、一度作ると作り直さない。
+- **済 (2026-12-24)**: 割り当て・見出しの出し分け・審査した版との照合・管理画面の表示を実装した。候補の食費15題材のうち10題材で結末先出しを作れる。見本２本（パンの支出額）は見出しだけが違い、文字の重なり検査と出力検査を通った。
+- **次**: 01-02 までに、朝の定例が動く Mac で develop を取り込む。予約時の照合と Instagram の配信はどちらも develop のコードを使うので、main への反映は要らない。
+- **停止条件**: 投稿・予約・承認の処理は変えない。01-02 までに develop へ入らなければ、予想だけで制作し、比較は見送る。
+- **完了条件**: 割り当て・除外・照合のテストが通り、見本２本で見出しだけが違い、文字の重なり検査を通る。
+
 ### [SNS-KAKEI-EXPANSION-01] 家計調査のnote・サイト内容をX・Instagramへ展開する（再開指示待ち）
 タグ: [SNS・マーケ] [種類:制作] [実行:対話] [起票:2026-10-19] [領域:チャネル]
 
@@ -2516,16 +2768,6 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **判断待ち**: `BRAND` を移すと `rendererHash` が変わり、全画像の fingerprint が変わる。週次の自動修復は種別ごとに500件までなので、既定のままでは ranking で5週ほど [OGP Alert] が続く。手動で上限を上げるか、`BRAND` だけ後回しにするかをオーナーが決める
 - **完了条件**: 別ブランチの PR が作られ、型検査と関連テストが通っていること。本番デプロイと R2 への書き込みはしない
 - **2026-11-30 オーナー判断 (判断表)**: 後回し。理由: そのままだと OGP Alert が約 5 週続く。再開の条件は上の理由のとおりで、満たしたら 🟡 へ戻す
-
-### [RANKING-RECENT-VIEWS-01] 希望者の端末内に直近 3 件の条件を保存して再開できるようにするか決める
-タグ: [UI・UX] [種類:改善] [実行:対話] [起票:2026-12-21] [領域:サイト] [待ち:承認]
-
-- **起点**: UI・CLS の実行指示 §7「再訪支援」(2026-12-21)。希望者の端末内に直近 3 件 (指標・地域・年・計算方法) を保存し、削除・停止できるようにする案。
-- **保留の理由 (2026-12-21 確認)**: 同意の帯 (`CookieConsentBanner`) が扱うのはアクセス解析の Cookie だけで、プライバシーポリシー §4 (`apps/web/src/app/privacy/page.tsx`) も Google Analytics しか書いていない。閲覧の履歴を端末に残す保存は今の保存仕様と同意の範囲に無いので、ポリシーの文と希望者だけが使う切り替えを足すかをオーナーが決める。条件を再現する共有リンク (年・計算方法・県) は d7eb1a7b9 で押した時点の URL を写すようにしてあり、保存しなくても使える。
-- **再開条件**: オーナーが「端末内だけに保存・外部送信なし・希望者が自分で有効化・削除と停止ができる」の形でポリシーの追記を認めたとき。
-- **次の一手**: 置き場は県・ランキングの本文末か home の既存の枠 (空のときは何も描かない。読み込み後に本文の上へ差し込まない = CLS を出さない)。保存年と最新年を分けて出し、localStorage が使えない環境では何もしない。
-- **停止条件**: 外部へ送る・既定で有効にする・空の枠を出す案は採らない。
-- **完了条件**: 有効にした人だけが直近 3 件から同じ条件のページを開け、削除と停止ができ、無効の人と保存できない環境では画面も通信も変わらない。ポリシーに保存の内容が書いてある。
 
 ## 🟣 判断待ち — やるかどうかの意思決定が未了
 
@@ -2556,13 +2798,3 @@ Claude Design で検討済みの案がある。着手時に案の所在と範囲
 - **禁止**: 事業戦略の方針の段落を承認なしに変えない。配線の残るスクリプト・skill を、参照を確かめずに消さない。
 - ②③は統合しない。済みの①と土曜の取得・広告指標・rulesの対応は履歴を参照。A8機能の停止は維持し、窓口のみaffiliate-operatorに統合。⑥の比較はAGENT-EFFORT-PIN-01で行う。
 - **観測 (2026-12-20)** 2026-12-20 Muse #1407: 事業戦略の YouTube の撤退理由「収益化の見込みが無い」を「市場はあるが、勝つための投稿量と表現が事業戦略と両立しない」に書き換えるかを、事業戦略の整理と一緒にオーナーが決める
-
-### [BLOG-GEMINI-AUTHOR-01] Gemini 無料枠でブログ下書き3本を小試験し、型別の通過率を比べる
-タグ: [コンテンツ品質] [種類:制作] [実行:ユーザー] [起票:2026-10-28] [領域:サイト] [待ち:ログイン]
-
-- **担当工程** [S] `blog-editor` ログイン完了後に先頭の下書き1本の型と通過条件を確認。
-- **2026-11-01 オーナー判断**: Gemini を量産手段として再採用する。新しい無料枠キーを登録する。ブログは当面 author=Gemini、critic=Claude headless で3本を小試験し、型別の PASS 率・事実誤り・費用を既存の Claude author と比べる。品質ゲートは緩めない。
-- **用意済み (branch `claude/determined-newton-2d077c`)**: `write-blog-headless.ts --author gemini-api` で既存の `gemini-text-client.ts` を使って下書きを書き、決定的ゲートと Claude の critic に通す。run の最初に極小の実生成で鍵を確かめ、HTTP 402 / クレジット枯渇は billing として止まる (以前は 402 を bad-request に分類していたので直し、単体テストを足した)。手元の `.env.local` に `GEMINI_API_KEY` は無い (GitHub Secrets 専任) ので、実際の生成は試していない。
-- **根拠**: 公式料金表 (https://ai.google.dev/gemini-api/docs/pricing・2026-10-28 確認) では 2.5 Pro / 2.5 Flash / 2.5 Flash-Lite / 3.x Flash / 3.5 Flash-Lite に無料枠があり、3.1 Pro Preview と画像系には無い。無料枠の入出力は Google の製品改善に使われうるので、公開データ (R2 の観測値と記事) だけを渡す。今の鍵は課金 project の前払いクレジット枯渇で 402 (ランキング解説の日次 run で 48 run 中 44)。2026-10-26 にオーナー判断で Gemini の経路は中止した。
-- **次**: キーを `.env.local` に置くか、コマンド実行時の環境変数として渡す。`--author gemini-api --critic claude-sonnet` で3本試し、`headless-runs.csv` で Claude author と通過率を比べる。GitHub Secret だけでは手元の blog CLI は鍵を読めない。
-

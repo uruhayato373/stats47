@@ -10,22 +10,30 @@ import { buildCityPageMeta } from "@stats47/ranking";
 import { FaqSection } from "@/components/content";
 import { PageHeader, PageShell, PanelGrid } from "@/components/layout";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
+import { RailLinksCard } from "@/components/rail";
 
 import { AdRow, composeAdRows, InFeedAdSlot } from "@/features/ads";
 import {
+  CityAccessSection,
   CityDatabookView,
+  CityFlowSection,
   CityPageFooter,
+  CityProducersSection,
+  CityProfileSections,
   getCityRouteContext,
 } from "@/features/area-profile";
-import { readCityDatabook } from "@/features/area-profile/server";
+import { readCityAccess, readCityDatabook, readCityFlow, readCityProducers, readCityProfile } from "@/features/area-profile/server";
 import { RelatedArticles } from "@/features/content-navigation/RelatedArticles";
 import { readContentRecommendations } from "@/features/content-navigation/server";
 import { MunicipalityWardBreakdownSection } from "@/features/municipalities/server";
+import { MUNICIPALITY_SWITCHER_THEMES } from "@/features/theme-dashboard/config/theme-switcher-themes";
 
 import { getRequiredBaseUrl } from "@/lib/env";
 import { CITY_INARTICLE_1, CITY_INARTICLE_2, CITY_INARTICLE_3, CITY_INFEED } from "@/lib/google-adsense";
 import { ogpImageKeys, ogpImageUrl } from "@/lib/metadata/ogp-image";
 import { UrlPolicy } from "@/lib/url-policy";
+
+import { isCityThemeIndexable } from "@/config/city-theme-index-stage";
 
 import type { MetricPresentation } from "@stats47/types";
 import type { Metadata } from "next";
@@ -103,6 +111,9 @@ export default async function CityPage({ params }: PageProps) {
   }
 
   const databook = await readDatabook(areaCode, cityCode);
+  const [profile, flow, access, producers] = databook
+    ? await Promise.all([readCityProfile(areaCode, cityCode), readCityFlow(cityCode), readCityAccess(cityCode), readCityProducers(cityCode)])
+    : [null, null, null, null];
   const meta = databook ? buildCityPageMeta(databook, context.pref.areaName) : null;
   // 「◯◯市 人口」の問いに本文の文で答える (値はデータブックだけ。MUNI-CITY-PAGE-SNIPPET-01)
   const faq = databook ? buildCityFaq(databook, context.pref.areaName) : [];
@@ -123,6 +134,13 @@ export default async function CityPage({ params }: PageProps) {
     [CITY_INARTICLE_1, CITY_INARTICLE_2, CITY_INARTICLE_3],
     [],
   );
+  // 検索に出している市区町村×テーマへの入口 (2026-12-25)。それまでは地域の Sheet (押すまで HTML に無い) からしか行けなかった。
+  // 範囲は robots・サイトマップと同じ判定なので、対象でない市区町村では空になり何も出さない (最大 24 本)
+  const themeLinks = MUNICIPALITY_SWITCHER_THEMES.filter((theme) => isCityThemeIndexable(cityCode, theme.themeKey)).map((theme) => ({
+    id: theme.themeKey,
+    label: theme.title,
+    href: hrefFor("city-theme", { areaCode, cityCode, themeSlug: theme.themeKey }),
+  }));
   const tracking = `city-${cityCode}`;
   // 市区町村を AdministrativeArea として書き、県に含まれることを示す (MUNI-CITY-PAGE-SNIPPET-01 ④)。
   // Dataset は GSC-DATASET-NESTED-SCHEMA-01 の結果が出るまで付けない
@@ -169,6 +187,14 @@ export default async function CityPage({ params }: PageProps) {
             databook={databook}
             cityShortName={context.cityShortName}
             prefName={context.pref.areaName}
+            afterHeadline={
+              <>
+                {profile && <CityProfileSections profile={profile} cityShortName={context.cityShortName} prefectureCode={areaCode} />}
+                {flow && <CityFlowSection flow={flow} cityShortName={context.cityShortName} prefectureCode={areaCode} />}
+                {access && <CityAccessSection access={access} cityShortName={context.cityShortName} />}
+                {producers && <CityProducersSection producers={producers} cityShortName={context.cityShortName} prefName={context.pref.areaName} />}
+              </>
+            }
             afterHighlights={<FaqSection title={`${context.cityShortName}のよくある質問`} items={faq} />}
             adBeforeSections={rowSections.length > 0 && <AdRow cells={rowSections} position="city-row-1" trackingCategory={tracking} wide />}
             adBeforeChapter={{
@@ -192,6 +218,10 @@ export default async function CityPage({ params }: PageProps) {
               visualization={WARD_MAP_VISUALIZATION}
             />
           </Suspense>
+        )}
+
+        {themeLinks.length > 0 && (
+          <RailLinksCard title={`${context.cityShortName}をテーマ別に見る`} items={themeLinks} trackingSurface="theme_region" />
         )}
 
         <RelatedArticles

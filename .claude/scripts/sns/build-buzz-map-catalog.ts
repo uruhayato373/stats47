@@ -59,6 +59,7 @@ import { loadInventory } from "../../../packages/ops/src/sns/lib/buzz-map-invent
 // x-catalog / sns-posts-store は .cjs (require)
 import { createRequire } from "node:module";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 const require = createRequire(import.meta.url);
 const { getAffinity } = require("../../../packages/ops/src/sns/x-catalog.cjs") as {
   getAffinity: () => Record<string, Record<string, string>>;
@@ -231,7 +232,7 @@ function loadGscImpByKey(): Map<string, number> {
   if (weeks.length === 0) return out;
   const csv = join(GSC_SNAPSHOTS, weeks[weeks.length - 1], "pages.csv");
   if (!existsSync(csv)) return out;
-  const lines = readFileSync(csv, "utf8").split("\n").slice(1);
+  const lines = readCsvParts(csv).split("\n").slice(1);
   for (const line of lines) {
     const m = line.match(/\/ranking\/([a-z0-9-]+)[^,]*,\s*\d+\s*,\s*(\d+)/);
     if (m) out.set(m[1], Math.max(out.get(m[1]) ?? 0, Number(m[2])));

@@ -73,75 +73,99 @@
     },
     {
       "statCode": "00200565",
-      "decision": "hold",
-      "reason": "特定の商品・サービスの支出を月で読める。地域は全国・地方・都市階級までで、県の比較には使えない見込み。"
+      "decision": "exclude",
+      "reason": "県の行が無い。月次61表のどれにも都道府県・市の軸が無いことを2026-12-24に確かめた。"
     },
     {
       "statCode": "00200531",
-      "decision": "hold",
-      "reason": "就業・雇用の月の動きが読める。全国の値が中心で、県の比較にならない。"
+      "decision": "exclude",
+      "reason": "月次113表は全国だけ。県の失業率は四半期と年の推計を指標にしている。"
     },
     {
       "statCode": "00200524",
-      "decision": "hold",
-      "reason": "月別の人口推計。全国の値で、県の比較は年次の指標で足りる。"
+      "decision": "exclude",
+      "reason": "月次12表は全国だけ。県の人口は年の指標で見る。"
     },
     {
       "statCode": "00450071",
-      "decision": "hold",
-      "reason": "賃金の月の動き。賞与月の波はあるが、話題の案が無い。"
+      "decision": "exclude",
+      "reason": "月次42表に都道府県の軸が無い。県の賃金は賃金構造基本統計調査の年の指標で見る。"
     },
     {
       "statCode": "00450399",
-      "decision": "hold",
-      "reason": "医療費の伸びが月で読める。表の地域の単位を確かめてから決める。",
+      "decision": "exclude",
+      "reason": "県別の月の表は前年同月比などの伸び率だけで、医療費の額は年度の表にある。県の比較は1人当たり医療費の年の指標で見る。",
       "issues": [
         "issue:F03"
       ]
     },
     {
       "statCode": "00600120",
-      "decision": "hold",
-      "reason": "住宅着工が月で読める。県の表の有無を確かめてから決める。",
+      "decision": "use",
+      "reason": "住宅と建築物の着工を都道府県別に月で読める (0003114536 は2011年4月以降、0003119748 は2005年以降)。県の順位は年の指標で見て、月は着工の増減と季節の波に使う。",
+      "areaGrain": "prefecture",
+      "tables": [
+        "0003114536",
+        "0003119748"
+      ],
+      "siteUse": [
+        "article"
+      ],
       "issues": [
         "issue:H10"
       ]
     },
     {
       "statCode": "00600350",
-      "decision": "hold",
-      "reason": "鉄道の旅客数が運輸局別に月で読める。県より粗い。",
+      "decision": "exclude",
+      "reason": "地域は運輸局の10区分までで、県の値が無い。",
       "issues": [
         "issue:H03"
       ]
     },
     {
       "statCode": "00600280",
-      "decision": "hold",
-      "reason": "港別の入港と貨物が月で読める。港のランキングと合わせて使う案がある。"
+      "decision": "use",
+      "reason": "港ごとの入港船舶・貨物・コンテナを2010年1月から月で読める。港のランキングの年の値に、月の増減を添える。",
+      "areaGrain": "port",
+      "tables": [
+        "0003130435",
+        "0003130476",
+        "0003130478"
+      ],
+      "siteUse": [
+        "article"
+      ]
     },
     {
       "statCode": "00200571",
-      "decision": "hold",
-      "reason": "品目の小売価格が月で読める。県庁所在市の比較に使える見込みで、表を確かめてから決める。",
+      "decision": "use",
+      "reason": "県庁所在市と人口15万以上の市の品目別の小売価格を、2000年1月から月で読める。値上がりの時期を市ごとに比べる記事に使う。",
+      "areaGrain": "nation-and-cities",
+      "tables": [
+        "0003421913"
+      ],
+      "siteUse": [
+        "article"
+      ],
       "issues": [
         "issue:D01"
       ]
     },
     {
       "statCode": "00200544",
-      "decision": "hold",
-      "reason": "サービス業の売上の月の動き。全国の値が中心。"
+      "decision": "exclude",
+      "reason": "月次7表は全国だけ。"
     },
     {
       "statCode": "00200546",
-      "decision": "hold",
-      "reason": "サービス業の売上の月の動き。全国の値が中心。"
+      "decision": "exclude",
+      "reason": "月次4表は全国だけ。"
     },
     {
       "statCode": "00450023",
-      "decision": "hold",
-      "reason": "病院の患者数と病床利用率が月で読める。季節の波の話題の案が無い。"
+      "decision": "exclude",
+      "reason": "病床利用率と患者数は県別に月で読めるが、月の動きは全国でほぼ同じ形になる冬の増加で、県の差は年の指標に出る。"
     },
     {
       "statCode": "00100001",

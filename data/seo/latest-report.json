@@ -1,57 +1,21 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "period": {
-    "periodStart": "2026-12-14",
-    "periodEnd": "2026-12-20",
+    "periodStart": "2026-12-17",
+    "periodEnd": "2026-12-23",
     "windowDays": 7
   },
-  "inputHash": "8b7c856599cc5ba944795600aedd1361a20ef4c8a34051988406dcffbc23bd31",
+  "inputHash": "7aa5282cd3a27a5dc74cf219ee2b083f3276e56bc764d1abd4ba9b307ce1da27",
   "movements": [
     {
-      "keyword": "藤沢市 人口",
-      "targetPath": "/municipalities/ranking/japanese-population/14000",
-      "before": 229,
-      "after": 55.666666666666664,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": 173.33333333333334
-    },
-    {
-      "keyword": "藤沢市 人口",
-      "targetPath": "/municipalities/ranking/census-population-change-5y/14000",
-      "before": 189,
-      "after": 24.666666666666668,
-      "beforeImpressions": 1,
-      "impressions": 3,
-      "change": 164.33333333333334
-    },
-    {
-      "keyword": "ゴミが多い県ランキング",
-      "targetPath": "/ranking/garbage-total-output",
-      "before": 91,
-      "after": 9,
-      "beforeImpressions": 1,
-      "impressions": 2,
-      "change": 82
-    },
-    {
-      "keyword": "空き家率",
-      "targetPath": "/themes/living-housing",
-      "before": 17.142857142857142,
-      "after": 98,
-      "beforeImpressions": 7,
-      "impressions": 1,
-      "change": -80.85714285714286
-    },
-    {
-      "keyword": "藤沢市 人口",
-      "targetPath": "/municipalities/ranking/census-population-change-rate-5y/14000",
-      "before": 273,
-      "after": 195,
+      "keyword": "看護師 給料ランキング 都道府県",
+      "targetPath": "/ranking/nurse-salary",
+      "before": 5,
+      "after": 87,
       "beforeImpressions": 1,
       "impressions": 1,
-      "change": 78
+      "change": -82
     },
     {
       "keyword": "インバウンド 県 別 ランキング",
@@ -63,6 +27,15 @@
       "change": 77
     },
     {
+      "keyword": "教養娯楽費",
+      "targetPath": "/blog/culture-recreation-expenditure-total-prefecture-gap",
+      "before": 10.5,
+      "after": 84,
+      "beforeImpressions": 2,
+      "impressions": 1,
+      "change": -73.5
+    },
+    {
       "keyword": "薬局数",
       "targetPath": "/blog/pharmacy-count-prefecture-ranking",
       "before": 9,
@@ -72,43 +45,70 @@
       "change": -73
     },
     {
-      "keyword": "京都 人口",
-      "targetPath": "/areas/26000/cities/26100",
-      "before": 77,
-      "after": 10,
-      "beforeImpressions": 1,
+      "keyword": "藤沢市 人口",
+      "targetPath": "/municipalities/ranking/japanese-population/14000",
+      "before": 117,
+      "after": 45,
+      "beforeImpressions": 3,
       "impressions": 1,
-      "change": 67
+      "change": 72
     },
     {
-      "keyword": "可住地面積",
-      "targetPath": "/municipalities/ranking/habitable-area",
-      "before": 69,
-      "after": 4,
-      "beforeImpressions": 1,
+      "keyword": "沖縄 最低賃金",
+      "targetPath": "/areas/47000/labor-wages",
+      "before": 5.5,
+      "after": 77,
+      "beforeImpressions": 2,
       "impressions": 1,
-      "change": 65
+      "change": -71.5
     },
     {
-      "keyword": "青森市 人口",
-      "targetPath": "/areas/02000/cities/02201",
-      "before": 10,
-      "after": 73,
+      "keyword": "全国学力テスト 満点 割合",
+      "targetPath": "/blog/academic-achievement-test-prefecture-ranking",
+      "before": 7,
+      "after": 78,
       "beforeImpressions": 1,
-      "impressions": 3,
-      "change": -63
+      "impressions": 1,
+      "change": -71
+    },
+    {
+      "keyword": "空き家の数",
+      "targetPath": "/themes/living-housing",
+      "before": 88,
+      "after": 20.5,
+      "beforeImpressions": 3,
+      "impressions": 4,
+      "change": 67.5
+    },
+    {
+      "keyword": "大阪人口",
+      "targetPath": "/areas/27000/cities/27100",
+      "before": 68.5,
+      "after": 9.5,
+      "beforeImpressions": 2,
+      "impressions": 2,
+      "change": 59
+    },
+    {
+      "keyword": "神奈川県人口",
+      "targetPath": "/municipalities/ranking/total-population/14000",
+      "before": 9,
+      "after": 67.5,
+      "beforeImpressions": 2,
+      "impressions": 2,
+      "change": -58.5
     }
   ],
   "verdicts": [],
   "selected": {
-    "keyword": "国宝が10以上ある県",
-    "targetPath": "/blog/national-treasure-important-cultural-property-prefecture",
-    "rank": 7.808080808080808,
-    "impressions": 99,
-    "clicks": 0,
+    "keyword": "うつ病が多い都道府県",
+    "targetPath": "/ranking/treatment-rate-mood-disorder-outpatient",
+    "rank": 3.389261744966443,
+    "impressions": 149,
+    "clicks": 7,
     "group": 5,
     "previousMethod": null,
-    "editableFile": null
+    "editableFile": "data/metrics/treatment-rate-mood-disorder-outpatient.ts"
   },
   "observing": [],
   "pendingPublication": [

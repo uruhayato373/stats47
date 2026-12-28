@@ -609,6 +609,13 @@ describe("MetricSwitcherPanel — チャートが空になる指標への退避"
     await waitFor(() => expect(chartedKeys()).toEqual(["wage"]));
   });
 
+  it("読めなかったときは「データがありません」と書かない", async () => {
+    fetchMock.mockResolvedValue({ points: [], source: "none", unavailable: true });
+    renderPanel({ selectedPrefectureCode: "13000", areaName: "東京都" });
+    expect(await screen.findByText(/推移データを読み込めませんでした/)).toBeInTheDocument();
+    expect(screen.queryByText(/推移データがありません/)).toBeNull();
+  });
+
   it("県系列も全国系列も空なら空状態を出す", async () => {
     fetchMock.mockResolvedValue({ points: [], source: "none" });
     renderPanel({ selectedPrefectureCode: "13000", areaName: "東京都" });

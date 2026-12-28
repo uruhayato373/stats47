@@ -16,7 +16,8 @@ import { kdpAsinMap, kdpDailyRows, parseKdpReport, openKdpReports } from '../../
 import { openCoverageReason } from '../../gsc/export-coverage-playwright.mjs';
 
 test('GSC validates ZIP contents, expected categories, row counts and site ownership', () => {
-  execFileSync('python3', ['.claude/scripts/gsc/__tests__/test_ingest_gsc_export.py']);
+  // Windows の python3 は Store の案内だけの空コマンドなので python を使う。日本語の入出力は UTF-8 に固定する
+  execFileSync(process.platform === 'win32' ? 'python' : 'python3', ['-X', 'utf8', '.claude/scripts/gsc/__tests__/test_ingest_gsc_export.py']);
 });
 
 test('GSC expands paginated reasons and never swallows a failed detail click', async () => {

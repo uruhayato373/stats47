@@ -8,8 +8,8 @@ tags: [回遊, 内部リンク, recommendation, blog, ranking, theme, area, GA4]
 
 # サイト回遊グラフ・レコメンド基盤仕様
 
-> 進捗・優先順位のSSOTは
-> `.claude/todo/backlog.md#KAIYU-HUB-01`。
+> 旧カード `KAIYU-HUB-01` は 2026-08-27 に完了して台帳から消えた。次の実装は `.claude/todo/backlog.md` へ起票し直してから始める。
+> §6 以降の `packages/data-configs/src/navigation/`・`scripts/export-navigation-snapshot.ts` は配置の案で、まだ実在しない。
 > 本文書は`seo-audit --focus content`と実装担当が読む詳細参照であり、進捗状態を重複管理しない。
 
 ## 0. 決定

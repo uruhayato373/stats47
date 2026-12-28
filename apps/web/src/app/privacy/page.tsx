@@ -7,6 +7,7 @@
  * 主な内容:
  * - 個人情報の取得と利用目的
  * - Cookie使用について（Google Analytics）
+ * - 端末内の保存（最近見たランキング。希望した人だけ）
  * - 広告配信について（Google AdSense）
  * - 第三者提供
  * - 安全管理措置
@@ -64,7 +65,7 @@ function LegalSection({ number, title, children }: LegalSectionProps) {
 // 静的ページとして生成（24時間ごとに再検証）
 
 // 最終更新日（静的ページなので定数化）
-const LAST_UPDATED_DATE = new Date("2026-05-21");
+const LAST_UPDATED_DATE = new Date("2026-12-25");
 
 // 外部リンクURL
 const EXTERNAL_LINKS = {
@@ -184,7 +185,6 @@ export default function PrivacyPage() {
             当サービスは、以下の場合に個人情報を取得することがあります。
           </p>
           <ul className="space-y-2">
-            <li>ユーザー登録時（メールアドレス、ユーザー名など）</li>
             <li>
               お問い合わせフォーム送信時（お名前、メールアドレス、お問い合わせ内容）
             </li>
@@ -265,6 +265,17 @@ export default function PrivacyPage() {
                   ただし、Cookieを無効にした場合、一部の機能が正常に動作しない可能性があります。
                 </p>
               </div>
+              <div>
+                <h3 className="text-sm font-semibold mb-3">
+                  4.3 端末内の保存（最近見たランキング）
+                </h3>
+                <p>
+                  ランキングのページの「最近見たランキング」を利用者が自分で有効にした場合に限り、
+                  直近3件のランキングの名前、見ていた年とそのときの最新の年、計算方法、詳細を開いた都道府県を、
+                  お使いのブラウザの保存領域（localStorage）に保存します。Cookieは使わず、保存した内容を当サービスや第三者へ送信しません。
+                  初期設定は無効です。同じ場所の「一覧を消す」「保存をやめて消す」で、いつでも削除・停止できます。
+                </p>
+              </div>
             </div>
           </LegalSection>
         </div>
@@ -274,10 +285,9 @@ export default function PrivacyPage() {
           <LegalSection number="5" title="広告配信について">
             <div className="space-y-4">
               <p>
-                現在、当サービスでは第三者配信の広告サービス（Google
-                AdSense）による広告表示と関連スクリプトを一時停止しています。
-                将来再開する場合、広告配信プロバイダーは、ユーザーが当サービスや他のウェブサイトにアクセスした際の情報に基づいて、
-                適切な広告を配信することがあります。
+                当サービスでは、第三者配信の広告サービス（Google AdSense）を利用して広告を掲載しています。
+                Googleなどの第三者配信事業者は、Cookieを使用して、ユーザーが当サービスや他のウェブサイトに過去にアクセスした際の情報に基づいて広告を配信します。
+                ユーザーは、下記の広告設定から、パーソナライズド広告を無効にできます。
               </p>
               <div>
                 <h3 className="text-sm font-semibold mb-3">
@@ -299,7 +309,7 @@ export default function PrivacyPage() {
                         </a>
                       </li>
                       <li>
-                        Google AdSenseのオプトアウト:{" "}
+                        Googleの広告設定:{" "}
                         <a
                           href={EXTERNAL_LINKS.googleAdSettings}
                           target="_blank"
@@ -313,10 +323,6 @@ export default function PrivacyPage() {
                   </li>
                 </ul>
               </div>
-              <p>
-                Google AdSenseを再開した場合、広告配信プロバイダーはCookieを使用して、ユーザーが過去にアクセスしたウェブサイトの情報に基づいて広告を配信することがあります。
-                ユーザーは、上記のオプトアウトページから、パーソナライズド広告を停止できます。
-              </p>
               <div>
                 <h3 className="text-sm font-semibold mb-3">
                   5.2 アフィリエイトプログラムについて
@@ -333,7 +339,6 @@ export default function PrivacyPage() {
                     <strong>Amazonアソシエイト・プログラム</strong>
                     （Amazon.co.jp を宣伝しリンクすることによって紹介料を得る手段を提供する、アフィリエイトプログラム）
                   </li>
-                  <li>その他、第三者が運営するアフィリエイトサービス</li>
                 </ul>
                 <p className="mt-2">
                   これらのプログラムにおいて、広告配信事業者がCookie等を使用して

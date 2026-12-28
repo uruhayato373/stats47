@@ -53,6 +53,7 @@ const ffprobe = path.resolve(
     process.platform +
     '-' +
     process.arch +
+    (process.platform === 'win32' ? '-msvc' : '') +
     '/ffprobe'
 );
 type Topic = { parent: number; pageId: string; label: string };
@@ -183,11 +184,18 @@ export async function prepare(topic: Topic) {
     if (!changes.length) return null;
     const kind = unit === '円' ? '支出額' : '購入量';
     const winners = history.map((h) => h.top[0].name);
+    const openings = {
+      predict: winners[0] + 'の次の首位は？',
+      spoiler:
+        a.name === winners[0]
+          ? null
+          : period + 'の首位は' + a.name + '。いつ逆転？',
+    };
     const props: ShoppingProps = {
       food: title,
       unit,
       history: history.map((h) => ({ ...h, top: h.top.slice(0, 3) })),
-      hook: winners[0] + 'の次の首位は？',
+      hook: openings.predict,
       answer: a.name + 'が' + period + 'の首位',
     };
     const caption =
@@ -223,6 +231,7 @@ export async function prepare(topic: Topic) {
       ...base,
       caption,
       props,
+      openings,
       utm_url: foodUrl,
       content_key: key,
       input: digest([key, history, unit]),

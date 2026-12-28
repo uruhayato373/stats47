@@ -28,7 +28,10 @@ export async function GET(
   if (!isInfraNetworkKey(network) || !FILE_PATTERN.test(path)) {
     return new Response('Not found', { status: 404, headers: NO_STORE_CACHE_HEADERS });
   }
-  const body = await fetchFromR2(infraHistoryKey(network, path)).catch(() => null);
+  const body = await fetchFromR2(infraHistoryKey(network, path)).catch(() => undefined);
+  if (body === undefined) {
+    return new Response('Upstream read failed', { status: 502, headers: NO_STORE_CACHE_HEADERS });
+  }
   if (!body) {
     return new Response('Data unavailable', { status: 404, headers: NO_STORE_CACHE_HEADERS });
   }

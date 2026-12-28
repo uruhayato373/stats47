@@ -40,12 +40,15 @@ export function ThemeSunshineMapSection() {
   useEffect(() => {
     if (!visible || loaded) return;
     let cancelled = false;
-    fetchSunshineMapMeta().then((res) => {
-      if (!cancelled) {
-        setMeta(res);
-        setLoaded(true);
-      }
-    });
+    // 失敗は null (読み込めなかったという文言) として扱い、灰色の枠のまま止めない
+    fetchSunshineMapMeta()
+      .catch(() => null)
+      .then((res) => {
+        if (!cancelled) {
+          setMeta(res);
+          setLoaded(true);
+        }
+      });
     return () => {
       cancelled = true;
     };

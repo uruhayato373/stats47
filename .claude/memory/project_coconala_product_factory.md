@@ -36,7 +36,7 @@ type: project
 **LP反映漏れ (2026-11-12〜13)**: 通常URLに改訂案が出ない問題の修正後、財政LPが市区町村だけの内容に見え、既存の都道府県データが隠れた。
 **原因**: 通常URLの固定版を改訂案に丸ごと置換した。改訂案は追加分析の範囲しか持たず、既存の収録内容を保存する検査がなかった。
 **対策**: `resolveProductDetail` は販売版と改訂案を分けて返す。`productEditions` をLP・note初稿・テーマで共有し、販売版を残して改訂案を別節に表示する。画像は各版のslugから解決し、作成例IDの重複を拒否する。開発中の両ルートはnoindex・未公開表示・Product Offerなし、購入案内は販売版だけ。本番は固定販売版を保持する。全商品で両版の収録内容・作成例・画像・テーマの参照を検査する。
-**証拠**: `apps/web/src/features/products/{editions.ts,product-detail.ts,__tests__/product-detail.test.ts,__tests__/theme-products.test.ts}`、`apps/web/tests/smoke/responsive-layout.spec.ts`、`.claude/scripts/note/__tests__/build-product-landing-preview.test.ts`。表示確認はユーザーが開くURLで行い、専用previewの確認だけで完了にしない。
+**証拠**: `apps/web/src/features/products/{editions.ts,product-detail.ts,__tests__/product-detail.test.ts,__tests__/theme-products.test.ts}`、`apps/web/tests/smoke/responsive-layout.spec.ts`、`apps/web/scripts/lib/__tests__/build-product-landing-preview.test.ts`。表示確認はユーザーが開くURLで行い、専用previewの確認だけで完了にしない。
 
 **商品分析の偏り (2026-11-13)**: 財政の改訂案が単年比較に偏り、家計では目的に記した品目構成の入力・図がなかった。
 **原因**: 原典参照と画像型は検査していたが、推移・構成・地域比較の採否が自由文の目的から計算へ結ばれていなかった。

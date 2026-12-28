@@ -1,0 +1,666 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "blog:vacant-house-crisis",
+      "kind": "blog",
+      "key": "vacant-house-crisis",
+      "title": "徳島は空き家が5軒に1軒、高齢化との相関は0.74",
+      "href": "/blog/vacant-house-crisis",
+      "published": true,
+      "rankingKeys": [
+        "ratio-65-plus",
+        "vacant-housing-ratio"
+      ],
+      "tagIds": [
+        "tag:vacant-houses",
+        "tag:housing",
+        "tag:aging-infrastructure",
+        "tag:earthquake-resistance"
+      ]
+    },
+    {
+      "id": "blog:vacant-houses-city-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-houses-city-four-groups-prefecture-gap",
+      "title": "空き家数1位の東京都は、比率では44位なのか",
+      "href": "/blog/vacant-houses-city-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacant-houses-city",
+        "vacant-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-houses-municipal-per-capita-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-houses-municipal-per-capita-prefecture-gap",
+      "title": "空き家は総数と人口当たりでどう違う？上位の顔ぶれ",
+      "href": "/blog/vacant-houses-municipal-per-capita-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "vacant-houses-city"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-houses-municipal-range-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-houses-municipal-range-prefecture-gap",
+      "title": "空き家の県内差は長野県で883.3戸の開き",
+      "href": "/blog/vacant-houses-municipal-range-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "vacant-houses-city"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-houses-population-decline",
+      "kind": "blog",
+      "key": "vacant-houses-population-decline",
+      "title": "空き家が増えたのは人口が減った町だけか",
+      "href": "/blog/vacant-houses-population-decline",
+      "published": true,
+      "rankingKeys": [
+        "japanese-population",
+        "vacant-houses-city",
+        "vacant-housing-rate-excluding-rental-sale-secondary",
+        "vacant-housing-rate-for-rent",
+        "vacant-housing-ratio"
+      ],
+      "tagIds": [
+        "tag:vacant-houses",
+        "tag:t-96b7af568d8e",
+        "tag:population-decline",
+        "tag:housing",
+        "tag:t-0f04bb93e80e"
+      ]
+    },
+    {
+      "id": "blog:vacant-houses-similar-size-cities-basics",
+      "kind": "blog",
+      "key": "vacant-houses-similar-size-cities-basics",
+      "title": "同じ人口規模の市で空き家が5.1倍違う?",
+      "href": "/blog/vacant-houses-similar-size-cities-basics",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "vacant-houses-city"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-aging-correlation",
+      "kind": "blog",
+      "key": "vacant-housing-aging-correlation",
+      "title": "空き家率と高齢化はなぜ相関する?",
+      "href": "/blog/vacant-housing-aging-correlation",
+      "published": true,
+      "rankingKeys": [
+        "old-population-index",
+        "vacant-housing-rate"
+      ],
+      "tagIds": [
+        "tag:t-96b7af568d8e",
+        "tag:aging-population",
+        "tag:t-180f8e2726c6",
+        "tag:housing",
+        "tag:population-decline"
+      ]
+    },
+    {
+      "id": "blog:vacant-housing-excluding-rental-sale-secondary-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-housing-excluding-rental-sale-secondary-size-comparison-prefecture-gap",
+      "title": "空き家が賃貸用より多い県は34、東京都は逆なのか",
+      "href": "/blog/vacant-housing-excluding-rental-sale-secondary-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-excluding-rental-sale-secondary",
+        "vacant-housing-for-rent"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-for-rent-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-housing-for-rent-top10-overlap-prefecture-gap",
+      "title": "賃貸用の空き家1位の東京都、別荘など二次的住宅は11位？",
+      "href": "/blog/vacant-housing-for-rent-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-for-rent",
+        "vacant-housing-secondary-residences"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-for-sale-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-housing-for-sale-size-comparison-prefecture-gap",
+      "title": "売却用の空き家は賃貸用の0.07倍、全県で下回る",
+      "href": "/blog/vacant-housing-for-sale-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-for-rent",
+        "vacant-housing-for-sale"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-rate-excluding-rental-sale-secondary-municipal-range-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-housing-rate-excluding-rental-sale-secondary-municipal-range-prefecture-gap",
+      "title": "空き家率の県内差は最大26.5ポイントもある？",
+      "href": "/blog/vacant-housing-rate-excluding-rental-sale-secondary-municipal-range-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-rate-excluding-rental-sale-secondary"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-rate-excluding-rental-sale-secondary-similar-size-cities-basics",
+      "kind": "blog",
+      "key": "vacant-housing-rate-excluding-rental-sale-secondary-similar-size-cities-basics",
+      "title": "空き家率は人口規模が近い市で14.1倍も違う?",
+      "href": "/blog/vacant-housing-rate-excluding-rental-sale-secondary-similar-size-cities-basics",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "vacant-housing-rate-excluding-rental-sale-secondary"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-rate-excluding-rental-sale-secondary-top100-municipalities-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-housing-rate-excluding-rental-sale-secondary-top100-municipalities-prefecture-gap",
+      "title": "空き家率が高い100市区町村は、どの県に集まるか",
+      "href": "/blog/vacant-housing-rate-excluding-rental-sale-secondary-top100-municipalities-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-rate-excluding-rental-sale-secondary"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-rate-inherited-home-risk",
+      "kind": "blog",
+      "key": "vacant-housing-rate-inherited-home-risk",
+      "title": "空き家1位は徳島、実家は他人事か",
+      "href": "/blog/vacant-housing-rate-inherited-home-risk",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-rate"
+      ],
+      "tagIds": [
+        "tag:t-96b7af568d8e",
+        "tag:vacant-houses",
+        "tag:housing",
+        "tag:t-8288bae21e7c",
+        "tag:t-1462a7d8531e"
+      ]
+    },
+    {
+      "id": "blog:vacant-housing-rate-rank-shift-basics",
+      "kind": "blog",
+      "key": "vacant-housing-rate-rank-shift-basics",
+      "title": "空き家率1位の徳島県、空き家数では37位？",
+      "href": "/blog/vacant-housing-rate-rank-shift-basics",
+      "published": true,
+      "rankingKeys": [
+        "vacant-houses-city",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-rate-vs-dependent-population-index",
+      "kind": "blog",
+      "key": "vacant-housing-rate-vs-dependent-population-index",
+      "title": "空き家が多い県は働く世代以外の割合も高い?",
+      "href": "/blog/vacant-housing-rate-vs-dependent-population-index",
+      "published": true,
+      "rankingKeys": [
+        "dependent-population-index",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-ratio-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-housing-ratio-four-groups-prefecture-gap",
+      "title": "空き家比率が高い県は持ち家も多い？",
+      "href": "/blog/vacant-housing-ratio-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "owner-occupied-housing-ratio",
+        "vacant-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-ratio-number-one-history-prefecture-gap",
+      "kind": "blog",
+      "key": "vacant-housing-ratio-number-one-history-prefecture-gap",
+      "title": "空き家比率1位は45年で大阪府から徳島県へ交代？",
+      "href": "/blog/vacant-housing-ratio-number-one-history-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
+      "kind": "blog",
+      "key": "vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
+      "title": "空き家が多い県ほど、犯罪は少ないのか？",
+      "href": "/blog/vacant-housing-ratio-vs-penal-code-offenses-recognized-per",
+      "published": true,
+      "rankingKeys": [
+        "criminal-recognition-count",
+        "penal-code-offenses-recognized-per-1000",
+        "vacant-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-secondary-residences-rank-shift-basics",
+      "kind": "blog",
+      "key": "vacant-housing-secondary-residences-rank-shift-basics",
+      "title": "山梨県は二次的住宅6位なのに、その他の空き家は41位？",
+      "href": "/blog/vacant-housing-secondary-residences-rank-shift-basics",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-excluding-rental-sale-secondary",
+        "vacant-housing-secondary-residences"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacant-housing-vs-aging",
+      "kind": "blog",
+      "key": "vacant-housing-vs-aging",
+      "title": "高齢化が進むのに空き家が少ない、山形の逆転",
+      "href": "/blog/vacant-housing-vs-aging",
+      "published": true,
+      "rankingKeys": [
+        "ratio-65-plus",
+        "vacant-housing-rate"
+      ],
+      "tagIds": [
+        "tag:t-96b7af568d8e",
+        "tag:aging-population",
+        "tag:t-6717024a5410",
+        "tag:housing",
+        "tag:population-decline"
+      ]
+    },
+    {
+      "id": "blog:vacant-housing-vs-land-price",
+      "kind": "blog",
+      "key": "vacant-housing-vs-land-price",
+      "title": "空き家が多い県ほど地価は下がる?",
+      "href": "/blog/vacant-housing-vs-land-price",
+      "published": true,
+      "rankingKeys": [
+        "standard-price-change-rate-commercial",
+        "vacant-housing-rate"
+      ],
+      "tagIds": [
+        "tag:t-96b7af568d8e",
+        "tag:land-prices",
+        "tag:commercial-land",
+        "tag:population-decline",
+        "tag:t-3dfcbdc38d3e"
+      ]
+    },
+    {
+      "id": "blog:vacant-housing-vs-welfare-commissioner",
+      "kind": "blog",
+      "key": "vacant-housing-vs-welfare-commissioner",
+      "title": "空き家率と民生委員数、なぜ連動?",
+      "href": "/blog/vacant-housing-vs-welfare-commissioner",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-rate",
+        "welfare-commissioner-count-per-100k"
+      ],
+      "tagIds": [
+        "tag:t-96b7af568d8e",
+        "tag:t-a9d829e3f9f3",
+        "tag:t-5708d979cde6",
+        "tag:aging-population",
+        "tag:regional-disparity"
+      ]
+    },
+    {
+      "id": "blog:vaccination-recipients-disease-prefecture-gap",
+      "kind": "blog",
+      "key": "vaccination-recipients-disease-prefecture-gap",
+      "title": "ＨＰＶワクチンの定期接種者が最も多いのはどこか？",
+      "href": "/blog/vaccination-recipients-disease-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vaccination-recipients-disease"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacuum-cleaner-consumption-quantity-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "vacuum-cleaner-consumption-quantity-change-direction-prefecture-gap",
+      "title": "掃除機の購入台数と支出、同じ向きに動いた市は？",
+      "href": "/blog/vacuum-cleaner-consumption-quantity-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacuum-cleaner-consumption-expenditure",
+        "vacuum-cleaner-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vacuum-cleaner-consumption-quantity-prefecture-gap",
+      "kind": "blog",
+      "key": "vacuum-cleaner-consumption-quantity-prefecture-gap",
+      "title": "掃除機の購入数量、埼玉と青森で約6.5倍",
+      "href": "/blog/vacuum-cleaner-consumption-quantity-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacuum-cleaner-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vegetable-intake-female-age-adjusted-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "vegetable-intake-female-age-adjusted-top10-overlap-prefecture-gap",
+      "title": "宮城県は女性3位でも男性23位？野菜摂取の男女差",
+      "href": "/blog/vegetable-intake-female-age-adjusted-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vegetable-intake-female-age-adjusted",
+        "vegetable-intake-male-age-adjusted"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vegetables-seaweed-group-consumption-expenditure-prefecture",
+      "kind": "blog",
+      "key": "vegetables-seaweed-group-consumption-expenditure-prefecture",
+      "title": "野菜・海藻に最も使うのは神奈川県なのか？",
+      "href": "/blog/vegetables-seaweed-group-consumption-expenditure-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "vegetables-seaweed-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vinegar-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "vinegar-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "酢の支出は岡山市39位なのに購入量は6位？",
+      "href": "/blog/vinegar-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vinegar-consumption-expenditure",
+        "vinegar-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vinegar-consumption-quantity-prefecture-gap",
+      "kind": "blog",
+      "key": "vinegar-consumption-quantity-prefecture-gap",
+      "title": "酢の消費量は鹿児島と滋賀で何倍違う？",
+      "href": "/blog/vinegar-consumption-quantity-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "vinegar-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:vinegar-consumption-quantity-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "vinegar-consumption-quantity-top10-overlap-prefecture-gap",
+      "title": "酢が3位でもしょう油は34位？宇都宮市の食い違い",
+      "href": "/blog/vinegar-consumption-quantity-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "soy-sauce-consumption-quantity",
+        "vinegar-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:violent-crime-per-100k-peak-year-prefecture-gap",
+      "kind": "blog",
+      "key": "violent-crime-per-100k-peak-year-prefecture-gap",
+      "title": "粗暴犯の認知件数は2003年をピークに減ったのか？",
+      "href": "/blog/violent-crime-per-100k-peak-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "violent-crime-per-100k"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:voluntary-auto-insurance-claims-paid-count-number-one-history-prefecture-gap",
+      "kind": "blog",
+      "key": "voluntary-auto-insurance-claims-paid-count-number-one-history-prefecture-gap",
+      "title": "自動車保険の支払件数、1位が東京から愛知に替わったのはいつ？",
+      "href": "/blog/voluntary-auto-insurance-claims-paid-count-number-one-history-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voluntary-auto-insurance-claims-paid-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:voluntary-car-insurance-rate-bodily-injury-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "voluntary-car-insurance-rate-bodily-injury-difference-prefecture-gap",
+      "title": "自動車保険の対人は中位でも車両は41位？和歌山県の差35ポイント",
+      "href": "/blog/voluntary-car-insurance-rate-bodily-injury-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voluntary-car-insurance-rate-bodily-injury",
+        "voluntary-car-insurance-rate-vehicle"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:voluntary-car-insurance-rate-bodily-injury-prefecture-gap",
+      "kind": "blog",
+      "key": "voluntary-car-insurance-rate-bodily-injury-prefecture-gap",
+      "title": "任意自動車保険の普及率、大阪82.8%・沖縄55.0%",
+      "href": "/blog/voluntary-car-insurance-rate-bodily-injury-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voluntary-car-insurance-rate-bodily-injury"
+      ],
+      "tagIds": [
+        "tag:automobiles",
+        "tag:t-31cb06645c5a",
+        "tag:traffic-safety"
+      ]
+    },
+    {
+      "id": "blog:voluntary-car-insurance-rate-property-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "voluntary-car-insurance-rate-property-difference-prefecture-gap",
+      "title": "対物保険の普及率は高いのに車両保険は低い県はどこ？",
+      "href": "/blog/voluntary-car-insurance-rate-property-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voluntary-car-insurance-rate-property",
+        "voluntary-car-insurance-rate-vehicle"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:voluntary-car-insurance-rate-vehicle-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "voluntary-car-insurance-rate-vehicle-rank-shift-prefecture-gap",
+      "title": "車両保険の普及率が10位の鳥取県、人身傷害は33位？",
+      "href": "/blog/voluntary-car-insurance-rate-vehicle-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "auto-insurance-penetration-bodily-injury-actual",
+        "voluntary-car-insurance-rate-vehicle"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:volunteer-activity-annual-participation-rate-15plus-peak-year-prefecture-gap",
+      "kind": "blog",
+      "key": "volunteer-activity-annual-participation-rate-15plus-peak-year-prefecture-gap",
+      "title": "ボランティア活動をした人の割合、40年で何が変わった？",
+      "href": "/blog/volunteer-activity-annual-participation-rate-15plus-peak-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "volunteer-activity-annual-participation-rate-15plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:volunteer-activity-annual-participation-rate-prefecture-gap",
+      "kind": "blog",
+      "key": "volunteer-activity-annual-participation-rate-prefecture-gap",
+      "title": "ボランティアをする人、県で1.84倍の差",
+      "href": "/blog/volunteer-activity-annual-participation-rate-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "volunteer-activity-annual-participation-rate-15plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:volunteer-activity-annual-participation-rate-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "volunteer-activity-annual-participation-rate-rank-shift-prefecture-gap",
+      "title": "ボランティア活動をした人の割合1位の島根県、旅行は41位？",
+      "href": "/blog/volunteer-activity-annual-participation-rate-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "travel-annual-participation-rate",
+        "volunteer-activity-annual-participation-rate-15plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:volunteer-activity-annual-participation-rate-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "volunteer-activity-annual-participation-rate-top10-overlap-prefecture-gap",
+      "title": "ボランティアが多い県はまちづくりも多い？島根県と佐賀県",
+      "href": "/blog/volunteer-activity-annual-participation-rate-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "community-building-volunteer-participation-rate-10plus",
+        "volunteer-activity-annual-participation-rate-10plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:volunteer-firefighters-long-term-growth-prefecture-gap",
+      "kind": "blog",
+      "key": "volunteer-firefighters-long-term-growth-prefecture-gap",
+      "title": "消防団員数、1975年度から減り方が最大の県は？",
+      "href": "/blog/volunteer-firefighters-long-term-growth-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "volunteer-firefighters"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:volunteer-firefighters-working-age-decline",
+      "kind": "blog",
+      "key": "volunteer-firefighters-working-age-decline",
+      "title": "働き手が大きく減った県ほど、消防団員も減ったのか",
+      "href": "/blog/volunteer-firefighters-working-age-decline",
+      "published": true,
+      "rankingKeys": [
+        "total-population",
+        "volunteer-firefighters"
+      ],
+      "tagIds": [
+        "tag:volunteer-fire-brigades",
+        "tag:fire-services",
+        "tag:population-decline",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ]
+    },
+    {
+      "id": "blog:voter-turnout-council-district-number-one-history-prefecture-gap",
+      "kind": "blog",
+      "key": "voter-turnout-council-district-number-one-history-prefecture-gap",
+      "title": "参院選の投票率、1位は39年で4回交代した？",
+      "href": "/blog/voter-turnout-council-district-number-one-history-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voter-turnout-council-district"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:voter-turnout-house-single-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "voter-turnout-house-single-difference-prefecture-gap",
+      "title": "衆院選の投票率、小選挙区と比例代表で最大0.05ポイントしか違わない？",
+      "href": "/blog/voter-turnout-house-single-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voter-turnout-house-proportional",
+        "voter-turnout-house-single"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:voter-turnout-house-single-peak-year-prefecture-gap",
+      "kind": "blog",
+      "key": "voter-turnout-house-single-peak-year-prefecture-gap",
+      "title": "衆議院選挙の投票率、2009年の山から2021年にどこまで下がった？",
+      "href": "/blog/voter-turnout-house-single-peak-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voter-turnout-house-single"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:voter-turnout-house-single-prefecture-gap",
+      "kind": "blog",
+      "key": "voter-turnout-house-single-prefecture-gap",
+      "title": "衆院選の投票率、なぜ山形と山口で15ポイント違うのか",
+      "href": "/blog/voter-turnout-house-single-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voter-turnout-house-single"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:voter-turnout-mayor-prefecture-gap",
+      "kind": "blog",
+      "key": "voter-turnout-mayor-prefecture-gap",
+      "title": "市区町村長選の投票率、上下で3.18倍の開き",
+      "href": "/blog/voter-turnout-mayor-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "voter-turnout-mayor"
+      ],
+      "tagIds": []
+    }
+  ]
+}

@@ -67,7 +67,10 @@ export function readRegionCsv(file) {
   const [header, ...rows] = fs.readFileSync(file, "utf8").replace(/^﻿/, "").trim().split(/\r?\n/).map(parseCsvLine);
   const valueCol = header.indexOf("値");
   const unitCol = header.indexOf("単位");
-  const codeCol = header.findIndex((h, i) => h.endsWith("コード") && rows.every((r) => /^\d{5}$/.test(r[i])));
+  // 社会・人口統計体系は「観測値コード」も 5 桁 (全行 00001) なので、見出しが地域を指す列を先に選び、無ければ値の種類が最も多い列にする
+  const codeCols = header.map((_, i) => i).filter((i) => header[i].endsWith("コード") && rows.every((r) => /^\d{5}$/.test(r[i])));
+  const kinds = (i) => new Set(rows.map((r) => r[i])).size;
+  const codeCol = codeCols.find((i) => /地域|都道府県|市区町村/.test(header[i])) ?? codeCols.sort((x, y) => kinds(y) - kinds(x))[0] ?? -1;
   if (valueCol < 0 || codeCol < 0) fail(`「値」列か地域コードの列が見つかりません (${file})。tools/fetch-csv.mjs が書いた CSV を指定してください。`);
   const codes = new Set(rows.map((r) => r[codeCol]));
   if (codes.size !== rows.length) fail(`地域が重複しています (${file}: ${rows.length} 行に ${codes.size} 地域)。年・男女などを 1 つに絞って取り直してください。`);

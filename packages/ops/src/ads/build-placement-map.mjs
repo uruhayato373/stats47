@@ -30,6 +30,7 @@ import { require as tsxRequire } from "tsx/cjs/api";
 import { isAnchorRow } from "../gsc/analyze-ctr-seesaw.mjs";
 import { R2_PUBLIC_BASE_URL } from "../../../types/mirror/site-config.cjs";
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
+import { readCsvParts } from "../metrics/lib/csv-parts.cjs";
 
 const require = createRequire(import.meta.url);
 const core = require("./lib/placement-map-core.mjs");
@@ -48,7 +49,7 @@ const argAfter = (flag) => {
 
 /** CSV 1 行を素朴に分割する (GSC export はフィールド内カンマを含まない)。 */
 function readCsv(path) {
-  const lines = readFileSync(path, "utf8").split("\n").filter(Boolean);
+  const lines = readCsvParts(path).split("\n").filter(Boolean);
   const head = lines[0].split(",");
   return lines.slice(1).map((l) => {
     const p = l.split(",");

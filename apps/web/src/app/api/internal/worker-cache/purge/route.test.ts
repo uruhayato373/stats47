@@ -132,4 +132,11 @@ describe("POST /api/internal/worker-cache/purge", () => {
     expect(response.status).toBe(502);
     expect(response.headers.get("Cache-Control")).toBe("private, no-store");
   });
+
+  it.each([null, "text", 1, ["https://stats47.jp/"]])("オブジェクトでない本文 %j は 400", async (body) => {
+    const response = await POST(purgeRequest(body));
+
+    expect(response.status).toBe(400);
+    expect(purge).not.toHaveBeenCalled();
+  });
 });

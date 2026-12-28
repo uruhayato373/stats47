@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "week": "2026-W51",
+  "decidedAt": "2026-12-25T22:17:42.980Z",
+  "assessmentContractVersion": 1,
+  "thresholdsVersion": "1.0.0",
+  "thresholdsPath": "packages/ops/src/effect-verdict/thresholds.mjs",
+  "note": "閾値エンジンによる effect ラベルの確定記録。ガード hit は effect/pending に留まる。backlog の status 反映は improvement-triage が行う (本 CLI は書かない)。",
+  "summary": {
+    "total": 1,
+    "byLabel": {
+      "effect/pending": 1
+    },
+    "byGuard": {
+      "insufficient-window": 1,
+      "insufficient-target": 1
+    }
+  },
+  "verdicts": [
+    {
+      "domainId": "gsc-blog-wave",
+      "subjectId": "BLOG-WAVE-2026-12-22-year-refresh",
+      "label": "effect/pending",
+      "reason": "before/after 週が解決できない (snapshot 不足)",
+      "assessment": {
+        "kind": "effect-experiment"
+      },
+      "target": null,
+      "guards": [
+        {
+          "code": "insufficient-window",
+          "detail": "計測窓が確定できない"
+        },
+        {
+          "code": "insufficient-target",
+          "detail": "想定効果値が未登録"
+        }
+      ],
+      "before": null,
+      "after": null,
+      "delta": null,
+      "attainment": null,
+      "sources": [],
+      "window": {
+        "beforeWeek": "2026-W51",
+        "afterWeek": "2026-W51",
+        "elapsedWeeks": -1,
+        "notDue": true
+      },
+      "skipped": true
+    }
+  ]
+}

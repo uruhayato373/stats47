@@ -3,7 +3,6 @@ import { describe, expect, it } from 'vitest';
 
 import {
   excludeFeaturedQuestions,
-  prioritizeSurveyRankings,
   selectSurveyRepresentativeRankings,
 } from './select-survey-representative-rankings';
 
@@ -62,19 +61,6 @@ describe('selectSurveyRepresentativeRankings', () => {
         (item) => item.rankingKey
       )
     ).toEqual(['rice', 'natto', 'ict']);
-  });
-});
-
-describe('prioritizeSurveyRankings', () => {
-  it('指定したランキングを指定順で先頭に並べ、残りは元の順を保つ', () => {
-    const items = [{ rankingKey: 'a' }, { rankingKey: 'b' }, { rankingKey: 'c' }, { rankingKey: 'd' }];
-
-    expect(prioritizeSurveyRankings(items, ['c', 'x', 'b']).map((item) => item.rankingKey)).toEqual([
-      'c',
-      'b',
-      'a',
-      'd',
-    ]);
   });
 });
 

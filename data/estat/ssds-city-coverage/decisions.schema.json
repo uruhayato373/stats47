@@ -52,8 +52,10 @@
             "enum": [
               "candidate",
               "merge",
-              "hold"
-            ]
+              "hold",
+              "exclude"
+            ],
+            "description": "candidate=採用候補 / merge=公開指標と同じ量 / hold=事実が未確認 (recheck 必須) / exclude=対象外 (いまの収録値では載せない。recheck は見直すきっかけ)"
           },
           "reason": {
             "type": "string",

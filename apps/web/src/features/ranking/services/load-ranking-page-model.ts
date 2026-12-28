@@ -2,12 +2,8 @@ import "server-only";
 
 import { readRankingAiContentFromR2 } from "@stats47/ai-content/server";
 import { shouldShowMetricTotal } from "@stats47/data-configs/metric-summary-display";
-import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 import { CAPITAL_CITY_SCOPE, getRankingTitle, resolveRankingValueDisplay } from "@stats47/ranking";
-import {
-  readAllYearsRankingValuesWithReferencesFromR2,
-  readRankingItemsBySurveyFromR2,
-} from "@stats47/ranking/server";
+import { readAllYearsRankingValuesWithReferencesFromR2 } from "@stats47/ranking/server";
 import { isOk } from "@stats47/types";
 
 import { findCategoryByKey } from "@/features/category/server";
@@ -15,8 +11,6 @@ import {
   buildRankingFaq,
   generateRankingPageStructuredData,
 } from "@/features/ranking";
-import { prioritizeSurveyRankings } from "@/features/survey/select-survey-representative-rankings";
-import { getSurveyEditorialContent } from "@/features/survey/survey-editorial";
 
 import { logger } from "@/lib/logger";
 import { rankingAreaScope, withScopedAreaNames } from "@/lib/ranking-area-scope";
@@ -27,7 +21,6 @@ import {
 } from "../lib/build-national-average-series";
 import { cachedFindRankingItem } from "../lib/cached-ranking-item";
 import { rewriteCommentaryUnits } from "../lib/commentary-display-unit";
-import { rankingTop1Value } from "../lib/ranking-top1-label";
 import { selectCurrentAiContent } from "../lib/select-current-ai-content";
 
 const AREA_TYPE = "prefecture" as const;
@@ -35,20 +28,6 @@ const AREA_TYPE = "prefecture" as const;
 /** yearCode (4 桁 / 10 桁フルタイムコード) を 4 桁年に揃えて比較する */
 function sameYear(a: string, b: string): boolean {
   return String(a).slice(0, 4) === String(b).slice(0, 4);
-}
-
-
-/** 右レールの「同じ調査のほかのランキング」の 1 行。top1 は「1位 東京都 1,424万人」(値が無ければ null) */
-export interface SurveyRelatedItem {
-  rankingKey: string;
-  title: string;
-  top1: string | null;
-}
-
-function surveyRankingTop1(item: Parameters<typeof rankingTop1Value>[0]): string | null {
-  const shown = rankingTop1Value(item);
-  if (!item.top1 || !shown) return null;
-  return `${item.top1.rank ?? 1}位 ${item.top1.areaName} ${shown.value}${formatUnitForDisplay(shown.unit)}`;
 }
 
 export async function loadRankingPageModel(rankingKey: string) {
@@ -98,25 +77,6 @@ export async function loadRankingPageModel(rankingKey: string) {
   // 正典: .claude/rules/survey-linkage-standards.md
   const originalSurveys = rankingItem.originalSurveys ?? [];
 
-  // 同じ調査の関連ランキング (先頭 survey の items.json、自分自身を除く)。調査の編集設定の
-  // 「読者の問い」が指すランキングを先頭にする (items.json の順だと家計調査はエアコン消費量・情報通信係数が先に出た)
-  const primarySurveyId = rankingItem.surveyIds?.[0] ?? rankingItem.surveyId ?? null;
-  const surveyPreferredKeys = primarySurveyId
-    ? (getSurveyEditorialContent(primarySurveyId)?.readerQuestions.map((q) => q.rankingKey) ?? [])
-    : [];
-  const surveyRelatedItemsPromise = primarySurveyId
-    ? readRankingItemsBySurveyFromR2(primarySurveyId)
-        .then((r) =>
-          isOk(r)
-            ? prioritizeSurveyRankings(r.data, surveyPreferredKeys)
-                .filter((it) => it.rankingKey !== rankingKey)
-                .slice(0, 5)
-                .map((it) => ({ rankingKey: it.rankingKey, title: it.title, top1: surveyRankingTop1(it) }))
-            : [],
-        )
-        .catch(() => [] as SurveyRelatedItem[])
-    : Promise.resolve([] as SurveyRelatedItem[]);
-
   const categoryPromise = rankingItem.categoryKey
     ? findCategoryByKey(rankingItem.categoryKey)
         .then((r) => (isOk(r) ? r.data : null))
@@ -127,12 +87,10 @@ export async function loadRankingPageModel(rankingKey: string) {
   const [
     { values: allYearsValues, referenceValues },
     aiContent,
-    surveyRelatedItems,
     category,
   ] = await Promise.all([
     allYearsPromise,
     aiContentPromise,
-    surveyRelatedItemsPromise,
     categoryPromise,
   ]);
   // 観測値の年を更新した直後に旧年の考察を表示すると、順位・数値の説明が誤る。
@@ -188,7 +146,6 @@ export async function loadRankingPageModel(rankingKey: string) {
     nationalAverageSeries,
     aiContent: currentAiContent,
     originalSurveys,
-    surveyRelatedItems,
     category,
     breadcrumbCategory,
     structuredData,

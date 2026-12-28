@@ -342,7 +342,7 @@ builder が `renderClass`（KSJ/DPF）または `lane`（e-Stat）から機械�
   (4) catalog に gsi レーン + 10 候補（宿/温泉/谷/沢/新田/島/台/数字/馬/谷戸）を追加（既存レーン件数不変）。
   地名辞書 OSM は不採用（GSI が権威一次ソース）。自然地名は行政コード非提供のため県別集計は空間 join が必要（将来拡張）。
 - **2026-07-17 集客ゲート統合**: buzz-map を「企画→landing→生成→R2→draft→計測」の一体
-  パイプラインへ拡張。(1) **curated レーン新設** — 人選 171 企画の SSOT `data/buzz-map-curated-ideas.ts`
+  パイプラインへ拡張。(1) **curated レーン新設** — 人選 171 企画の SSOT `.claude/scripts/sns/data/buzz-map-curated-ideas.ts`
   （全候補+P0 landing 案・license/sensitivity 手動判定）を builder が machine と統合 (938 entries・alias 統合 82・
   score 100点+landing 補正・hard gate・status upsert は posts.json draft / 後段 status を巻き戻さない)。
   (2) **landing router / contract** (`lib/buzz-map-{router,contract,inventory}-core.mjs`) — §5 の運用フローで strategy/readiness

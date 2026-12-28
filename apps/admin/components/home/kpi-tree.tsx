@@ -1,4 +1,5 @@
 import { kpiPeriod } from "@/lib/kpi-period";
+import { kpiChange, signedPercent, targetRate } from "@/lib/kpi-progress";
 import Link from "next/link";
 
 import { Cell, DataTable, Row, StatusBadge, type Tone } from "@/components/admin-ui";
@@ -14,8 +15,9 @@ import { readKpiSummary } from "@/lib/server/kpi";
 
 const TIER_LABEL = { nsm: "NSM", driver: "駆動", guardrail: "守り" } as const;
 
+/** 計測できているかの状態。良し悪しは「比較」と「目標」の列で読む */
 const STATUS: Record<string, { tone: Tone; label: string }> = {
-  ok: { tone: "good", label: "正常" },
+  ok: { tone: "good", label: "計測済み" },
   partial: { tone: "info", label: "一部" },
   degraded: { tone: "warn", label: "劣化" },
   stale: { tone: "warn", label: "古い" },
@@ -36,9 +38,11 @@ export function KpiTree() {
         </>
       }
     >
-      <DataTable columns={["階層", "KPI", "今週", "比較", "目標", "状態", "施策"]}>
+      <DataTable columns={["階層", "KPI", "今週", "比較", "目標", "計測", "施策"]}>
         {summary.nodes.map((n) => {
           const status = STATUS[n.status] ?? { tone: "neutral" as Tone, label: n.status };
+          const change = kpiChange(n);
+          const rate = targetRate(n);
           return (
             <Row key={n.id}>
               <Cell nowrap muted>
@@ -50,10 +54,11 @@ export function KpiTree() {
               </Cell>
               <Cell nowrap>{n.value ?? <Unmeasured />}</Cell>
               <Cell nowrap muted>
-                {n.previous ?? <Unmeasured />}{n.previous && n.compareWeek && <div className="text-xs">{n.compareWeek}</div>}
+                {n.previous ?? <Unmeasured />}{change !== null && <span className="ml-1">({signedPercent(change)})</span>}{n.previous && n.compareWeek && <div className="text-xs">{n.compareWeek}</div>}
               </Cell>
               <Cell nowrap title={n.target?.basis}>
                 {n.target ? `${n.target.value.toLocaleString("ja-JP")} (${n.target.dueWeek})` : <Unmeasured />}
+                {rate !== null && <div><StatusBadge tone={rate >= 100 ? "good" : "warn"}>{rate >= 100 ? "達成" : `未達 ${rate}%`}</StatusBadge></div>}
               </Cell>
               <Cell>
                 <StatusBadge tone={status.tone}>{status.label}</StatusBadge>

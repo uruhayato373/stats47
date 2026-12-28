@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-label="測り方ごとの高齢化との相関係数" data-theme="light" data-image-template="grouped-bar">
+    <rect width="1080" height="1350" fill="#F8FAFC"/>
+    <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" fill="#18283C">
+      <text x="64" y="120" font-size="63" font-weight="700">測り方ごとの高齢化との相関係数</text>
+      <text x="64" y="184" font-size="32" fill="#475569">65歳以上の割合の上昇との相関係数・47都道府県・2013年から</text>
+      
+      <rect x="64" y="230" width="26" height="26" rx="4" fill="#1e88e5"/><text x="102" y="252" font-size="30" fill="#18283C">相関係数</text><line x1="64" y1="1035.0" x2="1016" y2="1035.0" stroke="#CBD5E1" stroke-width="2.5"/><g data-group="人口比 2023まで"><rect data-value="0.53" x="69.0" y="330.0" width="306.3" height="705.0" fill="#1e88e5"/><text data-label="value" x="222.2" y="322.0" text-anchor="middle" font-size="30" fill="#18283C">0.53</text><text x="222.7" y="1250" text-anchor="middle" font-size="30" fill="#475569">人口比 2023まで</text></g><g data-group="人口比 2019まで"><rect data-value="0.34" x="386.3" y="582.7" width="306.3" height="452.3" fill="#1e88e5"/><text data-label="value" x="539.5" y="574.7" text-anchor="middle" font-size="30" fill="#18283C">0.34</text><text x="540.0" y="1250" text-anchor="middle" font-size="30" fill="#475569">人口比 2019まで</text></g><g data-group="件数 2023まで"><rect data-value="-0.1" x="703.7" y="1035.0" width="306.3" height="133.0" fill="#1e88e5"/><text data-label="value" x="856.8" y="1197.6" text-anchor="middle" font-size="30" fill="#18283C">-0.10</text><text x="857.3" y="1250" text-anchor="middle" font-size="30" fill="#475569">件数 2023まで</text></g>
+      <text x="64" y="1310" font-size="30" fill="#475569">出典：救急・救助の現況・人口推計</text>
+    </g></svg>

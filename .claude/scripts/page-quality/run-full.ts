@@ -11,7 +11,9 @@
  * 2026-09-19 の週次は 45 分で 1,200/6,237 URL しか進まなかった)。代表URLのブラウザ検査では RSC も測る。
  *
  * Usage:
- *   tsx .claude/scripts/page-quality/run-full.ts --base-url https://stats47.jp [--concurrency 4] [--with-browser | --browser-representative] [--skip-rsc] [--runs 3] [--limit 200]
+ *   tsx .claude/scripts/page-quality/run-full.ts --base-url https://stats47.jp [--concurrency 4] [--with-browser | --browser-representative] [--skip-rsc] [--runs 3] [--limit 200] [--rotate 8]
+ *
+ * --rotate N は、県内の市区町村ランキング (同じ部品の約 3.3 万ページ) だけを週ごとに 1/N ずつ調べる。既定は全件。
  *
  * Exit code:
  *   0 = error違反なし
@@ -30,6 +32,7 @@ import { browserPages, reviewPageKeys, type BrowserPage } from "../../../package
 import { createBrowserMeasurementSession } from "../../../packages/ops/src/page-quality/lib/measure-browser";
 import { currentCommitSha } from "../../../packages/ops/src/page-quality/lib/git-diff";
 import { enumerateAllUrls } from "../../../packages/ops/src/page-quality/lib/enumerate-urls";
+import { rotateUrls } from "../../../packages/ops/src/page-quality/lib/rotate-urls";
 import { evaluateAll, loadBudgets } from "../../../packages/ops/src/page-quality/lib/thresholds";
 import {
   appendWeeklySummary,
@@ -58,6 +61,7 @@ function parseArgs() {
     browserRepresentative: args.includes("--browser-representative"),
     skipRsc: args.includes("--skip-rsc"),
     browserRuns,
+    rotate: Number(get("--rotate") ?? "1"),
     limit: get("--limit") ? Number(get("--limit")) : undefined,
   };
 }
@@ -145,6 +149,13 @@ async function main() {
       `sitemap.xmlからURLを1件も列挙できませんでした (${opts.baseUrl}/sitemap.xml)。取得失敗を静かに成功と扱わない。`
     );
   }
+  const rotation = rotateUrls(urls, opts.rotate, new Date());
+  if (rotation.deferred > 0) {
+    console.log(
+      `[page-quality] 公開 ${urls.length} URL のうち、県内の市区町村ランキング ${rotation.rotated} 件は ${opts.rotate} 週で一巡する。今週は組 ${rotation.part + 1}/${opts.rotate}、見送り ${rotation.deferred} 件`
+    );
+  }
+  urls = rotation.urls;
   if (opts.limit) urls = urls.slice(0, opts.limit);
   console.log(`[page-quality] 対象 ${urls.length} URL / 並列 ${opts.concurrency}`);
 

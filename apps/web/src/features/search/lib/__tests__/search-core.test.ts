@@ -121,7 +121,7 @@ describe("filterLowRelevance (SITE-SEARCH-PRECISION-01)", () => {
     expect(filterLowRelevance(results, "子育て").map((r) => r.id)).toEqual(["a", "b"]);
   });
 
-  it("2 語以上の検索で、どちらの語も丸ごと含まない結果を落とし、並びは変えない", () => {
+  it("2 語以上の検索で、探している統計の語を丸ごと含まない結果を落とし、並びは変えない", () => {
     const results = [
       hit("muni-shipment", 743, ["製造", "品", "出荷", "額", "市区", "町村"]),
       hit("shipment", 505, ["製造", "品", "出荷", "額"]),
@@ -129,11 +129,10 @@ describe("filterLowRelevance (SITE-SEARCH-PRECISION-01)", () => {
       hit("muni-only", 180, ["市区", "町村"]),
       hit("product-only", 150, ["品"]),
     ];
-    // 「町村」だけ・「品」だけに当たる結果はどの語も丸ごと含まない
+    // 「町村」だけ・「品」だけに当たる結果と、単位 (市区町村) だけに当たる別の統計を外す
     expect(filterLowRelevance(results, "製造品出荷額 市区町村").map((r) => r.id)).toEqual([
       "muni-shipment",
       "shipment",
-      "muni-only",
     ]);
   });
 
@@ -155,6 +154,7 @@ describe("filterLowRelevance (SITE-SEARCH-PRECISION-01)", () => {
 
   it("どの結果も全部の語を含まなくても 1 位は残る (0 件にしない)", () => {
     const results = [hit("saitama-crime", 47, ["犯罪"]), hit("kumamoto-food", 40, ["熊本"]), hit("noise", 3, ["犯罪"])];
+    // 地域を引かないとき (ここ) は「熊本」も探している語として扱う
     expect(filterLowRelevance(results, "熊本 犯罪").map((r) => r.id)).toEqual(["saitama-crime", "kumamoto-food"]);
   });
 

@@ -54,7 +54,7 @@ npm run note:metrics:test
 
 集計定義・確定時刻は[公式ヘルプ](https://www.help-note.com/hc/ja/articles/360010324194)、
 記事一覧は[公式ヘルプ](https://www.help-note.com/hc/ja/articles/61982766676121)を参照する。
-カバーの指標・比較契約は[`note戦略.md`](../../../../../docs/30_note記事企画/note戦略.md#カバー改善のkpiと比較方法)が正典。
+カバーの指標・比較契約は[`note戦略.md`](../../../../docs/30_note記事企画/note戦略.md#カバー改善のkpiと比較方法)が正典。
 PV/インプレッションをカバーCTRにしない。流入元別PV・記事内クリック・読了はこのCLIでは未取得。
 
 ## 出力
@@ -90,5 +90,5 @@ CLIは自分が開いたPlaywright contextだけを閉じ、専用プロファ�
 storageStateを一時Playwright contextへ読み込み、account/期間/全件ゲートをそのまま適用する。
 生データ・不完全な試行は暗号化private R2、gitには固定コードの成否だけを保存する。セッションはMacの専用profileだけが持つ。
 認証更新は`node packages/ops/src/measurement/refresh-session.mjs note` (人の操作が要るときは`npm run auth:recover -- note`)。詳細は
-[`Playwright認証プロファイル`](../../../../../docs/01_技術設計/07_Playwright認証プロファイル.md#macでの認証付き計測)。
+[`Playwright認証プロファイル`](../../../../docs/01_技術設計/07_Playwright認証プロファイル.md#macでの認証付き計測)。
 実験の開始は自動登録しない。

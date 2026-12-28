@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "地方財政講座の本文・演習・出典",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "chapter",
+      "title",
+      "answer",
+      "paragraphs",
+      "example",
+      "question",
+      "solution",
+      "caution",
+      "sources"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 24
+      },
+      "chapter": {
+        "type": "string",
+        "minLength": 1
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "answer": {
+        "type": "string",
+        "minLength": 1
+      },
+      "paragraphs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "example": {
+        "type": "string",
+        "minLength": 1
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "solution": {
+        "type": "string",
+        "minLength": 1
+      },
+      "caution": {
+        "type": "string",
+        "minLength": 1
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "label",
+            "url"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^https://"
+            }
+          }
+        },
+        "minItems": 1
+      }
+    }
+  },
+  "minItems": 24,
+  "maxItems": 24
+}

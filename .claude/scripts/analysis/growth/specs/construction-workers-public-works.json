@@ -1,0 +1,26 @@
+{
+  "question": "M03 建設業で働く人が多い県は公共工事も多いのか",
+  "metrics": [
+    {
+      "alias": "workers",
+      "key": "construction-employed-residents",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "orders",
+      "key": "public-construction-contract-amount",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "alias": "pop",
+      "key": "total-population",
+      "years": [
+        2020
+      ]
+    }
+  ]
+}

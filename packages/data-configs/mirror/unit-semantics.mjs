@@ -45,6 +45,8 @@ const SCALED_BASE_UNITS = [
   ["m2", "area", "m2", 0],
   ["ha", "area", "m2", 4],
   ["km2", "area", "m2", 6],
+  // 社会・人口統計体系の総面積の単位「１００Ｋm2」(= 100km²)
+  ["100Km2", "area", "m2", 8],
   ["kWh", "energy", "Wh", 3],
   ["MWh", "energy", "Wh", 6],
   // 熱量 (ジュール)。SSDS・都道府県別エネルギー消費統計の最終エネルギー消費量 (TJ)、1人当たり (GJ)、
@@ -223,6 +225,11 @@ export function parseUnit(raw) {
     const single = parseUnit(normalized.slice(1));
     if (single.dimension !== null) return { ...single, normalized };
   }
+
+  // e-Stat の一部の表は百万円を「100万円」と書く (6次産業化総合調査 0004038816)。同じ大きさの単位として読む。
+  if (normalized === "100万円") return { ...parseUnit("百万円"), normalized };
+  // 賃金構造基本統計調査の労働者数は「10人」単位 (社会・人口統計体系 F341204 など)。人の 10 倍として読む。
+  if (normalized === "10人") return { ...parseUnit("人"), normalized, scaleExponent: 1 };
 
   const denominator = parseDenominator(normalized);
   const hasDenominator = denominator !== null;

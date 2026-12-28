@@ -4,11 +4,11 @@
 # ★ユーザー端末 (Claude Code 外) で実行する。Claude Code セッション内では claude CLI への大きい stdin が
 #   サンドボックスでブロックされる (generate-parallel.ts 冒頭コメント)。セッションからは --dry-run だけ。
 #
-# 何をするか (ai-content-gemini-daily.yml のステップをローカルで再現する):
+# 何をするか:
 #   1. build-ai-content-queue.mjs --scope all で R2 からキューを再導出
 #   2. --next N で needs-regen 上位 N (quarantine / not-eligible は除外済み) を選ぶ (--keys で明示指定も可)
 #   3. generate-parallel.ts --model claude-sonnet --critic claude-sonnet --outbox で生成 → 決定的監査 → 意味レビュー
-#   4. record-gemini-run.mjs で history.csv / LATEST.md に run を記録 (トークン・費用換算・通過率)
+#   4. record-ai-content-run.mjs で history.csv / LATEST.md に run を記録 (トークン・費用換算・通過率)
 #   5. record-generation-outcome.mjs で key 別の成否を記録 (★failed は rejected = ゲート/critic 落ちだけ。
 #      skip や CLI 障害・429 を failed にすると 3 run 目で大量 quarantine が起きる)
 #   6. 1 commit にまとめて develop へ push → publish-ai-content.yml が push トリガーで発火
@@ -19,6 +19,7 @@
 #   bash .claude/scripts/ai-content/run-claude-batch.sh                      # 既定 35 件 / sonnet / concurrency 1
 #   bash .claude/scripts/ai-content/run-claude-batch.sh --limit 10 --model claude-haiku --retries 2   # パイロット
 #   bash .claude/scripts/ai-content/run-claude-batch.sh --keys total-population --no-push          # 1 件だけ試す
+#   bash .claude/scripts/ai-content/run-claude-batch.sh --revise-published --keys a,b              # 公開中の誤りだけ直す
 #   bash .claude/scripts/ai-content/run-claude-batch.sh --dry-run                                  # LLM を呼ばない
 #
 # 正典: .claude/rules/ranking-content-standards.md §生成パイプライン / skill /generate-ai-content
@@ -57,6 +58,7 @@ while [ $# -gt 0 ]; do
     --dry-run) DRY_RUN=1; shift ;;
     --no-push) NO_PUSH=1; shift ;;
     --cli-json-schema) EXTRA_GEN+=(--cli-json-schema); shift ;;
+    --revise-published) EXTRA_GEN+=(--revise-published); shift ;;
     --cli-max-thinking) EXTRA_GEN+=(--cli-max-thinking "$2"); shift 2 ;;
     --cli-effort) EXTRA_GEN+=(--cli-effort "$2"); shift 2 ;;
     -h|--help) usage; exit 0 ;;
@@ -67,7 +69,7 @@ done
 # ---- guards ------------------------------------------------------------------
 [[ "$LIMIT" =~ ^[0-9]+$ ]] && [ "$LIMIT" -ge 1 ] && [ "$LIMIT" -le 35 ] \
   || die "--limit は 1〜35 (publish の MAX_PUBLISH=40 未満で 1 push = 1 commit に収める)"
-[[ "$CONCURRENCY" =~ ^[1-3]$ ]] || die "--concurrency は 1〜3 (claude CLI プロセスを並列 spawn するため上限を置く)"
+[[ "$CONCURRENCY" =~ ^[1-8]$ ]] || die "--concurrency は 1〜8 (claude CLI プロセスを並列 spawn するため上限を置く)"
 [[ "$RETRIES" =~ ^[0-3]$ ]] || die "--retries は 0〜3"
 case "$MODEL" in claude-haiku|claude-sonnet|claude-opus) ;; *) die "--model は claude-haiku|claude-sonnet|claude-opus" ;; esac
 case "$CRITIC" in claude-haiku|claude-sonnet|claude-opus|none) ;; *) die "--critic は claude-haiku|claude-sonnet|claude-opus|none" ;; esac
@@ -164,7 +166,7 @@ if [ "$DRY_RUN" = 1 ]; then
 fi
 
 # ---- 4. metrics (history.csv / LATEST.md) ----------------------------------------
-node .claude/scripts/ai-content/record-gemini-run.mjs --report "$REPORT" --run-id "$RUN_ID"
+node .claude/scripts/ai-content/record-ai-content-run.mjs --report "$REPORT" --run-id "$RUN_ID"
 
 # ---- 5. key 別の成否 (failed = rejected のみ) ---------------------------------------
 PASSED="$(node -e "const r=require('$REPORT');console.log(r.results.filter(x=>x.status==='ok').map(x=>x.rankingKey).join(','))")"

@@ -67,7 +67,6 @@ model: sonnet
 - note.com 記事（note-manager）
 - SNS キャプション・動画（sns-producer, sns-renderer）
 - データ操作（data-ingester / snapshot-exporter）
-- ブラウザ自動操作（browser-publisher）
 
 ## 出力先
 
@@ -96,7 +95,7 @@ R2 の書込資格は CI にしか無いので、既存記事の書き戻しは 
 (既定 dry_run=true。中身は下の 3 スクリプト):
 
 ```bash
-# 1. 出典を導出できない図に displaySources を足す (置換表 data/display-sources-backfill.json)
+# 1. 出典を導出できない図に displaySources を足す (置換表 .claude/scripts/blog/data/display-sources-backfill.json)
 gh workflow run blog-data-source-migration.yml --ref main -f mode=backfill-display-sources -f dry_run=false
 # 2. all.json に sources を焼く (sync-snapshots は main のコードで動く)
 gh workflow run sync-snapshots.yml -f only=blog

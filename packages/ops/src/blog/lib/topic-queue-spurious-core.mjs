@@ -115,17 +115,19 @@ export function isSizeMetric(meta) {
  * key が無ければ null。
  */
 export function parseMetricConfigSource(src) {
-  const key = src.match(/"key":\s*"([^"]+)"/)?.[1];
+  // 定義の key は引用符あり ("key": "…") と引用符なし (key: '…') の両方の書き方がある
+  const text = (name) => src.match(new RegExp(`(?:^|[\\s{,])["']?${name}["']?\\s*:\\s*(["'])(.*?)\\1`))?.[2] || "";
+  const key = text("key");
   if (!key) return null;
-  const title = src.match(/"title":\s*"([^"]+)"/)?.[1] || "";
+  const title = text("title");
   // 分母 (人口10万人当たり 等) は subtitle が持つ (unit-semantics-standards.md §4)
-  const subtitle = src.match(/"subtitle":\s*"([^"]+)"/)?.[1] || "";
-  const category = src.match(/"category":\s*"([^"]+)"/)?.[1] || "";
-  const isActive = /"isActive":\s*true/.test(src);
-  const isKakei = /"kind":\s*"kakei-chousa"/.test(src);
-  const unit = src.match(/"unit":\s*"([^"]*)"/)?.[1] || "";
+  const subtitle = text("subtitle");
+  const category = text("category");
+  const isActive = /["']?isActive["']?\s*:\s*true/.test(src);
+  const isKakei = /["']?kind["']?\s*:\s*["']kakei-chousa["']/.test(src);
+  const unit = text("unit");
   // years ブロック内の最大 4 桁年 = 最新年 (from/to 形式・years 配列形式の両対応)
-  const yearsBlock = src.match(/"years":\s*\{[\s\S]*?\}/)?.[0] || "";
+  const yearsBlock = src.match(/["']?years["']?\s*:\s*\{[\s\S]*?\}/)?.[0] || "";
   const yearMatches = yearsBlock.match(/\b(19|20)\d{2}\b/g) || [];
   const yearTo = yearMatches.length > 0 ? Math.max(...yearMatches.map(Number)) : null;
   return { key, title, subtitle, category, isActive, isKakei, unit, yearTo };

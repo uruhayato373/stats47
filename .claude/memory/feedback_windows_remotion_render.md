@@ -12,4 +12,4 @@ metadata:
 
 **Why:** lock は Mac で作られ、Windows の任意依存が入らない。`npm ci` や再インストールで消える。
 
-**How to apply:** 「Windows では描けない」と言う前に上の手順を試す。見本の作成は `npm run review-videos --workspace remotion` で、R2 の取得には会社のプロキシ用の `NODE_OPTIONS` が要る。`RankingShort` の既定 `gesBackground: true` は `public/backgrounds/ges/` の動画を読むが、この PC には無いので、見本は `false` で描く。関連: [[windows-npm-install-rolldown-binding]]、[[windows-script-portability]]
+**How to apply:** 「Windows では描けない」と言う前に上の手順を試す。見本の作成は `npm run review-videos --workspace remotion` で、R2 の取得には会社のプロキシ用の `NODE_OPTIONS` が要る。`RankingShort` の既定 `gesBackground: true` は `public/backgrounds/ges/` の動画を読むが、この PC には無いので、見本は `false` で描く。関連: [[feedback_windows_npm_install_rolldown_binding]]、[[feedback_windows_script_portability]]

@@ -1,0 +1,11 @@
+{
+  "kind": "derived",
+  "source": "厚生労働省の被保護者調査をもとにした社会・人口統計体系の世帯類型別の被保護世帯数 (e-Stat 0000010110)",
+  "transform": "保護率の上位10県と下位10県で、被保護世帯に占める高齢者、傷病・障害者、母子、その他の世帯の割合の中央値を計算する",
+  "generatedBy": ".claude/scripts/analysis/analysis-draft.ts",
+  "displaySources": [
+    {
+      "label": "被保護者調査"
+    }
+  ]
+}

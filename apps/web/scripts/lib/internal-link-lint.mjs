@@ -30,7 +30,7 @@ import { isPrefectureAreaCode } from "../../../../packages/area/mirror/prefectur
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { PREF_AREA_CODES } from "../../../../packages/area/mirror/prefectures.cjs";
+import { PREF_AREA_CODES, to2DigitPrefCode } from "../../../../packages/area/mirror/prefectures.cjs";
 import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 
 /**
@@ -169,9 +169,9 @@ function loadKeySets() {
     rankingPages.filter((page) => page.published === false && !rankingRedirected.has(page.key)).map((page) => page.key),
   );
   // 台帳の段階 (waves) のうち出した段階 (released) の指標だけがページになる (読み込み口 municipality-prefecture-ranking.ts と同じ選び方)
+  const prefectureRankingLedger = JSON.parse(readRequired(SOURCES.municipalityPrefectureRankingKeys));
   const municipalityPrefectureRanking = new Set(
-    JSON.parse(readRequired(SOURCES.municipalityPrefectureRankingKeys))
-      .waves.filter((wave) => wave.status === "released")
+    prefectureRankingLedger.waves.filter((wave) => wave.status === "released")
       .flatMap((wave) => wave.keys),
   );
   if (!municipalityPrefectureRanking.size) {
@@ -180,6 +180,9 @@ function loadKeySets() {
   cache = {
     municipalityRanking,
     municipalityPrefectureRanking,
+    municipalityPrefectureMissing: new Map(
+      prefectureRankingLedger.missingPrefectures.flatMap((group) => group.keys.map((key) => [key, new Set(group.prefectures)])),
+    ),
     geoSlugs,
     geoDatasetIds,
     rankingKnown: known,
@@ -321,6 +324,9 @@ export function lintInternalLinks(content, opts = {}) {
       } else if (prefCode !== undefined && (!sets.areaCodes.has(prefCode) || rest.length)) {
         broken++;
         blockers.push(`リンク切れ (404): ${link.href} — 都道府県コード (01000-47000) の県別ページではない (${where})`);
+      } else if (prefCode !== undefined && sets.municipalityPrefectureMissing.get(rankingKey)?.has(to2DigitPrefCode(prefCode))) {
+        broken++;
+        blockers.push(`リンク切れ (410): ${link.href} — 値のある自治体が少なく県別ページが無い県 (${where})`);
       }
     } else if (type === "ranking") {
       if (!key) continue;

@@ -6,7 +6,7 @@ import { once } from 'node:events';
 import { mkdtemp, mkdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import test from 'node:test';
 
 test('an upstream body failure returns 502 and keeps staged data available', { timeout: 10000 }, async () => {
@@ -29,7 +29,7 @@ test('an upstream body failure returns 502 and keeps staged data available', { t
         setTimeout(() => controller.error(new Error('upstream body failed')), 10);
       }
     }), { status: 200 });`);
-    child = spawn(process.execPath, ['--import', mock,
+    child = spawn(process.execPath, ['--import', pathToFileURL(mock).href,
       fileURLToPath(new URL('../preview-theme-release.mjs', import.meta.url)),
       '--manifest', join(dir, 'manifest.json'), '--stage-dir', dir, '--port', '0',
     ], { stdio: ['ignore', 'pipe', 'pipe'] });

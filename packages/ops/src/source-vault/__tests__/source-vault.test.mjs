@@ -97,6 +97,14 @@ test('source vault profiles follow the canonical private Drive hierarchy', async
       'visual-japan-data': '参考文献/ビジュアルでわかる日本 データに隠された真実/2023年版',
       'color-japan-map': '参考文献/統計から読み解く色分け日本地図/2022年版',
       'tokyo-kakusa-data': '参考文献/データでわかる東京格差/2025年版',
+      'finance-allocation': '参考文献/議員が知っておきたい地方交付税/版不明',
+      'finance-assembly': '参考文献/市議会議員必読！議員として「最低限」知っておきたい自治体の財政知識/版不明',
+      'finance-local-tax': '参考文献/税金の使われ方 地方財政のすべて/版不明',
+      'finance-measures': '参考文献/201212 令和３年度地方財政対策の概要/2021年版',
+      'finance-plan': '参考文献/200201 令和２年度地方財政計画の概要(抜粋)/2020年版',
+      'finance-primer': '参考文献/30分でわかる！財政学入門/版不明',
+      'finance-system': '参考文献/財政のしくみがわかる本/版不明',
+      'finance-whitepaper': '参考文献/地方財政白書（令和８年度）/2026年版',
       'folktales-encyclopedia': '参考文献/47都道府県・民話百科/2019年版',
     }
   );

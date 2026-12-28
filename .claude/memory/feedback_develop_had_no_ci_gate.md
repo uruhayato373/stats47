@@ -33,7 +33,7 @@ maintenance debt 1 件が origin/develop に入ったまま残り、マージ担
 注入経路 (Windows で hook が動かなかったのか `--no-verify` か) は特定していないが、
 **ゲートは原因に依らず着地点で捕まえる**設計なので特定は不要。
 
-関連: [[feedback-shared-working-copy-git-race]] / [[feedback-mutation-test-passes-wrongly]]
+関連: [[feedback_shared_working_copy_git_race]] / [[feedback_mutation_test_passes_wrongly]]
 
 ## 2026-09-07: PR前の共有UI契約を並列検査
 

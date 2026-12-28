@@ -51,6 +51,17 @@ describe('RailCard', () => {
     ).toBeNull();
   });
 
+  it('開閉できる見出しは省略せず折り返す (件数などの末尾が狭い幅で消えない)', () => {
+    render(
+      <>
+        <RailCard title="市区町村で比べられる指標（231件）" collapsible>本文</RailCard>
+        <RailCard title="ふつうの見出し">本文</RailCard>
+      </>
+    );
+    expect(screen.getByRole('heading', { name: '市区町村で比べられる指標（231件）' })).not.toHaveClass('truncate');
+    expect(screen.getByRole('heading', { name: 'ふつうの見出し' })).toHaveClass('truncate');
+  });
+
   it('collapsible は既定閉で、h3 見出しの中の開閉ボタンが本文を隠す', () => {
     render(
       <RailCard title="折りたたみ" collapsible>

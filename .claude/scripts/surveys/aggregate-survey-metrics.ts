@@ -30,6 +30,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(__dirname, "../../..");
@@ -59,7 +60,7 @@ function pickWeeks(): [string, string] {
 // ---------- CSV parse (このデータはカンマ/引用符を含まない単純行) ----------
 function readCsv(file: string): Record<string, string>[] {
   if (!fs.existsSync(file)) return [];
-  const [header, ...lines] = fs.readFileSync(file, "utf8").trim().split("\n");
+  const [header, ...lines] = readCsvParts(file).trim().split("\n");
   const cols = header.split(",");
   return lines.map((l) => {
     const vals = l.split(",");

@@ -33,7 +33,7 @@ const KEYED_STATIC_PARAMS_PAGES: ReadonlyArray<{ file: string; reason: string }>
 const REVALIDATE_WITHOUT_STATIC_PARAMS_PAGES: ReadonlyArray<{ file: string; reason: string }> = [
   { file: "geo/[analysisSlug]/[prefCode]/[stage]/page.tsx", reason: "searchParams (?group=) を読むので ISR にならない。URL-QUERY-INVENTORY-01 で移行判断。" },
   { file: "geo/[analysisSlug]/page.tsx", reason: "searchParams (?pref= ほか) を読むので ISR にならない。URL-QUERY-INVENTORY-01 で移行判断。" },
-  { file: "geo/data/[analysisSlug]/[prefCode]/page.tsx", reason: "未対応。読み取り失敗時に notFound を保存しないかを確かめてから空配列を足す (Geo は CPU の約 2%)。" },
+  { file: "geo/data/[analysisSlug]/[prefCode]/page.tsx", reason: "未対応。読み取り失敗は投げるようにしたので、空配列を足せる (Geo は CPU の約 2%)。" },
   { file: "geo/layers/[layerSlug]/page.tsx", reason: "searchParams (?pref=) を読むので ISR にならない。URL-QUERY-INVENTORY-01 で移行判断。" },
   { file: "geo/population-station-access/[prefCode]/[stage]/page.tsx", reason: "未対応。読み取り失敗時に notFound を保存しないかを確かめてから空配列を足す (Geo は CPU の約 2%)。" },
 ];
@@ -53,7 +53,6 @@ const FORCE_DYNAMIC_PAGES: readonly string[] = [
   "geo/map/page.tsx",
   "geo/page.tsx",
   "geo/shinkansen-population/page.tsx",
-  "municipalities/ranking/[rankingKey]/[prefCode]/page.tsx",
   "municipalities/themes/[themeSlug]/page.tsx",
   "page.tsx",
   "ranking/page.tsx",
@@ -120,7 +119,14 @@ describe("page.tsx の描画方式の契約", () => {
   });
 
   it("CPU の大きい route は実行時 ISR の形になっている", () => {
-    for (const file of ["ranking/[rankingKey]/page.tsx", "areas/[areaCode]/page.tsx", "areas/[areaCode]/[themeSlug]/page.tsx"]) {
+    for (const file of [
+      "ranking/[rankingKey]/page.tsx",
+      "areas/[areaCode]/page.tsx",
+      "areas/[areaCode]/[themeSlug]/page.tsx",
+      "municipalities/ranking/[rankingKey]/page.tsx",
+      // 2026-12-28: force-dynamic のまま約 2.7 万 URL を毎回描き、CPU の 66% を占めていた (CF-CPU-FOLLOWUP-01)
+      "municipalities/ranking/[rankingKey]/[prefCode]/page.tsx",
+    ]) {
       const page = pages.find((p) => p.file === file);
       expect(page, file).toBeDefined();
       expect(hasRevalidate(page!.code), file).toBe(true);

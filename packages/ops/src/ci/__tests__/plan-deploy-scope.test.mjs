@@ -12,7 +12,7 @@ test("運用文書・管理画面・計測の記録だけの push はデプロ�
 });
 
 test("サイトのコード・指標・未知のパスが 1 件でもあればデプロイする", () => {
-  for (const path of ["apps/web/src/a.ts", "data/metrics/a.ts", "data/content/pages/blog.json", "packages/ranking/src/a.ts", "package.json", "package-lock.json", "config/datasets.mjs", ".github/workflows/deploy-workers.yml", "new-dir/a"]) {
+  for (const path of ["apps/web/src/a.ts", "data/metrics/a.ts", "data/content/pages/blog-a.json", "packages/ranking/src/a.ts", "package.json", "package-lock.json", "config/datasets.mjs", ".github/workflows/deploy-workers.yml", "new-dir/a"]) {
     assert.equal(needsDeploy(["docs/a.md", path]), true, path);
   }
 });

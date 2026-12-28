@@ -27403,7 +27403,26 @@
         "d28": "2027-01-14",
         "d56": "2027-02-11"
       },
-      "result": {},
+      "result": {
+        "d7": {
+          "observedAt": "2026-12-26",
+          "status": "quality-only",
+          "values": {},
+          "quality": {
+            "status": "ok",
+            "observedAt": "2026-12-25T21:10:28.321Z",
+            "keysChecked": 32,
+            "oldestLatestDataYear": "2016",
+            "ageReviewKeys": [
+              "fishery-output-value"
+            ],
+            "freshnessStatus": "requires-official-release-check",
+            "missingKeys": 0,
+            "missingKeyList": [],
+            "latestYearPrefCoverageMin": 2
+          }
+        }
+      },
       "notes": "基準は portfolio.json の metricsAllRoutes (非重複の 28 日 2 本 W45+W49)。公開日は本番デプロイ (deploy-workers run 49978118764・a6032246e・2026-12-17)。同時変更: 同じリリースで全テーマ共通の見出しの階層・スマホの表の幅・取得失敗時の表示も変わった。判定ではこれを制約として併記し、因果の効果と断定しない。",
       "evidenceRefs": [
         "data/themes/portfolio.json#fishery-marine/metricsAllRoutes",

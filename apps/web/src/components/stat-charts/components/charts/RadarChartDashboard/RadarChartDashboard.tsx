@@ -16,6 +16,8 @@ import { RadarChartDashboardClient } from "./RadarChartDashboardClient";
 import type { RadarChartData } from "../../../adapters/toRadarChartData";
 import type { DashboardItemProps } from "../../../types";
 
+/** 面として読める最小の軸の数 */
+const MIN_RADAR_AXES = 3;
 
 /**
  * レーダーチャートダッシュボードコンポーネント
@@ -44,31 +46,22 @@ export const RadarChartDashboard = async ({
 
       // 最新年度を ranking_items snapshot から解決
       const itemResult = await readRankingItemFromR2(rankingKey, area.areaType);
-      const latestYear = isOk(itemResult)
-        ? itemResult.data?.latestYear?.yearCode ?? null
-        : null;
+      if (!isOk(itemResult)) throw itemResult.error;
+      const latestYear = itemResult.data?.latestYear?.yearCode;
+      if (!latestYear) continue;
 
-      let foundRow: { rank: number | null } | null = null;
-      if (latestYear) {
-        const valuesResult = await readRankingValuesFromR2(
-          rankingKey,
-          area.areaType,
-          latestYear,
-        );
-        if (isOk(valuesResult)) {
-          const match = valuesResult.data.find((v) => v.areaCode === areaCode);
-          foundRow = match ? { rank: match.rank } : null;
-        }
-      }
+      const valuesResult = await readRankingValuesFromR2(
+        rankingKey,
+        area.areaType,
+        latestYear,
+      );
+      if (!isOk(valuesResult)) throw valuesResult.error;
+      // 値の無い軸は外す。0 点で描くと 47 位と見分けが付かない
+      const rank = valuesResult.data.find((v) => v.areaCode === areaCode)?.rank;
+      if (rank == null) continue;
 
-      if (foundRow) {
-        // 順位ベースのスコア: 1位=100, 47位≈0 (都道府県47件前提)
-        const rank = foundRow.rank ?? 47;
-        const score = Math.round(((47 - rank) / 46) * 100);
-        axisValues[axisDef.key] = score;
-      } else {
-        axisValues[axisDef.key] = 0;
-      }
+      // 順位ベースのスコア: 1位=100, 47位=0 (都道府県47件前提)
+      axisValues[axisDef.key] = Math.round(((47 - rank) / 46) * 100);
 
       resolvedAxes.push({
         key: axisDef.key,
@@ -77,12 +70,14 @@ export const RadarChartDashboard = async ({
       });
     }
 
-    chartData = toRadarChartData(resolvedAxes, [
-      {
-        label: area.areaName,
-        values: axisValues,
-      },
-    ]);
+    if (resolvedAxes.length >= MIN_RADAR_AXES) {
+      chartData = toRadarChartData(resolvedAxes, [
+        {
+          label: area.areaName,
+          values: axisValues,
+        },
+      ]);
+    }
   } catch (err) {
     logger.error({ error: err }, "RadarChartDashboardのデータ取得に失敗しました");
     fetchErrorMessage = "データの取得に失敗しました";

@@ -4,14 +4,14 @@ import React from "react";
 
 import dynamic from "next/dynamic";
 
-import { ChartLoadingCard } from "@/components/charts/ChartState";
+import { ChartLoading } from "@/components/charts/ChartState";
 
 import type { PyramidChartData } from "@stats47/visualization/d3";
 
 
 const PyramidChart = dynamic(
   () => import("@stats47/visualization/d3").then((mod) => mod.PyramidChart),
-  { ssr: false, loading: () => <ChartLoadingCard /> }
+  { ssr: false, loading: () => <ChartLoading viewBox={[928, 400]} /> }
 );
 
 interface PyramidChartClientProps {

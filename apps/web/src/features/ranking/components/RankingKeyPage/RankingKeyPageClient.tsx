@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 
+import { to2DigitPrefCode } from "@stats47/area/area-code";
 import {
     CAPITAL_CITY_SCOPE,
     type RankingAreaScope,
@@ -12,9 +13,11 @@ import {
     metricNameQualifier,
     resolveRankingValueDisplay,
 } from "@stats47/ranking";
+import { normalizationOptionId } from "@stats47/types";
 
 import { ArticleShell, PanelGrid } from "@/components/layout";
 import { ShareButtons } from "@/components/molecules/ShareButtons";
+import { FinanceGuideLink } from "@/components/navigation/FinanceGuideLink";
 
 
 import { RailAdSlot } from "@/features/ads";
@@ -31,6 +34,7 @@ import {
     RankingHeaderStats,
 } from "../RankingHeader";
 import { RankingYearSelector } from "../RankingPageHeader/RankingYearSelector";
+import { RecentRankings } from "../RecentRankings/RecentRankings";
 
 
 
@@ -61,6 +65,8 @@ interface RankingKeyPageClientProps {
     breadcrumb?: React.ReactNode;
     /** 同じ指標の市区町村ページへのリンク (既存の関連付けからサーバーで解決) */
     municipalityLink?: React.ReactNode;
+    /** 引用文に書く元の統計の名前。ページ下の出典の一覧と同じ解決 (サーバー) から渡す */
+    citationSourceNames?: string[];
     /** 見出しの最新年が古いかを測る基準の年 (西暦)。サーバーが描画時に決めて渡す */
     nowYear: number;
 }
@@ -77,6 +83,7 @@ export function RankingKeyPageClient({
     sections = {},
     breadcrumb,
     municipalityLink,
+    citationSourceNames = [],
     nowYear,
 }: RankingKeyPageClientProps) {
     const {
@@ -101,6 +108,9 @@ export function RankingKeyPageClient({
     // responsive classes to eliminate post-hydration CLS (desktop 0.264).
     // The hook file is kept because other non-layout consumers may still use it.
 
+    // 最後に詳細を開いた県。端末内の「最近見たランキング」に条件として残す
+    const [viewedAreaCode, setViewedAreaCode] = useState<string | null>(null);
+
     const presentedItem = useMemo(() => resolveRankingPresentation(activeRankingItem, normalizationType ?? null), [activeRankingItem, normalizationType]);
     const displayInfo = buildRankingDisplayInfo(presentedItem);
     // 表示単位 (万円・億円) はここで 1 回だけ決め、上位と下位・推移・地図・表・県の詳細へ同じ値を渡す。
@@ -119,6 +129,15 @@ export function RankingKeyPageClient({
         if (!top) return undefined;
         return `${displayInfo.title}、1位は${top.areaName}！ ${areaScope.name === CAPITAL_CITY_SCOPE.name ? "あなたの県の県庁所在市" : "あなたの県"}は何位？ #stats47`;
     }, [rankingValues, displayInfo.title, areaScope.name]);
+
+    // 画面に出ている年・計算方法・単位で引用文を作る (開いたときの値で固定しない)
+    const citation = {
+        title: displayInfo.title,
+        scope: currentAreaType === "prefecture" ? `47${areaScope.countNoun}` : "市区町村",
+        yearName: activeRankingItem.availableYears?.find((year) => year.yearCode === currentYear)?.yearName ?? rankingItem.latestYear?.yearName,
+        unit: valueDisplay?.unit ?? displayInfo.unit,
+        sourceNames: citationSourceNames,
+    };
 
     // ヒーローカードのメタ操作行: 年度 select + 都道府県/市区町村 seg
     const metaControls = (
@@ -198,7 +217,7 @@ export function RankingKeyPageClient({
                 updatedAt={activeRankingItem.updatedAt}
                 latestYear={activeRankingItem.latestYear}
                 nowYear={nowYear}
-                shareButton={<ShareButtons title={displayInfo.title} shareText={shareText} variant="menu" />}
+                shareButton={<ShareButtons title={displayInfo.title} shareText={shareText} citation={citation} variant="menu" />}
                 qualifier={headerQualifier}
             />
             {/* 最初の画面で答え (年・1 位・最下位・値と単位) を読めるようにする。市区町村は表を先に見せる形のまま */}
@@ -244,7 +263,11 @@ export function RankingKeyPageClient({
                         cardFooter={sampleCountNote}
                         isPending={isPending}
                         valueDisplay={valueDisplay}
+                        onAreaViewed={setViewedAreaCode}
                     />
+                    {currentAreaType === "prefecture" && (
+                        <FinanceGuideLink from="ranking" contentKey={rankingKey} pref={viewedAreaCode} />
+                    )}
                     <RankingHeaderStats
                         metricTitle={displayInfo.title}
                         presentation={presentedItem.visualization}
@@ -259,7 +282,7 @@ export function RankingKeyPageClient({
                 </PanelGrid>
 
                 {/* 関連記事は広い画面では右レールの先頭 (RankingPageSidebarSection)。同じシェル幅基準で出し分け、二重に出さない */}
-                {/* 関連記事が無い指標では中身が空になる。空の枠が格子の余白 (上下 16px) の空の行を作っていたので隠す (2026-11-26) */}
+                {/* 合う記事が無い指標ではテーマを出す。テーマも無ければ中身が空になり、空の枠は格子の余白の空の行になるので隠す (2026-11-26) */}
                 <div className="order-5 empty:hidden rail:hidden">{sections.relatedArticles}</div>
                 <PanelGrid className="order-6">
                     <RankingPageContentSections
@@ -274,6 +297,24 @@ export function RankingKeyPageClient({
                         areaScope={areaScope}
                         sections={sections}
                     />
+                    {currentAreaType === "prefecture" && (
+                        <RecentRankings
+                            current={{
+                                rankingKey,
+                                title: displayInfo.title,
+                                yearCode: currentYear,
+                                yearName: latestYearName ?? "",
+                                latestYearName: rankingItem.latestYear?.yearName ?? "",
+                                norm: normalizationType ?? null,
+                                normLabel: rankingItem.calculation?.normalizationOptions?.find(
+                                    (option) => normalizationOptionId(option) === normalizationType,
+                                )?.label ?? null,
+                                prefCode: viewedAreaCode ? to2DigitPrefCode(viewedAreaCode) : null,
+                                prefName: rankingValues.find((v) => v.areaCode === viewedAreaCode)?.areaName ?? null,
+                            }}
+                            isPending={isPending}
+                        />
+                    )}
                 </PanelGrid>
             </PanelGrid>
         </ArticleShell>

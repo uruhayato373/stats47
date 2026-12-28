@@ -666,6 +666,278 @@
           "area"
         ]
       }
+    },
+    "finance-local-tax": {
+      "sourceKey": "finance-local-tax",
+      "edition": "unknown",
+      "revision": 2,
+      "sourceRootName": "税金の使われ方 地方財政のすべて",
+      "driveSourceFolderName": "税金の使われ方 地方財政のすべて",
+      "driveEditionFolderName": "版不明",
+      "manifestPath": "data/source-inventory/finance-local-tax/unknown/source-bundle-manifest.json",
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "open-data-curator",
+        "ocrLanguages": [
+          "jpn",
+          "eng"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "theme",
+          "area"
+        ],
+        "pageImage": {
+          "dpi": 120,
+          "format": "jpg",
+          "quality": 90
+        }
+      }
+    },
+    "finance-assembly": {
+      "sourceKey": "finance-assembly",
+      "edition": "unknown",
+      "revision": 2,
+      "sourceRootName": "市議会議員必読！議員として「最低限」知っておきたい自治体の財政知識",
+      "driveSourceFolderName": "市議会議員必読！議員として「最低限」知っておきたい自治体の財政知識",
+      "driveEditionFolderName": "版不明",
+      "manifestPath": "data/source-inventory/finance-assembly/unknown/source-bundle-manifest.json",
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "open-data-curator",
+        "ocrLanguages": [
+          "jpn",
+          "eng"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "theme",
+          "area"
+        ],
+        "pageImage": {
+          "dpi": 120,
+          "format": "jpg",
+          "quality": 90
+        }
+      }
+    },
+    "finance-allocation": {
+      "sourceKey": "finance-allocation",
+      "edition": "unknown",
+      "revision": 2,
+      "sourceRootName": "議員が知っておきたい地方交付税",
+      "driveSourceFolderName": "議員が知っておきたい地方交付税",
+      "driveEditionFolderName": "版不明",
+      "manifestPath": "data/source-inventory/finance-allocation/unknown/source-bundle-manifest.json",
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "open-data-curator",
+        "ocrLanguages": [
+          "jpn",
+          "eng"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "theme",
+          "area"
+        ],
+        "pageImage": {
+          "dpi": 120,
+          "format": "jpg",
+          "quality": 90
+        }
+      }
+    },
+    "finance-system": {
+      "sourceKey": "finance-system",
+      "edition": "unknown",
+      "revision": 2,
+      "sourceRootName": "財政のしくみがわかる本",
+      "driveSourceFolderName": "財政のしくみがわかる本",
+      "driveEditionFolderName": "版不明",
+      "manifestPath": "data/source-inventory/finance-system/unknown/source-bundle-manifest.json",
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "open-data-curator",
+        "ocrLanguages": [
+          "jpn",
+          "eng"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "theme",
+          "area"
+        ],
+        "pageImage": {
+          "dpi": 120,
+          "format": "jpg",
+          "quality": 90
+        }
+      }
+    },
+    "finance-primer": {
+      "sourceKey": "finance-primer",
+      "edition": "unknown",
+      "revision": 2,
+      "sourceRootName": "30分でわかる！財政学入門",
+      "driveSourceFolderName": "30分でわかる！財政学入門",
+      "driveEditionFolderName": "版不明",
+      "manifestPath": "data/source-inventory/finance-primer/unknown/source-bundle-manifest.json",
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "open-data-curator",
+        "ocrLanguages": [
+          "jpn",
+          "eng"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "theme",
+          "area"
+        ],
+        "pageImage": {
+          "dpi": 120,
+          "format": "jpg",
+          "quality": 90
+        }
+      }
+    },
+    "finance-whitepaper": {
+      "sourceKey": "finance-whitepaper",
+      "edition": "2026",
+      "revision": 2,
+      "sourceRootName": "地方財政白書（令和８年度）",
+      "driveSourceFolderName": "地方財政白書（令和８年度）",
+      "driveEditionFolderName": "2026年版",
+      "manifestPath": "data/source-inventory/finance-whitepaper/2026/source-bundle-manifest.json",
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "open-data-curator",
+        "ocrLanguages": [
+          "jpn",
+          "eng"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "theme",
+          "area"
+        ],
+        "pageImage": {
+          "dpi": 144,
+          "format": "jpg",
+          "quality": 90
+        }
+      }
+    },
+    "finance-plan": {
+      "sourceKey": "finance-plan",
+      "edition": "2020",
+      "revision": 2,
+      "sourceRootName": "200201 令和２年度地方財政計画の概要(抜粋)",
+      "driveSourceFolderName": "200201 令和２年度地方財政計画の概要(抜粋)",
+      "driveEditionFolderName": "2020年版",
+      "manifestPath": "data/source-inventory/finance-plan/2020/source-bundle-manifest.json",
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "open-data-curator",
+        "ocrLanguages": [
+          "jpn",
+          "eng"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "theme",
+          "area"
+        ],
+        "pageImage": {
+          "dpi": 120,
+          "format": "jpg",
+          "quality": 90
+        }
+      }
+    },
+    "finance-measures": {
+      "sourceKey": "finance-measures",
+      "edition": "2021",
+      "revision": 2,
+      "sourceRootName": "201212 令和３年度地方財政対策の概要",
+      "driveSourceFolderName": "201212 令和３年度地方財政対策の概要",
+      "driveEditionFolderName": "2021年版",
+      "manifestPath": "data/source-inventory/finance-measures/2021/source-bundle-manifest.json",
+      "processing": {
+        "usageSpecPath": "docs/02_実装計画/46_その他参考文献OCR・クロップ・stats47展開実装仕様.md",
+        "owner": "open-data-curator",
+        "ocrLanguages": [
+          "jpn",
+          "eng"
+        ],
+        "ocrRotationDegrees": 0,
+        "ocrPageSegmentationMode": 6,
+        "internalArtifacts": [
+          "transcript",
+          "page-image",
+          "crop"
+        ],
+        "publicOriginalReuse": "forbidden",
+        "stats47Targets": [
+          "theme",
+          "area"
+        ],
+        "pageImage": {
+          "dpi": 120,
+          "format": "jpg",
+          "quality": 90
+        }
+      }
     }
   }
 }

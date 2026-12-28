@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { METRICS_REGISTRY } from '@stats47/data-configs';
 import { KNOWN_MUNICIPALITY_RANKING_KEYS } from '@stats47/data-configs/geo-scope';
 import { municipalityRankingsForSurvey, municipalitySurveysWithoutHub } from '../municipality-rankings';
 import surveys from '../../../../../data/surveys/master/surveys.json';
@@ -31,6 +32,11 @@ describe('調査別の市区町村ランキング', () => {
       expect(new Set(keys).size, survey.id).toBe(keys.length);
       for (const key of keys) all.add(key);
     }
-    expect(all).toEqual(KNOWN_MUNICIPALITY_RANKING_KEYS);
+    // 統計調査ではない行政の集計 (ふるさと納税) は調査ハブを持たない。理由付きで宣言した指標だけを除く
+    const fromSurvey = [...KNOWN_MUNICIPALITY_RANKING_KEYS].filter(key => {
+      const metric = METRICS_REGISTRY[key];
+      return !(metric.surveyScope === 'not-applicable' && metric.surveyScopeReason);
+    });
+    expect(all).toEqual(new Set(fromSurvey));
   });
 });

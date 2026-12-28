@@ -6,6 +6,7 @@
  *
  * 出力先: data/gsc/snapshots/<YYYY-Www>/
  *   - queries/pages/devices/countries/daily.csv … ローリング28日 (機会発見用)
+ *   - page-queries.csv … 28日のページ×検索語。表示が PAGE_QUERY_MIN_IMPRESSIONS 以上の行だけ (記事の冒頭と検索語の照合用)
  *   - queries-finalized7d.csv / pages-finalized7d.csv … 確定7日 (finalized7d) の明細。前週と重ならないので
  *     カテゴリ別の前週比に使う (lib/gsc-demand.mjs。GSC-DEMAND-REPORT-01)
  *   - summary.json … 確定7日 KPI (finalized7d/previous7d) + rolling28d の期間 metadata 付き summary。
@@ -32,8 +33,11 @@ import { PAGES_FINALIZED_FILE, QUERIES_FINALIZED_FILE, detailCoverage } from "..
 import { GSC_PROPERTY } from "../../../packages/types/mirror/site-config.cjs";
 import { createSearchConsoleClient } from "../../../packages/ops/src/google/google-client.cjs";
 import { datasetDir } from "../../../config/datasets.mjs";
+import { writeCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const SITE_URL = GSC_PROPERTY;
+/** 全行だと週ごとに git が大きくなる。照合に使えない少数の行を落とす。 */
+const PAGE_QUERY_MIN_IMPRESSIONS = 5;
 
 async function fetchAll(searchconsole, dimensions, startDate, endDate) {
   const rows = [];
@@ -97,10 +101,16 @@ async function main() {
     const raw = await fetchAll(searchconsole, [job.dim], job.startDate, job.endDate);
     const normalized = normalize(raw, job.dim);
     const csv = toCsv(normalized, [job.dim, "clicks", "impressions", "ctr", "position"]);
-    writeFileSync(join(outDir, job.file), csv);
+    writeCsvParts(join(outDir, job.file), csv);
     summaryLines.push(`${job.file}: ${normalized.length} rows (${job.startDate}..${job.endDate})`);
     rowsByFile[job.file] = normalized;
   }
+
+  const pageQueries = (await fetchAll(searchconsole, ["page", "query"], startDate, endDate))
+    .filter((r) => r.impressions >= PAGE_QUERY_MIN_IMPRESSIONS)
+    .map((r) => ({ ...normalize([r], "page")[0], query: r.keys[1] }));
+  writeCsvParts(join(outDir, "page-queries.csv"), toCsv(pageQueries, ["page", "query", "clicks", "impressions", "ctr", "position"]));
+  summaryLines.push(`page-queries.csv: ${pageQueries.length} rows (${startDate}..${endDate})`);
 
   // 確定7日 KPI summary (finalized7d/previous7d/rolling28d + 期間 metadata)
   const summary = buildGscSummary({ week, dailyRows: rowsByFile["daily.csv"] ?? [] });

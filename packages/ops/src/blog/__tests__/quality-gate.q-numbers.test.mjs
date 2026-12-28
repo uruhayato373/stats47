@@ -15,6 +15,7 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+// ゲートは .ts を読む。型を外せない Node (22.14 など) でも動くよう tsx を通す
 const GATE = path.resolve(__dirname, '../quality-gate.mjs');
 
 const article = (archetype, body) => `---
@@ -43,7 +44,7 @@ function runGate(md, dataFiles, { asDir = false } = {}) {
   try {
     let out;
     try {
-      out = execFileSync('node', [GATE, asDir ? dir : path.join(dir, 'article.md')], { encoding: 'utf8' });
+      out = execFileSync('node', ['--import', 'tsx', GATE, asDir ? dir : path.join(dir, 'article.md')], { encoding: 'utf8' });
     } catch (e) {
       out = e.stdout;
     }
@@ -80,4 +81,11 @@ test('Q 以外の型ではこの照合をしない', () => {
 test('記事ディレクトリを渡しても article.md を読む', () => {
   const r = runGate(article('Q', BODY), CHART, { asDir: true });
   assert.ok(numberBlocker(r));
+});
+
+test('frontmatter が途中で閉じ published が本文へ落ちた稿を止める', () => {
+  const broken = (r) => r.blockers.find((b) => b.includes('途中で閉じている'));
+  const ok = article('Q', BODY);
+  assert.equal(broken(runGate(ok, CHART)), undefined);
+  assert.ok(broken(runGate(ok.replace('published: false', '---\npublished: false'), CHART)));
 });

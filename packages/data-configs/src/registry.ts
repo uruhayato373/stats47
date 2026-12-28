@@ -61,6 +61,7 @@ import { agriculturalFarmCount } from "../../../data/metrics/agricultural-farm-c
 import { agriculturalIncomeRatio } from "../../../data/metrics/agricultural-income-ratio";
 import { agriculturalIncome } from "../../../data/metrics/agricultural-income";
 import { agriculturalLandConversionArea } from "../../../data/metrics/agricultural-land-conversion-area";
+import { agriculturalManagementEntityCount } from "../../../data/metrics/agricultural-management-entity-count";
 import { agriculturalOutputPerEmployedPerson } from "../../../data/metrics/agricultural-output-per-employed-person";
 import { agriculturalOutputPerWorkerIndividualFarm } from "../../../data/metrics/agricultural-output-per-worker-individual-farm";
 import { agriculturalOutput } from "../../../data/metrics/agricultural-output";
@@ -84,6 +85,7 @@ import { airFareConsumptionExpenditure } from "../../../data/metrics/air-fare-co
 import { airFreshenerConsumptionExpenditure } from "../../../data/metrics/air-freshener-consumption-expenditure";
 import { airPassengerTransport } from "../../../data/metrics/air-passenger-transport";
 import { airportCount } from "../../../data/metrics/airport-count";
+import { airportOver50kmPopulationShare } from "../../../data/metrics/airport-over-50km-population-share";
 import { alcoholSalesPerAdultBeer } from "../../../data/metrics/alcohol-sales-per-adult-beer";
 import { alcoholSalesPerAdultSake } from "../../../data/metrics/alcohol-sales-per-adult-sake";
 import { alcoholSalesPerAdultShochu } from "../../../data/metrics/alcohol-sales-per-adult-shochu";
@@ -157,6 +159,7 @@ import { apparelRetailStoresEstablishmentCensus } from "../../../data/metrics/ap
 import { apparelStoreCount } from "../../../data/metrics/apparel-store-count";
 import { appleConsumptionExpenditure } from "../../../data/metrics/apple-consumption-expenditure";
 import { appleConsumptionQuantity } from "../../../data/metrics/apple-consumption-quantity";
+import { appleHarvestVolume } from "../../../data/metrics/apple-harvest-volume";
 import { aquacultureHarvest } from "../../../data/metrics/aquaculture-harvest";
 import { aquariumCount } from "../../../data/metrics/aquarium-count";
 import { architectAnnualIncome } from "../../../data/metrics/architect-annual-income";
@@ -165,6 +168,7 @@ import { arrivalsFromAbroadForeign } from "../../../data/metrics/arrivals-from-a
 import { arrivalsFromAbroad } from "../../../data/metrics/arrivals-from-abroad";
 import { artMuseumCount } from "../../../data/metrics/art-museum-count";
 import { artificialForestArea } from "../../../data/metrics/artificial-forest-area";
+import { asparagusHarvestVolume } from "../../../data/metrics/asparagus-harvest-volume";
 import { assemblyExpenseMunicipal } from "../../../data/metrics/assembly-expense-municipal";
 import { assemblyExpensesPrefecture } from "../../../data/metrics/assembly-expenses-prefecture";
 import { assessedResidentialLandArea } from "../../../data/metrics/assessed-residential-land-area";
@@ -238,9 +242,11 @@ import { baconConsumptionExpenditure } from "../../../data/metrics/bacon-consump
 import { baconConsumptionQuantity } from "../../../data/metrics/bacon-consumption-quantity";
 import { bacteriologicalTestCount } from "../../../data/metrics/bacteriological-test-count";
 import { bagsGroupConsumptionExpenditure } from "../../../data/metrics/bags-group-consumption-expenditure";
+import { balancedDietRate20plus } from "../../../data/metrics/balanced-diet-rate-20plus";
 import { bambooProduction } from "../../../data/metrics/bamboo-production";
 import { bambooShootConsumptionExpenditure } from "../../../data/metrics/bamboo-shoot-consumption-expenditure";
 import { bambooShootConsumptionQuantity } from "../../../data/metrics/bamboo-shoot-consumption-quantity";
+import { bambooShootProduction } from "../../../data/metrics/bamboo-shoot-production";
 import { bananaConsumptionExpenditure } from "../../../data/metrics/banana-consumption-expenditure";
 import { bananaConsumptionQuantity } from "../../../data/metrics/banana-consumption-quantity";
 import { bankDepositBalancePerPerson } from "../../../data/metrics/bank-deposit-balance-per-person";
@@ -274,8 +280,10 @@ import { beefConsumptionExpenditure } from "../../../data/metrics/beef-consumpti
 import { beefConsumptionQuantity } from "../../../data/metrics/beef-consumption-quantity";
 import { beerConsumptionExpenditure } from "../../../data/metrics/beer-consumption-expenditure";
 import { beerConsumptionQuantity } from "../../../data/metrics/beer-consumption-quantity";
+import { bellPepperHarvestVolume } from "../../../data/metrics/bell-pepper-harvest-volume";
 import { bentoConsumptionExpenditure } from "../../../data/metrics/bento-consumption-expenditure";
 import { beveragesGroupConsumptionExpenditure } from "../../../data/metrics/beverages-group-consumption-expenditure";
+import { bicycleInvolvedTrafficAccidentShare } from "../../../data/metrics/bicycle-involved-traffic-accident-share";
 import { bicyclePurchasesGroupConsumptionExpenditure } from "../../../data/metrics/bicycle-purchases-group-consumption-expenditure";
 import { bidetToiletSeatOwnershipMultiPersonHouseholds } from "../../../data/metrics/bidet-toilet-seat-ownership-multi-person-households";
 import { biomassPowerStationCount } from "../../../data/metrics/biomass-power-station-count";
@@ -337,6 +345,7 @@ import { broadcastReceptionContracts } from "../../../data/metrics/broadcast-rec
 import { broadcastingFeesGroupConsumptionExpenditure } from "../../../data/metrics/broadcasting-fees-group-consumption-expenditure";
 import { broccoliConsumptionExpenditure } from "../../../data/metrics/broccoli-consumption-expenditure";
 import { broccoliConsumptionQuantity } from "../../../data/metrics/broccoli-consumption-quantity";
+import { broccoliHarvestVolume } from "../../../data/metrics/broccoli-harvest-volume";
 import { buddhistBelieversCount } from "../../../data/metrics/buddhist-believers-count";
 import { bufferGreenSpaceArea } from "../../../data/metrics/buffer-green-space-area";
 import { buildingFireBurnedFloorArea } from "../../../data/metrics/building-fire-burned-floor-area";
@@ -350,6 +359,7 @@ import { bullyingRecognizedCases } from "../../../data/metrics/bullying-recogniz
 import { bullyingResolvedCases } from "../../../data/metrics/bullying-resolved-cases";
 import { burdockConsumptionExpenditure } from "../../../data/metrics/burdock-consumption-expenditure";
 import { burdockConsumptionQuantity } from "../../../data/metrics/burdock-consumption-quantity";
+import { burdockHarvestVolume } from "../../../data/metrics/burdock-harvest-volume";
 import { buriedCulturalPropertySpecialistCount } from "../../../data/metrics/buried-cultural-property-specialist-count";
 import { busCommuterPassConsumptionExpenditure } from "../../../data/metrics/bus-commuter-pass-consumption-expenditure";
 import { busDriverAnnualIncome } from "../../../data/metrics/bus-driver-annual-income";
@@ -371,6 +381,7 @@ import { butterConsumptionExpenditure } from "../../../data/metrics/butter-consu
 import { butterConsumptionQuantity } from "../../../data/metrics/butter-consumption-quantity";
 import { cabbageConsumptionExpenditure } from "../../../data/metrics/cabbage-consumption-expenditure";
 import { cabbageConsumptionQuantity } from "../../../data/metrics/cabbage-consumption-quantity";
+import { cabbageHarvestVolume } from "../../../data/metrics/cabbage-harvest-volume";
 import { cableTelevisionSubscribingHouseholds } from "../../../data/metrics/cable-television-subscribing-households";
 import { cableTvFeeConsumptionExpenditure } from "../../../data/metrics/cable-tv-fee-consumption-expenditure";
 import { cakeConsumptionExpenditure } from "../../../data/metrics/cake-consumption-expenditure";
@@ -398,9 +409,11 @@ import { carpenterAnnualIncome } from "../../../data/metrics/carpenter-annual-in
 import { carriedForwardIncomePrefecture } from "../../../data/metrics/carried-forward-income-prefecture";
 import { carrotConsumptionExpenditure } from "../../../data/metrics/carrot-consumption-expenditure";
 import { carrotConsumptionQuantity } from "../../../data/metrics/carrot-consumption-quantity";
+import { carrotHarvestVolume } from "../../../data/metrics/carrot-harvest-volume";
 import { carryoverIncomePrefecture } from "../../../data/metrics/carryover-income-prefecture";
 import { carryoverMunicipal } from "../../../data/metrics/carryover-municipal";
 import { castellaConsumptionExpenditure } from "../../../data/metrics/castella-consumption-expenditure";
+import { cauliflowerHarvestVolume } from "../../../data/metrics/cauliflower-harvest-volume";
 import { cemeteryParkCount } from "../../../data/metrics/cemetery-park-count";
 import { censusHouseholdChangeRate5y } from "../../../data/metrics/census-household-change-rate-5y";
 import { censusPopulationChange5y } from "../../../data/metrics/census-population-change-5y";
@@ -420,6 +433,7 @@ import { cheeseConsumptionExpenditure } from "../../../data/metrics/cheese-consu
 import { cheeseConsumptionQuantity } from "../../../data/metrics/cheese-consumption-quantity";
 import { chestConsumptionExpenditure } from "../../../data/metrics/chest-consumption-expenditure";
 import { chestConsumptionQuantity } from "../../../data/metrics/chest-consumption-quantity";
+import { chestnutHarvestVolume } from "../../../data/metrics/chestnut-harvest-volume";
 import { chickenConsumptionExpenditure } from "../../../data/metrics/chicken-consumption-expenditure";
 import { chickenConsumptionQuantity } from "../../../data/metrics/chicken-consumption-quantity";
 import { chikuwaConsumptionExpenditure } from "../../../data/metrics/chikuwa-consumption-expenditure";
@@ -429,13 +443,22 @@ import { childAbuseConsultationCasesAge1618 } from "../../../data/metrics/child-
 import { childAbuseConsultationCasesAge36 } from "../../../data/metrics/child-abuse-consultation-cases-age-3-6";
 import { childAbuseConsultationCasesAge712 } from "../../../data/metrics/child-abuse-consultation-cases-age-7-12";
 import { childAbuseConsultationCases } from "../../../data/metrics/child-abuse-consultation-cases";
+import { childAsthmaRateAge11 } from "../../../data/metrics/child-asthma-rate-age-11";
+import { childAtopicDermatitisRateAge11 } from "../../../data/metrics/child-atopic-dermatitis-rate-age-11";
 import { childCareHomeCapacity } from "../../../data/metrics/child-care-home-capacity";
 import { childCareHomeCount } from "../../../data/metrics/child-care-home-count";
 import { childCareHomeResidents } from "../../../data/metrics/child-care-home-residents";
 import { childCareHomeStaffCountFulltime } from "../../../data/metrics/child-care-home-staff-count-fulltime";
 import { childConsultationCenterCasesPer1000 } from "../../../data/metrics/child-consultation-center-cases-per-1000";
 import { childConsultationCenterCases } from "../../../data/metrics/child-consultation-center-cases";
+import { childDecayedTeethCountAge12 } from "../../../data/metrics/child-decayed-teeth-count-age-12";
+import { childDentalCariesRateAge11 } from "../../../data/metrics/child-dental-caries-rate-age-11";
+import { childDentalCariesRateAge14 } from "../../../data/metrics/child-dental-caries-rate-age-14";
+import { childObesityRateAge11 } from "../../../data/metrics/child-obesity-rate-age-11";
+import { childObesityRateAge14 } from "../../../data/metrics/child-obesity-rate-age-14";
+import { childPoorEyesightRateAge11 } from "../../../data/metrics/child-poor-eyesight-rate-age-11";
 import { childRearingAllowanceRecipients } from "../../../data/metrics/child-rearing-allowance-recipients";
+import { childUnderweightRateAge14 } from "../../../data/metrics/child-underweight-rate-age-14";
 import { childWelfareExpenditureRatioPrefFinance } from "../../../data/metrics/child-welfare-expenditure-ratio-pref-finance";
 import { childWelfareExpenseMunicipal } from "../../../data/metrics/child-welfare-expense-municipal";
 import { childWelfareExpensesPrefecture } from "../../../data/metrics/child-welfare-expenses-prefecture";
@@ -443,6 +466,7 @@ import { childWelfareFacilityCountBasicExclNursery } from "../../../data/metrics
 import { childWelfareFacilityCountPer100k } from "../../../data/metrics/child-welfare-facility-count-per-100k";
 import { childWelfareFacilityCount } from "../../../data/metrics/child-welfare-facility-count";
 import { childWelfareFacilityStaffCountExclNurseryDedicated } from "../../../data/metrics/child-welfare-facility-staff-count-excl-nursery-dedicated";
+import { childWelfareFacilityStaffCountExclNursery } from "../../../data/metrics/child-welfare-facility-staff-count-excl-nursery";
 import { childWelfareFacilityStaffPer100k } from "../../../data/metrics/child-welfare-facility-staff-per-100k";
 import { childcareApplicants } from "../../../data/metrics/childcare-applicants";
 import { childcareAvgTimeFemaleEmployed } from "../../../data/metrics/childcare-avg-time-female-employed";
@@ -526,6 +550,7 @@ import { coffeeDrinkConsumptionExpenditure } from "../../../data/metrics/coffee-
 import { coffeeShopConsumptionExpenditure } from "../../../data/metrics/coffee-shop-consumption-expenditure";
 import { cohabitingHouseholdMembers } from "../../../data/metrics/cohabiting-household-members";
 import { coldMedicineConsumptionExpenditure } from "../../../data/metrics/cold-medicine-consumption-expenditure";
+import { coldStoragePlantCount } from "../../../data/metrics/cold-storage-plant-count";
 import { collectedAmount } from "../../../data/metrics/collected-amount";
 import { colorectalCancerScreeningRate40plus } from "../../../data/metrics/colorectal-cancer-screening-rate-40plus";
 import { colorectalCancerScreeningRecipientsWorkplace } from "../../../data/metrics/colorectal-cancer-screening-recipients-workplace";
@@ -563,6 +588,7 @@ import { communityCenterStaffFullTime } from "../../../data/metrics/community-ce
 import { communityCenterStaff } from "../../../data/metrics/community-center-staff";
 import { communityCenterVenuesHoldingMeetings } from "../../../data/metrics/community-center-venues-holding-meetings";
 import { communitySportsFacilityCountPerMillion } from "../../../data/metrics/community-sports-facility-count-per-million";
+import { commute60minPlusMainHouseholdRatio } from "../../../data/metrics/commute-60min-plus-main-household-ratio";
 import { commuteAvgTimeFemaleEmployed } from "../../../data/metrics/commute-avg-time-female-employed";
 import { commuteAvgTimeFemale } from "../../../data/metrics/commute-avg-time-female";
 import { commuteAvgTimeMaleEmployed } from "../../../data/metrics/commute-avg-time-male-employed";
@@ -718,6 +744,7 @@ import { cookingOilConsumptionExpenditure } from "../../../data/metrics/cooking-
 import { cookingOilConsumptionQuantity } from "../../../data/metrics/cooking-oil-consumption-quantity";
 import { coreAgriculturalWorkersIndividualFarms } from "../../../data/metrics/core-agricultural-workers-individual-farms";
 import { coreAgriculturalWorkers } from "../../../data/metrics/core-agricultural-workers";
+import { coreFarmWorkerAged65PlusRate } from "../../../data/metrics/core-farm-worker-aged-65-plus-rate";
 import { corporateIncomeH27 } from "../../../data/metrics/corporate-income-h27";
 import { cosmeticCreamConsumptionExpenditure } from "../../../data/metrics/cosmetic-cream-consumption-expenditure";
 import { cpiChangeRateClothing } from "../../../data/metrics/cpi-change-rate-clothing";
@@ -747,6 +774,8 @@ import { craftMaterialsConsumptionExpenditure } from "../../../data/metrics/craf
 import { cramSchoolEstablishmentCount } from "../../../data/metrics/cram-school-establishment-count";
 import { creditPurchaseBorrowingWorkerHouseholds } from "../../../data/metrics/credit-purchase-borrowing-worker-households";
 import { creditPurchaseRepaymentWorkerHouseholds } from "../../../data/metrics/credit-purchase-repayment-worker-households";
+import { crimePreventionVolunteerGroupCount } from "../../../data/metrics/crime-prevention-volunteer-group-count";
+import { crimePreventionVolunteerMemberCount } from "../../../data/metrics/crime-prevention-volunteer-member-count";
 import { crimeRatePer1k } from "../../../data/metrics/crime-rate-per-1k";
 import { criminalArrestRate } from "../../../data/metrics/criminal-arrest-rate";
 import { criminalRecognitionCountOfProstitutionCrimeRate } from "../../../data/metrics/criminal-recognition-count-of-prostitution-crime-rate";
@@ -755,10 +784,15 @@ import { criminalRecognitionCountOfTheftCrimeRate } from "../../../data/metrics/
 import { criminalRecognitionCountOfViolentCrimeRate } from "../../../data/metrics/criminal-recognition-count-of-violent-crime-rate";
 import { criminalRecognitionCount } from "../../../data/metrics/criminal-recognition-count";
 import { croquetteConsumptionExpenditure } from "../../../data/metrics/croquette-consumption-expenditure";
+import { crudeBirthRateCity } from "../../../data/metrics/crude-birth-rate-city";
 import { crudeBirthRate } from "../../../data/metrics/crude-birth-rate";
+import { crudeDeathRateCity } from "../../../data/metrics/crude-death-rate-city";
+import { crudeDeathRateFemale } from "../../../data/metrics/crude-death-rate-female";
+import { crudeDeathRateMale } from "../../../data/metrics/crude-death-rate-male";
 import { crudeDeathRate } from "../../../data/metrics/crude-death-rate";
 import { cucumberConsumptionExpenditure } from "../../../data/metrics/cucumber-consumption-expenditure";
 import { cucumberConsumptionQuantity } from "../../../data/metrics/cucumber-consumption-quantity";
+import { cucumberHarvestVolume } from "../../../data/metrics/cucumber-harvest-volume";
 import { cultivatedArea } from "../../../data/metrics/cultivated-area";
 import { cultivatedLandAreaField } from "../../../data/metrics/cultivated-land-area-field";
 import { cultivatedLandAreaOrchard } from "../../../data/metrics/cultivated-land-area-orchard";
@@ -799,6 +833,8 @@ import { cutFlowersConsumptionExpenditure } from "../../../data/metrics/cut-flow
 import { cutletConsumptionExpenditure } from "../../../data/metrics/cutlet-consumption-expenditure";
 import { daikonConsumptionExpenditure } from "../../../data/metrics/daikon-consumption-expenditure";
 import { daikonConsumptionQuantity } from "../../../data/metrics/daikon-consumption-quantity";
+import { daikonHarvestVolume } from "../../../data/metrics/daikon-harvest-volume";
+import { dailyLifeAffectedRatePer10006plus } from "../../../data/metrics/daily-life-affected-rate-per-1000-6plus";
 import { dailyStepsFemale20to64AgeAdjusted } from "../../../data/metrics/daily-steps-female-20to64-age-adjusted";
 import { dailyStepsMale20to64AgeAdjusted } from "../../../data/metrics/daily-steps-male-20to64-age-adjusted";
 import { dairyCattleCount } from "../../../data/metrics/dairy-cattle-count";
@@ -809,6 +845,7 @@ import { damCount } from "../../../data/metrics/dam-count";
 import { damagedVacantHousingRatio } from "../../../data/metrics/damaged-vacant-housing-ratio";
 import { danceHallCountPrivate } from "../../../data/metrics/dance-hall-count-private";
 import { danceHallCountPublic } from "../../../data/metrics/dance-hall-count-public";
+import { dayCountMaxTemperature40cPlus } from "../../../data/metrics/day-count-max-temperature-40c-plus";
 import { dayRehabilitationOfficeCountGeriatricHealthFacility } from "../../../data/metrics/day-rehabilitation-office-count-geriatric-health-facility";
 import { dayRehabilitationOfficeCountMedicalFacility } from "../../../data/metrics/day-rehabilitation-office-count-medical-facility";
 import { dayRehabilitationUsersGeriatricHealthFacility } from "../../../data/metrics/day-rehabilitation-users-geriatric-health-facility";
@@ -888,6 +925,7 @@ import { dentalClinicCountPer100km2 } from "../../../data/metrics/dental-clinic-
 import { dentalClinicCount } from "../../../data/metrics/dental-clinic-count";
 import { dentalClinicDentistCountFulltime } from "../../../data/metrics/dental-clinic-dentist-count-fulltime";
 import { dentalClinicNurseCount } from "../../../data/metrics/dental-clinic-nurse-count";
+import { dentalClinicSundayHoursRegisteredPer100k } from "../../../data/metrics/dental-clinic-sunday-hours-registered-per-100k";
 import { dentalCtClinicRate } from "../../../data/metrics/dental-ct-clinic-rate";
 import { dentalFeeConsumptionExpenditure } from "../../../data/metrics/dental-fee-consumption-expenditure";
 import { dentalGuidancePersonDaysInfants } from "../../../data/metrics/dental-guidance-person-days-infants";
@@ -1017,12 +1055,14 @@ import { divorcedRatioMaleAge5059 } from "../../../data/metrics/divorced-ratio-m
 import { divorcesPerTotalPopulation } from "../../../data/metrics/divorces-per-total-population";
 import { divorces } from "../../../data/metrics/divorces";
 import { doctorAnnualIncome } from "../../../data/metrics/doctor-annual-income";
+import { doctorlessDistrictCount } from "../../../data/metrics/doctorless-district-count";
 import { dogRegistrationCount } from "../../../data/metrics/dog-registration-count";
 import { domesticBankDepositBalance } from "../../../data/metrics/domestic-bank-deposit-balance";
 import { domesticPackageTourConsumptionExpenditure } from "../../../data/metrics/domestic-package-tour-consumption-expenditure";
 import { domesticServicesGroupConsumptionExpenditure } from "../../../data/metrics/domestic-services-group-consumption-expenditure";
 import { domesticStudentRemittanceConsumptionExpenditure } from "../../../data/metrics/domestic-student-remittance-consumption-expenditure";
 import { domesticTravelConsumptionByDestination } from "../../../data/metrics/domestic-travel-consumption-by-destination";
+import { domesticTravelSpendingPerVisitorByDestination } from "../../../data/metrics/domestic-travel-spending-per-visitor-by-destination";
 import { domesticViolenceConsultationsPer100k } from "../../../data/metrics/domestic-violence-consultations-per-100k";
 import { domesticViolenceConsultations } from "../../../data/metrics/domestic-violence-consultations";
 import { donationsConsumptionExpenditure } from "../../../data/metrics/donations-consumption-expenditure";
@@ -1039,6 +1079,7 @@ import { driedMackerelConsumptionQuantity } from "../../../data/metrics/dried-ma
 import { driedNoriConsumptionExpenditure } from "../../../data/metrics/dried-nori-consumption-expenditure";
 import { driedShiitakeConsumptionExpenditure } from "../../../data/metrics/dried-shiitake-consumption-expenditure";
 import { driedShiitakeConsumptionQuantity } from "../../../data/metrics/dried-shiitake-consumption-quantity";
+import { driedShiitakeProduction } from "../../../data/metrics/dried-shiitake-production";
 import { driedSoupConsumptionExpenditure } from "../../../data/metrics/dried-soup-consumption-expenditure";
 import { driedUdonSobaConsumptionExpenditure } from "../../../data/metrics/dried-udon-soba-consumption-expenditure";
 import { driedUdonSobaConsumptionQuantity } from "../../../data/metrics/dried-udon-soba-consumption-quantity";
@@ -1136,8 +1177,10 @@ import { earlyNeonatalDeaths } from "../../../data/metrics/early-neonatal-deaths
 import { earmarkedTaxLocal } from "../../../data/metrics/earmarked-tax-local";
 import { earmarkedTaxMunicipalTax } from "../../../data/metrics/earmarked-tax-municipal-tax";
 import { earmarkedTaxPrefecturalTax } from "../../../data/metrics/earmarked-tax-prefectural-tax";
+import { earthquakeCountSeismicIntensity1Plus } from "../../../data/metrics/earthquake-count-seismic-intensity-1-plus";
 import { earthquakeRenovationRate } from "../../../data/metrics/earthquake-renovation-rate";
 import { earthquakeRetrofitHousing } from "../../../data/metrics/earthquake-retrofit-housing";
+import { edamameHarvestVolume } from "../../../data/metrics/edamame-harvest-volume";
 import { educationAidRecipientsElementaryJuniorHigh } from "../../../data/metrics/education-aid-recipients-elementary-junior-high";
 import { educationAttainmentElementaryJuniorHigh } from "../../../data/metrics/education-attainment-elementary-junior-high";
 import { educationAttainmentGraduatesTotal } from "../../../data/metrics/education-attainment-graduates-total";
@@ -1166,6 +1209,7 @@ import { educationRelatedExpenditureWorkerHouseholdsNationalSurvey } from "../..
 import { educationWorkerHouseholds } from "../../../data/metrics/education-worker-households";
 import { eggplantConsumptionExpenditure } from "../../../data/metrics/eggplant-consumption-expenditure";
 import { eggplantConsumptionQuantity } from "../../../data/metrics/eggplant-consumption-quantity";
+import { eggplantHarvestVolume } from "../../../data/metrics/eggplant-harvest-volume";
 import { eggsGroupConsumptionExpenditure } from "../../../data/metrics/eggs-group-consumption-expenditure";
 import { eggsGroupConsumptionQuantity } from "../../../data/metrics/eggs-group-consumption-quantity";
 import { elderlyCareEmploymentRate } from "../../../data/metrics/elderly-care-employment-rate";
@@ -1259,6 +1303,9 @@ import { elementarySchoolLongAbsenceRatioNonattendanceOver30daysPer1000 } from "
 import { elementarySchoolLongAbsenceRatioOver30daysPer1000 } from "../../../data/metrics/elementary-school-long-absence-ratio-over-30days-per-1000";
 import { elementarySchoolLongTermAbsenceSchoolRefusal } from "../../../data/metrics/elementary-school-long-term-absence-school-refusal";
 import { elementarySchoolLongTermAbsentPupilsIllness30DaysPlus } from "../../../data/metrics/elementary-school-long-term-absent-pupils-illness-30-days-plus";
+import { elementarySchoolPopulationHalvingShare } from "../../../data/metrics/elementary-school-population-halving-share";
+import { elementarySchoolPupilsBullyingDisapprovalRate } from "../../../data/metrics/elementary-school-pupils-bullying-disapproval-rate";
+import { elementarySchoolPupilsConsultAdultsRate } from "../../../data/metrics/elementary-school-pupils-consult-adults-rate";
 import { elementarySchoolPupilsMultiGradePublic } from "../../../data/metrics/elementary-school-pupils-multi-grade-public";
 import { elementarySchoolPupilsNational } from "../../../data/metrics/elementary-school-pupils-national";
 import { elementarySchoolPupilsPrivate } from "../../../data/metrics/elementary-school-pupils-private";
@@ -1266,6 +1313,7 @@ import { elementarySchoolPupilsPublic } from "../../../data/metrics/elementary-s
 import { elementarySchoolPupilsSingleGradePublic } from "../../../data/metrics/elementary-school-pupils-single-grade-public";
 import { elementarySchoolPupilsSpecialNeedsPublic } from "../../../data/metrics/elementary-school-pupils-special-needs-public";
 import { elementarySchoolReturneePupils } from "../../../data/metrics/elementary-school-returnee-pupils";
+import { elementarySchoolStudentsPerSchoolCity } from "../../../data/metrics/elementary-school-students-per-school-city";
 import { elementarySchoolStudentsPerTeacher } from "../../../data/metrics/elementary-school-students-per-teacher";
 import { elementarySchoolTeachersFemale } from "../../../data/metrics/elementary-school-teachers-female";
 import { elementarySchoolTeachersMale } from "../../../data/metrics/elementary-school-teachers-male";
@@ -1449,6 +1497,7 @@ import { employeesNationalLocalGovernmentEstablishmentEnterpriseCensus } from ".
 import { employeesNonAgricultureExclPublic } from "../../../data/metrics/employees-non-agriculture-excl-public";
 import { employeesNonAgriculture } from "../../../data/metrics/employees-non-agriculture";
 import { employeesOtherServices } from "../../../data/metrics/employees-other-services";
+import { employeesPensionAverageMonthlyAmount } from "../../../data/metrics/employees-pension-average-monthly-amount";
 import { employeesPensionBeneficiaryCount } from "../../../data/metrics/employees-pension-beneficiary-count";
 import { employeesPensionCoveredEstablishmentCount } from "../../../data/metrics/employees-pension-covered-establishment-count";
 import { employeesPensionDisabilityBeneficiaryCount } from "../../../data/metrics/employees-pension-disability-beneficiary-count";
@@ -1557,6 +1606,7 @@ import { exclusiveResidentialDistrictArea } from "../../../data/metrics/exclusiv
 import { exclusiveResidentialDwellings } from "../../../data/metrics/exclusive-residential-dwellings";
 import { expenditureOtherThanActualWorkerHouseholds } from "../../../data/metrics/expenditure-other-than-actual-worker-households";
 import { exteriorConstructionConsumptionExpenditure } from "../../../data/metrics/exterior-construction-consumption-expenditure";
+import { extremelyHotDaysNormal } from "../../../data/metrics/extremely-hot-days-normal";
 import { eyeglassesConsumptionExpenditure } from "../../../data/metrics/eyeglasses-consumption-expenditure";
 import { fabricConsumptionExpenditure } from "../../../data/metrics/fabric-consumption-expenditure";
 import { fabricSoftenerConsumptionExpenditure } from "../../../data/metrics/fabric-softener-consumption-expenditure";
@@ -1578,6 +1628,8 @@ import { farmExpenditureAvgPropensityToConsume } from "../../../data/metrics/far
 import { farmExpenditureHouseholdExpenses } from "../../../data/metrics/farm-expenditure-household-expenses";
 import { farmHouseholdExpenditurePerMonth } from "../../../data/metrics/farm-household-expenditure-per-month";
 import { farmIncomeDisposableIncome } from "../../../data/metrics/farm-income-disposable-income";
+import { farmSuccessorSecuredRate } from "../../../data/metrics/farm-successor-secured-rate";
+import { farmersMarketSalesAmount } from "../../../data/metrics/farmers-market-sales-amount";
 import { farmsByCultivatedAreaCommercialFarmsArea03To05ha } from "../../../data/metrics/farms-by-cultivated-area-commercial-farms-area-0-3-to-0-5ha";
 import { farmsByCultivatedAreaCommercialFarmsArea05To10ha } from "../../../data/metrics/farms-by-cultivated-area-commercial-farms-area-0-5-to-1-0ha";
 import { farmsByCultivatedAreaCommercialFarmsArea10To15ha } from "../../../data/metrics/farms-by-cultivated-area-commercial-farms-area-1-0-to-1-5ha";
@@ -1609,6 +1661,7 @@ import { financeInsurancePrivateSales } from "../../../data/metrics/finance-insu
 import { financialAssetsBalanceMultiPersonHouseholds } from "../../../data/metrics/financial-assets-balance-multi-person-households";
 import { financialAssetsBalanceSavingsBalanceMultiPersonHouseholds } from "../../../data/metrics/financial-assets-balance-savings-balance-multi-person-households";
 import { financialAssetsBalanceSavingsBalanceWorkerHouseholds } from "../../../data/metrics/financial-assets-balance-savings-balance-worker-households";
+import { financialAssetsPerHousehold } from "../../../data/metrics/financial-assets-per-household";
 import { financialDebtBalance } from "../../../data/metrics/financial-debt-balance";
 import { financialLiabilitiesBalanceWorkerHouseholdsTwoOrMorePerson } from "../../../data/metrics/financial-liabilities-balance-worker-households-two-or-more-person";
 import { financialLiteracyCorrectRate } from "../../../data/metrics/financial-literacy-correct-rate";
@@ -1772,6 +1825,7 @@ import { foodRetailStoresEstablishmentCensus } from "../../../data/metrics/food-
 import { foodSanitationInspectionCount } from "../../../data/metrics/food-sanitation-inspection-count";
 import { foodSanitationInspection } from "../../../data/metrics/food-sanitation-inspection";
 import { foodSelfSufficiencyRateCalorie } from "../../../data/metrics/food-self-sufficiency-rate-calorie";
+import { foodSelfSufficiencyRateProduction } from "../../../data/metrics/food-self-sufficiency-rate-production";
 import { foodStoreCount } from "../../../data/metrics/food-store-count";
 import { foodWorkerHouseholds } from "../../../data/metrics/food-worker-households";
 import { footwearGroupConsumptionExpenditure } from "../../../data/metrics/footwear-group-consumption-expenditure";
@@ -1824,6 +1878,7 @@ import { freshSeafoodGroupConsumptionExpenditure } from "../../../data/metrics/f
 import { freshSeafoodGroupConsumptionQuantity } from "../../../data/metrics/fresh-seafood-group-consumption-quantity";
 import { freshShiitakeConsumptionExpenditure } from "../../../data/metrics/fresh-shiitake-consumption-expenditure";
 import { freshShiitakeConsumptionQuantity } from "../../../data/metrics/fresh-shiitake-consumption-quantity";
+import { freshShiitakeProduction } from "../../../data/metrics/fresh-shiitake-production";
 import { freshUdonSobaConsumptionExpenditure } from "../../../data/metrics/fresh-udon-soba-consumption-expenditure";
 import { freshUdonSobaConsumptionQuantity } from "../../../data/metrics/fresh-udon-soba-consumption-quantity";
 import { freshVegetablesConsumptionExpenditure } from "../../../data/metrics/fresh-vegetables-consumption-expenditure";
@@ -1837,6 +1892,9 @@ import { fruitVegetableJuiceConsumptionExpenditure } from "../../../data/metrics
 import { fruitsGroupConsumptionExpenditure } from "../../../data/metrics/fruits-group-consumption-expenditure";
 import { fulfillmentRate } from "../../../data/metrics/fulfillment-rate";
 import { fullTimeFarmsCommercialFarms } from "../../../data/metrics/full-time-farms-commercial-farms";
+import { fullTimeWorkersAged45Plus } from "../../../data/metrics/full-time-workers-aged-45-plus";
+import { fullTimeWorkersAged55Plus } from "../../../data/metrics/full-time-workers-aged-55-plus";
+import { fullTimeWorkersAged65Plus } from "../../../data/metrics/full-time-workers-aged-65-plus";
 import { fulltimePhysiciansGeneralHospitalPer100beds } from "../../../data/metrics/fulltime-physicians-general-hospital-per-100beds";
 import { funeralExpenseConsumptionExpenditure } from "../../../data/metrics/funeral-expense-consumption-expenditure";
 import { furikakeConsumptionExpenditure } from "../../../data/metrics/furikake-consumption-expenditure";
@@ -1851,11 +1909,13 @@ import { furnitureHouseholdGoodsExpenditureRatioMultiPersonHouseholds } from "..
 import { furnitureHouseholdRetailFloorArea } from "../../../data/metrics/furniture-household-retail-floor-area";
 import { furnitureHouseholdServiceConsumptionExpenditure } from "../../../data/metrics/furniture-household-service-consumption-expenditure";
 import { furnitureHouseholdWorkerHouseholds } from "../../../data/metrics/furniture-household-worker-households";
+import { furusatoDonationAmountCity } from "../../../data/metrics/furusato-donation-amount-city";
 import { furusatoDonationAmountPrefecture } from "../../../data/metrics/furusato-donation-amount-prefecture";
 import { furusatoDonationCountPrefecture } from "../../../data/metrics/furusato-donation-count-prefecture";
 import { furusatoFundraisingCostPrefecture } from "../../../data/metrics/furusato-fundraising-cost-prefecture";
 import { furusatoReturnGiftProcurementCostPrefecture } from "../../../data/metrics/furusato-return-gift-procurement-cost-prefecture";
 import { furusatoReturnGiftShippingCostPrefecture } from "../../../data/metrics/furusato-return-gift-shipping-cost-prefecture";
+import { furusatoTaxDeductionCity } from "../../../data/metrics/furusato-tax-deduction-city";
 import { furusatoTaxDeductionMunicipalPrefecture } from "../../../data/metrics/furusato-tax-deduction-municipal-prefecture";
 import { furusatoTaxDeductionPrefecturalPrefecture } from "../../../data/metrics/furusato-tax-deduction-prefectural-prefecture";
 import { futonConsumptionExpenditure } from "../../../data/metrics/futon-consumption-expenditure";
@@ -1875,6 +1935,7 @@ import { garbageTotalOutput } from "../../../data/metrics/garbage-total-output";
 import { gardenMaintenanceConsumptionExpenditure } from "../../../data/metrics/garden-maintenance-consumption-expenditure";
 import { gardenPlantsConsumptionExpenditure } from "../../../data/metrics/garden-plants-consumption-expenditure";
 import { gardeningSuppliesConsumptionExpenditure } from "../../../data/metrics/gardening-supplies-consumption-expenditure";
+import { garlicHarvestVolume } from "../../../data/metrics/garlic-harvest-volume";
 import { gasConsumptionExpenditure } from "../../../data/metrics/gas-consumption-expenditure";
 import { gasCookingApplianceConsumptionExpenditure } from "../../../data/metrics/gas-cooking-appliance-consumption-expenditure";
 import { gasStationCountPer100km } from "../../../data/metrics/gas-station-count-per-100km";
@@ -1944,6 +2005,7 @@ import { generalClinicCountVenereology } from "../../../data/metrics/general-cli
 import { generalClinicCount } from "../../../data/metrics/general-clinic-count";
 import { generalClinicNurseCount } from "../../../data/metrics/general-clinic-nurse-count";
 import { generalClinicPhysicianCountFulltime } from "../../../data/metrics/general-clinic-physician-count-fulltime";
+import { generalClinicSundayHoursRegisteredPer100k } from "../../../data/metrics/general-clinic-sunday-hours-registered-per-100k";
 import { generalDiningOutGroupConsumptionExpenditure } from "../../../data/metrics/general-dining-out-group-consumption-expenditure";
 import { generalDustEmissionFacilityCount } from "../../../data/metrics/general-dust-emission-facility-count";
 import { generalFundsPrefecture } from "../../../data/metrics/general-funds-prefecture";
@@ -2052,6 +2114,7 @@ import { generalRevenueRatioPrefFinance } from "../../../data/metrics/general-re
 import { generalSupermarkets } from "../../../data/metrics/general-supermarkets";
 import { generalWardBedCount } from "../../../data/metrics/general-ward-bed-count";
 import { generalWarehouseAnnualInbound } from "../../../data/metrics/general-warehouse-annual-inbound";
+import { genericDrugDispensingShare } from "../../../data/metrics/generic-drug-dispensing-share";
 import { geothermalPowerPlantCount } from "../../../data/metrics/geothermal-power-plant-count";
 import { geriatricHealthFacilityAssistantNurseCount } from "../../../data/metrics/geriatric-health-facility-assistant-nurse-count";
 import { geriatricHealthFacilityCapacity } from "../../../data/metrics/geriatric-health-facility-capacity";
@@ -2099,9 +2162,11 @@ import { gradeSeparatedCrossingCount } from "../../../data/metrics/grade-separat
 import { gradeSeparatedPedestrianCrossingsPer1000Km } from "../../../data/metrics/grade-separated-pedestrian-crossings-per-1000-km";
 import { grapeConsumptionExpenditure } from "../../../data/metrics/grape-consumption-expenditure";
 import { grapeConsumptionQuantity } from "../../../data/metrics/grape-consumption-quantity";
+import { grapeHarvestVolume } from "../../../data/metrics/grape-harvest-volume";
 import { grasslandAreaNonForest } from "../../../data/metrics/grassland-area-non-forest";
 import { greenBeansConsumptionExpenditure } from "../../../data/metrics/green-beans-consumption-expenditure";
 import { greenBeansConsumptionQuantity } from "../../../data/metrics/green-beans-consumption-quantity";
+import { greenOnionHarvestVolume } from "../../../data/metrics/green-onion-harvest-volume";
 import { greenPepperConsumptionExpenditure } from "../../../data/metrics/green-pepper-consumption-expenditure";
 import { greenPepperConsumptionQuantity } from "../../../data/metrics/green-pepper-consumption-quantity";
 import { greenTeaConsumptionExpenditure } from "../../../data/metrics/green-tea-consumption-expenditure";
@@ -2215,6 +2280,8 @@ import { hamburgSteakConsumptionExpenditure } from "../../../data/metrics/hambur
 import { hamburgerConsumptionExpenditure } from "../../../data/metrics/hamburger-consumption-expenditure";
 import { handbagConsumptionExpenditure } from "../../../data/metrics/handbag-consumption-expenditure";
 import { handbagConsumptionQuantity } from "../../../data/metrics/handbag-consumption-quantity";
+import { handballThrowJuniorHigh2Female } from "../../../data/metrics/handball-throw-junior-high2-female";
+import { handballThrowJuniorHigh2Male } from "../../../data/metrics/handball-throw-junior-high2-male";
 import { happoshuConsumptionExpenditure } from "../../../data/metrics/happoshu-consumption-expenditure";
 import { happoshuConsumptionQuantity } from "../../../data/metrics/happoshu-consumption-quantity";
 import { hatConsumptionExpenditure } from "../../../data/metrics/hat-consumption-expenditure";
@@ -2234,6 +2301,8 @@ import { healthCheckupFastEatingRate } from "../../../data/metrics/health-checku
 import { healthCheckupFastWalkingRate } from "../../../data/metrics/health-checkup-fast-walking-rate";
 import { healthCheckupGlucoseMedicationRate } from "../../../data/metrics/health-checkup-glucose-medication-rate";
 import { healthCheckupHba1c65PlusRate } from "../../../data/metrics/health-checkup-hba1c-65-plus-rate";
+import { healthCheckupHeartDiseaseHistoryRate } from "../../../data/metrics/health-checkup-heart-disease-history-rate";
+import { healthCheckupKidneyDiseaseHistoryRate } from "../../../data/metrics/health-checkup-kidney-disease-history-rate";
 import { healthCheckupLateDinnerRate } from "../../../data/metrics/health-checkup-late-dinner-rate";
 import { healthCheckupLipidMedicationRate } from "../../../data/metrics/health-checkup-lipid-medication-rate";
 import { healthCheckupRate20plus } from "../../../data/metrics/health-checkup-rate-20plus";
@@ -2250,10 +2319,12 @@ import { healthCheckupRecipientsMunicipality } from "../../../data/metrics/healt
 import { healthCheckupRecipientsTuberculosis } from "../../../data/metrics/health-checkup-recipients-tuberculosis";
 import { healthCheckupRecipients } from "../../../data/metrics/health-checkup-recipients";
 import { healthCheckupSmokingRate } from "../../../data/metrics/health-checkup-smoking-rate";
+import { healthCheckupStrokeHistoryRate } from "../../../data/metrics/health-checkup-stroke-history-rate";
 import { healthCheckupSufficientSleepRate } from "../../../data/metrics/health-checkup-sufficient-sleep-rate";
 import { healthCheckupWeightGain10kgRate } from "../../../data/metrics/health-checkup-weight-gain-10kg-rate";
 import { healthConsumablesConsumptionExpenditure } from "../../../data/metrics/health-consumables-consumption-expenditure";
 import { healthImpairmentTeachersPublic } from "../../../data/metrics/health-impairment-teachers-public";
+import { healthInsuranceAssociationMedicalCostGap } from "../../../data/metrics/health-insurance-association-medical-cost-gap";
 import { healthInsurancePremiumConsumptionExpenditure } from "../../../data/metrics/health-insurance-premium-consumption-expenditure";
 import { healthMedicalExpenditureTotal } from "../../../data/metrics/health-medical-expenditure-total";
 import { healthPhysicalEducationExpenseMunicipal } from "../../../data/metrics/health-physical-education-expense-municipal";
@@ -2279,6 +2350,7 @@ import { heatstrokeDeaths } from "../../../data/metrics/heatstroke-deaths";
 import { heatstrokeEmergencyTransportsPer100k } from "../../../data/metrics/heatstroke-emergency-transports-per-100k";
 import { heatstrokeEmergencyTransports } from "../../../data/metrics/heatstroke-emergency-transports";
 import { henEggProduction } from "../../../data/metrics/hen-egg-production";
+import { highElevationPopulationShare } from "../../../data/metrics/high-elevation-population-share";
 import { highSchoolAdvancementRateFemale } from "../../../data/metrics/high-school-advancement-rate-female";
 import { highSchoolAdvancementRateMale } from "../../../data/metrics/high-school-advancement-rate-male";
 import { highSchoolAdvancementRate } from "../../../data/metrics/high-school-advancement-rate";
@@ -2298,6 +2370,7 @@ import { highSchoolDaytimeCourseEducationCostPerStudent } from "../../../data/me
 import { highSchoolEducationCostFulltimePerStudent } from "../../../data/metrics/high-school-education-cost-fulltime-per-student";
 import { highSchoolExpenseMunicipal } from "../../../data/metrics/high-school-expense-municipal";
 import { highSchoolExpensesPrefecture } from "../../../data/metrics/high-school-expenses-prefecture";
+import { highSchoolGraduateJobPlacementRate } from "../../../data/metrics/high-school-graduate-job-placement-rate";
 import { highSchoolGraduatesAdvancingFemale } from "../../../data/metrics/high-school-graduates-advancing-female";
 import { highSchoolGraduatesAdvancingMale } from "../../../data/metrics/high-school-graduates-advancing-male";
 import { highSchoolGraduatesAdvancingToJuniorCollege } from "../../../data/metrics/high-school-graduates-advancing-to-junior-college";
@@ -2320,6 +2393,7 @@ import { highSchoolNewGraduatesEmploymentRate } from "../../../data/metrics/high
 import { highSchoolNewGraduatesJobOpeningRatio } from "../../../data/metrics/high-school-new-graduates-job-opening-ratio";
 import { highSchoolNewGraduatesJobOpenings } from "../../../data/metrics/high-school-new-graduates-job-openings";
 import { highSchoolNewGraduatesJobSeekers } from "../../../data/metrics/high-school-new-graduates-job-seekers";
+import { highSchoolOver5kmTeenShare } from "../../../data/metrics/high-school-over-5km-teen-share";
 import { highSchoolPartTimeCourseEducationCostPerStudent } from "../../../data/metrics/high-school-part-time-course-education-cost-per-student";
 import { highSchoolStudentsCorrespondence } from "../../../data/metrics/high-school-students-correspondence";
 import { highSchoolStudentsDaytimeCourse } from "../../../data/metrics/high-school-students-daytime-course";
@@ -2531,6 +2605,7 @@ import { inPrefectureGraduatesEnteringInPrefectureUniversity } from "../../../da
 import { inPrefectureGraduatesEnteringOtherPrefectureJuniorCollege } from "../../../data/metrics/in-prefecture-graduates-entering-other-prefecture-junior-college";
 import { inPrefectureGraduatesEnteringOtherPrefectureUniversity } from "../../../data/metrics/in-prefecture-graduates-entering-other-prefecture-university";
 import { inboundTravelConsumptionByDestination } from "../../../data/metrics/inbound-travel-consumption-by-destination";
+import { inboundTravelSpendingPerVisitorByDestination } from "../../../data/metrics/inbound-travel-spending-per-visitor-by-destination";
 import { inboundVisitSampleByDestination } from "../../../data/metrics/inbound-visit-sample-by-destination";
 import { inboundVisitorsByDestination } from "../../../data/metrics/inbound-visitors-by-destination";
 import { incomeFromOutsidePrefectureNominalH17 } from "../../../data/metrics/income-from-outside-prefecture-nominal-h17";
@@ -2541,6 +2616,7 @@ import { individualEvacuationPlanCoverageRate } from "../../../data/metrics/indi
 import { individualEvacuationPlanCoveredPersons } from "../../../data/metrics/individual-evacuation-plan-covered-persons";
 import { individualEvacuationPlanListedPersons } from "../../../data/metrics/individual-evacuation-plan-listed-persons";
 import { inducedHousingStandardHouseholds } from "../../../data/metrics/induced-housing-standard-households";
+import { inducedStillbirthRate } from "../../../data/metrics/induced-stillbirth-rate";
 import { industrialAndQuasiIndustrialArea } from "../../../data/metrics/industrial-and-quasi-industrial-area";
 import { industrialAndSemiIndustrialAreaRatio } from "../../../data/metrics/industrial-and-semi-industrial-area-ratio";
 import { industrialDistrictArea } from "../../../data/metrics/industrial-district-area";
@@ -2568,6 +2644,7 @@ import { infectiousDiseaseBedCount } from "../../../data/metrics/infectious-dise
 import { inflowPopulationFromOtherPrefectures } from "../../../data/metrics/inflow-population-from-other-prefectures";
 import { inflowPopulationRatio } from "../../../data/metrics/inflow-population-ratio";
 import { inflowPopulationWithinPrefecture } from "../../../data/metrics/inflow-population-within-prefecture";
+import { influenzaCumulativeReportsPerSentinel } from "../../../data/metrics/influenza-cumulative-reports-per-sentinel";
 import { informationCommunicationCoefficient } from "../../../data/metrics/information-communication-coefficient";
 import { informationCommunicationExpenditure } from "../../../data/metrics/information-communication-expenditure";
 import { informationCommunicationIndustryAnnualIncome } from "../../../data/metrics/information-communication-industry-annual-income";
@@ -2577,6 +2654,7 @@ import { informationPrivateEmployees } from "../../../data/metrics/information-p
 import { informationPrivateEstablishments } from "../../../data/metrics/information-private-establishments";
 import { inlandAquacultureHarvest } from "../../../data/metrics/inland-aquaculture-harvest";
 import { inlandFisheryCatch } from "../../../data/metrics/inland-fishery-catch";
+import { inlandFisheryManagementEntityCount } from "../../../data/metrics/inland-fishery-management-entity-count";
 import { innHotelRooms } from "../../../data/metrics/inn-hotel-rooms";
 import { innsHotels } from "../../../data/metrics/inns-hotels";
 import { inpatientDaysGeneralHospital } from "../../../data/metrics/inpatient-days-general-hospital";
@@ -2672,6 +2750,7 @@ import { japaneseMoversIn } from "../../../data/metrics/japanese-movers-in";
 import { japaneseMoversOutFemale } from "../../../data/metrics/japanese-movers-out-female";
 import { japaneseMoversOutMale } from "../../../data/metrics/japanese-movers-out-male";
 import { japaneseMoversOut } from "../../../data/metrics/japanese-movers-out";
+import { japanesePearHarvestVolume } from "../../../data/metrics/japanese-pear-harvest-volume";
 import { japanesePopulationFemale } from "../../../data/metrics/japanese-population-female";
 import { japanesePopulationMale } from "../../../data/metrics/japanese-population-male";
 import { japanesePopulation } from "../../../data/metrics/japanese-population";
@@ -2722,6 +2801,7 @@ import { juniorHighClubPer100Swimming } from "../../../data/metrics/junior-high-
 import { juniorHighClubPer100TableTennis } from "../../../data/metrics/junior-high-club-per100-table-tennis";
 import { juniorHighClubPer100TrackAndField } from "../../../data/metrics/junior-high-club-per100-track-and-field";
 import { juniorHighClubPer100Volleyball } from "../../../data/metrics/junior-high-club-per100-volleyball";
+import { juniorHighFullSchoolLunchRate } from "../../../data/metrics/junior-high-full-school-lunch-rate";
 import { juniorHighSchoolAdvancementRateFemale } from "../../../data/metrics/junior-high-school-advancement-rate-female";
 import { juniorHighSchoolAdvancementRateMale } from "../../../data/metrics/junior-high-school-advancement-rate-male";
 import { juniorHighSchoolAdvancementRate } from "../../../data/metrics/junior-high-school-advancement-rate";
@@ -2759,10 +2839,13 @@ import { juniorHighSchoolLongTermAbsenceSchoolRefusal } from "../../../data/metr
 import { juniorHighSchoolLongTermAbsence } from "../../../data/metrics/junior-high-school-long-term-absence";
 import { juniorHighSchoolLongTermAbsentStudentsIllness30DaysPlus } from "../../../data/metrics/junior-high-school-long-term-absent-students-illness-30-days-plus";
 import { juniorHighSchoolReturneeStudents } from "../../../data/metrics/junior-high-school-returnee-students";
+import { juniorHighSchoolStudentsBullyingDisapprovalRate } from "../../../data/metrics/junior-high-school-students-bullying-disapproval-rate";
+import { juniorHighSchoolStudentsConsultAdultsRate } from "../../../data/metrics/junior-high-school-students-consult-adults-rate";
 import { juniorHighSchoolStudentsCountFemale } from "../../../data/metrics/junior-high-school-students-count-female";
 import { juniorHighSchoolStudentsCountMale } from "../../../data/metrics/junior-high-school-students-count-male";
 import { juniorHighSchoolStudentsCount } from "../../../data/metrics/junior-high-school-students-count";
 import { juniorHighSchoolStudentsMultiGradePublic } from "../../../data/metrics/junior-high-school-students-multi-grade-public";
+import { juniorHighSchoolStudentsPerSchoolCity } from "../../../data/metrics/junior-high-school-students-per-school-city";
 import { juniorHighSchoolStudentsPerTeacher } from "../../../data/metrics/junior-high-school-students-per-teacher";
 import { juniorHighSchoolStudentsPublic } from "../../../data/metrics/junior-high-school-students-public";
 import { juniorHighSchoolStudentsSingleGradePublic } from "../../../data/metrics/junior-high-school-students-single-grade-public";
@@ -2831,6 +2914,8 @@ import { kindergartenTeachers } from "../../../data/metrics/kindergarten-teacher
 import { kitchenDetergentConsumptionExpenditure } from "../../../data/metrics/kitchen-detergent-consumption-expenditure";
 import { kiwiConsumptionExpenditure } from "../../../data/metrics/kiwi-consumption-expenditure";
 import { kiwiConsumptionQuantity } from "../../../data/metrics/kiwi-consumption-quantity";
+import { kiwifruitHarvestVolume } from "../../../data/metrics/kiwifruit-harvest-volume";
+import { komatsunaHarvestVolume } from "../../../data/metrics/komatsuna-harvest-volume";
 import { konbuConsumptionExpenditure } from "../../../data/metrics/konbu-consumption-expenditure";
 import { konbuConsumptionQuantity } from "../../../data/metrics/konbu-consumption-quantity";
 import { konbuTsukudaniConsumptionExpenditure } from "../../../data/metrics/konbu-tsukudani-consumption-expenditure";
@@ -2866,6 +2951,8 @@ import { laptopPcOwnershipMultiPersonHouseholds } from "../../../data/metrics/la
 import { largeDisplayClassroomRateElementary } from "../../../data/metrics/large-display-classroom-rate-elementary";
 import { largeDisplayClassroomRateHighSchool } from "../../../data/metrics/large-display-classroom-rate-high-school";
 import { largeDisplayClassroomRateJuniorHigh } from "../../../data/metrics/large-display-classroom-rate-junior-high";
+import { largeEmbankmentPopulationShare } from "../../../data/metrics/large-embankment-population-share";
+import { largeHospitalOver10kmPopulationShare } from "../../../data/metrics/large-hospital-over-10km-population-share";
 import { largeRetailStoreCountPer100kAlt } from "../../../data/metrics/large-retail-store-count-per-100k-alt";
 import { largeRetailStoreCountPer100k } from "../../../data/metrics/large-retail-store-count-per-100k";
 import { largeRetailStoreCount } from "../../../data/metrics/large-retail-store-count";
@@ -2874,6 +2961,7 @@ import { largeScaleParkArea } from "../../../data/metrics/large-scale-park-area"
 import { largeScaleParkCount } from "../../../data/metrics/large-scale-park-count";
 import { largeScaleRetailStores10Per } from "../../../data/metrics/large-scale-retail-stores-10-per";
 import { laspeyresIndexPrefecture } from "../../../data/metrics/laspeyres-index-prefecture";
+import { lateElderlyInsurancePremiumPerPerson } from "../../../data/metrics/late-elderly-insurance-premium-per-person";
 import { lateElderlyMedicalExpensePerInsured } from "../../../data/metrics/late-elderly-medical-expense-per-insured";
 import { lateStageElderlyInsuredCount } from "../../../data/metrics/late-stage-elderly-insured-count";
 import { lateStageElderlyMedicalExpensesPerPerson } from "../../../data/metrics/late-stage-elderly-medical-expenses-per-person";
@@ -2898,6 +2986,7 @@ import { leisurePoolCountPublic } from "../../../data/metrics/leisure-pool-count
 import { lessonFeesGroupConsumptionExpenditure } from "../../../data/metrics/lesson-fees-group-consumption-expenditure";
 import { lettuceConsumptionExpenditure } from "../../../data/metrics/lettuce-consumption-expenditure";
 import { lettuceConsumptionQuantity } from "../../../data/metrics/lettuce-consumption-quantity";
+import { lettuceHarvestVolume } from "../../../data/metrics/lettuce-harvest-volume";
 import { liabilitiesBalanceMultiPersonHouseholdsPerHousehold } from "../../../data/metrics/liabilities-balance-multi-person-households-per-household";
 import { liabilitiesBalanceMultiPersonHouseholds } from "../../../data/metrics/liabilities-balance-multi-person-households";
 import { liabilitiesBalanceWorkerHouseholds } from "../../../data/metrics/liabilities-balance-worker-households";
@@ -2934,9 +3023,11 @@ import { loanFundsPrefecture } from "../../../data/metrics/loan-funds-prefecture
 import { loansExpenseMunicipal } from "../../../data/metrics/loans-expense-municipal";
 import { localAllocationTaxMunicipal } from "../../../data/metrics/local-allocation-tax-municipal";
 import { localAllocationTaxPrefecture } from "../../../data/metrics/local-allocation-tax-prefecture";
+import { localAllocationTaxRatioMunicipal } from "../../../data/metrics/local-allocation-tax-ratio-municipal";
 import { localAllocationTaxRatioPrefFinance } from "../../../data/metrics/local-allocation-tax-ratio-pref-finance";
 import { localAssignedTaxPrefecture } from "../../../data/metrics/local-assigned-tax-prefecture";
 import { localBondBalanceMunicipal } from "../../../data/metrics/local-bond-balance-municipal";
+import { localBondBalancePerCapitaMunicipal } from "../../../data/metrics/local-bond-balance-per-capita-municipal";
 import { localBondsPrefecture } from "../../../data/metrics/local-bonds-prefecture";
 import { localConsumptionTaxGrantMunicipal } from "../../../data/metrics/local-consumption-tax-grant-municipal";
 import { localDebtCurrentRatio } from "../../../data/metrics/local-debt-current-ratio";
@@ -2951,6 +3042,7 @@ import { localTaxRevenueMunicipal } from "../../../data/metrics/local-tax-revenu
 import { localTransferTaxMunicipal } from "../../../data/metrics/local-transfer-tax-municipal";
 import { longAbsenceMiddleSchoolIllnessPer1000 } from "../../../data/metrics/long-absence-middle-school-illness-per-1000";
 import { longAbsencePrimarySchoolIllnessPer1000 } from "../../../data/metrics/long-absence-primary-school-illness-per-1000";
+import { longTermCareCertificationRate } from "../../../data/metrics/long-term-care-certification-rate";
 import { longTermCareCertifiedPersons } from "../../../data/metrics/long-term-care-certified-persons";
 import { longTermCareInsuranceBenefitAmount } from "../../../data/metrics/long-term-care-insurance-benefit-amount";
 import { longTermCareInsuranceBenefitCount } from "../../../data/metrics/long-term-care-insurance-benefit-count";
@@ -3034,6 +3126,7 @@ import { managerialWorkersFrom2010 } from "../../../data/metrics/managerial-work
 import { managerialWorkersUpto2005 } from "../../../data/metrics/managerial-workers-upto2005";
 import { mandarinConsumptionExpenditure } from "../../../data/metrics/mandarin-consumption-expenditure";
 import { mandarinConsumptionQuantity } from "../../../data/metrics/mandarin-consumption-quantity";
+import { mandarinOrangeHarvestVolume } from "../../../data/metrics/mandarin-orange-harvest-volume";
 import { manjuConsumptionExpenditure } from "../../../data/metrics/manju-consumption-expenditure";
 import { manufacturingEmployees } from "../../../data/metrics/manufacturing-employees";
 import { manufacturingEstablishmentSiteArea } from "../../../data/metrics/manufacturing-establishment-site-area";
@@ -3057,6 +3150,7 @@ import { marineAquacultureHarvest } from "../../../data/metrics/marine-aquacultu
 import { marineAquacultureOutput } from "../../../data/metrics/marine-aquaculture-output";
 import { marineFisheryAquacultureOutputValue } from "../../../data/metrics/marine-fishery-aquaculture-output-value";
 import { marineFisheryCatch } from "../../../data/metrics/marine-fishery-catch";
+import { marineFisheryManagementEntityCount } from "../../../data/metrics/marine-fishery-management-entity-count";
 import { marineFisheryOutputValue } from "../../../data/metrics/marine-fishery-output-value";
 import { maritimeImportExportCargo } from "../../../data/metrics/maritime-import-export-cargo";
 import { marriageRatePer1000 } from "../../../data/metrics/marriage-rate-per-1000";
@@ -3150,6 +3244,7 @@ import { medicalWelfarePrivateSales } from "../../../data/metrics/medical-welfar
 import { medicinesGroupConsumptionExpenditure } from "../../../data/metrics/medicines-group-consumption-expenditure";
 import { melonConsumptionExpenditure } from "../../../data/metrics/melon-consumption-expenditure";
 import { melonConsumptionQuantity } from "../../../data/metrics/melon-consumption-quantity";
+import { melonHarvestVolume } from "../../../data/metrics/melon-harvest-volume";
 import { membershipFeesConsumptionExpenditure } from "../../../data/metrics/membership-fees-consumption-expenditure";
 import { mensClothingConsumptionExpenditure } from "../../../data/metrics/mens-clothing-consumption-expenditure";
 import { mensCoatConsumptionExpenditure } from "../../../data/metrics/mens-coat-consumption-expenditure";
@@ -3248,6 +3343,7 @@ import { motherFatherWelfareFacilityCountBasic } from "../../../data/metrics/mot
 import { mothersAgeAtFirstBirth } from "../../../data/metrics/mothers-age-at-first-birth";
 import { motorcycleCount } from "../../../data/metrics/motorcycle-count";
 import { motorcycleScooterOwnershipMultiPersonHouseholds } from "../../../data/metrics/motorcycle-scooter-ownership-multi-person-households";
+import { movedInFromOtherMunicipality5yRatio } from "../../../data/metrics/moved-in-from-other-municipality-5y-ratio";
 import { moversInFemale } from "../../../data/metrics/movers-in-female";
 import { moversInMale } from "../../../data/metrics/movers-in-male";
 import { moversIn } from "../../../data/metrics/movers-in";
@@ -3281,6 +3377,7 @@ import { museumStaffFullTime } from "../../../data/metrics/museum-staff-full-tim
 import { museumStaff } from "../../../data/metrics/museum-staff";
 import { musicLessonConsumptionExpenditure } from "../../../data/metrics/music-lesson-consumption-expenditure";
 import { musicalInstrumentConsumptionExpenditure } from "../../../data/metrics/musical-instrument-consumption-expenditure";
+import { napaCabbageHarvestVolume } from "../../../data/metrics/napa-cabbage-harvest-volume";
 import { nationalAssessmentElementaryBreakfastRate } from "../../../data/metrics/national-assessment-elementary-breakfast-rate";
 import { nationalAssessmentElementaryFriendshipSatisfactionRate } from "../../../data/metrics/national-assessment-elementary-friendship-satisfaction-rate";
 import { nationalAssessmentElementaryFutureGoalRate } from "../../../data/metrics/national-assessment-elementary-future-goal-rate";
@@ -3316,6 +3413,7 @@ import { nationalMedicalExpensesGeneralInpatient } from "../../../data/metrics/n
 import { nationalMedicalExpensesGeneralOutpatient } from "../../../data/metrics/national-medical-expenses-general-outpatient";
 import { nationalMedicalExpensesMedicalOutpatient } from "../../../data/metrics/national-medical-expenses-medical-outpatient";
 import { nationalParkArea } from "../../../data/metrics/national-park-area";
+import { nationalPensionAverageMonthlyAmount } from "../../../data/metrics/national-pension-average-monthly-amount";
 import { nationalPensionBeneficiaryCount } from "../../../data/metrics/national-pension-beneficiary-count";
 import { nationalPensionBenefitTotalAmount } from "../../../data/metrics/national-pension-benefit-total-amount";
 import { nationalPensionCategory1InsuredCount } from "../../../data/metrics/national-pension-category1-insured-count";
@@ -3364,6 +3462,7 @@ import { naturalIncreaseRate } from "../../../data/metrics/natural-increase-rate
 import { naturalStillbirths } from "../../../data/metrics/natural-stillbirths";
 import { natureParkAreaRatio } from "../../../data/metrics/nature-park-area-ratio";
 import { natureParkArea } from "../../../data/metrics/nature-park-area";
+import { nearestLargeHospitalOutsidePrefectureShare } from "../../../data/metrics/nearest-large-hospital-outside-prefecture-share";
 import { necktieConsumptionExpenditure } from "../../../data/metrics/necktie-consumption-expenditure";
 import { necktieConsumptionQuantity } from "../../../data/metrics/necktie-consumption-quantity";
 import { neighborhoodCommercialAreaRatio } from "../../../data/metrics/neighborhood-commercial-area-ratio";
@@ -3373,6 +3472,7 @@ import { neighborhoodParkCountPer100km2 } from "../../../data/metrics/neighborho
 import { neighborhoodParkCount } from "../../../data/metrics/neighborhood-park-count";
 import { neonatalDeaths } from "../../../data/metrics/neonatal-deaths";
 import { neonatalMortalityRatePer1000Births } from "../../../data/metrics/neonatal-mortality-rate-per-1000-births";
+import { netAssetsPerHousehold } from "../../../data/metrics/net-assets-per-household";
 import { netDecreaseRateLandHouseLoansWorkerHouseholds } from "../../../data/metrics/net-decrease-rate-land-house-loans-worker-households";
 import { netExportsImportsDiscrepancyRealH23 } from "../../../data/metrics/net-exports-imports-discrepancy-real-h23";
 import { netExportsImportsDiscrepancyRealH27 } from "../../../data/metrics/net-exports-imports-discrepancy-real-h27";
@@ -3456,6 +3556,7 @@ import { nicuBedCount } from "../../../data/metrics/nicu-bed-count";
 import { nightSoilTreatmentPopulationRatioUntil2011 } from "../../../data/metrics/night-soil-treatment-population-ratio-until-2011";
 import { nightSoilTreatmentPopulationRatio } from "../../../data/metrics/night-soil-treatment-population-ratio";
 import { nightSoilTreatmentVolume } from "../../../data/metrics/night-soil-treatment-volume";
+import { nightTrafficAccidentShare } from "../../../data/metrics/night-traffic-accident-share";
 import { noiseRegulationRate } from "../../../data/metrics/noise-regulation-rate";
 import { nonAgriWorkerHouseholdsHeadMainlyEmployee } from "../../../data/metrics/non-agri-worker-households-head-mainly-employee";
 import { nonAgriWorkerHouseholdsNonagriEmployee } from "../../../data/metrics/non-agri-worker-households-nonagri-employee";
@@ -3538,6 +3639,7 @@ import { nurseAnnualIncome } from "../../../data/metrics/nurse-annual-income";
 import { nurseCountMedicalFacilities } from "../../../data/metrics/nurse-count-medical-facilities";
 import { nurseCount } from "../../../data/metrics/nurse-count";
 import { nurseSalary } from "../../../data/metrics/nurse-salary";
+import { nurseryCapacity } from "../../../data/metrics/nursery-capacity";
 import { nurseryChildrenPerNurseryTeacher } from "../../../data/metrics/nursery-children-per-nursery-teacher";
 import { nurseryCountPer100k05 } from "../../../data/metrics/nursery-count-per-100k-0-5";
 import { nurseryEducationDiffusionRate } from "../../../data/metrics/nursery-education-diffusion-rate";
@@ -3546,6 +3648,7 @@ import { nurseryFacilityCount } from "../../../data/metrics/nursery-facility-cou
 import { nurseryStaffCountFulltime } from "../../../data/metrics/nursery-staff-count-fulltime";
 import { nurseryTeacherAnnualIncome } from "../../../data/metrics/nursery-teacher-annual-income";
 import { nurseryTeacherCountDedicated } from "../../../data/metrics/nursery-teacher-count-dedicated";
+import { nurseryTeacherCount } from "../../../data/metrics/nursery-teacher-count";
 import { nurseryTypeEceCenterEnrolledChildren } from "../../../data/metrics/nursery-type-ece-center-enrolled-children";
 import { nurseryUtilizationRate } from "../../../data/metrics/nursery-utilization-rate";
 import { nurseryWaitingChildrenCount } from "../../../data/metrics/nursery-waiting-children-count";
@@ -3597,6 +3700,7 @@ import { oldPopulationIndex } from "../../../data/metrics/old-population-index";
 import { onigiriConsumptionExpenditure } from "../../../data/metrics/onigiri-consumption-expenditure";
 import { onionConsumptionExpenditure } from "../../../data/metrics/onion-consumption-expenditure";
 import { onionConsumptionQuantity } from "../../../data/metrics/onion-consumption-quantity";
+import { onionHarvestVolume } from "../../../data/metrics/onion-harvest-volume";
 import { onsenAnnualOvernightGuestCount } from "../../../data/metrics/onsen-annual-overnight-guest-count";
 import { onsenFlowRate } from "../../../data/metrics/onsen-flow-rate";
 import { onsenSourceCount } from "../../../data/metrics/onsen-source-count";
@@ -3820,6 +3924,7 @@ import { overseasTravelAnnualParticipationRate10plus } from "../../../data/metri
 import { overseasTravelAnnualParticipationRate15plus } from "../../../data/metrics/overseas-travel-annual-participation-rate-15plus";
 import { overtimePayAdminPrefecture } from "../../../data/metrics/overtime-pay-admin-prefecture";
 import { ownSourceRevenueMunicipal } from "../../../data/metrics/own-source-revenue-municipal";
+import { ownSourceRevenueRatioMunicipal } from "../../../data/metrics/own-source-revenue-ratio-municipal";
 import { ownedHousingOtherThanCurrentResidenceForRent } from "../../../data/metrics/owned-housing-other-than-current-residence-for-rent";
 import { ownerAndForSaleHousingStarts } from "../../../data/metrics/owner-and-for-sale-housing-starts";
 import { ownerHousingFloorAreaStarts } from "../../../data/metrics/owner-housing-floor-area-starts";
@@ -3898,8 +4003,10 @@ import { pavedRoadTotalLength } from "../../../data/metrics/paved-road-total-len
 import { pcOwnershipMultiPersonHouseholdsPer1000 } from "../../../data/metrics/pc-ownership-multi-person-households-per-1000";
 import { peachConsumptionExpenditure } from "../../../data/metrics/peach-consumption-expenditure";
 import { peachConsumptionQuantity } from "../../../data/metrics/peach-consumption-quantity";
+import { peachHarvestVolume } from "../../../data/metrics/peach-harvest-volume";
 import { pearConsumptionExpenditure } from "../../../data/metrics/pear-consumption-expenditure";
 import { pearConsumptionQuantity } from "../../../data/metrics/pear-consumption-quantity";
+import { pedestrianVehicleTrafficAccidentShare } from "../../../data/metrics/pedestrian-vehicle-traffic-accident-share";
 import { penalCodeOffenseArrestees } from "../../../data/metrics/penal-code-offense-arrestees";
 import { penalCodeOffenseClearanceCount } from "../../../data/metrics/penal-code-offense-clearance-count";
 import { penalCodeOffensesRecognizedPer1000 } from "../../../data/metrics/penal-code-offenses-recognized-per-1000";
@@ -3938,6 +4045,7 @@ import { permConsumptionExpenditure } from "../../../data/metrics/perm-consumpti
 import { permConsumptionQuantity } from "../../../data/metrics/perm-consumption-quantity";
 import { persimmonConsumptionExpenditure } from "../../../data/metrics/persimmon-consumption-expenditure";
 import { persimmonConsumptionQuantity } from "../../../data/metrics/persimmon-consumption-quantity";
+import { persimmonHarvestVolume } from "../../../data/metrics/persimmon-harvest-volume";
 import { personalCareAvgTimeFemaleEmployed } from "../../../data/metrics/personal-care-avg-time-female-employed";
 import { personalCareAvgTimeFemaleNonworking } from "../../../data/metrics/personal-care-avg-time-female-nonworking";
 import { personalCareAvgTimeFemale } from "../../../data/metrics/personal-care-avg-time-female";
@@ -4005,6 +4113,7 @@ import { physicallyDisabledJobPlacementCount } from "../../../data/metrics/physi
 import { physicallyDisabledRehabilitationFacilityCount } from "../../../data/metrics/physically-disabled-rehabilitation-facility-count";
 import { physicallyDisabledRehabilitationFacilityStaffCountDedicated } from "../../../data/metrics/physically-disabled-rehabilitation-facility-staff-count-dedicated";
 import { physicallyDisabledRehabilitationFacilityStaffCountFulltime } from "../../../data/metrics/physically-disabled-rehabilitation-facility-staff-count-fulltime";
+import { physiciansInMedicalFacilitiesPer100kCity } from "../../../data/metrics/physicians-in-medical-facilities-per-100k-city";
 import { physiciansInMedicalFacilitiesPer100k } from "../../../data/metrics/physicians-in-medical-facilities-per-100k";
 import { physiciansInMedicalFacilities } from "../../../data/metrics/physicians-in-medical-facilities";
 import { physiciansMedicalFacilities } from "../../../data/metrics/physicians-medical-facilities";
@@ -4022,6 +4131,7 @@ import { pilotAnnualIncome } from "../../../data/metrics/pilot-annual-income";
 import { pineWiltDamageVolume } from "../../../data/metrics/pine-wilt-damage-volume";
 import { plannedConstructionCostPerM2 } from "../../../data/metrics/planned-construction-cost-per-m2";
 import { plasticBagsWrapConsumptionExpenditure } from "../../../data/metrics/plastic-bags-wrap-consumption-expenditure";
+import { plumHarvestVolume } from "../../../data/metrics/plum-harvest-volume";
 import { plumbingConstructionConsumptionExpenditure } from "../../../data/metrics/plumbing-construction-consumption-expenditure";
 import { pm25CompliantGeneralStationCount } from "../../../data/metrics/pm25-compliant-general-station-count";
 import { pm25GeneralStationComplianceRate } from "../../../data/metrics/pm25-general-station-compliance-rate";
@@ -4210,6 +4320,7 @@ import { populationGrowthRate } from "../../../data/metrics/population-growth-ra
 import { populationMigrationInterPrefecture } from "../../../data/metrics/population-migration-inter-prefecture";
 import { populationMigrationNetMunicipality } from "../../../data/metrics/population-migration-net-municipality";
 import { populationNotWorkingOrStudying } from "../../../data/metrics/population-not-working-or-studying";
+import { populationWeightedDensity } from "../../../data/metrics/population-weighted-density";
 import { populationWorkingStudyingInOwnMunicipality } from "../../../data/metrics/population-working-studying-in-own-municipality";
 import { porkConsumptionExpenditure } from "../../../data/metrics/pork-consumption-expenditure";
 import { porkConsumptionQuantity } from "../../../data/metrics/pork-consumption-quantity";
@@ -4244,6 +4355,7 @@ import { postnatalHealthGuidanceCountHealthCenter } from "../../../data/metrics/
 import { postnatalHealthGuidanceCountMunicipality } from "../../../data/metrics/postnatal-health-guidance-count-municipality";
 import { potatoConsumptionExpenditure } from "../../../data/metrics/potato-consumption-expenditure";
 import { potatoConsumptionQuantity } from "../../../data/metrics/potato-consumption-quantity";
+import { potatoHarvestVolume } from "../../../data/metrics/potato-harvest-volume";
 import { potsKettlesConsumptionExpenditure } from "../../../data/metrics/pots-kettles-consumption-expenditure";
 import { potsKettlesConsumptionQuantity } from "../../../data/metrics/pots-kettles-consumption-quantity";
 import { povertySupportNewConsultationCases } from "../../../data/metrics/poverty-support-new-consultation-cases";
@@ -4256,6 +4368,7 @@ import { prefecturalAssemblyMembers } from "../../../data/metrics/prefectural-as
 import { prefecturalAutoEnvironmentTaxApplicationCount } from "../../../data/metrics/prefectural-auto-environment-tax-application-count";
 import { prefecturalAutoEnvironmentTaxOnlineApplicationCount } from "../../../data/metrics/prefectural-auto-environment-tax-online-application-count";
 import { prefecturalAutoEnvironmentTaxOnlineApplicationRate } from "../../../data/metrics/prefectural-auto-environment-tax-online-application-rate";
+import { prefecturalCapitalOver50kmPopulationShare } from "../../../data/metrics/prefectural-capital-over-50km-population-share";
 import { prefecturalCulturalPropertyProtectionExpenditure } from "../../../data/metrics/prefectural-cultural-property-protection-expenditure";
 import { prefecturalDisbursementsMunicipal } from "../../../data/metrics/prefectural-disbursements-municipal";
 import { prefecturalDxApplicableProcedureCount } from "../../../data/metrics/prefectural-dx-applicable-procedure-count";
@@ -4276,6 +4389,7 @@ import { prefecturalRecruitmentOnlineApplicationRate } from "../../../data/metri
 import { prefecturalTaxAssessedAmount } from "../../../data/metrics/prefectural-tax-assessed-amount";
 import { prefecturalTaxCollectedAmount } from "../../../data/metrics/prefectural-tax-collected-amount";
 import { prefectureDesignatedCulturalPropertyCount } from "../../../data/metrics/prefecture-designated-cultural-property-count";
+import { prefectureTangibleFixedAssetDepreciationRatio } from "../../../data/metrics/prefecture-tangible-fixed-asset-depreciation-ratio";
 import { pregnancyNotificationCount } from "../../../data/metrics/pregnancy-notification-count";
 import { prenatalHealthGuidanceCountMunicipality } from "../../../data/metrics/prenatal-health-guidance-count-municipality";
 import { prenatalPostnatalHealthGuidanceCountHealthCenter } from "../../../data/metrics/prenatal-postnatal-health-guidance-count-health-center";
@@ -4406,6 +4520,7 @@ import { projectedPopulation2045City } from "../../../data/metrics/projected-pop
 import { projectedPopulation2045 } from "../../../data/metrics/projected-population-2045";
 import { projectedPopulation2050City } from "../../../data/metrics/projected-population-2050-city";
 import { projectedPopulation2050 } from "../../../data/metrics/projected-population-2050";
+import { projectedPopulationIndex2050City } from "../../../data/metrics/projected-population-index-2050-city";
 import { propaneGasConsumptionExpenditure } from "../../../data/metrics/propane-gas-consumption-expenditure";
 import { propaneGasConsumptionQuantity } from "../../../data/metrics/propane-gas-consumption-quantity";
 import { propertyExpensesPrefecture } from "../../../data/metrics/property-expenses-prefecture";
@@ -4470,6 +4585,7 @@ import { publicAssistanceAidedPersons } from "../../../data/metrics/public-assis
 import { publicAssistanceEducationBeneficiariesPer1000 } from "../../../data/metrics/public-assistance-education-beneficiaries-per-1000";
 import { publicAssistanceExpenditureRatioPrefFinance } from "../../../data/metrics/public-assistance-expenditure-ratio-pref-finance";
 import { publicAssistanceExpenseMunicipal } from "../../../data/metrics/public-assistance-expense-municipal";
+import { publicAssistanceExpenseRatioMunicipal } from "../../../data/metrics/public-assistance-expense-ratio-municipal";
 import { publicAssistanceExpensesPrefecture } from "../../../data/metrics/public-assistance-expenses-prefecture";
 import { publicAssistanceFacilityCapacityPer1000 } from "../../../data/metrics/public-assistance-facility-capacity-per-1000";
 import { publicAssistanceFacilityResidentsPer1000 } from "../../../data/metrics/public-assistance-facility-residents-per-1000";
@@ -4529,10 +4645,12 @@ import { publicKindergartenRatio } from "../../../data/metrics/public-kindergart
 import { publicKindergartenStudentRatio } from "../../../data/metrics/public-kindergarten-student-ratio";
 import { publicMultipurposeSportsGroundCountPerMillion } from "../../../data/metrics/public-multipurpose-sports-ground-count-per-million";
 import { publicMuseumCount } from "../../../data/metrics/public-museum-count";
+import { publicNurseryCapacity } from "../../../data/metrics/public-nursery-capacity";
 import { publicNurseryEnrolledChildren } from "../../../data/metrics/public-nursery-enrolled-children";
 import { publicNurseryFacilityCount } from "../../../data/metrics/public-nursery-facility-count";
 import { publicNurseryRatio } from "../../../data/metrics/public-nursery-ratio";
 import { publicNurseryStudentRatio } from "../../../data/metrics/public-nursery-student-ratio";
+import { publicNurseryTeacherCount } from "../../../data/metrics/public-nursery-teacher-count";
 import { publicPhoneCountPer1000 } from "../../../data/metrics/public-phone-count-per-1000";
 import { publicPhoneCount } from "../../../data/metrics/public-phone-count";
 import { publicRentConsumptionExpenditure } from "../../../data/metrics/public-rent-consumption-expenditure";
@@ -4555,6 +4673,7 @@ import { publicWorksExpensesPrefecture } from "../../../data/metrics/public-work
 import { puddingConsumptionExpenditure } from "../../../data/metrics/pudding-consumption-expenditure";
 import { pumpkinConsumptionExpenditure } from "../../../data/metrics/pumpkin-consumption-expenditure";
 import { pumpkinConsumptionQuantity } from "../../../data/metrics/pumpkin-consumption-quantity";
+import { pumpkinHarvestVolume } from "../../../data/metrics/pumpkin-harvest-volume";
 import { quasiHouseholdMembersInNonDwellingBuilding } from "../../../data/metrics/quasi-household-members-in-non-dwelling-building";
 import { quasiHouseholdMembersSharingDwelling } from "../../../data/metrics/quasi-household-members-sharing-dwelling";
 import { quasiHouseholdMembers } from "../../../data/metrics/quasi-household-members";
@@ -4567,6 +4686,9 @@ import { rabiesVaccinationDogs } from "../../../data/metrics/rabies-vaccination-
 import { radiationTherapyHospitalCount } from "../../../data/metrics/radiation-therapy-hospital-count";
 import { railwayPassengers } from "../../../data/metrics/railway-passengers";
 import { railwayStationCount } from "../../../data/metrics/railway-station-count";
+import { railwayStationGroupCount } from "../../../data/metrics/railway-station-group-count";
+import { railwayStationOver5kmPopulationShare } from "../../../data/metrics/railway-station-over-5km-population-share";
+import { railwayStationPopulationHalvingShare } from "../../../data/metrics/railway-station-population-halving-share";
 import { ramenDiningConsumptionExpenditure } from "../../../data/metrics/ramen-dining-consumption-expenditure";
 import { ratio65PlusFemale } from "../../../data/metrics/ratio-65-plus-female";
 import { ratio65PlusMale } from "../../../data/metrics/ratio-65-plus-male";
@@ -4640,6 +4762,7 @@ import { regularCashSalaryFemale } from "../../../data/metrics/regular-cash-sala
 import { regularCashSalaryMalePre2019 } from "../../../data/metrics/regular-cash-salary-male-pre2019";
 import { regularCashSalaryMale } from "../../../data/metrics/regular-cash-salary-male";
 import { regularEmployees } from "../../../data/metrics/regular-employees";
+import { regularExerciseRate20plus } from "../../../data/metrics/regular-exercise-rate-20plus";
 import { regularIncomeWorkerHouseholdsKakei } from "../../../data/metrics/regular-income-worker-households-kakei";
 import { regularIncomeWorkerHouseholdsNationalSurvey } from "../../../data/metrics/regular-income-worker-households-national-survey";
 import { regularIncomeWorkerHouseholds } from "../../../data/metrics/regular-income-worker-households";
@@ -4679,6 +4802,9 @@ import { repairMaterialsConsumptionExpenditure } from "../../../data/metrics/rep
 import { researcherAnnualIncome } from "../../../data/metrics/researcher-annual-income";
 import { reserveFundExpenseMunicipal } from "../../../data/metrics/reserve-fund-expense-municipal";
 import { reserveFundsPrefecture } from "../../../data/metrics/reserve-funds-prefecture";
+import { residence20YearsPlusRatio } from "../../../data/metrics/residence-20-years-plus-ratio";
+import { residenceSinceBirthRatio } from "../../../data/metrics/residence-since-birth-ratio";
+import { residenceUnder5YearsRatio } from "../../../data/metrics/residence-under-5-years-ratio";
 import { residentForeignerAsia } from "../../../data/metrics/resident-foreigner-asia";
 import { residentForeignerChina } from "../../../data/metrics/resident-foreigner-china";
 import { residentForeignerEurope } from "../../../data/metrics/resident-foreigner-europe";
@@ -4710,6 +4836,7 @@ import { residentialFloorAreaStartsSteel } from "../../../data/metrics/residenti
 import { residentialFloorAreaStartsWooden } from "../../../data/metrics/residential-floor-area-starts-wooden";
 import { residentialFloorAreaStarts } from "../../../data/metrics/residential-floor-area-starts";
 import { residentialLandPriceChangeRate } from "../../../data/metrics/residential-land-price-change-rate";
+import { residentialLandPriceIndexSince1991 } from "../../../data/metrics/residential-land-price-index-since-1991";
 import { residentialLandTransactionMedianPrice } from "../../../data/metrics/residential-land-transaction-median-price";
 import { residentialLandTransactionSampleCount } from "../../../data/metrics/residential-land-transaction-sample-count";
 import { residentialOfficialLandMedianPrice } from "../../../data/metrics/residential-official-land-median-price";
@@ -4740,9 +4867,12 @@ import { retirementAllowanceAdminPrefecture } from "../../../data/metrics/retire
 import { riceConsumptionExpenditure } from "../../../data/metrics/rice-consumption-expenditure";
 import { riceConsumptionQuantity } from "../../../data/metrics/rice-consumption-quantity";
 import { riceCrackerConsumptionExpenditure } from "../../../data/metrics/rice-cracker-consumption-expenditure";
+import { riceCropYieldIndex } from "../../../data/metrics/rice-crop-yield-index";
 import { riceCultivatedArea } from "../../../data/metrics/rice-cultivated-area";
 import { riceHarvestVolume } from "../../../data/metrics/rice-harvest-volume";
+import { riceStapleFoodPlantedArea } from "../../../data/metrics/rice-staple-food-planted-area";
 import { riceYieldPer10a } from "../../../data/metrics/rice-yield-per-10a";
+import { risingResidentialLandPointShare } from "../../../data/metrics/rising-residential-land-point-share";
 import { ritualGoodsTombstoneConsumptionExpenditure } from "../../../data/metrics/ritual-goods-tombstone-consumption-expenditure";
 import { roadBridgeConditionIiiCount } from "../../../data/metrics/road-bridge-condition-iii-count";
 import { roadBridgeConditionIvCount } from "../../../data/metrics/road-bridge-condition-iv-count";
@@ -4790,6 +4920,7 @@ import { rowHouseRatio } from "../../../data/metrics/row-house-ratio";
 import { rowHousesNonWooden } from "../../../data/metrics/row-houses-non-wooden";
 import { rowHousesWooden } from "../../../data/metrics/row-houses-wooden";
 import { rowHouses } from "../../../data/metrics/row-houses";
+import { ruralSettlementHospitalTransit30minShare } from "../../../data/metrics/rural-settlement-hospital-transit-30min-share";
 import { sakeConsumptionExpenditure } from "../../../data/metrics/sake-consumption-expenditure";
 import { sakeConsumptionQuantity } from "../../../data/metrics/sake-consumption-quantity";
 import { saladConsumptionExpenditure } from "../../../data/metrics/salad-consumption-expenditure";
@@ -4841,10 +4972,14 @@ import { scheduledWorkingHoursFemale } from "../../../data/metrics/scheduled-wor
 import { scheduledWorkingHoursMale } from "../../../data/metrics/scheduled-working-hours-male";
 import { schoolBagConsumptionExpenditure } from "../../../data/metrics/school-bag-consumption-expenditure";
 import { schoolBagConsumptionQuantity } from "../../../data/metrics/school-bag-consumption-quantity";
+import { schoolCounselorRegularPlacementRateElementary } from "../../../data/metrics/school-counselor-regular-placement-rate-elementary";
+import { schoolCounselorRegularPlacementRateJuniorHigh } from "../../../data/metrics/school-counselor-regular-placement-rate-junior-high";
 import { schoolEducationCostPerPupilElementary } from "../../../data/metrics/school-education-cost-per-pupil-elementary";
 import { schoolEducationCostPerPupilJuniorHigh } from "../../../data/metrics/school-education-cost-per-pupil-junior-high";
 import { schoolEducationCostPerPupilKindergarten } from "../../../data/metrics/school-education-cost-per-pupil-kindergarten";
 import { schoolLunchConsumptionExpenditure } from "../../../data/metrics/school-lunch-consumption-expenditure";
+import { schoolLunchMonthlyFeeElementary } from "../../../data/metrics/school-lunch-monthly-fee-elementary";
+import { schoolLunchMonthlyFeeJuniorHigh } from "../../../data/metrics/school-lunch-monthly-fee-junior-high";
 import { schoolTeacherAnnualIncome } from "../../../data/metrics/school-teacher-annual-income";
 import { schoolworkAvgTimeFemaleEmployed } from "../../../data/metrics/schoolwork-avg-time-female-employed";
 import { schoolworkAvgTimeFemaleNonworking } from "../../../data/metrics/schoolwork-avg-time-female-nonworking";
@@ -4993,6 +5128,7 @@ import { shellfishGroupConsumptionExpenditure } from "../../../data/metrics/shel
 import { shellfishGroupConsumptionQuantity } from "../../../data/metrics/shellfish-group-consumption-quantity";
 import { shimejiConsumptionExpenditure } from "../../../data/metrics/shimeji-consumption-expenditure";
 import { shimejiConsumptionQuantity } from "../../../data/metrics/shimeji-consumption-quantity";
+import { shinkansenStationOver30kmPopulationShare } from "../../../data/metrics/shinkansen-station-over-30km-population-share";
 import { shintoBelieversCount } from "../../../data/metrics/shinto-believers-count";
 import { shirtsSweatersGroupConsumptionExpenditure } from "../../../data/metrics/shirts-sweaters-group-consumption-expenditure";
 import { shochuConsumptionExpenditure } from "../../../data/metrics/shochu-consumption-expenditure";
@@ -5092,6 +5228,7 @@ import { sleepAvgTimeMaleEmployed } from "../../../data/metrics/sleep-avg-time-m
 import { sleepAvgTimeMaleNonworking } from "../../../data/metrics/sleep-avg-time-male-nonworking";
 import { sleepAvgTimeMale } from "../../../data/metrics/sleep-avg-time-male";
 import { sleepUnder6hoursRate12plus } from "../../../data/metrics/sleep-under-6hours-rate-12plus";
+import { slopingLandPopulationShare } from "../../../data/metrics/sloping-land-population-share";
 import { smallScaleFarmHouseholds } from "../../../data/metrics/small-scale-farm-households";
 import { smallScaleNurseryCount } from "../../../data/metrics/small-scale-nursery-count";
 import { smallScaleNurseryEnrolledChildren } from "../../../data/metrics/small-scale-nursery-enrolled-children";
@@ -5106,8 +5243,10 @@ import { smokingCessationOutpatientHospitalCount } from "../../../data/metrics/s
 import { smokingRate20plus } from "../../../data/metrics/smoking-rate-20plus";
 import { smokingRateMaleAgeAdjusted } from "../../../data/metrics/smoking-rate-male-age-adjusted";
 import { snackConsumptionExpenditure } from "../../../data/metrics/snack-consumption-expenditure";
+import { snowPeaHarvestVolume } from "../../../data/metrics/snow-pea-harvest-volume";
 import { snowWeatherTrafficAccidentsPer100k } from "../../../data/metrics/snow-weather-traffic-accidents-per-100k";
 import { soapCosmeticsGroupConsumptionExpenditure } from "../../../data/metrics/soap-cosmetics-group-consumption-expenditure";
+import { sobaHarvestVolume } from "../../../data/metrics/soba-harvest-volume";
 import { sobaUdonDiningConsumptionExpenditure } from "../../../data/metrics/soba-udon-dining-consumption-expenditure";
 import { socialEducationExpenseMunicipal } from "../../../data/metrics/social-education-expense-municipal";
 import { socialEducationExpensesPrefecture } from "../../../data/metrics/social-education-expenses-prefecture";
@@ -5133,17 +5272,21 @@ import { socializingAvgTimeFemale } from "../../../data/metrics/socializing-avg-
 import { socializingAvgTimeMaleEmployed } from "../../../data/metrics/socializing-avg-time-male-employed";
 import { socializingAvgTimeMaleNonworking } from "../../../data/metrics/socializing-avg-time-male-nonworking";
 import { socializingAvgTimeMale } from "../../../data/metrics/socializing-avg-time-male";
+import { softballThrowElementary5Female } from "../../../data/metrics/softball-throw-elementary5-female";
+import { softballThrowElementary5Male } from "../../../data/metrics/softball-throw-elementary5-male";
 import { softwareEngineerAnnualIncome } from "../../../data/metrics/software-engineer-annual-income";
 import { solarPanelHousingRate } from "../../../data/metrics/solar-panel-housing-rate";
 import { solarPowerHousing } from "../../../data/metrics/solar-power-housing";
 import { solarPowerSystemOwnershipMultiPersonHouseholds } from "../../../data/metrics/solar-power-system-ownership-multi-person-households";
 import { solarWaterHeaterDwellings } from "../../../data/metrics/solar-water-heater-dwellings";
+import { soleProprietorAged70PlusRate } from "../../../data/metrics/sole-proprietor-aged-70-plus-rate";
 import { soleProprietorOperatingProfit } from "../../../data/metrics/sole-proprietor-operating-profit";
 import { soleProprietorSalesPerWorker } from "../../../data/metrics/sole-proprietor-sales-per-worker";
 import { soleProprietorSales } from "../../../data/metrics/sole-proprietor-sales";
 import { soyProductsGroupConsumptionExpenditure } from "../../../data/metrics/soy-products-group-consumption-expenditure";
 import { soySauceConsumptionExpenditure } from "../../../data/metrics/soy-sauce-consumption-expenditure";
 import { soySauceConsumptionQuantity } from "../../../data/metrics/soy-sauce-consumption-quantity";
+import { soybeanHarvestVolume } from "../../../data/metrics/soybean-harvest-volume";
 import { specialIncomeWorkerHouseholds } from "../../../data/metrics/special-income-worker-households";
 import { specialLawCriminalArrestCountPerPopulation } from "../../../data/metrics/special-law-criminal-arrest-count-per-population";
 import { specialLawCriminalArrestCount } from "../../../data/metrics/special-law-criminal-arrest-count";
@@ -5159,6 +5302,7 @@ import { specialNeedsSchoolEducationCostPerStudent } from "../../../data/metrics
 import { specialNeedsSchoolExpenseMunicipal } from "../../../data/metrics/special-needs-school-expense-municipal";
 import { specialNeedsSchoolHighSchoolDivisionGraduatesAdvancingToJuniorCollege } from "../../../data/metrics/special-needs-school-high-school-division-graduates-advancing-to-junior-college";
 import { specialNeedsSchoolHighSchoolDivisionGraduatesAdvancingToUniversity } from "../../../data/metrics/special-needs-school-high-school-division-graduates-advancing-to-university";
+import { specialNeedsSchoolOver10kmChildShare } from "../../../data/metrics/special-needs-school-over-10km-child-share";
 import { specialNeedsSchoolStudentsElementaryDivisionPublic } from "../../../data/metrics/special-needs-school-students-elementary-division-public";
 import { specialNeedsSchoolStudentsHighSchoolDivisionPublic } from "../../../data/metrics/special-needs-school-students-high-school-division-public";
 import { specialNeedsSchoolStudentsJuniorHighDivisionPublic } from "../../../data/metrics/special-needs-school-students-junior-high-division-public";
@@ -5181,6 +5325,7 @@ import { specificHealthGuidanceCompletionRate } from "../../../data/metrics/spec
 import { specifiedSmallMopedCount } from "../../../data/metrics/specified-small-moped-count";
 import { spinachConsumptionExpenditure } from "../../../data/metrics/spinach-consumption-expenditure";
 import { spinachConsumptionQuantity } from "../../../data/metrics/spinach-consumption-quantity";
+import { spinachHarvestVolume } from "../../../data/metrics/spinach-harvest-volume";
 import { sportsAnnualParticipationRate10plusFemale } from "../../../data/metrics/sports-annual-participation-rate-10plus-female";
 import { sportsAnnualParticipationRate10plusMale } from "../../../data/metrics/sports-annual-participation-rate-10plus-male";
 import { sportsAnnualParticipationRate10plus } from "../../../data/metrics/sports-annual-participation-rate-10plus";
@@ -5239,8 +5384,13 @@ import { standardPriceChangeRateIndustrial } from "../../../data/metrics/standar
 import { standardPriceChangeRateResidential } from "../../../data/metrics/standard-price-change-rate-residential";
 import { standardizedMortalityJapanese } from "../../../data/metrics/standardized-mortality-japanese";
 import { standardizedMortalityRatePer1000 } from "../../../data/metrics/standardized-mortality-rate-per-1000";
+import { standingLongJumpElementary5Female } from "../../../data/metrics/standing-long-jump-elementary5-female";
+import { standingLongJumpElementary5Male } from "../../../data/metrics/standing-long-jump-elementary5-male";
+import { standingLongJumpJuniorHigh2Female } from "../../../data/metrics/standing-long-jump-junior-high2-female";
+import { standingLongJumpJuniorHigh2Male } from "../../../data/metrics/standing-long-jump-junior-high2-male";
 import { staplePreparedFoodsGroupConsumptionExpenditure } from "../../../data/metrics/staple-prepared-foods-group-consumption-expenditure";
 import { startedBuildingConstructionCost } from "../../../data/metrics/started-building-construction-cost";
+import { startedBuildingFloorAreaCity } from "../../../data/metrics/started-building-floor-area-city";
 import { startedBuildingFloorArea } from "../../../data/metrics/started-building-floor-area";
 import { startingSalaryHighschool } from "../../../data/metrics/starting-salary-highschool";
 import { startingSalaryUniversity } from "../../../data/metrics/starting-salary-university";
@@ -5264,6 +5414,7 @@ import { stomachCancerScreeningRecipientsWorkplace } from "../../../data/metrics
 import { stomachMedicineConsumptionExpenditure } from "../../../data/metrics/stomach-medicine-consumption-expenditure";
 import { strawberryConsumptionExpenditure } from "../../../data/metrics/strawberry-consumption-expenditure";
 import { strawberryConsumptionQuantity } from "../../../data/metrics/strawberry-consumption-quantity";
+import { strawberryHarvestVolume } from "../../../data/metrics/strawberry-harvest-volume";
 import { stressOrWorryRate12plus } from "../../../data/metrics/stress-or-worry-rate-12plus";
 import { studentsPerEducationalComputerElementary } from "../../../data/metrics/students-per-educational-computer-elementary";
 import { studentsPerEducationalComputerHighSchool } from "../../../data/metrics/students-per-educational-computer-high-school";
@@ -5299,8 +5450,10 @@ import { supplementConsumptionExpenditure } from "../../../data/metrics/suppleme
 import { supplementaryEducationGroupConsumptionExpenditure } from "../../../data/metrics/supplementary-education-group-consumption-expenditure";
 import { sushiDiningConsumptionExpenditure } from "../../../data/metrics/sushi-dining-consumption-expenditure";
 import { sushiTakeoutConsumptionExpenditure } from "../../../data/metrics/sushi-takeout-consumption-expenditure";
+import { sweetCornHarvestVolume } from "../../../data/metrics/sweet-corn-harvest-volume";
 import { sweetPotatoConsumptionExpenditure } from "../../../data/metrics/sweet-potato-consumption-expenditure";
 import { sweetPotatoConsumptionQuantity } from "../../../data/metrics/sweet-potato-consumption-quantity";
+import { sweetPotatoHarvestVolume } from "../../../data/metrics/sweet-potato-harvest-volume";
 import { swimmingPoolCountPrivate } from "../../../data/metrics/swimming-pool-count-private";
 import { swimmingPoolPublic } from "../../../data/metrics/swimming-pool-public";
 import { systemConsultantAnnualIncome } from "../../../data/metrics/system-consultant-annual-income";
@@ -5313,6 +5466,7 @@ import { tablewareConsumptionExpenditure } from "../../../data/metrics/tableware
 import { tablewareConsumptionQuantity } from "../../../data/metrics/tableware-consumption-quantity";
 import { taroConsumptionExpenditure } from "../../../data/metrics/taro-consumption-expenditure";
 import { taroConsumptionQuantity } from "../../../data/metrics/taro-consumption-quantity";
+import { taroHarvestVolume } from "../../../data/metrics/taro-harvest-volume";
 import { tatamiPerDwellingOwner } from "../../../data/metrics/tatami-per-dwelling-owner";
 import { tatamiPerDwellingRented } from "../../../data/metrics/tatami-per-dwelling-rented";
 import { tatamiPerDwelling } from "../../../data/metrics/tatami-per-dwelling";
@@ -5440,6 +5594,7 @@ import { toiletPaperConsumptionExpenditure } from "../../../data/metrics/toilet-
 import { tollRoadFeeConsumptionExpenditure } from "../../../data/metrics/toll-road-fee-consumption-expenditure";
 import { tomatoConsumptionExpenditure } from "../../../data/metrics/tomato-consumption-expenditure";
 import { tomatoConsumptionQuantity } from "../../../data/metrics/tomato-consumption-quantity";
+import { tomatoHarvestVolume } from "../../../data/metrics/tomato-harvest-volume";
 import { toothbrushConsumptionExpenditure } from "../../../data/metrics/toothbrush-consumption-expenditure";
 import { toothpasteConsumptionExpenditure } from "../../../data/metrics/toothpaste-consumption-expenditure";
 import { totalAdministrativeInvestment } from "../../../data/metrics/total-administrative-investment";
@@ -5582,6 +5737,7 @@ import { treatmentRateOsteoporosisInpatient } from "../../../data/metrics/treatm
 import { treatmentRateOsteoporosisOutpatient } from "../../../data/metrics/treatment-rate-osteoporosis-outpatient";
 import { treatmentRateSchizophreniaInpatient } from "../../../data/metrics/treatment-rate-schizophrenia-inpatient";
 import { treatmentRateSchizophreniaOutpatient } from "../../../data/metrics/treatment-rate-schizophrenia-outpatient";
+import { tropicalNightDaysNormal } from "../../../data/metrics/tropical-night-days-normal";
 import { truckDriverAnnualIncome } from "../../../data/metrics/truck-driver-annual-income";
 import { truckOperators } from "../../../data/metrics/truck-operators";
 import { tsunamiEvacuationBuildingCount } from "../../../data/metrics/tsunami-evacuation-building-count";
@@ -5590,10 +5746,13 @@ import { tsuyuTareConsumptionExpenditure } from "../../../data/metrics/tsuyu-tar
 import { tuitionConsumptionExpenditure } from "../../../data/metrics/tuition-consumption-expenditure";
 import { tunaConsumptionExpenditure } from "../../../data/metrics/tuna-consumption-expenditure";
 import { tunaConsumptionQuantity } from "../../../data/metrics/tuna-consumption-quantity";
+import { turnipHarvestVolume } from "../../../data/metrics/turnip-harvest-volume";
 import { turnoverRate } from "../../../data/metrics/turnover-rate";
 import { twoWheeledLightVehicleCount } from "../../../data/metrics/two-wheeled-light-vehicle-count";
+import { uTurnRateByBirthPrefecture } from "../../../data/metrics/u-turn-rate-by-birth-prefecture";
 import { umbrellaConsumptionExpenditure } from "../../../data/metrics/umbrella-consumption-expenditure";
 import { umbrellaConsumptionQuantity } from "../../../data/metrics/umbrella-consumption-quantity";
+import { umeHarvestVolume } from "../../../data/metrics/ume-harvest-volume";
 import { unclassifiableOccupationWorkersFrom2010 } from "../../../data/metrics/unclassifiable-occupation-workers-from2010";
 import { unclassifiableOccupationWorkersUpto2005 } from "../../../data/metrics/unclassifiable-occupation-workers-upto2005";
 import { underwearGroupConsumptionExpenditure } from "../../../data/metrics/underwear-group-consumption-expenditure";
@@ -5607,6 +5766,7 @@ import { unemploymentRateMan } from "../../../data/metrics/unemployment-rate-man
 import { unemploymentRateWoman } from "../../../data/metrics/unemployment-rate-woman";
 import { unemploymentRate } from "../../../data/metrics/unemployment-rate";
 import { unemploymentReliefExpenditureMunicipalFinance } from "../../../data/metrics/unemployment-relief-expenditure-municipal-finance";
+import { uninhabitedLandShare } from "../../../data/metrics/uninhabited-land-share";
 import { unionHealthInsuranceAssociationCount } from "../../../data/metrics/union-health-insurance-association-count";
 import { unionHealthInsuranceBenefitAmountDependents } from "../../../data/metrics/union-health-insurance-benefit-amount-dependents";
 import { unionHealthInsuranceBenefitAmountInsured } from "../../../data/metrics/union-health-insurance-benefit-amount-insured";
@@ -5675,6 +5835,7 @@ import { urbanPlanningExpensesPrefecture } from "../../../data/metrics/urban-pla
 import { urbanizationArea } from "../../../data/metrics/urbanization-area";
 import { urbanizationControlAreaCity } from "../../../data/metrics/urbanization-control-area-city";
 import { urbanizationControlAreaRatio } from "../../../data/metrics/urbanization-control-area-ratio";
+import { usForcesExclusiveFacilityArea } from "../../../data/metrics/us-forces-exclusive-facility-area";
 import { usageFeesMunicipal } from "../../../data/metrics/usage-fees-municipal";
 import { usageFeesPrefecture } from "../../../data/metrics/usage-fees-prefecture";
 import { useDistrictArea } from "../../../data/metrics/use-district-area";
@@ -5801,6 +5962,7 @@ import { waterSupplyPopulationRatioPre2011 } from "../../../data/metrics/water-s
 import { waterSupplyPopulation } from "../../../data/metrics/water-supply-population";
 import { watermelonConsumptionExpenditure } from "../../../data/metrics/watermelon-consumption-expenditure";
 import { watermelonConsumptionQuantity } from "../../../data/metrics/watermelon-consumption-quantity";
+import { watermelonHarvestVolume } from "../../../data/metrics/watermelon-harvest-volume";
 import { weddingExpenseConsumptionExpenditure } from "../../../data/metrics/wedding-expense-consumption-expenditure";
 import { welfareCommissionerConsultationCount } from "../../../data/metrics/welfare-commissioner-consultation-count";
 import { welfareCommissionerConsultationsPerPerson } from "../../../data/metrics/welfare-commissioner-consultations-per-person";
@@ -5822,6 +5984,7 @@ import { westernClothingGroupConsumptionExpenditure } from "../../../data/metric
 import { westernFoodDiningConsumptionExpenditure } from "../../../data/metrics/western-food-dining-consumption-expenditure";
 import { wheatFlourConsumptionExpenditure } from "../../../data/metrics/wheat-flour-consumption-expenditure";
 import { wheatFlourConsumptionQuantity } from "../../../data/metrics/wheat-flour-consumption-quantity";
+import { wheatHarvestVolume } from "../../../data/metrics/wheat-harvest-volume";
 import { whiskyConsumptionExpenditure } from "../../../data/metrics/whisky-consumption-expenditure";
 import { whiskyConsumptionQuantity } from "../../../data/metrics/whisky-consumption-quantity";
 import { whiteBreadConsumptionExpenditure } from "../../../data/metrics/white-bread-consumption-expenditure";
@@ -5914,6 +6077,7 @@ import { workAvgTimeMaleNonworking } from "../../../data/metrics/work-avg-time-m
 import { workAvgTimeMale } from "../../../data/metrics/work-avg-time-male";
 import { workSeekers } from "../../../data/metrics/work-seekers";
 import { workSuspensionSeekers } from "../../../data/metrics/work-suspension-seekers";
+import { workerHealthCheckupFindingsRate } from "../../../data/metrics/worker-health-checkup-findings-rate";
 import { workersAgricultureForestryFishery } from "../../../data/metrics/workers-agriculture-forestry-fishery";
 import { workersByPlaceOfWork } from "../../../data/metrics/workers-by-place-of-work";
 import { workersCompensationInsuranceBenefitAmount } from "../../../data/metrics/workers-compensation-insurance-benefit-amount";
@@ -5933,10 +6097,12 @@ import { workersInOwnMunicipalityFemale } from "../../../data/metrics/workers-in
 import { workersInOwnMunicipalityMale } from "../../../data/metrics/workers-in-own-municipality-male";
 import { workersInOwnMunicipality } from "../../../data/metrics/workers-in-own-municipality";
 import { workersLivingInOtherPrefecture } from "../../../data/metrics/workers-living-in-other-prefecture";
+import { worryConsultFamilyRate12plus } from "../../../data/metrics/worry-consult-family-rate-12plus";
 import { wristwatchConsumptionExpenditure } from "../../../data/metrics/wristwatch-consumption-expenditure";
 import { writingDrawingToolsConsumptionExpenditure } from "../../../data/metrics/writing-drawing-tools-consumption-expenditure";
 import { yakinikuConsumptionExpenditure } from "../../../data/metrics/yakiniku-consumption-expenditure";
 import { yakitoriConsumptionExpenditure } from "../../../data/metrics/yakitori-consumption-expenditure";
+import { yamHarvestVolume } from "../../../data/metrics/yam-harvest-volume";
 import { yellowtailConsumptionExpenditure } from "../../../data/metrics/yellowtail-consumption-expenditure";
 import { yellowtailConsumptionQuantity } from "../../../data/metrics/yellowtail-consumption-quantity";
 import { yogurtConsumptionExpenditure } from "../../../data/metrics/yogurt-consumption-expenditure";
@@ -6011,6 +6177,7 @@ const METRICS: readonly MetricConfig[] = [
   agriculturalIncomeRatio,
   agriculturalIncome,
   agriculturalLandConversionArea,
+  agriculturalManagementEntityCount,
   agriculturalOutputPerEmployedPerson,
   agriculturalOutputPerWorkerIndividualFarm,
   agriculturalOutput,
@@ -6034,6 +6201,7 @@ const METRICS: readonly MetricConfig[] = [
   airFreshenerConsumptionExpenditure,
   airPassengerTransport,
   airportCount,
+  airportOver50kmPopulationShare,
   alcoholSalesPerAdultBeer,
   alcoholSalesPerAdultSake,
   alcoholSalesPerAdultShochu,
@@ -6107,6 +6275,7 @@ const METRICS: readonly MetricConfig[] = [
   apparelStoreCount,
   appleConsumptionExpenditure,
   appleConsumptionQuantity,
+  appleHarvestVolume,
   aquacultureHarvest,
   aquariumCount,
   architectAnnualIncome,
@@ -6115,6 +6284,7 @@ const METRICS: readonly MetricConfig[] = [
   arrivalsFromAbroad,
   artMuseumCount,
   artificialForestArea,
+  asparagusHarvestVolume,
   assemblyExpenseMunicipal,
   assemblyExpensesPrefecture,
   assessedResidentialLandArea,
@@ -6188,9 +6358,11 @@ const METRICS: readonly MetricConfig[] = [
   baconConsumptionQuantity,
   bacteriologicalTestCount,
   bagsGroupConsumptionExpenditure,
+  balancedDietRate20plus,
   bambooProduction,
   bambooShootConsumptionExpenditure,
   bambooShootConsumptionQuantity,
+  bambooShootProduction,
   bananaConsumptionExpenditure,
   bananaConsumptionQuantity,
   bankDepositBalancePerPerson,
@@ -6224,8 +6396,10 @@ const METRICS: readonly MetricConfig[] = [
   beefConsumptionQuantity,
   beerConsumptionExpenditure,
   beerConsumptionQuantity,
+  bellPepperHarvestVolume,
   bentoConsumptionExpenditure,
   beveragesGroupConsumptionExpenditure,
+  bicycleInvolvedTrafficAccidentShare,
   bicyclePurchasesGroupConsumptionExpenditure,
   bidetToiletSeatOwnershipMultiPersonHouseholds,
   biomassPowerStationCount,
@@ -6287,6 +6461,7 @@ const METRICS: readonly MetricConfig[] = [
   broadcastingFeesGroupConsumptionExpenditure,
   broccoliConsumptionExpenditure,
   broccoliConsumptionQuantity,
+  broccoliHarvestVolume,
   buddhistBelieversCount,
   bufferGreenSpaceArea,
   buildingFireBurnedFloorArea,
@@ -6300,6 +6475,7 @@ const METRICS: readonly MetricConfig[] = [
   bullyingResolvedCases,
   burdockConsumptionExpenditure,
   burdockConsumptionQuantity,
+  burdockHarvestVolume,
   buriedCulturalPropertySpecialistCount,
   busCommuterPassConsumptionExpenditure,
   busDriverAnnualIncome,
@@ -6321,6 +6497,7 @@ const METRICS: readonly MetricConfig[] = [
   butterConsumptionQuantity,
   cabbageConsumptionExpenditure,
   cabbageConsumptionQuantity,
+  cabbageHarvestVolume,
   cableTelevisionSubscribingHouseholds,
   cableTvFeeConsumptionExpenditure,
   cakeConsumptionExpenditure,
@@ -6348,9 +6525,11 @@ const METRICS: readonly MetricConfig[] = [
   carriedForwardIncomePrefecture,
   carrotConsumptionExpenditure,
   carrotConsumptionQuantity,
+  carrotHarvestVolume,
   carryoverIncomePrefecture,
   carryoverMunicipal,
   castellaConsumptionExpenditure,
+  cauliflowerHarvestVolume,
   cemeteryParkCount,
   censusHouseholdChangeRate5y,
   censusPopulationChange5y,
@@ -6370,6 +6549,7 @@ const METRICS: readonly MetricConfig[] = [
   cheeseConsumptionQuantity,
   chestConsumptionExpenditure,
   chestConsumptionQuantity,
+  chestnutHarvestVolume,
   chickenConsumptionExpenditure,
   chickenConsumptionQuantity,
   chikuwaConsumptionExpenditure,
@@ -6379,13 +6559,22 @@ const METRICS: readonly MetricConfig[] = [
   childAbuseConsultationCasesAge36,
   childAbuseConsultationCasesAge712,
   childAbuseConsultationCases,
+  childAsthmaRateAge11,
+  childAtopicDermatitisRateAge11,
   childCareHomeCapacity,
   childCareHomeCount,
   childCareHomeResidents,
   childCareHomeStaffCountFulltime,
   childConsultationCenterCasesPer1000,
   childConsultationCenterCases,
+  childDecayedTeethCountAge12,
+  childDentalCariesRateAge11,
+  childDentalCariesRateAge14,
+  childObesityRateAge11,
+  childObesityRateAge14,
+  childPoorEyesightRateAge11,
   childRearingAllowanceRecipients,
+  childUnderweightRateAge14,
   childWelfareExpenditureRatioPrefFinance,
   childWelfareExpenseMunicipal,
   childWelfareExpensesPrefecture,
@@ -6393,6 +6582,7 @@ const METRICS: readonly MetricConfig[] = [
   childWelfareFacilityCountPer100k,
   childWelfareFacilityCount,
   childWelfareFacilityStaffCountExclNurseryDedicated,
+  childWelfareFacilityStaffCountExclNursery,
   childWelfareFacilityStaffPer100k,
   childcareApplicants,
   childcareAvgTimeFemaleEmployed,
@@ -6476,6 +6666,7 @@ const METRICS: readonly MetricConfig[] = [
   coffeeShopConsumptionExpenditure,
   cohabitingHouseholdMembers,
   coldMedicineConsumptionExpenditure,
+  coldStoragePlantCount,
   collectedAmount,
   colorectalCancerScreeningRate40plus,
   colorectalCancerScreeningRecipientsWorkplace,
@@ -6513,6 +6704,7 @@ const METRICS: readonly MetricConfig[] = [
   communityCenterStaff,
   communityCenterVenuesHoldingMeetings,
   communitySportsFacilityCountPerMillion,
+  commute60minPlusMainHouseholdRatio,
   commuteAvgTimeFemaleEmployed,
   commuteAvgTimeFemale,
   commuteAvgTimeMaleEmployed,
@@ -6668,6 +6860,7 @@ const METRICS: readonly MetricConfig[] = [
   cookingOilConsumptionQuantity,
   coreAgriculturalWorkersIndividualFarms,
   coreAgriculturalWorkers,
+  coreFarmWorkerAged65PlusRate,
   corporateIncomeH27,
   cosmeticCreamConsumptionExpenditure,
   cpiChangeRateClothing,
@@ -6697,6 +6890,8 @@ const METRICS: readonly MetricConfig[] = [
   cramSchoolEstablishmentCount,
   creditPurchaseBorrowingWorkerHouseholds,
   creditPurchaseRepaymentWorkerHouseholds,
+  crimePreventionVolunteerGroupCount,
+  crimePreventionVolunteerMemberCount,
   crimeRatePer1k,
   criminalArrestRate,
   criminalRecognitionCountOfProstitutionCrimeRate,
@@ -6705,10 +6900,15 @@ const METRICS: readonly MetricConfig[] = [
   criminalRecognitionCountOfViolentCrimeRate,
   criminalRecognitionCount,
   croquetteConsumptionExpenditure,
+  crudeBirthRateCity,
   crudeBirthRate,
+  crudeDeathRateCity,
+  crudeDeathRateFemale,
+  crudeDeathRateMale,
   crudeDeathRate,
   cucumberConsumptionExpenditure,
   cucumberConsumptionQuantity,
+  cucumberHarvestVolume,
   cultivatedArea,
   cultivatedLandAreaField,
   cultivatedLandAreaOrchard,
@@ -6749,6 +6949,8 @@ const METRICS: readonly MetricConfig[] = [
   cutletConsumptionExpenditure,
   daikonConsumptionExpenditure,
   daikonConsumptionQuantity,
+  daikonHarvestVolume,
+  dailyLifeAffectedRatePer10006plus,
   dailyStepsFemale20to64AgeAdjusted,
   dailyStepsMale20to64AgeAdjusted,
   dairyCattleCount,
@@ -6759,6 +6961,7 @@ const METRICS: readonly MetricConfig[] = [
   damagedVacantHousingRatio,
   danceHallCountPrivate,
   danceHallCountPublic,
+  dayCountMaxTemperature40cPlus,
   dayRehabilitationOfficeCountGeriatricHealthFacility,
   dayRehabilitationOfficeCountMedicalFacility,
   dayRehabilitationUsersGeriatricHealthFacility,
@@ -6838,6 +7041,7 @@ const METRICS: readonly MetricConfig[] = [
   dentalClinicCount,
   dentalClinicDentistCountFulltime,
   dentalClinicNurseCount,
+  dentalClinicSundayHoursRegisteredPer100k,
   dentalCtClinicRate,
   dentalFeeConsumptionExpenditure,
   dentalGuidancePersonDaysInfants,
@@ -6967,12 +7171,14 @@ const METRICS: readonly MetricConfig[] = [
   divorcesPerTotalPopulation,
   divorces,
   doctorAnnualIncome,
+  doctorlessDistrictCount,
   dogRegistrationCount,
   domesticBankDepositBalance,
   domesticPackageTourConsumptionExpenditure,
   domesticServicesGroupConsumptionExpenditure,
   domesticStudentRemittanceConsumptionExpenditure,
   domesticTravelConsumptionByDestination,
+  domesticTravelSpendingPerVisitorByDestination,
   domesticViolenceConsultationsPer100k,
   domesticViolenceConsultations,
   donationsConsumptionExpenditure,
@@ -6989,6 +7195,7 @@ const METRICS: readonly MetricConfig[] = [
   driedNoriConsumptionExpenditure,
   driedShiitakeConsumptionExpenditure,
   driedShiitakeConsumptionQuantity,
+  driedShiitakeProduction,
   driedSoupConsumptionExpenditure,
   driedUdonSobaConsumptionExpenditure,
   driedUdonSobaConsumptionQuantity,
@@ -7086,8 +7293,10 @@ const METRICS: readonly MetricConfig[] = [
   earmarkedTaxLocal,
   earmarkedTaxMunicipalTax,
   earmarkedTaxPrefecturalTax,
+  earthquakeCountSeismicIntensity1Plus,
   earthquakeRenovationRate,
   earthquakeRetrofitHousing,
+  edamameHarvestVolume,
   educationAidRecipientsElementaryJuniorHigh,
   educationAttainmentElementaryJuniorHigh,
   educationAttainmentGraduatesTotal,
@@ -7116,6 +7325,7 @@ const METRICS: readonly MetricConfig[] = [
   educationWorkerHouseholds,
   eggplantConsumptionExpenditure,
   eggplantConsumptionQuantity,
+  eggplantHarvestVolume,
   eggsGroupConsumptionExpenditure,
   eggsGroupConsumptionQuantity,
   elderlyCareEmploymentRate,
@@ -7209,6 +7419,9 @@ const METRICS: readonly MetricConfig[] = [
   elementarySchoolLongAbsenceRatioOver30daysPer1000,
   elementarySchoolLongTermAbsenceSchoolRefusal,
   elementarySchoolLongTermAbsentPupilsIllness30DaysPlus,
+  elementarySchoolPopulationHalvingShare,
+  elementarySchoolPupilsBullyingDisapprovalRate,
+  elementarySchoolPupilsConsultAdultsRate,
   elementarySchoolPupilsMultiGradePublic,
   elementarySchoolPupilsNational,
   elementarySchoolPupilsPrivate,
@@ -7216,6 +7429,7 @@ const METRICS: readonly MetricConfig[] = [
   elementarySchoolPupilsSingleGradePublic,
   elementarySchoolPupilsSpecialNeedsPublic,
   elementarySchoolReturneePupils,
+  elementarySchoolStudentsPerSchoolCity,
   elementarySchoolStudentsPerTeacher,
   elementarySchoolTeachersFemale,
   elementarySchoolTeachersMale,
@@ -7399,6 +7613,7 @@ const METRICS: readonly MetricConfig[] = [
   employeesNonAgricultureExclPublic,
   employeesNonAgriculture,
   employeesOtherServices,
+  employeesPensionAverageMonthlyAmount,
   employeesPensionBeneficiaryCount,
   employeesPensionCoveredEstablishmentCount,
   employeesPensionDisabilityBeneficiaryCount,
@@ -7507,6 +7722,7 @@ const METRICS: readonly MetricConfig[] = [
   exclusiveResidentialDwellings,
   expenditureOtherThanActualWorkerHouseholds,
   exteriorConstructionConsumptionExpenditure,
+  extremelyHotDaysNormal,
   eyeglassesConsumptionExpenditure,
   fabricConsumptionExpenditure,
   fabricSoftenerConsumptionExpenditure,
@@ -7528,6 +7744,8 @@ const METRICS: readonly MetricConfig[] = [
   farmExpenditureHouseholdExpenses,
   farmHouseholdExpenditurePerMonth,
   farmIncomeDisposableIncome,
+  farmSuccessorSecuredRate,
+  farmersMarketSalesAmount,
   farmsByCultivatedAreaCommercialFarmsArea03To05ha,
   farmsByCultivatedAreaCommercialFarmsArea05To10ha,
   farmsByCultivatedAreaCommercialFarmsArea10To15ha,
@@ -7559,6 +7777,7 @@ const METRICS: readonly MetricConfig[] = [
   financialAssetsBalanceMultiPersonHouseholds,
   financialAssetsBalanceSavingsBalanceMultiPersonHouseholds,
   financialAssetsBalanceSavingsBalanceWorkerHouseholds,
+  financialAssetsPerHousehold,
   financialDebtBalance,
   financialLiabilitiesBalanceWorkerHouseholdsTwoOrMorePerson,
   financialLiteracyCorrectRate,
@@ -7722,6 +7941,7 @@ const METRICS: readonly MetricConfig[] = [
   foodSanitationInspectionCount,
   foodSanitationInspection,
   foodSelfSufficiencyRateCalorie,
+  foodSelfSufficiencyRateProduction,
   foodStoreCount,
   foodWorkerHouseholds,
   footwearGroupConsumptionExpenditure,
@@ -7774,6 +7994,7 @@ const METRICS: readonly MetricConfig[] = [
   freshSeafoodGroupConsumptionQuantity,
   freshShiitakeConsumptionExpenditure,
   freshShiitakeConsumptionQuantity,
+  freshShiitakeProduction,
   freshUdonSobaConsumptionExpenditure,
   freshUdonSobaConsumptionQuantity,
   freshVegetablesConsumptionExpenditure,
@@ -7787,6 +8008,9 @@ const METRICS: readonly MetricConfig[] = [
   fruitsGroupConsumptionExpenditure,
   fulfillmentRate,
   fullTimeFarmsCommercialFarms,
+  fullTimeWorkersAged45Plus,
+  fullTimeWorkersAged55Plus,
+  fullTimeWorkersAged65Plus,
   fulltimePhysiciansGeneralHospitalPer100beds,
   funeralExpenseConsumptionExpenditure,
   furikakeConsumptionExpenditure,
@@ -7801,11 +8025,13 @@ const METRICS: readonly MetricConfig[] = [
   furnitureHouseholdRetailFloorArea,
   furnitureHouseholdServiceConsumptionExpenditure,
   furnitureHouseholdWorkerHouseholds,
+  furusatoDonationAmountCity,
   furusatoDonationAmountPrefecture,
   furusatoDonationCountPrefecture,
   furusatoFundraisingCostPrefecture,
   furusatoReturnGiftProcurementCostPrefecture,
   furusatoReturnGiftShippingCostPrefecture,
+  furusatoTaxDeductionCity,
   furusatoTaxDeductionMunicipalPrefecture,
   furusatoTaxDeductionPrefecturalPrefecture,
   futonConsumptionExpenditure,
@@ -7825,6 +8051,7 @@ const METRICS: readonly MetricConfig[] = [
   gardenMaintenanceConsumptionExpenditure,
   gardenPlantsConsumptionExpenditure,
   gardeningSuppliesConsumptionExpenditure,
+  garlicHarvestVolume,
   gasConsumptionExpenditure,
   gasCookingApplianceConsumptionExpenditure,
   gasStationCountPer100km,
@@ -7894,6 +8121,7 @@ const METRICS: readonly MetricConfig[] = [
   generalClinicCount,
   generalClinicNurseCount,
   generalClinicPhysicianCountFulltime,
+  generalClinicSundayHoursRegisteredPer100k,
   generalDiningOutGroupConsumptionExpenditure,
   generalDustEmissionFacilityCount,
   generalFundsPrefecture,
@@ -8002,6 +8230,7 @@ const METRICS: readonly MetricConfig[] = [
   generalSupermarkets,
   generalWardBedCount,
   generalWarehouseAnnualInbound,
+  genericDrugDispensingShare,
   geothermalPowerPlantCount,
   geriatricHealthFacilityAssistantNurseCount,
   geriatricHealthFacilityCapacity,
@@ -8049,9 +8278,11 @@ const METRICS: readonly MetricConfig[] = [
   gradeSeparatedPedestrianCrossingsPer1000Km,
   grapeConsumptionExpenditure,
   grapeConsumptionQuantity,
+  grapeHarvestVolume,
   grasslandAreaNonForest,
   greenBeansConsumptionExpenditure,
   greenBeansConsumptionQuantity,
+  greenOnionHarvestVolume,
   greenPepperConsumptionExpenditure,
   greenPepperConsumptionQuantity,
   greenTeaConsumptionExpenditure,
@@ -8165,6 +8396,8 @@ const METRICS: readonly MetricConfig[] = [
   hamburgerConsumptionExpenditure,
   handbagConsumptionExpenditure,
   handbagConsumptionQuantity,
+  handballThrowJuniorHigh2Female,
+  handballThrowJuniorHigh2Male,
   happoshuConsumptionExpenditure,
   happoshuConsumptionQuantity,
   hatConsumptionExpenditure,
@@ -8184,6 +8417,8 @@ const METRICS: readonly MetricConfig[] = [
   healthCheckupFastWalkingRate,
   healthCheckupGlucoseMedicationRate,
   healthCheckupHba1c65PlusRate,
+  healthCheckupHeartDiseaseHistoryRate,
+  healthCheckupKidneyDiseaseHistoryRate,
   healthCheckupLateDinnerRate,
   healthCheckupLipidMedicationRate,
   healthCheckupRate20plus,
@@ -8200,10 +8435,12 @@ const METRICS: readonly MetricConfig[] = [
   healthCheckupRecipientsTuberculosis,
   healthCheckupRecipients,
   healthCheckupSmokingRate,
+  healthCheckupStrokeHistoryRate,
   healthCheckupSufficientSleepRate,
   healthCheckupWeightGain10kgRate,
   healthConsumablesConsumptionExpenditure,
   healthImpairmentTeachersPublic,
+  healthInsuranceAssociationMedicalCostGap,
   healthInsurancePremiumConsumptionExpenditure,
   healthMedicalExpenditureTotal,
   healthPhysicalEducationExpenseMunicipal,
@@ -8229,6 +8466,7 @@ const METRICS: readonly MetricConfig[] = [
   heatstrokeEmergencyTransportsPer100k,
   heatstrokeEmergencyTransports,
   henEggProduction,
+  highElevationPopulationShare,
   highSchoolAdvancementRateFemale,
   highSchoolAdvancementRateMale,
   highSchoolAdvancementRate,
@@ -8248,6 +8486,7 @@ const METRICS: readonly MetricConfig[] = [
   highSchoolEducationCostFulltimePerStudent,
   highSchoolExpenseMunicipal,
   highSchoolExpensesPrefecture,
+  highSchoolGraduateJobPlacementRate,
   highSchoolGraduatesAdvancingFemale,
   highSchoolGraduatesAdvancingMale,
   highSchoolGraduatesAdvancingToJuniorCollege,
@@ -8270,6 +8509,7 @@ const METRICS: readonly MetricConfig[] = [
   highSchoolNewGraduatesJobOpeningRatio,
   highSchoolNewGraduatesJobOpenings,
   highSchoolNewGraduatesJobSeekers,
+  highSchoolOver5kmTeenShare,
   highSchoolPartTimeCourseEducationCostPerStudent,
   highSchoolStudentsCorrespondence,
   highSchoolStudentsDaytimeCourse,
@@ -8481,6 +8721,7 @@ const METRICS: readonly MetricConfig[] = [
   inPrefectureGraduatesEnteringOtherPrefectureJuniorCollege,
   inPrefectureGraduatesEnteringOtherPrefectureUniversity,
   inboundTravelConsumptionByDestination,
+  inboundTravelSpendingPerVisitorByDestination,
   inboundVisitSampleByDestination,
   inboundVisitorsByDestination,
   incomeFromOutsidePrefectureNominalH17,
@@ -8491,6 +8732,7 @@ const METRICS: readonly MetricConfig[] = [
   individualEvacuationPlanCoveredPersons,
   individualEvacuationPlanListedPersons,
   inducedHousingStandardHouseholds,
+  inducedStillbirthRate,
   industrialAndQuasiIndustrialArea,
   industrialAndSemiIndustrialAreaRatio,
   industrialDistrictArea,
@@ -8518,6 +8760,7 @@ const METRICS: readonly MetricConfig[] = [
   inflowPopulationFromOtherPrefectures,
   inflowPopulationRatio,
   inflowPopulationWithinPrefecture,
+  influenzaCumulativeReportsPerSentinel,
   informationCommunicationCoefficient,
   informationCommunicationExpenditure,
   informationCommunicationIndustryAnnualIncome,
@@ -8527,6 +8770,7 @@ const METRICS: readonly MetricConfig[] = [
   informationPrivateEstablishments,
   inlandAquacultureHarvest,
   inlandFisheryCatch,
+  inlandFisheryManagementEntityCount,
   innHotelRooms,
   innsHotels,
   inpatientDaysGeneralHospital,
@@ -8622,6 +8866,7 @@ const METRICS: readonly MetricConfig[] = [
   japaneseMoversOutFemale,
   japaneseMoversOutMale,
   japaneseMoversOut,
+  japanesePearHarvestVolume,
   japanesePopulationFemale,
   japanesePopulationMale,
   japanesePopulation,
@@ -8672,6 +8917,7 @@ const METRICS: readonly MetricConfig[] = [
   juniorHighClubPer100TableTennis,
   juniorHighClubPer100TrackAndField,
   juniorHighClubPer100Volleyball,
+  juniorHighFullSchoolLunchRate,
   juniorHighSchoolAdvancementRateFemale,
   juniorHighSchoolAdvancementRateMale,
   juniorHighSchoolAdvancementRate,
@@ -8709,10 +8955,13 @@ const METRICS: readonly MetricConfig[] = [
   juniorHighSchoolLongTermAbsence,
   juniorHighSchoolLongTermAbsentStudentsIllness30DaysPlus,
   juniorHighSchoolReturneeStudents,
+  juniorHighSchoolStudentsBullyingDisapprovalRate,
+  juniorHighSchoolStudentsConsultAdultsRate,
   juniorHighSchoolStudentsCountFemale,
   juniorHighSchoolStudentsCountMale,
   juniorHighSchoolStudentsCount,
   juniorHighSchoolStudentsMultiGradePublic,
+  juniorHighSchoolStudentsPerSchoolCity,
   juniorHighSchoolStudentsPerTeacher,
   juniorHighSchoolStudentsPublic,
   juniorHighSchoolStudentsSingleGradePublic,
@@ -8781,6 +9030,8 @@ const METRICS: readonly MetricConfig[] = [
   kitchenDetergentConsumptionExpenditure,
   kiwiConsumptionExpenditure,
   kiwiConsumptionQuantity,
+  kiwifruitHarvestVolume,
+  komatsunaHarvestVolume,
   konbuConsumptionExpenditure,
   konbuConsumptionQuantity,
   konbuTsukudaniConsumptionExpenditure,
@@ -8816,6 +9067,8 @@ const METRICS: readonly MetricConfig[] = [
   largeDisplayClassroomRateElementary,
   largeDisplayClassroomRateHighSchool,
   largeDisplayClassroomRateJuniorHigh,
+  largeEmbankmentPopulationShare,
+  largeHospitalOver10kmPopulationShare,
   largeRetailStoreCountPer100kAlt,
   largeRetailStoreCountPer100k,
   largeRetailStoreCount,
@@ -8824,6 +9077,7 @@ const METRICS: readonly MetricConfig[] = [
   largeScaleParkCount,
   largeScaleRetailStores10Per,
   laspeyresIndexPrefecture,
+  lateElderlyInsurancePremiumPerPerson,
   lateElderlyMedicalExpensePerInsured,
   lateStageElderlyInsuredCount,
   lateStageElderlyMedicalExpensesPerPerson,
@@ -8848,6 +9102,7 @@ const METRICS: readonly MetricConfig[] = [
   lessonFeesGroupConsumptionExpenditure,
   lettuceConsumptionExpenditure,
   lettuceConsumptionQuantity,
+  lettuceHarvestVolume,
   liabilitiesBalanceMultiPersonHouseholdsPerHousehold,
   liabilitiesBalanceMultiPersonHouseholds,
   liabilitiesBalanceWorkerHouseholds,
@@ -8884,9 +9139,11 @@ const METRICS: readonly MetricConfig[] = [
   loansExpenseMunicipal,
   localAllocationTaxMunicipal,
   localAllocationTaxPrefecture,
+  localAllocationTaxRatioMunicipal,
   localAllocationTaxRatioPrefFinance,
   localAssignedTaxPrefecture,
   localBondBalanceMunicipal,
+  localBondBalancePerCapitaMunicipal,
   localBondsPrefecture,
   localConsumptionTaxGrantMunicipal,
   localDebtCurrentRatio,
@@ -8901,6 +9158,7 @@ const METRICS: readonly MetricConfig[] = [
   localTransferTaxMunicipal,
   longAbsenceMiddleSchoolIllnessPer1000,
   longAbsencePrimarySchoolIllnessPer1000,
+  longTermCareCertificationRate,
   longTermCareCertifiedPersons,
   longTermCareInsuranceBenefitAmount,
   longTermCareInsuranceBenefitCount,
@@ -8984,6 +9242,7 @@ const METRICS: readonly MetricConfig[] = [
   managerialWorkersUpto2005,
   mandarinConsumptionExpenditure,
   mandarinConsumptionQuantity,
+  mandarinOrangeHarvestVolume,
   manjuConsumptionExpenditure,
   manufacturingEmployees,
   manufacturingEstablishmentSiteArea,
@@ -9007,6 +9266,7 @@ const METRICS: readonly MetricConfig[] = [
   marineAquacultureOutput,
   marineFisheryAquacultureOutputValue,
   marineFisheryCatch,
+  marineFisheryManagementEntityCount,
   marineFisheryOutputValue,
   maritimeImportExportCargo,
   marriageRatePer1000,
@@ -9100,6 +9360,7 @@ const METRICS: readonly MetricConfig[] = [
   medicinesGroupConsumptionExpenditure,
   melonConsumptionExpenditure,
   melonConsumptionQuantity,
+  melonHarvestVolume,
   membershipFeesConsumptionExpenditure,
   mensClothingConsumptionExpenditure,
   mensCoatConsumptionExpenditure,
@@ -9198,6 +9459,7 @@ const METRICS: readonly MetricConfig[] = [
   mothersAgeAtFirstBirth,
   motorcycleCount,
   motorcycleScooterOwnershipMultiPersonHouseholds,
+  movedInFromOtherMunicipality5yRatio,
   moversInFemale,
   moversInMale,
   moversIn,
@@ -9231,6 +9493,7 @@ const METRICS: readonly MetricConfig[] = [
   museumStaff,
   musicLessonConsumptionExpenditure,
   musicalInstrumentConsumptionExpenditure,
+  napaCabbageHarvestVolume,
   nationalAssessmentElementaryBreakfastRate,
   nationalAssessmentElementaryFriendshipSatisfactionRate,
   nationalAssessmentElementaryFutureGoalRate,
@@ -9266,6 +9529,7 @@ const METRICS: readonly MetricConfig[] = [
   nationalMedicalExpensesGeneralOutpatient,
   nationalMedicalExpensesMedicalOutpatient,
   nationalParkArea,
+  nationalPensionAverageMonthlyAmount,
   nationalPensionBeneficiaryCount,
   nationalPensionBenefitTotalAmount,
   nationalPensionCategory1InsuredCount,
@@ -9314,6 +9578,7 @@ const METRICS: readonly MetricConfig[] = [
   naturalStillbirths,
   natureParkAreaRatio,
   natureParkArea,
+  nearestLargeHospitalOutsidePrefectureShare,
   necktieConsumptionExpenditure,
   necktieConsumptionQuantity,
   neighborhoodCommercialAreaRatio,
@@ -9323,6 +9588,7 @@ const METRICS: readonly MetricConfig[] = [
   neighborhoodParkCount,
   neonatalDeaths,
   neonatalMortalityRatePer1000Births,
+  netAssetsPerHousehold,
   netDecreaseRateLandHouseLoansWorkerHouseholds,
   netExportsImportsDiscrepancyRealH23,
   netExportsImportsDiscrepancyRealH27,
@@ -9406,6 +9672,7 @@ const METRICS: readonly MetricConfig[] = [
   nightSoilTreatmentPopulationRatioUntil2011,
   nightSoilTreatmentPopulationRatio,
   nightSoilTreatmentVolume,
+  nightTrafficAccidentShare,
   noiseRegulationRate,
   nonAgriWorkerHouseholdsHeadMainlyEmployee,
   nonAgriWorkerHouseholdsNonagriEmployee,
@@ -9488,6 +9755,7 @@ const METRICS: readonly MetricConfig[] = [
   nurseCountMedicalFacilities,
   nurseCount,
   nurseSalary,
+  nurseryCapacity,
   nurseryChildrenPerNurseryTeacher,
   nurseryCountPer100k05,
   nurseryEducationDiffusionRate,
@@ -9496,6 +9764,7 @@ const METRICS: readonly MetricConfig[] = [
   nurseryStaffCountFulltime,
   nurseryTeacherAnnualIncome,
   nurseryTeacherCountDedicated,
+  nurseryTeacherCount,
   nurseryTypeEceCenterEnrolledChildren,
   nurseryUtilizationRate,
   nurseryWaitingChildrenCount,
@@ -9547,6 +9816,7 @@ const METRICS: readonly MetricConfig[] = [
   onigiriConsumptionExpenditure,
   onionConsumptionExpenditure,
   onionConsumptionQuantity,
+  onionHarvestVolume,
   onsenAnnualOvernightGuestCount,
   onsenFlowRate,
   onsenSourceCount,
@@ -9770,6 +10040,7 @@ const METRICS: readonly MetricConfig[] = [
   overseasTravelAnnualParticipationRate15plus,
   overtimePayAdminPrefecture,
   ownSourceRevenueMunicipal,
+  ownSourceRevenueRatioMunicipal,
   ownedHousingOtherThanCurrentResidenceForRent,
   ownerAndForSaleHousingStarts,
   ownerHousingFloorAreaStarts,
@@ -9848,8 +10119,10 @@ const METRICS: readonly MetricConfig[] = [
   pcOwnershipMultiPersonHouseholdsPer1000,
   peachConsumptionExpenditure,
   peachConsumptionQuantity,
+  peachHarvestVolume,
   pearConsumptionExpenditure,
   pearConsumptionQuantity,
+  pedestrianVehicleTrafficAccidentShare,
   penalCodeOffenseArrestees,
   penalCodeOffenseClearanceCount,
   penalCodeOffensesRecognizedPer1000,
@@ -9888,6 +10161,7 @@ const METRICS: readonly MetricConfig[] = [
   permConsumptionQuantity,
   persimmonConsumptionExpenditure,
   persimmonConsumptionQuantity,
+  persimmonHarvestVolume,
   personalCareAvgTimeFemaleEmployed,
   personalCareAvgTimeFemaleNonworking,
   personalCareAvgTimeFemale,
@@ -9955,6 +10229,7 @@ const METRICS: readonly MetricConfig[] = [
   physicallyDisabledRehabilitationFacilityCount,
   physicallyDisabledRehabilitationFacilityStaffCountDedicated,
   physicallyDisabledRehabilitationFacilityStaffCountFulltime,
+  physiciansInMedicalFacilitiesPer100kCity,
   physiciansInMedicalFacilitiesPer100k,
   physiciansInMedicalFacilities,
   physiciansMedicalFacilities,
@@ -9972,6 +10247,7 @@ const METRICS: readonly MetricConfig[] = [
   pineWiltDamageVolume,
   plannedConstructionCostPerM2,
   plasticBagsWrapConsumptionExpenditure,
+  plumHarvestVolume,
   plumbingConstructionConsumptionExpenditure,
   pm25CompliantGeneralStationCount,
   pm25GeneralStationComplianceRate,
@@ -10160,6 +10436,7 @@ const METRICS: readonly MetricConfig[] = [
   populationMigrationInterPrefecture,
   populationMigrationNetMunicipality,
   populationNotWorkingOrStudying,
+  populationWeightedDensity,
   populationWorkingStudyingInOwnMunicipality,
   porkConsumptionExpenditure,
   porkConsumptionQuantity,
@@ -10194,6 +10471,7 @@ const METRICS: readonly MetricConfig[] = [
   postnatalHealthGuidanceCountMunicipality,
   potatoConsumptionExpenditure,
   potatoConsumptionQuantity,
+  potatoHarvestVolume,
   potsKettlesConsumptionExpenditure,
   potsKettlesConsumptionQuantity,
   povertySupportNewConsultationCases,
@@ -10206,6 +10484,7 @@ const METRICS: readonly MetricConfig[] = [
   prefecturalAutoEnvironmentTaxApplicationCount,
   prefecturalAutoEnvironmentTaxOnlineApplicationCount,
   prefecturalAutoEnvironmentTaxOnlineApplicationRate,
+  prefecturalCapitalOver50kmPopulationShare,
   prefecturalCulturalPropertyProtectionExpenditure,
   prefecturalDisbursementsMunicipal,
   prefecturalDxApplicableProcedureCount,
@@ -10226,6 +10505,7 @@ const METRICS: readonly MetricConfig[] = [
   prefecturalTaxAssessedAmount,
   prefecturalTaxCollectedAmount,
   prefectureDesignatedCulturalPropertyCount,
+  prefectureTangibleFixedAssetDepreciationRatio,
   pregnancyNotificationCount,
   prenatalHealthGuidanceCountMunicipality,
   prenatalPostnatalHealthGuidanceCountHealthCenter,
@@ -10356,6 +10636,7 @@ const METRICS: readonly MetricConfig[] = [
   projectedPopulation2045,
   projectedPopulation2050City,
   projectedPopulation2050,
+  projectedPopulationIndex2050City,
   propaneGasConsumptionExpenditure,
   propaneGasConsumptionQuantity,
   propertyExpensesPrefecture,
@@ -10420,6 +10701,7 @@ const METRICS: readonly MetricConfig[] = [
   publicAssistanceEducationBeneficiariesPer1000,
   publicAssistanceExpenditureRatioPrefFinance,
   publicAssistanceExpenseMunicipal,
+  publicAssistanceExpenseRatioMunicipal,
   publicAssistanceExpensesPrefecture,
   publicAssistanceFacilityCapacityPer1000,
   publicAssistanceFacilityResidentsPer1000,
@@ -10479,10 +10761,12 @@ const METRICS: readonly MetricConfig[] = [
   publicKindergartenStudentRatio,
   publicMultipurposeSportsGroundCountPerMillion,
   publicMuseumCount,
+  publicNurseryCapacity,
   publicNurseryEnrolledChildren,
   publicNurseryFacilityCount,
   publicNurseryRatio,
   publicNurseryStudentRatio,
+  publicNurseryTeacherCount,
   publicPhoneCountPer1000,
   publicPhoneCount,
   publicRentConsumptionExpenditure,
@@ -10505,6 +10789,7 @@ const METRICS: readonly MetricConfig[] = [
   puddingConsumptionExpenditure,
   pumpkinConsumptionExpenditure,
   pumpkinConsumptionQuantity,
+  pumpkinHarvestVolume,
   quasiHouseholdMembersInNonDwellingBuilding,
   quasiHouseholdMembersSharingDwelling,
   quasiHouseholdMembers,
@@ -10517,6 +10802,9 @@ const METRICS: readonly MetricConfig[] = [
   radiationTherapyHospitalCount,
   railwayPassengers,
   railwayStationCount,
+  railwayStationGroupCount,
+  railwayStationOver5kmPopulationShare,
+  railwayStationPopulationHalvingShare,
   ramenDiningConsumptionExpenditure,
   ratio65PlusFemale,
   ratio65PlusMale,
@@ -10590,6 +10878,7 @@ const METRICS: readonly MetricConfig[] = [
   regularCashSalaryMalePre2019,
   regularCashSalaryMale,
   regularEmployees,
+  regularExerciseRate20plus,
   regularIncomeWorkerHouseholdsKakei,
   regularIncomeWorkerHouseholdsNationalSurvey,
   regularIncomeWorkerHouseholds,
@@ -10629,6 +10918,9 @@ const METRICS: readonly MetricConfig[] = [
   researcherAnnualIncome,
   reserveFundExpenseMunicipal,
   reserveFundsPrefecture,
+  residence20YearsPlusRatio,
+  residenceSinceBirthRatio,
+  residenceUnder5YearsRatio,
   residentForeignerAsia,
   residentForeignerChina,
   residentForeignerEurope,
@@ -10660,6 +10952,7 @@ const METRICS: readonly MetricConfig[] = [
   residentialFloorAreaStartsWooden,
   residentialFloorAreaStarts,
   residentialLandPriceChangeRate,
+  residentialLandPriceIndexSince1991,
   residentialLandTransactionMedianPrice,
   residentialLandTransactionSampleCount,
   residentialOfficialLandMedianPrice,
@@ -10690,9 +10983,12 @@ const METRICS: readonly MetricConfig[] = [
   riceConsumptionExpenditure,
   riceConsumptionQuantity,
   riceCrackerConsumptionExpenditure,
+  riceCropYieldIndex,
   riceCultivatedArea,
   riceHarvestVolume,
+  riceStapleFoodPlantedArea,
   riceYieldPer10a,
+  risingResidentialLandPointShare,
   ritualGoodsTombstoneConsumptionExpenditure,
   roadBridgeConditionIiiCount,
   roadBridgeConditionIvCount,
@@ -10740,6 +11036,7 @@ const METRICS: readonly MetricConfig[] = [
   rowHousesNonWooden,
   rowHousesWooden,
   rowHouses,
+  ruralSettlementHospitalTransit30minShare,
   sakeConsumptionExpenditure,
   sakeConsumptionQuantity,
   saladConsumptionExpenditure,
@@ -10791,10 +11088,14 @@ const METRICS: readonly MetricConfig[] = [
   scheduledWorkingHoursMale,
   schoolBagConsumptionExpenditure,
   schoolBagConsumptionQuantity,
+  schoolCounselorRegularPlacementRateElementary,
+  schoolCounselorRegularPlacementRateJuniorHigh,
   schoolEducationCostPerPupilElementary,
   schoolEducationCostPerPupilJuniorHigh,
   schoolEducationCostPerPupilKindergarten,
   schoolLunchConsumptionExpenditure,
+  schoolLunchMonthlyFeeElementary,
+  schoolLunchMonthlyFeeJuniorHigh,
   schoolTeacherAnnualIncome,
   schoolworkAvgTimeFemaleEmployed,
   schoolworkAvgTimeFemaleNonworking,
@@ -10943,6 +11244,7 @@ const METRICS: readonly MetricConfig[] = [
   shellfishGroupConsumptionQuantity,
   shimejiConsumptionExpenditure,
   shimejiConsumptionQuantity,
+  shinkansenStationOver30kmPopulationShare,
   shintoBelieversCount,
   shirtsSweatersGroupConsumptionExpenditure,
   shochuConsumptionExpenditure,
@@ -11042,6 +11344,7 @@ const METRICS: readonly MetricConfig[] = [
   sleepAvgTimeMaleNonworking,
   sleepAvgTimeMale,
   sleepUnder6hoursRate12plus,
+  slopingLandPopulationShare,
   smallScaleFarmHouseholds,
   smallScaleNurseryCount,
   smallScaleNurseryEnrolledChildren,
@@ -11056,8 +11359,10 @@ const METRICS: readonly MetricConfig[] = [
   smokingRate20plus,
   smokingRateMaleAgeAdjusted,
   snackConsumptionExpenditure,
+  snowPeaHarvestVolume,
   snowWeatherTrafficAccidentsPer100k,
   soapCosmeticsGroupConsumptionExpenditure,
+  sobaHarvestVolume,
   sobaUdonDiningConsumptionExpenditure,
   socialEducationExpenseMunicipal,
   socialEducationExpensesPrefecture,
@@ -11083,17 +11388,21 @@ const METRICS: readonly MetricConfig[] = [
   socializingAvgTimeMaleEmployed,
   socializingAvgTimeMaleNonworking,
   socializingAvgTimeMale,
+  softballThrowElementary5Female,
+  softballThrowElementary5Male,
   softwareEngineerAnnualIncome,
   solarPanelHousingRate,
   solarPowerHousing,
   solarPowerSystemOwnershipMultiPersonHouseholds,
   solarWaterHeaterDwellings,
+  soleProprietorAged70PlusRate,
   soleProprietorOperatingProfit,
   soleProprietorSalesPerWorker,
   soleProprietorSales,
   soyProductsGroupConsumptionExpenditure,
   soySauceConsumptionExpenditure,
   soySauceConsumptionQuantity,
+  soybeanHarvestVolume,
   specialIncomeWorkerHouseholds,
   specialLawCriminalArrestCountPerPopulation,
   specialLawCriminalArrestCount,
@@ -11109,6 +11418,7 @@ const METRICS: readonly MetricConfig[] = [
   specialNeedsSchoolExpenseMunicipal,
   specialNeedsSchoolHighSchoolDivisionGraduatesAdvancingToJuniorCollege,
   specialNeedsSchoolHighSchoolDivisionGraduatesAdvancingToUniversity,
+  specialNeedsSchoolOver10kmChildShare,
   specialNeedsSchoolStudentsElementaryDivisionPublic,
   specialNeedsSchoolStudentsHighSchoolDivisionPublic,
   specialNeedsSchoolStudentsJuniorHighDivisionPublic,
@@ -11131,6 +11441,7 @@ const METRICS: readonly MetricConfig[] = [
   specifiedSmallMopedCount,
   spinachConsumptionExpenditure,
   spinachConsumptionQuantity,
+  spinachHarvestVolume,
   sportsAnnualParticipationRate10plusFemale,
   sportsAnnualParticipationRate10plusMale,
   sportsAnnualParticipationRate10plus,
@@ -11189,8 +11500,13 @@ const METRICS: readonly MetricConfig[] = [
   standardPriceChangeRateResidential,
   standardizedMortalityJapanese,
   standardizedMortalityRatePer1000,
+  standingLongJumpElementary5Female,
+  standingLongJumpElementary5Male,
+  standingLongJumpJuniorHigh2Female,
+  standingLongJumpJuniorHigh2Male,
   staplePreparedFoodsGroupConsumptionExpenditure,
   startedBuildingConstructionCost,
+  startedBuildingFloorAreaCity,
   startedBuildingFloorArea,
   startingSalaryHighschool,
   startingSalaryUniversity,
@@ -11214,6 +11530,7 @@ const METRICS: readonly MetricConfig[] = [
   stomachMedicineConsumptionExpenditure,
   strawberryConsumptionExpenditure,
   strawberryConsumptionQuantity,
+  strawberryHarvestVolume,
   stressOrWorryRate12plus,
   studentsPerEducationalComputerElementary,
   studentsPerEducationalComputerHighSchool,
@@ -11249,8 +11566,10 @@ const METRICS: readonly MetricConfig[] = [
   supplementaryEducationGroupConsumptionExpenditure,
   sushiDiningConsumptionExpenditure,
   sushiTakeoutConsumptionExpenditure,
+  sweetCornHarvestVolume,
   sweetPotatoConsumptionExpenditure,
   sweetPotatoConsumptionQuantity,
+  sweetPotatoHarvestVolume,
   swimmingPoolCountPrivate,
   swimmingPoolPublic,
   systemConsultantAnnualIncome,
@@ -11263,6 +11582,7 @@ const METRICS: readonly MetricConfig[] = [
   tablewareConsumptionQuantity,
   taroConsumptionExpenditure,
   taroConsumptionQuantity,
+  taroHarvestVolume,
   tatamiPerDwellingOwner,
   tatamiPerDwellingRented,
   tatamiPerDwelling,
@@ -11390,6 +11710,7 @@ const METRICS: readonly MetricConfig[] = [
   tollRoadFeeConsumptionExpenditure,
   tomatoConsumptionExpenditure,
   tomatoConsumptionQuantity,
+  tomatoHarvestVolume,
   toothbrushConsumptionExpenditure,
   toothpasteConsumptionExpenditure,
   totalAdministrativeInvestment,
@@ -11532,6 +11853,7 @@ const METRICS: readonly MetricConfig[] = [
   treatmentRateOsteoporosisOutpatient,
   treatmentRateSchizophreniaInpatient,
   treatmentRateSchizophreniaOutpatient,
+  tropicalNightDaysNormal,
   truckDriverAnnualIncome,
   truckOperators,
   tsunamiEvacuationBuildingCount,
@@ -11540,10 +11862,13 @@ const METRICS: readonly MetricConfig[] = [
   tuitionConsumptionExpenditure,
   tunaConsumptionExpenditure,
   tunaConsumptionQuantity,
+  turnipHarvestVolume,
   turnoverRate,
   twoWheeledLightVehicleCount,
+  uTurnRateByBirthPrefecture,
   umbrellaConsumptionExpenditure,
   umbrellaConsumptionQuantity,
+  umeHarvestVolume,
   unclassifiableOccupationWorkersFrom2010,
   unclassifiableOccupationWorkersUpto2005,
   underwearGroupConsumptionExpenditure,
@@ -11557,6 +11882,7 @@ const METRICS: readonly MetricConfig[] = [
   unemploymentRateWoman,
   unemploymentRate,
   unemploymentReliefExpenditureMunicipalFinance,
+  uninhabitedLandShare,
   unionHealthInsuranceAssociationCount,
   unionHealthInsuranceBenefitAmountDependents,
   unionHealthInsuranceBenefitAmountInsured,
@@ -11625,6 +11951,7 @@ const METRICS: readonly MetricConfig[] = [
   urbanizationArea,
   urbanizationControlAreaCity,
   urbanizationControlAreaRatio,
+  usForcesExclusiveFacilityArea,
   usageFeesMunicipal,
   usageFeesPrefecture,
   useDistrictArea,
@@ -11751,6 +12078,7 @@ const METRICS: readonly MetricConfig[] = [
   waterSupplyPopulation,
   watermelonConsumptionExpenditure,
   watermelonConsumptionQuantity,
+  watermelonHarvestVolume,
   weddingExpenseConsumptionExpenditure,
   welfareCommissionerConsultationCount,
   welfareCommissionerConsultationsPerPerson,
@@ -11772,6 +12100,7 @@ const METRICS: readonly MetricConfig[] = [
   westernFoodDiningConsumptionExpenditure,
   wheatFlourConsumptionExpenditure,
   wheatFlourConsumptionQuantity,
+  wheatHarvestVolume,
   whiskyConsumptionExpenditure,
   whiskyConsumptionQuantity,
   whiteBreadConsumptionExpenditure,
@@ -11864,6 +12193,7 @@ const METRICS: readonly MetricConfig[] = [
   workAvgTimeMale,
   workSeekers,
   workSuspensionSeekers,
+  workerHealthCheckupFindingsRate,
   workersAgricultureForestryFishery,
   workersByPlaceOfWork,
   workersCompensationInsuranceBenefitAmount,
@@ -11883,10 +12213,12 @@ const METRICS: readonly MetricConfig[] = [
   workersInOwnMunicipalityMale,
   workersInOwnMunicipality,
   workersLivingInOtherPrefecture,
+  worryConsultFamilyRate12plus,
   wristwatchConsumptionExpenditure,
   writingDrawingToolsConsumptionExpenditure,
   yakinikuConsumptionExpenditure,
   yakitoriConsumptionExpenditure,
+  yamHarvestVolume,
   yellowtailConsumptionExpenditure,
   yellowtailConsumptionQuantity,
   yogurtConsumptionExpenditure,

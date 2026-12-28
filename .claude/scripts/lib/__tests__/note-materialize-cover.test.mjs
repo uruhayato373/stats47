@@ -4,9 +4,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { afterEach, beforeEach, mock, test } from 'node:test';
-import { fileURLToPath } from 'node:url';
 
-const ops = (name) => fileURLToPath(new URL(`../../../../packages/ops/src/note/${name}`, import.meta.url));
+// Windows の絶対パスは import() と mock.module() に渡せないので、file URL のまま使う
+const ops = (name) => new URL(`../../../../packages/ops/src/note/${name}`, import.meta.url).href;
 const state = { ledger: null, inputError: false };
 const readStoredCover = mock.fn(async () => Buffer.from('checked-image'));
 const readStoredCoverInput = mock.fn(async () => {

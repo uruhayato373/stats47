@@ -108,6 +108,7 @@
     "unzipper": "^0.12"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
     "@types/geojson": "^7946.0.16",
     "@types/jsdom": "^27.0.0",
     "@types/topojson-client": "^3",

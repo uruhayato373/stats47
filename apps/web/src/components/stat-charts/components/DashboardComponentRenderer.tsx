@@ -1,5 +1,6 @@
 import React, { Suspense } from "react";
 
+import { ChartErrorBoundary } from "@/components/charts/ChartErrorBoundary";
 import { ChartLoadingCard } from "@/components/charts/ChartState";
 
 import { extractDashboardProps } from "../utils";
@@ -61,7 +62,16 @@ interface DashboardComponentRendererProps {
   sharedYDomain?: [number, number];
 }
 
+/** 県・分野・地域間比較の図の共通の入口。1 枚の例外をその枠の中で止める */
 export const DashboardComponentRenderer: React.FC<
+  DashboardComponentRendererProps
+> = (props) => (
+  <ChartErrorBoundary title={props.component.title}>
+    <DashboardComponentBody {...props} />
+  </ChartErrorBoundary>
+);
+
+const DashboardComponentBody: React.FC<
   DashboardComponentRendererProps
 > = ({ component, area, sharedYDomain }) => {
   const type = component.componentType as DashboardComponentType;

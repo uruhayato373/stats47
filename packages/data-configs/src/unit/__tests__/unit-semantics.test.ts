@@ -42,6 +42,10 @@ describe("parseUnit — 金額族", () => {
     expect(parseUnit("兆円")).toMatchObject({ dimension: "currency", scaleExponent: 12 });
   });
 
+  it("e-Stat の「100万円」は百万円と同じ大きさで読む (万円 = 10^4 にも、解釈不能にもならない)", () => {
+    expect(parseUnit("100万円")).toMatchObject({ dimension: "currency", scaleExponent: 6 });
+  });
+
   it("長い接頭辞を先に見る (百万円 が 万円 にならない)", () => {
     expect(parseUnit("百万円").scaleExponent).toBe(6);
     expect(parseUnit("十万円").scaleExponent).toBe(5);
@@ -52,6 +56,9 @@ describe("parseUnit — その他の次元", () => {
   it("人・世帯・件などの個数系", () => {
     expect(parseUnit("人").dimension).toBe("people");
     expect(parseUnit("千人")).toMatchObject({ dimension: "people", scaleExponent: 3 });
+    expect(parseUnit("10人")).toMatchObject({ dimension: "people", scaleExponent: 1 });
+    expect(parseUnit("１０人")).toMatchObject({ dimension: "people", scaleExponent: 1 });
+    expect(parseUnit("100人").dimension).toBeNull();
     expect(parseUnit("世帯").dimension).toBe("household");
     expect(parseUnit("件").dimension).toBe("count");
     expect(parseUnit("企業等").dimension).toBe("count");

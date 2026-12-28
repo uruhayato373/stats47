@@ -70,21 +70,6 @@ export function selectSurveyRepresentativeRankings<
 }
 
 /**
- * 調査のランキング一覧を、preferredKeys (読者の問いが指すランキング) を与えた順に先頭へ並べ替える。
- * 残りは元の順を保つ。ランキングページの「同じ調査のランキング」に使う。
- */
-export function prioritizeSurveyRankings<T extends { rankingKey: string }>(
-  items: readonly T[],
-  preferredKeys: readonly string[]
-): T[] {
-  const order = new Map(preferredKeys.map((key, index) => [key, index]));
-  const preferred = items
-    .filter((item) => order.has(item.rankingKey))
-    .sort((a, b) => (order.get(a.rankingKey) ?? 0) - (order.get(b.rankingKey) ?? 0));
-  return [...preferred, ...items.filter((item) => !order.has(item.rankingKey))];
-}
-
-/**
  * 代表カードに出したランキングの問いを、上の「答えを探す」の一覧から外す。
  * 同じ問いをカードと一覧の両方に並べると、ハブの冒頭で同じ導線が 2 度続く (2026-11-02)。
  */

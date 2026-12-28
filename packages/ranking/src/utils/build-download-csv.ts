@@ -116,8 +116,10 @@ export function buildAllBasesCsv(
   // ヘッダー: 都道府県コード, 都道府県名, 基準A_2024, 基準A_2023, ..., 基準B_2024, ...
   const header: string[] = ["都道府県コード", areaNameHeader];
   seriesList.forEach((series) => {
+    // 年の呼び方 (年 / 年度) は系列ごとに違いうる。その系列に無い年だけ全系列の表記を借りる
+    const ownYears = new Map(series.values.map((v) => [v.yearCode, v.yearName]));
     for (const yc of yearCodes) {
-      const yearLabel = yearsMap.get(yc) ?? yc;
+      const yearLabel = ownYears.get(yc) ?? yearsMap.get(yc) ?? yc;
       header.push(`${series.basisLabel}_${yearLabel}`);
     }
   });

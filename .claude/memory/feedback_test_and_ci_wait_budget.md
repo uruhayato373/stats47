@@ -13,6 +13,6 @@ metadata:
 
 **How to apply:**
 - 開発中は `npx vitest run --related <変更したファイル>` (または対象ディレクトリ) だけを回す
-- web の全件は develop へ入れる直前に 1 回 ([[feedback-run-full-web-tests-before-push]] の「push 前に全件」はこの 1 回を指す)
+- web の全件は develop へ入れる直前に 1 回 ([[feedback_run_full_web_tests_before_push]] の「push 前に全件」はこの 1 回を指す)
 - push したら CI を待たずに次の作業へ進み、節目でまとめて結果を見る。取り消されたら新しい実行だけを見る
-- 本番ビルドも節目に 1 回 ([[feedback-batch-production-builds]])
+- 本番ビルドも節目に 1 回 ([[feedback_batch_production_builds]])

@@ -12,6 +12,7 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 import { normalizeUnitForAxis } from '@stats47/data-configs/theme-catalog/types';
 import { classifyUnitComparability } from '@stats47/data-configs/unit';
 
+import { ChartErrorBoundary } from '@/components/charts/ChartErrorBoundary';
 import { getChartColor } from '@/components/charts/ChartPalette';
 import { ChartLoading } from '@/components/charts/ChartState';
 import { SourcesSheet } from '@/components/charts/SourcesSheet';
@@ -95,7 +96,7 @@ type ChartState =
       notices: string[];
     }
   | { kind: 'single-year'; yearName: string }
-  | { kind: 'none' };
+  | { kind: 'none'; unavailable?: boolean };
 
 
 /**
@@ -186,7 +187,9 @@ function emptyMessage(state: ChartState): string {
   if (state.kind === 'single-year') {
     return `${state.yearName}の単年データのため、推移グラフはありません`;
   }
-  return '推移データがありません';
+  return state.kind === 'none' && state.unavailable
+    ? '推移データを読み込めませんでした。時間をおいて開き直してください。'
+    : '推移データがありません';
 }
 
 /**
@@ -373,6 +376,7 @@ export function MetricSwitcherPanel({
     const notices: string[] = [];
     const single = checkedMetrics.length === 1 ? checkedMetrics[0] : null;
     let maxPoints = 0;
+    let hasFailedRead = false;
     const singleYears = new Set<string>();
 
     for (const metric of checkedMetrics) {
@@ -423,7 +427,10 @@ export function MetricSwitcherPanel({
       }
 
       if (points.length === 0) {
-        if (!trendCode || areaResult) notices.push(`${label}の推移データはありません。`);
+        if (areaResult?.unavailable) {
+          hasFailedRead = true;
+          notices.push(`${label}の推移データを読み込めませんでした。`);
+        } else if (!trendCode || areaResult) notices.push(`${label}の推移データはありません。`);
         continue;
       }
       for (const p of points) put(p.year, p.yearName, key, p.value);
@@ -438,7 +445,7 @@ export function MetricSwitcherPanel({
       });
     }
 
-    if (lines.length === 0) return { kind: 'none' };
+    if (lines.length === 0) return { kind: 'none', unavailable: hasFailedRead };
 
     // 全国比較の破線。チェック 1 本 + 県選択のときだけ出す。
     // 2 本以上に足すと系列が倍になって読めない (GSC も比較線は出さない)。
@@ -586,6 +593,7 @@ export function MetricSwitcherPanel({
       data-unit={contractUnits}
       data-year={contractYear}
       data-series-count={readyMetricCount}
+      className="scroll-mt-32"
     >
       {/* 見出し → 指標ごとの数値タイル → 推移のパネル を 1 本の線の格子に並べる */}
       <PanelGrid>
@@ -643,13 +651,15 @@ export function MetricSwitcherPanel({
                     {chartState.notices.join('')}
                   </p>
                 )}
-                <LineChartClient
-                  chartData={chartState.data}
-                  yDomain={chartState.leftDomain}
-                  rightYDomain={chartState.rightDomain}
-                  // 指標の系列の名前と色は数値タイルの色の印が示す。全国の破線を重ねるとき (県を選び 1 指標) だけ凡例で区別する
-                  hideLegend={!chartState.hasComparison}
-                />
+                <ChartErrorBoundary bordered={false} height={CHART_HEIGHT} resetKey={`${checkedKeysKey}:${areaCode}`}>
+                  <LineChartClient
+                    chartData={chartState.data}
+                    yDomain={chartState.leftDomain}
+                    rightYDomain={chartState.rightDomain}
+                    // 指標の系列の名前と色は数値タイルの色の印が示す。全国の破線を重ねるとき (県を選び 1 指標) だけ凡例で区別する
+                    hideLegend={!chartState.hasComparison}
+                  />
+                </ChartErrorBoundary>
               </>
             ) : (
               <p className="text-xs text-muted-foreground">

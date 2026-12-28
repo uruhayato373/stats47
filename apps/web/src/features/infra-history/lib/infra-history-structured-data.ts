@@ -1,6 +1,7 @@
 import {
   infraNetworkPageUrl,
   infraNetworkTerms,
+  type AirportNearest,
   type InfraHistorySummary,
   type InfraLengthSeries,
   type InfraNetworkDefinition,
@@ -8,6 +9,7 @@ import {
 
 import { SITE_NAME, SITE_ORIGIN } from '@/config/site';
 
+import { airportNearestAnswer } from './airport-nearest-answer';
 import { infraHistoryPath, infraNetworkNoun, type ResolvedInfraScope } from './infra-history-scope';
 
 /** 範囲 (全国・地方・県) の年別の系列 */
@@ -36,14 +38,19 @@ function scopePrefix(scope: ResolvedInfraScope): string {
 /**
  * meta description。最新年の値と最初の年からの増分を入れ、検索結果だけで規模が分かるようにする。
  * 系列が読めないときは値を書かない (推測した数字を出さない)。
+ * 定期便のある空港が無い県は、変遷より先に「いちばん近い空港」を答える (「◯◯県 空港」の検索の答え)。
  */
 export function buildInfraHistoryDescription(
   network: InfraNetworkDefinition,
   scope: ResolvedInfraScope,
   series: InfraLengthSeries | null,
+  nearest: AirportNearest | null = null,
 ): string {
   const { first, last } = network.years;
   const noun = infraNetworkNoun(network);
+  if (nearest && nearest.airports === 0) {
+    return `${airportNearestAnswer(network, scope.name, nearest)}${first}年から${last}年までの${noun}の変遷も地図で確かめられます。`;
+  }
   const latest = series?.total[series.total.length - 1];
   const figure =
     latest === undefined ? '' : `${last}年の${network.measure.label}は${formatMeasure(network, latest)}。`;

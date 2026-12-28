@@ -92,6 +92,14 @@ const PRIVATE_COOKIE_NAMES = new Set([
   "__Host-authjs.session-token",
 ]);
 
+/**
+ * `/themes/<テーマ>` は覚えている県 (Cookie) で転送先と初期表示を変える (app/themes/[themeSlug]/page.tsx)。
+ * Workers Cache のキーに Cookie は入らないので、この Cookie を持つ要求は共有キャッシュを通さない。
+ * 名前は features/theme-dashboard の THEME_PREFECTURE_COOKIE_NAME と同じ (cache-policy.test.ts が一致を固定する)。
+ */
+const THEME_PREFECTURE_COOKIE = "preferred-prefecture";
+const THEME_PAGE_PATH = /^\/themes\/[^/]+$/;
+
 /** Next.js が ISR の再描画要求に使うヘッダー (memory queue が付ける)。値は preview mode ID で、Next.js 側が照合する */
 export const ISR_REVALIDATE_REQUEST_HEADER = "x-prerender-revalidate";
 
@@ -104,12 +112,13 @@ export interface PageCacheHeaders {
   cacheTag?: string;
 }
 
-function hasPrivateCookie(headers: Headers): boolean {
+function hasPersonalizingCookie(headers: Headers, pathname: string): boolean {
   const cookieHeader = headers.get("cookie");
   if (!cookieHeader) return false;
 
   return cookieHeader.split(";").some((part) => {
     const cookieName = part.trim().split("=", 1)[0];
+    if (cookieName === THEME_PREFECTURE_COOKIE) return THEME_PAGE_PATH.test(pathname);
     return PRIVATE_COOKIE_NAMES.has(cookieName);
   });
 }
@@ -118,13 +127,13 @@ export function isRscRequest(headers: Headers): boolean {
   return RSC_REQUEST_HEADERS.some((headerName) => headers.has(headerName));
 }
 
-export function shouldBypassPageCache(request: CachePolicyRequest): boolean {
+export function shouldBypassPageCache(request: CachePolicyRequest, pathname: string): boolean {
   if (request.method !== "GET" && request.method !== "HEAD") return true;
   if (request.headers.has("authorization")) return true;
   // ISR の再描画要求 (open-next.config.ts の memory queue)。Workers Cache が答えると再描画されない
   if (request.headers.has(ISR_REVALIDATE_REQUEST_HEADER)) return true;
   if (isRscRequest(request.headers)) return true;
-  return hasPrivateCookie(request.headers);
+  return hasPersonalizingCookie(request.headers, pathname);
 }
 
 export function createPageCacheTag(pathname: string): string | null {
@@ -140,7 +149,7 @@ export function resolvePageCacheHeaders(
   request: CachePolicyRequest,
   pathname: string,
 ): PageCacheHeaders {
-  if (shouldBypassPageCache(request)) {
+  if (shouldBypassPageCache(request, pathname)) {
     return {
       cacheControl: PRIVATE_PAGE_CACHE_CONTROL,
       vary: isRscRequest(request.headers) ? RSC_VARY : HTML_VARY,

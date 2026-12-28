@@ -61,6 +61,7 @@ import {
   PREF_CARD_RATIOS,
   PREF_CARD_RATIO_KEYS,
 } from './data/pref-silhouette-tokens';
+import { resolveRankingLinkCardTitle } from './data/ranking-link-card-copy';
 import { buildExternalCard } from './lib/external-card-render';
 import { isSafeNoteSlug } from './lib/image-entity-policy';
 import {
@@ -367,7 +368,7 @@ async function buildRankingOgpData(key: string) {
   }
   return {
     ogp: {
-      title: it.title ?? it.rankingName ?? '',
+      title: resolveRankingLinkCardTitle(key, it.title ?? it.rankingName ?? ''),
       seoTitle: title,
       unit,
       source,

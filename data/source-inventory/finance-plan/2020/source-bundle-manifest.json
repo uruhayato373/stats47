@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 2,
+  "profile": "finance-plan",
+  "sourceKey": "finance-plan",
+  "edition": "2020",
+  "revision": 2,
+  "sourceRootName": "200201 令和２年度地方財政計画の概要(抜粋)",
+  "storage": {
+    "provider": "google-drive",
+    "visibility": "private",
+    "layout": "expanded",
+    "folderPath": "参考文献/200201 令和２年度地方財政計画の概要(抜粋)/2020年版"
+  },
+  "contentSha256": "956409f4f1fb7af908b4cbb353cede3349573c7b241835fce2c806b85625c20a",
+  "fileCount": 8,
+  "componentCounts": {
+    "markdown": 2,
+    "figures": 0,
+    "pageImages": 2,
+    "ocrRaw": 0,
+    "transcripts": 2,
+    "pdfs": 1,
+    "auxiliary": 1
+  },
+  "createdAt": "2026-12-27T03:34:13.344Z",
+  "files": [
+    {
+      "path": "md/p0001.md",
+      "bytes": 2201,
+      "sha256": "ab45e361f29028e2922206fb7c7241b464cf2ab7f3d82bb01cdc489b539a94c5"
+    },
+    {
+      "path": "md/p0002.md",
+      "bytes": 2872,
+      "sha256": "c3974ef7627d5c06a48bd8a2fa4b40c2ef02dc6bec5bef8a603251225aa26398"
+    },
+    {
+      "path": "page-dims.json",
+      "bytes": 528,
+      "sha256": "c73f32a365437e7fb8becb1ef8c11657cae4baa0fcf47a80e01e722a7477fcea"
+    },
+    {
+      "path": "pages/p0001.jpg",
+      "bytes": 183343,
+      "sha256": "b227aa3582d35e0804edac434cc4aed2e2c0d88081289739ea89195eef431aeb"
+    },
+    {
+      "path": "pages/p0002.jpg",
+      "bytes": 297196,
+      "sha256": "364efadbeffcd0af0410923ceb6b06ba98cdf23d6d8610b249dcb51545e488b6"
+    },
+    {
+      "path": "source.pdf",
+      "bytes": 1173434,
+      "sha256": "272708eda166df2e0d73d0d2c07829c9c04f297fda54da69bed8b4379f316da6"
+    },
+    {
+      "path": "transcripts/p0001.txt",
+      "bytes": 2141,
+      "sha256": "e88a99ff20070db7d65ec37f2bdced04c76c5e83f009562b47ff7ecc18ad1a40"
+    },
+    {
+      "path": "transcripts/p0002.txt",
+      "bytes": 2813,
+      "sha256": "a32054a1b62efcaa4347731e3ec31a28e9cf567269e37b3535cb40cb7f8aa777"
+    }
+  ]
+}

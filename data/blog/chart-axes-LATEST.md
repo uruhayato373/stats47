@@ -1,8 +1,251 @@
 # 公開中の散布図の検査
 
-表示中 194 枚 / 型の画像 194 枚 / 型でない 0 枚 / 値で確かめられない 0 枚
+表示中 275 枚 / 型の画像 275 枚 / 型でない 0 枚 / 値で確かめられない 8 枚
 
+- axis-mismatch: 1
+- no-axes: 7
 
+- beef-consumption-quantity-vs-unmarried-ratio-male-45-49/beef-consumption-quantity--unmarried-ratio-male-45-49-scatter: axis-mismatch
+- fiscal-strength-vs-current-balance-municipal/fiscal-strength-vs-current-balance-scatter: no-axes
+- household-survey-capital-city-vs-prefecture/survey-comparison-scatter: no-axes
+- local-allocation-tax-total-per-capita-ratio/per-capita-vs-ratio-scatter: no-axes
+- manufacturing-strength-factory-size/workforce-productivity-scatter: no-axes
+- students-per-school-vs-per-class/classes-vs-school-size-scatter: no-axes
+- vacant-houses-population-decline/population-vs-abandoned-vacancy-scatter: no-axes
+- vacant-houses-population-decline/population-vs-rental-vacancy-scatter: no-axes
 
-## 指標の今の値と違う図 (0 / 1925 枚)
+## 指標の今の値と違う図 (1 / 2513 枚)
 
+- beef-consumption-quantity-vs-unmarried-ratio-male-45-49/unmarried-ratio-male-45-49-prefecture-rankings: unmarried-ratio-male-45-49 2020
+
+## 年の書き方か出典が指標の定義と違う図 (214 枚・133 記事)
+
+- academic-achievement-test-prefecture-ranking/academic-achievement-ranking: 「2025年」→「2025年度」
+- academic-achievement-test-prefecture-ranking/academic-achievement-test-prefecture-ranking-map: 「2025年」→「2025年度」
+- advancement-plus-employment-rate-prefecture/advancement-rate-ranking: 「2023年」→「2023年度」
+- advancement-plus-employment-rate-prefecture/job-ratio-ranking: 「2023年」→「2023年度」
+- agriculture-output-employment-productivity-gap/agricultural-employment-2014-ranking: 「2014年度」→「2014年」
+- airport-count-vs-general-project-investment-agriculture/general-project-investment-agriculture-forestry-fisheries-prefecture-rankings: 「2006年」→「2006年度」
+- allocation-tax-area/allocation-tax-area-map: 「2022年」→「2022年度」
+- allocation-tax-area/allocation-tax-area-prefecture-rankings: 「2022年」→「2022年度」
+- annual-minimum-relative-humidity-prefecture-gap/annual-minimum-relative-humidity-prefecture-gap-map: 「2007年度」→「2007年」
+- annual-minimum-relative-humidity-prefecture-gap/annual-minimum-relative-humidity-prefecture-gap-prefecture-rankings: 「2007年度」→「2007年」
+- avg-height-high-school-2nd-male-vs-fish-pickled-consumption/avg-height-high-school-2nd-male-vs-fish-pickled-consumption-prefecture-rankings: 「2023年」→「2023年度」
+- avg-height-high-school-2nd-male-vs-floor-area-new-owner/avg-height-high-school-2nd-male-vs-floor-area-new-owner-prefecture-rankings: 「2023年」→「2023年度」
+- avg-height-high-school-2nd-male-vs-floor-area-new-owner/floor-area-new-owner-dwelling-prefecture-rankings: 「2024年」→「2024年度」
+- avg-height-high-school-2nd-male-vs-rice-cracker-consumption/avg-height-high-school-2nd-male-vs-rice-cracker-consumption-prefecture-rankings: 「2023年」→「2023年度」
+- bank-deposit-balance-shikoku-anomaly/bank-deposit-prefecture-rankings: 「2024年」→「2024年度」
+- barber-beauty-salon-regional-gap/barber-map: 「2023年」→「2023年度」
+- barber-beauty-salon-regional-gap/barber-ranking: 「2023年」→「2023年度」
+- beef-consumption-quantity-vs-municipal-road-paving-rate/municipal-road-paving-rate-prefecture-rankings: 「2023年」→「2023年度」
+- beef-consumption-quantity-vs-unmarried-ratio-male-45-49/unmarried-ratio-male-45-49-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- beef-unmarried-ratio/unmarried-ratio-male-45-49-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- bread-consumption-expenditure-vs-high-school-advancement/high-school-advancement-rate-prefecture-rankings: 「2023年」→「2023年度」
+- campsite-public-vs-paved-road-main-length/paved-road-main-length-prefecture-rankings: 「2023年」→「2023年度」
+- campsite-public-vs-road-expressway-length/road-expressway-length-prefecture-rankings: 「2023年」→「2023年度」
+- cc-estat-14-energy-area-chart/electricity-demand-ranking: 「2023年」→「2023年度」
+- commercial-sales-productivity-gap/annual-sales-amount-per-employee-ranking: 「2022年度」→「2022年」
+- commercial-sales-productivity-gap/annual-sales-amount-per-establishment-ranking: 「2022年度」→「2022年」
+- consumer-price-regional-gap/food-prefecture-rankings: 「社会・人口統計体系」→「小売物価統計調査（構造編）」
+- consumer-price-regional-gap/utilities-prefecture-rankings: 「社会・人口統計体系」→「小売物価統計調査（構造編）」
+- consumption-expenditure-multi-person-households-per-month/per-capita-social-welfare-expenditure-pref-municipal-prefecture-rankings: 「2022年」→「2022年度」
+- dairy-cattle-count/total-population-ranking: 「社会・人口統計体系」→「国勢調査」
+- dental-checkup-persons-per-1000-prefecture-gap/dental-checkup-persons-per-1000-prefecture-gap-map: 「2023年」→「2023年度」
+- dental-checkup-persons-per-1000-prefecture-gap/dental-checkup-persons-per-1000-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- designated-difficult-disease-prefecture-gap/designated-difficult-disease-prefecture-gap-map: 「2021年」→「2021年度」
+- designated-difficult-disease-prefecture-gap/designated-difficult-disease-prefecture-gap-prefecture-rankings: 「2021年」→「2021年度」
+- dual-income-household-ratio-vs-public-assistance-housing/public-assistance-housing-beneficiaries-per-1000-prefecture-rankings: 「2023年」→「2023年度」
+- education-cost-per-child/elementary-cost-map: 「2022年」→「2022年度」
+- education-cost-per-child/elementary-cost-ranking: 「2022年」→「2022年度」
+- education-expenses-gap/education-per-student-map: 「2022年」→「2022年度」
+- education-expenses-gap/education-per-student-ranking: 「2022年」→「2022年度」
+- elderly-welfare-expenditure-prefecture-gap/elderly-welfare-expenditure-prefecture-gap-map: 「2022年」→「2022年度」
+- elderly-welfare-expenditure-prefecture-gap/elderly-welfare-expenditure-prefecture-gap-prefecture-rankings: 「2022年」→「2022年度」
+- electricity-demand-gap/electricity-demand-ranking: 「2023年」→「2023年度」
+- electricity-demand-gap/energy-per-capita-tile-grid: 「2022年」→「2022年度」
+- energy-consumption-structure-shift/energy-map: 「2022年」→「2022年度」
+- energy-consumption-structure-shift/energy-ranking: 「2022年」→「2022年度」
+- expenditure-structure-comparison/welfare-ratio-map: 「2022年」→「2022年度」
+- expenditure-structure-comparison/welfare-ratio-ranking: 「2022年」→「2022年度」
+- female-lecture-prefecture-gap/female-class-lecture-count-per-million-female-prefecture-rankings: 「2020年」→「2020年度」
+- fertility-fiscal-nexus/fiscal-strength-index-top5-bottom5: 「2022年」→「2022年度」
+- fewest-hospitals-prefecture/hospital-count-ranking: 「社会・人口統計体系」→「医療施設調査」
+- firefighting-capacity-gap/fire-dept-density-ranking: 「2024年」→「2024年度」
+- firefighting-capacity-gap/fire-expenditure-ranking: 「2022年」→「2022年度」
+- firefighting-capacity-gap/fire-member-ranking: 「2022年」→「2022年度」
+- fiscal-health-50years-trend/fiscal-map: 「2024年」→「2024年度」
+- fiscal-health-50years-trend/fiscal-ranking: 「2024年」→「2024年度」
+- flood-damage-public-infrastructure-prefecture-gap/flood-damage-public-infrastructure-prefecture-gap-map: 「2014年度」→「2014年」
+- flood-damage-public-infrastructure-prefecture-gap/flood-damage-public-infrastructure-prefecture-gap-prefecture-rankings: 「2014年度」→「2014年」
+- flood-damage-total-prefecture-gap/flood-damage-total-prefecture-gap-map: 「2014年度」→「2014年」
+- flood-damage-total-prefecture-gap/flood-damage-total-prefecture-gap-prefecture-rankings: 「2014年度」→「2014年」
+- foreign-resident-population-prefecture-gap/foreign-resident-population-prefecture-gap-map: 「2024年度」→「2024年」
+- foreign-resident-population-prefecture-gap/foreign-resident-population-prefecture-gap-prefecture-rankings: 「2024年度」→「2024年」
+- forest-coverage-woodland-economy/chart4-forest-road-ranking: 「2022年」→「2022年度」
+- forest-coverage-woodland-economy/chart5-artificial-forest-ranking: 「2007年」→「2007年度」
+- future-burden-ratio-extreme-gap/future-burden-ratio-prefecture-rankings: 「2022年」→「2022年度」
+- future-burden-ratio-extreme-gap/future-burden-ratio-tile-grid: 「2022年」→「2022年度」
+- garbage-total-output/garbage-total-output-ranking: 「2023年」→「2023年度」
+- gasoline-car-society-map/gasoline-map: 「2023年」→「2023年度」
+- gasoline-car-society-map/gasoline-ranking: 「2023年」→「2023年度」
+- high-school-advancement-rate/high-school-advancement-rate-map: 「2023年」→「2023年度」
+- high-school-advancement-rate/high-school-advancement-rate-ranking: 「2023年」→「2023年度」
+- highway-japan-58years/expressway-length-ranking: 「2023年」→「2023年度」
+- household-structure-transformation/average-persons-per-general-household-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- household-structure-transformation/household-structure-transformation-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- households-on-public-assistance-per-1000-prefecture-gap/households-on-public-assistance-per-1000-prefecture-gap-map: 「2023年」→「2023年度」
+- households-on-public-assistance-per-1000-prefecture-gap/households-on-public-assistance-per-1000-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- ict-digital-divide-composite-analysis/mobile-contract-ranking: 「2023年」→「2023年度」
+- inbound-overnight-guests-prefecture/inbound-national-trend: 「2024年度」→「2024年」
+- inbound-overnight-stay-concentration/inbound-overnight-stay-concentration-prefecture-rankings: 「2024年度」→「2024年」
+- kei-car-density-prefecture-gap/kei-car-density-prefecture-gap-prefecture-rankings: 「2024年」→「2024年度」
+- late-elderly-medical-expense-prefecture-gap/late-elderly-medical-expense-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- library-museum-cultural-capital/library-lending-tilemap: 「2021年」→「2021年度」
+- library-museum-cultural-capital/museum-ranking: 「2015年」→「2015年度」
+- local-allocation-tax-prefecture-vs-agriculture-forestry/agriculture-forestry-fisheries-expenses-prefecture-prefecture-rankings: 「2022年」→「2022年度」
+- local-allocation-tax-prefecture-vs-agriculture-forestry/local-allocation-tax-prefecture-vs-agriculture-forestry-prefecture-rankings: 「2022年」→「2022年度」
+- local-allocation-tax-prefecture-vs-cultivated-area/local-allocation-tax-prefecture-vs-cultivated-area-prefecture-rankings: 「2022年」→「2022年度」
+- local-allocation-tax-prefecture-vs-total-area-excluding/local-allocation-tax-prefecture-vs-total-area-excluding-prefecture-rankings: 「2022年」→「2022年度」
+- local-debt-current-ratio-prefecture-gap/local-debt-current-ratio-prefecture-rankings: 「2022年」→「2022年度」
+- local-debt-current-ratio-prefecture-gap/local-debt-current-ratio-tile-grid: 「2022年」→「2022年度」
+- local-tax-prefecture-vs-railway-passengers/local-tax-prefecture-vs-railway-passengers-prefecture-rankings: 「2022年」→「2022年度」
+- local-tax-prefecture-vs-railway-passengers/railway-passengers-prefecture-rankings: 「2023年」→「2023年度」
+- local-tax-revenue-gap/allocation-tax-map: 「2022年」→「2022年度」
+- local-tax-revenue-gap/local-tax-ratio-ranking: 「2022年」→「2022年度」
+- local-tax-revenue-gap/national-treasury-disbursement-ratio-pref-finance-prefecture-rankings: 「2022年」→「2022年度」
+- local-tax-revenue-gap/taxpayer-ratio-per-pref-resident-prefecture-rankings: 「2024年」→「2024年度」
+- main-road-paving-rate-prefecture-gap/main-road-paving-rate-prefecture-gap-map: 「2023年」→「2023年度」
+- main-road-paving-rate-prefecture-gap/main-road-paving-rate-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- main-road-paving-rate-vs-apple-consumption-quantity/main-road-paving-rate-vs-apple-consumption-quantity-prefecture-rankings: 「2023年」→「2023年度」
+- minimum-wage-1000yen-breakthrough/minimum-wage-top5-bottom5: 「2024年」→「2024年度」
+- minimum-wage-1000yen-prefecture/minimum-wage-prefecture-rankings: 「2024年」→「2024年度」
+- minimum-wage-increase-rate-prefecture-gap/minimum-wage-2024-ranking: 「2024年」→「2024年度」
+- miscellaneous-school-students-prefecture-gap/miscellaneous-school-students-prefecture-gap-map: 「2024年」→「2024年度」
+- miscellaneous-school-students-prefecture-gap/miscellaneous-school-students-prefecture-gap-prefecture-rankings: 「2024年」→「2024年度」
+- mobile-contracts-over-population/mobile-map: 「2023年」→「2023年度」
+- mobile-contracts-over-population/mobile-ranking: 「2023年」→「2023年度」
+- national-pension-full-exemption-rate-prefecture-gap/national-pension-full-exemption-rate-prefecture-gap-map: 「2006年」→「2006年度」
+- national-pension-full-exemption-rate-prefecture-gap/national-pension-full-exemption-rate-prefecture-gap-prefecture-rankings: 「2006年」→「2006年度」
+- national-pension-payment-rate-prefecture-gap/national-pension-payment-rate-prefecture-gap-map: 「2022年」→「2022年度」
+- national-pension-payment-rate-prefecture-gap/national-pension-payment-rate-prefecture-gap-prefecture-rankings: 「2022年」→「2022年度」
+- natto-child-weight-correlation/average-weight-primary-school-fifth-grade-male-ranking: 「2023年」→「2023年度」
+- new-rental-starts-prefecture-gap/new-rental-starts-prefecture-gap-map: 「2024年」→「2024年度」
+- new-rental-starts-prefecture-gap/new-rental-starts-prefecture-gap-prefecture-rankings: 「2024年」→「2024年度」
+- pachinko-education-cost/high-school-education-cost-fulltime-per-student-prefecture-rankings: 「2022年」→「2022年度」
+- pachinko-shop-density-per-10k-vs-high-school-education-cost/high-school-education-cost-fulltime-per-student-prefecture-rankings: 「2022年」→「2022年度」
+- park-green-space-gap/block-park-ranking: 「2023年」→「2023年度」
+- park-green-space-gap/national-park-area-ranking: 「2024年」→「2024年度」
+- park-green-space-gap/nature-park-area-ratio-ranking: 「2024年」→「2024年度」
+- park-green-space-gap/neighborhood-park-ranking: 「2023年」→「2023年度」
+- park-green-space-gap/urban-park-ranking: 「2023年」→「2023年度」
+- paved-road-total-length/paved-road-ranking: 「2023年」→「2023年度」
+- peach-consumption-quantity-vs-disaster-relief-expenses/disaster-relief-expenses-prefecture-prefecture-rankings: 「2022年」→「2022年度」
+- per-capita-fixed-asset-tax-pref-municipal-prefecture-gap/per-capita-fixed-asset-tax-pref-municipal-prefecture-gap-map: 「2022年」→「2022年度」
+- per-capita-fixed-asset-tax-pref-municipal-prefecture-gap/per-capita-fixed-asset-tax-pref-municipal-prefecture-gap-prefecture-rankings: 「2022年」→「2022年度」
+- per-taxpayer-taxable-income-vs-unmarried-ratio-male-30-34/unmarried-ratio-male-30-34-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- pharmacy-count-prefecture-ranking/pharmacy-ranking: 「2023年」→「2023年度」
+- police-officer-density-vs-crime-gap/police-density-prefecture-rankings: 「2024年度」→「2024年」
+- pollution-complaints-regional-map/complaints-map: 「2023年」→「2023年度」
+- pollution-complaints-regional-map/complaints-ranking: 「2023年」→「2023年度」
+- post-office-last-window/post-office-map: 「2024年」→「2024年度」
+- post-office-last-window/post-office-ranking: 「2024年」→「2024年度」
+- prefectural-debt-future-burden/future-burden-ratio-ranking: 「総務省「都道府県決算状況調」（社会・人口統計体系）」→「総務省「都道府県決算カード」」
+- prefectural-height-male-female-gap/height-female-ranking: 「2023年」→「2023年度」
+- prefectural-height-male-female-gap/height-male-ranking: 「2023年」→「2023年度」
+- psychiatric-bed-count-vs-elementary-school-count/elementary-school-count-prefecture-rankings: 「2024年」→「2024年度」
+- psychiatric-bed-count-vs-neighborhood-park-count/neighborhood-park-count-prefecture-rankings: 「2023年」→「2023年度」
+- psychiatric-bed-count-vs-standard-fiscal-demand-municipality/standard-fiscal-demand-municipality-prefecture-rankings: 「2022年」→「2022年度」
+- public-phone-count/public-phone-count-prefecture-rankings: 「2024年」→「2024年度」
+- public-phone-prefecture-vanishing/public-phone-top-bottom: 「2024年」→「2024年度」
+- purchasing-power-adjusted/income-ranking: 「2021年」→「2021年度」
+- railway-theme-overview/jr-passenger-transport-prefecture-rankings: 「2023年」→「2023年度」
+- railway-theme-overview/railway-passengers-prefecture-rankings: 「2023年」→「2023年度」
+- ratio-65-plus-vs-young-population-ratio/ratio-65-plus-vs-young-population-ratio-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- ratio-65-plus-vs-young-population-ratio/young-population-ratio-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- real-disposable-income-reversal/per-capita-prefectural-income-h27-prefecture-rankings: 「2021年」→「2021年度」
+- real-disposable-income-vs-per-capita-social-welfare/per-capita-social-welfare-expenditure-pref-municipal-prefecture-rankings: 「2022年」→「2022年度」
+- real-disposable-income-vs-taxpayer-ratio-per-pref-resident/taxpayer-ratio-per-pref-resident-prefecture-rankings: 「2024年」→「2024年度」
+- real-income-taxpayer/taxpayer-ratio-per-pref-resident-prefecture-rankings: 「2024年」→「2024年度」
+- recycling-rate-gap/disposal-capacity-ranking: 「2023年」→「2023年度」
+- recycling-rate-gap/final-disposal-amount-ranking: 「2023年」→「2023年度」
+- recycling-rate-gap/recycling-rate-ranking: 「2023年」→「2023年度」
+- retail-sales-amount-by-prefecture-prefecture-gap/retail-sales-amount-by-prefecture-prefecture-gap-map: 「2021年」→「2021年度」
+- retail-sales-amount-by-prefecture-prefecture-gap/retail-sales-amount-by-prefecture-prefecture-gap-prefecture-rankings: 「2021年」→「2021年度」
+- road-infrastructure-density/municipal-paving-rate-ranking: 「2023年」→「2023年度」
+- road-infrastructure-density/road-density-map: 「2023年」→「2023年度」
+- road-length-per-km2-vs-average-road-traffic-volume/average-road-traffic-volume-prefecture-rankings: 「2020年」→「2020年度」
+- road-length-per-km2-vs-average-road-traffic-volume/road-length-per-km2-vs-average-road-traffic-volume-prefecture-rankings: 「2023年」→「2023年度」
+- road-length-per-km2-vs-local-special-grant-prefecture/local-special-grant-prefecture-prefecture-rankings: 「2022年」→「2022年度」
+- road-length-per-km2-vs-local-special-grant-prefecture/road-length-per-km2-vs-local-special-grant-prefecture-prefecture-rankings: 「2023年」→「2023年度」
+- school-nonattendance-pattern/nonattendance-map: 「2023年」→「2023年度」
+- school-nonattendance-pattern/nonattendance-ranking: 「2023年」→「2023年度」
+- school-nonattendance-pattern/per-child-public-elementary-school-expenditure-pref-municipal-prefecture-rankings: 「2022年」→「2022年度」
+- self-financing-ratio-prefecture-gap/self-financing-ratio-prefecture-gap-prefecture-rankings: 「2022年」→「2022年度」
+- sewage-treatment-coverage-rate-prefecture-gap/sewage-treatment-coverage-rate-prefecture-gap-map: 「2023年」→「2023年度」
+- sewage-treatment-coverage-rate-prefecture-gap/sewage-treatment-coverage-rate-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- sewage-treatment-coverage-rate-vs-flush-toilet-population/flush-toilet-population-ratio-prefecture-rankings: 「2021年」→「2021年度」
+- sewage-treatment-coverage-rate-vs-flush-toilet-population/sewage-treatment-coverage-rate-vs-flush-toilet-population-prefecture-rankings: 「2023年」→「2023年度」
+- sewage-treatment-coverage-rate-vs-sewerage-penetration-rate/sewage-treatment-coverage-rate-vs-sewerage-penetration-rate-prefecture-rankings: 「2023年」→「2023年度」
+- sewage-treatment-coverage-rate-vs-sewerage-penetration-rate/sewerage-penetration-rate-2012on-prefecture-rankings: 「2021年」→「2021年度」
+- sewerage-coverage-rate-prefecture-gap/sewerage-coverage-rate-prefecture-gap-map: 「2023年」→「2023年度」
+- sewerage-coverage-rate-prefecture-gap/sewerage-coverage-rate-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- sewerage-water-supply-gap/sewerage-map: 「2021年」→「2021年度」
+- sewerage-water-supply-gap/sewerage-ranking: 「2021年」→「2021年度」
+- sex-ratio-age-20-39-vs-unmarried-ratio-male-30-34/unmarried-ratio-male-30-34-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- sixth-industry-direct-sales/non-agricultural-income-ratio-top-bottom: 「2003年度」→「2003年」
+- sixth-industry-direct-sales/total-farm-household-income-top-bottom: 「2003年度」→「2003年」
+- swimming-pool-public-vs-post-office-count/post-office-count-prefecture-rankings: 「2024年」→「2024年度」
+- swimming-pool-public-vs-smoke-emission-facility-count/smoke-emission-facility-count-prefecture-rankings: 「2023年」→「2023年度」
+- swimming-pool-public-vs-total-administrative-investment/total-administrative-investment-prefecture-rankings: 「2022年」→「2022年度」
+- swimming-pool-public-vs-total-general-project-investment/total-general-project-investment-prefecture-rankings: 「2022年」→「2022年度」
+- tissue-paper-consumption-expenditure-vs-average-weight/average-weight-primary-school-fifth-grade-male-prefecture-rankings: 「2023年」→「2023年度」
+- total-population-prefecture-gap/total-population-prefecture-gap-map: 「社会・人口統計体系」→「国勢調査」
+- total-population-prefecture-gap/total-population-prefecture-gap-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- treatment-rate-asthma-outpatient-prefecture-gap/treatment-rate-asthma-outpatient-prefecture-gap-map: 「2023年度」→「2023年」
+- treatment-rate-asthma-outpatient-prefecture-gap/treatment-rate-asthma-outpatient-prefecture-gap-prefecture-rankings: 「2023年度」→「2023年」
+- treatment-rate-cerebrovascular-outpatient-prefecture-gap/treatment-rate-cerebrovascular-outpatient-prefecture-gap-map: 「2023年度」→「2023年」
+- treatment-rate-cerebrovascular-outpatient-prefecture-gap/treatment-rate-cerebrovascular-outpatient-prefecture-gap-prefecture-rankings: 「2023年度」→「2023年」
+- treatment-rate-diabetes-outpatient-prefecture-gap/treatment-rate-diabetes-outpatient-prefecture-gap-map: 「2023年度」→「2023年」
+- treatment-rate-diabetes-outpatient-prefecture-gap/treatment-rate-diabetes-outpatient-prefecture-gap-prefecture-rankings: 「2023年度」→「2023年」
+- tuna-consumption-medical-expense-correlation/national-health-insurance-medical-expense-per-person-ranking: 「2023年」→「2023年度」
+- tuna-consumption-quantity-vs-national-medical-expense-per/national-medical-expense-per-person-prefecture-rankings: 「2022年」→「2022年度」
+- tuna-medical-expense/national-medical-expense-per-person-prefecture-rankings: 「2022年」→「2022年度」
+- tutoring-cost-university-advancement-gap/advancement-rate-ranking: 「2023年」→「2023年度」
+- university-new-graduates-unemployment-rate-prefecture-gap/university-new-graduates-unemployment-rate-prefecture-gap-map: 「2023年」→「2023年度」
+- university-new-graduates-unemployment-rate-prefecture-gap/university-new-graduates-unemployment-rate-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- unmarried-rate-40years-crisis/unmarried-rate-40years-crisis-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+- urban-parks-green-infrastructure/park-area-map: 「2023年」→「2023年度」
+- urban-parks-green-infrastructure/park-area-ranking: 「2023年」→「2023年度」
+- voluntary-car-insurance-rate-bodily-injury-prefecture-gap/voluntary-car-insurance-rate-bodily-injury-prefecture-gap-map: 「2023年」→「2023年度」
+- voluntary-car-insurance-rate-bodily-injury-prefecture-gap/voluntary-car-insurance-rate-bodily-injury-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- waste-management-recycling-gap/disposal-capacity-bar: 「2023年」→「2023年度」
+- waste-management-recycling-gap/recycling-tilemap: 「2023年」→「2023年度」
+- water-infrastructure-crisis/facility-capacity-ranking: 「2022年」→「2022年度」
+- water-infrastructure-crisis/sewerage-population-ranking: 「2021年」→「2021年度」
+- water-infrastructure-crisis/water-supply-tilemap: 「2023年」→「2023年度」
+- water-infrastructure-crisis/water-supply-volume-ranking: 「2022年」→「2022年度」
+- water-sewage-crisis/sewerage-map: 「2021年」→「2021年度」
+- water-sewage-crisis/sewerage-ranking: 「2021年」→「2021年度」
+- water-supply-population-prefecture-gap/water-supply-population-prefecture-gap-map: 「2023年」→「2023年度」
+- water-supply-population-prefecture-gap/water-supply-population-prefecture-gap-prefecture-rankings: 「2023年」→「2023年度」
+- wind-power-capacity-prefecture-gap/wind-power-capacity-prefecture-rankings: 「2017年」→「2017年度」
+- wind-power-capacity-prefecture-gap/wind-power-turbine-count-prefecture-rankings: 「2017年」→「2017年度」
+- workplace-accident-regional-map/avg-payment-ranking: 「2023年」→「2023年度」
+- workplace-accident-regional-map/workers-compensation-insurance-benefits-rate-prefecture-rankings: 「2023年」→「2023年度」
+- young-population-ratio-prefecture-gap/young-population-ratio-prefecture-gap-map: 「社会・人口統計体系」→「国勢調査」
+- young-population-ratio-prefecture-gap/young-population-ratio-prefecture-gap-prefecture-rankings: 「社会・人口統計体系」→「国勢調査」
+
+## 値の範囲を取り違えた記事 (12 記事)
+
+- beef-consumption-quantity-vs-municipal-road-paving-rate: METRIC_SCOPE_CITY: beef-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- beef-consumption-quantity-vs-unmarried-ratio-male-45-49: METRIC_SCOPE_CITY: beef-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- bread-consumption-expenditure-vs-final-education-university: METRIC_SCOPE_CITY: bread-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- bread-consumption-expenditure-vs-high-school-advancement: METRIC_SCOPE_CITY: bread-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- clam-consumption-quantity-prefecture-gap: METRIC_SCOPE_CITY: clam-consumption-quantity は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- household-utensils-group-consumption-expenditure-prefecture: METRIC_SCOPE_CITY: household-utensils-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- local-allocation-tax-prefecture-vs-agriculture-forestry: METRIC_SCOPE_FINANCE: local-allocation-tax-prefecture・agriculture-forestry-fisheries-expenses-prefecture は県の会計だけの値です。市町村分を含むと読める文を確かめてください: 「> 地方交付税は市町村への交付分を含む都道府県単位の合計額であり、各都道府県庁が独自に使える予算の全体像を示すものではありません」
+- local-tax-prefecture-vs-railway-passengers: METRIC_SCOPE_FINANCE: local-tax-prefecture は県の会計だけの値です。市町村分を含むと読める文を確かめてください: 「> 地方税は道府県税と市町村税を合わせた都道府県内の合計額です」
+- persimmon-consumption-expenditure-prefecture-gap: METRIC_SCOPE_CITY: persimmon-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- pocket-money-group-consumption-expenditure-prefecture-gap: METRIC_SCOPE_CITY: pocket-money-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- recreational-services-group-consumption-expenditure: METRIC_SCOPE_CITY: recreational-services-group-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください
+- western-food-dining-consumption-expenditure-prefecture-gap: METRIC_SCOPE_CITY: western-food-dining-consumption-expenditure は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください

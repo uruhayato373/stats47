@@ -23,7 +23,37 @@ const SERIOUS = new Set(["BLOCK", "MAJOR"]);
  * 集計が数えるのは BLOCK・MAJOR だけなので、MINOR は台帳に残さない。
  */
 export const LEDGER_DIRNAME = "critic-findings";
-export const ledgerFileFor = (blogDir, date) => path.join(blogDir, LEDGER_DIRNAME, `${date}.jsonl`);
+/** git に置けるファイルは 1MB まで (check-repo-hygiene)。追記でまたがないよう手前で次のファイルへ移る */
+const LEDGER_FILE_LIMIT = 900_000;
+/** 日付のファイル。続きは `<date>-02.jsonl`、`<date>-03.jsonl` … */
+export const ledgerFileFor = (blogDir, date, part = 1) =>
+  path.join(blogDir, LEDGER_DIRNAME, part === 1 ? `${date}.jsonl` : `${date}-${String(part).padStart(2, "0")}.jsonl`);
+
+/** その日のファイルへ行を足す。大きさの上限を超える分は続きのファイルへ書く。 */
+export function appendLedgerRows(blogDir, date, rows, limit = LEDGER_FILE_LIMIT) {
+  fs.mkdirSync(path.join(blogDir, LEDGER_DIRNAME), { recursive: true });
+  const sizeOf = (part) => fs.statSync(ledgerFileFor(blogDir, date, part), { throwIfNoEntry: false })?.size ?? 0;
+  let part = 1;
+  while (sizeOf(part + 1) > 0) part += 1;
+  let size = sizeOf(part);
+  let buffer = "";
+  const flush = () => {
+    if (buffer) fs.appendFileSync(ledgerFileFor(blogDir, date, part), buffer);
+    buffer = "";
+  };
+  for (const row of rows) {
+    const line = `${JSON.stringify(row)}\n`;
+    const bytes = Buffer.byteLength(line);
+    if (size > 0 && size + bytes > limit) {
+      flush();
+      part += 1;
+      size = 0;
+    }
+    buffer += line;
+    size += bytes;
+  }
+  flush();
+}
 
 /** 台帳の全行 (日付ごとのファイルをすべて読む)。 */
 export function readLedgerRows(blogDir) {

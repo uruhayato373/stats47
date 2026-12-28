@@ -1,0 +1,21 @@
+{
+  "question": "F02-1 75歳以上が急増した町で、医師は同じように増えたのか",
+  "metrics": [
+    {
+      "alias": "old",
+      "key": "population-aged-75-plus",
+      "years": [
+        2015,
+        2020
+      ]
+    },
+    {
+      "alias": "doc",
+      "key": "physicians-in-medical-facilities",
+      "years": [
+        2014,
+        2020
+      ]
+    }
+  ]
+}

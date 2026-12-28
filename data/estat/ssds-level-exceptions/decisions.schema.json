@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SSDS 県版候補の例外の判断 (data/estat/ssds-level-exceptions/decisions.json)",
-  "description": "拡充の検査 (expansion-audit) が保留にした県版候補と、指標候補表の high 行の分類。merge=既存キーへ統合 / independent=独立候補 / hold=保留。判定の本体は packages/ops/src/estat/ssds-level-exceptions.mjs、検査は npm run estat:ssds-exceptions:check。",
+  "description": "拡充の検査 (expansion-audit) が保留にした県版・細分の候補と、指標候補表の high 行の分類。merge=既存キーへ統合 / independent=独立候補 / hold=保留 (事実が未確認) / exclude=対象外 (確かめたうえで載せない)。判定の本体は packages/ops/src/estat/ssds-level-exceptions.mjs、検査は npm run estat:ssds-exceptions:check。",
   "type": "object",
   "required": [
     "schemaVersion",
@@ -41,7 +41,8 @@
             "enum": [
               "merge",
               "independent",
-              "hold"
+              "hold",
+              "exclude"
             ]
           },
           "mergeInto": {
@@ -188,7 +189,8 @@
               "decision": {
                 "enum": [
                   "noted",
-                  "hold"
+                  "hold",
+                  "exclude"
                 ]
               },
               "reason": {

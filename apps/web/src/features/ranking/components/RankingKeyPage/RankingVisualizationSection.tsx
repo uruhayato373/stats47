@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } fro
 
 import { isPrefectureAreaCode, PREFECTURE_CODE_2DIGIT_RE, to5DigitPrefCode, to2DigitPrefCode } from "@stats47/area/area-code";
 import { ChartPanel } from "@stats47/components";
+import { Button } from "@stats47/components/atoms/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@stats47/components/atoms/ui/select";
 import { Skeleton } from "@stats47/components/atoms/ui/skeleton";
 import { Map as MapIcon } from "lucide-react";
@@ -12,6 +13,7 @@ import { MapTableSplit } from "@/components/charts/MapTableSplit";
 
 
 import type { AreaType } from "@/features/area";
+import { useRememberedPrefectureCode } from "@/features/theme-dashboard/region-memory";
 
 import { trackUiInteraction } from "@/lib/analytics/events";
 
@@ -63,6 +65,8 @@ interface RankingVisualizationSectionProps {
      * URL の ?pref を使わない (テーマの過疎×医療は、押した県の重なりの地図をパネルの下に開く)
      */
     onSelectArea?: (areaCode: string | null) => void;
+    /** 県の詳細を開いた県 (URL の ?pref から開いたときも)。端末内の「最近見たランキング」が条件として覚える */
+    onAreaViewed?: (areaCode: string) => void;
     /** ページが決めた表示単位。地図・表・県の詳細が同じ単位・倍率・小数桁で値を書く */
     valueDisplay?: RankingValueDisplay | null;
 }
@@ -86,6 +90,7 @@ export function RankingVisualizationSection({
     title,
     highlightAreaCode = null,
     onSelectArea,
+    onAreaViewed,
     valueDisplay,
 }: RankingVisualizationSectionProps) {
     const unitLabel = areaType === "city" ? "市区町村" : areaScope?.name ?? "都道府県";
@@ -98,6 +103,9 @@ export function RankingVisualizationSection({
     // 表の並び・順位は変えず、地域コード順の一覧から同じ詳細を開く。
     const choices = useMemo(() => detailRows.filter((row) => isPrefectureAreaCode(row.areaCode))
         .sort((a, b) => a.areaCode.localeCompare(b.areaCode)), [detailRows]);
+    // 県のページ・テーマで見ていた県 (Cookie)。地図と表で強調し、順位を押せば詳細が開く。テーマの県ごとの表示 (onSelectArea) では使わない
+    const rememberedCode = useRememberedPrefectureCode();
+    const remembered = onSelectArea ? undefined : choices.find((row) => row.areaCode === rememberedCode);
     const picker = useRef<HTMLButtonElement>(null);
     const fromPicker = useRef(false);
     const [detailAreaCode, setDetailAreaCode] = useState<string | null>(null);
@@ -107,11 +115,14 @@ export function RankingVisualizationSection({
         if (areaType !== "prefecture" || onSelectArea) return;
         const fromUrl = areaCodeFromPrefParam(new URLSearchParams(window.location.search).get(PREF_PARAM));
         // 描画の後に 1 度だけ URL を読む (テーマの県選択 ThemePrefectureContext と同じ形)
-        // eslint-disable-next-line react-hooks/set-state-in-effect
-        if (fromUrl) setDetailAreaCode(fromUrl);
-    }, [areaType, onSelectArea]);
+        if (fromUrl) {
+            // eslint-disable-next-line react-hooks/set-state-in-effect
+            setDetailAreaCode(fromUrl);
+            onAreaViewed?.(fromUrl);
+        }
+    }, [areaType, onSelectArea, onAreaViewed]);
 
-    const openDetail = useCallback((areaCode: string | null, source: "map" | "table" | "detail_sheet" | "search") => {
+    const openDetail = useCallback((areaCode: string | null, source: "map" | "table" | "detail_sheet" | "search" | "remembered") => {
         if (onSelectArea) {
             onSelectArea(areaCode);
             return;
@@ -120,13 +131,14 @@ export function RankingVisualizationSection({
         setDetailAreaCode(areaCode);
         writePrefParam(areaCode);
         if (areaCode) {
+            onAreaViewed?.(areaCode);
             trackUiInteraction({
                 action: source === "detail_sheet" ? "region_select" : "detail_open",
                 target: source,
                 areaCode,
             });
         }
-    }, [onSelectArea]);
+    }, [onSelectArea, onAreaViewed]);
 
     return (
         <ChartPanel
@@ -136,6 +148,17 @@ export function RankingVisualizationSection({
             action={
                 <div className="flex flex-col items-end gap-1.5 @sm:flex-row @sm:items-center">
                   <div className="flex flex-wrap items-center justify-end gap-2">
+                    {remembered && (
+                        <Button
+                            variant="outline"
+                            className="min-h-10"
+                            disabled={isPending}
+                            aria-label={`${remembered.areaName}は${remembered.rank}位。詳細を開く`}
+                            onClick={() => openDetail(remembered.areaCode, "remembered")}
+                        >
+                            {remembered.areaName} {remembered.rank}位
+                        </Button>
+                    )}
                     {choices.length > 0 && !onSelectArea && (
                         <Select
                             value={null}
@@ -168,7 +191,6 @@ export function RankingVisualizationSection({
             {/* 地図・表とも各 1 インスタンスに保つ (地図を 2 つマウントすると Leaflet が二重に動く)。
                 並べ方 (広い幅は横並び、狭い幅はタブ) は市区町村のランキングと共用の MapTableSplit が決める。 */}
             <MapTableSplit
-                onTabChange={(next) => trackUiInteraction({ action: "tab_switch", target: next })}
                 overlay={isPending && (
                     <div className="absolute inset-0 z-10 flex items-center justify-center bg-background/50 backdrop-blur-[1px]">
                         <Skeleton className="h-full w-full opacity-50" />
@@ -183,7 +205,7 @@ export function RankingVisualizationSection({
                         bare
                         colorViewSwitch
                         mapClassName="h-full"
-                        selectedPrefectureCode={detailAreaCode ?? highlightAreaCode}
+                        selectedPrefectureCode={detailAreaCode ?? highlightAreaCode ?? remembered?.areaCode ?? null}
                         onPrefectureClick={(code) => openDetail(code, "map")}
                         valueDisplay={valueDisplay}
                     />
@@ -195,7 +217,7 @@ export function RankingVisualizationSection({
                         areaScope={areaScope}
                         bare
                         onSelectArea={areaType === "prefecture" ? (code) => openDetail(code, "table") : undefined}
-                        selectedAreaCode={detailAreaCode ?? highlightAreaCode}
+                        selectedAreaCode={detailAreaCode ?? highlightAreaCode ?? remembered?.areaCode ?? null}
                         valueDisplay={valueDisplay}
                     />
                 }

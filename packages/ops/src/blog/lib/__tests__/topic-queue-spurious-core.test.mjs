@@ -320,6 +320,13 @@ function pendingBPairs() {
   });
 }
 
+test("data/metrics: 引用符なしで書いた定義も含めて全件を読める (読めない定義は黙って検査から外れる)", () => {
+  const files = fs.readdirSync(path.join(PROJECT_ROOT, "data/metrics")).filter((f) => f.endsWith(".ts") && f !== "index.ts");
+  const metas = loadMetricMetas();
+  assert.deepEqual(files.map((f) => f.slice(0, -3)).filter((key) => !metas.has(key)), []);
+  assert.equal(metas.get("interprefecture-net-migration-age15to24").unit, "人");
+});
+
 test("topic-queue.json: 型B の pending に件数×件数の組が無い", () => {
   const offenders = pendingBPairs().filter(
     ({ a, b }) => isPopulationCountMetric(a) && isPopulationCountMetric(b),

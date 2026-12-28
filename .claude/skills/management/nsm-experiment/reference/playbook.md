@@ -117,7 +117,7 @@
 **アクション**:
 1. `/draft-from-trend` でトピックを記事化
 2. `/panel-review` で方向性チェック
-3. 執筆 → `/proofread-article` → `/generate-article-charts`
+3. 執筆 → `/blog-review` → `/generate-article-charts`
 4. `/publish-article` でデプロイ → 21-28 日待機
 
 **効果判定の期間**: 21-28 日

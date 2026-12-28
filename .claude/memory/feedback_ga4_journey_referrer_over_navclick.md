@@ -24,4 +24,4 @@ metadata:
 - この Mac にはサービスアカウント鍵 `stats47-f6b5dae19196.json` があり、Data API も Admin API の読み取りも使える。
   Admin API 監査は `GA4_PROPERTY_ID=463218070 npm run google-admin:audit-api` (env を渡さないと property-id-missing で止まる)。
 
-関連: [[feedback-ga4-history-unreliable-wow]] [[project_ga4_setup]]
+関連: [[feedback_ga4_history_unreliable_wow]] [[project_ga4_setup]]

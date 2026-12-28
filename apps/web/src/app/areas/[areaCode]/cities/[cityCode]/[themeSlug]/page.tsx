@@ -4,7 +4,6 @@ import { ChartLegend, StatTile, StatTileGrid } from '@stats47/components';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import {
   MUNICIPALITY_THEME_CATALOGS,
-  isMunicipalityPrefectureRankingKey,
   forMunicipalityTheme,
   municipalityMetricGroupsForPrefectureTheme,
   municipalityMetricKeysForPrefectureTheme,
@@ -19,11 +18,12 @@ import { PageHeader, PageShell, PanelGrid } from '@/components/layout';
 import { SectionHeader } from '@/components/section';
 
 import { getCityRouteContext } from '@/features/area-profile';
-import { CITY_FINANCE_NATIONAL_LABEL, CityFinanceTrendChart, cityFinanceTrendView, cityFinanceTypeLabel } from '@/features/municipalities';
+import { CITY_FINANCE_NATIONAL_LABEL, CityFinanceExercise, CityFinanceTrendChart, cityFinanceTrendView, cityFinanceTypeLabel } from '@/features/municipalities';
 import { getSpecialWardCodes, readCityFinanceTrend, readMunicipalityRanking } from '@/features/municipalities/server';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
-import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/server';
+import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/region.server';
 
+import { municipalityMetricHref } from '@/lib/municipality-scope-href';
 import { UrlPolicy } from '@/lib/url-policy';
 
 import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
@@ -103,7 +103,8 @@ export default async function CityThemePage({ params }: PageProps) {
   const loaded = await Promise.all(
     // 対応する市区町村テーマ (1 対 1 の対応と、市区町村テーマ側から寄せた分) の指標をまとめる (4 段目でそろえた)
     municipalityMetricKeysForPrefectureTheme(theme.themeKey).map(async (rankingKey) => {
-      const { item, values } = await readMunicipalityRanking(rankingKey).catch(() => ({ item: null, values: null }));
+      // 読み取りの失敗は投げる。欠けた画面を返すと ISR が 24 時間保存する
+      const { item, values } = await readMunicipalityRanking(rankingKey);
       if (!item || !values) return null;
       const row = values.values.find((v) => v.areaCode === cityCode);
       if (!row) return null;
@@ -149,6 +150,24 @@ export default async function CityThemePage({ params }: PageProps) {
           prefectureCities={prefectureCities}
         />
         <PageHeader title={`${context.pref.areaName}${context.cityShortName}の${theme.title}`} />
+        {/* この市区町村の全分野 (データブック) へ戻る入口。地域の Sheet は市区町村×テーマにしか移れない */}
+        {UrlPolicy.city.isIndexable(areaCode, cityCode) && (
+          <p className="px-4 text-sm">
+            <Link href={hrefFor('city', { areaCode, cityCode })} className="text-primary hover:underline">
+              {context.cityShortName}の全分野の指標を見る ›
+            </Link>
+          </p>
+        )}
+
+        {themeSlug === 'local-finance' && (
+          <CityFinanceExercise
+            areaCode={areaCode}
+            cityCode={cityCode}
+            cityName={context.cityShortName}
+            specialWard={specialWardCodes.has(cityCode)}
+            trend={trend}
+          />
+        )}
 
         {metrics.length === 0 ? (
           <p role="status" className="p-4 text-sm text-muted-foreground">
@@ -185,7 +204,7 @@ export default async function CityThemePage({ params }: PageProps) {
                       className="px-4"
                     />
                     <p className="px-4 text-xs text-muted-foreground">
-                      推移の線は 2020〜2024 年度の決算カードの値です。中央値は、その年度に値のある団体だけで数えています。
+                      推移の線は {trend?.years[0]}〜{trend?.years.at(-1)} 年度の決算カードの値です。中央値は、その年度に値のある団体だけで数えています。
                     </p>
                   </>
                 )}
@@ -196,14 +215,7 @@ export default async function CityThemePage({ params }: PageProps) {
                     <StatTile
                       key={rankingKey}
                       label={
-                        <Link
-                          href={
-                            isMunicipalityPrefectureRankingKey(rankingKey)
-                              ? hrefFor('municipality-pref-ranking', { rankingKey, prefCode: areaCode })
-                              : hrefFor('municipality-ranking', { rankingKey })
-                          }
-                          className="hover:underline"
-                        >
+                        <Link href={municipalityMetricHref(rankingKey, areaCode)} className="hover:underline">
                           {municipalityRankingDisplayTitle(item)}
                         </Link>
                       }

@@ -110,7 +110,7 @@
         "years": [
           2022
         ],
-        "retrievedAt": "2026-12-15T22:46:59.682Z",
+        "retrievedAt": "2026-12-23T21:40:16.010Z",
         "tableTitle": "Ｄ　行政基盤",
         "rows": 3482,
         "areas": 1741,
@@ -128,7 +128,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "c299bf7f947c5c7b5959c4f7f37dc9c5ea04ac083703a8842b61508b3ec13073"
+        "inputSha256": "818c9dadeea8c1f2ceaa61788465ad86afe6433af9404f05fbe31449f328ff0a"
       },
       {
         "id": "prefecture-budget",
@@ -214,7 +214,7 @@
           2021,
           2022
         ],
-        "retrievedAt": "2026-12-15T22:47:03.277Z",
+        "retrievedAt": "2026-12-23T21:40:20.665Z",
         "tableTitle": "Ｄ　行政基盤",
         "rows": 2820,
         "areas": 47,
@@ -276,7 +276,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "8a77094fc6430f614972c9cc97f8cc8df13cab1d8c1d5360e3a6ae0206055f56"
+        "inputSha256": "2a0e5439f888777df7f3a1b82dbdcdd2721bdbd8545a603a743a7cd3b9d3e777"
       },
       {
         "id": "municipal-budget",
@@ -362,7 +362,7 @@
           2021,
           2022
         ],
-        "retrievedAt": "2026-12-15T22:48:29.633Z",
+        "retrievedAt": "2026-12-23T21:41:57.038Z",
         "tableTitle": "Ｄ　行政基盤",
         "rows": 104460,
         "areas": 1741,
@@ -424,7 +424,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "6e0449d6b6d81de5f2fb9244c8283da3d0b984ba32221c95449d2849594129dc"
+        "inputSha256": "1051e2ac07f02731c2b23463bf21c01be12b6f8345e9089edf4b7a311c34b440"
       }
     ],
     "results": 1937,
@@ -441,12 +441,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "918554bdb62df47280d2e5d490086218ab84b96b29eac2005715cfe1731b1976",
+        "sha256": "a01accb98c68910b1a5073c80729d1f62f28b5c72f0d0acc5c71d2de107e6c61",
         "bytes": 3595992
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "db7b56d55459c7d7d33f293eb15553513a7a47885ac9ab39042369e2bf40d63c",
+        "sha256": "9e65573b7de2ed00928829705dd089577e7d5c0a08d2cc0ccae3f5d7b36b89ee",
         "bytes": 16286
       },
       {
@@ -536,17 +536,17 @@
       },
       {
         "file": "inputs/municipal-finance.json",
-        "sha256": "c299bf7f947c5c7b5959c4f7f37dc9c5ea04ac083703a8842b61508b3ec13073",
+        "sha256": "818c9dadeea8c1f2ceaa61788465ad86afe6433af9404f05fbe31449f328ff0a",
         "bytes": 36771007
       },
       {
         "file": "inputs/prefecture-budget.json",
-        "sha256": "8a77094fc6430f614972c9cc97f8cc8df13cab1d8c1d5360e3a6ae0206055f56",
+        "sha256": "2a0e5439f888777df7f3a1b82dbdcdd2721bdbd8545a603a743a7cd3b9d3e777",
         "bytes": 8367617
       },
       {
         "file": "inputs/municipal-budget.json",
-        "sha256": "6e0449d6b6d81de5f2fb9244c8283da3d0b984ba32221c95449d2849594129dc",
+        "sha256": "1051e2ac07f02731c2b23463bf21c01be12b6f8345e9089edf4b7a311c34b440",
         "bytes": 211023462
       },
       {
@@ -556,8 +556,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "11d94bc2ba88cf8c03f2266031a6b800f2b29e369358298dfa42454dd4f336a4",
-        "bytes": 13325990
+        "sha256": "a061063883d4dacac66634b8eed6c6e7d632c81b6f36329ea490a12729c73992",
+        "bytes": 13325988
       }
     ]
   },

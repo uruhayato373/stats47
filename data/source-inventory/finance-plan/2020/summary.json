@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "profile": "finance-plan",
+  "sourceKey": "finance-plan",
+  "edition": "2020",
+  "input": {
+    "documents": 1,
+    "pages": 2,
+    "extractionComplete": true,
+    "internalCropCount": 0
+  },
+  "itemCount": 2,
+  "resolvedCount": 2,
+  "resolutionCoverage": 1,
+  "actionableCount": 2,
+  "blockedCount": 0,
+  "byResolution": {
+    "context-only": 2
+  },
+  "byKind": {
+    "page": 2
+  },
+  "publicOriginalReuse": "forbidden"
+}

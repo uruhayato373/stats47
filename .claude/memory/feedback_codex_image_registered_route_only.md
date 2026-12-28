@@ -12,4 +12,4 @@ Codex の画像生成は、試作でも `config/image-generation-routes.json` �
 
 **Why:** 2026-11-06 に経路を一本化した当日、ランキングカードの絵の試作で未登録のまま Codex を直接呼び、オーナーに止められた。`check-image-generation-routes.mjs` は画像 API を直接呼ぶコードを止めるもので、会話からの MCP 呼び出しは止めないので、機械では気づけない。
 
-**How to apply:** Codex を呼ぶ前に、用途が `routes` にあるか確かめる。無ければ呼ばずに、経路の登録をオーナーに諮る。「スクラッチパッドだけだから例外」と判断しない。関連: [[feedback-blog-background-codex-only]]
+**How to apply:** Codex を呼ぶ前に、用途が `routes` にあるか確かめる。無ければ呼ばずに、経路の登録をオーナーに諮る。「スクラッチパッドだけだから例外」と判断しない。関連: [[feedback_blog_background_codex_only]]

@@ -25,4 +25,4 @@ metadata:
 - 契約は `.claude/scripts/lib/workflow-commit-back-core.cjs` の `findForeignTreeRestore`。
 - schedule は main 上の workflow 定義で動くので、workflow の修正は develop→main マージまで効かない。
 
-関連: [[feedback_sync_snapshots_checks_out_main]] [[feedback-hand-synced-duplication]]
+関連: [[feedback_sync_snapshots_checks_out_main]] [[feedback_hand_synced_duplication]]

@@ -5,4 +5,4 @@
 **根拠**: barrel の `export * from "./utils"` は全モジュールを引き込む。1 つでも server-only があるとクライアントバンドルに含められずビルドエラーになる。
 **確信度**: 0.9
 **発見日**: 2026-03-28
-**関連**: `apps/web/src/features/stat-charts/index.ts`, `server.ts`
+**関連**: `apps/web/src/components/stat-charts/index.ts`, `server.ts`

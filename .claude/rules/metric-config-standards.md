@@ -48,7 +48,7 @@ paths:
 正規化分母と単位倍率は `data/metrics/defaults/normalization.ts` のみで定義する。
 `metrics:generate-schema` → `content:sync` → `metrics:build-index` → `metrics:check` で生成・整合性を確認する。
 指標を足す・変える・テーマや調査マスタを変えた後は、`npm run metrics:regen-derived` で決定的に作れる生成物 (registry・schema・コンテンツ索引・逆引き索引・調査の分類・テーマカタログ・テーマの依存の写し・掲載価値・調査ポートフォリオ・分析パック) を 1 コマンドで作り直してから commit する。1 つずつ作り直すと pre-commit と CI で順に落ちる (2026-11-02 に家計調査の 4 指標で 7 回落ちた)。既知キーと sitemap は R2 の item.json が要るので CI (sync-ranking-keys) が作り、極性は判断なので手で足す。
-利用ページ・統計表分類条件の逆引きは `data/metrics/index/linkage-*.json`。生のクエリをtheme chartへ残さない。
+利用ページ・統計表分類条件の逆引きは `data/metrics/index/linkage-*.json` (置き場はキーのハッシュで決まる。指標キーを `git grep` で探す)。生のクエリをtheme chartへ残さない。
 RankingItem は表示契約と取得レシピを snapshot へ焼き込み、旧形の読取互換を持たない。公開は都道府県の全 RankingItem snapshot と集約索引・市区町村の全 item/values を同じコードから再生成・検証して R2 へ反映した後、アプリをまとめて 1 回デプロイする (UI だけ先に配信して旧 snapshot を読む段取りは禁止)。
 既存の e-Stat カタログ (R2 `estat-catalog/`) と表の写し (非公開 R2 `estat-tables/`・台帳 `data/estat/table-snapshots.json`・`estat-table-snapshot.ts --check-updates`) を、新しい取得を設計する前に先に引く。
 
@@ -607,7 +607,7 @@ generator と同じ `expectedCalculatedYears` で導出するので、監査が�
 ## isActive:true ≠ 本番公開（多段依存）
 
 `MetricConfig.isActive` を `true` にしただけでは ranking は **本番公開されない**。本番アプリは R2 snapshot と
-派生リスト（`KNOWN_RANKING_KEYS` / `SITEMAP_RANKING_KEYS` / `INDEXABLE_RANKING_KEYS` / R2 `app/ranking-items/all.json`）
+派生リスト（`KNOWN_RANKING_KEYS` / `SITEMAP_RANKING_KEYS` / R2 `app/ranking-items/all.json`）
 と整合して初めて 200 を返す。**ranking の middleware は、転送の台帳にあるキーを 301、`GONE_RANKING_KEYS` にあるキーと
 `KNOWN_RANKING_KEYS` に無いキーを 410 にする** (`apps/web/src/middleware.ts` の `/ranking/` の分岐。page の `notFound()` へ委譲すると
 OpenNext で 200 の soft-404 が固着しうるため。2026-11-25 にこの節の「未登録は 404」という古い記述を直した)。
@@ -619,7 +619,7 @@ OpenNext で 200 の soft-404 が固着しうるため。2026-11-25 にこの節
 1. R2 `app/ranking-items/all.json` + `app/ranking/<key>/item.json` 再生成（`packages/ranking/src/scripts/generate-ranking-items.ts`。CI: `sync-snapshots.yml` の `ranking-items` task で配線済み）
 2. R2 `app/ranking/<key>/values.json` 再生成（`packages/ranking/src/scripts/generate-ranking-values.ts`。正典 `app/stats/<metric>/values.json` から配信用に決定的変換。CI: `sync-snapshots.yml` の `ranking-values` task、**必ず ranking-items の後**に実行する。実描画値・OGP・blog がこれを読むため、未生成だと stale 配信 or 空ページになる。2026-07-27 の復旧以降は `audit-ranking-data-integrity.ts` と週次workflowで欠落を検査する）
 3. `KNOWN_RANKING_KEYS` 再生成（`apps/web/scripts/generate-known-ranking-keys.ts`）
-4. `SITEMAP_RANKING_KEYS` / `INDEXABLE_RANKING_KEYS` 再生成
+4. `SITEMAP_RANKING_KEYS` 再生成（`.claude/scripts/gsc/build-sitemap-ranking-keys.cjs`。`INDEXABLE_RANKING_KEYS` は 2026-04 の凍結した一覧で生成器が無く、足す必要も無い）
 5. 再デプロイ → CDN purge（GONE の 410 は 7 日エッジキャッシュ。未登録キーの 404 は ISR）
 6. **本番 URL を Googlebot UA で実測**し 200 を確認（`/deploy` Step 7.5）
 
@@ -641,7 +641,7 @@ OpenNext で 200 の soft-404 が固着しうるため。2026-11-25 にこの節
 > 手動投入はこの経路を通らないため **`app/stats` の行が rank を持たない**。values writer 側で正典と
 > 同一規則 (値の降順・同値は同順位) で導出しているので投入自体は成立するが、**手動で `app/stats` に
 > 値を置くときは rank を自分で埋める必要はない**一方、`app/stats` を直接読む他の consumer が
-> rank を前提にしている場合は破綻しうる。手動投入後は `/audit-ranking-data-integrity` で確認すること。
+> rank を前提にしている場合は破綻しうる。手動投入後は `packages/ranking/src/scripts/audit-ranking-data-integrity.ts` で確認すること。
 
 ## 関連
 

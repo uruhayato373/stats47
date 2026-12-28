@@ -91,8 +91,6 @@ suffix で確定できないとき**だけ**これに fallback ディスパッ�
 > 素で書かれた data が 88 件中 12 件あり、実数と人口当たりの値が同次元で比較されて誤検出になる。
 > 正典: `.claude/rules/unit-semantics-standards.md` §4。
 
-**Phase B での migration**: `.claude/scripts/blog/migrate-data-schema.mjs` で flat / nested / timeseries → 統一 schema に一括変換。
-
 ## 1.5 ランキングチャートのデータ系譜 + カード型
 
 ブログのランキングチャートは **「いつでも復元できる系譜」+「カード型固定」** を必須とする。
@@ -162,7 +160,7 @@ source.json に表示用の出典を明示する:
 
 - `displaySources` があると他の参照より優先して表示に使う (調査への紐付け = taxonomy の判定は変えない)
 - `url` は実際に到達を確認できたものだけ書く。確認できないときは書かない (リンクなしで名前だけ出る)
-- 既存記事への補完は `.claude/scripts/blog/backfill-display-sources.ts` (置換表 `data/display-sources-backfill.json`)
+- 既存記事への補完は `.claude/scripts/blog/backfill-display-sources.ts` (置換表 `.claude/scripts/blog/data/display-sources-backfill.json`)
 
 ### source.json の `kind` 語彙 + 「再取得できるか」の機械検査 (2026-07-29)
 
@@ -470,7 +468,7 @@ YYYY-MM-DD-<method>[-<batch>]
 | `data/blog/winning-patterns.json`     | **勝ち要因 (天井ループ)**。featureSignals (confidence付) + 順位交絡統制 (robust/confounded) + 記事別 conformance。build-remediation-queue が conformance を tiebreaker に読む。概念: `.claude/rules/blog-quality-standards.md` §継続品質ループ | `analyze-winning-patterns.mjs`                             |
 | `data/blog/auto-brushup-history.json` | wave_id 駆動 source of truth (effect 計測の入力 + 是正キューの done シード)                                                                                                                                                                    | `/brushup-blog --target batch\|queue` 実行時               |
 | `data/blog/auto-brushup-skipped.log`  | dedup でスキップした slug ログ                                                                                                                                                                                                                 | 同上                                                       |
-| `data/blog/SHARED-failure-cases.md`   | F-001〜N の failure ledger                                                                                                                                                                                                                     | factual FAIL 検出時                                        |
+| `.claude/skills/blog/SHARED-failure-cases.md`   | F-001〜N の failure ledger                                                                                                                                                                                                                     | factual FAIL 検出時                                        |
 
 ## 4. 整理の判断指針 (次に同じ混乱が起きたとき)
 
@@ -493,5 +491,5 @@ YYYY-MM-DD-<method>[-<batch>]
 
 - 親 plan: `~/.claude/plans/recursive-purring-planet.md`
 - Phase B (data schema 統一) で実装予定の migrate script: `.claude/scripts/blog/migrate-data-schema.mjs` (未着手)
-- Phase C で実装予定の value detector: `.claude/scripts/lib/article-factual-check.mjs` の `checkValueClaims` (未実装、Phase B 前提)
+- 値の照合: `.claude/scripts/lib/article-factual-check.mjs` の `checkValueClaims` (実装済み。検出力は `packages/ops/src/blog/lint/__tests__/article-factual-check.detection.test.mjs`)
 - Phase D (wave 効果計測): `measure-gsc-impact.mjs` を wave_id 駆動化し `fetch-metrics-weekly.yml` cron に配線済 (2026-06-08)。SKILL 化はせず週次 cron で自動実行。正典: `.claude/skills/blog/brushup-blog/reference/blog-remediation-loop.md`

@@ -108,6 +108,6 @@ affiliate:
 
 ## 技術スタック
 
-- `next-mdx-remote` — R2 からの動的 MDX 読み込み
-- `remark-gfm`, `remark-directive` — Markdown 拡張
+- `react-markdown` + `rehype-raw` — 本文の Markdown をサーバーで描く (`components/md-content.tsx`)
+- `remark-gfm` — Markdown 拡張
 - `@stats47/visualization` — D3.js チャート

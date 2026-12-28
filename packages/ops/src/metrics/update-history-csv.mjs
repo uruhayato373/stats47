@@ -68,6 +68,7 @@ import { loadCodeAdSlots } from "./lib/code-ad-slots.mjs";
 import { DEMAND_LATEST_FILE, readWeekSnapshot, snapshotDetailCoverage, writeGscDemand } from "./lib/gsc-demand.mjs";
 import { pathToFileURL } from "node:url";
 import { datasetDir } from "../../../../config/datasets.mjs";
+import { readCsvParts } from "./lib/csv-parts.cjs";
 
 const SNAPSHOT_DIRS = {
   gsc: datasetDir("gsc.snapshots"),
@@ -110,7 +111,7 @@ function parseCsvLine(line) {
 
 export function readCsv(path) {
   if (!existsSync(path)) return null;
-  const raw = readFileSync(path, "utf-8").trim();
+  const raw = readCsvParts(path).trim();
   if (!raw) return null;
   const lines = raw.split("\n");
   const header = parseCsvLine(lines[0]);

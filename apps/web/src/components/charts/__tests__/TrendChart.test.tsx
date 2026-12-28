@@ -128,3 +128,25 @@ describe('TrendChart referenceSeries', () => {
     expect(container.querySelector('[data-series="reference"]')).toBeNull();
   });
 });
+
+describe('TrendChart (将来の推計)', () => {
+  it('推計の区間だけを破線で描き、最後の実績の点からつなぐ', () => {
+    const points = [
+      { year: 2020, value: 100 },
+      { year: 2025, value: 90 },
+      { year: 2050, value: 60 },
+    ];
+    const { container } = render(<TrendChart points={points} label="人口" unit="人" projectedAfterYear={2025} />);
+    const solid = container.querySelector('[data-series="line"]')!.getAttribute('d')!;
+    const projected = container.querySelector('[data-series="line-projected"]')!;
+    expect(projected).toHaveAttribute('stroke-dasharray');
+    // 実線の終点 = 破線の始点 (実績と推計の間に切れ目を作らない)
+    expect(projected.getAttribute('d')!.split('L')[0]).toBe(`M${solid.split('L').at(-1)}`);
+    expect(container.querySelector('svg')).toHaveAttribute('aria-label', expect.stringContaining('2050年（推計）'));
+  });
+
+  it('推計を指定しない図には破線の区間を描かない', () => {
+    const { container } = render(<TrendChart points={[{ year: 2020, value: 1 }, { year: 2025, value: 2 }]} label="人口" />);
+    expect(container.querySelector('[data-series="line-projected"]')).toBeNull();
+  });
+});

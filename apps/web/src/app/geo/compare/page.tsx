@@ -1,5 +1,3 @@
-import { notFound } from 'next/navigation';
-
 import { PREFECTURE_COUNT } from '@stats47/area/area-code';
 
 import Link from '@/components/atoms/SiteLink';
@@ -41,7 +39,8 @@ export default async function GeoComparePage({ searchParams }: PageProps) {
     landPrice && floodRisk && stationAccess
       ? buildGeoDecisionRows(landPrice, floodRisk, stationAccess)
       : [];
-  if (rows.length !== PREFECTURE_COUNT) notFound();
+  // 3 つとも公開中の分析。読めないのは一時的な失敗なので、「見つかりません」にせず投げる
+  if (rows.length !== PREFECTURE_COUNT) throw new Error('地域分析のデータを読めませんでした: compare');
 
   return (
     <PageShell>

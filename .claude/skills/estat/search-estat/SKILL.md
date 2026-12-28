@@ -41,6 +41,9 @@ node --import tsx .claude/scripts/estat/catalog.mjs pull   # 初回のみ (.loca
 node --import tsx .claude/scripts/estat/catalog.mjs search <キーワード> [--pref-only] [--collect-area 2]  # collect-area 0 = 集計地域区分「該当なし」 (家計調査など)
 ```
 
+見つけた表の採否は `data/estat/table-decisions/decisions.json` を先に引く (公開済み・保留・対象外の理由と再確認の条件)。
+全件を区分し直すときは `npm run estat:tables -- --work <作業用ディレクトリ> --fetch` (入口は `.claude/scripts/estat/classify-tables.mjs`)。
+
 見つかればそのstatsDataIdで`/inspect-estat-meta`へ進む (Phase 1をスキップ)。見つからない場合だけ
 git-tracked references を確認する。**恒久カタログは git-tracked `.claude/skills/estat/references/*.md`**（`/inspect-estat-meta` で把握した頻用表を蓄積する索引）。
 

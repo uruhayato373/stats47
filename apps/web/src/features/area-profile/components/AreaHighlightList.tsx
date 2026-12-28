@@ -50,6 +50,7 @@ export function AreaHighlightList({ items, rankScope }: AreaHighlightListProps) 
     <div data-nav-surface="area_highlights">
       <ValueTable
         ariaLabel={rankScope}
+        scrollRegion
         columns={[
           // 指標名の列の幅は ValueTable の既定 (min-w-24) に任せる。min-w-40 (160px) を足すと、スマホ幅 (390px) で
           // 「値」「全国順位」の折り返さない列と合わせて表の内側 (308px) を超え、順位の列が見出しも数字も切れた (2026-11-14 の週次 UI 検査)

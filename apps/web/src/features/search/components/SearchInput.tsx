@@ -22,6 +22,12 @@ export function SearchInput({
 }: SearchInputProps) {
     const input = useRef<HTMLInputElement>(null);
     const [value, setValue] = useState(defaultValue);
+    // 戻る・進むで検索語が替わったら入力欄も合わせる。key で作り直すと、消した後のフォーカスが外れる
+    const [syncedValue, setSyncedValue] = useState(defaultValue);
+    if (defaultValue !== syncedValue) {
+        setSyncedValue(defaultValue);
+        setValue(defaultValue);
+    }
 
     const handleSubmit = useCallback(
         (e: React.FormEvent<HTMLFormElement>) => {

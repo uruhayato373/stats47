@@ -76,7 +76,9 @@ test('weekly observation commit preserves experiment checkpoints without staging
     'data/themes/experiments.json',
     'data/themes/ci-followup.json',
   ];
-  for (const file of [...observations, 'data/themes/unrelated.json']) {
+  // パターンの * は Windows のファイル名に使えないので、実在する形の名前で置く
+  const files = observations.map((file) => file.replace('*', 'observations'));
+  for (const file of [...files, 'data/themes/unrelated.json']) {
     fs.mkdirSync(path.dirname(path.join(cwd, file)), { recursive: true });
     fs.writeFileSync(path.join(cwd, file), '{}\n');
   }

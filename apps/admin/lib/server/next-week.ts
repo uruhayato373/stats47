@@ -37,9 +37,16 @@ export function nextWeek(rows: ImpactRow[]) {
         const asset = assetUrl(p.id, p.assets![0]);
         if (!asset) throw Error('素材の確認');
         const state = p.approval?.state;
+        const week = p.next_week as { review: string; opening?: string };
         return {
           id: p.id,
-          revision: (p.next_week as { review: string }).review,
+          revision: week.review,
+          opening:
+            week.opening === 'spoiler'
+              ? '結末先出し'
+              : week.opening === 'predict'
+                ? '予想'
+                : undefined,
           asset,
           ig: p.platform === 'instagram',
           time: stamp.format(new Date(p.scheduled_at!)),

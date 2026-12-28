@@ -11,17 +11,17 @@ import type { ContentRecommendation } from "@stats47/data-configs/content/naviga
 vi.mock("@/features/ads", () => ({ RailAdSlot: () => null }));
 vi.mock("@/features/theme-dashboard/server", () => ({ listRelatedThemesForRankingKeys: () => [] }));
 vi.mock("@/features/blog/server", () => ({ readNavigationArticlesFromR2: async () => [] }));
-vi.mock("../../RankingSidebar", () => ({ RankingItemsSidebar: () => null }));
 vi.mock("../../RankingSidebar/PortStatisticsMapCard", () => ({ PortStatisticsMapCard: () => null }));
 vi.mock("../../RankingSidebar/RelatedArticlesCard", () => ({ RelatedArticlesCard: () => null }));
-vi.mock("../../RankingSidebar/SurveyCard", () => ({ SurveyCard: () => null, SameSurveyRankings: () => null }));
+vi.mock("../../RankingSidebar/SurveyCard", () => ({ SurveyCard: () => null }));
 
 type NavigationProps = ComponentProps<typeof RelatedContentNavigation>;
 async function geoLinks(rankingKey: string, areaType: "prefecture" | "city" = "prefecture"): Promise<ContentRecommendation[]> {
   const tree = RankingPageSidebarSection({
     rankingKey,
     areaType,
-    rankingItem: { categoryKey: "landweather" },
+    rankingItem: {},
+    category: null,
     surveys: [],
   });
   const sections = Children.toArray(tree.props.children).filter(

@@ -28,7 +28,6 @@ on:
   workflow_run:
     workflows:
       - "🔍 Pull Request Quality Check"
-      - "🤖 Ranking AI Content / Gemini daily"
       - "🗂️ Backlog Loop Weekly (バックログ処理 + 行削除)"
       - "🧭 Backlog Routing Policy (手動・定期実行は停止中)"
       - "📤 Blog Auto-Publish (develop → R2)"

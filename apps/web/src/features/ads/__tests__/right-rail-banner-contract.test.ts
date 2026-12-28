@@ -44,8 +44,8 @@ describe("right rail banner contract", () => {
     );
     expect(withCard.status).toBe(1);
     expect(withCard.messages).toContain("右レールに画像バナー契約外の PR component がある: FurusatoNozeiCard");
-    // 配置ガードを 2 回実行する。Windows では 1 回 9〜20 秒かかり既定の 10 秒を超える (2026-10-27 実測)
-  }, 60_000);
+    // 配置ガードを 2 回実行する。Windows では 1 回 25 秒かかることがあり、並行すると 60 秒を超える (2026-12-25 実測)
+  }, 180_000);
 
   // 共通右レールの固定の PR は 2026-10-30 に外した (呼び出し元が出しておらず、残すと AdSense と隣り合う)。
   // 文字の宣伝カードを置かない制約は残す

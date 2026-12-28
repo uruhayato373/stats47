@@ -10,7 +10,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { bundle } from '@remotion/bundler';
 import { openBrowser, renderMedia, renderStill, selectComposition } from '@remotion/renderer';
-import { PREFECTURE_COUNT, prefCodeFromTopoProperties, to2DigitPrefCode } from '@stats47/area';
+import { PREFECTURE_COUNT, prefCodeFromTopoProperties, prefectureShortName, to2DigitPrefCode } from '@stats47/area';
 import { R2_PUBLIC_ORIGIN, statsR2Key } from '@stats47/r2-storage/keys';
 import { geoPath } from 'd3-geo';
 import type { Feature } from 'geojson';
@@ -53,7 +53,7 @@ async function ranked(key: string, year?: string) {
 }
 /** 家計調査の値は県庁所在市のもの。県名と違う市だけを書く。 */
 const CITY: Record<string, string> = { 北海道: '札幌市', 岩手県: '盛岡市', 宮城県: '仙台市', 茨城県: '水戸市', 栃木県: '宇都宮市', 群馬県: '前橋市', 埼玉県: 'さいたま市', 東京都: '東京23区', 神奈川県: '横浜市', 石川県: '金沢市', 山梨県: '甲府市', 愛知県: '名古屋市', 三重県: '津市', 滋賀県: '大津市', 兵庫県: '神戸市', 島根県: '松江市', 香川県: '高松市', 愛媛県: '松山市', 沖縄県: '那覇市' };
-const cityOf = (pref: string) => CITY[pref] ?? pref.replace(/[都府県]$/, '') + '市';
+const cityOf = (pref: string) => CITY[pref] ?? prefectureShortName(pref) + '市';
 
 /** 市の一覧が同じ色で続かないよう、地方ごとに背景を変える。 */
 const REGION_BACK: [number, string][] = [[1, '#2b5c8a'], [7, '#3b4a86'], [14, '#1f6f6b'], [23, '#7a4a1e'], [30, '#1f6f6b'], [35, '#2f6b3a'], [39, '#8a5a12'], [47, '#8a3346']];
@@ -66,7 +66,7 @@ async function receipt(code: string): Promise<ReceiptProps> {
   // 公表値は1円未満を四捨五入しているので、数円のずれは許す (画面に注記)。
   const gap = Math.abs(items.reduce((s, r) => s + r.value, 0) - own.value);
   need(gap <= 3, '食費の内訳と合計が合いません ' + gap);
-  const prefCode = Number(code.slice(0, 2));
+  const prefCode = Number(to2DigitPrefCode(code));
   return { city: cityOf(total.list.find((r) => r.areaCode === code)!.areaName), year: total.year, items, total: own.value, totalRank: own.rank, gap, back: REGION_BACK.find(([to]) => prefCode <= to)![1] };
 }
 type Plate = { key: string; size: number; icon: PlatesProps['icon']; back: string; ink: string; accent: string; title: [string, string]; note: string; amount: (v: number) => string };

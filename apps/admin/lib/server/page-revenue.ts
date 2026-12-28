@@ -50,19 +50,19 @@ export function pagePortfolio(week: string) {
       '/' +
       PAGE_SURFACES_SNAPSHOT_FILE;
     let adRows: Csv = [];
-    let unavailable = false;
+    let unavailable: string | null = null;
     try {
       adRows = await readPageRevenue(week, readText(ads));
-    } catch {
-      unavailable = true;
+    } catch (e) {
+      unavailable = e instanceof Error ? e.message : String(e);
     }
     return wrap(() => {
       const gsc = datasetDir('gsc.snapshots') + '/' + week + '/';
       const ga = datasetDir('ga4.snapshots') + '/' + week + '/pages-clean';
       const days = resolvePeriods({ source: 'ga4', week }).rolling28d;
       const period = resolvePeriods({ source: 'adsense', week }).finalized7d;
-      const searchPeriod = resolvePeriods({ source: 'gsc', week }).finalized7d;
-      // 古い週には検索の確定7日CSVが無い。別期間を代用せず、影響する列だけを空欄にする。
+      const searchPeriod = resolvePeriods({ source: 'gsc', week }).rolling28d;
+      // 検索と国内PVは同じ28日の長さで比べる。古い週には記録が無いことがある。別期間を代用せず、影響する列だけを空欄にする。
       const traffic = wrap(() => {
         const meta = readJson<FileMeta>(ga + '.meta.json');
         const pvRows = readCsv(ga + '.csv');
@@ -77,16 +77,16 @@ export function pagePortfolio(week: string) {
         return unique(pvRows, 'pagePath');
       });
       const search = wrap(() => {
-        const meta = readJson<{ finalized7d: FileMeta }>(
+        const meta = readJson<{ rolling28d: FileMeta }>(
           gsc + 'summary.json'
-        ).finalized7d;
+        ).rolling28d;
         if (
           !meta.isFinalized ||
           meta.periodStart !== searchPeriod.periodStart ||
           meta.periodEnd !== searchPeriod.periodEnd
         )
           throw Error('検索の確定期間を確認');
-        return unique(readCsv(gsc + 'pages-finalized7d.csv'), 'page');
+        return unique(readCsv(gsc + 'pages.csv'), 'page');
       });
       const revenue = unique(adRows, 'page_id');
       const pages: Page[] = revenueCatalog(projectRoot());
@@ -129,7 +129,7 @@ export function pagePortfolio(week: string) {
       };
       return {
         missing: [
-          hasError(search) && '検索の確定7日',
+          hasError(search) && '検索の28日',
           hasError(traffic) && '国内PVの28日',
         ].filter(Boolean),
         coverage,

@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 
 import { to2DigitPrefCode } from '@stats47/area';
 import { hrefFor } from '@stats47/data-configs/content/href';
-import { GEO_ANALYSES, GEO_LAYERS, GEO_PUBLISHED_ANALYSES } from '@stats47/data-configs/geo';
+import { GEO_ANALYSES, GEO_LAYERS, GEO_PUBLISHED_ANALYSES, geoPrefectureHref, isGeoAnalysisPublished } from '@stats47/data-configs/geo';
 import { formatUnitForDisplay } from "@stats47/data-configs/unit";
 
 import Link from '@/components/atoms/SiteLink';
@@ -79,8 +79,11 @@ export async function GeoCrossAnalysisArticle({
   const config = GEO_CROSS_ANALYSIS_CONFIGS[slug];
   const spec = GEO_ANALYSES.find((analysis) => analysis.slug === slug);
   const bundle = await loadGeoAnalysisBundle(slug);
-  if (!spec || !bundle) {
-    notFound();
+  if (!spec) notFound();
+  if (!bundle) {
+    // 公開中の分析が読めないのは一時的な失敗。404 にすると「消えたページ」として保存されるので投げる
+    if (!isGeoAnalysisPublished(slug)) notFound();
+    throw new Error(`地域分析のデータを読めませんでした: ${slug}`);
   }
   const { snapshot, manifest: evidenceManifest } = bundle;
 
@@ -223,7 +226,7 @@ export async function GeoCrossAnalysisArticle({
                     <Link
                       key="area"
                       className="text-primary underline"
-                      href={hrefFor('geo-stage', { analysisSlug: slug, prefCode: to2DigitPrefCode(row.areaCode), stage: 'overlap' })}
+                      href={geoPrefectureHref(slug, to2DigitPrefCode(row.areaCode))}
                       {...navSurfaceProps('geo_pref_table')}
                     >
                       {row.areaName}の地図

@@ -46,6 +46,11 @@ paths:
 | SNS の指標 | `data/sns/metric-snapshots/` |
 | AdSense | `data/adsense/LATEST.md` |
 
+GSC・GA4 の週次記録と記事台帳を週やページをまたいで突き合わせるときは、集計スクリプトを新しく書く前に
+`npm run metrics:sql -- "select ..."` で引く (表と列は `--tables`。毎回 `data/` から `:memory:` に読み、ファイルには書かない)。
+`_28d` の表は週ごとに直近 28 日の合計を持ち、隣の週と重なる。週をまたいで足さず、週の比較には `_7d` の表を使う
+(`_7d` は 2026-W46 から)。
+
 記録に無い粒度 (ページ × 検索語など) が判断に要るときは、ログインの要らない API の read-only 照会
 (`node .claude/scripts/metrics/gsc-query.mjs` / `ga4-query.mjs`) を使ってよい。
 

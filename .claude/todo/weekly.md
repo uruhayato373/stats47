@@ -139,8 +139,9 @@ W51 は 12-20 まで続く。12-19 時点の記録から拾った (正式な判�
   ① 12-25 (金) 05:30 JST の `sns-metrics-weekly` の run と `data/sns/metric-snapshots/<取得日のUTC日付>/account.json` を照合する。12-20 の手動計測は成功 (run 50576586014)。
   ② `data/measurement-cycle/latest.json` の `operations.sns` は投稿別の観測行がなければ missing のまま。投稿 0 件でも認証と権限が有効なら取得成功として区別する。
   完了条件: run ID・snapshot の有無・sns の鮮度の状態がカードに観測として書かれている。12-20・21のリールは翌朝の公開照合と12-28・29の反応も確認する。追加５本は個別承認とリンク確認が必要。使用 agent: sns-metrics-sync。
-- [ ] **[分割] 関連記事の並び替えの施策を、W49〜W51 の 3 週で判定し、アクセス改善に対象URLを引き継ぐ** [S] — `RELATED-ARTICLES-EFFECT-01` / `TRAFFIC-3D-01`（重点1・KPI `site-circulation-rate`）。
+- [x] **[分割] 関連記事の並び替えの施策を、W49〜W51 の 3 週で判定し、アクセス改善に対象URLを引き継ぐ** [S] — `RELATED-ARTICLES-EFFECT-01` / `TRAFFIC-3D-01`（重点1・KPI `site-circulation-rate`）。
   12/25 追記　判定結果と観測中のURLを `TRAFFIC-3D-01` に渡し、[12/25〜27のアクセス改善](../prompts/local/stats47-traffic-3d.md)で同じ導線を変更しない。`TRAFFIC-CITY-01` の実移動と条件変更の切り分けも照合する。
+  12/26 結果: 3週のうち W51 は単独の週の値が取れず、残り2週も 2.19% と 3.06% に割れたので、判定不能で観測を終えた。対象URLは `CORE-UPDATE-RECHECK-01` に渡した。
   W50 の Must 2 は未達で、W51 で窓を W49〜W51 に直し判定期日を 12-21 にした。今週は判定の記録だけにする (PV の施策の結論は 12-14 に記録済み)。
   ① 12-21 に W51 (12-14〜12-20) の ranking→blog の遷移を `ga4-query.mjs` で取り、improvements.md の判定規則を 3 週に当てる
   ② 判定か、判定できない理由 (ガードの名前と次の期日) を improvement-triage に渡して記録してもらう。手動で判定するなら実証チェックリストの 3 点 (想定値・実測値・経過日数と取得コマンド) を満たす

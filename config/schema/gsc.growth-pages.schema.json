@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "成長キューで直したページと変更前の検索実績",
+  "description": "npm run growth:pages -- --write が作る。rankingReleasedAt だけ、ランキングの題の変更を本番へ出した日に人が書く。",
+  "type": "object",
+  "required": ["startSha", "recordedAt", "baselineWeek", "baselinePeriod", "rankingReleasedAt", "pages"],
+  "properties": {
+    "startSha": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "recordedAt": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "baselineWeek": { "type": "string", "pattern": "^\\d{4}-W\\d{2}$" },
+    "baselinePeriod": { "type": "object", "required": ["start", "end"] },
+    "rankingReleasedAt": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "before"],
+        "properties": { "path": { "type": "string", "pattern": "^/(blog|ranking)/[a-z0-9-]+$" }, "before": { "type": ["object", "null"] } }
+      }
+    }
+  }
+}

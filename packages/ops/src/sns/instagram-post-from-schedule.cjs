@@ -43,6 +43,7 @@ const { datasetDir, datasetPath } = require("../../../../config/datasets.mjs");
 const store = require("./sns-posts-store.cjs");
 const { reelSlots } = require("./lib/shopping-reels.cjs");
 const { matchReel, scheduledReel, verifyBytes } = require("./lib/pilot.cjs");
+const { isMotion, motionSlot } = require("./lib/motion-trial.cjs");
 const { confirmReel, caption: normalizedCaption } = require("./lib/ig-pilot.cjs");
 const { IG_GRAPH, IG_USERNAME } = require("./lib/instagram-api.cjs");
 
@@ -477,8 +478,8 @@ async function postCarousel({ caption, imageUrls }) {
 // 限定配信中。旧素材と同じ指標でも本文は投稿台帳、動画は公開版のハッシュで固定する。
 async function checkPilotVideo(slot, url) {
   const res = await fetch(url, {redirect:"error"});
-  if (!res.ok || res.headers.get("content-type")?.split(";")[0] !== "video/mp4")
-    throw Error("公開用MP4を取得できません #" + slot.post.id);
+  if (!res.ok || res.headers.get("content-type")?.split(";")[0] !== (slot.asset.mime ?? "video/mp4"))
+    throw Error("公開用素材を取得できません #" + slot.post.id);
   verifyBytes(slot.asset, Buffer.from(await res.arrayBuffer()));
 }
 
@@ -507,6 +508,7 @@ async function main() {
   // 12月の照合と混ぜず、当該予約だけを同じ送信前検査に追加する。
   const next=store.getById(entry.post_id);
   if (next?.next_week) slots.push(require('./lib/next-week.cjs').reelSlot(next,ledger.shopping?.profileCheckedAt));
+  if (isMotion(next)) slots.push(motionSlot(next, ledger.shopping?.profileCheckedAt));
   const pilot = slots.some(s => s.entry && s.post.id === entry.post_id) ? matchReel(slots,entry) : null;
   if (!process.env.IG_DRY_RUN) {
     scheduledReel(slots, entry, Date.now());
@@ -586,7 +588,7 @@ function recordToLedger(entry, { mediaId, permalink, postedAt }, caption) {
     store.updateById(entry.post_id, {
       status: "posted",
       posted_at: postedAt || new Date().toISOString(),
-      post_url: permalink,
+      post_url: permalink || null,
       external_id: mediaId,
       post_type: ledgerPostTypeFor(entry),
       caption,

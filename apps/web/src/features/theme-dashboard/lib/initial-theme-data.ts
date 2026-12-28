@@ -38,6 +38,8 @@ async function loadTimeseries(
       const batch = requests.slice(start, start + BATCH_SIZE);
       const results = await fetchMetricTimeseriesBatchAction(batch);
       batch.forEach((request, index) => {
+        // 読めなかった分は渡さない (渡すとカードが取得済みとみなし、取り直さない)
+        if (results[index].unavailable) return;
         (timeseries[request.rankingKey] ??= {})[request.areaCode] = results[index];
       });
     }

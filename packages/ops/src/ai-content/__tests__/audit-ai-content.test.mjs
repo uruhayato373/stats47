@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
+import { buildValueContext } from "../../../../ai-content/src/audit/number-audit.mjs";
 import { PREFECTURE_COUNT } from "../../../../area/mirror/prefectures.cjs";
 import { auditRow } from "../audit-ai-content.mjs";
 
@@ -124,4 +125,40 @@ test("stale-year: 解説の年が観測値の最新年より古ければ blocker
   );
   // 照合コンテキストが無いオフライン検査では判定しない (作り直しの列の判定は year-freshness が持つ)
   assert.equal(hasCode(auditRow(row), "stale-year"), false);
+});
+
+test("指標名にある括弧は数値の挿入とみなさず、値の括弧書きは止める", () => {
+  const ctx = {
+    count: 47, byAreaName: new Map(), allowed: [], min: 0, max: 5000, unitMult: 1,
+    claims: { title: "小学生（7〜12歳）の交通事故死傷者数", subtitle: "", unit: "人", areas: [], average: 222, max: 1141, min: 23 },
+  };
+  const has = (text, claims = {}, code = "paren-number") => {
+    const row = { ...rowWithCommentary(47), insights: text };
+    return auditRow(row, { valueContext: { ...ctx, claims: { ...ctx.claims, ...claims } } }).blockers.some((f) => f.code === code);
+  };
+  assert.equal(has("小学生（7～12歳）の死傷者数です。"), false);
+  assert.equal(has("最も多いのは東京都（1,141人）です。"), true);
+  assert.equal(has("小学生（7～12歳）の死傷者数です。", { title: "交通事故死傷者数", subtitle: "小学生：7～12歳" }), false);
+  const birth = { title: "9,500g未満の出生率" };
+  assert.equal(has("9,500g未満で生まれた子の率です。", birth, "out-of-range-number"), false);
+  assert.equal(has("東京都は9,600人です。", birth, "out-of-range-number"), true);
+});
+
+test("観測値を渡さない監査 (是正キュー) でも、渡した指標名の括弧は止めない", () => {
+  const row = { ...rowWithCommentary(47), insights: "小学生（7～12歳）の死傷者数です。" };
+  const has = (options) => auditRow(row, options).blockers.some((f) => f.code === "paren-number");
+  assert.equal(has({ names: { title: "交通事故死傷者数", subtitle: "小学生：7～12歳" } }), false);
+  assert.equal(has({}), true);
+});
+
+test("表示で値を大きくする指標は、文章が表示単位で書いてあるときだけ表示の値で照らす", () => {
+  const raw = [834.22, 18.77].map((value, i) => ({ areaName: ["北海道", "香川県"][i], value, rank: i + 1 }));
+  const valueContext = {
+    ...buildValueContext({ values: raw, unit: "100km2", yearCode: "2024" }),
+    display: { unit: "km²", context: buildValueContext({ values: raw.map((v) => ({ ...v, value: v.value * 100 })), unit: "km²", yearCode: "2024" }) },
+  };
+  const codes = (insights) => auditRow({ rankingKey: "area", insights }, { valueContext }).blockers.map((b) => b.code);
+  assert.ok(!codes("1位は83,422km²です。").includes("out-of-range-number"));
+  assert.ok(codes("1位は93,422km²です。").includes("out-of-range-number"));
+  assert.ok(codes("1位は83,422です。").includes("out-of-range-number"));
 });

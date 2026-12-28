@@ -25,7 +25,7 @@ async function download(query: string, rankingKey = "total-population") {
 describe("公開ダウンロードの検索除外", () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    vi.mocked(getRankingDownloadSeries).mockResolvedValue([{ basisKey: "original", basisLabel: "総数", values }]);
+    vi.mocked(getRankingDownloadSeries).mockResolvedValue({ success: true, data: [{ basisKey: "original", basisLabel: "総数", values }] });
   });
 
   it.each(["format=csv", "format=json", "format=csv&basis=all-bases", "format=csv&encoding=sjis"])(
@@ -55,7 +55,7 @@ describe("公開ダウンロードの検索除外", () => {
   );
 
   it("データ不在は404/noindex、廃止は410を維持する", async () => {
-    vi.mocked(getRankingDownloadSeries).mockResolvedValue([]);
+    vi.mocked(getRankingDownloadSeries).mockResolvedValue({ success: true, data: [] });
     const missing = await download("format=csv");
     expect(missing.status).toBe(404);
     expect(missing.headers.get("X-Robots-Tag")).toBe("noindex");

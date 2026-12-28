@@ -14,6 +14,7 @@ import { classifyAll } from "../../../packages/ops/src/content-types/classify-co
 import { readClassifyInputs } from "../../../packages/ops/src/content-types/content-types-io.mjs";
 import { isoWeekRange } from "../../../packages/ops/src/metrics/periods.mjs";
 import { findMergePairs, isObservable, proposeAction, publishedDateOf } from "../../../packages/ops/src/content-types/type-fit-core.mjs";
+import { readCsvParts } from "../../../packages/ops/src/metrics/lib/csv-parts.cjs";
 
 const { R2_PUBLIC_BASE_URL } = createRequire(import.meta.url)("../../../packages/types/mirror/site-config.cjs");
 const ROOT = resolve(fileURLToPath(import.meta.url), "../../../..");
@@ -52,7 +53,7 @@ function readTraffic() {
   const weeks = readdirSync(dir).filter((w) => /^\d{4}-W\d{2}$/.test(w) && existsSync(join(dir, w, "pages.csv"))).sort().slice(-1);
   const traffic = new Map();
   for (const week of weeks) {
-    for (const row of parseCsv(readFileSync(join(dir, week, "pages.csv"), "utf8"))) {
+    for (const row of parseCsv(readCsvParts(join(dir, week, "pages.csv")))) {
       const path = pathOfUrl(row.page ?? row.url ?? "");
       if (!path) continue;
       const t = traffic.get(path) ?? { clicks: 0, impressions: 0 };

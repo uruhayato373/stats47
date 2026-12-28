@@ -34,6 +34,9 @@ vi.mock('@/features/municipalities', async (importOriginal) => ({
 vi.mock('@/features/content-navigation/RelatedContentNavigation', () => ({
   RelatedContentNavigation: () => null,
 }));
+vi.mock('@/features/content-navigation/NeighborMunicipalityRankings', () => ({
+  NeighborMunicipalityRankings: () => null,
+}));
 vi.mock('@/features/ads', () => ({
   AdRow: () => null,
   RailAdSlot: () => null,

@@ -3,7 +3,7 @@ const { spawnSync } = require("node:child_process");
 const path = require("node:path");
 const { test } = require("node:test");
 
-/** 守る意図: オーナーの指示なしに main 宛ての PR を開いたりマージしたりできない。指示があるときの通り道は残す */
+/** 守る意図: オーナー本人の承認なしに main 宛ての PR を開いたりマージしたりできない。承認の判定は packages/ops/src/ci/__tests__/release-approval.test.mjs */
 const HOOK = path.resolve(__dirname, "../../../hooks/pre-bash-safety.js");
 const denied = (command) => {
   const { stdout } = spawnSync("node", [HOOK], { input: JSON.stringify({ tool_input: { command } }), encoding: "utf8" });
@@ -20,9 +20,21 @@ test("PR のマージを止める", () => {
   assert.equal(denied("cd repo && gh pr merge 1244 --auto"), true);
 });
 
-test("オーナーの指示を明示したコマンドは通す", () => {
-  assert.equal(denied('OWNER_APPROVED_RELEASE=1 gh pr create --base main --head develop --title "x"'), false);
-  assert.equal(denied("OWNER_APPROVED_RELEASE=1 gh pr merge 1244 --merge"), false);
+test("環境変数の自己申告では通さない (2026-12-28)", () => {
+  assert.equal(denied('OWNER_APPROVED_RELEASE=1 gh pr create --base main --head develop --title "x"'), true);
+  assert.equal(denied("OWNER_APPROVED_RELEASE=1 gh pr merge 1244 --merge"), true);
+  assert.equal(denied("gh workflow run deploy-workers.yml --ref main"), true);
+  assert.equal(denied("git push origin HEAD:refs/heads/main"), true);
+});
+
+test("MCP のマージと main 宛ての PR も止める", () => {
+  const hook = path.resolve(__dirname, "../../../hooks/pre-mcp-release.mjs");
+  const run = (input) => spawnSync("node", [hook], { input, encoding: "utf8" }).stdout;
+  const call = (tool_name, tool_input) => run(JSON.stringify({ tool_name, tool_input }));
+  assert.match(call("mcp__github__create_pull_request", { base: "main" }), /"deny"/);
+  assert.match(call("mcp__ccd_pr__set_auto_merge", { enabled: true }), /"deny"/);
+  assert.equal(call("mcp__github__create_pull_request", { base: "develop" }), "");
+  assert.match(run("not json"), /"deny"/, "判定できないときは止める");
 });
 
 test("git add -A / --all / . は止め、ファイルを名指しした git add は後ろのコマンドの -A で止めない", () => {

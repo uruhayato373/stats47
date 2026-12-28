@@ -1,4 +1,5 @@
-import { PREFECTURE_COUNT } from '@stats47/area/area-code';
+import { PREFECTURE_COUNT, to2DigitPrefCode } from '@stats47/area/area-code';
+import { geoPrefectureHref } from '@stats47/data-configs/geo';
 
 import type { GeoAnalysisSnapshot } from './geo-cross-analysis';
 
@@ -15,6 +16,8 @@ export interface GeoDecisionRow {
   readonly floodExposureShare: number;
   readonly stationAccessPopulation: number;
   readonly stationAccessShare: number;
+  /** この県で各分析を開くリンク先。着地の台帳をブラウザへ送らないよう、サーバーで決めて渡す */
+  readonly hrefs: Readonly<Record<'landPrice' | 'floodRisk' | 'stationAccess', string>>;
 }
 
 
@@ -87,6 +90,7 @@ export function buildGeoDecisionRows(
       return [];
     }
 
+    const prefCode2 = to2DigitPrefCode(landRow.areaCode);
     return [
       {
         areaCode: landRow.areaCode,
@@ -101,6 +105,11 @@ export function buildGeoDecisionRows(
         floodExposureShare,
         stationAccessPopulation,
         stationAccessShare,
+        hrefs: {
+          landPrice: geoPrefectureHref('population-land-price', prefCode2),
+          floodRisk: geoPrefectureHref('population-flood-risk', prefCode2),
+          stationAccess: geoPrefectureHref('population-station-access', prefCode2),
+        },
       },
     ];
   });

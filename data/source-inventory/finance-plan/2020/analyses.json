@@ -1,0 +1,40 @@
+{
+  "sourceKey": "finance-plan",
+  "edition": "2020",
+  "reviewedAt": "2026-12-27",
+  "publicOriginalReuse": "forbidden",
+  "analyses": [
+    {
+      "id": "finance-plan-2020-a01",
+      "chapter": 0,
+      "question": "地方財政計画を個々の市の予算と比べられるか",
+      "thesis": "過年度の全国計画は個別団体の予算現額や決算と分ける。",
+      "pages": [
+        1,
+        2
+      ],
+      "resolution": "context-only",
+      "resolutionReason": "過年度の制度資料。第2講の問いの参考に限り、説明と数値は公的資料で別途検証する。",
+      "metricKeys": [],
+      "surveyIds": [],
+      "geoScopes": [
+        "prefecture",
+        "municipality-set"
+      ],
+      "contentRoles": [
+        "theme",
+        "area"
+      ],
+      "primarySources": [
+        {
+          "organization": "越前市",
+          "publicationOrDataset": "越前市「令和6年度 予算の収入・支出状況」会計別予算額",
+          "url": "https://www.city.echizen.lg.jp/office/030/060/jijyo_d/fil/R6jijou2.pdf",
+          "checkedAt": "2026-12-27",
+          "rights": "allowed"
+        }
+      ],
+      "nextAction": "地方財政講座の第2講と地域の実習で参照する原典を更新時に再照合する。"
+    }
+  ]
+}

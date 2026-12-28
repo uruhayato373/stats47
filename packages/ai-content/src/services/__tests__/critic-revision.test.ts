@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { buildAiContentResponseSchema } from "../gemini-content-schemas";
+import { buildAiContentResponseSchema } from "../ai-content-schemas";
 import {
   buildSectionRevisionPrompt,
   mergeRevisedSections,

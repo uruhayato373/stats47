@@ -28,9 +28,10 @@ export const totalAreaIncludingNorthernTerritoriesAndTakeshima: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "display": {
-    "conversionFactor": 1,
-    "decimalPlaces": 2,
-    "displayUnit": "100km2",
+    // 元の単位は 100km²。そのまま出すと「834.22100km²」と数字がつながって読めないので、km² にして出す
+    "conversionFactor": 100,
+    "decimalPlaces": 0,
+    "displayUnit": "km²",
   },
   "calculation": {
     "isCalculated": false,

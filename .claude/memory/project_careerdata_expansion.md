@@ -39,7 +39,7 @@ type: project
 ## 未実施（次のセッション向け）
 
 - Remotion PNGレンダリング → X実投稿
-- ブログ記事6本の `/proofread-article` + `/publish-article`
+- ブログ記事6本の `/blog-review` + `/publish-article`
 - `/sync-remote-d1` でリモートDB反映
 - 入職率（job-entry-rate）登録 — 0003376330 ÷ 0003376318 で都道府県別算出可能（2014-2021年）
 

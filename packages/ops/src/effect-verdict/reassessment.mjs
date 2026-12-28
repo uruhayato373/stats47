@@ -1,11 +1,11 @@
 /** Append-only reassessment provenance; the original weekly verdict stays immutable. */
 import fs from 'node:fs';
 import path from 'node:path';
-import { createHash } from 'node:crypto';
+import { sha256 } from '../shared/node-io.mjs';
 import { hasBaselineAssessment } from '../metrics/adsense-measurement-contract.mjs';
 
 export const ASSESSMENT_CONTRACT_VERSION = 1;
-export const sha256 = text => createHash('sha256').update(text).digest('hex');
+export { sha256 };
 
 export function reassessmentProvenance(originalPath, week) {
   const original = fs.readFileSync(originalPath, 'utf8');

@@ -154,9 +154,11 @@ FAIL項目はレビュー本文の`Blockers`へ転記する。レビュー作成
 | 楽天アフィリエイト成果 | 認証付き収集の `rakuten` (毎週土曜。`rakuten-report.mjs` が管理画面の JSON から当月・前月の発生と確定を読み `data/affiliate/rakuten-results.json` へ) を週次 Issue の「週次収益 (NSM)」の楽天行で確認する。収集が失敗・10 日超なら判定不能として Blockers へ。**収集が止まっている週だけ**、オーナーに管理画面の成果レポートを見てもらい `npm run rakuten:record -- --month <YYYY-MM> --orders <件> --estimated-yen <円> [--confirmed-yen <円>]` で記録する。値を推測で入れない |
 | 認証付き計測 | `npm run measurement:status` + `data/authenticated/latest.json`。48時間超・取得失敗・status-only・成果未取得をBlockersへ分離する。生データはprivate R2、現在の収集状態を過去週の実測にしない |
 | 計測→記録→改善サイクル | `data/measurement-cycle/LATEST.md`（Phase 0b で作り直したもの。週次メトリクス Issue の「🔁」節と同じ。GA4 回遊・GSC 判定目印・PSI / Cloudflare / SNS の週次要約を含む）。state の週が当週と違う・Phase 0b の記録を終えていない週は Blockers、未登録 custom dimension の登録と再ログインはオーナー作業として申し送る。個別の再照会は `node .claude/scripts/metrics/ga4-query.mjs`。Cloudflare の行は Worker の CPU の 1 日平均と月換算額・route 上位 3 (CPU 割合と 1 URL あたりの描画回数) を読み、月換算が $10 を超えるか `workers-route-*` の違反がある週は performance-auditor に切り分けを頼む (CF-CPU-ISR-01)。GSC は毎週、送信済みビューの登録済み・未登録と前週差、理由別の件数と検証の状態、「ブロックされましたが登録」の件数、Googlebot の POST と HTML の件数を読む（表の行は runbook の「計測→記録→改善サイクル」。未取得は 0 と書かない） |
+| note配信計画 | `npm run -s note:rollout -- --json` の公開済み記事から28日後の点検対象を選ぶ。無料記事からの送客、購入案内の表示と外部遷移、実売・返金、制作時間を別々に記録する。会員連載は月2本の進み具合と掲示板の要望を読み、開始3か月時に有料継続と運営時間を点検。未計測は保留。判断を来週の候補へ戻す（note戦略「商品と会員実習の配信計画」） |
 | 商品 | `data/products/PRODUCT-LEDGER.md` (Phase 0b で作り直す)。期日の来た価格実験と商品群は、`data/products/price-history.json` の判定基準で続ける・変える・止めるを決め、決めたら `data/products/product-strategy.json` の該当する商品群の `stance`・`priceRule`・`nextReviewOn` と `basis` (`decidedOn` = 決めた日、`sections` = 理由を書いた戦略の文書の節) を上書きし、理由そのものは戦略の文書へ書く (履歴の一覧は作らない) |
 | GA4の設定 | `data/measurement-cycle/LATEST.md` の「GA4 の設定の変化」(週次の記録は `data/google-admin/audits/<週>.json`)。追加・削除・問題があれば意図した変更か確かめ、意図しないものはバックログへ起票して改善につなげる |
 | SEOの提案 | `data/seo/latest-review.json` と `data/seo/proposals/`。サイトを変えない提案は PR を作らず develop へ記録されるので、ここで読み、担当へ渡すものを起票する |
+| 検索語の競合・ページの無い語 | 週次監査 search-overlap のログ (`npm run gsc:query-overlap`・`npm run gsc:unanswered`)。ページの無い語は、既存指標の言い換え・公式統計で答えない語を除いてから、残りを INDICATOR-CANDIDATES-01 へ observe する |
 | データ品質キュー | `data/data-quality/checks/{LATEST.md,queue.json}`（Phase 0b の `npm run weekly:audits` (ranking-integrity) が毎週生成。`npx tsx packages/ranking/src/scripts/build-data-quality-queue.ts` で再生成）。処置 1 誤り〜4 noindex 候補の件数を前週と比べ、「新規検出 ≤ 処置件数」かを書く (DATA-QUALITY-LOOP-01)。2〜4 は配信年からの推定候補で、公式の最新公表は未照会 |
 | 出典ページの変化 | `data/provenance/source-watch.md`（`npm run weekly:audits` の provenance が毎週生成）。新しい年の表記が増えた出典は、指標ごとに `provenance.restore` の手順で取り込むカードを起票する |
 | 計画差分 | `.claude/todo/weekly.md` |
@@ -181,6 +183,15 @@ GSC/GA4は次の用途を混在させない。
 詳細なcommand、field、backlog/alert対応は`reference/runbook.md`のPhase 0〜2だけを参照する。
 
 Kindle は既刊の売上 (`data/products/sales-ledger.json`) を収益として読むだけにする。**KDP は 2026-12-03 のオーナー決定で外した** (事業戦略 §4.4)。本棚の同期・週次ゲートの再生成・既刊の品質の検査はしない。
+
+### サイト成長施策
+
+通常の承認や効果観測を待たず実装済みの施策を事後評価する。ローカル検収・一部統合 (partial)・公開・効果を分け、対象URL、変更前の数値と期間、公開日、併行変更を照合する。単独効果を識別できない場合は明記する。拡大・修正・縮小・撤回の推奨と根拠を残す。観測不足は判定だけを繰り越し、次の実装は止めない。
+
+`npm run growth:queue -- review YYYY-Www` に対象週を渡す。「計測→記録→改善サイクル」に、週内の検収IDと証拠、実行不能の理由・解除条件、GSCと国内GA4の確定期間・前週差を記す。現在地を過去週の実績に含めない。公開履歴と効果判定の原票を照合し、未公開・観測中・未取得は効果不明とする。同じ出力の「効果判定」(その週に確定した分) と「残り」(工程ごとの未処理件数と記録日。「未取得」は 0 件ではない) に、モデル使用量とやり直し、読者が次の比較へ進めたかを合わせて次の優先工程を最大2件選び、根拠とともに同節の独立行に `growth-focus: A1 B2` の形式で実際のIDを記す。該当なしは `growth-focus: none`。次の実行時に読む。レビュー中にキューの実行・再開はしない。
+
+直したページの前後は `npm run growth:pages` で比べる。公開日の翌日からの28日がそろった分だけ、変更前の28日と、直していない同じ種類のページ (対照) を並べる。対照も同じだけ動いていれば施策の効果と書かない。ランキングの題の変更を本番へ出した週は `data/gsc/growth-pages.json` の `rankingReleasedAt` に反映日を書く。記事の公開日は原稿が消えた日から自動で取る。
+ランキングの関連記事の選び方を変えた後の週は、`npx tsx --tsconfig apps/web/tsconfig.json apps/web/scripts/audit-ranking-related-articles.ts` で、関連記事が無いランキングの数と週ごとの表示・クリックを確かめる。
 
 ## Phase 2: 差分分析
 
@@ -288,7 +299,7 @@ gh issue list --label muse-weekly --state open --json number,title,body
 - GSC証拠がfreshで候補がある場合、approve/dismissが最低1件記録されている。
 - 保存先が`data/reviews/weekly/YYYY-Www.md`である。
 - `check-review-cadence.mjs` が error 0 (必須見出し・申し送りの振り分けを含む)。
-- `npm run weekly:audits` の要約表 (11 本の結果) をレビュー本文に載せ、❌ / ⏱ の監査に行き先 (Blockers・カード ID) がある。
+- `npm run weekly:audits` の要約表 (全監査の結果) をレビュー本文に載せ、❌ / ⏱ の監査に行き先 (Blockers・カード ID) がある。
 
 ## Output Contract
 
