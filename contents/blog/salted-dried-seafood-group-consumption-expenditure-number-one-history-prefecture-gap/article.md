@@ -4,7 +4,7 @@ seoTitle: "塩干魚介への支出 推移 都道府県別ランキング 2000�
 description: 塩干魚介への支出の1位は、2000年から2025年のあいだに15回入れ替わりました。長く首位だった青森市から、2025年に長野市へ移るまでの変化を県庁所在市の家計調査で追います。
 slug: salted-dried-seafood-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

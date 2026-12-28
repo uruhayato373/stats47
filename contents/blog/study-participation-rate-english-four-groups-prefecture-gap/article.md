@@ -4,7 +4,7 @@ seoTitle: "英語学習をした人の割合 都道府県ランキング｜水�
 description: 英語学習の行動者率が高い県は、水泳も盛んなのでしょうか。2021年の社会生活基本調査から、東京都の1位や岐阜県・高知県の食い違いまで、47都道府県の関係を読み解きます。
 slug: study-participation-rate-english-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

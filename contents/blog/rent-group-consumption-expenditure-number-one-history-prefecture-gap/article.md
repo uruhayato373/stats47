@@ -4,7 +4,7 @@ seoTitle: "家賃地代への支出 推移 都道府県ランキング:2000年�
 description: 大阪市が1位だった2000年から、那覇市が1位を続ける2025年まで。家賃地代への支出で1位が16回入れ替わった25年間の変化と、市ごとの食い違いを読み解きます。
 slug: rent-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

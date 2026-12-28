@@ -4,7 +4,7 @@ seoTitle: "未婚者割合 市区町村ランキング 2025年｜上位100市区
 description: 未婚者割合が高い市区町村は、全国のどこに集まっているのでしょうか。2025年の上位100市区町村を県別に数え、東京都の区に偏る様子と、県内の割合の違いを読み解きます。
 slug: ratio-never-married-15-plus-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

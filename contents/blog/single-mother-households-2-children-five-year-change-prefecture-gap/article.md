@@ -4,7 +4,7 @@ seoTitle: "子供が2人の母子世帯数 都道府県ランキング|2020年�
 description: 2025年は大阪府が最多でも、5年間で46地域が減りました。増えたのは滋賀県だけです。絶対数と減少率で、減り方の地域差を比べます。
 slug: single-mother-households-2-children-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

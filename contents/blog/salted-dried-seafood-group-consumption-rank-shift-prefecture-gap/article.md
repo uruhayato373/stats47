@@ -4,7 +4,7 @@ seoTitle: "塩干魚介への支出 都道府県ランキング｜購入量と�
 description: 塩干魚介への支出で10位の京都市は、購入量では31位に下がります。2025年の家計調査から、支出額と購入量の順位差が大きい市と、その傾向を読み解きます。
 slug: salted-dried-seafood-group-consumption-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

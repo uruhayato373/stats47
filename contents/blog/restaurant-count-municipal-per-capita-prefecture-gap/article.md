@@ -4,7 +4,7 @@ seoTitle: "飲食店数 市区町村ランキング 人口1,000人当たりの�
 description: 総数3位の横浜市が、人口当たりでは767位まで下がります。2021年の1218市区町村で、飲食店の総数と人口1,000人当たりの順位がどれだけ違うかを読み解きます。
 slug: restaurant-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

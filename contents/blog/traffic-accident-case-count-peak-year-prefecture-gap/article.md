@@ -4,7 +4,7 @@ seoTitle: "交通事故事件件数 推移 都道府県 ピーク年と減り方
 description: 2023年の交通事故件数は大阪府が最多ですが、多くの県は2000年代初めにピークを迎えて減っています。ピークの年と減り方が県でどう違うかを、1975年から2023年の推移で比べます。
 slug: traffic-accident-case-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者数 都道府県ランキング 2020年: 人数
 description: 第2次産業の就業者が最も多い県と、比率が最も高い県は同じではありません。2020年の都道府県別データで、人数と比率の食い違いと、東京都・神奈川県・千葉県のずれを読み解きます。
 slug: secondary-industry-workers-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

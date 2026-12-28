@@ -4,7 +4,7 @@ seoTitle: "骨粗しょう症で外来受診する人の割合 都道府県ラ�
 description: 骨粗しょう症で外来受診する人が最も多い青森県は、糖尿病の外来受療率では24位です。2023年の上位10地域を比べ、両方で高い4県と片方だけ高い県を整理します。
 slug: treatment-rate-osteoporosis-outpatient-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

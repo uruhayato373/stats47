@@ -4,7 +4,7 @@ seoTitle: "年間商品販売額（小売業）の市区町村ランキング �
 description: 人口がほぼ同じ市区でも、住民1人当たりの小売販売額は最大と最小で11.1倍も開きます。人口20万人以上30万人未満の48市区を比べ、上位と下位の分布や読み違えやすい点を整理します。
 slug: retail-annual-sales-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

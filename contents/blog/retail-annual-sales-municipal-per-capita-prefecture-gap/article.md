@@ -4,7 +4,7 @@ seoTitle: "年間商品販売額（小売業）の市区町村ランキング �
 description: 小売業の販売額が最大の市でも、住民1人当たりでは順位が入れ替わります。2020年の年間商品販売額を総数と人口当たりで比べ、大阪市の1位が52位に動くなど、顔ぶれの違いを明らかにします。
 slug: retail-annual-sales-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

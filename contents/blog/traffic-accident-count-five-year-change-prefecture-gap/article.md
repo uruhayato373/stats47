@@ -4,7 +4,7 @@ seoTitle: "交通事故発生件数 都道府県ランキング 2019年→2024�
 description: 2024年の交通事故発生件数は東京都が30,103件で1位でした。46地域で減る中、岡山県だけ増えた179件の意味を、中央値と途中年の揺れから読み解きます。
 slug: traffic-accident-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

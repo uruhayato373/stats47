@@ -4,7 +4,7 @@ seoTitle: "野球をした人の割合 都道府県ランキング｜ボウリ�
 description: 野球をした人の割合で5位の秋田県は、ボウリングをした人の割合では47位でした。2021年の47都道府県を比べ、両方が多い県と食い違う県を整理します。
 slug: sports-participation-rate-baseball-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

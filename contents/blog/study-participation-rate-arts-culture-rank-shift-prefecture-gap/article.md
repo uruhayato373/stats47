@@ -4,7 +4,7 @@ seoTitle: "芸術・文化をした人の割合 都道府県ランキング｜�
 description: 芸術・文化をした人が最も多い東京都は、パチンコをした人が46位です。2021年の社会生活基本調査から、2つの行動者率の関係と、傾向から外れる県を読み解きます。
 slug: study-participation-rate-arts-culture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

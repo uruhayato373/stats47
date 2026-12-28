@@ -4,7 +4,7 @@ seoTitle: "人口1,000人当たりの単独世帯数 市区町村ランキング
 description: 人口50万人以上の大都市でも、一人暮らし世帯の人口当たりの多さは最大2.3倍も開きます。35市区を比べ、上位と下位の顔ぶれと読み方を整理します。
 slug: single-person-households-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

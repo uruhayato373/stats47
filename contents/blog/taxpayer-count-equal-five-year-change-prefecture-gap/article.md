@@ -4,7 +4,7 @@ seoTitle: "納税義務者数 都道府県ランキング 2024年度|5年間で�
 description: 均等割の納税義務者数は2019年度から2024年度で36地域が増え、11地域が減りました。東京都が1位で、増減率は沖縄県が最も高く、秋田県が最も低い結果です。
 slug: taxpayer-count-equal-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "耐震改修工事をした持ち家数 市区町村別ランキン�
 description: 同じ県の中でも、耐震改修をした持ち家の多さは大きく食い違います。人口1,000人当たりの戸数を市区町村別に比べ、県内の差が大きい県と小さい県の違いを読み解きます。
 slug: seismic-retrofit-owner-houses-since-2019-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

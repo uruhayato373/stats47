@@ -4,7 +4,7 @@ seoTitle: "2次活動の平均時間（女性・有業者）都道府県ラン�
 description: 働く女性の2次活動は島根県と長崎県が546分で並んで1位です。男性との差はどの県でもプラスで、4分から75分まで開きます。2021年の47都道府県で、差の大きさを読み解きます。
 slug: secondary-activity-avg-time-employed-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

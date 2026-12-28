@@ -4,7 +4,7 @@ seoTitle: "第2次・第3次産業就業者比率 市区町村ランキング �
 description: 同じ県の中でも、農林漁業以外で働く人の割合には大きな開きがあります。2020年の国勢調査をもとに、県内の差が大きい県と小さい県を市区町村単位で読み解きます。
 slug: secondary-employed-people-ratio-tertiary-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

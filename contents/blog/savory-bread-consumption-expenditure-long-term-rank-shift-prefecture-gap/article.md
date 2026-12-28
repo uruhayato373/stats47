@@ -4,7 +4,7 @@ seoTitle: "調理パンへの支出 推移 都道府県｜調理パン消費支�
 description: 調理パンへの支出は25年で全地域が増えたのに、甲府市は10位から37位へ落ちました。2000年から2025年の家計調査で、順位を上げた市と下げた市の違いを読みます。
 slug: savory-bread-consumption-expenditure-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

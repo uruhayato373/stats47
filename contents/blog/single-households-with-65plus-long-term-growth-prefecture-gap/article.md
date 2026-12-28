@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる単独世帯数 推移 都道府県�
 description: 65歳以上の一人暮らし世帯は、1980年から2020年の40年で47都道府県すべてが2倍以上になりました。それでも増減率は埼玉県の1,992%から鹿児島県の181.2%まで開いています。推移と地域差を読み解きます。
 slug: single-households-with-65plus-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

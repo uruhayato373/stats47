@@ -4,7 +4,7 @@ seoTitle: "人口1,000人当たりの第3次産業就業者数 市区町村ラ�
 description: 人口がほぼ同じでも、住民1,000人当たりの第3次産業就業者数には大きな開きがあります。人口20万人以上30万人未満の48市区で、上位と下位の顔ぶれと差の読み方を確かめます。
 slug: tertiary-industry-workers-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

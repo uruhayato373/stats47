@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・運輸業、郵便業）都道府県ランキ
 description: 運輸業の従業者数が近い県どうしでも、医療・福祉の従業者数には大きな開きが出る組があります。2021年の47都道府県で、近い組の差の大きさと傾向から外れる県を読み解きます。
 slug: transport-postal-private-employees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "未婚者割合（女性 25〜29歳）都道府県ランキング｜3
 description: 女性の未婚者割合は、どの県でも25〜29歳から30〜34歳で下がります。2025年の47都道府県で、その差が神奈川県の29.64ポイントから高知県の22.58ポイントまでどう開くかを、順位の食い違う県とあわせて読み解きます。
 slug: unmarried-ratio-female-25-29-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

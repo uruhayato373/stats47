@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり居住室数（主世帯）の都道府県ランキ�
 description: 富山県は主世帯の居住室数が1位でも、借家は36位です。2023年の47都道府県で、借家の部屋数が主世帯全体よりどれだけ少ないかを明らかにします。
 slug: rooms-per-main-household-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

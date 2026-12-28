@@ -4,7 +4,7 @@ seoTitle: "事業所数 都道府県ランキング 2021年|電気・ガス・�
 description: 電気・ガス・熱供給・水道業の事業所数は東京都が941事業所で1位です。従業者数との順位が大きく食い違う福井県や徳島県を、2021年の民営の数字で読み解きます。
 slug: utilities-private-establishments-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

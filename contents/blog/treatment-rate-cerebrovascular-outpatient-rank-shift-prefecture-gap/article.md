@@ -4,7 +4,7 @@ seoTitle: "脳血管疾患の受療率（外来）都道府県ランキング｜
 description: 脳血管疾患の外来受療率が最も高いのは和歌山県です。高血圧の外来受療率が高い県は脳血管疾患も高いのかを、2023年の47都道府県の順位の食い違いから確かめます。
 slug: treatment-rate-cerebrovascular-outpatient-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

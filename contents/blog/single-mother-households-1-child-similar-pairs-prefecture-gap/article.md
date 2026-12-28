@@ -4,7 +4,7 @@ seoTitle: "子供が1人の母子世帯数 都道府県ランキング｜順位�
 description: 子供が1人の母子世帯数が近い県でも、母子世帯数の総数が2,459世帯開く組があります。多くの組は数百世帯の差ですが、例外もあります。2025年の47都道府県で確かめます。
 slug: single-mother-households-1-child-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

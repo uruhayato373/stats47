@@ -4,7 +4,7 @@ seoTitle: "在学者1人当たり学校教育費（中学校）都道府県ラ�
 description: 中学生1人当たりの学校教育費は、47都道府県すべてで小学生を上回ります。2022年度の1位は徳島県で、差が最大なのは高知県です。中学校と小学校の開きを県ごとに比べます。
 slug: school-education-cost-per-pupil-junior-high-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

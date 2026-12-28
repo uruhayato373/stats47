@@ -4,7 +4,7 @@ seoTitle: "統合失調症の受療率（外来）都道府県ランキング｜
 description: 精神疾患全体で外来受療率が高い県が、統合失調症でも高いとは限りません。2023年の患者調査で、岩手県と島根県を例に2つの指標の順位のずれを読み解きます。
 slug: treatment-rate-schizophrenia-outpatient-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "水稲10a当たり収量 市区町村ランキング 2024年 上位10
 description: 米の収量が高い市区町村はどこに偏るのか。2024年の水稲10a当たり収量で上位100市区町村を県別に数え、県内の差と調べ方まで読み解きます。
 slug: rice-yield-per-10a-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

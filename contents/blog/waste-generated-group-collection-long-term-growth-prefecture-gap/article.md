@@ -4,7 +4,7 @@ seoTitle: "ごみの集団回収量 推移 都道府県 2005年度から2023年�
 description: 2005年度から2023年度の18年間で、ごみの集団回収量は47都道府県すべてで減りました。奈良県と京都府は減少が小さく、沖縄県と島根県は大きく落ち込んでいます。減り方の違いを読み解きます。
 slug: waste-generated-group-collection-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

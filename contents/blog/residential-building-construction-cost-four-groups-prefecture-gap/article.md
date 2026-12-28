@@ -4,7 +4,7 @@ seoTitle: "着工居住用建築物工事費予定額 都道府県ランキン�
 description: 東京都の工事費予定額は最下位の高知県の66.02倍に達します。2024年度の工事費予定額と着工棟数を比べ、片方だけ中央値を超える沖縄県・三重県・福島県・富山県の位置を読み解きます。
 slug: residential-building-construction-cost-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "水稲10a当たり収量（水稲の10aあたり収穫量）市区町
 description: 同じ県でも、水稲の収量が県内で大きく割れる県があります。2024年の1537市区町村から、県内の差が大きい県と小さい県を比べ、中央50%の幅という見方で差の読み方を示します。
 slug: rice-yield-per-10a-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

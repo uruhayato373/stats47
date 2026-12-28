@@ -4,7 +4,7 @@ seoTitle: "ほうれんそう消費量 都道府県ランキング｜ブロッ�
 description: ほうれんそうは44市で減り、ブロッコリーは増減が割れました。2020年から2025年の増減を比べ、ブロッコリーが増えた14市の地方の偏りと、順位が食い違う市を読みます。
 slug: spinach-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

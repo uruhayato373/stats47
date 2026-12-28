@@ -4,7 +4,7 @@ seoTitle: "学習・自己啓発・訓練行動者率 推移 都道府県 2001�
 description: 東京都は2021年も1位でも、沖縄県は最下位から5位へ上がりました。2001年から2021年の20年間で、学習・自己啓発・訓練をする人の割合の県の差がどう変わったかを調べます。
 slug: self-study-annual-participation-rate-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

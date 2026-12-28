@@ -4,7 +4,7 @@ seoTitle: "道路実延長 都道府県ランキング｜市町村道の舗装�
 description: 道路実延長で北海道は89,987.8kmと全国の他県を大きく引き離します。市町村道の舗装延長との差が県でどう違うかを、2023年度の47都道府県で比べます。
 slug: road-total-length-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

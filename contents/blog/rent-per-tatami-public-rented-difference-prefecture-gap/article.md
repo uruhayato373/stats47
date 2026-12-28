@@ -4,7 +4,7 @@ seoTitle: "専用住宅の1畳当たり家賃（公営の借家）都道府県�
 description: 公営の借家は全47都道府県で民営借家より安い。1畳当たり家賃の差は青森県の1,277円から東京都の4,854円まで開きます。2023年の都道府県別の差と相関を読み解きます。
 slug: rent-per-tatami-public-rented-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

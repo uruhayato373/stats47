@@ -4,7 +4,7 @@ seoTitle: "太陽光を利用した発電機器のある住宅数 都道府県�
 description: 戸数の多い県が住宅率も高いとは限りません。2023年の太陽光を利用した発電機器のある住宅数と住宅率を47都道府県で比べ、東京都や大阪府など順位が大きく食い違う地域を示します。
 slug: solar-power-housing-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

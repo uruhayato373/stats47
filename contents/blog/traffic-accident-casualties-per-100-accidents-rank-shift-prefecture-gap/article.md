@@ -4,7 +4,7 @@ seoTitle: "交通事故死傷者数 都道府県ランキング 2024年｜死者
 description: 交通事故の死傷者数で1位の佐賀県は、死者数では38位でした。2024年の47都道府県を比べ、福岡県や愛媛県など2つの順位が大きく食い違う県を読み解きます。
 slug: traffic-accident-casualties-per-100-accidents-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

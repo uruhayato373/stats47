@@ -4,7 +4,7 @@ seoTitle: "太陽光を利用した発電機器のある住宅数 市区町村�
 description: 同じ県の中で、太陽光発電のある住宅の多さは市区町村によって大きく開きます。長野県では最大と最小の差が52.9戸でした。2023年の人口1,000人当たりの値で、県内の差を比べます。
 slug: solar-power-housing-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

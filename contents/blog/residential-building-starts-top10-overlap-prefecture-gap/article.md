@@ -4,7 +4,7 @@ seoTitle: "着工居住用建築物数 都道府県ランキング 着工建築�
 description: 東京都が着工居住用建築物数で1位でも、順位は建物全体と同じでしょうか。2024年度の47都道府県で、上位10県の重なりと、宮崎県など順位が食い違う県を確かめます。
 slug: residential-building-starts-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "借家住宅の居住室の畳数 推移 都道府県ランキング|
 description: 借家の広さで9回続いた北海道の1位が、2023年に奈良県へ替わりました。1978年から2023年の借家住宅の居住室の畳数を比べ、1位が替わった時期と、広くなった県・そうでない県の違いを確かめます。
 slug: tatami-per-dwelling-rented-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

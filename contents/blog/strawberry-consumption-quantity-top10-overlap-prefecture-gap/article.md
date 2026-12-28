@@ -4,7 +4,7 @@ seoTitle: "いちご消費量 都道府県ランキング｜ぶどう消費量�
 description: いちごの上位は、ぶどうの上位とほとんど重なりません。2025年の家計調査で、いちご消費量1位の水戸市がぶどうでは27位にとどまる実態と、両方で上位に入る東京都区部を読み解きます。
 slug: strawberry-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

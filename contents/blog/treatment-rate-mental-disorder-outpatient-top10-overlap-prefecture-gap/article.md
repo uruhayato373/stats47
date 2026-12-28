@@ -4,7 +4,7 @@ seoTitle: "精神及び行動の障害の受療率（外来）都道府県ラン
 description: 外来で全国1位の沖縄県は、入院では15位にとどまります。2023年の精神疾患の外来と入院の受療率を47都道府県で比べ、両方で上位10位に入る県と、片方だけ高い県を明らかにします。
 slug: treatment-rate-mental-disorder-outpatient-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

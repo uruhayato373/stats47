@@ -4,7 +4,7 @@ seoTitle: "居住室数（借家）の市区町村別ランキング 県内の�
 description: 同じ県の借家でも、居住室数は町によって大きく開きます。大阪府は最大と最小で3.46室、沖縄県は0.6室でした。2023年の市区町村別データから、県内の差の読み方を整理します。
 slug: rooms-per-dwelling-rented-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

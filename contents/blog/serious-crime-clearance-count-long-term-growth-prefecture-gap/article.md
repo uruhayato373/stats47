@@ -4,7 +4,7 @@ seoTitle: "凶悪犯検挙件数 推移 都道府県ランキング|1975年か�
 description: 1975年から2023年の48年間で、凶悪犯検挙件数は43地域で減り、4地域で増えました。滋賀県や埼玉県と、山口県や福島県の違いを数字で読みます。
 slug: serious-crime-clearance-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

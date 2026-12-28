@@ -4,7 +4,7 @@ seoTitle: "総住宅数 都道府県ランキング 2023年: 近い県でも木�
 description: 総住宅数がほぼ並ぶ県どうしでも、木造住宅数には大きな開きが出る組があります。2023年の47都道府県で、近い組の差を比べて読み解きます。
 slug: total-dwellings-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

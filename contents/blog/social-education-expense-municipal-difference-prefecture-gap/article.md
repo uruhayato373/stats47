@@ -4,7 +4,7 @@ seoTitle: "社会教育費 都道府県ランキング｜教育費に対する�
 description: 社会教育費の1位は東京都ですが、教育費に対する倍率では神奈川県が最小、富山県が最大です。2022年度の市町村分を47都道府県で比べ、規模と倍率のずれを読み解きます。
 slug: social-education-expense-municipal-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者数の市区町村ランキング|人口1,000�
 description: 同じ県に住んでいても、第2次産業の就業者の多さは町ごとに大きく違います。2020年の人口1,000人当たりの第2次産業就業者数を市区町村別に比べ、県内で差が開く県と開かない県を明らかにします。
 slug: secondary-industry-workers-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

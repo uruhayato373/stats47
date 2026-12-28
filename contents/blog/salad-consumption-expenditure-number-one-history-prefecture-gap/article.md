@@ -4,7 +4,7 @@ seoTitle: "サラダへの支出 推移 都道府県 サラダ消費支出額で
 description: サラダへの支出の1位は、2000年から2025年の26回の調査で20回入れ替わりました。2025年に東京都区部が1位となるまでの変化と、上位の顔ぶれが動く地域差を読み解きます。
 slug: salad-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "し尿処理の対象人口 都道府県ランキング｜水洗化�
 description: 東京都はし尿処理の対象人口が1位なのに、水洗化率は47位です。2023年度の47都道府県で2つの順位を比べ、食い違いの大きい県と傾向から外れる地域を読み解きます。
 slug: sanitation-total-population-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

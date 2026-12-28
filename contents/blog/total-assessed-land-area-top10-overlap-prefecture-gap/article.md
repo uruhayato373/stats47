@@ -4,7 +4,7 @@ seoTitle: "評価総地積 都道府県ランキング 2023年度｜面積1位�
 description: 課税対象土地が最も広い北海道は、割合では42位にとどまります。評価総地積と評価総地積割合の上位10地域を比べ、広い県と割合が高い県の違いを2023年度のデータで確かめます。
 slug: total-assessed-land-area-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

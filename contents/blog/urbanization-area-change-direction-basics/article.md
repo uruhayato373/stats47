@@ -4,7 +4,7 @@ seoTitle: "市街化区域面積 都道府県ランキング｜市街化調整�
 description: 市街化区域が広がった県では、市街化調整区域は本当に縮んだのでしょうか。2018年度から2023年度の増減を47都道府県で比べ、同じ向きに動かなかった県も確かめます。
 slug: urbanization-area-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

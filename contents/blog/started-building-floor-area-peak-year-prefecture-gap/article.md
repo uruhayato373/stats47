@@ -4,7 +4,7 @@ seoTitle: "着工建築物床面積 推移 都道府県 1975年度から2024年�
 description: 1975年度に比べ、2024年度は47都道府県すべてで着工建築物の床面積が減りました。中央値のピークは1990年度ですが、県ごとのピークは二つの山に分かれます。その後の減り方の違いを読み解きます。
 slug: started-building-floor-area-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

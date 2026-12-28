@@ -4,7 +4,7 @@ seoTitle: "電気掃除機購入数量 都道府県ランキング 2020年→202
 description: 掃除機の購入数量が増えても支出が減る市があります。2025年の1位と2020年からの変化を調べ、購入数量と支出が同じ向きに動いた市と逆に動いた市を整理します。
 slug: vacuum-cleaner-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

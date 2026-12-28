@@ -4,7 +4,7 @@ seoTitle: "雇用者数の市区町村別比較｜人口1,000人当たりの雇�
 description: 同じ県の中で、正規の職員・従業員の人口当たり数が250.4人も開く市区町村があります。2020年の1219市区町村を比べ、県内の差の大小と、極端な1市区町村の影響を読み解きます。
 slug: regular-employees-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "窃盗犯認知件数 推移 都道府県別 1975年から2023年の�
 description: 窃盗犯認知件数は1975年から2023年の比較で47都道府県すべてが減りました。ところが最近の底から再び増えた県には差があります。中央値の推移と沖縄県・島根県・高知県の動きを読み解きます。
 slug: theft-offenses-recognized-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

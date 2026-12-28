@@ -4,7 +4,7 @@ seoTitle: "単独世帯数 都道府県ランキング｜核家族世帯数と�
 description: 単独世帯数で1位の東京都は、核家族世帯数との比較でも唯一逆転していました。2020年の47都道府県で、両者の差と倍率がどう分かれるかを数字で確かめます。
 slug: single-person-households-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "すぎの素材生産量 都道府県ランキング｜ひのき上�
 description: すぎの上位がそのままひのきの上位とは限りません。2024年のすぎの素材生産量とひのきの素材生産量を47都道府県で比べ、重なる4県と食い違う県を数字で確かめます。
 slug: roundwood-sugi-production-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

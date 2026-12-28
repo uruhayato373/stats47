@@ -4,7 +4,7 @@ seoTitle: "ごみの集団回収量 都道府県ランキング｜計画収集�
 description: 47都道府県のすべてで、集団回収量は計画収集量を下回りました。2023年度の実数と差を並べ、神奈川県・東京都・沖縄県などの位置を確かめます。
 slug: waste-generated-group-collection-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "飲食店数の市区町村ランキング 県内最大の市区町�
 description: 京都府京都市は府内の飲食店の73%を占める一方、東京都新宿区は7.3%にとどまります。飲食店数で県内最大の市区町村が占める割合を県ごとに比べ、出店先を探す範囲の考え方を整理します。
 slug: restaurant-count-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

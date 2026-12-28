@@ -4,7 +4,7 @@ seoTitle: "水稲10a当たり収量 都道府県ランキング｜収穫量と�
 description: 収量の高い県が収穫量でも上位とは限りません。2019年の水稲10a当たり収量と水稲収穫量を47都道府県で比べ、両方で上位に入る県と片方だけ上位の県を整理します。
 slug: rice-yield-per-10a-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

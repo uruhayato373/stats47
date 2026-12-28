@@ -4,7 +4,7 @@ seoTitle: "柔道をした人の割合 都道府県ランキング｜剣道と�
 description: 柔道をした人の割合で山口県は1.1％と首位です。それでも剣道を上回る都道府県は9都道府県にとどまります。2021年の2つの割合の差を47都道府県で比べ、向きと大きさを読み解きます。
 slug: sports-participation-rate-judo-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

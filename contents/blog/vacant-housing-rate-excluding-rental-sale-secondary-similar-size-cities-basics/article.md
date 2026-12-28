@@ -4,7 +4,7 @@ seoTitle: "賃貸・売却用及び二次的住宅を除く空き家率 市区�
 description: 同じ人口規模の市でも、空き家の割合は最大で14.1倍の開きがあります。人口10万〜15万人の100市区を比べ、上位と下位の偏りや数字の読み方を整理します。
 slug: vacant-housing-rate-excluding-rental-sale-secondary-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

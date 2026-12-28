@@ -4,7 +4,7 @@ seoTitle: "大学新規卒業者の無業者率 推移 都道府県ランキン�
 description: 大学を出ても進学も就職もしない人の割合は、1999年度の中央値23.2％から2023年度の6.9％へ下がりました。ただ沖縄県は今も20.7％で、県ごとの下がり方には大きな差があります。
 slug: university-new-graduates-unemployment-rate-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

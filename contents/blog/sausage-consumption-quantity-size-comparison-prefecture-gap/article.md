@@ -4,7 +4,7 @@ seoTitle: "ソーセージ消費量 都道府県別ランキング：ハム消�
 description: 家庭の購入量でソーセージがハムを下回る都市は一つもありませんでした。2025年の家計調査から、差が4,155gに開く青森市と1,896gにとどまるさいたま市の違いを読み解きます。
 slug: sausage-consumption-quantity-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

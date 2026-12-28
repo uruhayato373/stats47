@@ -4,7 +4,7 @@ seoTitle: "貝類消費量 都道府県別 購入量と支出額が食い違う�
 description: 貝類を買う量と払う額は多くの市で足並みがそろいますが、一部の市では順位が食い違います。2025年の家計調査から、購入量と支出額の食い違いを県庁所在市ごとに読み解きます。
 slug: shellfish-consumption-quantity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

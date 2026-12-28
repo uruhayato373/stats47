@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯の割合 市区町村ランキン
 description: 人口がほぼ同じ市でも、高齢者の単身世帯の割合は23.1％から7％まで開いています。人口10万人以上15万人未満の97市区を比べ、差の大きさと読み方を示します。
 slug: single-person-household-old-population-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

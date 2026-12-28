@@ -4,7 +4,7 @@ seoTitle: "都市公園数 都道府県ランキング 2023年度：公園面積
 description: 都市公園は数が多い県ほど面積も広いのでしょうか。2023年度の都市公園数と都市公園面積を47都道府県で比べ、上位10位が完全に重なる一方、三重県や長野県のように順位が大きく動く県があることを示します。
 slug: urban-parks-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

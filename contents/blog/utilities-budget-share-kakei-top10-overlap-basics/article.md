@@ -4,7 +4,7 @@ seoTitle: "消費支出に占める光熱・水道の割合 都道府県ラン�
 description: 割合が高い市は、支出額も高いとは限りません。2025年の家計調査で、割合の上位10市と光熱・水道費の上位10市の重なりと、那覇市など食い違う市を読み解きます。
 slug: utilities-budget-share-kakei-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

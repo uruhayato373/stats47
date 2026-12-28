@@ -4,7 +4,7 @@ seoTitle: "特定小型原動機付自転車台数 都道府県ランキング �
 description: 特定小型原付の台数がほぼ並ぶ県でも、50cc超90cc以下の原付は最大で16,064台も違います。2024年度の都道府県別データから、近い組の食い違いを読み解きます。
 slug: specified-small-moped-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

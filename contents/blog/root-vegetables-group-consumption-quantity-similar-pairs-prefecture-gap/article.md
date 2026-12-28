@@ -4,7 +4,7 @@ seoTitle: "根菜消費量 都道府県ランキング｜購入量が近い市�
 description: 根菜の購入量がほぼ同じでも、根菜への支出が4,717円開く組があります。近い組の差の中央値は1,033円で、全1081組の中央値は1,801円です。2025年の家計調査から、差が残る組と残らない組を読み解きます。
 slug: root-vegetables-group-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

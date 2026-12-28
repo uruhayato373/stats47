@@ -4,7 +4,7 @@ seoTitle: "日本そば・うどんへの支出 都道府県別ランキング�
 description: 外食で麺を食べる街は、家庭でも乾麺を買うのでしょうか。2025年の家計調査から、日本そば・うどんへの支出と乾うどん・そばへの支出の順位が大きく食い違う県庁所在市を読み解きます。
 slug: soba-udon-dining-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

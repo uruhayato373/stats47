@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり居住室数（普通世帯）の市区町村ラン�
 description: 人口がほぼ同じでも、住まいの広さは大きく分かれます。人口20万人以上30万人未満の46市区で、2018年の普通世帯の居住室数がどこで多く、どこで少ないかを比べて読み解きます。
 slug: rooms-per-ordinary-household-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

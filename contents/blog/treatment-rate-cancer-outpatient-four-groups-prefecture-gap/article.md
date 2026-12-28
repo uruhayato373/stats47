@@ -4,7 +4,7 @@ seoTitle: "がん（悪性新生物）の受療率（外来）都道府県ラン
 description: がんの外来受療率で1位の和歌山県は、糖尿病では21位でした。2023年の47都道府県で、がんと糖尿病の外来受療率が重なる県と、片方だけ高い県を比べます。
 slug: treatment-rate-cancer-outpatient-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

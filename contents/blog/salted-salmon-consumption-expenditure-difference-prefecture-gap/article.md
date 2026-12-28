@@ -4,7 +4,7 @@ seoTitle: "塩さけへの支出 都道府県ランキング｜さけへの支�
 description: 塩さけへの支出が最も多い長野市でも、さけを上回る市は他に甲府市だけです。県庁所在市の二人以上世帯について、2025年の家計調査から塩さけとさけの支出の違いを読み解きます。
 slug: salted-salmon-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

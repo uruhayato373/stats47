@@ -4,7 +4,7 @@ seoTitle: "傘への支出 都道府県ランキング 傘消費支出額の5年
 description: 傘への支出は2020年から2025年に38地域で増えた一方、9地域は減りました。東京都区部の増加と金沢市の減少など、県庁所在市の変化と地域差を読み解きます。
 slug: umbrella-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "トマトへの支出 都道府県別｜支出額が近い県庁所�
 description: トマトへの支出が横並びの市でも、買う量は同じとは限りません。2025年の家計調査から、支出額が近い市どうしの購入量の開きを調べ、熊本市と長野市の食い違いを相関の強さと散らばりから読み解きます。
 slug: tomato-consumption-expenditure-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "睡眠の平均時間（女性）都道府県ランキング｜男性
 description: 2021年は47都道府県すべてで女性の睡眠が男性より短く、差は北海道の1分から三重県の24分まで開きます。男女の差が地域でどこまで違うかを、符号と大きさに分けて読み解きます。
 slug: sleep-avg-time-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

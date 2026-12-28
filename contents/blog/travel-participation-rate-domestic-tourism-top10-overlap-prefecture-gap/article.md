@@ -4,7 +4,7 @@ seoTitle: "国内観光旅行をした人の割合 都道府県ランキング�
 description: 観光旅行で上位でも、帰省・訪問では順位が大きく変わる地域があります。2021年の47都道府県で、上位10地域の7地域が重なる一方、片方でしか上位に入らない6地域も出ます。違いを数字で読みます。
 slug: travel-participation-rate-domestic-tourism-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

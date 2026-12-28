@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険普及率（対人）都道府県ランキング
 description: 対人の普及率は47都道府県すべてで車両を上回ります。2023年度の対人1位は大阪府で、和歌山県は対人19位に対し車両41位と差が35ポイントに開きます。順位がずれる県を読み解きます。
 slug: voluntary-car-insurance-rate-bodily-injury-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

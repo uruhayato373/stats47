@@ -4,7 +4,7 @@ seoTitle: "長屋建住宅数（木造）都道府県ランキング｜木造が
 description: 木造長屋の戸数が近い県どうしでも、非木造の長屋建は最大20,400戸も開きます。2023年の都道府県別データで、愛知県と北海道を中心に違いの大きさを読み解きます。
 slug: row-houses-wooden-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "まぐろ消費量 都道府県ランキング｜購入量と支出�
 description: まぐろの購入量が多い市は、支出額でも上位に並ぶのでしょうか。2025年の家計調査をもとに、購入量と支出の順位が10位離れる那覇市と高知市を取り上げ、両者のずれ方を読み解きます。
 slug: tuna-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

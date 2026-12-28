@@ -4,7 +4,7 @@ seoTitle: "道路トンネルの診断済総数 都道府県ランキング｜�
 description: トンネルで1位でも橋では33位という県があります。2025年度の道路トンネルと道路橋の診断済総数を47都道府県で比べ、上位10位の重なりと食い違う県を読み解きます。
 slug: road-tunnel-diagnosed-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

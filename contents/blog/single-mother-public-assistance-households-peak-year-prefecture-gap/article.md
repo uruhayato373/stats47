@@ -4,7 +4,7 @@ seoTitle: "生活保護を受ける母子世帯数 推移 都道府県ランキ�
 description: 生活保護を受ける母子世帯数は、1975年度から2023年度の間に山を越えて減った県が多い一方、ピークの年は県で大きく異なります。47都道府県の中央値と県別の転換を読み解きます。
 slug: single-mother-public-assistance-households-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

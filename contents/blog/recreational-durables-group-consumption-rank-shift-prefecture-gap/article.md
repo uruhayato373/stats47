@@ -4,7 +4,7 @@ seoTitle: "教養娯楽用耐久財への支出 都道府県ランキング｜�
 description: 教養娯楽用耐久財への支出が上位でも、教養娯楽費は下位という市があります。2025年の家計調査から、耐久財10位で教養娯楽費39位の松山市や14位で36位の宮崎市など、順位のずれを読み解きます。
 slug: recreational-durables-group-consumption-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

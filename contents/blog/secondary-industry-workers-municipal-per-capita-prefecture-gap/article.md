@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者数の市区町村ランキング|人口1,000�
 description: 総数で首位の神奈川県横浜市は、人口当たりでは1014位にとどまります。総数と人口当たりで順位が大きく分かれる様子を、青森県六ヶ所村など市区町村の値で読み解きます。
 slug: secondary-industry-workers-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ティッシュペーパー・トイレットペーパーへの支出
 description: 富山市が1位でも、トイレットペーパーとの差で見ると別の顔が出ます。ティッシュペーパー・トイレットペーパーへの支出とトイレットペーパーへの支出を県庁所在市で比べ、福島市と津市の違い、2つの指標の関係を読み解きます。
 slug: tissue-toilet-paper-group-consumption-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ソーセージ消費量 都道府県ランキング|消費量が近�
 description: 消費量がほぼ並んでいても、年間の支出が1,000円以上開く組があります。2025年の県庁所在市の二人以上世帯で、和歌山市と長野市など消費量が近い組の支出の差を調べ、多くの組は差が小さいことも示します。
 slug: sausage-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

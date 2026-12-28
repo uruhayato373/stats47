@@ -4,7 +4,7 @@ seoTitle: "母子世帯数の市区町村ランキング 人口1,000人当たり
 description: 母子世帯の総数では大都市が並びますが、人口当たりでは順位が大きく入れ替わります。人口1万人以上の1198市区町村を、総数と人口1,000人当たりの二つの物差しで比べ、順位がどう入れ替わるかを見ます。
 slug: single-mother-households-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "わかめへの支出 推移 都道府県｜わかめ消費支出額�
 description: わかめへの支出の1位は、2000年から2025年のデータがある26回で13回入れ替わりました。盛岡市が16回で最多となる一方、2000年の1位だった松江市は2025年に7位へ。県庁所在市の長期変化を読みます。
 slug: wakame-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

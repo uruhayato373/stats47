@@ -4,7 +4,7 @@ seoTitle: "着工居住用建築物床面積 推移 都道府県|2000年度か�
 description: 住宅の着工床面積は2000年度から2019年度にかけて47都道府県すべてで減りました。中央値の底は2010年度で、底からの戻り方は県ごとに違います。熊本県・香川県・沖縄県の推移から読み解きます。
 slug: residential-floor-area-starts-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

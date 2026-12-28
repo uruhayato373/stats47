@@ -4,7 +4,7 @@ seoTitle: "人口性比（老年人口）都道府県ランキング｜生産年
 description: 沖縄県は老年人口の性比が1位なのに、生産年齢人口では28位です。2023年の2つの人口性比を比べ、片方だけ中央値を超える地域を探ります。
 slug: sex-old-population-ratio-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

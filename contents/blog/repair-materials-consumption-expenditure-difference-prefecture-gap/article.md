@@ -4,7 +4,7 @@ seoTitle: "修繕材料への支出 都道府県ランキング 2025年|設備�
 description: 材料を買って直す費用と、業者に頼む設備修繕・維持の費用は、同じ県庁所在市でも大きく食い違います。2025年の家計調査から、鹿児島市や横浜市の実数で違いを読み解きます。
 slug: repair-materials-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

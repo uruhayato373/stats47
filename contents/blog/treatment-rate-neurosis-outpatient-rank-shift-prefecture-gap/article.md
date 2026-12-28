@@ -4,7 +4,7 @@ seoTitle: "神経症等で外来受診する人の割合 都道府県ランキ�
 description: 神経症等の外来受療率で1位の高知県は、気分障害では4位でした。2023年の患者調査から、2つの外来受療率の上位が重なる県とずれる県を整理します。
 slug: treatment-rate-neurosis-outpatient-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

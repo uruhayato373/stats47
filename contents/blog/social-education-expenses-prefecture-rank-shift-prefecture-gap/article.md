@@ -4,7 +4,7 @@ seoTitle: "社会教育費の都道府県ランキング:教育費との順位�
 description: 社会教育費で2位の福井県は、教育費では41位です。2022年度の47都道府県で社会教育費と教育費の順位がどれだけずれるかを調べ、相関係数0.39の読み方を示します。
 slug: social-education-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

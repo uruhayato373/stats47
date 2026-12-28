@@ -4,7 +4,7 @@ seoTitle: "ごみの計画収集量 都道府県ランキング｜リサイク�
 description: ごみの計画収集量が最も少ない鳥取県が、リサイクル率では2位に入っています。2023年度の47都道府県で、収集量の多さとリサイクル率の高さが結びつくのかを、順位の食い違いから確かめます。
 slug: waste-generated-planned-collection-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

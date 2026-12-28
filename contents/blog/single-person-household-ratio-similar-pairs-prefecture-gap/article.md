@@ -4,7 +4,7 @@ seoTitle: "単独世帯割合 都道府県ランキング 2025年｜近い県で
 description: 単独世帯割合がほぼ同じ県でも、65歳以上の単身世帯の割合は大きく開くことがあります。2025年の47都道府県で、近い組の差の大きさと、順位が大きく離れる県を確かめます。
 slug: single-person-household-ratio-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

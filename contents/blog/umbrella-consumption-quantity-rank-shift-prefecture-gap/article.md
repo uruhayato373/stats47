@@ -4,7 +4,7 @@ seoTitle: "傘購入数量 都道府県ランキング 2025年｜購入本数と
 description: 傘を最も買う市と最も支出する市は別でした。2025年の家計調査で傘の購入本数と支出額の順位を比べ、鳥取市や福岡市など順位が大きくずれる市を読み解きます。
 slug: umbrella-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "6次産業農業生産関連事業体年間販売金額 都道府県�
 description: 農産加工の販売額と事業体数は、順位が大きくずれる地域があります。2022年度の47都道府県で、東京都や山口県など食い違いの大きい地域と、相関係数0.30の関係を読み解きます。
 slug: sixth-industry-agriculture-sales-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

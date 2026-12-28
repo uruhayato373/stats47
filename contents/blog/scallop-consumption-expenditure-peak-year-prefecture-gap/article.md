@@ -4,7 +4,7 @@ seoTitle: "ほたて貝への支出 推移 都道府県ランキング|ほたて
 description: 2003年に1,697円あった中央値は、2025年に569円まで下がりました。ほたて貝への支出がいつ山を迎え、県庁所在市ごとに時期と減り方がどう違うかを、2000年から2025年の家計調査で読み解きます。
 slug: scallop-consumption-expenditure-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

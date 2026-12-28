@@ -4,7 +4,7 @@ seoTitle: "小売業従業者数の市区町村ランキング｜人口1,000人�
 description: 小売業の従業者が住民に比べて多い市区町村は、一部の県に偏っているのか。人口1,000人当たりの小売業従業者数の上位100市区町村を県別に数え、北海道と東京都の上位の中身の違いを読み解きます。
 slug: retail-employees-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

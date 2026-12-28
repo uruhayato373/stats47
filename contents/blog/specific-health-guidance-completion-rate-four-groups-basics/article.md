@@ -4,7 +4,7 @@ seoTitle: "特定保健指導実施率 都道府県ランキング｜特定健�
 description: 保健指導の実施率が高い県でも、健診の受診率は低いことがあります。2024年度の47都道府県で、片方だけ中央値を超える地域を数え、両方高い地域と比べます。
 slug: specific-health-guidance-completion-rate-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

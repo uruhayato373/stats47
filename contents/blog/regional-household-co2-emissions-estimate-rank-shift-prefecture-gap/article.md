@@ -4,7 +4,7 @@ seoTitle: "家庭部門のCO₂排出量推計 都道府県ランキング｜運
 description: 家庭のCO₂が多い県は車などの運輸でも多いのでしょうか。2023年度の都道府県別推計で、東京都が1位の家庭部門と運輸部門を比べ、順位が大きくずれる鹿児島県や秋田県を確かめます。
 slug: regional-household-co2-emissions-estimate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

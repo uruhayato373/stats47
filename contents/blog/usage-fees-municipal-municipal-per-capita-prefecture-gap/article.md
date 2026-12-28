@@ -4,7 +4,7 @@ seoTitle: "使用料の市区町村ランキング 人口1人当たりの使用�
 description: 使用料の総数で並べた1位と、住民1人当たりで並べた1位はまるで別の顔ぶれです。人口1万人以上の1212市区町村を、総数と人口当たりの両面から比べて読み方を整理します。
 slug: usage-fees-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

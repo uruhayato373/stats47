@@ -4,7 +4,7 @@ seoTitle: "えびへの支出 都道府県ランキング｜えび消費量と�
 description: えびにお金をかける都市と、たくさん食べる都市は同じとは限りません。2025年の家計調査をもとに、えびへの支出とえび消費量の上位を比べ、大分市や金沢市など順位が大きく食い違う都市を読み解きます。
 slug: shrimp-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "電話加入数 都道府県ランキング 2024年度|郵便局数�
 description: 電話加入数が多い県は郵便局も多いのか。1位は東京都で1,130,867加入、郵便局数との相関係数は0.89です。群馬県や鹿児島県など、順位が大きく離れる県を取り上げます。
 slug: telephone-subscription-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

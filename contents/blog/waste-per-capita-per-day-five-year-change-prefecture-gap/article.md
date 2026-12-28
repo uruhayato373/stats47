@@ -4,7 +4,7 @@ seoTitle: "1人1日当たりのごみ排出量 都道府県ランキング 全�
 description: 全47都道府県でごみ排出量が減る中、中央50%の幅はほぼ変わらず、1位と最下位の差は234gから240gへ広がりました。県どうしの差の動きを読み解きます。
 slug: waste-per-capita-per-day-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

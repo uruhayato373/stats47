@@ -4,7 +4,7 @@ seoTitle: "ほたて貝への支出 都道府県ランキング｜ほたて貝�
 description: ほたて貝にたくさん払う市が、たくさん買っているとは限りません。2025年の支出1位は青森市の1,673円です。県庁所在市の二人以上世帯で、支出と購入量の順位が大きく食い違う京都市や那覇市を読み解きます。
 slug: scallop-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

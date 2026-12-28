@@ -4,7 +4,7 @@ seoTitle: "さといもへの支出 都道府県ランキング｜さつまい�
 description: さといも1位の福井市とさつまいも1位の徳島市は、どこが違うのでしょうか。2025年の家計調査から、2つの芋の支出順位の食い違いと、散布図で見える関係の弱さを読み解きます。
 slug: taro-consumption-expenditure-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

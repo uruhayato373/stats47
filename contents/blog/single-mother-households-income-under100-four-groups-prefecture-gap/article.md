@@ -4,7 +4,7 @@ seoTitle: "所得100万円未満の母子世帯数 都道府県ランキング�
 description: 所得100万円未満の母子世帯が最も多いのは東京都です。100〜199万円の層と並べると多くの県は重なる一方、福島県や高知県のように順位が食い違う県もあります。2022年の47都道府県で確かめます。
 slug: single-mother-households-income-under100-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

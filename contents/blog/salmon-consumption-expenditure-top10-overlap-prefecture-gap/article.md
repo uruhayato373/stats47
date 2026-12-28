@@ -4,7 +4,7 @@ seoTitle: "さけへの支出 都道府県ランキング 2025年｜塩さけ消
 description: さけにお金を使う街と、塩さけをたくさん買う街は同じなのでしょうか。2025年の家計調査で、札幌市や高松市、長野市、甲府市の順位の食い違いを読み解きます。
 slug: salmon-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

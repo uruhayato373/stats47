@@ -4,7 +4,7 @@ seoTitle: "すし(弁当)への支出 都道府県別｜すし(弁当)消費支�
 description: すし弁当への支出がほぼ同じ市どうしでも、弁当への支出は最大15,728円開く組があります。2025年の家計調査から、神戸市と高知市をはじめ具体的な組を読み解きます。
 slug: sushi-takeout-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

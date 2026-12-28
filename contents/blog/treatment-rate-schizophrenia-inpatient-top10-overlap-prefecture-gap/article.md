@@ -4,7 +4,7 @@ seoTitle: "統合失調症の受療率（入院）都道府県ランキング｜
 description: 統合失調症の入院受療率は鹿児島県が266人で1位ですが、外来では5位です。入院と外来の上位10位がどこまで重なり、京都府や宮崎県のように食い違う県がどこかを2023年のデータで読み解きます。
 slug: treatment-rate-schizophrenia-inpatient-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

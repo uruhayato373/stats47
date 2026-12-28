@@ -4,7 +4,7 @@ seoTitle: "スポーツクラブ使用料への支出 都道府県ランキン�
 description: スポーツクラブ使用料の上位が、他のスポーツ施設の使用料でも上位とは限りません。2025年の県庁所在市の家計調査から、千葉市や富山市など順位が大きく食い違う市を示し、2つの支出の関係を読み解きます。
 slug: sports-club-fee-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

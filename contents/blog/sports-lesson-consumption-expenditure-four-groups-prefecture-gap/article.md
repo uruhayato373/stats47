@@ -4,7 +4,7 @@ seoTitle: "スポーツ月謝への支出 都道府県ランキング 2025年｜
 description: スポーツ月謝への支出が最も多い山形市は、クラブ使用料では11位にとどまります。2025年の家計調査から、月謝と施設利用料で上位の市がどれだけ食い違うかを47市で確かめます。
 slug: sports-lesson-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

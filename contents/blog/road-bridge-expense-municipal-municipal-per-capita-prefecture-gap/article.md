@@ -4,7 +4,7 @@ seoTitle: "道路橋りょう費 市区町村ランキング｜人口1人当た�
 description: 総額1位の札幌市は住民1人当たりでは226位でした。道路橋りょう費を総額と住民1人当たりで比べ、人口の大きさが順位をどう入れ替えるかを2022年度の市区町村別データで読み解きます。
 slug: road-bridge-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

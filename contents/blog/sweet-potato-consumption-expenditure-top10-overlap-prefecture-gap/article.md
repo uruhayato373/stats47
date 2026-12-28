@@ -4,7 +4,7 @@ seoTitle: "さつまいもへの支出 都道府県ランキング｜さとい�
 description: さつまいもへの支出の上位とさといも消費量の上位は、ほとんど重なりません。2025年の県庁所在市の家計調査から、両方が上位の3市と、片方だけ高い市を読み解きます。
 slug: sweet-potato-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

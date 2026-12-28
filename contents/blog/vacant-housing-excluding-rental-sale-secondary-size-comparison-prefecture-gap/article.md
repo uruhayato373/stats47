@@ -4,7 +4,7 @@ seoTitle: "賃貸・売却用及び二次的住宅を除く空き家の都道府
 description: 大阪府が1位でも、東京都では賃貸用の空き家が大きく上回ります。賃貸・売却用及び二次的住宅を除く空き家と賃貸用の空き家を2023年の47都道府県で比べ、大小関係が入れ替わる地域と差の幅を読み解きます。
 slug: vacant-housing-excluding-rental-sale-secondary-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

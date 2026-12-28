@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者数の市区町村ランキング 人口1,000�
 description: 総数2位の大阪市が、人口当たりでは675位です。2020年の人口1万人以上1219市区町村で、第3次産業就業者の総数と人口当たりの順位がどれだけ食い違うかを、就職・転職を考える人の目線で読み解きます。
 slug: tertiary-industry-workers-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

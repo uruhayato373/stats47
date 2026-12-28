@@ -4,7 +4,7 @@ seoTitle: "当該県の高校出身者である大学入学者数 推移 都道�
 description: 県内の高校を出て大学に入る人の数は、中央値で見ると1985年度に最も低くなり、その後に増えて、近年は少しずつ下がっています。1980年度から2024年度の変化を、沖縄県・山口県・大阪府の推移と各県の底からの増え方で読み解きます。
 slug: university-entrants-from-in-prefecture-high-school-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

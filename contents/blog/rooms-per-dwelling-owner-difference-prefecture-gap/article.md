@@ -4,7 +4,7 @@ seoTitle: "居住室数（持ち家）都道府県ランキング｜借家との
 description: 持ち家の居住室数で1位の富山県は、借家との差も最大です。2023年の47都道府県で、持ち家と借家の部屋数の差がどこで大きく、どこで小さいかを比べます。
 slug: rooms-per-dwelling-owner-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

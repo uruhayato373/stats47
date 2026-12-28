@@ -4,7 +4,7 @@ seoTitle: "一般道路の混雑度 都道府県ランキング: 混雑時旅行
 description: 混雑度1位の東京都は、朝夕の速度が47位です。2021年の47都道府県で2つの指標を重ね、傾向どおりの県と、中央値付近で傾向から外れる県を読み分けます。
 slug: road-traffic-congestion-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

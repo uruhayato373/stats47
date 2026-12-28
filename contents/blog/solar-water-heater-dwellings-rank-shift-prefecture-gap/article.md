@@ -4,7 +4,7 @@ seoTitle: "太陽熱温水機器等のある住宅数 都道府県ランキン�
 description: 太陽熱温水機器のある住宅数は愛知県が98,800戸で1位です。多くの県は太陽光との順位が近い一方、宮崎県は8位から25位へ動きます。熊本県や北海道の食い違いを2023年のデータで読み解きます。
 slug: solar-water-heater-dwellings-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

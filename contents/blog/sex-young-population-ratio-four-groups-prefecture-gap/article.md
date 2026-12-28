@@ -4,7 +4,7 @@ seoTitle: "人口性比 都道府県ランキング｜15歳未満人口割合と
 description: 人口性比が高い県ほど子どもが多いとは限りません。2023年の人口性比と15歳未満人口割合を47都道府県で比べ、沖縄県や高知県の食い違いから地域の読み方を示します。
 slug: sex-young-population-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

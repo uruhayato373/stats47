@@ -4,7 +4,7 @@ seoTitle: "砂糖への支出 都道府県ランキング｜砂糖消費量と�
 description: 砂糖への支出で6位の高松市は、購入量では22位です。2025年の家計調査から、支出額と購入量の上位10地域の重なりと、順位が食い違う市を確認します。
 slug: sugar-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

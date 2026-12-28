@@ -4,7 +4,7 @@ seoTitle: "循環器系の疾患の受療率（入院）都道府県ランキン
 description: 高知県の入院受療率は東京都の2.81倍です。中央付近の幅は入院と外来で近く、両端では入院が大きく開きます。2023年の47都道府県で入院と外来の地域差を比べます。
 slug: treatment-rate-circulatory-inpatient-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

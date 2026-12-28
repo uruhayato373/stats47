@@ -4,7 +4,7 @@ seoTitle: "学校給食費（食材費相当額）の平均月額（公立小学
 description: 小学校の給食費は新潟県が最も高く、中学校との差は全47都道府県で中学校が上回ります。2025年度の差が最大の東京都から最小の奈良県まで、小中の違いを明らかにします。
 slug: school-lunch-monthly-fee-elementary-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

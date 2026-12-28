@@ -4,7 +4,7 @@ seoTitle: "たばこを吸う人の割合 都道府県ランキング｜運動�
 description: たばこを吸う人が最も多い福島県は、運動習慣の順位が42位でした。2022年の47都道府県を比べ、喫煙と運動の関係と、傾向から外れる県を読み解きます。
 slug: smoking-rate-20plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

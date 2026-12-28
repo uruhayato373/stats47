@@ -4,7 +4,7 @@ seoTitle: "子供が3人以上の父子世帯数 都道府県ランキング 近
 description: 父子世帯数がほぼ同じ県どうしなら、母子世帯数も多くは近い値です。ただし東京都と神奈川県など大都市圏には大きな開きがあります。2020年のデータで近い組の差を確かめます。
 slug: single-father-households-3plus-children-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

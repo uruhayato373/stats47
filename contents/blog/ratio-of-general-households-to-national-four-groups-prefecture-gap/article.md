@@ -4,7 +4,7 @@ seoTitle: "全国一般世帯に占める一般世帯割合の都道府県別比
 description: 世帯の割合と人口の割合は、ほぼ同じ並びになるのでしょうか。2020年の47都道府県で、中央値をまたいで食い違う鹿児島県と熊本県を手がかりに、両方高い地域との違いを読み解きます。
 slug: ratio-of-general-households-to-national-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

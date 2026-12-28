@@ -4,7 +4,7 @@ seoTitle: "粗暴犯認知件数 推移 都道府県別 2000年から2023年の�
 description: 粗暴犯は減っているのか、それとも横ばいなのか。2000年から2023年の推移を都道府県別に追い、中央値の動きと、ピークの年や減り方が県ごとに大きく違う点を明らかにします。
 slug: violent-crime-per-100k-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

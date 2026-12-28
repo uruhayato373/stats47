@@ -4,7 +4,7 @@ seoTitle: "英語以外の外国語学習をした人の割合 都道府県ラ�
 description: 英語以外の外国語を学ぶ人が最も多いのは東京都です。2021年の47都道府県で、英語学習との上位の重なりと、向きが食い違う県を比べて明らかにします。
 slug: study-participation-rate-other-language-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

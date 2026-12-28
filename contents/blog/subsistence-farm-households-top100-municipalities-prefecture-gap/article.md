@@ -4,7 +4,7 @@ seoTitle: "自給的農家数 市区町村ランキング【人口1,000人当た
 description: 自給的農家の多い市区町村は、特定の3県だけに偏っているわけではありません。2019年の人口1万人以上の1222市区町村を比べ、上位100の県別の数と上位10の顔ぶれを読み解きます。
 slug: subsistence-farm-households-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

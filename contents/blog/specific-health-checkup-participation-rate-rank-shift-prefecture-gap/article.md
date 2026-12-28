@@ -4,7 +4,7 @@ seoTitle: "特定健診受診率の都道府県ランキング｜メタボ該当
 description: 特定健診をよく受ける県ほどメタボ該当割合は低いのか。2024年度の47都道府県で、受診率が高いのにメタボ該当割合も高い宮城県・富山県と、順位が大きく離れる県を確かめます。
 slug: specific-health-checkup-participation-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

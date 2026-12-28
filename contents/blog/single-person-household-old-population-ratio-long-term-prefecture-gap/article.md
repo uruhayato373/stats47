@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯の割合 推移 都道府県｜19
 description: 高齢者の一人暮らし割合の県の差は、縮んだのか広がったのか。倍率では縮み、ポイントでは開いた45年の変化と、順位が入れ替わった県を読み解きます。
 slug: single-person-household-old-population-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

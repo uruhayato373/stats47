@@ -4,7 +4,7 @@ seoTitle: "茶飲料への支出 都道府県別ランキング 飲料全体に�
 description: 茶飲料への支出は飲料全体の1割前後にとどまります。2025年の家計調査から、茶飲料への支出が飲料への支出の何倍かを県庁所在市ごとに比べ、倍率の両端と傾向から外れる地域を読みます。
 slug: tea-drink-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

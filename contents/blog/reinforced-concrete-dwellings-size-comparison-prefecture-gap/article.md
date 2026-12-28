@@ -4,7 +4,7 @@ seoTitle: "鉄筋・鉄骨コンクリート造住宅数の都道府県ランキ
 description: 木造が多数派の日本で、鉄筋・鉄骨コンクリート造が木造を上回るのは4地域だけです。2023年の都道府県別の戸数を比べ、東京都や沖縄県など入れ替わる県と、多くの県で木造が上回る全体像を読み解きます。
 slug: reinforced-concrete-dwellings-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

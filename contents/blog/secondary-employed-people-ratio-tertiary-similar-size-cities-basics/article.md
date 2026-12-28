@@ -4,7 +4,7 @@ seoTitle: "第2次・第3次産業就業者比率 市区町村ランキング �
 description: 人口が同じ10万人台でも、農林漁業以外で働く人の割合には11.99ポイントの開きがあります。2020年の103市区で上位と下位の顔ぶれと、自分の市の見方を整理します。
 slug: secondary-employed-people-ratio-tertiary-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

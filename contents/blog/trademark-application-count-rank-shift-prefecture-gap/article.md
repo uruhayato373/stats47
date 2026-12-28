@@ -4,7 +4,7 @@ seoTitle: "商標出願件数 都道府県ランキング｜商標登録件数�
 description: 商標出願件数の1位は東京都の52,542件ですが、登録件数に替えると順位は動くのでしょうか。2024年の47都道府県で、順位が入れ替わる県と動かない県を比べます。
 slug: trademark-application-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

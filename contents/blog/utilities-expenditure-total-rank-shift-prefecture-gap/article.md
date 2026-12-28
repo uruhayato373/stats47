@@ -4,7 +4,7 @@ seoTitle: "光熱・水道費 都道府県ランキング 2025年｜上下水道
 description: 光熱・水道費の1位は青森市の387,697円ですが、上下水道料では札幌市が43位まで下がります。2025年の県庁所在市の二人以上世帯で、2つの支出の関係と食い違いを読みます。
 slug: utilities-expenditure-total-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

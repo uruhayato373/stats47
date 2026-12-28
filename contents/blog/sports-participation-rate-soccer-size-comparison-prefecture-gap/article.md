@@ -4,7 +4,7 @@ seoTitle: "サッカーをした人の割合 都道府県ランキング｜サ�
 description: 野球をした人の割合がサッカーを上回るのは45地域で、逆転は静岡県だけです。2021年のサッカーをした人の割合で1位の愛知県と、野球との差が最大の秋田県を比べ、種目ごとの地域差を読み解きます。
 slug: sports-participation-rate-soccer-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

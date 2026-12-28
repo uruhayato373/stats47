@@ -4,7 +4,7 @@ seoTitle: "さしみ盛合わせ消費量 都道府県ランキング 購入量�
 description: さしみ盛合わせの購入量がほぼ同じでも、支出額は最大1,257円も開きます。2025年の家計調査から、購入量が近い県庁所在市どうしの支出の違いと、傾向から外れる市を読み解きます。
 slug: sashimi-platter-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

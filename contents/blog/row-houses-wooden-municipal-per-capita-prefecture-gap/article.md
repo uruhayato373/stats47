@@ -4,7 +4,7 @@ seoTitle: "長屋建住宅数の市区町村ランキング【2023年】人口1,
 description: 木造長屋の戸数で1位の市と、人口当たりで1位の町は別です。2023年の市区町村別データで、総数と人口1,000人当たりの順位がどれだけ割れるかを、同じ県の中の差まで含めて読み解きます。
 slug: row-houses-wooden-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

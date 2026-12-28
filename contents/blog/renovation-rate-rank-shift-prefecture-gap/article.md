@@ -4,7 +4,7 @@ seoTitle: "リフォーム工事実施率 都道府県ランキング: 耐震改
 description: 同じ持ち家の工事でも、順位は大きく入れ替わります。リフォーム工事実施率の1位と、耐震改修工事実施率との順位差を2023年の47都道府県で確かめます。
 slug: renovation-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

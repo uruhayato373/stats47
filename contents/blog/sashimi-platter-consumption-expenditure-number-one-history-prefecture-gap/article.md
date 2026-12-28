@@ -4,7 +4,7 @@ seoTitle: "さしみ盛合わせへの支出 推移 都道府県ランキング�
 description: 2000年に1位だった長崎市は2025年に5位でした。さしみ盛合わせへの支出で1位が17回入れ替わった2000年から2025年の推移と、上位に立った都市を読み解きます。
 slug: sashimi-platter-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

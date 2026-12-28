@@ -4,7 +4,7 @@ seoTitle: "6次産業農業生産関連事業体数の都道府県ランキン�
 description: 長野県が2,490事業体で1位でも、5年間で29地域が増え18地域が減りました。農産加工の6次産業事業体数の増減を、茨城県や福岡県の推移とあわせて読み解きます。
 slug: sixth-industry-agriculture-entities-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

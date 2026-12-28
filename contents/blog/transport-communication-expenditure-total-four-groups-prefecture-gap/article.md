@@ -4,7 +4,7 @@ seoTitle: "交通・通信費 都道府県ランキング 消費支出総額と�
 description: 富山市の交通・通信費は751,729円で1位ですが、消費支出総額は5位です。県庁所在市の二人以上世帯で、交通・通信費の比重が大きい市と、消費支出全体との食い違いを読み解きます。
 slug: transport-communication-expenditure-total-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

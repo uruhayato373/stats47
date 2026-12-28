@@ -4,7 +4,7 @@ seoTitle: "酢消費量 都道府県ランキング：宇都宮市と那覇市�
 description: 酢の購入量が多い街は、しょう油も多いとは限りません。2025年の県庁所在市の家計調査で、酢が3位の宇都宮市としょう油が1位の和歌山市を比べ、上位の重なりの少なさを読み解きます。
 slug: vinegar-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

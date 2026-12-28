@@ -4,7 +4,7 @@ seoTitle: "特別支援学校生徒数 推移 都道府県 2007年度から2024�
 description: 特別支援学校の生徒数は2007年度から2024年度の17年間で、47都道府県のうち46で増えました。最大83.9%増の埼玉県から、ほぼ横ばいの鳥取県、減った岩手県までの差を比べます。
 slug: special-needs-school-students-public-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

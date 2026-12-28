@@ -4,7 +4,7 @@ seoTitle: "専修学校数 都道府県ランキング｜専修学校生徒数�
 description: 専修学校数1位の東京都は386校で、最下位の徳島県の27.57倍です。2024年度の学校数と生徒数を47都道府県で比べ、片方だけ中央値を超える県を示します。
 slug: specialized-school-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

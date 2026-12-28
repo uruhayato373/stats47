@@ -4,7 +4,7 @@ seoTitle: "衛生費 都道府県ランキング：額と割合で順位が最�
 description: 衛生費の額で1位の東京都は割合でも1位でした。一方、鳥取県は額45位から割合15位へ、兵庫県は額8位から割合37位へ動きます。額と割合の順位差の全体像を2022年度の47都道府県で確かめます。
 slug: sanitation-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

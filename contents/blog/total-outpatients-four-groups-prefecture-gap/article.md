@@ -4,7 +4,7 @@ seoTitle: "外来患者延数 都道府県ランキング｜高血圧の外来�
 description: 外来患者延数が多い県ほど高血圧の外来受療率は低めという、弱い負の関係が2023年の47都道府県で見えました。東京都や島根県など、傾向から外れる県も読み解きます。
 slug: total-outpatients-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

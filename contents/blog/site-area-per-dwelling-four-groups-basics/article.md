@@ -4,7 +4,7 @@ seoTitle: "住宅の敷地面積 都道府県ランキング｜持ち家の延�
 description: 敷地は広いのに家は小さい県があります。2023年の住宅の敷地面積と持ち家住宅の延べ面積を比べ、両方高い地域と片方だけ高い地域の違いを整理します。
 slug: site-area-per-dwelling-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "標準化死亡率 推移 都道府県 1975年から2020年の順位�
 description: 年齢構成をそろえた死亡率は、1975年から2020年の45年で47都道府県すべてが下がりました。それでも高い側の順位は入れ替わっています。沖縄県や滋賀県の動きから、長期の変化と地域差の読み方を解説します。
 slug: standardized-mortality-rate-per-1000-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

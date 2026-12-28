@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設在所者数 推移 都道府県ランキン�
 description: 全47都道府県で増えたのに、県の差は縮まりませんでした。2000年から2023年の介護老人福祉施設在所者数を追い、東京都の1位と鳥取県の最下位から、最大と最小の倍率が広がった経過を読みます。
 slug: special-nursing-home-residents-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

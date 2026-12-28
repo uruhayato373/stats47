@@ -4,7 +4,7 @@ seoTitle: "今の場所に住んで5年未満の人の割合 都道府県ラン�
 description: 東京都は今の場所に住んで5年未満の人の割合が31.7％で1位です。5年前に別の市区町村に住んでいた人の割合との差を47都道府県で比べ、順位が食い違う県を読み解きます。
 slug: residence-under-5-years-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "居住室数（借家）の市区町村ランキング｜人口10万�
 description: 人口が近い市でも借家の部屋数には大きな開きがあります。人口10万人以上15万人未満の100市区で、居住室数（借家）の最大は最小の1.7倍でした。両端と中央の読み方を整理します。
 slug: rooms-per-dwelling-rented-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

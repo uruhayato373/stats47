@@ -4,7 +4,7 @@ seoTitle: "外国人延べ宿泊者数 都道府県ランキング｜全体の�
 description: 東京都が外国人延べ宿泊者数で2位の大阪府を大きく引き離す一方、全体の宿泊者数と順位が食い違う県もあります。2024年の47都道府県で、中央値による4群の分け方から偏りのある県を読み解きます。
 slug: total-overnight-guests-foreign-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

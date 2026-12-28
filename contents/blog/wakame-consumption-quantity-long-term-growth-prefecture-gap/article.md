@@ -4,7 +4,7 @@ seoTitle: "わかめ消費量 推移 都道府県別 2007年から2025年の減�
 description: わかめの購入量は、2007年から2025年に47都市のうち43都市で減りました。大きく減った都市と増えた都市の違いを、県庁所在市の家計調査の値で整理します。
 slug: wakame-consumption-quantity-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

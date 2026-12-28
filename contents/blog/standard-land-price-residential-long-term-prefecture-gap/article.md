@@ -4,7 +4,7 @@ seoTitle: "標準価格 推移 都道府県 1976年から2024年の県の差は�
 description: 住宅地の標準価格は1976年から2024年で全47地域が上昇しました。それでも県の差は広がったのか、最大と最小の倍率や中央50%の幅から読み解きます。
 slug: standard-land-price-residential-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

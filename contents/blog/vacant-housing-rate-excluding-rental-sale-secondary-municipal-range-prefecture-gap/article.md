@@ -4,7 +4,7 @@ seoTitle: "賃貸・売却用及び二次的住宅を除く空き家率の市区
 description: 同じ県の中でも、賃貸・売却に出ていない空き家の割合は市区町村で大きく違います。高知県と三重県では県内の最大と最小の差が26.5ポイントに達し、大阪府は4.8ポイントです。2023年の市区町村別データで県内差を読みます。
 slug: vacant-housing-rate-excluding-rental-sale-secondary-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

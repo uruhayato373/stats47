@@ -4,7 +4,7 @@ seoTitle: "市街化調整区域面積比率 都道府県ランキング 2018年
 description: 市街化調整区域面積比率の1位は奈良県の81.6％です。2018年度から2023年度にかけて中央値はほぼ動かず、半数の県は変化なしでした。減少が最大だった静岡県の動きも読み解きます。
 slug: urbanization-control-area-ratio-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

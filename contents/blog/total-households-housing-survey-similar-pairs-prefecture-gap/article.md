@@ -4,7 +4,7 @@ seoTitle: "総世帯数 都道府県ランキング 2023年｜世帯数が近い
 description: 総世帯数がほぼ同じでも、共同住宅の戸数が大きく食い違う県があります。2023年の47都道府県で、世帯数が近い県どうしの共同住宅数の差を戸数で確かめ、小さい差と大きい差の目安を示します。
 slug: total-households-housing-survey-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

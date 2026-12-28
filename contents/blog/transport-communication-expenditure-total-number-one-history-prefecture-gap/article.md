@@ -4,7 +4,7 @@ seoTitle: "交通・通信費 推移 都道府県ランキング 2010年から20
 description: 交通・通信費の1位は2010年から2025年に14回入れ替わりました。2025年は富山市が751,729円で1位です。宇都宮市や金沢市の推移から、1位が定まらない様子を読みます。
 slug: transport-communication-expenditure-total-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "長屋建住宅比率 都道府県ランキング 共同住宅比率�
 description: 長屋建住宅比率の1位は山口県の4.3％です。沖縄県は最下位でも共同住宅比率では2位に入り、2023年の2指標の相関係数は-0.17です。順位が食い違う県を読み解きます。
 slug: row-house-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

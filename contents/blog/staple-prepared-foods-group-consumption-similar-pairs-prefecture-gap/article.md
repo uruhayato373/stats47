@@ -4,7 +4,7 @@ seoTitle: "主食的調理食品への支出 都道府県ランキング 富山�
 description: 主食的調理食品への支出が近くても、調理食品全体では差が開く市があります。富山市と青森市を例に、支出が近い組での差と2つの指標の関係を2025年の家計調査から読み解きます。
 slug: staple-prepared-foods-group-consumption-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

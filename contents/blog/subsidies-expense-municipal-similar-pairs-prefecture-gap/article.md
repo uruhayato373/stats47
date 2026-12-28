@@ -4,7 +4,7 @@ seoTitle: "補助費等 都道府県ランキング 2022年度：近い県で扶
 description: 補助費等の順位が隣り合う愛知県と神奈川県でも、扶助費には約3,900億円の開きがあります。2022年度の市町村財政の合計から、近いのに外れる組を読み解きます。
 slug: subsidies-expense-municipal-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "社会福祉費 市区町村ランキング 人口1人当たりの社
 description: 人口1人当たりの社会福祉費が高い市区町村は、どの県に集まっているのでしょうか。2022年度の上位100市区町村を県別に数え、北海道・鹿児島県・沖縄県への集まり方と、県内での割合の違いを読み解きます。
 slug: social-welfare-expense-municipal-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

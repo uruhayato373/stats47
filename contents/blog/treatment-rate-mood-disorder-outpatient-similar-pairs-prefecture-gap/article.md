@@ -4,7 +4,7 @@ seoTitle: "気分障害（うつ病を含む）の受療率（外来）都道府
 description: 気分障害の外来受療率が1人しか違わないのに、精神疾患全体では125人も開く県の組があります。2023年の患者調査から、岩手県と広島県などの食い違いを読み解きます。
 slug: treatment-rate-mood-disorder-outpatient-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

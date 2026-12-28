@@ -4,7 +4,7 @@ seoTitle: "さけ消費量 推移 都道府県 2007年から2025年の変化と�
 description: さけの購入量は、2009年の山から2025年にかけて大きく下がりました。2007年から2025年の推移と、県庁所在市ごとに減り方が違う様子を家計調査から読み解きます。
 slug: salmon-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

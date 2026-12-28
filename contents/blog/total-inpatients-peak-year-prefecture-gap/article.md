@@ -4,7 +4,7 @@ seoTitle: "在院患者延数 推移 都道府県ランキング 1975年から20
 description: 東京都は在院患者延数33,741,062人で1位でも、47地域の中央値は2001年を境に減っています。県ごとのピークの年と、ピークからの減り方の差を読み解きます。
 slug: total-inpatients-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

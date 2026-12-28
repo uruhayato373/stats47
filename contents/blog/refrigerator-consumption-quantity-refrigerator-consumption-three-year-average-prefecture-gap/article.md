@@ -4,7 +4,7 @@ seoTitle: "電気冷蔵庫購入数量の都道府県ランキング｜単年と
 description: 単年の順位は標本の揺れで大きく入れ替わります。2025年の電気冷蔵庫購入数量で1位の高松市は3年平均でも上位に残るのか、仙台市や福島市の食い違いとあわせて確かめます。
 slug: refrigerator-consumption-quantity-refrigerator-consumption-three-year-average-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

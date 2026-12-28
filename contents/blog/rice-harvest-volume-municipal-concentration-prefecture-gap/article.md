@@ -4,7 +4,7 @@ seoTitle: "水稲収穫量（水稲（子実用）の収穫量）市区町村別
 description: 県内で最大の市区町村が水稲収穫量の半分を占める県もあれば、1割に満たない県もあります。沖縄県石垣市と北海道旭川市を軸に、2024年の市区町村別の値で県ごとの集中度の違いを読み解きます。
 slug: rice-harvest-volume-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "さといも消費量 都道府県ランキング｜購入量と支�
 description: さといもを多く買う市は、多くお金も使っているのでしょうか。2025年の家計調査をもとに、消費量と支出額の上位10地域を比べ、宇都宮市と東京都区部という食い違う2市を実数で読み解きます。
 slug: taro-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

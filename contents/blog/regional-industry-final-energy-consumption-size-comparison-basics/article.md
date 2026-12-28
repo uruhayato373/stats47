@@ -4,7 +4,7 @@ seoTitle: "産業部門の最終エネルギー消費量 都道府県ランキ�
 description: 産業部門が家庭部門を上回る地域が43ある一方、家庭部門が上回る地域は4つだけです。2023年度の最終エネルギー消費量を47都道府県で比べ、差の大きい県と逆転する県を読み解きます。
 slug: regional-industry-final-energy-consumption-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

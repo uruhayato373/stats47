@@ -4,7 +4,7 @@ seoTitle: "大卒初任給 都道府県ランキング 女性所定内給与額�
 description: 大卒初任給の1位は東京ではなく秋田県でした。女性の給与額より初任給が高いのは8県だけで、多くの県では逆です。新卒の入口と平均で順位が食い違う県を読み解きます。
 slug: starting-salary-university-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "借家数 市区町村ランキング 人口1,000人当たりの借�
 description: 人口がほぼ同じでも、借りて住む家の多さは大きく分かれます。人口10万人以上15万人未満の100市区で、人口1,000人当たりの借家数の差と上位・下位の顔ぶれを読み解きます。
 slug: rented-dwellings-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

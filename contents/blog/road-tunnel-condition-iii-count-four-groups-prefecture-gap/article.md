@@ -4,7 +4,7 @@ seoTitle: "道路トンネルの判定区分Ⅲの施設数 都道府県ラン�
 description: 道路トンネルの判定区分Ⅲは北海道が181本で最多です。診断済総数との相関係数は0.86と強く、片方だけ中央値を超える県も10県あります。群馬県と兵庫県の食い違いを2025年度の47都道府県で読み解きます。
 slug: road-tunnel-condition-iii-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

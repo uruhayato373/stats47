@@ -4,7 +4,7 @@ seoTitle: "完全失業率の市区町村別ランキングと県内の差(2020�
 description: 同じ県の中でも、完全失業率は市区町村で大きく違います。2020年の1740市区町村から、県内の差が大きい県と小さい県を読み解きます。
 slug: unemployment-rate-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

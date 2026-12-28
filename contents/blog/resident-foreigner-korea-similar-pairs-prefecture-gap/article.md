@@ -4,7 +4,7 @@ seoTitle: "在留外国人数（韓国）の都道府県ランキング：韓国
 description: 在留韓国・朝鮮人数がほぼ同じでも、外国人総数が10万人以上開く県があります。山口県と静岡県の組を中心に、2024年の47都道府県で2つの指標の関係を読み解きます。
 slug: resident-foreigner-korea-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

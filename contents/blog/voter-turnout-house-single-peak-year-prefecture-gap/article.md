@@ -4,7 +4,7 @@ seoTitle: "衆議院議員選挙投票率（小選挙区） 推移 都道府県�
 description: 小選挙区の投票率は2009年に中央値70.91％の山を迎え、2021年には56.32％まで下がりました。1996年から2021年の長い変化と、県ごとの下がり方の違いを読み解きます。
 slug: voter-turnout-house-single-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

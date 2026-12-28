@@ -4,7 +4,7 @@ seoTitle: "年間商品販売額 都道府県ランキング｜小売業が商�
 description: 東京都では小売業の販売額が商業全体の0.11倍、奈良県では0.60倍です。2020年の年間商品販売額を商業全体と並べ、小売業の比重が県ごとにどれほど違うかを読み解きます。
 slug: retail-annual-sales-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

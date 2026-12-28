@@ -4,7 +4,7 @@ seoTitle: "客室稼働率 都道府県ランキング｜2019年から2024年の
 description: 客室稼働率は2024年に東京都が80.4％で1位でしたが、2019年より上がったのは6地域だけでした。島根県や富山県の上昇と沖縄県の落ち込みを、5年間の変化で読み解きます。
 slug: room-utilization-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

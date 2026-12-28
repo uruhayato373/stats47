@@ -4,7 +4,7 @@ seoTitle: "二次的住宅 都道府県ランキング 2023年｜賃貸・売却
 description: 二次的住宅が多い県が、賃貸・売却用を除く空き家でも上位とは限りません。2023年の2つの区分の順位を47都道府県で比べ、山梨県や福岡県など順位が大きく動く県を読み解きます。
 slug: vacant-housing-secondary-residences-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

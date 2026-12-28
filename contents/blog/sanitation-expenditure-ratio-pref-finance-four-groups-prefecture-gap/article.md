@@ -4,7 +4,7 @@ seoTitle: "衛生費割合 都道府県ランキング｜民生費割合との�
 description: 衛生費割合が高い県は民生費割合も高いのか。2022年度の都道府県財政で、東京都や徳島県のように2つの順位が大きく食い違う県と、両方が高い県を比べて分かることを整理します。
 slug: sanitation-expenditure-ratio-pref-finance-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

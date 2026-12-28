@@ -4,7 +4,7 @@ seoTitle: "総面積 都道府県ランキング｜可住地面積との倍率�
 description: 総面積が18位の高知県で、可住地面積は39位まで下がります。2024年の総面積と可住地面積を47都道府県で比べ、倍率が最大6.12倍から最小1.43倍まで開く様子と、傾向から外れる県を読み解きます。
 slug: total-area-excluding-northern-territories-and-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "未婚者割合（男性 40〜44歳）都道府県ランキングと�
 description: 男性の未婚者割合は47都道府県すべてで女性を上回ります。2025年の男性40〜44歳と女性45〜49歳を比べ、差が最大の栃木県と最小の鹿児島県から、数字の読み方を示します。
 slug: unmarried-ratio-male-40-44-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

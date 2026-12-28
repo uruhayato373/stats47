@@ -4,7 +4,7 @@ seoTitle: "公営企業総投資額 都道府県ランキング｜自主財源�
 description: 公営企業への投資額が多い県は、財政の規模も大きいのでしょうか。2022年度の公営企業総投資額と自主財源額を47都道府県で比べ、強い正の関係と、そこから外れる山口県・岐阜県などを読み解きます。
 slug: total-public-enterprise-investment-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

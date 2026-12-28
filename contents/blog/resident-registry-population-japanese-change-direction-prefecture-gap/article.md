@@ -4,7 +4,7 @@ seoTitle: "住民基本台帳の日本人人口 都道府県ランキング 転�
 description: 2019年から2024年に日本人人口が増えたのは東京都だけで、その東京都は転入者数が減っていました。人口と転入者数の増減が食い違う5地域を、長野県や山梨県の実数で確かめます。
 slug: resident-registry-population-japanese-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

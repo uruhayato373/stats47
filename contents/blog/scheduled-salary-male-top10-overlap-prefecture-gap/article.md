@@ -4,7 +4,7 @@ seoTitle: "所定内給与額（男）都道府県ランキング｜大卒初任
 description: 男性の給与で上位でも、大卒初任給は27位まで下がる県があります。2023年の47都道府県で、給与と初任給が重なる県と食い違う県を比べます。
 slug: scheduled-salary-male-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "特別支援学校生徒数 都道府県ランキング｜学校数�
 description: 特別支援学校の生徒数は東京都が最多でも、学校数の1位は北海道です。2024年度の公立校を対象に、生徒数と学校数の関係、順位が大きくずれる県、1校当たりの規模の違いを確かめます。
 slug: special-needs-school-students-public-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

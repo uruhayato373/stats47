@@ -4,7 +4,7 @@ seoTitle: "タクシー代への支出 推移 都道府県|5年おきの中央�
 description: タクシー代への支出の中央値は、5年おきの6時点では2020年が最も低く、2025年は増加に転じました。2000年の水準には届かず、市ごとに戻り方が大きく違う25年の変化を読み解きます。
 slug: taxi-fare-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

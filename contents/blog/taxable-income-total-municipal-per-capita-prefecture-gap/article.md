@@ -4,7 +4,7 @@ seoTitle: "課税対象所得 市区町村ランキング 人口1人当たりの
 description: 総額で1位の市が、人口当たりでは37位にとどまります。2024年度の課税対象所得を総数と人口1人当たりで比べ、上位に並ぶ市区町村の顔ぶれがどう変わるかを明らかにします。
 slug: taxable-income-total-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "道路橋りょう費 推移 都道府県ランキング: 2000年度�
 description: 道路橋りょう費の47都道府県の中央値は2000年度の385.5億円から2008年度に227.8億円まで下がり、2022年度は317.4億円でした。底の年が県ごとにばらける様子を2000年度から2022年度のデータで読み解きます。
 slug: road-bridge-expense-municipal-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

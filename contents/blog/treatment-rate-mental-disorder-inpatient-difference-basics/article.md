@@ -4,7 +4,7 @@ seoTitle: "精神及び行動の障害の受療率（入院）都道府県ラン
 description: 精神疾患の入院受療率は鹿児島県で413人、神奈川県で103人です。気分障害（うつ病を含む）が占める部分は、滋賀県の5.58分の1から徳島県の14.57分の1まで開きます。2023年のデータで読み解きます。
 slug: treatment-rate-mental-disorder-inpatient-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

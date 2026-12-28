@@ -4,7 +4,7 @@ seoTitle: "さといもへの支出 推移 都道府県 2000年から2025年の�
 description: 2000年から2025年の25年間で、さといもへの支出が半分以下になった県庁所在市は4市ありました。福井市と山口市は増え、那覇市は大きく減っています。減り方の差を中央値と増減率で読み解きます。
 slug: taro-consumption-expenditure-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

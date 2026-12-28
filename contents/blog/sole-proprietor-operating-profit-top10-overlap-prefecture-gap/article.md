@@ -4,7 +4,7 @@ seoTitle: "個人企業の営業利益 都道府県ランキング｜従業者1�
 description: 個人企業の営業利益で福井県は9位なのに、従業者1人当たり売上高は39位です。2025年の47都道府県で上位10地域の重なりと、片方だけ上位の地域を確かめます。
 slug: sole-proprietor-operating-profit-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

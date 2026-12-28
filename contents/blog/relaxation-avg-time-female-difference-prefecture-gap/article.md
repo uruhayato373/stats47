@@ -4,7 +4,7 @@ seoTitle: "休養・くつろぎの平均時間（女性）都道府県ランキ
 description: 女性の休養・くつろぎ時間は北海道と秋田県が122分で最長です。男性との差は富山県で16分も開き、女性が長い地域は少数派でした。2021年の47都道府県で男女差の大きさと向きを読み解きます。
 slug: relaxation-avg-time-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

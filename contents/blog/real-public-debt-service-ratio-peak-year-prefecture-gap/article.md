@@ -4,7 +4,7 @@ seoTitle: "実質公債費比率 推移 都道府県 2011年度の山から2024�
 description: 都道府県の借金返済の重さは、中央値で見ると2011年度の15.3％を山に下がりました。2008年度と2024年度を比べると増加は7地域、減少は40地域です。地域ごとの違いを読み解きます。
 slug: real-public-debt-service-ratio-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

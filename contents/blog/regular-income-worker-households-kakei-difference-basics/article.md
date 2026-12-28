@@ -4,7 +4,7 @@ seoTitle: "経常収入 都道府県ランキング 2025年: 消費支出との�
 description: 毎月の収入から支出を引いた余裕は、県庁所在市の勤労者世帯でどこまで開くのでしょうか。2025年の経常収入と消費支出を比べ、差が最大の埼玉県と最小の兵庫県の実数を読み解きます。
 slug: regular-income-worker-households-kakei-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

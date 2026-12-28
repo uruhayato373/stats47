@@ -4,7 +4,7 @@ seoTitle: "交通事故発生件数 都道府県ランキング｜負傷者数�
 description: 交通事故の多い県は件数でも負傷者数でもほぼ同じ顔ぶれです。2024年の47都道府県で、順位が動く16地域と動かない31地域を整理し、最大の差を示す佐賀県などの値を確かめます。
 slug: traffic-accident-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

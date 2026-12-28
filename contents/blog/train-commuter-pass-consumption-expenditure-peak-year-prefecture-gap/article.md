@@ -4,7 +4,7 @@ seoTitle: "鉄道通勤定期代への支出 推移 都道府県 中央値は200
 description: 定期代の支出は2000年から2025年でどう動いたのでしょうか。2025年はさいたま市の世帯が33,306円で1位でした。県庁所在市47地域の中央値は2008年の5,764円が最大で、2025年は3,417円です。市ごとに山の年がずれる様子を読み解きます。
 slug: train-commuter-pass-consumption-expenditure-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

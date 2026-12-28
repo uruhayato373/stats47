@@ -4,7 +4,7 @@ seoTitle: "空き家比率 推移 都道府県 1978年から2023年の1位交代
 description: 空き家比率の1位は1978年の大阪府から2023年の徳島県へ、4回替わりました。47地域すべてが増えた45年の変化と、地域ごとに違う動きを読み解きます。
 slug: vacant-housing-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

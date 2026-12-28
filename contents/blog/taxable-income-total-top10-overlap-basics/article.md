@@ -4,7 +4,7 @@ seoTitle: "課税対象所得（総数）都道府県ランキング｜総額と
 description: 課税対象所得の総額で東京都は鳥取県の55.39倍ですが、納税者1人当たりでは1.78倍です。総額上位10地域と1人当たり上位10地域の重なりと食い違いを、2024年度の数値で読み解きます。
 slug: taxable-income-total-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

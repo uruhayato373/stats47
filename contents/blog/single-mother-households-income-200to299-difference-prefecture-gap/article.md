@@ -4,7 +4,7 @@ seoTitle: "所得200〜299万円の母子世帯数 都道府県ランキング�
 description: 母子世帯の所得階層は、県によって多い層が逆転します。所得200〜299万円の母子世帯数は東京都が1位ですが、100〜199万円との差が県でどう違うかを2022年の数値で読み解きます。
 slug: single-mother-households-income-200to299-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

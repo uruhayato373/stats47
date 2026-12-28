@@ -4,7 +4,7 @@ seoTitle: "積立金 都道府県ランキング 2022年度｜繰入金との食
 description: 積立金が多い県は繰入金も多いのか。2022年度の都道府県財政で、東京都の1位から茨城県や島根県など順位差の大きい県まで、2つの指標の食い違いを読み解きます。
 slug: reserve-funds-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

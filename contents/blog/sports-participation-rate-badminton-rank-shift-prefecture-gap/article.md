@@ -4,7 +4,7 @@ seoTitle: "バドミントンをした人の割合 都道府県ランキング�
 description: バドミントン3位の東京都はつりが47位でした。2021年の社会生活基本調査から、バドミントンとつりをした人の割合の順位が大きく食い違う県を読み解きます。
 slug: sports-participation-rate-badminton-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

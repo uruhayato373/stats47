@@ -4,7 +4,7 @@ seoTitle: "警備員の平均年収 都道府県ランキング｜介護職員�
 description: 警備員の年収1位の三重県は、介護職員より159.7万円高い県です。一方で差の向きは県によって分かれ、広島県のように介護職員が大きく上回る県もあります。2023年の県別データで両職種の年収差を読み解きます。
 slug: security-guard-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

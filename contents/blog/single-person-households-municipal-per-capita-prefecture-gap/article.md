@@ -4,7 +4,7 @@ seoTitle: "単独世帯数の市区町村ランキング|人口1,000人当たり
 description: 一人暮らしが多い街は、総数で見るか人口当たりで見るかで顔ぶれが変わります。人口1万人以上の1198市区町村で、総数の上位と人口当たりの上位の違いを明らかにします。
 slug: single-person-households-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

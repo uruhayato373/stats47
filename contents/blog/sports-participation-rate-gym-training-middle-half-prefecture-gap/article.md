@@ -4,7 +4,7 @@ seoTitle: "器具を使ったトレーニングをした人の割合 都道府�
 description: 東京都と神奈川県が並んで1位に立つ器具トレーニングと、北海道が1位のスキー・スノーボード。2021年の行動者率で、中央50%の幅から地域差の広さを比べます。
 slug: sports-participation-rate-gym-training-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "短期入所生活介護利用者数 推移 都道府県ランキン�
 description: 21年間で全47地域が増えた一方、2021年の中央値は2018年のピークを下回りました。短期入所生活介護の利用者数の推移と、県ごとの減り方の違いを読み解きます。
 slug: short-stay-care-users-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

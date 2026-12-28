@@ -4,7 +4,7 @@ seoTitle: "大学卒業者に占める就職者の割合 都道府県ランキ�
 description: 就職者の割合と無業者率を足しても、47地域すべてで100に届きません。埼玉県の11.6ポイントから鳥取県の33.5ポイントまで、2023年度の開きを確かめます。
 slug: university-graduates-job-ratio-share-check-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

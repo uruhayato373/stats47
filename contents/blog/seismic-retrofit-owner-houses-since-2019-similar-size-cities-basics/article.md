@@ -4,7 +4,7 @@ seoTitle: "耐震改修工事をした持ち家数 市区町村ランキング�
 description: 人口がほぼ同じ市区でも、耐震改修をした持ち家の数は大きく違います。人口20万人以上30万人未満の48市区で、2023年の人口1,000人当たりの値を比べ、差の大きさと読み方を確かめます。
 slug: seismic-retrofit-owner-houses-since-2019-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

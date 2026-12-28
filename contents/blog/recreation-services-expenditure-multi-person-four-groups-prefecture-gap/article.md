@@ -4,7 +4,7 @@ seoTitle: "教養娯楽サービス費 都道府県ランキング｜用品費�
 description: 教養娯楽サービス費の1位は埼玉県で31,085円、最下位の沖縄県の3.13倍です。用品費との関係を散布図で確かめ、福岡県や新潟県のように順位が食い違う県を示します。
 slug: recreation-services-expenditure-multi-person-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

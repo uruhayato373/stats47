@@ -4,7 +4,7 @@ seoTitle: "糖尿病の受療率（外来）の都道府県ランキング：近
 description: 糖尿病の外来受療率が同じ水準でも、関節症の受療率は県によって大きく食い違います。2023年の患者調査から、近い組どうしの差の大きさと、2指標の関係の弱さを読み解きます。
 slug: treatment-rate-diabetes-outpatient-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

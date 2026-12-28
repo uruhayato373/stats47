@@ -4,7 +4,7 @@ seoTitle: "えび消費量 都道府県ランキング 2025年｜かに消費量
 description: えび消費量1位の岡山市は、かに消費量が0gで44位でした。2025年の県庁所在市47市で、えびの上位からかにの上位をどこまで予想できるかを、相関係数と順位の食い違いから読み解きます。
 slug: shrimp-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

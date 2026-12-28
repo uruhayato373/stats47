@@ -4,7 +4,7 @@ seoTitle: "調味料への支出の都道府県ランキング｜マヨネーズ
 description: 調味料への支出で6位の東京都区部は、マヨネーズ・マヨネーズ風調味料への支出では46位でした。2025年の県庁所在市の二人以上世帯で、2つの順位の食い違いと正の関係を読み解きます。
 slug: seasonings-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

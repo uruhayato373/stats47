@@ -4,7 +4,7 @@ seoTitle: "茶類への支出 推移 都道府県｜茶類消費支出額、2000
 description: 茶類への支出は5年おきの6時点で見ると中央値が2015年に最も低く、その後に持ち直しました。2000年から2025年の変化と、県庁所在市ごとに底の年がずれる様子を読み解きます。
 slug: tea-group-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

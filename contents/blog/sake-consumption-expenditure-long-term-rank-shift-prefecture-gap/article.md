@@ -4,7 +4,7 @@ seoTitle: "清酒への支出 推移 都道府県別 清酒消費支出額の200
 description: 清酒への支出は2000年から2025年で46地域が減りました。そのなかで東京都区部は増えて43位から8位に上がっています。県庁所在市の値で25年の順位の入れ替わりを読み解きます。
 slug: sake-consumption-expenditure-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

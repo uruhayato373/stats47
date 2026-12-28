@@ -4,7 +4,7 @@ seoTitle: "窃盗犯検挙率 推移 都道府県 1975年から2023年の1位交
 description: 2004年に中央値が底を打った窃盗犯検挙率で、1位は1975年から2023年の間に37回入れ替わりました。2023年の1位は島根県です。長い推移から、上位の顔ぶれの変化と県ごとの違いを読み解きます。
 slug: theft-criminal-arrest-rate-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

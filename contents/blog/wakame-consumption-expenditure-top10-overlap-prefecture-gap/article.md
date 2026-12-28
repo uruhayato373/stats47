@@ -4,7 +4,7 @@ seoTitle: "わかめへの支出 都道府県ランキング｜消費量との�
 description: わかめにお金をかける街と、たくさん買う街は同じとは限りません。2025年の家計調査で、わかめへの支出と消費量の上位10地域を比べ、福島市や青森市など順位が食い違う地域を示します。
 slug: wakame-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

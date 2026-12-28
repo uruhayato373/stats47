@@ -4,7 +4,7 @@ seoTitle: "水泳をした人の割合 都道府県ランキング｜水泳の�
 description: 水泳をした人の割合で4位の高知県は、ヨガをした人の割合では45位です。2021年の47都道府県で、片方だけ高い県、両方高い県、両方低い県を整理します。
 slug: sports-participation-rate-swimming-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "老衰による死亡者数 都道府県ランキング 肺炎との�
 description: 老衰と肺炎、どちらの死亡者数が多いかは県で入れ替わるのでしょうか。2024年の47都道府県を比べ、差が最大の東京都と最小の徳島県の実数から、傾向と外れる地域を読み解きます。
 slug: senility-death-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

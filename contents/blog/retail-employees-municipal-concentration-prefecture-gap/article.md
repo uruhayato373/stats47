@@ -4,7 +4,7 @@ seoTitle: "小売業従業者数の市区町村ランキング 県内最大の�
 description: 小売業で働く人は県内の大都市に偏るのか、複数の市区町村に散らばるのか。2021年の市区町村別データで、県内最大の市区町村が占める割合の差を読み解き、出店や就職の調べ方を示します。
 slug: retail-employees-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

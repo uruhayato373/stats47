@@ -4,7 +4,7 @@ seoTitle: "借家住宅の居住室の畳数 都道府県ランキング｜持�
 description: 借家の居住室はどの県でも持ち家より狭いのに、その開きは県で大きく違います。2023年の借家住宅と持ち家住宅の居住室の畳数を比べ、富山県と鹿児島県の差を読み解きます。
 slug: tatami-per-dwelling-rented-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

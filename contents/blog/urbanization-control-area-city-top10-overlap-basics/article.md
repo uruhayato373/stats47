@@ -4,7 +4,7 @@ seoTitle: "市街化調整区域面積 都道府県ランキング｜面積と�
 description: 市街化調整区域が広い県が、比率でも高いとは限りません。2023年度の面積と比率を比べ、上位10位が重なる6地域と、片方だけ上位に入る8地域を読み解きます。
 slug: urbanization-control-area-city-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "耐震改修工事をした持ち家数の市区町村ランキング
 description: 総数1位の大都市が、人口比では800位台まで下がります。2019年以降に耐震改修工事をした持ち家を、2023年の市区町村別に総数と人口1,000人当たりの両面から比べ、位置の読み方を示します。
 slug: seismic-retrofit-owner-houses-since-2019-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "家庭乗用車の最終エネルギー消費量 都道府県ラン�
 description: 家庭乗用車の最終エネルギー消費量は愛知県が1位です。家庭部門と順位を比べると多くの地域は近く、京都府や宮崎県などが大きく動きます。2023年度の47都道府県で、ずれの大きさと読み方を整理します。
 slug: regional-household-car-final-energy-consumption-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

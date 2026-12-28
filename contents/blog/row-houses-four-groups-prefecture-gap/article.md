@@ -4,7 +4,7 @@ seoTitle: "長屋建住宅数 都道府県ランキング 共同住宅数との�
 description: 長屋建住宅数が最も多い東京都は共同住宅数でも1位です。2023年の47都道府県を比べ、両者の強い正の関係と、順位が大きく食い違う沖縄県・山口県・大分県を読み解きます。
 slug: row-houses-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "未婚者割合 推移 都道府県 1980年から2025年の首位交�
 description: 首位の座は45年で2度動きました。男性40〜44歳の未婚者割合が1980年の沖縄県から東京都を経て、2025年に青森県へ移るまでを、データのある10時点で読みます。
 slug: unmarried-ratio-male-40-44-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

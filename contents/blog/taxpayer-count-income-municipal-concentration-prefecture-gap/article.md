@@ -4,7 +4,7 @@ seoTitle: "納税義務者数（所得割）の市区町村別ランキングと
 description: 県内で最大の市区町村が納税義務者の半分以上を占める県は3つ、1割に届かない県もあります。納税義務者数（所得割）の市区町村別の値から、県内の集中度の差を読み解きます。
 slug: taxpayer-count-income-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

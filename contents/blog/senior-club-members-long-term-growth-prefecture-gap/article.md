@@ -4,7 +4,7 @@ seoTitle: "老人クラブ会員数 推移 都道府県ランキング 2005年�
 description: 老人クラブの会員数は、2005年度から2023年度の18年間で47都道府県すべてが減りました。石川県の28.9%減から山形県の73.1%減まで、減り方の差を推移と増減率から読み解きます。
 slug: senior-club-members-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

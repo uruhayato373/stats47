@@ -4,7 +4,7 @@ seoTitle: "自主財源の割合 推移 都道府県 1975年度から2022年度�
 description: 東京都は89.1％で1位でも、中央付近の県の差は縮みました。1975年度から2022年度の自主財源の割合の推移を、中央値と中央50%の幅、4都県の動きで読み解きます。
 slug: self-financing-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

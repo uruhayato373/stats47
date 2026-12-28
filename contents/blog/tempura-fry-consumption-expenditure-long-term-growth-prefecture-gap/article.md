@@ -4,7 +4,7 @@ seoTitle: "天ぷら・フライへの支出 推移 都道府県ランキング:
 description: 天ぷら・フライへの支出は2000年から2025年で47地域すべてが増えたのに、伸びは地域で大きく割れました。佐賀市の164.9%から京都市の23.5%まで、25年の変化を読み解きます。
 slug: tempura-fry-consumption-expenditure-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

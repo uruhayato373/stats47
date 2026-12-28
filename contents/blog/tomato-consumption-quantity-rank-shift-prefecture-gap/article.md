@@ -4,7 +4,7 @@ seoTitle: "トマト消費量 都道府県ランキング｜豚肉消費量と�
 description: トマトをよく買う市が豚肉でも上位とは限りません。2025年の家計調査から、トマト消費量と豚肉消費量の順位が大きく食い違う福井市や札幌市を読み解きます。
 slug: tomato-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

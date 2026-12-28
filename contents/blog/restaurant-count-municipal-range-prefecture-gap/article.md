@@ -4,7 +4,7 @@ seoTitle: "飲食店数 市区町村ランキング|人口1,000人当たりの�
 description: 同じ県の中でも、人口1,000人当たりの飲食店数は市区町村で大きく開きます。県内の最大と最小の差が最も大きい東京都と、小さい滋賀県を比べ、出店を考える事業者向けに数字の読み方を整理します。
 slug: restaurant-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

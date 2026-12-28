@@ -4,7 +4,7 @@ seoTitle: "歳出決算総額の市区町村ランキング 人口1人当たり�
 description: 人口1人当たりの歳出決算総額が上位100に入る市区町村は、北海道に19と最も多く集まります。件数と県内の割合の両面から、2022年度の偏りを読み解きます。
 slug: total-expenditure-municipal-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

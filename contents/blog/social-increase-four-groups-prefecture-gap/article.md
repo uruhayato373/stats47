@@ -4,7 +4,7 @@ seoTitle: "社会増減数 都道府県ランキング 2024年｜人口増減率
 description: 社会増減数が上位でも人口増減率は中位という県があります。2024年の社会増減数と人口増減率を47都道府県で比べ、順位差と実数差の違いを北海道・広島県・沖縄県で読み解きます。
 slug: social-increase-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

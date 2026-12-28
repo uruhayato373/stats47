@@ -4,7 +4,7 @@ seoTitle: "道路実延長（一般国道）の都道府県ランキング｜市
 description: 国道では下位でも市町村道では上位に入る県があります。道路実延長（一般国道）と市町村道の順位を2023年度の47都道府県で比べ、埼玉県や東京都の食い違いと、その読み方を解説します。
 slug: road-national-route-length-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

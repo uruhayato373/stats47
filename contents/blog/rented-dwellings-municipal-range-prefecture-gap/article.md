@@ -4,7 +4,7 @@ seoTitle: "借家数の市区町村別ランキング｜人口1,000人当たり�
 description: 同じ県の中でも借家の多さは大きく開きます。人口1,000人当たりの借家数を2023年の市区町村別に比べ、県内の差が大きい県と小さい県の違いを、最大と最小の差、中ほどの幅、水準から整理します。
 slug: rented-dwellings-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

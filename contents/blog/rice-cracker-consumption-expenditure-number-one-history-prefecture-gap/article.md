@@ -4,7 +4,7 @@ seoTitle: "せんべいへの支出 推移 都道府県|せんべい消費支出
 description: せんべいへの支出の1位は、2000年から2025年のデータがある年で18回入れ替わりました。宇都宮市から福島市へ至る1位の変遷と、市ごとの差を家計調査から読み解きます。
 slug: rice-cracker-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

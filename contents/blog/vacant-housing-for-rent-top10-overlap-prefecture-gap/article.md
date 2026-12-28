@@ -4,7 +4,7 @@ seoTitle: "賃貸用の空き家 都道府県ランキング｜二次的住宅�
 description: 賃貸用の空き家で1位の東京都は、二次的住宅では11位でした。2023年の47都道府県で、上位10位が重なる5地域と、片方だけ上位の10地域を実数で確かめます。
 slug: vacant-housing-for-rent-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

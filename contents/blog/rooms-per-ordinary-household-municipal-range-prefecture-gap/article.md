@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり居住室数 市区町村ランキング・市区町�
 description: 同じ県の中でも、住まいの広さは大きく違います。1世帯当たり居住室数（普通世帯）を市区町村別に比べ、県内の差が大きい県と小さい県を明らかにします。
 slug: rooms-per-ordinary-household-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "住宅用電話加入数 推移 都道府県ランキング:1976年�
 description: 大阪府が守った固定電話の首位は、いま青森県にあります。住宅用電話加入数の1976年度から2024年度の推移で、1位が9回入れ替わった経過と、47地域すべてで値が減った様子を読み解きます。
 slug: residential-telephone-subscription-count-per-1000-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "短期入所生活介護事業所数 推移 都道府県 最大÷最�
 description: 全47都道府県で増えたのに、県どうしの差は広がりました。短期入所生活介護事業所数の2000年から2023年の推移を、最大÷最小の比が8.6倍から12.3倍になった変化とともにたどります。
 slug: short-stay-care-office-count-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

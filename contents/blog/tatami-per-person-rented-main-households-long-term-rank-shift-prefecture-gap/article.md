@@ -4,7 +4,7 @@ seoTitle: "1人当たり畳数 推移 都道府県 1978年から2023年の順位
 description: 借家の広さは全47地域で増えたのに、順位は大きく入れ替わりました。1978年から2023年の1人当たり畳数の推移から、順位を上げた県と下げた県を読み解きます。
 slug: tatami-per-person-rented-main-households-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

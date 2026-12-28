@@ -4,7 +4,7 @@ seoTitle: "住居地域面積 都道府県ランキング｜商業地域面積�
 description: 住居地域面積は全県で商業地域面積の2倍を超えています。2023年度の47都道府県を比べ、最小の東京都2.07倍から最大の栃木県15.11倍まで、差と倍率の読み方を整理します。
 slug: residential-district-area-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自殺者数 推移 都道府県別｜1975年から2023年の転換�
 description: 東京都は2023年に2,196人で1位でした。1975年から2023年の自殺者数の推移を、47都道府県の中央値とピークの年の違いから読み解きます。
 slug: suicide-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

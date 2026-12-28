@@ -4,7 +4,7 @@ seoTitle: "住宅地の公示価格中央値（100〜300㎡未満）都道府県
 description: 相関係数は0.98と高いのに、北海道は17位、宮崎県は16位も順位が動きます。住宅地の公示価格と取引単価を47都道府県で並べ、表計算で順位差を再現する手順と、ずれた県を示します。
 slug: residential-official-land-median-price-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

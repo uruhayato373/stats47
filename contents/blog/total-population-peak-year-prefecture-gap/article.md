@@ -4,7 +4,7 @@ seoTitle: "人口 推移 都道府県 総人口 1975年から2025年のピーク
 description: 東京都だけが2025年に人口のピークを迎えています。1975年から2025年の50年間で、各県の人口がいつ増加から減少へ転じたのかを国勢調査の年ごとの値で読み解きます。
 slug: total-population-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "脳血管疾患の受療率（入院）都道府県ランキング｜
 description: 脳血管疾患の入院で最も高い高知県は、外来では6位でした。入院と外来の受療率を47都道府県で比べ、山梨県や茨城県など順位が大きく動く県を読み解きます。
 slug: treatment-rate-cerebrovascular-inpatient-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

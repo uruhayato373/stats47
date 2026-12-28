@@ -4,7 +4,7 @@ seoTitle: "水洗化率（浄化槽人口）の市区町村ランキング 県�
 description: 同じ県の中で、浄化槽による水洗化率が0％から100％まで開く県があります。2023年度の1741市区町村を比べ、県内の差の大きさと分布の偏りを読み解きます。
 slug: septic-tank-flush-rate-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "在院患者延数 都道府県ランキング｜外来患者延数�
 description: 在院患者延数で最も多いのは東京都ですが、外来に替えると順位が動く県があります。2023年の47都道府県で、入院と外来の順位差を調べました。
 slug: total-inpatients-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

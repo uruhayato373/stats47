@@ -4,7 +4,7 @@ seoTitle: "合計特殊出生率 推移 都道府県別｜1980年から2024年�
 description: 47都道府県すべてで下がった合計特殊出生率。県どうしの差は、中央値に対する割合では広がり、最大と最小の倍率では縮みました。1980年から2024年の変化を、沖縄県・東京都・福井県の推移とあわせて読み解きます。
 slug: total-fertility-rate-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "調理パンへの支出 都道府県ランキング｜パンへの�
 description: 調理パンへの支出で3位の水戸市は、パンへの支出では39位に下がります。2025年の家計調査をもとに、2つの支出の順位が県庁所在市ごとにどれだけずれるのかを読み解きます。
 slug: savory-bread-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

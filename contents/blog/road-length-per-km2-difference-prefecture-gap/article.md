@@ -4,7 +4,7 @@ seoTitle: "道路実延長 都道府県ランキング|主要道路との倍率�
 description: 道路が最も密な県は、主要道路の厚みでも1位なのでしょうか。2023年度の道路実延長と主要道路実延長を47都道府県で比べ、倍率4.00倍から14.00倍の開きと、順位が食い違う県を読み解きます。
 slug: road-length-per-km2-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

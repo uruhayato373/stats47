@@ -4,7 +4,7 @@ seoTitle: "専修学校数 推移 都道府県別 1981年度から2024年度の�
 description: 東京都は2024年度も386校で1位でしたが、足並みは揃っていません。1981年度から2024年度の専修学校数の推移から、中央値が減少に転じた時期と県ごとの違いを読みます。
 slug: specialized-school-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

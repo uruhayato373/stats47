@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設定員数 都道府県ランキング｜有�
 description: 特養の定員が多い県は、有料老人ホームも多いのでしょうか。2023年の47都道府県で上位10位を比べると9地域が重なり、入れ替わるのは静岡県と群馬県です。散布図で順位が大きく開く県も確認します。
 slug: special-nursing-home-capacity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

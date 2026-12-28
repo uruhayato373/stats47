@@ -4,7 +4,7 @@ seoTitle: "米消費量 都道府県別ランキング 2025年｜県庁所在市
 description: 米をたくさん買う市が、米にお金を使う市とは限りません。2025年の家計調査で県庁所在市の米消費量と米への支出の順位を比べ、高松市や名古屋市など食い違う市を、1kgあたりの支出という見方もまじえて読み解きます。
 slug: rice-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

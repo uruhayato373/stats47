@@ -4,7 +4,7 @@ seoTitle: "日照時間 推移 都道府県別 1998年の底から2024年への�
 description: 日照時間の中央値は1998年に底を打ち、その後は戻りました。それでも1975年を下回る県が多数あります。底からの戻り方と1975年との比較で、県ごとの違いを1975年から2024年の推移で確かめます。
 slug: sunshine-hours-annual-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "衛生費の市区町村ランキング 人口1人当たりの衛生�
 description: 衛生費の総数が最大の市と、住民1人当たりで最大の町は別の顔ぶれでした。人口1万人以上の1212市区町村で、総数と人口当たりの順位がどれだけ離れるかを読み解きます。
 slug: sanitation-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

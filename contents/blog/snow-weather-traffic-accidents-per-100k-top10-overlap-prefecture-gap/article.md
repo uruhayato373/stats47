@@ -4,7 +4,7 @@ seoTitle: "降雪時（雪・みぞれ・ひょう）の交通事故発生件数
 description: 雪の多い県は高齢運転者の事故も多いのか。2025年の人口10万人当たりで見ると、降雪時の事故の上位10県のうち75歳以上が第1当事者の事故でも上位に入るのは山形県だけでした。両者の関係と、傾向から外れる県を読み解きます。
 slug: snow-weather-traffic-accidents-per-100k-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "死産数 都道府県ランキング2023年|死産率との順位の
 description: 死産数が多い県が死産率も高いとは限りません。2023年の死産数1位の東京都と、死産率1位の北海道を比べ、数と率で順位が大きく入れ替わる県を読み解きます。
 slug: stillbirths-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

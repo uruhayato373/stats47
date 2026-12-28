@@ -4,7 +4,7 @@ seoTitle: "空き家数の市区町村ランキング 人口1,000人当たりの
 description: 同じ県の中でも、町によって空き家の多さには大きな開きがあります。長野県では県内の最大と最小の差が883.3戸に達します。2023年の市区町村別の値から、差が大きい県と小さい県を比べ、読み違えやすい点も整理します。
 slug: vacant-houses-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

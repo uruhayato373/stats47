@@ -4,7 +4,7 @@ seoTitle: "自給的農家数 都道府県ランキング|販売農家数との�
 description: 自給的農家も販売農家も、2014年から2019年にかけて全47都道府県で減りました。福井県や埼玉県など、2つの区分で減り方が食い違う県を読み解きます。
 slug: subsistence-farm-households-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

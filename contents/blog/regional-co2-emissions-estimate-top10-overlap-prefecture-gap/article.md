@@ -4,7 +4,7 @@ seoTitle: "地域のCO₂排出量推計 都道府県ランキング｜家庭部
 description: 総量1位の東京都は家庭部門でも1位でしたが、岡山県や大分県は順位が大きく下がります。2023年度の47都道府県で、総量の上位から家庭部門の上位をどこまで予想できるかを確かめます。
 slug: regional-co2-emissions-estimate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "焼酎への支出(焼酎消費支出額) 都道府県別|近い市�
 description: 焼酎への支出が近い市どうしは、購入量もおおむね近いのでしょうか。2025年の家計調査をもとに、近い組の購入量の差と、大きく外れる盛岡市と大分市の例を単価の面から読み解きます。
 slug: shochu-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

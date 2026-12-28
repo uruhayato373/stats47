@@ -4,7 +4,7 @@ seoTitle: "旅行用かばん購入数量 都道府県別ランキング 2020年
 description: 購入数は減ったのに支出は倍増した都市があります。2025年の旅行用かばん購入数量の1位と、2020年から2025年に購入数量と支出が同じ向きに動いた都市・逆に動いた都市を、県庁所在市の値で整理します。
 slug: travel-bag-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

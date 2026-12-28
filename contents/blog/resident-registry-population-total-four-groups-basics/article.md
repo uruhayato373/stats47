@@ -4,7 +4,7 @@ seoTitle: "住民基本台帳の総人口 都道府県ランキング｜人口�
 description: 人口が多い県ほど女性優位は浅いのか。2024年の住民基本台帳の総人口と人口性比を47都道府県で比べ、相関係数0.30の弱い関係と、北海道・福岡県・兵庫県のように規模と男女比がずれる県を読み解きます。
 slug: resident-registry-population-total-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

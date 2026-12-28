@@ -4,7 +4,7 @@ seoTitle: "雇用者数 都道府県ランキング 他県で従業している�
 description: 雇用者数が最も多い東京都でも、他県へ通う人の数では神奈川県に及びません。2020年の47都道府県で、雇用者数と他県従業者数の関係と、傾向から外れる県を読み解きます。
 slug: regular-employees-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

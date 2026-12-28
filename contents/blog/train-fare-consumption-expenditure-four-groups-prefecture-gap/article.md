@@ -4,7 +4,7 @@ seoTitle: "鉄道運賃への支出 都道府県ランキング 通勤定期代�
 description: 鉄道運賃への支出で1位の東京都区部は、通勤定期代では5位です。2025年の家計調査から、運賃と定期代の高低が食い違う県庁所在市を読み解きます。
 slug: train-fare-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

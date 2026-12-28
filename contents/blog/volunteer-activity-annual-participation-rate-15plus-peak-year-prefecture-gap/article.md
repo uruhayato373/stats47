@@ -4,7 +4,7 @@ seoTitle: "ボランティア活動をした人の割合 推移 都道府県 198
 description: 47地域のすべてで値が下がりました。1981年から2021年の長い変化を、中央値の動きと県ごとのピークの違い、ピークからの減り幅から読み解きます。
 slug: volunteer-activity-annual-participation-rate-15plus-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

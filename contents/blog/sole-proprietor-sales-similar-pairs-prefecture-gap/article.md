@@ -4,7 +4,7 @@ seoTitle: "個人企業の売上高 都道府県ランキング 売上が近い�
 description: 個人企業の売上高が近い県どうしでも、営業利益には最大126.9万円の差が出ます。2025年の近い89組を比べ、東京都と兵庫県の組が例外的な大差かどうかを確かめます。
 slug: sole-proprietor-sales-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

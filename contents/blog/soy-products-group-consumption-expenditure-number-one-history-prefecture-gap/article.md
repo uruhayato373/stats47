@@ -4,7 +4,7 @@ seoTitle: "大豆加工品への支出 推移 都道府県ランキング 2000�
 description: 大豆加工品への支出で1位は2000年から2025年に16回入れ替わりました。福島市から富山市へ移るまでの長い変化と、47地域の中央値の動きを追います。
 slug: soy-products-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

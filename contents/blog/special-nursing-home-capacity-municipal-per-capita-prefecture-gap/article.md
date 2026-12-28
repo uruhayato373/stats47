@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設定員数 市区町村ランキング 総数�
 description: 特養の定員が総数で最も多い市は、人口当たりでは中位より下でした。2023年の1209市区町村を比べ、総数の上位と人口当たりの上位がどれだけ違うかを読み解きます。
 slug: special-nursing-home-capacity-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

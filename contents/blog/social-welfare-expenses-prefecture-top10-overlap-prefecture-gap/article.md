@@ -4,7 +4,7 @@ seoTitle: "社会福祉費 都道府県ランキング｜額の上位と割合�
 description: 社会福祉費の額で1位の東京都は、割合では15位にとどまります。2022年度の都道府県財政で、額と割合の上位がどこまで重なるかを、沖縄県や奈良県の例も交えて読み解きます。
 slug: social-welfare-expenses-prefecture-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

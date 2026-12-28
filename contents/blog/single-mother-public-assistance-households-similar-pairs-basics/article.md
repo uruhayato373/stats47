@@ -4,7 +4,7 @@ seoTitle: "生活保護を受ける母子世帯数 都道府県別｜近い県�
 description: 母子世帯の生活保護数が近い県どうしでも、被保護世帯全体が大きく食い違う組があります。2023年度の47都道府県で、愛知県と京都府など近い34組の差を読み解きます。
 slug: single-mother-public-assistance-households-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

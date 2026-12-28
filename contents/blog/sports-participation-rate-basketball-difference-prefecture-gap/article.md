@@ -4,7 +4,7 @@ seoTitle: "バスケットボールをした人の割合 都道府県ランキ�
 description: バスケットボールをした人の割合の1位は秋田県の5.3％です。バレーボールとの差が県ごとにどこまで開き、どちらに傾くかを2021年の47都道府県で読み解きます。
 slug: sports-participation-rate-basketball-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

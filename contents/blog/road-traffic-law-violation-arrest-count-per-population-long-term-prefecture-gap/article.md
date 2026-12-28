@@ -4,7 +4,7 @@ seoTitle: "道路交通法違反検挙件数 推移 都道府県ランキング 
 description: 全47都道府県で検挙件数が減るなか、県の差は広がったのか。測り方で答えが変わる点を、1975年から2023年の道路交通法違反検挙件数で確かめ、福岡県・東京都・富山県・愛媛県の軌跡も読みます。
 slug: road-traffic-law-violation-arrest-count-per-population-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

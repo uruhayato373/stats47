@@ -4,7 +4,7 @@ seoTitle: "高卒初任給 都道府県ランキング|大卒初任給との差�
 description: 高卒初任給1位でも大卒では22位にとどまる県があります。2023年の47都道府県で、高卒と大卒の初任給の差が最小2.19万円から最大9.9万円まで開く様子を比べます。
 slug: starting-salary-highschool-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

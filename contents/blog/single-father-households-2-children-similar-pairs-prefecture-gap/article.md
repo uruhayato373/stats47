@@ -4,7 +4,7 @@ seoTitle: "子供が2人の父子世帯数 都道府県ランキング｜近い�
 description: 子供が2人の父子世帯数が近い県どうしでも、母子世帯数が大きく開く組があります。差が最大の埼玉県と大阪府を軸に、2020年の47都道府県を比べ、近い組の多くは小さな差にとどまることも示します。
 slug: single-father-households-2-children-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

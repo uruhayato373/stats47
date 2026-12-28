@@ -4,7 +4,7 @@ seoTitle: "歳入決算総額 都道府県ランキング｜地方交付税の�
 description: 歳入が最も大きい東京都は、地方交付税では下から2番目です。2022年度の市町村財政で、歳入規模と地方交付税の上位が重なる県と食い違う県を47都道府県で確かめます。
 slug: total-revenue-municipal-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

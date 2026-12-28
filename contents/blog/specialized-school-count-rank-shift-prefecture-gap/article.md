@@ -4,7 +4,7 @@ seoTitle: "専修学校数 都道府県ランキング｜短期大学数との�
 description: 専修学校数と短期大学数は強く連動しますが、順位差が最大の22になるのは秋田県と沖縄県です。2024年度の47都道府県で、順位が動く地域と動かない地域を確かめます。
 slug: specialized-school-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

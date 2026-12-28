@@ -4,7 +4,7 @@ seoTitle: "交通・通信費割合 都道府県ランキング 2025年と2020�
 description: 埼玉県は2020年の17.2％から2025年の10.4％へ下がりました。47地域のうち28地域が増え、18地域が減った交通・通信費割合の5年の変化と、地域ごとの違いを整理します。
 slug: transport-communication-expenditure-ratio-multi-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

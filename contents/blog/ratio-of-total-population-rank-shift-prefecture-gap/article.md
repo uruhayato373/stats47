@@ -4,7 +4,7 @@ seoTitle: "全国総人口に占める割合 都道府県ランキング｜65歳
 description: 人口シェアが最大の東京都は、65歳以上人口割合では47位でした。2023年の47都道府県で、人口の大きさと高齢化率の関係を相関係数と順位差から読み解きます。
 slug: ratio-of-total-population-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

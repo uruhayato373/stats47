@@ -4,7 +4,7 @@ seoTitle: "基準財政需要額 都道府県ランキング 需要額が近い�
 description: 基準財政需要額が近い都道府県どうしでも、基準財政収入額が大きく離れる組があります。2022年度の近い41組を調べ、差が最大の大阪府と神奈川県を実数で読み、多くの組は差が小さいことも示します。
 slug: standard-fiscal-demand-municipality-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

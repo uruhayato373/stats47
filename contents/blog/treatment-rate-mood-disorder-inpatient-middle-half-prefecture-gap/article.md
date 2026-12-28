@@ -4,7 +4,7 @@ seoTitle: "気分障害（うつ病を含む）の受療率（入院）都道府
 description: 入院の1位は長崎県の60人、最下位は岐阜県の12人です。両端に頼らず、中央50%の幅と外来との分布の違いから、気分障害の受療率の地域差を読み解きます。
 slug: treatment-rate-mood-disorder-inpatient-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

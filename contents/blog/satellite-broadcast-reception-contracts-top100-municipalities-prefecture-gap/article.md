@@ -4,7 +4,7 @@ seoTitle: "衛星放送受信契約数 市区町村ランキング|人口1,000�
 description: 人口1,000人当たりの衛星放送受信契約数で上位100に入る市区町村は、秋田県・長野県・島根県に厚く集まっています。県内での広がりと観光地の読み方を、2024年度の値から確かめます。
 slug: satellite-broadcast-reception-contracts-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

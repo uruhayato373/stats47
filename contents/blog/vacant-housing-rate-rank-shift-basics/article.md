@@ -4,7 +4,7 @@ seoTitle: "空き家率 都道府県ランキング2023年：空き家数との�
 description: 空き家が多い県と空き家率が高い県は同じではありません。2023年の空き家率と空き家数の順位を比べ、東京都や徳島県など食い違いの大きい県から読み方を示します。
 slug: vacant-housing-rate-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

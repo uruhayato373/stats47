@@ -4,7 +4,7 @@ seoTitle: "住宅地の公示標準地数（100〜300㎡未満）都道府県別
 description: 住宅地の件数ランキングは数え方を替えると順位が動きます。公示標準地数と取引標本数を47都道府県で比べ、長野県など差の大きい県と、ほぼ動かない県を示します。
 slug: residential-official-land-point-count-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

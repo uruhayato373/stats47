@@ -4,7 +4,7 @@ seoTitle: "筋骨格系疾患で入院治療を受ける人の割合 都道府�
 description: 筋骨格系疾患の入院が多い県は、循環器疾患の入院も多い傾向にあります。2023年の患者調査から、両者の並びと、岩手県や宮城県のように順位が食い違う県を読み解きます。
 slug: treatment-rate-musculoskeletal-inpatient-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

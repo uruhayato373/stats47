@@ -4,7 +4,7 @@ seoTitle: "歳出決算総額 市区町村ランキング｜人口1人当たり�
 description: 人口が近い市でも、住民1人当たりの歳出は最大で2.7倍開きます。人口10万人以上15万人未満の99市区を2022年度の値で比べ、上位と下位の顔ぶれ、真ん中の半数の幅、人口規模別の分布から差の読み方を整理します。
 slug: total-expenditure-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

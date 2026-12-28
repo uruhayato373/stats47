@@ -4,7 +4,7 @@ seoTitle: "納税義務者数 都道府県ランキング: 課税対象所得と
 description: 納税義務者数と課税対象所得で順位が大きく食い違う県があります。2024年度の47都道府県で、順位差が最大23になる新潟県や、逆に順位が上がる山梨県の例から、人数と所得の読み分け方を整理します。
 slug: taxpayer-count-income-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

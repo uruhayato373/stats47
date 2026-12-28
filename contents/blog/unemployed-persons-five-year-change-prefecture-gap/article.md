@@ -4,7 +4,7 @@ seoTitle: "完全失業者数 都道府県ランキング 2015年→2020年の�
 description: 完全失業者数は5年間で47都道府県すべてが減りました。ただし減り方は石川県の-1.8%から愛媛県の-21.7%まで開いています。2020年の1位や減少の地域差を読み解きます。
 slug: unemployed-persons-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

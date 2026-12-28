@@ -4,7 +4,7 @@ seoTitle: "合計特殊出生率 都道府県ランキング｜2019→2024年の
 description: 合計特殊出生率は5年間で47都道府県すべてが下がりました。それでも人口が増えた3地域があります。出生率と人口の変化の向きを県ごとに比べます。
 slug: total-fertility-rate-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

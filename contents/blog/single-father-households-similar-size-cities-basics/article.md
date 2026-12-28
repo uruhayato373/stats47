@@ -4,7 +4,7 @@ seoTitle: "父子世帯数の市区町村ランキング 人口1万人当たり�
 description: 人口規模がほぼ同じでも、父子世帯の多さは大きく違います。人口10万人以上15万人未満の103市区を、人口1万人当たりの父子世帯数で比べ、上位と下位の差と読み方を整理します。
 slug: single-father-households-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "同じ場所に20年以上住む人の割合 市区町村ランキン
 description: 同じ場所に20年以上住む人の割合が高い市区町村は、どの県に集まるのでしょうか。2025年の国勢調査から1735市区町村を比べ、上位100の県別の偏りと、同じ県の中での差の読み方を整理します。
 slug: residence-20-years-plus-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

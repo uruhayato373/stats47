@@ -4,7 +4,7 @@ seoTitle: "地域周産期母子医療センター数 都道府県ランキン�
 description: 地域周産期母子医療センターが最も多い北海道は33施設ですが、総合は4施設にとどまります。2026年の47都道府県で、2つの区分の大小関係が地域でどう違うかを読み解きます。
 slug: regional-perinatal-center-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "繰入金（市町村財政）の市区町村ランキング 県内�
 description: 繰入金の4分の3が県内の1市に集まる県があります。2022年度の市区町村別の値から、石川県の集中と、26県で2割未満にとどまる分散の差を読み解きます。
 slug: transfers-in-municipal-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

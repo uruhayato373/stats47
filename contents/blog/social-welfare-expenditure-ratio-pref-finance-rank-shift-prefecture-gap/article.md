@@ -4,7 +4,7 @@ seoTitle: "社会福祉費割合 都道府県ランキング 沖縄県と東京�
 description: 社会福祉費割合が高い県は老人福祉費割合も高いとは限りません。2022年度の47都道府県で、1位の神奈川県と、順位が大きく食い違う沖縄県・東京都・富山県を読み解きます。
 slug: social-welfare-expenditure-ratio-pref-finance-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

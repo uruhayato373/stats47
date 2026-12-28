@@ -4,7 +4,7 @@ seoTitle: "店舗その他の併用住宅数 市区町村ランキング 人口1
 description: 店舗と住まいが一体の住宅は、総数では大都市、人口当たりでは小さな市町が上位に並びます。人口1万人以上の1055市区町村を二つの物差しで比べ、総数1位と人口当たり1位の違いを確かめます。
 slug: shop-combined-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

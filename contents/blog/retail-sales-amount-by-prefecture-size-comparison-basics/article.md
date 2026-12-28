@@ -4,7 +4,7 @@ seoTitle: "小売業の年間商品販売額 都道府県ランキング｜経�
 description: 小売業の販売額で1位の東京都は、商業全体に対する倍率では最も低い0.10倍です。小売業の額と商業全体の額の差と倍率を2021年のデータで比べ、順位がずれる県は倍率の高低と同じ情報かを仮説として整理します。
 slug: retail-sales-amount-by-prefecture-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

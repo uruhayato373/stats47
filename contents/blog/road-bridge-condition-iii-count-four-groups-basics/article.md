@@ -4,7 +4,7 @@ seoTitle: "道路橋の判定区分Ⅲの施設数 都道府県ランキング�
 description: 判定区分Ⅲの橋が最も多いのは北海道の3,446橋です。診断済みの橋の数と並べ、片方だけ中央値を超える県と両方高い県の違いを読み解きます。
 slug: road-bridge-condition-iii-count-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

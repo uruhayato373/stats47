@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり居住室数 都道府県ランキング｜借家の1
 description: 山形県が2.42室で1位でも、借家の1住宅当たりとは順位がほとんど連動しません。2023年の居住室数を世帯単位と住宅単位で並べ、宮崎県・鹿児島県・石川県の食い違いを順位と値から整理します。
 slug: rooms-per-household-sharing-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

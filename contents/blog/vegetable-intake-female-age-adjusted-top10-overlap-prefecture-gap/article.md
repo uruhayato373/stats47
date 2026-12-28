@@ -4,7 +4,7 @@ seoTitle: "女性の野菜摂取量（年齢調整値）都道府県ランキン
 description: 女性の野菜摂取量で1位の長野県は男性でも2位でした。男女の上位10位以内に共通する8県と、女性3位なのに男性23位の宮城県など順位が食い違う県を、2024年の国民健康・栄養調査から読み解きます。
 slug: vegetable-intake-female-age-adjusted-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

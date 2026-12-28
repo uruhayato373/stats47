@@ -4,7 +4,7 @@ seoTitle: "事業所数 都道府県ランキング2021年｜近い県どうし�
 description: 事業所数がほぼ同じでも、従業者数が8,324人も開く県の組があります。2021年の不動産業・物品賃貸業(民営)を47都道府県で比べ、近い組の食い違いを読み解きます。
 slug: real-estate-leasing-private-establishments-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

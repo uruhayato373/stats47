@@ -4,7 +4,7 @@ seoTitle: "3世代世帯人員 都道府県ランキング 2020年：施設等�
 description: 3世代世帯の人員が施設等の世帯人員数を下回る県はあるのでしょうか。2020年の47都道府県で両指標の差と順位のずれを比べ、差が最も小さい鹿児島県など傾向から外れる県を読み解きます。
 slug: three-generation-household-members-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

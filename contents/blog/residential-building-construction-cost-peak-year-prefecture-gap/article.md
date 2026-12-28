@@ -4,7 +4,7 @@ seoTitle: "着工居住用建築物工事費予定額 推移 都道府県 1975�
 description: 住宅の着工工事費予定額は、1996年度に中央値でピークを迎えたあと下がりました。1975年度から2024年度の長い変化と、ピークからの減り方が県で異なる点を読み解きます。
 slug: residential-building-construction-cost-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

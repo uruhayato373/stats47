@@ -4,7 +4,7 @@ seoTitle: "交通事故死傷者数（高齢者）都道府県ランキング｜
 description: 高齢者の交通事故死傷者数は東京都が1位ですが、講習の受講者数では5位です。2024年の47都道府県で、事故と講習の順位が重なる県とずれる県を比べます。
 slug: traffic-accident-casualties-elderly-65plus-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "空き家数 都道府県ランキング 2023年｜戸数1位でも�
 description: 空き家の戸数が上位の県と比率が上位の県は、上位10位では1県も重なりません。2023年の空き家数と空き家比率を並べ、東京都・埼玉県・徳島県などの食い違いと、自分の地域の読み方を整理します。
 slug: vacant-houses-city-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

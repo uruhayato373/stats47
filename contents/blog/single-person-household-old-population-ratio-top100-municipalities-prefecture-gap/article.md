@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯の割合 市区町村ランキン
 description: 上位100市区町村のうち37が高知県・北海道・奈良県に集まっています。65歳以上世帯員の単独世帯の割合を県別に数え、県内での割合や上位10の顔ぶれから、偏りの形を読みます。
 slug: single-person-household-old-population-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

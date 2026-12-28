@@ -4,7 +4,7 @@ seoTitle: "さけ消費量 都道府県ランキング｜購入量と支出額�
 description: さけを多く買う街が、多くお金を使う街とは限りません。2025年の家計調査で、さけ消費量1位の札幌市と、購入量と支出額の順位が大きくずれた盛岡市・甲府市・那覇市を読み解きます。
 slug: salmon-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

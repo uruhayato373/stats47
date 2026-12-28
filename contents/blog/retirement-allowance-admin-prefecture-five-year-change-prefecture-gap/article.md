@@ -4,7 +4,7 @@ seoTitle: "一般行政職定年退職者平均退職手当 都道府県ラン�
 description: 東京都の2024年の平均退職手当は、最下位の和歌山県の1.76倍です。多くの県は2019年から小幅な増加にとどまり、大きく動いたのは一部の県でした。分布の中心と広がりの変化を読み解きます。
 slug: retirement-allowance-admin-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

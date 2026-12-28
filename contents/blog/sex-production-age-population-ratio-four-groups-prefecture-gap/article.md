@@ -4,7 +4,7 @@ seoTitle: "人口性比 都道府県ランキング 2023年｜粗出生率との
 description: 働く世代で男性が多い県は、赤ちゃんが少ないのか。人口性比1位の茨城県を起点に、2023年の粗出生率との弱い負の関係と、傾向から外れる愛知県などを読み解きます。
 slug: sex-production-age-population-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "日本そば・うどんへの支出 推移 都道府県 ランキン
 description: 2009年に底を打った中央値は、2025年に8,373円まで戻りました。2000年から2025年の25年間で、県庁所在市ごとに底の年と戻り方がどう違うのかを読み解きます。
 slug: soba-udon-dining-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

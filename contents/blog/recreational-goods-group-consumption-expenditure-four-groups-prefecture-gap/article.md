@@ -4,7 +4,7 @@ seoTitle: "教養娯楽用品への支出 都道府県別ランキング 用品�
 description: 物への支出が多い市でも、サービスへの支出が多いとは限りません。2025年の家計調査から、福井市や福岡市のように順位が大きく食い違う市と、両方が多い市を読み解きます。
 slug: recreational-goods-group-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

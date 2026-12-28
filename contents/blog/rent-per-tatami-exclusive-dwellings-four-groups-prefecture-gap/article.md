@@ -4,7 +4,7 @@ seoTitle: "専用住宅の1畳当たり家賃 都道府県ランキング|専用
 description: 家賃が高い県は住宅数も多いのか。2023年の専用住宅の1畳当たり家賃は東京都が5,699円で1位。住宅数との相関と、北海道・福井県など傾向から外れる県を整理します。
 slug: rent-per-tatami-exclusive-dwellings-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

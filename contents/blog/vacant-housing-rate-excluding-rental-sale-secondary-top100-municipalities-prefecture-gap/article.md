@@ -4,7 +4,7 @@ seoTitle: "賃貸・売却用及び二次的住宅を除く空き家率の市区
 description: 空き家率の上位100市区町村は、一部の県に大きく偏っています。賃貸・売却用及び二次的住宅を除く空き家率の2023年データから、上位の市区町村と県ごとの集まり方を読み解きます。
 slug: vacant-housing-rate-excluding-rental-sale-secondary-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "同じ場所に20年以上住む人の割合 市区町村ランキン
 description: 同じ県の中で、住み続ける人の割合が6％の町と47.1％の町に分かれる県があります。2025年の国勢調査から、県内の市区町村の差が大きい県と小さい県を比べ、移住先を選ぶときの読み方を整理します。
 slug: residence-20-years-plus-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

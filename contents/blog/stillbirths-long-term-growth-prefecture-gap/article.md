@@ -4,7 +4,7 @@ seoTitle: "死産数 推移 都道府県 ランキング｜1975年から2023年�
 description: 死産数は1975年から2023年にかけて全47都道府県で減りました。最新年の1位は東京都の1,934胎ですが、減り方には県ごとに大きな差があります。長崎県や沖縄県の動きから、長期の変化を読みます。
 slug: stillbirths-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

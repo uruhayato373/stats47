@@ -4,7 +4,7 @@ seoTitle: "居住室数 推移 都道府県 1978年から2023年の変化と県�
 description: 持ち家の居住室数は本当に減り続けているのでしょうか。1978年から2023年の45年間の推移を追い、中央値のピークと県ごとの減り方の違いを確かめます。
 slug: rooms-per-dwelling-owner-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

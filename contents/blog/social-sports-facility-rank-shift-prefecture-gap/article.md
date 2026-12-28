@@ -4,7 +4,7 @@ seoTitle: "社会体育施設数（総数）の都道府県ランキング｜人
 description: 施設が多い県が、人口当たりでも多いとは限りません。2021年の社会体育施設数は総数1位が北海道、人口100万人当たり1位は秋田県です。2つの順位のずれと、その読み方を解説します。
 slug: social-sports-facility-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "完全失業率の市区町村ランキング 上位100の県別分�
 description: 完全失業率が高い市区町村は、全国のどこに集まっているのか。2020年の上位100市区町村を県別に数え、沖縄県・福岡県・青森県の偏りと、1つも入らない県の多さを明らかにします。
 slug: unemployment-rate-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

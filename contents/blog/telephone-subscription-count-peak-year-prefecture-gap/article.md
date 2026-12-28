@@ -4,7 +4,7 @@ seoTitle: "電話加入数 推移 都道府県 1976年度から2024年度の変�
 description: 電話加入数は47都道府県の中央値で1996年度に796,957加入のピークを迎え、2024年度は167,011加入に減りました。1976年度からの48年間の変化と、減り方の地域差を読み解きます。
 slug: telephone-subscription-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

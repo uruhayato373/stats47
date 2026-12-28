@@ -4,7 +4,7 @@ seoTitle: "第2次・第3次産業就業者比率 都道府県ランキング｜
 description: 第2次・第3次産業で働く人は全県で9割近くを占めますが、第3次だけを見ると県ごとの差は大きく開きます。2020年の差を比べ、読み方を示します。
 slug: secondary-employed-people-ratio-tertiary-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "基準財政収入額 都道府県ランキング｜需要額を上�
 description: 基準財政収入額が基準財政需要額を上回ったのは47都道府県で東京都だけでした。2022年度の差が北海道で最大になる一方、収入規模が大きく違う愛知県と香川県の差は近い値でした。
 slug: standard-fiscal-revenue-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

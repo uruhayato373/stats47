@@ -4,7 +4,7 @@ seoTitle: "小売業従業者数 都道府県ランキング｜売場面積と�
 description: 小売業の従業者数が多い県は売場面積も広いのでしょうか。2021年の47都道府県を比べ、順位が大きくずれた沖縄県・長崎県・京都府の実数を読み解きます。
 slug: retail-employees-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "覚醒剤取締検挙人員 推移 都道府県 1977年から2023年�
 description: 覚醒剤の検挙人員は1984年の山から下がり、減り方は県で大きく異なります。1977年から2023年の長い変化を、早く減った県・遅れて山が来た県・上位に残る県に分けて読み解きます。
 slug: stimulant-control-arrestees-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

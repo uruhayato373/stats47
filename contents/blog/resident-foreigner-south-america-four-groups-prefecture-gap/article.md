@@ -4,7 +4,7 @@ seoTitle: "在留外国人数（南アメリカ）の都道府県ランキング
 description: 南米出身の在留外国人は愛知県の71,515人が最多です。総数の順位とずれる県はどこかを、2024年の47都道府県のデータで中央値による4分類と散布図から読み解きます。
 slug: resident-foreigner-south-america-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

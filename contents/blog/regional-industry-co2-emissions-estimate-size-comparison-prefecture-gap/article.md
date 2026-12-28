@@ -4,7 +4,7 @@ seoTitle: "産業部門のCO₂排出量推計 都道府県ランキング｜家
 description: 産業部門と家庭部門のCO₂排出量はどちらが大きいのでしょうか。2023年度の推計で47都道府県を比べると、産業が上回る県が42、家庭が上回る県が5と分かれます。千葉県や東京都の実数から、その分かれ方を読み解きます。
 slug: regional-industry-co2-emissions-estimate-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

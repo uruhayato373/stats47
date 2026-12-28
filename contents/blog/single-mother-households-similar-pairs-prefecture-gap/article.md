@@ -4,7 +4,7 @@ seoTitle: "母子世帯数 都道府県ランキング 2020年｜父子世帯数
 description: 母子世帯数が隣り合う県でも、父子世帯数が1,476世帯も離れる組があります。2020年の母子世帯数と父子世帯数を47都道府県で比べ、近い組の差の大きさと読み方を整理します。
 slug: single-mother-households-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

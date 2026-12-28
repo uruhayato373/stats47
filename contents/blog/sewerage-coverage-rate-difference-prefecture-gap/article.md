@@ -4,7 +4,7 @@ seoTitle: "下水道処理人口普及率 都道府県ランキング 徳島県�
 description: 下水道処理人口普及率は東京都が99.7％で1位ですが、徳島県は19.5％です。汚水処理人口普及率との差を47都道府県で比べ、どこで差が開くかを明らかにします。
 slug: sewerage-coverage-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

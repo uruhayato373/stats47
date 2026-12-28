@@ -4,7 +4,7 @@ seoTitle: "歳入決算総額 都道府県ランキング 2022年度の歳出と
 description: 歳入が歳出を下回る県は本当にないのか。2022年度の歳入決算総額と歳出決算総額を47都道府県で比べ、差の符号と大きさを表計算で再現する手順と、金額と倍率で見え方が変わる点を示します。
 slug: total-revenue-prefecture-difference-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

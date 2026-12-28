@@ -4,7 +4,7 @@ seoTitle: "社会福祉費 都道府県ランキング 2022年度：近い県の
 description: 社会福祉費が近い県どうしは消防費も近い傾向がある一方、埼玉県と福岡県のように大きく外れる組もあります。2022年度の市町村財政で、近い組の消防費の差を確かめます。
 slug: social-welfare-expense-municipal-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

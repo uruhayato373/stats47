@@ -4,7 +4,7 @@ seoTitle: "下請完成工事高 都道府県ランキング|元請との差で�
 description: 下請完成工事高の1位は東京都ですが、元請完成工事高との差は43地域でマイナスです。差が最大の東京都と、少数派のプラスになる埼玉県など4県の違いを2023年度の数字で確かめます。
 slug: subcontractor-completed-construction-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

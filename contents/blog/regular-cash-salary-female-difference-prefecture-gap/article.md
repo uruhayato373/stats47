@@ -4,7 +4,7 @@ seoTitle: "きまって支給する現金給与月額（女性）都道府県ラ
 description: 女性の月給は47都道府県のすべてで男性を下回ります。2024年の女性の給与1位は東京都の36.24万円です。男女差が最も開く愛知県と、最も小さい沖縄県を比べて読み解きます。
 slug: regular-cash-salary-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

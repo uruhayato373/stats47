@@ -4,7 +4,7 @@ seoTitle: "まぐろへの支出 推移 都道府県 ランキング|2000年か�
 description: 47地域の中央値は2000年の6,966円から2022年の3,922円まで落ちました。まぐろへの支出が減った後いつ下げ止まったのか、2025年の都道府県ランキングと地域ごとの底の年から読み解きます。
 slug: tuna-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

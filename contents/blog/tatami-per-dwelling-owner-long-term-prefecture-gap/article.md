@@ -4,7 +4,7 @@ seoTitle: "持ち家住宅の居住室の畳数 推移 都道府県 1978年か�
 description: 持ち家の広さは県によって1.9倍も違った時代がありました。1978年から2023年の45年間で、都道府県の差がどう縮んだのかを、中央値と上位・下位の県の動きから読み解きます。
 slug: tatami-per-dwelling-owner-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

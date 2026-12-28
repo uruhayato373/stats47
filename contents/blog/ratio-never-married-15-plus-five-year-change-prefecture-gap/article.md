@@ -4,7 +4,7 @@ seoTitle: "未婚者割合 都道府県ランキング｜2020年→2025年の増
 description: 2025年の未婚者割合は東京都が34.3％で1位です。2020年から全47都道府県で上がった一方、最大と最小の差は9.89ポイントから9.7ポイントとほぼ同じでした。増え方の違いと順位の動きを読み解きます。
 slug: ratio-never-married-15-plus-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

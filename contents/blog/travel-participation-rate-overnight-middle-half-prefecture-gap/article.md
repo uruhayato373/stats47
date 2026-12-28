@@ -4,7 +4,7 @@ seoTitle: "旅行（1泊2日以上）をした人の割合｜都道府県別ラ�
 description: 泊まりの旅行は東京都が41.9％で1位でも、徳島県は16.4％にとどまります。中央50%の幅を日帰り行楽と比べ、地域差の広さの違いを2021年のデータで確かめます。
 slug: travel-participation-rate-overnight-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

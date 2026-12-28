@@ -4,7 +4,7 @@ seoTitle: "1住宅当たり居住室数 都道府県ランキング: 部屋数�
 description: 部屋数がほぼ同じなのに、家の広さは大きく違う県があります。2023年の1住宅当たり居住室数と持ち家の延べ面積を47都道府県で比べ、近い県同士の差を調べました。
 slug: rooms-per-owner-occupied-dwelling-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

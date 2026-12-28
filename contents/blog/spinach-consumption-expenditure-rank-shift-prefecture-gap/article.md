@@ -4,7 +4,7 @@ seoTitle: "ほうれんそうへの支出の都道府県ランキング｜消費
 description: ほうれんそうへの支出が上位でも、買う量では順位が大きく下がる市があります。2025年の県庁所在市の二人以上世帯を対象に、支出額と消費量の順位のずれと、1位の富山市・秋田市の違いを比べました。
 slug: spinach-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

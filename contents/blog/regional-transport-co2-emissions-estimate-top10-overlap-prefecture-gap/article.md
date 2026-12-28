@@ -4,7 +4,7 @@ seoTitle: "運輸部門のCO₂排出量推計 都道府県ランキングと産
 description: 運輸の上位10位と産業の上位10位で重なるのは5地域だけです。2023年度の運輸部門と産業部門のCO₂排出量推計を47都道府県で比べ、どこまで予想できるかを確かめます。
 slug: regional-transport-co2-emissions-estimate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

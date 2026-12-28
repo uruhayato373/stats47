@@ -4,7 +4,7 @@ seoTitle: "凶悪犯認知件数 都道府県ランキング 2018年から2023�
 description: 凶悪犯の認知件数は2018年から2023年に47地域のうち34地域で増え、埼玉県は100件増でした。増え方の大きい県と減った県を、件数と途中の年の動きから読み解きます。
 slug: serious-crime-per-100k-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

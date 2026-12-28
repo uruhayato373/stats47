@@ -4,7 +4,7 @@ seoTitle: "ボランティア活動をした人の割合 都道府県ランキ�
 description: ボランティア活動をした人の割合の上位は、まちづくり活動の上位をどこまで言い当てるのでしょうか。2021年の47都道府県で、10位以内の重なりと、傾向から外れる県を確かめます。
 slug: volunteer-activity-annual-participation-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

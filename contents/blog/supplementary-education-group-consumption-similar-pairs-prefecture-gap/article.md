@@ -4,7 +4,7 @@ seoTitle: "補習教育への支出 都道府県別2025 近い市で幼児・小
 description: 補習教育への支出が近い県庁所在市の組では、幼児・小学校向けの支出の差は中央値2,853円と小さい組が多い一方、最大17,303円に開く例もあります。2025年の家計調査で、その例外と散布図で傾向から外れる市を確認します。
 slug: supplementary-education-group-consumption-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

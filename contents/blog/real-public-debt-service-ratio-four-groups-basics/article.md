@@ -4,7 +4,7 @@ seoTitle: "実質公債費比率 都道府県ランキング 将来負担比率�
 description: 実質公債費比率が20％で1位の北海道は、将来負担比率でも2位です。2024年度の47都道府県で、2つの財政指標が重なる県と食い違う県を整理します。
 slug: real-public-debt-service-ratio-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

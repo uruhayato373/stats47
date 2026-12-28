@@ -4,7 +4,7 @@ seoTitle: "津波避難タワー等数 都道府県別ランキング 津波避�
 description: 津波避難タワー等数は静岡県が140棟で1位ですが、タワー等からビルを引いた差は大阪府で最も開きます。2023年の40都道府県で、差が何を映すのかを読み解きます。
 slug: tsunami-evacuation-tower-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

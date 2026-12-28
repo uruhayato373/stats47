@@ -4,7 +4,7 @@ seoTitle: "評価総地積割合（課税対象土地）都道府県ランキン
 description: 田の割合が全国1位の富山県は、課税対象土地の割合では46位です。2023年度の47都道府県で2つの割合の関係を調べ、順位が食い違う県のパターンを確かめます。
 slug: total-assessed-land-area-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

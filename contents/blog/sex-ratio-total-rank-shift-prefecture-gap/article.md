@@ -4,7 +4,7 @@ seoTitle: "人口性比（総人口）の都道府県ランキング｜老年人
 description: 人口性比の1位は茨城県でも、年齢層を絞ると順位が大きく動く県があります。総人口と老年人口の人口性比を2023年で比べ、奈良県や富山県の食い違いを読み解きます。
 slug: sex-ratio-total-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

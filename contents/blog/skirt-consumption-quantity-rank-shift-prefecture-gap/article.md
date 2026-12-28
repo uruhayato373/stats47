@@ -4,7 +4,7 @@ seoTitle: "スカート購入数量 都道府県別｜県庁所在市の支出�
 description: スカートの購入数量と支出額で順位が30も食い違う市があります。2025年の家計調査から、順位差が10以上の市が22あることを確かめ、大分市・秋田市・熊本市など傾向から外れる市を読み解きます。
 slug: skirt-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

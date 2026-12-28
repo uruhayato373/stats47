@@ -4,7 +4,7 @@ seoTitle: "衛生費の市区町村ランキング 人口10万人以上15万人�
 description: 人口がほぼ同じ市でも、住民1人当たりの衛生費は最大で3.1倍開きます。人口10万人以上15万人未満の99市区を2022年度の値で比べ、差の大きさと読み方を整理します。
 slug: sanitation-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり居住室数（普通世帯）の市区町村ラン�
 description: 住まいの広さで上位に入る市区町村は一部の県に偏っています。1世帯当たり居住室数が多い上位100市区町村を県別に数え、富山県や兵庫県など集まる県の姿を明らかにします。
 slug: rooms-per-ordinary-household-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

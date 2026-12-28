@@ -4,7 +4,7 @@ seoTitle: "テレビ購入数量 都道府県ランキング 2025年｜支出額
 description: テレビを多く買う都市が、多く支払う都市とは限りません。2025年の県庁所在市の二人以上世帯で、購入数量と支出額の上位が重なる地域とずれる地域を調べました。
 slug: television-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "道路実延長（一般都道府県道）の都道府県ランキン
 description: 県道が国道より短い県は11あります。道路実延長（一般都道府県道）で北海道が1位となる2023年度の全国像と、県道と国道の長さが入れ替わる県の顔ぶれを比べます。
 slug: road-general-prefectural-length-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

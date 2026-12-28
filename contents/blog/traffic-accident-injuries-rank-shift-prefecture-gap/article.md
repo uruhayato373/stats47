@@ -4,7 +4,7 @@ seoTitle: "交通事故負傷者数 都道府県ランキング｜死者数と�
 description: 負傷者が多い県と死者が多い県は同じとは限りません。2024年の47都道府県で、群馬県は負傷者数10位、死者数24位でした。愛媛県や佐賀県も含め、2つの順位のずれを読み解きます。
 slug: traffic-accident-injuries-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

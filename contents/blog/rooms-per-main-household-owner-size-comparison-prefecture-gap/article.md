@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり居住室数（持ち家・主世帯）都道府県�
 description: 持ち家の部屋数は全県で借家を上回りますが、差の大きさは県で違います。2023年の持ち家と借家の居住室数を比べ、富山県と沖縄県の開きを読み解きます。
 slug: rooms-per-main-household-owner-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

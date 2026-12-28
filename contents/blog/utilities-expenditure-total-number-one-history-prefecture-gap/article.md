@@ -4,7 +4,7 @@ seoTitle: "光熱・水道費 推移 都道府県 2000年から2025年の1位交
 description: 山形市が長く守った光熱・水道費の1位は、2025年に青森市へ移りました。2000年から2025年の推移で、1位の交代7回と上位の顔ぶれの変化を読み解きます。
 slug: utilities-expenditure-total-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

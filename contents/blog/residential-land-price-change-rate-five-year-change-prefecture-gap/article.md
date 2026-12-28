@@ -4,7 +4,7 @@ seoTitle: "住宅地地価変動率 都道府県ランキング 神奈川県の�
 description: 2019年より住宅地の前年比が上向いたのは40都道府県でした。最も上向いたのは神奈川県の3.1ポイントで、2024年の水準は沖縄県が1位です。上向きの大きさと地域の偏りを読み解きます。
 slug: residential-land-price-change-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

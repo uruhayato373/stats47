@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設定員数の市区町村ランキング｜人
 description: 同じ人口規模の市でも、特養の定員は住民1,000人当たりで12.4倍の開きがあります。人口10万人以上15万人未満の100市区で、上位と下位の顔ぶれ、半数が収まる範囲、人口規模ごとの分布を読み解きます。
 slug: special-nursing-home-capacity-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

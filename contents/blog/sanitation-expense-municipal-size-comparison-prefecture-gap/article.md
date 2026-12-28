@@ -4,7 +4,7 @@ seoTitle: "衛生費（市町村財政）都道府県ランキング 東京都�
 description: 東京都では衛生費の都道府県分が市町村分を大きく上回ります。2022年度の衛生費を市町村財政と都道府県財政で比べ、40地域で市町村分が多い全体像と、逆向きになる7地域を確かめます。
 slug: sanitation-expense-municipal-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

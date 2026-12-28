@@ -4,7 +4,7 @@ seoTitle: "標準価格（平均価格・商業地）都道府県ランキング
 description: 商業地の標準価格は東京都が2,429,300円/m²で1位です。住宅地との差も東京都が最大で、大阪府は倍率で最大でした。差の大きさと開き方を2024年の47都道府県で読み解きます。
 slug: standard-land-price-commercial-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

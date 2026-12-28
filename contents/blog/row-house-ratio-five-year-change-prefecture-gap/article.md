@@ -4,7 +4,7 @@ seoTitle: "長屋建住宅比率 都道府県ランキング 2023年 山口県�
 description: 多くの県で長屋建ての割合が下がる中、山口県だけが1.1ポイント伸びて首位に立ちました。2018年から2023年の分布の中心と広がりの動きを読み解きます。
 slug: row-house-ratio-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "65歳以上の女性単独世帯数 都道府県ランキング｜男
 description: 65歳以上の一人暮らしは、どの県でも女性世帯が男性を上回ります。2020年の国勢調査から、倍率の中央値2.03倍と1.43〜2.35倍の幅、東京都を起点とした差の大きさを確かめます。
 slug: single-households-age65plus-female-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

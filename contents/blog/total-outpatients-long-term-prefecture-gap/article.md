@@ -4,7 +4,7 @@ seoTitle: "外来患者延数 推移 都道府県|1975年から2023年で倍率�
 description: 県の差は物差しで答えが割れます。1975年から2023年の48年間で、外来患者延べ人数の最大と最小の倍率は縮み、中央値に対する割合は広がった様子を読み解きます。
 slug: total-outpatients-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設定員数 市区町村ランキング2023｜�
 description: 特養の定員は県内の一つの市にどれほど集まるのでしょうか。京都府京都市が県内の49.4%を占める一方、神奈川県や宮城県も4割を超えます。市区町村別の定員の偏りを2023年のデータで読み解きます。
 slug: special-nursing-home-capacity-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

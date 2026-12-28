@@ -4,7 +4,7 @@ seoTitle: "都市公園数 推移 都道府県 1975年度から2023年度で1位
 description: 1位の座は48年間で一度だけ入れ替わりました。都市公園数が1975年度から2023年度にどう増え、北海道から東京都へ1位が替わった年と、都道府県ごとの差の広がりを読み解きます。
 slug: urban-parks-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者数の市区町村ランキング｜人口1,000
 description: 同じ県の中でも、第3次産業で働く人の多さには開きがあります。福島県で最大と最小の差が306.5人に達する一方、鳥取県は65.43人にとどまる実態を、市区町村別に読み解きます。
 slug: tertiary-industry-workers-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

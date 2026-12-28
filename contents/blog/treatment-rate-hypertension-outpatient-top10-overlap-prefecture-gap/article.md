@@ -4,7 +4,7 @@ seoTitle: "高血圧性疾患の受療率（外来）都道府県ランキング
 description: 高血圧の外来受療率が1位の長崎県は、糖尿病では26位にとどまります。上位10地域の重なりと、片方だけ高い県を2023年のデータで確かめます。
 slug: treatment-rate-hypertension-outpatient-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

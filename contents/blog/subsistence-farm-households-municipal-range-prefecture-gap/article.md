@@ -4,7 +4,7 @@ seoTitle: "自給的農家数 市区町村ランキング 県内の差を比べ�
 description: 同じ県の中でも、自給的農家の多さは市区町村で大きく割れます。群馬県では県内の最大と最小で58.3戸の開きがありました。県内の差の大小と、読み違えやすい点を整理します。
 slug: subsistence-farm-households-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

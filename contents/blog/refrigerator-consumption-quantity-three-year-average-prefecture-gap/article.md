@@ -4,7 +4,7 @@ seoTitle: "電気冷蔵庫購入数量 都道府県ランキング 単年と3年
 description: 冷蔵庫の購入数量で1位の高松市は、3年平均に置き換えても上位に残るのか。仙台市や福島市などの食い違いと、洗濯機との順位の開きから確かめます。
 slug: refrigerator-consumption-quantity-three-year-average-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

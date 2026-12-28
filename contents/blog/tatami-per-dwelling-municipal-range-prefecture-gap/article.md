@@ -4,7 +4,7 @@ seoTitle: "1住宅当たり居住室の畳数 市区町村別ランキング|県
 description: 同じ県の中でも、住まいの広さは驚くほど違います。1059市区町村の1住宅当たり居住室の畳数から、県内の最大と最小の差が大きい県と比較的小さい県を読み解きます。
 slug: tatami-per-dwelling-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

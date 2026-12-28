@@ -4,7 +4,7 @@ seoTitle: "たい消費量 都道府県ランキング2025｜購入量と支出�
 description: たいを最も多く買うのは佐賀市の世帯ですが、購入量と支出額の順位が全部重なるわけではありません。2025年の家計調査から、新潟市や松江市など順位が大きく動く市と、ほぼ重なる市の違いを読み解きます。
 slug: sea-bream-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

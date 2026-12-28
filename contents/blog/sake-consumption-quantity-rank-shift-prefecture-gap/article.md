@@ -4,7 +4,7 @@ seoTitle: "清酒消費量 都道府県ランキング 2025年｜東京都区部
 description: 清酒を多く買う市と、お金をかける市は重なる一方で、東京都区部や高松市のように順位が大きくずれる市もあります。2025年の家計調査で、量と支出の食い違いを確かめます。
 slug: sake-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

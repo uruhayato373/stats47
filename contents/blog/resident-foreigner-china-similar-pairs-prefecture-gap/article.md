@@ -4,7 +4,7 @@ seoTitle: "在留外国人数（中国）の都道府県ランキング：同順
 description: 中国出身の在留外国人が同程度の県でも、南米出身の数は大きく食い違います。2024年の都道府県別データから、静岡県と北海道の差を軸に、2つの分布のずれ方を読み解きます。
 slug: resident-foreigner-china-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

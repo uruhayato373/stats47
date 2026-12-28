@@ -4,7 +4,7 @@ seoTitle: "母子世帯の母の就業割合 都道府県ランキング｜父�
 description: 母子世帯の母の就業割合は、47都道府県すべてで父子世帯の父を下回ります。2020年の差は山形県の1.3ポイントから北海道の8.5ポイントまで開き、地域差と二つの指標の関係を読み解きます。
 slug: single-mother-employment-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

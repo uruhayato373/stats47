@@ -4,7 +4,7 @@ seoTitle: "貝類への支出 推移 都道府県 ― 貝類消費支出額の1�
 description: 貝類への支出の首位は2025年に松江市へ移りました。2000年から2025年の推移で、1位の交代9回と青森市の長い首位、47地域すべての減少を読み解きます。
 slug: shellfish-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

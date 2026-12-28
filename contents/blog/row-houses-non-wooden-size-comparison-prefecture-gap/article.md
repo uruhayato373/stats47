@@ -4,7 +4,7 @@ seoTitle: "長屋建住宅数 都道府県ランキング 2023年 一戸建と�
 description: 非木造の長屋建住宅数と一戸建住宅数を47都道府県で比べると、入れ替わる県はあるのでしょうか。2023年のデータで、東京都が1位の長屋建と愛知県が1位の一戸建の差を読み解きます。
 slug: row-houses-non-wooden-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

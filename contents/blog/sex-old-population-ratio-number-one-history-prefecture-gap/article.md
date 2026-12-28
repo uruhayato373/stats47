@@ -4,7 +4,7 @@ seoTitle: "人口性比 推移 都道府県 1975年から2023年の1位の移り
 description: 1975年に1位だった北海道は2023年に45位まで下がりました。人口性比の1位が6回交代した48年の変化と、沖縄県が47位から1位へ上った過程を読み解きます。
 slug: sex-old-population-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

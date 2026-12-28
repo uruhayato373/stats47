@@ -4,7 +4,7 @@ seoTitle: "中等教育学校数 都道府県ランキング｜義務教育学�
 description: 中等教育学校数で1位の愛媛県は、義務教育学校数では0校で41位に下がります。順位が同じ地域はなく、順位差の中央値は14です。2024年度の47都道府県で、2つの学校種の食い違いと、両方で上位に入る県を確かめます。
 slug: secondary-education-school-count-per-100k-12-17-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

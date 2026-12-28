@@ -4,7 +4,7 @@ seoTitle: "しょう油消費量 都道府県ランキング｜近い市どう�
 description: しょう油をほぼ同じだけ使う市でも、米の消費量は最大21.7kg離れます。2025年の家計調査をもとに、しょう油消費量が近い83組の米消費量の差と、散布図で傾向から外れる地域を読み解きます。
 slug: soy-sauce-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

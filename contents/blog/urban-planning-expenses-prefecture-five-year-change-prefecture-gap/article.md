@@ -4,7 +4,7 @@ seoTitle: "都市計画費 都道府県ランキング 2022年度と2017年度�
 description: 都市計画費は2022年度に東京都が1位でも、2017年度からの5年間の動きは県ごとに大きく割れました。滋賀県や沖縄県など具体的な県の推移から、増減の違いを読み解きます。
 slug: urban-planning-expenses-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

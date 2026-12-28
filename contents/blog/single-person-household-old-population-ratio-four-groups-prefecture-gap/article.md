@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯の割合｜都道府県別ラン�
 description: 高齢者の単独世帯が最も多いのは高知県の19％です。未婚者割合が最も高い東京都は単独世帯割合で45位でした。2つの指標がどの県で食い違うかを2025年のデータで読み解きます。
 slug: single-person-household-old-population-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

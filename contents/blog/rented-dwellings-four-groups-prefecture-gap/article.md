@@ -4,7 +4,7 @@ seoTitle: "借家数 都道府県ランキング 2023年｜公営の借家数と
 description: 借家数は東京都が鳥取県の59.68倍です。公営の借家数との関係を47都道府県で比べ、借家が多くても公営は少ない県と、その逆の県を明らかにします。
 slug: rented-dwellings-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

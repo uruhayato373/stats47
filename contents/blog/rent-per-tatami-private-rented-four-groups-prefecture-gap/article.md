@@ -4,7 +4,7 @@ seoTitle: "専用住宅の1畳当たり家賃 都道府県ランキング｜借�
 description: 専用住宅の1畳当たり家賃が最も高いのは東京都の6,450円です。借家の1住宅当たり延べ面積と並べると、家賃の高い県ほど借家が狭い傾向があり、例外の県も見えてきます。2023年の47都道府県で比べます。
 slug: rent-per-tatami-private-rented-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

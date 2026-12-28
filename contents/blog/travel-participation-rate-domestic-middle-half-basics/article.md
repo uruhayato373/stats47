@@ -4,7 +4,7 @@ seoTitle: "国内旅行をした人の割合 都道府県ランキング｜国�
 description: 東京都が41.7％で1位でも、見るべきは両端ではなく中央の幅です。国内旅行と帰省・訪問の行動者率を箱ひげ図で比べ、地域差の広さの違いを読み解きます。
 slug: travel-participation-rate-domestic-middle-half-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

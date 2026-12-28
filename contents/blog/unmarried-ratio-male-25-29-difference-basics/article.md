@@ -4,7 +4,7 @@ seoTitle: "未婚者割合（男性 25〜29歳）都道府県ランキング｜�
 description: 25〜29歳の男性の未婚者割合は、どの県でも女性を上回っています。2025年の男女差が最大の栃木県から最小の大阪府まで、県ごとの違いを読み解きます。
 slug: unmarried-ratio-male-25-29-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

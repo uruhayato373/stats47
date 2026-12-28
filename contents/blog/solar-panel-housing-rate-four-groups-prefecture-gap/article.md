@@ -4,7 +4,7 @@ seoTitle: "太陽光発電機のある住宅率 都道府県ランキング｜�
 description: 太陽光発電が進む県は空き家が少ないのでしょうか。2023年の住宅・土地統計調査で、太陽光発電機のある住宅率と空き家率を47都道府県で比べ、傾向から外れる県も確かめます。
 slug: solar-panel-housing-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

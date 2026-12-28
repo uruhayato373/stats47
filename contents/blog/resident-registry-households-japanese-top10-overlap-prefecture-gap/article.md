@@ -4,7 +4,7 @@ seoTitle: "住民基本台帳世帯数 都道府県ランキング:世帯数上�
 description: 世帯数1位の東京都は出生率で47位でした。住民基本台帳世帯数の上位10県と合計特殊出生率の上位10県に共通の県はなく、関東と九州・沖縄の対照から2つの指標の関係を読み解きます。
 slug: resident-registry-households-japanese-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

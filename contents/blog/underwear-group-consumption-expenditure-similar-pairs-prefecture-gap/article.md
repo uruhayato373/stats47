@@ -4,7 +4,7 @@ seoTitle: "下着類への支出 都道府県別ランキング 男性用下着�
 description: 下着類への支出が近い県庁所在市でも、男性用下着への支出は最大1,457円開きます。2025年の家計調査から、近い組の差の大きさと長野市・東京都区部の食い違いを読み解きます。
 slug: underwear-group-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

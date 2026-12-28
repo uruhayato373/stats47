@@ -4,7 +4,7 @@ seoTitle: "スポーツ観覧料への支出 都道府県ランキング｜月�
 description: 観戦にお金を使う都市と月謝を払う都市は、同じとは限りません。2025年の家計調査から、スポーツ観覧料への支出とスポーツ月謝への支出の順位の食い違いを、長崎市や熊本市の実数で読み解きます。
 slug: sports-spectating-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

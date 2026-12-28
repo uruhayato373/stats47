@@ -4,7 +4,7 @@ seoTitle: "小売業事業所数（経済センサス活動調査）都道府県
 description: 小売業の事業所数は全47都道府県で製造業を上回っています。1位は東京都ですが、差が最も大きい県と最も小さい県には大きな開きがあります。2021年の事業所数から、商業中心か工業中心かを読み解きます。
 slug: retail-establishments-by-prefecture-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

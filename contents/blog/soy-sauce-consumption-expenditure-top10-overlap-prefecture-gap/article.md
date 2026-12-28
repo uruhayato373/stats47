@@ -4,7 +4,7 @@ seoTitle: "しょう油への支出の都道府県ランキング｜しょう油
 description: 支出額で3位の山口市は、購入量では41位まで下がります。2025年の家計調査で、しょう油への支出と購入量の上位10地域が4地域しか重ならない様子を、市ごとの実数で読み解きます。
 slug: soy-sauce-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

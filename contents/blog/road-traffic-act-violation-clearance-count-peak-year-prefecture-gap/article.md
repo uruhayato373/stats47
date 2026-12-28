@@ -4,7 +4,7 @@ seoTitle: "道路交通法違反検挙総件数 推移 都道府県 1975年か�
 description: 道路交通法違反の検挙件数は、都道府県の中央値で見ると1977年を山に減っています。1975年から2023年の長い推移と、ピークからの減り方が都道府県で違う点を読み解きます。
 slug: road-traffic-act-violation-clearance-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

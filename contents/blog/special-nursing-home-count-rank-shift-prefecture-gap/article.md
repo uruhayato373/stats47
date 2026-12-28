@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設数 都道府県ランキング｜老健と�
 description: 特養が多い県は老健も多いのか。介護老人福祉施設数は東京都が587所で1位です。老健との相関係数は0.96と強く、大分県・鳥取県・滋賀県など傾向から外れる県も確かめます。
 slug: special-nursing-home-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

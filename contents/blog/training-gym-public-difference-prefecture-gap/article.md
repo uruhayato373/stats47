@@ -4,7 +4,7 @@ seoTitle: "トレーニング場数（公共）都道府県ランキング｜民
 description: 公共のトレーニング場は東京都が118施設で1位ですが、民間と比べると46地域で民間が上回ります。公共と民間の差が県でどう違うかを2021年のデータで比べます。
 slug: training-gym-public-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

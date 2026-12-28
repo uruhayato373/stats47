@@ -4,7 +4,7 @@ seoTitle: "父子世帯数の市区町村ランキング｜人口1万人当た�
 description: 父子世帯の数は大都市に集まりますが、人口当たりでは小さな町や村が上位に並びます。総数と人口1万人当たりの2つの見方で、2020年の市区町村の違いを読み解きます。
 slug: single-father-households-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

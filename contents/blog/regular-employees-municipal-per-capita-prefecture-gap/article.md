@@ -4,7 +4,7 @@ seoTitle: "雇用者数（正規の職員・従業員）の市区町村ランキ
 description: 総数1位の神奈川県横浜市は人口当たりでは420位です。正規の職員・従業員の数を総数と人口1,000人当たりで比べ、上位の顔ぶれがどう入れ替わるかを明らかにします。
 slug: regular-employees-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "旅行・行楽をした人の割合 都道府県ランキング｜�
 description: 旅行好きの多い県ほど宿が埋まるとは限りません。2021年の旅行・行楽をした人の割合と客室稼働率を47都道府県で比べ、京都府・大阪府・奈良県など食い違う地域を読み解きます。
 slug: travel-leisure-annual-participation-rate-10plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

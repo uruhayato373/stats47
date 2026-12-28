@@ -4,7 +4,7 @@ seoTitle: "大学卒業者に占める就職者の割合 推移 都道府県別�
 description: 就職率の底は1999年度でも、県ごとの転換は同じ時期ではありませんでした。1975年度から2023年度の推移で、底の年と回復幅の県による違いを読み解きます。
 slug: university-graduates-job-ratio-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "人口の都道府県ランキング｜総人口と80歳以上人口�
 description: 人口が減っても80歳以上は増える県が大半です。2020年から2025年の総人口と80歳以上人口の増減を47都道府県で比べ、向きが分かれる県と外れる県を読み解きます。
 slug: total-population-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

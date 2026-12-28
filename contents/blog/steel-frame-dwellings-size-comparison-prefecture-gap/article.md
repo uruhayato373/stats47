@@ -4,7 +4,7 @@ seoTitle: "鉄骨造住宅数 都道府県ランキング｜一戸建住宅数�
 description: 鉄骨造住宅数が一戸建住宅数を上回る県はあるのでしょうか。2023年の47都道府県を比べ、東京都の1位と、差が大きい県・小さい県の違いを読み解きます。
 slug: steel-frame-dwellings-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

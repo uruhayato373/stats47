@@ -4,7 +4,7 @@ seoTitle: "トラック事業者 都道府県ランキング|2018年度→2023�
 description: 増加と減少がほぼ同数に割れるなか、兵庫県と奈良県だけが桁違いに動きました。トラック事業者数の2023年度の順位と、2018年度からの増減を都道府県別に読み解きます。
 slug: truck-operators-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

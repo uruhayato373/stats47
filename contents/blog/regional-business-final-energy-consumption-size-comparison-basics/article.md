@@ -4,7 +4,7 @@ seoTitle: "業務他部門の最終エネルギー消費量 都道府県ラン�
 description: 業務他部門が産業部門を上回る地域は47都道府県のうち4地域で、東京都以外は差が小さい結果でした。2023年度の業務他部門の最終エネルギー消費量を産業部門と比べ、差の大きい地域と小さい地域を読み解きます。
 slug: regional-business-final-energy-consumption-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "使用料 都道府県ランキング 2022年度：手数料との順
 description: 使用料が最も多い東京都は手数料でも1位ですが、沖縄県と山梨県は順位が15動きます。2022年度の都道府県決算で、使用料と手数料の順位の食い違いを読み解きます。
 slug: usage-fees-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

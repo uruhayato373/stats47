@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険普及率 都道府県ランキング|人身傷�
 description: 車両保険の普及率で10位の鳥取県が、人身傷害の実損払では33位まで下がります。任意自動車保険普及率と自動車保険普及率を47都道府県で比べ、順位が大きくずれる県を示します。
 slug: voluntary-car-insurance-rate-vehicle-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

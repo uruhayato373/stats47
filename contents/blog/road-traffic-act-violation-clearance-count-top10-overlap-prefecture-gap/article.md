@@ -4,7 +4,7 @@ seoTitle: "道路交通法違反検挙総件数 都道府県ランキング｜�
 description: 件数の1位は東京都でも、人口千人当たりでは富山県が1位です。2023年の道路交通法違反の検挙を総件数と人口千人当たりで比べ、上位10位に両方入る県と片方だけの県を整理します。
 slug: road-traffic-act-violation-clearance-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

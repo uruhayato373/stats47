@@ -4,7 +4,7 @@ seoTitle: "子供が3人以上の母子世帯数 都道府県別 近い県で比
 description: 母子世帯数がほぼ同じ県でも、高齢者のいる世帯数は千葉県と沖縄県で877,740世帯開きます。2020年の47都道府県で、子供が3人以上の母子世帯数が近い県どうしの差を読み解きます。
 slug: single-mother-households-3plus-children-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

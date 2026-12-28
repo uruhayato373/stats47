@@ -4,7 +4,7 @@ seoTitle: "ごみの直接搬入量の都道府県ランキング｜最終処分
 description: 直接搬入量1位の福岡県は、最終処分量では6位にとどまります。2023年度の47都道府県で、自ら持ち込まれるごみの量と最終処分量がどこでずれるかを比べます。
 slug: waste-generated-direct-delivery-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

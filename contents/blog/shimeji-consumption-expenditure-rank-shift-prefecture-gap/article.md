@@ -4,7 +4,7 @@ seoTitle: "しめじへの支出の都道府県ランキング｜支出額と消
 description: しめじにお金をかける都市は、本当にたくさん買っているのでしょうか。2025年の家計調査で支出額と消費量の順位を並べ、秋田市や津市など食い違う都市を読み解きます。
 slug: shimeji-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

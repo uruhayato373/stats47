@@ -4,7 +4,7 @@ seoTitle: "有業者数・仕事は従な者 推移 都道府県ランキング 
 description: 東京都は1,237千人で1位でも、全体の動きは地域で割れています。1977年から2022年の推移と、ピーク後に大きく減った県を読みます。
 slug: usual-workers-secondary-work-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

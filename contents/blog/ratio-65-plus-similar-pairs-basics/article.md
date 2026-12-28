@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口割合 都道府県ランキング｜世帯員のい
 description: 高齢化率が近い県どうしでも、高齢者のいる世帯の割合には差が残ります。2020年の47都道府県で、近い85組の差の中央値と、最大の鳥取県と北海道の組を比べます。
 slug: ratio-65-plus-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

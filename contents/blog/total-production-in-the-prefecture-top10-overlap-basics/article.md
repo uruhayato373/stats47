@@ -4,7 +4,7 @@ seoTitle: "県内総生産額 都道府県ランキング: 課税対象所得と
 description: 県内総生産額の上位10地域は、課税対象所得でも全て上位10地域に入ります。2021年度の47都道府県で、順位の重なりと、奈良県・岐阜県・大分県の食い違いを確かめます。
 slug: total-production-in-the-prefecture-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "いちごへの支出 都道府県ランキング｜いちご消費�
 description: いちごにお金をかける都市と、たくさん買う都市は同じなのか。2025年の家計調査で、支出額と消費量の上位10地域を比べ、片方だけ上位に入る福島市や松江市など4市の実数を読み解きます。
 slug: strawberry-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

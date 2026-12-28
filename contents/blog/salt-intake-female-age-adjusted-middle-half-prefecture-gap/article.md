@@ -4,7 +4,7 @@ seoTitle: "女性の食塩摂取量（年齢調整値）都道府県ランキン
 description: 女性の食塩摂取量は1位が9.8g/日、最下位が7.8g/日で、両端の差は2g/日です。県の半数が入る中央50%の幅は0.8g/日。2024年の男女の地域差の広さと、順位が食い違う県を読み解きます。
 slug: salt-intake-female-age-adjusted-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

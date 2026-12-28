@@ -4,7 +4,7 @@ seoTitle: "特別支援学校学級数 推移 都道府県ランキング 2007�
 description: 特別支援学校の学級数は17年で45都道府県が増え、2県が減りました。2007年度から2024年度の推移を、増えた県と減った県で読み解きます。
 slug: special-needs-school-classes-public-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

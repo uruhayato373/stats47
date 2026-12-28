@@ -4,7 +4,7 @@ seoTitle: "店舗その他の併用住宅数 都道府県ランキング｜共�
 description: 店舗併用住宅の数がほぼ同じでも、共同住宅数が大きく開く県の組があります。2023年の47都道府県で、近い組の共同住宅数の差と、傾向から外れる県を調べました。
 slug: shop-combined-dwellings-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "えび消費量 推移 都道府県 ― 2007年から2025年の変化
 description: 家庭のえび消費量は2010年の山から大きく落ち込み、水準が戻っていません。2007年から2025年の推移と、減り方が市ごとに異なる様子を県庁所在市の値で確かめます。
 slug: shrimp-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

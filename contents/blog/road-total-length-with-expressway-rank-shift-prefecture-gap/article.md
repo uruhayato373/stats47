@@ -4,7 +4,7 @@ seoTitle: "道路実延長（高速道路を含む）の都道府県ランキン
 description: 道路網の長さで上位の県が、高速道路だけで見ると大きく順位を落とします。2023年度の47都道府県で、2つの道路実延長の順位がどれだけ入れ替わるかを比べます。
 slug: road-total-length-with-expressway-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

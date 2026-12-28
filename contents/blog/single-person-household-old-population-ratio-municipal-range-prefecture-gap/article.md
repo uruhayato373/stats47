@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯の割合|市区町村ランキン
 description: 同じ県でも高齢者の一人暮らしの割合は大きく違います。65歳以上世帯員の単独世帯の割合を市区町村別に比べ、県内の差が大きい県と小さい県の違いを読み解きます。
 slug: single-person-household-old-population-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

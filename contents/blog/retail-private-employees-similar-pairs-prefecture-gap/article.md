@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・小売業）都道府県ランキング｜製
 description: 小売業の従業者数が近い県どうしでも、製造業の従業者数は大きく開くことがあります。2021年の47都道府県で、北海道と兵庫県を中心にその差と相関を読み解きます。
 slug: retail-private-employees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

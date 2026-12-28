@@ -4,7 +4,7 @@ seoTitle: "基準財政需要額 都道府県ランキング：地方交付税�
 description: 財政需要が最も大きい東京都は、地方交付税の順位では最下位です。2022年度の基準財政需要額と地方交付税を47都道府県で比べ、順位が大きく食い違う県と、ほとんど一致しない全体像を読み解きます。
 slug: standard-fiscal-expenditure-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

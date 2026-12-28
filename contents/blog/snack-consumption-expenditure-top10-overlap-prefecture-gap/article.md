@@ -4,7 +4,7 @@ seoTitle: "スナック菓子への支出 都道府県ランキング｜チョ�
 description: スナック菓子の支出が上位でも、チョコレート菓子では順位が大きく下がる市があります。2025年の家計調査をもとに、両者が重なる市と片方だけ高い市を整理します。
 slug: snack-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

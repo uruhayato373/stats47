@@ -4,7 +4,7 @@ seoTitle: "スクールカウンセラーを定期配置する学校の割合（
 description: 小学校では東京都が100％で1位、秋田県は0.6％です。中学校との差が最も開く山形県など、小中で配置率が食い違う県を2025年度の値で読み解きます。
 slug: school-counselor-regular-placement-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

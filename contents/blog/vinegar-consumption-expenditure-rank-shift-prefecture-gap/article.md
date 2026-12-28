@@ -4,7 +4,7 @@ seoTitle: "酢への支出の都道府県ランキング 2025年 支出額と購
 description: 酢にお金を使う市と、酢を多く買う市は同じとは限りません。2025年の家計調査から、酢への支出と酢消費量の順位のずれを、岡山市や横浜市の1mlあたり支出の目安も交えて読み解きます。
 slug: vinegar-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

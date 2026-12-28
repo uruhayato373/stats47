@@ -4,7 +4,7 @@ seoTitle: "茶飲料への支出 推移 都道府県ランキング|1位交代16
 description: 茶飲料への支出の1位は、2000年から2025年のデータがある26回の間に16回入れ替わりました。那覇市から前橋市へ至る長い変化と、2025年の上位が接戦になった様子を家計調査で読み解きます。
 slug: tea-drink-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

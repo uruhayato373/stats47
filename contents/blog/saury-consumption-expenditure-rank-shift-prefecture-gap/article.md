@@ -4,7 +4,7 @@ seoTitle: "さんまへの支出 都道府県ランキング2025年｜さんま�
 description: さんまにお金を多く使う市は、本当に多く買っているのでしょうか。2025年の家計調査で、さんまへの支出と購入量の順位が大きく食い違う市を探し、両者の関係を確かめます。
 slug: saury-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

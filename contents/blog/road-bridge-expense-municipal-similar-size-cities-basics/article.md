@@ -4,7 +4,7 @@ seoTitle: "道路橋りょう費の市区町村ランキング|人口1人当た�
 description: 人口がほぼ同じでも、住民1人当たりの道路橋りょう費は大きく違います。人口20万人以上30万人未満の47市区を2022年度で比べ、長岡市と加古川市などの差の読み方を整理します。
 slug: road-bridge-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

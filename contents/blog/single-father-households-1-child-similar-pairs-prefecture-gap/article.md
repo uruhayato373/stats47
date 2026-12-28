@@ -4,7 +4,7 @@ seoTitle: "子供が1人の父子世帯数 都道府県別ランキング｜近�
 description: 子供が1人の父子世帯数が近い県どうしでも、母子世帯数が大きく開く組があります。2020年の47都道府県を比べ、大阪府と埼玉県の16,497世帯差など、傾向から外れる地域を読み解きます。
 slug: single-father-households-1-child-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

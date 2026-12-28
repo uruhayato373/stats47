@@ -4,7 +4,7 @@ seoTitle: "販売店員の平均年収 都道府県ランキング｜飲食物�
 description: 販売店員の年収が高い県で、調理従事者も高いとは限りません。2023年の47都道府県で、2職種の年収差が最大77.8万円まで開く地域を比べ、相関係数0.55の読み方を示します。
 slug: sales-clerk-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

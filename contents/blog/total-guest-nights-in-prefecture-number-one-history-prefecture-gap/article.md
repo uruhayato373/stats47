@@ -4,7 +4,7 @@ seoTitle: "延べ宿泊者数 推移 都道府県ランキング 東京都と北
 description: 2009年は北海道が1位でしたが、2024年は東京都が1位です。延べ宿泊者数の1位が2009年から2024年に7回入れ替わった経過と、上位と下位の開き、順位が動いた県を読み解きます。
 slug: total-guest-nights-in-prefecture-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

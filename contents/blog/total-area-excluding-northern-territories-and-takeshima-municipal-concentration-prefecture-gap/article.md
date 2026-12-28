@@ -4,7 +4,7 @@ seoTitle: "総面積（北方地域及び竹島を除く）の市区町村ラン
 description: 県内で最も広い市区町村が、県の面積の何割を占めるかは県で大きく違います。2024年の市区町村別の総面積から、割合が高い県と低い県の違いを二番手の大きさとあわせて読み解きます。
 slug: total-area-excluding-northern-territories-and-takeshima-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

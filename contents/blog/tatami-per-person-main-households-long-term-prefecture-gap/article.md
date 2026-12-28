@@ -4,7 +4,7 @@ seoTitle: "1人当たり畳数 推移 都道府県別｜1978年から2023年の�
 description: 45年で全県が増えても、県による差は同じように縮んだのでしょうか。1978年から2023年の1人当たり畳数を、中央値と中央50%の幅、最大と最小の倍率で読み解きます。
 slug: tatami-per-person-main-households-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

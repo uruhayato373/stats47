@@ -4,7 +4,7 @@ seoTitle: "ウォーキング・軽い体操をした人の割合 都道府県�
 description: 東京都が1位でも、地域差の広さは歩く運動と走る運動で違います。2021年のウォーキング・軽い体操とジョギング・マラソンの行動者率を47都道府県で比べ、中央50%の幅と両端の差から地域差の広さを読み解きます。
 slug: sports-participation-rate-walking-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

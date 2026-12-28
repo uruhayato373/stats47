@@ -4,7 +4,7 @@ seoTitle: "ボウリングをした人の割合 都道府県ランキング｜�
 description: ボウリングが多い県は、本当にゴルフも多いのでしょうか。2021年の都道府県別データで、両方が多い県と食い違う県を比べ、群馬県や福井県など傾向から外れる県の姿を読み解きます。
 slug: sports-participation-rate-bowling-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

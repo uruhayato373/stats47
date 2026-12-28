@@ -4,7 +4,7 @@ seoTitle: "実質可処分所得（物価補正後）の都道府県ランキン
 description: 物価補正で家計の余裕は入れ替わるのか。2025年の実質可処分所得（物価補正後）は埼玉県が1位で、名目との差は東京都がマイナス25,467円と最大です。北海道・神奈川県・岐阜県の順位の動きも読み解きます。
 slug: real-disposable-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

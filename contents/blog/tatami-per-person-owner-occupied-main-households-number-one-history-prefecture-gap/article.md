@@ -4,7 +4,7 @@ seoTitle: "1人当たり畳数 推移 都道府県ランキング｜1978年か�
 description: 1人当たり畳数の1位は、45年のうちに2回入れ替わりました。1978年に1位だった石川県は、2023年に5位です。1978年から2023年の推移と県ごとの違いを読み、住まい選びの見方も整理します。
 slug: tatami-per-person-owner-occupied-main-households-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

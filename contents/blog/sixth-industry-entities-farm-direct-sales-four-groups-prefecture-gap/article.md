@@ -4,7 +4,7 @@ seoTitle: "6次産業農業生産関連事業体数 都道府県ランキング�
 description: 直売所の数が多い県ほど販売金額も大きいとは限りません。2022年度の6次産業農業生産関連事業体数で千葉県が1位、販売金額では愛知県が1位となる食い違いを、47都道府県で確かめます。
 slug: sixth-industry-entities-farm-direct-sales-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

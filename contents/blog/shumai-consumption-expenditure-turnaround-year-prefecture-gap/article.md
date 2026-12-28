@@ -4,7 +4,7 @@ seoTitle: "しゅうまいへの支出 推移 都道府県 2000年から2025年�
 description: 中央値で677円まで落ちた2014年は、1年だけの谷でした。しゅうまいへの支出がはっきり増えたのはいつからか、2000年から2025年の県庁所在市の値で読み解きます。
 slug: shumai-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

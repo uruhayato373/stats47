@@ -4,7 +4,7 @@ seoTitle: "業務その他部門のCO₂排出量推計 都道府県別ランキ
 description: 業務その他部門が家庭部門を上回る地域は47地域のうち33地域です。2023年度の東京都の差と、北海道や埼玉県など逆転する14地域を読み解きます。
 slug: regional-business-co2-emissions-estimate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

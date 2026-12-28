@@ -4,7 +4,7 @@ seoTitle: "道路橋りょう費 市区町村ランキング 人口1人当たり
 description: 同じ県の中でも、住民1人当たりの道路橋りょう費には最大10.24万円の開きがあります。県内の差が大きい県と小さい県を市区町村の値で比べ、差の読み方を解説します。
 slug: road-bridge-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

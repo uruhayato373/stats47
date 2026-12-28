@@ -4,7 +4,7 @@ seoTitle: "スマホ等利用者のうち趣味・娯楽をした人の割合 �
 description: 趣味・娯楽をする人の割合が高い県は、使用者の人数も多いのか。2021年度の47都道府県で、割合と利用者数の上位10地域の重なりと、食い違う愛媛県などを読み解きます。
 slug: smartphone-usage-rate-by-sex-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自営業主及び家族従業者数 都道府県ランキング｜�
 description: 自営業主及び家族従業者数の6位の北海道は、他県で従業している就業者数では44位でした。2020年の47都道府県で2つの指標の順位がどれだけ食い違うかを、散布図と順位差から読み解きます。
 slug: self-employed-and-family-workers-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

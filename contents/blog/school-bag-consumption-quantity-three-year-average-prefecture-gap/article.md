@@ -4,7 +4,7 @@ seoTitle: "通学用かばん購入数量の都道府県ランキング 単年�
 description: 単年の1位がそのまま続くとは限りません。2025年と2023〜25年平均の10位以内を比べ、共通して残る6都市と、大きく入れ替わる都市を整理します。
 slug: school-bag-consumption-quantity-three-year-average-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

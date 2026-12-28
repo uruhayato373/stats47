@@ -4,7 +4,7 @@ seoTitle: "借家数 市区町村ランキング 人口1,000人当たりの借�
 description: 借家の戸数が最も多い市と、住民に対して借家が最も多い区は別の自治体です。人口1,000人当たりの借家数と総数を市区町村別に比べ、賃貸探しでの数字の読み方を整理します。
 slug: rented-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者数 推移 都道府県別 1980年から2020年
 description: 第2次産業の就業者数は、1980年から2020年の40年で47都道府県のうち46で減りました。中央値のピークは1995年です。東京都・滋賀県・青森県の推移から、県による転換の違いを読み解きます。
 slug: secondary-industry-workers-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

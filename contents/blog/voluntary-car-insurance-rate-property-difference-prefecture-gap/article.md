@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険普及率（対物）都道府県ランキング
 description: 対物保険に入る人が多くても車両保険まで付ける人が多いとは限りません。2023年度の47都道府県で、対物と車両の普及率の差が最も大きい和歌山県など、食い違いの大きい地域を明らかにします。
 slug: voluntary-car-insurance-rate-property-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

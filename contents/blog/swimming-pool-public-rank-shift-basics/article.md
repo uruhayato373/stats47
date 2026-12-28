@@ -4,7 +4,7 @@ seoTitle: "水泳プール数（公共）の都道府県ランキング｜人口
 description: 公共プールが最も多いのは北海道の274施設ですが、人口当たりに替えると順位は大きく入れ替わります。2021年の47都道府県で、総数と人口当たりの読み分け方を確かめます。
 slug: swimming-pool-public-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

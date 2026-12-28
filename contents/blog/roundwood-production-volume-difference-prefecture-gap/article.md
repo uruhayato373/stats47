@@ -4,7 +4,7 @@ seoTitle: "素材生産量 都道府県別ランキング｜北海道とスギ�
 description: 素材生産量1位の北海道が、スギでは38位にとどまります。2024年の素材生産量とすぎの素材生産量を47都道府県で比べ、差の大きい県と小さい県を読み解きます。
 slug: roundwood-production-volume-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

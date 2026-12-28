@@ -4,7 +4,7 @@ seoTitle: "納税義務者数（所得割）の市区町村ランキング｜人
 description: 納税者の比率が高い市区町村は、一部の県に偏っています。人口1,000人当たりの所得割納税義務者数の上位100市区町村を2024年度の値で県別に数え、件数と県内の割合の違い、1つも入らない県の多さを読み解きます。
 slug: taxpayer-count-income-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

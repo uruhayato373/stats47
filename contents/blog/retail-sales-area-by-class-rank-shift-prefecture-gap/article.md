@@ -4,7 +4,7 @@ seoTitle: "小売業の売場面積 都道府県ランキング｜販売額と�
 description: 売場面積が広ければ売れる、とは限りません。小売業の売場面積と年間商品販売額を47都道府県で比べ、順位が大きく動く沖縄県・京都府・長崎県を読み解きます。
 slug: retail-sales-area-by-class-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

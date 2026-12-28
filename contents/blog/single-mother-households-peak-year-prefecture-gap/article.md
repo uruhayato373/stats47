@@ -4,7 +4,7 @@ seoTitle: "母子世帯数 推移 都道府県|1980年から2025年の中央値�
 description: 母子世帯数は増え続けたのか、減り始めたのか。1980年から2025年の45年間を、中央値の山と都道府県ごとの山の年、山からの減り方で読み解きます。
 slug: single-mother-households-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

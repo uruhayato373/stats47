@@ -4,7 +4,7 @@ seoTitle: "交際費への支出 都道府県ランキング 他の交際費と�
 description: 交際費で6位の前橋市は、内訳の他の交際費では47位です。2025年の家計調査から、交際費全体と内訳で順位が食い違う市と、上位が重なる市を読み解きます。
 slug: social-expenses-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

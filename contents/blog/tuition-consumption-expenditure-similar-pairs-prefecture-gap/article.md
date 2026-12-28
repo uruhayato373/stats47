@@ -4,7 +4,7 @@ seoTitle: "授業料等への支出の都道府県ランキング｜近い市ど
 description: 授業料等への支出が近い市どうしでも、教育費は最大39,341円も開きます。2025年の家計調査から、授業料等が近い57組の教育費の差と、傾向から外れる地域を読み解きます。
 slug: tuition-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

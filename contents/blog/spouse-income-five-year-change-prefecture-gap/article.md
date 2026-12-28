@@ -4,7 +4,7 @@ seoTitle: "配偶者の収入（勤労者世帯）都道府県ランキング 20
 description: 同じ勤労者世帯でも配偶者の収入は県で3.21倍も開きます。2020年から2025年の変化を追い、山口県の急伸と山梨県の減少から地域差の動きを読み解きます。
 slug: spouse-income-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "社会教育関係職員数 推移 都道府県｜1975年から2021�
 description: かつて548人だった47都道府県の中央値は、2021年には263人まで下がりました。社会教育関係職員数の1975年から2021年の推移と、ピークの年が地域ごとにずれている様子を確かめます。
 slug: social-education-staff-full-time-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

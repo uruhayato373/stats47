@@ -4,7 +4,7 @@ seoTitle: "ヨガをした人の割合 都道府県ランキング｜ヨガの�
 description: ヨガの上位は器具トレーニングの上位でもあるのでしょうか。2021年の47都道府県で、10位以内の6地域の重なりと、香川県・京都府など順位が大きくずれる地域を比べます。
 slug: sports-participation-rate-yoga-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

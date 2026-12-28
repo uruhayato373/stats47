@@ -4,7 +4,7 @@ seoTitle: "空き家数の市区町村ランキング|人口1,000人当たりの
 description: 人口がほぼ同じなのに、住民1,000人当たりの空き家数は最大で5.1倍も開きます。人口20万人以上30万人未満の48市区を比べ、差の大きさと読み方を明らかにします。
 slug: vacant-houses-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

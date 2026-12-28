@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・小売業）都道府県ランキング｜小
 description: 小売業の事業所数がほぼ並んでいても、製造業の事業所数は大きく開くことがあります。2021年の47都道府県で、小売業が近い県どうしの製造業の差を調べました。
 slug: retail-private-establishments-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "未婚者割合（女性 35〜39歳）都道府県ランキング｜�
 description: 35〜39歳の未婚割合は、47都道府県のすべてで男性が女性を上回ります。2025年の女性の1位は東京都で、男女差は栃木県の17.02ポイントから大阪府の8ポイントまで開きます。
 slug: unmarried-ratio-female-35-39-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

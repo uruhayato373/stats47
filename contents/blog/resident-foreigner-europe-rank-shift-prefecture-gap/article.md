@@ -4,7 +4,7 @@ seoTitle: "在留外国人数（ヨーロッパ）都道府県ランキング｜
 description: 東京都に集まるヨーロッパ出身者と、愛知県や静岡県に集まる南米出身者は、同じ県に重なるのでしょうか。2024年の47都道府県を比べ、島根県や三重県など順位が大きく食い違う県を読み解きます。
 slug: resident-foreigner-europe-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

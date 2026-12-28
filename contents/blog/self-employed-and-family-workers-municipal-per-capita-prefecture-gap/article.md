@@ -4,7 +4,7 @@ seoTitle: "自営業主及び家族従業者数 市区町村ランキング【20
 description: 自営業や家族経営で働く人が多い市区町村は、総数と人口当たりで顔ぶれが大きく分かれます。2020年の人口1万人以上の1219市区町村を比べ、上位の町と大都市の違いの読み方を示します。
 slug: self-employed-and-family-workers-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ソースへの支出 都道府県ランキング：支出額と消�
 description: 家計のソースは、支出額が多い市と消費量が多い市で1位が食い違います。2025年の家計調査から、支出1位の神戸市、消費量1位の岡山市、順位が最もずれる横浜市と、量と金額の食い違いの読み方を解説します。
 slug: sauce-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

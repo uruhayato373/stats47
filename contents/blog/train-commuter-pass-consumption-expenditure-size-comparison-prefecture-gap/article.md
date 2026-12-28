@@ -4,7 +4,7 @@ seoTitle: "鉄道通勤定期代への支出 都道府県ランキング 通学�
 description: 通勤定期代が通学定期代を下回る市は9地域だけです。2025年の家計調査をもとに、鉄道通勤定期代への支出が最大のさいたま市から、差が逆転する宇都宮市や富山市まで、県庁所在市ごとの違いを読み解きます。
 slug: train-commuter-pass-consumption-expenditure-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

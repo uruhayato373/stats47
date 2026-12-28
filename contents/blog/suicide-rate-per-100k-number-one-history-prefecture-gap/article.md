@@ -4,7 +4,7 @@ seoTitle: "自殺率 推移 都道府県 2009年から2023年の1位の入れ替
 description: 自殺率の1位は2009年から2023年の14年間で8回入れ替わりました。2023年は和歌山県が1位で、長く首位だった秋田県は5位です。47都道府県すべてが下がるなかでの、1位の移り変わりを読み解きます。
 slug: suicide-rate-per-100k-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

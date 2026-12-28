@@ -4,7 +4,7 @@ seoTitle: "焼酎消費量の都道府県ランキング｜清酒消費量との
 description: 焼酎が多い街は清酒も多いのでしょうか。2025年の家計調査で、焼酎消費量1位の宮崎市と清酒消費量47位の鹿児島市など、焼酎と清酒の買い方が分かれる地域を読み解きます。
 slug: shochu-consumption-quantity-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

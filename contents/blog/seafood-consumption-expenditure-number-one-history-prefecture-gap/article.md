@@ -4,7 +4,7 @@ seoTitle: "魚介類への支出 推移 都道府県ランキング 魚介類消
 description: 魚介類への支出の1位は2000年から2025年で19回入れ替わりました。47地域すべてが減るなか、富山市が2025年に首位へ戻るまでの変化と、交代が多い背景の仮説を読みます。
 slug: seafood-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "標準化死亡率 都道府県ランキング｜粗死亡率との�
 description: 沖縄県は標準化死亡率が3位なのに、粗死亡率は最下位の47位です。2020年の2つの死亡率を比べ、順位差が最大44になる県と、順位がほぼ変わらない県を読み解きます。
 slug: standardized-mortality-rate-per-1000-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "運動公園数 都道府県ランキング｜近隣公園数との�
 description: 運動公園数で45位の大阪府が、近隣公園数では4位に入ります。2023年度の2つの公園数を47都道府県で比べ、順位が食い違う県と、相関係数0.73が示す関係の強さと限界を整理します。
 slug: sports-park-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

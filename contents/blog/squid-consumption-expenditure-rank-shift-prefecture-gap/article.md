@@ -4,7 +4,7 @@ seoTitle: "いかへの支出 都道府県ランキング：消費量との順�
 description: いかの支出で1位の富山市と、消費量で1位の鳥取市は入れ替わります。2025年の家計調査から、水戸市や札幌市の順位のずれを相関係数0.88とあわせて読み解きます。
 slug: squid-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

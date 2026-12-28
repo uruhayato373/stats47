@@ -4,7 +4,7 @@ seoTitle: "3次活動の平均時間（女性・有業者）都道府県ラン�
 description: 47地域すべてで女性が男性より短いという揃い方の中に、福井県の66分から千葉県の14分まで大きな幅がありました。2021年の有業者の値で、差の符号と大きさを分けて読みます。
 slug: tertiary-activity-avg-time-employed-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

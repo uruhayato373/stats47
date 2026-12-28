@@ -4,7 +4,7 @@ seoTitle: "繰入金 都道府県ランキング 2022年度：県支出金との
 description: 繰入金の1位は東京都ですが、県支出金と比べて上回るのは石川県の1県だけです。2022年度の市町村財政で、2つの収入の大小と順位の食い違いを確かめます。
 slug: transfers-in-municipal-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

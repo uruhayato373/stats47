@@ -4,7 +4,7 @@ seoTitle: "未婚者割合の市区町村別ランキング2025｜県内の差�
 description: 同じ県の中でも未婚者割合は最大29.5ポイント開きます。2025年の1741市区町村を比べ、県内の差が大きい県と小さい県の違い、数字の読み方を明らかにします。
 slug: ratio-never-married-15-plus-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

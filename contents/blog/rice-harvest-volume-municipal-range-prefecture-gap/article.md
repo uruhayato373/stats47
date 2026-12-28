@@ -4,7 +4,7 @@ seoTitle: "水稲収穫量の県内差 市区町村ランキング 2024年｜人
 description: 同じ県の中でも、水稲の収穫量は市区町村によって桁違いに違います。2024年の人口1,000人当たりの水稲収穫量で、県内の差が大きい青森県と小さい東京都を比べます。
 slug: rice-harvest-volume-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

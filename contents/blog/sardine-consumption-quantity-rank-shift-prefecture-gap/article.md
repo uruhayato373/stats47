@@ -4,7 +4,7 @@ seoTitle: "いわし消費量 都道府県ランキング 2025年｜購入量と
 description: いわしを多く買う市が、そのまま多く支払っているとは限りません。2025年の家計調査をもとに、いわし消費量と支出額の順位のずれを、広島市や大津市などの実数で確かめます。
 slug: sardine-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

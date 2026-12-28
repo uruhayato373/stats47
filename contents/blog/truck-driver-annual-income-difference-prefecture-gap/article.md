@@ -4,7 +4,7 @@ seoTitle: "営業用大型貨物自動車運転者の平均年収 都道府県�
 description: 大型トラック運転者の年収は整備職より高いのか低いのか。2023年の47都道府県で、差が最大の熊本県と最小の佐賀県を比べ、両職種の関係を読み解きます。
 slug: truck-driver-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "家庭部門の最終エネルギー消費量 都道府県ランキ�
 description: 家庭部門の最終エネルギー消費量は東京都が1位ですが、沖縄県や秋田県では業務他部門との順位が大きくずれます。2023年度の47都道府県で、2つの部門の関係と食い違う県を読み解きます。
 slug: regional-household-final-energy-consumption-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

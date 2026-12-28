@@ -4,7 +4,7 @@ seoTitle: "テニスをした人の割合 都道府県別ランキング｜テ�
 description: テニスをした人の割合は、47都道府県すべてでバドミントンを下回っていました。2021年の社会生活基本調査から、差が最大の福井県と最小の徳島県を比べ、地域差の開き方を読み解きます。
 slug: sports-participation-rate-tennis-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "住居専用・住居地域面積比率 都道府県ランキング�
 description: 住居系の用途地域は広くても、住居専用地域は少ない県があります。2023年度の47都道府県で、山梨県や東京都の差と相関を読み解きます。
 slug: residential-and-mixed-area-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

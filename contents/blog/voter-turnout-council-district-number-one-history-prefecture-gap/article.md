@@ -4,7 +4,7 @@ seoTitle: "参議院議員選挙投票率（選挙区） 推移 都道府県 198
 description: 島根県が長く守った参院選の投票率1位は、2019年から山形県に移りました。1983年から2022年の推移と、47都道府県で水準が下がった様子を読み解きます。
 slug: voter-turnout-council-district-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

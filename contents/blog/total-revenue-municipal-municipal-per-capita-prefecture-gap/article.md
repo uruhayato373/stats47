@@ -4,7 +4,7 @@ seoTitle: "歳入決算総額（市町村財政）の市区町村ランキング
 description: 歳入の総額で1位の市と、住民1人当たりで1位の町は大きく異なります。2022年度の市区町村別の歳入決算総額を、総数と人口1人当たりの二つの物差しで比べ、上位の顔ぶれの違いを読み解きます。
 slug: total-revenue-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

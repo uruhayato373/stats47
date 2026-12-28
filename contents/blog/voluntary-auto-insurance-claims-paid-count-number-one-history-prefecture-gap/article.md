@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険保険金支払件数 推移 都道府県ラン�
 description: 1975年度に東京都が1位だった任意自動車保険の支払件数は、2000年度に愛知県へ替わりました。1975年度から2023年度の長い変化と、都道府県で変化が揃わない様子を読み解きます。
 slug: voluntary-auto-insurance-claims-paid-count-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

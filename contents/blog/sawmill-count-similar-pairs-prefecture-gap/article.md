@@ -4,7 +4,7 @@ seoTitle: "製材工場数 都道府県ランキング｜工場数が近い県�
 description: 製材工場数が近くても出荷量は揃いません。2024年の製材工場数は岐阜県が156工場で1位です。工場数が近い41組の製材品出荷量の差を比べ、極端に開く組の読み方を示します。
 slug: sawmill-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

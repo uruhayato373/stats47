@@ -4,7 +4,7 @@ seoTitle: "未婚者割合（女性 45〜49歳）都道府県ランキング｜�
 description: 45〜49歳の未婚者割合は、全47都道府県で男性が女性を上回っています。女性の1位は東京都の25.634％。男性との差が大きい県と小さい県を2025年のデータで比べます。
 slug: unmarried-ratio-female-45-49-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

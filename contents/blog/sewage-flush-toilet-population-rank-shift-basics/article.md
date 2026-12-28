@@ -4,7 +4,7 @@ seoTitle: "下水道によるトイレ水洗化人口 都道府県ランキン�
 description: 水洗化人口を排水区域人口に替えると、順位差は最大2で中央値は0でした。愛媛県と青森県が岩手県をはさんで入れ替わる動きを、近い順位の県の人数と並べて読み解きます。
 slug: sewage-flush-toilet-population-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

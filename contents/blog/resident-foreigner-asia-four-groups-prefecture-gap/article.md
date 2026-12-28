@@ -4,7 +4,7 @@ seoTitle: "在留外国人数（アジア）の都道府県ランキング｜南
 description: 在留外国人数（アジア）の1位は東京都の650,869人ですが、南米出身では愛知県が1位です。2024年の47都道府県で、2つの出身地域の分布がどこで重なり、どこで食い違うのかを読み解きます。
 slug: resident-foreigner-asia-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

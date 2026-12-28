@@ -4,7 +4,7 @@ seoTitle: "教科書への支出 都道府県別ランキング2025年と合算�
 description: 教科書への支出1位の山形市は、学習参考教材を含む合算では3位に動きます。2025年の47市で2つの支出の関係と、順位が大きく食い違う奈良市・盛岡市・福井市などを読み解きます。
 slug: textbooks-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "実質公債費比率（市町村財政）の市区町村ランキン
 description: 人口がほぼ同じでも、借金返済の負担は大きく開きます。人口20万人以上30万人未満の48市区で、実質公債費比率の上位と下位、人口規模ごとの分布の違いを2024年度のデータで確かめます。
 slug: real-public-debt-service-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

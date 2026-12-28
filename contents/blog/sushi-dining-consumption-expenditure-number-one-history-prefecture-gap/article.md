@@ -4,7 +4,7 @@ seoTitle: "すし(外食)への支出 推移 都道府県|1位は2000年から20
 description: 外食のすしに最も多く使う都市は、2000年から2025年の間に16回交代しました。2025年の1位は山形市です。金沢市と岐阜市への偏りや、山形市・札幌市の動き方の違いを読み解きます。
 slug: sushi-dining-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

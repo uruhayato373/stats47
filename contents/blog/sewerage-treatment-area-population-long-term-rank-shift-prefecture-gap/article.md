@@ -4,7 +4,7 @@ seoTitle: "下水道処理区域人口 推移 都道府県 ランキング｜197
 description: 東京都は2021年度も1位のままでも、その下では46年で順位が大きく入れ替わりました。下水道処理区域人口の推移から、滋賀県や茨城県が上がり、鹿児島県や香川県が下がった時期の違いを読み解きます。
 slug: sewerage-treatment-area-population-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

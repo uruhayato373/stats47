@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者数の市区町村ランキング 人口10万�
 description: 人口がほぼ同じでも、第2次産業で働く住民の多さは大きく分かれます。人口10万人以上15万人未満の103市区で、人口1,000人当たりの第2次産業就業者数の差と上位・下位の顔ぶれを読み解きます。
 slug: secondary-industry-workers-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

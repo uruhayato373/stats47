@@ -4,7 +4,7 @@ seoTitle: "道路交通法違反検挙件数の都道府県ランキングと救
 description: 検挙が多い県は救急出動も多いのでしょうか。2023年の道路交通法違反検挙件数で1位の富山県は、年間救急出動件数では41位でした。47都道府県の2つの指標の関係を読み解きます。
 slug: road-traffic-law-violation-arrest-count-per-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

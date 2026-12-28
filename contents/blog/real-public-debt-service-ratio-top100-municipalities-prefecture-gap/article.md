@@ -4,7 +4,7 @@ seoTitle: "実質公債費比率（市町村財政）の市区町村ランキン
 description: 借金返済の負担が重い市区町村は、どの県に集まっているのでしょうか。2024年度の実質公債費比率が高い上位100市区町村を県別に数え、北海道の件数と、県内の市区町村に占める割合の高い県を読み解きます。
 slug: real-public-debt-service-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

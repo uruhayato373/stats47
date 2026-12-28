@@ -4,7 +4,7 @@ seoTitle: "標準価格対前年平均変動率 都道府県ランキング｜�
 description: 住宅地の地価が上がっても、住居費の割合が高いとは限りません。2024年の標準価格対前年平均変動率と住居費割合を47都道府県で比べ、愛知県や佐賀県、鳥取県のずれを読み解きます。
 slug: standard-price-change-rate-residential-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

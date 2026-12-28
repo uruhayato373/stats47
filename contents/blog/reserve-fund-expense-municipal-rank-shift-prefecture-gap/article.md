@@ -4,7 +4,7 @@ seoTitle: "積立金の都道府県ランキング:貸付金との順位差が�
 description: 積立金が上位なのに貸付金は下位に沈む県があります。市町村財政の2022年度の値を比べ、順位が大きく食い違う鳥取県や鹿児島県など、傾向から外れる地域を読み解きます。
 slug: reserve-fund-expense-municipal-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

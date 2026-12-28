@@ -4,7 +4,7 @@ seoTitle: "年間商品販売額（小売業）の市区町村ランキング｜
 description: 小売の販売額が一つの市に偏る県と、複数の市区町村に分かれる県があります。2020年の年間商品販売額を市区町村別に比べ、県内で最大の市区町村が占める割合の違いを明らかにします。
 slug: retail-annual-sales-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

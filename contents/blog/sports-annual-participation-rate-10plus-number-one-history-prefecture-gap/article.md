@@ -4,7 +4,7 @@ seoTitle: "スポーツをした人の割合 推移 都道府県 1996年から20
 description: 1位は1996年から2021年の25年間で3回入れ替わり、2011年から2021年の3時点は東京都が1位です。1996年と2021年を比べると47都道府県すべてで値が下がった中で、スポーツをした人の割合の首位がどう動いたかを読みます。
 slug: sports-annual-participation-rate-10plus-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

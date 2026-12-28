@@ -4,7 +4,7 @@ seoTitle: "帰省・訪問などの旅行をした人の割合の都道府県ラ
 description: 帰省・訪問の旅行をした人の割合は京都府が1位です。旅行全体との相関は強い一方、群馬県や宮崎県のように順位が大きく食い違う県もあります。2021年の47都道府県で確かめます。
 slug: travel-participation-rate-homecoming-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "研究者の平均年収 都道府県ランキング｜大学准教�
 description: 研究者の年収で1位の山梨県は、大学准教授の年収では44位です。2023年の47都道府県で、両方の上位10位に入る県は3県だけでした。片方だけ上位の県を実数で確かめます。
 slug: researcher-annual-income-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

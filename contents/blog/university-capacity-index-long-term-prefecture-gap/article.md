@@ -4,7 +4,7 @@ seoTitle: "大学収容力指数 推移 都道府県｜1976年度から2024年�
 description: 大学収容力指数の県ごとの差は、1976年度の14.68倍から2024年度の5.1倍へ縮みました。縮小の中身を前半と後半に分け、東京都・京都府・三重県の推移と増減の大きい県から読み解きます。
 slug: university-capacity-index-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

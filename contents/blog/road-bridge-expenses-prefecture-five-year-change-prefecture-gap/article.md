@@ -4,7 +4,7 @@ seoTitle: "道路橋りょう費 都道府県ランキング2022年度｜2017年
 description: 道路橋りょう費の1位は北海道ですが、岩手県は2017年度から2022年度に6割以上減りました。多くの県が増えた5年間の中心の動きと地域差をたどります。
 slug: road-bridge-expenses-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "社会教育主事数 推移 都道府県 1984年のピークから20
 description: 社会教育主事の専任数は、1975年から2021年に47都道府県すべてで減りました。中央値が最も多かった1984年の150人から2021年の23人への変化と、減り方の差を読み解きます。
 slug: social-education-supervisors-full-time-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

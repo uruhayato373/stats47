@@ -4,7 +4,7 @@ seoTitle: "テレビへの支出｜都道府県別ランキングと、ケーブ
 description: テレビへの支出が多い市でも、ケーブルテレビ受信料への支出が多いとは限りません。県庁所在市47市で2つの支出を比べ、福島市や鳥取市など順位が食い違う例を読み解きます。
 slug: television-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

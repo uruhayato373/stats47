@@ -4,7 +4,7 @@ seoTitle: "衆議院議員選挙投票率（小選挙区）の都道府県ラン
 description: 小選挙区と比例代表の投票率は、ほぼ同じ値に見えます。2021年の47都道府県で差がどこまで開くかを、沖縄県や山形県の実数で確かめます。
 slug: voter-turnout-house-single-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

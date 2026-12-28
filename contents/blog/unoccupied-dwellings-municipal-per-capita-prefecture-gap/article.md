@@ -4,7 +4,7 @@ seoTitle: "居住世帯なし住宅数の市区町村ランキング|人口1,000
 description: 居住世帯のない住宅が総数で最も多い大阪市は、人口当たりでは183位まで順位が動きます。総数と人口当たりで顔ぶれがどう変わるのか、同じ県の中での開きと、両方で上位に入る市区町村を読みます。
 slug: unoccupied-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

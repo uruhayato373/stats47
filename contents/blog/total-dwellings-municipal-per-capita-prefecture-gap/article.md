@@ -4,7 +4,7 @@ seoTitle: "総住宅数 市区町村ランキング 2023年 人口1,000人当た
 description: 総数1位の街は人口当たりでは338位でした。総住宅数の総数と人口1,000人当たりの値で、市区町村の顔ぶれがどれだけ違うかを2023年のデータで読み解きます。
 slug: total-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

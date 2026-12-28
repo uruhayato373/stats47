@@ -4,7 +4,7 @@ seoTitle: "交通事故死者数 推移 都道府県 1975年から2024年のピ�
 description: 交通事故の死者数は1975年から2024年の49年間で全47都道府県が減りましたが、増加から減少に転じた年は県ごとに違います。ピークの時期と減り方の組み合わせが県でどう異なるかを読み解きます。
 slug: traffic-accident-deaths-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

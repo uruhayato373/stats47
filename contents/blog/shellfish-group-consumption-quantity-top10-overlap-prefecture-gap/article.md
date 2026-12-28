@@ -4,7 +4,7 @@ seoTitle: "貝類消費量 都道府県ランキング 2025年｜購入量と支
 description: 貝類を最も多く買う都市は、最も多くお金も使う都市なのでしょうか。2025年の家計調査をもとに、購入量と支出額の上位10市の重なりと、片方だけ上位に入る6市を比べます。
 slug: shellfish-group-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

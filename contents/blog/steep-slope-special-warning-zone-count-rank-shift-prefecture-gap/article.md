@@ -4,7 +4,7 @@ seoTitle: "急傾斜地崩壊の特別警戒区域数 都道府県ランキン�
 description: 急傾斜地崩壊の特別警戒区域数は長崎県が33,554区域で1位です。土石流の警戒区域数と並べると正の関係がある一方、千葉県のように順位が大きく食い違う県もあります。2026年の47都道府県で比べます。
 slug: steep-slope-special-warning-zone-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

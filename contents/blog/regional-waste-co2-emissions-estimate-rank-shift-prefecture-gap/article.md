@@ -4,7 +4,7 @@ seoTitle: "一般廃棄物焼却のCO₂排出量推計 都道府県ランキン
 description: ごみ焼却由来のCO₂が多い県は、家庭の排出も多いのでしょうか。2023年度の47都道府県で、東京都の1位から熊本県・大分県の15位差まで、順位のずれを読み解きます。
 slug: regional-waste-co2-emissions-estimate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

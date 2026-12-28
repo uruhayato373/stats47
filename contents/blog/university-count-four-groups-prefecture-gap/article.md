@@ -4,7 +4,7 @@ seoTitle: "大学数 都道府県ランキング 2024年度|収容力指数と�
 description: 大学数が多い県ほど進学の受け皿も広いとは限りません。2024年度の大学数と大学収容力指数を47都道府県で比べ、片方だけ中央値を超える県と両方高い県の違いを読み解きます。
 slug: university-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

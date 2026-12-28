@@ -4,7 +4,7 @@ seoTitle: "個人企業の売上高 都道府県ランキング|従業者1人当
 description: 個人企業の売上高で16位の佐賀県は、従業者1人当たりでは40位まで下がります。47都道府県の2025年の順位を比べ、順位差の中央値は3と多くの地域は小さい一方、10以上動く地域もあることを示します。
 slug: sole-proprietor-sales-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

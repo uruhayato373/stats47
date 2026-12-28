@@ -4,7 +4,7 @@ seoTitle: "ジョギング・マラソンをした人の割合 都道府県ラ�
 description: ジョギング・マラソンをした人の割合で1位の東京都は、つりをした人の割合では47位でした。2021年の47都道府県で、両方が上位に入る県と、片方だけ高い県を比べます。
 slug: sports-participation-rate-jogging-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

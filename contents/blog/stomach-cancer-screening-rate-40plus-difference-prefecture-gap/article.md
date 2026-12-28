@@ -4,7 +4,7 @@ seoTitle: "胃がん検診を受けた人の割合 都道府県ランキング�
 description: 胃がん検診の受診率1位は山形県の63.1％です。大腸がん検診との差が最も大きいのは佐賀県の8.4ポイントで、差が小さい県や逆転する県も2022年の数字で確かめます。
 slug: stomach-cancer-screening-rate-40plus-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

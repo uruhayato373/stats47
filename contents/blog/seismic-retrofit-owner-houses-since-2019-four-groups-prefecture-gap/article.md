@@ -4,7 +4,7 @@ seoTitle: "耐震改修工事をした持ち家数 都道府県ランキング�
 description: 耐震改修をした持ち家が最も多いのは東京都の48,400戸です。空き家数との重なりと、高知県や福島県など傾向から外れる県を、2023年の都道府県データで読み解きます。
 slug: seismic-retrofit-owner-houses-since-2019-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

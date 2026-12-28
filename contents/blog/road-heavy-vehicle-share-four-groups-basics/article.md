@@ -4,7 +4,7 @@ seoTitle: "一般道路の12時間大型車混入率 都道府県ランキング
 description: 大型車が多い道ほど混むとは限りません。2021年の一般道路で、大型車の割合が2位の北海道が混雑度で47位になる一方、沖縄県は逆の動きを示します。両方高い地域と対比して読み方を示します。
 slug: road-heavy-vehicle-share-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

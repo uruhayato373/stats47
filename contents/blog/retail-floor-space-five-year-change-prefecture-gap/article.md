@@ -4,7 +4,7 @@ seoTitle: "売場面積 都道府県ランキング 熊本県の増加と奈良�
 description: 売場面積が増えたのは33地域、減ったのは14地域です。2016年から2021年の小売業の売場面積を比べ、増加率1位の熊本県と減少率が最も大きい奈良県の違いを読み解きます。
 slug: retail-floor-space-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

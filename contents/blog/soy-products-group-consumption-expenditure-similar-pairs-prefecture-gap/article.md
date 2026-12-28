@@ -4,7 +4,7 @@ seoTitle: "大豆加工品への支出 都道府県別ランキング 納豆の�
 description: 大豆加工品への支出がほぼ同じなのに、納豆への支出は2,998円も開く組があります。2025年の家計調査から、近い組の納豆の差と2つの指標の関係を読み解きます。
 slug: soy-products-group-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

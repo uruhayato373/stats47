@@ -4,7 +4,7 @@ seoTitle: "すし(弁当)への支出 推移 都道府県|2000年から2025年�
 description: 弁当のすしの支出は、2000年に最大が最小の2.52倍あった都市間の差が、2025年は1.66倍まで縮みました。京都市・那覇市・大津市・秋田市の動きから、25年で地域差がどう変わったかを読み解きます。
 slug: sushi-takeout-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

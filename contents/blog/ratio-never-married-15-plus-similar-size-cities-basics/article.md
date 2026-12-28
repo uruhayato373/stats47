@@ -4,7 +4,7 @@ seoTitle: "未婚者割合 市区町村ランキング 人口20万〜30万人の
 description: 人口が近い市区でも、未婚者割合には最大21.5ポイントの開きがあります。人口20万人以上30万人未満の48市区で、15歳以上の未婚者割合がどこで高く、どこで低いかを読み解きます。
 slug: ratio-never-married-15-plus-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

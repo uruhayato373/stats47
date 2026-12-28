@@ -4,7 +4,7 @@ seoTitle: "魚介類への支出 都道府県ランキング 2025年｜生鮮魚
 description: 魚介類への支出で1位の富山市は、生鮮魚介では3位でした。2025年の家計調査から、魚介類への支出と生鮮魚介への支出の差が、県庁所在市でどれだけ違うのかを読み解きます。
 slug: seafood-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

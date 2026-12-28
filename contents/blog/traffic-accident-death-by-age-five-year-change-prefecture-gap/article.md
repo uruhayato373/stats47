@@ -4,7 +4,7 @@ seoTitle: "路上交通事故の死亡者数 都道府県ランキング｜路�
 description: 路上交通事故の死亡者数は2024年度に東京都が173人で1位でした。2019年度から43都道府県で減る一方、石川県など3都道府県は増えています。減少の大きさの違いを読み解きます。
 slug: traffic-accident-death-by-age-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

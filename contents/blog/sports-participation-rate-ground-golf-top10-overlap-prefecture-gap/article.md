@@ -4,7 +4,7 @@ seoTitle: "グラウンドゴルフをした人の割合 都道府県ランキ�
 description: グラウンドゴルフで1位の鹿児島県は、ゴルフでは24位です。2021年の2つの行動者率を比べ、上位10地域の重なりが宮崎県だけだった事実と、順位が大きく食い違う県を読み解きます。
 slug: sports-participation-rate-ground-golf-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

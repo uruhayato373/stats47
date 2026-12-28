@@ -4,7 +4,7 @@ seoTitle: "空き家比率 都道府県ランキング：持ち家比率との�
 description: 空き家比率は徳島県が21.3％で1位です。持ち家比率が高い県と低い県が分かれる様子を、2023年の47都道府県で比べ、地域の読み方を示します。
 slug: vacant-housing-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

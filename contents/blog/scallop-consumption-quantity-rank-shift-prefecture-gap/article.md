@@ -4,7 +4,7 @@ seoTitle: "ほたて貝消費量の都道府県ランキング｜他の貝との
 description: ほたて貝の購入量が上位でも、他の貝では下位に沈む市があります。2025年の家計調査から、ほたて貝と他の貝の購入量の関係と、順位が大きく食い違う県庁所在市を読み解きます。
 slug: scallop-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

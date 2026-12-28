@@ -4,7 +4,7 @@ seoTitle: "使用料の都道府県ランキング｜使用料が近い県どう
 description: 使用料がほぼ並ぶ県どうしでも、自主財源額が大きく開く組があります。2022年度の47都道府県で、使用料が近い35組の差と、傾向から外れる県を読み解きます。
 slug: usage-fees-municipal-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

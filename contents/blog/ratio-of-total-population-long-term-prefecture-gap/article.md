@@ -4,7 +4,7 @@ seoTitle: "全国総人口に占める割合 推移 都道府県 1975年から20
 description: 東京都は1975年の10.43％から2023年に11.33％へ伸び、鳥取県は0.52％から0.43％へ下がりました。全国総人口に占める割合の都道府県間の差が、48年でどう変わったかを明らかにします。
 slug: ratio-of-total-population-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

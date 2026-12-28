@@ -4,7 +4,7 @@ seoTitle: "在留外国人数（北アメリカ）都道府県ランキング｜
 description: 北米出身の在留外国人は東京都に集まり、南米出身は愛知県に集中します。2024年の2つの数字を47都道府県で比べ、島根県や福井県など食い違う地域から読み方を整理します。
 slug: resident-foreigner-north-america-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

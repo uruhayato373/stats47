@@ -4,7 +4,7 @@ seoTitle: "化粧水への支出の都道府県ランキング 化粧クリー�
 description: 化粧水への支出が最も多い山形市は、化粧クリームでは26位にとどまります。2025年の県庁所在市の二人以上世帯で、両方の上位10地域の重なりと、片方だけ上位の地域を明らかにします。
 slug: skin-lotion-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

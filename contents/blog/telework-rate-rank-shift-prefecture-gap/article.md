@@ -4,7 +4,7 @@ seoTitle: "テレワーク実施率 都道府県ランキング｜育児をし�
 description: テレワークが進む県ほど、育児をしている人は働けているのか。2022年の就業構造基本調査で、テレワーク実施率と育児をしている人の就業率に負の関係があることを、島根県や愛知県の例から読み解きます。
 slug: telework-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

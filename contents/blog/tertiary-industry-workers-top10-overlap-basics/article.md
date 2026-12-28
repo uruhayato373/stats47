@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者数 都道府県ランキング 総数と比率
 description: 第3次産業就業者数の上位でも比率が低い県があります。2020年の47都道府県で、総数と比率の上位10地域がどこで重なりどこで分かれるかを読み解きます。
 slug: tertiary-industry-workers-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "主食用米の作付面積 都道府県別ランキング 福島県�
 description: 主食用米の作付面積は5年で32地域が減りました。その中で福島県は7,800ha増えています。2025年の1位と、2020年からの増減の地域差、差と率で変わる顔ぶれを整理します。
 slug: rice-staple-food-planted-area-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

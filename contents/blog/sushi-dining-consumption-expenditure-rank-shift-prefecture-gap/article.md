@@ -4,7 +4,7 @@ seoTitle: "すし(外食)への支出 都道府県ランキング 2025年と日�
 description: すしの外食支出が多い市は、そば・うどんも多いのか。2025年の家計調査で2つの順位を比べると、金沢市のように30も開く市がありました。相関係数と順位差から読み解きます。
 slug: sushi-dining-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

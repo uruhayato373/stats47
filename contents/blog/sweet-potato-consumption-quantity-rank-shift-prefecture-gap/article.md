@@ -4,7 +4,7 @@ seoTitle: "さつまいも消費量 都道府県ランキング｜福井市は�
 description: さつまいもを多く買う市と多くお金を使う市は同じではありません。2025年の家計調査から、消費量40位で支出10位の福井市など、順位が食い違う市を数値で確かめます。
 slug: sweet-potato-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

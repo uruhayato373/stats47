@@ -4,7 +4,7 @@ seoTitle: "行楽（日帰り）をした人の割合 都道府県ランキン�
 description: 日帰りの行楽が37位の石川県は、国内観光旅行では22位に上がります。2021年の47都道府県で、石川県や千葉県など順位が動く県と、両方で上位に入る6都府県を示します。
 slug: travel-participation-rate-day-trip-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

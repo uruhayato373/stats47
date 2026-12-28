@@ -4,7 +4,7 @@ seoTitle: "循環器系の疾患の受療率（外来）都道府県ランキン
 description: 循環器系の疾患の外来受療率が高い県は、糖尿病も高いのでしょうか。2023年の47都道府県を比べ、両方高い県と片方だけ高い県を整理します。
 slug: treatment-rate-circulatory-outpatient-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

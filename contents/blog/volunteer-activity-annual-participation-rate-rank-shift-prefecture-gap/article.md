@@ -4,7 +4,7 @@ seoTitle: "ボランティア活動をした人の割合 都道府県ランキ�
 description: ボランティア活動をした人の割合で1位の島根県は、旅行行動者率では41位です。2021年の47都道府県で2つの順位がどれだけ食い違うかを、東京都や大阪府の例とあわせて読み解きます。
 slug: volunteer-activity-annual-participation-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "商標登録件数 都道府県ランキング 東京都と岩手県�
 description: 商標登録件数は2019年から2024年に28地域で増え、18地域で減りました。東京都の増加と岩手県の減少を、件数・増減率・途中の年の動きから読み解きます。
 slug: trademark-registration-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

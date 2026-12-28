@@ -4,7 +4,7 @@ seoTitle: "食塩消費量 都道府県ランキング｜購入量と支出額�
 description: 食塩を最も多く買う新潟市と、支出が最も多い宮崎市は別の市でした。2025年の食塩消費量と食塩への支出を県庁所在市で比べ、順位が大きく食い違う市を読み解きます。
 slug: table-salt-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

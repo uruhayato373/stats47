@@ -4,7 +4,7 @@ seoTitle: "がん（悪性新生物）の受療率（入院）都道府県ラン
 description: 入院は山口県、外来は和歌山県が1位という食い違いがあります。2023年の患者調査をもとに、中央50%の幅で入院と外来の地域差の広さを比べ、順位が連動しない県を読み解きます。
 slug: treatment-rate-cancer-inpatient-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

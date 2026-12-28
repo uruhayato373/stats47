@@ -4,7 +4,7 @@ seoTitle: "スポーツウェアへの支出 都道府県ランキング: クラ
 description: スポーツウェアに多く使う都市が、クラブ使用料でも上位とは限りません。2025年の家計調査で、富山市や長野市など二つの支出の順位が大きく食い違う県庁所在市を読み解きます。
 slug: sportswear-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

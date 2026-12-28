@@ -4,7 +4,7 @@ seoTitle: "登録博物館の入館者数 都道府県ランキング 指定施�
 description: 東京都は登録博物館も指定施設も入館者数1位です。それでも県ごとの差は大きく異なります。2023年度の2つの入館者数を比べ、食い違う県と相関の読み方を整理します。
 slug: registered-museum-visitors-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

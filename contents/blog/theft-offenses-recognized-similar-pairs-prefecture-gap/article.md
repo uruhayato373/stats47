@@ -4,7 +4,7 @@ seoTitle: "窃盗犯認知件数 都道府県ランキング 2023年｜件数が
 description: 窃盗犯認知件数が近い県どうしでも、窃盗犯検挙率には最大17.7ポイントの開きがありました。2023年の47都道府県を比べ、件数と検挙率の関係、傾向から外れる地域を読み解きます。
 slug: theft-offenses-recognized-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

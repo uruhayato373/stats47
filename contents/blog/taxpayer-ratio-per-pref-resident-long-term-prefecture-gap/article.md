@@ -4,7 +4,7 @@ seoTitle: "納税義務者割合 推移 都道府県|1985年度から2024年度�
 description: 納税義務者割合の県差は、1985年度から2024年度の39年間で縮みました。47都道府県の中央値、最大と最小の比、下位だった沖縄県の動きから、差の縮み方を読み解きます。
 slug: taxpayer-ratio-per-pref-resident-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "社会福祉費割合 推移 都道府県ランキング 2005年度�
 description: 社会福祉費割合は2005年度から2022年度で47地域すべてが上がりました。中央値は2020年度がピークです。2022年度の1位は神奈川県で、県ごとの推移の違いを読み解きます。
 slug: social-welfare-expenditure-ratio-pref-finance-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

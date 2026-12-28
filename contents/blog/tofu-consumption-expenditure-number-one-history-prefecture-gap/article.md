@@ -4,7 +4,7 @@ seoTitle: "豆腐への支出 推移 都道府県ランキング 豆腐消費支
 description: 豆腐への支出の1位は2000年から2025年の間に14回入れ替わりました。かつての1位の松山市は38位まで下がり、那覇市は2020年から首位です。25年の変化と地域差を読みます。
 slug: tofu-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

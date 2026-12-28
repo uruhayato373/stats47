@@ -4,7 +4,7 @@ seoTitle: "汚水処理人口普及率 都道府県ランキング 2023年度｜
 description: 汚水処理人口普及率の1位は東京都ですが、給水人口が多い県が上位とは限りません。2023年度の47都道府県で、上水道給水人口との食い違いが大きい県を読み解きます。
 slug: sewage-treatment-coverage-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

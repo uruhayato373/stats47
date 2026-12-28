@@ -4,7 +4,7 @@ seoTitle: "電気洗濯機購入数量 都道府県ランキング｜購入数1�
 description: 購入数量が1位でも、支出額では10位以内から外れる都市があります。電気洗濯機の購入数量と支出額を2025年の47市で比べ、上位の重なりと、台数に比べて金額が小さい都市を読み解きます。
 slug: washing-machine-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

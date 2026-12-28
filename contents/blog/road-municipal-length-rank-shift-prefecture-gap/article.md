@@ -4,7 +4,7 @@ seoTitle: "道路実延長（市町村道）都道府県ランキング｜一般
 description: 市町村道が長い県は一般都道府県道も長いのか。2023年度の道路実延長を47都道府県で比べると相関は強い一方、神奈川県は順位が30開きます。食い違う県を実数で読み解きます。
 slug: road-municipal-length-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

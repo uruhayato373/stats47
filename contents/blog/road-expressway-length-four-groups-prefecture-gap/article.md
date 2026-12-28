@@ -4,7 +4,7 @@ seoTitle: "道路実延長（高速道路）の都道府県ランキング｜一
 description: 高速道路が長い県は一般道も長いのでしょうか。2023年度の道路実延長（高速道路）で北海道が1位となる中、一般道との関係と、片方だけ長い県を整理します。
 slug: road-expressway-length-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

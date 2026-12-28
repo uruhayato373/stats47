@@ -4,7 +4,7 @@ seoTitle: "母子世帯数 市区町村ランキング|人口1,000人当たり�
 description: 人口がほぼ同じ市区でも、母子世帯数の多さには大きな開きがあります。人口20万人以上30万人未満の48市区で、人口1,000人当たりの母子世帯数の差を読み解きます。
 slug: single-mother-households-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

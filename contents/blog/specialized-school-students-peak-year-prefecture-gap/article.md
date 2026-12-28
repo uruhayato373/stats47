@@ -4,7 +4,7 @@ seoTitle: "専修学校生徒数 推移 都道府県 1977年度から2024年度�
 description: 専修学校の生徒数は増え続けた時代を過ぎ、減少に転じました。1977年度から2024年度の47年間で、中央値の転換点と県ごとのピークのずれ、減り方の差を読み解きます。
 slug: specialized-school-students-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

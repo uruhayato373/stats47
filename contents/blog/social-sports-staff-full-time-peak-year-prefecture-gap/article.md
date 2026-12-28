@@ -4,7 +4,7 @@ seoTitle: "社会体育担当職員数 推移 都道府県 1978年から2021年�
 description: 専任の社会体育担当職員は、中央値で1999年の162人から2021年の55人へ減りました。1978年からの推移と、減り方が県で大きく違う点を読み解きます。
 slug: social-sports-staff-full-time-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

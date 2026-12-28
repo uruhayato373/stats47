@@ -4,7 +4,7 @@ seoTitle: "筋骨格系疾患で外来受診する人の割合 都道府県ラ�
 description: 外来で上位でも入院では下位になる県があります。2023年の筋骨格系疾患の外来と入院の受療率を比べ、愛知県や北海道など食い違う県を明らかにします。
 slug: treatment-rate-musculoskeletal-outpatient-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

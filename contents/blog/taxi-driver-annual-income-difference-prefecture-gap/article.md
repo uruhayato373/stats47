@@ -4,7 +4,7 @@ seoTitle: "タクシー運転者の平均年収 都道府県ランキング｜�
 description: タクシー運転者の平均年収が1位の大阪府でも、バスとの比較では上回る県は4地域だけです。2022年の47都道府県で、タクシーとバスの年収差と福岡県・宮城県の大きな開きを読み解きます。
 slug: taxi-driver-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

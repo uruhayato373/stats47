@@ -4,7 +4,7 @@ seoTitle: "専修学校生徒数（総数）の都道府県ランキング｜高
 description: 専修学校の生徒数は東京都が1位でも、高等課程では愛知県が1位です。鹿児島県のように総数と高等課程の順位が大きく食い違う県を、2024年度のデータで読み解きます。
 slug: specialized-school-students-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

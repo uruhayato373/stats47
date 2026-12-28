@@ -4,7 +4,7 @@ seoTitle: "テニスコート数（公共）の都道府県ランキング｜体
 description: 公共テニスコートが体育館を上回る県は47都道府県のうち4県にとどまります。2021年のテニスコート数（公共）と体育館数を比べ、千葉県と熊本県の食い違いを読み解きます。
 slug: tennis-court-public-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "いか消費量 都道府県ランキング｜たこ消費量との�
 description: いかは1位と最下位で3.74倍、たこは3.13倍。両端の倍率に頼らず中央50%の幅で、2025年の県庁所在市の家庭購入量の地域差を比べます。鳥取市のように順位が食い違う都市も読み解きます。
 slug: squid-consumption-quantity-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

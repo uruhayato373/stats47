@@ -4,7 +4,7 @@ seoTitle: "豆腐消費量 都道府県ランキング 2025｜購入量と支出
 description: 豆腐をたくさん買う市と、お金をかける市は一致しません。2025年の家計調査で、豆腐消費量1位の富山市と豆腐への支出1位の那覇市の食い違いから、丁数と金額の関係を読み解きます。
 slug: tofu-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

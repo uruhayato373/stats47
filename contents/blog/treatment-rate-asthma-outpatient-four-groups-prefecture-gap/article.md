@@ -4,7 +4,7 @@ seoTitle: "喘息の受療率（外来）都道府県ランキング｜高血圧
 description: 喘息の外来受療率で1位の東京都は、高血圧では44位にとどまります。2023年の47都道府県で2つの外来受療率を比べ、重なる県とずれる県を読み解きます。
 slug: treatment-rate-asthma-outpatient-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

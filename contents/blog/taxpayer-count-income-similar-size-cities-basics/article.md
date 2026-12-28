@@ -4,7 +4,7 @@ seoTitle: "納税義務者数（所得割）の市区町村ランキング|人�
 description: 同じ人口規模の市区でも、住民1,000人当たりの所得割納税義務者数は最大で1.4倍開きます。人口20万人以上30万人未満の48市区で、上位と下位の顔ぶれと分布の形を整理します。
 slug: taxpayer-count-income-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

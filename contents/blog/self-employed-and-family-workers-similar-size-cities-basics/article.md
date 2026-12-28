@@ -4,7 +4,7 @@ seoTitle: "自営業主及び家族従業者数 市区町村ランキング 人�
 description: 人口がほぼ同じなのに、自営業主や家族従業者の多さは2倍以上開きます。人口20万人以上30万人未満の48市区を2020年の人口1,000人当たりで比べ、上位と下位の違いと読み方を整理します。
 slug: self-employed-and-family-workers-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

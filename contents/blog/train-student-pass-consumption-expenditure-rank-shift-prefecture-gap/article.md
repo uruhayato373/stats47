@@ -4,7 +4,7 @@ seoTitle: "鉄道通学定期代への支出 都道府県ランキング 群馬�
 description: 通学定期代が全国9位・10位の前橋市と岐阜市は、鉄道運賃では38位・36位に沈みます。2025年の家計調査で、通学定期代と鉄道運賃の支出の関係を県庁所在市で比べました。
 slug: train-student-pass-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

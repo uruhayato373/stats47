@@ -4,7 +4,7 @@ seoTitle: "売却用の空き家 都道府県ランキング 賃貸用との倍�
 description: 売却用の空き家は全47都道府県で賃貸用を下回ります。2023年の1位は東京都で、賃貸用に対する倍率は埼玉県の0.13倍から秋田県の0.04倍まで開きます。順位のずれる県を確認します。
 slug: vacant-housing-for-sale-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

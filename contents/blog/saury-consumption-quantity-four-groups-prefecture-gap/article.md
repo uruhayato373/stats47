@@ -4,7 +4,7 @@ seoTitle: "さんま消費量 都道府県ランキング｜牛肉消費量と�
 description: さんまをよく買う市ほど牛肉の購入量は少ないのか。2025年の家計調査をもとに、県庁所在市のさんまと牛肉の購入量を比べ、47市中30市で高低が分かれる実態を探ります。
 slug: saury-consumption-quantity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "急傾斜地崩壊の警戒区域数 都道府県ランキング｜�
 description: 急傾斜地崩壊の警戒区域数は長崎県が34,350区域で1位です。土石流の警戒区域数との関係を47都道府県で比べ、千葉県や岡山県のように傾向から外れる県も読み解きます。
 slug: steep-slope-warning-zone-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

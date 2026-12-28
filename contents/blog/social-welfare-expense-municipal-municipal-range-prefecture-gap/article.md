@@ -4,7 +4,7 @@ seoTitle: "社会福祉費の市区町村ランキング｜人口1人当たり�
 description: 住民1人当たりの社会福祉費は、同じ県の中でも市区町村で大きく開きます。青森県の差は1町の高さが広げており、福岡県や香川県と比べながら2022年度の県内の分布を読み解きます。
 slug: social-welfare-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

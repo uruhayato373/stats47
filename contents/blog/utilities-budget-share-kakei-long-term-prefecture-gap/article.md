@@ -4,7 +4,7 @@ seoTitle: "消費支出に占める光熱・水道の割合 推移 都道府県�
 description: 家計の光熱・水道費の重さは地域で大きく違います。2000年から2025年の25年間で、割合の中央値と県庁所在市どうしの差がどう動いたかを読み解きます。
 slug: utilities-budget-share-kakei-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "トマトへの支出 推移 都道府県ランキング: 2000年か�
 description: 札幌市は2000年に1位でしたが、2025年は40位でした。2000年から2025年の家計調査で、トマトへの支出の1位が22回交代した経緯と、47地域の中央値の動きを読み解きます。
 slug: tomato-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

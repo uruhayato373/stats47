@@ -4,7 +4,7 @@ seoTitle: "父子世帯数の市区町村ランキング|人口1万人当たり�
 description: 同じ県の中でも、父子世帯の人口当たりの数は市区町村で大きく開くことがあります。2020年の人口1万人当たりの父子世帯数を市区町村別に比べ、県内の差が大きい県と小さい県の違いを読み解きます。
 slug: single-father-households-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

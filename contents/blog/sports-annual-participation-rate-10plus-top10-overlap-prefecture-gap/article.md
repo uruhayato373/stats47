@@ -4,7 +4,7 @@ seoTitle: "スポーツをした人の割合 都道府県ランキング｜ス�
 description: スポーツをした人の割合が高い県が、観覧でも上位とは限りません。2021年の47都道府県で、実施と観覧の上位がどこまで重なるのかを、群馬県や広島県などの例とともに確かめます。
 slug: sports-annual-participation-rate-10plus-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "基準財政収入額 都道府県ランキング｜近い県どう�
 description: 財政力が近い県どうしでも、教育費が大きく開く組があります。2022年度の基準財政収入額と教育費を47都道府県で比べ、差が最大の沖縄県と山口県を実数で読み、近い組の中での位置を確かめます。
 slug: standard-fiscal-revenue-municipality-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

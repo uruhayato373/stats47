@@ -4,7 +4,7 @@ seoTitle: "空き家数の市区町村ランキング｜人口1,000人当たり�
 description: 空き家の総数が最も多い大阪市は、人口当たりでは194位にとどまります。人口1,000人当たりの空き家数を市区町村別に比べ、総数との違いと読み方を整理します。
 slug: vacant-houses-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

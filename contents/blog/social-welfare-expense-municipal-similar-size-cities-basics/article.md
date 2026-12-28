@@ -4,7 +4,7 @@ seoTitle: "社会福祉費の市区町村ランキング｜人口1人当たり�
 description: 人口がほぼ同じなのに、住民1人当たりの社会福祉費は最大で2.6倍も開きます。人口10万人以上15万人未満の99市区を比べ、差の大きさと読み方を明らかにします。
 slug: social-welfare-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

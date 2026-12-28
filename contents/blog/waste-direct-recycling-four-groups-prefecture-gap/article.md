@@ -4,7 +4,7 @@ seoTitle: "ごみ処理量（直接資源化）都道府県ランキング｜総
 description: ごみの直接資源化量は東京都が439,494tで1位ですが、総量が少ない県にも上位がいます。2023年度の47都道府県で、総量とのずれが大きい県を読み解きます。
 slug: waste-direct-recycling-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

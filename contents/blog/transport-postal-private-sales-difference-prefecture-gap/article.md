@@ -4,7 +4,7 @@ seoTitle: "売上金額 都道府県ランキング 2020年:運輸業、郵便�
 description: 売上が大きい県ほど、手元に残る付加価値との距離も大きく開いています。2020年の民営の運輸業、郵便業で、売上金額と純付加価値額の差、倍率、相関係数0.85を47都道府県で読み解きます。
 slug: transport-postal-private-sales-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

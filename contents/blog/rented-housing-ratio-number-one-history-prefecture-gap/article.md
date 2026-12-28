@@ -4,7 +4,7 @@ seoTitle: "借家比率 推移 都道府県ランキング｜1978年から2023�
 description: 借家比率の1位は長く東京都でしたが、データのある年では2013年から沖縄県が1位です。1978年から2023年の推移で、1位の交代と各県の下がり方・上がり方の違いを読み解きます。
 slug: rented-housing-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

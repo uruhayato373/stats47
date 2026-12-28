@@ -4,7 +4,7 @@ seoTitle: "水稲収穫量の上位100市区町村 2024年｜人口1,000人当�
 description: 上位100市区町村のうち33は秋田県・山形県・新潟県に集まり、24の県は1つも入りません。人口1,000人当たりの水稲収穫量を市区町村別に比べ、県ごとの偏りを読みます。
 slug: rice-harvest-volume-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

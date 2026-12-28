@@ -4,7 +4,7 @@ seoTitle: "シャツ・セーター類への支出 都道府県別(県庁所在�
 description: 支出が多い市で、子供用の購入枚数も多いとは限りません。2025年の家計調査をもとに、シャツ・セーター類への支出と子供用の購入枚数の順位が大きく食い違う市を読み解きます。
 slug: shirts-sweaters-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

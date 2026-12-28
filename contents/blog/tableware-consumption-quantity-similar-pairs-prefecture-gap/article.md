@@ -4,7 +4,7 @@ seoTitle: "茶わん・皿・鉢購入数量の都道府県ランキング｜数
 description: 買った個数がほぼ同じでも、年間の支出に1,470円の開きが出る組があります。2025年の県庁所在市47市で、茶わん・皿・鉢の購入数量と支出のずれを照合します。
 slug: tableware-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "消防団員数 推移 都道府県別 1975年度から2024年度の�
 description: 消防団員は1975年度から2024年度に46都道府県で減りました。減り方が最大の新潟県と、増えた福井県の違いを、増減率と推移で読み解きます。
 slug: volunteer-firefighters-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

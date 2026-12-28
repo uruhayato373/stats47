@@ -4,7 +4,7 @@ seoTitle: "借家比率 都道府県ランキング 2023年｜民営借家比率
 description: 借家比率で1位の沖縄県は民営借家比率でも1位のままです。借家全体から民営借家に絞ると47都道府県の順位がどう動くのか、兵庫県や岡山県の例も含めて確かめます。
 slug: rented-housing-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

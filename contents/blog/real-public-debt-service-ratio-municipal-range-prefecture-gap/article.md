@@ -4,7 +4,7 @@ seoTitle: "実質公債費比率（市町村財政）の市区町村別ランキ
 description: 返済負担の県内差が最も大きい北海道は、夕張市1つで幅が決まっています。実質公債費比率の県内の最大と最小の差と中央50％の幅から、市区町村の差の読み方を示します。
 slug: real-public-debt-service-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

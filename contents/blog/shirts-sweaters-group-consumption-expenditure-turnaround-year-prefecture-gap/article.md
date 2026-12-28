@@ -4,7 +4,7 @@ seoTitle: "シャツ・セーター類への支出 推移 都道府県 2008年�
 description: シャツ・セーター類への支出は、2008年から2020年にかけて中央値が34,227円から22,112円まで下がりました。底の年は県庁所在市ごとに2017年から2025年へ散らばり、持ち直しは地域でそろっていません。
 slug: shirts-sweaters-group-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 
