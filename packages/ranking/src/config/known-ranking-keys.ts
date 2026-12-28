@@ -9,7 +9,7 @@
  *    （公開URL環境では R2 を list できないため、本リストから item.json を列挙）
  *
  * 真実源: data-configs isActive=true・prefecture 対応かつ
- * R2 `app/ranking/<key>/item.json` と、同じキーの値の索引 (values.json) が存在するキー。
+ * R2 の `app/ranking/<key>/item.json` と、値 2 か所 (観測値の正典と、同じ場所の配信用の values.json) がそろうキー。
  * 更新方法: `cd apps/web && R2_PUBLIC_FETCH_URL=https://storage.stats47.jp \
  *            NODE_OPTIONS='--conditions react-server' npx tsx scripts/generate-known-ranking-keys.ts`
  * 更新タイミング: ranking item 追加/有効化 + CI generate-ranking-items 実行後。

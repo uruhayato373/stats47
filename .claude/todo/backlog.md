@@ -1805,6 +1805,7 @@ updated: 2026-12-15
 - **観測 (2026-12-28)** 2026-12-28 release:status が main と develop の差を「0件・案 none」と誤表示した (実際は git diff --name-only で58,494件)。plan-deploy-scope.mjs の changedPaths が execFileSync の既定の出力上限を超えて null を返し (差分の一覧は約8.4MB)、release-status.mjs が ?? [] で0件に変える。直し: changedPaths に maxBuffer を足し、null は「差分を読めない」と出して止める。再現: npm run release:status
 - **観測 (2026-12-28)** GitHub Actions の文法検査 (actionlint) は main 宛ての PR だけで走り、develop の検査と preflight:pr には無い。blog-auto-publish.yml の指摘 2 件 (SC2129・SC2206) が develop では緑のまま通り、PR #1516 の Static Gates で初めて落ちた。develop-quality-gate に、workflow を変えた push のときだけ走る別 job として足す
 - **観測 (2026-12-28)** 公開一覧を作る generate-known-ranking-keys.ts は app/stats の値だけを確かめ、ページが読む app/ranking/<key>/values.json を確かめない。値が無いまま一覧に載るとページは例外で500になる (population-weighted-density を手元で開いて確認)。配信用の値の有無も条件に足す。あわせて ranking-ogp-new-keys.yml が 2026-12-26 11:39 に定期実行6本とまとめて手動停止されていて、公開一覧を develop に入れても画像が自動で作られない。停止の理由の記録は見つからず、19指標の画像は generate-ogp-images.yml で作った
+- **観測 (2026-12-28)** 公開一覧の検査漏れは直した。generate-known-ranking-keys.ts は、ページが読む配信用の値 (app/ranking/<key>/values.json) も無ければ載せない (判定は r2-presence.ts の checkRankingPublishable、テスト5件)。公開中の5,294件で作り直して増減0件。残りは ranking-ogp-new-keys.yml の手動停止の扱い
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]

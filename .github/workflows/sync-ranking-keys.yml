@@ -84,7 +84,7 @@ jobs:
           test -n "$ORIGIN" || { echo "公開 R2 の URL が読めない"; exit 1; }
           echo "R2_PUBLIC_FETCH_URL=$ORIGIN" >> "$GITHUB_ENV"
 
-      # generate-known-ranking-keys: R2 item.json が 200 の isActive metric を KNOWN に登録。
+      # generate-known-ranking-keys: R2 の item.json と値 (app/ranking・app/stats) が 200 の isActive metric を KNOWN に登録。
       # build-expansion-queue: 展開のキューで KNOWN に載った候補を「公開済み」にする (KNOWN を読むので KNOWN の後)。
       # build-sitemap-ranking-keys: KNOWN 全キー + GSC 実績キーの和集合を SITEMAP に出力
       # (新キーは KNOWN 経由で自動的に sitemap 掲載される。--include-new-keys は既定挙動なので不要)。

@@ -28,7 +28,7 @@ cd apps/web && R2_PUBLIC_FETCH_URL=https://storage.stats47.jp NODE_OPTIONS='--co
 npx tsx scripts/generate-ranking-prominence.ts
 ```
 
-R2 に `app/ranking/<key>/item.json` があるキーだけが載る。sync-snapshots の sync-ranking-keys job も同じ 2 本を走らせて keys PR を作る。
+R2 に `app/ranking/<key>/item.json`・`app/ranking/<key>/values.json` (ページが読む値)・`app/stats/<key>/values.json` (正典) の 3 つがそろうキーだけが載る。sync-snapshots の sync-ranking-keys job も同じ 2 本を走らせて keys PR を作る。
 
 出力例:
 ```
@@ -53,7 +53,7 @@ R2 に `app/ranking/<key>/item.json` があるキーだけが載る。sync-snaps
 
 ### 件数が想定より少ない
 
-R2 に `app/ranking/<key>/item.json` がまだ無いキーは載らない。`generate-ranking-items.ts` (sync-snapshots の ranking-items) を先に回し、`R2_PUBLIC_FETCH_URL` が公開 URL を指しているかを確認する。
+R2 に上の 3 つがそろわないキーは載らない。値だけが無いキーは実行ログに名前が出るので、sync-snapshots の ranking-values を先に回す。`generate-ranking-items.ts` (sync-snapshots の ranking-items) を先に回し、`R2_PUBLIC_FETCH_URL` が公開 URL を指しているかを確認する。
 
 ### 更新を忘れてデプロイした場合
 

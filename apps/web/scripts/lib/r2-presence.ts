@@ -1,3 +1,5 @@
+import { rankingR2Key, statsR2Key } from "@stats47/r2-storage/keys";
+
 /**
  * R2 上のオブジェクトが存在するかを、**「判定できなかった」を「無い」に倒さずに**返す。
  *
@@ -66,4 +68,31 @@ export async function checkPresence(
     if (attempt < attempts) await sleep(300 * attempt);
   }
   return "undetermined";
+}
+
+/** `no-values` = item.json はあるが、値のファイルのどれかが無い (値を投入してから載せる) */
+export type RankingPublishability = Presence | "no-values";
+
+/**
+ * ランキングのページを公開してよいか。item.json に加えて、値を 2 か所とも確かめる。
+ *
+ * - `statsR2Key`: 観測値の正典
+ * - `rankingR2Key(key, "values")`: ページが実際に読む配信用の値。正典があっても、
+ *   generate-ranking-values を通していなければ無い。無いまま KNOWN に載せるとページは例外で 500 になる
+ *   (2026-12-28 に手動投入の 19 指標で、公開の前に見つけた)
+ */
+export async function checkRankingPublishable(
+  baseUrl: string,
+  key: string,
+  options: CheckPresenceOptions = {},
+): Promise<RankingPublishability> {
+  const item = await checkPresence(`${baseUrl}/${rankingR2Key(key, "item")}`, options);
+  if (item !== "present") return item;
+  const values = await Promise.all(
+    [statsR2Key(key, "prefecture"), rankingR2Key(key, "values")].map((path) =>
+      checkPresence(`${baseUrl}/${path}`, options),
+    ),
+  );
+  if (values.includes("absent")) return "no-values";
+  return values.includes("undetermined") ? "undetermined" : "present";
 }

@@ -1,7 +1,8 @@
 // @vitest-environment node
+import { rankingR2Key, statsR2Key } from "@stats47/r2-storage/keys";
 import { describe, expect, it, vi } from "vitest";
 
-import { checkPresence } from "../r2-presence";
+import { checkPresence, checkRankingPublishable } from "../r2-presence";
 
 /**
  * KNOWN / SITEMAP 生成器の存在確認テスト (KNOWN-KEYS-TRANSIENT-DELETE-01)。
@@ -79,5 +80,41 @@ describe("checkPresence", () => {
     const fetchImpl = vi.fn().mockResolvedValue(res(500));
     await checkPresence("u", { fetchImpl, sleep, attempts: 3 });
     expect(sleep.mock.calls.map((c) => c[0])).toEqual([300, 600]);
+  });
+});
+
+describe("checkRankingPublishable", () => {
+  const ITEM = `https://r2.test/${rankingR2Key("k", "item")}`;
+  const SERVED = `https://r2.test/${rankingR2Key("k", "values")}`;
+  const STATS = `https://r2.test/${statsR2Key("k", "prefecture")}`;
+  /** 指定した URL だけ別の status を返し、それ以外は 200 */
+  const check = (overrides: Record<string, number>) => {
+    const fetchImpl = vi.fn(async (url: string) => res(overrides[url] ?? 200));
+    return checkRankingPublishable("https://r2.test", "k", {
+      fetchImpl: fetchImpl as unknown as typeof fetch,
+      sleep: noSleep,
+    });
+  };
+
+  it("item.json と値 2 か所がそろえば present", async () => {
+    expect(await check({})).toBe("present");
+  });
+
+  it("★ページが読む配信用の値だけが無くても no-values (載せるとページが 500 になる)", async () => {
+    expect(await check({ [SERVED]: 404 })).toBe("no-values");
+  });
+
+  it("正典の値が無ければ no-values", async () => {
+    expect(await check({ [STATS]: 404 })).toBe("no-values");
+  });
+
+  it("item.json が無ければ absent", async () => {
+    expect(await check({ [ITEM]: 404 })).toBe("absent");
+  });
+
+  it("★一時障害はどのファイルでも undetermined (無いと読んで公開中のキーを消さない)", async () => {
+    for (const url of [ITEM, SERVED, STATS]) {
+      expect(await check({ [url]: 503 })).toBe("undetermined");
+    }
   });
 });
