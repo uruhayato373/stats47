@@ -8,7 +8,7 @@ primary_agent: devops-runner
 
 変更を develop → main (PR + CI 経由) へ反映して本番デプロイする。
 
-**オーナーの明示の指示があるときだけ実行する。** 最初に `npm run release:status` を実行し、案が `ask-owner` でなければ結果を報告して止まる (障害の修正でオーナーが指示したときを除く)。`gh pr create --base main` と `gh pr merge` には先頭に `OWNER_APPROVED_RELEASE=1` を付ける。指示なしに付けない。PR を開いたらマージまで develop へ push しない。正典 `.claude/rules/branch-workflow.md`「main へのマージは本番反映の判断」。
+**オーナーの明示の指示があるときだけ実行する。** 最初に `npm run release:status` を実行し、PR が開いている・本番に効く変更が無いときは結果を報告して止まる。main 宛ての PR の作成とマージは、オーナー本人がこの会話で「本番反映OK」(同じ日の 2 回目は「緊急 本番反映OK」) と 1 行で書いたときだけフックが通す。別の手段で通さない。PR を開いたらマージまで develop へ push しない。正典 `.claude/rules/branch-workflow.md`「main へのマージは本番反映の判断」。
 
 ## ブランチ運用ルール
 
@@ -123,7 +123,7 @@ git status -s | grep -v "^??" | head             # 自分以外の tracked 変�
   git fetch origin main
   git rebase --onto origin/main <feature の分岐元 SHA> $CURRENT_BRANCH
   git push -u origin $CURRENT_BRANCH
-  OWNER_APPROVED_RELEASE=1 gh pr create --base main --head $CURRENT_BRANCH --title "…" --body "…"
+  gh pr create --base main --head $CURRENT_BRANCH --title "…" --body "…"
   ```
 
   この場合デプロイ後に `develop` が `main` より遅れるので、別途 `main → develop` を取り込んで同期する（並行セッションが落ち着いてから）。
@@ -177,7 +177,7 @@ git push origin develop
 ここで PR を作成 → `pr-quality-check.yml` の CI が自動発火する。
 
 ```bash
-OWNER_APPROVED_RELEASE=1 gh pr create --base main --head develop --title "Release: <短い要約>" --body "$(cat <<'EOF'
+gh pr create --base main --head develop --title "Release: <短い要約>" --body "$(cat <<'EOF'
 ## Summary
 - <1-3 行の要約>
 
@@ -200,7 +200,7 @@ PR URL を出力。CI が green になるまで次へ進まない。
 **ローカル**: CI の結果は PR の画面か `gh pr checks <PR_NUMBER>` で確かめる。待つ間は同じ確認を繰り返さない。
 
 ```bash
-OWNER_APPROVED_RELEASE=1 gh pr merge <PR_NUMBER> --merge
+gh pr merge <PR_NUMBER> --merge
 ```
 
 **web / クラウド** (`gh` が無い。`curl` は使えない → 上記「実行環境の判定」):

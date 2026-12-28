@@ -230,6 +230,7 @@ function planAgents() {
 const CODEX_EXCLUDED_HOOKS = new Map([
   // ブラウザの MCP (claude-in-chrome・Claude_Browser・chrome-devtools) は Codex に無い (.codex/config.toml で無効)
   [".claude/hooks/pre-browser-admin-read.mjs", "Codex にブラウザの MCP が無い"],
+  [".claude/hooks/pre-mcp-release.mjs", "Codex に GitHub の MCP が無い"],
   // Claude Code の transcript (JSONL) の形を読む。Codex の transcript は形が違う
   [".claude/hooks/check-unpushed-on-stop.js", "Claude Code の transcript の形を読む"],
   [".claude/hooks/check-findings-on-stop.js", "Claude Code の transcript の形を読む"],
