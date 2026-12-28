@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "npo-certified-corporation-count",
-  "year": "2024",
-  "unit": "件",
-  "label": "NPO法人認証数",
-  "source": "r2:app/ranking/npo-certified-corporation-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug npo-certified-corporation-count-long-term-growth-prefecture-gap --keys npo-certified-corporation-count --year 2024"
-}

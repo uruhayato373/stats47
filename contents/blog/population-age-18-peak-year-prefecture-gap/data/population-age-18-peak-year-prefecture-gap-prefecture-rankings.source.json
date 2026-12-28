@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "population-age-18",
-  "year": "2020",
-  "unit": "人",
-  "label": "18歳人口",
-  "source": "r2:app/ranking/population-age-18/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-age-18-peak-year-prefecture-gap --keys population-age-18 --year 2020"
-}
