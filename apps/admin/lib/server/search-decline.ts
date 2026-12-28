@@ -8,8 +8,8 @@ import { classifyPageSurface } from "@stats47/ops/metrics/page-type.mjs";
 import { resolvePeriods } from "@stats47/ops/metrics/periods.mjs";
 import { revenueCatalog } from "@stats47/ops/metrics/revenue-catalog";
 
-import { datasetDir } from "../../../../config/datasets.mjs";
-import { buildDeclineRows, comparableError, decisionIndex, findInRecord, relatedCards, statusOf, type CardLike, type DeclineRow, type DeclineStatus, type LandingRecord, type RecordHit, type SearchRecord } from "../search-decline";
+import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
+import { buildDeclineRows, comparableError, decisionIndex, findInRecord, relatedCards, settling, statusOf, type CardLike, type DeclineRow, type DeclineStatus, type LandingRecord, type RecordHit, type SearchRecord } from "../search-decline";
 import { sortAnalyses, type AnalysisRecord } from "../analyses";
 import { listAnalyses } from "./analyses";
 import { projectRoot, SITE } from "./project-root";
@@ -137,7 +137,7 @@ export function dueLookup(): (row: DeclineRow) => string | null {
   return (row) => relatedCards(dated, row.path, row.title)[0]?.card.due ?? null;
 }
 
-/** ページの対応の状況 (分析記録の処置と、その期限から決める) */
+/** ページの対応の状況 (分析記録の処置とその期限、記事の公開日・更新日から決める) */
 export function statusLookup(now: Date = new Date()): Wrapped<(path: string) => DeclineStatus> {
   return wrap(() => {
     const index = cached("decline-decisions", TTL.daily, () => {
@@ -146,7 +146,12 @@ export function statusLookup(now: Date = new Date()): Wrapped<(path: string) => 
       return decisionIndex(records);
     });
     const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(now);
-    return (target: string) => statusOf(index.get(target) ?? [], today);
+    const articles = cached("decline-articles", TTL.daily, () => new Map(readJson<{ articles: Array<{ slug: string; publishedAt?: string; updatedAt?: string }> }>(datasetPath("blog.articles")).articles.map((a) => [`/blog/${a.slug}`, a])));
+    return (target: string) => {
+      const article = articles.get(target);
+      const wait = article ? settling(article, today) : null;
+      return statusOf([...(index.get(target) ?? []), ...(wait ? [wait] : [])], today);
+    };
   });
 }
 

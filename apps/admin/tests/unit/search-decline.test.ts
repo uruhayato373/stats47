@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { buildDeclineRows, comparableError, decisionIndex, declineFlags, declineHref, filterDecline, findInRecord, nextStep, parseDeclineState, plainText, relatedCards, shortName, sortDecline, statusOf, type SearchRecord } from "@/lib/search-decline";
+import { buildDeclineRows, comparableError, decisionIndex, declineFlags, declineHref, filterDecline, findInRecord, nextStep, parseDeclineState, plainText, relatedCards, settling, shortName, sortDecline, statusOf, type SearchRecord } from "@/lib/search-decline";
 
 const rec = (clicks: number, impressions: number, position: number | null = 5): SearchRecord => ({ clicks, impressions, position });
 const none = { before: null, after: null };
@@ -134,5 +134,15 @@ describe("対応の状況", () => {
     const state = parseDeclineState({ status: "todo" });
     expect(declineHref(state)).toContain("status=todo");
     expect(parseDeclineState({ status: "x" }).status).toBeNull();
+  });
+
+  it("公開・更新から 28 日の記事は、記録に残った作業があっても判定待ち。過ぎた記事は見直しに出さない", () => {
+    const today = "2026-12-29";
+    const wait = settling({ publishedAt: "2026-03-27", updatedAt: "2026-12-26" }, today);
+    expect(wait).toEqual({ state: "waiting", text: "2026-12-26 に更新。2027-01-23 から見る", until: "2027-01-22" });
+    expect(statusOf([...(index.get("/ranking/c") ?? []), wait!], today).state).toBe("waiting");
+    expect(settling({ publishedAt: "2026-12-28" }, today)?.text).toContain("公開");
+    expect(settling({ publishedAt: "2026-03-27", updatedAt: "2026-12-01" }, today)).toBeNull();
+    expect(settling({}, today)).toBeNull();
   });
 });

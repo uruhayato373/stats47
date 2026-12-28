@@ -1,10 +1,13 @@
 import Link from 'next/link';
 import { Input, Button, NativeSelect } from '@stats47/components';
-import { Cell, DataTable, Row } from '@/components/admin-ui';
+import { Cell, DataTable, Row, StatusBadge } from '@/components/admin-ui';
 import { Stack } from '@/components/layout-primitives';
 import { PageHeading, ErrorNote } from '@/components/ops/primitives';
 import { pagePortfolio } from '@/lib/server/page-revenue';
+import { statusLookup } from '@/lib/server/search-decline';
 import { hasError } from '@/lib/server/state-io';
+import { DECLINE_STATUSES } from '@/lib/search-decline';
+import { pagesForShare } from '@/lib/page-share';
 import { SITE } from '@/lib/server/project-root';
 
 const choices = {
@@ -36,6 +39,7 @@ export async function Portfolio({
         </Link>
       </>
     );
+  const lookup = statusLookup();
   const { views, totalViews, yen, totalYen } = data.coverage;
   const share = (part: number | null, total: number | null) =>
     part == null || total == null || total <= 0
@@ -59,6 +63,7 @@ export async function Portfolio({
       (a, b) =>
         (b[sort] ?? -1) - (a[sort] ?? -1) || a.path.localeCompare(b.path)
     );
+  const top = sort === 'rpm' ? null : pagesForShare(filtered.map((r) => r[sort]));
   const end = Math.max(1, Math.ceil(filtered.length / 50));
   const page = Math.min(end, Math.max(1, Math.floor(Number(params.p) || 1)));
   const href = (n: number) =>
@@ -85,8 +90,8 @@ export async function Portfolio({
       </PageHeading>
       <Stack>
         <p className="text-sm">
-          {week}　検索はGSC {span(data.searchPeriod)}、国内PVはGA4{' '}
-          {span(data.days)}、広告はGA4連携・全世界 {span(data.period)}
+          {week}　検索はGSC・28日 {span(data.searchPeriod)}、国内PVはGA4・28日{' '}
+          {span(data.days)}、全世界PVと広告はGA4連携・7日 {span(data.period)}
           。単価の分母は全世界PVです。
         </p>
         {data.missing.length > 0 && (
@@ -107,7 +112,7 @@ export async function Portfolio({
         {!data.hasRevenue && (
           <p className="text-warning">
             {data.unavailable
-              ? '非公開R2の週次記録を照合できません。接続と週次取得を確認してください。'
+              ? `広告収益を読めません（${data.unavailable}）。ページ別の収益は非公開R2にあり、.env.local のあるフォルダで起動した管理画面だけが読めます。`
               : 'この週は公開ページID別の広告記録がありません。'}
             未取得の値は「—」です。
           </p>
@@ -152,6 +157,11 @@ export async function Portfolio({
           {value(filtered.filter((r) => r.yen != null).length)}
           件。現在の公開索引と照合しています。掲載なしと未取得は区別できません。
         </p>
+        {top && (
+          <p className="text-sm">
+            {choices[sort]}の80%は、上位 <strong>{value(top)}</strong> ページに集まっています。
+          </p>
+        )}
         <div className="flex gap-4 text-sm">
           {filtered.length.toLocaleString('ja-JP')}件　{page} / {end}
           {page > 1 && (
@@ -168,15 +178,16 @@ export async function Portfolio({
         <DataTable
           columns={[
             'ページ',
+            '対応',
             '検索表示',
             'クリック',
             '国内PV',
-            '全世界PV',
-            '広告収益（円）',
-            '千PV単価（円）',
+            ...(data.hasRevenue ? ['全世界PV', '広告収益（円）', '千PV単価（円）'] : []),
           ]}
         >
-          {filtered.slice((page - 1) * 50, page * 50).map((r) => (
+          {filtered.slice((page - 1) * 50, page * 50).map((r) => {
+            const status = hasError(lookup) ? null : lookup(r.path);
+            return (
             <Row key={r.id}>
               <Cell>
                 <a href={SITE + r.path} className="underline">
@@ -184,13 +195,21 @@ export async function Portfolio({
                 </a>
                 <div className="text-xs text-muted-foreground">{r.surface}</div>
               </Cell>
-              {[r.impressions, r.clicks, r.jp, r.pv, r.yen, r.rpm].map(
+              <Cell nowrap>
+                {status?.decision ? (
+                  <StatusBadge tone={DECLINE_STATUSES[status.state].tone} title={status.decision.text}>
+                    {DECLINE_STATUSES[status.state].label}
+                  </StatusBadge>
+                ) : '—'}
+              </Cell>
+              {[r.impressions, r.clicks, r.jp, ...(data.hasRevenue ? [r.pv, r.yen, r.rpm] : [])].map(
                 (n, i) => (
                   <Cell key={i}>{value(n)}</Cell>
                 )
               )}
             </Row>
-          ))}
+            );
+          })}
         </DataTable>
       </Stack>
     </>

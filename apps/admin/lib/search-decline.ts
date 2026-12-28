@@ -123,7 +123,7 @@ export interface Decision {
 export type DeclineStatus = { state: DeclineStatusKey; decision: Decision | null; expired: boolean };
 
 /** 判定日が書かれていない判断は、検索を比べる窓と同じ 28 日で見直す */
-const DECISION_DAYS = 28;
+export const DECISION_DAYS = 28;
 const DECISION_COLUMN = /^(処置|処置と理由|判定|変更)$/;
 
 const addDays = (date: string, days: number) => new Date(Date.parse(`${date}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
@@ -140,6 +140,15 @@ function writtenDue(text: string, recordDate: string): string | null {
 export function readDecision(column: string, text: string, recordDate: string): Decision {
   const state = column === "変更" || /観測中|既対応|判定まで/.test(text) ? "waiting" : /変更しない|維持|見送り/.test(text) ? "watch" : "todo";
   return { state, text, until: writtenDue(text, recordDate) ?? addDays(recordDate, DECISION_DAYS) };
+}
+
+/** 公開・更新から 28 日は、検索の 28 日の集計に前の中身が混ざるので判定を待つ。過ぎていれば null (見直しの対象にはしない) */
+export function settling(article: { publishedAt?: string; updatedAt?: string }, today: string): Decision | null {
+  const [published, updated] = [(article.publishedAt ?? "").slice(0, 10), (article.updatedAt ?? "").slice(0, 10)];
+  const changed = updated > published ? updated : published;
+  if (!changed) return null;
+  const until = addDays(changed, DECISION_DAYS - 1);
+  return until < today ? null : { state: "waiting", text: `${changed} に${updated > published ? "更新" : "公開"}。${addDays(changed, DECISION_DAYS)} から見る`, until };
 }
 
 /** 表の行の先頭 2 列から、そのページのパスを取る (「#|URL|…」の表があるので 2 列目まで見る) */
