@@ -27,6 +27,7 @@ test('動画は reels、画像は image として、承認した素材のハッ�
 test('未承認・期間外・枠外の時刻・素材の種類違いは配信しない', () => {
   for (const patch of [
     { approval: { state: 'pending' } },
+    { scheduled_at: '2026-12-28T08:00:00.000Z' },
     { scheduled_at: '2027-01-18T01:00:00.000Z' },
     { scheduled_at: '2027-01-04T10:03:00.000Z' },
     { assets: [{ ...row.assets[0], mime: 'image/png' }] },
