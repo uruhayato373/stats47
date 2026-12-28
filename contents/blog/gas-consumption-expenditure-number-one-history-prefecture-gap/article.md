@@ -4,7 +4,7 @@ seoTitle: "ガス代への支出 推移 都道府県 ガス代消費支出額の
 description: ガス代への支出の1位は2000年の静岡市から2025年の京都市へ、25年で19回入れ替わりました。47地域の中央値は72,251円から60,015円へ下がっています。1位の移り変わりと地域差を読み解きます。
 slug: gas-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

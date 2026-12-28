@@ -4,7 +4,7 @@ seoTitle: "一般病床数 都道府県ランキング: 一般診療所病床数
 description: 一般病床は病院に大きく偏っています。2023年の一般病床数1位は東京都ですが、診療所の病床との比べ方で見え方が変わる県があります。差と倍率から読み解きます。
 slug: general-ward-bed-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

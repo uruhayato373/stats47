@@ -4,7 +4,7 @@ seoTitle: "高等学校数の市区町村ランキング|人口10万人当たり
 description: 高校の数が最も多い市と、人口当たりで最も多い区は別物でした。人口1万人以上の1198市区町村で、総数と人口10万人当たりの順位がどれだけ違うかを読み解きます。
 slug: high-school-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

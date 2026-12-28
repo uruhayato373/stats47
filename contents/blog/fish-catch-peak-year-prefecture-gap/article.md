@@ -4,7 +4,7 @@ seoTitle: "漁獲量 推移 都道府県 中央値は1980年の山から2022年�
 description: 漁獲量の中央値は1980年の120,335トンから2022年の21,022トンへ下がりました。1975年から2022年の推移と、県ごとのピークからの減り方の差を読みます。
 slug: fish-catch-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

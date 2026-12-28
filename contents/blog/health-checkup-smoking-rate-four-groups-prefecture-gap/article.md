@@ -4,7 +4,7 @@ seoTitle: "習慣的に喫煙している人の割合 都道府県別ランキ�
 description: 喫煙率が高い県ほど、間食を毎日とる人の割合は低めです。2023年度の特定健診データで、福島県や徳島県のように逆向きがはっきり出る県と、傾向から外れる県を読み解きます。
 slug: health-checkup-smoking-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

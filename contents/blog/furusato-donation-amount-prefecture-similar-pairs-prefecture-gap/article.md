@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税受入額 都道府県ランキング｜近い県�
 description: 受入額が近い県どうしでも、募集経費に数千万円の差がつく組があります。2025年度の47都道府県で、近い16組の差の中央値と、差が最大の熊本県と群馬県を読み解きます。
 slug: furusato-donation-amount-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

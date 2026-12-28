@@ -4,7 +4,7 @@ seoTitle: "趣味・娯楽の平均時間（女性・有業者）の都道府県
 description: 趣味の時間は全47都道府県で女性が男性より短い結果でした。2021年の有業者について、女性の1位と男女の差が最も開いた県、小さい県を比べ、女性の水準と差の関係を読み解きます。
 slug: hobby-leisure-avg-time-employed-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

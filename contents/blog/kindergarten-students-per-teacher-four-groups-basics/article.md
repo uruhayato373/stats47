@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数 都道府県ランキング 教員数が少な�
 description: 教員1人当たりの園児数は多いのに教員の総数は少ない県があります。2024年度の幼稚園在園者数と幼稚園教員数を47都道府県で比べ、両方高い地域と片方だけ高い地域の違いを読み解きます。
 slug: kindergarten-students-per-teacher-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

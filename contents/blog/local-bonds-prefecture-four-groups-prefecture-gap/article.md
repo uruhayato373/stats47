@@ -4,7 +4,7 @@ seoTitle: "地方債 都道府県ランキング|交付税との食い違いで�
 description: 地方債1位の愛知県は、地方交付税では下位に沈みます。2022年度の地方債と地方交付税を47都道府県で比べ、食い違う県と、両方とも大きい県を整理します。
 slug: local-bonds-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "設備修繕・維持への支出 都道府県ランキング 住居�
 description: 設備修繕・維持への支出が47市で最下位でも、住居費では上位に入る市があります。2025年の県庁所在市の二人以上世帯で、2つの順位が最も食い違う那覇市など、順位差の大きい市を比べます。
 slug: housing-repairs-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

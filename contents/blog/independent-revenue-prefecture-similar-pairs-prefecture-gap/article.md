@@ -4,7 +4,7 @@ seoTitle: "自主財源額 都道府県ランキング|額が近い県でも割�
 description: 自主財源額がほぼ同じ県どうしでも、歳入に占める割合は大きく食い違います。2022年度の47都道府県で、額が近い組の割合の差を比べ、千葉県と北海道の例を読み解きます。
 slug: independent-revenue-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "図書館職員数 都道府県ランキング｜蔵書数との比�
 description: 図書館職員数は東京都8,080人に対し鳥取県は277人です。蔵書数との相関係数0.96の中で、片方だけ中央値を超える宮城県と三重県を比べます。
 slug: library-staff-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "地方譲与税（都道府県財政）の都道府県ランキング
 description: 都道府県分が市町村分を下回る県はひとつもありません。2022年度の地方譲与税を47都道府県で比べ、差と倍率の順位の食い違い、相関から外れる県を読み解きます。
 slug: local-assigned-tax-prefecture-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

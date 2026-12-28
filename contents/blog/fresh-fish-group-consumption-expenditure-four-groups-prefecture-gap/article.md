@@ -4,7 +4,7 @@ seoTitle: "鮮魚への支出 都道府県ランキング2025｜他の鮮魚消�
 description: 鮮魚にお金をかける市と、他の鮮魚を多く買う市は同じではありません。2025年の家計調査で、鮮魚への支出と他の鮮魚消費量の順位のずれを47市で比べ、食い違う市を確かめます。
 slug: fresh-fish-group-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

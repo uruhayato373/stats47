@@ -4,7 +4,7 @@ seoTitle: "幼保連携型認定こども園在園者数の上位100市区町村
 description: 人口当たりの認定こども園在園者が多い上位100市区町村は、一部の県に偏っています。大阪府と兵庫県が各11、青森県が8という県別の集まりと、上位10市区町村の顔ぶれを読み解きます。
 slug: integrated-kindergarten-enrollment-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

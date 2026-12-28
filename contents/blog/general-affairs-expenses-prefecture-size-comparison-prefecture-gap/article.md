@@ -4,7 +4,7 @@ seoTitle: "総務費（都道府県財政）都道府県ランキング｜市町
 description: 総務費は県より市町村の方が大きい地域が大半で、県の側が上回るのは東京都だけです。2022年度の都道府県財政と市町村財政を比べ、北海道や徳島県の違いを読み解きます。
 slug: general-affairs-expenses-prefecture-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

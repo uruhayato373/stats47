@@ -4,7 +4,7 @@ seoTitle: "消防吏員数（総数）の都道府県ランキング｜人口10�
 description: 総数で3位の神奈川県が人口10万人当たりでは46位に沈みます。消防吏員数を総数と人口10万人当たりで比べ、順位が食い違う県と両方で上位に入る北海道を2022年度のデータで読み解きます。
 slug: fire-service-officers-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

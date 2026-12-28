@@ -4,7 +4,7 @@ seoTitle: "高等学校教育費 都道府県ランキング 中学校との差�
 description: 高校と中学の教育費は、同じ県でも順位が逆転します。2022年度の高等学校教育費は高知県が1位で、中学校教育費との差は京都府が最大です。差が逆向きになる8地域も整理します。
 slug: high-school-education-cost-fulltime-per-student-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

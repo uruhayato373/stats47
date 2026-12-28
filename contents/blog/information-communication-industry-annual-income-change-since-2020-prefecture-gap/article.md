@@ -4,7 +4,7 @@ seoTitle: "情報通信業で働く人の平均年収 都道府県ランキン�
 description: 情報通信業の平均年収1位は石川県の655.66万円です。1位と最下位の差は縮んだ一方で、中央50%の幅は広がりました。2020年から2023年の中心と広がりの変化を、県ごとの動きから読み解きます。
 slug: information-communication-industry-annual-income-change-since-2020-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

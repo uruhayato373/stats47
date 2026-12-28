@@ -4,7 +4,7 @@ seoTitle: "住居費 都道府県ランキング2025｜光熱・水道費との�
 description: 住居費が高い市は光熱・水道費も重いとは限りません。2025年の家計調査で、神奈川県が1位の住居費と光熱・水道費を比べ、東京都と兵庫県の食い違いを読みます。
 slug: housing-expenditure-total-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

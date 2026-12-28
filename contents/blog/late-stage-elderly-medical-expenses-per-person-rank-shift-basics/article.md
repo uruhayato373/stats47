@@ -4,7 +4,7 @@ seoTitle: "1人当たり後期高齢者医療費 都道府県ランキング｜�
 description: 後期高齢者の医療費で全国1位の福岡県は、国保の診療費では26位にとどまります。2023年度の47都道府県で2つの指標の順位を比べ、重なる県と食い違う県を確認します。
 slug: late-stage-elderly-medical-expenses-per-person-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "中学校教育費 推移 都道府県 ランキング 1975年度か�
 description: 中学校の生徒1人当たりの教育費は、47年で全県が増えた一方、最大と最小の開きは1.67倍から1.94倍へ広がりました。1975年度から2022年度の推移と、徳島県・高知県などの動きを読み解きます。
 slug: junior-high-school-education-cost-per-student-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "訪問介護利用者数（総数）の都道府県ランキング｜
 description: 訪問介護の利用者数がほぼ同じでも、1事業所あたりの利用者数は岩手県と富山県で12.48人開きます。2023年の47都道府県を、総数が近い組どうしで比べて読み解きます。
 slug: home-visit-care-users-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

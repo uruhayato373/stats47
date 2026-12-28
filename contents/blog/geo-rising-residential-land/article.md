@@ -4,7 +4,7 @@ seoTitle: "住宅地の地価が前年より上がった地点の割合を都道
 description: 同じ全国でも、住宅地の地価が上がった地点が100%の県と15.9%の県があります。前年より上がった地点の割合を都道府県別に比べ、地域による違いを読み解きます。
 slug: geo-rising-residential-land
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "食料支出 都道府県ランキングと食料費割合の順位�
 description: 食料支出で9位の栃木県は、食料費割合では47位でした。金額と割合で順位が大きく入れ替わる県を、2024年の47都道府県で確かめます。
 slug: household-survey-food-expenditure-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

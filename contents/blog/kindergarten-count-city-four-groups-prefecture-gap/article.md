@@ -4,7 +4,7 @@ seoTitle: "幼稚園数（総数）の都道府県ランキング｜公立が少
 description: 幼稚園数が全国2位の神奈川県でも公立は27位にとどまります。2024年度の幼稚園数（総数）と公立の関係を47都道府県で比べ、公立が多い県と少ない県の違いを読み解きます。
 slug: kindergarten-count-city-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

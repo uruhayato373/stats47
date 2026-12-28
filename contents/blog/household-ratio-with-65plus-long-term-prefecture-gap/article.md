@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる世帯割合 推移 都道府県 1980
 description: 全県で上昇した高齢者のいる世帯の割合。1980年から2020年の40年で、都道府県の差は縮んだのか広がったのかを、中央値と秋田県・東京都などの推移から読み解きます。
 slug: household-ratio-with-65plus-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

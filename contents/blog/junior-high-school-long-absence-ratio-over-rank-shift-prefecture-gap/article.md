@@ -4,7 +4,7 @@ seoTitle: "中学校長期欠席生徒比率 都道府県ランキング 病気�
 description: 中学校の長期欠席が最も多いのは沖縄県ですが、病気による欠席の1位は岡山県でした。2023年度の2つの比率を比べ、順位が大きく食い違う県を読み解きます。
 slug: junior-high-school-long-absence-ratio-over-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

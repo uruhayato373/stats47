@@ -4,7 +4,7 @@ seoTitle: "旅館営業施設客室数 都道府県ランキング｜客室数�
 description: 客室数がほぼ同じでも、施設数が2,140施設も開く県があります。2023年度の旅館営業施設客室数の1位は東京都です。沖縄県と福岡県の組を中心に、近い組の施設数の差を読み解きます。
 slug: inn-hotel-rooms-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

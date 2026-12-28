@@ -4,7 +4,7 @@ seoTitle: "大型小売店数 都道府県ランキング2021年: 近い県の�
 description: 大型小売店数がほぼ同じでも、飲食店数が2,848事業所開く県の組があります。2021年の47都道府県で、近い組の差の幅と、散布図の傾向から外れる県を読み解きます。
 slug: large-retail-store-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

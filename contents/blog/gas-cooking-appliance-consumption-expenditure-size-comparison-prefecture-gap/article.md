@@ -4,7 +4,7 @@ seoTitle: "炊事用ガス器具への支出 都道府県ランキング｜炊�
 description: ガス器具への支出が電気器具を上回る県庁所在市は、2025年の家計調査で47市中ゼロでした。最も差が小さい名古屋市でも840円の開きがあり、2つの支出の関係も弱いことを、順位が食い違う市とあわせて読み解きます。
 slug: gas-cooking-appliance-consumption-expenditure-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ケチャップへの支出 都道府県別ランキング: 購入量
 description: ケチャップへの支出が1位の仙台市は、購入量では29位にとどまります。2025年の家計調査から、支出額と購入量の順位がどこで食い違うのかを県庁所在市ごとに読み解きます。
 slug: ketchup-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

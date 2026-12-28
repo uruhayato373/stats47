@@ -4,7 +4,7 @@ seoTitle: "幼稚園数 推移 都道府県 1975年度から2024年度の中央�
 description: 幼稚園は減り続けているのか。1975年度から2024年度の幼稚園数(3〜5歳人口10万人当たり)を、47都道府県の中央値の山と、県ごとのピーク年・減り方の違いから整理します。
 slug: kindergarten-count-per-100k-3-5-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

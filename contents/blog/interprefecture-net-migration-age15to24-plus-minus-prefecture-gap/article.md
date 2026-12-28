@@ -4,7 +4,7 @@ seoTitle: "15〜24歳の県間転入超過数 都道府県ランキング｜25�
 description: 東京都は15〜24歳で70,207人の転入超過ですが、多くの県は転出超過です。年齢層を25〜34歳に替えると符号が入れ替わる京都府など4地域が見えてきます。
 slug: interprefecture-net-migration-age15to24-plus-minus-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

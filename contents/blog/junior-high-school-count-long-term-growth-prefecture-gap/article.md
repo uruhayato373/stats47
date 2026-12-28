@@ -4,7 +4,7 @@ seoTitle: "中学校数 推移 都道府県 1975年度から2024年度の増減�
 description: 中学校数は埼玉県で52.9%増え、山形県で47.2%減りました。1975年度から2024年度の49年間の推移を、都道府県別の増減率で読み解きます。
 slug: junior-high-school-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

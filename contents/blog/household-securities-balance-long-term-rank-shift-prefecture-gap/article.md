@@ -4,7 +4,7 @@ seoTitle: "有価証券の現在高 推移 都道府県 2002年から2025年の�
 description: 2002年に1位だった高松市は2025年に37位まで下がりました。有価証券の現在高を2002年から2025年まで追い、順位を上げた市と下げた市の違いを読み解きます。
 slug: household-securities-balance-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

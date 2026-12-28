@@ -4,7 +4,7 @@ seoTitle: "一般財源の割合 都道府県ランキング｜自主財源の�
 description: 一般財源の割合が高い県でも、自主財源の割合は低いことがあります。2022年度の47都道府県で、高知県や鳥取県の食い違いと両指標の関係を確かめます。
 slug: general-revenue-ratio-pref-finance-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

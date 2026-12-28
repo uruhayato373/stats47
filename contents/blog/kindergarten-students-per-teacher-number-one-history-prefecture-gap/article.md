@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数 推移 都道府県ランキング 1975年度�
 description: 沖縄県が長く守った1位は1995年度に愛知県へ移りました。1975年度から2024年度の教員1人当たり幼稚園在園者数を、中央値の推移、1位の交代、県ごとの減り方の違いから読み解きます。
 slug: kindergarten-students-per-teacher-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

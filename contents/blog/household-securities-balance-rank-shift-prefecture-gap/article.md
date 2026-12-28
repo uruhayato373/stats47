@@ -4,7 +4,7 @@ seoTitle: "有価証券の現在高 都道府県ランキング｜負債現在�
 description: 有価証券を多く持つ街は、借入も多いのでしょうか。2025年の県庁所在市の二人以上世帯で、有価証券の現在高と負債現在高の順位が大きく食い違う新潟市や福井市を取り上げ、両者の関係を読み解きます。
 slug: household-securities-balance-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

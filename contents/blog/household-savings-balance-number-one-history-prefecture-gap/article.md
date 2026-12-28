@@ -4,7 +4,7 @@ seoTitle: "貯蓄現在高 推移 都道府県ランキング|2002年から2025�
 description: 貯蓄現在高の1位は2002年の高松市から2025年の千葉市まで17回入れ替わりました。県庁所在市の二人以上世帯で、23年間の変化と地域差を読みます。
 slug: household-savings-balance-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

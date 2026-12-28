@@ -4,7 +4,7 @@ seoTitle: "持ち家住宅の延べ面積（1住宅当たり）市区町村ラ�
 description: 同じ人口規模の市でも、持ち家の広さには大きな開きがあります。人口10万人以上15万人未満の100市区で、1住宅当たりの延べ面積がどれだけ違うのか、上位と下位の顔ぶれから読み解きます。
 slug: floor-area-per-dwelling-owner-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

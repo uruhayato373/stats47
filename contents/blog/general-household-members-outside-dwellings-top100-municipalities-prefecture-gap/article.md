@@ -4,7 +4,7 @@ seoTitle: "住宅以外に住む一般世帯人員の市区町村ランキング
 description: 住宅以外に住む一般世帯人員が最も高い神奈川県箱根町は、人口1,000人当たり160.3人でした。市区町村別の上位と、上位100市区町村の県別の偏りを示します。
 slug: general-household-members-outside-dwellings-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（ソフトテニス部）�
 description: ソフトテニス部の1位は山口県の12.58人ですが、卓球部では15位です。2025年度の中学部活動の部員数を47都道府県で比べ、両方が上位の県と片方だけ上位の県を整理します。
 slug: junior-high-club-per100-soft-tennis-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

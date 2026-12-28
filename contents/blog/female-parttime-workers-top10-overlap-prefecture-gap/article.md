@@ -4,7 +4,7 @@ seoTitle: "女性パートタイム労働者数 都道府県ランキング 男�
 description: 女性パートの1位は東京都で1,145,080人。男性の上位10都道府県と一致するのかを2024年の47都道府県で比べ、順位が5位以上ずれた県も確かめます。
 slug: female-parttime-workers-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

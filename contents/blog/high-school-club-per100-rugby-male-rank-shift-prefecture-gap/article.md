@@ -4,7 +4,7 @@ seoTitle: "高校男子100人あたりラグビー部員数 都道府県ラン�
 description: 高校ラグビー部員の割合が全国で最も高い山梨県は、中学バレーボール部員の割合では47位でした。2025年度の47都道府県を比べ、両者の順位がどれだけ食い違うかを読み解きます。
 slug: high-school-club-per100-rugby-male-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

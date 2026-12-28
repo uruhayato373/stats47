@@ -4,7 +4,7 @@ seoTitle: "油揚げ・がんもどきへの支出 推移 都道府県 2000年�
 description: 福井市は25年間、油揚げ・がんもどきへの支出で1位を保ちました。一方で最大と最小の倍率は6.43倍から3.99倍へ縮みました。2000年から2025年の変化と都市ごとの違いを読み解きます。
 slug: fried-tofu-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

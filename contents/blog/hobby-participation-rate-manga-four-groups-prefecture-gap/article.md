@@ -4,7 +4,7 @@ seoTitle: "マンガを読んだ人の割合 都道府県ランキング｜カ�
 description: マンガを読む人の割合が高い県は、カラオケでも高いとは限りません。2021年の社会生活基本調査から、鹿児島県や福島県など2つの割合が食い違う県を探り、両者の関係を読み解きます。
 slug: hobby-participation-rate-manga-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

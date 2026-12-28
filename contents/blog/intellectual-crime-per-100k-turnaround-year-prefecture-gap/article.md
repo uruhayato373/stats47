@@ -4,7 +4,7 @@ seoTitle: "知能犯認知件数 推移 都道府県別 2005年から2023年の�
 description: 知能犯の認知件数は、中央値で見ると2020年の367件が底で、2023年は551件に戻りました。2005年から2023年の18年間で、県ごとの底の年と戻り方がどう分かれたかを読み解きます。
 slug: intellectual-crime-per-100k-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

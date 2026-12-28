@@ -4,7 +4,7 @@ seoTitle: "労働力人口比率 都道府県ランキング｜女性の就業�
 description: 女性の働く割合が高い県ほど、他の市区町村や県へ通う人が多いとは限りません。2020年の女性の労働力人口比率と流出人口比率を比べ、福井県の1位や奈良県の食い違いから読み方を示します。
 slug: labor-force-population-ratio-woman-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

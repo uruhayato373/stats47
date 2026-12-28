@@ -4,7 +4,7 @@ seoTitle: "2050年に周りの人口が半分以下になる病院・診療所�
 description: 病院の周り2kmの人口が2050年に半分以下になる割合は、県によって大きく開きます。全国の病院と診療所を数え、県別の分布を示し、公立小学校の全国値とも比べます。
 slug: geo-halving-area-hospitals
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "新幹線の駅から30km超に住む人の割合を都道府県別�
 description: 駅が近いかどうかは県によって大きく違います。2020年の人口を500m四方の区画で集計し、新幹線の駅から30km超に住む人の割合と平均距離を都道府県別に比べて、地域ごとの開きを明らかにします。
 slug: geo-shinkansen-distance-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

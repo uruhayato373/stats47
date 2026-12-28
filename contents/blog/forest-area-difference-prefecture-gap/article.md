@@ -4,7 +4,7 @@ seoTitle: "林野面積 都道府県ランキング 2019年｜高知県の5.11�
 description: 林野面積の1位は北海道の5,503,768ｈａですが、広さと住める土地は別の話です。2019年の林野面積と可住地面積を都道府県別に比べ、倍率が最大の高知県と差が逆転する11地域を読み解きます。
 slug: forest-area-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

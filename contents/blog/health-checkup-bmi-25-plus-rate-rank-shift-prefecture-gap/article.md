@@ -4,7 +4,7 @@ seoTitle: "BMIが25以上の人の割合 都道府県ランキング｜HbA1c高�
 description: 肥満の多い県が血糖高値も多いとは限りません。BMIが25以上の人の割合の1位は沖縄県です。HbA1cが6.5%以上の人の割合との関係と、順位が大きくずれる県を2023年度の特定健診データで確かめます。
 slug: health-checkup-bmi-25-plus-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "最終学歴が大学・大学院卒の者の割合 推移 都道府�
 description: 全47都道府県で大学・大学院卒の割合は上がりましたが、増え方には差があります。1980年から2020年の40年間の推移を、増減率とポイント差の両面から島根県・山梨県・神奈川県・東京都で読み解きます。
 slug: final-education-university-graduate-school-ratio-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

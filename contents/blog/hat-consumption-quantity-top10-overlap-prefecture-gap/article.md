@@ -4,7 +4,7 @@ seoTitle: "帽子購入数量 都道府県別 (県庁所在市)｜支出額と�
 description: 帽子を一番多く買う街が、一番お金を使う街とは限りません。2025年の家計調査で購入数量と支出額の上位10地域は8地域が重なる一方、京都市や熊本市は大きく食い違います。その実数を読み解きます。
 slug: hat-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ごみ埋立率 推移 都道府県別 1999年度から2023年度の�
 description: 2023年度のごみ埋立率は北海道が1位です。1999年度から2023年度の24年間で、47都道府県すべてが下がりました。それでも最大と最小の倍率は広がっています。ポイントの幅と割合の食い違いを、北海道・栃木県・三重県・宮崎県の動きとあわせて読みます。
 slug: garbage-landfill-rate-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

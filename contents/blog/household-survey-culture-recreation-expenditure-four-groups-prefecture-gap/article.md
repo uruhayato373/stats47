@@ -4,7 +4,7 @@ seoTitle: "教養娯楽支出 都道府県ランキング｜教育支出との�
 description: 教養娯楽にお金を使う県は、教育にも使うのか。2024年の二人以上世帯の月平均で2つの支出を47都道府県で比べ、片方だけ高い香川県や京都府など、傾向から外れる県を値と順位で確かめます。
 slug: household-survey-culture-recreation-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

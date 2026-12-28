@@ -4,7 +4,7 @@ seoTitle: "地方税割合 都道府県ランキング 土木費割合との逆�
 description: 地方税割合の上位10県と土木費割合の上位10県に共通する県は1つもありませんでした。2022年度の都道府県財政で、神奈川県や高知県など順位が大きく食い違う県を読み解きます。
 slug: local-tax-ratio-pref-finance-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者のうち短期大学進学者数 都道府県�
 description: 短大進学者の1位は大阪府で2,183人ですが、大学進学者の1位は東京都です。2023年度の2つの進学者数を比べ、短大に偏る県と大学に偏る県を読み解きます。
 slug: high-school-graduates-advancing-to-junior-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

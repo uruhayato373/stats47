@@ -4,7 +4,7 @@ seoTitle: "後期高齢者医療費 都道府県ランキング 総額と1人当
 description: 総額で41位の高知県が、1人当たりでは2位に上がります。後期高齢者医療費の総額と1人当たりを2023年度の47都道府県で比べ、順位の食い違いと読み方を示します。
 slug: late-stage-elderly-medical-expenses-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

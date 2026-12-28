@@ -4,7 +4,7 @@ seoTitle: "情報通信関係費 推移 都道府県 ランキング 2000年か�
 description: 情報通信関係費の1位は2000年から2025年のあいだに19回入れ替わりました。県庁所在市の二人以上世帯で、どの市が首位に立ち、順位がどれだけ動いたのかを読み解きます。
 slug: information-communication-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

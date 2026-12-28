@@ -4,7 +4,7 @@ seoTitle: "布団購入数量 都道府県ランキング 2025年の単年と3�
 description: 布団購入数量は単年の順位が入れ替わりやすい指標です。2025年は静岡市が1位、3年平均は千葉市が1位です。長野市のように単年29位でも3年平均3位の都市を含め、単年と3年平均の違いを調べました。
 slug: futon-consumption-quantity-three-year-average-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

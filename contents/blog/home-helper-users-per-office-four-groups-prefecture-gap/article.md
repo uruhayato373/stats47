@@ -4,7 +4,7 @@ seoTitle: "訪問介護利用者数 都道府県ランキング 富山県1位と
 description: 訪問介護の1事業所当たり利用者数が1位でも、老人ホーム在所者数は42位という県があります。2023年の2指標を47都道府県で比べ、緩やかな負の関係と、傾向から外れる県を読み解きます。
 slug: home-helper-users-per-office-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

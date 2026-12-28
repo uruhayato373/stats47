@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者のうち就職者数 都道府県ランキン�
 description: 県外に就職する高卒者は、人数では埼玉県、倍率では青森県が最多です。2023年度の高等学校卒業者のうち就職者数と県内就職者数を比べ、地域ごとの食い違いを読み解きます。
 slug: high-school-graduates-employed-size-comparison-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

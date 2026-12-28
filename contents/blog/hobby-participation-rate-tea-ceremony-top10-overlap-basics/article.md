@@ -4,7 +4,7 @@ seoTitle: "茶道をした人の割合 都道府県ランキング 茶道の行�
 description: 茶道が盛んな県は華道も盛んなのでしょうか。2021年の社会生活基本調査で、茶道の10位以内13地域のうち華道でも10位以内は7地域でした。広島県や長野県の食い違いを、実際の値と順位で確かめます。
 slug: hobby-participation-rate-tea-ceremony-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

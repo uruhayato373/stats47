@@ -4,7 +4,7 @@ seoTitle: "写真の撮影・プリントをした人の割合｜都道府県ラ
 description: 写真の1位は東京都でも、絵画・彫刻に替えると順位が大きく動く県があります。2021年の47都道府県で、2つの趣味の順位差と相関を比べ、傾向から外れる地域を読み解きます。
 slug: hobby-participation-rate-photography-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "外壁・塀等工事費への支出の都道府県ランキング �
 description: 外壁・塀の工事費が最も多い福岡市は、給排水の工事費では32位です。2025年の家計調査から、2つの工事費の順位が市ごとにどれだけ入れ替わるのかを読み解きます。
 slug: exterior-construction-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

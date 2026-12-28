@@ -4,7 +4,7 @@ seoTitle: "消防水利数 都道府県ランキング: 2017年度から2022年�
 description: 消防水利数は5年で43地域が増え、4地域が減りました。高知県は2,053所から3,064所へ伸びた一方、多くの県は小幅な変化でした。中心と広がりの動きを読み解きます。
 slug: fire-department-water-count-per-100-thousand-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "あじ消費量 都道府県ランキング｜干しあじへの支�
 description: あじ消費量で上位でも、干しあじへの支出では下位に沈む市があります。2025年の家計調査で、2つの指標に明確な関係は見られず、順位が大きく食い違う市を具体的に読み解きます。
 slug: horse-mackerel-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "在院患者延数 推移 都道府県 1978年から2023年の順位�
 description: 精神科病院の在院患者延数は1978年から2023年で39地域が減りました。2023年の1位は福岡県です。順位を動かした宮城県と愛媛県など、長期の変化に表れた地域差を読み解きます。
 slug: inpatient-days-psychiatric-hospital-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

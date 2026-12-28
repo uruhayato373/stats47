@@ -4,7 +4,7 @@ seoTitle: "地方債現在高の市区町村ランキング|人口1人当たり�
 description: 同じ県でも住民1人当たりの地方債現在高は市区町村で大きく違います。熊本県・長野県・島根県の県内差と、東京都の小ささを2022年度のデータで読み解きます。
 slug: local-bond-balance-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

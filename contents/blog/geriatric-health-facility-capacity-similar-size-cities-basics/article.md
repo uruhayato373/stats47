@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設定員数の市区町村ランキング｜人
 description: 人口がほぼ同じでも、介護老人保健施設の定員には大きな開きがあります。人口10万人以上15万人未満の100市区を2023年の値で比べ、どこが多くどこが少ないかを明らかにします。
 slug: geriatric-health-facility-capacity-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

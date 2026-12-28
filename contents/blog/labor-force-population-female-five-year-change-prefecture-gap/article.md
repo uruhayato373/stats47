@@ -4,7 +4,7 @@ seoTitle: "労働力人口 都道府県ランキング(女性)2020年｜東京�
 description: 女性の労働力人口は2015年から2020年に18地域で増え、29地域で減りました。東京都と神奈川県の増加、京都府の減少という対照的な動きと、広がった最大・最小の差を読み解きます。
 slug: labor-force-population-female-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

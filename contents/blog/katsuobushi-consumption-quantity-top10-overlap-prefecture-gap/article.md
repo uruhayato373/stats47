@@ -4,7 +4,7 @@ seoTitle: "かつお節・削り節消費量 都道府県ランキング｜購�
 description: 購入量では8位なのに支出は47位という金沢市。かつお節・削り節の購入量と支出を2025年の家計調査で比べ、上位が重なる地域と食い違う地域を、1gあたりの金額も使って読み解きます。
 slug: katsuobushi-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

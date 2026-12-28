@@ -4,7 +4,7 @@ seoTitle: "最寄りの大きな病院が県外にある人の割合【2020年�
 description: 最寄りの大きな病院が県境の向こうにある人は、全国で2,857,940人にのぼります。都道府県別の割合と、人数が多い市区町村の顔ぶれから、県境と病院の位置関係を読み解きます。
 slug: geo-nearest-hospital-outside-prefecture
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

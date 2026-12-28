@@ -4,7 +4,7 @@ seoTitle: "平均余命（0歳・女）の都道府県ランキング 65歳時�
 description: 平均余命（0歳・女）で16位の沖縄県が、65歳時点では1位です。2020年の47都道府県で、女性の0歳と65歳時点の平均余命がどう違うかを読み解きます。
 slug: life-expectancy-at-birth-female-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

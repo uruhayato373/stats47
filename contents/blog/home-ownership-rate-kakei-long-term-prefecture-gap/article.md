@@ -4,7 +4,7 @@ seoTitle: "持家率 推移 都道府県ランキング｜2000年から2025年�
 description: 持家率は2025年も津市が1位ですが、最大と最小の比は1.99倍に開きました。2000年から2025年の25年間で、県庁所在市の持家率のばらつきは縮み、両端は広がったことを示します。
 slug: home-ownership-rate-kakei-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

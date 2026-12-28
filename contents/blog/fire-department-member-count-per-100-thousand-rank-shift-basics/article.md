@@ -4,7 +4,7 @@ seoTitle: "消防吏員数 都道府県ランキング｜消防団・分団数�
 description: 消防吏員数で全国1位の秋田県は、消防団・分団数では44位です。2022年度の47都道府県で、2つの順位がどれだけ食い違うかを、相関と具体的な県の例から読み解きます。
 slug: fire-department-member-count-per-100-thousand-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

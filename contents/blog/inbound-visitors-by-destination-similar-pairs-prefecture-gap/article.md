@@ -4,7 +4,7 @@ seoTitle: "訪日外国人の都道府県別訪問者数 都道府県ランキ�
 description: 訪日客数がほぼ同じでも、県内消費額が1,702億円も違う組があります。2025年の47都道府県で、訪問者数が近い県どうしの消費額の差を調べました。
 slug: inbound-visitors-by-destination-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "世帯数 都道府県ランキング|世帯数が近い県の母子�
 description: 世帯数がほぼ同じなのに母子世帯数が13,813世帯も離れる組があります。2025年の世帯数と母子世帯数を比べ、近い県どうしの差の全体像を明らかにします。
 slug: households-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

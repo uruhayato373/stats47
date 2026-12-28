@@ -4,7 +4,7 @@ seoTitle: "ガソリン販売量 推移 都道府県別 1985年度から2023年�
 description: ガソリン販売量は1985年度から増え続けたわけではありませんでした。1985年度から2023年度の推移と、都道府県ごとにピークの年や減り方が違う点を整理します。
 slug: gasoline-sales-volume-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

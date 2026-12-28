@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜小�
 description: 小児科を標榜する診療所は、2023年に東京都が2,430施設で1位です。全47都道府県で病院より多い中、倍率は県で大きく違います。診療所と病院の倍率と、順位が食い違う県を読み解きます。
 slug: general-clinic-count-pediatrics-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

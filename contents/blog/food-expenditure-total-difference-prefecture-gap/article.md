@@ -4,7 +4,7 @@ seoTitle: "食料費 都道府県ランキング|外食消費支出額との差�
 description: 食料費も外食も1位は東京都区部です。では外食以外に回る金額はどれだけ違うのか。県庁所在市の食料費から外食への支出を引いた差と、傾向から外れる市を読み解きます。
 slug: food-expenditure-total-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

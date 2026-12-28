@@ -4,7 +4,7 @@ seoTitle: "合いびき肉消費量 都道府県ランキング 牛肉消費量�
 description: 合いびき肉をよく買う都市は、牛肉も多く買っているとは限りません。2025年の家計調査をもとに、両方で上位10位に入る都市と片方だけ上位の都市を並べて比べ、西日本の中での偏りを確かめます。
 slug: ground-meat-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

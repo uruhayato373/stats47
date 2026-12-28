@@ -4,7 +4,7 @@ seoTitle: "労働災害発生の頻度 推移 都道府県 1975年から2023年�
 description: 労働災害の頻度は1975年から47都道府県すべてで下がりましたが、底から再び上がった県もあります。1975年から2023年の推移と県ごとの違いを読み解きます。
 slug: frequency-of-occupational-accidents-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

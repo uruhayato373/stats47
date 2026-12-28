@@ -4,7 +4,7 @@ seoTitle: "ファンデーションへの支出 都道府県別 全体と婦人�
 description: ファンデーション支出1位の広島市は、婦人用では10位にとどまります。2025年の家計調査で、全体と婦人用の差を47市で比べ、差が最大の広島市と最小の那覇市の違いを読みます。
 slug: foundation-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

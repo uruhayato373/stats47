@@ -4,7 +4,7 @@ seoTitle: "ケチャップ消費量 都道府県ランキング｜ソース消�
 description: 1位と2位が6g差の接戦でも、ケチャップの地域差はソースより狭いのでしょうか。両端の値に頼らず、2025年の中央50%の幅で2品目の地域差の広さを読みます。
 slug: ketchup-consumption-quantity-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

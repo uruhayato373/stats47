@@ -4,7 +4,7 @@ seoTitle: "生鮮魚介への支出 都道府県ランキング 2025年｜購入
 description: 生鮮魚介への支出が全国1位でも、購入量では14位にとどまる都市があります。2025年の家計調査から、支出額と購入量の上位10地域の重なりと食い違いを読み解きます。
 slug: fresh-seafood-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

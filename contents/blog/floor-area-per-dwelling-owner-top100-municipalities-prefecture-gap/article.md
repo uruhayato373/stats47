@@ -4,7 +4,7 @@ seoTitle: "持ち家住宅の延べ面積（1住宅当たり）市区町村ラ�
 description: 持ち家の広さは、市区町村で見ると県による偏りが大きく出ます。延べ面積が広い上位100市区町村がどの県に集まり、どの県には1つも入らないのかを、2023年の市区町村別データで確かめます。
 slug: floor-area-per-dwelling-owner-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

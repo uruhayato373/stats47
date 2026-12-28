@@ -4,7 +4,7 @@ seoTitle: "労働力人口比率（男性）都道府県ランキング｜男女
 description: 男性の労働力人口比率が高い県ほど、女性も高い傾向があります。2020年の47都道府県で男女差が大きい県と小さい県を、実数で確かめます。
 slug: labor-force-population-ratio-man-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

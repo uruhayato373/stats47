@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング 泌尿�
 description: 泌尿器科の診療所数は東京都が587施設で1位。診療所が病院より多い地域は28地域と過半を占めます。2023年の都道府県別データで、診療所と病院の差と倍率を読み解きます。
 slug: general-clinic-count-urology-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

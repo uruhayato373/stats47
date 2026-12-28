@@ -4,7 +4,7 @@ seoTitle: "短大新規卒業者の無業者率 都道府県ランキング｜�
 description: 短大で無業者率が最も高い奈良県は、大学では12位でした。短大新規卒業者の無業者率と大学新規卒業者の無業者率を2023年度で比べ、上位の重なりと、鳥取県・和歌山県・香川県の食い違いを確かめます。
 slug: junior-college-new-graduates-unemployment-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

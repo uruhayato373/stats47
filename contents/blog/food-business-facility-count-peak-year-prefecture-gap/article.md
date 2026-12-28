@@ -4,7 +4,7 @@ seoTitle: "食品営業施設数 推移 都道府県別｜1975年度から2020�
 description: 東京都は2020年度も食品営業施設数で1位ですが、47都道府県の中央値は1985年度をピークに減っています。1975年度から2020年度の推移と、ピークの年が県で大きくずれる様子を読み解きます。
 slug: food-business-facility-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

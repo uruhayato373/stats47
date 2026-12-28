@@ -4,7 +4,7 @@ seoTitle: "熱中症救急搬送人員（2025年5〜9月）都道府県ランキ
 description: 熱中症の搬送人数が最も多い東京都は、人口10万人当たりでは44位にとどまります。2025年5〜9月の搬送人数と人口当たりの順位が、どの県でどれだけ食い違うかを読み解きます。
 slug: heatstroke-emergency-transports-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

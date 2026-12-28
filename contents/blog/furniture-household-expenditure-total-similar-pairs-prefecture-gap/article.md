@@ -4,7 +4,7 @@ seoTitle: "家具・家事用品費 都道府県別ランキング｜近い市�
 description: 家具・家事用品費がほぼ同じなのに、家庭用耐久財への支出が大きく開く市があります。2025年の47市で、開きが最大の組と、多くの組の差の小ささを確かめます。
 slug: furniture-household-expenditure-total-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

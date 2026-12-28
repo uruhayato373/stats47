@@ -4,7 +4,7 @@ seoTitle: "ジャム消費量 都道府県ランキング 2025年｜購入量と
 description: ジャムを多く買う市と、お金を多く使う市は同じなのか。2025年の家計調査で、ジャム消費量と支出額の上位10市を比べ、札幌市や千葉市など片方だけ上位に入る市を読み解きます。
 slug: jam-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

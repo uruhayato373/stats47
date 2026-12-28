@@ -4,7 +4,7 @@ seoTitle: "食料品製造業の事業所数 都道府県ランキング｜近�
 description: 食料品工場の数が近い県どうしでも、働く人の数が大きく食い違う組があります。事業所数が最多の北海道を起点に、近い組の従業者数の差と、傾向から外れる県を読み解きます。
 slug: food-manufacturing-establishments-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

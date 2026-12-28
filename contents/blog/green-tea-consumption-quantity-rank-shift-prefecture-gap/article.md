@@ -4,7 +4,7 @@ seoTitle: "緑茶消費量 都道府県ランキング 購入量と支出額の�
 description: 緑茶を多く買う市が、お金も多く使うとは限りません。2025年の家計調査から、緑茶消費量と緑茶への支出の順位が大きく食い違う市を取り上げ、購入量と支出の関係を読み解きます。
 slug: green-tea-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

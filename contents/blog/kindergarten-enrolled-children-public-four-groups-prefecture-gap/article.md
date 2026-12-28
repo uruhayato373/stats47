@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数 都道府県ランキング｜公立比率と�
 description: 幼稚園の在園者が最も多いのは兵庫県ですが、人数が多い県ほど公立の比率が高いとは限りません。2024年度の在園者数と公立比率を47都道府県で比べ、食い違う県を読み解きます。
 slug: kindergarten-enrolled-children-public-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

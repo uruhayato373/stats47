@@ -4,7 +4,7 @@ seoTitle: "果物への支出 都道府県ランキング 2025年：生鮮果物
 description: 果物にお金をかける市と、たくさん買う市は同じとは限りません。果物への支出と生鮮果物消費量を2025年の県庁所在市で比べ、上位10位が重なる6市と、片方だけ上位の8市を読み解きます。
 slug: fruits-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "図書館数（総数）の都道府県ランキング｜人口100万
 description: 図書館数（総数）で2位の埼玉県は、人口100万人当たりに替えると39位に下がります。2021年の47都道府県で順位が同じなのは岡山県だけです。表計算で再現する手順と答え合わせの値を示します。
 slug: library-count-city-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "人口10万対柔道整復師数 都道府県ランキング｜はり
 description: 柔道整復師が多い県とはり師が多い県は同じなのか。2020年の人口10万対の値で、上位10位の重なりと、富山県・神奈川県など片方だけ上位の地域を読み解きます。
 slug: judo-therapist-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

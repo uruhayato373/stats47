@@ -4,7 +4,7 @@ seoTitle: "世帯主収入 都道府県ランキング 2025年｜消費支出と
 description: 世帯主収入の1位は東京都でも、消費支出の1位は愛知県です。収入と支出が噛み合わない和歌山県や長野県を含め、2025年の47都道府県で2つの指標のずれを読み解きます。
 slug: household-head-income-worker-households-per-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

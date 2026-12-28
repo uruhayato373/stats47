@@ -4,7 +4,7 @@ seoTitle: "ごみ総排出量 市区町村ランキング|人口1,000人当た�
 description: 同じ県でも、ごみの量は市区町村で大きく違います。人口1,000人当たりのごみ総排出量で、県内の最大と最小の差が大きい県と小さい県を、市区町村の値から読み解きます。
 slug: garbage-total-output-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

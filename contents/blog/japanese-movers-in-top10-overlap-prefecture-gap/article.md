@@ -4,7 +4,7 @@ seoTitle: "転入者数 都道府県ランキング2024年｜転入率との食�
 description: 転入者数10位の北海道は、転入率では47位です。2024年の転入者数と転入率で上位10位がどこまで重なるかを、実数で確かめます。
 slug: japanese-movers-in-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

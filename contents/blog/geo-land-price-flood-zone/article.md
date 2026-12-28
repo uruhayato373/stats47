@@ -4,7 +4,7 @@ seoTitle: "浸水想定区域の中と外の住宅地の地価を比較｜地価
 description: 浸水想定区域の中の土地は安いはず、という見方は正しいのでしょうか。住宅地の地価を市区町村や最寄り駅の中でそろえて比べ、区域の中の価格が外の111.4%になる結果と、区域の割合の県ごとの違いを整理します。
 slug: geo-land-price-flood-zone
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

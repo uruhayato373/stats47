@@ -4,7 +4,7 @@ seoTitle: "工業専用地域面積 都道府県ランキング｜面積と比�
 description: 工業専用地域は面積の広さと比率の高さが必ずしも重ならない。2023年度の北海道、徳島県、大阪府などを例に、面積と比率の食い違いを読み解きます。
 slug: exclusive-industrial-district-area-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

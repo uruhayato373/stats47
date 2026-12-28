@@ -4,7 +4,7 @@ seoTitle: "林業産出額 都道府県ランキング2024｜農業産出額と�
 description: 林業産出額で1位の長野県は、農業産出額では11位にとどまります。2024年の47都道府県で、林業と農業の上位10地域がどこまで重なるか、片方だけ上位の地域はどこかを読み解きます。
 slug: forestry-output-value-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

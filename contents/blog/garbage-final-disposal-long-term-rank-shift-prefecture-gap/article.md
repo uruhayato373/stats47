@@ -4,7 +4,7 @@ seoTitle: "ごみ最終処分量 推移 都道府県別 1999年度から2023年�
 description: 1999年度から2023年度の24年間で、ごみ最終処分量は47都道府県すべてで減りました。それでも減り方には大きな差があり、三重県は12位から44位へ動きました。順位が動いた県と時期を読み解きます。
 slug: garbage-final-disposal-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

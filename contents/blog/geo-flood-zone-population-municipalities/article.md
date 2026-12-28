@@ -4,7 +4,7 @@ seoTitle: "浸水想定区域に住む人の割合を市区町村別に比較｜
 description: 同じ県の中でも、浸水想定区域に住む人の割合は市区町村で大きく違います。県内の差が100ポイントになる県と17.8ポイントの県を比べ、割合と人数の違いまで読み解きます。
 slug: geo-flood-zone-population-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

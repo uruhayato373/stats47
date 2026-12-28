@@ -4,7 +4,7 @@ seoTitle: "こんぶつくだ煮への支出 推移 都道府県ランキング 
 description: 首位は2000年から2025年のデータのある26回分で23回入れ替わりました。2025年に1位となった富山市の位置と、2000年と比べた両端の幅の違いを読み解きます。
 slug: konbu-tsukudani-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

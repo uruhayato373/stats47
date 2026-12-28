@@ -4,7 +4,7 @@ seoTitle: "大規模盛土造成地に住む人の数と割合を都道府県別
 description: 足もとの地面が谷を埋めた盛土かもしれない、と考えたことはありますか。2020年の人口をもとに、大規模盛土造成地に住む人の数と割合を都道府県別に推計し、数え方による違いも整理します。
 slug: geo-embankment-population-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

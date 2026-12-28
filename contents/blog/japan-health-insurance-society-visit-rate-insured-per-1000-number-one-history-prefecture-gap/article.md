@@ -4,7 +4,7 @@ seoTitle: "全国保険協会管掌健康保険受診率 推移 都道府県 1�
 description: 協会けんぽの受診率で1位の県は、1985年度から2023年度の38年間に8回入れ替わりました。山形県・徳島県・千葉県・奈良県の長い変化と、2008年度の交代を読む際の注意を整理します。
 slug: japan-health-insurance-society-visit-rate-insured-per-1000-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

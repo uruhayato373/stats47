@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険給付件数 都道府県�
 description: 件数が多い県ほど1人当たり医療費も高いとは限りません。2023年度の協会けんぽの給付件数と1人当たり医療費を47都道府県で比べ、両方で上位に入る県と、片方だけ上位の県を整理します。
 slug: japan-health-insurance-society-benefit-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

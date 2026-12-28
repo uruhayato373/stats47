@@ -4,7 +4,7 @@ seoTitle: "中学校生徒数 推移 都道府県 1975年度から2024年度の�
 description: 中学生の数は1975年度から2024年度の間に46の都道府県で減りました。減少が小さい県と大きい県の差を、中学校生徒数の推移で確かめます。
 slug: junior-high-school-students-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "少年窃盗犯検挙人員 推移 都道府県ランキング 1位�
 description: 少年の窃盗犯検挙人員の1位は、1975年の兵庫県から2023年の沖縄県まで9回交代しました。1975年と2023年を比べると47都道府県すべてで値が下がっており、48年間の変化と地域差を読み解きます。
 slug: juvenile-theft-offender-arrests-per-1000-14-19-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

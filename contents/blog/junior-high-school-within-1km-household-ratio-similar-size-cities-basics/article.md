@@ -4,7 +4,7 @@ seoTitle: "中学校まで1km未満の世帯の割合 市区町村ランキン�
 description: 人口が近い市でも、中学校まで1km未満の世帯の割合は最大73.9ポイント開きます。人口10万人以上15万人未満の100市区を比べ、上位の顔ぶれと数字の読み方を整理します。
 slug: junior-high-school-within-1km-household-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

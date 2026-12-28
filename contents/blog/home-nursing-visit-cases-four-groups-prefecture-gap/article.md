@@ -4,7 +4,7 @@ seoTitle: "訪問看護・指導の実施件数 都道府県ランキング｜�
 description: 訪問看護・指導の実施件数が中央値を超えても、訪問診療は下回る県があります。2023年9月の2指標を中央値で4群に分け、片方だけ多い福島県など8県を比べます。
 slug: home-nursing-visit-cases-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

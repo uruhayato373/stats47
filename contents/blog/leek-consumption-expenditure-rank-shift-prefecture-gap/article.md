@@ -4,7 +4,7 @@ seoTitle: "ねぎへの支出の都道府県ランキング｜ねぎ消費支出
 description: ねぎにお金をかける市が、たまねぎも多く買うとは限りません。2025年の家計調査から、ねぎへの支出とたまねぎ消費量の順位のずれを、大分市や山形市、東京都区部の実数で読み解きます。
 slug: leek-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般財源 都道府県ランキング 2022年度 額と割合で�
 description: 一般財源の額が多い県が割合でも高いとは限りません。2022年度の47都道府県で、額と割合の順位が大きく食い違う大阪府や鳥取県を数字で確かめます。
 slug: general-funds-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

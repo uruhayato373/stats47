@@ -4,7 +4,7 @@ seoTitle: "一般病院常勤医師数 都道府県ランキング｜看護師�
 description: 一般病院の医師数が全国1位でも、看護職員数では32位に回る地域があります。ただし看護職員数は値が狭い範囲に集まっています。2023年の100病床当たりの値で、両方が多い地域と片方だけ多い地域を比べます。
 slug: fulltime-physicians-general-hospital-per-100beds-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

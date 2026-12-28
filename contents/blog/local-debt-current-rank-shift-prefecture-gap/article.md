@@ -4,7 +4,7 @@ seoTitle: "地方債現在高の都道府県ランキング｜残高と割合で
 description: 地方債の残高が大きい県が、負担も重いとは限りません。2022年度の地方債現在高と、その割合の順位を比べ、東京都や高知県の食い違いを読み解きます。
 slug: local-debt-current-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

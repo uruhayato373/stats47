@@ -4,7 +4,7 @@ seoTitle: "地方税の市区町村ランキング｜人口1人当たりの地�
 description: 人口がほぼ同じでも、住民1人当たりの地方税は大きく開きます。人口20万人以上30万人未満の47市区を2022年度の値で比べ、上位と下位の顔ぶれ、規模別の分布、数字の読み違えやすい点を整理します。
 slug: local-tax-revenue-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

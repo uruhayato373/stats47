@@ -4,7 +4,7 @@ seoTitle: "慢性腎臓病・腎不全の既往がある人の割合 都道府�
 description: 腎臓病の既往が最も多い鹿児島県は、血圧の薬を使う人の割合でも1位でした。2023年度の特定健診の回答から、2つの指標が重なる県と食い違う県を整理します。
 slug: health-checkup-kidney-disease-history-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

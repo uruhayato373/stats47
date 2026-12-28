@@ -4,7 +4,7 @@ seoTitle: "生鮮魚介消費量 都道府県ランキング 購入量と支出�
 description: 魚介を多く買う街が、多くお金を使う街とは限りません。2025年の家計調査から、生鮮魚介の購入量と支出額の順位の食い違いを、鳥取市や神戸市などの実数で読み解きます。
 slug: fresh-seafood-group-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

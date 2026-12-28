@@ -4,7 +4,7 @@ seoTitle: "駅からの距離と住宅地の地価:地価公示2026年で見る�
 description: 駅から遠くなるほど住宅地の価格は本当に下がるのでしょうか。2026年の地価公示から、最寄り駅までの距離帯ごとの価格と、同じ駅の近くと遠くの比較、県ごとの違いを明らかにします。
 slug: geo-land-price-station-distance
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ゲーム機購入数量 都道府県ランキング｜単年と3年�
 description: 単年の順位は1年分の標本で大きく動きます。ゲーム機購入数量の2025年の1位は高松市ですが、3年平均の1位は奈良市です。仙台市や津市の動きから、単年と3年平均で何が入れ替わるかを確かめます。
 slug: game-console-consumption-quantity-three-year-average-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

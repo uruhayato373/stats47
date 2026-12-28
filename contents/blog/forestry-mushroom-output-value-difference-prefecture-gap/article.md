@@ -4,7 +4,7 @@ seoTitle: "栽培きのこ類産出額 都道府県ランキング|林業産出�
 description: 栽培きのこ類産出額は47地域すべてで林業産出額を下回ります。最大でも新潟県の0.98倍で、多くの県ははるかに小さい値です。林業に占めるきのこの重みが県でどれほど違うのかを、2024年の数字で読み解きます。
 slug: forestry-mushroom-output-value-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

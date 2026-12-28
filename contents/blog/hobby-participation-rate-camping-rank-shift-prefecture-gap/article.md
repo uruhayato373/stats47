@@ -4,7 +4,7 @@ seoTitle: "キャンプをした人の割合 都道府県ランキング｜日�
 description: キャンプをした人の割合の1位は北海道の9.1％ですが、日曜大工をした人の割合とは順位が大きく食い違う県があります。2021年の47都道府県で順位のずれを確かめます。
 slug: hobby-participation-rate-camping-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "誘導居住面積水準以上の主世帯数 都道府県ランキ�
 description: 誘導居住面積水準以上の主世帯数が1位の東京都は、1世帯当たり居住室数では47位でした。2023年の47都道府県で、2つの順位がどれほどずれるかを確かめます。
 slug: induced-housing-standard-households-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

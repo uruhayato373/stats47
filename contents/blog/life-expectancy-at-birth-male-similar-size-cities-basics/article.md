@@ -4,7 +4,7 @@ seoTitle: "平均余命（0歳・男）の市区町村ランキング｜人口20
 description: 人口がほぼ同じ市区でも、男性の平均余命には3年を超える開きが出ることがあります。人口20万人以上30万人未満の48市区で、上位と下位がどこか、人口が近い組の差の幅を2020年の値で読み解きます。
 slug: life-expectancy-at-birth-male-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "住宅・土地のための負債残高 推移 都道府県ランキ�
 description: 住宅・土地のための負債残高の1位は、2004年の東京都から神奈川県を経て2024年に埼玉県へ移りました。2004年から2024年の5時点で、1位の交代と中央値の動きを読みます。
 slug: housing-land-debt-per-household-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

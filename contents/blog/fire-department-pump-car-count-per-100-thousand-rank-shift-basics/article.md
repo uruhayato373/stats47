@@ -4,7 +4,7 @@ seoTitle: "消防ポンプ自動車等現有数 都道府県ランキング｜�
 description: 消防車が最も多い山形県は、面積当たりの消防署数では45位です。2022年度の2つの指標を比べ、順位が大きく入れ替わる地域と、読み方の注意点を整理します。
 slug: fire-department-pump-car-count-per-100-thousand-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

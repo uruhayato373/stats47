@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険被扶養者数 推移 都�
 description: 協会けんぽの被扶養者数は増え続けたわけではありません。1975年度から2023年度の推移を都道府県別にたどり、中央値のピークと減り方の違いを明らかにします。
 slug: japan-health-insurance-society-dependents-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

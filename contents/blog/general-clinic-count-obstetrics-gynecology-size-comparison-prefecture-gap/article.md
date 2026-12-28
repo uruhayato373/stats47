@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜病�
 description: 産婦人科を掲げる診療所は病院より少ない県があるのか。2023年の診療科目別一般診療所数の1位と、全47都道府県で病院を上回る実態、差が小さい県を比べます。
 slug: general-clinic-count-obstetrics-gynecology-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

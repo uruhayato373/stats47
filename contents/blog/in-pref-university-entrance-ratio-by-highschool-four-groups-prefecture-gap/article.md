@@ -4,7 +4,7 @@ seoTitle: "県内大学入学者割合 都道府県ランキング｜県内進�
 description: 県内に残る割合が高い県は、県内進学者の人数も多いのでしょうか。2024年度の県内大学入学者割合と県内進学者数を47都道府県で比べ、傾向から外れる茨城県や徳島県も読み解きます。
 slug: in-pref-university-entrance-ratio-by-highschool-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

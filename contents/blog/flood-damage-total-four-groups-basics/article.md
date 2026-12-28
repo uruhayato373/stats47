@@ -4,7 +4,7 @@ seoTitle: "水害被害額合計の都道府県ランキング｜被災市区町
 description: 秋田県の被害額は他県を大きく引き離しました。2023年の水害被害額と被災市区町村の延べ数を中央値で分け、片方だけ高い県を探ります。
 slug: flood-damage-total-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

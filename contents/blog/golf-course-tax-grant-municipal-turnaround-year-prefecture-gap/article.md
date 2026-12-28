@@ -4,7 +4,7 @@ seoTitle: "ゴルフ場利用税交付金 推移 都道府県別 2000年度か�
 description: 2000年度から2022年度で、ゴルフ場利用税交付金は47都道府県すべてで減りました。中央値では2020年度が最も低く、その後の戻り方には県ごとの差があります。
 slug: golf-course-tax-grant-municipal-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

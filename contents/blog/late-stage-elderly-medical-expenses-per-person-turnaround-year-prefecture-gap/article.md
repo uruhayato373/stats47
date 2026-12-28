@@ -4,7 +4,7 @@ seoTitle: "1人当たり後期高齢者医療費 推移 都道府県 1996年度�
 description: 全県で増えたのに、北海道は1位から8位に下がりました。1996年度から2023年度まで同じ系列名で並べた1人当たり後期高齢者医療費で、1位の北海道から福岡県への移り方と、増え方の県ごとの差を読みます。
 slug: late-stage-elderly-medical-expenses-per-person-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "地方交付税 市区町村ランキング|人口1人当たりの地
 description: 総数1位の札幌市は人口当たりでは844位でした。人口1人当たりの地方交付税（市町村財政）で、総数上位と人口当たり上位の市区町村がどう入れ替わるかを2022年度の数字で確かめます。
 slug: local-allocation-tax-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "流入人口比率の都道府県ランキング｜流出人口比率
 description: 流入人口比率で1位の東京都は、流出人口比率では13位でした。2020年の47都道府県で、流入の上位から流出の上位をどこまで予想できるかを、重なる県と食い違う県から読み解きます。
 slug: inflow-population-ratio-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

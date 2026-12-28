@@ -4,7 +4,7 @@ seoTitle: "ぶどう消費量 都道府県ランキング｜購入量と支出�
 description: ぶどうを多く買う市と多くお金を使う市は同じではありません。2025年の家計調査から、購入量1位の名古屋市を起点に、購入量と支出額で順位がずれる市の傾向を明らかにします。
 slug: grape-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

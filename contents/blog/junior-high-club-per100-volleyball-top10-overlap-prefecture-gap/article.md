@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（バレーボール部）�
 description: バレーボール部の部員率が高い県は、バドミントン部でも上位とは限りません。2025年度の47都道府県で、両方の上位10位に入る県と、順位が大きく食い違う県を確かめます。
 slug: junior-high-club-per100-volleyball-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

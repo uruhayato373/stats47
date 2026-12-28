@@ -4,7 +4,7 @@ seoTitle: "高等学校数 都道府県ランキング 横ばい12地域でも�
 description: 高校の数が変わらなくても、通う生徒は減っていました。2019年度から2024年度の高等学校数と高等学校生徒数を47都道府県で比べ、同じ向きに動いた地域と逆に動いた地域を分けて読みます。
 slug: high-school-count-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

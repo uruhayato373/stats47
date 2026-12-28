@@ -4,7 +4,7 @@ seoTitle: "外国人人口の都道府県ランキング(2020年)｜中国籍と
 description: 中国籍の人口は東京都に大きく偏り、鳥取県との差は260.64倍に達します。2020年の外国人人口と日本人人口の順位を47都道府県で比べ、京都府や広島県など10位前後で食い違う地域を示します。
 slug: foreign-resident-count-china-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "月謝類への支出 都道府県ランキング｜音楽月謝と�
 description: 月謝類への支出が多い市は音楽の月謝でも多いのか。2025年の家計調査で、秋田市や熊本市など順位が大きく食い違う市を比べ、自分の地域の読み方を示します。
 slug: lesson-fees-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高等学校新規卒業者の求人倍率 推移 都道府県別 200
 description: 高卒求人は47都道府県の中央値で、2002年度に1.07倍まで細りました。1975年度から2023年度の推移をたどり、県ごとに底の年と戻り方が違うことを、沖縄県や愛知県などの値で読み解きます。
 slug: high-school-new-graduates-job-opening-ratio-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

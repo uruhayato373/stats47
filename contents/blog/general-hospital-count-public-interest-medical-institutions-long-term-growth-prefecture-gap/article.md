@@ -4,7 +4,7 @@ seoTitle: "一般病院数 推移 都道府県ランキング｜1975年から202
 description: 北海道は2023年も126施設で1位ですが、1975年から2023年を比べると一般病院数は多くの県で減っています。沖縄県の87.5%増から青森県の-36.2%まで、県ごとの差を読み解きます。
 slug: general-hospital-count-public-interest-medical-institutions-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

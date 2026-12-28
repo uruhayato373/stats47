@@ -4,7 +4,7 @@ seoTitle: "ハムへの支出 都道府県ランキング｜ハム消費量と�
 description: ハムにお金を使う市と、たくさん買う市は同じとは限りません。2025年の家計調査から、ハムへの支出とハム消費量の順位のずれを、東京都区部や金沢市の実数で読み解きます。
 slug: ham-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

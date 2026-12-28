@@ -4,7 +4,7 @@ seoTitle: "環境衛生費 都道府県ランキング｜衛生費に対する�
 description: 環境衛生費の1位は東京都で、衛生費に対する倍率は0.32倍です。大阪府は0.01倍で、中央値は0.06倍にとどまります。倍率の両端と順位の食い違いから、県ごとの違いを読み解きます。
 slug: environmental-sanitation-expenses-prefecture-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

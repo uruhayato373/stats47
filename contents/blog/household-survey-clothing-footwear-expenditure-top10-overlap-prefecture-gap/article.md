@@ -4,7 +4,7 @@ seoTitle: "被服及び履物支出の都道府県ランキング｜消費支出
 description: 被服及び履物支出の1位は東京都の13,661円です。上位10地域のうち消費支出全体でも上位に入るのは6地域で、京都府や三重県のように大きくずれる地域もあります。2024年の47都道府県で比べます。
 slug: household-survey-clothing-footwear-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

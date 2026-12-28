@@ -4,7 +4,7 @@ seoTitle: "地方税 都道府県ランキング 2022年度：地方税割合と
 description: 地方税の額が大きい県は、歳入に占める割合も高いのか。2022年度の都道府県財政で、地方税と地方税割合の上位を比べ、北海道・兵庫県・香川県など順位が食い違う県を読み解きます。
 slug: local-tax-prefecture-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

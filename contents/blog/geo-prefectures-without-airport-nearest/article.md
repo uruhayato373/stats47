@@ -4,7 +4,7 @@ seoTitle: "空港のない府県の最寄り空港 距離と人口割合を比�
 description: 定期便のある空港が無い府県は11もあります。最寄りの空港までの平均距離と、いちばん近い空港が府県の中で分かれる様子を、2020年の人口で集計して明らかにします。
 slug: geo-prefectures-without-airport-nearest
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

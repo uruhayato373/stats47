@@ -4,7 +4,7 @@ seoTitle: "新規学卒者就職者数 都道府県ランキング｜求人数�
 description: 高卒の就職者数は47都道府県のすべてで求人数を下回りました。2023年度の新規学卒者就職者数と求人数を比べ、倍率と傾向から外れる県を読み解きます。
 slug: high-school-new-graduates-employed-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

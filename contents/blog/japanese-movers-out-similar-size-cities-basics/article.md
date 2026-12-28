@@ -4,7 +4,7 @@ seoTitle: "転出者数の市区町村ランキング 人口1,000人当たりの
 description: 人口が同じ規模の大都市でも、住民1,000人当たりの転出者数には大きな開きがあります。人口50万人以上の35市区で、2024年の差と偏りを読み解きます。
 slug: japanese-movers-out-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

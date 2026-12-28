@@ -4,7 +4,7 @@ seoTitle: "発泡酒・ビール風アルコール飲料消費量 都道府県�
 description: 発泡酒・ビール風アルコール飲料の購入量は5年で46市が減りました。それでも支出が増えた市があります。2025年の1位・山口市と、量と額が逆に動いた6市を、1lあたりの支出から読み解きます。
 slug: happoshu-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高校から5km超に住む15〜19歳の市区町村ランキング�
 description: 近くに高校がない市町村はどこに多いのか。1,692市区町村を比べ、15〜19歳の全員が高校から5km超に住む154市区町村の県別の偏りと、人数が多い市を明らかにします。
 slug: geo-high-school-distance-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

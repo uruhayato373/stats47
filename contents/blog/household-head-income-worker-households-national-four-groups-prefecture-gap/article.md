@@ -4,7 +4,7 @@ seoTitle: "世帯主収入 都道府県ランキング｜他の世帯員収入�
 description: 世帯主収入で1位の東京都は、他の世帯員収入では38位にとどまります。2024年の勤労者世帯(二人以上)で、世帯主と配偶者などの収入が高い県が重なるかを47都道府県で確かめます。
 slug: household-head-income-worker-households-national-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

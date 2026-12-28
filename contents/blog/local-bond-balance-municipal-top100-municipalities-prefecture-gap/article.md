@@ -4,7 +4,7 @@ seoTitle: "地方債現在高 市区町村ランキング｜人口1人当たり�
 description: 住民1人当たりの地方債が重い市区町村は、一部の地域に偏っていました。2022年度の人口1万人以上の1210市区町村から、上位100が道府県のどこに入るかを数えます。
 slug: local-bond-balance-municipal-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "地方特例交付金（都道府県財政）都道府県ランキン
 description: 地方特例交付金は県財政と市町村財政のどちらが大きいのでしょうか。2022年度の47都道府県を比べると、すべての県で市町村財政が上回っていました。差の大きい県と小さい県、順位が入れ替わる県を読み解きます。
 slug: local-special-grant-prefecture-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "住居費割合 都道府県ランキング｜空き家率との順�
 description: 住居費割合が高い県は空き家も多いと思われがちですが、実際はどうでしょうか。2023年の47都道府県で、沖縄県や東京都など順位が大きく食い違う県と、両方で上位の3県を確かめます。
 slug: housing-expenditure-ratio-multi-person-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

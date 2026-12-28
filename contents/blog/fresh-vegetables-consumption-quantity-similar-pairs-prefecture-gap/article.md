@@ -4,7 +4,7 @@ seoTitle: "生鮮野菜消費量 都道府県別 県庁所在市で比べる購�
 description: 生鮮野菜の購入量が近い市どうしでも、支出の差は最大15,923円ありました。2025年の家計調査から、近い組の支出差の中央値と、傾向から外れる市を読み解きます。
 slug: fresh-vegetables-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

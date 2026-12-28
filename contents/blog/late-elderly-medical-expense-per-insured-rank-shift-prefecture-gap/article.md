@@ -4,7 +4,7 @@ seoTitle: "後期高齢者医療費 都道府県ランキング｜国民健康�
 description: 後期高齢者医療費が全国で最も高い福岡県は、国民健康保険診療費では26位にとどまります。2023年度の2指標を47都道府県で比べ、順位が重なる県と大きくずれる県を読み解きます。
 slug: late-elderly-medical-expense-per-insured-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

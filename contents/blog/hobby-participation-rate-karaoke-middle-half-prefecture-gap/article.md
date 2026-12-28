@@ -4,7 +4,7 @@ seoTitle: "カラオケをした人の割合 都道府県ランキング｜コ�
 description: カラオケをした人の割合で最も高いのは東京都ですが、中央の県どうしは近い値に集まっています。コーラス・声楽と比べ、両端に頼らず地域差の広さを読み解きます。
 slug: hobby-participation-rate-karaoke-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

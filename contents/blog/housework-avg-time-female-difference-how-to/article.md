@@ -4,7 +4,7 @@ seoTitle: "家事の平均時間（女性・15歳以上の1日平均）都道府
 description: 女性の家事時間は47地域すべてで男性より長く、差は岩手県の112分から奈良県の154分まで開きます。2021年の差の出し方を表計算の手順で再現します。
 slug: housework-avg-time-female-difference-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

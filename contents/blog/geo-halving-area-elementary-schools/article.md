@@ -4,7 +4,7 @@ seoTitle: "2050年に周りの人口が半分以下になる公立小学校の�
 description: 公立小学校の周りの人口が2050年に半分以下になる学校は1862校、9.9%と推計されます。割合の高い県と学校数の多い県を都道府県別に比べ、地方ごとの傾向を読み解きます。
 slug: geo-halving-area-elementary-schools
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

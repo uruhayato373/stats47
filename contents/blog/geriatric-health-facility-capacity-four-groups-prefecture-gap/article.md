@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設定員数 都道府県ランキング｜介�
 description: 老健の定員が多い県は、介護療養型医療施設の定員も多いのでしょうか。2023年の47都道府県で、宮城県や兵庫県のように食い違う県と、宮崎県や佐賀県のように逆に多い県を見比べます。
 slug: geriatric-health-facility-capacity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

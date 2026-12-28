@@ -4,7 +4,7 @@ seoTitle: "灯油消費量 推移 都道府県 2007年から2025年の変化と�
 description: 家庭の灯油消費量は2007年から2025年に47地域のうち46地域で減りました。中央値の転換の年と、ピークからの減り方が小さい市・大きい市を比べて読み解きます。
 slug: kerosene-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

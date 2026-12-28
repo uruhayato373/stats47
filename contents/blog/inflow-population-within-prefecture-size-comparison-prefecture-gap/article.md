@@ -4,7 +4,7 @@ seoTitle: "流入人口（県内他市区町村に常住）都道府県ランキ
 description: 東京都でさえ県内からの流入は他県の1.24倍。47都道府県すべてで県内が上回る実態と、倍率の幅を2020年の国勢調査から読み解きます。
 slug: inflow-population-within-prefecture-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

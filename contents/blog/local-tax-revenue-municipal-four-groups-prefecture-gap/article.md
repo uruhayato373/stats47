@@ -4,7 +4,7 @@ seoTitle: "地方税 都道府県ランキング 2022年度：地方税が少な
 description: 地方税の1位は東京都ですが、地方交付税では46位です。地方税が中央値以下で地方交付税が中央値を超える県はあるのか、2022年度の47都道府県で比べて確かめます。
 slug: local-tax-revenue-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

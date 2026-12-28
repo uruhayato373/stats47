@@ -4,7 +4,7 @@ seoTitle: "クラシック音楽鑑賞をした人の割合 都道府県ラン�
 description: クラシック音楽鑑賞の上位県は、ポピュラー音楽鑑賞の上位とどこまで重なるのか。2021年の47都道府県で、共通する5地域と、順位が大きく食い違う県を確かめます。
 slug: hobby-participation-rate-classical-music-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "労働組合員数 推移 都道府県別 1975年から2024年の差�
 description: 労働組合員数の都道府県差は49年でどう動いたのでしょうか。2024年の1位は東京都で、1975年から2024年の長い変化を中央値や最大と最小の倍率で読み解きます。
 slug: labor-union-member-count-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

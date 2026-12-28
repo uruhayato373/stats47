@@ -4,7 +4,7 @@ seoTitle: "一般病院数 都道府県ランキング 2024年: 一般病院病�
 description: 一般病院数1位の東京都は585施設で、最下位の島根県の15.81倍です。病院数と病床数を中央値で分け、病院数は上回るのに病床数は下回る宮崎県・大分県・愛媛県と、逆の4県を比べます。
 slug: general-hospital-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

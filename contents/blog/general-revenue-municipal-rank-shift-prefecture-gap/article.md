@@ -4,7 +4,7 @@ seoTitle: "一般財源の都道府県ランキング 2022年度：積立金と�
 description: 一般財源が多い県は積立金も多いのか。2022年度の市町村財政を県ごとに合計した値で両者の関係を確かめ、佐賀県や広島県のように順位が大きくずれる県を具体的に見ます。
 slug: general-revenue-municipal-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "幼保連携型認定こども園在園者数 市区町村ランキ�
 description: 人口10万人以上15万人未満の97市区で、幼保連携型認定こども園の在園者は人口1,000人当たり0人から26.43人まで開きます。同規模の市で差がどれだけ大きいかと、数字の読み方を整理します。
 slug: integrated-kindergarten-enrollment-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

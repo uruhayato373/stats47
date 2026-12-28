@@ -4,7 +4,7 @@ seoTitle: "訪日外国人の県別訪問回答数 都道府県ランキング�
 description: 回答数の順位と推計訪問者数の順位は大きく食い違うのでしょうか。2025年の47都道府県で、沖縄県や富山県など順位が動いた県を挙げ、差は最大7にとどまることと、その読み方を確かめます。
 slug: inbound-visit-sample-by-destination-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

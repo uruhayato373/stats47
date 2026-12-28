@@ -4,7 +4,7 @@ seoTitle: "可住地面積の都道府県ランキング｜可住地面積割合
 description: 広さ1位の北海道は、割合では30位に下がります。可住地面積と可住地面積割合の順位が47都道府県でどれだけ入れ替わるかを、2024年のデータで整理します。
 slug: habitable-area-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

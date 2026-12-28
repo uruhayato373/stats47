@@ -4,7 +4,7 @@ seoTitle: "趣味としての読書をした人の割合｜都道府県ランキ
 description: 読書が上位でもマンガでは下位に沈む県があります。2021年の都道府県別データで、読書とマンガの順位が動く地域と、ほとんど動かない地域を比べます。
 slug: hobby-participation-rate-reading-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

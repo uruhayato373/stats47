@@ -4,7 +4,7 @@ seoTitle: "充足数 都道府県ランキング 2024年度|他県への就職�
 description: ハローワーク経由の充足数は東京都が最多でも、他県への就職件数では埼玉県が1位です。2つの上位構成の違いと、差が最小の奈良県、倍率が最大の北海道と最小の千葉県を47都道府県で読み解きます。
 slug: job-placement-fulfilled-count-general-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

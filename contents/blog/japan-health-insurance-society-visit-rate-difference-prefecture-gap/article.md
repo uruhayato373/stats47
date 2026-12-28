@@ -4,7 +4,7 @@ seoTitle: "全国保険協会管掌健康保険受診率 都道府県ランキ�
 description: 協会けんぽの受診率は47都道府県すべてで国保を下回りました。2023年度の差が最大の山口県と最小の沖縄県を比べ、水準が高い県ほど差も大きくなる構造を読み解きます。
 slug: japan-health-insurance-society-visit-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

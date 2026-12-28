@@ -4,7 +4,7 @@ seoTitle: "一般診療所看護師数の都道府県ランキング｜医師数
 description: 診療所の看護師は、医師より多くない県があるのでしょうか。2023年の一般診療所看護師数は47都道府県すべてで医師数を上回り、東京都の1位から差の大小まで、県による開きを実数で確かめます。
 slug: general-clinic-nurse-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

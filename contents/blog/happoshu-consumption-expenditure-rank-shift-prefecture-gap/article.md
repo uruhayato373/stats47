@@ -4,7 +4,7 @@ seoTitle: "発泡酒・ビール風アルコール飲料への支出 都道府�
 description: 発泡酒に多く使う街が、ビールでは下位に沈むことがあります。2025年の家計調査をもとに、発泡酒・ビール風アルコール飲料とビールで支出の多い県庁所在市がどう違うかを、高知市や東京都区部の例とともに読み解きます。
 slug: happoshu-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

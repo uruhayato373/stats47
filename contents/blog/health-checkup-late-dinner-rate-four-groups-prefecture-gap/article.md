@@ -4,7 +4,7 @@ seoTitle: "就寝前2時間以内の夕食が週3回以上の割合 都道府県
 description: 遅い夕食の割合は千葉県が最も高く、朝食欠食とは正の関係があります。ただし岩手県や長崎県のように二つの順位が大きく割れる県もあります。2023年度の健診データで両者を比べます。
 slug: health-checkup-late-dinner-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "療養病床を有する病院数 推移 都道府県 2000年から20
 description: 療養病床を有する病院数の1位は、2015年まで北海道、2016年から東京都でした。2000年から2023年の推移と、都道府県ごとに動きが揃っていない様子を読み解きます。
 slug: hospitals-with-long-term-care-beds-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

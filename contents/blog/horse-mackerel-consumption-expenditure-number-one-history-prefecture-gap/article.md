@@ -4,7 +4,7 @@ seoTitle: "あじへの支出 推移 都道府県|あじ消費支出額 2000年�
 description: 2000年から2025年の25年間で、あじへの支出は47地域すべてで減りました。それでも1位は14回入れ替わり、2025年は長崎市が首位です。水準の低下と先頭争いの変化、傾向から外れる市を読み解きます。
 slug: horse-mackerel-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

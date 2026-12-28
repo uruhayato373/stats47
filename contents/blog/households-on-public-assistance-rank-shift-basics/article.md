@@ -4,7 +4,7 @@ seoTitle: "生活保護被保護実世帯数 都道府県ランキング｜実�
 description: 世帯数で見ても人員で見ても、順位はほとんど動きません。生活保護被保護実世帯数と実人員の2023年度の順位を比べ、1位ずれる10県と変わらない37県を確かめます。
 slug: households-on-public-assistance-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

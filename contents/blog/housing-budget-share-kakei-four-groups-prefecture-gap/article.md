@@ -4,7 +4,7 @@ seoTitle: "消費支出に占める住居の割合 都道府県ランキング|�
 description: 住居の割合が最も高い那覇市は、交通・通信の割合では44位です。2025年の家計調査から、二つの割合の間にある負の傾向と、そこから外れる都市を読み解きます。
 slug: housing-budget-share-kakei-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

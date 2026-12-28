@@ -4,7 +4,7 @@ seoTitle: "ごみ総排出量 市区町村ランキング|人口1,000人当た�
 description: 人口がほぼ同じなのに、ごみの量は大きく違います。人口10万人以上15万人未満の100市区で、人口1,000人当たりのごみ総排出量の差と分布を読み解きます。
 slug: garbage-total-output-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

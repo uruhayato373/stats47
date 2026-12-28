@@ -4,7 +4,7 @@ seoTitle: "ハム消費量 都道府県ランキング｜豚肉消費量との�
 description: ハムを最も買う山口市は、豚肉の購入量では40位にとどまります。2025年の家計調査から、ハムと豚肉の上位がほとんど重ならない実態と、傾向から外れる市を読み解きます。
 slug: ham-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

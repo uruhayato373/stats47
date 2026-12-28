@@ -4,7 +4,7 @@ seoTitle: "タイ類漁獲量 都道府県ランキング 2023年｜ブリ類漁
 description: タイ類漁獲量で2位の兵庫県は、ブリ類漁獲量では29位です。2023年の39都道府県で、タイの上位からブリの上位をどこまで予想できるかを順位の食い違いから確かめます。
 slug: fishery-species-catch-sea-bream-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

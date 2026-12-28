@@ -4,7 +4,7 @@ seoTitle: "生鮮野菜消費量 推移 都道府県ランキング 2007年か�
 description: 生鮮野菜の購入量1位は、2007年から2025年の18年間で14回入れ替わりました。県庁所在市の二人以上世帯の値で、新潟市や横浜市の推移と47地域の中央値の低下を読み解きます。
 slug: fresh-vegetables-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者のうち専修学校等入学者数 推移 都�
 description: 専修学校へ進む高校卒業者の中央値は、1992年度の6,234人を山に2023年度の2,727人へ下がりました。1975年度から2023年度の推移と、減り方が地域で違う点を読み解きます。
 slug: high-school-graduates-entering-vocational-school-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "朝食欠食が週3回以上の割合 都道府県ランキング｜�
 description: 朝食を抜く人が最も多いのは沖縄県ですが、歩く速度が速い人の割合は中位にとどまります。2023年度の47都道府県で2つの指標の関係と、傾向から外れる県を読み解きます。
 slug: health-checkup-breakfast-skipping-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

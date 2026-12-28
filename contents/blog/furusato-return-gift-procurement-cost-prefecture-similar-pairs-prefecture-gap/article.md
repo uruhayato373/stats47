@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税返礼品調達費 都道府県ランキング｜�
 description: 調達費が並んでいても送付費が大きく離れる県があります。2025年度の47都道府県で調達費が近い組を調べると、送付費の差の中央値は全組より小さい一方、21組のうち10組は0円どうしです。宮崎県と奈良県のように大きく開く組も残ります。
 slug: furusato-return-gift-procurement-cost-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

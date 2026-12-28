@@ -4,7 +4,7 @@ seoTitle: "20歳の時から体重が10kg以上増えた人の割合 都道府�
 description: 20歳から10kg以上増えた人の割合で沖縄県が1位でした。BMI25以上の人の割合と上位10位を比べると共通は5地域にとどまり、片方だけ上位の県も見えてきます。
 slug: health-checkup-weight-gain-10kg-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

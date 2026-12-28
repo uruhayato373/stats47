@@ -4,7 +4,7 @@ seoTitle: "不登校による中学校長期欠席生徒比率 推移 都道府�
 description: 2023年度の1位は宮城県でした。不登校による中学校長期欠席生徒比率の1位が1991年度から2023年度に19回入れ替わり、全地域の水準も大きく動いた経緯を読みます。
 slug: junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

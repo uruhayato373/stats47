@@ -4,7 +4,7 @@ seoTitle: "労働組合員数 都道府県ランキング 2024年｜労働者数
 description: 労働組合員数の1位は東京都の2,444,365人です。労働者数との相関は強い一方、大分県・沖縄県・熊本県は順位が食い違います。2024年のデータで読みます。
 slug: labor-union-member-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

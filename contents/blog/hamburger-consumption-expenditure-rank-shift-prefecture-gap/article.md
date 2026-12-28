@@ -4,7 +4,7 @@ seoTitle: "ハンバーガーへの支出 都道府県ランキング｜外食�
 description: ハンバーガーへの支出が全国1位の那覇市は、外食への支出では45位でした。2025年の家計調査から、2つの順位が大きく食い違う市と、両方で上位に入る市を読み解きます。
 slug: hamburger-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

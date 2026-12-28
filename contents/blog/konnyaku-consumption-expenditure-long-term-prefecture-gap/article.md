@@ -4,7 +4,7 @@ seoTitle: "こんにゃくへの支出 推移 都道府県ランキング: 2000�
 description: 25年で47地域すべてが減ったこんにゃくへの支出。最大と最小は4.14倍から2.75倍になりましたが、中央50%の幅は年ごとに揺れます。2000年から2025年の地域差の変化を読みます。
 slug: konnyaku-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

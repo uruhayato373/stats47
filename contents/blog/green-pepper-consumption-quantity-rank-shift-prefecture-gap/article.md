@@ -4,7 +4,7 @@ seoTitle: "ピーマン消費量 都道府県別ランキング 2025年｜購入
 description: ピーマンを多く買う街が、支出でも上位とは限りません。2025年の家計調査で、購入量と支出額の順位が最大19動く県庁所在市を、相関係数0.87とあわせて読み解きます。
 slug: green-pepper-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

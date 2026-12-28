@@ -4,7 +4,7 @@ seoTitle: "世帯主収入 推移 都道府県 1975年から2025年の1位交代
 description: 世帯主収入の1位は1975年から2025年の間に37回入れ替わりました。2025年は東京都が61.3万円で、2022年から2024年の埼玉県を挟んで再び首位に立ち、奈良県は1位から16位へ下がっています。長い変化と地域差を読み解きます。
 slug: household-head-income-worker-households-per-month-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

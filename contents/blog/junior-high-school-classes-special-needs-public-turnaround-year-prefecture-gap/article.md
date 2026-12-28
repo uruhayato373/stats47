@@ -4,7 +4,7 @@ seoTitle: "中学校学級数（特別支援学級） 推移 都道府県別：1
 description: 中学校の特別支援学級は、47地域の中央値で1994年度に115学級まで減ったあと増加に転じ、2024年度は376学級になりました。底の年と増え方が県でどう違うかを、1975年度からの49年間で読み解きます。
 slug: junior-high-school-classes-special-needs-public-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

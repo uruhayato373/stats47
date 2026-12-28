@@ -4,7 +4,7 @@ seoTitle: "知的障害者更生相談所取扱実人員の都道府県ランキ
 description: 手帳の交付数は上位が拮抗し、相談所の取扱実人員は大阪府に偏っていました。長崎県は相談所5位で手帳26位です。2023年度の47都道府県で食い違う県を読み解きます。
 slug: intellectual-disability-rehabilitation-center-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

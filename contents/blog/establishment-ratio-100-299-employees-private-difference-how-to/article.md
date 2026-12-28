@@ -4,7 +4,7 @@ seoTitle: "100〜299人の事業所割合 都道府県ランキング 従業者�
 description: 差は全47都道府県でマイナスでした。100〜299人の事業所割合と従業者割合の差を表計算で再現し、東京都の-14.57ポイントと島根県の-10.38ポイントの開きを読み解きます。
 slug: establishment-ratio-100-299-employees-private-difference-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

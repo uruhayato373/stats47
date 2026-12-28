@@ -4,7 +4,7 @@ seoTitle: "緊急避難場所まで500m未満の世帯の割合 市区町村ラ�
 description: 同じ人口規模なのに、避難場所が近い世帯の割合は100％から25.2％まで開きます。人口20万人以上30万人未満の48市区を比べ、差の大きさと数字の読み方を明らかにします。
 slug: evacuation-site-within-500m-household-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

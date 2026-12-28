@@ -4,7 +4,7 @@ seoTitle: "少年窃盗犯検挙人員 都道府県ランキング｜刑法犯�
 description: 少年窃盗犯の検挙が最も多い沖縄県でも、刑法犯検挙率は中位にとどまります。2023年の47都道府県で、二つの指標が同じ向きに並ぶのかを比べます。
 slug: juvenile-theft-offender-arrests-per-1000-14-19-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

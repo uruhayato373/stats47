@@ -4,7 +4,7 @@ seoTitle: "生鮮肉消費量 都道府県ランキング 購入量と支出の�
 description: 肉をたくさん買う街が、肉にたくさん払う街とは限りません。生鮮肉の購入量1位の鹿児島市は支出で14位でした。2025年の購入量と支出を47市で比べ、食い違う街を読み解きます。
 slug: fresh-meat-group-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

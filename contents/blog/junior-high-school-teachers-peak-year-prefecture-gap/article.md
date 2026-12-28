@@ -4,7 +4,7 @@ seoTitle: "中学校教員数 推移 都道府県 1975年度から2024年度の�
 description: 中学校の先生の数は、全国で同じ向きに動いたわけではありません。1975年度から2024年度の中央値の山と、各県の山からの減り方の違いを読み解きます。
 slug: junior-high-school-teachers-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

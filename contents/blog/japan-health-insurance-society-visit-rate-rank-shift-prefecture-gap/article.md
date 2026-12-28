@@ -4,7 +4,7 @@ seoTitle: "全国保険協会管掌健康保険受診率（被扶養者千人当
 description: 被扶養者の受診率が高い県は、本人の受診率も高いのか。2023年度の協会けんぽのデータで、47都道府県の正の関係と、奈良県・長崎県・愛知県など順位が大きく食い違う県を確かめます。
 slug: japan-health-insurance-society-visit-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

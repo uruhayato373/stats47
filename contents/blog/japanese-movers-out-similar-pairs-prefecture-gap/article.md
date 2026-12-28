@@ -4,7 +4,7 @@ seoTitle: "転出者数 都道府県ランキング2024年｜転出者数が近�
 description: 転出者数がほぼ同じでも転出率は大きく食い違います。2024年の転出者数と転出率を47都道府県で比べ、京都府と北海道など近い組の転出率の差を読み解きます。
 slug: japanese-movers-out-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

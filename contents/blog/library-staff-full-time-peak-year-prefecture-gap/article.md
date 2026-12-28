@@ -4,7 +4,7 @@ seoTitle: "図書館職員数 推移 都道府県 1975年から2021年の中央�
 description: 図書館の専任職員は、増えた後に減り始めていました。1975年から2021年の47都道府県の中央値の動きと、県ごとにピークの年が割れる様子を読み解きます。
 slug: library-staff-full-time-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

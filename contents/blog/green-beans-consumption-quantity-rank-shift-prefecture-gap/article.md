@@ -4,7 +4,7 @@ seoTitle: "さやまめ消費量 都道府県ランキング｜購入量と支�
 description: さやまめを最も多く買う街は、お金も最も多く使っているのか。2025年の家計調査から購入量と支出額の順位を比べ、大分市や神戸市など順位がずれる市を読み解きます。
 slug: green-beans-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

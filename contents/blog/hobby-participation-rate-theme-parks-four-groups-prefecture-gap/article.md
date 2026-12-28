@@ -4,7 +4,7 @@ seoTitle: "遊園地・動植物園・水族館をした人の割合 都道府�
 description: 遊園地・動植物園・水族館に行く人が多い県は、スポーツ観覧でも上位とは限りません。2021年の47都道府県を比べ、高知県と四国に見える食い違いと、両方が高い県の顔ぶれを読み解きます。
 slug: hobby-participation-rate-theme-parks-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "大規模盛土造成地に住む人の割合と人数を市区町村
 description: 全国の人口の一部は、谷や沢を埋めた盛土の範囲に暮らしています。1721市区町村を比べ、大規模盛土造成地に住む人の割合と人数がどの地域に集まるのかを、図と区分ごとの傾向で読み解きます。
 slug: geo-embankment-population-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ごみ計画収集人口 都道府県ランキング｜集団回収�
 description: 人口が多い県ほど集団回収も多いのか。2023年度のごみ計画収集人口と集団回収量を47都道府県で比べ、上位10位の重なりと、片方だけ上位に入る静岡県・京都府を読み解きます。
 slug: garbage-collection-population-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

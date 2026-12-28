@@ -4,7 +4,7 @@ seoTitle: "転職者数 推移 都道府県ランキング｜1977年から2022�
 description: 転職者数は1977年から2022年の45年間で、全47都道府県が増えました。ところが底からの伸びは奈良県の271.4%から愛媛県の15.8%まで開いています。2022年の1位は東京都の451千人で、奈良県・愛媛県・鳥取県の推移と増加率から違いを読み解きます。
 slug: job-changers-employment-structure-survey-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

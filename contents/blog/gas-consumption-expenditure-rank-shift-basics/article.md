@@ -4,7 +4,7 @@ seoTitle: "ガス代への支出の都道府県ランキング｜都市ガスと
 description: ガス代の上位は本当にプロパンガスが支えているのか。2025年の県庁所在市の家計調査から、ガス代への支出とプロパンガスへの支出で順位が大きく食い違う市を読み解きます。
 slug: gas-consumption-expenditure-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

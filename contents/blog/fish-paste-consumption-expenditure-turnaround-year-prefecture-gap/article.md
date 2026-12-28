@@ -4,7 +4,7 @@ seoTitle: "かまぼこへの支出 推移 都道府県ランキング｜かま�
 description: かまぼこへの支出は2011年に中央値が底を打ち、その後は上向きました。ただし伸び方は市ごとに大きく違います。2000年から2025年の推移と、宮崎市・松山市・さいたま市の順位の動きを家計調査で確かめます。
 slug: fish-paste-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

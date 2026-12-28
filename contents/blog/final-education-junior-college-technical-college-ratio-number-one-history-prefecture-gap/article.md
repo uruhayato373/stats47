@@ -4,7 +4,7 @@ seoTitle: "最終学歴が短大・高専卒の者の割合 推移 都道府県 
 description: 東京都から神奈川県、そして長野県へ。短大・高専卒の割合の1位は1980年から2020年の40年間で2回交代しました。全47都道府県が上昇する中で、順位がどう動いたかを読み解きます。
 slug: final-education-junior-college-technical-college-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

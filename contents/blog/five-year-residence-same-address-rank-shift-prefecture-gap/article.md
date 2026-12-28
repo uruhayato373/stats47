@@ -4,7 +4,7 @@ seoTitle: "5年前と同じ住所に住む5歳以上人口 都道府県ランキ
 description: 転入者の数は県ごとに大きく開くのに、順位は43地域で5以内に収まります。2020年の47都道府県で、定住人口と他県からの転入の順位差を比べます。
 slug: five-year-residence-same-address-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

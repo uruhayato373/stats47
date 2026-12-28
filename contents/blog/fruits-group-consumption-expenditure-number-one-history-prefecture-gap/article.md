@@ -4,7 +4,7 @@ seoTitle: "果物への支出 推移 都道府県 ─ 2000年から2025年の1�
 description: 果物への支出で1位の座は2000年から2025年の間に20回入れ替わりました。1位の顔ぶれと、47地域の中央値が下がってから戻った動きを読み解きます。
 slug: fruits-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

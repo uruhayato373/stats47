@@ -4,7 +4,7 @@ seoTitle: "中学校学級数 都道府県ランキング｜学級数が近い�
 description: 学級数がほぼ同じでも教員数に最大747人の差が出る組があります。2024年度の中学校学級数と中学校教員数を47都道府県で比べ、近い組の差の大きさと表計算での再現手順を示します。
 slug: junior-high-school-classes-similar-pairs-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

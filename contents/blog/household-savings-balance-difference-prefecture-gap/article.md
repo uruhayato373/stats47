@@ -4,7 +4,7 @@ seoTitle: "貯蓄現在高 都道府県ランキング｜負債現在高との�
 description: 貯蓄が多い市ほど借金も多いのか。2025年の家計調査で貯蓄と負債の関係は弱い正の傾向にとどまり、47市すべてで貯蓄が負債を上回ることを、差の大きい市と小さい市の実数で確かめます。
 slug: household-savings-balance-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

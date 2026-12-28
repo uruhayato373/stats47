@@ -4,7 +4,7 @@ seoTitle: "生うどん・そばへの支出 推移 都道府県 ランキング
 description: 高松市の1位は揺らがないまま、都市間の差は縮みました。生うどん・そばへの支出を2000年から2025年まで追い、最大と最小の倍率が6.37倍から3.01倍になった変化を読みます。
 slug: fresh-udon-soba-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

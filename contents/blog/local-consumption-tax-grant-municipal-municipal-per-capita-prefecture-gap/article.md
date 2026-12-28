@@ -4,7 +4,7 @@ seoTitle: "地方消費税交付金 市区町村ランキング|人口1人当た
 description: 総数1位の市が人口当たりでは894位に下がります。地方消費税交付金を総数と人口当たりで比べ、上位に来る市区町村がどう入れ替わるかを明らかにします。
 slug: local-consumption-tax-grant-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

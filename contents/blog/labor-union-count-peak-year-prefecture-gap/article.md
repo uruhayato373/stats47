@@ -4,7 +4,7 @@ seoTitle: "労働組合数 推移 都道府県別｜1975年から2024年のピ�
 description: 労働組合数の減少は、どの県でも同じ時期に始まったのでしょうか。1975年から2024年の労働組合数を都道府県別に追い、中央値が頂点に達した年、県ごとのピークの集中と散らばり、減り方の差を確かめます。
 slug: labor-union-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "地方債現在高の割合 推移 都道府県 1975年度から2022�
 description: 地方債の重さは増え続けた後、本当に減り始めたのでしょうか。1975年度から2022年度の中央値の動きと、東京都・高知県・栃木県の歩み、ピークからの減り方の差を読み解きます。
 slug: local-debt-current-ratio-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

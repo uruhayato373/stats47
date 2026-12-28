@@ -4,7 +4,7 @@ seoTitle: "心臓病の既往がある人の割合 都道府県ランキング�
 description: 心臓病の既往が多い県は脳卒中の既往も多いのでしょうか。2023年度の特定健診の回答から、上位10地域の重なりと、順位が食い違う愛媛県・新潟県などの違いを読み解きます。
 slug: health-checkup-heart-disease-history-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

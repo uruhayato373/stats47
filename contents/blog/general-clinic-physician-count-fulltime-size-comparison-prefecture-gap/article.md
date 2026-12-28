@@ -4,7 +4,7 @@ seoTitle: "一般診療所医師数 都道府県ランキング|一般病院医�
 description: 診療所の医師は、病院を上回る県があるのでしょうか。2023年の一般診療所医師数は東京都が1位で、全47都道府県で一般病院医師数を下回りました。差と倍率から、偏在の姿を読み解きます。
 slug: general-clinic-physician-count-fulltime-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

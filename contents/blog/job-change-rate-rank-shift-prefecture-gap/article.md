@@ -4,7 +4,7 @@ seoTitle: "転職率 都道府県ランキング｜離職率との順位差で�
 description: 転職の多い県が、仕事を辞める人も多いとは限りません。2022年の転職率と離職率を47都道府県で比べ、相関係数0.30という弱い連動と、順位が大きく食い違う県の読み方を整理します。
 slug: job-change-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

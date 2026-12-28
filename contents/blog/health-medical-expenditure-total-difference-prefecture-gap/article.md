@@ -4,7 +4,7 @@ seoTitle: "保健医療費 都道府県ランキング2025年｜医療サービ�
 description: 保健医療費で10位の富山市は、医療サービスへの支出では24位でした。2025年の家計調査(県庁所在市の二人以上世帯)で、保健医療費に占める医療サービスの大きさを、差と倍率で比べます。
 slug: health-medical-expenditure-total-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "最終処分場残余容量の都道府県ランキング｜発電電
 description: 最終処分場の残りが最も多い東京都は、発電電力量では35位にとどまります。2023年度の両指標を47都道府県で比べ、上位が重なる県と食い違う県を読み解きます。
 slug: final-disposal-site-remaining-capacity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高等学校新規卒業者の求人倍率 都道府県ランキン�
 description: 求人倍率が近ければ就職率も近いはずなのに、京都府だけが94.5％まで落ち込みます。2023年度の47都道府県で、求人倍率が近い77組の就職率の差を確かめ、地域の読み方をまとめます。
 slug: high-school-new-graduates-job-opening-ratio-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

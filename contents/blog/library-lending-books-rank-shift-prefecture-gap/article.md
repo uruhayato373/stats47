@@ -4,7 +4,7 @@ seoTitle: "図書館館外貸出冊数 都道府県ランキング 帯出者数�
 description: 貸出冊数と帯出者数の順位は食い違うのか。2020年度の図書館館外貸出冊数と図書館帯出者数を47都道府県で比べ、順位差は最大9にとどまる一方、富山県や大分県は並びが大きく動くことを読み解きます。
 slug: library-lending-books-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "鮮魚消費量 都道府県別ランキングと塩干魚介消費�
 description: 鮮魚で45位の山形市が、塩干魚介では9位になります。2025年の家計調査から、鮮魚消費量と塩干魚介消費量の順位が47市でどれだけ入れ替わるかを、順位差の大きい市と散布図で読み解きます。
 slug: fresh-fish-group-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

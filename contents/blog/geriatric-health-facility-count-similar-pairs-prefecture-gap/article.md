@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設数 都道府県ランキング 施設数が�
 description: 介護老人保健施設数が近い県同士でも、定員数は大きく開く組があります。2023年の都道府県別データから、施設数と定員数の関係と、傾向から外れる県を読み解きます。
 slug: geriatric-health-facility-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

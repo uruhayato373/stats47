@@ -4,7 +4,7 @@ seoTitle: "外国人労働者数 都道府県ランキング｜人数が近い�
 description: 外国人労働者数が近い県どうしでも、働き先の数に開きが出る組があります。2025年の都道府県別データで、順位が近い25組の外国人雇用事業所数の差を調べ、多くは小さいが例外もあることを確かめました。
 slug: foreign-worker-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

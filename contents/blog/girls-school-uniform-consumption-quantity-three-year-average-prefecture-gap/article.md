@@ -4,7 +4,7 @@ seoTitle: "女子用学校制服購入数量 都道府県ランキング｜2025�
 description: 女子用学校制服の購入数量は、1年の順位だけで都市の姿を決めてよいのでしょうか。2025年の単年と2023〜25年の3年平均を比べ、上位に残る都市と大きく動く都市を読み解きます。
 slug: girls-school-uniform-consumption-quantity-three-year-average-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

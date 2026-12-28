@@ -4,7 +4,7 @@ seoTitle: "一般診療所数 都道府県ランキング 2019年から2024年�
 description: 東京都は5年で1,439施設増えた一方、中央値は横ばいでした。2024年の一般診療所数の1位と、増減の偏りを読み解きます。
 slug: general-clinic-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

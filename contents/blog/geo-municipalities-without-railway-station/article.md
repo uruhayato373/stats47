@@ -4,7 +4,7 @@ seoTitle: "鉄道の駅がない市区町村が多い都道府県は？数と割
 description: 全国1741の市区町村のうち485には鉄道の駅が1つもありません。駅のない市区町村の数と割合を都道府県別に比べ、駅の数の分布と並べて読み解きます。
 slug: geo-municipalities-without-railway-station
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

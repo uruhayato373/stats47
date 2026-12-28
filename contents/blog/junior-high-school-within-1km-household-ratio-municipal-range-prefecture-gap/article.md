@@ -4,7 +4,7 @@ seoTitle: "中学校まで1km未満の世帯の割合 市区町村ランキン�
 description: 同じ県でも、中学校まで1km未満の世帯の割合は市区町村で大きく開きます。東京都では最大と最小の差が79.5ポイントに達します。県内の差と中央値から、住まい探しでの数字の読み方を整理します。
 slug: junior-high-school-within-1km-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

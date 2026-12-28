@@ -4,7 +4,7 @@ seoTitle: "当該県の高校出身者である短期大学入学者数 都道�
 description: 高校出身の短大入学者が多い県は、県外の短大へ進む人も多いのでしょうか。2024年度の都道府県別データで、福岡県や茨城県など上位がずれる県を読み解きます。
 slug: junior-college-entrants-from-in-prefecture-high-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

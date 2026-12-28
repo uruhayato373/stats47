@@ -4,7 +4,7 @@ seoTitle: "病院数 市区町村ランキング|県内最大の市区町村が�
 description: 県内の病院の半分以上が1つの市に集まる県があります。県内で最大の市区町村が病院数の何割を占めるかを、京都府や東京都の例も交えて2023年のデータで比べます。
 slug: hospital-count-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

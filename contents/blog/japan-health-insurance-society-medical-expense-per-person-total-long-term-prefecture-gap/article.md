@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険1人当たり医療費 推�
 description: 全47都道府県で医療費が増えるなか、県どうしの差は縮んだのか広がったのか。協会けんぽの1人当たり医療費を2009年度から2023年度まで追い、中ほどの県の散らばりと佐賀県・北海道・長野県・沖縄県の動きを読み解きます。
 slug: japan-health-insurance-society-medical-expense-per-person-total-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

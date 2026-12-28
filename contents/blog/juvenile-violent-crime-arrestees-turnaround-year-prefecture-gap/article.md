@@ -4,7 +4,7 @@ seoTitle: "少年粗暴犯検挙人員 推移 都道府県ランキング 1980�
 description: 少年粗暴犯の検挙人員は1980年から大きく減りましたが、底を打った後に増え始めた県もあります。1980年から2023年の推移と2023年の1位、県ごとの底の年を読み解きます。
 slug: juvenile-violent-crime-arrestees-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

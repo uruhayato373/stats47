@@ -4,7 +4,7 @@ seoTitle: "高等学校数の市区町村ランキング 人口10万人当たり
 description: 人口がほぼ同じ市でも、人口当たりの高校の数には大きな開きがあります。人口10万人以上15万人未満の97市区を比べ、差の大きさと読み違えやすい点を整理します。
 slug: high-school-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

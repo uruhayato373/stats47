@@ -4,7 +4,7 @@ seoTitle: "鮮魚消費量 都道府県ランキング 購入量が近い市の�
 description: 鮮魚の購入量がほぼ同じでも、支出が1万円以上開く組があります。2025年の県庁所在市の二人以上世帯で、購入量が近い87組の支出差の全体像と、差が最大の組の中身を明らかにします。
 slug: fresh-fish-group-consumption-quantity-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

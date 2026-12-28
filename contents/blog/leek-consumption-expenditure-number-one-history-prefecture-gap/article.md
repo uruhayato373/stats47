@@ -4,7 +4,7 @@ seoTitle: "ねぎへの支出 推移 都道府県ランキング|ねぎ消費支
 description: ねぎへの支出の首位は、2000年から2025年のデータのある年で19回入れ替わりました。神戸市、静岡市、名古屋市を経て横浜市が最新年の1位になるまでの動きを、家計調査から読み解きます。
 slug: leek-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "飲食料品小売店数の市区町村ランキング 人口1,000人
 description: 同じ人口規模なのに、飲食料品小売店の人口当たりの数は最大で3.6倍も開きます。人口20万人以上30万人未満の47市区を2021年の値で比べ、差の読み方を整理します。
 slug: food-store-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

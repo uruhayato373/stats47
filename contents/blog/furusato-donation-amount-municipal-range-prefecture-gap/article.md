@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税受入額（市区町村が受け入れた寄附）
 description: 同じ県の中でも、ふるさと納税の受入額は市区町村で大きく違います。大阪府では最小が867.0万円、最大が230.4億円です。2025年度の市区町村別の値から、県内の差が大きい県と小さい県、中央値で見た読み方を明らかにします。
 slug: furusato-donation-amount-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

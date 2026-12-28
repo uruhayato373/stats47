@@ -4,7 +4,7 @@ seoTitle: "土砂災害特別警戒区域数 都道府県ランキング|警戒�
 description: 同じ土砂災害の区域でも、数え方を替えると順位が12動く県があります。2026年の特別警戒区域数と警戒区域数を47都道府県で比べ、兵庫県の食い違いと、ほとんど動かない県を読み分けます。
 slug: landslide-special-warning-zone-count-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

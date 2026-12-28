@@ -4,7 +4,7 @@ seoTitle: "避難行動要支援者名簿の掲載人数 都道府県ランキ�
 description: 名簿に載る人が多いのに、個別の避難計画は進んでいない県があります。2026年の都道府県別データで、名簿の掲載人数と個別避難計画の作成人数が重なる地域と、ずれる地域を比べます。
 slug: individual-evacuation-plan-listed-persons-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

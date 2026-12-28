@@ -4,7 +4,7 @@ seoTitle: "ゲーム機への支出の都道府県ランキング｜ゲーム機
 description: ゲーム機に最も支出する高松市は、ソフトでは15位にとどまります。2025年の家計調査から、ゲーム機とゲームソフト等への支出の関係と、順位が大きく食い違う市を読み解きます。
 slug: game-console-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "消防ポンプ自動車等現有数（総数）都道府県ランキ
 description: 消防ポンプ自動車等現有数（総数）で1位の東京都は、人口10万人当たりでは47位です。2022年度の47都道府県で総数と人口当たりの順位の食い違いを読み解きます。
 slug: fire-pump-vehicle-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

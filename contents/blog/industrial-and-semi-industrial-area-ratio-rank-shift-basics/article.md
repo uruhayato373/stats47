@@ -4,7 +4,7 @@ seoTitle: "工業・準工業地域面積比率 都道府県ランキング 工�
 description: 工業系の区域は、見る指標を替えると都道府県の順位が最大42動きます。2023年度の工業・準工業と工業専用の読み分け方を、茨城県と岐阜県の実数で説明します。
 slug: industrial-and-semi-industrial-area-ratio-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "火災り災世帯数 推移 都道府県別 1975年から2023年の�
 description: 火災に遭う世帯は本当に減ったのか。1975年から2023年の火災り災世帯数を47都道府県で追い、中央値が減少に転じた年と、増加した奈良県、地域ごとの減り方の違いを読み解きます。
 slug: fire-affected-households-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

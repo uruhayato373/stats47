@@ -4,7 +4,7 @@ seoTitle: "固定電話通信料への支出 都道府県ランキング 携帯�
 description: 固定電話通信料への支出で1位の山形市は、携帯電話では30位でした。2025年の家計調査から、固定電話と携帯電話の支出順位がどれだけ食い違うかを県庁所在市で読み解きます。
 slug: landline-bill-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

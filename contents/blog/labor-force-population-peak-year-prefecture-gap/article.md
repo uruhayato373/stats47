@@ -4,7 +4,7 @@ seoTitle: "労働力人口 推移 都道府県 1980年から2020年のピーク�
 description: 働く人の数は、いつまでも増え続けるわけではありません。労働力人口の1980年から2020年の推移を県別に追い、減少に転じた時期の違いを明らかにします。
 slug: labor-force-population-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

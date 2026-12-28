@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・情報通信業）都道府県ランキング
 description: 情報通信業の売上が大きい県は、農林漁業ではまるで違う顔を見せます。2020年の東京都、大阪府、宮崎県などの順位の食い違いと、相関係数-0.05の意味を読み解きます。
 slug: information-communication-private-sales-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般病院病床数（総数）の都道府県ランキング｜公
 description: 総数が並んでいても、公立医療機関の病床数は大きく食い違うことがあります。兵庫県と埼玉県の組を中心に、総数が近い42組で公立医療機関の差を読み解きます。
 slug: general-hospital-bed-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

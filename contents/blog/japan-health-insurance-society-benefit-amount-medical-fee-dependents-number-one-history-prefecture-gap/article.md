@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険給付金額 推移 都道�
 description: 首位は40年のあいだに一度だけ入れ替わりました。1983年度から2011年度は大阪府が29回、2012年度から2023年度は東京都が12回で1位です。全国健康保険協会管掌健康保険給付金額の長期の変化と、都道府県による違いを読みます。
 slug: japan-health-insurance-society-benefit-amount-medical-fee-dependents-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

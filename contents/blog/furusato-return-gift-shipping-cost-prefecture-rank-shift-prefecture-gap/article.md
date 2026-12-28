@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税返礼品送付費 都道府県ランキング｜�
 description: 返礼品費の多い県は本当に寄付を集めているのでしょうか。ふるさと納税返礼品送付費の1位山形県を起点に、受入額との相関と、奈良県・大阪府など順位が大きく食い違う県を2025年度のデータで読み解きます。
 slug: furusato-return-gift-shipping-cost-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

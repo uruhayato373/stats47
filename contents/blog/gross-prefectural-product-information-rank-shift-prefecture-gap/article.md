@@ -4,7 +4,7 @@ seoTitle: "情報通信業の県内総生産額|都道府県ランキングと�
 description: 情報通信業の県内総生産額で東京都は1位なのに、農産物直売所の販売額では33位です。2021年度の47都道府県を比べ、順位が食い違う県と相関の弱さを読み解きます。
 slug: gross-prefectural-product-information-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

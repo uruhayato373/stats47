@@ -4,7 +4,7 @@ seoTitle: "幼稚園費 都道府県ランキング 2022年度：教育費に占
 description: 幼稚園費は教育費のどれだけを占めるのでしょうか。2022年度の市町村財政で、最大の徳島県が0.13倍、中央値は0.03倍、最小の新潟県は0.01倍という47都道府県の幅を、順位の食い違いから読み解きます。
 slug: kindergarten-expense-municipal-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

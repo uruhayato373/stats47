@@ -4,7 +4,7 @@ seoTitle: "事業所数 都道府県ランキング 2021年|金融・保険で�
 description: 金融・保険の事業所数が近い県でも、従業者数に最大10,135人の開きがあります。2021年の民営・金融業、保険業を47都道府県で比べ、近い組の差を読み解きます。
 slug: finance-insurance-private-establishments-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

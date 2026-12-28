@@ -4,7 +4,7 @@ seoTitle: "等価可処分所得ジニ係数 都道府県ランキング｜金�
 description: 所得の格差が最も大きいのは沖縄県です。47都道府県のどこで資産の格差が所得を下回るのかを探すと、差の向きと大きさに地域ごとの特徴が見えてきます。
 slug: gini-coefficient-disposable-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

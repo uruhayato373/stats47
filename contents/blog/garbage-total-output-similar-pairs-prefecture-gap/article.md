@@ -4,7 +4,7 @@ seoTitle: "ごみ総排出量 都道府県ランキング｜排出量が近い�
 description: ごみの出す量が近い県どうしでも、埋め立てなどに回る量には大きな開きが出る組があります。2023年度の47都道府県で、北海道と福岡県の組を含む近い組の差を読み解きます。
 slug: garbage-total-output-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

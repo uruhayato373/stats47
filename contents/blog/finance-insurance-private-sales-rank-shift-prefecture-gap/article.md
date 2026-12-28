@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・金融業、保険業）都道府県ランキ
 description: 金融業・保険業の売上が大きい県は農林漁業でも上位なのか。2020年の47都道府県で2つの売上金額の順位を並べ、大阪府や宮崎県など順位が食い違う県を読み解きます。
 slug: finance-insurance-private-sales-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

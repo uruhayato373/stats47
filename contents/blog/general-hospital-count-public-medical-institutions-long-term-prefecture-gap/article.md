@@ -4,7 +4,7 @@ seoTitle: "一般病院数 推移 都道府県 1975年から2023年の県差の�
 description: 一般病院数の1位と最下位の比は、1975年の20.71倍から1994年に13.9倍へ縮み、2004年には15.25倍へ戻りました。2023年は14.14倍です。北海道・沖縄県・栃木県・東京都の推移から、48年間の県差の変化を読みます。
 slug: general-hospital-count-public-medical-institutions-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

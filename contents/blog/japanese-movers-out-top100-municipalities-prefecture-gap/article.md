@@ -4,7 +4,7 @@ seoTitle: "転出者数の市区町村ランキング 人口1,000人当たりの
 description: 人口当たりの転出が多い上位100市区町村は、どの県に偏るのか。県別の件数と県内の割合、上位10の顔ぶれを2024年のデータで確かめます。
 slug: japanese-movers-out-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

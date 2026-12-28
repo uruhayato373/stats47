@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者数 都道府県ランキング｜就職者数�
 description: 高校を卒業しても、全員が就職するわけではありません。2023年度の卒業者数と就職者数を47都道府県で比べ、東京都や愛知県など順位が食い違う県を読み解きます。
 slug: high-school-graduates-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

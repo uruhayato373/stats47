@@ -4,7 +4,7 @@ seoTitle: "保健医療支出 都道府県ランキング｜消費支出が高�
 description: 保健医療支出の1位は東京都で、最下位の沖縄県の1.72倍です。消費支出全体が高い県は医療にも多く使うのか、石川県など傾向から外れる県も含めて2024年の全国家計構造調査から読み解きます。
 slug: household-survey-healthcare-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

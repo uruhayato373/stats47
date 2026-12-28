@@ -4,7 +4,7 @@ seoTitle: "大型小売店数の市区町村ランキング 県内最大の市�
 description: 大型小売店は県内の一つの市に集まるのか、各地に分散するのか。2021年の大型小売店数を市区町村別に比べ、県内で最大の市区町村が県内の合計に占める割合の違いを明らかにします。
 slug: large-retail-store-count-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

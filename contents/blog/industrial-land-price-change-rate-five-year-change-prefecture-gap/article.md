@@ -4,7 +4,7 @@ seoTitle: "標準価格変動率（工業地）都道府県ランキング｜201
 description: 工業地の地価変動率は、中央値が0.1%から1.7%へ動きました。1位の福岡県や下落した沖縄県など、2019年から2024年の47都道府県の変化と地域差を読み解きます。
 slug: industrial-land-price-change-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

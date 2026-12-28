@@ -4,7 +4,7 @@ seoTitle: "図書館蔵書数の都道府県ランキング｜蔵書数が近い
 description: 蔵書数がほぼ同じ県でも、専任職員数が大きく開く組があります。2021年の図書館蔵書数と図書館職員数を47都道府県で比べ、近い組の差と傾向から外れる県を読み解きます。
 slug: library-books-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

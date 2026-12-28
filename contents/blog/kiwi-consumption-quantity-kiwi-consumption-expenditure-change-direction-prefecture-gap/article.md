@@ -4,7 +4,7 @@ seoTitle: "キウイフルーツ消費量 都道府県別ランキング｜購�
 description: キウイの購入量が減ったのに支出は増えた市が11もあります。2020年から2025年の家計調査をもとに、購入量と支出が同じ向きに動いた市と逆向きに動いた市を比べます。
 slug: kiwi-consumption-quantity-kiwi-consumption-expenditure-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "囲碁をした人の割合 都道府県ランキング 2021年｜囲
 description: 囲碁で2位の県が、将棋では37位まで下がることがあります。2021年の囲碁をした人の割合は長崎県が1位で1.3％でした。将棋の上位との重なりと食い違う県を、相関係数0.40とあわせて整理します。
 slug: hobby-participation-rate-go-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

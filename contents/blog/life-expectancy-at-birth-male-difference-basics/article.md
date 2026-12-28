@@ -4,7 +4,7 @@ seoTitle: "平均余命（0歳・男）の都道府県ランキング｜男女�
 description: 男性の寿命は全県で女性に届きません。2020年の平均余命（0歳・男）で滋賀県が1位となり、男女差が最小の県でも5.53年あります。差が大きい県と小さい県を比べます。
 slug: life-expectancy-at-birth-male-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

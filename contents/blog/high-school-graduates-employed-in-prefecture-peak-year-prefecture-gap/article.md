@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者の就職者のうち県内就職者数 推移 �
 description: 高卒の県内就職者数はどの県で、いつ減り始めたのでしょうか。1975年度から2023年度の48年間で全47都道府県が減り、ピークの年も1976年度から1990年度に散らばっていました。東京都・沖縄県・新潟県・京都府を例に読み解きます。
 slug: high-school-graduates-employed-in-prefecture-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "軽自動車等台数 市区町村ランキング|人口1,000人当�
 description: 同じ県の中でも、人口当たりの軽自動車の台数は市区町村で大きく開きます。県内の最大と最小の差、中央50%の幅、分布の形から、差が大きい県と小さい県の違いを読み解きます。
 slug: kei-car-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

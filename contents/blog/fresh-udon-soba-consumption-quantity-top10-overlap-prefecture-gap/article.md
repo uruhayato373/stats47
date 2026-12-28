@@ -4,7 +4,7 @@ seoTitle: "生うどん・そば消費量 都道府県ランキング｜外食�
 description: 家で買う麺の量が多い街は、外食でも麺にお金を使うのでしょうか。2025年の家計調査から、生うどん・そば消費量と外食支出の上位10地域の重なりと食い違いを読み解きます。
 slug: fresh-udon-soba-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

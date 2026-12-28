@@ -4,7 +4,7 @@ seoTitle: "女性学級・講座数 推移 都道府県 1977年度から2020年�
 description: 女性向けの学級・講座は、47地域の中央値で1983年度の1,317学級･講座から2020年度の220.5学級･講座へ縮みました。増加から減少に転じた時期と、県ごとの減り方の差を読み解きます。
 slug: female-class-lecture-count-per-million-female-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

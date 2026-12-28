@@ -4,7 +4,7 @@ seoTitle: "全国家計構造調査の消費支出 都道府県ランキング�
 description: 消費支出が高い県は住居支出も高いのでしょうか。2024年の二人以上世帯の月平均を47都道府県で比べ、東京都のように両方高い県と、滋賀県のように食い違う県を整理します。
 slug: household-survey-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

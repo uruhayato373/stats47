@@ -4,7 +4,7 @@ seoTitle: "高等学校生徒数 推移 都道府県 1975年度から2024年度�
 description: 高校生徒数の中央値は1990年度の59,682人をピークに、2024年度は27,808人まで下がりました。1975年度から2024年度の県ごとの転換時期の違いと、ピーク後の減り方の差を読み解きます。
 slug: high-school-students-public-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

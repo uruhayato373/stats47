@@ -4,7 +4,7 @@ seoTitle: "当該県の高校出身者で当該県の短期大学入学者数 �
 description: 地元の短大に進む人は、かつてほど多くありません。1975年度から2024年度までの推移で、47都道府県の中央値がいつ山を迎え、東京都や島根県などがどう動いたかを読み解きます。
 slug: in-prefecture-graduates-entering-in-prefecture-junior-college-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

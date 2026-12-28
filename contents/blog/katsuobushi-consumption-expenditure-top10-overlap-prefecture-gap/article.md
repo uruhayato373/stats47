@@ -4,7 +4,7 @@ seoTitle: "かつお節・削り節への支出 都道府県ランキング｜�
 description: かつお節で全国1位でも、かつおでは42位という市があります。2025年の家計調査から、かつお節・削り節とかつおへの支出の上位10地域がどこまで重なるのかを読み解きます。
 slug: katsuobushi-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

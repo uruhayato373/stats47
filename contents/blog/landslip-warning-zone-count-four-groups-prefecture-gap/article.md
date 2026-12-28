@@ -4,7 +4,7 @@ seoTitle: "地滑りの警戒区域数 都道府県ランキング｜特別警�
 description: 地滑りの警戒区域が1位の長野県でも、特別警戒区域では6位です。2026年の47都道府県で、2つの区域数がどこで重なりどこで食い違うのかを、散布図と中央値で分けた4群から読み解きます。
 slug: landslip-warning-zone-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

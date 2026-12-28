@@ -4,7 +4,7 @@ seoTitle: "空港から50km超に住む人の割合を都道府県別に比較�
 description: 定期便のある空港から50kmを超える場所に、全国で15,773,625人が住んでいます。都道府県ごとの割合と平均距離から、空港との距離の偏りを明らかにします。
 slug: geo-airport-distance-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般診療所数 市区町村ランキング 人口20万〜30万人
 description: 人口がほぼ同じ市区でも、診療所の数には大きな開きがあります。人口20万人以上30万人未満の48市区を、人口1万人当たりの一般診療所数で比べ、多い区と少ない市の差を読み解きます。
 slug: general-clinic-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

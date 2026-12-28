@@ -4,7 +4,7 @@ seoTitle: "こんぶつくだ煮消費量 都道府県ランキング 購入量�
 description: 福井市の世帯が841gで首位でも、支出では富山市が先を行きます。こんぶつくだ煮の購入量と支出額を2025年の県庁所在市で比べ、順位が食い違う市を読み解きます。
 slug: konbu-tsukudani-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "病気による小学校長期欠席児童比率 都道府県ラン�
 description: 病気で長く休む児童が最も多いのは茨城県ですが、不登校の多い県とは大きくずれます。2023年度の47都道府県で、2つの欠席比率の順位差を読み解きます。
 slug: long-absence-primary-school-illness-per-1000-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

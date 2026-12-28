@@ -4,7 +4,7 @@ seoTitle: "火災死亡者数 都道府県ランキング｜1件当たり死傷�
 description: 火災の死亡者が最も多い東京都は、1件当たりの死傷者数では44位でした。2023年の47都道府県で2つの順位を比べ、食い違う県と読み方を整理します。
 slug: fire-deaths-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

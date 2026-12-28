@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税の市町村民税控除額 都道府県ランキ�
 description: 相関係数0.97でも、市町村民税分を道府県民税分に替えると順位は最大9動きます。熊本県が24位から33位へ下がる例を軸に、2026年度の47都道府県で順位が動く県と動かない県を読み分けます。
 slug: furusato-tax-deduction-municipal-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

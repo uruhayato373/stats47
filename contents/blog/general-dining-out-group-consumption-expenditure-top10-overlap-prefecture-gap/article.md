@@ -4,7 +4,7 @@ seoTitle: "一般外食への支出 都道府県ランキング｜すし(外食)
 description: 一般外食費で1位の東京都区部は、すし(外食)では12位にとどまります。2025年の家計調査から、一般外食の上位10地域とすし支出の上位10地域の重なりと、片方だけ上位の市を読み解きます。
 slug: general-dining-out-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

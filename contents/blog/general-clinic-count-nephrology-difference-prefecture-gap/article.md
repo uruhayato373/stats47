@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング 腎臓�
 description: 腎臓内科を掲げる診療所は東京都で408施設に達します。診療所が病院を上回る県が多数派かを2023年の都道府県別に比べ、通院先を探す手がかりを示します。
 slug: general-clinic-count-nephrology-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

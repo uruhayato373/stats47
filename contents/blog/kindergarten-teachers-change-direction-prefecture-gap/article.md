@@ -4,7 +4,7 @@ seoTitle: "幼稚園教員数 都道府県ランキング｜在園者が減る�
 description: 幼稚園の在園者は47都道府県すべてで減りましたが、教員数が増えたのは熊本県と長野県の2県だけです。2019年度から2024年度の変化を比べ、向きが逆になった2県の動きと、多くの県で教員も減った実態を読み解きます。
 slug: kindergarten-teachers-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

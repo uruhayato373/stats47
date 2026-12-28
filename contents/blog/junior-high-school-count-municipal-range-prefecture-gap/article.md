@@ -4,7 +4,7 @@ seoTitle: "中学校数の市区町村ランキング｜人口10万人当たり�
 description: 同じ県の中でも、人口10万人当たりの中学校数は三重県熊野市の66.75校から三重県明和町の4.42校まで開いています。県内の最大と最小の幅と分布から、市区町村の差の読み方を整理します。
 slug: junior-high-school-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "地方税 推移 都道府県 1980年度から2022年度の1位交代
 description: 地方税収の1位は、1980年度から2022年度の43回分で8回入れ替わりました。大阪府が長く守った首位を神奈川県と東京都が奪い合うまでの42年を、3都府県の推移で読みます。
 slug: local-tax-revenue-municipal-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

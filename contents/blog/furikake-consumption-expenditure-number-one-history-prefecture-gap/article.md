@@ -4,7 +4,7 @@ seoTitle: "ふりかけへの支出 推移 都道府県ランキング 1位交�
 description: 1位の座は25年で16回入れ替わりました。2025年は山口市が3,153円で1位です。2000年から2025年のふりかけへの支出の推移と、福井市・富山市・新潟市との動きの違いを読みます。
 slug: furikake-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

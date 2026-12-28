@@ -4,7 +4,7 @@ seoTitle: "ゴルフプレー料金への支出 都道府県ランキング｜�
 description: プレー料金の支出がほぼ並ぶ市どうしでも、用具への支出は大きく開くことがあります。2025年の県庁所在市で、近い43組の差と傾向から外れる地域を読み解きます。
 slug: golf-green-fee-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

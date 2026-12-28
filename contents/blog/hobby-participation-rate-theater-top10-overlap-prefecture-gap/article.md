@@ -4,7 +4,7 @@ seoTitle: "演芸・演劇・舞踊鑑賞をした人の割合 都道府県別�
 description: 舞台を観る人が多い県は美術館にも通うのか。2021年の社会生活基本調査で、演芸・演劇・舞踊鑑賞と美術鑑賞の上位10位の重なりと、食い違う県を47都道府県で確かめます。
 slug: hobby-participation-rate-theater-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

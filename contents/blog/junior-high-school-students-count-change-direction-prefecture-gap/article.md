@@ -4,7 +4,7 @@ seoTitle: "中学校生徒数 都道府県ランキング｜高等学校生徒�
 description: 高校生は47地域すべてで減る一方、中学生は7地域で増えています。2019年度から2024年度の増減を比べ、向きが逆になった地域とその偏りを確かめます。
 slug: junior-high-school-students-count-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

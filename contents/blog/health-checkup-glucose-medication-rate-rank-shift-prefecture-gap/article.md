@@ -4,7 +4,7 @@ seoTitle: "血糖を下げる薬やインスリン注射を使っている人の
 description: 血糖の薬を使う人が最も多いのは青森県です。血圧の薬との相関係数は0.87と強い一方、岡山県は順位が19も食い違います。2023年度の47都道府県で、一致する県とずれる県を比べます。
 slug: health-checkup-glucose-medication-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "訪問介護利用者数 推移 都道府県|2000年から2023年の1
 description: 訪問介護の利用者数で1位は東京都と大阪府の間で5回入れ替わり、2010年以降は大阪府が続いています。2000年から2023年の推移と、多くの県が小さな値にとどまる偏りを読み解きます。
 slug: home-visit-care-users-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

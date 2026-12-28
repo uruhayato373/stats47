@@ -4,7 +4,7 @@ seoTitle: "K6が10点以上の人の割合（12歳以上）都道府県ランキ
 description: 割合は9位なのに人数は43位。島根県のように、2025年のK6高めの人の割合と推計人数は順位が大きく動きます。47都道府県で二つの数字の読み分け方を解説します。
 slug: k6-score10plus-rate-12plus-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

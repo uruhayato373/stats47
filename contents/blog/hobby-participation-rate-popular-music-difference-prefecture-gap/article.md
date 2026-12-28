@@ -4,7 +4,7 @@ seoTitle: "ポピュラー音楽鑑賞をした人の割合 都道府県別ラ�
 description: 音楽を聴く人は多いのに、ポピュラー音楽の鑑賞は一握りです。2021年の47都道府県で2つの行動者率を比べ、差の大きい県と小さい県、傾向から外れる県を読み解きます。
 slug: hobby-participation-rate-popular-music-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

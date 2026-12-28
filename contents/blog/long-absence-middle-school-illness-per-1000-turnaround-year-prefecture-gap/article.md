@@ -4,7 +4,7 @@ seoTitle: "病気による中学校長期欠席生徒比率 推移 都道府県�
 description: 2023年度の1位は岡山県の34.5生徒千対です。中央値の底は2009年度ですが、県ごとの底の年と増え方は大きく違います。1991年度から2023年度の推移で、その違いを読み解きます。
 slug: long-absence-middle-school-illness-per-1000-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

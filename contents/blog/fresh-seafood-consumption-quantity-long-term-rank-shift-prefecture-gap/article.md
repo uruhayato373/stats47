@@ -4,7 +4,7 @@ seoTitle: "生鮮魚介消費量 推移 都道府県 2007年から2025年に全4
 description: 生鮮魚介の購入量は2007年から2025年の18年間で47地域すべてが減りました。それでも京都市や東京都区部は順位を上げ、山形市や福井市は下げています。減少の広がりと順位の入れ替わりを読み解きます。
 slug: fresh-seafood-consumption-quantity-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

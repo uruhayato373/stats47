@@ -4,7 +4,7 @@ seoTitle: "こんぶへの支出 推移 都道府県｜こんぶ消費支出額 
 description: 2000年から2025年で、47地域の中央値は1,313円から767円へ下がりました。増えたのは津市だけです。全体が縮む中で順位が動いた市を、県庁所在市の二人以上世帯の値で読み解きます。
 slug: konbu-consumption-expenditure-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

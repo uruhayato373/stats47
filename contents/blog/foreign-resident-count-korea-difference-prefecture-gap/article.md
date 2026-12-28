@@ -4,7 +4,7 @@ seoTitle: "外国人人口（韓国・朝鮮籍）の都道府県ランキング
 description: 外国人人口（韓国・朝鮮籍）は大阪府が81,436人で1位です。中国籍より多いのは7府県にとどまります。2020年の差と倍率から、県ごとの違いを読み解きます。
 slug: foreign-resident-count-korea-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

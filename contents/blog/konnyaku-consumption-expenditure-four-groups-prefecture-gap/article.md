@@ -4,7 +4,7 @@ seoTitle: "こんにゃくへの支出 都道府県ランキング｜こんに�
 description: こんにゃくを多く買う市が、こんぶも多く買うとは限りません。2025年の家計調査で、こんにゃくへの支出とこんぶへの支出を県庁所在市ごとに比べ、両方高い市と片方だけ高い市を整理します。
 slug: konnyaku-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

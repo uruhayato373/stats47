@@ -4,7 +4,7 @@ seoTitle: "ごみ総排出量 市区町村ランキング|人口1,000人当た�
 description: 上位100に1つも入らない県が10あります。人口1,000人当たりのごみ総排出量が高い市区町村が、どの県に集まるのかを2023年度の数で示し、県内の市区町村の割合と同じ県の中の値の違いまで読み解きます。
 slug: garbage-total-output-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

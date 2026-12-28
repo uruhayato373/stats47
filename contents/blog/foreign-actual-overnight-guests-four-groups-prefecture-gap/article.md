@@ -4,7 +4,7 @@ seoTitle: "実宿泊者数 都道府県ランキング 2024年｜旅館の延べ
 description: 外国人の実宿泊者数が多い県ほど旅館の宿泊も多いとは限りません。2024年の47都道府県で2つの指標を並べ、東京都や大阪府、沖縄県の食い違いを読み解きます。
 slug: foreign-actual-overnight-guests-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

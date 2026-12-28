@@ -4,7 +4,7 @@ seoTitle: "病院病床数 都道府県ランキング｜平均在院日数と�
 description: 病床が多い県ほど入院が長いとは限りません。2024年の病院病床数で1位の東京都は、平均在院日数が47位でした。47都道府県の順位の食い違いと相関係数-0.31から、地域の読み方を示します。
 slug: hospital-bed-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

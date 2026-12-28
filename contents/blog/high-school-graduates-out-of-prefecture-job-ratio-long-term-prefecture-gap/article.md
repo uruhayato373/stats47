@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者に占める県外就職者の割合 推移 都�
 description: 県外就職の割合は48年で中央値が32.7％から18.9％へ下がりました。県の差は幅では縮み、中央値に対する割合では広がっています。1975年度から2023年度の変化を読みます。
 slug: high-school-graduates-out-of-prefecture-job-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

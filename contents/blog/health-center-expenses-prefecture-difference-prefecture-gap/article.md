@@ -4,7 +4,7 @@ seoTitle: "保健所費（都道府県財政）都道府県ランキング｜県
 description: 保健所費は県の財政に載る地域と市町村の財政に載る地域に分かれます。2022年度の都道府県財政で最も多い北海道と、市町村財政が上回る東京都など15地域の違いを読み解きます。
 slug: health-center-expenses-prefecture-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

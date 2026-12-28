@@ -4,7 +4,7 @@ seoTitle: "和裁・洋裁をした人の割合 都道府県別ランキング �
 description: 和裁・洋裁をした人の割合は神奈川県が6.3％で1位でも、中央の県どうしの差は小さいのです。2021年の47都道府県で、両端に頼らず地域差の広さを編み物・手芸と比べます。
 slug: hobby-participation-rate-sewing-middle-half-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

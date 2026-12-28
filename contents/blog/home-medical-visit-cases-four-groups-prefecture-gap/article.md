@@ -4,7 +4,7 @@ seoTitle: "訪問診療の実施件数 都道府県ランキング|救急告示�
 description: 訪問診療の件数が最も多い東京都は、救急告示病院・一般診療所数では43位でした。2023年の47都道府県で、2つの指標が重なる県と食い違う県を比べます。
 slug: home-medical-visit-cases-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

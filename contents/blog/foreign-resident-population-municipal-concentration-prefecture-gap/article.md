@@ -4,7 +4,7 @@ seoTitle: "住民基本台帳人口（外国人）の市区町村ランキング
 description: 外国人住民は県内の1つの市に集まるのか、各地に散らばるのか。2024年の市区町村別データで、県内最大の市区町村が占める割合の違いを明らかにします。
 slug: foreign-resident-population-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

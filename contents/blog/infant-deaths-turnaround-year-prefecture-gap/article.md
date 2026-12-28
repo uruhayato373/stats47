@@ -4,7 +4,7 @@ seoTitle: "乳児死亡数 推移 都道府県ランキング|1975年から2024�
 description: 乳児死亡数の1位は2024年も東京都の113人でした。1975年から2024年の49年間で47都道府県すべてが減り、減少の勢いが弱まった時期と県ごとの違いを読み解きます。
 slug: infant-deaths-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

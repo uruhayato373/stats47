@@ -4,7 +4,7 @@ seoTitle: "ごみ最終処分量の市区町村ランキング: 県内で最大�
 description: 県内のごみ埋立量は、最大の市に偏っているのでしょうか。長崎県長崎市や愛知県名古屋市など、2023年度のごみ最終処分量を市区町村別に比べ、県内での集中度の違いを読み解きます。
 slug: garbage-final-disposal-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

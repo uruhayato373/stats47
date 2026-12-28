@@ -4,7 +4,7 @@ seoTitle: "単身世帯主で趣味・娯楽をした人の数 都道府県ラ�
 description: 単身世帯主の趣味・娯楽の行動者数は、東京都で3,271千人に達します。共働き世帯の夫の推定人口と比べ、どの地域で差が開き、どこで逆転するのかを2021年度の47都道府県で明らかにします。
 slug: hobby-activity-singleperson-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

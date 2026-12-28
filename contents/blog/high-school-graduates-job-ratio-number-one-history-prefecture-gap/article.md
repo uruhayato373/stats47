@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者に占める就職者の割合 推移 都道府�
 description: 就職割合の1位は1975年度から2023年度の48年間で19回入れ替わり、2023年度は山口県と佐賀県が27.6％で並びました。長い変化と県ごとの下がり方の違いを読みます。
 slug: high-school-graduates-job-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

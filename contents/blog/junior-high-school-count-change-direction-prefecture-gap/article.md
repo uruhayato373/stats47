@@ -4,7 +4,7 @@ seoTitle: "中学校数 都道府県ランキング｜2019年度→2024年度に
 description: 中学校は増えたのに小学校は減った県があります。2019年度から2024年度に中学校数が増えたのは石川県だけで、小学校数は47都道府県すべてで減りました。向きが逆になった地域と減り方の違いを整理します。
 slug: junior-high-school-count-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

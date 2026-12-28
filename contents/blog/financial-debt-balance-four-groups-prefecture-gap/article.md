@@ -4,7 +4,7 @@ seoTitle: "金融負債残高 都道府県ランキング 2019年｜金融資産
 description: 借金が多い県は貯蓄も多いのでしょうか。2019年の金融負債残高の1位は神奈川県で、金融資産残高とは正の関係がありますが、徳島県や香川県のように負債が少なくても貯蓄が多い県もあります。
 slug: financial-debt-balance-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

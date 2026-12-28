@@ -4,7 +4,7 @@ seoTitle: "中学校長期欠席生徒数（不登校）都道府県ランキン
 description: 中学校の不登校が多い県は、病気で長く休む生徒も多いのでしょうか。2023年度の47都道府県を比べ、新潟県や岡山県など順位が大きく食い違う県を、相関係数0.88とあわせて読み解きます。
 slug: junior-high-school-long-term-absence-school-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

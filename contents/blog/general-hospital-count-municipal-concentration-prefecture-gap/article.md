@@ -4,7 +4,7 @@ seoTitle: "一般病院数の市区町村ランキング 県内の集中度を�
 description: 一般病院は県内の1市に偏るのか、分散するのか。2023年の一般病院数を1741市区町村で比べ、県内最大の市区町村が占める割合の違いを明らかにします。
 slug: general-hospital-count-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "新規学卒者求人数 都道府県ランキング｜求職者数�
 description: 高卒の求人は全国どこでも求職者を上回っています。新規学卒者求人数の1位東京都を起点に、求職者数との差と倍率が都道府県でどれだけ違うかを2023年度のデータで読み解きます。
 slug: high-school-new-graduates-job-openings-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

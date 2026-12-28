@@ -4,7 +4,7 @@ seoTitle: "一般財源の割合 推移 都道府県別 1975年度から2022年�
 description: 一般財源の割合は46都道府県で上昇した一方、県どうしの差は中央値に対して広がりました。1975年度から2022年度の47年間の変化を、東京都・高知県・福島県・神奈川県の動きから読み解きます。
 slug: general-revenue-ratio-pref-finance-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

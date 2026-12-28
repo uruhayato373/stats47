@@ -4,7 +4,7 @@ seoTitle: "持ち家住宅の延べ面積 都道府県ランキング｜新築�
 description: 持ち家は広いはずなのに、東京都や大阪府では新築のほうが広い逆転が起きています。既存の持ち家と新築の持ち家の広さを2023年で比べ、差が県ごとにどう違うかを読み解きます。
 slug: floor-area-per-dwelling-owner-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

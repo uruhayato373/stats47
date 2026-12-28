@@ -4,7 +4,7 @@ seoTitle: "救急自動車数 推移 都道府県ランキング|1975年度か�
 description: 救急自動車数の1位は、1975年度の山梨県から島根県へ、同率の年を挟みながら4回入れ替わりました。人口10万人当たりの台数が50年度分でどう動き、どの県が追い上げたかを読み解きます。
 slug: fire-department-emergency-car-count-per-100k-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

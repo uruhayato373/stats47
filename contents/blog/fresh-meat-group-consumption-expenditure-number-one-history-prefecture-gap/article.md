@@ -4,7 +4,7 @@ seoTitle: "生鮮肉への支出 推移 都道府県別|生鮮肉消費支出額
 description: 生鮮肉への支出の1位は2000年から2025年に18回入れ替わりました。首位経験のある7市のうち5市が近畿の市です。中央値の動きと全地域が増えた長期の変化を、県庁所在市の二人以上世帯の値で読み解きます。
 slug: fresh-meat-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "平均余命（0歳・男）の市区町村別ランキング 県内�
 description: 同じ府県の中でも、男性の平均余命が3.9年違う市区町村があります。2020年の市区町村別データから、県内の差が大きい県と小さい県、その読み方を明らかにします。
 slug: life-expectancy-at-birth-male-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

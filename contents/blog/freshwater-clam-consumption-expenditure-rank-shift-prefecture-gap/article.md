@@ -4,7 +4,7 @@ seoTitle: "しじみへの支出 都道府県ランキング2025年｜しじみ�
 description: しじみへの支出で1位の松江市は、購入量でも1位です。ただし高松市と那覇市のように、支出があるのに購入量が0gの市もあります。2025年の家計調査から、2つの順位の食い違いを確かめます。
 slug: freshwater-clam-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

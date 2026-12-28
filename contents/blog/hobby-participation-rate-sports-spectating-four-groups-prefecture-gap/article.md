@@ -4,7 +4,7 @@ seoTitle: "スポーツ観覧をした人の割合 都道府県ランキング�
 description: スポーツ観覧が盛んな県で、キャンプも盛んとは限りません。2021年の社会生活基本調査から、広島県が1位のスポーツ観覧とキャンプの関係を、散布図と中央値で読み解きます。
 slug: hobby-participation-rate-sports-spectating-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

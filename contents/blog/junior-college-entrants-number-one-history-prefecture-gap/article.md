@@ -4,7 +4,7 @@ seoTitle: "短期大学入学者数 推移 都道府県別｜1975年度から202
 description: 短大入学者数の1位は、データのある1975年度から2023年度まで東京都でした。それが2024年度に大阪府へ入れ替わるまでの経緯を、期間ごとの動きで読み解きます。
 slug: junior-college-entrants-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

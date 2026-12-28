@@ -4,7 +4,7 @@ seoTitle: "消防水利数（総数）の都道府県ランキング｜人口当
 description: 消防水利数（総数）で1位の東京都は、人口10万人当たりでは46位に下がります。2022年度の47都道府県で、総数と人口当たりの順位がどれだけ入れ替わるかを読み解きます。
 slug: fire-water-source-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

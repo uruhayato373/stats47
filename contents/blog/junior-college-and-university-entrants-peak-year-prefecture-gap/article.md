@@ -4,7 +4,7 @@ seoTitle: "短期大学・大学入学者数 推移 都道府県別|1975年度�
 description: 東京都は2024年度も1位ですが、47都道府県の中央値は1996年度の7,019人から2024年度の4,808人へ下がりました。1975年度から2024年度までの推移と、県ごとの減り方の違いを読み解きます。
 slug: junior-college-and-university-entrants-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

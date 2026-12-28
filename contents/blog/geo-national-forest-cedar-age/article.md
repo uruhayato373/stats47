@@ -4,7 +4,7 @@ seoTitle: "国有林のスギの年齢別面積と都道府県の違い【2019�
 description: 国有林のスギは、どの年齢の木に偏っているのでしょうか。年齢ごとの面積、都道府県ごとの面積、51年生以上の割合の3つの図から、面積の広い県と古い木の割合が高い県の顔ぶれの違いを示します。
 slug: geo-national-forest-cedar-age
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "男女間賃金格差（女性/男性）都道府県ランキング�
 description: 男女間賃金格差が最も小さいのは高知県ですが、女性の給与額は24位です。2023年の47都道府県で、格差の小ささと女性の給与の高さが食い違う県を読み解きます。
 slug: gender-wage-gap-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

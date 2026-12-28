@@ -4,7 +4,7 @@ seoTitle: "一般病床数 推移 都道府県ランキング|2001年から2023�
 description: 一般病床数は2001年から2023年で46地域が減り、増えたのは千葉県だけでした。岩手県は-27.8%まで減っています。22年間の変化の差を県ごとに読み解きます。
 slug: general-ward-bed-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

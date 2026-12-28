@@ -4,7 +4,7 @@ seoTitle: "園芸用品への支出 都道府県別ランキング 2025年｜教
 description: 園芸用品への支出が多い都市は、教養娯楽用品の支出も多いのでしょうか。2025年の家計調査で両方の10位以内に入ったのは水戸市の1市でした。片方だけ上位の市の散らばり方と、散布図で傾向から外れる地域を読み解きます。
 slug: gardening-supplies-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "住民基本台帳人口（外国人）の都道府県ランキング
 description: 外国人住民が多い県は総人口も多いのでしょうか。2024年の住民基本台帳人口（外国人）と総人口の上位10地域を比べ、茨城県と北海道の食い違いを実数で確かめます。
 slug: foreign-resident-population-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

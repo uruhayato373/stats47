@@ -4,7 +4,7 @@ seoTitle: "知事給料月額 都道府県ランキング 2019年→2024年で�
 description: 知事給料月額は2019年から2024年で33地域が変わらず、動いた県だけが大きく増減しました。1位の神奈川県と最下位の東京都の開きや、徳島県・北海道の変化を読み解きます。
 slug: governor-salary-prefecture-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設定員数 市区町村ランキング 人口1
 description: 定員が最も多い横浜市は、人口当たりでは773位にとどまります。人口1万人以上の1209市区町村で、総数と人口1,000人当たりの上位がどれだけ違うかを2023年の値で明らかにします。
 slug: geriatric-health-facility-capacity-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

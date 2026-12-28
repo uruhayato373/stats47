@@ -4,7 +4,7 @@ seoTitle: "食料費割合 推移 都道府県 2000年から2025年の1位交代
 description: 1位の座は25年で18回入れ替わりました。2000年から2025年の食料費割合は47地域すべてで上昇し、2025年は大阪府が首位です。京都府・兵庫県・愛知県の動きも追います。
 slug: food-expenditure-ratio-multi-person-households-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "女性パートタイムの給与 推移 都道府県ランキング 
 description: 最新の2019年は東京都と青森県で407円の差があります。1985年から2019年の34年間で、女性パートの給与の県差が縮んだのか広がったのかを、金額の幅と割合の両面から読み解きます。
 slug: female-part-time-hourly-wage-pre2019-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

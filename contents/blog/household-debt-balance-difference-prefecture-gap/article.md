@@ -4,7 +4,7 @@ seoTitle: "負債現在高 都道府県別ランキング 2025年｜住宅・土
 description: 負債が多い街は、住宅ローン以外の借入も多いのでしょうか。2025年の家計調査で、負債現在高の水準と住宅・土地以外の負債の差が連動しない様子を、山口市・岡山市・那覇市などの実数で確かめます。
 slug: household-debt-balance-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

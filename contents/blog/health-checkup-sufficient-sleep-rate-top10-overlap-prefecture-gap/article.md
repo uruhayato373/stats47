@@ -4,7 +4,7 @@ seoTitle: "睡眠で休養が十分とれている人の割合 都道府県別�
 description: 睡眠で休養がとれている人が最も多い秋田県は、間食も少ないのか。2023年度の特定健診データで、睡眠の上位10県のうち間食が下位に入る県と、傾向から外れる県を読み解きます。
 slug: health-checkup-sufficient-sleep-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

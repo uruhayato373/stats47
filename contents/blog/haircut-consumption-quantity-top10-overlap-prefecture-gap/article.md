@@ -4,7 +4,7 @@ seoTitle: "カット代消費量 都道府県ランキング｜回数上位と�
 description: カットの回数が多い街は、支出も多いのでしょうか。2025年の家計調査をもとに、県庁所在市の回数と支出の上位10位の重なりと、順位がずれる市を比べて明らかにします。
 slug: haircut-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

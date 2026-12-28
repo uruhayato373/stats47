@@ -4,7 +4,7 @@ seoTitle: "高等学校費 都道府県ランキング｜費用が近い県で�
 description: 高等学校費が近い県どうしでも、高校数が最大46校違う組があります。2022年度の47都道府県で、費用の近い39組の学校数の差と、傾向から外れる県を読み解きます。
 slug: high-school-expenses-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "生鮮魚介への支出 推移 都道府県ランキング|1位は25
 description: 2025年の1位は東京都区部ですが、2000年からの25年で1位は20回入れ替わり、47地域の中央値は下がりました。生鮮魚介への支出の長い変化と都市ごとの違いを読み解きます。
 slug: fresh-seafood-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

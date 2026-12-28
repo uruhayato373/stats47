@@ -4,7 +4,7 @@ seoTitle: "あじへの支出 都道府県ランキング|あじ消費支出額�
 description: あじにお金をかける市は、本当にたくさん買っているのか。2025年の家計調査をもとに、あじへの支出と購入量の上位10地域を突き合わせ、富山市と鳥取市の食い違いを読み解きます。
 slug: horse-mackerel-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般病院数 推移 都道府県 1975年から2024年の増減と�
 description: 東京都は2024年も585施設で1位ですが、47都道府県の中央値は1989年の139施設から107施設へ下がりました。1975年から2024年の推移と、県ごとにピークの時期も減り方も違う点を読みます。
 slug: general-hospital-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

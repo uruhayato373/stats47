@@ -4,7 +4,7 @@ seoTitle: "全国保険協会管掌健康保険医療費 都道府県別ラン�
 description: 協会けんぽの被扶養者1人当たり医療費は、47都道府県すべてで国保の1人当たり診療費を下回りました。倍率は鹿児島県の0.48倍から東京都の0.69倍まで、2023年度の開き方を読み解きます。
 slug: japan-health-insurance-society-national-health-insurance-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "当該県の高校出身者で他県の大学入学者数 推移 都�
 description: 県外の大学へ進む高校生は減り続けたのか。2000年度から2024年度の推移を追うと、中央値は2018年度の4,250人まで下がり、2024年度に5,161人へ戻りました。沖縄県・島根県・北海道の違いも読み解きます。
 slug: in-prefecture-graduates-entering-other-prefecture-university-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

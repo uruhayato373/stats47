@@ -4,7 +4,7 @@ seoTitle: "食料品製造業の製造品出荷額等 都道府県ランキン�
 description: 食料品製造業の出荷額で1位の北海道は、製造業全体では19位に下がります。順位が同じ地域がある一方で、鹿児島県は23も動きます。2つの順位の食い違いを、県ごとの実数で読み解きます。
 slug: food-manufacturing-shipment-amount-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設定員数の市区町村ランキング: 県�
 description: 同じ県の中で、老健の定員は市区町村によって0人から20人超まで開きます。人口1,000人当たりの介護老人保健施設定員数の県内差を、2023年の市区町村別データで読み解きます。
 slug: geriatric-health-facility-capacity-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

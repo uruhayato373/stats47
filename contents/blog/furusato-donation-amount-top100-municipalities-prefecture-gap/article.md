@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税受入額 市区町村ランキング上位100の�
 description: 受入額の大きい市区町村は、一部の県に偏っているのでしょうか。2025年度の上位100市区町村を県別に数え、1つも入らない都道府県や、県内で上位に入る割合の違いまで読み解きます。
 slug: furusato-donation-amount-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

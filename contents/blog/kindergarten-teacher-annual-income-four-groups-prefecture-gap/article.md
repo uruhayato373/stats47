@@ -4,7 +4,7 @@ seoTitle: "幼稚園教員・保育教諭の平均年収 都道府県ランキ�
 description: 保育職の年収が1位の県でも、大学准教授の年収が高いとは限りません。2023年の47都道府県を比べ、両者の関係と、茨城県と和歌山県のように傾向が分かれる県を読み解きます。
 slug: kindergarten-teacher-annual-income-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

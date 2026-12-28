@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険給付件数 都道府県�
 description: 被扶養者の診療件数1位は東京都ですが、1人当たり医療費では25位です。総数と1人当たりは別の物差しです。2023年度の47都道府県で、順位が近い北海道と大きく離れる県を比べます。
 slug: japan-health-insurance-society-japan-health-insurance-society-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

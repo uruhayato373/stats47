@@ -4,7 +4,7 @@ seoTitle: "在宅療養支援診療所数 都道府県ランキング|訪問診�
 description: 届け出た診療所数が、訪問診療を実際に行った診療所数を47都道府県すべてで下回りました。2023年の在宅療養支援診療所数と訪問診療をする診療所数を比べ、東京都と福井県の倍率の開きまで読み解きます。
 slug: home-care-support-clinic-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

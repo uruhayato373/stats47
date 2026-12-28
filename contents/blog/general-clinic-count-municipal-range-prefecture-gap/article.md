@@ -4,7 +4,7 @@ seoTitle: "一般診療所数 市区町村ランキング|人口1万人当たり
 description: 同じ県の中でも、人口当たりの診療所数は市区町村で大きく違います。2023年の人口1万人当たりの一般診療所数から、県内の最大と最小の差が大きい県を市区町村名で比べます。
 slug: general-clinic-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

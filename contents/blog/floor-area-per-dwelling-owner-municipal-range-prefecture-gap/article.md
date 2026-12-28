@@ -4,7 +4,7 @@ seoTitle: "持ち家住宅の延べ面積（1住宅当たり）の市区町村�
 description: 同じ県でも持ち家の広さは大きく違います。2023年の持ち家1住宅当たりの延べ面積で、県内の市区町村差が最も大きい兵庫県と、小さい宮崎県を比べて見えた偏りを読み解きます。
 slug: floor-area-per-dwelling-owner-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

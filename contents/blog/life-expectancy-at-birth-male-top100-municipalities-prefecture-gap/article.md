@@ -4,7 +4,7 @@ seoTitle: "平均余命（0歳・男）の市区町村ランキング｜2020年�
 description: 男性の平均余命が長い上位100市区町村のうち、長野県は47を占めます。2020年の市区町村別の値から、上位がどの県に集まり、県内でどれほど広がっているのかを読み解きます。
 slug: life-expectancy-at-birth-male-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

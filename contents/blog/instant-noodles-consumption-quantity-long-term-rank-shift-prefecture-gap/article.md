@@ -4,7 +4,7 @@ seoTitle: "即席麺消費量 推移 都道府県｜2007年から2025年の順�
 description: 即席麺の購入量は2007年から2025年で多くの市が増やしたものの、11地域は減り、順位は大きく入れ替わりました。高松市と富山市の対照的な動きを、県庁所在市の二人以上世帯の値で読み解きます。
 slug: instant-noodles-consumption-quantity-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

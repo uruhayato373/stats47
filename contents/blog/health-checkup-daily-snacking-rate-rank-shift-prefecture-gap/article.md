@@ -4,7 +4,7 @@ seoTitle: "間食や甘い飲み物を毎日とる人の割合 都道府県ラ�
 description: 間食が多い県は食べるのも速いのでしょうか。2023年度の特定健診の質問票から、間食や甘い飲み物を毎日とる人の割合と食べる速度が速い人の割合を47都道府県で比べ、山口県や熊本県など順位が大きく食い違う県を読み解きます。
 slug: health-checkup-daily-snacking-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "保健体育費 都道府県ランキング 2022年度：教育費と
 description: 保健体育費が高い県は教育費も高いのでしょうか。2022年度の決算額で、東京都の1位、佐賀県の食い違い、中央値で分けた4つのグループから、順位がそろう県とそろわない県を読み解きます。
 slug: health-physical-education-expenses-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

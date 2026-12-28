@@ -4,7 +4,7 @@ seoTitle: "うなぎのかば焼きへの支出 推移 都道府県 ランキン
 description: 2000年に4,072円だった中央値は2013年に1,733円まで落ちました。うなぎのかば焼きへの支出が底を打った年と、増え始めた県庁所在市の違いを2000年から2025年のデータで読み解きます。
 slug: grilled-eel-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

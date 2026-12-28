@@ -4,7 +4,7 @@ seoTitle: "外国人人口（人口10万人当たり）の市区町村ランキ�
 description: 人口10万人当たりで見ると、外国人住民の濃い市区町村は都市の区や市だけではありません。最も高いのは長野県川上村の18,992人で、上位100は東京都や愛知県に多い一方、23県は1つも入りません。2020年の値で県内の割合も整理します。
 slug: foreign-population-per-100k-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

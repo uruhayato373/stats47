@@ -4,7 +4,7 @@ seoTitle: "女性パートタイムの給与 都道府県ランキング｜男�
 description: 女性パートタイムの給与で女性が男性を上回るのは、47都道府県のうち宮城県だけです。2024年の男女の差を符号と大きさに分け、最大1,888円開く香川県まで都道府県別に読み解きます。
 slug: female-part-time-hourly-wage-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

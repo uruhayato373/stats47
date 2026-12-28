@@ -4,7 +4,7 @@ seoTitle: "幼稚園数の市区町村ランキング｜人口10万人当たり�
 description: 同じ県の中に、幼稚園が0園の町と49.49園の市が並んでいます。2024年度の人口10万人当たりの幼稚園数を市区町村別に比べ、県内の差の大きさと読み方を明らかにします。
 slug: kindergarten-count-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

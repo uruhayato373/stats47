@@ -4,7 +4,7 @@ seoTitle: "火災損害額 都道府県ランキング2023年｜建物火災損�
 description: 火災損害額が近い県どうしでも、建物火災の損害額が大きく開く組があります。2023年の47都道府県で、埼玉県と兵庫県などの食い違いと散布図の傾向を読み解きます。
 slug: fire-damage-amount-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

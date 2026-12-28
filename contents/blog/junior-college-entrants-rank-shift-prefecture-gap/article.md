@@ -4,7 +4,7 @@ seoTitle: "短期大学入学者数 都道府県ランキング｜他県の短�
 description: 短大入学者数で1位の大阪府は3,046人ですが、他県の短大へ進む高校出身者の順位は大きく入れ替わります。福岡県と茨城県の食い違いを軸に、2つの指標の関係を読み解きます。
 slug: junior-college-entrants-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

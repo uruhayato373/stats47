@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険被保険者数 都道府�
 description: 被保険者数が多い県ほど加入者の割合も高いとは限りません。2023年度の協会けんぽ被保険者数と人口千人当たり加入者数を47都道府県で比べ、順位が大きく食い違う県を読み解きます。
 slug: japan-health-insurance-society-insured-count-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

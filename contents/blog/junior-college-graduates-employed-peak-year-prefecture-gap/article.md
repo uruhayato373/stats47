@@ -4,7 +4,7 @@ seoTitle: "短期大学卒業者のうち就職者数 推移 都道府県別 197
 description: 短大卒の就職者数は、1975年度から2023年度の48年間でどう動いたのでしょうか。中央値のピーク、地域ごとにずれるピークの年、1975年度と比べた増減とピークからの減り方の違いを、東京都や大分県などの値で読み解きます。
 slug: junior-college-graduates-employed-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

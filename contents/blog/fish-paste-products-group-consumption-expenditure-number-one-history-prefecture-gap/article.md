@@ -4,7 +4,7 @@ seoTitle: "魚肉練製品への支出 推移 都道府県ランキング 仙台
 description: 仙台市が守ってきた首位は、長崎市との間で7回入れ替わりました。2000年から2025年の魚肉練製品への支出の推移を、県庁所在市の二人以上世帯の値で読み解きます。
 slug: fish-paste-products-group-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

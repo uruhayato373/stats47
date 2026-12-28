@@ -4,7 +4,7 @@ seoTitle: "飲食料品小売店数 市区町村ランキング|県内の集中�
 description: 県内の飲食料品小売店は、1つの市に集まるのか、散らばるのか。県内最大の市区町村の割合を比べると、京都府で6割超、東京都で1割未満という開きが見えます。
 slug: food-store-count-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

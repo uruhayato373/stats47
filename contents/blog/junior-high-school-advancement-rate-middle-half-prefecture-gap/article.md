@@ -4,7 +4,7 @@ seoTitle: "中学校卒業者の進学率 都道府県ランキング｜高等�
 description: 中学校卒業者の進学率は都道府県で6.6ポイントしか開かない一方、高等学校卒業者の進学率は27.4ポイント開きます。中央の半数の県の幅でも比べ、地域差の広さの違いを確かめます。
 slug: junior-high-school-advancement-rate-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

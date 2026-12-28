@@ -4,7 +4,7 @@ seoTitle: "駅の周りの人口が2050年に半分以下になる駅が多い�
 description: 2050年、駅の周りの人口が2020年の半分以下になる駅が全国で881駅と推計されています。1km以内に200人以上が住む8,588駅を都道府県ごとに比べ、割合の高い県と駅の数が多い道県を明らかにします。
 slug: geo-railway-station-area-2050
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

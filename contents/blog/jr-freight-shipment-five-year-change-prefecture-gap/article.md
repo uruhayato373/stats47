@@ -4,7 +4,7 @@ seoTitle: "ＪＲ貨物発送量 都道府県ランキング｜神奈川県の�
 description: 神奈川県は2018年度から2023年度に373,122トン減っても1位でした。2位との差はどう動いたのかを、減った36地域と増えた10地域の偏りとあわせて読み解きます。
 slug: jr-freight-shipment-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

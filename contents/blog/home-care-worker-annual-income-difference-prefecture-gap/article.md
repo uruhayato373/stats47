@@ -4,7 +4,7 @@ seoTitle: "訪問介護従事者の平均年収 都道府県ランキング|看�
 description: 訪問介護の年収1位は鹿児島県なのに、看護助手では44位。2023年の47都道府県で2つの職種の年収を比べ、差が大きい県と逆転する県を明らかにします。
 slug: home-care-worker-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

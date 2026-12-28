@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜整�
 description: 整形外科の診療所は東京都で1,554施設、病院は390施設でした。47都道府県のうち46で診療所が病院を上回る中、逆転する高知県の姿を2023年のデータで読み解きます。
 slug: general-clinic-count-orthopedics-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

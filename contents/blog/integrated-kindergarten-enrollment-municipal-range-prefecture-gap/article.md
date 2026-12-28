@@ -4,7 +4,7 @@ seoTitle: "幼保連携型認定こども園在園者数の県内差 市区町�
 description: 同じ県の中で、人口当たりの認定こども園在園者が37.02人の町と0人の町に分かれる県があります。人口1万人以上の1198市区町村を比べ、県内差が大きい県と小さい県の違いを、最大と最小、中央値、中央50%の幅から読み解きます。
 slug: integrated-kindergarten-enrollment-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

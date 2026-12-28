@@ -4,7 +4,7 @@ seoTitle: "保健体育費 都道府県ランキング 2022年度：保健所費
 description: 保健体育費で11位の茨城県は、保健所費では40位です。2022年度の2つの費目には正の関係がある一方で、順位が大きく食い違う県もあります。食い違う県を探し、自分の地域の読み方を示します。
 slug: health-physical-education-expense-municipal-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

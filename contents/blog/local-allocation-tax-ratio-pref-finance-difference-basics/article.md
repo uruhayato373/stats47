@@ -4,7 +4,7 @@ seoTitle: "地方交付税割合 都道府県ランキング 高知県1位と地
 description: 地方交付税割合が1位の高知県は、地方税割合では46位です。2022年度の47都道府県で、交付税に頼る県と地方税で賄う県の分かれ方を、両割合の差から読み解きます。
 slug: local-allocation-tax-ratio-pref-finance-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

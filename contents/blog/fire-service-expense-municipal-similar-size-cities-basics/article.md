@@ -4,7 +4,7 @@ seoTitle: "消防費の市区町村ランキング|人口1人当たりの消防�
 description: 人口がほぼ同じなのに、住民1人当たりの消防費が3倍以上も開く市区があります。人口10万人以上15万人未満の99市区を2022年度の値で比べ、上位・下位の顔ぶれと分布の広がりを読み解きます。
 slug: fire-service-expense-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

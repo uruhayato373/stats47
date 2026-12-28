@@ -4,7 +4,7 @@ seoTitle: "訪問看護ステーション数 推移 都道府県 ランキング
 description: 訪問看護ステーションは26年で全47都道府県が増えましたが、増え方には大きな差がありました。1997年から2023年の変化を、愛知県と高知県などの例で読み解きます。
 slug: home-visit-nursing-station-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

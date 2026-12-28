@@ -4,7 +4,7 @@ seoTitle: "洗濯用洗剤への支出 都道府県ランキング 2025年｜洗
 description: 洗濯用洗剤を多く買う市が、台所・住居用洗剤も多く買うとは限りません。2025年の家計調査で、高知市や那覇市のように2つの順位が大きく食い違う市を含め、47市の支出を比べます。
 slug: laundry-detergent-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

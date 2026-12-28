@@ -4,7 +4,7 @@ seoTitle: "標高300m以上の土地に住む人口と割合を都道府県・�
 description: 標高300m以上の土地に住む人は、全国の3.6%にとどまります。2020年の人口を1km四方の区画で集計し、県別の割合と市区町村別の人数から偏りを明らかにします。
 slug: geo-high-elevation-population
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "地方債現在高の割合 都道府県ランキング｜地方税�
 description: 地方債の割合が高い県は、税収の割合も高いのでしょうか。2022年度の47都道府県を比べ、順位が大きく食い違う高知県や東京都、両方が高い静岡県を読み解きます。
 slug: local-debt-current-ratio-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

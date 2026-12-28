@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険給付件数 都道府県�
 description: 件数が最多の東京都は、1人当たり医療費では39位でした。協会けんぽの給付件数と1人当たり医療費の順位が、47都道府県でどれだけ食い違うかを読み解きます。
 slug: japan-health-insurance-society-benefit-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "外国人人口 都道府県ランキング 2025年｜総人口が違
 description: 外国人人口が829人差の岐阜県と北海道で、総人口は3,090,696人も違います。外国人人口と総人口の関係を47都道府県で比べ、近い組の食い違いを読み解きます。
 slug: foreign-resident-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

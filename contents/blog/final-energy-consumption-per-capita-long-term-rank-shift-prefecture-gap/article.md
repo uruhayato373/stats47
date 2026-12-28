@@ -4,7 +4,7 @@ seoTitle: "1人当たり最終エネルギー消費量 推移 都道府県 2007�
 description: 46都道府県で減るなか、島根県は増えて順位を15上げました。1人当たり最終エネルギー消費量の2007年度から2022年度の減少と、順位が大きく動いた県を整理します。
 slug: final-energy-consumption-per-capita-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

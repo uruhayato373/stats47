@@ -4,7 +4,7 @@ seoTitle: "外国人人口 推移 都道府県ランキング 1980年から2025�
 description: 外国人人口は1980年から2025年に47都道府県すべてで増えましたが、増減率は群馬県の2,199%から山口県の36.6%まで開きました。45年間の変化を県別に読み解きます。
 slug: foreign-resident-count-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

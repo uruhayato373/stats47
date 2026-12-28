@@ -4,7 +4,7 @@ seoTitle: "中学校生徒数 市区町村ランキング 人口1,000人当た�
 description: 人口1,000人当たりの中学校生徒数が多い上位100市区町村は、一部の県に偏っています。沖縄県の集まり方、福岡県の県内差、上位10市区町村の顔ぶれから、市区町村別の読み方を整理します。
 slug: junior-high-school-students-count-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

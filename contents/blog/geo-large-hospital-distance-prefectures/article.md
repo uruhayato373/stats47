@@ -4,7 +4,7 @@ seoTitle: "200床以上の病院から10km超に住む人の割合と人数 都�
 description: 大きな病院が遠い人は、全国で人口の5.7%にあたります。割合の高い県と人数の多い県は同じ顔ぶれではありません。岩手県や北海道、千葉県の違いを都道府県別に読み解きます。
 slug: geo-large-hospital-distance-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

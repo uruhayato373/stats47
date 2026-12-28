@@ -4,7 +4,7 @@ seoTitle: "入院受療率 都道府県ランキング 2023年｜新入院患者
 description: 入院受療率の1位は高知県で、新入院患者数も1位でした。2つの指標の相関係数は0.83と強く、宮崎県や鳥取県など順位が大きくずれる県もあります。
 slug: inpatient-rate-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

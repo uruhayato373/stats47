@@ -4,7 +4,7 @@ seoTitle: "健康保持用摂取品への支出｜都道府県ランキングと
 description: 健康食品に多く使う市は、医療費も多いとは限りません。2025年の家計調査で健康保持用摂取品への支出1位は岡山市。保健医療費との重なりと、那覇市・大津市の食い違いを読み解きます。
 slug: health-supplements-group-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

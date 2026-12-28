@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税の住民税控除額 市区町村ランキング�
 description: 住民税の控除額が大きい市区町村は、一部の都府県に偏っていました。上位100市区町村の県別の数と、県内で上位に入る割合から、控除額の多い地域の姿を読み解きます。
 slug: furusato-tax-deduction-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

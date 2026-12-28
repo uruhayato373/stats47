@@ -4,7 +4,7 @@ seoTitle: "後期高齢者医療被保険者数 都道府県ランキング｜1�
 description: 人数が多い県ほど1人当たりの医療費も高いと思われがちですが、上位10地域で重なるのは3地域だけです。後期高齢者医療被保険者数と1人当たり医療費の食い違いを、2023年度の都道府県別データで確かめます。
 slug: late-stage-elderly-insured-count-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

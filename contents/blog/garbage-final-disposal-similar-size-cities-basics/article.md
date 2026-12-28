@@ -4,7 +4,7 @@ seoTitle: "ごみ最終処分量 市区町村ランキング|人口1,000人当�
 description: 同じ人口規模でも、ごみの最終処分量には大きな開きがあります。人口20万人以上30万人未満の40市区で、人口1,000人当たりの最終処分量が多い市と0tの市を比べ、その開きを読み解きます。
 slug: garbage-final-disposal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "外国人延べ宿泊者数（韓国）都道府県ランキング｜
 description: 東京都は韓国人でも米国人でも1位ですが、宮崎県は韓国人で21位、米国人で44位に分かれます。2024年の外国人延べ宿泊者数（韓国・米国）を47都道府県で比べ、順位がずれる県と重なる県を読み解きます。
 slug: foreign-guest-nights-south-korea-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

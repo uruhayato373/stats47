@@ -4,7 +4,7 @@ seoTitle: "図書館数 都道府県ランキング｜図書館数が近い県�
 description: 図書館数がほぼ同じでも蔵書数は大きく違うことがあります。2021年の47都道府県で、図書館数と図書館蔵書数の関係と、近い県どうしの蔵書の開きを確かめます。
 slug: library-count-city-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

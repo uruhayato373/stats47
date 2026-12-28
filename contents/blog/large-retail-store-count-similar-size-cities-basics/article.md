@@ -4,7 +4,7 @@ seoTitle: "大型小売店数の市区町村ランキング 人口10万〜15万�
 description: 人口がほぼ同じなのに、大型小売店の多さは市によって大きく異なります。人口10万人以上15万人未満の99市区で、人口1万人当たりの大型小売店数の差と、上位・下位の顔ぶれを読み解きます。
 slug: large-retail-store-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

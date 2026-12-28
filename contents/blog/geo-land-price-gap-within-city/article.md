@@ -4,7 +4,7 @@ seoTitle: "市内の住宅地の地価差を比較｜地価公示2026年の市�
 description: 同じ市の中で、住宅地の価格が240.6倍も開く所があります。地価公示2026年から669市区町村の最高と最安の倍率を比べ、差の大きい市と県の傾向を整理します。
 slug: geo-land-price-gap-within-city
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "非親族を含む世帯数 都道府県ランキング｜高齢単�
 description: 非親族を含む世帯数は東京都が105,635世帯で1位です。65歳以上の単身世帯数と47都道府県で重なるのかを、沖縄県や鹿児島県など順位が食い違う県も含めて確かめます。
 slug: households-with-non-relatives-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

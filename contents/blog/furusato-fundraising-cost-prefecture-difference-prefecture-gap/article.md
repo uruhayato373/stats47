@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税募集経費 都道府県ランキング｜返礼�
 description: 募集経費が1位でも、返礼品送付費では2位に下がる県があります。2025年度の都道府県の決算見込みから、募集経費と返礼品送付費の差と両者の関係を読み解きます。
 slug: furusato-fundraising-cost-prefecture-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

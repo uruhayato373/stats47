@@ -4,7 +4,7 @@ seoTitle: "投資的経費 推移 都道府県 2000年度から2022年度の底�
 description: 投資的経費は2000年度から2008年度にかけて中央値が縮み、その後に持ち直しても2000年度には届いていません。増えた1地域の東京都と、底の年が地域でずれる様子を読み解きます。
 slug: investment-expenditure-municipal-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

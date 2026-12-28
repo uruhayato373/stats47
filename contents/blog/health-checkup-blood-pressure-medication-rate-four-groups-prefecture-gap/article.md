@@ -4,7 +4,7 @@ seoTitle: "血圧を下げる薬を使っている人の割合 都道府県ラ�
 description: 血圧の薬の服用割合が高い県は、脂質の薬も高いとは限りません。2023年度の特定健診の回答から、傾向から外れる岩手県・高知県・宮崎県と、両方が高い地域を読み解きます。
 slug: health-checkup-blood-pressure-medication-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

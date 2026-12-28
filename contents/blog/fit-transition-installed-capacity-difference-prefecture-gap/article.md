@@ -4,7 +4,7 @@ seoTitle: "再エネ導入設備容量（旧制度移行認定分）都道府県
 description: 旧制度から移行した設備は、FIT・FIP全体の導入容量の中で小さな割合にとどまります。2026年の47都道府県で、静岡県の1位と茨城県の大きな差を読み解きます。
 slug: fit-transition-installed-capacity-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

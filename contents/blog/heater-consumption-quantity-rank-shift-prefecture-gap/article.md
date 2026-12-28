@@ -4,7 +4,7 @@ seoTitle: "ストーブ・温風ヒーター購入数量 都道府県ランキ�
 description: 購入数量と支出額の順位は、同じ県庁所在市でも大きくずれます。2025年の家計調査から、盛岡市や甲府市など順位が食い違う市を読み解き、地域の見方を示します。
 slug: heater-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

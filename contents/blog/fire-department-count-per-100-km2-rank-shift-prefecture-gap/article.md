@@ -4,7 +4,7 @@ seoTitle: "消防署数 都道府県ランキング：消防団・分団数と�
 description: 消防署数は11位なのに、消防団・分団数は40位という県があります。2024年度の47都道府県で2指標の順位を比べ、多くの県は順位が近い一方、沖縄県・鳥取県・徳島県が大きく食い違う実態を示します。
 slug: fire-department-count-per-100-km2-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

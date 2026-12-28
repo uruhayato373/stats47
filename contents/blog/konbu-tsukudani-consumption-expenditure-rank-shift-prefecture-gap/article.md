@@ -4,7 +4,7 @@ seoTitle: "こんぶつくだ煮への支出 都道府県ランキング｜こ�
 description: こんぶつくだ煮への支出が最も多い富山市でも、こんぶの購入量は16位でした。2025年の家計調査から、加工品への支出と素材の購入量で順位が大きく食い違う県庁所在市を読み解きます。
 slug: konbu-tsukudani-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

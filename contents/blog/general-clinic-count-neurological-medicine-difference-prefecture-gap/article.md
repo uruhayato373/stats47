@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜脳�
 description: 脳神経内科を標榜する診療所は東京都が410施設で1位ですが、31地域では病院のほうが多くなっています。2023年の診療所数と病院数の差から、受診先の探し方を読み解きます。
 slug: general-clinic-count-neurological-medicine-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

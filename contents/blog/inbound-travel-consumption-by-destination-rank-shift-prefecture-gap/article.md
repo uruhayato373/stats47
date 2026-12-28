@@ -4,7 +4,7 @@ seoTitle: "訪日外国人旅行者の県内消費額 都道府県ランキン�
 description: 訪日客の消費総額が多い県が、1人当たりでも上位とは限りません。2025年は千葉県が総額7位で1人当たり46位でした。総額と1人当たりの順位差を47都道府県で読み解きます。
 slug: inbound-travel-consumption-by-destination-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "借家の1住宅当たり延べ面積 推移 都道府県 1978年か�
 description: 借家の広さの1位は固定されていませんでした。1978年から2023年の45年間で1位は7回入れ替わり、2023年は佐賀県が53.72ｍ2で首位です。上位の顔ぶれの変化を読み解きます。
 slug: floor-area-per-rented-dwelling-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

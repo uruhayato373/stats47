@@ -4,7 +4,7 @@ seoTitle: "こんぶ消費量 都道府県ランキング 2025年｜つくだ煮
 description: こんぶをよく買う街ほどつくだ煮も多いとは限りません。2025年の家計調査をもとに、こんぶ消費量とこんぶつくだ煮消費量の食い違いを県庁所在市で比べ、福井市や盛岡市の実数を読み解きます。
 slug: konbu-consumption-quantity-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

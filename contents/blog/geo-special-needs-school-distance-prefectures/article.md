@@ -4,7 +4,7 @@ seoTitle: "特別支援学校から10km超に住む5〜19歳の割合を都道�
 description: 学校までの距離は、県によって驚くほど違います。特別支援学校から10km超に住む5〜19歳は全国で943,378人、6.2%で、県別では岩手県の32.5%から大阪府の0%まで開いています。割合と人数の両面から整理します。
 slug: geo-special-needs-school-distance-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

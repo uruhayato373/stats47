@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる世帯数 都道府県ランキング
 description: 東京都は65歳以上の世帯員のいる世帯数で1位なのに、割合では47位です。2020年の数と割合の上位10地域が一つも重ならない実態を、47都道府県のデータで確かめます。
 slug: households-with-elderly-members-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

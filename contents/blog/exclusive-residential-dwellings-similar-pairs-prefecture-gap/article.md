@@ -4,7 +4,7 @@ seoTitle: "専用住宅数の都道府県ランキング｜近い県どうしで
 description: 専用住宅数がほぼ同じでも、一戸建住宅数には最大250,900戸の開きが出る組があります。2023年の47都道府県で、近い県どうしの違いと、一戸建の比率が傾向から外れる県を読み解きます。
 slug: exclusive-residential-dwellings-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

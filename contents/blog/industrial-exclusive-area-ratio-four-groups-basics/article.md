@@ -4,7 +4,7 @@ seoTitle: "工業専用地域面積比率 都道府県ランキング|住居専�
 description: 工業専用地域が広い県ほど、住居専用地域は狭いのか。2023年度の工業専用地域面積比率を47都道府県で見て、住居専用地域面積比率との関係と、傾向に当てはまらない地域を整理します。
 slug: industrial-exclusive-area-ratio-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

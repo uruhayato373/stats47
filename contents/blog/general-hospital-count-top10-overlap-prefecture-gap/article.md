@@ -4,7 +4,7 @@ seoTitle: "一般病院数 都道府県ランキング｜一般診療所数と�
 description: 一般病院数1位は東京都の585施設で、一般診療所数の上位もほぼ重なります。2024年の47都道府県で、高知県や徳島県など順位が大きく食い違う県を明らかにします。
 slug: general-hospital-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "洗濯代への支出 都道府県ランキング 2025年｜被服及
 description: 洗濯代が2位でも被服費は24位という市があります。洗濯代消費支出額の上位10地域と被服及び履物費の上位10地域を比べ、重なる6地域と片方だけの地域を実数で読み解きます。
 slug: laundry-service-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

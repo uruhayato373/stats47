@@ -4,7 +4,7 @@ seoTitle: "水害一般資産等被害額 都道府県ランキング2023年｜�
 description: 水害の被害額は地域で同じ向きに並ぶとは限りません。2023年の一般資産等被害額は秋田県が1位で、公共土木施設被害額との大小が入れ替わる地域を整理します。
 slug: flood-damage-general-assets-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

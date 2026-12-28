@@ -4,7 +4,7 @@ seoTitle: "洗濯・理容・美容・浴場業の企業売上高 都道府県�
 description: 売上の順位と付加価値の順位は、洗濯・理容・美容・浴場業ではほとんど動きません。2020年の47都道府県で、最も動く香川県の実数と、順位が同じ県、差が小さいまま動く例を確かめます。
 slug: laundry-beauty-bath-industry-revenue-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

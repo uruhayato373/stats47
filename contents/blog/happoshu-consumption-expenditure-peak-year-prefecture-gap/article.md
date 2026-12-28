@@ -4,7 +4,7 @@ seoTitle: "発泡酒・ビール風アルコール飲料への支出 推移 都�
 description: 発泡酒・ビール風アルコール飲料への支出は、2020年に中央値がピークを迎え、2025年に下がりました。2001年から2025年の推移と、ピークの年が県庁所在市でずれる様子を読み解きます。
 slug: happoshu-consumption-expenditure-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "こんぶへの支出 都道府県ランキング｜購入量との�
 description: こんぶにお金を使う街と、たくさん買う街は同じではありません。2025年の家計調査で、支出1位の富山市は購入量16位、購入量2位の盛岡市は支出19位でした。上位の重なりと食い違いを読み解きます。
 slug: konbu-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

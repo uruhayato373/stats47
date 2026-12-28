@@ -4,7 +4,7 @@ seoTitle: "工場立地件数 都道府県ランキング 2020年 5年前との�
 description: 工場の新規立地は、2015年から2020年にかけて35都道府県で減りました。2020年の1位は茨城県の65件で、5年前から19件減っています。増えた岐阜県・愛知県と、34件減った兵庫県を比べます。
 slug: factory-establishment-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

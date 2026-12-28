@@ -4,7 +4,7 @@ seoTitle: "ピーマン消費量 推移 都道府県ランキング｜2007年か
 description: ピーマン購入量の1位は、2007年から2025年の19回分のデータで14回入れ替わりました。千葉市から横浜市までの移り変わりと、都市ごとの違いを家計調査で読み解きます。
 slug: green-pepper-consumption-quantity-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

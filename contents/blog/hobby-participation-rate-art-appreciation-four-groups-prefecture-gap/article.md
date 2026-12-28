@@ -4,7 +4,7 @@ seoTitle: "美術鑑賞をした人の割合 都道府県別ランキング｜�
 description: 美術館に通う人が多い県は、コンサートにも足を運ぶのでしょうか。2021年の美術鑑賞をした人の割合は東京都が1位です。クラシック音楽鑑賞との関係と、傾向から外れる県を比べます。
 slug: hobby-participation-rate-art-appreciation-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

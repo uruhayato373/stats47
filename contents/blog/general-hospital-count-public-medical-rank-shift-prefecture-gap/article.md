@@ -4,7 +4,7 @@ seoTitle: "一般病院数の都道府県ランキング 2023年: 病床数と�
 description: 公立の一般病院は北海道が99施設で1位ですが、病床数では東京都が1位です。2023年の47都道府県で、施設数と病床数の順位が食い違う県を、宮崎県や岡山県などを例に読み解きます。
 slug: general-hospital-count-public-medical-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（陸上競技部）都道�
 description: 陸上部の部員率1位の福島県は、サッカー部では25位です。2025年度の47都道府県で、陸上部とサッカー部の部員率に重なりがあるのかを確かめます。
 slug: junior-high-club-per100-track-and-field-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

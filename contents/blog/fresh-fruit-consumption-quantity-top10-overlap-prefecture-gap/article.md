@@ -4,7 +4,7 @@ seoTitle: "生鮮果物消費量 都道府県ランキング 購入量と支出�
 description: 果物を最も多く買う奈良市の世帯は、支出額では8位です。2025年の家計調査から、購入量と支出額の上位10地域が6地域しか重ならない実態と、順位が食い違う市を読み解きます。
 slug: fresh-fruit-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

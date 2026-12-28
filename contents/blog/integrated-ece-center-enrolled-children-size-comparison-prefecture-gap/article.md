@@ -4,7 +4,7 @@ seoTitle: "認定こども園在所児数 都道府県ランキング｜保育�
 description: 認定こども園の在所児数は、保育所等と比べてどれほどの比重なのでしょうか。2022年の差と倍率から、東京都の0.02倍と福井県の0.61倍という両端と、順位が食い違う県の姿を読み解きます。
 slug: integrated-ece-center-enrolled-children-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

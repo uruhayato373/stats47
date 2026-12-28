@@ -4,7 +4,7 @@ seoTitle: "転出者数の市区町村ランキング｜人口1,000人当たり�
 description: 同じ県の中でも転出の多さは市区町村で大きく違います。人口1,000人当たりの転出者数（日本人移動者）の県内の差を2024年の数字で比べ、差が大きい県と小さい県の違いを読み解きます。
 slug: japanese-movers-out-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

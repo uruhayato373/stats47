@@ -4,7 +4,7 @@ seoTitle: "県庁所在地まで50km超に住む人の割合を都道府県別�
 description: 県庁所在地の市役所から遠くに暮らす人は、全国で17,681,920人にのぼります。500m四方の区画の人口をもとに、50km超に住む人の割合と平均距離を都道府県別に比べ、地域差を読み解きます。
 slug: geo-prefectural-capital-distance
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

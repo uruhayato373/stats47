@@ -4,7 +4,7 @@ seoTitle: "水洗化人口比率 推移 都道府県 1981年度から2021年度�
 description: 水洗化人口比率の1位は40年で6回入れ替わりました。1981年度に1位の秋田県は2021年度に44位で、東京都が1988年度から首位です。長い変化と地域差を読み解きます。
 slug: flush-toilet-population-ratio-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

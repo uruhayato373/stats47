@@ -4,7 +4,7 @@ seoTitle: "高等学校生徒数（総数）の都道府県ランキング｜教
 description: 高校生の多い県は教員1人当たりの生徒数も多いのでしょうか。2024年度の47都道府県で、片方だけ中央値を超える地域と両方高い地域を比べます。
 slug: high-school-students-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

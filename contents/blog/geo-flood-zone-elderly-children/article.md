@@ -4,7 +4,7 @@ seoTitle: "洪水浸水想定区域に住む75歳以上の割合を都道府県�
 description: 高齢者ほど浸水の想定される場所に多く住んでいるのでしょうか。75歳以上と0〜14歳、総人口の区域内の割合を都道府県別に比べ、2025年の姿と2050年の人数の変化を整理します。
 slug: geo-flood-zone-elderly-children
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

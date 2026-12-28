@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（剣道部）都道府県�
 description: 剣道部の1位は茨城県で3.12人、最下位の沖縄県の6.00倍です。卓球部との関係を散布図で調べ、両方多い県と食い違う県を2025年度のデータで明らかにします。
 slug: junior-high-club-per100-kendo-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

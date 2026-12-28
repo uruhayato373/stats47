@@ -4,7 +4,7 @@ seoTitle: "一般病院病床利用率 推移 都道府県 1975年から2023年�
 description: 病床がどれだけ埋まっているかの1位は、1975年から2023年の間に21回入れ替わりました。2023年の佐賀県の位置と、長い変化の中での各県の動きをたどります。
 slug: general-hospital-bed-occupancy-rate-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

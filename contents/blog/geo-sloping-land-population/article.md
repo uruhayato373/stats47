@@ -4,7 +4,7 @@ seoTitle: "傾斜地に住む人口の割合を都道府県別に比較【2020�
 description: 平らな土地ばかりに人が住んでいるわけではありません。平均の傾きが5度以上の土地に住む人の割合を県別と市区町村別に比べ、全国の姿を明らかにします。
 slug: geo-sloping-land-population
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

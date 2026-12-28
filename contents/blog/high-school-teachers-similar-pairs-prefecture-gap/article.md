@@ -4,7 +4,7 @@ seoTitle: "高等学校教員数の都道府県ランキング｜教員数が近
 description: 高校の教員数が近い県どうしでも、生徒数に最大14,768人の開きがあります。2024年度の高等学校教員数と生徒数を47都道府県で比べ、相関の強さと傾向から外れる県を読み解きます。
 slug: high-school-teachers-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

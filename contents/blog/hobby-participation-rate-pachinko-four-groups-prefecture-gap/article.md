@@ -4,7 +4,7 @@ seoTitle: "パチンコをした人の割合 都道府県ランキング｜楽�
 description: 佐賀県と鹿児島県が8.6％で並ぶパチンコの1位に対し、楽器の演奏では東京都が14.5％で首位です。2021年の47都道府県で、片方だけ高い県を探します。
 slug: hobby-participation-rate-pachinko-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

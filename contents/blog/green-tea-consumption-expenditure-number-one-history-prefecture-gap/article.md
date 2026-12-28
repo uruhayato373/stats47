@@ -4,7 +4,7 @@ seoTitle: "緑茶への支出 推移 都道府県ランキング 2000年から20
 description: 緑茶の支出で1位の座は25年間で6回入れ替わりました。2025年は宮崎市が6,247円で首位です。2000年から2025年の変化と、全国的な減少の幅を読み解きます。
 slug: green-tea-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

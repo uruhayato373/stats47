@@ -4,7 +4,7 @@ seoTitle: "1991年の住宅地の地価を超えた地点は4.3% 都道府県別
 description: 1991年の住宅地の価格を今も超えられない地点が大半です。1991年と2026年の両方に価格がある4,607地点を比べ、県ごとの差と推移の底を明らかにします。
 slug: geo-land-price-since-1991
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

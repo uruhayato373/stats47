@@ -4,7 +4,7 @@ seoTitle: "住宅費 都道府県ランキング 2022年度：普通建設事業
 description: 住宅費の1位は東京都で、普通建設事業費でも1位です。2つの費用には正の関係がありますが、山梨県や岐阜県のように順位が大きく食い違う県もあります。2022年度の47都道府県で比べます。
 slug: housing-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "全国保険協会管掌健康保険加入者数 都道府県ラン�
 description: 協会けんぽ加入者が最も多いのは東京都の428.7人です。国保との2023年度の関係は弱く、富山県のように両者が大きく食い違う県もあることを、47都道府県の値で確かめます。
 slug: japan-health-insurance-society-enrollees-per-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

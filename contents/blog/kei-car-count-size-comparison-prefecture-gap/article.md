@@ -4,7 +4,7 @@ seoTitle: "軽自動車等台数 都道府県ランキング｜原動機付自�
 description: 軽自動車等が原付を下回る県は1つもありませんでした。2024年度の軽自動車等台数は愛知県が1位です。差と倍率で並べると、県ごとの姿がどう変わるかを読み解きます。
 slug: kei-car-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

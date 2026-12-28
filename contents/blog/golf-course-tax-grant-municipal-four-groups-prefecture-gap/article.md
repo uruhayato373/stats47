@@ -4,7 +4,7 @@ seoTitle: "ゴルフ場利用税交付金 都道府県ランキング｜地方�
 description: ゴルフ場利用税交付金の1位は千葉県で30.9億円です。地方交付税との関係は弱く、栃木県や青森県のように食い違う県もあります。2022年度の47都道府県で、二つの財源の重なりを確かめます。
 slug: golf-course-tax-grant-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "火災り災人員数 都道府県ランキング2023年｜火災死�
 description: 火災のり災人員数は東京都の5,398人が1位です。死亡者数との相関は0.83と強い一方、和歌山県や滋賀県のように順位が食い違う県もあります。2023年の47都道府県で、順位差の読み方まで確かめます。
 slug: fire-affected-persons-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

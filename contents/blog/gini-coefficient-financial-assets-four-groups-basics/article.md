@@ -4,7 +4,7 @@ seoTitle: "等価金融資産残高ジニ係数 都道府県ランキング｜�
 description: 資産格差が最も大きいのは平均貯蓄が最も少ない沖縄県でした。等価金融資産残高ジニ係数と金融資産残高を47都道府県で比べ、順位の食い違いが大きい県と、平均が高くても格差が中位の大都市圏を読み解きます。
 slug: gini-coefficient-financial-assets-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

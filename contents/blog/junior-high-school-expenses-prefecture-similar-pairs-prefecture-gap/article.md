@@ -4,7 +4,7 @@ seoTitle: "中学校費 都道府県ランキング|近い県どうしで高等�
 description: 中学校費の順位が近い県でも、高等学校費が大きく開く組があります。2022年度の都道府県財政から、近い組の差の分布と神奈川県・茨城県の組を読み解きます。
 slug: junior-high-school-expenses-prefecture-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

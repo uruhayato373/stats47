@@ -4,7 +4,7 @@ seoTitle: "投資的経費 推移 都道府県 1975年度から2022年度の変�
 description: 投資的経費は1990年代半ばに大きな山を迎え、その後は多くの県で縮みました。1975年度から2022年度までの47年間の推移と、減り方の地域差を読み解きます。
 slug: investment-expenses-prefecture-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

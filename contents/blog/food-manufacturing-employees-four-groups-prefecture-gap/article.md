@@ -4,7 +4,7 @@ seoTitle: "食料品製造業の従業者数 都道府県ランキング｜製�
 description: 食料品製造業の従業者が最も多いのは北海道なのに、製造業全体では19位にとどまります。2024年の47都道府県を比べ、食料品に偏る県と製造業全体に偏る県を整理します。
 slug: food-manufacturing-employees-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

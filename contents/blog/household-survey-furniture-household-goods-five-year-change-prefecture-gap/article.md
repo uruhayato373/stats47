@@ -4,7 +4,7 @@ seoTitle: "家具・家事用品支出 都道府県別ランキング 2019年と
 description: 家具・家事用品支出は45地域で増えた一方、京都府は1位から最下位へ下がりました。2019年から2024年の中央値と広がりの動きを、二人以上世帯の値で読み解きます。
 slug: household-survey-furniture-household-goods-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

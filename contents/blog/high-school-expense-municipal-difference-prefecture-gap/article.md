@@ -4,7 +4,7 @@ seoTitle: "高等学校費 都道府県ランキング 2022年度|市町村財�
 description: 2022年度の市町村財政で、高等学校費は47都道府県のすべてで中学校費を下回りました。差の大きさと、東京都や茨城県など傾向から外れる地域を読み解きます。
 slug: high-school-expense-municipal-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

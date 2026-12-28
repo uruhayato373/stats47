@@ -4,7 +4,7 @@ seoTitle: "可住地面積割合 都道府県ランキング｜宅地の評価�
 description: 可住地面積割合の上位10地域のうち、宅地の割合でも上位に入るのは8地域でした。佐賀県と群馬県のように食い違う県も取り上げ、土地利用の読み方を整理します。
 slug: habitable-area-ratio-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

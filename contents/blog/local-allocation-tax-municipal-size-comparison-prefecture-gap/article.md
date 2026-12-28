@@ -4,7 +4,7 @@ seoTitle: "地方交付税（市町村財政）都道府県ランキング｜都
 description: 市町村分の地方交付税が都道府県分を上回る県は12地域にとどまり、35地域は逆です。2022年度の北海道や兵庫県、沖縄県の実数から、県内の大小関係を読み解きます。
 slug: local-allocation-tax-municipal-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

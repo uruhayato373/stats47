@@ -4,7 +4,7 @@ seoTitle: "かまぼこへの支出 都道府県ランキング｜揚げかま�
 description: かまぼこで全国1位の仙台市が、揚げかまぼこでは44位です。2025年の家計調査から、2つの支出の上位10市の重なりと、片方だけ上位の市を読み解きます。
 slug: fish-paste-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

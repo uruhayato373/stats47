@@ -4,7 +4,7 @@ seoTitle: "病院病床数 推移 都道府県ランキング 1975年から2023�
 description: 公立医療機関の病院病床数は、47都道府県の中央値で1997年の7,226床を山に減少へ転じました。1975年から2023年の48年間で、山の年と減り方が都道府県ごとにどう違うのかを、岡山県・埼玉県・福岡県の推移とあわせて読み解きます。
 slug: hospital-bed-count-public-medical-institutions-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

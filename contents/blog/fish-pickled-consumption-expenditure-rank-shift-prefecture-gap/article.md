@@ -4,7 +4,7 @@ seoTitle: "魚介の漬物への支出 都道府県ランキング 塩干魚介�
 description: 魚介の漬物への支出1位の富山市は、塩干魚介では16位でした。2025年の家計調査から、2つの支出の関係と、順位が大きく食い違う金沢市や山口市を読み解きます。
 slug: fish-pickled-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

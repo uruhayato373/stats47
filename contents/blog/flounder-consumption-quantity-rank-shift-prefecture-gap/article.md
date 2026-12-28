@@ -4,7 +4,7 @@ seoTitle: "かれい消費量 都道府県別 購入量と支出額の順位差�
 description: かれいを多く買う市は多く支出する市なのか。2025年の家計調査で県庁所在市47市を比べると、順位差5以内が33市ある一方、札幌市は購入量4位から支出18位に下がります。食い違う市を見つけます。
 slug: flounder-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

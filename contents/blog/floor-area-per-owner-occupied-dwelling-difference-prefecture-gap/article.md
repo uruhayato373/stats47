@@ -4,7 +4,7 @@ seoTitle: "持ち家の1住宅当たり延べ面積 都道府県ランキング�
 description: 持ち家の広さは富山県の167.48ｍ2から東京都の90.52ｍ2まで開きます。借家との差が県でどれだけ違うか、2023年の47都道府県で読み解きます。
 slug: floor-area-per-owner-occupied-dwelling-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

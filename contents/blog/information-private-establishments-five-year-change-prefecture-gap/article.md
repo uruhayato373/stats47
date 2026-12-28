@@ -4,7 +4,7 @@ seoTitle: "情報通信業事業所数（民営）の都道府県別ランキン
 description: 情報通信業の事業所は5年間で44地域が増える一方、3地域は減りました。2021年の1位東京都、増減率が最も大きい千葉県、減った秋田県など、都道府県ごとの変化の違いを読み解きます。
 slug: information-private-establishments-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

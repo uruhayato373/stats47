@@ -4,7 +4,7 @@ seoTitle: "土砂災害警戒区域数 都道府県ランキング 土石流の�
 description: 土砂災害警戒区域数が最も多いのは広島県で47,897区域です。上位10県のうち6県は土石流の特別警戒区域数でも上位10位に入る一方、島根県や兵庫県のように大きく食い違う県もあります。2026年の47都道府県で比べます。
 slug: landslide-warning-zone-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

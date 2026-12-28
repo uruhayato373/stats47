@@ -4,7 +4,7 @@ seoTitle: "療養病床を有する病院数 都道府県ランキング｜公�
 description: 療養病床を有する病院が多い県ほど公立病院も多いとは限りません。2023年の47都道府県で、栃木県や高知県など両者が食い違う県を、相関係数と中央値での4分類から読み解きます。
 slug: hospitals-with-long-term-care-beds-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

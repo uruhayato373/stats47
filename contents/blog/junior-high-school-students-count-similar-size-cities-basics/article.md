@@ -4,7 +4,7 @@ seoTitle: "中学校生徒数 市区町村ランキング|人口20万〜30万人
 description: 人口がほぼ同じなのに、中学生の多さは大きく違います。人口20万人以上30万人未満の48市区で、人口1,000人当たりの中学校生徒数の差と、読み違えやすい点を整理します。
 slug: junior-high-school-students-count-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

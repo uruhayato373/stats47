@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数の市区町村ランキング 人口1,000人当
 description: 幼稚園児の総数で1位の市は、人口当たりでは242位にとどまります。人口1万人以上の1198市区町村を総数と人口1,000人当たりの2つの物差しで比べ、上位がどう入れ替わるかを読み解きます。
 slug: kindergarten-enrollment-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

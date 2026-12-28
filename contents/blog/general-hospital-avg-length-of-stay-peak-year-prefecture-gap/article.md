@@ -4,7 +4,7 @@ seoTitle: "一般病院平均在院日数 推移 都道府県ランキング｜1
 description: 入院日数は1975年から2023年に全都道府県で短くなりましたが、縮み方は県で違います。一般病院平均在院日数の推移を、1975年基準とピーク基準の両方から比べます。
 slug: general-hospital-avg-length-of-stay-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

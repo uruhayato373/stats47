@@ -4,7 +4,7 @@ seoTitle: "平均余命 推移 都道府県ランキング: 1位は1975年から
 description: 平均余命の首位は固定されていませんでした。1975年から2020年の45年間で1位は4回入れ替わり、東京都から長野県を経て滋賀県へ移った流れを、47都道府県の値で確かめます。
 slug: life-expectancy-0-male-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

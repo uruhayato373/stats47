@@ -4,7 +4,7 @@ seoTitle: "生鮮果物消費量 都道府県別ランキング 2020年→2025�
 description: 生鮮果物の購入量は47市のうち44市で減ったのに、支出は36市で増えました。2025年の1位の奈良市と、量と金額が逆に動いた新潟市・津市・千葉市・宇都宮市を読み解きます。
 slug: fresh-fruits-group-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

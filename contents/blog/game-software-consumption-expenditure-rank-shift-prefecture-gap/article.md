@@ -4,7 +4,7 @@ seoTitle: "ゲームソフト等への支出 都道府県ランキング｜ア�
 description: ゲームソフト等への支出が多い市は、アイスにも多く使うのでしょうか。2025年の家計調査をもとに、47市の順位差と富山市・岡山市など食い違う市を読み解きます。
 slug: game-software-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

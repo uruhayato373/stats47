@@ -4,7 +4,7 @@ seoTitle: "火災損害額 推移 都道府県 ランキング|2005年から2023
 description: 2023年の火災損害額は千葉県が1位です。2005年から2023年の47都道府県の中央値は2021年に底を迎え、2023年に上向きました。県ごとの底の年のずれを読み解きます。
 slug: fire-damage-amount-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

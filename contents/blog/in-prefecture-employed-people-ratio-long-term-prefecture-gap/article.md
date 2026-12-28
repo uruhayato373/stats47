@@ -4,7 +4,7 @@ seoTitle: "県内就業者比率 推移 都道府県別 1975年から2020年の�
 description: 県内で働く人の割合は、1975年から2020年に47都道府県すべてで下がりました。県どうしの差が縮んだのか広がったのかを、中央50%の幅と最大・最小の倍率で読み解きます。
 slug: in-prefecture-employed-people-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

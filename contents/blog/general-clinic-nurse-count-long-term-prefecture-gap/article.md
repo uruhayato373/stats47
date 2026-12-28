@@ -4,7 +4,7 @@ seoTitle: "一般診療所看護師数 推移 都道府県別ランキング|199
 description: 診療所の看護師数は1996年から2023年にかけて47都道府県すべてで増えました。東京都が1位を保つなか、県による差が人数では広がり、中央値に対する割合では縮んだ点を読み解きます。
 slug: general-clinic-nurse-count-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

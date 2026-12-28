@@ -4,7 +4,7 @@ seoTitle: "趣味としての料理・菓子作りをした人の割合 都道�
 description: 料理を趣味にする人の割合で26位の佐賀県が、料理や裁縫などを学ぶ家政・家事では3位に入ります。2021年の2つの割合の順位を並べ、同じ向きの県とずれる県を整理します。
 slug: hobby-participation-rate-cooking-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

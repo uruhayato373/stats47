@@ -4,7 +4,7 @@ seoTitle: "キウイフルーツ消費量 都道府県別ランキング 2025年
 description: キウイが増えた街でバナナも増えたとは限りません。2020年から2025年の二人以上世帯の購入量を47市で比べ、同じ向きに動いた地域と逆に動いた地域を整理します。
 slug: kiwi-consumption-quantity-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者数 推移 都道府県別 山の年と減り方
 description: 高校卒業者数は1990年代初めの山から大きく減りました。1975年度から2023年度の推移をたどり、県ごとに山の年と減り方がどう違うかを明らかにします。
 slug: high-school-graduates-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

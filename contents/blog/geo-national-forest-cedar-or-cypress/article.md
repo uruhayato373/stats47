@@ -4,7 +4,7 @@ seoTitle: "国有林のスギとヒノキの面積を都道府県別に比較"
 description: 全国ではスギが広いのに、県の数ではヒノキが上回ります。国有林のスギとヒノキを都道府県別に比べ、ヒノキの面積の分布とスギの割合の地方ごとの違いを読み解きます。
 slug: geo-national-forest-cedar-or-cypress
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

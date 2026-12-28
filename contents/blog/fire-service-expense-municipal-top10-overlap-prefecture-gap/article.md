@@ -4,7 +4,7 @@ seoTitle: "消防費 都道府県ランキング｜埼玉県は2位でも住宅�
 description: 消防費が全国2位でも住宅費は16位という県があります。2022年度の消防費と住宅費を47都道府県で比べ、上位10位の重なりと食い違う県、散布図で傾向から離れる県を示します。
 slug: fire-service-expense-municipal-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

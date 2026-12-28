@@ -4,7 +4,7 @@ seoTitle: "ごみ最終処分量 都道府県ランキング|処理量が違っ�
 description: 処理量が大きく違うのに、ごみ最終処分量はほぼ同じという県があります。2023年度の都道府県別データから、東京都と兵庫県の食い違いと、処理量が近い県どうしの差を読み解きます。
 slug: garbage-final-disposal-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

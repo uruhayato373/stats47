@@ -4,7 +4,7 @@ seoTitle: "情報通信業従業者数（民営）の市区町村ランキング
 description: 人口1万人当たりで見ると、情報通信業の従業者は東京都千代田区にひときわ多く集まっています。2021年の1218市区町村を比べ、上位100の県別の内訳と読み違えやすい点を整理します。
 slug: information-private-employees-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

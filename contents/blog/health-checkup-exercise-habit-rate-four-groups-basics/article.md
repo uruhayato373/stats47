@@ -4,7 +4,7 @@ seoTitle: "1回30分以上の運動を週2日以上続けている人の割合 �
 description: 運動習慣が1位でも歩行は21位の県があります。2023年度の特定健診データで、運動習慣と日常の歩行がそろう県と食い違う県を比べ、岩手県や徳島県の位置を読み解きます。
 slug: health-checkup-exercise-habit-rate-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

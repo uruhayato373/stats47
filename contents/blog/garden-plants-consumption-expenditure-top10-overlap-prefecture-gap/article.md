@@ -4,7 +4,7 @@ seoTitle: "園芸用植物への支出 都道府県ランキング 園芸用品�
 description: 園芸用植物への支出が高い市は、園芸用品の支出も高いのでしょうか。2025年の家計調査で上位10地域の重なりと、山口市など片方だけ高い市の食い違いを見ます。
 slug: garden-plants-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

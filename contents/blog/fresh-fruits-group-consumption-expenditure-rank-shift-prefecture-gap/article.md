@@ -4,7 +4,7 @@ seoTitle: "生鮮果物への支出｜都道府県ランキング 魚介との�
 description: 生鮮果物への支出が多い市は、魚介でも多いとは限りません。2025年の家計調査から、果物7位の福島市が魚介で44位になるなど、47市の順位の食い違いを読み解きます。
 slug: fresh-fruits-group-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "台所・住居用洗剤への支出 都道府県ランキング｜�
 description: 台所・住居用洗剤に最も使う市は三重県の津市でも、洗剤全体では順位が大きく動く市があります。2025年の家計調査から、2つの支出の重なりとずれを読み解きます。
 slug: kitchen-detergent-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

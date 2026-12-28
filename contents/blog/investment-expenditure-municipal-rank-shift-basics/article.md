@@ -4,7 +4,7 @@ seoTitle: "投資的経費 都道府県ランキング|住宅費との順位差�
 description: 投資的経費が多い県は住宅費も多いのか。2022年度の47都道府県を比べると、岡山県は投資的経費20位に対し住宅費38位で、順位が大きく食い違います。両方の上位に入る県と外れる県を整理します。
 slug: investment-expenditure-municipal-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

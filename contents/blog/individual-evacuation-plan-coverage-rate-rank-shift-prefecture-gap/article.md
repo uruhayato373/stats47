@@ -4,7 +4,7 @@ seoTitle: "個別避難計画の作成率｜都道府県ランキングと名簿
 description: 個別避難計画の作成率は香川県が67.9％で1位ですが、名簿の掲載人数は47位です。2026年の47都道府県で、2つの指標の順位がどれだけ食い違うかを読み解きます。
 slug: individual-evacuation-plan-coverage-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

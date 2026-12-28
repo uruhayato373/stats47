@@ -4,7 +4,7 @@ seoTitle: "医療保険料への支出 都道府県ランキング｜自動車�
 description: 医療保険料への支出が最も多いのは鹿児島市の39,820円です。2025年の県庁所在市47市で、自動車保険料(任意)も高い市と食い違う市を整理し、家計の見直しの手がかりを示します。
 slug: health-insurance-premium-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

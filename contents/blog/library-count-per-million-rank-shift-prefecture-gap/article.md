@@ -4,7 +4,7 @@ seoTitle: "図書館数 都道府県ランキング|社会体育施設数との�
 description: 図書館数が多い県は社会体育施設数も多いのか。2021年の人口100万人当たりで見ると、正の関係がある一方、高知県や徳島県のように順位が大きく開く県もあります。
 slug: library-count-per-million-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

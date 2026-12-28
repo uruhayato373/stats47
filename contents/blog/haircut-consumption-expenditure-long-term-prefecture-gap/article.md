@@ -4,7 +4,7 @@ seoTitle: "カット代への支出 推移 都道府県|カット代消費支出
 description: 25年で、カット代への支出の地域差は縮むどころか開きました。2000年から2025年の県庁所在市の推移をたどり、最大と最小の比が2.39倍から4.71倍に広がった様子と、その広がりに関わる市の動きを読み解きます。
 slug: haircut-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

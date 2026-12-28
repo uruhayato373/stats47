@@ -4,7 +4,7 @@ seoTitle: "生しいたけの生産量 都道府県ランキング｜乾しい�
 description: 生しいたけの生産量で1位の徳島県は、乾しいたけでは28位です。2024年の47都道府県で2つの生産量を比べ、順位が大きく食い違う県と、両方で上位に入る県を読み解きます。
 slug: fresh-shiitake-production-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

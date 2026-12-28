@@ -4,7 +4,7 @@ seoTitle: "県内就業者比率 都道府県ランキング 2020年：他市区
 description: 県内就業者比率の1位は新潟県の97.8％です。2020年の47都道府県で、両方が中央値を超える県は静岡県、宮城県、熊本県の3県にとどまります。負の関係の中身と読み方を整理します。
 slug: in-prefecture-employed-people-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

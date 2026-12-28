@@ -4,7 +4,7 @@ seoTitle: "外国人人口（米国籍）の都道府県ランキング｜総数
 description: 米国籍の人数がほぼ同じなのに、外国人の総数が74,159人も開く組があります。2020年の47都道府県を比べ、米国籍が近い県どうしの総数の差と、散布図で傾向から外れる県を読み解きます。
 slug: foreign-resident-count-usa-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

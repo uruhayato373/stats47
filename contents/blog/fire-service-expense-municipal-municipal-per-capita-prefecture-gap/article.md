@@ -4,7 +4,7 @@ seoTitle: "消防費の市区町村ランキング|人口1人当たりの消防�
 description: 神奈川県横浜市は消防費の総数で1位でも、人口当たりでは1069位です。1212市区町村を総数と人口当たりの2つの順位で比べ、上位の顔ぶれがどう分かれるかを読み解きます。
 slug: fire-service-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

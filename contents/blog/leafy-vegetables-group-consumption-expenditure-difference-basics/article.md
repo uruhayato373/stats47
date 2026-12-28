@@ -4,7 +4,7 @@ seoTitle: "葉茎菜への支出 都道府県ランキング｜他の葉茎菜�
 description: 葉茎菜への支出のうち、個別の品目に分けられていない「他の葉茎菜」はどれほどなのか。2025年の家計調査をもとに、県庁所在市ごとの倍率と、順位が食い違う都市を読み解きます。
 slug: leafy-vegetables-group-consumption-expenditure-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

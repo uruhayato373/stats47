@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（バスケットボール�
 description: バスケ部が多い県でバレー部も多いとは限りません。2025年度の中学部活動の部員密度を47都道府県で比べ、競技間の差が最大5.31人に開く山梨県と、向きが逆転する3県を確かめます。
 slug: junior-high-club-per100-basketball-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ハンドバッグ購入数量 都道府県ランキング|購入数�
 description: 購入数が少ない和歌山市が支出では4位に入ります。ハンドバッグの購入数と支出の順位を47市で比べ、食い違いの大きい市と順位が重なる市を明らかにします。
 slug: handbag-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

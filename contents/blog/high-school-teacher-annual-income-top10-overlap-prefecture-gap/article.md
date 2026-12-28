@@ -4,7 +4,7 @@ seoTitle: "高等学校教員の平均年収 都道府県ランキング｜幼�
 description: 高校教員の年収が1位の和歌山県は、保育教諭でも2位です。一方、高知県は高校教員9位でも保育教諭は45位です。2023年の上位10地域の重なりと、片方だけ高い地域を読み解きます。
 slug: high-school-teacher-annual-income-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

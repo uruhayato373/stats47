@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（バドミントン部）�
 description: バドミントン部が多い県ほどソフトテニス部は少ないのか。2025年度の47都道府県で、沖縄県や島根県など2つの部員密度の差がどこまで開くかを比べました。
 slug: junior-high-club-per100-badminton-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

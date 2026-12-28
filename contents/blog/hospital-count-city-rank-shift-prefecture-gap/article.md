@@ -4,7 +4,7 @@ seoTitle: "病院数（総数）の都道府県ランキング｜公立病院と
 description: 病院の数が多い県でも公立病院は少ないことがあります。病院数（総数）で1位の東京都は637施設で、公立医療機関との順位差を大分県や山形県などで確かめ、地域の読み方を示します。
 slug: hospital-count-city-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

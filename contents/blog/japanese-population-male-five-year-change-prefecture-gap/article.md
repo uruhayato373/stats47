@@ -4,7 +4,7 @@ seoTitle: "男性の日本人人口 都道府県ランキング 2020→2025年�
 description: 男性の日本人人口は2020年から2025年に47都道府県すべてで減りました。減少が最も小さい沖縄県と、人数・率で大きく減った県の違いを読み解きます。
 slug: japanese-population-male-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

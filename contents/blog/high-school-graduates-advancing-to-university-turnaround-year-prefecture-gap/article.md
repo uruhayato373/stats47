@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者のうち大学進学者数 推移 都道府県 
 description: 大学進学者数の中央値は1984年度に底を打ち、2023年度には6,214人まで戻りました。1975年度から2023年度の推移と、県ごとに底の年と増え方が違った点を、起点の違いに注意しながら読み解きます。
 slug: high-school-graduates-advancing-to-university-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

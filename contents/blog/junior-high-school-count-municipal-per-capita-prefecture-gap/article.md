@@ -4,7 +4,7 @@ seoTitle: "中学校数の市区町村ランキング 人口10万人当たりの
 description: 総数で1位の神奈川県横浜市は、人口10万人当たりでは1112位にとどまりました。総数の上位と人口当たりの上位がどれだけ入れ替わるかを、2024年度の1198市区町村で確かめます。
 slug: junior-high-school-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

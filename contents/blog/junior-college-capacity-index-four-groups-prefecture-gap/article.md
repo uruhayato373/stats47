@@ -4,7 +4,7 @@ seoTitle: "短期大学収容力指数 都道府県ランキング｜佐賀県�
 description: 短期大学が多い県ほど収容力が高いとは限りません。短期大学収容力指数と短期大学数を2024年度の47都道府県で比べ、片方だけ中央値を超える12地域の食い違いを読み解きます。
 slug: junior-college-capacity-index-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

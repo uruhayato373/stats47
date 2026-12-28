@@ -4,7 +4,7 @@ seoTitle: "最終学歴が大学・大学院卒の者の割合 都道府県ラ�
 description: 大卒の割合が最も高い東京都は、高校・旧中卒の割合では47位と最も低い県です。2020年の47都道府県で2つの割合の負の関係を確かめ、中央値で分けた4つの型から、片方だけが高い県の多さを読みます。
 slug: final-education-university-graduate-school-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

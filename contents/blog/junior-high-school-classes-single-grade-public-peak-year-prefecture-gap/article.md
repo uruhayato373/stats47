@@ -4,7 +4,7 @@ seoTitle: "中学校学級数（単式学級） 推移 都道府県別 1987年�
 description: 中学校の学級数が増加から減少に転じたのはいつなのか。1975年度から2024年度の推移を、47地域の中央値の山、4県の順位の動き、各県のデータ上のピークからの減り方で読み解きます。
 slug: junior-high-school-classes-single-grade-public-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

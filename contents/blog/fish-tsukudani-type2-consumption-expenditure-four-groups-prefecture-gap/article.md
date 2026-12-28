@@ -4,7 +4,7 @@ seoTitle: "魚介のつくだ煮への支出 都道府県ランキング｜こ�
 description: 魚介のつくだ煮の支出が最も多いのは静岡市ですが、こんぶつくだ煮の購入量が多い市とは重ならない例もあります。2025年の家計調査から、2つの食品の食い違いを県庁所在市ごとに読み解きます。
 slug: fish-tsukudani-type2-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

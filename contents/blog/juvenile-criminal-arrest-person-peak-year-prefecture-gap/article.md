@@ -4,7 +4,7 @@ seoTitle: "少年刑法犯検挙人員 推移 都道府県別 1975年から2023�
 description: 少年の刑法犯検挙人員は、1985年を頂点に47都道府県の中央値が199人まで落ちました。1975年と2023年の比較と、各県のピークからの減り方の違いを、福島県・沖縄県などの推移とあわせて読み解きます。
 slug: juvenile-criminal-arrest-person-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

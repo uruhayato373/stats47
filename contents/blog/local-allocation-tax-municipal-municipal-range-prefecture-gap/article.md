@@ -4,7 +4,7 @@ seoTitle: "地方交付税 市区町村ランキング｜人口1人当たりの�
 description: 同じ県の中で住民1人当たりの地方交付税が50万円超も開く県があります。山口県や東京都を例に、市区町村ごとの差の大きさと読み方を2022年度の数字で確かめます。
 slug: local-allocation-tax-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

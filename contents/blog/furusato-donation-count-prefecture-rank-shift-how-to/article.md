@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税受入件数 都道府県ランキング｜受入�
 description: 件数では下位なのに、受入額では中位に上がる県があります。ふるさと納税受入件数と受入額の2025年度の順位を47都道府県で比べ、相関係数0.80の裏で順位が動く県を、表計算で再現できる手順とともに示します。
 slug: furusato-donation-count-prefecture-rank-shift-how-to
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

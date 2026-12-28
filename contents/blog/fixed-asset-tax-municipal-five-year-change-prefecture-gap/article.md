@@ -4,7 +4,7 @@ seoTitle: "固定資産税 都道府県ランキング 2022年度：全47都道�
 description: 市町村の固定資産税収は2017年度から2022年度に47都道府県すべてで増えました。1位の大阪府と、増減率で上位の沖縄県・福島県を読み解き、増え方の地域差を確かめます。
 slug: fixed-asset-tax-municipal-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

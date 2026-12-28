@@ -4,7 +4,7 @@ seoTitle: "地方消費税交付金 都道府県ランキング｜貸付金と�
 description: 地方消費税交付金で1位の東京都と、貸付金で1位の福岡県は別の県です。2022年度の市町村財政を比べ、順位の差が大きい県を並べ、金額の規模感の違いも確かめます。
 slug: local-consumption-tax-grant-municipal-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

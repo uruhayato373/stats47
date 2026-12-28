@@ -4,7 +4,7 @@ seoTitle: "ガソリンへの支出 推移 都道府県 2000年から2025年の�
 description: 2000年から2025年でガソリンへの支出は47地域すべてで増えましたが、順位は大きく入れ替わりました。鳥取市は21位から2位へ、新潟市は4位から23位へ。県庁所在市の二人以上世帯の値で長い変化を読みます。
 slug: gasoline-consumption-expenditure-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

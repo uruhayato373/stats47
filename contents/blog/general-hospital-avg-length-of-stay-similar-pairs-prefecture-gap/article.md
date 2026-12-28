@@ -4,7 +4,7 @@ seoTitle: "一般病院平均在院日数 都道府県ランキング｜病床�
 description: 在院日数がほぼ同じなのに、病床の埋まり方は11.8ポイントも違う組があります。2023年の一般病院で在院日数が近い81組を調べると、差の中央値は3.1ポイントで、全組の3ポイントと変わりませんでした。
 slug: general-hospital-avg-length-of-stay-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

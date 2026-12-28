@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング(2023年
 description: リハビリテーション科を掲げる診療所は大阪府が1,316施設で1位です。多くの県で病院数を上回る一方、逆転する地域もあります。標榜施設数の差と食い違う県を読み解きます。
 slug: general-clinic-count-rehabilitation-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

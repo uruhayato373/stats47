@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設在所者数 推移 都道府県 1997年か�
 description: 1997年に1位だった福岡県は2023年に9位まで下がりました。介護老人保健施設在所者数の1位が3回交代し、東京都に落ち着くまでを1997年から2023年の推移で確かめます。
 slug: geriatric-health-facility-residents-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

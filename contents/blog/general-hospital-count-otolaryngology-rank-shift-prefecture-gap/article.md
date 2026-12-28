@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般病院数 都道府県ランキング｜診療�
 description: 耳鼻いんこう科の病院数は東京都が157施設で1位です。診療所数との相関は0.94と強い一方、富山県・秋田県・岩手県では順位が16ずれます。2023年の47都道府県で比べます。
 slug: general-hospital-count-otolaryngology-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

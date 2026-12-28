@@ -4,7 +4,7 @@ seoTitle: "生活保護被保護実世帯数 推移 都道府県 1975年度か�
 description: 生活保護を受ける世帯は本当に減り続けたのでしょうか。1975年度から2023年度の生活保護被保護実世帯数を47都道府県で追い、底の時期と増え方に県ごとの違いがあるかを読み解きます。
 slug: households-on-public-assistance-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

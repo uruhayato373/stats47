@@ -4,7 +4,7 @@ seoTitle: "平均余命（男性 0歳時点（平均寿命））の都道府県�
 description: 平均寿命がほぼ同じでも、65歳時点の余命には開きが出ることがあります。2020年の男性の平均寿命と65歳時点の余命を47都道府県で比べ、近い組の差を読み解きます。
 slug: life-expectancy-0-male-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

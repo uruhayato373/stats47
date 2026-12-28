@@ -4,7 +4,7 @@ seoTitle: "住居専用地域面積 都道府県ランキング 広さと割合�
 description: 住居専用地域面積で東京都が1位でも、割合では高知県が8位まで上がります。2023年度の47都道府県で、広さと割合の順位が食い違う県を読み解きます。
 slug: exclusive-residential-district-area-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

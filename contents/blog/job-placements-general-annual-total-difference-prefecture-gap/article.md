@@ -4,7 +4,7 @@ seoTitle: "就職件数（一般）都道府県ランキング 他県への就�
 description: 就職件数（一般）が最も多いのは東京都の35,954件で、そのうち他県への就職は全国3位の4,907件です。47都道府県で他県就職がどれほどあり、差がどう開くのかを比べます。
 slug: job-placements-general-annual-total-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

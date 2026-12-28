@@ -4,7 +4,7 @@ seoTitle: "家族従業者数 都道府県ランキング|雇用者数に対す�
 description: 家族従業者数が雇用者数を上回る県はあるのでしょうか。2020年の47都道府県で、倍率は最大でも青森県の0.08倍でした。東京都や鳥取県の実数から規模の開きを読み解きます。
 slug: family-workers-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

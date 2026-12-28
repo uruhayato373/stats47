@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・金融業、保険業）都道府県ランキ
 description: 金融・保険業の従業者は東京都に極端に集まっています。2021年の民営全体の従業者数と並べて県ごとの開きを調べ、順位が食い違う青森県・長崎県・山口県の読み方も示します。
 slug: finance-insurance-private-employees-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

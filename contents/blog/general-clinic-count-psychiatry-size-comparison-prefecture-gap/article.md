@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜精�
 description: 精神科を標榜する診療所は全47都道府県で病院より多く、東京都は1,531施設で1位です。2023年の診療所数と病院数を比べ、差が小さい高知県などの姿も読み解きます。
 slug: general-clinic-count-psychiatry-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

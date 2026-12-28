@@ -4,7 +4,7 @@ seoTitle: "火災のための消防機関出動回数 都道府県ランキン�
 description: 火災の出動回数で1位の広島県は、出火件数では36位にとどまります。2021年の47都道府県で、出動回数と出火件数の順位がどこでずれるかを比べ、自分の地域の読み方を示します。
 slug: fire-dispatch-for-building-fire-count-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

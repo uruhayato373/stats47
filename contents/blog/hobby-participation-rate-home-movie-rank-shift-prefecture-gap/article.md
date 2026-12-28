@@ -4,7 +4,7 @@ seoTitle: "映画館以外での映画鑑賞をした人の割合 都道府県�
 description: 映画を家で観る人が多い県と美術館に足を運ぶ人が多い県は、同じ顔ぶれではありません。2021年の47都道府県で、鳥取県や千葉県など順位が大きく食い違う県を読み解きます。
 slug: hobby-participation-rate-home-movie-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

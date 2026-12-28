@@ -4,7 +4,7 @@ seoTitle: "消防機関出動回数 推移 都道府県ランキング|1981年�
 description: 消防機関の出動回数は、増え続けてきたわけではありません。1981年から2021年の40年間で、人口10万人当たりの出動回数が都道府県ごとにどう動いたかを、京都府・山口県・福島県の推移とあわせて読み解きます。
 slug: fire-department-dispatch-count-per-100-thousand-people-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "着工新設持ち家住宅の床面積 都道府県ランキング�
 description: 新築の持ち家は、どの県でも貸家より50ｍ2以上広く着工されています。2024年度の着工新設持ち家住宅の床面積で1位の福井県を起点に、貸家との差が地域でどこまで開くかを読み解きます。
 slug: floor-area-new-owner-dwelling-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

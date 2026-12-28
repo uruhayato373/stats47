@@ -4,7 +4,7 @@ seoTitle: "灯油消費量 都道府県ランキング: 数量と支出の順位
 description: 灯油を多く使う街は支出も多いのか。2025年の県庁所在市の二人以上世帯で量と支出の順位を比べると、31市は同じ順位で、最大の食い違いは大分市の5でした。
 slug: kerosene-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

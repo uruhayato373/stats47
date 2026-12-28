@@ -4,7 +4,7 @@ seoTitle: "火災死亡者数 推移 都道府県別 1975年から2023年の中�
 description: 火災で亡くなる人は減っているのか。1975年から2023年の火災死亡者数を都道府県別にたどり、中央値のピークと、減り方が大きく違う県を明らかにします。
 slug: fire-deaths-per-100k-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

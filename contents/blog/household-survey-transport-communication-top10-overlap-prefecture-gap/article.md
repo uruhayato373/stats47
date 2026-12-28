@@ -4,7 +4,7 @@ seoTitle: "交通・通信支出 都道府県ランキング 2024年｜食料支
 description: 交通・通信費が高い県は食費も高いとは限りません。2024年の二人以上世帯で、鳥取県は交通・通信支出1位でも食料支出は30位でした。両者の順位の食い違いを読み解きます。
 slug: household-survey-transport-communication-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

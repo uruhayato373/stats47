@@ -4,7 +4,7 @@ seoTitle: "一般診療所数の市区町村ランキング 人口1万人当た�
 description: 診療所の総数で上位の大都市は、人口当たりでは順位が大きく入れ替わります。人口1万人以上の1209市区町村を総数と人口当たりで比べ、医療アクセスの見え方の違いを明らかにします。
 slug: general-clinic-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

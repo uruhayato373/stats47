@@ -4,7 +4,7 @@ seoTitle: "映画館での映画鑑賞をした人の割合｜都道府県ラン
 description: 映画館に行く人の割合は東京都が37.4％で1位、岩手県は19.2％でした。映画館と映画館以外の鑑賞で、中央50%の幅がどれだけ違うかを2021年の社会生活基本調査から比べます。
 slug: hobby-participation-rate-cinema-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

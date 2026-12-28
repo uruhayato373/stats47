@@ -4,7 +4,7 @@ seoTitle: "1住宅当たり延べ面積 市区町村別ランキング｜県内�
 description: 同じ県の中で、住宅の広さがここまで違う県があります。1住宅当たり延べ面積を1059市区町村で比べ、県内の差が大きい石川県・兵庫県・秋田県と、差が小さい宮崎県の違いを読み解きます。
 slug: housing-floor-area-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "魚介の缶詰への支出 都道府県ランキング 生鮮魚介�
 description: 魚介の缶詰で1位の那覇市は、生鮮魚介では47位でした。2025年の家計調査から、缶詰と生鮮の支出が食い違う市と、そうでない市を読み解きます。
 slug: fish-canned-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

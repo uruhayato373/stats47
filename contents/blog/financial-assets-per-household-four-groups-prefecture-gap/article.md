@@ -4,7 +4,7 @@ seoTitle: "金融資産残高 都道府県ランキング｜住宅・土地の�
 description: 金融資産が多い県は住宅・土地の負債も多いのでしょうか。2024年の金融資産残高1位は奈良県で、両方が中央値を超える県は16ある一方、徳島県のように資産9位で負債47位の県もあります。重なる県と食い違う県を確かめます。
 slug: financial-assets-per-household-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

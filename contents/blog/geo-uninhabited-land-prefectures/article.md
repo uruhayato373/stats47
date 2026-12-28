@@ -4,7 +4,7 @@ seoTitle: "人が住んでいない土地の割合を都道府県別に比較（
 description: 国土の半分以上に人が住んでいない現実があります。500m四方の区画で、2020年の都道府県別の割合と2050年までの増え方を見て、地域ごとの傾向を明らかにします。
 slug: geo-uninhabited-land-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

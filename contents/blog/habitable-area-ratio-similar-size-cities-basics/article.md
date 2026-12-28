@@ -4,7 +4,7 @@ seoTitle: "可住地面積割合 市区町村ランキング 人口10万人台�
 description: 人口がほぼ同じでも、可住地面積の割合は100％から13.6％まで開きます。人口10万人以上15万人未満の97市区で、上位と下位の顔ぶれ、規模別の分布の読み方を整理します。
 slug: habitable-area-ratio-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

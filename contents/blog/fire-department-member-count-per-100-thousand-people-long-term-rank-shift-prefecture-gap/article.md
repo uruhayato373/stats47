@@ -4,7 +4,7 @@ seoTitle: "消防吏員数 推移 都道府県別 1975年度から2022年度の�
 description: 1975年度に43位だった和歌山県は、2022年度に7位へ上がりました。人口10万人当たりの消防吏員数が47年でどう変わり、どの県が順位を動かしたのかを読み解きます。
 slug: fire-department-member-count-per-100-thousand-people-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

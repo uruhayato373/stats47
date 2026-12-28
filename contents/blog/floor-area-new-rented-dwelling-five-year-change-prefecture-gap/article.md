@@ -4,7 +4,7 @@ seoTitle: "着工新設貸家住宅の床面積 都道府県ランキング｜20
 description: 新築貸家の1住宅当たり床面積は、5年で28地域が縮みました。2024年度の1位は奈良県の60.2ｍ2。中央値の動きと、増減が大きい県を読み解きます。
 slug: floor-area-new-rented-dwelling-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

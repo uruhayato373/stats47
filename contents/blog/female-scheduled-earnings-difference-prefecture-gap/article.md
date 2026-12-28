@@ -4,7 +4,7 @@ seoTitle: "女性所定内給与額 都道府県ランキング 男性との差�
 description: 女性所定内給与額は2023年に全47都道府県で男性所定内給与額を下回りました。差が最大の東京都と最小の岩手県を実数で比べ、男性の水準と差の額の対応を読み解きます。
 slug: female-scheduled-earnings-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

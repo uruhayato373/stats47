@@ -4,7 +4,7 @@ seoTitle: "ハンバーグへの支出 推移 都道府県 底の年と伸びの
 description: 2002年に中央値が845円まで落ち込んだハンバーグへの支出は、2025年に1,650円へ戻りました。2000年から2025年の変化と、伸びた市・伸び悩んだ市の違いを読み解きます。
 slug: hamburg-steak-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

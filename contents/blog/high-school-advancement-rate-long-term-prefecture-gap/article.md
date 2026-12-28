@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者の進学率 推移 都道府県ランキング�
 description: 全国の都道府県で進学率は上がりましたが、県の差は縮んだのでしょうか。2000年度から2023年度の23年間の変化を、京都府・東京都・沖縄県を例に読み解きます。
 slug: high-school-advancement-rate-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

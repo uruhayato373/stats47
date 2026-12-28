@@ -4,7 +4,7 @@ seoTitle: "火災保険保険金支払金額 都道府県ランキング｜金�
 description: 火災保険の支払金額が近い県どうしは、多くの組で支払件数も近い値です。ただし千葉県と東京都は金額がほぼ並ぶのに件数が大きく開きます。2023年度の都道府県別データで、1件当たり支払額の違いまで確かめます。
 slug: fire-insurance-claims-paid-amount-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

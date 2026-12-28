@@ -4,7 +4,7 @@ seoTitle: "生鮮果物消費量 都道府県別 2025年｜野菜と逆に動い
 description: 野菜の購入量は2020年から2025年に47市すべてで減りました。その中で果物が増えた奈良市・長崎市・佐賀市を、2025年のランキングと散布図で確かめます。
 slug: fresh-fruits-group-consumption-fresh-vegetables-consumption-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

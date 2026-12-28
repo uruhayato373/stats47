@@ -4,7 +4,7 @@ seoTitle: "県外から入院している患者の割合 都道府県ランキ�
 description: 他県から入院患者を集める県と、住民が他県へ入院に出る県は同じなのでしょうか。2023年の患者調査をもとに、鳥取県や島根県の食い違いを両方の指標で読み解きます。
 slug: inpatients-from-outside-prefecture-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

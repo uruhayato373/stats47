@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（サッカー部）都道�
 description: サッカー部で1位の茨城県は、ソフトテニス部でも2位でした。ただし和歌山県や高知県のように順位が大きく食い違う県もあります。2025年度の47都道府県で2競技の部員数を比べます。
 slug: junior-high-club-per100-soccer-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

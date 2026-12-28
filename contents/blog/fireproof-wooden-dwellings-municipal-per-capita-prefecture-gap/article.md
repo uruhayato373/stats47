@@ -4,7 +4,7 @@ seoTitle: "防火木造住宅数の市区町村ランキング｜人口1,000人�
 description: 総数の1位は神奈川県横浜市ですが、人口1,000人当たりでは423位です。2018年の市区町村別データから、総数と人口当たりで上位がどう入れ替わるかを読み解きます。
 slug: fireproof-wooden-dwellings-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "平均余命（女性 0歳時点（平均寿命））の都道府県�
 description: 女性の平均寿命は全県で男性を上回りますが、その差は県によって大きく違います。2020年の都道府県別データから、男女差が最大の沖縄県と最小の滋賀県の違いを読み解きます。
 slug: life-expectancy-0-female-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

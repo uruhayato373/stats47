@@ -4,7 +4,7 @@ seoTitle: "水洗化人口比率の都道府県ランキング｜し尿処理人
 description: 最下位の和歌山県は水洗化76.5％で、し尿処理は5位です。2021年度の水洗化人口比率とし尿処理人口比率を重ね、傾向から外れる県と読み方を整理します。
 slug: flush-toilet-population-ratio-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

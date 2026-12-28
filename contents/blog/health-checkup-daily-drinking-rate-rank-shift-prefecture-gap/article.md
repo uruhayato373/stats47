@@ -4,7 +4,7 @@ seoTitle: "お酒を毎日飲む人の割合 都道府県ランキング|間食�
 description: 毎日お酒を飲む人が最も多い秋田県は、間食や甘い飲み物では31位でした。2023年度の特定健診の質問票から、飲酒と間食の順位が県ごとにどれだけ食い違うかを比べます。
 slug: health-checkup-daily-drinking-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

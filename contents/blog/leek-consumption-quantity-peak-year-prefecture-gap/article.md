@@ -4,7 +4,7 @@ seoTitle: "ねぎ消費量 推移 都道府県別 2007年から2025年の変化�
 description: ねぎの購入量は2007年から2025年にかけて、ほとんどの市で減りました。中央値が一時的に高かった2009年、低い水準が目立つ2018年以降、4市の動き方の違い、ピークからの減り方の差を、県庁所在市の二人以上世帯の値で読み解きます。
 slug: leek-consumption-quantity-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者のうち進学者数 都道府県ランキン�
 description: 進学者が就職者を上回らない県は47都道府県のどこにもありません。2023年度の高校卒業後の進学者数1位は東京都で、就職者数との差や倍率が県でどう違うかを比べます。
 slug: high-school-graduates-advancing-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

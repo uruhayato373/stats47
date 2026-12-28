@@ -4,7 +4,7 @@ seoTitle: "地方税割合 推移 都道府県 1975年度から2022年度の山�
 description: 地方税割合の山はいつ来て、いつ下がり始めたのか。47都道府県の中央値は2008年度に頂点を迎えましたが、県ごとのピークは1988年度から2022年度まで散らばります。1975年度から2022年度の長い変化を読みます。
 slug: local-tax-ratio-pref-finance-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

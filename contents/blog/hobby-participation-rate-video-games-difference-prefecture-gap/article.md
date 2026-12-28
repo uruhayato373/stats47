@@ -4,7 +4,7 @@ seoTitle: "ゲームをした人の割合 都道府県ランキング｜ゲー�
 description: ゲームをした人の割合は47都道府県すべてでマンガを読んだ人の割合を上回ります。2021年の社会生活基本調査から、差が最大の奈良県と最小の長野県まで、地域ごとの開きを読み解きます。
 slug: hobby-participation-rate-video-games-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "葉茎菜消費量 都道府県ランキング|購入量上位と支�
 description: 葉茎菜をたくさん買う街が、たくさん払う街とは限りません。2025年の県庁所在市47市で購入量と支出額の上位を比べ、長野市や東京都区部など食い違う市を実数で確かめます。
 slug: leafy-vegetables-group-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

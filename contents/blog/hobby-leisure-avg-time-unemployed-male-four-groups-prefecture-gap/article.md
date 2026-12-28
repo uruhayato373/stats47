@@ -4,7 +4,7 @@ seoTitle: "趣味・娯楽の平均時間 都道府県ランキング｜3次活�
 description: 趣味の時間が長い県は自由時間も長いのか。男性・非有業者の2021年データで、東京都の118分を起点に、47都道府県の関係と傾向から外れる県を読み解きます。
 slug: hobby-leisure-avg-time-unemployed-male-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

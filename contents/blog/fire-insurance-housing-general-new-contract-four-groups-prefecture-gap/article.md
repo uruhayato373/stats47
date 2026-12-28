@@ -4,7 +4,7 @@ seoTitle: "火災保険住宅物件・一般物件新契約件数 都道府県�
 description: 火災保険の新規契約が多い県は支払も多いのか。2023年度の47都道府県で、秋田県は新規契約件数が42位なのに保険金支払金額は10位でした。中央値を境に分かれる8県を含め、2指標の重なりと外れ方を示します。
 slug: fire-insurance-housing-general-new-contract-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

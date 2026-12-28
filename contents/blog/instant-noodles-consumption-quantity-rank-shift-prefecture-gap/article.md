@@ -4,7 +4,7 @@ seoTitle: "即席麺消費量 都道府県ランキング｜購入量と支出�
 description: 即席麺を多く買う市が、多くお金を使う市とは限りません。2025年の県庁所在市の二人以上世帯で、購入量と支出額の順位のずれを前橋市・宮崎市・高知市から読み解きます。
 slug: instant-noodles-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

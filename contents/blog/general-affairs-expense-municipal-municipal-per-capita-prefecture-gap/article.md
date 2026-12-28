@@ -4,7 +4,7 @@ seoTitle: "総務費 市区町村ランキング｜人口1人当たりの総務�
 description: 総務費の総額で1位の市は、人口当たりでは1051位でした。人口1万人以上の1212市区町村で、総数と人口当たりの上位がどれだけ違うかを2022年度の値で確かめます。
 slug: general-affairs-expense-municipal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般診療所准看護師数 推移 都道府県 中央値は2002�
 description: 診療所の准看護師は、1996年と2023年を比べると47都道府県すべてで減っています。1996年から2023年の推移を、中央値の動きと県ごとの減り方から読み解きます。
 slug: general-clinic-assistant-nurse-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

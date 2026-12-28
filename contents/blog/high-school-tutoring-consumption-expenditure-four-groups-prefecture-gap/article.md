@@ -4,7 +4,7 @@ seoTitle: "高校補習教育・予備校への支出 都道府県ランキン�
 description: 予備校代1位の千葉市は教育費も3位と高い一方、和歌山市や神戸市のように順位が大きくずれる市もあります。2025年の家計調査をもとに、予備校代と教育費の関係を散布図と中央値で読み解きます。
 slug: high-school-tutoring-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

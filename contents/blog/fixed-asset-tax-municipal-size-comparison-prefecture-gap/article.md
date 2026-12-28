@@ -4,7 +4,7 @@ seoTitle: "固定資産税 都道府県ランキング2022年度｜市町村民�
 description: 東京都の固定資産税は市町村民税の0.20倍にとどまります。一方、倍率の中央値は1.06倍です。2022年度の47都道府県で、2つの税の大小が入れ替わる地域と差の幅を確かめます。
 slug: fixed-asset-tax-municipal-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

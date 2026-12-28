@@ -4,7 +4,7 @@ seoTitle: "投資的経費の割合 推移 都道府県ランキング｜1993年
 description: 歳出に占める投資的経費の割合は、ある年を境に増加から減少へ向きを変えました。1975年度から2022年度の中央値の動きと、県ごとにピークの年が違う点、2022年度に1位へ並んだ福井県と佐賀県の位置を読み解きます。
 slug: investment-expenditure-ratio-pref-finance-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "緊急避難場所まで500m未満の世帯の割合 市区町村別�
 description: 同じ県の中で、避難場所が近い世帯の割合は最大94.2ポイントも開きます。2023年の1058市区町村を比べ、県内の差が大きい県と小さい県の違いを読み解きます。
 slug: evacuation-site-within-500m-household-ratio-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

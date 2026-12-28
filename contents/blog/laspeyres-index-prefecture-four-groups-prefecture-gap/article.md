@@ -4,7 +4,7 @@ seoTitle: "ラスパイレス指数 都道府県ランキング 2024年｜給与
 description: 指数の1位は静岡県の102.2指数でした。給与月額は高いのに指数が低い県は、徳島県や愛媛県のように実際にあります。2024年の県の一般行政職の2指標を中央値で分け、食い違う県を読み解きます。
 slug: laspeyres-index-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

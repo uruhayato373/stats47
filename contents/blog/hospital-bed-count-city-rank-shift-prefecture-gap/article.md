@@ -4,7 +4,7 @@ seoTitle: "病院病床数（市区町村）の都道府県ランキング｜公
 description: 病院病床数が多い県ほど公立の病床も多いとは限りません。2023年の茨城県と栃木県の大きな食い違いを、47都道府県の順位で確かめます。
 slug: hospital-bed-count-city-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

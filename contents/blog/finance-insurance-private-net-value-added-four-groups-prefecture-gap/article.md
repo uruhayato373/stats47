@@ -4,7 +4,7 @@ seoTitle: "業種別の純付加価値額（民営・金融業、保険業）都
 description: 金融・保険業の大きい県は農林漁業も大きいのか。2020年の47都道府県で、上位の顔ぶれは重ならず、中央値の同じ側の県は多い一方、金額の関係はほぼ見えないことを示します。
 slug: finance-insurance-private-net-value-added-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

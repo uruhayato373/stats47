@@ -4,7 +4,7 @@ seoTitle: "平均余命（男性 65歳時点）都道府県ランキング｜女
 description: 男性は全47都道府県で女性より平均余命が短い状況です。2020年の65歳時点の男女差を比べ、差が最小の滋賀県と最大の青森県・高知県の違いを読み解きます。
 slug: life-expectancy-65-male-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

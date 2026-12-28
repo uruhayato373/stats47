@@ -4,7 +4,7 @@ seoTitle: "流入人口比率 推移 都道府県別 1975年から2020年の変�
 description: 他の地域から通勤・通学で来る人の割合は、1975年から2020年に47都道府県すべてで上がりました。東京都の1位は動かず、福島県や佐賀県は順位を上げています。45年の変化と地域差を読み解きます。
 slug: inflow-population-ratio-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

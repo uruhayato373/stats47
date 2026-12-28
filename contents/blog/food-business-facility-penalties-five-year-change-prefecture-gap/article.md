@@ -4,7 +4,7 @@ seoTitle: "食品営業施設処分件数 都道府県ランキング｜大阪�
 description: 大阪府は2020年度に497件で1位でしたが、2015年度の732件からは減っています。5年間で39地域が減る一方、千葉県や岐阜県は増えました。増減の地域差と途中年の動きを読み解きます。
 slug: food-business-facility-penalties-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

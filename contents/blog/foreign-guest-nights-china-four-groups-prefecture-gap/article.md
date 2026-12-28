@@ -4,7 +4,7 @@ seoTitle: "外国人延べ宿泊者数 都道府県ランキング: 旅館の延
 description: 中国からの宿泊が最も多い東京都は、旅館の延べ宿泊者数では40位にとどまります。2024年の47都道府県で2つの指標の食い違いを調べ、中国からの宿泊が多い県が旅館でも多いのかを確かめます。
 slug: foreign-guest-nights-china-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

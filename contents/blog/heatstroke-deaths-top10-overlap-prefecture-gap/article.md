@@ -4,7 +4,7 @@ seoTitle: "熱中症による死亡数（人口動態統計（確定数））都
 description: 熱中症の死亡数が最多の東京都は、人口当たりでは8位にとどまります。2024年の実数と人口10万人当たりを比べ、上位が入れ替わる県と重なる県を読み解きます。
 slug: heatstroke-deaths-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

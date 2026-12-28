@@ -4,7 +4,7 @@ seoTitle: "病院病床数（市区町村）の市区町村ランキング 上�
 description: 病院病床数の上位100市区町村は、東京都13、大阪府9と一部の都道府県に集まっています。2023年の病院病床数（市区町村）から、上位100の都道府県別の数と、県内で上位に入る市区町村の割合、上位10の顔ぶれを読み解きます。
 slug: hospital-bed-count-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

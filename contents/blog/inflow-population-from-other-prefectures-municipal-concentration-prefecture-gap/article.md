@@ -4,7 +4,7 @@ seoTitle: "流入人口（他県に常住）の市区町村ランキング｜県
 description: 他県から通勤・通学で来る人は、県内の1つの市に集中するのか、それとも散らばるのか。2020年の流入人口を1741市区町村で比べ、京都府と千葉県の対照的な姿を読み解きます。
 slug: inflow-population-from-other-prefectures-municipal-concentration-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

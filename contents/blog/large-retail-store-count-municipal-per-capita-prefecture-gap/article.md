@@ -4,7 +4,7 @@ seoTitle: "大型小売店数 市区町村ランキング【2021年】人口1万
 description: 総数1位の大阪市は人口当たりでは156位にとどまります。大型小売店数を市区町村別に、総数と人口1万人当たりで比べ、順位がどれだけ入れ替わるかを明らかにします。
 slug: large-retail-store-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "教養娯楽用品修理代への支出 都道府県ランキング �
 description: 教養娯楽用品修理代で1位の長崎市は、耐久財修理代では45位でした。2025年の家計調査から、両者の差が県庁所在市でどう違うかを読み解きます。
 slug: entertainment-goods-repair-consumption-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

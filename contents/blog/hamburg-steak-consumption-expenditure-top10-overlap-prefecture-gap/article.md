@@ -4,7 +4,7 @@ seoTitle: "ハンバーグへの支出 都道府県ランキング 2025年｜ハ
 description: ハンバーグに多く使う都市は、ハンバーガーにも多く使うとは限りません。2025年の家計調査で、両方の上位10位に入る都市は那覇市だけで、徳島市や宮崎市のように順位が大きく食い違う都市もあります。
 slug: hamburg-steak-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

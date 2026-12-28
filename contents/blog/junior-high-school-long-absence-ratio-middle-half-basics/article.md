@@ -4,7 +4,7 @@ seoTitle: "不登校による中学校長期欠席生徒比率 都道府県ラ�
 description: 不登校による中学校長期欠席生徒比率は宮城県が1位で、最下位の福井県とは1.70倍の差です。この倍率は両端の2県の値で決まります。中央50%の幅で、長期欠席全体と地域差の広さを比べます。
 slug: junior-high-school-long-absence-ratio-middle-half-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

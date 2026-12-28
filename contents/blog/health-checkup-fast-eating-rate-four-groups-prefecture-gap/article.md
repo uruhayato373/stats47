@@ -4,7 +4,7 @@ seoTitle: "食べる速度が速い人の割合 都道府県別ランキング�
 description: 食べる速度が速い人が最も多い広島県と、喫煙者が最も多い北海道は同じ顔ぶれではありません。2023年度の特定健診データで、食べる速さと喫煙の重なりと食い違う県を読み解きます。
 slug: health-checkup-fast-eating-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

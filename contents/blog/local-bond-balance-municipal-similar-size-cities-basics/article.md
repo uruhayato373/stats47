@@ -4,7 +4,7 @@ seoTitle: "地方債現在高 市区町村ランキング 人口10万〜15万人
 description: 人口がほぼ同じでも、住民1人当たりの地方債の残高は大きく違います。人口10万人以上15万人未満の99市区を2022年度の値で比べ、最大と最小の開きと読み方を整理します。
 slug: local-bond-balance-municipal-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

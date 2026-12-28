@@ -4,7 +4,7 @@ seoTitle: "生活習慣病健康診断受診延人員 都道府県ランキン�
 description: 生活習慣病健康診断受診延人員で山梨県は2位なのに、国保被保険者数では41位です。2020年度の47都道府県で、上位10位がどこで重なりどこでずれるかを確かめます。
 slug: health-checkup-recipients-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

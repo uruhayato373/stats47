@@ -4,7 +4,7 @@ seoTitle: "日本人人口 推移 都道府県別 ピークの年は1981年か�
 description: 日本人人口は全国一斉には減っていません。1975年から2024年の推移で、県ごとのピークの年が1981年から2024年まで開いていたことを確かめます。
 slug: japanese-population-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

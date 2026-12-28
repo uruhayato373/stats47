@@ -4,7 +4,7 @@ seoTitle: "生しいたけ消費量 都道府県ランキング 購入量と支�
 description: 生しいたけを多く買う市は支出も多いのか。2025年の家計調査で、消費量1位の秋田市と支出1位の宮崎市の違い、青森市や新潟市の順位の食い違いを確かめます。
 slug: fresh-shiitake-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

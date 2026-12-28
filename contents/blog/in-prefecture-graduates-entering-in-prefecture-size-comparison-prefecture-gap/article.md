@@ -4,7 +4,7 @@ seoTitle: "当該県の高校出身者で当該県の大学入学者数 都道�
 description: 県内の大学に進む高校生と他県へ出る高校生では、どちらが多いのでしょうか。2024年度の47都道府県で、県内進学が他県進学を上回るのは8地域でした。人数の多い県と差の大きい県を分けて読み解きます。
 slug: in-prefecture-graduates-entering-in-prefecture-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

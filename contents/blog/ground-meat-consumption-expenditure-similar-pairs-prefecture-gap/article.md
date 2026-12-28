@@ -4,7 +4,7 @@ seoTitle: "合いびき肉への支出 都道府県ランキング 支出が近�
 description: 合いびき肉への支出がほぼ同じでも、買っている量は同じとは限りません。2025年の家計調査をもとに、支出額が近い県庁所在市どうしで購入量に最大604gの差が出る組を読み解きます。
 slug: ground-meat-consumption-expenditure-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

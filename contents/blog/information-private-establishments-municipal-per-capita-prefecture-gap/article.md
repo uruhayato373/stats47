@@ -4,7 +4,7 @@ seoTitle: "情報通信業事業所数（民営）の市区町村ランキング
 description: 情報通信業の事業所は、総数で多い街と人口当たりで多い街がずれます。2021年の市区町村別データから、総数1位の大阪市と人口当たり1位の千代田区の違いを読み解きます。
 slug: information-private-establishments-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

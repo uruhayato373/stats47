@@ -4,7 +4,7 @@ seoTitle: "ねぎ消費量 都道府県ランキング2025｜購入量と支出�
 description: ねぎを最も多く買う市が、最も多くお金をかける市とは限りません。2025年の家計調査から、ねぎ消費量1位の山形市や青森市、盛岡市など、量と支出の順位が食い違う県庁所在市を実数で読み解きます。
 slug: leek-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

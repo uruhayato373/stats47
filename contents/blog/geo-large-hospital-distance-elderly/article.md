@@ -4,7 +4,7 @@ seoTitle: "75歳以上と大きな病院の距離｜200床以上の病院から1
 description: 高齢者ほど病院は遠いのか。75歳以上の7.8%が200床以上の病院から10km超に住むという推計を、総人口との比較と都道府県別の差、2050年の見通しから確かめます。
 slug: geo-large-hospital-distance-elderly
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

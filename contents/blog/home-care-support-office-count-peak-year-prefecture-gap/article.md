@@ -4,7 +4,7 @@ seoTitle: "居宅介護支援事業所数 推移 都道府県 2000年から2023�
 description: 居宅介護支援事業所数は2000年から2023年に47地域すべてで増えました。ただし中央値は2018年が最大です。ピークの年が地域ごとに違う点を読み解きます。
 slug: home-care-support-office-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

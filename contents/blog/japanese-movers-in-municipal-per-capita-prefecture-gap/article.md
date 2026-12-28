@@ -4,7 +4,7 @@ seoTitle: "転入者数 市区町村ランキング 人口1,000人当たりの�
 description: 転入者の総数で並ぶ上位10市と、人口当たりで並ぶ上位10市区町村は、1件も重なりません。2024年の日本人の転入者を市区町村別に比べ、二つの順位がどれだけ入れ替わるかを明らかにします。
 slug: japanese-movers-in-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

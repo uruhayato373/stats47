@@ -4,7 +4,7 @@ seoTitle: "救急自動車数（人口10万人当たり）都道府県ランキ�
 description: 人口10万人当たりの救急車が最も多いのは島根県の12台なのに、総数では35位です。2024年度の47都道府県で、人口当たりと総台数の順位がどれほどずれるかを確かめます。
 slug: fire-department-emergency-car-count-per-100k-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

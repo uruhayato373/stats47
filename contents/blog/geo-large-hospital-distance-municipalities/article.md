@@ -4,7 +4,7 @@ seoTitle: "大きな病院から10km超の市区町村はいくつ？ 200床以�
 description: 住民の全員が大きな病院から遠い町は、全国にどれだけあるのでしょうか。200床以上の病院までの直線距離をもとに、1,692市区町村を県別と人数の両面から整理します。
 slug: geo-large-hospital-distance-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

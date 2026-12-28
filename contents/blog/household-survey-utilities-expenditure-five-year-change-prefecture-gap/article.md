@@ -4,7 +4,7 @@ seoTitle: "光熱・水道支出 都道府県ランキング｜2019年→2024年
 description: 光熱・水道支出は2019年から2024年にかけて47都道府県すべてで増えました。1位は山形県の29,125円です。中央値と広がり、増え方の地域差を読み解きます。
 slug: household-survey-utilities-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

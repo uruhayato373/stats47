@@ -4,7 +4,7 @@ seoTitle: "工業・準工業地域面積 都道府県ランキング｜面積�
 description: 工業・準工業地域面積で6位の神奈川県は、比率では41位です。面積1位の北海道と比率1位の福井県を軸に、2023年度の47都道府県で面積と比率のずれを読み解きます。
 slug: industrial-and-quasi-industrial-area-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

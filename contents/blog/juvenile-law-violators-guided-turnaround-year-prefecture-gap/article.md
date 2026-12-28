@@ -4,7 +4,7 @@ seoTitle: "触法少年補導人員 推移 都道府県 1975年から2023年の�
 description: 触法少年の補導人員は、中央値で見ると2020年に53人まで減りました。1975年から2023年の推移で、底の年の集中と、底から人数でも増えた県の違いを確かめます。
 slug: juvenile-law-violators-guided-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

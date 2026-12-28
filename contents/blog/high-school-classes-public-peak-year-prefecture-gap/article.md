@@ -4,7 +4,7 @@ seoTitle: "高等学校学級数 推移 都道府県 1976年度から2024年度�
 description: 高校の学級数は、47都道府県の中央値で1989年度の1,426学級をピークに2024年度は891学級へ減りました。1976年度から2024年度の推移で、県ごとの転換の年と減り方の違いを読み解きます。
 slug: high-school-classes-public-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

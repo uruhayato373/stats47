@@ -4,7 +4,7 @@ seoTitle: "家族従業者数 市区町村ランキング｜人口1,000人当た
 description: 家族従業者の総数で並ぶ大都市は、人口当たりに直すと順位が大きく下がります。人口1万人以上の1219市区町村で、総数と人口当たりの上位がどう入れ替わるかを明らかにします。
 slug: family-workers-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

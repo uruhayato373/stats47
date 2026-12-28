@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者に占める就職者の割合 都道府県ラ�
 description: 就職者の割合が43位の奈良県が、県外就職の割合では6位に入ります。2023年度の2指標を比べ、順位が同じ地域は2地域にとどまる食い違いと、向きが逆になる県を読み解きます。
 slug: high-school-graduates-job-ratio-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

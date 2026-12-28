@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設在所者数 都道府県ランキング 2023
 description: 老健の在所者が特養を上回るのは徳島県だけです。2023年の47都道府県で老健と特養の差と倍率を比べ、東京都の差の大きさと傾向から外れる県を読み解きます。
 slug: geriatric-health-facility-residents-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

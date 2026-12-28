@@ -4,7 +4,7 @@ seoTitle: "1人当たり最終エネルギー消費量 都道府県ランキン�
 description: 1人当たりで1位の大分県は、総量では15位です。2022年度の47都道府県で、1人当たりの上位から総量の上位をどこまで予想できるかを、順位の重なりと食い違う県から確かめます。
 slug: final-energy-consumption-per-capita-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

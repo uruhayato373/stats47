@@ -4,7 +4,7 @@ seoTitle: "木材生産産出額 都道府県ランキング｜林業産出額�
 description: 木材では37位の新潟県が、林業全体では2位です。2024年の47都道府県で順位差の中央値は4と多くは小さく、大きく動くのは一部の県です。動く県と動かない県を整理します。
 slug: forestry-timber-output-value-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

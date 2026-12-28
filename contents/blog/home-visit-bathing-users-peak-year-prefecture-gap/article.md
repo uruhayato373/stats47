@@ -4,7 +4,7 @@ seoTitle: "訪問入浴介護利用者数 推移 都道府県 2000年から2021�
 description: 訪問入浴介護の利用者数は、中央値で見ると2004年の山から2017年の谷へ下がり、その後は持ち直しました。2000年から2021年の推移と、石川県・沖縄県・奈良県の動きの違いを読み解きます。
 slug: home-visit-bathing-users-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "火災死傷者数 推移 都道府県 1975年から2023年の中央�
 description: 東京都は2023年も火災死傷者数1位ですが、47地域の中央値は2002年に最も高くなり、2023年は下回りました。中央値の山と、県ごとにばらつくピークの年を読み解きます。
 slug: fire-casualties-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

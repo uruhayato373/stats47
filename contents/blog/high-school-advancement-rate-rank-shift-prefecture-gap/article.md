@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者の進学率 都道府県ランキング｜大�
 description: 進学率が高くても進学者数は少ない県があります。2023年度の高等学校卒業者の進学率と大学進学者数を47都道府県で比べ、徳島県や北海道など順位が大きく動く県を読み解きます。
 slug: high-school-advancement-rate-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

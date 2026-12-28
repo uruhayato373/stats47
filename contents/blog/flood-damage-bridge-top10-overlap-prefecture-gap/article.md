@@ -4,7 +4,7 @@ seoTitle: "水害橋梁被害額 都道府県ランキング 2023年 橋と道�
 description: 橋の被害が最大の秋田県は、道路では8位でした。2023年の水害統計から、橋の被害額の上位で道路の上位をどこまで予想できるかを都道府県別に確かめます。
 slug: flood-damage-bridge-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "軽自動車等台数 市区町村ランキング 総数と人口1,00
 description: 総数で1位の市は、人口当たりでは1150位です。軽自動車等台数を総数と人口1,000人当たりで比べ、上位に並ぶ市区町村の顔ぶれがどれだけ入れ替わるかを示します。
 slug: kei-car-count-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

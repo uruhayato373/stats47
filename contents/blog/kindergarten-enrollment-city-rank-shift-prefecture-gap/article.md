@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数 都道府県ランキング｜認定こども�
 description: 幼稚園の在園者が最も多い東京都は、認定こども園では35位にとどまります。2024年度の2つの在園者数を47都道府県で比べ、順位が大きく入れ替わる県と、両方で上位に入る県を明らかにします。
 slug: kindergarten-enrollment-city-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

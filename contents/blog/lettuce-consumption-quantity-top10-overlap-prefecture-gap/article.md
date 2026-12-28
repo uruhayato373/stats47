@@ -4,7 +4,7 @@ seoTitle: "レタス消費量 都道府県ランキング｜購入量と支出�
 description: レタスを多く買う市と、お金を多く使う市は同じなのでしょうか。2025年の家計調査から、消費量と支出額の上位10位の重なりと、福岡市や広島市のように片方だけ上位の市を読み解きます。
 slug: lettuce-consumption-quantity-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

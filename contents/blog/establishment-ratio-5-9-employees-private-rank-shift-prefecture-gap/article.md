@@ -4,7 +4,7 @@ seoTitle: "従業者5～9人の事業所割合 都道府県ランキング｜1�
 description: 5～9人規模の事業所割合が最も高いのは福岡県の20.69％です。1～4人規模が多い県ほど5～9人規模は少ない傾向にあり、順位が大きく食い違う県を2021年のデータで読み解きます。
 slug: establishment-ratio-5-9-employees-private-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

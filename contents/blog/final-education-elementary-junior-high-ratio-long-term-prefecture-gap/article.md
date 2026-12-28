@@ -4,7 +4,7 @@ seoTitle: "最終学歴が小学・中学卒の者の割合 推移 都道府県 
 description: 40年で全47都道府県が下がったのに、県どうしの差は比率で見ると広がりました。最終学歴が小学・中学卒の者の割合を1980年から2020年まで追い、青森県・岩手県・東京都の動きを読みます。
 slug: final-education-elementary-junior-high-ratio-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

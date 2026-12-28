@@ -4,7 +4,7 @@ seoTitle: "大規模盛土造成地にある学校の数と割合を都道府県
 description: 学校の足元にある盛土は、全国でどれほどあるのか。大規模盛土造成地に敷地の代表点が入る学校の数と割合を、都道府県別と校種別に整理し、数と割合で見え方が変わる様子を明らかにします。
 slug: geo-embankment-schools
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

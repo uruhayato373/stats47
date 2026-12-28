@@ -4,7 +4,7 @@ seoTitle: "自分の健康をよい・まあよいと感じる人の割合 都�
 description: 健康と感じる人が最も多い鹿児島県は、悩みやストレスがある人の割合が全国で最も低い県でもありました。2022年の47都道府県を比べ、両指標の上位が重なる県と食い違う県を整理します。
 slug: good-self-rated-health-rate-6plus-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "投資的経費の割合 都道府県ランキング｜割合が近�
 description: 投資的経費の割合が近くても、支出額が大きく離れる県があります。2022年度の47都道府県で、1位の福井県と佐賀県から、埼玉県と東京都の組まで、割合と額の食い違いを読み解きます。
 slug: investment-expenditure-ratio-pref-finance-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

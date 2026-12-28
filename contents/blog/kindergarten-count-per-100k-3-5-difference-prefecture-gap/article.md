@@ -4,7 +4,7 @@ seoTitle: "幼稚園数（3～5歳人口10万人当たり）の都道府県ラ�
 description: 幼稚園の総数で1位の東京都は、3～5歳人口10万人当たりでは27位です。2024年度の2つの順位を比べ、徳島県や愛知県など食い違いの大きい県を読み解きます。
 slug: kindergarten-count-per-100k-3-5-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

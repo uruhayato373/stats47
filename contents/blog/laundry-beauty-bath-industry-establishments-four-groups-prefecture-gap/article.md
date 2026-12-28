@@ -4,7 +4,7 @@ seoTitle: "洗濯・理容・美容・浴場業の事業所数 都道府県ラ�
 description: 洗濯・理容・美容・浴場業の事業所数は、東京都と鳥取県で15.36倍の開きがあります。2021年の事業所数と従業者数が47都道府県でどう重なるか、中央値を基準に読み解きます。
 slug: laundry-beauty-bath-industry-establishments-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

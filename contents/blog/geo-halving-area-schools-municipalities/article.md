@@ -4,7 +4,7 @@ seoTitle: "2050年に小学校の周りの人口が半分以下になる市区�
 description: 小学校の周りから人が大きく減る未来は、全国一律ではありません。公立小学校が5校以上ある996市区町村を対象に、2050年の推計で周りの人口が半分以下になる学校の分布を県別に調べました。
 slug: geo-halving-area-schools-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "住居支出の都道府県ランキング2024年｜食料支出が�
 description: 住居支出が中央値を超えても食料支出は低い県があります。2024年の47都道府県で2つの支出を比べ、北海道や滋賀県の食い違いと、同じ地方に集まる傾向を確かめます。
 slug: household-survey-housing-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

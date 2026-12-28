@@ -4,7 +4,7 @@ seoTitle: "内水面漁業漁獲量 都道府県別ランキング 養殖収獲�
 description: 川や湖の漁獲で全国2位の島根県が養殖では38位、漁獲0トンの鹿児島県が養殖で1位になります。2023年の2つの指標を比べ、順位が入れ替わる地域と傾向から外れる地域を読み解きます。
 slug: inland-fishery-catch-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

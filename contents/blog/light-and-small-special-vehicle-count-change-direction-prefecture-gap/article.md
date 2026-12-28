@@ -4,7 +4,7 @@ seoTitle: "軽自動車及び小型特殊自動車台数 都道府県ランキ�
 description: 原付は47都道府県すべてで減ったのに、軽自動車等は44地域で増えました。2019年度から2024年度の増減の向きを比べ、増減率が大きく食い違う県や、順位が離れる県を示します。
 slug: light-and-small-special-vehicle-count-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

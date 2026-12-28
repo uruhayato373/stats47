@@ -4,7 +4,7 @@ seoTitle: "歩行などの身体活動を1日1時間以上している人の割�
 description: 1日1時間以上歩く人の割合が1位の岩手県は、歩く速度が速い人の割合では29位にとどまります。2023年度の47都道府県で2つの指標の関係と、傾向から外れる県を読み解きます。
 slug: health-checkup-daily-activity-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

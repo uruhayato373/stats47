@@ -4,7 +4,7 @@ seoTitle: "幼稚園教育費 都道府県ランキング 認定こども園教�
 description: 幼稚園の教育費が全国1位でも、認定こども園では下位に回る県があります。2022年度の在園者1人当たりの教育費を47都道府県で比べ、石川県・佐賀県など差の大きい地域を読み解きます。
 slug: kindergarten-education-cost-per-student-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

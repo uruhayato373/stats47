@@ -4,7 +4,7 @@ seoTitle: "消防団・分団数 推移 都道府県別 1975年度から2024年�
 description: 消防団・分団数は49年間で41地域が減りました。県の差は縮んだのか、広がったのか。1975年度から2024年度の中央値と中央50%の幅から読み解きます。
 slug: fire-department-branch-count-per-100-km2-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

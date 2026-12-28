@@ -4,7 +4,7 @@ seoTitle: "2050年に駅の周りの人口が増える県はどこか｜都道�
 description: 2050年、駅の周りで人口が増える場所はごく限られます。1km以内に200人以上が住む8,588駅を都道府県別・市区町村別に調べ、増える駅の偏りを明らかにします。
 slug: geo-railway-station-area-growth
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

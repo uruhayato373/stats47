@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（野球部(軟式)）都道
 description: 野球部(軟式)で1位の秋田県は、サッカー部では47位でした。2025年度の中学部活動100人あたり部員数を2競技で比べ、差が大きい県、そろう県、両方上位の県を数字で読み解きます。
 slug: junior-high-club-per100-baseball-soft-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

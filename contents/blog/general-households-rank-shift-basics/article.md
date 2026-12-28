@@ -4,7 +4,7 @@ seoTitle: "一般世帯数 都道府県ランキング: 世帯数に替えても
 description: 引用する表を替えれば順位が入れ替わるのでは、と不安になる場面があります。2025年の一般世帯数と世帯数を47都道府県で比べ、順位差と値の違い、一般世帯から外れる世帯の扱いを確かめます。
 slug: general-households-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

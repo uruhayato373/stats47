@@ -4,7 +4,7 @@ seoTitle: "乳児服購入数量 都道府県ランキング 2025年｜支出と
 description: 乳児服の購入数量と支出の順位は、2025年の家計調査で最大24ずれます。着数33位で支出9位の横浜市と、着数2位で支出15位の岡山市の食い違いを、散布図と順位差から読み解きます。
 slug: infant-clothes-consumption-quantity-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

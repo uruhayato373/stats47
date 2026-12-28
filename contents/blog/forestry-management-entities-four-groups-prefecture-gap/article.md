@@ -4,7 +4,7 @@ seoTitle: "林業経営体数 都道府県ランキング|農業経営体数と�
 description: 林業経営体数は北海道の3,042経営体に対し、沖縄県は6経営体と507.00倍の開きがあります。農業経営体数と重なる県、林業だけが目立つ県を2025年のデータで確かめます。
 slug: forestry-management-entities-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

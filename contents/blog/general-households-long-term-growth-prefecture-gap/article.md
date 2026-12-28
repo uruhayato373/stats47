@@ -4,7 +4,7 @@ seoTitle: "一般世帯数 推移 都道府県別 1980年から2025年の増え�
 description: 全47都道府県で世帯数は増えたのに、増え方には大きな差があります。1980年から2025年の一般世帯数の推移を、沖縄県・埼玉県・高知県・秋田県を中心に読み解きます。
 slug: general-households-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

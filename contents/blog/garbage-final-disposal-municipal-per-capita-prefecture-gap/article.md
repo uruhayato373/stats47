@@ -4,7 +4,7 @@ seoTitle: "ごみ最終処分量 市区町村ランキング｜人口1,000人当
 description: 総数で首位の大阪市は、人口当たりでは133位にとどまります。2023年度の人口1万人以上の1186市区町村で、総数と人口1,000人当たりの上位がどう入れ替わるかを読み解きます。
 slug: garbage-final-disposal-municipal-per-capita-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

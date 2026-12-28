@@ -4,7 +4,7 @@ seoTitle: "ふるさと納税受入額 市区町村ランキング 人口10万�
 description: 人口がほぼ同じ市でも、ふるさと納税の受入額は最大3215.2倍も開きます。人口10万人以上15万人未満の97市区で、上位と下位の顔ぶれと分布の広がりを読み解きます。
 slug: furusato-donation-amount-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

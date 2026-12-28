@@ -4,7 +4,7 @@ seoTitle: "固定電話通信料への支出 推移 都道府県 ― 2004年か�
 description: 固定電話への支出は2004年から2025年の21年間で47地域すべてが減りました。1位は14回交代し、2025年は山形市が首位です。長い変化と地域差を読みます。
 slug: landline-bill-consumption-expenditure-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高校まで5km超に住む15〜19歳の割合と人数 都道府県�
 description: いちばん近い高校まで5kmを超える区画に住む15〜19歳は全国で239,573人です。割合が高い県と人数が多い県の違いを、都道府県別の推計から明らかにします。
 slug: geo-high-school-distance-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

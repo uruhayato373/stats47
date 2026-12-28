@@ -4,7 +4,7 @@ seoTitle: "漁業就業者数 推移 都道府県ランキング|1975年から20
 description: 北海道は2023年も1位ですが、漁業就業者数の中央値は1979年の7,100人から2023年の1,896人へ下がりました。中央値のピークは1979年でも、県ごとのピークはそろいません。1975年から2023年の違いを読みます。
 slug: fishery-workers-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

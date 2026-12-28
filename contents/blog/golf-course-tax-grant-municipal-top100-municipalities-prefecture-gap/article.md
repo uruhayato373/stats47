@@ -4,7 +4,7 @@ seoTitle: "ゴルフ場利用税交付金 市区町村ランキング 人口1人
 description: 人口1人当たりのゴルフ場利用税交付金が多い市区町村は、特定の県に偏っていました。2022年度の上位100市区町村を県別に読み、埼玉県と栃木県を中心に市区町村の差の読み方を整理します。
 slug: golf-course-tax-grant-municipal-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

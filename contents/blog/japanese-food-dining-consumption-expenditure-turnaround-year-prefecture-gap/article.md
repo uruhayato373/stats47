@@ -4,7 +4,7 @@ seoTitle: "和食への支出 推移 都道府県 ー 2000年から2025年の底
 description: 家計の和食への支出は、中央値で見ると2021年に底を迎え、2025年には2000年の水準を上回りました。2000年から2025年の25年間の変化と、転換の時期が県庁所在市ごとに違う様子を読み解きます。
 slug: japanese-food-dining-consumption-expenditure-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

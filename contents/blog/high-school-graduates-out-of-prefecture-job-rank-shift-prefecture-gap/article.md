@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者に占める県外就職者の割合 都道府�
 description: 高校卒業後の就職で県外へ出る割合が最も高いのは青森県の41.1％です。県内就職者数の順位と比べ、愛知県や奈良県など食い違いが大きい県を2023年度のデータで読み解きます。
 slug: high-school-graduates-out-of-prefecture-job-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

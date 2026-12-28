@@ -4,7 +4,7 @@ seoTitle: "就職件数（一般） 推移 都道府県ランキング｜1975年
 description: 一般職業紹介の就職件数は、中央値で見ると2004年度の24,278件から2024年度の10,855件へ縮みました。1975年度から2024年度の推移と県ごとの違いを読み解きます。
 slug: job-placements-general-annual-total-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

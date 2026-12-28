@@ -4,7 +4,7 @@ seoTitle: "インターネット接続料への支出 推移 都道府県ラン�
 description: 2002年に最大と最小で3.49倍あった県庁所在市のネット接続料支出は、2025年に1.77倍まで縮みました。2002年から2025年の長い変化と、さいたま市・盛岡市・広島市・那覇市の動きを読み解きます。
 slug: internet-fee-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "着工新設持ち家住宅の床面積 推移 都道府県 | 1975年
 description: 新築の持ち家は広くなり続けたわけではありません。1975年度から2024年度の推移で、ピークの年、県ごとの縮み方の違い、1975年度と2024年度で見た県の開きの変化を読み解きます。
 slug: floor-area-new-owner-dwelling-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

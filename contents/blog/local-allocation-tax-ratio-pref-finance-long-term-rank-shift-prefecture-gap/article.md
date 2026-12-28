@@ -4,7 +4,7 @@ seoTitle: "地方交付税割合 推移 都道府県 1975年度から2022年度�
 description: 交付税が歳入に占める割合は、47年で一部の県だけ順位が大きく入れ替わりました。多くの県の順位は小さな動きにとどまります。1975年度と2022年度を比べ、順位を上げた高知県と下げた福島県・沖縄県を実際の値で読み解きます。
 slug: local-allocation-tax-ratio-pref-finance-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

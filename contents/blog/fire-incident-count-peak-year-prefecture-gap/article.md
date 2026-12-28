@@ -4,7 +4,7 @@ seoTitle: "出火件数 推移 都道府県別 1975年から2023年のピーク�
 description: 出火件数は1978年をピークに減ってきましたが、減り方は県で大きく違います。1975年から2023年の推移で、大阪府と大分県の対照を読み解きます。
 slug: fire-incident-count-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

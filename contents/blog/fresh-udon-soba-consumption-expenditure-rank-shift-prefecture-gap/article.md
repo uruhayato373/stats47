@@ -4,7 +4,7 @@ seoTitle: "生うどん・そばへの支出 都道府県ランキング｜外�
 description: 家庭で買う麺と外食で食べる麺は、同じ都市が上位とは限りません。2025年の家計調査で、生うどん・そばへの支出と外食の日本そば・うどんへの支出を比べ、佐賀市・静岡市・津市の食い違いを読み解きます。両者には正の関係もあります。
 slug: fresh-udon-soba-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

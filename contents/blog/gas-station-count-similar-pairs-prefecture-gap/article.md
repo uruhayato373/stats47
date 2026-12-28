@@ -4,7 +4,7 @@ seoTitle: "給油所数 都道府県ランキング|軽自動車及び小型特�
 description: 給油所数がほぼ同じ県どうしでも、軽自動車及び小型特殊自動車台数が最大499,405台開く組があります。2024年度の47都道府県で、近い組の台数差がどれだけ違うかを明らかにします。
 slug: gas-station-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

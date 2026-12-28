@@ -4,7 +4,7 @@ seoTitle: "さやまめ消費量 推移 都道府県ランキング|2007年か�
 description: 2007年から2025年にかけて、47地域すべてでさやまめの購入量が減りました。県庁所在市どうしの差は縮んだのか広がったのかを、新潟市・秋田市・宮崎市・那覇市の動きと中央50%の幅から読み解きます。
 slug: green-beans-consumption-quantity-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "風味調味料への支出 都道府県別ランキング: マヨネ
 description: 風味調味料への支出が全国で最も多いのは福岡市、最も少ないのは佐賀市です。ところがマヨネーズ類では佐賀市が1位でした。2つの調味料の支出が逆向きに動く市を、2025年の家計調査から読み解きます。
 slug: flavor-seasoning-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

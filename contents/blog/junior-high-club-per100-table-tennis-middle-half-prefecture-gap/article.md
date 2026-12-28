@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（卓球部）都道府県�
 description: 卓球部の部員密度は茨城県が9.18人で1位ですが、陸上競技部と比べると地域差の広がり方が違います。2025年度の47都道府県を、中央50%の幅と最大・最小の差から比べます。
 slug: junior-high-club-per100-table-tennis-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

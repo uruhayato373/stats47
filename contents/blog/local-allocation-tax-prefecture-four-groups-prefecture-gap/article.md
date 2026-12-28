@@ -4,7 +4,7 @@ seoTitle: "地方交付税の都道府県ランキング|地方税との比較�
 description: 地方交付税が上位でも地方税が下位の県があります。2022年度の都道府県財政の決算額から、島根県・和歌山県・秋田県など交付税依存が高く税収が小さい県を示します。
 slug: local-allocation-tax-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

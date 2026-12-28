@@ -4,7 +4,7 @@ seoTitle: "消防費の市区町村ランキング:人口1人当たりの消防�
 description: 同じ県の中でも、住民1人当たりの消防費は市区町村で大きく違います。県内の最大と最小の差を47都道府県で比べ、差が大きい県と小さい県を市区町村名で読み解きます。
 slug: fire-service-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

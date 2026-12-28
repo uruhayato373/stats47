@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者のうち短期大学進学者数 推移 都道�
 description: 短大へ進む高校卒業者は、1975年度と比べて47都道府県すべてで減りました。中央値のピークは1992年度の3,348人、2023年度は480人です。ピークからの減り方の差と、ピークの年が異なる3都県の推移を読み解きます。
 slug: high-school-graduates-advancing-to-junior-college-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

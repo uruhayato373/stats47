@@ -4,7 +4,7 @@ seoTitle: "冷凍調理食品への支出 都道府県ランキング 調理食�
 description: 冷凍調理食品への支出が多い市は、調理食品全体の支出も多いとは限りません。2025年の家計調査から、鳥取市や東京都区部など両者の順位が食い違う市と、傾向から外れる市の特徴を読み解きます。
 slug: frozen-food-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

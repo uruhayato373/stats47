@@ -4,7 +4,7 @@ seoTitle: "楽器の演奏をした人の割合 都道府県ランキング｜�
 description: 楽器の演奏で1位の東京都と、コーラス・声楽で上位に並ぶ岩手県。2021年の社会生活基本調査から、2つの音楽活動で順位が大きく入れ替わる県と、ほとんど動かない県を比べます。
 slug: hobby-participation-rate-instrument-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

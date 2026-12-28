@@ -4,7 +4,7 @@ seoTitle: "県内大学入学者割合 推移 都道府県ランキング|1980�
 description: 東京都から北海道、愛知県へと先頭が移った県内大学入学者割合。1980年度から2024年度の44年間で1位は2回交代しました。47都道府県の開きと、各県の動きを読み解きます。
 slug: in-pref-university-entrance-ratio-by-highschool-origin-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

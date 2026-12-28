@@ -4,7 +4,7 @@ seoTitle: "家族従業者数 推移 都道府県ランキング 1977年から20
 description: 家業を手伝う人は、1977年から2022年の45年で全47都道府県が減りました。減り方は沖縄県の-53.6%から山口県の-91.5%まで大きく開いています。
 slug: family-workers-employment-status-survey-long-term-growth-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

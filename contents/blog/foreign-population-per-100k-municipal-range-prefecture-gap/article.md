@@ -4,7 +4,7 @@ seoTitle: "外国人人口（人口10万人当たり）市区町村別｜県内�
 description: 同じ県の中でも、外国人人口の多さは町や村で大きく違います。2020年の人口10万人当たりの値を市区町村別に比べ、県内の差が大きい県と小さい県、両端の差と中央50%の幅で見え方が違う県を読み解きます。
 slug: foreign-population-per-100k-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

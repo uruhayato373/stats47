@@ -4,7 +4,7 @@ seoTitle: "生鮮野菜消費量 都道府県ランキング 果物との比較�
 description: 野菜の購入量が多い市は果物も多いのか。2025年の家計調査で、野菜1位の横浜市から、野菜は少ないのに果物が多い鳥取市まで、47市の食い違いを読み解きます。
 slug: fresh-vegetables-group-consumption-quantity-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

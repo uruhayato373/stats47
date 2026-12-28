@@ -4,7 +4,7 @@ seoTitle: "財政力指数（市町村財政）の市区町村ランキング �
 description: 人口がほぼ同じでも、財政の自前度は最大4.2倍も開きます。人口10万人以上15万人未満の97市区で、財政力指数が高い市と低い市、そして中心の層との開きを比べました。
 slug: fiscal-strength-index-similar-size-cities-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "中学校まで1km未満の世帯の割合 市区町村ランキン�
 description: 子どもの通学距離は住まい選びを左右します。2023年の1034市区町村で、中学校まで1km未満の世帯の割合が高い市区町村がどの県に集まるのかを、上位100の県別の数と上位10の並びから読み解きます。
 slug: junior-high-school-within-1km-household-ratio-top100-municipalities-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "中学校教員数 都道府県ランキング 生徒数が減って�
 description: 中学校の生徒数が減る中で、教員数が増えた地域があります。2019年度から2024年度の増減を47都道府県で比べ、同じ方向に動いた地域と逆に動いた地域を整理します。
 slug: junior-high-school-teachers-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

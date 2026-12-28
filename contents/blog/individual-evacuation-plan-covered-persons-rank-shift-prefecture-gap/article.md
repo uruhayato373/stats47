@@ -4,7 +4,7 @@ seoTitle: "個別避難計画が作成された人数 都道府県ランキン�
 description: 個別避難計画の人数で1位の東京都は、作成率では21位でした。人数と作成率に替えると47地域の順位がどれだけ動くかを、2026年4月1日現在の数字で確かめます。
 slug: individual-evacuation-plan-covered-persons-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

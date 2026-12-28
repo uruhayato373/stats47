@@ -4,7 +4,7 @@ seoTitle: "総務費の市区町村ランキング｜人口1人当たりの総�
 description: 同じ県の中で、人口1人当たりの総務費が最大128.2万円も開く県がありました。2022年度の市区町村データから、県内の差が大きい県と小さい県、その読み方を明らかにします。
 slug: general-affairs-expense-municipal-municipal-range-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

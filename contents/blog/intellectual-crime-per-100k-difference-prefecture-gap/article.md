@@ -4,7 +4,7 @@ seoTitle: "知能犯認知件数 都道府県ランキング｜検挙件数と�
 description: 2023年の知能犯認知件数は東京都が1位です。47都道府県すべてで認知件数が検挙件数を上回り、倍率は群馬県の1.30倍から茨城県の4.86倍まで開きます。差と倍率を県ごとに読み解きます。
 slug: intellectual-crime-per-100k-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

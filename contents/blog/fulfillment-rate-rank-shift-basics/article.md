@@ -4,7 +4,7 @@ seoTitle: "充足率 都道府県ランキング2021年度|有効求人倍率と
 description: 充足率で1位の長崎県は、有効求人倍率では31位にとどまります。2021年度の2指標を47都道府県で比べ、順位が大きく動く県と動かない県を読み分けます。
 slug: fulfillment-rate-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

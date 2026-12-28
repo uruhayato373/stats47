@@ -4,7 +4,7 @@ seoTitle: "FIT・FIP再エネ導入設備容量（新規認定分）都道府県
 description: 再エネ設備の新規認定分は茨城県が1位ですが、旧制度移行分では16位にとどまります。47都道府県の2つの容量を比べ、差の大きさと順位の入れ替わりを読み解きます。
 slug: fit-fip-new-approved-installed-capacity-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

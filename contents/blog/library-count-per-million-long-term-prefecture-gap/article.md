@@ -4,7 +4,7 @@ seoTitle: "図書館数 推移 都道府県別 1975年から2021年の県差の�
 description: 図書館数の1位は山梨県でも、県どうしの差は縮んだのでしょうか。1975年から2021年の46年間の推移で、中央値に対する差の割合と、館数の幅そのものの動きを分けて確かめます。
 slug: library-count-per-million-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

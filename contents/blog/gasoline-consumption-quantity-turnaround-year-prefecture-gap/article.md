@@ -4,7 +4,7 @@ seoTitle: "ガソリン消費量 推移 都道府県ランキング｜2007年か
 description: 2007年から2025年のガソリン購入量は、中央値で2020年に底を打ち、その後に戻りました。県庁所在市の動きは一様ではなく、増えた市と減った市が分かれます。
 slug: gasoline-consumption-quantity-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

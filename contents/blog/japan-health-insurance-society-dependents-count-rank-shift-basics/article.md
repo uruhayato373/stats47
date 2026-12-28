@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険被扶養者数 都道府�
 description: 被扶養者数で6位の神奈川県が、人口千人当たり加入者数では46位まで下がります。2023年度の協会けんぽ被扶養者数と人口千人当たり加入者数の順位を比べ、人数の多さと人口に対する加入の厚みが別のものであることを確かめます。
 slug: japan-health-insurance-society-dependents-count-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

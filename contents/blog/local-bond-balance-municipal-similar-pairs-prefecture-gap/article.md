@@ -4,7 +4,7 @@ seoTitle: "地方債現在高 都道府県ランキング 2022年度｜残高が
 description: 地方債現在高は神奈川県が最多でも、残高が近い県の当年の借入額が同じとは限りません。多くの組は差が小さい一方、新潟県と静岡県のように大きく開く組もあり、47都道府県で確かめます。
 slug: local-bond-balance-municipal-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

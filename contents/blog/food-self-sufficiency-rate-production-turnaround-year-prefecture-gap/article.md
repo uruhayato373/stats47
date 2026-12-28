@@ -4,7 +4,7 @@ seoTitle: "生産額ベースの食料自給率 推移 都道府県｜1998年度
 description: 回復は、どの県にも同じ形では届いていません。生産額ベースの食料自給率について、1998年度から2024年度の中央値の底と、県ごとの底の年、底からの戻り方の違いを読み解きます。
 slug: food-self-sufficiency-rate-production-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

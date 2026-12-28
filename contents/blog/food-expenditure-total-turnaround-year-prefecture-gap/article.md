@@ -4,7 +4,7 @@ seoTitle: "食料費 推移 都道府県 2000年から2025年の底と回復の�
 description: 食料費の中央値は2011年に底を打ち、2025年は2000年を上回りました。県庁所在市ごとに底の年も増え方も大きく異なる実態を、2000年から2025年の推移で読み解きます。
 slug: food-expenditure-total-turnaround-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

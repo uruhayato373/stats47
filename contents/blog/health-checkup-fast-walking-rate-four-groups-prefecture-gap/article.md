@@ -4,7 +4,7 @@ seoTitle: "同年代の同性より歩く速度が速い人の割合 都道府�
 description: 歩く速度が速い人の割合で1位の東京都は、睡眠で休養がとれている人の割合では31位でした。2023年度の特定健診の回答をもとに、2つの指標のずれを47都道府県で確かめます。
 slug: health-checkup-fast-walking-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

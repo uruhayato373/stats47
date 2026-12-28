@@ -4,7 +4,7 @@ seoTitle: "借家住宅の延べ面積 都道府県ランキング｜借家が�
 description: 借家の広さがほぼ同じ県どうしでも、持ち家の広さは中央値で13.05㎡、最大で61.5㎡の差が残ります。借家住宅の延べ面積が近い県で持ち家住宅の延べ面積がどう違うかを、2023年のデータで確かめます。
 slug: floor-area-per-dwelling-rented-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

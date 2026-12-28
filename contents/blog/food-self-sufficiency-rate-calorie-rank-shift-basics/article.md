@@ -4,7 +4,7 @@ seoTitle: "食料自給率（カロリーベース）都道府県ランキング
 description: カロリーベースで20〜62％でも、生産額ベースでは3位に上がる県があります。2024年度の食料自給率を2つの物差しで比べ、長崎県・宮崎県・高知県などの順位の食い違いを読み解きます。
 slug: food-self-sufficiency-rate-calorie-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

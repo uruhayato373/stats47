@@ -4,7 +4,7 @@ seoTitle: "林業経営体の内部労働者数 都道府県別ランキング�
 description: 林業の内部労働者が雇用者を最も上回る長野県は2,524人差。一方で雇用者のほうが多い地域も9あります。2025年の都道府県別に、人数の差と倍率で担い手の構成を比べます。
 slug: forestry-internal-workers-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

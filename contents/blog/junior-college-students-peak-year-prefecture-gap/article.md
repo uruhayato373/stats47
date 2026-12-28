@@ -4,7 +4,7 @@ seoTitle: "短期大学学生数 推移 都道府県 ランキング|1975年度�
 description: 短大の学生数は、ピークの後に大きく減りました。1975年度から2024年度の長い変化と、都道府県ごとの減り方の差を、東京都・茨城県・大分県・島根県の例とあわせて読み解きます。
 slug: junior-college-students-peak-year-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

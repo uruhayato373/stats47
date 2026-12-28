@@ -4,7 +4,7 @@ seoTitle: "鉄道の駅から5km超に住む人の割合を都道府県別に比
 description: 駅から遠い場所に暮らす人は、県によって大きく偏っています。2020年の全国6.7%を軸に、都道府県と市区町村の違いを分析で明らかにします。
 slug: geo-railway-station-distance-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

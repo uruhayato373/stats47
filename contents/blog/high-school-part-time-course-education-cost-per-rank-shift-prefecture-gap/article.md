@@ -4,7 +4,7 @@ seoTitle: "在学者1人当たり学校教育費（高等学校・定時制）�
 description: 定時制の1人当たり教育費は、1位の佐賀県と最下位の福岡県で4.26倍開きます。全日制との順位の食い違いから、自分の県の読み方を整理します。
 slug: high-school-part-time-course-education-cost-per-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

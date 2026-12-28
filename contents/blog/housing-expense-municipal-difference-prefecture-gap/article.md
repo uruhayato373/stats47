@@ -4,7 +4,7 @@ seoTitle: "住宅費の都道府県ランキング｜教育費との差と倍率
 description: 住宅費が教育費を上回る県は1つもありません。2022年度の市町村財政で、住宅費1位の大阪府や、倍率が最大の北海道、最小の千葉県の違いを読み解きます。
 slug: housing-expense-municipal-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

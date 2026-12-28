@@ -4,7 +4,7 @@ seoTitle: "健康寿命（女性）都道府県ランキング｜男性との差
 description: 健康寿命（女性）は全47都道府県で男性を上回りますが、差は山口県の4.42年から神奈川県の1.43年まで開きます。2022年の男女差を県ごとに読み解きます。
 slug: healthy-life-expectancy-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

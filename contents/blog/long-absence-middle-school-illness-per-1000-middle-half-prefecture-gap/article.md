@@ -4,7 +4,7 @@ seoTitle: "病気による中学校長期欠席生徒比率 都道府県ラン�
 description: 岡山県は中学校の病気による長期欠席が生徒千人当たり34.5で1位です。最大と最小の差は中学校のほうが大きい一方、中央値に対する広がりは小学校のほうが大きく、その違いを2023年度の数値で確かめます。
 slug: long-absence-middle-school-illness-per-1000-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

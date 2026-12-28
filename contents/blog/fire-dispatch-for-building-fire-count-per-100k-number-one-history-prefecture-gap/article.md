@@ -4,7 +4,7 @@ seoTitle: "火災のための消防機関出動回数 推移 都道府県別 197
 description: 火災のための消防機関出動回数の1位は、1975年から2021年のデータがある年で23回入れ替わりました。2021年は広島県が1位です。長い変化と県ごとの違いを読み解きます。
 slug: fire-dispatch-for-building-fire-count-per-100k-number-one-history-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "女子用学校制服購入数量 都道府県ランキング 男子�
 description: 徳島市は女子用で1位なのに男子用では43位です。2025年の学校制服購入数量を女子用と男子用で並べ、順位差が大きい市の値の開きと、0着の同順位の影響を読みます。
 slug: girls-school-uniform-consumption-quantity-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

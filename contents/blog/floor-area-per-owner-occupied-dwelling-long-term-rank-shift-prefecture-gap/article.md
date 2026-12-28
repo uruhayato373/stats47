@@ -4,7 +4,7 @@ seoTitle: "持ち家の1住宅当たり延べ面積 推移 都道府県 1978年�
 description: 持ち家は1978年から2023年で全47都道府県が広くなりました。順位が10以上動いたのは3地域で、徳島県の上昇と兵庫県の下降が目立ちます。長い変化から読み解きます。
 slug: floor-area-per-owner-occupied-dwelling-long-term-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

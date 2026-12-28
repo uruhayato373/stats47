@@ -4,7 +4,7 @@ seoTitle: "一般病院数（公的医療機関）の都道府県ランキング
 description: 公的医療機関の一般病院数が最も多いのは北海道の126施設です。総数との相関や、公的病院が多い県と少ない県の食い違いを2023年のデータから読み解きます。
 slug: general-hospital-count-public-interest-medical-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

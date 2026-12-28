@@ -4,7 +4,7 @@ seoTitle: "全国保険協会管掌健康保険医療費（被保険者1人当�
 description: 協会けんぽの医療費は、本人と家族で高い県が食い違います。2023年度の被保険者1人当たりと被扶養者1人当たりの差を47都道府県で比べ、徳島県や奈良県など傾向から外れる県を読み解きます。
 slug: japan-health-insurance-society-medical-expense-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

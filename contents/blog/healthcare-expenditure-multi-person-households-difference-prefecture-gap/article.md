@@ -4,7 +4,7 @@ seoTitle: "保健医療費 都道府県ランキング 2025年｜消費支出に
 description: 保健医療費1位は東京都の20,205円です。消費支出に対する倍率は0.04倍から0.06倍に収まり、兵庫県と鳥取県のように順位が大きく食い違う県もあります。2025年の47都道府県で比べます。
 slug: healthcare-expenditure-multi-person-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

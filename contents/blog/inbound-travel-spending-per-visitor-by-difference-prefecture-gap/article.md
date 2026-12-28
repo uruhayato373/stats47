@@ -4,7 +4,7 @@ seoTitle: "訪日外国人1人の県内消費額 都道府県ランキング｜�
 description: 訪日外国人1人の県内消費額は東京都が15.73万円で1位です。日本人旅行者より多いのは43地域、少ないのは4地域です。差が大きい地域と逆転する地域を2025年の値で読み解きます。
 slug: inbound-travel-spending-per-visitor-by-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 
