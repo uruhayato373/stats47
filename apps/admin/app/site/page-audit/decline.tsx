@@ -3,9 +3,9 @@ import Link from "next/link";
 import { Cell, DataTable, PanelCard, Row, StatusBadge, TrendChart } from "@/components/admin-ui";
 import { Grid, Section, Stack } from "@/components/layout-primitives";
 import { ErrorNote } from "@/components/ops/primitives";
-import { DECLINE_FLAGS, DECLINE_SORTS, FLAG_KEYS, ctrOf, declineHref, filterDecline, parseDeclineState, plainText, sortDecline, type DeclineRow, type DeclineState, type Pair, type SearchRecord } from "@/lib/search-decline";
+import { DECLINE_FLAGS, DECLINE_SORTS, DECLINE_STATUSES, FLAG_KEYS, STATUS_KEYS, ctrOf, declineHref, filterDecline, nextStep, parseDeclineState, plainText, sortDecline, type DeclineRow, type DeclineState, type Pair, type SearchRecord } from "@/lib/search-decline";
 import { SITE } from "@/lib/server/project-root";
-import { dueLookup, pageEvidence, searchDecline, weeklySeries } from "@/lib/server/search-decline";
+import { dueLookup, pageEvidence, searchDecline, statusLookup, weeklySeries } from "@/lib/server/search-decline";
 import { hasError } from "@/lib/server/state-io";
 import { Button, Input, NativeSelect, buttonVariants } from "@stats47/components";
 import { fetchPrefectures } from "@stats47/area";
@@ -52,8 +52,12 @@ export function Decline({ params }: { params: Record<string, string | string[] |
   );
   if (state.url) return <Detail state={state} row={data.rows.find((r) => r.path === state.url) ?? null} conditions={conditions} />;
 
-  const scoped = filterDecline(data.rows, { ...state, flag: null });
-  const rows = sortDecline(filterDecline(data.rows, state), state.sort, state.sort === "due" ? dueLookup() : undefined);
+  const lookup = statusLookup();
+  if (hasError(lookup)) return <ErrorNote error={lookup.error} />;
+  const inStatus = (r: DeclineRow) => !state.status || lookup(r.path).state === state.status;
+  const flagged = filterDecline(data.rows, state);
+  const scoped = filterDecline(data.rows, { ...state, flag: null }).filter(inStatus);
+  const rows = sortDecline(flagged.filter(inStatus), state.sort, state.sort === "due" ? dueLookup() : undefined);
   const pages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
   const page = Math.min(state.page, pages);
   const surfaces = [...new Set(data.rows.map((r) => r.surface))].sort();
@@ -70,10 +74,19 @@ export function Decline({ params }: { params: Record<string, string | string[] |
           </Link>
         ))}
       </nav>
+      <nav className="flex flex-wrap gap-2" aria-label="対応の状況">
+        <Link href={declineHref(state, { status: null })} aria-current={state.status ? undefined : "page"} className={buttonVariants({ variant: state.status ? "outline" : "default", size: "sm" })}>対応の状況を問わない</Link>
+        {STATUS_KEYS.map((key) => (
+          <Link key={key} href={declineHref(state, { status: key })} aria-current={state.status === key ? "page" : undefined} className={buttonVariants({ variant: state.status === key ? "default" : "outline", size: "sm" })}>
+            {DECLINE_STATUSES[key].label} {flagged.filter((r) => lookup(r.path).state === key).length.toLocaleString("ja-JP")}
+          </Link>
+        ))}
+      </nav>
       {state.flag ? <p className="text-sm">{DECLINE_FLAGS[state.flag].rule}。次は、{DECLINE_FLAGS[state.flag].next}。</p> : null}
       <form method="get" className="flex flex-wrap items-center gap-2">
         <input type="hidden" name="tab" value="decline" />
         {state.flag ? <input type="hidden" name="flag" value={state.flag} /> : null}
+        {state.status ? <input type="hidden" name="status" value={state.status} /> : null}
         <NativeSelect name="before" aria-label="前の期間" defaultValue={data.before.week}>
           {data.weeks.map((w) => <option key={w} value={w}>前 {w}</option>)}
         </NativeSelect>
@@ -101,13 +114,14 @@ export function Decline({ params }: { params: Record<string, string | string[] |
         {data.before.site && data.after.site ? `サイト全体のクリックは ${num(data.before.site.clicks)}→${num(data.after.site.clicks)} で、ページ別の合計との差 ${signed(data.before.pages.clicks - data.before.site.clicks)}・${signed(data.after.pages.clicks - data.after.site.clicks)} は未照合（集計の単位が違う）。` : "サイト全体の値は未取得。"}
         見出し付きなどの URL {num(data.before.skipped)}・{num(data.after.skipped)} 行は含めない。
       </p>
-      <DataTable columns={["ページ", "減り方", "クリック", "差", "表示", "平均順位", "CTR", "着地あたりのページ数"]}>
+      <DataTable columns={["ページ", "対応", "減り方", "クリック", "差", "表示", "平均順位", "CTR", "着地あたりのページ数"]}>
         {rows.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE).map((r) => (
           <Row key={r.path}>
             <Cell>
               <Link className={LINK} href={declineHref(state, { url: r.path })}>{r.title}</Link>
               <div className="break-all text-xs text-muted-foreground">{r.path}{r.published ? "" : "（現在の公開索引に無い）"}</div>
             </Cell>
+            <Cell nowrap><StatusBadge tone={DECLINE_STATUSES[lookup(r.path).state].tone} title={nextStep(r, lookup(r.path))}>{DECLINE_STATUSES[lookup(r.path).state].label}</StatusBadge></Cell>
             <Cell><Flags row={r} /></Cell>
             <Cell nowrap>{pair(r.search, (s) => num(s.clicks))}</Cell>
             <Cell nowrap>{signed(r.clickDelta)}</Cell>

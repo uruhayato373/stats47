@@ -103,10 +103,101 @@ export function comparableError(before: { periodStart: string; periodEnd: string
 export const DECLINE_SORTS = { impact: "クリックの減りが大きい順", due: "確認日が近い順", landing: "着地後の減りが大きい順" } as const;
 export type DeclineSort = keyof typeof DECLINE_SORTS;
 
+// ---------------------------------------------------------------- 対応の状況 (分析記録の表から読む)
+
+export const DECLINE_STATUSES = {
+  todo: { label: "未対応", tone: "warn" },
+  waiting: { label: "判定待ち", tone: "info" },
+  watch: { label: "様子見", tone: "neutral" },
+} as const;
+export type DeclineStatusKey = keyof typeof DECLINE_STATUSES;
+export const STATUS_KEYS = Object.keys(DECLINE_STATUSES) as DeclineStatusKey[];
+
+export interface Decision {
+  state: DeclineStatusKey;
+  /** 記録の行に書かれた処置 */
+  text: string;
+  /** この日までは判断が生きている。過ぎたら未対応へ戻す */
+  until: string;
+}
+export type DeclineStatus = { state: DeclineStatusKey; decision: Decision | null; expired: boolean };
+
+/** 判定日が書かれていない判断は、検索を比べる窓と同じ 28 日で見直す */
+const DECISION_DAYS = 28;
+const DECISION_COLUMN = /^(処置|処置と理由|判定|変更)$/;
+
+const addDays = (date: string, days: number) => new Date(Date.parse(`${date}T00:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
+
+/** 「1/24の判定まで」の日付。年は記録日より後で一番近いものにする */
+function writtenDue(text: string, recordDate: string): string | null {
+  const m = text.match(/(\d{1,2})\/(\d{1,2})\s*(?:の判定)?\s*まで/);
+  if (!m) return null;
+  const monthDay = `${m[1].padStart(2, "0")}-${m[2].padStart(2, "0")}`;
+  const year = Number(recordDate.slice(0, 4));
+  return `${year}-${monthDay}` >= recordDate ? `${year}-${monthDay}` : `${year + 1}-${monthDay}`;
+}
+
+export function readDecision(column: string, text: string, recordDate: string): Decision {
+  const state = column === "変更" || /観測中|既対応|判定まで/.test(text) ? "waiting" : /変更しない|維持|見送り/.test(text) ? "watch" : "todo";
+  return { state, text, until: writtenDue(text, recordDate) ?? addDays(recordDate, DECISION_DAYS) };
+}
+
+/** 表の行の先頭 2 列から、そのページのパスを取る (「#|URL|…」の表があるので 2 列目まで見る) */
+function rowPath(cells: string[]): string | null {
+  for (const cell of cells.slice(0, 2)) {
+    const m = cell.replace(/`/g, "").match(/^(?:\[[^\]]*\]\()?(?:https:\/\/stats47\.jp)?(\/[\w/-]*)\)?$/);
+    if (m) return m[1];
+  }
+  return null;
+}
+
+/** 分析記録の表から、ページごとの処置を集める。本文で触れているだけの記録は判断として扱わない */
+export function decisionIndex(records: ReadonlyArray<{ date: string; body: string }>): Map<string, Decision[]> {
+  const index = new Map<string, Decision[]>();
+  for (const { date, body } of records) {
+    let header: string[] = [];
+    let previous = "";
+    for (const line of body.split(/\r?\n/)) {
+      if (/^\|[\s:|-]+\|\s*$/.test(line)) header = splitRow(previous);
+      else if (!line.startsWith("|")) header = [];
+      else if (header.length) {
+        const cells = splitRow(line);
+        const column = header.findIndex((h) => DECISION_COLUMN.test(h));
+        const path = column >= 0 && cells[column] ? rowPath(cells) : null;
+        if (path) index.set(path, [...(index.get(path) ?? []), readDecision(header[column], cells[column], date)]);
+      }
+      previous = line;
+    }
+  }
+  return index;
+}
+
+/**
+ * 期限の来ていない判断のうち、判定待ち・残っている作業・様子見の順に 1 つ選ぶ。
+ * (題名だけの点検で「見送り」と書かれても、別の記録の「判定まで変更しない」や残った作業は消えない)
+ */
+export function statusOf(decisions: readonly Decision[], today: string): DeclineStatus {
+  const latest = [...decisions].sort((a, b) => b.until.localeCompare(a.until));
+  const live = latest.filter((d) => d.until >= today);
+  for (const state of ["waiting", "todo", "watch"] as const) {
+    const decision = live.find((d) => d.state === state);
+    if (decision) return { state, decision, expired: false };
+  }
+  return { state: "todo", decision: latest[0] ?? null, expired: latest.length > 0 };
+}
+
+/** その状況で次にすること。記録が無ければ、減り方ごとの最初の確かめ方を出す */
+export function nextStep(row: Pick<DeclineRow, "flags">, status: DeclineStatus): string {
+  if (status.decision) return status.expired ? `見直す（${status.decision.until} まで: ${status.decision.text}）` : status.decision.text;
+  const flag = row.flags[0];
+  return flag ? DECLINE_FLAGS[flag].next : "—";
+}
+
 export interface DeclineState {
   before: string | null;
   after: string | null;
   flag: DeclineFlag | null;
+  status: DeclineStatusKey | null;
   region: string | null;
   surface: string | null;
   q: string;
@@ -122,11 +213,12 @@ const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v)?
 /** query から状態を戻す。知らない値は既定に戻し、画面を落とさない */
 export function parseDeclineState(params: Record<string, string | string[] | undefined>): DeclineState {
   const week = (v: string | null) => (v && WEEK.test(v) ? v : null);
-  const [flag, region, sort, url] = [one(params.flag), one(params.region), one(params.sort), one(params.url)];
+  const [flag, status, region, sort, url] = [one(params.flag), one(params.status), one(params.region), one(params.sort), one(params.url)];
   return {
     before: week(one(params.before)),
     after: week(one(params.after)),
     flag: flag && Object.hasOwn(DECLINE_FLAGS, flag) ? (flag as DeclineFlag) : null,
+    status: status && Object.hasOwn(DECLINE_STATUSES, status) ? (status as DeclineStatusKey) : null,
     region: region === "national" || (region && isPrefectureAreaCode(region)) ? region : null,
     surface: one(params.surface),
     q: one(params.q) ?? "",
@@ -141,7 +233,7 @@ export function declineHref(state: DeclineState, patch: Partial<DeclineState> = 
   const next = { ...state, ...patch };
   if (patch.page === undefined && Object.keys(patch).some((k) => k !== "url")) next.page = 1;
   const q = new URLSearchParams({ tab: "decline" });
-  for (const [key, value] of [["before", next.before], ["after", next.after], ["flag", next.flag], ["region", next.region], ["surface", next.surface], ["q", next.q], ["sort", next.sort === "impact" ? null : next.sort], ["p", next.page > 1 ? String(next.page) : null], ["url", next.url]] as const) {
+  for (const [key, value] of [["before", next.before], ["after", next.after], ["flag", next.flag], ["status", next.status], ["region", next.region], ["surface", next.surface], ["q", next.q], ["sort", next.sort === "impact" ? null : next.sort], ["p", next.page > 1 ? String(next.page) : null], ["url", next.url]] as const) {
     if (value) q.set(key, value);
   }
   return `/site/page-audit?${q}`;

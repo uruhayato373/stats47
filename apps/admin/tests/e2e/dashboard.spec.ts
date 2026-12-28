@@ -44,7 +44,7 @@ test.describe("/strategy/status 経営状況", () => {
 });
 
 test("収益の判断から公開ページ・回遊・施策の実測を開ける", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/strategy/revenue");
   const nav=page.getByRole("navigation",{name:"収益改善"});
   await expect(nav).toBeVisible();
   await nav.getByRole("link",{name:"ページ別実績"}).click();
