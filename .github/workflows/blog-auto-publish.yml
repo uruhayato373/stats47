@@ -27,6 +27,11 @@ on:
         description: '公開する slug (空白/カンマ区切り)。空なら develop 最新コミットの差分から検出'
         required: false
         type: string
+      defer_index:
+        description: '記事の中身だけを送り、一覧 (all.json) への掲載を後の回に回す。大量の公開を何回かに分けるとき、最後の回以外で使う'
+        required: false
+        type: boolean
+        default: false
   # Phase 2 (2026-06-02): develop に article.md が push されたら自動公開。
   # 外部連携トークンは workflow_dispatch を起動できない (actions:write なし → 403) ため、
   # push を公開トリガーにして「クラウド / web 実行環境でも publish が git push だけで完結」させる。
@@ -60,7 +65,7 @@ env:
 jobs:
   auto-publish:
     runs-on: ubuntu-latest
-    # 1 本 25 秒前後かかる。40 分だと 81 本の公開で一覧の更新の前に打ち切られた (2026-11-05)
+    # 40 分だと 81 本の公開で一覧の更新の前に打ち切られた (2026-11-05)
     timeout-minutes: 120
     steps:
       - name: 🧰 Checkout develop
@@ -169,37 +174,39 @@ jobs:
           TARGET_SLUGS: ${{ steps.detect.outputs.slugs }}
         run: |
           set -e
-          PUBLISHED=""
-          SKIPPED=""
-          for SLUG in $TARGET_SLUGS; do
-            echo "::group::publish $SLUG"
-            DRAFT="contents/blog/$SLUG/article.md"
-            # --- ゲート (公開前ブロック) ---
+          # 12 本ずつの束で進める。束の中は「検査 (並行) → 画像 (まとめて 1 回) → 記事の送信 (並行)」の順。
+          # 1 本ずつ直列だと 1 本 38 秒かかり、89 本で 56 分だった (run 52040580468。待ちの大半は R2 との通信)。
+          # 画像の staging と publish plan は置き場が 1 つなので並行にせず、複数 slug を 1 回で渡す (中で並行に作る)。
+          CHUNK=12
+          WORKERS=6
+          WORK=$(mktemp -d)
+          PLAN=".local/image-generation-publish-plan-blog.json"
+          THUMBNAILS="apps/web/scripts/generate-blog-thumbnails.ts"
+
+          # --- ゲート (公開前ブロック)。落ちた slug は印を残して外す ---
+          gate_one() {
+            local SLUG="$1"
             if ! node .claude/scripts/blog/ci-factual-gate.mjs "$SLUG"; then
-              echo "❌ $SLUG: factual gate fail → skip"; SKIPPED="$SKIPPED $SLUG"; echo "::endgroup::"; continue
+              echo "❌ $SLUG: factual gate fail → skip"; touch "$WORK/skip.$SLUG"; return 0
             fi
-            if ! node .claude/scripts/blog/quality-gate.mjs "$DRAFT"; then
-              echo "❌ $SLUG: quality gate fail → skip"; SKIPPED="$SKIPPED $SLUG"; echo "::endgroup::"; continue
+            if ! node .claude/scripts/blog/quality-gate.mjs "contents/blog/$SLUG/article.md"; then
+              echo "❌ $SLUG: quality gate fail → skip"; touch "$WORK/skip.$SLUG"; return 0
             fi
-            # --- thumbnail を outbox から先に検証・生成 (isolated staging + exact plan) ---
-            # 既知の背景未生成 (exit 20) だけを skip。
-            # 通信・背景の破損・生成失敗は run を止める。
-            # 記事本体を先に staging すると、末尾の app/blog sync が未完成記事も公開してしまう。
-            if BLOG_DIR=contents/blog npx tsx --tsconfig apps/web/scripts/tsconfig.ogp.json apps/web/scripts/generate-blog-thumbnails.ts --slug "$SLUG"; then
-              :
-            else
-              THUMBNAIL_STATUS=$?
-              if [ "$THUMBNAIL_STATUS" -eq 20 ]; then
-                echo "::warning::$SLUG: 背景未生成 → skip (R2 未反映)"
-                echo "- ⏭️ $SLUG: 背景未生成 (R2 未反映)" >> "$GITHUB_STEP_SUMMARY"
-              else
-                exit "$THUMBNAIL_STATUS"
-              fi
-              SKIPPED="$SKIPPED $SLUG"
-              echo "::endgroup::"
-              continue
-            fi
-            # --- ステージ (publishedAt 補完) ---
+          }
+
+          # --- thumbnail を outbox から先に検証・生成 (isolated staging + exact plan) し、asset → manifest の順で反映 ---
+          # 記事本体を先に staging すると、末尾の app/blog sync が未完成記事も公開してしまう。
+          make_images() {
+            BLOG_DIR=contents/blog npx tsx --tsconfig apps/web/scripts/tsconfig.ogp.json "$THUMBNAILS" --slug "$1"
+          }
+          push_images() {
+            test -f "$PLAN" || { echo "exact publish plan が生成されませんでした: $*"; exit 1; }
+            npx tsx packages/r2-storage/src/scripts/push-generated-image-set.ts --plan "$PLAN"
+          }
+
+          # --- ステージ (publishedAt 補完) と記事本体の R2 への push ---
+          publish_one() {
+            local SLUG="$1"
             mkdir -p ".local/r2/app/blog/$SLUG"
             # 送り箱の図は書かれた時点の形のまま。公開中の新しい型の図を古い版で上書きしない
             node .claude/scripts/blog/drop-outdated-outbox-charts.mjs --slug "$SLUG"
@@ -207,15 +214,10 @@ jobs:
             # 公開しない作業ファイル (NotebookLM の調査材料・審査結果・prompt) を公開 R2 へ上げない。
             # 審査の指摘は下の record-critic-findings で台帳に残る
             rm -f ".local/r2/app/blog/$SLUG/research.md" ".local/r2/app/blog/$SLUG/review.md" ".local/r2/app/blog/$SLUG/"*.prompt.txt
-            A=".local/r2/app/blog/$SLUG/article.md"
+            local A=".local/r2/app/blog/$SLUG/article.md"
             if grep -qE '^publishedAt:\s*\(未定\)' "$A" || ! grep -qE '^publishedAt:\s*[0-9]' "$A"; then
               perl -i -pe "s/^publishedAt:.*/publishedAt: $(date -u +%Y-%m-%d)/" "$A"
             fi
-            # --- 生成した画像だけを asset → manifest の順で反映 ---
-            PLAN=".local/image-generation-publish-plan-blog.json"
-            test -f "$PLAN" || { echo "exact publish plan が生成されませんでした: $SLUG"; exit 1; }
-            npx tsx packages/r2-storage/src/scripts/push-generated-image-set.ts --plan "$PLAN"
-            # --- 記事本体を R2 へ push ---
             # prefix には画像 manifest も含まれる。exact plan の前に同期すると
             # manifest の楽観ロックを自分自身で壊すため、画像セット確定後に同期する。
             # 上書きの前後で本文の版を private R2 (blog-archive/<slug>/<sha>.md) に退避する (読み戻して SHA を照合)
@@ -223,9 +225,82 @@ jobs:
             # 再公開は R2 が正本の本文 (article.md・data/*.json) を置き換える。直前の行で旧版を blog-archive に退避済みなので上書きを許す
             npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix "app/blog/$SLUG"
             node .claude/scripts/blog/archive-blog-articles.mjs --file "$A" --slug "$SLUG"
-            PUBLISHED="$PUBLISHED $SLUG"
+            touch "$WORK/done.$SLUG"
             echo "✅ $SLUG published"
-            echo "::endgroup::"
+          }
+
+          # 関数 $1 を残りの slug へ並行に当てる。1 本でも失敗したら新しい slug を始めず、動いている分を待って非 0 で返す。
+          # 失敗を拾うため run_pool を if や || の中で呼ばない (その中では set -e が効かず、失敗した記事が先へ進む)。
+          run_pool() {
+            local FN="$1"; shift
+            local PIDS="" FAILED=0 W PID
+            for ((W = 0; W < WORKERS; W++)); do
+              (
+                set -e
+                LOG="$WORK/log.$W"
+                # 以後の出力は LOG へ。元の出力先は 3 番に残す (trap の cat が LOG 自身へ書き足し続けないように)
+                exec 3>&1 > "$LOG" 2>&1
+                trap 'cat "$LOG" >&3; [ -f "$WORK/ok.$W" ] || touch "$WORK/stop"' EXIT
+                I=0
+                for SLUG in "$@"; do
+                  if [ $((I++ % WORKERS)) -eq "$W" ] && [ ! -f "$WORK/stop" ]; then
+                    echo "::group::$FN $SLUG"
+                    "$FN" "$SLUG"
+                    echo "::endgroup::"
+                  fi
+                done
+                touch "$WORK/ok.$W"
+              ) &
+              PIDS="$PIDS $!"
+            done
+            for PID in $PIDS; do wait "$PID" || FAILED=1; done
+            rm -f "$WORK"/ok.*
+            return "$FAILED"
+          }
+
+          read -r -a ALL <<< "$TARGET_SLUGS"
+          for ((START = 0; START < ${#ALL[@]}; START += CHUNK)); do
+            BATCH=("${ALL[@]:START:CHUNK}")
+            echo "=== $((START + 1))〜$((START + ${#BATCH[@]})) 本目 / ${#ALL[@]} 本"
+            run_pool gate_one "${BATCH[@]}"
+            READY=()
+            for SLUG in "${BATCH[@]}"; do [ -f "$WORK/skip.$SLUG" ] || READY+=("$SLUG"); done
+            [ ${#READY[@]} -gt 0 ] || continue
+
+            # 既知の背景未生成 (exit 20) だけを skip。通信・背景の破損・生成失敗は run を止める。
+            THUMBNAIL_STATUS=0
+            make_images "$(IFS=,; echo "${READY[*]}")" || THUMBNAIL_STATUS=$?
+            if [ "$THUMBNAIL_STATUS" -eq 0 ]; then
+              push_images "${READY[@]}"
+            elif [ "$THUMBNAIL_STATUS" -eq 20 ]; then
+              # 束のどれかに背景が無い。どの slug かを 1 本ずつ確かめ、無いものだけを外す
+              for SLUG in "${READY[@]}"; do
+                THUMBNAIL_STATUS=0
+                make_images "$SLUG" || THUMBNAIL_STATUS=$?
+                if [ "$THUMBNAIL_STATUS" -eq 20 ]; then
+                  echo "::warning::$SLUG: 背景未生成 → skip (R2 未反映)"
+                  echo "- ⏭️ $SLUG: 背景未生成 (R2 未反映)" >> "$GITHUB_STEP_SUMMARY"
+                  touch "$WORK/skip.$SLUG"
+                elif [ "$THUMBNAIL_STATUS" -ne 0 ]; then
+                  exit "$THUMBNAIL_STATUS"
+                else
+                  push_images "$SLUG"
+                fi
+              done
+            else
+              exit "$THUMBNAIL_STATUS"
+            fi
+
+            READY=()
+            for SLUG in "${BATCH[@]}"; do [ -f "$WORK/skip.$SLUG" ] || READY+=("$SLUG"); done
+            [ ${#READY[@]} -gt 0 ] || continue
+            run_pool publish_one "${READY[@]}"
+          done
+
+          PUBLISHED=""
+          SKIPPED=""
+          for SLUG in "${ALL[@]}"; do
+            if [ -f "$WORK/done.$SLUG" ]; then PUBLISHED="$PUBLISHED $SLUG"; else SKIPPED="$SKIPPED $SLUG"; fi
           done
           {
             echo "PUBLISHED=$PUBLISHED"
@@ -234,15 +309,17 @@ jobs:
 
       # 全件が skip (ゲート未達・背景未生成) の run は R2 に何も書いていないので、索引を作り直さない。
       # 作り直しは公開中の全記事 (約 870 件) を読み、1 回 13 分かかる (run 45378329880 は PUBLISHED が空のまま 827 秒。
-      # CI-TOOLING-FOLLOWUP-04)。CDN の purge も同じ理由で公開があった run だけにする
+      # CI-TOOLING-FOLLOWUP-04)。CDN の purge も同じ理由で公開があった run だけにする。
+      # defer_index の回も作り直さない。新しい記事は本番の deploy が済むまで middleware が 410 を返すので、
+      # 先に一覧へ載せると開けない記事へのリンクが並ぶ。後の回が R2 の一覧から全部を拾って 1 度に載せる
       - name: 🧮 Regenerate blog index (all.json) + push
-        if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' }}
+        if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' && !inputs.defer_index }}
         run: |
           NODE_OPTIONS='--conditions react-server' npx tsx apps/web/scripts/export-blog-snapshot.ts
           npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/blog
 
       - name: 🧹 Purge ISR + CDN (公開記事URL + 一覧/ホーム/sitemap のみ)
-        if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' }}
+        if: ${{ steps.detect.outputs.slugs != '' && env.PUBLISHED != '' && !inputs.defer_index }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -354,7 +431,7 @@ jobs:
       # サイト全体の検査で、記事と関係の無いデータの不備でも落ちる。掃除より前に置くと、公開は済んだのに原稿が
       # 送り箱に残る (10-28〜11-05 に 236 本たまった)。掃除の後に置き、落ちた run は失敗のまま残す (BLOG-OUTBOX-PASS-PUBLISH-01)
       - name: 🌐 Audit public data contracts after blog publish
-        if: ${{ env.PUBLISHED != '' }}
+        if: ${{ env.PUBLISHED != '' && !inputs.defer_index }}
         run: npm run audit:public-data-contract
 
       - name: 📝 Summary

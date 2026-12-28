@@ -40,7 +40,6 @@ export interface QueuesData {
       needsRegen: number;
       needsByReason?: { incomplete?: number; missing?: number; blocker?: number };
       manualEscalationTier?: number;
-      geminiDailyLimit?: number;
     };
     topNeeds?: Array<{ rankingKey: string; impressions: number; reviewTier: string | null }>;
     latestRun?: {
@@ -51,9 +50,6 @@ export interface QueuesData {
       rejected?: number;
       failed?: number;
       total_tokens?: number;
-      quota_failures?: number;
-      preflight_requests?: number;
-      preflight_status?: string;
     } | null;
   }>;
   topicQueue: Wrapped<{
@@ -126,16 +122,15 @@ export function QueuesSection(d: QueuesData) {
         <Progress value={donePct(s.done, s.done + s.needsRegen)} aria-label="done の割合" />
         <div className="text-xs text-muted-foreground">
           done {s.done} / needs-regen {num(s.needsRegen)} (incomplete {num(s.needsByReason?.incomplete)} / missing{" "}
-          {s.needsByReason?.missing ?? 0} / blocker {s.needsByReason?.blocker ?? 0})・Gemini 日次 {s.geminiDailyLimit ?? 3}件
+          {s.needsByReason?.missing ?? 0} / blocker {s.needsByReason?.blocker ?? 0})
         </div>
         {run ? (
           <div className="text-xs text-muted-foreground">
             直近 {run.date}: {run.model} / PASS {num(run.passed)} of {num(run.targets)} / REJECT {num(run.rejected)} / FAIL{" "}
-            {num(run.failed)} / token {num(run.total_tokens)} / quota停止 {num(run.quota_failures)}
-            {run.preflight_status ? ` / preflight ${run.preflight_status} (${num(run.preflight_requests)} req)` : ""}
+            {num(run.failed)} / token {num(run.total_tokens)}
           </div>
         ) : (
-          <div className="text-xs text-muted-foreground">Gemini 定期 run は未観測</div>
+          <div className="text-xs text-muted-foreground">生成の run は未観測</div>
         )}
         {top.length > 0 ? (
           <DataTable columns={["needs-regen top (imp順)", "imp", "tier"]}>
@@ -151,7 +146,7 @@ export function QueuesSection(d: QueuesData) {
             </DataTable>
         ) : null}
         <div className="text-xs text-muted-foreground">
-          定期量産: <code className="rounded bg-muted px-1 font-mono text-xs">ai-content-gemini-daily.yml</code>・手動是正候補 {s.manualEscalationTier ?? 30}件
+          一括生成: <code className="rounded bg-muted px-1 font-mono text-xs">run-claude-batch.sh</code>・手動是正候補 {s.manualEscalationTier ?? 30}件
         </div>
       </QueueCard>,
     );

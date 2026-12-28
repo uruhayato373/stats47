@@ -29,5 +29,4 @@ success** で、毎晩失敗し続けても誰も気づかなかった (silent g
 - モデル名は pinned にする。浮動 alias (`gemini-flash-latest` 等) は 404 を避けられる代わりに
   品質もコストも黙って変わる。提供終了は preflight が検出するので pinned で困らない
 - HTTP status の切り分け: 無効キーは **400** (`API_KEY_INVALID`)。**404 はモデル名**を疑う
-- 正典: `.claude/rules/ranking-content-standards.md` §生成パイプライン /
-  実装 `packages/ai-content/src/scripts/preflight-gemini.ts`
+- 当時の実装 (preflight-gemini.ts) は、Gemini API の経路ごと 2026-12-28 に撤去した

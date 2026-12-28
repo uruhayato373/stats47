@@ -376,7 +376,7 @@ test('日次タスクの本体と朝の要約は、外へ書く操作・ブラ�
 
 // 意図: 通知は 1 回の実行で 1 通。段のスクリプトは日次タスクの中では通知を出さず、ファイルへ溜める。
 test('段のスクリプトは osascript を直接呼ばず、notify_mac は日次タスクの中ではファイルへ溜める', () => {
-  for (const name of ['ai-content-daily.sh', 'session-preflight.sh', 'daily-task.sh']) {
+  for (const name of ['session-preflight.sh', 'daily-task.sh']) {
     assert.doesNotMatch(readFileSync(join(SCHEDULED, name), 'utf8'), /osascript/, name);
   }
   const home = tmpRoot();

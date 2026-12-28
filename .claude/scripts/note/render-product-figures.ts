@@ -22,6 +22,7 @@ import { renderItemBarsChart } from '../../../apps/admin/lib/template-ranking-ba
 import { renderTreemapChart, type TreemapChart } from '../../../apps/admin/lib/template-composition-treemap';
 import { renderStackedChart, type StackedChart } from '../../../apps/admin/lib/template-composition-stacked';
 import { renderDonutChart, type DonutChart } from '../../../apps/admin/lib/template-minor-charts';
+import { renderPairedBarsChart, type PairedBarChart } from '../../../apps/admin/lib/template-paired-bars';
 import { renderFilePreview, type FilePreview } from '../../../apps/admin/lib/template-file-preview';
 import { renderLineChart, type LineChart } from '../../../apps/admin/lib/template-trend-line';
 import { renderAreaMapChart } from '../../../apps/admin/lib/template-area-map';
@@ -53,6 +54,7 @@ const SVG_RENDERERS: Record<string, (input: never) => string> = {
     return renderItemBarsChart({ ...input, presentation: presentationOf(input.metricKey, input.grain), formatValue: (v) => formatValueWithPrecision(v, precision) });
   },
   line: (input: LineChart) => renderLineChart(input),
+  'paired-bar': (input: PairedBarChart) => renderPairedBarsChart(input),
   'stacked-bar': (input: StackedChart) => renderStackedChart(input),
   pie: (input: DonutChart) => renderDonutChart(input),
   treemap: (input: Omit<TreemapChart, 'presentation'> & { metricKey: string; grain: Grain }) =>
@@ -79,11 +81,13 @@ function renderBuzzMap(spec: unknown, outPath: string) {
   if (res.status !== 0 || !fs.existsSync(outPath)) throw Error(`remotion still 失敗: ${outPath}\n${res.stderr}`);
 }
 
-type FigureSpec = { file: string; template: string; input: unknown };
+type Presentation = ReturnType<typeof presentationOf>;
+/** grayscale / crop は、描いた図を白黒印刷や部分拡大で見せるための後処理 (座標は 1080×1350 の図の上) */
+type FigureSpec = { file: string; template: string; input: unknown; grayscale?: boolean; crop?: { left: number; top: number; width: number; height: number } };
 
-type PrefectureMapInput = { metricKey: string; grain: Grain; title: string; yearLabel: string; unit: string; source: string; note?: string; rows: RankingChartRow[] };
+type PrefectureMapInput = { metricKey: string; grain: Grain; title: string; yearLabel: string; unit: string; source: string; note?: string; rows: RankingChartRow[]; /** 配色の違いを説明する図だけが、指標の配色を差し替える */ presentation?: Partial<Presentation> };
 function renderPrefectureMap(input: PrefectureMapInput) {
-  return renderDistributionMapChart({ ...input, presentation: presentationOf(input.metricKey, input.grain),
+  return renderDistributionMapChart({ ...input, presentation: { ...presentationOf(input.metricKey, input.grain), ...input.presentation },
     ...chartValueLabels(input.unit, input.rows.map((row) => row.value), getMetricConfig(input.metricKey)?.display) });
 }
 
@@ -105,7 +109,12 @@ export async function renderProductFigures(specPath: string, outDir = path.dirna
       if (!map?.area && !map?.prefecture && !render) throw Error(`${figure.file}: 型 ${figure.template} はこの経路ではまだ描けない`);
       const svg = map?.area ? await renderAreaMap(map.area) : map?.prefecture ? renderPrefectureMap(map.prefecture) : render!(figure.input as never);
       assertMinimalChartCopy(svg);
-      await sharp(Buffer.from(svg), { density: 144 }).resize(FRAME.width, FRAME.height).png().toFile(out);
+      const { crop } = figure;
+      const zoom = crop ? FRAME.width / crop.width : 1;
+      let image = sharp(Buffer.from(svg), { density: 144 * zoom }).resize(Math.round(FRAME.width * zoom), Math.round(FRAME.height * zoom));
+      if (crop) image = image.extract({ left: Math.round(crop.left * zoom), top: Math.round(crop.top * zoom), width: FRAME.width, height: Math.round(crop.height * zoom) });
+      if (figure.grayscale) image = image.grayscale();
+      await image.png().toFile(out);
     }
     written.push(out);
   }

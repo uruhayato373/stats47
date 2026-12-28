@@ -14,6 +14,7 @@ import { RailLinksCard } from "@/components/rail";
 
 import { AdRow, composeAdRows, InFeedAdSlot } from "@/features/ads";
 import {
+  CityAccessSection,
   CityDatabookView,
   CityFlowSection,
   CityPageFooter,
@@ -21,7 +22,7 @@ import {
   CityProfileSections,
   getCityRouteContext,
 } from "@/features/area-profile";
-import { readCityDatabook, readCityFlow, readCityProducers, readCityProfile } from "@/features/area-profile/server";
+import { readCityAccess, readCityDatabook, readCityFlow, readCityProducers, readCityProfile } from "@/features/area-profile/server";
 import { RelatedArticles } from "@/features/content-navigation/RelatedArticles";
 import { readContentRecommendations } from "@/features/content-navigation/server";
 import { MunicipalityWardBreakdownSection } from "@/features/municipalities/server";
@@ -110,9 +111,9 @@ export default async function CityPage({ params }: PageProps) {
   }
 
   const databook = await readDatabook(areaCode, cityCode);
-  const [profile, flow, producers] = databook
-    ? await Promise.all([readCityProfile(areaCode, cityCode), readCityFlow(cityCode), readCityProducers(cityCode)])
-    : [null, null, null];
+  const [profile, flow, access, producers] = databook
+    ? await Promise.all([readCityProfile(areaCode, cityCode), readCityFlow(cityCode), readCityAccess(cityCode), readCityProducers(cityCode)])
+    : [null, null, null, null];
   const meta = databook ? buildCityPageMeta(databook, context.pref.areaName) : null;
   // 「◯◯市 人口」の問いに本文の文で答える (値はデータブックだけ。MUNI-CITY-PAGE-SNIPPET-01)
   const faq = databook ? buildCityFaq(databook, context.pref.areaName) : [];
@@ -190,6 +191,7 @@ export default async function CityPage({ params }: PageProps) {
               <>
                 {profile && <CityProfileSections profile={profile} cityShortName={context.cityShortName} prefectureCode={areaCode} />}
                 {flow && <CityFlowSection flow={flow} cityShortName={context.cityShortName} prefectureCode={areaCode} />}
+                {access && <CityAccessSection access={access} cityShortName={context.cityShortName} />}
                 {producers && <CityProducersSection producers={producers} cityShortName={context.cityShortName} prefName={context.pref.areaName} />}
               </>
             }

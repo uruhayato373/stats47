@@ -253,6 +253,8 @@ echo "🧊 runtime ISR check (2 回目が ISR から返るか)"
 ISR_PATHS=(
   "$(pick '/ranking/[a-z]' || echo "${BASE_URL}/ranking/annual-sunshine-duration")"
   "${BASE_URL}/areas/13000"
+  # 県別の市区町村ランキング (2026-12-28 まで force-dynamic で CPU の 66%。CF-CPU-FOLLOWUP-01)
+  "${BASE_URL}/municipalities/ranking/manufacturing-shipment-amount/23000"
 )
 for isr_url in "${ISR_PATHS[@]}"; do
   [ -z "$isr_url" ] && continue

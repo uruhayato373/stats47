@@ -4,11 +4,11 @@
 # ★ユーザー端末 (Claude Code 外) で実行する。Claude Code セッション内では claude CLI への大きい stdin が
 #   サンドボックスでブロックされる (generate-parallel.ts 冒頭コメント)。セッションからは --dry-run だけ。
 #
-# 何をするか (ai-content-gemini-daily.yml のステップをローカルで再現する):
+# 何をするか:
 #   1. build-ai-content-queue.mjs --scope all で R2 からキューを再導出
 #   2. --next N で needs-regen 上位 N (quarantine / not-eligible は除外済み) を選ぶ (--keys で明示指定も可)
 #   3. generate-parallel.ts --model claude-sonnet --critic claude-sonnet --outbox で生成 → 決定的監査 → 意味レビュー
-#   4. record-gemini-run.mjs で history.csv / LATEST.md に run を記録 (トークン・費用換算・通過率)
+#   4. record-ai-content-run.mjs で history.csv / LATEST.md に run を記録 (トークン・費用換算・通過率)
 #   5. record-generation-outcome.mjs で key 別の成否を記録 (★failed は rejected = ゲート/critic 落ちだけ。
 #      skip や CLI 障害・429 を failed にすると 3 run 目で大量 quarantine が起きる)
 #   6. 1 commit にまとめて develop へ push → publish-ai-content.yml が push トリガーで発火
@@ -166,7 +166,7 @@ if [ "$DRY_RUN" = 1 ]; then
 fi
 
 # ---- 4. metrics (history.csv / LATEST.md) ----------------------------------------
-node .claude/scripts/ai-content/record-gemini-run.mjs --report "$REPORT" --run-id "$RUN_ID"
+node .claude/scripts/ai-content/record-ai-content-run.mjs --report "$REPORT" --run-id "$RUN_ID"
 
 # ---- 5. key 別の成否 (failed = rejected のみ) ---------------------------------------
 PASSED="$(node -e "const r=require('$REPORT');console.log(r.results.filter(x=>x.status==='ok').map(x=>x.rankingKey).join(','))")"

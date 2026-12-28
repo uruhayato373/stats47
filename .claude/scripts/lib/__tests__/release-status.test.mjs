@@ -6,8 +6,10 @@ import { recommendRelease } from "../release-status.mjs";
 /** 守る意図: 本番に効かない変更や、今日すでに出した日に、main へのマージを勧めない */
 const base = { sitePaths: 3, otherPaths: 5, deploysToday: 0, openPr: null };
 
-test("本番に効く変更があり今日まだ出していなければ、オーナーに確認する", () => {
-  assert.equal(recommendRelease(base).action, "ask-owner");
+test("本番に効く変更があっても、反映を勧めずに溜める", () => {
+  const result = recommendRelease(base);
+  assert.equal(result.action, "hold");
+  assert.match(result.reason, /まとめて 1 回/);
 });
 
 test("今日すでにデプロイしていれば待つ", () => {

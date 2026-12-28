@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-10-10T00:00:00.000Z",
+  "updated_at": "2026-12-27T06:50:22.000Z",
   "triggers": [
     {
       "id": "PENDING-MANUAL-REGISTRATION",
@@ -19,6 +19,21 @@
         "雛形: trend pipeline trig_01RaPLqZrP4i7wAnCzQjifWJ の notes",
         "一巡後は select-brushup-candidates(GSC) ベース週次へ戻す",
         "2026-09-24: 3か月以上未登録・無効のまま。前提の .claude/scripts/blog/select-conformance-candidates.mjs は SCRIPT-ORPHAN-DELETE-01 で削除した。再開する場合は git 履歴から復元する。"
+      ]
+    },
+    {
+      "id": "trig_01Ai3Hq1C74HEqHdWh9Ec3k2",
+      "name": "stats47｜毎日｜収益化の点検と報告 (書き込みなし)",
+      "cron": "CRON_TZ=Asia/Tokyo 30 6 * * *",
+      "cron_note": "毎日 06:30 JST",
+      "purpose": "origin/develop の企画台帳・配信計画・原票・実験台帳・計測の記録を読み、条件が成立した案件と期日が来た点検を表1つで報告する。commit・push・公開・外部保存はしない",
+      "repo": "https://github.com/uruhayato373/stats47",
+      "model": "claude-sonnet-5-6",
+      "enabled": true,
+      "anthropic_registration_status": "registered",
+      "notes": [
+        "2026-12-27: RemoteTrigger で登録 (環境 anthropic_cloud Default・道具は Bash/Read/Glob/Grep・コネクタなし)。同日の試運転 cse_01H3Qc6gkDwJDsFNJcFQus7Y は成功。クラウドに node_modules が無く npm run ideas が失敗したので、指示文を台帳の JSON の直読に改めた",
+        "指示文の正本は routines 側 (https://claude.ai/code/routines/trig_01Ai3Hq1C74HEqHdWh9Ec3k2)。経緯は data/reviews/analyses/2026-12-27-monetization-handoff.md"
       ]
     }
   ],

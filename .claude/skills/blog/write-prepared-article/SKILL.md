@@ -88,9 +88,6 @@ npx tsx packages/ai-content/src/scripts/write-blog-headless.ts --limit 3 --concu
   本数は週次計画と `data/blog/seo-strategy.json` が決める。Claude を CI の cron で回さない
 - NotebookLM の調査材料 (`contents/blog/<slug>/research.md`) があれば author prompt に足す
   (`/notebooklm-research` の「新規記事の調査段」)
-- Gemini 無料枠で書く: `--author gemini-api` (critic は claude のまま推奨)。run の最初に極小の実生成で
-  鍵を確かめ、HTTP 402 / クレジット枯渇は billing として止まる。鍵は課金を付けていない project のものを
-  `.env.local` の `GEMINI_API_KEY` に置き、実行時は `DOTENV_CONFIG_PATH=.env.local npx tsx packages/ai-content/src/scripts/write-blog-headless.ts --author gemini-api --critic claude-sonnet --limit 3` とする。GitHub Secret はローカル CLI から読めない (`.claude/todo/backlog.md` の BLOG-GEMINI-AUTHOR-01)
 - **型ごとの実測と既定の運転設定 (2026-12-17。`data/blog/headless-runs.csv` の slug 単位の累計)**:
 
   | 型 | 書いた本数 | 合格 | 合格 1 本の費用 (API 換算) | 使い方 |

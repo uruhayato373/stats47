@@ -518,21 +518,6 @@
       ]
     },
     {
-      "name": "GEMINI_API_KEY",
-      "visibility": "server",
-      "contexts": [
-        "process",
-        "secret"
-      ]
-    },
-    {
-      "name": "GEMINI_TEXT_MODEL",
-      "visibility": "workflow",
-      "contexts": [
-        "variable"
-      ]
-    },
-    {
       "name": "GEO_GROWTH_WORK",
       "visibility": "server",
       "contexts": [

@@ -17,23 +17,19 @@ primary_agent: ranking-content-author
 > モデル選択とagent起動promptは `.claude/rules/model-prompting.md` /
 > `.claude/rules/agent-output-contract.md` を正典とする。
 
-## モデル運用ポリシー（★コストゲート・2026-08-30）
+## モデル運用ポリシー（★コストゲート）
 
-定期量産の採用経路は **Gemini API 無料枠**、agent は例外是正に限定する。現在は無料枠キーの実生成確認待ちで、`GEMINI_FREE_TIER_VERIFIED` が `true` になるまで定期 job は起動しない。
+作り直しは **ローカルの headless claude CLI** (`run-claude-batch.sh`)、agent は例外是正に限定する。定期実行は無く、
+データ更新とランキング公開のあとに対象だけを回す。
 
 | 役割 | 実行者 | 品質 / コスト契約 |
 |---|---|---|
-| author (日次) | `gemini-3.5-flash-lite` API | structured JSON schema、既定 3件/日、並列 1。実生成確認後に有効化 |
+| author | `claude-sonnet` (headless `claude -p`・effort low) | FAQ 5 件と 3 節の JSON。1 回最大 35 件 |
 | 決定的ゲート | `audit-ai-content.mjs` | 数値捏造・括弧羅列・重複・欠落は blocker |
-| critic (日次) | author と別リクエストの Gemini API | `PASS | REVISE`。REVISE は指摘付きで最大1回再生成 |
+| critic | author と別プロセスの `claude-sonnet` | `PASS | REVISE`。REVISE は指摘付きで再生成 |
 | 例外是正 | `ranking-content-author` + `ranking-content-critic` | 3回連続失敗の quarantine や高流入 key だけ |
 
-`GEMINI_API_KEY` は**課金無効の専用 Google AI Studio project**から発行する。
-コードはキーが有料 project に属するかを事前証明できないため、これは Secret 所有者の運用ゲート。
-無料 tier のデータ利用条件を踏まえ、公開統計と公開用解説だけを送り、秘密・個人情報は入れない。
-
-Claude Code/OAuth を使う自動生成は廃止のまま。過去に 5 件で $79〜$90、0 件で $87.31 を消費したため、
-定期経路に戻さない。
+Claude Code/OAuth を CI の cron で無人実行しない。過去に 5 件で $79〜$90、0 件で $87.31 を消費した。
 
 ## データソース（DBレス）
 
@@ -52,27 +48,16 @@ R2 読み取り env（認証不要）: `NODE_OPTIONS='--conditions react-server'
 |---|---|---|
 | `list-pending.ts` | `ai:list` | R2 active keys → missing / incomplete / complete を分類（ワークリスト） |
 | `build-input.ts` | `ai:input -- <key>` | R2 → `RankingContentInput` + prompt 文字列（純 read） |
-| `preflight-gemini.ts` | `ai:preflight` | 極小の structured 実生成でモデル・認証・quota を切り分け |
-| `generate-parallel.ts` | `ai:gen -- [opts]` | Gemini API author → audit → Gemini critic → outbox/report。CLI は手動 fallback |
+| `generate-parallel.ts` | `ai:gen -- [opts]` | headless claude CLI の author → audit → 別プロセスの critic → outbox/report。入口は `run-claude-batch.sh` |
 
 ## クイックスタート
 
-> **日次正典**: `.github/workflows/ai-content-gemini-daily.yml` (07:15 JST、既定3件)。無料枠の実生成確認後に有効化する。
+> **正典の入口**: `bash .claude/scripts/ai-content/run-claude-batch.sh` (下の「ローカル量産」)。
 
 > **NotebookLM 執筆 (手元・Claude 不使用)**: `bash .claude/scripts/ai-content/run-notebooklm.sh <key,key>` (出力は `.local/notebooklm-seo/ai-content/`、公開しない)。機械監査は地方内の順位や県数の誤りを通すので、意味レビューを経ずに公開しない (2026-11-29 の 3 件中 2 件に事実の誤り)。
-> 件数は `data/ai-content/history.csv` で 7 run 以上を観測した後だけ見直す。
-
-### 無料枠キーの復旧と公開前確認
-
-1. 課金設定のない専用 Google AI Studio project のキーを GitHub Secret `GEMINI_API_KEY` に登録する。公開済みの統計・公開用原稿以外を送らない。
-2. `ai-content-gemini-daily.yml` を `workflow_dispatch` で `verify_only=true`、`dry_run=false` で起動する。`limit` は強制的に 1 件となり、preflight → 実生成 → 決定的監査 → 独立 critic まで実行する。結果は workflow summary に出す。git と R2 には反映しない。
-3. summary の実生成が `1 PASS`、HTTP 402/429 がなく、キーの project に課金設定がないことを Secret 所有者が確認した後、repository variable `GEMINI_FREE_TIER_VERIFIED=true` を設定する。これで日次 job が起動する。成功を確認する前に変数を立てない。
-4. 最初の定期 run で `data/ai-content/history.csv` の PASS 件数と `publish-ai-content.yml` の R2 反映を確認する。7 run 分の通過率と token を見て、件数を変えるか決める。
-
-キー交換時・quota 異常時は `GEMINI_FREE_TIER_VERIFIED=false` に戻し、同じ canary からやり直す。code はキーの課金契約を証明できないため、変数を立てる判断は Secret 所有者が行う。
 
 > Claude Code の Bash から `generate-parallel.ts` の claude CLI 子プロセスを起動しない。
-> 大きい stdin が詰まるため、対話セッションでは agent 生成、端末では CLI、日次は workflow と経路を混在させない。
+> 大きい stdin が詰まるため、対話セッションでは agent 生成、端末では CLI と経路を混在させない。
 
 ### 1. 対象把握
 
@@ -83,17 +68,10 @@ NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=https://storage.sta
 # 例: total 2093 | missing 1556 | incomplete 488 | complete 49
 ```
 
-### 2. Gemini API 手動 dry-run / 少量実行
+### 2. 入力の検証 (LLM を呼ばない)
 
 ```bash
-# API 課金なしの入力検証
-NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=https://storage.stats47.jp \
-  npm run ai:gen --workspace=@stats47/ai-content -- \
-  --model gemini-api --critic gemini-api --concurrency 1 --limit 3 --dry-run
-
-# 実行は課金無効の専用キーでのみ行う
-GEMINI_API_KEY=... npm run ai:gen --workspace=@stats47/ai-content -- \
-  --model gemini-api --critic gemini-api --concurrency 1 --limit 3 --retries 1 --outbox
+bash .claude/scripts/ai-content/run-claude-batch.sh --limit 3 --dry-run
 ```
 
 ### 3. R2 反映（r2-publisher / diff-push-r2 に委譲）
@@ -107,9 +85,9 @@ GEMINI_API_KEY=... npm run ai:gen --workspace=@stats47/ai-content -- \
 
 | オプション | デフォルト | 説明 |
 |---|---|---|
-| `--model` | `gemini-api` | 明示した手動 fallback に限り `claude-*` / `gemini` CLI も可 |
-| `--critic` | `gemini-api` | 手動診断に限り `none` も可。公開候補では無効化しない |
-| `--concurrency` | `1` | 無料 quota を守る直列実行 |
+| `--model` | `claude-sonnet` | `claude-haiku` / `claude-opus` / `notebooklm` も可 |
+| `--critic` | `claude-sonnet` | 手動診断に限り `none` も可。公開候補では無効化しない |
+| `--concurrency` | `1` | 同時に処理する件数。`notebooklm` は 1 のみ |
 | `--limit N` | 全件 | 処理件数上限 |
 | `--area` | `prefecture` | `prefecture` / `city` / `port` |
 | `--force` | false | complete も含め全 active key を再生成 |
@@ -147,7 +125,7 @@ node .claude/scripts/ai-content/audit-ai-content.mjs --file /tmp/out-<key>.json
 
 ## ローカル量産（headless claude CLI・Agent tool は使わない）
 
-Gemini 日次 CI が止まっている間、または在庫を人が決めた量だけ消化するときの入口。
+データ更新・ランキング公開のあとの作り直しと、在庫を人が決めた量だけ消化するときの入口。
 **ユーザー端末で実行する**（Claude Code セッション内は Keychain を読めず未ログインになる。
 セッションからは `--dry-run` だけ）。1 件は prompt ≈5,000 字 + 出力で終わり、Agent tool 経路
 （1 件 $16-18）の約 1/60。正典: `ranking-content-standards.md` §2026-09-05。
@@ -168,7 +146,7 @@ summary の「1 request あたり input が 40K 超」警告が出たら rules �
 
 ## 手動例外是正（quarantine / 高流入 key のみ）
 
-以下は日次量産・ローカル量産の代替ではない。Gemini 自動経路で 3 回失敗したキーや、公開優先度が高く
+以下はローカル量産の代替ではない。一括生成で 3 回失敗したキーや、公開優先度が高く
 人手判断が必要なキーだけを対象にする。
 
 1. **対象を出す。** quarantine state と GSC 優先度を確認し、明示キーだけを選ぶ。
@@ -176,7 +154,7 @@ summary の「1 request あたり input が 40K 超」警告が出たら rules �
 3. **機械の床を通す。** `node .claude/scripts/ai-content/audit-ai-content.mjs --file <path>`。
    blocker があれば同じ author に blocker と対象 field だけ渡して外科修正し、再実行する。
 4. **critic を別コンテキストで回す** (batch ≤10 key。§critic の起動方法)。
-   **★PASS を確認してから push する。** 自動経路は Gemini critic を機械強制するが、手動例外では
+   **★PASS を確認してから push する。** 一括生成は critic を機械強制するが、手動例外では
    agentの判定記録を作業証拠として確認する。
 5. **push する。** develop へ push すると `publish-ai-content.yml` が push トリガーで発火し、
    R2 反映前に `audit-ai-content.mjs` を再実行する。発火しなければ

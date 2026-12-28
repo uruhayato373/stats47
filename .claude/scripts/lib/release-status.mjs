@@ -12,13 +12,13 @@ import { datasetDir } from "../../../config/datasets.mjs";
 import { findCommentaryGap } from "../../../packages/ops/src/ai-content/lib/commentary-gap.mjs";
 import { changedPaths, SITE_INDEPENDENT } from "../../../packages/ops/src/ci/plan-deploy-scope.mjs";
 
-/** @returns {{ action: "wait" | "ask-owner" | "none", reason: string }} */
+/** @returns {{ action: "wait" | "hold" | "none", reason: string }} */
 export function recommendRelease({ sitePaths, otherPaths, deploysToday, openPr }) {
   if (openPr) return { action: "wait", reason: `PR #${openPr} が開いている。merge か close まで develop へ push しない` };
   if (sitePaths === 0 && otherPaths === 0) return { action: "none", reason: "main との差分が無い" };
   if (sitePaths === 0) return { action: "none", reason: "本番に効く変更が無い。運用の変更だけなので急がない (デプロイは走らない)" };
-  if (deploysToday > 0) return { action: "wait", reason: `今日は既に ${deploysToday} 回デプロイした。障害の修正でなければ明日にまとめる` };
-  return { action: "ask-owner", reason: `本番に効く変更が ${sitePaths} 件ある。オーナーに出すかを確認する` };
+  if (deploysToday > 0) return { action: "wait", reason: `今日は既に ${deploysToday} 回デプロイした。障害の修正でなければ次にまとめる` };
+  return { action: "hold", reason: `本番に効く変更が ${sitePaths} 件、develop で待っている。更新が全部終わってからまとめて 1 回出す。オーナーが出すと言うまで、勧めず・聞かずに待つ` };
 }
 
 function main() {

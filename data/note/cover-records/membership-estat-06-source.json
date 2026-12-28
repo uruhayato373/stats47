@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "articleKey": "membership-estat-06-source",
+  "production": {
+    "id": "NCI-00540",
+    "policyId": "NCP-009",
+    "policyVersion": 1,
+    "brief": {
+      "headline": "図の下の出典\nどう書き分ける？",
+      "subline": "転載・並べ替え\n割合の計算",
+      "subject": "紺の書類の下の端に、緑の細長い付箋を1枚貼った様子を大きく描く。画面と紙の表面は無地。地図・数字・グラフ・製品ロゴ・行政様式は描かない。人物・顔・手・動物・マスコットは描かない。",
+      "evidence": "docs/31_note記事原稿/membership/membership-estat-06-source/draft.md 本文確認2026-12-26。見出しと補足は本文が扱う作業だけを書き、数値と効果は載せない。"
+    }
+  },
+  "revisions": [
+    {
+      "sha256": "17bf62b0dd00d1760a925fbb2806528771fe73337535e6fbfca2c299bfdbaf4b",
+      "storage": {
+        "provider": "r2-private",
+        "bucket": "stats47-private",
+        "key": "note/covers/membership-estat-06-source/revisions/17bf62b0dd00d1760a925fbb2806528771fe73337535e6fbfca2c299bfdbaf4b.png"
+      },
+      "bytes": 1808460,
+      "id": "17bf62b0dd00d1760a925fbb2806528771fe73337535e6fbfca2c299bfdbaf4b",
+      "kind": "candidate",
+      "version": "pop-NCP-009-v1-9e372a13a0fa",
+      "createdAt": "2026-12-26T23:29:21.874Z",
+      "width": 1280,
+      "height": 670,
+      "quality": {
+        "textBounds": "pass",
+        "textOverlap": "pass",
+        "evidenceSha256": "3e5c61e995b2d2a08147651afeea711de8df315b7494ffbbb75ae6c4fe75d1d2"
+      },
+      "review": {
+        "status": "pending",
+        "reason": null,
+        "reviewedAt": null
+      },
+      "provenance": {
+        "renderer": "note-imagegen-cover-v1",
+        "sourceUrl": null,
+        "sourceSha256": null,
+        "input": {
+          "sha256": "3e5c61e995b2d2a08147651afeea711de8df315b7494ffbbb75ae6c4fe75d1d2",
+          "storage": {
+            "provider": "r2-private",
+            "bucket": "stats47-private",
+            "key": "note/covers/membership-estat-06-source/inputs/3e5c61e995b2d2a08147651afeea711de8df315b7494ffbbb75ae6c4fe75d1d2.json"
+          },
+          "bytes": 10359
+        },
+        "production": {
+          "id": "NCI-00540",
+          "policyId": "NCP-009",
+          "policyVersion": 1,
+          "planSha256": "9e372a13a0fa07cbc0e0000aa81a518a6b2f29e972c6cac4a75f135bb9ee2e7a"
+        }
+      }
+    }
+  ]
+}

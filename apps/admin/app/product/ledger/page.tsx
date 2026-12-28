@@ -6,6 +6,7 @@ import { ErrorNote, PageHeading } from "@/components/ops/primitives";
 import { PRODUCT_LEDGER_PATH, PRODUCT_STRATEGY_PATH, type ProductLineSummary, readDataSales, readProductLedger, resolveCandidate } from "@/lib/server/product-ledger";
 import { hasError } from "@/lib/server/state-io";
 
+import { NoteRolloutPanel } from "./note-rollout-panel";
 import { RolloutPanel } from "./rollout-panel";
 
 export const dynamic = "force-dynamic";
@@ -58,7 +59,8 @@ export default function ProductLedgerPage() {
       </PageHeading>
       <Stack>
         <p className="text-sm">
-          <Link href="#data-sales" className="underline underline-offset-4">販売中のデータ商品</Link>
+          <Link href="#note-rollout" className="underline underline-offset-4">note配信計画</Link>
+          {" ・ "}<Link href="#data-sales" className="underline underline-offset-4">販売中のデータ商品</Link>
           {" ・ "}<Link href="#development" className="underline underline-offset-4">商品開発の候補と判断</Link>
           {" ・ "}<Link href="#rollout" className="underline underline-offset-4">全件検収 (商品×工程)</Link>
         </p>
@@ -146,6 +148,7 @@ export default function ProductLedgerPage() {
             </DataTable>
           )}
         </PanelCard>
+        <NoteRolloutPanel />
         <RolloutPanel />
         <PanelCard title="新しい統計を商品にするか">
           {hasError(development) ? <ErrorNote error={development.error} /> : (

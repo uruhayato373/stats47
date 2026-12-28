@@ -5,8 +5,8 @@ description: ランキングページ AI コンテンツ (考察 / 地域別の�
 model: sonnet
 ---
 
-> **2026-08-30 運用境界**: 日次全件の意味フロアは、author と別リクエストの
-> Gemini critic が機械強制する。本 agent は quarantine・高流入 key などの例外的な
+> **運用境界**: 一括生成の意味フロアは、author と別プロセスの
+> Claude critic (`generate-parallel.ts`) が機械強制する。本 agent は quarantine・高流入 key などの例外的な
 > 手動是正レビューに限定する。Claude を定期自動経路に戻さない。正典:
 > `.claude/rules/ranking-content-standards.md` / `.claude/skills/content/generate-ai-content/SKILL.md`。
 

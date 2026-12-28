@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T20:29:26.271Z",
+  "updated_at": "2026-12-27T06:50:00.000Z",
   "experiments": [
     {
       "id": "EXP-001",
@@ -1006,10 +1006,11 @@
       "closed_at": null,
       "actions": [
         "2026-11-15 群の外の記事 assembly-answer-chatgpt-5steps にも P-04 の案内 (blog_product) を足した (develop。本番反映日は反映時に追記する)。集計 (.claude/scripts/metrics/lib/journey-ga4-reports.mjs) は product_id × link_position で記事のパスを持たないので、反映日以降の blog_product × P-04 の表示とクリックには、workplace-blog-10 の 10 記事のほかにこの記事の分が加わる。判定のときは GA4 の pagePath で分けて読むか、この記事を群に含めたと明記する (どちらにするかはオーナーが決める)",
-        "2026-12-05 EXP-017 の撤退 (オーナー決定) で、workplace-blog-10 の 10 記事からデータ集の案内 (blog_product) を外した (develop。本番反映日は反映時に追記する)。反映日以降、この群の表示とクリックは増えない。群の外の記事 assembly-answer-chatgpt-5steps の P-04 の案内は残っているので、blog_product × P-04 の値はこの記事だけの分になる。2026-12-26 の判定で workplace-blog-10 をどう扱うか (反映日までの記録で読むか、対象から外すか) はオーナーが決める。"
+        "2026-12-05 EXP-017 の撤退 (オーナー決定) で、workplace-blog-10 の 10 記事からデータ集の案内 (blog_product) を外した (develop。本番反映日は反映時に追記する)。反映日以降、この群の表示とクリックは増えない。群の外の記事 assembly-answer-chatgpt-5steps の P-04 の案内は残っているので、blog_product × P-04 の値はこの記事だけの分になる。2026-12-26 の判定で workplace-blog-10 をどう扱うか (反映日までの記録で読むか、対象から外すか) はオーナーが決める。",
+        "2026-12-27 期日 (12-26) の観測。計測開始の 11-14 から 12-19 までの表示は、kindle-k-s1-02 が 234 (ranking_product 206・blog_product 26・product_catalog 2)、workplace-blog-10 (blog_product × データ集5本) が 83。product_click の行は2群とも無い (記録なしで、0 とは書かない)。出どころは重ならない2つの28日 data/ga4/snapshots/2026-W47 (10-25〜11-21。計測前の日は行が無い) と 2026-W51 (11-22〜12-19) の product-referrals.csv。12-20〜12-26 は未取得で、6週は閉じていない。workplace-blog-10 は 12-05 に案内を外したので増えず、固定基準 (群ごとに表示300) には届かない。kindle-k-s1-02 は残り1週で 66 以上あれば届く。6週の合計は 2026-W48 (11-01〜11-28) と 2026-W52 (11-29〜12-26) を足して出す。blog_product × P-04 には群外の assembly-answer-chatgpt-5steps の分が含まれる。"
       ],
       "pending_user_actions": [],
-      "next_check_date": "2026-12-26",
+      "next_check_date": "2027-01-02",
       "history": [
         {
           "date": "2026-11-03T05:00:00.000Z",

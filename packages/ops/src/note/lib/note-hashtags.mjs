@@ -6,6 +6,8 @@ import { datasetPath } from '../../../../../config/datasets.mjs';
 import { PREF_NAMES } from '../../../../area/mirror/prefectures.cjs';
 
 export const HASHTAG_COUNT = 99;
+/** note が 1 記事に受け付ける上限。2026-12-27 の公開で、99 個は HTTP 422「1つの記事につき、ハッシュタグは30個までのみ登録できます」で拒否された。 */
+export const NOTE_HASHTAG_LIMIT = 30;
 export const HASHTAG_MODEL = 'claude-sonnet-5-5';
 export const HASHTAG_FILE = datasetPath('note.hashtags');
 const MAX_LENGTH = 25;

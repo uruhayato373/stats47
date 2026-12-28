@@ -310,6 +310,15 @@ export const DATASETS = [
       { field: "seriesByTheme.$keys", to: "products.packs", key: "packs.*.theme" },
     ],
   }),
+  d("note.rollout", "data/note/rollout.json", "ledger", "channel", "data", "無料noteの題材と商品見本・会員実習の対応、連載順と開始条件。記事の公開状態は note.articles から読む", {
+    schema: "config/schema/note.rollout.schema.json",
+    refs: [
+      { field: "campaigns[].productId", to: "products.landings", key: "productId" },
+      { field: "campaigns[].exampleId", to: "products.landings", key: "examples[].id" },
+      { field: "campaigns[].sourceKey", to: "note.articles", key: "articles[].key" },
+      { field: "specials[].sourceKey", to: "note.articles", key: "articles[].key" },
+    ],
+  }),
   d("note.articles", "data/note/articles.json", "ledger", "channel", "data", "note 記事の ID 台帳 (編集メタ・本文の所在とマニフェストの SHA)。本文と画像の実体は R2", { schema: "data/note/articles.schema.json" }),
   d("note.articles-schema", "data/note/articles.schema.json", "schema", "channel", "data", "上の台帳の JSON Schema"),
   d("note.body-figures", "data/note/body-figures.json", "ledger", "channel", "data", "note 本文の図の台帳。記事ごとの図・指標・年と今の R2 との照合 (build-note-figure-ledger.mjs の生成物。有料本文は書かない)", { schema: "data/note/body-figures.schema.json", refs: [
@@ -898,6 +907,8 @@ export const DATASETS = [
   d("blog.operations", "data/blog/{name}", "state", "site", "data", "ブログの週次指標・是正キュー・トピックキュー・図の系譜と監査・勝ち要因"),
   d("blog.non-template-charts", "data/blog/ledger/non-template-chart-allowlist.json", "ledger", "site", "data", "型から作られていない旧形式の図のうち、公開前の検査が止めない図の一覧 (縮小専用)", { schema: "data/blog/ledger/non-template-chart-allowlist.schema.json" }),
   d("blog.non-template-charts-schema", "data/blog/ledger/non-template-chart-allowlist.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
+  d("blog.background-reuse", "data/blog/ledger/background-reuse.json", "ledger", "site", "data", "専用の写真が無い記事が、どの記事の全面構図の写真を借りるか (サムネイル生成が読む)", { schema: "data/blog/ledger/background-reuse.schema.json" }),
+  d("blog.background-reuse-schema", "data/blog/ledger/background-reuse.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
   d("blog.critic-finding-gates", "data/blog/ledger/critic-finding-gates.json", "ledger", "site", "data", "critic の指摘の型ごとに、機械の検査があるか、無いなら理由", { schema: "data/blog/ledger/critic-finding-gates.schema.json" }),
   d("blog.critic-finding-gates-schema", "data/blog/ledger/critic-finding-gates.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
   d("blog.articles", "data/blog/ledger/articles.json", "ledger", "site", "data", "ブログ記事の ID 台帳 (slug・題・状態・公開日・更新日・使う指標・タグ・本文の所在)。記事の一覧の正本で、ページの索引 (content.pages の blog) はここから作る。本文と図の実体は R2。sync-content-catalog が R2 の app/blog/all.json を読んだときだけ upsert し、一覧から消えた記事は消さず状態を gone にする", {
@@ -909,7 +920,7 @@ export const DATASETS = [
   }),
   d("blog.articles-schema", "data/blog/ledger/articles.schema.json", "schema", "site", "data", "上の台帳の JSON Schema"),
   d("blog.winning-pattern-reports", "data/blog/winning-pattern-reports/{date}.md", "report", "site", "data", "ブログの勝ち要因の比較用レポート (analyze-winning-patterns.mjs が書く。最新の状態は data/blog/winning-patterns.json)"),
-  d("blog.critic-findings", "data/blog/critic-findings/{date}.jsonl", "series", "site", "data", "ブログの審査 (critic) の BLOCK・MAJOR の指摘。日付ごとに追記し、型ごとに数えて規約・gate への格上げに使う", { retain: "blog-critic-findings" }),
+  d("blog.critic-findings", "data/blog/critic-findings/{name}.jsonl", "series", "site", "data", "ブログの審査 (critic) の BLOCK・MAJOR の指摘。日付ごとに追記し (大きい日は -02 などの続きへ分ける)、型ごとに数えて規約・gate への格上げに使う", { retain: "blog-critic-findings" }),
   d("ci.health", "data/ci/r2-freshness.json", "state", "ops", "data", "R2 配信データの鮮度 (audit-r2-freshness.mjs が書く)"),
   d("content.quality", "data/content-operations/quality.json", "ledger", "product", "data", "記事と画像の改善方針・目視確認・候補の参照", { schema: "data/content-operations/quality.schema.json" }),
   d("content.quality-schema", "data/content-operations/quality.schema.json", "schema", "product", "data", "記事と画像の改善台帳のJSON Schema"),
@@ -1452,6 +1463,7 @@ export const DATASETS = [
   d("psi.metric-snapshots", "data/psi/metric-snapshots/{date}/{name}", "series", "site", "data", "性能指標の snapshot"),
   d("sns.metric-snapshots", "data/sns/metric-snapshots/{date}/{name}", "series", "channel", "data", "SNS 投稿の指標の時系列", { retain: "sns-metric-snapshots" }),
   d("business.nsm-weekly", "data/nsm/weekly-snapshots/{name}.json", "series", "strategy", "data", "週次収益 (NSM) の snapshot", { schema: "config/schema/business.nsm-weekly.schema.json" }),
+  d("business.ideas", "data/reviews/ideas.json", "ledger", "strategy", "data", "収益化企画の提案、別担当の審査、制作への引き継ぎ。公開承認を含まない", { schema: "config/schema/business.ideas.schema.json" }),
   d("business.analyses", "data/reviews/analyses/{date}-{name}.md", "evidence", "strategy", "data", "再利用する分析・提案の判断根拠。領域別の証拠と原票IDを結ぶ。進捗は持たない"),
   d("business.weekly-reviews", "data/reviews/weekly/{week}.md", "report", "strategy", "data", "週次レビュー"),
   d("business.monthly-reviews", "data/reviews/monthly/{month}.md", "report", "strategy", "data", "月次レビュー"),
