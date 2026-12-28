@@ -50,6 +50,7 @@ export {
   isPrefectureAreaCode,
   isCityAreaCode,
   prefectureAreaCodeOf,
+  cityCodeFromTopoProperties,
   prefCodeFromTopoProperties,
   PREFECTURE_LIST_2DIGIT,
 } from './utils';

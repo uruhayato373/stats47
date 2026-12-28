@@ -5,9 +5,13 @@ import {
   NATIONAL_AREA_CODE,
   PREFECTURE_COUNT,
   isNationalAreaCode,
+  cityCodeFromTopoProperties,
   prefCodeFromTopoProperties,
   prefectureAreaCodeOf,
 } from "../area-code";
+
+/** 国土数値情報の行政区域の属性。 */
+const topo = (code: string | number | null) => ({ N03_007: code });
 
 describe("area-code (地域コードの単一実装)", () => {
   it("県の数は台帳の件数と一致する", () => {
@@ -27,14 +31,22 @@ describe("area-code (地域コードの単一実装)", () => {
   });
 
   it("地図の形データの属性から 2 桁の県コードを読む", () => {
-    expect(prefCodeFromTopoProperties({ N03_007: "13" })).toBe("13");
-    expect(prefCodeFromTopoProperties({ N03_007: "01100" })).toBe("01");
-    expect(prefCodeFromTopoProperties({ N03_007: 1 })).toBe("01");
+    expect(prefCodeFromTopoProperties(topo("13"))).toBe("13");
+    expect(prefCodeFromTopoProperties(topo("01100"))).toBe("01");
+    expect(prefCodeFromTopoProperties(topo(1))).toBe("01");
     expect(prefCodeFromTopoProperties({ prefCode: "47000" })).toBe("47");
     expect(prefCodeFromTopoProperties({ code: "08" })).toBe("08");
-    expect(prefCodeFromTopoProperties({ N03_007: "" })).toBeNull();
-    expect(prefCodeFromTopoProperties({ N03_007: "99" })).toBeNull();
+    expect(prefCodeFromTopoProperties(topo(""))).toBeNull();
+    expect(prefCodeFromTopoProperties(topo("99"))).toBeNull();
     expect(prefCodeFromTopoProperties({ name: "東京都" })).toBeNull();
     expect(prefCodeFromTopoProperties(null)).toBeNull();
+  });
+
+  it("市区町村の形データからは市区町村コードだけを読み、県や空欄は null にする", () => {
+    expect(cityCodeFromTopoProperties(topo("13113"))).toBe("13113");
+    expect(cityCodeFromTopoProperties(topo("13"))).toBeNull();
+    expect(cityCodeFromTopoProperties(topo("13000"))).toBeNull();
+    expect(cityCodeFromTopoProperties(topo(null))).toBeNull();
+    expect(cityCodeFromTopoProperties(null)).toBeNull();
   });
 });

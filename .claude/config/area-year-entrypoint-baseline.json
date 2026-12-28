@@ -2297,21 +2297,6 @@
       "topoPrefCode": 0,
       "reason": "テストfixtureの独立した期待値を維持 / 置き換え中 (2026-11-19)。取り込みの後に測り直す"
     },
-    "apps/ges/scripts/generate-projects.ts": {
-      "prefCheck": 0,
-      "cityCheck": 0,
-      "yearCheck": 0,
-      "prefectureNames": 0,
-      "prefSlice": 0,
-      "pref5Build": 1,
-      "prefRegex": 0,
-      "nationalLiteral": 0,
-      "pref2Compare": 0,
-      "prefCount47": 0,
-      "prefArrayGen": 0,
-      "topoPrefCode": 0,
-      "reason": "地域コードでない形 (メッシュ・版番号・月・市区町村 ID・属性名の定数) か、正本を通さない理由のある箇所。2026-11-19 に置き換えの後に確認"
-    },
     "apps/remotion/scripts/exporters/migration-flow.ts": {
       "prefCheck": 0,
       "cityCheck": 0,
@@ -3989,7 +3974,7 @@
       "pref2Compare": 0,
       "prefCount47": 0,
       "prefArrayGen": 0,
-      "topoPrefCode": 5,
+      "topoPrefCode": 1,
       "reason": "地域コードでない形 (メッシュ・版番号・月・市区町村 ID・属性名の定数) か、正本を通さない理由のある箇所。2026-11-19 に置き換えの後に確認"
     },
     "packages/area/src/utils/__tests__/lookup-area.test.ts": {

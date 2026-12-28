@@ -376,6 +376,6 @@ test('次週の制作と承認は投稿比較から参照し、初回表示だ�
  await page.goto('/channel#impact');
  await page.getByRole('link',{name:'次の7日間を確認・承認'}).click();
  await expect(page.locator('#next-week')).toBeVisible();
- await expect(page.locator('#next-week')).toContainText('初週の計測後に1回だけ制作');
+ await expect(page.locator('#next-week')).toContainText('自動制作は停止中です');
  expect(writes).toBe(0);
 });

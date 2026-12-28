@@ -2,6 +2,98 @@
   "_doc": "X (stats47jp373) でブックマークした投稿を、stats47 に取り入れる材料として 1 件ずつ記録する台帳。リポジトリは公開なので、他人の本文・画像・リンク先の記事はここに書かず、原本は private の Google Drive (stats47/ からの相対パスが driveFolder) に置く。summary は自分の言葉で書く。収集は .claude/scripts/sns/collect-x-bookmarks.mjs (毎週土曜)、判定と展開は .claude/skills/sns/x-bookmarks/SKILL.md。規約は .claude/rules/reference-source-standards.md「X ブックマーク」。",
   "bookmarks": [
     {
+      "id": "2137126355829661784",
+      "url": "https://x.com/bunkazaimap/status/2137126355829661784",
+      "author": "bunkazaimap",
+      "postedAt": "2026-12-27T10:00:03.000Z",
+      "bookmarkedWeek": "2026-W53",
+      "linkedUrls": [
+        "https://bunkazai-map.colour-field.jp/"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-28/2137126355829661784",
+      "verdict": "reference",
+      "kind": "visualization",
+      "summary": "国宝のある寺院を地方ごとの地図8枚に分け、横に送って自分の地域を探せる形にした投稿。",
+      "reason": "自分の地域を探させる複数枚の地図の構成として参考にする。素材は使わない。",
+      "triagedAt": "2026-12-28"
+    },
+    {
+      "id": "2136190183536230587",
+      "url": "https://x.com/HimazinProducer/status/2136190183536230587",
+      "author": "HimazinProducer",
+      "postedAt": "2026-12-24T20:00:02.000Z",
+      "bookmarkedWeek": "2026-W53",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-28/2136190183536230587",
+      "verdict": "not-applicable",
+      "kind": "tool-technique",
+      "summary": "AIの制作ツールの組み合わせを整理した投稿。",
+      "reason": "地図や統計の見せ方に関係しない。",
+      "triagedAt": "2026-12-28"
+    },
+    {
+      "id": "2136199184479129881",
+      "url": "https://x.com/ujigis/status/2136199184479129881",
+      "author": "ujigis",
+      "postedAt": "2026-12-24T20:35:48.000Z",
+      "bookmarkedWeek": "2026-W53",
+      "linkedUrls": [
+        "https://internet.watch.impress.co.jp/docs/yajiuma/2167588.html"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-28/2136199184479129881",
+      "verdict": "reference",
+      "kind": "data-source",
+      "summary": "国立国会図書館が、地図上の地点から所蔵地図を横断検索できる索引図の試験版を公開した告知。",
+      "reason": "昔と今の地図を比べる企画で、旧版地図の所在を調べる入口になる。",
+      "triagedAt": "2026-12-28"
+    },
+    {
+      "id": "2135293851229364663",
+      "url": "https://x.com/asahi_digital/status/2135293851229364663",
+      "author": "asahi_digital",
+      "postedAt": "2026-12-22T08:38:20.000Z",
+      "bookmarkedWeek": "2026-W53",
+      "linkedUrls": [
+        "https://www.asahi.com/articles/ASQ7W54ZJQ7BUTQP00T.html?ref=ad_ca_X_1210_course_CPM_meta_koutyou_1210_course_CPM_meta_koutyou_a070"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-28/2135293851229364663",
+      "verdict": "not-applicable",
+      "kind": "other",
+      "summary": "英語学習の記事の広告。",
+      "reason": "統計と関係しない。",
+      "triagedAt": "2026-12-28"
+    },
+    {
+      "id": "2135197415506649512",
+      "url": "https://x.com/kensuu/status/2135197415506649512",
+      "author": "kensuu",
+      "postedAt": "2026-12-22T02:15:08.000Z",
+      "bookmarkedWeek": "2026-W53",
+      "linkedUrls": [
+        "https://profile.google.com/@kensuu"
+      ],
+      "driveFolder": "Xブックマーク/2026-12-28/2135197415506649512",
+      "verdict": "not-applicable",
+      "kind": "other",
+      "summary": "検索のプロフィール機能を紹介し、フォローを呼びかける投稿。",
+      "reason": "地図や統計の見せ方に関係しない。",
+      "triagedAt": "2026-12-28"
+    },
+    {
+      "id": "2135140766372507872",
+      "url": "https://x.com/IntimacyLabX/status/2135140766372507872",
+      "author": "IntimacyLabX",
+      "postedAt": "2026-12-21T22:30:02.000Z",
+      "bookmarkedWeek": "2026-W53",
+      "linkedUrls": [],
+      "driveFolder": "Xブックマーク/2026-12-28/2135140766372507872",
+      "verdict": "reference",
+      "kind": "tool-technique",
+      "summary": "衛星データの取得から地図作成までをAIに任せる公開スキルの紹介。",
+      "reason": "地域分析の作業手順の参考。既存の生成手順があるため導入はしない。",
+      "triagedAt": "2026-12-28"
+    },
+    {
       "id": "2132407794905063716",
       "url": "https://x.com/ESRIJapan/status/2132407794905063716",
       "author": "ESRIJapan",
