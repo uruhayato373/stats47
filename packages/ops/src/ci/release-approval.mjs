@@ -50,6 +50,7 @@ export function releaseActions(command) {
   // bash -c "…" と eval は引用符の中が実行される
   const nested = /(?:^|\s)(?:(?:ba|z)?sh\s+-\w*c|eval)\s/.test(command);
   const text = nested ? `${plainText(command)}\n${command.replace(/["']/g, "\n")}` : plainText(command);
+  /** @type {{ kind: "create" | "merge" | "deploy", pr?: string, repo?: string }[]} */
   const actions = [];
   for (const [, args] of text.matchAll(new RegExp(`${GH}pr\\s+create\\b${ARGS}`, "g"))) {
     // --base を省くと既定ブランチ (main) 宛てになる
@@ -139,7 +140,10 @@ function mainUpdatedAt() {
   }
 }
 
-/** PR の宛先。読めなければ undefined (main 宛てとして扱う) */
+/**
+ * PR の宛先。読めなければ undefined (main 宛てとして扱う)
+ * @param {{ pr?: string, repo?: string }} action
+ */
 function baseOf({ pr, repo }) {
   try {
     return run("gh", ["pr", "view", ...(pr ? [pr] : []), ...(repo ? ["-R", repo] : []), "--json", "baseRefName", "--jq", ".baseRefName"], 15_000) || undefined;
