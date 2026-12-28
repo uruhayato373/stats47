@@ -43,7 +43,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "landweather",
     "categoryName": "国土・気象",
-    "count": 65,
+    "count": 71,
     "representatives": [
       {
         "rankingKey": "habitable-area",
@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 326,
+    "count": 327,
     "representatives": [
       {
         "rankingKey": "births",
@@ -364,7 +364,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 186,
+    "count": 188,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -498,7 +498,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 619,
+    "count": 622,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -642,7 +642,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 942,
+    "count": 944,
     "representatives": [
       {
         "rankingKey": "death-count",
@@ -704,7 +704,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 336,
+    "count": 341,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",

@@ -5041,7 +5041,7 @@
     },
     {
       "metricKey": "railway-station-group-count",
-      "pageId": null,
+      "pageId": "ranking:railway-station-group-count",
       "title": "鉄道の駅の数（乗換駅は1駅）",
       "sources": [],
       "recipe": {

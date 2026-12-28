@@ -3256,6 +3256,78 @@
     "junior-high-school-students-per-school-city": {
       "status": "candidate",
       "reason": "2024年度の値を計算して確認済み (2026-12-26)。R2 の cities.json が未取り込みのため公開集合に入れない"
+    },
+    "airport-over-50km-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1692 件のうち 1062 件が 0%・292 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "elementary-school-population-halving-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 996 件のうち 598 件が 0%・23 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "flood-zone-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1447 件のうち 216 件が 0%・2 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "high-elevation-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1447 件のうち 599 件が 0%・132 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "high-school-over-5km-teen-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1692 件のうち 341 件が 0%・154 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "large-embankment-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1721 件のうち 733 件が 0%・0 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "large-hospital-over-10km-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1692 件のうち 583 件が 0%・313 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "nearest-large-hospital-outside-prefecture-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1692 件のうち 1291 件が 0%・24 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "population-weighted-density": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の値は 1692 件で同じ値の偏りは無いが、市区町村ランキングの配信用データと表示を確かめていない。見直す条件: 値の範囲と地図・順位の表示を確かめたとき"
+    },
+    "prefectural-capital-over-50km-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1692 件のうち 922 件が 0%・488 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "railway-station-group-count": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1741 件のうち 485 件が 0 駅で、下位の順位が付かない。見直す条件: 駅のある市区町村だけの順位として値の範囲を決めたとき"
+    },
+    "railway-station-over-5km-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1692 件のうち 376 件が 0%・238 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "railway-station-population-halving-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 832 件のうち 540 件が 0%・37 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "rising-residential-land-point-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 669 件のうち 114 件が 0%・142 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "shinkansen-station-over-30km-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1692 件のうち 652 件が 0%・776 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "sloping-land-population-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1447 件のうち 238 件が 0%・55 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "special-needs-school-over-10km-child-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の 1692 件のうち 542 件が 0%・335 件が 100% で、同じ値が並び順位の意味が薄い。見直す条件: 0% と 100% を除いた順位など、値の範囲と見せ方を決めたとき"
+    },
+    "uninhabited-land-share": {
+      "status": "unsupported",
+      "reason": "県別だけを公開 (2026-12-28): 市区町村の値は 1732 件で同じ値の偏りは小さい (0% が 55 件) が、市区町村ランキングの配信用データと表示を確かめていない。見直す条件: 値の範囲と地図・順位の表示を確かめたとき"
     }
   },
   "batches": [

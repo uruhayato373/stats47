@@ -16,7 +16,9 @@
       "key": "population-flood-risk",
       "title": "2050年、洪水浸水想定区域に暮らす人口はどれくらいか",
       "href": "/geo/population-flood-risk",
-      "rankingKeys": [],
+      "rankingKeys": [
+        "flood-zone-population-share"
+      ],
       "published": true
     },
     {

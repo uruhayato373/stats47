@@ -2236,7 +2236,7 @@
     },
     {
       "metricKey": "flood-zone-population-share",
-      "pageId": null,
+      "pageId": "ranking:flood-zone-population-share",
       "title": "洪水浸水想定区域に住む人口の割合",
       "sources": [],
       "recipe": {
@@ -2251,6 +2251,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "geo:population-flood-risk",
+          "kind": "geo"
+        },
         {
           "pageId": "municipality-ranking:flood-zone-population-share",
           "kind": "municipality-ranking"

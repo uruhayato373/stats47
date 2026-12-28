@@ -3779,7 +3779,7 @@
     },
     {
       "metricKey": "large-hospital-over-10km-population-share",
-      "pageId": null,
+      "pageId": "ranking:large-hospital-over-10km-population-share",
       "title": "200床以上の病院まで10km超に住む人口の割合",
       "sources": [],
       "recipe": {
@@ -5341,7 +5341,7 @@
     },
     {
       "metricKey": "prefectural-capital-over-50km-population-share",
-      "pageId": null,
+      "pageId": "ranking:prefectural-capital-over-50km-population-share",
       "title": "県庁所在地まで50km超に住む人の割合",
       "sources": [],
       "recipe": {

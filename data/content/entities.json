@@ -340,6 +340,11 @@
     },
     {
       "from": "geo:population-flood-risk",
+      "to": "ranking:flood-zone-population-share",
+      "relation": "uses"
+    },
+    {
+      "from": "geo:population-flood-risk",
       "to": "theme:population-dynamics",
       "relation": "themeContext"
     },
@@ -2542,6 +2547,11 @@
       "from": "ranking:flood-damage-general-assets",
       "to": "theme:safety",
       "relation": "contains"
+    },
+    {
+      "from": "ranking:flood-zone-population-share",
+      "to": "geo:population-flood-risk",
+      "relation": "geo"
     },
     {
       "from": "ranking:floor-area-new-owner-dwelling",
