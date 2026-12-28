@@ -59,6 +59,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:inpatient-rate-per-100k-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:new-inpatients-general-hospital-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:tuna-consumption-quantity-vs-annual-new-inpatients-general",
           "kind": "blog"
         },
@@ -94,6 +102,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:avg-daily-inpatients-general-hospital-per-100k-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:avg-daily-outpatients-general-hospital-per-100k",
           "kind": "ranking"
@@ -320,6 +332,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:bread-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:bread-group-consumption-quantity-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:other-bread-consumption-quantity",
           "kind": "blog"
         },
@@ -364,6 +384,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:campsite-public-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:campsite-public-prefecture-gap",
           "kind": "blog"
@@ -448,6 +472,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:child-welfare-facility-count-basic-excl-nursery-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:child-welfare-facility-count-basic-excl-nursery",
           "kind": "ranking"
@@ -612,6 +640,18 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:commute-60min-plus-main-household-ratio-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-60min-plus-main-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-60min-plus-main-household-ratio-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:commute-60min-plus-main-household-ratio",
           "kind": "municipality-ranking"
@@ -846,11 +886,23 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:chocolate-snack-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:city-food-spending-convergence",
           "kind": "blog"
         },
         {
+          "pageId": "blog:confectionery-consumption-expenditure-number-one-history-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:confectionery-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:confectionery-consumption-expenditure-top10-overlap-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -973,6 +1025,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:cucumber-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:gunma-food-culture",
           "kind": "blog"
@@ -1403,6 +1459,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:death-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:death-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:death-count",
           "kind": "municipality-ranking"
         },
@@ -1461,6 +1525,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:deaths-malignant-neoplasms-long-term-growth-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:deaths-malignant-neoplasms",
           "kind": "ranking"
         }
@@ -1499,6 +1567,26 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:debt-service-by-purpose-municipal-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:debt-service-by-purpose-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:debt-service-by-purpose-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:debt-service-by-purpose-municipal-number-one-history-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:debt-service-by-purpose-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:debt-service-by-purpose-municipal",
           "kind": "municipality-ranking"
@@ -1731,6 +1819,10 @@
         {
           "pageId": "area-theme:47000:household-food-spending",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:dental-fee-consumption-expenditure-top10-overlap-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:dental-fee-consumption-expenditure",
@@ -1998,6 +2090,22 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:dwellings-built-1970-or-earlier-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-built-1970-or-earlier-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-built-1991-2000-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-built-2006-2010-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:dwellings-built-1970-or-earlier",
           "kind": "municipality-ranking"
         },
@@ -2260,6 +2368,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:elementary5-fitness-score-female-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:elementary5-fitness-score-female",
           "kind": "ranking"
         },
@@ -2362,6 +2474,10 @@
       "consumers": [
         {
           "pageId": "blog:aging-public-assistance-change-prefectures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employees-pension-average-monthly-amount-difference-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -2498,6 +2614,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:female-parttime-workers-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:female-parttime-workers",
           "kind": "ranking"
@@ -2915,6 +3035,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:final-energy-consumption-per-capita-long-term-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:final-energy-consumption-per-capita-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:final-energy-consumption-per-capita",
           "kind": "ranking"
         },
@@ -3206,6 +3334,10 @@
         {
           "pageId": "area-theme:47000:tourism",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:foreign-guest-nights-south-korea-four-groups-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:foreign-guest-nights-south-korea",
@@ -3663,6 +3795,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:junior-college-entrants-number-one-history-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-college-entrants-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:junior-college-entrants",
           "kind": "ranking"
         }
@@ -3733,6 +3873,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:high-school-expense-municipal-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:junior-high-school-expense-municipal",
           "kind": "municipality-ranking"
@@ -4076,11 +4220,23 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:flavor-seasoning-consumption-expenditure-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:ishikawa-food-culture",
           "kind": "blog"
         },
         {
           "pageId": "blog:mayonnaise-consumption-expenditure",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mayonnaise-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:seasonings-group-consumption-expenditure-rank-shift-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -4539,6 +4695,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:monthly-average-actual-working-hours-female-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:monthly-average-actual-working-hours-female",
           "kind": "ranking"
         },
@@ -4760,6 +4920,14 @@
         {
           "pageId": "area-theme:47000:education-culture",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:national-assessment-junior-high-japanese-correct-rank-shift-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:national-assessment-junior-high-japanese-correct-top10-overlap-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:national-assessment-junior-high-japanese-correct-rate",
@@ -5110,6 +5278,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:onsen-annual-overnight-guest-count-peak-year-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:onsen-source-count-prefecture",
           "kind": "blog"
         },
@@ -5153,6 +5325,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:ordinary-tax-local-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:ordinary-tax-local",
           "kind": "ranking"
@@ -5512,6 +5688,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:population-age-20-24-long-term-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:population-age-20-24",
           "kind": "ranking"
         }
@@ -5606,6 +5786,10 @@
       "consumers": [
         {
           "pageId": "blog:children-more-than-elderly-muni",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:population-aged-65-plus-municipal-concentration-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -5759,6 +5943,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:property-income-municipal-size-comparison-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:property-income-municipal",
           "kind": "municipality-ranking"
         },
@@ -5832,11 +6020,19 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:delivery-hospital-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:fewest-hospitals-prefecture",
           "kind": "blog"
         },
         {
           "pageId": "blog:psychiatric-hospital-count-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:psychiatric-hospital-count-similar-pairs-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -6335,6 +6531,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:regional-household-co2-emissions-estimate-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:regional-transport-co2-emissions-estimate-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:regional-transport-co2-emissions-estimate",
           "kind": "ranking"
         },
@@ -6411,6 +6615,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:reserve-funds-prefecture-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:reserve-funds-prefecture",
           "kind": "ranking"
         }
@@ -6449,6 +6657,1306 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:accommodation-food-services-private-employees-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:accommodation-food-services-private-employees-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:accommodation-food-services-private-sales-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:accommodation-food-services-private-sales-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:agriculture-forestry-fisheries-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:agriculture-forestry-fisheries-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:agriculture-forestry-fisheries-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:annual-sales-amount-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:annual-sales-amount-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:apartment-dwellings-wooden-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:arrivals-from-abroad-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:arrivals-from-abroad-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:births-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:births-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:births-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:child-welfare-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:child-welfare-facility-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:child-welfare-facility-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:cleaning-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:cleaning-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:clinics-with-beds-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commercial-establishments-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commercial-establishments-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commercial-farm-households-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commercial-farm-households-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-60min-plus-main-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-bicycle-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-bicycle-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-car-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-train-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commuters-to-other-municipality-same-prefecture-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commuters-to-other-prefecture-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commuters-to-other-prefecture-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commuters-to-other-prefecture-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commuters-within-own-municipality-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:company-executives-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:construction-private-employees-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:construction-private-employees-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:construction-private-employees-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:current-balance-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:day-time-population-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:death-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:debt-service-by-purpose-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:debt-service-by-purpose-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:debt-service-by-purpose-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dental-clinic-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:departures-abroad-foreign-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:disaster-recovery-project-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dispatched-workers-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:divorces-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:divorces-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:divorces-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:donations-received-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:donations-received-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:double-glazed-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:double-glazed-dwellings-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:double-glazed-dwellings-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-built-1970-or-earlier-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-built-1981-1990-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-built-1991-2000-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-built-2011-2015-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-tatami-48-plus-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dwellings-under-construction-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:education-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:education-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:education-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elderly-couple-only-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elderly-day-service-within-500m-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elderly-population-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elderly-single-households-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elderly-welfare-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elderly-welfare-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elderly-welfare-expense-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elderly-workers-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-children-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-children-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-count-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-teachers-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-teachers-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-within-1km-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employed-people-ratio-primary-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employed-people-ratio-secondary-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employed-persons-65plus-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employee-head-households-commute-30-60min-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employer-provided-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:evacuation-site-within-500m-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:family-workers-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fire-service-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fire-service-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fire-service-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fireproof-wooden-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fiscal-strength-index-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:floor-area-per-dwelling-owner-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-store-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:foreign-population-per-100k-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:furusato-donation-amount-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:garbage-final-disposal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:garbage-final-disposal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:garbage-total-output-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:garbage-total-output-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:garbage-total-output-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-affairs-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-affairs-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-clinic-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-clinic-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-clinic-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-household-members-outside-dwellings-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:geriatric-health-facility-capacity-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:geriatric-health-facility-capacity-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:geriatric-health-facility-capacity-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:golf-course-tax-grant-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:habitable-area-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:high-school-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:high-school-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:information-private-employees-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:information-private-establishments-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:integrated-kindergarten-enrollment-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:integrated-kindergarten-enrollment-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:integrated-kindergarten-enrollment-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:japanese-movers-in-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:japanese-movers-in-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:japanese-movers-out-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:japanese-movers-out-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:japanese-movers-out-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-school-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-school-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-school-students-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-school-students-count-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-school-within-1km-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kei-car-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kei-car-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kindergarten-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kindergarten-enrollment-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:large-retail-store-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:large-retail-store-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:life-expectancy-at-birth-male-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-allocation-tax-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-allocation-tax-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-allocation-tax-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-bond-balance-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-bond-balance-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-bond-balance-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-consumption-tax-grant-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-tax-revenue-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:low-cost-care-home-capacity-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:low-cost-care-home-capacity-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:main-households-with-65plus-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:main-households-with-65plus-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:main-households-with-65plus-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:maintenance-repair-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:manufacturing-employees-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:manufacturing-shipment-amount-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:manufacturing-shipment-amount-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:marriages-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:marriages-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:marriages-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:medical-welfare-private-employees-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:minimum-housing-standard-households-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:moped-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:moped-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:moped-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:movers-in-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:movers-in-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipal-bonds-outstanding-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipal-bonds-outstanding-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipal-bonds-outstanding-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipal-general-administration-staff-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipal-general-administration-staff-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipal-general-administration-staff-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipal-tax-collected-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:municipal-tax-collected-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nhi-insured-persons-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nhi-insured-persons-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nhi-insured-persons-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:non-store-retailer-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nuclear-family-households-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:number-of-commercial-employees-wholesale-retail-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:number-of-commercial-employees-wholesale-retail-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:number-of-establishments-information-communication-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:number-of-establishments-manufacturing-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:number-of-establishments-medical-welfare-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nursery-facility-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nursery-facility-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nursery-within-500m-young-child-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-agriculture-forestry-fishery-workers-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-skilled-workers-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-skilled-workers-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-writer-artist-entertainer-workers-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupied-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ordinary-construction-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ordinary-construction-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ordinary-construction-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:outflow-commuter-student-population-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:outflow-commuter-student-population-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:own-source-revenue-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:own-source-revenue-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:own-source-revenue-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:owner-occupied-housing-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:paid-nursing-home-capacity-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:paid-nursing-home-capacity-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:paid-nursing-home-capacity-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:per-taxpayer-taxable-income-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:personnel-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:personnel-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:personnel-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:pharmacists-pharmacies-medical-facilities-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:pharmacists-pharmacies-medical-facilities-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:physicians-in-medical-facilities-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:physicians-in-medical-facilities-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:physicians-in-medical-facilities-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:physicians-medical-facilities-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:population-density-per-km2-inhabitable-area-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:post-office-bank-within-500m-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:prefectural-disbursements-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:prefectural-disbursements-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:primary-industry-workers-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:primary-industry-workers-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-establishments-individual-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-rented-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-rented-dwellings-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-rented-dwellings-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:production-age-population-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:professional-services-private-sales-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-assistance-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-assistance-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-assistance-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-assistance-purpose-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-assistance-purpose-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-assistance-purpose-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-health-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-health-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-nursery-enrolled-children-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-rented-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-rented-dwellings-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-rented-dwellings-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-ur-corporation-rented-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-ur-corporation-rented-dwellings-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ratio-never-married-15-plus-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:real-public-debt-service-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:regular-employees-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:regular-employees-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:rented-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:rented-dwellings-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:rented-dwellings-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:resident-registry-population-total-four-groups-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:restaurant-count-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:restaurant-count-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:retail-annual-sales-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:retail-annual-sales-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:retail-employees-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:rice-harvest-volume-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:rice-harvest-volume-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:road-bridge-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:road-bridge-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:road-bridge-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:rooms-per-dwelling-rented-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:rooms-per-ordinary-household-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:row-houses-wooden-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:sanitation-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:sanitation-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:sanitation-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:satellite-broadcast-reception-contracts-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:secondary-employed-people-ratio-tertiary-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:secondary-industry-workers-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:secondary-industry-workers-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:secondary-industry-workers-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:seismic-retrofit-owner-houses-since-2019-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:seismic-retrofit-owner-houses-since-2019-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:seismic-retrofit-owner-houses-since-2019-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:self-employed-and-family-workers-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:self-employed-and-family-workers-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shop-combined-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-father-households-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-father-households-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-father-households-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-mother-households-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-mother-households-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-mother-households-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-person-household-old-population-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-person-households-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:single-person-households-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:social-welfare-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:social-welfare-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:social-welfare-expense-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:solar-power-housing-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:solar-power-housing-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:special-nursing-home-capacity-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:special-nursing-home-capacity-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:subsistence-farm-households-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:subsistence-farm-households-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:taxable-income-total-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:taxpayer-count-income-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:taxpayer-count-income-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tertiary-industry-workers-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tertiary-industry-workers-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tertiary-industry-workers-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:total-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:total-expenditure-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:total-expenditure-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:total-revenue-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:unemployment-rate-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:unoccupied-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:usage-fees-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:vacant-houses-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:vacant-houses-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:vacant-houses-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:vacant-housing-rate-excluding-rental-sale-secondary-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:waste-per-capita-per-day-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:waste-recycling-rate-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:welfare-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:welfare-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:welfare-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wholesale-retail-private-employees-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wholesale-retail-private-sales-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wooden-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-in-other-municipality-same-prefecture-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-in-other-municipality-same-prefecture-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-in-other-prefecture-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-in-own-municipality-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-in-own-municipality-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:young-population-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:resident-registry-population-total",
           "kind": "municipality-ranking"
@@ -6670,6 +8178,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:road-heavy-vehicle-share-four-groups-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:road-heavy-vehicle-share",
           "kind": "ranking"
         },
@@ -6811,6 +8323,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:sewage-flush-toilet-population-rank-shift-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:water-infrastructure-crisis",
           "kind": "blog"
@@ -7144,6 +8660,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:bath-soap-consumption-expenditure-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:soap-cosmetics-group-consumption-expenditure",
           "kind": "ranking"
         }
@@ -7367,6 +8887,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:geriatric-health-facility-residents-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:special-nursing-home-residents-long-term-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:special-nursing-home-residents",
           "kind": "ranking"
         },
@@ -7452,7 +8980,15 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:squid-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:squid-consumption-quantity",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:squid-consumption-quantity-middle-half-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -7984,6 +9520,10 @@
         {
           "pageId": "area-theme:47000:labor-wages",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:job-change-rate-rank-shift-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "blog:turnover-rate-prefecture-gap",

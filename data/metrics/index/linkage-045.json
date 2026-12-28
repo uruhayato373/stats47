@@ -312,6 +312,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:agriculture-forestry-private-employees-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:agriculture-forestry-private-establishments",
           "kind": "municipality-ranking"
         },
@@ -918,6 +922,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:business-closure-rate-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:business-opening-rate-prefecture-gap",
           "kind": "blog"
         },
@@ -1054,6 +1062,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:chicken-consumption-quantity-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:local-production-local-consumption-meat",
           "kind": "blog"
         },
@@ -1085,6 +1097,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:child-dental-caries-rate-age-11-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:child-dental-caries-rate-age-11",
           "kind": "ranking"
@@ -1124,6 +1140,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:clinic-bed-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-ward-bed-count-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:clinic-bed-count",
           "kind": "municipality-ranking"
@@ -1549,6 +1573,10 @@
         },
         {
           "pageId": "blog:car-commute-share-change-prefectures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-bus-size-comparison-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -1991,6 +2019,22 @@
         },
         {
           "pageId": "blog:car-commute-share-change-prefectures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-bicycle-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-bus-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-car-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-car-municipal-range-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -2596,6 +2640,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:enoki-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:enoki-consumption-quantity-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:fukushima-food-culture",
           "kind": "blog"
         },
@@ -2822,6 +2874,10 @@
         {
           "pageId": "area-theme:47000:manufacturing",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:factory-establishment-count-five-year-change-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:factory-establishment-count",
@@ -3218,6 +3274,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:fishery-species-catch-sea-bream-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:fishery-species-catch-yellowtail",
           "kind": "ranking"
         },
@@ -3437,6 +3497,10 @@
         },
         {
           "pageId": "blog:food-manufacturing-shipment-amount-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-manufacturing-shipment-amount-rank-shift-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -3696,6 +3760,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:fresh-fruit-consumption-quantity-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fruits-group-consumption-expenditure-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:fresh-fruit-consumption-quantity",
           "kind": "ranking"
         },
@@ -3739,7 +3811,15 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:dried-shiitake-consumption-quantity-middle-half-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:fresh-shiitake-consumption-quantity-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fresh-shiitake-consumption-quantity-rank-shift-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -3770,6 +3850,18 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:furusato-donation-amount-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:furusato-donation-amount-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:furusato-donation-amount-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:furusato-donation-deduction-balance-municipalities",
           "kind": "blog"
@@ -4124,6 +4216,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:ground-meat-consumption-expenditure-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ground-meat-consumption-quantity-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:hiroshima-food-culture",
           "kind": "blog"
         },
@@ -4358,6 +4458,10 @@
         {
           "pageId": "area-theme:47000:health-checkups",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:health-checkup-glucose-medication-rate-rank-shift-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:health-checkup-glucose-medication-rate",
@@ -4809,6 +4913,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:housework-avg-time-female-difference-how-to",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:housework-avg-time-male",
           "kind": "ranking"
         },
@@ -5043,6 +5151,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:independent-revenue-prefecture-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:own-source-revenue-municipal-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:independent-revenue-prefecture",
           "kind": "ranking"
         },
@@ -5259,6 +5375,18 @@
         {
           "pageId": "area-theme:47000:sports-participation",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:junior-high-club-per100-baseball-soft-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-club-per100-soccer-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-club-per100-track-and-field-four-groups-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:junior-high-club-per100-soccer",
@@ -5547,6 +5675,18 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:local-debt-current-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-debt-current-ratio-four-groups-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-debt-current-ratio-peak-year-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:local-debt-current-ratio-prefecture-gap",
           "kind": "blog"
         },
@@ -5656,6 +5796,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:national-assessment-junior-high-future-goal-rate-middle-half-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:national-assessment-elementary-future-goal-rate",
           "kind": "ranking"
         }
@@ -5687,6 +5831,26 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:japan-health-insurance-society-national-health-insurance-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:late-elderly-medical-expense-per-insured-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:national-health-insurance-enrollees-per-1000-rank-shift-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:national-health-insurance-visit-rate-per-1000-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:national-medical-expense-per-person-four-groups-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:tuna-consumption-medical-expense-correlation",
           "kind": "blog"
@@ -5913,6 +6077,10 @@
         },
         {
           "pageId": "blog:local-tax-revenue-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:national-treasury-disbursement-prefecture-rank-shift-basics",
           "kind": "blog"
         },
         {
@@ -6172,6 +6340,10 @@
         },
         {
           "pageId": "blog:net-migration-aged-20s-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:net-migration-aged-65-plus-rank-shift-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -6488,6 +6660,30 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:nuclear-family-household-count-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nuclear-family-households-ratio-long-term-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nuclear-family-households-ratio-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nuclear-family-households-ratio-rank-shift-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nuclear-family-households-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nuclear-family-households-ratio-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:nuclear-family-households-ratio",
           "kind": "municipality-ranking"
         },
@@ -6601,6 +6797,18 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:nursery-within-500m-young-child-household-ratio-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nursery-within-500m-young-child-household-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nursery-within-500m-young-child-household-ratio-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:nursery-within-500m-young-child-household-ratio",
           "kind": "municipality-ranking"
         },
@@ -6697,6 +6905,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:sports-club-fee-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:other-sports-facility-consumption-expenditure",
           "kind": "ranking"
         }
@@ -6750,6 +6962,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:park-within-500m-household-ratio-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:park-within-500m-household-ratio",
           "kind": "municipality-ranking"
@@ -7050,6 +7266,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:private-establishments-corporate-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:private-establishments-corporate",
           "kind": "municipality-ranking"
         },
@@ -7130,6 +7350,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:beauty-services-group-consumption-expenditure-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:recreational-goods-group-consumption-expenditure-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:recreational-services-group-consumption-expenditure",
           "kind": "blog"
@@ -7415,11 +7643,19 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:rice-consumption-quantity-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:rice-consumption-quantity-ranking",
           "kind": "blog"
         },
         {
           "pageId": "blog:rice-spending-quantity-gap-2025",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:soy-sauce-consumption-quantity-similar-pairs-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -7452,6 +7688,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:road-bridge-condition-iii-count-four-groups-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:road-bridge-condition-iii-count",
           "kind": "ranking"
@@ -7495,6 +7735,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:bags-group-consumption-expenditure-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:school-bag-consumption-quantity-three-year-average-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:school-bag-consumption-expenditure",
           "kind": "ranking"
@@ -7834,6 +8082,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:social-education-staff-full-time-peak-year-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:social-education-staff-full-time",
           "kind": "ranking"
         }
@@ -7897,6 +8149,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:assessed-residential-land-area-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:habitable-area-ratio-top10-overlap-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:total-assessed-land-area-ratio-residential",
           "kind": "ranking"
@@ -8141,6 +8401,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:unmarried-ratio-female-35-39-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:unmarried-ratio-male-35-39",
           "kind": "ranking"
         }
@@ -8272,6 +8536,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:labor-union-member-count-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:workers-general-per-10-persons",
           "kind": "ranking"
         }
@@ -8310,6 +8578,22 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:workers-in-own-municipality-four-groups-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-in-own-municipality-long-term-growth-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-in-own-municipality-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-in-own-municipality-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:workers-in-own-municipality",
           "kind": "municipality-ranking"

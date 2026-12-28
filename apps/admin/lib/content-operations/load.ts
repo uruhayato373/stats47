@@ -259,14 +259,15 @@ function loadBlogTopicQueue(root: string) {
 }
 
 function loadBlogs(root: string): ReferenceBlogSource[] {
-  // 公開記事はページID台帳 (data/content/pages/blog.json) を正本にする。記事が使う指標 (rankingKeys) は
+  // 公開記事はページID台帳 (data/content/pages/blog-*.json) を正本にする。記事が使う指標 (rankingKeys) は
   // 台帳の生成時に図の source.json と本文の /ranking/ リンクから焼き込まれている。手元の R2 の写し
   // (.local/r2/app/blog) に依存すると、写しが無い環境で公開記事を 0 本と数えた (ADMIN-REFERENCE-BLOG-MIRROR-01)。
   // 台帳は git 管理なので実リポジトリでは必ずある。無いのはテスト用の最小 fixture だけ
-  const index = (readOptionalJson(root, `${datasetDir('content.pages')}/blog.json`) ?? { pages: [] }) as {
-    pages: Array<RegistryPage & { title: string }>;
-  };
-  const published = index.pages
+  const pagesDir = path.join(root, datasetDir('content.pages'));
+  const pages = (fs.existsSync(pagesDir) ? fs.readdirSync(pagesDir) : [])
+    .filter((file) => /^blog-[a-z0-9]\.json$/.test(file))
+    .flatMap((file) => (readOptionalJson(root, `${datasetDir('content.pages')}/${file}`) as { pages: Array<RegistryPage & { title: string }> }).pages);
+  const published = pages
     .filter((page) => page.published)
     .map((page) => ({
       slug: page.key,

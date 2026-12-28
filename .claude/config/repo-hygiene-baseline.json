@@ -11,6 +11,12 @@
     },
     {
       "code": "LARGE_FILE",
+      "file": "data/blog/ledger/articles.json",
+      "message": "2006686 bytes exceeds 1048576 bytes",
+      "reason": "ブログの記事台帳 (公開サイトは読まない。読み手は管理画面と運用スクリプト)。2026-12-28 に記事が約 3,900 本になって超えた。1 記事 1 行に詰めても約 1.6MB で上限に収まらない。台帳を分けたらこの行を消す"
+    },
+    {
+      "code": "LARGE_FILE",
       "file": "data/estat/expansion-queue.json",
       "message": "1399387 bytes exceeds 1048576 bytes"
     },

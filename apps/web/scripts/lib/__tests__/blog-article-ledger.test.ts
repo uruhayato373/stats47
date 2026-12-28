@@ -301,7 +301,10 @@ describe('リポジトリの記事台帳', () => {
     const { BLOG_SLUG_REDIRECTS } = await import(
       '../../../src/config/blog-redirects'
     );
-    const committed = readJson('data/content/pages/blog.json').pages;
+    const committed = fs.readdirSync(path.join(ROOT, 'data/content/pages'))
+      .filter((file) => /^blog-[a-z0-9]\.json$/.test(file))
+      .flatMap((file) => readJson(`data/content/pages/${file}`).pages)
+      .sort((a: { id: string }, b: { id: string }) => a.id.localeCompare(b.id));
 
     const pages = blogPagesFromLedger(ledger, {
       redirectedSlugs: new Set(Object.keys(BLOG_SLUG_REDIRECTS)),

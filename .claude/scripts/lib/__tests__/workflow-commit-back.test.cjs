@@ -206,7 +206,7 @@ function makeWritebackFixture(files) {
 }
 
 const BLOG_LEDGER = 'data/blog/ledger/articles.json';
-const CONTENT_INDEX = ['data/content/entities.json', 'data/content/pages/blog.json', 'data/content/pages/tag.json'];
+const CONTENT_INDEX = ['data/content/entities.json', 'data/content/pages/blog-a.json', 'data/content/pages/tag.json'];
 const METRIC_INDEX = 'data/metrics/index/linkage-000.json';
 const TAG_KEYS = 'apps/web/src/config/known-tag-keys.ts';
 const UNPUBLISHED_SLUGS = 'apps/web/src/config/unpublished-blog-slugs.ts';
@@ -241,7 +241,7 @@ npm() {
       ;;
     'run metrics:build-index')
       if [ "$FAIL" = index ]; then return 1; fi
-      grep -q '索引を進めた' data/content/pages/blog.json || return 95
+      grep -q '索引を進めた' data/content/pages/blog-a.json || return 95
       echo '逆引きを作り直した' >> ${METRIC_INDEX}
       ;;
     *) return 98 ;;

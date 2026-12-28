@@ -55,10 +55,13 @@ export function expansionSummary() {
   const { tables } = readJson<{ tables: { statsDataId: string; manifestSha256: string }[] }>(datasetPath("estat.table-snapshots"));
   const hashes = new Map(tables.map(t => [t.statsDataId, t.manifestSha256]));
   const surveys = new Map(readJson<{ id: string; name: string }[]>(datasetPath("surveys.master")).map(s => [s.id, s.name]));
-  const pages = (kind: string) => readJson<{ pages: Page[] }>(datasetDir("content.pages") + "/" + kind + ".json").pages.filter(p => p.published);
+  const pagesDir = datasetDir("content.pages");
+  const pages = (kind: string) => readJson<{ pages: Page[] }>(pagesDir + "/" + kind + ".json").pages.filter(p => p.published);
+  // 記事の索引は slug の頭文字ごとに分かれている
+  const blogPages = fs.readdirSync(statePath(pagesDir)).filter(f => /^blog-[a-z0-9]\.json$/.test(f)).flatMap(f => pages(f.slice(0, -".json".length)));
   const cityPages = new Set(pages("municipality-ranking").map(p => p.href));
   const related = new Map<string, Page[]>();
-  for (const p of [...pages("municipality-theme"), ...pages("theme"), ...pages("blog")]) {
+  for (const p of [...pages("municipality-theme"), ...pages("theme"), ...blogPages]) {
     for (const key of new Set(p.rankingKeys)) {
       if (!related.has(key)) related.set(key, []);
       related.get(key)!.push(p);
