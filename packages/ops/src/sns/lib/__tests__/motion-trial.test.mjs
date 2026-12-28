@@ -38,6 +38,18 @@ test('未承認・期間外・枠外の時刻・素材の種類違いは配信�
   assert.equal(isMotion({ content_key: 'motion-flood' }), false);
 });
 
+test('79作品は 1/25〜3/5 だけ配信し、別の回の期間や名前では通さない', () => {
+  const r = { ...row, content_key: 'format-receipt-13000', planning: { batch: '2027-01-18' } };
+  for (const at of ['2027-01-25T01:00:00.000Z', '2027-03-05T01:00:00.000Z']) assert.equal(motionSlot({ ...r, scheduled_at: at }).post.id, 9001);
+  for (const patch of [
+    { scheduled_at: '2027-01-24T08:00:00.000Z' },
+    { scheduled_at: '2027-03-06T01:00:00.000Z' },
+    { content_key: 'motion-flood', scheduled_at: '2027-01-25T01:00:00.000Z' },
+    { planning: { batch: '2027-01-04' }, scheduled_at: '2027-01-25T01:00:00.000Z' },
+    { planning: { batch: '2027-02-01' }, scheduled_at: '2027-01-25T01:00:00.000Z' },
+  ]) assert.throws(() => motionSlot({ ...r, ...patch }), JSON.stringify(patch));
+});
+
 test('予約時刻を過ぎた当日の自動実行だけが通る (18:48 に早く動いても夜枠を出せる)', () => {
   const at = (t) => Date.parse(t);
   assert.equal(scheduledReel([slot], slot.entry, at('2027-01-04T18:48:00+09:00')).post.id, 9001);
