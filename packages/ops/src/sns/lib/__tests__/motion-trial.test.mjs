@@ -1,7 +1,10 @@
-const { test } = require('node:test');
-const assert = require('node:assert/strict');
-const { isMotion, motionSlot } = require('../motion-trial.cjs');
-const { matchReel, scheduledReel } = require('../pilot.cjs');
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import motion from '../motion-trial.cjs';
+import pilot from '../pilot.cjs';
+
+const { isMotion, motionSlot } = motion;
+const { matchReel, scheduledReel } = pilot;
 
 const sha = 'a'.repeat(64);
 const row = {
