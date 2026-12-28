@@ -8,6 +8,8 @@ import { ChartErrorState } from '@/components/charts/ChartState';
 
 import { RankingMapChartClient } from '@/features/ranking/widgets';
 
+import type { NavSurface } from '@/lib/analytics/events';
+
 import type { MetricPresentation, TopoJSONTopology } from '@stats47/types';
 
 import { NATIONAL_CITY_TOPOJSON_PATH } from '@/constants/static-assets';
@@ -20,7 +22,13 @@ interface Props {
   unit: string;
   decimalPlaces: number;
   /** 名前は形データが持つので渡さない (HTML を軽くする) */
-  values: ReadonlyArray<{ areaCode: string; value: number }>;
+  values: ReadonlyArray<{ areaCode: string; areaName?: string; value: number }>;
+  /** 1 県だけを描くときの形データの URL。省くと全国 */
+  topologyPath?: string;
+  /** 地域を押したときに移る先 (コード → URL) */
+  areaHrefs?: Readonly<Record<string, string>>;
+  /** 移るときのクリック計測の導線名 */
+  navSurface?: NavSurface;
 }
 
 /** 画面に入る少し前から読み始める */
@@ -29,10 +37,19 @@ const LOAD_MARGIN = '300px';
 const IDLE_TIMEOUT_MS = 2000;
 
 /**
- * 全国の市区町村コロプレス。形データ (圧縮後 約 180KB) と地図の部品は、地図が画面に入るまで読まない。
+ * 市区町村コロプレス (全国。`topologyPath` を渡すと 1 県)。形データ (圧縮後 約 180KB) と地図の部品は、地図が画面に入るまで読まない。
  * ページの初期表示を遅くしないため。読めなければ、そのことと表で読めることを枠の中に書き、読み直せるようにする。
  */
-export function MunicipalityNationalMap({ title, visualization, unit, decimalPlaces, values }: Props) {
+export function MunicipalityNationalMap({
+  title,
+  visualization,
+  unit,
+  decimalPlaces,
+  values,
+  topologyPath,
+  areaHrefs,
+  navSurface,
+}: Props) {
   const anchor = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [topology, setTopology] = useState<TopoJSONTopology | null>(null);
@@ -58,7 +75,7 @@ export function MunicipalityNationalMap({ title, visualization, unit, decimalPla
     if (!visible) return;
     let cancelled = false;
     const load = () => {
-      fetch(NATIONAL_CITY_TOPOJSON_PATH)
+      fetch(topologyPath ?? NATIONAL_CITY_TOPOJSON_PATH)
         .then((response) => {
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           return response.json() as Promise<TopoJSONTopology>;
@@ -78,7 +95,7 @@ export function MunicipalityNationalMap({ title, visualization, unit, decimalPla
       if (idle !== undefined) window.cancelIdleCallback?.(idle);
       if (timer !== undefined) window.clearTimeout(timer);
     };
-  }, [visible, attempt]);
+  }, [visible, attempt, topologyPath]);
 
   if (failed) {
     return (
@@ -109,7 +126,9 @@ export function MunicipalityNationalMap({ title, visualization, unit, decimalPla
           areaType="city"
           topology={topology}
           fitExcludeCodes={TOKYO_ISLAND_EXCLUDE_CODES}
-          fitNationwide
+          fitNationwide={topologyPath === undefined}
+          areaHrefs={areaHrefs}
+          navSurface={navSurface}
           bare
           colorViewSwitch
           municipalityValueText
