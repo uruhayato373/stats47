@@ -1016,6 +1016,7 @@ updated: 2026-12-15
 - **観測 (2026-12-20)** CF-CPU-URL-01を統合。12/18 UTC の記録で routeCpu は403、Zone Analytics は権限不足。CIの読み取り範囲とzone設定を確認し、再取得で当該パスのCPUが取れた後に前後比較。301・robots確認だけでは削減としない。
 - **観測 (2026-12-26)** 2026-12-26 TRAFFIC-3D-01 から引き継ぎ: 記事の一覧 app/blog/all.json を 09:56 に作り直し、09:57 に ISR・CDN・Workers Cache を消したあとも、2 記事の通常 URL は旧い題を返した (R2 の一覧は新しかった)。1 本は 2 回目の消去の直後、もう 1 本は 10:12〜10:30 の間に新しくなった。[仮説] 拠点の控え (regional cache、最大 30 分)。次に記事を公開するとき、消去の直後と 31 分後の x-nextjs-cache・cf-cache-status・題を並べて確かめる
 - **観測 (2026-12-28)** 2026-12-28 県別の市区町村ランキング (/municipalities/ranking/<key>/<県>) が force-dynamic のまま残り、直近24時間の CPU の 66% (67,517,747 ms・57,900 描画・約26,800 URL)。ブランチ fix/cf-cpu-muni-pref-isr で実行時 ISR に変更 (未反映)。次: 反映の3日後に、版の数あたりの描画回数・CPU・R2 の Class A と容量を改善ログの判定方法で比べる。版が1日2つだと削減は最悪 7% で、R2 の書き込み費用が打ち消しうるので、反映は1日1回にまとめる。/municipalities/themes/[themeSlug] も force-dynamic のまま (未対応)
+- **観測 (2026-12-28)** 新しい記事 2,834 本で app/blog/all.json が 1.8MB から 7.9MB になった。blog-snapshot-reader.ts はキャッシュの無い描画のたびに全体を読む (手元の JSON.parse は約 10ms)。本番反映の後に Worker の CPU を前と比べ、増えていれば記事ページ用に小さい索引へ分ける
 
 ### [DIR-PLACEMENT-CLEANUP-01] 置き場の規則から外れたスクリプト・データ・設定を正しい置き場へ移す
 タグ: [エージェント・SSOT] [種類:改善] [実行:対話] [検証:npm run check-datasets] [起票:2026-11-13] [領域:管理] [待ち:承認]
@@ -1800,6 +1801,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 2026-12-26: quality-gate の警告の誤検知。単位「人（人口10万対）」を10000倍の乖離と出し、偏相関を単純相関との不一致と出す (treatment-rate-diabetes、psychiatric-bed-count-vs-elementary-school-count)
 - **観測 (2026-12-26)** 2026-12-26: PR #1508 (5,637ファイル) で2件。(1) generate-article-charts.yml の validate は記事を1本ずつ見るため、312本では10分の制限で取り消しになった (49本まで)。手元の8並列では77秒で全件終わったので、並列化で収まる。(2) GitHub の paths は差分の先頭3,000ファイルだけを見るため、data/metrics の変更で動くはずの ingest-new-metrics.yml が起動しなかった。大きい取り込みの後は手で起動する
 - **観測 (2026-12-28)** 2026-12-28 release:status が main と develop の差を「0件・案 none」と誤表示した (実際は git diff --name-only で58,494件)。plan-deploy-scope.mjs の changedPaths が execFileSync の既定の出力上限を超えて null を返し (差分の一覧は約8.4MB)、release-status.mjs が ?? [] で0件に変える。直し: changedPaths に maxBuffer を足し、null は「差分を読めない」と出して止める。再現: npm run release:status
+- **観測 (2026-12-28)** GitHub Actions の文法検査 (actionlint) は main 宛ての PR だけで走り、develop の検査と preflight:pr には無い。blog-auto-publish.yml の指摘 2 件 (SC2129・SC2206) が develop では緑のまま通り、PR #1516 の Static Gates で初めて落ちた。develop-quality-gate に、workflow を変えた push のときだけ走る別 job として足す
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
