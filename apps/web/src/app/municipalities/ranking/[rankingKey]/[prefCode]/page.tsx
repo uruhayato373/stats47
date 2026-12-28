@@ -1,5 +1,3 @@
-import { Suspense } from 'react';
-
 import { notFound } from 'next/navigation';
 
 import { fetchPrefectures } from '@stats47/area';
@@ -198,17 +196,14 @@ export default async function MunicipalityPrefectureRankingPage({
         <RankingDataProduct product={dataProduct} placement="municipality_ranking_pref_product" />
       )}
 
-      {/* 仮の枠は実物 (見出し + 地図) の高さに合わせる。低いと、地図が届いたときに下の順位表が動く */}
-      <Suspense fallback={<div className="mt-5 h-[33rem] animate-pulse bg-muted/40" aria-hidden />}>
-        <MunicipalityRankingMapSection
-          title={item.title}
-          visualization={item.visualization}
-          unit={snapshot.unit}
-          decimalPlaces={precision}
-          prefectureCode={prefecture.prefCode}
-          values={snapshot.values}
-        />
-      </Suspense>
+      <MunicipalityRankingMapSection
+        title={item.title}
+        visualization={item.visualization}
+        unit={snapshot.unit}
+        decimalPlaces={precision}
+        prefectureCode={prefecture.prefCode}
+        values={snapshot.values}
+      />
 
       <section aria-label={`${prefecture.prefName}の順位`} className="mt-5">
         <SectionHeader title={`${prefecture.prefName}の順位`} hideRule className="mb-2" />
