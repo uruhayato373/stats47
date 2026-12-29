@@ -1,0 +1,70 @@
+{
+  "title": "山口県の転入と転出の差",
+  "label": "山口県の転入と転出の差",
+  "subtitle": "2025年",
+  "unit": "人",
+  "year": "2025",
+  "source": "住民基本台帳人口移動報告",
+  "data": [
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "value": 166,
+      "rank": 1
+    },
+    {
+      "areaCode": "38000",
+      "areaName": "愛媛県",
+      "value": 95,
+      "rank": 2
+    },
+    {
+      "areaCode": "45000",
+      "areaName": "宮崎県",
+      "value": 54,
+      "rank": 3
+    },
+    {
+      "areaCode": "37000",
+      "areaName": "香川県",
+      "value": 30,
+      "rank": 4
+    },
+    {
+      "areaCode": "39000",
+      "areaName": "高知県",
+      "value": 25,
+      "rank": 5
+    },
+    {
+      "areaCode": "28000",
+      "areaName": "兵庫県",
+      "value": -290,
+      "rank": 42
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "value": -376,
+      "rank": 43
+    },
+    {
+      "areaCode": "27000",
+      "areaName": "大阪府",
+      "value": -523,
+      "rank": 44
+    },
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "value": -835,
+      "rank": 45
+    },
+    {
+      "areaCode": "40000",
+      "areaName": "福岡県",
+      "value": -1782,
+      "rank": 46
+    }
+  ]
+}
