@@ -185,3 +185,20 @@ export function openGroupTitle(
   if (work.some((entry) => entry.screens.some((screen) => isWorkScreenActive(pathname, searchParams, screen.href)))) return null;
   return navTrail(pathname, searchParams, groups)[0]?.label ?? null;
 }
+
+/** 検索中は枝の中も一段にし、項目名・領域・URL から直接開けるようにする。 */
+export function filterNav(groups: readonly NavGroup[], query: string): readonly NavGroup[] {
+  const normalize = (s: string) => s.normalize("NFKC").toLowerCase();
+  const terms = normalize(query).trim().split(/\s+/);
+  if (!terms[0]) return groups;
+  return groups.flatMap((group) => {
+    const items = group.items.flatMap((entry) => {
+      const children = isBranch(entry) ? entry.children : [entry];
+      return children.filter((item) => {
+        const text = normalize([group.title, entry.label, item.label, item.href].join(" "));
+        return terms.every((term) => text.includes(term));
+      });
+    });
+    return items.length ? [{ ...group, items }] : [];
+  });
+}

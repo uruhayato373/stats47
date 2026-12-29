@@ -9,6 +9,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 const PAGES = [
   { path: "/", heading: "管理コンソール" },
+  { path: "/strategy/growth", heading: "収益と施策の進捗" },
   { path: "/strategy/expansion", heading: "展開状況" },
   { path: "/site/rankings", heading: "ランキング" },
   { path: "/site/themes", heading: "テーマ" },
@@ -112,6 +113,28 @@ test.describe("smoke: 管理画面の疎通", () => {
       ).toBeLessThanOrEqual(clientWidth + 1);
     });
   }
+
+  test("メニュー検索で枝内の画面へ直接進み、施策を原票番号で絞り込める", async ({ page }) => {
+    await page.goto("/strategy/growth");
+    const nav = await sidebarOf(page);
+    const search = nav.getByRole("searchbox", {name:"メニュー検索"});
+    await expect(async () => {
+      await search.fill("Kindle");
+      await expect(nav.getByRole("link",{name:"Kindle",exact:true})).toBeVisible({timeout:1000});
+    }).toPass({timeout:15000});
+    await search.fill("検索不可のテスト");
+    await expect(nav.getByRole("status")).toHaveText("該当する画面はありません");
+    await search.fill("収益と施策");
+    await nav.getByRole("link",{name:"収益と施策の進捗"}).click();
+    await page.getByLabel("施策とURLの検索").fill("A41");
+    await page.getByRole("button",{name:"絞り込む"}).click();
+    await expect(page).toHaveURL(/q=A41/);
+    const detail = page.getByRole("button",{name:/A41/});
+    await expect(async () => {
+      if ((await detail.getAttribute("aria-expanded")) !== "true") await detail.click();
+      await expect(page.getByText("GEO-UNUSED-DATA-CONTENT-01",{exact:true})).toBeVisible({timeout:1000});
+    }).toPass({timeout:15000});
+  });
 
   test("共通ナビで相互遷移できる", async ({ page }) => {
     // 1 本で 9 画面を順に開く。開発サーバーが初回に各画面を組み立てる時間を含めると 30 秒では足りない
