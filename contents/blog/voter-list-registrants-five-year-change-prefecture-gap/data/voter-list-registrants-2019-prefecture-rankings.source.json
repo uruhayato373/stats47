@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "voter-list-registrants",
+  "year": "2019",
+  "unit": "人",
+  "label": "選挙人名簿登録者数",
+  "source": "r2:app/ranking/voter-list-registrants/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug voter-list-registrants-five-year-change-prefecture-gap --keys voter-list-registrants --year 2019"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "volunteer-fire-corps-count",
+  "yKey": "volunteer-firefighters",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "団 × 人",
+  "source": "r2:app/ranking/volunteer-fire-corps-count/values.json × r2:app/ranking/volunteer-firefighters/values.json",
+  "label": "消防団数と消防団員数",
+  "pearsonR": 0.3244135637203162,
+  "axes": {
+    "x": {
+      "metricKey": "volunteer-fire-corps-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "volunteer-firefighters",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
