@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
-set -euo pipefail
+set -uo pipefail
 cd "$(dirname "$0")/../../../.."
 node .claude/scripts/metrics/growth-track.mjs snapshot
