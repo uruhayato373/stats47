@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "moving-out-rate-japanese",
+  "yKey": "single-person-household-old-population-ratio",
+  "xYear": "2020年",
+  "yYear": "2025年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/municipalities/ranking/moving-out-rate-japanese/values.json × r2:app/municipalities/ranking/single-person-household-old-population-ratio/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "佐賀県 転出率と65歳以上世帯員の単独世帯の割合",
+  "pearsonR": -0.7226776032650845,
+  "expectedPointCount": 20,
+  "axes": {
+    "x": {
+      "year": "2020年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020年",
+      "proof": "manifest"
+    }
+  }
+}
