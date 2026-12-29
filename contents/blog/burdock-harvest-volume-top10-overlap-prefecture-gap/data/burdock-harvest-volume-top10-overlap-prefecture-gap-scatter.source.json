@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "burdock-harvest-volume",
+  "yKey": "spinach-harvest-volume",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "t × t",
+  "source": "r2:app/ranking/burdock-harvest-volume/values.json × r2:app/ranking/spinach-harvest-volume/values.json",
+  "label": "ごぼうの収穫量とほうれんそうの収穫量",
+  "pearsonR": 0.1898522617789419,
+  "axes": {
+    "x": {
+      "metricKey": "burdock-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "spinach-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

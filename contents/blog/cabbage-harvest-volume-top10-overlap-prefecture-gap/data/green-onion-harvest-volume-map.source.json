@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "green-onion-harvest-volume",
+  "year": "2022",
+  "unit": "t",
+  "label": "ねぎの収穫量",
+  "source": "r2:app/ranking/green-onion-harvest-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cabbage-harvest-volume-top10-overlap-prefecture-gap --keys green-onion-harvest-volume --year 2022"
+}

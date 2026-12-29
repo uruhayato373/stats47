@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "driver-license-holders-class1-semi-medium-under-7-5t",
+  "yKey": "traffic-accident-casualties-elderly-65plus",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/driver-license-holders-class1-semi-medium-under-7-5t/values.json × r2:app/ranking/traffic-accident-casualties-elderly-65plus/values.json",
+  "label": "運転免許保有者数と交通事故死傷者数（高齢者）",
+  "pearsonR": 0.9405221137942232,
+  "axes": {
+    "x": {
+      "metricKey": "driver-license-holders-class1-semi-medium-under-7-5t",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "traffic-accident-casualties-elderly-65plus",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

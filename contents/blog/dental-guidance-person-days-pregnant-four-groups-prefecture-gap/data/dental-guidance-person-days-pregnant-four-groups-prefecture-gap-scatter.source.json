@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-guidance-person-days-pregnant",
+  "yKey": "dental-checkup-person-days-pregnant",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dental-guidance-person-days-pregnant/values.json × r2:app/ranking/dental-checkup-person-days-pregnant/values.json",
+  "label": "歯科保健指導延人員と歯科健診受診延人員",
+  "pearsonR": 0.9237892216935537,
+  "axes": {
+    "x": {
+      "metricKey": "dental-guidance-person-days-pregnant",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dental-checkup-person-days-pregnant",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

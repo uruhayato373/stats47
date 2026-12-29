@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "bullying-resolved-cases",
+  "yKey": "violence-incidents",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 件",
+  "source": "r2:app/ranking/bullying-resolved-cases/values.json × r2:app/ranking/violence-incidents/values.json",
+  "label": "都道府県別いじめの現在の状況と都道府県別暴力行為発生件数",
+  "pearsonR": 0.7283913781561497,
+  "axes": {
+    "x": {
+      "metricKey": "bullying-resolved-cases",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "violence-incidents",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

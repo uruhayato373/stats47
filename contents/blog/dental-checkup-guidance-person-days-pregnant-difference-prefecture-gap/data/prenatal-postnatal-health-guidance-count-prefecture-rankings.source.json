@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prenatal-postnatal-health-guidance-count",
+  "year": "2020",
+  "unit": "人",
+  "label": "妊産婦保健指導数",
+  "source": "r2:app/ranking/prenatal-postnatal-health-guidance-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-checkup-guidance-person-days-pregnant-difference-prefecture-gap --keys prenatal-postnatal-health-guidance-count --year 2020"
+}
