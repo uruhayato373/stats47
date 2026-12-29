@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sheets-consumption-quantity",
+  "year": "2025",
+  "unit": "枚",
+  "label": "敷布購入数量",
+  "source": "r2:app/ranking/sheets-consumption-quantity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sheets-consumption-quantity-rank-shift-prefecture-gap --keys sheets-consumption-quantity --year 2025"
+}

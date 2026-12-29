@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "standard-price-change-rate-industrial",
+  "year": "2019",
+  "unit": "％",
+  "label": "標準価格対前年平均変動率",
+  "source": "r2:app/ranking/standard-price-change-rate-industrial/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standard-price-change-rate-industrial-five-year-change-prefecture-gap --keys standard-price-change-rate-industrial --year 2019"
+}

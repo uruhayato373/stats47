@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sales-private-wholesale",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "売上金額（民営・卸売業）",
+  "source": "r2:app/ranking/sales-private-wholesale/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sales-private-wholesale-four-groups-prefecture-gap --keys sales-private-wholesale --year 2020"
+}
